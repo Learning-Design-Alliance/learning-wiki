@@ -47,4 +47,4 @@ Discussion of obstacles that participating teachers reported: "The rigid structu
 
 ## Related Claims
 - [The English classroom teacher doubted fitting the phonics instruction into the regular timetable without pre-arrangement and training](teacher-doubts-timetable-fit-training.md) — related
-- [Teachers support interdisciplinary curriculum integration but identify resource limitations, not curricular constraints, as the main barrier](e-textile-steam-integration-attitudes-barriers.md) — related
+- [Science teachers who had attended an e-textile STEAM camp favoured interdisciplinary teaching and named limited resources, more than curriculum standards, as the barrier](e-textile-steam-integration-attitudes-barriers.md) — related

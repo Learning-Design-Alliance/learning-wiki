@@ -38,7 +38,7 @@ Because certain actions are not replicated one-to-one from real-life procedures,
 
 ## Claims
 
-- [Navigational and interactional challenges in VR, such as unintended teleportation and difficulty triggering the capillary refill animation, broke fidelity and shifted attention away from learning objectives](../claims/vr-fidelity-breakers-shift-attention.md) [+W]
+- [In a study of 15 virtual reality simulation sessions, unintended teleportation and trouble triggering the capillary refill animation broke fidelity and drew some participants' attention away from patient care](../claims/vr-fidelity-breakers-shift-attention.md) [+W]
 - [Virtual tasks that deviated from real-world procedures increased task burden, causing fixation on technical actions that impeded the simulation's core learning objectives](../claims/vr-task-burden-from-deviant-procedures.md) [+W]
 
 ## Related Patterns

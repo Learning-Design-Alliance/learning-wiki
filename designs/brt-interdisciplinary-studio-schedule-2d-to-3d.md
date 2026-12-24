@@ -42,7 +42,7 @@ The course schedule structures a 14-week studio progressing from simple to compl
 ### Claims
 
 - [A course schedule guided by Bloom's Revised Taxonomy is proposed to raise the planned contribution ratings of six program learning outcomes](../claims/brt-schedule-raised-plo-degrees.md) [+W]
-- [Students exemplified discovered clues when explaining their designs orally](../claims/students-exemplified-clues-orally.md) [+W]
+- [In an architecture studio that gave weekly clues from other disciplines, students were observed using the clues to explain their designs](../claims/students-exemplified-clues-orally.md) [+W]
 
 ## Related Patterns
 

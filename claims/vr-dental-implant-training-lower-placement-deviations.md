@@ -50,7 +50,7 @@ Objective evaluation of 30 physicians performing three simulated implant operati
 - [Virtual simulation training reduced incisor buccolingual bracket deviation by approximately 32.69% compared with traditional training](virtual-simulation-reduced-incisor-buccolingual-deviation.md) — related
 - [Implant placement accuracy remained stable across simulation and retention runs with no significant improvement](ar-simulator-implant-accuracy-stable.md) — related
 - [Haptic simulator trials more frequently show superior accuracy outcomes when force-feedback and structured guidance are included](haptic-simulator-force-feedback-accuracy-gains.md) — a broader claim this one bears on
-- [An augmented reality bracket navigation system enhanced bracket placement accuracy for novice orthodontists compared with a conventional method](ar-bracket-navigation-enhances-novice-placement-accuracy.md) — related
+- [Novice orthodontists placed brackets more accurately with an augmented reality navigation system than with a conventional method, in one study reported by a scoping review](ar-bracket-navigation-enhances-novice-placement-accuracy.md) — related
 - [Virtual simulation trainees scored higher medians on motivation and satisfaction questionnaires, with only the Confidence dimension borderline significant](virtual-simulation-higher-motivation-satisfaction-medians.md) — related
 - [No statistically significant difference in vertical bracket placement deviation between virtual simulation and traditional training](no-vertical-deviation-difference-virtual-traditional.md) — related
 - [Combined training groups show smaller CBCT implant deviations (linear and angular) than single-method groups](combined-groups-better-implant-accuracy-cbct.md) — related

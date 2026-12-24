@@ -53,7 +53,7 @@ Discourse analysis of the episode shows Brian said the shortest string goes "tin
 
 - [Integrating oral and written English language instruction into content-area teaching shows positive impacts on content-area acquisition in five RCTs](integrate-oral-written-language-content-teaching.md) — the general claim this finding bears on, with the studies behind it
 - [Third-grade ELLs recruit familiar everyday language, including onomatopoeic labels, to talk productively about the sounds produced by strings](ells-recruit-everyday-language-sound-discussion.md) — related
-- [Students reported greater engagement, motivation and language use after MLE-mediated English lessons](students-report-engagement-after-mle-lessons.md) — related
+- [Four seventh-graders quoted after a mediated (MLE) English lesson described it as enjoyable and purposeful](students-report-engagement-after-mle-lessons.md) — related
 - [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](pretraining-improves-transfer.md) — related
 - [Learners construct theoretical understanding through varied approaches including deconstructing theory, distinguishing terminology, integrating with previous knowledge, openness to perspectives, personalizing, and application](sensemaking-approaches-varied.md) — a broader claim this one bears on
 - [The mathematics needed for the discrete quasimolecular modeling calculations is trivial and can be performed at the pre-calculus level](discrete-modeling-precalculus-mathematics.md) — related

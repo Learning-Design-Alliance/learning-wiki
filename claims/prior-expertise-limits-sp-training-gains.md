@@ -45,7 +45,7 @@ Participant quotation from the thematic analysis of physician questionnaires. On
 
 
 ## Related Claims
-- [Healthcare providers' learning experiences during single-port robotic surgery transition training align with Kolb's four-stage experiential learning cycle](sp-transition-training-aligns-kolb-cycle.md) — related
+- [Most surgical staff described single-port robotic surgery training in terms that fit Kolb's four learning stages, but some highly experienced surgeons reported learning little](sp-transition-training-aligns-kolb-cycle.md) — related
 - [Both physicians and nurses report increased confidence and interprofessional coordination after single-port transition training](sp-training-confidence-coordination-gains.md) — reports the opposite
 - [Nurses and physicians emphasize different learning priorities during single-port robotic transition training](profession-specific-sp-learning-patterns.md) — related
 - [Joint team-based training during single-port transition clarifies role-specific constraints and improves collaborative problem-solving](joint-sp-team-training-shared-mental-models.md) — related

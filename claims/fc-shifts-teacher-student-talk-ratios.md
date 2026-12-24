@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Teacher talk dropped from 96% of verbal behavior in LBL classes to 21% in flipped classes, while student talk rose from 2.6% to 75%"
-description: "Teacher talk dropped from 96% of verbal behavior in LBL classes to 21% in flipped classes, while student talk rose from 2.6% to 75%"
+title: "Teachers did 21% of the talking in flipped classes against 96% in lecture classes, and students 75% against 2.6%"
+description: "Teachers did 21% of the talking in flipped classes against 96% in lecture classes, and students 75% against 2.6%"
 id: fc-shifts-teacher-student-talk-ratios
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Teacher talk dropped from 96% of verbal behavior in LBL classes to 21% in flipped classes, while student talk rose from 2.6% to 75%
+# Teachers did 21% of the talking in flipped classes against 96% in lecture classes, and students 75% against 2.6%
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

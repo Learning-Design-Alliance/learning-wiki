@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1037/h0075675"
     title: "Winch, W. H. (1913). Experimental researches on learning to spell. Part I. *Journal of Educational Psychology, 4*(9), 525–537. [doi:10.1037/h0075675](https://doi.org/10.1037/h0075675)"
     author: Winch, W. H.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -32,13 +32,13 @@ sources:
 # The superiority of the combined directed method held across all ability levels, with the advantage present in every section of a grouped correlation table
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`–`q3`
-> **Currency** · newest study 1913 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
+> **Currency** · newest study 1913 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Winch 1913 (2): the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
 
-`q3 i?` When boys were grouped by preliminary spelling ability, the combined directed method outperformed the predominantly visual method (intended to be silent, though the boys muttered the letters) in every ability group from highest to lowest, showing the advantage was not confined to strong or weak spellers. [→ Winch 1913](#winch-1913)
+`q2 i?` When boys were grouped by preliminary spelling ability, the combined directed method outperformed the predominantly visual method (intended to be silent, though the boys muttered the letters) in every ability group from highest to lowest, showing the advantage was not confined to strong or weak spellers. [→ Winch 1913](#winch-1913)
 
 `q2 i?` In every pre-learning ability section of the grouped correlation table, the combined-method Set A post-test average exceeded the visual-method Set B average. [→ Winch 1913](#winch-1913-2)
 
@@ -48,9 +48,9 @@ sources:
 
 Winch, W. H. (1913). Experimental researches on learning to spell. Part I. *Journal of Educational Psychology, 4*(9), 525–537. [doi:10.1037/h0075675](https://doi.org/10.1037/h0075675)
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Table II groups the 53 boys into seven ability sections based on preliminary test scores. In every section, the average number of words correct after learning was higher for Set A (combined method) than Set B (a predominantly visual method: the boys were told to learn the words silently by looking, but in practice every boy muttered the letters and words to himself), from the top group (29.7 vs 29.3) to the bottom (5.5 vs 5.3).
+Table II groups the 53 boys into seven ability sections based on preliminary test scores. Every boy learned both lists, and each list was always taught by the same method, with no random assignment. In every section, the average number of words correct after learning was higher for Set A (combined method) than Set B (a predominantly visual method: the boys were told to learn the words silently by looking, but in practice every boy muttered the letters and words to himself), from the top group (29.7 vs 29.3) to the bottom (5.5 vs 5.3).
 
 > "The regularities of this table are quite beyond the realm of 'chance,' and show a clear victory for the method employed for Set A all along the line."
 
@@ -71,8 +71,7 @@ Grouped correlation table (Table IV) from the Standard IV experiment, sectioning
 ## Related Claims
 
 - [A combined visual-motor-articulatory-auditory spelling method with teacher-directed attention produces better spelling than a predominantly visual silent method in young low-ability boys](combined-multisensory-spelling-method-superior-visual-silent-young-boys.md) — related
-- [Both directed multisensory and silent visual spelling methods produced large improvement from baseline after 40 minutes of practice spread over four days](both-spelling-methods-large-improvement-baseline.md) — related
+- [Boys' spelling scores rose about threefold from pre-test to post-test under both a teacher-directed combined method and a mainly visual method after 40 minutes of practice each](both-spelling-methods-large-improvement-baseline.md) — related
 - [For Standard IV boys (average age 11), a combined articulatory-auditory-visual spelling method with directed attention yields higher dictation scores than a silent visual method without directed attention](combined-spelling-method-beats-visual-standard-iv.md) — related
 - [Across Standards II and IV (ages 8 to 11) in the same school, the spelling method with pronounced auditory, articulatory, and visual factors plus directed attention proved definitely superior to a more purely visual method with less directed attention](combined-spelling-superiority-ages-8-11-same-school.md) — a broader claim this one bears on
 - [In-class flash-card visual study with writing from memory raised Standard I dictation averages to 20.8, with every boy spelling some words correctly, though the method was time-costly and complicated](flash-card-visual-spelling-method-gains.md) — related
-- [A head-to-head teaching contest between a primarily visual method and a combined method produced nearly identical averages (22.9 vs 23.0) and could not decide between the methods because of uncontrolled confounds](uncontrolled-teacher-contest-inconclusive.md) — reports the opposite

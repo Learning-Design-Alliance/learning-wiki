@@ -45,9 +45,9 @@ Null comparison across Styles 2-5 and the prior ideal implementation on momentum
 
 
 ## Related Claims
-- [A computer-based implementation of the tutorial yields the lowest post-test scores, statistically lower on momentum than every other style in the same study and the prior study's ideal implementation](computer-based-tutorial-implementation-lowest-posttest.md) — related
+- [Students who worked through a physics tutorial alone on a computer scored lower on the momentum post-test than students in every cooperative-group version of the same study](computer-based-tutorial-implementation-lowest-posttest.md) — related
 - [Detailed written answer keys at checkpoints significantly improved momentum post-test scores over brief answers, but not kinetic energy scores](detailed-answer-keys-improve-momentum-only.md) — related
-- [For material students have prior knowledge of (work-energy theorem), tutorial effectiveness depends significantly on teaching quality, with the ideal Socratic implementation best](instructor-quality-matters-with-prior-knowledge.md) — related
+- [On a topic students had already met (work-energy theorem), groups led by a highly skilled Socratic teaching assistant scored higher than most other tutorial versions; on a new topic (momentum) the versions did not differ](instructor-quality-matters-with-prior-knowledge.md) — related
 - [Socratic dialogue by a skilled but inefficient teaching assistant underperformed: lengthy, unsummarized checkpoints may leave students without clear understanding](socratic-dialogue-needs-efficiency-and-summaries.md) — related
 - [The computer-based implementation showed no significant difference from individual paper-based work with brief written answers](computer-based-no-better-than-individual-paper.md) — related
 - [Emerging research suggests a need to integrate teachers' knowledge and skill development with instructional materials, but further evidence on the effectiveness of this approach is necessary](emerging-research-integrate-teacher-development-with-materials.md) — related

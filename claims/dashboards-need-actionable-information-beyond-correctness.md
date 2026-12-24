@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Correctness overviews alone seldom lead to real insights into how to improve learning; dashboards must present teacher-actionable information supporting goal-setting, monitoring, and planning
-description: Correctness overviews alone seldom lead to real insights into how to improve learning; dashboards must present teacher-actionable information supporting goal-setting, monitoring, and planning
+title: "Developers of a digital formative assessment argue that dashboards showing only correctness seldom help teachers improve learning, and should support setting learning goals and monitoring understanding"
+description: "Developers of a digital formative assessment argue that dashboards showing only correctness seldom help teachers improve learning, and should support setting learning goals and monitoring understanding"
 id: dashboards-need-actionable-information-beyond-correctness
 status: review
 generated:
@@ -9,26 +9,25 @@ generated:
   at: 2026-10-28
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: hankeln-2025
     resource: "https://doi.org/10.1007/s11423-025-10486-x"
     title: "Hankeln, C., Kroehne, U., Voss, L., Gross, S., & Prediger, S. (2025). Developing digital formative assessment for deep conceptual learning goals: Which topic-specific research gaps need to be closed? Education Tech Research Dev, 73, 1953–1973. https://doi.org/10.1007/s11423-025-10486-x"
     author: "Hankeln, C., Kroehne, U., Voss, L., Gross, S., & Prediger, S."
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 3
 ---
 
-# Correctness overviews alone seldom lead to real insights into how to improve learning; dashboards must present teacher-actionable information supporting goal-setting, monitoring, and planning
+# Developers of a digital formative assessment argue that dashboards showing only correctness seldom help teachers improve learning, and should support setting learning goals and monitoring understanding
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r3` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · theoretical `r3` · `q1`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A correctness overview alone seldom leads to real insights into how to improve learning; dashboard design should support teachers' practices of setting and unpacking learning goals. [→ Hankeln 2025](#hankeln-2025)
+`q1 i?` The authors argue, citing earlier work, that a correctness overview alone seldom leads to real insights into how to improve learning, and that dashboard design should support teachers' practices of setting and unpacking learning goals. [→ Hankeln 2025](#hankeln-2025)
 
 ## Evidence
 
@@ -36,7 +35,7 @@ sources:
 
 Hankeln, C., Kroehne, U., Voss, L., Gross, S., & Prediger, S. (2025). Developing digital formative assessment for deep conceptual learning goals: Which topic-specific research gaps need to be closed? Education Tech Research Dev, 73, 1953–1973. https://doi.org/10.1007/s11423-025-10486-x
 
-`q2 · i?` · `theoretical · r3`
+`q1 · i?` · `theoretical · r3`
 
 The article asserts, citing prior work, that "the correctness overview alone seldom leads to real insights into how to improve learning" and argues for dashboards presenting actionable diagnostic information. This is the authors' design argument rather than a tested result.
 

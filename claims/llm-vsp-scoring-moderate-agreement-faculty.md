@@ -52,7 +52,7 @@ Cross-sectional observational study of 92 fourth-year medical students each comp
 - [LLM-based rubric scores agreed with expert ratings at the total-score level and on cognitive-process dimensions, but agreement was low for more subjective dimensions](ai-expert-agreement-cognitive-versus-subjective-dimensions.md) — related
 - [An automated LLM assessor rates 3E clinical communication skills with agreement comparable to individual human raters](llm-assessor-agrees-with-human-raters-3e.md) — related
 - [A sensitivity analysis in the lowest performance quartile showed attenuated but consistent AI-faculty agreement](lowest-quartile-attenuated-agreement.md) — a narrower finding that bears on this claim
-- [AI-generated OPTION-12 ratings agree strongly with human expert ratings of shared decision-making performance in AI-simulated consultations](ai-human-option12-agreement-feasibility.md) — related
+- [AI-generated OPTION-12 ratings of shared decision-making in AI-simulated consultations agree strongly with one human expert's ratings but run slightly higher](ai-human-option12-agreement-feasibility.md) — related
 - [More connectivity failures during VSP interviews were associated with lower student ratings](connectivity-failures-lower-vsp-ratings.md) — related
 - [AI-generated scores show weak agreement with instructor grading of physics lab reports (ρ = 0.38, MAE = 1.01), with the AI assigning lower scores on average](ai-batch-grading-weak-agreement-instructor-scores.md) — related
 - [Automated AI scoring shows strong agreement with independent human grading across communication, history taking, clinical reasoning, and total score](ai-consultant-scoring-strong-human-agreement.md) — reports the opposite

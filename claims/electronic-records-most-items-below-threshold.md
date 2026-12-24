@@ -45,5 +45,5 @@ Descriptive analysis of the electronic record checklist items completed by stude
 
 
 ## Related Claims
-- [In the practice portfolio, only \"Discussion on basic care and literature\" was statistically below the 0.7 quality threshold](portfolio-items-below-threshold.md) — related
+- [In second-year nursing students' practice portfolios, only "Discussion on basic care and literature" scored statistically below the 0.7 quality threshold](portfolio-items-below-threshold.md) — related
 - [In the clinical case defense, only the item \"Use of sources of evidence\" was statistically below the 0.7 quality threshold](clinical-case-defense-items-below-threshold.md) — related

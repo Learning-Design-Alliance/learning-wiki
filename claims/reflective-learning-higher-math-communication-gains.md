@@ -50,5 +50,5 @@ Matched-group comparison reported in Table 8, with mean gains of 8.70 (lecture-d
 ## Related Claims
 - [Both teaching approaches significantly improve all four mathematical skills within groups](both-approaches-improve-all-four-skills.md) — related
 - [Reflective learning and lecture-discussion produce comparable gains in critical thinking among prospective teachers](reflective-learning-critical-thinking-gains-comparable.md) — related
-- [Reflective learning produces significantly higher mean gains in conceptual understanding than lecture-discussion among prospective teachers](reflective-learning-higher-conceptual-understanding-gains.md) — related
+- [Prospective teachers in a reflective learning class gained more in conceptual understanding than matched students in a lecture-discussion class](reflective-learning-higher-conceptual-understanding-gains.md) — related
 - [Reflective learning produces significantly higher mean gains in problem solving than lecture-discussion](reflective-learning-higher-problem-solving-gains.md) — related

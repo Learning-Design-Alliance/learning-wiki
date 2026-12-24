@@ -52,4 +52,4 @@ Author's interpretive conclusion from the four-month empirical study, not a sepa
 - [Math tutoring programs may improve students' math confidence and sense of belonging](tutoring-may-improve-math-confidence-and-belonging.md) — related
 - [Students confident about their mathematical ability are mostly also convinced of the relevance of mathematics, forming a motivational basis; low-confidence students are hard to motivate](self-confidence-and-value-clustering-motivational-basis.md) — related
 - [Teachers' expectancy beliefs about successfully using AI applications shape their motivation to use them (theoretical argument).](teacher-expectancy-beliefs-shape-motivation-to-use-ai.md) — related
-- [Formative evaluation was associated with increased interest, confidence and study time among adult ESL students](formative-evaluation-increases-adult-interest-confidence.md) — related
+- [Adult ESL students reported more interest, confidence and willingness to study after a semester of formative evaluation, with no comparison group for these ratings](formative-evaluation-increases-adult-interest-confidence.md) — related

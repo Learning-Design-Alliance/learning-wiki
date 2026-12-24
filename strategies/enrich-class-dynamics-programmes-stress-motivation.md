@@ -46,7 +46,7 @@ The article's concluding recommendation is that, given the observed paths from t
 
 - [Academic stress negatively predicts motivation, metacognitive strategies, critical thinking and academic performance](../claims/academic-stress-negatively-predicts-motivation-strategies-thinking-performance.md) [+M]
 - [Academic motivation positively predicts metacognitive strategies and critical thinking, which positively predict academic performance](../claims/motivation-predicts-strategies-thinking-which-predict-performance.md) [+M]
-- [Teacher psychological control positively predicts academic stress while autonomy support negatively predicts it in university students](../claims/teacher-psychological-control-positively-predicts-academic-stress.md) [+M]
+- [University students who perceive more psychological control from teachers report more academic stress, and those who perceive more autonomy support report slightly less](../claims/teacher-psychological-control-positively-predicts-academic-stress.md) [+M]
 
 ## Related Strategies
 

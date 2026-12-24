@@ -41,7 +41,7 @@ The article’s Turkish conclusion recommends that concepts students perceive as
 - [Students taught with tiered differentiated algebra teaching report positive cognitive and affective experiences](../claims/student-opinions-differentiated-algebra-positive.md) [+W]
 - [Students reported noise and time-management problems during differentiated algebra teaching](../claims/student-reported-noise-time-problems-differentiation.md) [-W]
 - [The posttest advantage of differentiated algebra teaching persists four weeks later](../claims/tiered-differentiated-teaching-algebra-persistency-advantage.md) [+M]
-- [Tiered differentiated teaching in sixth-grade algebra raises corrected posttest achievement more than existing teaching](../claims/tiered-differentiated-teaching-algebra-posttest-advantage.md) [+M]
+- [Sixth graders taught algebra with tiered differentiated teaching scored higher on the corrected posttest than a class taught with existing teaching](../claims/tiered-differentiated-teaching-algebra-posttest-advantage.md) [+M]
 
 ## Related Strategies
 

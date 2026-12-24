@@ -46,6 +46,6 @@ The review's validity section reports three studies inferring construct validity
 
 
 ## Related Claims
-- [End-of-rotation OSCE total score correlated moderately with FCB-CHOPS (r = 0.61) and mini-CEX (r = 0.48), indicating overlapping but non-identical constructs](osce-correlates-fcb-chops-mini-cex.md) — related
+- [In one small radiation oncology cohort, end-of-rotation OSCE scores correlated moderately with workplace-based plan-review (FCB-CHOPS, r = 0.61) and mini-CEX (r = 0.48) scores](osce-correlates-fcb-chops-mini-cex.md) — related
 - [Mean assessment scores rise across the three tests in both groups (Mini-CEX 81.57 to 97.42; Logbook 44.36 to 65.64)](mini-cex-logbook-scores-rise-across-three-tests.md) — related
 - [Scores improve over the three assessment stages in both groups, with a significant time-by-group interaction](mini-cex-logbook-time-group-interaction-significant.md) — related

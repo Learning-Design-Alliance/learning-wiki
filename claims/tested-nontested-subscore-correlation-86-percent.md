@@ -65,4 +65,4 @@ Pearson correlations among the main study variables (N = 81): "The correlation c
 
 ## Related Claims
 - [Cognitive engagement, emotional engagement, and testing perceptions did not correlate with exam scores, and cognitive engagement and testing perceptions did not moderate the testing effect](engagement-scales-no-correlation-exam-scores.md) — related
-- [Regular low-stakes post-lecture testing produces higher final exam scores on tested than on non-tested material in undergraduate endodontics](testing-effect-endodontics-final-exam.md) — possibly the same claim (merge candidate)
+- [Dental students scored higher on final exam questions about lectures followed by a low-stakes test than about lectures without one](testing-effect-endodontics-final-exam.md) — possibly the same claim (merge candidate)

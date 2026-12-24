@@ -53,7 +53,7 @@ The paper reports, citing Postovsky (1974, 1975), that his studies supported the
 - [Oral Language](../learner-variables/oral-language.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Instructors favored delayed over immediate oral corrective feedback, believing immediate correction intimidates students](teachers-favor-delayed-ocf-over-immediate.md) — related
+- [In a case study of six university EFL teachers, five said they delay oral corrective feedback rather than interrupt students, believing interruption could intimidate them](teachers-favor-delayed-ocf-over-immediate.md) — related
 - [Gains from a one-week intensive second-language course held at a three-week follow-up with no structured practice afterwards, in a single-group pilot.](l2-fluency-gains-persist-weeks-without-practice.md) — related
 - [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](comprehensible-input-insufficient-grammar-acquisition.md) — related
 - [Japanese schools teach English literacy before oral-aural competency, inverting the natural sequence](japanese-english-instruction-inverts-stage-sequence.md) — related

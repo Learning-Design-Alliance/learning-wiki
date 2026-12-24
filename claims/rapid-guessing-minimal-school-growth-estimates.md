@@ -66,7 +66,7 @@ Figure 1 scatterplots compare empirical Bayes school random-effect estimates fro
 
 ## Related Claims
 - [Accounting for test disengagement had minimal impact on estimates of school growth contributions, achievement gaps, and summer learning loss](disengagement-corrections-minimal-impact-effectiveness-estimates.md) — possibly the same claim (merge candidate)
-- [Motivation filtering reversed the estimated Black-White fall-to-fall growth gap direction in later grades](filtering-reverses-black-white-growth-gap.md) — related
+- [Removing disengaged reading tests changed the estimated Black-White difference in yearly growth from near zero to significantly greater growth for Black students](filtering-reverses-black-white-growth-gap.md) — related
 - [Differences in rapid guessing between subgroups generally do not impact substantive interpretations of achievement gaps](rapid-guessing-generally-does-not-change-gap-interpretations.md) — related
 - [Summer learning loss estimates changed significantly under filtering but not effort-moderated scoring](rapid-guessing-summer-learning-loss-estimates.md) — related
 - [More of the variance in linear growth lies at the school level for fall-to-spring than for spring-to-spring estimates, in some cases twice or three times as much](more-school-level-variance-fall-to-spring-growth.md) — related

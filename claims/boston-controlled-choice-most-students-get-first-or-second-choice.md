@@ -40,7 +40,7 @@ Willie, Charles V.; Alves, Michael J. (1996). Controlled Choice: A New Approach 
 
 `q2 · i?` · `design · r2`
 
-The authors report, as plan designers, descriptive outcome figures from Boston's Controlled Choice plan: "90 percent of the students in Boston" received a first- or second-choice school. No test statistics or sample sizes are printed; the figures are the authors' own descriptive report.
+The authors report, as plan designers, descriptive outcome figures from Boston's Controlled Choice plan: "90 percent of the students in Boston" received a first- or second-choice school. Chapter 4 gives the February 1994 counts behind the figure: of 8,525 students entering grades 1, 6 and 9, 7,627 (nearly 90 percent) got their first or second choice and fewer than 7 percent were mandatorily assigned. No statistical test is reported.
 
 > "As a result of this broader range of choice, 90 percent of the students in Boston who are assigned by its Controlled Choice plan get a first-choice or second-choice school. Less than 10 percent of Boston's students are mandatorily assigned to a school that they did not choose."
 

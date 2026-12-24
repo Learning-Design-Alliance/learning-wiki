@@ -46,6 +46,6 @@ Correlation analysis of integration and recruitment quantities from 524 recordin
 
 ## Related Claims
 - [Integration between motor, cognitive and visual modules decreases with practice time at specific frequency bands during RAS skill acquisition](module-integration-decreases-practice-time.md) — related
-- [Longer practice gaps reduce recruitment of motor and visual modules, so RAS learning gains deteriorate with irregular practice](practice-gap-reduces-module-recruitment.md) — related
+- [In novices learning robot-assisted surgery, longer gaps between practice sessions were associated with lower recruitment of motor and visual brain modules](practice-gap-reduces-module-recruitment.md) — related
 - [Motor, cognitive and visual brain areas form three functionally cohesive modules whose membership remains consistent throughout robot-assisted surgery skill learning](ras-learning-consistent-module-architecture.md) — related
 - [Functional network strength and communication features are negatively correlated with FSRS performance metrics during RAS learning](network-strength-communication-correlate-fsrs.md) — related

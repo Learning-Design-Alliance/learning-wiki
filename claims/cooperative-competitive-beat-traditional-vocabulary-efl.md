@@ -45,6 +45,5 @@ One-way ANOVA comparing posttest performance of three groups of Iranian intermed
 
 
 ## Related Claims
-- [Cooperative learning outperformed competitive learning on English vocabulary development among Iranian intermediate EFL learners](cooperative-outperforms-competitive-vocabulary-efl.md) — related
 - [Experimental group significantly outperformed control group on post-test vocabulary test score](experimental-group-outperformed-control-vocabulary-posttest.md) — related
 - [Post-hoc tests located the ANOVA difference between the experimental groups and the control group, not between the two experimental strategies](posthoc-experimental-vs-control-vocabulary.md) — related

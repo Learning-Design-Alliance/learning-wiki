@@ -69,7 +69,7 @@ Same pre-post MSLQ motivation analysis: three of six subscales changed significa
 
 ## Related Claims
 - [Experimental and control groups were equivalent at pre-test on all motivation dimensions except test anxiety](grid-model-pretest-equivalence-except-anxiety.md) — related
-- [Case-based instruction significantly raises extrinsic goal orientation, task value, control of learning beliefs, and self-efficacy, but not intrinsic goal orientation or test anxiety](cbl-gains-four-motivation-subscales-not-two.md) — related
+- [In one chemistry study, a class taught with case-based instruction gained more than a traditionally taught class in self-reported extrinsic goal orientation, task value, control of learning beliefs, and self-efficacy, with no significant difference in intrinsic goal orientation or test anxiety](cbl-gains-four-motivation-subscales-not-two.md) — related
 - [Mind-map task planning raises pre-service teachers' intrinsic goal orientation and self-efficacy more than direct task completion](mind-map-planning-raises-goal-orientation-self-efficacy.md) — related
 - [Pre-actional metacognitive, motivational, and positive-emotional components are positively associated with regulatory behavior in the actional phase, while anger and anxiety are negatively associated](pre-actional-components-predict-actional-regulation.md) — related
 - [The experimental group's anxiety control changed significantly from pre- to post-treatment while the control group's did not](anxiety-control-change-within-groups.md) — related

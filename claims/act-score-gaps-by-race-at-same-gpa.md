@@ -55,5 +55,5 @@ Comparative analysis of CPS and national ACT data by GPA band and race/ethnicity
 - [CPS students make smaller improvements on sequential EPAS tests from grade to grade than students nationally with the same prior scores](cps-epas-gains-below-national-median.md) — related
 - [Race, ethnicity, and class affect teacher perceptions and teacher behavior, including persistence with struggling students](social-cues-shape-teacher-persistence.md) — related
 - [Student test effort differs substantially across student gender and racial subgroups](test-effort-differs-across-gender-racial-subgroups.md) — related
-- [ACT scores show significant subgroup misprediction by race, ethnicity, and gender that HSGPA models do not, and school-level variance is smaller among students with the same ACT score than the same HSGPA](act-subgroup-misprediction-and-school-variance.md) — related
+- [Models using ACT scores leave significant differences in college graduation for Asian and male students that HSGPA models do not, and school-level variance is smaller among students with the same ACT score than the same HSGPA](act-subgroup-misprediction-and-school-variance.md) — related
 - [Teacher-assigned grades are susceptible to systematic biases, including halo effects and ethnicity-based grading differences (review-reported)](grading-biases-halo-ethnicity.md) — related

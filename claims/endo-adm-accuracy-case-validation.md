@@ -46,7 +46,7 @@ Manual validation of the automated system on an independent case test set (218 c
 
 
 ## Related Claims
-- [Endo.Adm feedback increased colonoscopy withdrawal time but did not significantly improve cecal intubation rate](endo-adm-feedback-withdrawal-time-not-cir.md) — related
+- [Among endoscopists given weekly Endo.Adm feedback, colonoscopy withdrawal time rose from baseline but cecal intubation rate did not change significantly](endo-adm-feedback-withdrawal-time-not-cir.md) — related
 - [Endo.Adm feedback raised gastroscopy detection of gastric precancerous conditions from 3% to 7% while the control group declined](endo-adm-feedback-gpc-detection.md) — related
 - [Endo.Adm feedback also improved advanced adenoma detection and polyp detection rate in the feedback group only](endo-adm-feedback-advanced-adr-pdr.md) — related
 - [Weekly automated Endo.Adm quality feedback doubled endoscopists' adenoma detection rate while control endoscopists' ADR stayed unchanged](endo-adm-feedback-doubled-adr.md) — related

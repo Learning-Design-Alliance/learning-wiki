@@ -47,7 +47,7 @@ Single-group pre-post comparison on a self-developed 10-item closed-ended CT tes
 ## Related Claims
 - [In an eight-week Socratic-questioning AI agent intervention, students' trust in the agent showed an increasing trend that did not reach significance](socratic-agent-trust-increasing-trend.md) — related
 - [A three-month WISE Agent intervention did not significantly increase sixth-graders' aggregate critical thinking disposition scores](wise-agent-no-aggregate-ct-gain.md) — related
-- [Nursing students taught with Think-Pair-Show gained significantly more critical thinking over a 17-week course than students taught without it](tps-greater-ct-gain-nursing-students.md) — related
+- [Nursing students taught with Think-Pair-Share gained significantly more on a critical thinking test over a 17-week course than students taught without it](tps-greater-ct-gain-nursing-students.md) — related
 - [WISE Agent feedback significantly increased Truth-seeking and CT Self-confidence disposition scores](wise-agent-truth-seeking-self-confidence-gains.md) — related
 - [Cognitive Maturity disposition scores significantly declined during the WISE Agent intervention, interpreted as de-centering of naive optimism](wise-agent-cognitive-maturity-decline.md) — related
 - [Five-day no-code AI agent creation improves students' CT self-perception, with large gains in abstract and algorithmic thinking and a medium gain in pattern recognition and generalization](ai-agent-creation-ct-self-perception-gains.md) — related

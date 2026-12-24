@@ -46,7 +46,7 @@ The review reports this evidence in its discussion of theoretical frameworks, ci
 
 ## Related Claims
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Prior single-exposure IVR studies show mixed cognitive outcomes: affective gains without cognitive benefits (Parong & Mayer) and short-lived retention gains (Christopoulos)](ivr-single-exposure-mixed-cognitive-outcomes.md) — a narrower finding that bears on this claim
 - [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — reports the opposite
 - [Two science studies found I-VR produced significantly poorer test scores than non-immersive alternatives, attributed to increased cognitive load](ivr-detrimental-cognitive-load-studies.md) — related

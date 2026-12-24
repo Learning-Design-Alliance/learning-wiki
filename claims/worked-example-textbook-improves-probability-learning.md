@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students using a worked-example revised probability textbook improved more in probabilistic reasoning than students using the standard textbook
-description: Students using a worked-example revised probability textbook improved more in probabilistic reasoning than students using the standard textbook
+title: "A probability textbook revised with worked examples raised probabilistic reasoning more than the standard textbook, mainly for students with weaker proportional reasoning"
+description: "A probability textbook revised with worked examples raised probabilistic reasoning more than the standard textbook, mainly for students with weaker proportional reasoning"
 id: worked-example-textbook-improves-probability-learning
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Students using a worked-example revised probability textbook improved more in probabilistic reasoning than students using the standard textbook
+# A probability textbook revised with worked examples raised probabilistic reasoning more than the standard textbook, mainly for students with weaker proportional reasoning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Classrooms randomly assigned to the revised textbook with correct and incorrect worked examples and self-explanation prompts showed significantly greater probabilistic reasoning gains at posttest than control classrooms. [→ Begolli 2021](#begolli-2021)
+`q3 i?` Classrooms randomly assigned to the revised textbook with correct and incorrect worked examples and self-explanation prompts showed greater probabilistic reasoning at posttest than control classrooms, with the benefit largest for students who began with weaker proportional reasoning. [→ Begolli 2021](#begolli-2021)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Begolli, K. N., Dai, T., McGinn, K. M., & Booth, J. L. (2021). Could probability
 
 `q3 · i?` · `causal · r2`
 
-Cluster-randomized classroom experiment with 220 seventh-graders in 10 classrooms (5 treatment, 5 control) using OLS regression with cluster sandwich estimator. The treatment predictor was significant: "bTreatment = 0.85, SE = 0.31, t = 2.78, p = 0.021". The final model explained 29.4% of variance.
+Cluster-randomized classroom experiment with 220 seventh-graders in 10 classrooms (5 treatment, 5 control) using OLS regression with cluster sandwich estimator. The treatment predictor was significant: "bTreatment = 0.85, SE = 0.31, t = 2.78, p = 0.021". That model includes a significant interaction with pretest proportional reasoning (b = -0.34, p = 0.044): students with lower scores gained more. In the models without the interaction the treatment effect was not significant (b = 0.35, p = 0.237; b = 0.29, p = 0.277). Proportional reasoning itself did not improve more in the treatment group.
 
 > "the students who used the worked example revised textbook improved significantly more in Probabilistic Reasoning scores than students who used the standard CMP textbook, confirmed by a significant treatment predictor (bTreatment = 0.85, SE = 0.31, t = 2.78, p = 0.021)."
 
@@ -50,7 +50,7 @@ Cluster-randomized classroom experiment with 220 seventh-graders in 10 classroom
 - [Explaining one's own potentially incorrect ideas can reduce learning, while explaining known-correct content supports it](explaining-own-incorrect-ideas-reduces-learning.md) — related
 - [Static self-explanation prompts in the Geometry Cognitive Tutor produced greater gains on Reason and Not Enough Info test items than problem-solving practice alone](self-explanation-prompts-geometry-tutor-robust-learning.md) — related
 - [Students who self-explain worked examples learn more effectively than those who do not, and the quality of self-explanations relates to explaining deep structure](self-explanation-effect-worked-examples.md) — a broader claim this one bears on
-- [Adding self-explanation prompts to heuristic worked examples yields no additional benefit and impedes seventh graders' modeling competency](self-explanation-prompts-no-added-benefit.md) — related
+- [Adding self-explanation prompts to heuristic worked examples brought no added benefit for fifth or seventh graders, and seventh graders given prompts had lower modeling competency at follow-up](self-explanation-prompts-no-added-benefit.md) — related
 - [Learning from examples depends on the explaining mode: prompting principle-based self-explanations and guided comparison of examples improves transfer](examples-facilitate-explaining.md) — related
 - [Learning gains from worked-out examples are substantially predicted by qualitative differences in self-explanation characteristics even when time-on-task is controlled](self-explanation-quality-predicts-learning-gains.md) — related
 - [Self-explanation prompts improve undergraduates' conceptual learning of fraction division from worked examples](self-explanation-prompts-improve-conceptual-fraction-division-learning.md) — related

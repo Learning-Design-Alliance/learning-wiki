@@ -17,7 +17,7 @@ sources:
 # Comprehensive teacher-delivered experiential learning oral health education program with manual, seminar training, group projects and extramural visits
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A school-based oral health education program in which teachers, trained in a seminar, implemented a 3-month experiential learning program "according to a preset course using the program's manual". Children worked in groups on oral health projects, made extramural visits (dentist, vet, pharmacy, supermarket), presented outcomes via theatrical play, posters, songs, crafts and role playing, and uploaded project products to the program's web-site. A dentist lecture and demonstration supplemented the classroom work.

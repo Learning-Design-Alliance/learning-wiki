@@ -45,4 +45,4 @@ Semi-experimental pre-test post-test control-group study with 29 students per gr
 
 
 ## Related Claims
-- [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
+- [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — related

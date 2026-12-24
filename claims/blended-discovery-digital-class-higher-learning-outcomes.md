@@ -47,7 +47,7 @@ Quasi-experimental post-test comparison of two grade-12 biotechnology classes (n
 ## Related Claims
 - [Blended discovery learning with a digital classroom produced significantly higher self-directed learning than face-to-face discovery learning](blended-discovery-digital-class-higher-sdl.md) — related
 - [A PBL-based biotechnology module with socioscientific cases produced significantly higher socioscientific decision-making skill scores than school biology textbooks in a quasi-experiment](pbl-biotech-module-higher-ssi-decision-scores.md) — related
-- [A blended/hybrid flipped calculus course with an FC Orientation module improved student learning performance and perceptions significantly over the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — related
+- [Students in a blended/hybrid flipped calculus course with a flipped-classroom orientation module performed better and had more favourable perceptions than in the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — related
 - [All three self-directed learning indicators (self-management, desire to learn, self-control) scored higher in the blended discovery group, with self-control showing the largest difference](sdl-indicators-higher-blended-discovery-group.md) — related
 - [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — a broader claim this one bears on
 - [Saudi EFL preparatory students taught through a blended e-learning approach for 8 weeks outperformed a traditionally taught control group on an achievement test](blended-elearning-outperforms-traditional-efl-preparatory.md) — related

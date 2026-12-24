@@ -44,5 +44,5 @@ Post hoc comparisons on mean reaction time for correct incongruent trials in the
 
 ## Related Claims
 - [Performance-related feedback improves 3-year-olds' accuracy in a flanker inhibition task compared to no feedback](performance-related-feedback-improves-3-year-old-inhibition-accuracy.md) — related
-- [Attempt-reduction patterns differed across course parts: Diagnostic and General Feedback were associated with fewer attempts for New Content, Single-Issue for Old Content](attempt-reduction-varies-by-course-part.md) — related
+- [On newer course content, Diagnostic and General LLM feedback were associated with fewer attempts than no feedback and Single-Issue feedback was not; Single-Issue feedback reduced attempts more on older content](attempt-reduction-varies-by-course-part.md) — related
 - [Four-year-olds show no reliable performance differences across feedback conditions in the flanker task](feedback-no-effect-4-year-old-flanker-performance.md) — related

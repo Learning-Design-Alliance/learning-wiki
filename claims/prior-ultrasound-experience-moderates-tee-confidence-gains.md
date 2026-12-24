@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students with more prior ultrasound experience show larger confidence gains from TEE simulator training
-description: Students with more prior ultrasound experience show larger confidence gains from TEE simulator training
+title: "Fourth-year medical students reported larger confidence gains than second-year students after transesophageal echocardiography simulator training, but the difference was not tested"
+description: "Fourth-year medical students reported larger confidence gains than second-year students after transesophageal echocardiography simulator training, but the difference was not tested"
 id: prior-ultrasound-experience-moderates-tee-confidence-gains
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Students with more prior ultrasound experience show larger confidence gains from TEE simulator training
+# Fourth-year medical students reported larger confidence gains than second-year students after transesophageal echocardiography simulator training, but the difference was not tested
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Fourth-year students showed greater confidence increases than second-year students, and comparisons between year groups were not formally tested. [→ Beres Adam 2026](#beres-adam-2026)
+`q2 i?` Seven fourth-year students reported larger percentage increases in confidence than ten second-year students on all four ratings (for transesophageal echocardiography, 446% against 400%), while knowledge gains were similar (34.0% and 37.9%); differences between year groups in confidence were not formally tested. [→ Beres Adam 2026](#beres-adam-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Beres Adam, Ramagiri Lahari, Zhou Jonathan, Prats Michael I, Bahner David. (2026
 
 `q2 · i?` · `causal · r1`
 
-Descriptive comparison of percentage confidence increases across the three cohorts. The authors note that "comparisons between year groups are descriptive and were not formally tested."
+Descriptive comparison of percentage increases in self-rated confidence across three cohorts (42 first-year, 10 second-year and 7 fourth-year students), with no control group. Gains did not rise steadily with experience: first-year students, with less ultrasound training, gained more than second-year students on three of the four ratings. The authors note that "comparisons between year groups are descriptive and were not formally tested."
 
 > "Based on descriptive analysis of the percentage increases across all cohorts, M4s showed the greatest improvements in confidence across cardiac anatomy, general ultrasound, cardiac ultrasound, and TEE."
 

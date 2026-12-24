@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Danmaku learners engage in parasocial greetings and compliments to the instructor and seek co-learning presence, phenomena absent on the discussion board
-description: Danmaku learners engage in parasocial greetings and compliments to the instructor and seek co-learning presence, phenomena absent on the discussion board
+title: "Danmaku learners greet and compliment the pre-recorded instructor without reply and seek co-learning presence, while no co-learning-presence posts appear on the discussion board"
+description: "Danmaku learners greet and compliment the pre-recorded instructor without reply and seek co-learning presence, while no co-learning-presence posts appear on the discussion board"
 id: parasocial-greetings-and-co-learning-presence-in-danmaku
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Danmaku learners engage in parasocial greetings and compliments to the instructor and seek co-learning presence, phenomena absent on the discussion board
+# Danmaku learners greet and compliment the pre-recorded instructor without reply and seek co-learning presence, while no co-learning-presence posts appear on the discussion board
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Danmaku learners greeted and complimented the pre-recorded instructor one-way, generating co-monologue streams, and used four strategies to establish co-learning presence that received tens of peer replies; neither pattern was found on the discussion board. [→ Bo Yang 2024](#bo-yang-2024)
+`q2 i?` Danmaku learners greeted and complimented the pre-recorded instructor one-way, generating co-monologue streams, and used four strategies to establish co-learning presence, which could quickly receive tens of peer replies. No co-learning-presence posts were found on the discussion board, where learners also complimented the instructor but he sometimes replied and more often liked the post. [→ Bo Yang 2024](#bo-yang-2024)
 
 ## Evidence
 
@@ -50,6 +50,6 @@ Qualitative analysis of socio-emotional behaviors in danmaku found learners "eng
 - [Mass participation formats in online communities depend on the tools used (Danmaku versus discussion board)](mass-participation-depends-on-tools.md) — related
 - [Danmaku questions elicit rapid co-answering and co-confusion, while discussion-board questions often go unanswered or support multi-round elaboration](co-answering-co-confusion-versus-lonely-confusion.md) — related
 - [Interaction in danmaku and discussion boards spanned A3C levels from attendance through cooperation, with collaboration rare and limited to knowledge discussions](a3c-joint-interaction-levels-in-scaled-mooc-tools.md) — related
-- [Disclosing personal histories related to course topics tends to lead to longer and deeper discussion threads, especially when instructors encourage such identity presence](identity-presence-deeper-discussion-threads.md) — related
+- [Online discussion threads tended to be longer and deeper where students disclosed personal histories related to course topics, especially with instructor encouragement, according to an editorial's summary of one study](identity-presence-deeper-discussion-threads.md) — related
 - [Danmaku primarily carries tacit knowledge sharing via personal experience while the discussion board carries explicit mathematical knowledge](danmaku-tacit-versus-board-explicit-knowledge-sharing.md) — related
 - [The chatbot method showed no advantage for skills students already possessed at a high level (initiating, greeting, closing a dialogue)](chatbot-no-gain-on-high-baseline-skills.md) — related

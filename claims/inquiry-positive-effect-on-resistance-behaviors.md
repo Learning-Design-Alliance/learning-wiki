@@ -47,4 +47,4 @@ Qualitative analysis of follow-up forms, video recordings, and interviews with 1
 ## Related Claims
 - [Positive changes in resistance behaviors were not permanent after the experimental process ended](resistance-changes-not-permanent.md) — related
 - [7th-grade students exhibited resistance behaviors including not participating, not being interested, not taking care of friends, seeking attention, not respecting the teacher, and providing suggestions to the teacher](seventh-grade-resistance-behavior-types.md) — related
-- [Students most enjoyed conducting experiments during the inquiry-based process and generally gave no negative feedback](students-enjoyed-conducting-experiments-most.md) — related
+- [In interviews after inquiry-based science lessons, 7th graders said they enjoyed conducting experiments most and gave little negative feedback](students-enjoyed-conducting-experiments-most.md) — related

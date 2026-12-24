@@ -38,7 +38,7 @@ The review defines reading fluency as the ability to read aloud a text accuratel
 
 ### Claims
 
-- [Repeated listening improves oral reading fluency in second-grade students, with Listening Only outgaining Reading While Listening and Reading Only](../claims/repeated-listening-improves-oral-reading-fluency.md) [+W]
+- [In one seven-week study of 75 second graders, the Listening Only group gained more in oral reading fluency than the Reading Only and Reading While Listening groups](../claims/repeated-listening-improves-oral-reading-fluency.md) [+W]
 
 ## Related Theories
 

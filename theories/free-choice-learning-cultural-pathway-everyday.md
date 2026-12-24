@@ -17,7 +17,7 @@ sources:
 # Free-choice learning as a cultural pathway framing everyday knowledge application
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article frames learning through non-guided everyday problem-solving as free-choice learning, drawing on Falk, Storksdieck and Dierking. It states that "free-choice learning is best viewed as a cultural pathway in the domains that span all of life, be they sociocultural, historical, material, and affect laden practices." The framework is combined with Reif's account of unstructured problems, in which a heuristic delineates probable think-spaces such as describe, analyze, construct solution, assess and exploit, and with Ormrod's processes of vicarious learning, trial and error, metacognition and self-regulation.
@@ -39,7 +39,7 @@ The article frames learning through non-guided everyday problem-solving as free-
 
 ### Claims
 
-- [Youth Skip Assess Phase Free Choice Heuristics](../claims/youth-skip-assess-phase-free-choice-heuristics.md) [+M]
+- [Youth Skip Assess Phase Free Choice Heuristics](../claims/youth-skip-assess-phase-free-choice-heuristics.md) [+W]
 
 ## Related Theories
 - 

@@ -46,7 +46,7 @@ The review's concluding synthesis of the 33 analyzed articles. The authors state
 
 ## Related Claims
 - [AR-assisted learning produced higher performance in learning complex motor skills than video-and-textbook instruction in physical education](ar-assisted-learning-complex-motor-skills.md) — a narrower finding that bears on this claim
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — reports the opposite
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related

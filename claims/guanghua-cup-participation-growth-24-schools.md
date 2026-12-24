@@ -48,7 +48,6 @@ Descriptive statistics of participation across the three competition years (Resu
 ## Related Claims
 - [Mean operative skill scores improved significantly from the 2nd to the 3rd Guanghua Cup at the periodontology, prosthodontics, and dental anatomy stations (p < 0.05)](guanghua-cup-operative-scores-improved-stations-2-4-5.md) — related
 - [Questionnaire respondents rated the Guanghua Cup highly, agreeing it developed collegiality and teamwork, improved clinical skills, and promoted teaching resources](guanghua-cup-questionnaire-high-ratings-teamwork.md) — related
-- [Participating schools invested substantial non-working-time precompetition training, averaging 44.76 ± 8.09 hours per participating student](guanghua-cup-precompetition-training-44-76-hours.md) — related
 - [Cooperation was the personal ability most frequently reported as enhanced by the competition, endorsed by roughly 89–93% of team leaders, students, and volunteers](guanghua-cup-cooperation-most-reported-benefit.md) — related
 - [The authors report that digital objective evaluation systems reduced teachers' subjective evaluation bias and enabled students' critical self-assessment](digital-objective-evaluation-systems-reduced-subjective-bias.md) — related
 - [Panel ratings track item difficulty strongly in five dental disciplines but weakly in prosthodontics and moderately in orofacial medicine](angoff-rating-item-difficulty-discipline-variation.md) — related

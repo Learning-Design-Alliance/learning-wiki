@@ -45,7 +45,7 @@ Discussion-section interpretation of the task-based group procedure, where six g
 
 
 ## Related Claims
-- [Peer review helped students notice their own mistakes through reviewing others' work](peer-review-reveals-own-mistakes.md) — related
+- [One student reported that reviewing other groups' work showed how groups miss mistakes in their own work that they notice in others'](peer-review-reveals-own-mistakes.md) — related
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — a broader claim this one bears on
 - [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — a broader claim this one bears on
 - [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — a broader claim this one bears on

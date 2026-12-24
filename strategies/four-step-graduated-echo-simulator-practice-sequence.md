@@ -17,7 +17,7 @@ sources:
 # Four-step graduated practical training sequence from trainer demonstration to learner performance with real-time feedback
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 During the three-hour practical training, the trainer used a graduated four-step sequence: the trainer "demonstrated echocardiographic views in real time without comment", then repeated and interpreted each sequence, then the learners explained the techniques while the trainer performed them, and finally each candidate performed the sequence while receiving feedback in real time. A post-test identical to the pre-test followed this phase to evaluate knowledge and practice acquisition.
@@ -39,7 +39,7 @@ During the three-hour practical training, the trainer used a graduated four-step
 
 ## Claims
 
-- [All mannequin-based practical parameters of echocardiographic view acquisition improved significantly after training, with median view-obtaining time at or under 10 seconds](../claims/mannequin-practice-parameters-improved-after-sim-training.md) [+W]
+- [Residents obtained echocardiographic views on a mannequin faster and with higher ratings after a theory and simulator course than before it, in a single group with no comparison](../claims/mannequin-practice-parameters-improved-after-sim-training.md) [+W]
 - [Medical residents' echocardiography interpretation skills and theoretical test responses rose from pre-test to post-test after simulation-based training, in a single-group pre-post study](../claims/sim-training-improved-self-reported-echo-interpretation-skills.md) [+W]
 
 ## Related Strategies

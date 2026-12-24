@@ -47,4 +47,4 @@ Descriptive analysis of an exploratory, researcher-developed six-item questionna
 
 ## Related Claims
 - [At post-test the STEM PjBL group scored significantly higher in all three test sections after Holm correction, with the largest difference in quantitative problem solving (Section B)](pjbl-optics-section-level-posttest-differences.md) — related
-- [EFL learners rated explicit strategy instruction favorably and reported increased confidence and efficiency in learning.](learners-perceive-strategy-instruction-as-useful.md) — related
+- [Adult EFL learners rated six weeks of explicit strategy instruction as useful, but their English self-efficacy did not differ from a control group’s afterward](learners-perceive-strategy-instruction-as-useful.md) — related

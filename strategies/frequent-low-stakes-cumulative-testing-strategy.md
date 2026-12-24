@@ -17,7 +17,7 @@ sources:
 # Use frequent, low-stakes, cumulative tests in varied formats, including pretests, and encourage student self-testing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (5 for, 1 mixed, 1 against) · 2 studies (1 review, 1 theoretical), `q2` · 0 of 2 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (5 for, 1 mixed, 1 against) · 4 studies (2 causal, 1 review, 1 theoretical), `q2`–`q3` · 1 of 4 report an effect size · 6 claims rest on one study
 
 ## Description
 The commentary recommends that instructors "use frequent, low-stakes, cumulative exams and a variety of test formats (e.g., cued recall, multiple-choice, and true/false) and give students exams both prior to learning and following the presentation of the to-be-learned material." Its Table 1 recommendations add providing feedback, incorporating collaborative retrieval, and encouraging students to self-test. Implementation tools include clickers, polling applications, review games, and collaborative quizzes (e.g., via Google Forms for instant feedback), with quiz generators and textbook test banks reducing preparation burden.

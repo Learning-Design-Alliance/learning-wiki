@@ -17,7 +17,7 @@ sources:
 # Use Internet-based tools to underpin the development of Open Teaching as an educational practice
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article identifies certain Internet-based tools that underpin the development of Open Teaching as an educational practice, including virtual classrooms, virtual learning environments, learning and content management systems, chat rooms, forums, mobile apps, learning communities/networks as well as social networks and collaboration and content sharing platforms like Google Drive or Dropbox.

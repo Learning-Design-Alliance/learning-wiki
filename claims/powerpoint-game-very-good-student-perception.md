@@ -45,5 +45,4 @@ Percentage analysis of the 30-item students' perception questionnaire (Likert-ty
 
 
 ## Related Claims
-- [Students expressed highly positive feedback toward the game-based learning approach across knowledge, attitude, habit, and viewpoint aspects](positive-student-feedback-game-based-nutrition.md) — related
 - [Students strongly favored the jigsaw peer learning module, with 93% rating it good or excellent and 94% endorsing regular use](student-feedback-favors-jigsaw.md) — related

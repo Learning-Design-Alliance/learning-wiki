@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Main effects and the interaction of classroom autonomy support and structure were tested on the three engagement components using multilevel analyses
-description: Main effects and the interaction of classroom autonomy support and structure were tested on the three engagement components using multilevel analyses
+title: "Classroom autonomy support and structure interacted for students' emotional engagement, but not for behavioral or cognitive engagement"
+description: "Classroom autonomy support and structure interacted for students' emotional engagement, but not for behavioral or cognitive engagement"
 id: multilevel-test-autonomy-structure-interaction-engagement
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1016/j.learninstruc.2015.09.001"
     title: "Hospel, V., & Galand, B. (2016). Are both classroom autonomy support and structure equally important for students’ engagement? A multilevel analysis. Learning and Instruction, 41(1), 1-10. https://doi.org/10.1016/j.learninstruc.2015.09.001"
     author: "Hospel, V., & Galand, B."
-    q: 3
-    i: "?"
+    q: 2
+    i: 0
     kind: associational
     rigour: 2
 ---
 
-# Main effects and the interaction of classroom autonomy support and structure were tested on the three engagement components using multilevel analyses
+# Classroom autonomy support and structure interacted for students' emotional engagement, but not for behavioral or cognitive engagement
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The study tested main effects and the interaction of classroom-level autonomy support and structure on behavioral, cognitive and emotional engagement. [→ Hospel 2016](#hospel-2016)
+`q2 i0` Students in classes high in both autonomy support and structure reported more positive emotions (interaction d = 0.08) and fewer negative emotions (interaction d = 0.06 in size); no significant interaction was found for behavioral engagement, self-regulation or deep processing. [→ Hospel 2016](#hospel-2016)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Hospel, V., & Galand, B. (2016). Are both classroom autonomy support and structure equally important for students’ engagement? A multilevel analysis. Learning and Instruction, 41(1), 1-10. https://doi.org/10.1016/j.learninstruc.2015.09.001
 
-`q3 · i?` · `associational · r2`
+`q2 · i0` · `associational · r2`
 
-The study's analytic design, as stated in the abstract: multilevel analyses tested "main effects and interaction of autonomy support and structure provided at the classroom level" on the three engagement components, with 744 ninth-grade students in 51 classes. Outcome-level interaction results are not reported in the available text.
+A one-time student questionnaire about French lessons, so the results are associations. Multilevel analyses tested "main effects and interaction of autonomy support and structure provided at the classroom level" on the three engagement components, with 744 ninth-grade students in 51 classes. Structure was related to behavioral engagement, self-regulation (d = 0.19) and positive emotions (d = 0.22). Autonomy support was related to more positive emotions (d = 0.14) and fewer negative emotions (d = 0.14 in size). The two interacted only for positive and negative emotions.
 
 > "Using multilevel analyses, main effects and interaction of autonomy support and structure provided at the classroom level were tested on behavioral, cognitive and emotional engagement."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The Through the D'mentia Lens virtual reality simulation improved caregivers' empathy and confidence in caring"
-description: "The Through the D'mentia Lens virtual reality simulation improved caregivers' empathy and confidence in caring"
+title: "Caregivers' questionnaire ratings of empathy and confidence in caring were higher after the Through the D'mentia Lens virtual reality simulation and e-learning course, in one group with no comparison"
+description: "Caregivers' questionnaire ratings of empathy and confidence in caring were higher after the Through the D'mentia Lens virtual reality simulation and e-learning course, in one group with no comparison"
 id: tdl-virtual-reality-improved-empathy-confidence
 status: review
 generated:
@@ -9,26 +9,25 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-12-05
 sources:
   - id: klimova-blanka-2019
     resource: "https://doi.org/10.1186/s12913-019-4641-9"
     title: "Klimova Blanka, Valis Martin, Kuca Kamil, Masopust Jiri. (2019). E-learning as valuable caregivers’ support for people with dementia – A systematic review. BMC Health Services Research. https://doi.org/10.1186/s12913-019-4641-9"
     author: Klimova Blanka, Valis Martin, Kuca Kamil, Masopust Jiri
-    q: 2
+    q: 1
     i: "?"
     kind: review
     rigour: 2
 ---
 
-# The Through the D'mentia Lens virtual reality simulation improved caregivers' empathy and confidence in caring
+# Caregivers' questionnaire ratings of empathy and confidence in caring were higher after the Through the D'mentia Lens virtual reality simulation and e-learning course, in one group with no comparison
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · review `r2` · `q1`
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the Wijma et al. survey study, caregivers using the TDL virtual reality simulation movie and e-learning course improved in empathy, confidence in caring, and positive interactions with the person with dementia. [→ Klimova Blanka 2019](#klimova-blanka-2019)
+`q1 i?` In the Wijma et al. survey study, 35 caregivers reported more empathy and more confidence in caring after using the TDL virtual reality simulation movie and e-learning course, and had positive interactions with the person with dementia. [→ Klimova Blanka 2019](#klimova-blanka-2019)
 
 ## Evidence
 
@@ -36,9 +35,9 @@ sources:
 
 Klimova Blanka, Valis Martin, Kuca Kamil, Masopust Jiri. (2019). E-learning as valuable caregivers’ support for people with dementia – A systematic review. BMC Health Services Research. https://doi.org/10.1186/s12913-019-4641-9
 
-`q2 · i?` · `review · r2`
+`q1 · i?` · `review · r2`
 
-Survey quality study of 35 informal caregivers (mean age 55 years) using the Through the D'mentia Lens virtual reality simulation movie and e-learning course for 3 weeks, assessed with pre- and post-test questionnaires and statistical analysis.
+Survey study of one group of 35 informal caregivers (mean age 55 years) using the Through the D'mentia Lens virtual reality simulation movie and e-learning course for 3 weeks, assessed with questionnaires before and after. The review describes no comparison group.
 
 > "TDL is feasible and acceptable for informal carers. Caregivers improved in empathy, confidence in caring for the person with dementia, and they had positive interactions with the person with dementia."
 

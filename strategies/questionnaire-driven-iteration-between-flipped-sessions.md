@@ -39,7 +39,7 @@ A concrete implementation recipe drawn from the article's test phase: administer
 
 ## Claims
 
-- [Iterative redesign between flipped sessions, informed by questionnaire feedback, shifted student perceptions toward a more supportive teacher role and higher participation](../claims/dt-iteration-between-sessions-improved-student-feedback.md) [+W]
+- [After a flipped session was redesigned from questionnaire feedback, students described a more supportive teacher role and more involvement in informal discussion](../claims/dt-iteration-between-sessions-improved-student-feedback.md) [+W]
 - [After two flipped sessions, nearly 80% of students reported developing multiple abilities, with pre-existing learning pain points reportedly addressed](../claims/dt-flipped-students-report-multiple-ability-gains.md) [+W]
 - [Test scores on flipped-taught chapters (respiratory and female reproductive systems) were significantly higher for the 2021 design-thinking flipped cohort than for the 2020 cohort](../claims/dt-flipped-chapter-test-scores-significantly-improved.md) [+W]
 - [Overall course grades showed no significant difference between the flipped-design 2021 cohort and the 2020 cohort, despite a slight improvement](../claims/dt-flipped-overall-course-grades-no-significant-difference.md) [+W]

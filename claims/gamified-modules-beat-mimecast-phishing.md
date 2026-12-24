@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In a prior comparative evaluation, gamified phishing-detection modules produced better learning effects than Mimecast training
-description: In a prior comparative evaluation, gamified phishing-detection modules produced better learning effects than Mimecast training
+title: "In a small comparison, college participants trained with gamified phishing modules averaged higher on a phishing quiz (93.33) than those trained with Mimecast (85.33), with no significance test reported"
+description: "In a small comparison, college participants trained with gamified phishing modules averaged higher on a phishing quiz (93.33) than those trained with Mimecast (85.33), with no significance test reported"
 id: gamified-modules-beat-mimecast-phishing
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# In a prior comparative evaluation, gamified phishing-detection modules produced better learning effects than Mimecast training
+# In a small comparison, college participants trained with gamified phishing modules averaged higher on a phishing quiz (93.33) than those trained with Mimecast (85.33), with no significance test reported
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` College participants trained with gamified modules scored higher on a 25-question phishing quiz than those trained with Mimecast or receiving no training, though the advantage is described as only to some degree. [→ Bingjun Li 2025](#bingjun-li-2025)
+`q2 i?` College participants trained with gamified modules scored higher on a 25-question phishing quiz (mean 93.33) than those trained with Mimecast (85.33) or receiving no training (82); no significance test is reported, and the authors describe the advantage as only "to some degree". [→ Bingjun Li 2025](#bingjun-li-2025)
 
 ## Evidence
 
@@ -49,6 +49,6 @@ Comparative evaluation from the authors' preliminary work with 51 college partic
 - [Expert reviewers rated the TikTok mini-game most engaging and the Text Phishing Detective game highest in learning value](expert-votes-tiktok-engagement-phishing-value.md) — related
 - [College students overwhelmingly prefer short, mobile-friendly gamified security training over long desktop training or videos](students-prefer-mobile-gamified-security-training.md) — related
 - [After gamified security training, female students gave more positive confidence and format-preference ratings than male students (descriptive survey percentages, no inferential test)](gender-differences-gamified-security-training.md) — related
-- [Playing the gamified security modules raised students' self-reported confidence and understanding of online security](gamified-security-games-confidence-understanding.md) — related
+- [After playing gamified security modules, most students said they felt more confident about avoiding security risks (90%) and better understood how to stay secure online (78%)](gamified-security-games-confidence-understanding.md) — related
 - [Gamified ALS training produced mixed short-term findings, with lower ALS-algorithm knowledge in the gamification group in a cluster randomised trial](gamification-mixed-als-algorithm-knowledge.md) — related
 - [Playing the mobile phishing-identification game significantly improved participants' phishing avoidance behaviour from pre-test to post-test](mobile-phishing-game-improves-avoidance-behaviour.md) — related

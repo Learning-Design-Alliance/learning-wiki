@@ -26,7 +26,7 @@ Scaffolding is the element in which support is added temporarily so learners can
 - **Support that can later be faded**
 #### Constraints
 - **Over-support can reduce productive effort**
-- **Withdrawing support before checking understanding blocks uptake, even when the support itself was well-calibrated** — see [Students' application of teacher support predicts accurate answers in small-group work](../claims/student-uptake-of-support-predicts-small-group-answer-accuracy.md) [-M]
+- **Withdrawing support before checking understanding blocks uptake, even when the support itself was well-calibrated** — see [Students who apply a teacher's support in small-group work are more likely to give accurate answers afterwards](../claims/student-uptake-of-support-predicts-small-group-answer-accuracy.md) [-M]
 
 ### Target Learning Goals
 - Extend capability while building toward independence.

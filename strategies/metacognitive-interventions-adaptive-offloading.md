@@ -40,7 +40,7 @@ The review's main practical conclusion is that because 'metacognitive processes 
 ## Claims
 
 - [Metacognitive confidence triggers intention offloading independently of objective memory need](../claims/metacognition-triggers-offloading.md) [+W]
-- [Metacognitive self-regulation mediates the relationships between all three AI interaction mechanisms and both higher-order outcomes](../claims/msr-mediation-ai-interaction-outcomes.md) [+W]
+- [In a one-time survey, metacognitive self-regulation statistically accounts for a small part of the links between three ways of using AI and self-rated critical thinking and problem-solving](../claims/msr-mediation-ai-interaction-outcomes.md) [+W]
 
 ## Related Strategies
 

@@ -68,4 +68,3 @@ Descriptive percentages of non-technical team-organization behaviors during the 
 - [Remote AR simulation is noninferior to traditional in-person simulation for team leader checklist performance in a VF cardiac arrest scenario](remote-ar-noninferior-checklist-team-leader-performance.md) — related
 - [Team leaders report significantly higher post-simulation shame than team members in team-based medical simulations](team-leaders-higher-post-simulation-shame.md) — related
 - [In situ mirror simulation significantly increases confidence in the non-technical skill of performing a debrief, but not in fixed skills such as ACLS protocol knowledge or team-leader role assignment](mirror-sim-debrief-gain-fixed-skills-null.md) — related
-- [Most PGY-3 residents (83% of 2023–2024 participants) endorsed practice changes, and free-text feedback highlighted debriefing, patient mirroring, and the in situ location as most valuable](mirror-sim-practice-change-qualitative.md) — related

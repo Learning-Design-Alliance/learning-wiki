@@ -46,5 +46,5 @@ GLM analyses on students' subjective reports of interaction quantity; null in al
 
 ## Related Claims
 - [Flipped classroom teaching alone shows enhanced class-related interbrain synchrony in left DLPFC, STG, and S1](ft-enhanced-ibs-dlpfc-stg-s1.md) — related
-- [Flipped classroom teaching with structured interaction improves learning outcomes more than lecture-based teaching and a video-lecture control](structured-interaction-flipped-classroom-improves-learning.md) — related
+- [In one-to-one laboratory sessions, flipped teaching with structured interaction led to higher post-test scores than lecture-based teaching or a video lecture with spontaneous interaction](structured-interaction-flipped-classroom-improves-learning.md) — related
 - [Structured teacher-student interaction yields higher interbrain synchrony in left DLPFC than spontaneous interaction](structured-interaction-increases-left-dlpfc-ibs.md) — related

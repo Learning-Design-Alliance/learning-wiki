@@ -46,7 +46,7 @@ Study 2 correlational analysis of 220 grade 8 students who read the American Rev
 
 ## Related Claims
 - [Graph centrality of students' sorting-task networks showed no relationship to expert-network overlap or to posttest scores in either study](gcent-unrelated-to-overlap-and-scores.md) — related
-- [Sorting tasks elicited networks with more expert overlap than essay writing, suggesting sorting better captures nascent conceptual structures](sorting-elicits-more-overlap-than-essays.md) — related
-- [In classroom-learned history content, sorting-task network overlap with an expert network correlates significantly with both lesson test and unit test scores one month later](sorting-overlap-correlates-classroom-test-scores.md) — related
+- [Sorting supplied key terms right after reading gave networks closer to an expert's than essays written from memory a month later](sorting-elicits-more-overlap-than-essays.md) — related
+- [Grade 7 students' sorting of history terms, done one month after the unit exam, overlapped more with an expert's network when their earlier lesson and unit test scores were higher](sorting-overlap-correlates-classroom-test-scores.md) — related
 - [High prior knowledge students produced substantially more expert-like essay networks than low prior knowledge peers after self-directed study](high-prior-knowledge-more-expert-essay-networks.md) — related
 - [Prior knowledge and text coherence interacted on the keyword sorting task: only high-knowledge readers of the low-coherence text and low-knowledge readers of the high-coherence text improved from pretest to posttest](prior-knowledge-coherence-interaction-keyword-sorting.md) — related

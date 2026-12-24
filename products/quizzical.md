@@ -22,7 +22,7 @@ Quizzical is an LTI-compliant online multiple-choice-question authoring, learnin
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Requiring students to author multiple-choice questions is associated with higher course performance after controlling for prior academic performance](../claims/mcq-authoring-course-performance.md) [+M]
+- [In a course that required students to write multiple-choice questions, higher levels of question authorship went with higher exam performance after controlling for prior grades](../claims/mcq-authoring-course-performance.md) [+M]
 - [Higher Quizzical quiz-participation engagement is associated with higher formal exam performance after controlling for prior GPA](../claims/quizzical-participation-exam-performance.md) [+M]
 
 ## Related Products and Programmes

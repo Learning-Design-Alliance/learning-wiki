@@ -42,7 +42,7 @@ The study recommends sequencing post-teaching activities for vocabulary retentio
 
 - [Role-play leads elementary EFL learners to the highest vocabulary gain among four post-teaching activity types (M=19.27, SD=3.70)](../claims/role-play-highest-vocabulary-gain-elementary-efl.md) [+W]
 - [Tukey post-hoc comparisons: role-play differs significantly from speaking and story groups, and game differs from story; other activity contrasts are not significant](../claims/tukey-roleplay-speaking-story-game-story-differences.md) [+W]
-- [Story/narrative writing yielded only a slight significant pre-to-post difference and did not meet the researchers' expectations, performing least effectively](../claims/story-writing-least-effective-vocabulary-activity.md) [+W]
+- [Elementary EFL classes given story writing as vocabulary practice had the lowest scores of four activities, but gains from pre- to post-test did not differ significantly between activities](../claims/story-writing-least-effective-vocabulary-activity.md) [+W]
 - [Only the gender × activity interaction is significant among the interaction effects on vocabulary achievement (F(3,168)=4.28, p=.006)](../claims/gender-activity-interaction-vocabulary-achievement.md) [+W]
 - [Post-teaching activity performance exceeds pre-teaching performance, with a significant main effect of time (F(1,168)=4.21, p=.042)](../claims/post-teaching-beats-pre-teaching-vocabulary-performance.md) [+W]
 - [Female EFL learners outperform male peers in vocabulary learning, with a significant gender effect (F(1,168)=28.40, partial η²=.145)](../claims/female-learners-outperform-males-vocabulary-gain.md) [+W]

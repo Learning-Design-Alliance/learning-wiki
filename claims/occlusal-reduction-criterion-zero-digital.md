@@ -45,7 +45,7 @@ Between-cohort comparison of the 15 dichotomous assessment criteria using Fisher
 
 
 ## Related Claims
-- [Excluding the occlusal-reduction criterion reduced the between-cohort score difference to −1.04 points, and the remaining 14 criteria differed by −0.01 points](excluding-i03-eliminates-score-difference.md) — related
+- [Most of the lower exam score of a digitally trained and graded dental cohort came from one criterion that was measured differently: without it the gap fell from 3.88 to 1.04 points](excluding-i03-eliminates-score-difference.md) — related
 - [Uniform circumferential shoulder width was recorded as fulfilled less frequently in the digitally assisted cohort (53.1% vs 93.5%)](shoulder-width-criterion-lower-digital.md) — related
 - [Adjacent-tooth damage was recorded more frequently in the digitally assisted cohort (50.0% vs 22.6%), and pass rates were lower (25.0% vs 51.6%)](adjacent-damage-and-pass-rate-differences.md) — related
 - [The digitally assisted cohort scored lower on the official total OSPE score than the conventional cohort (median 25.5 vs 30.0 points)](digital-assessment-lower-ospe-scores-onlay.md) — related

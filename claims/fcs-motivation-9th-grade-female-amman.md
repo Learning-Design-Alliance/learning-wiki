@@ -46,10 +46,10 @@ Descriptive statistics on the post-test motivation scale in the same quasi-exper
 
 
 ## Related Claims
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [First-year senior high school students in a flipped-classroom weaving class scored higher on the textile weaving post-test than a class taught in the traditional teacher-centred way](fc-enhances-weaving-achievement-shs.md) — related
 - [Flipped classroom instruction increases Iranian eleventh-grade EFL students' willingness to communicate compared with traditional instruction](flipped-classroom-increases-efl-willingness-to-communicate.md) — related
 - [The flipped classroom significantly increased English test scores versus traditional teaching](flipped-classroom-raises-english-test-scores.md) — related
 - [Flipped classroom grammar students scored higher on the post-test than traditional-class students, but the difference was not statistically significant](flipped-classroom-grammar-posttest-not-significant-saudi-secondary.md) — related
 - [Female English majors' Advanced Writing achievement scores were significantly higher at post-test than pre-test after flipped learning, in one uncontrolled pre-post study](flipped-learning-significant-gain-advanced-writing.md) — related
-- [Experimental-group students' achievement scores rose significantly from pre-test to post-test under the flipped classroom strategy](fcrs-pre-post-achievement-gain.md) — related
+- [Students in a flipped classroom section scored higher on an achievement test after the course than before it, and higher than a traditionally taught section](fcrs-pre-post-achievement-gain.md) — related

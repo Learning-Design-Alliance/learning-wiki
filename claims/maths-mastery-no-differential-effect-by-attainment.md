@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Quantile regression across the achievement distribution found no strong evidence of a greater intervention effect for lower-attaining pupils. [→ Jerrim et al. 2015](#jerrim-et-al-2015)
+`q3 i?` The report concludes there is no strong evidence of a greater effect for lower-attaining pupils, although an exploratory quantile regression on the non-calculator test estimated about +0.10 in the lower half of the score distribution and about +0.05 in the upper half. [→ Jerrim et al. 2015](#jerrim-et-al-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ John Jerrim, Helen Austerberry, Cosette Crisan, Anne Ingold, Candia Morgan, Dave
 
 `q3 · i?` · `causal · r2`
 
-Quantile regression re-estimation of the main RCT model across the achievement distribution. The report concludes there is "no strong evidence that the approach had a greater impact on lower-attaining pupils than on higher-attaining pupils"; no effect size is printed for this analysis.
+Exploratory quantile regression, not named in the trial protocol, on the non-calculator section of the test. Estimates were about +0.10 standard deviations between the 15th and 50th percentiles, almost all significant at the 5% or 10% level, and about +0.05 in the top half, where none above the 55th percentile was significant. The report concludes there is "no strong evidence that the approach had a greater impact on lower-attaining pupils than on higher-attaining pupils"; the difference between the two halves was not itself tested.
 
 > "After our main analysis, we re-estimated model 1: (a) restricting the sample to FSM children only, and (b) using quantile regression to investigate differences in intervention effects across the achievement distribution."
 

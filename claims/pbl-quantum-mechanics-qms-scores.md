@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Over four years, the author's PBL quantum mechanics students averaged 34.2% on the QMS post-test, higher than the 24.3% average of students in a traditional lecture-based section at the same university. [→ Gintaras Dūda 2025](#gintaras-duda-2025)
-`q2 i?` The reported national average QMS post-test score across seven universities is 37%. [→ Gintaras Dūda 2025 (2)](#gintaras-duda-2025-2)
+`q2 i?` The reported national average QMS post-test score across seven universities is 37%, a figure that includes graduate students seeing quantum mechanics for a second time. [→ Gintaras Dūda 2025 (2)](#gintaras-duda-2025-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Gintaras Dūda (2025). Teaching STEM Courses using Ignatian Pedagogy. Creighton 
 
 `q2 · i?` · `design · r2`
 
-Comparison section drawn from the same course-reporting passage: a colleague's traditional lecture-based quantum mechanics course averaged 24.3% on the QMS post-test over four years, against the author's 34.2%. No statistical test is reported.
+Comparison section drawn from the same course-reporting passage: a colleague's traditional lecture-based quantum mechanics course averaged 24.3% on the QMS post-test over four years, against the author's 34.2%. The article gives the national average as 37%, from seven universities and including graduate students. The two sections had different instructors and no statistical test or starting scores are reported.
 
 > "For comparison, another instructor at my university has been teaching quantum mechanics using a very traditional lecture-based approach; their students’ average on the QMS post-test over the last four years of the course is 24.3%."
 

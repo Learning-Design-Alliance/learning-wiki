@@ -66,5 +66,5 @@ Descriptive pre/post statistics (Table 11) for the flipped group: learning motiv
 
 ## Related Claims
 - [Traditional teaching did not improve vocational students' learning strategies over the same period (all four p-values over 0.05)](traditional-teaching-no-strategy-gain.md) — related
-- [Flipped classroom training significantly improved self-learning ability across self-management, learning motivation, learning-plan formulation and execution, and active learning relative to lecture-based learning](fc-improves-self-learning-ability-hemodialysis-nurses.md) — related
+- [Hemodialysis nurses trained with a flipped classroom rated their self-directed learning higher than nurses taught by lecture, on self-management, motivation, learning plans and active learning](fc-improves-self-learning-ability-hemodialysis-nurses.md) — related
 - [Vocational high school students taught with flipped teaching scored higher on the electronics post-test than traditionally taught controls (49.14 vs 29.67)](flipped-electronics-posttest-effectiveness.md) — related

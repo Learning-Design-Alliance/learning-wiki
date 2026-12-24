@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2020 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The same meta-analysis found positive effects of CSCL scripts on domain learning and collaboration skills, and showed that scaffolding a single collaborative activity versus a combination of activities changes script impact. [→ Carolyn Rosé & Sanna Järvelä & Sten Ludvigsen 2020](#carolyn-rose-sanna-jarvela-sten-ludvigsen-2020)
+`q2 i?` A meta-analysis of 53 primary studies comparing scripted with unguided collaborative learning found positive effects of CSCL scripts on domain learning and collaboration skills, and showed that scaffolding a single collaborative activity versus a combination of activities changes script impact. [→ Carolyn Rosé & Sanna Järvelä & Sten Ludvigsen 2020](#carolyn-rose-sanna-jarvela-sten-ludvigsen-2020)
 
 ## Evidence
 

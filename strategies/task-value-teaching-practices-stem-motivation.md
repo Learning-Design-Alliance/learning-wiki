@@ -17,7 +17,7 @@ sources:
 # Increase subjective task values through choice, real-world ties, group work, hands-on activities, and effort-focused evaluation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 6 studies (2 review, 2 qualitative, 2 design), `q2`–`q3` · 0 of 6 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 6 studies (2 review, 2 qualitative, 2 design), `q1`–`q3` · 0 of 6 report an effect size · 4 claims rest on one study
 
 ## Description
 The review distills teaching practices that research suggests foster math motivation and achievement. It states that "subjective task values can be increased by providing students with choices through self-generated tasks, making clear ties between course material and everyday life, creating opportunities for students to be actively involved in learning by working in groups, doing hands-on activities, engaging in group discussion, and working with peers". Competence beliefs are supported through success at challenging tasks and evaluative feedback emphasizing effort rather than ability.
@@ -44,7 +44,7 @@ The review distills teaching practices that research suggests foster math motiva
 - [Students and faculty value real-world examples in gateway math, but limited resources and training often lead to procedural instruction](../claims/real-world-relevance-gateway-math-procedural-instruction.md) [+W]
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+M]
 - [Students valued the independence, real-world relevance, hands-on work, and collaboration in challenge based lessons](../claims/students-valued-independence-and-real-world-relevance.md) [+W]
-- [A substantial fraction of students reported increased interest in physics and ability to connect physics to their life science majors and careers](../claims/life-science-examples-increase-interest-and-relevance.md) [+W]
+- [After a physics course built around life science examples, 9 of 15 interviewed students could give specific, physically correct examples linking physics to their interests](../claims/life-science-examples-increase-interest-and-relevance.md) [+W]
 - [Students want curriculum connected to real life, careers, and life skills, and report that the majority of the high school curriculum lacks real-world application](../claims/students-want-curricular-relevance-and-life-skills.md) [+W]
 
 ## Related Strategies

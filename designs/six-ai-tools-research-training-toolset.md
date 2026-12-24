@@ -40,7 +40,7 @@ The methodology used six generative AI tools with assigned functions: ChatGPT fo
 - literature review
 
 ### Claims
-- [Chatgpt Highest Tool Effectiveness Rating](../claims/chatgpt-highest-tool-effectiveness-rating.md) [+M]
+- [Chatgpt Highest Tool Effectiveness Rating](../claims/chatgpt-highest-tool-effectiveness-rating.md) [+W]
 
 ## Patterns Used
 - [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): each AI tool is assigned a constrained role within research tasks, students' independent intellectual work precedes AI use, and every AI output is critically verified against scientific publications before it is accepted

@@ -46,4 +46,4 @@ Independent-samples t test comparing GEQ post-play ratings of students playing N
 
 ## Related Claims
 - [NNG 3's added reward system, level arrangement and Help page did not improve fourth graders' game experiences over NNG 2, and Flow decreased](nng3-reward-help-additions-no-game-experience-gain.md) — related
-- [Students' perceived usability of the game declined significantly across lessons while focused attention, aesthetics, and satisfaction remained stable](gbl-perceived-usability-declined-across-lessons.md) — related
+- [Among 19 middle school students playing a computational thinking game, perceived usability ratings fell across the lessons, while focused attention, aesthetics, and satisfaction did not change significantly](gbl-perceived-usability-declined-across-lessons.md) — related

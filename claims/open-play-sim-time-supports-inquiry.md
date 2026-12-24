@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Open play time with an interactive simulation supports the teacher in leading student-centered, inquiry-based classroom discourse
-description: Open play time with an interactive simulation supports the teacher in leading student-centered, inquiry-based classroom discourse
+title: "In a comparison of two classes, a teacher had less difficulty leading a student-centered inquiry activity when students first had 5 minutes of open play with a simulation"
+description: "In a comparison of two classes, a teacher had less difficulty leading a student-centered inquiry activity when students first had 5 minutes of open play with a simulation"
 id: open-play-sim-time-supports-inquiry
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Open play time with an interactive simulation supports the teacher in leading student-centered, inquiry-based classroom discourse
+# In a comparison of two classes, a teacher had less difficulty leading a student-centered inquiry activity when students first had 5 minutes of open play with a simulation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
@@ -37,7 +37,7 @@ Noah S. Podolefsky. (2013). Intentional Design for Empowerment. [doi:10.1119/per
 
 `q2 · i?` · `theoretical · r2`
 
-Comparison study the author reports, citing his own PERC Proceedings (2012) work: one class had 5 min of open play with a sim, another none; the teacher had "significantly more difficulty leading a student -centered, inquiry activity" without open play. No effect size printed.
+Comparison study the author reports, citing his own PERC Proceedings (2012) work: one class had 5 min of open play with a sim, another none; the teacher had "significantly more difficulty leading a student -centered, inquiry activity" without open play. The article does not say how the classes were chosen or how difficulty was measured. No effect size printed.
 
 > "One study compared a class where students had 5 min of open play time with a sim to a class without open play time, and found that the teacher had significantly more difficulty leading a student -centered, inquiry activity when no open play time was allowed."
 

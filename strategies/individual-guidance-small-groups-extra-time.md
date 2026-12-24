@@ -17,7 +17,7 @@ sources:
 # Provide one-to-one guidance, small groups and flexible pacing for low-grade pupils
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 qualitative), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Because pupils' skills to accomplish different tasks vary, "The one-to-one guidance is needed", and the teacher must deliberate whether a pupil experiences extra teaching as a sanction or as a positive thing. The article questions whether the standard 45-minute Finnish lesson is optimal for slow learners needing concretising, and suggests educational extra-time or class repetition, even classlessness at primary level, with attention to cognitive skills rather than only subject-specific goals. It also reports that "The low -grade pupils perform the best when working in a small group", since smaller groups let the teacher observe pupils more individually.
@@ -40,7 +40,7 @@ Because pupils' skills to accomplish different tasks vary, "The one-to-one guida
 ## Claims
 
 - [Poor cognitive skills of the lowest-performing first-grade school entrants can be remediated through a two-year training intervention](../claims/poor-cognitive-skills-remediated-primary-intervention.md) [+W]
-- [Making rounds minimizes off-task behaviour because pupils monitor for the teacher's approach and adjust their behaviour](../claims/rounds-surveillance-minimizes-off-task.md) [+W]
+- [Analysis of one teacher's computer lessons suggests that making rounds helps limit off-task behaviour, because pupils watch for the teacher's approach and adjust](../claims/rounds-surveillance-minimizes-off-task.md) [+W]
 
 ## Related Strategies
 

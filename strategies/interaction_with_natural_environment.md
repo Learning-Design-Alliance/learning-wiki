@@ -58,7 +58,7 @@ Nature exposure functions as a low-cost lever on the attentional resources that 
 
 ## Claims
 
-- [Natural lighting and green window views benefit mood, sleep, cognition, and test performance](../claims/daylight-green-views-benefit-students.md) [+W]
+- [Research reviewed in a WestEd brief links natural light to better mood, concentration and sleep, and window views of green space to better test performance and faster recovery from stress](../claims/daylight-green-views-benefit-students.md) [+W]
 
 ## Related Strategies
 

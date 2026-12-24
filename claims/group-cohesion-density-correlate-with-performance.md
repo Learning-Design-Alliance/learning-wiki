@@ -45,7 +45,7 @@ RQ1 Pearson correlation tests of group network parameters against grades (Table 
 
 
 ## Related Claims
-- [Tutor interaction parameters show mixed or statistically insignificant correlations with performance, and small cohesive groups with limited tutor role tended to perform better](tutor-interaction-parameters-mixed-correlation.md) — related
+- [In online problem-based learning groups, more tutor interaction went with lower grades within most courses but was unrelated to grades across all courses combined](tutor-interaction-parameters-mixed-correlation.md) — related
 - [Students' SNA centrality measures (participation, information exchange, connectedness, social capital) correlate moderately to strongly with grades in online PBL](sna-centrality-correlates-with-pbl-performance.md) — related
 - [An explanatory stepwise regression including student, tutor and group factors explains 75% of grade variance, with interactivity, cohesion and social capital as significant positive predictors](explanatory-regression-explains-grade-variance.md) — related
 - [Multigraph indegree centrality is consistently and positively correlated with student performance across 12 PBL courses, with stronger correlations than other configurations in eight courses](multigraph-indegree-consistent-performance-correlation.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Differential item functioning appeared for home language (item 16) and teaching subject (items 2 and 3), but differential test functioning showed no overall group benefit
-description: Differential item functioning appeared for home language (item 16) and teaching subject (items 2 and 3), but differential test functioning showed no overall group benefit
+title: "A test of teachers' computational thinking knowledge gave no significant overall advantage by home language or teaching subject, although three items favoured one group"
+description: "A test of teachers' computational thinking knowledge gave no significant overall advantage by home language or teaching subject, although three items favoured one group"
 id: ctck-dif-dtf-results
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Differential item functioning appeared for home language (item 16) and teaching subject (items 2 and 3), but differential test functioning showed no overall group benefit
+# A test of teachers' computational thinking knowledge gave no significant overall advantage by home language or teaching subject, although three items favoured one group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` No items displayed DIF for gender; item 16 favored pre-service teachers who do not speak the test language at home; items 2 and 3 exhibited DIF for teaching subject, item 2 advantaging STEM-background teachers and item 3 favoring the other group. [→ Monteyne S. 2024](#monteyne-s-2024)
+`q2 i?` In a computational thinking knowledge test taken by 352 pre-service teachers, no items showed differential item functioning (DIF) for gender; item 16 favored pre-service teachers who do not speak the test language at home; items 2 and 3 exhibited DIF for teaching subject, item 2 advantaging STEM-background teachers and item 3 favoring the other group; the test as a whole gave no significant benefit to any group by home language or subject. [→ Monteyne S. 2024](#monteyne-s-2024)
 
 ## Evidence
 

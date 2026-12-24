@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Simulations helped prospective teachers become aware of wrong ideas such as probabilities of all events being equal or probability sums not equal to 1, and change their ideas. [→ Timur Koparan 2015](#timur-koparan-2015)
+`q2 i?` After working with simulations, prospective teachers gave more flexible answers on 100 coin flips, and the authors observed them noticing and changing wrong ideas, such as all events being equally likely or probabilities not summing to 1. [→ Timur Koparan 2015](#timur-koparan-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Timur Koparan, Gül Kaleli Yılmaz. (2015). The Effect of Simulation-based Learn
 
 `q2 · i?` · `causal · r2`
 
-Authors' qualitative finding on the fourth and fifth questions, where pre-test answers included probabilities not summing to 1 or 100 percent and beliefs that all event probabilities were equal. Simulation trials with TinkerPlots models let teachers compare results with their predictions.
+Authors' qualitative reading of test answers, without counts. The more flexible answers were on the third question; the revised ideas were on the fourth and fifth questions, where pre-test answers included probabilities not summing to 1 or 100 percent and beliefs that all event probabilities were equal. Simulation trials with TinkerPlots models let teachers compare results with their predictions.
 
 > "It was observed that simulations helped the prospective teachers to become aware of the wrong ideas and change their ideas."
 

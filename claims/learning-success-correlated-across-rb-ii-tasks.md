@@ -66,5 +66,5 @@ Within-subject comparison of maximum cumulative accuracy in Experiment 1 (n = 86
 ## Related Claims
 - [Strategy consistency is stable within individuals across RB and II tasks](strategy-consistency-stable-across-tasks.md) — related
 - [Faster learning speed and higher working memory capacity predict success in both RB and II tasks, while learning stability is unrelated to success](speed-and-wm-commonly-support-success.md) — related
-- [Task-order carryover effects on accuracy and strategy were small, fleeting, and did not replicate across experiments](order-effects-small-and-nonreplicating.md) — related
+- [Task-order effects on category-learning accuracy were small and short-lived, and neither they nor order differences in strategy replicated in a second experiment](order-effects-small-and-nonreplicating.md) — related
 - [Learners flexibly tailor their learning strategies to the task: strategies are mostly unrelated across RB and II tasks](strategies-flexibly-tailored-across-tasks.md) — related

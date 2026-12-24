@@ -45,5 +45,5 @@ Wave 2 ANCOVA analysis of the disability subsample. The article reports the Hedg
 
 
 ## Related Claims
-- [Students with disabilities in SS-SSTP schools report greater willingness to intervene in bullying situations than control students after 2 years](sel-ssstp-willingness-intervene-disabilities.md) — reports the opposite
+- [Students with disabilities in SS-SSTP schools reported greater willingness to intervene in bullying than control students after 2 years, but not significantly so after 3](sel-ssstp-willingness-intervene-disabilities.md) — reports the opposite
 - [In the Castleman et al. (2012) RCT, summer counseling showed a substantively important positive effect on fall college enrollment despite non-significant test statistics](castleman-2012-substantively-important-enrollment-effect.md) — related

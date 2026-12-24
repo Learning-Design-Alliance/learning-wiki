@@ -49,5 +49,5 @@ Narrative synthesis of five included observational studies in this systematic re
 - [Intermediate-level trainees exhibit reduced performance when transferring between robotic platforms (GEARS −2.9)](intermediates-reduced-scores-platform-transfer.md) — reports the opposite
 - [Participants perceive skills as transferable between the Hugo RAS and dV-trainer, with higher workload reported on the SP platform](participant-perceptions-transferability-workload.md) — related
 - [Prior robotic surgical experience is the main driver of better baseline performance and skills progression](prior-robotic-experience-driver-transfer.md) — related
-- [Prior laparoscopic and robotic experience transferred to the Versius platform, enabling proficiency in fewer than 40 cases under structured proctoring](skill-transfer-prior-experience-versius.md) — related
+- [Learning the Versius robot, one surgeon with prior robotic experience reached proficiency after 23 prostatectomies and one with only laparoscopic experience after 37, while another had not after 36](skill-transfer-prior-experience-versius.md) — related
 - [The transfer process violates the ergodicity assumption, so group-mean analyses conceal person-specific transferrer types](ergodicity-violation-conceals-transferrer-types.md) — related

@@ -42,7 +42,7 @@ Semi-experimental ANCOVA on post-test scores of 70 fourth graders (experimental 
 > "there are statistically significant differences at the level of (0.05) for the variable of the group in the post measurement as the value of (F) was (18.366) by a statistical significance of (0.000), and the differences were in favor of the experimental group, where the amended arithmetic mean was (16.98), while the amended arithmetic mean of the control group was (13.99); the effect size (Eta Square) was (22%)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article has printing errors: Table 3 (no group difference) is labelled post-test but seems to be the pretest; Table 4 prints a control post-test total of 8.13 beside subgroup means of 14.00; the procedure says the experimental group was taught through 'cognitive maps' although the study is of Jigsaw. The ANCOVA eta squared agrees with its sums of squares.
 
 ## Related Claims
 - [The jigsaw group's post-test attitude mean (24.96) exceeded the conventional group's (17.65) in estimated marginal means](jigsaw-higher-post-mean-than-conventional.md) — related

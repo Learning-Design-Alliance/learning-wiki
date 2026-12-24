@@ -46,7 +46,7 @@ Single-blind randomized controlled trial in which the experimental group (n=30) 
 
 ## Related Claims
 - [The developed web-based PFA program passed expert and user usability evaluations before trial deployment](web-pfa-program-usability-evaluation.md) — related
-- [The web-based PFA simulation program improves nurses' problem-solving ability more than e-book self-learning (medium effect)](web-pfa-sim-improves-problem-solving.md) — related
+- [A web-based PFA simulation program raised nurses' self-rated problem-solving more than e-book self-learning (medium effect)](web-pfa-sim-improves-problem-solving.md) — related
 - [The web-based PFA simulation program improves nurses' self-leadership capacity more than e-book self-learning (medium effect)](web-pfa-sim-improves-self-leadership.md) — related
 - [RAPID-PFA training improved nursing students' perceived competencies, disaster preparedness, helping capacity, and self-efficacy with effects maintained at follow-up](rapid-pfa-improved-student-competencies-maintained.md) — related
 - [PFA training improved nursing students' self-efficacy in disaster intervention and perception of disaster preparedness](pfa-training-improved-student-self-efficacy-preparedness.md) — related

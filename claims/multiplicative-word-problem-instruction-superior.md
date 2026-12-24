@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: fuchs-2015
-    resource: "https://www.researchgate.net/publication/Fraction-Intervention-for-Students-with-Mathematics-Difficulties"
-    title: "Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A. (2015). Fraction Intervention for Students with Mathematics Difficulties: Lessons Learned from Five Randomized Control Trials. Vanderbilt University. https://www.researchgate.net/publication/Fraction-Intervention-for-Students-with-Mathematics-Difficulties"
+    resource: "https://eric.ed.gov/?id=ED569131"
+    title: "Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A. (2015). Fraction Intervention for Students with Mathematics Difficulties: Lessons Learned from Five Randomized Control Trials. Vanderbilt University. https://eric.ed.gov/?id=ED569131"
     author: "Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A."
     q: 3
     i: 3
@@ -33,7 +33,7 @@ sources:
 
 ### Fuchs 2015
 
-Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A. (2015). Fraction Intervention for Students with Mathematics Difficulties: Lessons Learned from Five Randomized Control Trials. Vanderbilt University. https://www.researchgate.net/publication/Fraction-Intervention-for-Students-with-Mathematics-Difficulties
+Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A. (2015). Fraction Intervention for Students with Mathematics Difficulties: Lessons Learned from Five Randomized Control Trials. Vanderbilt University. https://eric.ed.gov/?id=ED569131
 
 `q3 · i3` · `review · r2`
 
@@ -46,7 +46,7 @@ Year 3 three-arm RCT contrasting multiplicative versus additive schema-based wor
 
 ## Related Claims
 - [Schema-based word-problem intervention improves multiplicative fraction word-problem solving, with no advantage of the explaining component on that outcome](word-problem-intervention-improves-fraction-word-problems.md) — related
-- [Hierarchical top-down schema-based instruction improved transfer performance compared with single-level and control instruction](hierarchical-schema-instruction-transfer.md) — related
+- [One study reports that hierarchical top-down schema-based instruction improved novices' transfer more than single-level or conventional instruction](hierarchical-schema-instruction-transfer.md) — related
 - [Schema-based multiplicative word-problem instruction produces broader transfer to fraction word problems than additive word-problem instruction in fourth graders at risk](multiplicative-word-problem-broader-transfer.md) — possibly the same claim (merge candidate)
 - [On additive word problems, a step-down effect occurred: additive WP intervention beat multiplicative WP intervention, which beat control](additive-wp-step-down-effect.md) — a narrower finding that bears on this claim
 - [Multiplicative word-problem intervention was superior to both additive WP intervention and control on the multiplicative WP measure, while additive WP intervention did not differ from control](multiplicative-wp-intervention-specific-advantage.md) — related

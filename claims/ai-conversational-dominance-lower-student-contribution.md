@@ -51,7 +51,7 @@ Paired-samples t-tests on student-level means from the same within-subjects stud
 - [Turn-taking with an AI partner shows slower responses, reduced learner floor share, and greater within-turn fluency](ai-turn-taking-latency-floor-pause.md) — related
 - [Human-human L2 dialogue has more and shorter turns while AI dialogue has fewer, longer turns with more words per turn](ai-dialogue-fewer-longer-turns-l2.md) — related
 - [For Grade 5 students the AI peer elicited more factual statements but far fewer Feelings utterances than the teacher, with no significant differences in Findings or Future](grade5-ai-facts-strong-feelings-weak.md) — related
-- [Student proportion of words spoken in whole-class talk increased in both dose groups after VSDR](vsdr-increased-student-talk-proportion.md) — related
+- [Students' share of words in whole-class talk was higher after VSDR in both dose groups, although high-dose students spoke fewer words in total](vsdr-increased-student-talk-proportion.md) — related
 - [Interactive engagement requires both partners' utterances to be primarily constructive and a sufficient degree of turn taking](interactive-requires-constructive-turn-taking.md) — related
 - [Peer facilitators show two distinct talk-turn patterns: behaving like students or like a classroom authority figure](peer-facilitator-two-talk-turn-patterns.md) — related
 - [Students contributed significantly less subjective expression, prior-knowledge and coordination talk when interacting with the GAI chatbot than with peers](students-less-subjective-expression-chatbot-interaction.md) — a narrower finding that bears on this claim

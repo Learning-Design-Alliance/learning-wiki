@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Tentative evidence that groups receiving the collaboration support more often achieved near-equal participation, since most groups failing the gini criterion were controls
-description: Tentative evidence that groups receiving the collaboration support more often achieved near-equal participation, since most groups failing the gini criterion were controls
+title: "A group awareness tool, with or without adaptive prompts, did not significantly change how evenly online groups participated"
+description: "A group awareness tool, with or without adaptive prompts, did not significantly change how evenly online groups participated"
 id: tentative-support-equal-participation
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11412-021-09340-y"
     title: "Strauß, S., & Rummel, N. (2021). Promoting regulation of equal participation in online collaboration by combining a group awareness tool and adaptive prompts. But does it even matter? International Journal of Computer-Supported Collaborative Learning (2021) 16:67–104. https://doi.org/10.1007/s11412-021-09340-y"
     author: "Strauß, S., & Rummel, N."
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1007/s11412-021-09340-y"
     title: "Strauß, S., & Rummel, N. (2021). Promoting regulation of equal participation in online collaboration by combining a group awareness tool and adaptive prompts. But does it even matter? International Journal of Computer-Supported Collaborative Learning (2021) 16:67–104. https://doi.org/10.1007/s11412-021-09340-y"
     author: "Strauß, S., & Rummel, N."
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Tentative evidence that groups receiving the collaboration support more often achieved near-equal participation, since most groups failing the gini criterion were controls
+# A group awareness tool, with or without adaptive prompts, did not significantly change how evenly online groups participated
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Descriptively, the share of groups with gini ≥ 0.5 dropped from 75% after topic #3 to 38.5% after topic #4, and more than half of the groups that failed the criterion belonged to the control condition. [→ Strauß 2021](#strau-2021)
-`q2 i?` The authors read this distribution as tentative evidence in line with their hypothesis that supported groups regulate participation more successfully. [→ Strauß 2021 (2)](#strau-2021-2)
+`q3 i?` Equality of participation did not differ significantly between the control, awareness-tool and tool-plus-prompts conditions after either task (H(2) = 0.463 and H(2) = 0.91, both p > .05), so the authors rejected their hypothesis. [→ Strauß 2021](#strau-2021)
+`q3 i?` Descriptively, control groups made up 6 of the 12 groups with unequal participation (gini ≥ 0.5) after the first task and 3 of the 5 after the second; the authors call this tentative evidence and say it does not warrant concluding that the support helped. [→ Strauß 2021 (2)](#strau-2021-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Strauß, S., & Rummel, N. (2021). Promoting regulation of equal participation in online collaboration by combining a group awareness tool and adaptive prompts. But does it even matter? International Journal of Computer-Supported Collaborative Learning (2021) 16:67–104. https://doi.org/10.1007/s11412-021-09340-y
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Descriptive analysis of group-level gini coefficients at the end of the two two-week collaborative tasks in the university online course, reporting printed group counts and percentages: "12 out of all 16 groups (75%)" and later "38,5% (5 out of 13 groups)".
+Students in a university online course were randomly assigned to no support, a group awareness tool, or the tool plus adaptive prompts, and worked in groups through two two-week tasks (16 groups, then 13). A Kruskal-Wallis test found no significant difference between conditions in the gini coefficient of word counts after either task. Across all conditions, the share of groups with unequal participation (gini ≥ 0.5) was 75% after the first task and 38.5% after the second.
 
 > "At the end of topic #3, 12 out of all 16 groups (75%) achieved a gini coefficient of 0.5 or greater, at the end of topic #4, the percentage dropped to 38,5% (5 out of 13 groups)."
 
@@ -54,9 +54,9 @@ Descriptive analysis of group-level gini coefficients at the end of the two two-
 
 Strauß, S., & Rummel, N. (2021). Promoting regulation of equal participation in online collaboration by combining a group awareness tool and adaptive prompts. But does it even matter? International Journal of Computer-Supported Collaborative Learning (2021) 16:67–104. https://doi.org/10.1007/s11412-021-09340-y
 
-`q2 · i?` · `causal · r1`
+`q3 · i?` · `causal · r1`
 
-Condition comparison of groups with gini ≥ 0.5 across the field experiment; the authors state the analysis "revealed that out of all groups that struggled to meet the criterion, more than half belonged to the control condition." No effect size or test statistic is printed.
+Counts of groups with gini ≥ 0.5 by condition (Table 4): 6 control, 3 tool and 3 tool-plus-prompts groups after the first task, and 3, 1 and 1 after the second. The text says more than half were control groups, but the table shows exactly half after the first task. No test of these counts is printed.
 
 > "Comparing the experimental conditions (see Table 4) revealed that out of all groups that struggled to meet the criterion, more than half belonged to the control condition."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Male volunteers who learned MCH topics can teach another group of males with similar knowledge gains, but the attitude improvement does not transfer
-description: Male volunteers who learned MCH topics can teach another group of males with similar knowledge gains, but the attitude improvement does not transfer
+title: "Men taught about maternal and child health by male volunteers scored higher on knowledge right after the session, as the volunteers' own group had, but their attitude scores did not change"
+description: "Men taught about maternal and child health by male volunteers scored higher on knowledge right after the session, as the volunteers' own group had, but their attitude scores did not change"
 id: peer-males-teach-others-knowledge-but-not-attitude
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# Male volunteers who learned MCH topics can teach another group of males with similar knowledge gains, but the attitude improvement does not transfer
+# Men taught about maternal and child health by male volunteers scored higher on knowledge right after the session, as the volunteers' own group had, but their attitude scores did not change
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Group 2, taught by volunteer peer lecturers from Group 1, showed a significant knowledge increase from pre-test to post-test comparable to Group 1. [→ Kadomoto Noriko 2011](#kadomoto-noriko-2011)
+`q2 i?` Group 2, taught by volunteer peer lecturers from Group 1, showed a significant knowledge increase from before to immediately after the session, as Group 1 had. [→ Kadomoto Noriko 2011](#kadomoto-noriko-2011)
 `q2 i?` Group 2 showed no significant attitude change, unlike Group 1, and attitude varied across peer-led sessions held by different lecturers. [→ Kadomoto Noriko 2011 (2)](#kadomoto-noriko-2011-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Kadomoto Noriko, Iwasa Hajime, Takahashi Miyako, Dulnuan Marcelyn M, Kai Ichiro.
 
 `q2 · i?` · `causal · r1`
 
-Paired t-test for Group 1 and mixed effect model with session as random effect for Group 2 (N = 105), comparing pre-test to post-test. The article reports significant knowledge gains in both groups but no attitude change in Group 2; no effect sizes are printed.
+Paired t-test for Group 1 and mixed effect model with session as random effect for Group 2 (N = 105), comparing pre-test to post-test. The groups were not randomised and differed in age, education and marital status, there was no untaught group, and no direct test between the groups is printed. The article reports significant knowledge gains in both groups but no attitude change in Group 2; no effect sizes are printed.
 
 > "There was a significant increase in knowledge within both Groups 1 and 2 (p < 0.001). However, with attitude, there was a significant increase in Group 1 (p < 0.001), but no similar trend was observed in Group 2 (p = 0.838)."
 

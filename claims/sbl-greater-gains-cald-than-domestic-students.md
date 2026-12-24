@@ -64,7 +64,7 @@ Quasi-experimental study (N=50) reported in the review found "greater improvemen
 
 
 ## Related Claims
-- [SBL enhances clinical skills and confidence in health professions students from CALD backgrounds](sbl-enhances-cald-student-clinical-skills-confidence.md) — related
+- [Health professions students from culturally and linguistically diverse backgrounds report gains in clinical skills and confidence from simulation-based learning](sbl-enhances-cald-student-clinical-skills-confidence.md) — related
 - [Linguistic and cultural barriers are the most frequently mentioned challenges CALD students face in SBL](linguistic-cultural-barriers-sbl-cald-students.md) — related
 - [Exclusive use of white manikins heightened CALD students' sense of underrepresentation in SBL](white-manikins-underrepresentation-cald-students.md) — related
 - [CALD occupational therapy students experience both heightened anxiety and personal-professional growth in high-fidelity simulation-based learning](cald-ot-students-fear-and-growth-in-sbl.md) — related

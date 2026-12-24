@@ -39,7 +39,7 @@ In the instructional reflection, the authors recommend adjusting time allocation
 
 ## Claims
 
-- [A short animated film transmits a high density of information that cannot be learned in a single viewing and can negatively affect understanding](../claims/animation-information-density-single-viewing.md) [~W]
+- [Authors of a small first-grade study conclude that a five-minute animated film with 38 facts holds too much to learn in one viewing, after scores rose only 0.6 to 1.1 points out of 10](../claims/animation-information-density-single-viewing.md) [~W]
 
 ## Related Strategies
 

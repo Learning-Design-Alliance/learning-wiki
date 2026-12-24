@@ -50,7 +50,7 @@ The review's synthesis of the special-issue worked example experiments (van Gog 
 
 ## Related Claims
 - [Restudy of worked examples invested much less mental effort than testing after four examples, but this difference was not replicated with vocational students](restudy-effort-lower-after-four-examples.md) — related
-- [The training-by-content interaction did not vary with retention interval duration in the human experiment](no-training-retention-interval-interaction.md) — related
+- [The effect of training type (practice-only or example-integrated) did not vary with the length of a short retention interval in the human experiment](no-training-retention-interval-interaction.md) — related
 - [The worked example effect is explained by reduced element interactivity relative to problem solving, and reverses with expertise](worked-example-effect-element-interactivity-explanation.md) — related
 - [Teaching reflective questioning or using graphical representations improves procedural and conceptual knowledge across diverse populations](reflective-questioning-graphical-representations-improve-algebra-outcomes.md) — related
 - [Testing after studying four worked examples does not enhance delayed test performance compared with restudy among vocational education students in probability calculation (Experiment 4)](exp4-no-testing-effect-vocational-probability.md) — a narrower finding that bears on this claim

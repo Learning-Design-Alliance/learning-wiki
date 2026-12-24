@@ -46,7 +46,7 @@ Sub-theme 'VP potential' from the thematic analysis. One student noted "you can 
 
 ## Related Claims
 - [Stakeholders perceive the SP programme as a safe, standardised educational strategy that addresses ethical, cultural and exposure barriers of practising on real patients](stakeholders-perceive-sp-programme-safe-standardised.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Students perceive virtual simulation as standardising interprofessional learning experiences across clinical placements and campuses](virtual-simulation-standardises-ipe-experiences.md) — related
 - [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — related
 - [The authors argue early simulation-based basic-skills training may mitigate hazardous trial-and-error learning on patients](early-skills-training-patient-safety-argument.md) — related

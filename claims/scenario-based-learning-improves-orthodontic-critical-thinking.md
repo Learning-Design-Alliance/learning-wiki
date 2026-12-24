@@ -49,4 +49,4 @@ The review reports that "Scenario-based learning significantly improved critical
 
 ## Related Claims
 - [Feedback-oriented and interactive instructional methods are associated with improvements in clinical reasoning, procedural skills, and learner confidence in orthodontic postgraduate education](feedback-oriented-interactive-methods-improve-orthodontic-clinical-competence.md) — a broader claim this one bears on
-- [Problem-based learning in orthodontic postgraduate education enhances student engagement and understanding](problem-based-learning-enhances-orthodontic-engagement.md) — related
+- [In one study of 18 postgraduate dental students, students reported greater engagement and understanding with problem-based learning in orthodontic training](problem-based-learning-enhances-orthodontic-engagement.md) — related

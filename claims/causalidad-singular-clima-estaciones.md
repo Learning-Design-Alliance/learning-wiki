@@ -46,6 +46,6 @@ Análisis de las pruebas piloto (Grupo 1 y 2) sobre las preguntas 3 y 5. Ejemplo
 
 
 ## Related Claims
-- [Causalidad inversa y teoría del alejamiento en las explicaciones de las estaciones del año](estaciones-causalidad-inversa-teoria-alejamiento.md) — possibly the same claim (merge candidate)
+- [En una prueba piloto con 16 futuras docentes, muchas explicaron las estaciones del año por el clima (causalidad inversa) y otras por la distancia al Sol](estaciones-causalidad-inversa-teoria-alejamiento.md) — possibly the same claim (merge candidate)
 - [Entre los futuros docentes de primaria, la teoría del alejamiento (cercanía o lejanía del Sol) es la explicación más frecuente para las estaciones del año](teoria-alejamiento-estaciones-futuros-docentes.md) — related
 - [Los futuros docentes muestran serias dificultades con términos astronómicos del lenguaje cotidiano: menos del 20% identificó correctamente qué es una estrella fugaz y solo 3 de 51 identificaron el lucero con Venus](estrella-fugaz-lucero-dificultad-cultural.md) — related

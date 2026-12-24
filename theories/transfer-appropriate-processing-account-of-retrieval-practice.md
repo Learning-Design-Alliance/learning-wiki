@@ -18,7 +18,7 @@ sources:
 # Transfer-Appropriate Processing Account of Retrieval Practice
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 22 claims (12 for, 4 mixed, 6 against) · 17 studies (10 causal, 4 quant-synthesis, 2 review, 1 qualitative), `q2`–`q4` · 5 of 17 report an effect size · 20 claims rest on one study
+> **Evidence** · 22 claims (12 for, 4 mixed, 6 against) · 19 studies (12 causal, 4 quant-synthesis, 2 review, 1 qualitative), `q2`–`q4` · 7 of 19 report an effect size · 19 claims rest on one study
 
 ## Description
 Transfer-appropriate processing holds that performance is best when initial learning processing matches the processing required on a later final assessment. The chapter says it "provides a useful heuristic for explaining why practicing retrieval during learning should bolster long-term retention", illustrated by the need to practice a skill such as playing the violin.
@@ -52,7 +52,7 @@ Transfer-appropriate processing holds that performance is best when initial lear
 - [Transfer of test-enhanced learning is weakest to rearranged stimulus-response items, to untested materials seen during initial study, and to problems involving worked examples](../claims/transfer-weakest-rearranged-untested-materials-worked-examples.md) [+W]
 - [Testing effects are stronger when practice and final test formats are identical (g = 0.63) than dissimilar (g = 0.53), supporting transfer-appropriate processing](../claims/tap-identical-formats-stronger-effect.md) [+W]
 - [Testing or restudying with isomorphic tasks yields better delayed test performance than with identical tasks (Experiment 3)](../claims/exp3-isomorphic-task-format-advantage.md) [+W]
-- [Transfer across response formats is incomplete: practicing terms benefited definition recall, but practicing definitions showed no overt-over-covert advantage on a term test](../claims/transfer-across-term-definition-formats-mixed.md) [+M]
+- [Retrieval practice transfers weakly across formats: practicing definitions gave no overt-over-covert advantage on a term test, and practicing terms did not raise definition recall above restudy](../claims/transfer-across-term-definition-formats-mixed.md) [+M]
 - [Word items transfer to Story items but Story items show no significant transfer to Word items in LCM practice](../claims/word-to-story-asymmetric-transfer.md) [+W]
 - [A motor skill learned from one point of view is best performed when the viewpoint during performance is the same](../claims/same-viewpoint-performance-film-motor-skill.md) [+W]
 - [No interaction between practice and final test question format: matching formats does not enhance the retrieval effect, challenging transfer-appropriate processing](../claims/no-format-interaction-challenges-tap.md) [-W] — attached 2026-11-07 from van Wijk EV et al. (2024), which proposed "Retrieval effort hypothesis and transfer-appropriate processing as competing accounts of question-format effects in retrieval practice"; tests this page's relationship.

@@ -47,5 +47,5 @@ Descriptive statement from the article's Evaluation section about the design of 
 ## Related Claims
 - [In an RCT reviewed here, adding AI-generated feedback to a GenAI virtual patient improved medical students' clinical decision-making relative to simulation alone](ai-feedback-improves-clinical-decision-making-rct.md) — related
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — related
-- [Across the reviewed studies, simulation-based interventions consistently improved paediatric undergraduate learning outcomes, including clinical reasoning, procedural skills and confidence](sbe-consistently-improved-paediatric-ume-outcomes.md) — related
+- [A scoping review of 30 studies concludes that simulation-based education improves paediatric undergraduate clinical reasoning, procedural skills and confidence, though it pooled no results and some studies found no advantage over the comparison](sbe-consistently-improved-paediatric-ume-outcomes.md) — related
 - [Medical questions by patients on Internet health forums can be used for assessing clinical decision-making in undergraduate medical students](internet-forum-questions-assess-decision-making.md) — related

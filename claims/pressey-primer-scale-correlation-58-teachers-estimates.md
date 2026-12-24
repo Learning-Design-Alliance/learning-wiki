@@ -46,6 +46,5 @@ Annotated-list entry describing Mrs. Sidney L. Pressey's Mental Survey Tests, Pr
 
 
 ## Related Claims
-- [The Haggerty Intelligence Examination Delta 1 for grades 1-3 correlates .68 with teachers' estimates](haggerty-delta-1-correlation-68-teachers-estimates.md) — related
 - [Teachers' estimates show the highest single-measure correlation with the Stanford Revision (.72, 60 cases)](teachers-estimates-highest-correlation-stanford-revision.md) — related
 - [Group tests correlate much lower with the Stanford Revision (.45 and .53) and only .37 with each other](group-tests-lower-correlation-stanford-revision.md) — related

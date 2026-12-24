@@ -1,7 +1,7 @@
 ---
 type: claim
-title: US residents trained with PBL combined with LBL scored significantly higher on the proctored practical ultrasound examination than residents trained with LBL alone
-description: US residents trained with PBL combined with LBL scored significantly higher on the proctored practical ultrasound examination than residents trained with LBL alone
+title: "Ultrasound residents trained with PBL combined with LBL scored significantly higher on the proctored practical ultrasound examination than residents trained with LBL alone"
+description: "Ultrasound residents trained with PBL combined with LBL scored significantly higher on the proctored practical ultrasound examination than residents trained with LBL alone"
 id: pbl-lbl-higher-practical-score-ultrasound-residents
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# US residents trained with PBL combined with LBL scored significantly higher on the proctored practical ultrasound examination than residents trained with LBL alone
+# Ultrasound residents trained with PBL combined with LBL scored significantly higher on the proctored practical ultrasound examination than residents trained with LBL alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,14 +37,14 @@ Lin Zi-mei, Hong Yu-rong, Liu Chun-mei, Luo Zhi-yan, Zhang Ying, Xie Xiao-jie, H
 
 `q2 · i?` · `causal · r1`
 
-Proctored practical test graded with a revised Objective Structured Assessment of Ultrasound Skills (OSAUS) on volunteer patients, maximum score 100. The article reports "91 vs. 85, P < 0.01" favoring the PBL+LBL group; no effect size is printed.
+Proctored practical test graded with a revised Objective Structured Assessment of Ultrasound Skills (OSAUS) on volunteer patients, maximum score 100. The article reports "91 vs. 85, P < 0.01" favoring the PBL+LBL group; no effect size is printed. There was no practical pre-test, and residents were not individually randomized.
 
 > "The practical test score of the observation group was significantly higher than that of the control group (91 vs. 85, P < 0.01) (Table 2)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Satisfaction counts of 24/25 and 20/25 give P of about .08 (chi-square) or .19 (Fisher), not P < 0.05; the three-category table gives about .13.
 
 ## Related Claims
-- [US residents trained with PBL combined with LBL scored significantly higher on the posttest theory examination than residents trained with LBL alone during pandemic-era online training](pbl-lbl-higher-posttest-theory-ultrasound-residents.md) — related
+- [Ultrasound residents trained with PBL combined with LBL scored significantly higher on the posttest theory examination than residents trained with LBL alone during pandemic-era online training](pbl-lbl-higher-posttest-theory-ultrasound-residents.md) — related
 - [Hybrid PBL+LBL pedagogy yields significantly better clinical theoretical knowledge assessment scores than LBL alone in Chinese medical students](pbl-lbl-hybrid-better-theory-scores-china.md) — related
 - [CBL with 3D reconstruction improves basic liver ultrasound scanning scores versus traditional teaching](cbl-3d-reconstruction-improves-scanning-scores.md) — related

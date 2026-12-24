@@ -46,7 +46,7 @@ Baseline evaluation of LR and XGBoost on OULAD using 10-fold nested cross-valida
 
 
 ## Related Claims
-- [Standard ML models predicting student pass/fail from VLE data exhibit biased true-positive rates across demographic subgroups](baseline-ml-models-biased-tpr-oulad.md) — related
+- [A baseline logistic-regression model predicting student pass/fail from virtual learning environment data had unequal true-positive rates across demographic subgroups](baseline-ml-models-biased-tpr-oulad.md) — related
 - [CatBoost achieved the best classification performance among tested algorithms for predicting course completion risk (F-measure .77, accuracy 78%, AUC .87)](catboost-best-performing-risk-classifier.md) — related
 - [Percentile heuristics transferred from health behavior systematically overpredict weekly K-12 engagement and underperform XGBoost by 20-30%](percentile-heuristics-overpredict-weekly-engagement.md) — related
 - [Question and observed-coverage features retrospectively predict high-divergence questions with AUC 0.774, but the model is not validated for new-query routing](retrospective-prediction-high-divergence-questions-auc-077.md) — related

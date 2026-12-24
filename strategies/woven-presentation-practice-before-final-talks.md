@@ -17,7 +17,7 @@ sources:
 # Weave repeated low-stakes presentation practice into the course before the culminating research presentation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 5 studies (2 quant-synthesis, 2 review, 1 causal), `q3`–`q4` · 4 of 5 report an effect size
+> **Evidence** · 1 claim (1 for) · 5 studies (2 quant-synthesis, 2 review, 1 causal), `q2`–`q4` · 4 of 5 report an effect size
 
 ## Description
 Because students' final success depended on giving an outstanding research presentation, the authors embedded multiple practice opportunities throughout the course: short talks on an Astronomy Picture of the Day with peer compliments and critiques, presentations within inquiry activities, and practice in the transferable-skills and partner courses. As they state, "we wove into the course opportun ities for the students to practice giving talks." Project advisors then devoted significant time to developing the final group presentations.

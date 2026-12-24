@@ -45,7 +45,7 @@ Comparative analysis phase of the developmental study. Experts compared metavers
 
 
 ## Related Claims
-- [LLM integration into virtual patient scenarios enables realistic, context-sensitive medical interviews in a metaverse environment](llm-virtual-patient-realistic-interviews.md) — related
+- [Developers of a metaverse examination prototype report that LLM-driven virtual patients can hold context-sensitive medical interviews; it has not been tested with learners](llm-virtual-patient-realistic-interviews.md) — related
 - [LLMs help bridge the gap between theoretical curricula and real-world skills by creating simulated scenarios, cases and problem contexts that are hard to reproduce in traditional classrooms](llm-simulations-bridge-theory-practice-gap.md) — a broader claim this one bears on
 - [Faculty identify clinical simulation as enabling intentional definition and integrated observation of multiple soft skills in nursing education](clinical-simulation-soft-skills-nursing.md) — a broader claim this one bears on
 - [VR/AR and metaverse-based approaches were more frequently associated with favorable findings than screen-based virtual patient approaches, which yielded mixed findings with no clear advantage over non-technology-based simulation](vr-ar-more-favorable-than-screen-based-vps-communication.md) — a broader claim this one bears on

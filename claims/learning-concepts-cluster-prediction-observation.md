@@ -8,19 +8,19 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-19
 evidence_strength: moderate
-newest_evidence: 2018
+newest_evidence: 2020
 sources:
-  - id: amin-bayat-barooni-2018
-    resource: "https://doi.org/10.1119/perc.2017.pr.098"
-    title: "Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini. (2018). Three research-based approaches to the design of physics activities. [doi:10.1119/perc.2017.pr.098](https://doi.org/10.1119/perc.2017.pr.098)"
+  - id: amin-bayat-barooni-2020
+    resource: "https://doi.org/10.48550/arXiv.2009.04020"
+    title: "Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini. (2020). Three research-based approaches to the design of physics activities. arXiv. https://doi.org/10.48550/arXiv.2009.04020"
     author: Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini
     q: 2
     i: "?"
     kind: qualitative
     rigour: 3
-  - id: amin-bayat-barooni-2018-2
-    resource: "https://doi.org/10.1119/perc.2017.pr.098"
-    title: "Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini. (2018). Three research-based approaches to the design of physics activities. [doi:10.1119/perc.2017.pr.098](https://doi.org/10.1119/perc.2017.pr.098)"
+  - id: amin-bayat-barooni-2020-2
+    resource: "https://doi.org/10.48550/arXiv.2009.04020"
+    title: "Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini. (2020). Three research-based approaches to the design of physics activities. arXiv. https://doi.org/10.48550/arXiv.2009.04020"
     author: Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini
     q: 2
     i: "?"
@@ -32,17 +32,17 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The Learning Concepts cluster's most frequent features are Prediction and Observation, emphasizing students expressing conceptual understanding and collecting data to test their ideas. [→ Amin Bayat Barooni 2018](#amin-bayat-barooni-2018)
-`q2 i?` The Learning Concepts cluster is the largest and includes all six analyzed activities from RTP, WP, TTU, and UI, plus activities from SDI, ISLE, TIP, UMI, SCL, and OST. [→ Amin Bayat Barooni 2018 (2)](#amin-bayat-barooni-2018-2)
+`q2 i?` The Learning Concepts cluster's most frequent features are Prediction and Observation, emphasizing students expressing conceptual understanding and collecting data to test their ideas. [→ Amin Bayat Barooni 2020](#amin-bayat-barooni-2020)
+`q2 i?` The Learning Concepts cluster is the largest and includes all six analyzed activities from RTP, WP, TTU, and UI, plus activities from SDI, ISLE, TIP, UMI, SCL, and OST. [→ Amin Bayat Barooni 2020 (2)](#amin-bayat-barooni-2020-2)
 
 ## Evidence
 
-### Amin Bayat Barooni 2018
+### Amin Bayat Barooni 2020
 
-Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini. (2018). Three research-based approaches to the design of physics activities. [doi:10.1119/perc.2017.pr.098](https://doi.org/10.1119/perc.2017.pr.098)
+Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini. (2020). Three research-based approaches to the design of physics activities. arXiv. https://doi.org/10.48550/arXiv.2009.04020
 
 `q2 · i?` · `qualitative · r3`
 
@@ -50,9 +50,9 @@ Cluster-level frequency pattern from the k-means analysis. The authors connect t
 
 > "Compared with the other clusters, the most frequent features observed were Prediction and Observation (Table I)."
 
-### Amin Bayat Barooni 2018 (2)
+### Amin Bayat Barooni 2020 (2)
 
-Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini. (2018). Three research-based approaches to the design of physics activities. [doi:10.1119/perc.2017.pr.098](https://doi.org/10.1119/perc.2017.pr.098)
+Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini. (2020). Three research-based approaches to the design of physics activities. arXiv. https://doi.org/10.48550/arXiv.2009.04020
 
 `q2 · i?` · `qualitative · r3`
 

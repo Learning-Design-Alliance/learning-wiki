@@ -47,7 +47,7 @@ Descriptive final-survey analysis (n=14) of usage modes found debugging selected
 ## Related Claims
 
 - [LLM use for debugging is significantly negatively correlated with student final grades](llm-debugging-negative-correlation-grades.md)
-- [LLM use for seeking additional explanations does not significantly impact final grades](llm-explanations-no-significant-grade-impact.md)
+- [Students' reported use of LLMs for additional explanations was not significantly correlated with their final grades in a small programming course study](llm-explanations-no-significant-grade-impact.md)
 - [Students' written descriptions of their AI use mentioned guided step-by-step workflows, deliberate prompt constraints and skepticism about AI output more often at the end of the semester than at the start](ai-workflows-shifted-toward-guided-use.md) — related
 - [Random assignment to AI access produces a strong first stage: about 70 percent of treated students use AI, most often to explain concepts](genai-first-stage-usage-patterns.md) — related
 - [Students most commonly used LLMs for understanding concepts and debugging, with debugging equally dominant at 70% usage](llm-usage-patterns-concepts-debugging.md) — related

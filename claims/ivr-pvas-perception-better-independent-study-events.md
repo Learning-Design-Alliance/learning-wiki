@@ -47,7 +47,7 @@ Comparison across instructional situations in the implementation case study: dur
 ## Related Claims
 - [Perception was hardest in Event 3, which involved the least noticeable distracted behaviour (looking out a window)](ivr-pvas-event3-lowest-perception.md) — related
 - [Student teachers made the likely interpretation in only about half of post-perception interpretations in the IVR-based PVAS case study](ivr-pvas-interpretation-type-distribution.md) — related
-- [Cognitive load during the IVR-based PVAS task was generally low despite unsatisfactory perception and interpretation performance](ivr-pvas-low-cognitive-load-poor-performance.md) — related
+- [Student teachers rated their mental effort in a VR classroom-perception assessment as low although their perception and interpretation of events was unsatisfactory](ivr-pvas-low-cognitive-load-poor-performance.md) — related
 - [Student attention, indexed by occipital alpha power, is lower during teacher-initiated activities (lecture, video) than student-initiated activities (group work, independent work) in a college classroom](alpha-power-lower-teacher-initiated-than-student-initiated.md) — a broader claim this one bears on
 - [Time-related changes in attention within activities occurred only during independent work, not across the other activities](time-effect-only-independent-work.md) — related
 - [In the IVR-based PVAS case study, most student teachers identified misbehaving students in all events, but a quarter made 10 or more perception errors](ivr-pvas-perception-performance-case-study.md) — related

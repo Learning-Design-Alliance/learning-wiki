@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Case review-based learning improves orthodontic examination scores compared with lecture-based learning
-description: Case review-based learning improves orthodontic examination scores compared with lecture-based learning
+title: "Orthodontic students randomly assigned to case review-based learning scored higher on the course examination than those assigned to lecture-based learning"
+description: "Orthodontic students randomly assigned to case review-based learning scored higher on the course examination than those assigned to lecture-based learning"
 id: cbl-improves-orthodontic-exam-scores
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Case review-based learning improves orthodontic examination scores compared with lecture-based learning
+# Orthodontic students randomly assigned to case review-based learning scored higher on the course examination than those assigned to lecture-based learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -37,12 +37,12 @@ Gao Jie, Zhang Haolin, Qin Wen, Liu Xin. (2026). Application of retrospective te
 
 `q3 · i?` · `causal · r2`
 
-A randomized controlled study of 42 fifth-year undergraduate orthodontic students randomly assigned to CBL (n = 21) or LBL (n = 21). The CBL group scored significantly higher on a 40-minute closed-book examination. The article reports "95.2 ± 1.7 vs. 66.2 ± 3.5, p < 0.001".
+A randomized controlled study of 42 fifth-year undergraduate orthodontic students randomly assigned to CBL (n = 21) or LBL (n = 21). The CBL group scored significantly higher on a 40-minute closed-book examination. The article reports "95.2 ± 1.7 vs. 66.2 ± 3.5, p < 0.001". The authors caution that the examination format partly matched the case-based teaching and that the difference should not be attributed solely to the teaching method.
 
 > "Students in the experimental group achieved significantly higher orthodontic examination scores than those in the control group (95.2 ± 1.7 vs. 66.2 ± 3.5, p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The examination difference is implausibly large (29 points with SDs of 1.7 and 3.5, about 10 standard deviations); the authors themselves ask for caution.
 
 ## Related Claims
 - [Emerging teaching methods (PBL, CBL, FC) significantly improve dental students' exam scores compared to lecture-based learning](emerging-methods-improve-dental-exam-scores.md) — a broader claim this one bears on

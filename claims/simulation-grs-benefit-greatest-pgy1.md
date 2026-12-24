@@ -48,6 +48,6 @@ Subgroup analysis by residency year within the adjusted regression analysis of t
 - [Procedure-specific didactic and low-fidelity simulation training improves adjusted overall global rating scale scores in the real operating room for junior gynecology residents](procedure-specific-simulation-improves-adjusted-overall-grs.md) — related
 - [Simulation training improves resident self-confidence in the real operating room, with the greatest gains in PGY-1 residents](simulation-improves-or-self-confidence-junior-residents.md) — related
 - [Simulation-trained residents show significantly higher adjusted GRS scores for vaginal hysterectomy but not for anterior or posterior repair](simulation-grs-gain-vaginal-hysterectomy-only.md) — related
-- [The pork-based simulation model stratifies surgical competency across PGY levels](pork-model-stratifies-competency-pgy-levels.md) — related
+- [Scores on a pork-based surgical simulation separated first-year residents from second- and third-year residents, but not second-year from third-year residents](pork-model-stratifies-competency-pgy-levels.md) — related
 - [The benefit of simulation training over control is moderated by training level, with residents deriving the greatest benefit (significant interaction, p = 0.02)](simulation-benefit-moderated-by-education-status.md) — related
 - [Simulator training also significantly improves global rating scale scores (7.1 points, p = 0.023)](otoskills-training-improves-grs-score.md) — related

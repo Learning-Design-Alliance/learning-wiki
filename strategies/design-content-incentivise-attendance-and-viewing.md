@@ -39,7 +39,7 @@ The review recommends that if instructors would like students to attend lectures
 ## Claims
 
 - [Lecture capture has an adverse impact on lecture attendance, the most widely documented drawback across 20 of 71 reviewed articles](../claims/lecture-capture-adverse-impact-attendance.md) [+W]
-- [Lecture capture works well if and only if students use it as a supplementary resource rather than an alternative to live lectures](../claims/lecture-capture-works-as-supplement-not-alternative.md) [+W]
+- [A review concludes that lecture capture seems to work well only when students use it to supplement live lectures rather than replace them](../claims/lecture-capture-works-as-supplement-not-alternative.md) [+W]
 
 ## Related Strategies
 

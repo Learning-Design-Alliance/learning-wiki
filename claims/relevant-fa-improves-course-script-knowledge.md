@@ -37,7 +37,7 @@ Minder Stefan P., Weibel David, Wissmath Bartholomäus, Schmitz Felix M. (2018).
 
 `q3 · i2` · `causal · r2`
 
-Between-subjects field experiment with a whole cohort of second-year medical students randomly assigned to a relevant or irrelevant FA. Table 1 reports d = 0.72 at t2 and d = 0.68 at t3, with "significantly higher for students in the treatment condition".
+Between-subjects field experiment with a whole cohort of 232 second-year medical students, randomly placed in five course groups; three groups were randomly assigned to a relevant formative assessment (FA) and two to an irrelevant one. The knowledge questions at the start of the course (t2) were taken from the relevant FA. Table 1 reports d = 0.72 at t2 and d = 0.68 at t3, with "significantly higher for students in the treatment condition".
 
 > "As expected, the course-script-knowledge at t2 and t3 were significantly higher for students in the treatment condition compared to students in the control condition."
 

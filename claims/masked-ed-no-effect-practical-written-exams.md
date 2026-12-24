@@ -46,7 +46,7 @@ Secondary outcome analysis of the same cluster randomized trial compared practic
 
 ## Related Claims
 - [Five MASK-ED™ simulation tutorials produced no significant improvement in physiotherapy students' clinical performance (APP) during work-integrated learning compared with role-play with peers](masked-ed-no-effect-app-clinical-performance.md) — related
-- [Peer role-playing simulation improves mini-CEX-rated physical examination and clinical reasoning performance in real MSK outpatient encounters](peer-roleplay-improves-msk-mini-cex-scores.md) — related
+- [Medical students who did a supervised peer role-play the day before were rated higher on physical examination and clinical reasoning with real MSK outpatients than students whose schedule left it out](peer-roleplay-improves-msk-mini-cex-scores.md) — related
 - [Peer role-play did not significantly improve mini-CEX history-taking, communication, professionalism, or management scores](peer-roleplay-null-domains-mini-cex.md) — related
 - [Small and similar proportions of both groups failed to demonstrate APP competency and repeated their rehabilitation placement (9% control, 5% experimental)](masked-ed-app-competency-failure-rates-similar.md) — related
 - [Experimental students perceived MASK-ED™ simulation as somewhat helpful for clinical preparation, and 82% recommended continuing it with improvements](masked-ed-students-perceived-somewhat-helpful.md) — related

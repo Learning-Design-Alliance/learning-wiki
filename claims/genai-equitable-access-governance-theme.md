@@ -57,7 +57,7 @@ Grounded-coding finding from the Delphi panel: "Panelists voiced concern that wi
 - [Digital education innovations are an interplay of technological, pedagogical, organisational and governance-related dimensions](digital-education-innovation-four-dimension-interplay.md) — related
 - [Contrary to claims that AI will automatically engender a more democratic, equal, and sustainable world, the editorial argues these technologies tend to exacerbate existing inequalities, environmental degradation, and labour precarity](ai-exacerbates-inequalities-environmental-degradation.md) — related
 - [Equitable-access and digital-inclusion themes are minimally represented in HI/HIM AI policies](equitable-access-themes-limited-ai-policies.md) — related
-- [Do-it-yourself digital learning alone can exacerbate digital inequalities because learners hit a wall requiring direct guided instruction](diy-digital-learning-hits-wall.md) — related
+- [Adults at a public drop-in computing program learned mostly by trial and error, but at some point needed direct, guided instruction](diy-digital-learning-hits-wall.md) — related
 - [Fewer than five percent of submissions described AI as opening new opportunities for inclusivity, a gap the report highlights](rfi-inclusivity-under-five-percent-gap.md) — related
 - [Access and resource disparities in AI usage widen divides among postsecondary students](student-ai-access-disparities.md) — related
 - [Privacy and data protection was a critical governance theme, raised by over half the expert panel](privacy-data-protection-genai-governance-theme.md) — related

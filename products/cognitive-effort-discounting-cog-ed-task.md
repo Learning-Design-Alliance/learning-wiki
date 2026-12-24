@@ -24,7 +24,7 @@ A value-based decision-making task developed by Kramer et al. for measuring adol
 
 ### Claims
 - [Cog-ED indifference points were unaffected by most social support, stress and homework measures, responding only to daily competence, average parental support and time](../claims/coged-selective-sensitivity-motivation-predictors.md) [+M]
-- [On days when adolescents feel more competent, both their motivation to invest effort in learning (Cog-ED) and self-reported academic motivation are higher](../claims/daily-competence-predicts-motivation-within-person.md) [+M]
+- [On days when adolescents feel more competent, they are more willing to invest effort in learning on a choice task (Cog-ED), with a weaker trend toward higher self-reported academic motivation](../claims/daily-competence-predicts-motivation-within-person.md) [+M]
 
 ## Related Products and Programmes
 -

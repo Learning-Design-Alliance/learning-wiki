@@ -45,5 +45,4 @@ Quasi-experiment in three Bauchi schools: 189 questionnaires each to experimenta
 
 
 ## Related Claims
-- [Students taught with the animation model significantly outperformed traditionally taught control students on the ATP generation post-test](animation-outperformed-traditional-instruction-atp-achievement.md) — related
 - [Students taught with classroom-setting ECE produced significantly more science communications on the digestive system than control students (17/73 vs 8/83)](ece-increased-digestive-science-communications.md) — related

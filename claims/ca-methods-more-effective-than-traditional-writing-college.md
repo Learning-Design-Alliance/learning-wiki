@@ -50,9 +50,9 @@ Narrative review attributing this finding to Duncan (1996); the reviewed study's
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Emmanuel Imiere 2019 | q2 · theoretical · r2 | i? | this claim |
-| Johnson 1992 | q2 · causal · r1 | i? | [Cognitive apprenticeship instruction produced no significant differences from traditional ](cognitive-apprenticeship-no-significant-exam-differences-technical-math.md) (counts against); [Cognitive apprenticeship students' mathematics anxiety rose slightly while controls' fell, a difference that was not significant; interviews and teacher logs suggested they enjoyed the approach and grew in confidence](cognitive-apprenticeship-attitude-anxiety-confidence-effects.md) (qualifies) |
+| Johnson 1992 | q2 · causal · r1 | i? | [Cognitive apprenticeship instruction produced no significant differences from traditional ](cognitive-apprenticeship-no-significant-exam-differences-technical-math.md) (counts against); [Cognitive apprenticeship students' mathematics anxiety rose slightly while controls' fell,](cognitive-apprenticeship-attitude-anxiety-confidence-effects.md) (qualifies) |
 | [Michele D. Dickey 2007](https://doi.org/10.1080/09687760701482218) | q1 · qualitative · r2 | i? | [Integrating cognitive apprenticeship methods in a Web-based course required a significant ](web-based-ca-instructor-time-burden.md) (qualifies) |
-| [Leyi Li 2026](https://doi.org/10.1145/3800645.3813071) | q2 · design · r2 | i? | [As high-school novices moved through a scaffolded task progression, their observed reasoning shifted from local completion toward diagnosis and systematic debugging](scaffolded-task-progression-diagnostic-shift.md) (qualifies) |
+| [Leyi Li 2026](https://doi.org/10.1145/3800645.3813071) | q2 · design · r2 | i? | [As high-school novices moved through a scaffolded task progression, their observed reasoni](scaffolded-task-progression-diagnostic-shift.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

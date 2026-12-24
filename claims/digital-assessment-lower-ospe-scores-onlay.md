@@ -45,7 +45,7 @@ Quasi-experimental comparison of two consecutive cohorts (31 conventional, 32 di
 
 
 ## Related Claims
-- [Excluding the occlusal-reduction criterion reduced the between-cohort score difference to −1.04 points, and the remaining 14 criteria differed by −0.01 points](excluding-i03-eliminates-score-difference.md) — related
+- [Most of the lower exam score of a digitally trained and graded dental cohort came from one criterion that was measured differently: without it the gap fell from 3.88 to 1.04 points](excluding-i03-eliminates-score-difference.md) — related
 - [Adjacent-tooth damage was recorded more frequently in the digitally assisted cohort (50.0% vs 22.6%), and pass rates were lower (25.0% vs 51.6%)](adjacent-damage-and-pass-rate-differences.md) — related
 - [Uniform circumferential shoulder width was recorded as fulfilled less frequently in the digitally assisted cohort (53.1% vs 93.5%)](shoulder-width-criterion-lower-digital.md) — related
 - [The occlusal-reduction criterion was recorded as met in 71.0% of conventional preparations but 0% of digitally assessed preparations, contributing −2.84 points to the score difference](occlusal-reduction-criterion-zero-digital.md) — related

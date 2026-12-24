@@ -54,7 +54,7 @@ Narrative review synthesis ordering non-symbolic comparison studies by participa
 - [At all ages, children with developmental dyscalculia perform significantly lower than controls in magnitude comparison tasks using symbolic numbers](dd-symbolic-magnitude-comparison-deficit-all-ages.md) — related
 - [Adults with dyslexia without dyscalculia show no deficit in nonsymbolic numerical magnitude processing](dyslexia-without-dyscalculia-intact-magnitude-processing.md)
 - [Measures of the magnitude representation (ratio and distance effects) do not discriminate children with DD from matched controls](dd-magnitude-representation-theory-not-supported.md) — reports the opposite
-- [Anthropomorphic explanations appear in older children but less frequently, with only a minority of 14-year-olds' fuse explanations anthropomorphic](anthropomorphic-explanations-lessen-with-age.md) — related
+- [Anthropomorphic explanations appear in older children but less frequently; one of four quoted explanations of fuses by 14-year-olds was anthropomorphic](anthropomorphic-explanations-lessen-with-age.md) — related
 - [Training effects on spatial language comprehension and verbal number skills tended to appear in younger rather than older children](age-moderates-training-effects.md) — related
 - [Infants possess two core numerical systems—approximate magnitude representation and precise tracking of small sets—that underpin later mathematical competencies](core-numerical-systems-underpin-math.md) — related
 - [Non-symbolic comparison deficits in dyscalculia are inconclusive, with significant differences only in studies of older children](dd-nonsymbolic-deficit-older-children-only.md) — possibly the same claim (merge candidate)

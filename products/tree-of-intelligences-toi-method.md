@@ -23,7 +23,7 @@ A serious-game assessment and intervention framework created by Cuicui Studios t
 - **Tree of Intelligences (ToI) method for serious-game assessment and intervention**: The ToI method, created by researchers and engineers from Cuicui Studios, combines Gardner's Theory of Multiple Intelligences with video game design. Its core is "an algorithm which allows the real-time measurement of a player's achievement, providing information about their profile of intelligences, as well as advice for improving strong areas and compensating for weaker areas." Games pose problem-solving challenges that activate one primary or several secondary intelligences, so strong abilities serve as an access route to weak areas such as attention. The method is implemented in the tools Boogies Academy and Cuibrain. (Patricia García-Redondo et al. (2019))
 
 ### Claims
-- [A 28-session serious-game intervention based on multiple intelligences produced significantly higher posttest visual attention performance than control in students with ADHD and SLD](../claims/serious-game-mi-intervention-improves-d2-attention.md) [+M]
+- [A 28-session serious-game programme based on multiple intelligences gave higher posttest scores on a visual attention test than no training in students with ADHD and SLD, but family ratings of attention did not differ](../claims/serious-game-mi-intervention-improves-d2-attention.md) [+M]
 
 ## Related Products and Programmes
 -

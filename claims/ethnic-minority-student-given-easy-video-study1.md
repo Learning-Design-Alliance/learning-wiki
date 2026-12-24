@@ -37,12 +37,12 @@ Sabine Schlag, Sabine Glock. (2024). The roles that students' ethnicity and achi
 
 `q3 · i?` · `causal · r2`
 
-Experimental vignette study with 108 preservice teachers in a between-subjects design with factor ethnicity. Frequencies of easy vs. difficult video choice differed; the article reports 82% chose the easy video for the minority student versus 11% for the majority student, "χ2(df = 1) = 101.32, p < .001".
+Experimental vignette study with 108 preservice teachers in a between-subjects design with factor ethnicity. Frequencies of easy vs. difficult video choice differed; the article reports 82% chose the easy video for the minority student versus 11% for the majority student, a significant difference (p < .001).
 
 > "A non-parametric test revealed differences in the frequencies, χ2(df = 1) = 101.32, p < .001."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Study 1 prints χ2(1) = 101.32 for 108 participants, but 82% versus 11% in two groups of about 54 gives roughly 55; 101 is what results from treating the percentages as counts. The difference stays significant.
 
 ## Related Claims
 

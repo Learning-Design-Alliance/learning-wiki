@@ -51,7 +51,7 @@ Table 2 reports proportions of students meeting the disengaged test event criter
 - [Rapid-guessing behavior can distort test scores and adversely affect measurement](rapid-guessing-distorts-test-scores-and-measurement.md) — related
 - [Differences in rapid guessing between subgroups generally do not impact substantive interpretations of achievement gaps](rapid-guessing-generally-does-not-change-gap-interpretations.md) — related
 - [Assessment metadata can be used to quantify the impact of test disengagement on estimates of educational effectiveness](assessment-metadata-quantify-disengagement-impact.md) — related
-- [Motivation filtering reversed the estimated Black-White fall-to-fall growth gap direction in later grades](filtering-reverses-black-white-growth-gap.md) — related
+- [Removing disengaged reading tests changed the estimated Black-White difference in yearly growth from near zero to significantly greater growth for Black students](filtering-reverses-black-white-growth-gap.md) — related
 - [Student test effort differs substantially across student gender and racial subgroups](test-effort-differs-across-gender-racial-subgroups.md) — a broader claim this one bears on
 - [Academic disengagement behaviors such as chronic absenteeism and course failures are related to test disengagement behaviors such as rapid guessing](academic-disengagement-related-to-test-disengagement.md) — related
 - [Accounting for rapid guessing left estimated ability differences between girls and boys essentially unchanged](rapid-guessing-filtering-minimal-impact-gender-ability-gaps.md) — related

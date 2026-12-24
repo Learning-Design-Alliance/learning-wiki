@@ -67,5 +67,5 @@ Problems in the article itself, found on checking this page against it: The arti
 ## Related Claims
 - [Grade 10 biology students taught with the INSPIRE learning model had higher posttest concept mastery of environmental change scores than students taught with discovery learning or guided inquiry (p < 0.05)](inspire-higher-concept-mastery-posttest.md) — related
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
-- [Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment](structured-inquiry-higher-geometry-concept-understanding.md) — related
+- [A class taught geometry with structured inquiry scored significantly higher on a concept test than a conventionally taught class](structured-inquiry-higher-geometry-concept-understanding.md) — related
 - [Open inquiry instruction produces significantly higher metacognitive skills than conventional teaching in high school biology](open-inquiry-higher-metacognitive-skills.md) — related

@@ -48,7 +48,6 @@ Section 4.4 reports the meta-analysis of second order by Hew et al. (2021), whic
 - [Flipped learning has a medium positive effect on students' academic achievement in Turkish experimental studies after publication-bias correction (Hedges's g = 0.713)](flipped-learning-medium-effect-turkey-meta-analysis.md) — related
 - [Publication bias inflates flipped classroom effect estimates for knowledge outcomes but not for baseline knowledge.](flipped-classroom-publication-bias-knowledge-outcomes.md) — related
 - [The flipped classroom effect is robust to research design and controls for student and instructor equivalence](flipped-effect-robust-to-design-and-equivalence-controls.md) — related
-- [Publication bias tests indicate the pooled flipped classroom effect is unlikely to be inflated by publication bias](flipped-classroom-meta-analysis-publication-bias-robust.md) — related
 - [Flipped classroom interventions produce a small positive effect on continuous learning outcomes, around one fifth of a standard deviation after correcting for small-study bias](flipped-classroom-small-positive-learning-effect.md) — related
 - [Flipped classroom interventions show no reliable average gain in student satisfaction after bias correction](flipped-classroom-no-satisfaction-gain.md) — related
 - [Smaller, underpowered studies report larger flipped classroom effect sizes, indicating small-study and publication bias](small-study-bias-inflates-flipped-classroom-effects.md) — related

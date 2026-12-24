@@ -45,4 +45,4 @@ Qualitative analysis of transcript Line 34, in which S2 stated the students had 
 
 
 ## Related Claims
-- [Model Construction enables Prediction, which in turn facilitates the Split-Half troubleshooting strategy](model-construction-enables-prediction-and-split-half.md) — related
+- [For one pair of physics students, constructing a model of the circuit enabled a prediction, which facilitated the Split-Half troubleshooting strategy](model-construction-enables-prediction-and-split-half.md) — related

@@ -46,8 +46,8 @@ Moderator analysis across natural science, social science, mathematics, English 
 
 ## Related Claims
 - [The pooled effect of self-regulated learning does not differ significantly by course type, though mathematics shows the largest descriptive effect](srl-effect-no-course-type-difference.md) — related
-- [Instruction tailored to students' learning styles shows a large pooled random-effects effect on academic achievement (d = 1.029) across 29 Turkish experimental studies](learning-styles-instruction-large-pooled-achievement-effect.md) — related
+- [Instruction tailored to students' learning styles shows a large pooled random-effects effect on academic achievement (d = 1.029) across 29 Turkish studies, most of them quasi-experimental](learning-styles-instruction-large-pooled-achievement-effect.md) — related
 - [The effect of learning-styles-tailored instruction on academic achievement does not differ significantly by learning style model](achievement-effect-independent-of-learning-style-model.md) — related
 - [Learning-styles-tailored instruction shows a large pooled effect on students' attitudes toward courses (d = 1.113)](learning-styles-instruction-large-pooled-attitude-effect.md) — related
-- [Learning-styles-tailored instruction shows a large pooled effect on retention, with inconsistent printed values (d = 1.763 in Table 7; d = 1.290 in the abstract and discussion)](learning-styles-instruction-large-pooled-retention-effect.md) — related
+- [Learning-styles-tailored instruction shows a large pooled effect on retention (d = 1.290) across 10 Turkish studies](learning-styles-instruction-large-pooled-retention-effect.md) — related
 - [The effect of multiple intelligence practices does not differ significantly by course type, though Social Sciences shows the highest and Physics-Chemistry the lowest value](mi-effect-no-difference-course-type.md) — related

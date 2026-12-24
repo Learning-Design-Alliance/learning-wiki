@@ -46,7 +46,7 @@ SEM path test in the 524-respondent model (Table 6). Self-efficacy was the stron
 
 ## Related Claims
 - [Self-efficacy has a significant positive effect on motivation among undergraduates using generative AI](se-positive-effect-mov.md) — related
-- [Self-efficacy and motivation positively predict self-directed learning, with motivation the strongest direct predictor](se-mov-positive-predict-sdl.md) — related
+- [In a cross-sectional survey of undergraduates, self-reported self-efficacy and motivation are positively associated with self-reported self-directed learning, motivation most strongly](se-mov-positive-predict-sdl.md) — related
 - [Self-efficacy and motivation positively predict self-directed learning, with motivation the strongest predictor](se-mov-positive-predict-sdl-henan-sem.md) — related
 - [Student-content interaction significantly predicts learning achievement (β=0.139, p<0.05)](student-content-interaction-predicts-achievement-sem.md) — related
 - [Student-content interaction significantly and positively predicts self-efficacy in student-centered classrooms (β=0.462, p<0.001)](student-content-interaction-predicts-self-efficacy-sem.md) — related

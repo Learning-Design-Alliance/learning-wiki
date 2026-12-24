@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-regulated learning scores increased significantly within the blended group and Control 1 but not significantly within Control 2
-description: Self-regulated learning scores increased significantly within the blended group and Control 1 but not significantly within Control 2
+title: "Self-rated self-regulated learning rose significantly from pre-test to post-test in the blended group and one face-to-face group but not in the other face-to-face group"
+description: "Self-rated self-regulated learning rose significantly from pre-test to post-test in the blended group and one face-to-face group but not in the other face-to-face group"
 id: srl-within-group-gains-mixed-across-controls
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Self-regulated learning scores increased significantly within the blended group and Control 1 but not significantly within Control 2
+# Self-rated self-regulated learning rose significantly from pre-test to post-test in the blended group and one face-to-face group but not in the other face-to-face group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Wilcoxon Signed Ranks tests showed significant pre-to-post self-regulated learning gains for the experimental group (Z = -5.613, p = .000) and Control 1 (Z = -3.941, p = .000) but not Control 2 (Z = -1.660, p = .097). [→ Uz 2018](#uz-2018)
+`q2 i?` Wilcoxon Signed Ranks tests showed significant pre-to-post gains on a self-report scale of self-regulated learning for the experimental group (Z = -5.613, p = .000) and Control 1 (Z = -3.941, p = .000) but not Control 2 (Z = -1.660, p = .097). [→ Uz 2018](#uz-2018)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Uz, R., & Uzun, A. (2018). The influence of blended learning environment on self
 
 `q2 · i?` · `causal · r1`
 
-Within-group Wilcoxon Signed Ranks tests on 60 experimental, 65 Control 1 and 42 Control 2 students; the printed table gives Z = -5.613 (p = .000), Z = -3.941 (p = .000) and Z = -1.660 (p = .097) respectively, so Control 2's improvement "was not enough to capture the level of significance."
+Within-group Wilcoxon Signed Ranks tests on self-report Self-Regulated Learning Scale scores from 60 experimental, 65 Control 1 and 42 Control 2 students; the printed table gives Z = -5.613 (p = .000), Z = -3.941 (p = .000) and Z = -1.660 (p = .097) respectively, so Control 2's improvement "was not enough to capture the level of significance."
 
 > "Table 4 reveals that the differences between the self-regulated learning pre -test and post -test scores of experimental and the first control group were found statistically significant."
 
@@ -45,5 +45,5 @@ Within-group Wilcoxon Signed Ranks tests on 60 experimental, 65 Control 1 and 42
 
 
 ## Related Claims
-- [Self-directed learning scores increased significantly within all three groups over the course](sdl-gains-significant-in-all-groups.md) — reports the opposite
+- [Self-rated readiness for self-directed learning rose significantly from pre-test to post-test in the blended group and in both face-to-face groups](sdl-gains-significant-in-all-groups.md) — reports the opposite
 - [The experimental group scored significantly higher than the control group on the posttest of self-directed learning](chatbot-posttest-between-group-difference.md) — related

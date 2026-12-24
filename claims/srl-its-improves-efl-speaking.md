@@ -47,5 +47,5 @@ Kruskal-Wallis analysis of the quasi-experimental three-group pre/post design (1
 ## Related Claims
 - [Iranian EFL learners reported largely positive attitudes toward learning speaking through the intelligent tutoring system](iranian-efl-learners-positive-its-attitudes.md) — related
 - [The self-monitoring strategy of SRL had a larger effect on EFL speaking performance than the seeking-help strategy](self-monitoring-outperforms-seeking-help-speaking.md) — related
-- [Both SRL strategies improved speaking from pre-test to immediate and delayed post-tests, with gains persisting in the long run](srl-strategies-short-long-run-speaking-gains.md) — a narrower finding that bears on this claim
+- [EFL learners using help-seeking or self-monitoring strategies in an intelligent tutoring system scored higher on speaking than at pre-test, both right after teaching and a month later](srl-strategies-short-long-run-speaking-gains.md) — a narrower finding that bears on this claim
 - [Traditional Iranian speaking instruction produced no significant short-term or long-term speaking gains](traditional-speaking-instruction-no-gains.md) — related

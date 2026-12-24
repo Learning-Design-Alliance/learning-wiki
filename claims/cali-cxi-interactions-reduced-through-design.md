@@ -50,7 +50,7 @@ Fourth design iteration (pre-post correlational design, no control group) found 
 - [Academic and Critical Literacy](../learner-variables/academic-and-critical-literacy.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [CALI shows some evidence of improving oral and reading comprehension skills (d = .125) without opportunity cost to reading gains.](cali-comprehension-gains-no-opportunity-cost.md) — related
+- [CALI cost students no reading gains in any grade, and raised oral (d = .47) and passage comprehension (d = .22) in fourth grade only](cali-comprehension-gains-no-opportunity-cost.md) — related
 - [Vocabulary Instruction Improves Comprehension](vocabulary-instruction-improves-comprehension.md) — related
 - [Pairing Contextual Encounters With Explicit Instruction Produces Stronger Vocabulary Outcomes Than Either Alone](pairing-contextual-encounters-with-explicit-instruction-produces-stronger-vocabulary-outcomes-than-either-alone.md) — related
 - [CALI significantly improves social studies knowledge (g = 2.27) and science knowledge (g = 2.10) in K-4 students compared to business-as-usual control.](cali-improves-content-knowledge-k4.md) — related

@@ -48,6 +48,5 @@ Intrinsic interest, measured with the Eccles and Wigfield subscale, did not diff
 - [Interest](../learner-variables/interest.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Task complexity has a strong omnibus multivariate effect on performance, GCL, meta-awareness, and intrinsic interest combined](complexity-omnibus-manova-effect.md) — related
 - [Task complexity and desirable difficulties do not significantly affect intrinsic interest or expectancies for success](complexity-and-difficulty-no-effect-self-task-perception.md) — a broader claim this one bears on
 - [Task complexity and task difficulty are distinct concepts](task-complexity-distinct-from-difficulty.md) — related

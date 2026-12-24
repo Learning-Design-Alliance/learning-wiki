@@ -17,7 +17,7 @@ sources:
 # Form teams using knowledge and personality self-assessment tests rather than at random when students do not know each other well and incoming knowledge is heterogeneous.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 3 studies (2 causal, 1 review), `q1`–`q3` · 0 of 3 report an effect size
 
 ## Description
 Experience in the pilot revealed the importance of team composition: teams divided at random included some that cooperated immediately (5 teams) and others (2 teams) that could not cooperate and disbanded quickly. The authors recommend that students take a knowledge and personality self-assessment test at the beginning of the semester and that teachers form teams based on the results.
@@ -38,7 +38,7 @@ Experience in the pilot revealed the importance of team composition: teams divid
 
 ## Claims
 
-- [Heterogeneously grouped teams show more benefits than homogeneously formed teams](../claims/heterogeneous-teams-more-benefits-than-homogeneous.md) [+W]
+- [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](../claims/heterogeneous-teams-more-benefits-than-homogeneous.md) [+W]
 
 ## Related Strategies
 

@@ -44,7 +44,7 @@ Observational engagement counts recorded during sessions: Rain Classroom respons
 > "In the experimental group, a greater number of responses were recorded during question-and-answer sessions (58 responses across five questions) compared to the control group (11 responses for the same questions). Additionally, student-initiated questions were more frequently observed in the experimental group (19 vs. 7 in the control group)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract says students were randomly assigned; the methods and limitations say they were allocated by alternating rotation week, not at random.
 
 ## Related Claims
 - [Fifth-year medical students taught with BOPPPS combined with Rain Classroom scored significantly higher on a nephrology final examination than students taught by traditional lecture](boppps-rain-classroom-higher-nephrology-exam-scores.md) — related
@@ -55,5 +55,5 @@ Observational engagement counts recorded during sessions: Rain Classroom respons
 - [Students taught with integrated Rain Classroom and CBL scored significantly lower on objective questions than students taught with traditional lectures](rain-classroom-cbl-lower-objective-scores.md) — related
 - [Supplementary questionnaire responses from the experimental group indicate perceived gains in learning experience, problem-solving, cooperation, communication, and commitment](boppps-rain-classroom-supplementary-questionnaire-perceptions.md) — related
 - [In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class](boppps-higher-overall-course-scores.md) — related
-- [Nursing undergraduates in the smart-classroom blended group scored significantly higher on theoretical assessment, experimental assessment, and subjective questions than the lecture-based control group](smart-classroom-blended-higher-theory-and-practical-scores.md) — related
+- [Nursing undergraduates in the smart-classroom blended class scored significantly higher than the lecture-taught class on the theory exam, through its subjective rather than its objective questions](smart-classroom-blended-higher-theory-and-practical-scores.md) — related
 - [The Smart Class teaching module and the Traditional Class teaching module produced no statistically significant difference in medical English exam scores among first-year physiotherapy students](smart-class-traditional-class-similar-medical-english-exam-scores.md) — related

@@ -47,6 +47,6 @@ The article reports, citing Shernoff et al. (2017), the challenges perceived by 
 
 ## Related Claims
 - [Implementing collaborative argumentation is challenged by time constraints, curriculum fit, teacher training, and system-level support](argumentation-implementation-challenges.md) — related
-- [Teachers support interdisciplinary curriculum integration but identify resource limitations, not curricular constraints, as the main barrier](e-textile-steam-integration-attitudes-barriers.md) — related
+- [Science teachers who had attended an e-textile STEAM camp favoured interdisciplinary teaching and named limited resources, more than curriculum standards, as the barrier](e-textile-steam-integration-attitudes-barriers.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [VR/AR implementation challenges fall on three fronts: learner distraction and discomfort, teacher classroom-management and design burdens, and school cost and infrastructure limits](vr-ar-challenges-learners-teachers-schools.md) — related

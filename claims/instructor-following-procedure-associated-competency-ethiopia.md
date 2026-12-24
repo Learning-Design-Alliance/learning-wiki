@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Instructor supervision during procedures is associated with higher clinical practice competency (AOR = 2.97)
-description: Instructor supervision during procedures is associated with higher clinical practice competency (AOR = 2.97)
+title: "Among nursing and midwifery students in Ethiopia, being followed by an instructor during procedures is associated with higher clinical practice competency (AOR = 2.97)"
+description: "Among nursing and midwifery students in Ethiopia, being followed by an instructor during procedures is associated with higher clinical practice competency (AOR = 2.97)"
 id: instructor-following-procedure-associated-competency-ethiopia
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Instructor supervision during procedures is associated with higher clinical practice competency (AOR = 2.97)
+# Among nursing and midwifery students in Ethiopia, being followed by an instructor during procedures is associated with higher clinical practice competency (AOR = 2.97)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q3` · `i2` medium
@@ -37,12 +37,12 @@ Derso, Y. A., Adisu, M. A., Kitaw, T. A., Dadi, H. H., Beriso, H. B., Abebe, W.,
 
 `q3 · i2` · `quant-synthesis · r1`
 
-Random-effects pooling of five studies on instructor supervision during procedures; the printed effect size is an odds ratio, AOR = 2.97 with a 95% CI (1.95–3.98), with no heterogeneity; Egger p = 0.2207 and Begg p = 0.1231 indicated no publication bias.
+Random-effects pooling of five cross-sectional studies on instructor supervision during procedures, in which competency was measured with questionnaires; the printed effect size is an odds ratio, AOR = 2.97 with a 95% CI (1.95–3.98), with no heterogeneity; Egger p = 0.2207 and Begg p = 0.1231 indicated no publication bias.
 
 > "The forest plot result of the studies showed that the overall effect size was 2.97, with a 95% CI (1.95–3.98). The heterogeneity measures, including I 2 = 0.00% and p value = 0.55, suggest absence of variability"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The discussion prints the instructor odds ratio as 2.78 (95% CI 1.61-3.95), against 2.97 (1.95-3.98) in the abstract, results and Figure 9.
 
 ## Related Claims
 - [Encouragement from clinical staff is associated with higher clinical practice competency (AOR = 3.95)](clinical-staff-encouragement-associated-competency-ethiopia.md) — related

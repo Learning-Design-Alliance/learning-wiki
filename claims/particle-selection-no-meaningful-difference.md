@@ -45,5 +45,5 @@ Author's interpretation in the discussion section, an untested assertion compari
 
 
 ## Related Claims
-- [Cognitive-linguistic instruction transfers to unexposed phrasal verbs with the same particles](cognitive-linguistics-transfer-unexposed-pvs.md) — related
+- [Students taught phrasal verbs through cognitive-linguistic explanation scored higher than a translation group on untaught verbs with the same particles](cognitive-linguistics-transfer-unexposed-pvs.md) — related
 - [Cognitive-linguistic approach fosters learner autonomy and motivation in phrasal-verb learning](cognitive-linguistics-fosters-autonomy-motivation.md) — related

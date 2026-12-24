@@ -41,7 +41,7 @@ The article recommends designing gamified interventions around timing and durati
 
 - [Brief gamified interventions produce larger behavioral-change effects than weeks-long or multi-year interventions](../claims/brief-gamification-interventions-more-effective-than-years.md) [+W]
 - [Reviewed studies report that application times of gamified strategies were too short to notice significant changes, and researchers recommend larger groups and longer durations](../claims/short-application-times-limit-gamification-effects.md) [-W]
-- [Effect sizes are larger when the same instructor teaches both gamified and control groups, and when interventions run one to three months](../claims/gamification-moderators-instructor-and-duration.md) [~W]
+- [Gamification's effect on intrinsic motivation was larger in studies where the same instructor taught gamified and control groups, and in studies lasting one to three months](../claims/gamification-moderators-instructor-and-duration.md) [~W]
 
 ## Related Strategies
 

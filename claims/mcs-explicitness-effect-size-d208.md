@@ -48,6 +48,6 @@ Cohen's d comparisons of pre-post explicitness gains in the quasi-experimental v
 ## Related Claims
 - [KC lesson duration increased significantly only in the SRL-AIDE group (d = 1.14), not in the comparison group (d = 0.12)](kc-duration-increase-only-srl-aide.md) — related
 - [Teachers in the SRL-AIDE program showed greater pre-to-post gains than a comparison group in both the explicitness and duration of their in-class SRL practices](srl-aide-greater-gains-explicitness-duration.md) — related
-- [The three-way group × time × practice interaction was significant for explicitness but not duration: MCS explicitness rose more in the SRL-AIDE group while KC explicitness rose more in the comparison group](three-way-interaction-explicitness-not-duration.md) — related
+- [Teachers in SRL-AIDE training gained more in how explicitly they taught metacognitive strategies than knowledge construction, while a comparison programme showed the reverse with smaller gains](three-way-interaction-explicitness-not-duration.md) — related
 - [Primary teachers who participated in the iSELF professional development program showed significantly higher explicit SRL strategy instruction at post-test than control teachers](iself-pdp-increases-explicit-srl-instruction.md) — related
 - [Students in HDL sections reported larger gains in Regulation of Cognition than control students, with no significant difference in Knowledge of Cognition gains](hdl-improves-regulation-of-cognition-not-koc.md) — related

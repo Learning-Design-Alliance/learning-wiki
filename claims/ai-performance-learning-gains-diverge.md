@@ -68,7 +68,7 @@ The article reports, citing prior work on scientific inquiry with ChatGPT, that 
 - [Metacognition](../learner-variables/metacognition.md) — outcome: instruction changes it
 
 ## Related Claims
-- [The article reports observational patterns that AI assistance can improve short-term performance while reducing cognitive engagement and independent capability](ai-assistance-performance-without-internalization.md) — related
+- [A conceptual paper argues that AI assistance can improve short-term performance while reducing cognitive engagement, without matching gains in independent capability](ai-assistance-performance-without-internalization.md) — related
 - [Classes using open AI collaboration had the highest supported writing quality, while classes using bounded AI support had the highest independent no-AI Week 8 performance](genai-supported-performance-independent-divergence.md) — related
 - [Product-outcome studies report GenAI-related gains on product-quality measures but do not assess durable, transferable learning](genai-product-outcome-gains-superficial.md) — a broader claim this one bears on
 - [As cited second-hand in an AI-literacy framework paper: ChatGPT use improved short-term essay scores but triggered metacognitive laziness with no significant knowledge-transfer gains](chatgpt-metacognitive-laziness-fan-2025.md) — possibly the same claim (merge candidate)

@@ -45,7 +45,7 @@ Descriptive statistics from Table 5 for 65 SMM and 65 PK students; ideal KPM max
 
 
 ## Related Claims
-- [Students learning with mind mapping strategy (SMM) achieve higher mathematical reasoning ability (KPM) posttest scores than students receiving conventional learning (PK)](mind-mapping-higher-kpm-achievement.md) — possibly the same claim (merge candidate)
-- [Improvement (N-gain) in mathematical reasoning ability is greater for students learning with mind mapping strategy than for students receiving conventional learning](mind-mapping-greater-kpm-n-gain.md) — possibly the same claim (merge candidate)
+- [Grade 8 classes taught with a mind mapping strategy scored higher on a mathematical reasoning post-test than conventionally taught classes, but they also started higher](mind-mapping-higher-kpm-achievement.md) — possibly the same claim (merge candidate)
+- [Grade 8 classes taught with a mind mapping strategy showed larger gains in mathematical reasoning than conventionally taught classes, mainly in the medium-ranked school](mind-mapping-greater-kpm-n-gain.md) — possibly the same claim (merge candidate)
 - [There is no interaction between learning (SMM vs PK) and early mathematical ability (KAM) in increasing mathematical reasoning ability](no-learning-kam-interaction-kpm.md) — related
 - [There is an interaction between learning (SMM vs PK) and school rank in enhancing mathematical reasoning ability, with high-rank schools benefiting most from SMM](learning-school-rank-interaction-kpm.md) — related

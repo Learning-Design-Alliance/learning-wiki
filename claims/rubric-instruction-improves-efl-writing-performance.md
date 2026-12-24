@@ -43,21 +43,19 @@ Quasi-experiment with 38 intermediate-level university EFL students: treatment g
 > "The results showed that  there was statistically significant difference between two groups in the sense that the experimental group distinctively performed better than the control group in writi ng composition papers; (experimental group mean (M=74), control group mean (M = 58), t(df2)=: 9.987, p>.05."
 
 ## Discussion
-
-
 ## Related Claims
 - [At post-test, the multiple intelligences group significantly outperformed the traditionally instructed control group on the writing test](mi-group-outperformed-control-post-test-writing.md) — related
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related
 - [Sixth-grade EFL students taught through multiple intelligences activities showed a statistically significant pre-test to post-test improvement in essay writing scores](mi-activities-significant-within-group-writing-gain.md) — related
 - [Students taught with the Process Approach improved significantly from pre-test to post-test on all essay-writing variables](process-approach-pre-post-gains-experimental.md) — related
-- [A sixteen-week process-based writing intervention produced significantly higher writing performance than product-based instruction in Vietnamese grade-10 EFL classes](process-approach-improves-efl-writing-vietnamese-secondary.md) — related
+- [Vietnamese grade-10 EFL students in a class taught writing with a process approach for sixteen weeks scored significantly higher at post-test than a class taught with a product approach](process-approach-improves-efl-writing-vietnamese-secondary.md) — related
 - [PBL improves EFL writing proficiency across nine reviewed studies, including essay, paragraph, and descriptive writing](pbl-improves-efl-writing-proficiency.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
 - [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [Teaching the textual metafunction significantly improved Iranian EFL learners' essay coherence and cohesion ratings compared with essay-writing instruction alone](textual-metafunction-instruction-improves-efl-writing.md) — related
 - [Clustering pre-writing technique improves descriptive writing scores more than conventional teaching](clustering-improves-descriptive-writing-scores.md) — related
-- [The process writing approach significantly improved academic writing success among first-year preschool teaching students relative to traditional instruction](process-writing-improves-academic-writing-success.md) — related
-- [Paper-and-pencil concept mapping at the pre-writing stage significantly improved EFL students' argumentative essay performance across five writing aspects](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — related
+- [First-year preschool teaching students taught with the process writing approach wrote better academic essays than those taught with the traditional method](process-writing-improves-academic-writing-success.md) — related
+- [EFL students taught paper-and-pencil concept mapping before writing raised their argumentative essay scores significantly on five writing aspects, while the randomly assigned control group did not](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — related
 - [Genre-based instruction produces significantly better post-test writing performance than traditional instruction for Iranian EFL learners](genre-based-instruction-improves-efl-writing-posttest.md) — related
 - [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](ct-infusion-writing-outperforms-writing-only.md) — related
 - [PBSL based on gugur gunung produced significantly higher ability to write scientific papers than conventional learning](pbsl-gugur-gunung-scientific-writing-effect.md) — related

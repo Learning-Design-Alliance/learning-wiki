@@ -45,6 +45,6 @@ Disaggregated pooled analysis using the main analytical strategy for target and 
 
 
 ## Related Claims
-- [Exploratory sub-group analyses suggested PAL worked better for girls than boys in literacy and numeracy, with small effects](pal-gender-subgroup-girls-benefit.md) — related
+- [Physically Active Lessons had no overall effect on attainment; an exploratory analysis suggested girls gained more than boys in literacy, but not significantly in numeracy](pal-gender-subgroup-girls-benefit.md) — related
 - [Teacher-targeted nudges showed significant negative interactions with child sex, with negative learning impacts for girls](teacher-only-nudge-negative-learning-girls.md) — related
 - [Text-message information nudging did not statistically significantly increase higher education applications in the pooled two-trial RCT](text-nudge-null-effect-he-applications-pooled.md) — related

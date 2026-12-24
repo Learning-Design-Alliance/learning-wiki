@@ -47,5 +47,5 @@ Narrative synthesis in a systematic review: training, learning curves and unreli
 ## Related Claims
 - [Professional learning on emerging technologies is widely available but misaligned with faculty workload, time, and incentives](professional-learning-misaligned-faculty-workload.md) — related
 - [Student-facing AI raises serious wellbeing, equity, and safety concerns, and some educators express more confidence in teacher-facing tools](student-facing-ai-wellbeing-equity-safety-concerns.md) — related
-- [Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
+- [In interviews, a few of ten AI-trained primary teachers raised concerns about infrastructure, reliability, age appropriateness, teacher competence, and students' over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
 - [Unclear policy, workload pressure, and lack of mechanisms to monitor student AI use undermined staff confidence and perceived fairness during AIAS implementation](aias-implementation-facilitating-conditions.md) — related

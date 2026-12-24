@@ -13,7 +13,7 @@ generated:
 # Electricity Analogy-based Simulation Tool (EAST)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 EAST is an online interactive electricity-circuit simulation developed by Zeynep Koyunlu Ünlü and colleagues for teaching current, potential difference, resistance, and Ohm's law through side-by-side water and electricity analogies.
@@ -23,7 +23,6 @@ EAST is an online interactive electricity-circuit simulation developed by Zeynep
 
 ### Claims
 
-- [The authors observed higher course motivation among students using the analogy-based simulations](../claims/observed-motivation-analogy-simulation-students.md) [+W]
 
 ## Related Products and Programmes
 -

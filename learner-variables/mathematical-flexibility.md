@@ -13,7 +13,7 @@ generated:
 # Mathematical Flexibility
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 41 claims (28 show a difference, 10 mixed, 3 no difference) · 34 studies (19 causal, 8 associational, 4 qualitative, 2 quant-synthesis, 1 review), `q1`–`q4` · 11 of 34 report an effect size · 38 claims rest on one study
+> **Evidence** · 41 claims (28 show a difference, 10 mixed, 3 no difference) · 34 studies (19 causal, 8 associational, 4 qualitative, 2 quant-synthesis, 1 review), `q1`–`q4` · 12 of 34 report an effect size · 38 claims rest on one study
 
 ## Description
 Mathematical flexibility is the ability to keep several representations of a number in mind (a fraction as a shaded region, a decimal, a point on a line) and several ways of solving a problem, and to move among them adaptively, choosing the strategy that suits the problem rather than always using the same one. The Learner Variability Navigator says it helps learners understand concepts more deeply and find solutions more efficiently. It is measured with tasks that test knowledge of multiple strategies for solving equations and judgement of which is most efficient.
@@ -44,8 +44,8 @@ LVN follows it from preschool to grade 10. Its general counterpart is cognitive 
 - [In Grade 3, both problem solving and arithmetical facts are predicted by the preschool WM–flexibility component](../claims/wm-flexibility-predicts-grade-3-problem-solving-and-facts.md) [+M] — learners who differ on it differ in outcomes
 - [Preschool working memory–flexibility predicts later math achievement, especially in Grade 3](../claims/preschool-wm-flexibility-predicts-math-achievement.md) [+M] — learners who differ on it differ in outcomes
 - [The WM–flexibility factor predicts math composite scores at both Grade 1 and Grade 3](../claims/wm-flexibility-predicts-math-composite-both-grades.md) [+M] — learners who differ on it differ in outcomes
-- [A 50-minute metacognitive strategy instruction produced positive effects on secondary students' fluency, flexibility and originality of ideas in both cohorts](../claims/strategy-instruction-improves-divergent-thinking.md) [+M] — instruction changes it
-- [After a lesson series, two sixth graders could switch flexibly between perspectives when comparing negative integers; one distinguished number-line order from context-based absolute-value reasoning about debts](../claims/post-lesson-flexible-perspective-switching.md) [+M] — instruction changes it
+- [A 50-minute metacognitive strategy lesson raised secondary students' fluency, flexibility and originality of ideas more than a regular brainstorm lesson in both cohorts](../claims/strategy-instruction-improves-divergent-thinking.md) [+M] — instruction changes it
+- [After a lesson series, two sixth graders still compared negative integers in more than one way: one separated number-line order from absolute-value reasoning about debts, while the other changed her answer twice](../claims/post-lesson-flexible-perspective-switching.md) [+W] — instruction changes it
 - [As predicted by the adaptive strategy choice model, children's retrieval frequency correlates with retrieval efficiency but not with procedural efficiency](../claims/retrieval-frequency-correlates-retrieval-efficiency.md) [~M] — learners who differ on it differ in outcomes
 - [Controlling statistically for flexibility renders the training effect on word problem solving non-significant, suggesting flexibility explains the gains](../claims/flexibility-explains-word-problem-gains.md) [+M] — learners who differ on it differ in outcomes
 - [Training effects on flexibility and word problem solving are delayed, appearing at four-week follow-up but not directly after the training](../claims/delayed-training-effects-word-problems.md) [~M] — instruction changes it

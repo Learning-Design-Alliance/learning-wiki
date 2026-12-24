@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The modality effect on inference-based questions is serially mediated by personal references and comprehensiveness of explanations
-description: The modality effect on inference-based questions is serially mediated by personal references and comprehensiveness of explanations
+title: "For a difficult text, the advantage of oral over written explaining on inference questions was statistically mediated by more personal references and then more concepts in the explanations"
+description: "For a difficult text, the advantage of oral over written explaining on inference questions was statistically mediated by more personal references and then more concepts in the explanations"
 id: serial-mediation-social-presence-comprehensiveness
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# The modality effect on inference-based questions is serially mediated by personal references and comprehensiveness of explanations
+# For a difficult text, the advantage of oral over written explaining on inference questions was statistically mediated by more personal references and then more concepts in the explanations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A significant indirect effect via number of personal references → number of concepts emerged (a1 × d21 × b2 = .09, 95% CI [.010, .313]), with no direct effects via social presence or comprehensiveness alone. [→ Jacob 2019](#jacob-2019)
+`q2 i?` An exploratory analysis found a significant indirect effect of oral versus written explaining via number of personal references → number of concepts emerged (a1 × d21 × b2 = .09, 95% CI [.010, .313]), with no direct effects via social presence or comprehensiveness alone. [→ Jacob 2019](#jacob-2019)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ Bootstrapped serial mediation analysis (10,000 simulations, Hayes 2013) with lea
 
 
 ## Related Claims
-- [For the low-difficult text, oral explaining, written explaining, and retrieval practice yield comparable learning outcomes](low-difficult-text-no-modality-differences.md) — related
+- [After an easier text, oral explaining, written explaining and retrieval practice showed no significant differences in learning outcomes](low-difficult-text-no-modality-differences.md) — related
 - [Oral explanations contain more personal references and more concepts than written explanations, but not more elaborations](oral-explanations-more-references-concepts.md) — related
 - [Trust in AI and academic self-efficacy serially mediate the literacy-to-continued-use association (literacy → trust → self-efficacy → use)](serial-mediation-literacy-trust-efficacy-use.md) — related
 - [Text difficulty moderates the effect of explaining modality: oral explaining outperforms written explaining on inference-based questions only for the high-difficult text](text-difficulty-moderates-explaining-modality-effect.md) — related

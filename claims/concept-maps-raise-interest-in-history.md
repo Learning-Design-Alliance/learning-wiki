@@ -49,7 +49,7 @@ Post-test ANCOVA of Likert-scale questionnaire scores for interest in learning H
 
 ## Related Claims
 - [At pre-test the groups did not differ significantly on History achievement components but did differ significantly on interest](concept-map-history-pre-test-balance.md) — related
-- [Concept map teaching significantly raised Form Two students' structured-question History scores compared with conventional teaching](concept-maps-raise-structured-question-history-scores.md) — related
-- [Concept map teaching significantly raised Form Two students' overall History achievement compared with conventional teaching](concept-maps-raise-overall-history-achievement.md) — related
+- [Form Two students taught History with concept maps scored higher on structured questions than students taught conventionally at another school](concept-maps-raise-structured-question-history-scores.md) — related
+- [Form Two students taught History with concept maps scored higher overall than students taught conventionally at another school](concept-maps-raise-overall-history-achievement.md) — related
 - [Explicit teaching of causal-reasoning strategies and second-order concepts raises 11th-graders' knowledge of both at posttest](explicit-teaching-raises-strategy-second-order-knowledge-history.md) — related
 - [Explicit teaching raises students' individual interest in history](explicit-teaching-raises-individual-interest-history.md) — related

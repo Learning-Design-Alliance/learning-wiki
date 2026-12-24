@@ -17,7 +17,7 @@ sources:
 # FAST logic model linking family strengthening to school turnaround
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 6 claims (1 for, 3 mixed, 2 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (1 for, 3 mixed, 2 against) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 6 claims rest on one study
 
 ## Description
 The FAST program rests on a logic model (Exhibit 1) in which parent-child relationship building, parent-school engagement, parental social support, and improved home environment lead to improved child behavior and classroom climate, which in turn produce improved school climate and ultimately school turnaround. In the validation design, FAST was expected to overcome nonacademic barriers in low-performing schools by engaging parents to increase comfort with school, countering parent and child stress through trusting relationships, and reducing family conflict by empowering positive parent-child interaction.
@@ -42,7 +42,7 @@ The FAST program rests on a logic model (Exhibit 1) in which parent-child relati
 
 - [Fast Rct No Meaningful Enduring Effects](../claims/fast-rct-no-meaningful-enduring-effects.md) [-M]
 - [Fidelity of FAST program-component delivery was high (97–98 percent overall), but reach to families fell far below design expectations](../claims/fast-fidelity-high-reach-low.md) [+M]
-- [Small isolated effects on family conflict (negative) and parent-teacher joining (positive) appeared but were not enduring and may be spurious](../claims/fast-isolated-small-effects-possibly-spurious.md) [~M]
+- [Being offered FAST was followed by slightly more reported family conflict in one cohort and slightly better parent-teacher joining in the other, but neither effect lasted or recurred and both may be spurious](../claims/fast-isolated-small-effects-possibly-spurious.md) [~M]
 - [The impact of FAST did not differ significantly by student subgroups or school characteristics in the RCT](../claims/fast-no-subgroup-differential-impact.md) [~M]
 - [Students who attended FAST three or more times showed strong positive effects on Grade 1 reading and more modest effects on mathematics, but a strong negative effect on kindergarten attendance](../claims/fast-qed-dose-effects-reading-math-attendance.md) [~M]
 - [FAST take-up was far below the projected 60 percent participation rate, with only about 20 percent typical participation per year](../claims/fast-takeup-far-below-projected.md) [-M]

@@ -46,4 +46,4 @@ Enrollment and completion report from the authors' own course run, five months i
 
 
 ## Related Claims
-- [Large-scale psychiatry MOOC achieved steady test-score gains despite low completion rate](psychiatry-mooc-cbt-score-gains-low-completion.md) — related
+- [In a large psychiatry MOOC on CBT, average weekly test scores rose slightly from the first to the final week, and 26% of enrolled participants completed the course](psychiatry-mooc-cbt-score-gains-low-completion.md) — related

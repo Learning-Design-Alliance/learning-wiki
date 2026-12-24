@@ -64,5 +64,5 @@ The same switcher-only analysis found a significant grade effect on MC-to-LC swi
 
 
 ## Related Claims
-- [Students who see the class-response bar graph before peer discussion are 30% more likely to switch from a less common to the most common answer than students who do not see it](bar-graph-display-biases-switch-to-most-common-answer.md) — related
+- [Students who see the class-response bar graph before peer discussion switch to the most common answer more often than students who do not see it](bar-graph-display-biases-switch-to-most-common-answer.md) — related
 - [Clicker participation did not differ between the bar-graph and no-graph treatments, ruling out participation as a confound](no-participation-difference-between-treatments.md) — related

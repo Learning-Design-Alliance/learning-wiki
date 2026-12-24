@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Differentiated instruction reduced the experimental group's score standard deviation (6.30 to 4.73) while the control group's stayed nearly unchanged (6.44 to 6.47)"
-description: "Differentiated instruction reduced the experimental group's score standard deviation (6.30 to 4.73) while the control group's stayed nearly unchanged (6.44 to 6.47)"
+title: "Score spread narrowed in the class taught with differentiated instruction (standard deviation 6.30 to 4.73) and stayed nearly unchanged in the comparison class (6.44 to 6.47)"
+description: "Score spread narrowed in the class taught with differentiated instruction (standard deviation 6.30 to 4.73) and stayed nearly unchanged in the comparison class (6.44 to 6.47)"
 id: di-reduced-classroom-diversity-sd
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Differentiated instruction reduced the experimental group's score standard deviation (6.30 to 4.73) while the control group's stayed nearly unchanged (6.44 to 6.47)
+# Score spread narrowed in the class taught with differentiated instruction (standard deviation 6.30 to 4.73) and stayed nearly unchanged in the comparison class (6.44 to 6.47)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Magableh, I. S. I., & Abdullah, A. (2020). On the Effectiveness of Differentiate
 
 `q2 · i?` · `causal · r1`
 
-Descriptive comparison of pre/post standard deviations in the same quasi-experimental study; the article states the change "indicates that differentiated instruction reduced classrooms diversity to be more homogeneous". No inferential test of the SD change is reported.
+Descriptive comparison of pre/post standard deviations in the same quasi-experimental study; the article states the change "indicates that differentiated instruction reduced classrooms diversity to be more homogeneous". No inferential test of the SD change is reported. Each condition was one class of 30 grade 8 students in a different school with a different teacher, so the change cannot be tied to the instruction alone.
 
 > "the standard deviation of the experimental group before the onset of the treatment was 6.30 and after the experiment was reduced to 4.73. This change in the standard deviation indicates that differentiated instruction reduced classrooms diversity to be more homogeneous"
 

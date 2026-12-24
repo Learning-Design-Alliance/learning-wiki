@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans"
-description: "Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans"
+title: "District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans"
+description: "District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans"
 id: repeated-convenings-trust-enables-critique
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://eric.ed.gov/?id=ED616075"
     title: "Bugler, D. (2021). School District Collaboration: Lessons From Districts Participating in California Education Partners' California Language & Learning Initiative (CALLI). WestEd. https://eric.ed.gov/?id=ED616075"
     author: Bugler, D.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans
+# District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2021 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Repeated contact among the same participants across convenings generated mutual understanding and freer critique exchange. [→ Bugler 2021](#bugler-2021)
+`q1 i?` Participants said that repeated contact with the same people across convenings built mutual understanding and trust and led to freer exchange of critiques. [→ Bugler 2021](#bugler-2021)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Bugler, D. (2021). School District Collaboration: Lessons From Districts Participating in California Education Partners' California Language & Learning Initiative (CALLI). WestEd. https://eric.ed.gov/?id=ED616075
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Interview participants in the three content-specific communities, each convened three times a year, described how repeated interaction built trust enabling candid critique between districts. Self-reported perceptions; no effect size.
 
@@ -57,7 +57,6 @@ Interview participants in the three content-specific communities, each convened 
 - [Eight enabling factors support relationship-centered school transformation in comprehensive high school settings](enabling-factors-relationship-centered-transformation.md) — related
 - [Core to College network interactions were primarily information sharing and making connections between K–12 and higher education](core-to-college-interactions-primarily-information-sharing.md) — related
 - [Building educator capacity to use performance assessments in practice is a repeated finding for implementing performance assessments in accountability systems](educator-capacity-needed-for-performance-assessment-use.md) — related
-- [Specific teamwork challenges hinder development of mutual trust and shared mental models in a hackathon CSCL setting](challenges-hinder-mutual-trust-shared-mental-models.md) — related
 - [Mutual understanding on the euro prevailed among participants in the Danish Deliberative Poll](deliberative-poll-mutual-understanding.md) — related
 - [Collaborative technologies support learning by enabling learners to share and exchange both ideas and their own digital products](collaborative-technologies-enable-sharing-ideas-and-digital-products.md) — related
 - [K-12 educators value product-improvement research more, and individual-adaptation research less, than higher education educators](k12-product-functionality-goal-difference.md) — related

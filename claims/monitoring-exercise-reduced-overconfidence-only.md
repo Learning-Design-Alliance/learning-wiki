@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The Monitoring Exercise protected against overconfidence in the second exam score prediction but showed no significant effect on exam scores
-description: The Monitoring Exercise protected against overconfidence in the second exam score prediction but showed no significant effect on exam scores
+title: "The Monitoring Exercise had no significant main effect on the accuracy of exam score predictions or on exam scores, although only the group without any intervention was reliably overconfident near the exam"
+description: "The Monitoring Exercise had no significant main effect on the accuracy of exam score predictions or on exam scores, although only the group without any intervention was reliably overconfident near the exam"
 id: monitoring-exercise-reduced-overconfidence-only
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-19
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-05
 sources:
   - id: de-bruin-2017
     resource: "https://doi.org/10.1007/s11409-016-9159-5"
@@ -29,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# The Monitoring Exercise protected against overconfidence in the second exam score prediction but showed no significant effect on exam scores
+# The Monitoring Exercise had no significant main effect on the accuracy of exam score predictions or on exam scores, although only the group without any intervention was reliably overconfident near the exam
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students who completed the Monitoring Exercise were underconfident at t=2, unlike the overconfident control group, but the Monitoring Exercise had no statistically significant main effect on exam scores (b = .14, p = .24), which does not establish that it had no effect. [→ de Bruin 2017](#de-bruin-2017)
+`q3 i?` Close to the exam the control group overestimated its score by almost half a point (M = .45, p = .039), while the group given only the Monitoring Exercise did not differ significantly from accurate (M = −.33, p = .10); the exercise had no statistically significant main effect on prediction accuracy (p = .133) or on exam scores (b = .14, p = .24), which does not establish that it had no effect. [→ de Bruin 2017](#de-bruin-2017)
 
 ## Evidence
 
@@ -46,7 +45,7 @@ de Bruin, A. B. H., Kok, E. M., Lobbestael, J., & de Grip, A. (2017). The impact
 
 `q3 · i?` · `causal · r2`
 
-2x2 ANCOVA on absolute accuracy at t=2 covarying t=0 accuracy; the ME main effect was not significant, F(1,124) = 2.29, p = .133, and control-group overconfidence (M = .45) differed from zero, t(27) = 2.17, p = .039, while the ME group's accuracy did not.
+2x2 ANCOVA on absolute accuracy at t=2 covarying t=0 accuracy; the ME main effect was not significant, F(1,124) = 2.29, p = .133, and control-group overconfidence (M = .45) differed from zero, t(27) = 2.17, p = .039, while the ME group's (M = −.33) did not, t(42) = −1.68, p = .10. The interaction of the two interventions was also not significant, F(1,124) = 3.19, p = .077.
 
 > "Those who only did the Monitoring Exercise were underconfident, whereas those in the control group were overconfident."
 

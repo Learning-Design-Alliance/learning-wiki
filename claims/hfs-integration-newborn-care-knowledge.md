@@ -12,7 +12,7 @@ newest_evidence: 2026
 sources:
   - id: ismail-ahmad-2026
     resource: "https://doi.org/10.1155/jonm/3985380"
-    title: "Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd ElHamed. (2026). The Impact of High‐Fidelity Simulation and Curriculum Integration on Nursing Students’ Competence and Satisfaction: A Quasiexperimental Study. Journal of Nursing Management. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13140285/ [doi:10.1155/jonm/3985380](https://doi.org/10.1155/jonm/3985380)"
+    title: "Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd ElHamed. (2026). The Impact of High‐Fidelity Simulation and Curriculum Integration on Nursing Students’ Competence and Satisfaction: A Quasiexperimental Study. Journal of Nursing Management. https://doi.org/10.1155/jonm/3985380"
     author: Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd ElHamed
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Ismail Ahmad 2026
 
-Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd ElHamed. (2026). The Impact of High‐Fidelity Simulation and Curriculum Integration on Nursing Students’ Competence and Satisfaction: A Quasiexperimental Study. Journal of Nursing Management. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13140285/ [doi:10.1155/jonm/3985380](https://doi.org/10.1155/jonm/3985380)
+Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd ElHamed. (2026). The Impact of High‐Fidelity Simulation and Curriculum Integration on Nursing Students’ Competence and Satisfaction: A Quasiexperimental Study. Journal of Nursing Management. https://doi.org/10.1155/jonm/3985380
 
 `q2 · i?` · `causal · r1`
 
@@ -45,8 +45,8 @@ Independent t-test comparison of the two groups' 10-item newborn care knowledge 
 
 
 ## Related Claims
-- [HFS/curriculum-integrated sessions produce significantly higher total knowledge scores than traditional curriculum in third-year nursing students](hfs-curriculum-integration-higher-total-knowledge.md) — a broader claim this one bears on
-- [HFS/curriculum integration significantly improves OSCE performance in immediate newborn care (95% vs. 56%)](hfs-integration-newborn-care-osce.md) — related
+- [Third-year nursing students who attended integrated high-fidelity simulation sessions had higher total knowledge scores than a non-randomised group taught the traditional curriculum](hfs-curriculum-integration-higher-total-knowledge.md) — a broader claim this one bears on
+- [Nursing students who attended an integrated high-fidelity simulation session scored higher on an immediate newborn care OSCE than a non-randomised control group (95% vs. 56%)](hfs-integration-newborn-care-osce.md) — related
 - [HFS/curriculum integration significantly improves knowledge of nursing care during vaginal delivery (86% vs. 46%)](hfs-integration-vaginal-delivery-knowledge.md) — related
-- [HFS/curriculum integration significantly improves OSCE performance in vaginal delivery management (81% vs. 50%)](hfs-integration-vaginal-delivery-osce.md) — related
+- [Nursing students who attended an integrated high-fidelity simulation session scored higher on a vaginal delivery care OSCE than a non-randomised control group (81% vs. 50%)](hfs-integration-vaginal-delivery-osce.md) — related
 - [Courses without HFS exposure recorded overall OSCE means of 81.80 in child health and 83.54 in maternal health nursing](no-hfs-courses-osce-means-child-maternal.md) — related

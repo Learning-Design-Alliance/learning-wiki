@@ -85,4 +85,4 @@ In the same cluster RCT, the authors report that "these positive effects were su
 - [No significant differences between Phonics + SfV and Phonics + Morphology on any outcome, including irregular word reading](no-condition-differences-sfv-versus-morphology.md) — related
 - [Remedial reading programs show effects around 0.49 for struggling readers and 0.54 for more severe difficulties](remedial-reading-programs-effectful-struggling-readers.md) — a broader claim this one bears on
 - [Within-group improvement effect sizes (Cohen's d) from pre- to post-test were larger for the Think Bright group than the control group on every outcome measure](think-bright-larger-within-group-gains.md) — related
-- [Transfer to untrained words occurs for spelling but not for reading outcomes](morphology-transfer-untrained-words-spelling-not-reading.md) — related
+- [Morphology instruction shows a significant effect on spelling untrained words, but the effect on reading untrained words is not statistically reliable](morphology-transfer-untrained-words-spelling-not-reading.md) — related

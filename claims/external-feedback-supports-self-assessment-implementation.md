@@ -64,10 +64,10 @@ The review reports, citing Orsmond and Merry (2013), that "high-achieving studen
 
 
 ## Related Claims
-- [Tutors and trainee researchers most value supportive attitude, mastery of the research field, and accessibility in a research project supervisor](supervisor-desirable-characteristics-survey.md) — related
+- [Tutors and trainee researchers most often name a supportive attitude, mastery of the research field, being directive, and accessibility as desirable in a research project supervisor](supervisor-desirable-characteristics-survey.md) — related
 - [Implementation of the TPI procedure reached only one tutor-trainee pair out of nine potential tutors, though participants assessed it positively](tpi-implementation-low-participation-positive-assessment.md) — related
 - [Research project supervision styles can be differentiated by degree of supervisory control and degree of support, yielding five distinct styles](supervision-styles-control-support-axes.md) — related
-- [The student-tutor relationship alone is judged insufficient: peer mixing and virtual communities are needed to counter isolation in online research supervision](virtual-communities-counter-supervision-isolation.md) — related
+- [Relying on the student-tutor relationship alone is judged sufficient but not advisable in online research supervision: students need contact with peers, which virtual communities make easier, to counter loneliness](virtual-communities-counter-supervision-isolation.md) — related
 - [Practice and training, external feedback, use of instruments, and environmental support facilitate students' implementation of self-assessment](instructional-factors-self-assessment-implementation.md) — related
 - [Remote psychotherapy supervision showed comparable skill quality to face-to-face supervision but was less preferred](remote-psychotherapy-supervision-comparable-quality-less-preferred.md) — related
 - [Completing the self-assessment was not burdensome, but recruiting raters — especially asking supervisors — was onerous and the most stressful part of MSF](msf-rater-recruitment-burdensome.md) — related

@@ -46,7 +46,7 @@ Discussion of pre-test analysis across all four groups (N=72 total). The average
 
 
 ## Related Claims
-- [Explicit and task-based genre instruction lead EFL students to outperform implicit and self-study instruction on lexical and discourse features of classified ads.](explicit-task-based-outperform-implicit-self-study-classified-ads.md) — a broader claim this one bears on
+- [EFL students given explicit or task-based genre instruction made fewer lexical and discourse errors in classified ads than students given implicit or self-study instruction](explicit-task-based-outperform-implicit-self-study-classified-ads.md) — a broader claim this one bears on
 - [Learners' grammar noticing centers more on syntax than morphology, with syntax issues encountered by all participants](syntax-outweighs-morphology-in-grammar-noticing.md) — related
 - [Syntactical noticing focuses mainly on sentence length and ways of connecting clauses](syntactical-noticing-sentence-length-connecting-clauses.md) — related
 - [No-instruction (self-study) is insufficient for L2 students learning classified ad features without instruction.](self-study-no-instruction-insufficient-classified-ads.md) — related

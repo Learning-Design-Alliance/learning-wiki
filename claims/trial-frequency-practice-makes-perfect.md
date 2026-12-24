@@ -46,4 +46,4 @@ Regression analysis using cumulative word frequency from trials, demonstrations,
 
 ## Related Claims
 - [Number of exposures was the strongest predictor of incidental vocabulary learning of both word form and meaning](exposure-frequency-strongest-predictor-vocabulary-learning.md) — related
-- [Total reading time independently contributed to the learning of word meaning](total-reading-time-predicts-word-meaning.md) — related
+- [Time spent reading unfamiliar words predicted learning of their meaning, over and above the number of times readers met them](total-reading-time-predicts-word-meaning.md) — related

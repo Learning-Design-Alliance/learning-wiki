@@ -47,5 +47,4 @@ Multi-group CFA across education levels (n = 321 Diploma; n = 137 Bachelor's or 
 ## Related Claims
 - [SFAILQ shows scalar measurement invariance across adolescents, young adults, and middle-aged adults](sfailq-scalar-invariance-age-groups.md) — related
 - [SSE scale shows partial measurement invariance across Slovak- and English-program students, with Items 9 and 12 non-invariant](sse-partial-measurement-invariance-items-9-12.md) — related
-- [The EF measurement model showed configural and metric but not full scalar invariance across gender](ef-scale-configural-metric-invariance-only.md) — related
 - [Configural and metric measurement invariance across time hold for nearly all constructs, but scalar invariance is problematic for several](measurement-invariance-self-concept-belief-scales.md) — related

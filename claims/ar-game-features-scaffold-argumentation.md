@@ -49,6 +49,6 @@ Problems in the article itself, found on checking this page against it: abstract
 - [Student argument quality in the game showed limits: one group discarded a hypothesis despite evidence still partially supporting it](mercury-case-hypothesis-discarding-limit.md) — a narrower finding that bears on this claim
 - [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — a broader claim this one bears on
 - [Game structures, role playing, and the physical environment are identified as factors shaping students' thinking in AR game play](ar-game-structure-role-environment-shape-thinking.md) — related
-- [Scaffolding in a handheld sensor-based vocabulary game significantly improved low-achieving EFL students' motivation and performance](scaffolding-sensor-vocabulary-game-improves-low-achievers.md) — related
+- [With scaffolding built into a handheld sensor-based vocabulary game, low-achieving EFL students' motivation and vocabulary performance rose significantly, according to an editorial's summary of one study](scaffolding-sensor-vocabulary-game-improves-low-achievers.md) — related
 - [The authors report that game-based activities develop students' visual thinking and visualization skills in physics](games-develop-visual-thinking-skills.md) — related
 - [Game-based learning with visual clues helps address quantum literacy by engaging learners and building analytical skills](games-quantum-literacy-engagement.md) — related

@@ -46,4 +46,4 @@ Theoretical argument in the introduction and theoretical framework: the two pers
 
 ## Related Claims
 - [An epistemological account of human-GAI engagement lays a foundation for alternative approaches to teaching, assessment, professional development and AI governance](epistemological-gai-account-informs-teaching-assessment-governance.md) — related
-- [A university-wide Deliberative Democracy process enabled higher education stakeholders to integrate situated knowledge through structured dialogue to co-produce AAI-EdTech ethical principles](dd-co-production-situated-knowledge.md) — related
+- [Students, educators and leaders interviewed after a university deliberative democracy consultation described it as a structured dialogue that drew on their situated knowledge to co-produce ethical principles for AI and analytics in educational technology](dd-co-production-situated-knowledge.md) — related

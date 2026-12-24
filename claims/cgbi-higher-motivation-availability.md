@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students are significantly more motivated overall by computer game-based instruction than by traditional instruction, with availability of learning materials as the driving dimension
-description: Students are significantly more motivated overall by computer game-based instruction than by traditional instruction, with availability of learning materials as the driving dimension
+title: "A class taught World History with a computer game rated its instruction slightly more motivating overall than a class taught without it, because of ease of use and graphics rather than appeal or educational value"
+description: "A class taught World History with a computer game rated its instruction slightly more motivating overall than a class taught without it, because of ease of use and graphics rather than appeal or educational value"
 id: cgbi-higher-motivation-availability
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# Students are significantly more motivated overall by computer game-based instruction than by traditional instruction, with availability of learning materials as the driving dimension
+# A class taught World History with a computer game rated its instruction slightly more motivating overall than a class taught without it, because of ease of use and graphics rather than appeal or educational value
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` General motivation was significantly higher toward CGBI than NCGBI. [→ Yu Zhonggen 2014](#yu-zhonggen-2014)
-`q2 i?` The availability of learning materials dimension was significantly greater for CGBI than NCGBI. [→ Yu Zhonggen 2014 (2)](#yu-zhonggen-2014-2)
+`q2 i?` Overall motivation ratings were higher in the game class than in the non-game class (22.34 vs 21.37, p = .04), but ratings of appeal and educational value did not differ. [→ Yu Zhonggen 2014](#yu-zhonggen-2014)
+`q2 i?` The dimension the authors call availability of learning materials (simple to use, easy to navigate, satisfactory graphics) was rated higher in the game class. [→ Yu Zhonggen 2014 (2)](#yu-zhonggen-2014-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Yu Zhonggen, Yu Wei Hua, Fan Xiaohui, Wang Xiao. (2014). An Exploration of Compu
 
 `q2 · i?` · `causal · r1`
 
-Posttest feedback questionnaire with three motivational dimensions rated on 5-point scales by participants in both classes; overall motivation for CGBI (M = 22.34) significantly exceeded NCGBI (M = 21.37), reported as a "significant (p  =  .04) increase".
+Posttest feedback questionnaire with three motivational dimensions rated on 5-point scales by participants in both classes; overall motivation for CGBI (M = 22.34) significantly exceeded NCGBI (M = 21.37), reported as a "significant (p  =  .04) increase". Overall appeal (p = .31) and educational value (p = .94) did not differ between the classes.
 
 > "The general motivation towards CGBI (M  =  22.34) also showed a significant (p  =  .04) increase compared with NCGBI (M  =  21.37) at the significance level .05."
 
@@ -61,11 +61,11 @@ Same motivational-dimension comparison; the availability of learning materials d
 > "the dimension "availability of learning materials" in CGBI (M  =  7.71) was significantly (p  =  .00) greater than that in NCGBI (M  =  6.83) at the significance level .05."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article compares two separate classes with paired-samples t-tests, which do not suit independent groups, so its p values are doubtful.
 
 ## Related Claims
 - [Boys are significantly more motivated than girls by computer game-based instruction in both the CGBI and NCGBI classes](boys-more-motivated-than-girls.md) — related
-- [Computer game-based instruction produces significantly greater world history learning achievement than non-game-based instruction in Chinese senior high school students](cgbi-greater-world-history-achievement.md) — related
+- [A senior high school class taught World History with a computer game scored slightly higher on the posttest than a class taught without it (18.22 vs 16.92)](cgbi-greater-world-history-achievement.md) — related
 - [No significant differences between CGBI and NCGBI in the motivational dimensions of overall appeal and educational value](no-difference-appeal-educational-value.md) — reports the opposite
 - [Each of the four ARCS motivational components (attention, relevance, confidence, satisfaction) was rated significantly higher in the e-learning group](arcs-components-all-higher-ecme.md) — related
 - [Puzzle-based teaching raises total motivation toward instructional material more than lecture alone](puzzle-teaching-raises-instructional-material-motivation.md) — related

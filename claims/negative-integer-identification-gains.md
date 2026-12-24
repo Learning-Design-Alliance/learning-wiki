@@ -45,4 +45,4 @@ Integer identification task in the first-grade pretest/posttest interviews: game
 
 
 ## Related Claims
-- [After a lesson series, two sixth graders could switch flexibly between perspectives when comparing negative integers; one distinguished number-line order from context-based absolute-value reasoning about debts](post-lesson-flexible-perspective-switching.md) — related
+- [After a lesson series, two sixth graders still compared negative integers in more than one way: one separated number-line order from absolute-value reasoning about debts, while the other changed her answer twice](post-lesson-flexible-perspective-switching.md) — related

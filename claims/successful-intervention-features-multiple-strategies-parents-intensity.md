@@ -52,7 +52,7 @@ Review synthesis across the 25 included studies. Nine studies involved parents d
 - [Sensory evaluation, games, storybooks, role-modelling, and creative art activities tended to have large effects on food behaviours and attitudes in preschool children](sensory-evaluation-games-storybooks-effective-preschool.md)
 - [Effective experiential learning interventions combine enjoyable practical activities with behaviour change techniques, theory, and short intense delivery](effective-experiential-learning-intervention-characteristics.md)
 - [A review concludes that experiential learning is a useful strategy for children's healthy-eating knowledge, attitudes, and behaviors, though results across its trials are mixed](experiential-learning-improves-children-healthy-eating-outcomes.md)
-- [Taste-testing showed large effects on behavioral outcomes but was usually combined with other experiential strategies](taste-testing-large-behavioral-effects-usually-combined.md)
+- [Most programmes that included taste-testing had small effects on children's eating behaviour, and the one with a large effect also involved gardening](taste-testing-large-behavioral-effects-usually-combined.md)
 - [Effective skill training combines theory presentation, demonstration, practice with feedback, and coaching for transfer (review attribution)](skill-training-effective-techniques.md)
 - [Evaluations of parent education initiatives using experiential methods found positive results for parents](parent-education-experiential-evaluations-positive.md) — related
 - [Caregivers perceived only minimal changes in children's healthy eating and physical activity knowledge, attitudes and behaviour](hl-perceived-impact-minimal.md) — related

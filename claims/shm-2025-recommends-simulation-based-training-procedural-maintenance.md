@@ -47,4 +47,4 @@ Consensus position statement attitude-domain objective, repeated across procedur
 
 ## Related Claims
 - [Peer tutoring in clinical simulation is associated with improved technical skills such as laparoscopic tasks, lumbar puncture, and cardiovascular examination](peer-tutoring-simulation-technical-skill-gains.md) — related
-- [Simulation-based training enhances outcomes across multiple Kirkpatrick levels in neuraxial space access education](simulation-based-training-enhances-neuraxial-outcomes.md) — related
+- [A scoping review found better outcomes at several Kirkpatrick levels after simulation-based training in neuraxial access, mostly in single-group studies](simulation-based-training-enhances-neuraxial-outcomes.md) — related

@@ -46,5 +46,5 @@ Second Chi-square analysis on strategy frequencies split by the four task condit
 
 ## Related Claims
 - [Task condition (decision-making vs. opinion-exchange) did not significantly moderate the amount of meaning negotiation](task-condition-did-not-moderate-meaning-negotiation.md) — related
-- [Unfocused tasks elicit significantly more confirmation checks and clarification requests than focused tasks](unfocused-tasks-more-confirmation-and-clarification-strategies.md) — related
+- [EFL learners made more confirmation checks and clarification requests in unfocused tasks than in focused tasks, and the mix of negotiation strategies differed by task type](unfocused-tasks-more-confirmation-and-clarification-strategies.md) — related
 - [Unfocused communicative tasks elicit significantly more meaning negotiation than focused tasks among intermediate EFL learners](unfocused-tasks-elicited-more-meaning-negotiation.md) — related

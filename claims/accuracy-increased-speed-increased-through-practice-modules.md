@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.3205/zma001248"
     title: "Waechter Jason, Reading David, Lee Chel Hee, Walker Mathieu. (2019). Quantifying the medical student learning curve for ECG rhythm strip interpretation using deliberate practice. GMS Journal for Medical Education 36(4):Doc40. [doi:10.3205/zma001248](https://doi.org/10.3205/zma001248)"
     author: Waechter Jason, Reading David, Lee Chel Hee, Walker Mathieu
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.3205/zma001248"
     title: "Waechter Jason, Reading David, Lee Chel Hee, Walker Mathieu. (2019). Quantifying the medical student learning curve for ECG rhythm strip interpretation using deliberate practice. GMS Journal for Medical Education 36(4):Doc40. [doi:10.3205/zma001248](https://doi.org/10.3205/zma001248)"
     author: Waechter Jason, Reading David, Lee Chel Hee, Walker Mathieu
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 2
@@ -31,12 +31,12 @@ sources:
 # Diagnostic accuracy during practice increased significantly between modules 1-3 and possibly to module 5, while per-module practice time decreased through module 8
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r1`–`r2` · `q2`
+> **Evidence** · 1 study (2 entries) · associational `r1`–`r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Paired comparisons showed significant accuracy increases between modules 1-2, 2-3, and 4-5 but not 3-4, suggesting improvement continued through module 3 and possibly module 5. [→ Waechter Jason 2019](#waechter-jason-2019)
-`q2 i?` Per-module practice time decreased significantly between consecutive modules 1 through 8, indicating increasing diagnostic speed. [→ Waechter Jason 2019 (2)](#waechter-jason-2019-2)
+`q1 i?` Paired comparisons showed significant accuracy increases between modules 1-2, 2-3, and 4-5 but not 3-4, suggesting improvement continued through module 3 and possibly module 5. [→ Waechter Jason 2019](#waechter-jason-2019)
+`q1 i?` Per-module practice time decreased significantly between consecutive modules 1 through 8, indicating increasing diagnostic speed. [→ Waechter Jason 2019 (2)](#waechter-jason-2019-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Waechter Jason, Reading David, Lee Chel Hee, Walker Mathieu. (2019). Quantifying the medical student learning curve for ECG rhythm strip interpretation using deliberate practice. GMS Journal for Medical Education 36(4):Doc40. [doi:10.3205/zma001248](https://doi.org/10.3205/zma001248)
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
-Practice-data analysis of the two-school cohort using paired t-tests with Bonferroni correction; the article reports significant consecutive-module accuracy gains "through modules 1-3 and possibly also continuing up to module 5".
+Practice-data analysis of the two-school cohort using paired t-tests with Bonferroni correction; the article reports significant consecutive-module accuracy gains "through modules 1-3 and possibly also continuing up to module 5". The library held 42 unique cases in 3 modules, so students who practised more than 42 cases were repeating cases they had already seen.
 
 > "Differences in diagnostic accuracy between consecutive modules showed statistically significant increases between modules: 1 and 2; 2 and 3; not 3 and 4, but again 4 and 5, indicating that diagnostic accuracy was continuing to increase through modules 1-3 and possibly also continuing up to module 5"
 
@@ -54,7 +54,7 @@ Practice-data analysis of the two-school cohort using paired t-tests with Bonfer
 
 Waechter Jason, Reading David, Lee Chel Hee, Walker Mathieu. (2019). Quantifying the medical student learning curve for ECG rhythm strip interpretation using deliberate practice. GMS Journal for Medical Education 36(4):Doc40. [doi:10.3205/zma001248](https://doi.org/10.3205/zma001248)
 
-`q2 · i?` · `associational · r2`
+`q1 · i?` · `associational · r2`
 
 Same practice-data analysis: paired comparisons showed per-module practice time significantly decreased between consecutive modules 1 through 8, which the authors interpret as increasing speed of diagnosis.
 

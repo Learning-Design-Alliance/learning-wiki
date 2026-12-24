@@ -13,7 +13,7 @@ generated:
 # MITCA method
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 A homework-implementation framework developed by Vieites and colleagues that specifies five conditions—Varied, Specific, Worthwhile, Weekly, and Evaluated—for using primary-school homework to support self-regulated learning.
@@ -23,8 +23,8 @@ A homework-implementation framework developed by Vieites and colleagues that spe
 
 ### Claims
 - [Twelve weeks of MITCA homework prescription produced higher time management than traditional homework in 5th–6th graders](../claims/mitca-improves-time-management-primary.md) [+M]
-- [MITCA homework prescription improved environmental management relative to traditional homework in primary students](../claims/mitca-improves-environmental-management.md) [+M]
-- [MITCA prevented the growth of self-regulatory deficits seen under traditional homework over twelve weeks](../claims/mitca-limits-self-regulatory-deficits.md) [+M]
+- [Primary students whose teachers used MITCA homework reported better management of their study environment after twelve weeks than students given traditional homework](../claims/mitca-improves-environmental-management.md) [+M]
+- [Primary students whose teachers used MITCA homework reported no rise in self-regulatory deficits over twelve weeks, while students given traditional homework reported a rise](../claims/mitca-limits-self-regulatory-deficits.md) [+M]
 - [MITCA did not improve information-seeking and help management skills relative to traditional homework](../claims/mitca-no-gain-information-seeking.md) [~M]
 
 ## Related Products and Programmes

@@ -9,7 +9,6 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-10
 sources:
   - id: lin-peixin-2026
     resource: "https://doi.org/10.1186/s12909-026-10160-7"
@@ -33,11 +32,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Knowledge, Skills, and Attitudes subscale scores were each significantly higher in the experimental group. [→ Lin Peixin 2026](#lin-peixin-2026)
-`q3 i?` Critical thinking (S1) and empathy-driven communication awareness (A1) did not reach statistical significance between groups. [→ Lin Peixin 2026 (2)](#lin-peixin-2026-2)
+`q3 i3` Self-rated Knowledge, Skills, and Attitudes subscale scores were each significantly higher in the experimental group. [→ Lin Peixin 2026](#lin-peixin-2026)
+`q3 i?` Self-ratings on the single items for critical thinking (S1) and empathy-driven communication awareness (A1) did not differ significantly between groups. [→ Lin Peixin 2026 (2)](#lin-peixin-2026-2)
 
 ## Evidence
 
@@ -57,7 +56,7 @@ Lin Peixin, Yin Xiaolin, Zheng Xuankun, He Sijia, Cai Yuexin, Deng Xiaozheng, Ch
 
 `q3 · i?` · `causal · r2`
 
-Exploratory item-level comparisons in the same randomized sample found no statistically significant group differences for the critical thinking item (p = 0.21) or the empathy awareness item (p = 0.10); no effect size magnitude beyond small printed r values was interpreted as significant.
+Exploratory item-level comparisons in the same randomized sample found no statistically significant group differences for the critical thinking item (p = 0.21) or the empathy awareness item (p = 0.10); the printed effects were small (r = 0.11 and r = 0.14).
 
 > "However, critical thinking (S1) and empathy-driven communication awareness (A1) did not reach statistical significance (p > 0.05)."
 

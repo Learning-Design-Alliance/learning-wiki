@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Out-of-school suspensions decreased 41% at a middle school implementing PBIS under the TEAM Student framework"
-description: "Out-of-school suspensions decreased 41% at a middle school implementing PBIS under the TEAM Student framework"
+title: "Out-of-school suspensions fell 41%, from 976 to 580, at one middle school using PBIS alongside mentoring and family engagement programs, with no comparison school"
+description: "Out-of-school suspensions fell 41%, from 976 to 580, at one middle school using PBIS alongside mentoring and family engagement programs, with no comparison school"
 id: pbis-suspensions-decreased-41-percent
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.20429/nyarj.2025.080103"
     title: "Brundidge, G. (2025). TEAM student: A comprehensive model for family-friendly, student-centered middle schooling. National Youth Advocacy and Resilience Journal, 8(1), 15-22. https://doi.org/10.20429/nyarj.2025.080103"
     author: Brundidge, G.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Out-of-school suspensions decreased 41% at a middle school implementing PBIS under the TEAM Student framework
+# Out-of-school suspensions fell 41%, from 976 to 580, at one middle school using PBIS alongside mentoring and family engagement programs, with no comparison school
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Out-of-school suspensions at Lee Roy Myers Middle School decreased 41%, from 976 to 580, which the school attributes to its PBIS program. [→ Brundidge 2025](#brundidge-2025)
+`q1 i?` Out-of-school suspensions at Lee Roy Myers Middle School decreased 41%, from 976 to 580, which the school attributes to its PBIS program. [→ Brundidge 2025](#brundidge-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Brundidge, G. (2025). TEAM student: A comprehensive model for family-friendly, student-centered middle schooling. National Youth Advocacy and Resilience Journal, 8(1), 15-22. https://doi.org/10.20429/nyarj.2025.080103
 
-`q2 · i? · no effect size: a before-after count at one school with no comparison` · `design · r2`
+`q1 · i? · no effect size: a before-after count at one school with no comparison` · `design · r2`
 
-Single-school report from the Results section of a written workshop report; the author attributes the drop in out-of-school suspensions "from 976 to 580" to the school's PBIS program. No comparison school or statistical test is reported.
+Single-school report from the Results section of a written workshop report; the author attributes the drop in out-of-school suspensions "from 976 to 580" to the school's PBIS program. The school ran mentoring, student-led conferences and family engagement programs alongside it. No comparison school or statistical test is reported.
 
 > "Out-of-school suspensions decreased 41% from 976 to 580 due to our Positive Behavioral Interventions and Supports (PBIS) program."
 

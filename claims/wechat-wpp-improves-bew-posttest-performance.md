@@ -52,7 +52,7 @@ Independent-samples t-test on post-test BEC writing scores of the WPP experiment
 - [Chinese EFL undergraduates perceived WeChat as user-friendly for collaborative writing and reported improved confidence, vocabulary and grammar](efl-student-perceptions-wechat-collaborative-writing.md) — related
 - [Flipped classroom instruction produces higher functional writing skills than traditional teaching among third-year ESP business majors](flipped-classroom-improves-functional-writing-esp-business-majors.md) — related
 - [Wiki-based instruction improved business writing more than traditional instruction among 60 second-year Business Administration EFL students at one Saudi university](wikis-improve-business-writing-skills-efl.md) — related
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Brainstorming-strategy instruction produced significantly higher post-test writing performance than traditional instruction among English-major university students](brainstorming-improves-efl-writing-performance.md) — related
 - [EFL students taught paragraph writing with Edmodo as a blended follow-up tool outperformed traditionally taught peers on post-test paragraph writing](edmodo-blended-improves-efl-paragraph-writing.md) — related
 - [The experimental group scored significantly higher than the control group on all five targeted writing sub-skills at post-test.](whatsapp-tasks-writing-subskills-gains.md) — related

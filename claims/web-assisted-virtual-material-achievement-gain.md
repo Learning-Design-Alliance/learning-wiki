@@ -45,6 +45,6 @@ Quasi-experimental study of 70 6th graders (35 per group) in Samsun; experimenta
 
 
 ## Related Claims
-- [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
-- [WebQuest-based instruction improves 7th-grade science achievement more than classical curriculum-based teaching](webquest-improves-science-achievement-grade-7.md) — related
+- [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored higher on the post-test than peers taught by traditional lecture, but the reported significance does not match the printed scores](simulation-method-higher-posttest-human-body-unit.md) — related
+- [Seventh graders in a class taught with WebQuests scored higher on a science achievement test than a class taught by the usual methods](webquest-improves-science-achievement-grade-7.md) — related
 - [Sixth graders whose cell-topic lessons added a VR video scored higher on the cell achievement test than peers in classes taught without it](vr-cell-topic-significant-achievement-effect.md) — related

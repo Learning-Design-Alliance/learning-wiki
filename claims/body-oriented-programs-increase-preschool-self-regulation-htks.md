@@ -45,7 +45,7 @@ Non-parametric analysis of Head-Toes-Knees-Shoulders scores in the 12-week quasi
 
 ## Related Claims
 - [Twelve weeks of body-oriented programs improve preschoolers' emotion discrimination and emotion identification within groups](body-oriented-programs-improve-emotion-discrimination-identification.md) — related
-- [No significant effects of the intervention were detected on children's behavioral self-regulation (HTKS)](transmedia-math-supplement-no-htks-effect.md) — reports the opposite
+- [A preschool math supplement of videos, digital games, and hands-on activities had no detectable effect on children's behavioral self-regulation](transmedia-math-supplement-no-htks-effect.md) — reports the opposite
 - [Effects of the body-oriented programs on preschoolers' social competence were mixed across programs, reporters, and measures](mixed-effects-social-competence-body-oriented-programs.md) — related
 - [Loose parts play and relaxation programs each increase preschoolers' positive emotion expression relative to a waitlist control over 12 weeks](lpp-relaxation-increase-positive-emotion-expression.md) — related
 - [YMP interventions improved behavioral self-regulation as measured by the HTKS task](ymp-improve-htks-behavioral-self-regulation.md) — related

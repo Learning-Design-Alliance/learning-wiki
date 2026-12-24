@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The AR learning environment achieved excellent usability among secondary school students, with an average SUS score of 80.18 (SD: 12.06)."
-description: "The AR learning environment achieved excellent usability among secondary school students, with an average SUS score of 80.18 (SD: 12.06)."
+title: "Secondary school students rated a hands-on Lorentz force experiment with augmented reality smartglasses as easy to use (mean System Usability Scale score 80.18, SD 12.06)"
+description: "Secondary school students rated a hands-on Lorentz force experiment with augmented reality smartglasses as easy to use (mean System Usability Scale score 80.18, SD 12.06)"
 id: ar-lorentz-force-sus-80-excellent-usability
 status: review
 generated:
@@ -9,26 +9,25 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: warkentin-2026
     resource: "https://doi.org/10.1088/1361-6404/ae55de"
     title: "Warkentin, M., Altmeyer, K., Liang, Y., Steinmacher, B., Gränz, B., Lichtenberger, A., Küchemann, S., Kuhn, J. and Hoyer, C. (2026). Hands-on Experiment Supported by Augmented Reality Smartglasses for Learning the Lorentz Force. Originally published 2025. [doi:10.1088/1361-6404/ae55de](https://doi.org/10.1088/1361-6404/ae55de)"
     author: Warkentin, M., Altmeyer, K., Liang, Y., Steinmacher, B., Gränz, B., Lichtenberger, A., Küchemann, S., Kuhn, J. and Hoyer, C.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# The AR learning environment achieved excellent usability among secondary school students, with an average SUS score of 80.18 (SD: 12.06).
+# Secondary school students rated a hands-on Lorentz force experiment with augmented reality smartglasses as easy to use (mean System Usability Scale score 80.18, SD 12.06)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · design `r2` · `q1`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Secondary school students rated the AR smartglasses learning environment as excellent in usability on the System Usability Scale. [→ Warkentin 2026](#warkentin-2026)
+`q1 i?` Secondary school students gave the AR smartglasses learning environment a mean System Usability Scale score of 80.18, which the authors class as excellent. [→ Warkentin 2026](#warkentin-2026)
 
 ## Evidence
 
@@ -36,9 +35,9 @@ sources:
 
 Warkentin, M., Altmeyer, K., Liang, Y., Steinmacher, B., Gränz, B., Lichtenberger, A., Küchemann, S., Kuhn, J. and Hoyer, C. (2026). Hands-on Experiment Supported by Augmented Reality Smartglasses for Learning the Lorentz Force. Originally published 2025. [doi:10.1088/1361-6404/ae55de](https://doi.org/10.1088/1361-6404/ae55de)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Questionnaire evaluation of the AR learning environment with 188 high school students using the System Usability Scale. The average score was "80.18 (SD: 12.06)", which the authors associate with an "excellent" rating. No learning outcome measures were collected in this evaluation.
+Questionnaire evaluation of the AR learning environment with 188 high school students using the System Usability Scale, right after an AR-supported session of up to one hour, with no comparison condition. The average score was "80.18 (SD: 12.06)", which the authors associate with an "excellent" rating. No learning outcome measures were collected in this evaluation.
 
 > "We evaluated the usability of the AR learning environment by handing out questionnaires to 188 high school students, using the system usability scale from [30]. The scale led to an average score of 80.18 (SD: 12.06) which can be associated with an assessment of "excellent" according to [31]."
 

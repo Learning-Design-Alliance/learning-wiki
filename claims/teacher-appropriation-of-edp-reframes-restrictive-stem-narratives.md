@@ -53,7 +53,7 @@ This is a single-case study (n=1) with research questions about appropriation an
 - [Teacher agency development proceeds through temporal phases in which different subsystems dominate](agency-subsystems-dominate-temporally.md) — related
 - [Course-based emphasis on reframing and stakeholder inquiry shifts pre-service teachers toward informed-designer stances](course-emphasis-on-reframing-shifts-teachers-toward-designerly-stances.md) — related
 - [Participant examples support identity reconstruction through academic content](participant-examples-support-identity-reconstruction-through-academic-content.md) — related
-- [Reflexive noticing shifts teacher discourse from stabilization to possibility, while surprises alone often re-stabilize it](reflexive-noticing-shifts-stabilization-to-possibility-discourse.md) — related
+- [In one school's year-long intervention, teachers' talk about students opened up through reflexive noticing, while surprises alone were often explained away as exceptions](reflexive-noticing-shifts-stabilization-to-possibility-discourse.md) — related
 - [Students' appropriation of class interaction practices was mediated by prior sociohistorical educational experiences](prior-practices-mediate-class-interaction-appropriation.md) — related
 - [Restorying supports Black girls' identification of and resistance to dominant narratives in computing](restorying-supports-computing-identity-reconstruction.md) — related
 - [Conversation alone, via empathetic listening and reflective questioning, shifted faculty attitudes markedly toward openness to ESR in the QIS classroom](conversation-alone-shifted-faculty-attitudes-esr.md) — related

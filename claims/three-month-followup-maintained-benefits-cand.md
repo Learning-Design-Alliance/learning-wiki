@@ -46,6 +46,6 @@ Qualitative 3-month follow-up focus group with six participants, a purposive sub
 
 ## Related Claims
 - [RAPID-PFA training improved nursing students' perceived competencies, disaster preparedness, helping capacity, and self-efficacy with effects maintained at follow-up](rapid-pfa-improved-student-competencies-maintained.md) — related
-- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
+- [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Personality changes achieved through digital VPC interventions persist, remaining sustained or amplified at three-month and one-year follow-ups](vpc-change-persistence-follow-ups.md) — related
 - [Supervision training produced significant, sustained self-rated gains in confidence and knowledge from baseline to 3-month follow-up in all four delivery modes](significant-sustained-knowledge-confidence-gains-supervision-training.md) — related

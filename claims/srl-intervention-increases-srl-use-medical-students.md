@@ -47,4 +47,4 @@ In the Boyd et al. Harvard Medical School quality improvement study, a single gr
 ## Related Claims
 - [Identified SRL interventions all focused on goal setting and monitoring and none on supporting self-evaluation](srl-interventions-neglect-self-evaluation.md) — related
 - [SRAE facilitators rated their own knowledge of self-regulation higher after an initial training than before it](srae-co-regulation-training-increases-self-regulation-knowledge.md) — related
-- [Using the chatbot-based journaling system improves self-reported SRL strategy use from pre-survey to 12-week follow-up in all groups, including baseline](journaling-system-improves-srl-all-groups.md) — related
+- [Students who used a chatbot-based journaling app for three weeks reported more use of cognitive and metacognitive learning strategies 12 weeks later than before, with no comparison group that did not journal](journaling-system-improves-srl-all-groups.md) — related

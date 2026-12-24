@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Participatory design yields teacher ownership but carries tradeoffs and omits the learner
-description: Participatory design yields teacher ownership but carries tradeoffs and omits the learner
+title: "Participatory design may give teachers more ownership, but a commentary warns that it costs time and energy, may blind teacher-designers to users' problems, and needs direct student participation"
+description: "Participatory design may give teachers more ownership, but a commentary warns that it costs time and energy, may blind teacher-designers to users' problems, and needs direct student participation"
 id: participatory-design-ownership-tradeoffs
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Participatory design yields teacher ownership but carries tradeoffs and omits the learner
+# Participatory design may give teachers more ownership, but a commentary warns that it costs time and energy, may blind teacher-designers to users' problems, and needs direct student participation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r2`–`r3` · `q1`

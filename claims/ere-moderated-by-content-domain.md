@@ -45,6 +45,6 @@ Moderator analysis by content area across the included studies; content area exp
 
 
 ## Related Claims
-- [Subject domain moderates the adaptive teaching effect: benefits in languages, none in STEM or humanities](domain-moderates-adaptive-teaching-effect.md) — related
+- [Classes taught with technology-supported adaptive units outperformed parallel classes in languages, but not in STEM or humanities](domain-moderates-adaptive-teaching-effect.md) — related
 - [Whether strategy instruction works better in authentic content-area tasks is untested, and the one meta-analytic comparison recorded found larger gains in strategic ability in language-arts than in content-area classes](learning-strategy-instruction-contextualized-more-effective.md) — related
 - [Effect size is moderated by educational status, with weaker evidence in primary education and stronger effects in higher education and between-status comparisons](ere-moderated-by-educational-status.md) — related

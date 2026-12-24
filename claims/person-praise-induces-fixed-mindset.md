@@ -49,7 +49,7 @@ Mueller and Dweck (1998) conducted six studies with late grade-school children c
 - [Parents' beliefs about failure and reactions to children's failures, not their own mindsets, predict children's mindsets](parent-failure-reactions-predict-child-mindsets.md) — related
 - [Praise for intelligence, rather than for effort, after success undermines children's motivation and performance after a later failure](feedback-praise-reduces-learning.md) — possibly the same claim (merge candidate)
 - [A CCSR research review concludes that four academic mindsets (belonging, growth beliefs, self-efficacy and value) increase perseverance and improve academic behaviors](four-academic-mindsets-increase-perseverance-and-behaviors.md) — a broader claim this one bears on
-- [Prolonged reading failure leads students to attribute failure to fixed low ability and define reading as a failure situation](reading-failure-fixed-ability-attribution.md) — related
+- [Fifth-grade poor readers credited success to luck or task ease more, and to ability less, than better readers did; Walker argues that repeated failure teaches them that reading ability is fixed](reading-failure-fixed-ability-attribution.md) — related
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related
 - [Feedback Most Effective At Task And Process Levels](feedback-most-effective-at-task-and-process-levels.md) — related
 - [Gaming participants did not report the negative consequences of task failure; low-stakes experimentation and regeneration supported perseverance](gaming-failure-tolerance-perseverance.md) — related

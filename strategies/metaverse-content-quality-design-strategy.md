@@ -17,7 +17,7 @@ sources:
 # Design high-quality simulation and metaverse content with alignment to learning objectives, interactivity, and developmentally integrated deliberate practice from basic to advanced skills
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (1 quant-synthesis, 1 review, 1 qualitative), `q2`–`q4` · 1 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 5 studies (3 quant-synthesis, 1 review, 1 qualitative), `q2`–`q4` · 3 of 5 report an effect size · 4 claims rest on one study
 
 ## Description
 The review's Content dimension synthesis concludes that 'high-quality simulation and metaverse content require alignment with learning objectives, interactivity, and deliberate practice that should be developmentally integrated from basic to advanced skills'. It recommends structuring simulation content around prioritized skills, repetitive practice with case variations, recorded performance data for feedback, and self-paced customization, while noting curriculum requirements still play a major role in guiding simulation content.

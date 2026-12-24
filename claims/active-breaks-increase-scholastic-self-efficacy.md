@@ -47,10 +47,10 @@ Controlled study of 100 students (EG n = 50, CG n = 50) randomly assigned; two-w
 ## Related Claims
 - [A 12-week classroom-based physical activity break program significantly improves physical fitness on standing long jump, Harvard step, push-up and sit-and-reach tests](active-breaks-improve-physical-fitness.md) — related
 - [A 12-week classroom-based physical activity break program significantly improves objective study-test performance (comprehension and memorization) in adolescents](active-breaks-improve-objective-study-tests.md) — related
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](cmb-vigour-concentration-fatigue.md) — related
 - [Twelve weeks of daily active breaks significantly improved psychological resilience in management students, with a significant Group × Time interaction favouring the experimental group](active-breaks-improve-resilience-management-students.md) — related
-- [Classroom-based physical activity breaks improve study-approach variables (motivation, organization, flexibility, concentration) and reduce anxiety, with no change in didactic material development or attitude towards school](active-breaks-improve-study-approach-qas.md) — related
+- [Adolescents randomly assigned to 12 weeks of classroom physical activity breaks rated their own motivation, organization, study flexibility and concentration higher and their anxiety lower than classmates in regular science lessons](active-breaks-improve-study-approach-qas.md) — related
 - [In-classroom physical activity breaks significantly improve primary school children's foreign language learning](icpab-improve-foreign-language.md) — related
 - [No published studies examine classroom-based physical activity in high school classrooms on adolescent cognitive and academic outcomes](no-high-school-classroom-physical-activity-studies.md) — reports the opposite
 - [School-based physical activity that improves fitness is suggested as potentially beneficial for both scholastic abilities and health](school-physical-activity-beneficial-scholastic-health.md) — related

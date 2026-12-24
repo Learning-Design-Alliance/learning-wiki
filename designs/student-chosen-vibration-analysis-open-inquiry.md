@@ -17,7 +17,7 @@ sources:
 # Open-inquiry lab task pattern: student-chosen everyday periodic signal analyzed with smartphone accelerometer and DFT
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The task follows "a skills-based approach to laboratory work, emphasizing the role of open inquiry and learning experimental skills such as experimental design and data analysis over cookbook-style closed instructions". Students pick a periodic signal at home or on campus (e.g. washing machine spin-dry, phone vibration alarm, own heart rate), design the measurement, collect accelerometer data via phyphox, and analyze it with a DFT in the notebook. The design and data collection are left open for students to decide.
@@ -39,7 +39,7 @@ The task follows "a skills-based approach to laboratory work, emphasizing the ro
 - digital signal processing
 
 ### Claims
-- [Open Target Engagement And Data Window Pitfalls](../claims/open-target-engagement-and-data-window-pitfalls.md) [+M]
+- [Open Target Engagement And Data Window Pitfalls](../claims/open-target-engagement-and-data-window-pitfalls.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -44,7 +44,7 @@ Focus group finding from the subtheme on a compacted academic timetable. A 31-ye
 ## Related Claims
 - [Restricted clinical simulation laboratory operating hours limit student nurses' access to self-directed simulation learning in their free time](restricted-lab-hours-limit-ssl-access.md) — related
 - [Student nurses experience time constraints that hinder their utilisation of self-directed simulation-based learning](time-constraints-hinder-nursing-ssl-utilisation.md) — related
-- [Lack of curriculum integration and unharmonized timetables are key structural barriers to implementing Sim-IPE](sim-ipe-curriculum-scheduling-barriers.md) — related
+- [Staff and students at a Ugandan medical school saw missing curriculum integration and unharmonized timetables as key barriers to interprofessional simulation (Sim-IPE)](sim-ipe-curriculum-scheduling-barriers.md) — related
 - [Nursing interns at clinical teaching bases participate at roughly half the rate in self-organized activities (31.1% extracurricular, 28.0% study groups) as in timetabled class discussions (64.2%)](participation-scheduled-vs-self-organized-nursing-interns.md) — related
 - [The first course implementation ended prematurely because participating nursing students could not be convinced to continue amid reservations about medical-student participation, course obligations, timetable conflicts and time burden](first-piloting-premature-termination-barriers.md) — related
 - [Work–study conflicts hinder centralized training; nurses across all levels advocate workflow-embedded mobile microlearning with self-paced scheduling](microlearning-workflow-embedded-nurse-training.md) — related

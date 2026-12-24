@@ -17,7 +17,7 @@ sources:
 # Prioritize enjoyment and usability when selecting and implementing VR anatomy software, including pre-session practice and technical support
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 associational, 1 qualitative), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 associational, 1 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The authors recommend that educators emphasize enjoyment and ease of use when integrating VR anatomy software: design engaging, game-like or group-based learning activities around the software, choose devices and software based on usability, and build familiarity before assessed learning tasks. They state that "Promoting familiarity with the VR system before the learning tasks would enhance usability and improve students' confidence (self‐efficacy) in handling the system", via on-campus practice sessions and in-classroom technical support.

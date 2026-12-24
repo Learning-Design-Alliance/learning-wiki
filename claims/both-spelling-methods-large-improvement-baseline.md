@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both directed multisensory and silent visual spelling methods produced large improvement from baseline after 40 minutes of practice spread over four days
-description: Both directed multisensory and silent visual spelling methods produced large improvement from baseline after 40 minutes of practice spread over four days
+title: "Boys' spelling scores rose about threefold from pre-test to post-test under both a teacher-directed combined method and a mainly visual method after 40 minutes of practice each"
+description: "Boys' spelling scores rose about threefold from pre-test to post-test under both a teacher-directed combined method and a mainly visual method after 40 minutes of practice each"
 id: both-spelling-methods-large-improvement-baseline
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1037/h0075675"
     title: "Winch, W. H. (1913). Experimental researches on learning to spell. Part I. *Journal of Educational Psychology, 4*(9), 525–537. [doi:10.1037/h0075675](https://doi.org/10.1037/h0075675)"
     author: Winch, W. H.
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Both directed multisensory and silent visual spelling methods produced large improvement from baseline after 40 minutes of practice spread over four days
+# Boys' spelling scores rose about threefold from pre-test to post-test under both a teacher-directed combined method and a mainly visual method after 40 minutes of practice each
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 1913 · checked against its sources 2026-10-25 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Both the combined method (from average 5.5 to 17.6) and the predominantly visual silent method (from average 5.7 to 15.8) produced substantial improvement in spelling after 40 minutes of practice spread over four days. [→ Winch 1913](#winch-1913)
+`q1 i?` Average words correct out of 30 rose from 5.5 to 17.6 with the combined method and from 5.7 to 15.8 with the predominantly visual method after 40 minutes of practice each, spread over four days; no untaught list was tested for comparison. [→ Winch 1913](#winch-1913)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Winch, W. H. (1913). Experimental researches on learning to spell. Part I. *Journal of Educational Psychology, 4*(9), 525–537. [doi:10.1037/h0075675](https://doi.org/10.1037/h0075675)
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-In the same 53-boy experiment, the preliminary test averages were 5.5 (Set A) and 5.7 (Set B); after four 10-minute practice periods the final test averages rose to 17.6 and 15.8 respectively. The author describes this as "an enormous improvement" in both cases.
+In the same 53-boy experiment, the preliminary test averages were 5.5 (Set A) and 5.7 (Set B); after four 10-minute practice periods for each list and a three-day interval, the final test averages rose to 17.6 and 15.8 respectively. The author describes this as "an enormous improvement" in both cases.
 
 > "It seems also, and this we must not forget, that they were both good methods, for an enormous improvement has been shown in both cases, an improvement due to 40 minutes practice for each set, spread out over 4 days."
 

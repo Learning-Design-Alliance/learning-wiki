@@ -48,5 +48,5 @@ Quasi-experimental non-equivalent control group pretest–posttest study with 53
 ## Related Claims
 - [Aircraft quarantine officials given standardized-patient simulation education reported greater gains in basic epidemiological investigation self-efficacy than those given table-top case analysis](sp-simulation-greater-bei-self-efficacy-gains.md) — related
 - [Aircraft quarantine officials receiving standardized-patient simulation education report higher educational satisfaction than those receiving table-top case analysis](sp-simulation-higher-educational-satisfaction.md) — related
-- [A Kolb-based VR simulation program produces significantly greater improvement in problem-solving ability than e-book-based case simulation among nursing students](vr-experiential-simulation-improves-dka-problem-solving.md) — related
+- [A Kolb-based VR simulation program raises nursing students' self-rated problem-solving ability more than e-book-based case simulation](vr-experiential-simulation-improves-dka-problem-solving.md) — related
 - [In a pragmatic RCT, VR communication simulation produced higher communication ability, confidence and satisfaction and lower clinical practice stress than video-based learning](vr-rct-chou-2024-communication-outcomes.md) — related

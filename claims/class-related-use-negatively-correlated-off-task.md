@@ -48,5 +48,5 @@ Observational correlation between tracked class-related and off-task laptop dura
 - [Off-task laptop use during lecture is negatively correlated with university exam scores, accounting for 4.8% of variance beyond standardized test scores](off-task-laptop-use-negative-exam-correlation.md) — related
 - [Off-task laptop use decreased by about 7 minutes after monitoring surveys, but its negative relationship with exam scores was unchanged](offtask-use-drops-after-monitoring-surveys.md) — related
 - [Viewing lecture slides during class is positively correlated with exam scores, predicting 6.0% of variance beyond standardized test scores](slide-viewing-positive-exam-correlation.md) — related
-- [The effect sizes of off-task use and slide viewing on exam scores are similarly small, so the cost-benefit ratio depends on how each student uses the laptop](laptop-cost-benefit-ratio-depends-on-student.md) — related
+- [Off-task laptop time and slide-viewing time are related to exam scores to a similarly small degree, in opposite directions, so whether a laptop goes with better or worse scores depends on how the student uses it](laptop-cost-benefit-ratio-depends-on-student.md) — related
 - [Online students in hybrid classes spend more time on digital off-task activities than on-site students](online-students-more-digital-offtask-time.md) — related

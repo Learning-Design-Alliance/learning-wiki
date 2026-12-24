@@ -48,5 +48,5 @@ An observational finding the author attributes to his pupil Signorina Ieronutti:
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Schools overwhelmingly reward executive styles and confuse style with level of intellect](schools-reward-executive-styles.md) — related
+- [Sternberg argues that schools mostly reward executive styles and confuse style with level of intellect](schools-reward-executive-styles.md) — related
 - [Primary school teachers most often consider student intelligence level as the student characteristic to identify in learning](intelligence-level-most-considered-characteristic-primary-teachers.md) — related

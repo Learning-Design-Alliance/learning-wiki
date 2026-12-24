@@ -48,5 +48,5 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [AI scores correlated significantly with Mini-CEX scores (r = 0.579, p < 0.001)](ai-scores-correlate-minicex-r-0579.md) — related
 - [OSCE validity correlations with other measures range from very weak to strong, suggesting OSCEs resemble narrow course examinations more than broad clinical practice](pt-osce-validity-correlations-mixed.md) — related
-- [End-of-rotation OSCE total score correlated moderately with FCB-CHOPS (r = 0.61) and mini-CEX (r = 0.48), indicating overlapping but non-identical constructs](osce-correlates-fcb-chops-mini-cex.md) — related
+- [In one small radiation oncology cohort, end-of-rotation OSCE scores correlated moderately with workplace-based plan-review (FCB-CHOPS, r = 0.61) and mini-CEX (r = 0.48) scores](osce-correlates-fcb-chops-mini-cex.md) — related
 - [Split-half reliability of the 12-station v-OSCE is acceptable, with even and odd station scores correlating significantly](vosce-split-half-reliability.md) — related

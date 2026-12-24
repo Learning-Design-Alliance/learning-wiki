@@ -17,7 +17,7 @@ sources:
 # Implement TBL for chest radiograph interpretation using pre-class recordings, readiness assurance tests, and the 4S framework
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 The article describes a specific implementable TBL session structure for radiograph interpretation. Students 'independently reviewed three short, recorded lectures (10 min each)' before class, then completed an iRAT followed by a tRAT in teams of 4–5, received immediate feedback, and worked through application exercises using the '4S' framework (significant problem, same problem, specific choice, simultaneous reporting) with whiteboards and simultaneous team reporting.

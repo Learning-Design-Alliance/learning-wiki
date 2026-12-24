@@ -46,5 +46,5 @@ The editorial reports, citing Oppmann et al. (2025), a study using logfile data 
 
 ## Related Claims
 - [Misconception-based adaptive feedback reduced mathematics anxiety and supported motivation without cognitive outcome differences](misconception-feedback-affective-benefits.md) — related
-- [Adult learners' motivational profiles differ significantly in self-efficacy, learning strategies and behavioral engagement: the good-quality motivation group scores higher on all three, the high-quantity group on strategies and engagement only](profiles-predict-self-efficacy-strategies-engagement.md) — related
+- [Adult learners' self-reported self-efficacy, learning strategies and engagement differ by motivational profile: the good-quality group outscores both low-autonomy groups on all three, the high-quantity group on strategies and engagement only](profiles-predict-self-efficacy-strategies-engagement.md) — related
 - [Latent profile analysis of 2015 PISA data identifies four collaborative problem-solver profiles among Chinese 15-year-old students](four-collaborative-problem-solver-profiles-pisa.md) — related

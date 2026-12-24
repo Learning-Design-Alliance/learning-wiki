@@ -85,5 +85,5 @@ Control-class elaboration rose from 50,52 to 63,33, "with an n-gain of 0,25 whic
 - [Pbl Elearning Higher Creative Thinking Posttest](pbl-elearning-higher-creative-thinking-posttest.md)
 - [Fluency gains were higher under PBL through e-learning than under e-learning without PBL](pbl-elearning-fluency-gain-higher.md) — related
 - [Flexibility gains were higher in the PBL e-learning class (n-gain 0,59) than in the control class (n-gain 0,43)](pbl-elearning-flexibility-gain-higher.md) — related
-- [Within the CREACT group, flexibility and originality improved significantly while fluency and elaboration did not](creact-experimental-subcomponent-mixed-gains.md) — related
+- [Seventh graders taught ecosystem topics with the creative reversal act scored higher on flexibility and originality after the unit than before, while fluency and elaboration did not change significantly](creact-experimental-subcomponent-mixed-gains.md) — related
 - [Originality gains were higher under PBL through e-learning (n-gain 0,5, effective) than under e-learning without PBL (n-gain 0,27, less effective)](pbl-elearning-originality-gain-higher.md) — related

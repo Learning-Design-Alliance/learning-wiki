@@ -47,5 +47,5 @@ Linear mixed model on longitudinal grade data spanning 10 years, reported in Res
 ## Related Claims
 - [After SGM program implementation, URM students graduated with biology and NSE majors or minors at rates equal to non-URM students, closing a pre-program gap](pltl-sgm-urm-persistence-equal-non-urm.md) — related
 - [URM students who persisted as biology majors still had significantly lower subsequent biology and NSE GPAs than non-URM peers](urm-subsequent-gpa-still-lower.md) — related
-- [On the final exam, interleaving reduced gaps for URM students, first-generation students, students with lower mother's education, and students with weaker high school mathematics preparation](interleaving-reduces-prior-knowledge-gaps-final-exam.md) — related
+- [On a calculus final exam, gaps by URM status, first-generation status, mother's education and high school mathematics preparation were smaller or reversed in the section with interleaved homework than in the section with blocked homework](interleaving-reduces-prior-knowledge-gaps-final-exam.md) — related
 - [SGM attendance correlated with grades in Biology 2 (r = 0.18) but not in Biology 1](sgm-attendance-grade-correlation-bio2-only.md) — related

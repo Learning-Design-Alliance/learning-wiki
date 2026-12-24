@@ -45,7 +45,7 @@ Meta-analysis of two observational studies evaluating training for umbilical cor
 
 
 ## Related Claims
-- [Simulation-based obstetric team training shows a positive but statistically non-significant effect on Apgar scores less than 7 at 5 minutes, with moderate certainty evidence](obstetric-team-training-apgar-score-no-significant-effect.md) — related
+- [Simulation-based obstetric team training did not significantly reduce the risk of an Apgar score below 7 at 5 minutes, with moderate-certainty evidence](obstetric-team-training-apgar-score-no-significant-effect.md) — related
 - [The effect of obstetric team training on severe postpartum hemorrhage and transfusion remains unclear, with conflicting RCT and cohort results](obstetric-team-training-postpartum-hemorrhage-unclear.md) — related
 - [Obstetric team training is associated with reduced delay of birth at emergency cesarean section (decision-to-delivery time excess of 30 min), with very low certainty evidence](obstetric-team-training-reduces-decision-to-delivery-delay.md) — related
 - [Certainty of evidence for AI-assisted surgical training effects is low, downgraded for risk of bias and imprecision](low-certainty-ai-surgical-training-evidence.md) — related

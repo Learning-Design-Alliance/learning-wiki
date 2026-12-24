@@ -10,14 +10,14 @@ generated:
 sources:
   - id: menzies-2016
     resource: "https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf"
-    title: "Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf"
+    title: "Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://eric.ed.gov/?id=ED581257"
     author: Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A
 ---
 
 # Six literature-based recommendations for implementing project based learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (1 for, 1 mixed, 2 against) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (1 for, 1 mixed, 2 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The report's literature review distilled six recommendations for facilitating PBL: student support with time and self-management, regular teacher support through networking and professional development with crucial senior-management backing, high-quality group work ensuring equal agency, balancing didactic instruction with independent inquiry, assessment emphasising reflection and self and peer evaluation, and student choice and autonomy. As the review states, "pupils need to be effectively guided and supported through the PBL process". The Learning through REAL Projects programme incorporates all six to some degree.
@@ -44,7 +44,7 @@ The report's literature review distilled six recommendations for facilitating PB
 
 - [PBL was generally delivered with fidelity but required substantial management support and organisational change](../claims/pbl-fidelity-requires-management-support.md) [~M]
 - [The trial found a statistically significant negative literacy impact for FSM-eligible pupils, treated with caution](../claims/pbl-negative-fsm-literacy-impact.md) [-W]
-- [The process evaluation found PBL developed pupils' oracy, communication, teamwork and research skills](../claims/pbl-process-evaluation-skills-benefits.md) [+W]
+- [Teachers, school leaders and pupils reported that project-based learning developed oracy, communication, teamwork and research skills, though the trial found no impact on literacy or engagement](../claims/pbl-process-evaluation-skills-benefits.md) [+W]
 - [A year of Learning through REAL Projects had no clear impact on Year 7 pupils' literacy attainment](../claims/pbl-real-projects-no-literacy-impact.md) [-W]
 
 ## Related Strategies
@@ -59,4 +59,4 @@ The report's literature review distilled six recommendations for facilitating PB
 -
 
 ## Key Sources
-- Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf
+- Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://eric.ed.gov/?id=ED581257

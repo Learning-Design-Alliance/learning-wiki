@@ -17,7 +17,7 @@ sources:
 # Three-component diagnostic taxonomy of engineering students' research competence
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article defines research competence as a training outcome and indicator of a student's readiness to conduct research, assessed through three components: motivational (studied by questioning), cognitive (assessed via end-of-course paper test or oral questioning), and operational (assessed by comparative analysis of grades and observation results). Each component is graded high, average, or low with printed level characteristics (Tables 1-3); for example, a high operational-level student can "state the research purpose fully and clearly" and independently develop a testing technique. The taxonomy grounds the experiment's pre/post diagnostics.
@@ -38,7 +38,7 @@ The article defines research competence as a training outcome and indicator of a
 - diagnosing research competency level
 
 ### Claims
-- [Research Competency Higher After Single Problem Course System](../claims/research-competency-higher-after-single-problem-course-system.md) [+M]
+- [Research Competency Higher After Single Problem Course System](../claims/research-competency-higher-after-single-problem-course-system.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

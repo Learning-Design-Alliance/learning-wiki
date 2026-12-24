@@ -13,7 +13,7 @@ generated:
 # Researcher-built 38-question 'My Town' achievement test with test-retest reliability of .83
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A 38-question English achievement test developed by Yenen et al. to assess fifth-grade learners' attainment and retention of the 'My Town' unit outcomes.
@@ -22,8 +22,8 @@ A 38-question English achievement test developed by Yenen et al. to assess fifth
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Active learning activities produce higher post-test achievement than traditional direct instruction in a fifth-grade English unit](../claims/active-learning-higher-posttest-achievement-my-town-unit.md) [+M]
-- [Active learning-based education shows a more permanent effect on achievement than traditional methods four weeks after instruction](../claims/active-learning-permanence-effect-my-town-unit.md) [+M]
+- [Fifth graders taught an English unit with active learning activities scored higher on the post-test than a matched class taught by direct instruction](../claims/active-learning-higher-posttest-achievement-my-town-unit.md) [+M]
+- [Fifth graders taught an English unit with active learning still scored higher than a matched class taught by direct instruction four weeks after the post-test](../claims/active-learning-permanence-effect-my-town-unit.md) [+M]
 
 ## Related Products and Programmes
 -

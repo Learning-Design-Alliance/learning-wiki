@@ -47,4 +47,4 @@ A census cross-sectional survey of all 46 final-year dental students at Istanbul
 
 ## Related Claims
 - [Final-year dental students report lower self-perceived confidence in technically demanding procedures such as stainless steel crown placement and pulpotomy.](final-year-dental-students-low-confidence-technically-demanding-procedures.md) — related
-- [Immersive reality training produced higher knowledge and skill scores than conventional training in dental studies](ir-improves-dental-knowledge-skill-scores.md) — related
+- [In two dental education trials, students trained with virtual simulation scored higher on pulpotomy or periodontal scaling than students trained without it](ir-improves-dental-knowledge-skill-scores.md) — related

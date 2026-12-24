@@ -45,9 +45,8 @@ Two-arm parallel randomized trial with 44 undergraduate physical therapy student
 
 
 ## Related Claims
-- [Synergistic ankle dorsiflexion and plantar flexion items remain hardest FMA-LE items, with no between-group differences on any item](ankle-items-hardest-fma-le.md) — related
+- [After online or face-to-face training, physical therapy students scored the synergistic ankle dorsiflexion and plantar flexion items of the FMA-LE least accurately, and no item differed significantly between groups](ankle-items-hardest-fma-le.md) — related
 - [Few participants in either group reached high accuracy cut-offs on the final FMA-LE test](fma-le-cutoff-pass-rates-low.md) — related
 - [Both online and offline FMA-LE training groups significantly improved overall scoring accuracy from first practice to final test](fma-le-scoring-accuracy-improves-with-training.md) — related
-- [Online FMA-LE training is limited by unverifiable engagement and unequal lecture-review access, and results do not generalize beyond video-based scoring](online-fma-training-limitations-video-only.md) — related
 - [Scoring accuracy reaches its peak by the third practice session, with no further significant gains afterward](third-practice-session-learning-threshold.md) — related
 - [Online and offline interactive teaching produce no significant difference in formative assessment scores among dental undergraduates in Periodontics](online-offline-interactive-formative-equivalence-periodontics.md) — related

@@ -51,7 +51,7 @@ Full-perspective MSEM indirect effects (Table 2): specific indirect effects via 
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Student-reported SRL promotion is associated with students' self-efficacy, utility value and attainment value for SRL at class and student levels, but not with perceived cost](student-reported-srl-promotion-linked-to-student-motivation.md) — related
+- [Student-reported SRL promotion is associated with students' self-efficacy, utility value and attainment value for SRL at class and student levels, but at most negligibly with perceived cost](student-reported-srl-promotion-linked-to-student-motivation.md) — related
 - [Teachers' self-efficacy for SRL promotion, but not their attainment value, is positively related to their self-reported SRL promotion when both are modelled simultaneously](teacher-self-efficacy-predicts-srl-promotion.md) — related
 - [No significant direct effects exist between teachers' motivation to promote SRL and students' SRL motivation](no-direct-teacher-student-motivation-effects.md) — related
 - [Student-reported SRL promotion is not significantly associated with students' perceived cost of using strategies at class level, and only negligibly (r = −.04) at student level](srl-promotion-not-linked-to-student-cost.md) — related

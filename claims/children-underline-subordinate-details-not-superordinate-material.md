@@ -47,10 +47,10 @@ Experimental study of ten-year-old children (N=69) crossing postquestion presenc
 ## Related Claims
 - [Highlighting shows low utility for improving learning outcomes](highlighting-low-utility.md) — a broader claim this one bears on
 - [Underlining and adjunct questions may hinder rather than help recall in young readers, reflecting a comprehension rather than a metacomprehension deficit](underlining-adjunct-questions-hinder-young-readers-comprehension-deficit.md) — related
-- [Relevancy of emphasized text directs attention and influences test performance](relevancy-of-emphasis-directs-attention.md) — related
+- [Test scores follow whether relevant or irrelevant text is underlined, though in one of two experiments irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md) — related
 - [Learner highlighting of text gives a small memory benefit but no reliable comprehension benefit, and evidence on other forms of annotation is not yet recorded here](annotating-improves-learning.md) — a broader claim this one bears on
 - [Across ten learning techniques, distributed practice and practice testing have the largest effects and underlining and summarization the smallest](ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md) — a broader claim this one bears on
 - [Recall of passage details is most depressed when children receive both underlining and conceptual postquestions](underlining-plus-postquestions-most-depress-detail-recall.md) — related
 - [Engagement via annotation (underlining, highlighting, notes) shows no significant effect on comprehension](annotation-engagement-no-comprehension-effect.md) — related
-- [In one experiment, students who generated their own underlining did not score significantly higher on tests than students given experimenter-generated underlining](experimenter-underlining-effective-as-student-underlining.md) — related
+- [Evidence on whether underlining a text yourself beats reading a pre-underlined one is mixed: one college experiment found no significant difference, and one high school study found an advantage on an immediate test only](experimenter-underlining-effective-as-student-underlining.md) — related
 - [The article reports seven types of prior knowledge that facilitate acquisition, organization, and re-disclosure of new knowledge](seven-types-prior-knowledge-reigeluth.md) — related

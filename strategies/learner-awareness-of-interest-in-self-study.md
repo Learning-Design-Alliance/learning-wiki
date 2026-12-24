@@ -38,7 +38,7 @@ Beyond material design, the article addresses learners directly: it suggests tha
 
 ## Claims
 
-- [Learners did not gain more vocabulary from favored-context (sport) passages than from disfavored-context (geography) passages; the favored-context hypothesis was rejected](../claims/favored-context-hypothesis-rejected-sport-vs-geography.md) [-M]
+- [Learners' vocabulary scores rose after lessons on both a favored topic (sport) and a disfavored topic (geography); the authors reported no advantage for the favored topic, but their printed scores show a larger gain for sport](../claims/favored-context-hypothesis-rejected-sport-vs-geography.md) [-M]
 - [The authors interpret the findings as stressing the role of interest and interest-driven motivation in L2 vocabulary acquisition](../claims/interest-affective-factor-vocabulary-acquisition.md) [+W]
 - [In a survey of 41 institute students, sport was the most liked reading topic and geography among the most disliked](../claims/survey-sport-most-liked-geography-disliked.md) [~M]
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2016
+source_checked: 2026-12-23
 sources:
   - id: ebadi-2016
     resource: "https://eric.ed.gov/?id=EJ1135925"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 5 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -50,7 +51,6 @@ Microgenetic analysis of language-related episodes from 60-minute SCMC-based int
 - [Learners placed at the same CEFR level by DIALANG differ in their ZPDs, which DIALANG's non-dynamic feedback does not capture](dialang-cefr-levels-miss-zpd-differences.md) — related
 - [Learners at the same proficiency level differ in responsiveness to mediation, with Sarah needing less explicit help than Dena](learners-differ-in-mediation-responsiveness.md) — a narrower finding that bears on this claim
 - [Static individual assessment misses developing functions; ZPD-based assessment reveals potential competencies](static-assessment-misses-emerging-functions.md) — a broader claim this one bears on
-- [A collective unit of subjects emerges when two utterances form a dialogical pair in SCMD](collective-subject-emergence-dialogical-pair.md) — related
 - [The mediational strategy is reported as more effective than other intervention approaches such as the graduated prompt](mediational-strategy-more-effective-than-graduated-prompt.md) — related
 - [Frequency of explicit mediational strategies decreased dramatically by the last G-DA session](explicit-mediation-decreased-last-session.md) — related
 - [Microgenetic methods can reveal how instructional approaches exercise their effects](microgenetic-methods-reveal-instructional-effects.md) — a broader claim this one bears on

@@ -47,5 +47,5 @@ Authors' interpretive conclusion in the Related Work section, drawing on cited e
 
 ## Related Claims
 - [Human Graders of Open-Ended Work Agree With Each Other Less Than Treating One Grade as Ground Truth Implies](human-graders-agree-less-than-single-grade-ground-truth-implies.md) — related
-- [Adult learners emphasize human-in-the-loop AI design that keeps final learning decisions with learners and instructors](human-in-the-loop-ai-design-pf.md) — related
+- [Adult learners wanted human-in-the-loop AI that leaves final decisions to the learner and is refined by feedback from learners and instructors](human-in-the-loop-ai-design-pf.md) — related
 - [LLM Short-Answer Graders Agree With One Human Rater More, and the Other Less, Than the Two Raters Agree With Each Other](llm-short-answer-graders-can-reach-human-rater-agreement.md) — related

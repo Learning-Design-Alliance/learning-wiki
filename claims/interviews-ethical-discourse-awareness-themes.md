@@ -45,7 +45,7 @@ Thematic analysis (Braun and Clarke six-phase) of approximately 40-minute interv
 Problems in the article itself, found on checking this page against it: Printed statistics disagree: ethical concepts t(29) = 2.123 gives p of about .04, not .087; the baseline means 76.2 and 75.8 (SD 3.5, n = 30 each) give t of about 0.44, not -0.83; and post-test means of 79.49 (SD 8.14) and 66.10 (SD 9.54) imply an F of about 34 before any covariate, against the printed ANCOVA F of 16.72.
 
 ## Related Claims
-- [Students experienced ethically scaffolded AI tools as cognitive partners, metacognitive mirrors, and equity tools in EFL writing](ai-cognitive-partner-metacognitive-mirror-equity-roles.md) — related
+- [In interviews, eight EFL students described ethically scaffolded AI tools as writing partners, as prompts to reflect on their own AI use, and as a source of individual feedback in large classes](ai-cognitive-partner-metacognitive-mirror-equity-roles.md) — related
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
 - [Student experiences with GenAI in design thinking fall into four themes: perceived benefits, ethical concerns, hesitance and acceptance, and critical validation](genai-design-thinking-four-themes.md) — related
 - [Integration of ethical concepts improved less than linguistic dimensions and was reported as not statistically significant](ethical-concept-integration-gain-not-significant.md) — related

@@ -50,7 +50,7 @@ In the RCT's assessment session, both groups completed a 12-item multiple-choice
 - [IMR-SS trainees made significantly fewer procedural errors than digital-textbook trainees; safety breaches were fewer but not significantly so](imr-ss-fewer-errors-assessment.md) — related
 - [IMR-SS trainees show significantly smaller transverse screw placement angles in the unassisted assessment session](imr-ss-smaller-transverse-angle-assessment.md) — related
 - [No control-group trainee experiences pedicle breach while breaches occur in a quarter of control trainees during exercise](imr-ss-no-pedicle-breaches.md) — related
-- [In thyroid surgery training, simulation and virtual-reality training improved technical performance and task completion time, and simulators were rated as realistic](simulation-vr-improves-thyroid-surgery-technical-performance.md) — related
+- [In thyroid surgery training, virtual-reality simulation gave faster task completion and higher technical-skill scores than textbook learning in one small randomised trial, and simulators were rated as realistic](simulation-vr-improves-thyroid-surgery-technical-performance.md) — related
 - [VR simulator training improves overall pedicle screw placement success relative to traditional training](vr-training-higher-overall-screw-placement-success.md) — related
 - [VR-trained trainees show shorter screw penetration distances and fewer displaced screws per resident](vr-training-shorter-penetration-fewer-displaced-screws.md) — related
 - [Video-platform students made significantly fewer incorrect exam choices than textbook-prepared students](video-group-fewer-incorrect-choices.md) — reports the opposite

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Cooperative learning produced significantly higher overall learning motivation than lecture-based teaching in a nine-week Vietnamese higher education course
-description: Cooperative learning produced significantly higher overall learning motivation than lecture-based teaching in a nine-week Vietnamese higher education course
+title: "Vietnamese higher education students in a class taught with cooperative learning reported higher motivation after nine weeks than a class taught by lecture"
+description: "Vietnamese higher education students in a class taught with cooperative learning reported higher motivation after nine weeks than a class taught by lecture"
 id: cooperative-learning-higher-motivation-vietnamese-higher-ed
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Cooperative learning produced significantly higher overall learning motivation than lecture-based teaching in a nine-week Vietnamese higher education course
+# Vietnamese higher education students in a class taught with cooperative learning reported higher motivation after nine weeks than a class taught by lecture
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students taught with cooperative learning showed significantly higher post-test motivation than students taught with lecture-based teaching. [→ Tran 2019](#tran-2019)
+`q2 i?` Students taught with cooperative learning reported significantly higher post-test motivation on five components, and lower test anxiety, than students taught with lecture-based teaching. [→ Tran 2019](#tran-2019)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Van Dat Tran. (2019). Does Cooperative Learning Increase Students' Motivation in
 
 `q2 · i?` · `causal · r2`
 
-A pre-test–post-test non-equivalent comparison-group quasi-experiment with 72 second-year students (two intact classes of 36, same lecturer, same content and time). Independent-samples t-tests on post-test scores found significant differences favouring the experimental group on the motivational components; no effect sizes are printed.
+A pre-test–post-test non-equivalent comparison-group quasi-experiment with 72 second-year students (two intact classes of 36, same lecturer, same content and time). Independent-samples t-tests on post-test scores found significant differences favouring the experimental group on all six components of a self-report motivation scale (for example task value 4.12 vs 3.68 on a five-point scale; test anxiety 2.71 vs 3.12). There was one class per method, so class and method cannot be separated; no effect sizes are printed.
 
 > "However, the t -test analyses on the post -test scores delivered findings of significant differen ces between the experimental group and the control group on the motivational components (Table 3)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The t and p values in Table 3 do not agree with each other or with the means and SDs: with 36 per group, t = 4.77 would give p < .001, not .010, and intrinsic goal orientation 4.31 (.56) vs 4.01 (.57) gives t of about 2.25, not 4.77.
 
 ## Related Claims
 - [Cooperative learning raised expectancy-component motivation (control of learning beliefs, self-efficacy for learning and performance) more than lecture-based teaching](cooperative-learning-expectancy-components-motivation.md) — related

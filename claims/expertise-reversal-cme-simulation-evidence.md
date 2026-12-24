@@ -47,9 +47,8 @@ Theoretical argument in the discussion, citing the expertise reversal effect lit
 ## Related Claims
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — a broader claim this one bears on
 - [Design guidelines beneficial for novice learners can be ineffective or even detrimental when applied to experts (expertise reversal)](expertise-reversal-interactivity-guidelines.md) — a broader claim this one bears on
-- [Current serious games give all learners the same unregulated scaffolding, which the authors argue contradicts the notion of scaffolding](blanket-scaffolding-in-serious-games-contradicts-scaffolding-notion.md) — related
+- [Serious games used in classrooms tend to give every learner the same scaffolding; a 2013 conceptual paper argues that this contradicts the notion of scaffolding and that support should fade to fit each learner](blanket-scaffolding-in-serious-games-contradicts-scaffolding-notion.md) — related
 - [The review reports that the isolated-elements mixed instructional method benefits novices but the benefit disappears for experienced learners, and that the imagination effect reverses with expertise](expertise-reversal-isolated-elements-and-imagination-review.md) — a narrower finding that bears on this claim
-- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect-compound.md) — a broader claim this one bears on
 - [Collaboration facilitates learning only under specific knowledge and experience conditions; with advanced learners it can be detrimental via the expertise reversal effect](collaboration-beneficial-conditions-expertise-reversal.md) — related
 - [Segmentation Benefits Shrink With Expertise](segmentation-benefits-shrink-with-expertise.md) — a narrower finding that bears on this claim
 - [LM judgments are internally consistent: SEEs designed to replicate the Variability Effect also replicate the Expertise Reversal Effect](see-judgments-consistent-across-replications.md) — related

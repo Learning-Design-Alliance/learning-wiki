@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1037/h0075312"
     title: "Franzen, R., & Knight, F. B. (1921). Criteria to Employ in Choice of Tests. The Journal of Educational Psychology. https://doi.org/10.1037/h0075312"
     author: "Franzen, R., & Knight, F. B."
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
@@ -24,11 +24,11 @@ sources:
 # Tests may appear to measure an ability while actually measuring an unintended one, such as speed of writing figures or attention
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 1921 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1924**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Many marketed tests seem to test an ability but in reality do not: an arithmetic test stressing time may test speed in writing figures, and a reading test with artificial difficulties may test attention. [→ Franzen 1921](#franzen-1921)
+`q1 i?` Many marketed tests seem to test an ability but in reality do not: an arithmetic test stressing time may test speed in writing figures, and a reading test with artificial difficulties may test attention. [→ Franzen 1921](#franzen-1921)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Franzen, R., & Knight, F. B. (1921). Criteria to Employ in Choice of Tests. The Journal of Educational Psychology. https://doi.org/10.1037/h0075312
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
 Authors' interpretive warning, attributed to points made by Thorndike and Courtis and by Pressey and Pressey, that face appearance of validity is insufficient. Support is argument and cited prior critique, not new data; hence the first criterion is 'not a pedantic insistence on the obvious'.
 

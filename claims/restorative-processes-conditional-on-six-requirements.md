@@ -45,5 +45,5 @@ Boundary-case analysis in the critical conceptual synthesis, drawing on the rest
 
 
 ## Related Claims
-- [Relational elements — trust, voice and agency, and equity — are preconditions for restorative practices to work](relational-elements-precede-technical-restorative-results.md) — related
+- [A practitioner guide argues that relational elements (trust, voice and agency, and equity) need to be in place for restorative practices to work well](relational-elements-precede-technical-restorative-results.md) — related
 - [K-12 students are at risk of harm when local education agencies use digital learning analytics without carefully reflecting on the risks of resulting decisions](k12-students-risk-harm-digital-learning-analytics-decisions.md) — related

@@ -46,4 +46,4 @@ First-session path counts (Table 5) in the 23-participant study; the article int
 
 ## Related Claims
 - [Students were often overconfident about their understanding of how to give peer feedback after chatbot instruction](chatbot-peer-feedback-overconfidence.md) — related
-- [Adult learners perceive conversational AI as thinking partners that support problem exploration without direct instruction](ai-thinking-partners-support-problem-exploration.md) — related
+- [Adult learners designing AI for productive failure saw conversational AI as a possible thinking partner for exploring problems before formal instruction](ai-thinking-partners-support-problem-exploration.md) — related

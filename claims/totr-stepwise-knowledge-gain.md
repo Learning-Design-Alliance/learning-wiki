@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1016/j.bj.2020.05.009"
     title: "Chen Kuo-Su, Hsieh Ming-Ju, Huang Min-Ping, Chen Chih-Ken, Hung Ming-Jui. (2021). Academic outcome and moderator of flipped classroom learning program “Teaching on the Run”. Biomedical Journal, 44(5), 636–643. https://doi.org/10.1016/j.bj.2020.05.009"
     author: Chen Kuo-Su, Hsieh Ming-Ju, Huang Min-Ping, Chen Chih-Ken, Hung Ming-Jui
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # Clinical teachers' MCQ knowledge scores rose stepwise from pre-test to mid-test to post-test in one uncontrolled pre-post study of TOTR flipped-classroom training
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Exam scores improved significantly after pre-class learning and again after classroom activity in a non-controlled before-after study of TOTR. [→ Chen Kuo-Su 2021](#chen-kuo-su-2021)
+`q1 i?` Exam scores were significantly higher after pre-class learning and higher again after classroom activity in a non-controlled before-after study of TOTR. [→ Chen Kuo-Su 2021](#chen-kuo-su-2021)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Chen Kuo-Su, Hsieh Ming-Ju, Huang Min-Ping, Chen Chih-Ken, Hung Ming-Jui. (2021). Academic outcome and moderator of flipped classroom learning program “Teaching on the Run”. Biomedical Journal, 44(5), 636–643. https://doi.org/10.1016/j.bj.2020.05.009
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Retrospective before-after analysis of 115 clinical teachers who took all three MCQ tests in eight TOTR sessions (2015–2017); scores rose from "64.84 ± 15.43 to 72.95 ± 13.55" and reached 80.75 ± 13.0 at post-test. No effect size is printed, so impact is coded i? (no magnitude reported; not a null effect).
 

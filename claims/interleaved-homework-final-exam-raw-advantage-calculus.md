@@ -1,7 +1,7 @@
 ---
 type: claim
-title: On raw exam scores, interleaved homework produced no significant midterm difference between sections but a significant final exam advantage for the interleaved section
-description: On raw exam scores, interleaved homework produced no significant midterm difference between sections but a significant final exam advantage for the interleaved section
+title: "In two calculus sections that swapped homework types mid-term, raw midterm scores did not differ significantly, while the section with interleaved second-half homework scored higher on the final exam (d = 0.32)"
+description: "In two calculus sections that swapped homework types mid-term, raw midterm scores did not differ significantly, while the section with interleaved second-half homework scored higher on the final exam (d = 0.32)"
 id: interleaved-homework-final-exam-raw-advantage-calculus
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# On raw exam scores, interleaved homework produced no significant midterm difference between sections but a significant final exam advantage for the interleaved section
+# In two calculus sections that swapped homework types mid-term, raw midterm scores did not differ significantly, while the section with interleaved second-half homework scored higher on the final exam (d = 0.32)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i1` small
@@ -56,7 +56,7 @@ Steve Bennoun, Veronica X. Yan, & Alice Xu. (2026). Mixing problems increases pe
 
 `q2 · i1` · `causal · r2`
 
-Raw-score comparison of the two course sections on the final exam. The article reports t(512) = 3.77, p < 0.001, and Cohen's d = 0.32, "a significant difference between the two sections" favoring the section with interleaved second-half homework.
+Raw-score comparison of the two course sections on the final exam. The article reports t(512) = 3.77, p < 0.001, and Cohen's d = 0.32, "a significant difference between the two sections" favoring the section with interleaved second-half homework. The authors caution that the sections differed in demographic composition, so the raw difference does not only reflect homework type.
 
 > "On the final exam, there was a significant difference between the two sections,t(512) = 3.77,p <0 . 0 0 1 ,C o h e n’s d = 0.32."
 
@@ -65,10 +65,10 @@ Raw-score comparison of the two course sections on the final exam. The article r
 
 ## Related Claims
 - [Interleaving benefits were not detected on high-stakes midterm exams taken after cramming](interleaving-no-midterm-benefit-cramming.md) — related
-- [Controlling for prior knowledge and demographics, interleaving benefited all students on the final exam (β = 0.21, p < 0.001)](interleaving-final-exam-main-effect.md) — related
+- [Controlling for midterm score and demographics, students in the calculus section with interleaved homework scored higher on the final exam than those with blocked homework (β = 0.21, p < 0.001)](interleaving-final-exam-main-effect.md) — related
 - [Interleaving showed robust benefits across a multiverse analysis of data-processing choices, with all key p-values below stated thresholds](interleaving-benefits-robust-multiverse-analysis.md) — related
-- [Interleaving disproportionately benefited students with below-average or up-to-0.96-SD-above-average midterm scores, though ceiling effects may contribute](interleaving-disproportionately-benefits-lower-midterm-scores.md) — related
+- [In a calculus course, the final exam advantage of the interleaved homework section was larger for students with lower midterm scores, though ceiling effects may contribute](interleaving-disproportionately-benefits-lower-midterm-scores.md) — related
 - [On the midterm, interleaving significantly reduced the gap between URM and non-URM students relative to blocked homework](interleaving-reduces-urm-gap-midterm.md) — related
-- [On the final exam, interleaving reduced gaps for URM students, first-generation students, students with lower mother's education, and students with weaker high school mathematics preparation](interleaving-reduces-prior-knowledge-gaps-final-exam.md) — related
+- [On a calculus final exam, gaps by URM status, first-generation status, mother's education and high school mathematics preparation were smaller or reversed in the section with interleaved homework than in the section with blocked homework](interleaving-reduces-prior-knowledge-gaps-final-exam.md) — related
 - [A pilot study with 83 seventh graders found a large interleaving benefit (d = 0.97) preceding the main trial](interleaving-pilot-study-large-effect.md) — related
 - [Section-count distributions show (S) and (P) checkpoints interleaved throughout the application-heavy phase and across course parts](section-counts-show-interleaved-checkpoints.md) — related

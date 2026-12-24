@@ -65,5 +65,5 @@ Authors' summary of the testing phase outcomes: usability improvements did not r
 
 ## Related Claims
 - [Iterative usability improvements between website versions v1.1 and v1.2 reduced task completion time and requests for help among older adult users](diapason-usability-iteration-reduced-time-and-help-requests.md) — related
-- [Qualitative findings: ease of use supports engagement and confidence, but challenge must be tailored to ability and content must be culturally relatable](koku-qualitative-acceptability-themes.md) — related
+- [In interviews, older adults said a digital falls-prevention programme's ease of use supported their engagement and confidence and asked for challenge matched to ability, while care staff asked for cultural adaptation](koku-qualitative-acceptability-themes.md) — related
 - [Applying the Double Diamond design thinking process to SMARTCLOTH yielded three user profiles guiding design: adolescents with type 1 diabetes, working-age adults with type 2 diabetes, and older adults with type 2 diabetes showing low adherence](smartcloth-three-user-profiles.md) — related

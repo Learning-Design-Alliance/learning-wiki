@@ -47,6 +47,6 @@ Primary analysis of the four-arm randomized comparative pilot at Great Western H
 ## Related Claims
 - [Blinded mQSAT reviewers showed only slight-to-moderate interrater agreement, suggesting assessment tools need cross-modality validation](mqsat-cross-modality-interrater-reliability.md) — related
 - [No statistically significant differences between groups in recognition of septic shock](vr-ip-septic-shock-recognition-no-differences.md) — related
-- [Students who completed only VR simulation prior to assessment were more likely to recognize the need for critical care than IP-only students](vr-only-critical-care-recognition-advantage.md) — related
+- [A small pilot found no difference in sepsis simulation scores between students taught by virtual reality and by in-person simulation; more of the virtual reality group recognized the need for critical care, but on very few students](vr-only-critical-care-recognition-advantage.md) — related
 - [No significant VPS–IPS difference in checklist items involving non-cognitive (psychomotor/affective) domains for either scenario](vps-ips-no-difference-not-only-cognitive-items.md) — related
 - [Pre-briefing and debriefing received equally high ratings in both simulation modalities, with no significant differences](prebrief-debrief-rated-equal-sp-rs.md) — related

@@ -17,7 +17,7 @@ sources:
 # Subject-matter faculty teach short lecture courses devoted entirely to teaching their subject in the secondary school
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 against) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 against) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The department offers twelve short lecture courses in secondary methods taught by members of the faculty who teach the subjects themselves. As the article states, "A student must be prepared in subject matter before he enters one of these courses, and the lectures are devoted entirely to the teaching of the subject in the secondary school." Courses are offered in Latin, Greek, French, German, English Language, English Literature, Chemistry, Physics, Botany, Zoology, Mathematics and History.
@@ -38,7 +38,7 @@ The department offers twelve short lecture courses in secondary methods taught b
 
 ## Claims
 
-- [Predominantly lecture-based courses are associated with less engagement, while class discussion and group work time are associated with more](../claims/lecture-decreases-discussion-groupwork-increase-engagement.md) [-W]
+- [Students who report more lecture time in a course report less engagement, while those who report more class discussion and group work report more](../claims/lecture-decreases-discussion-groupwork-increase-engagement.md) [-W]
 
 ## Related Strategies
 

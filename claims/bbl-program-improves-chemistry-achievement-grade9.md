@@ -46,7 +46,7 @@ Quasi-experiment with two intact 9th-grade classrooms at one school (64 students
 
 
 ## Related Claims
-- [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
+- [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — related
 - [Non-traditional letter writing improved 9th graders' conceptual understanding of a chemistry mixture unit more than traditional writing, with a small effect](non-traditional-writing-beats-traditional-writing-mixture-understanding.md) — related
 - [Problem-based learning raised 9th-grade chemistry achievement on the gases unit relative to conventional instruction](pbl-gases-achievement-gain.md) — related
 - [Project-based learning produces significantly higher academic achievement than traditional teaching, explaining 24% of the variance in achievement](pbl-raises-achievement-24-percent-variance.md) — related

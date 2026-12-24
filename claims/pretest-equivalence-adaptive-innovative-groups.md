@@ -45,7 +45,7 @@ A 10-item pre-test was administered before the treatment to determine prior biof
 
 
 ## Related Claims
-- [Students' cognitive style (adaptive vs. innovative) did not significantly affect content knowledge scores](cognitive-style-no-effect-content-knowledge.md) — related
+- [Students' biofuels knowledge scores did not differ significantly between more adaptive and more innovative cognitive styles](cognitive-style-no-effect-content-knowledge.md) — related
 - [Before the intervention, the control and experimental groups were statistically equivalent in geometric thinking](vhpi-groups-equivalent-at-pretest.md) — related
 - [Chatbot and search engine classes showed no significant baseline differences in science learning ability and knowledge before the intervention](class-level-baseline-equivalence-chatbot-vs-search-engine.md) — related
 - [The experimental and control groups did not differ in motivation or grammar at pretest](groups-equivalent-at-pretest.md) — related

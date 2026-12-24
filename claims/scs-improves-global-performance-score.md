@@ -46,6 +46,6 @@ Randomized trial; blinded expert surgeons rated videos of simulated laparoscopic
 
 ## Related Claims
 - [The intervention group showed statistically significant greater improvement in 11 of 16 procedure-based assessment domains compared with controls](scs-improves-11-of-16-pba-domains.md) — related
-- [SCS training produced a statistically significant greater reduction in procedure time in the intervention group than in the control group (–15.98 versus –1.14 min; P = 0.024)](scs-reduces-procedure-time-simulated-cholecystectomy.md) — related
+- [Surgical trainees given cognitive simulation training cut their time on a simulated gallbladder removal more than untrained trainees (–15.98 versus –1.14 min; P = 0.024; n = 14)](scs-reduces-procedure-time-simulated-cholecystectomy.md) — related
 - [Intervention trainees subjectively reported greater preoperative preparedness, intraoperative focus and overall performance quality, and 88 per cent endorsed incorporating SCS into training](scs-subjective-benefits-real-theatre.md) — related
 - [SA training reduces errors in laparoscopic cholecystectomy without lengthening procedure time](sa-training-reduces-errors-same-time.md) — related

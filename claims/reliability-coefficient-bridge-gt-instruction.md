@@ -45,5 +45,5 @@ The author reports, with no data, that many students and practitioners have grea
 
 
 ## Related Claims
-- [Cronbach's alpha equals the reliability of the scale score under classical test theory, domain sampling, and generalizability theory, and should be interpreted as a reliability coefficient](alpha-is-reliability-coefficient-knowledge-tests.md) — related
+- [When test items are parallel, Cronbach's alpha equals the reliability of the scale score, so it should be interpreted as a reliability coefficient](alpha-is-reliability-coefficient-knowledge-tests.md) — related
 - [Six cases are required for formative assessment (reliability > 0.7) and 10 cases for summative assessment (reliability > 0.8)](foi-test-case-requirements-formative-summative.md) — related

@@ -38,7 +38,7 @@ The authors propose design improvements to the competitive Game Show so that win
 
 ## Claims
 
-- [The competitive Game Show increased students' tutoring engagement relative to baseline](../claims/game-show-increases-tutoring-engagement.md) [+W]
+- [A competitive Game Show led students to answer their simulated tutee more often and more deeply, but they tutored fewer problems in less time and learned no more](../claims/game-show-increases-tutoring-engagement.md) [+W]
 - [Students with higher desire to win strategically selected lower-rated opponents for an easy win](../claims/strategic-winners-select-lower-rated-opponents.md) [+W]
 
 ## Related Strategies

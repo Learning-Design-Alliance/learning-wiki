@@ -45,5 +45,5 @@ Group-wise Wilcoxon comparison in the Results section for the TeamGAINS group (r
 
 
 ## Related Claims
-- [Affiliation declined from pre-test to post-test in the medical debriefing group but did not change from pre-test to post-test in the TeamGAINS group](affiliation-declines-medical-debriefing-unchanged-teamgains.md) — related
+- [Self-rated affiliation declined from pre-test to post-test in the medical debriefing group but did not change significantly in the TeamGAINS group](affiliation-declines-medical-debriefing-unchanged-teamgains.md) — related
 - [Dominance (reverse-coded cooperative working style) increases overall after the simulation course regardless of debriefing type](dominance-increases-overall-regardless-of-debriefing.md) — a broader claim this one bears on

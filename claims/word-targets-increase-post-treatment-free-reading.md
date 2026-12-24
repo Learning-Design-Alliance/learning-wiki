@@ -45,6 +45,6 @@ Paired-sample t-tests compared pre- and post-treatment free reading for each gro
 
 
 ## Related Claims
-- [Weekly word-targets increased reading amount during treatment more than SSR or verbal encouragement in Japanese EFL learners](word-targets-increase-treatment-reading-amount.md) — related
-- [Word-targets produced the only significant increase in reading self-efficacy](word-targets-increase-reading-self-efficacy.md) — related
+- [Only the class required to meet weekly word-targets read significantly more than at baseline; the silent-reading and verbal-encouragement classes did not](word-targets-increase-treatment-reading-amount.md) — related
+- [Only the class given weekly word-targets showed a significant rise in reading self-efficacy; the silent-reading and verbal-encouragement classes did not](word-targets-increase-reading-self-efficacy.md) — related
 - [Short in-class SSR may not increase out-of-class reading for learners lacking intrinsic motivation](short-ssr-limited-out-of-class-reading.md) — related

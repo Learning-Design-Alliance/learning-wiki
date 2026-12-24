@@ -47,7 +47,7 @@ Secondary subgroup analysis of operational skill scores within the experimental 
 ## Related Claims
 - [VSE students retained more theoretical knowledge than traditionally taught students, both immediately and two weeks after the course](vse-knowledge-retention-advantage.md) — related
 - [Female participants exposed to goal-setting training scored significantly higher in English language post-test than male participants](gender-difference-english-posttest-goal-setting.md) — related
-- [Medical students using a virtual simulation experiment system achieved higher operational skill scores than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
+- [Medical students who used a virtual simulation system before hands-on experiments were rated higher on operational skills than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
 - [Female children and adolescents recognize vocal emotions more accurately than males, with no interaction between sex and age](female-advantage-vocal-emotion-recognition-stable.md) — related
 - [Gender differences in skill scores were not statistically significant overall, though female participants in one group scored lower at retention](gender-score-differences-null-with-one-retention-exception.md) — related
 - [Female residents showed a better post-course performance, a secondary outcome reported cautiously due to reduced subgroup power](female-residents-better-post-course-performance.md) — related

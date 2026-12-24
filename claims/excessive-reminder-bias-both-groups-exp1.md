@@ -46,8 +46,8 @@ One-sample t-tests against zero reminder bias in Experiment 1 (N = 164). "both g
 
 
 ## Related Claims
-- [In Experiment 1, lower confidence predicted greater offloading beyond objective performance in the no-feedback group, but not in the feedback group](confidence-predicts-offloading-no-feedback-only.md) — related
-- [In Experiment 1, a five-trial metacognitive prediction-plus-feedback intervention significantly reduced reminder bias, producing more optimal reminder-setting behaviour](metacognitive-feedback-reduces-reminder-bias.md) — related
+- [People less confident in their memory used more reminders than their performance justified; in Experiment 1 this held only without feedback, but in Experiment 2 it held in every group](confidence-predicts-offloading-no-feedback-only.md) — related
+- [Five practice trials of predicting one's memory score and getting feedback made later reminder use closer to optimal; the drop in over-use of reminders appeared in only one of two experiments](metacognitive-feedback-reduces-reminder-bias.md) — related
 - [Individuals systematically overuse reminders relative to the optimal offloading level, and reminder bias correlates with confidence and metacognitive bias](reminder-bias-overuse-external-aids.md) — a broader claim this one bears on
 - [Older adults show reduced reminder bias relative to objective need despite setting more reminders](ageing-reminder-bias-reduced.md) — related
 - [Effort avoidance contributes to reminder overuse beyond metacognitive error](effort-avoidance-reminder-bias.md) — related

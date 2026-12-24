@@ -45,6 +45,6 @@ ANCOVA (adjusted by sex and age) comparing CRF improvement (post-pre stages) bet
 
 
 ## Related Claims
-- [A 15-week gamification-based physical activity program improves college students' cardiorespiratory fitness more than traditional lectures](gamification-program-improves-crf-college-students.md) — a broader claim this one bears on
+- [Sport-science students in a 15-week gamified course that set weekly physical activity goals had higher cardiorespiratory fitness afterwards than classmates in traditional lectures (d = 0.94)](gamification-program-improves-crf-college-students.md) — a broader claim this one bears on
 - [Students attending all gamification lectures were far more likely to meet physical activity recommendations every week](lecture-attendance-associated-meeting-pa-recommendations.md) — related
 - [Only the intervention group showed significant within-group CRF improvement from pre- to post-assessment](within-group-crf-gains-only-intervention-group.md) — related

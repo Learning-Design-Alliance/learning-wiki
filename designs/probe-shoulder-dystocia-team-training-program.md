@@ -39,7 +39,7 @@ PROBE is the simulation-based team-training program introduced in 2008 at the Li
 - Interprofessional teamwork and communication
 
 ### Claims
-- [Probe Training Brachial Plexus Injury Decrease](../claims/probe-training-brachial-plexus-injury-decrease.md) [+M]
+- [Probe Training Brachial Plexus Injury Decrease](../claims/probe-training-brachial-plexus-injury-decrease.md) [+W]
 - [Maneuver Shift Internal Rotation Documentation](../claims/maneuver-shift-internal-rotation-documentation.md) [+M]
 
 ## Sequence

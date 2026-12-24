@@ -47,5 +47,4 @@ Descriptive pre/post comparison from the quasi-experimental coaching study (16 t
 
 
 ## Related Claims
-- [Propensity score matching produced baseline-equivalent treatment and comparison groups on all measured variables](psm-baseline-equivalence-mtss-study.md) — related
 - [All three instructional groups began at comparable, mostly low decision-making levels and all improved over the intervention](all-groups-improved-from-low-baseline.md) — related

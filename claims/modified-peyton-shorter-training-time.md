@@ -50,7 +50,7 @@ Training-time comparison recorded by stopwatch for each subgroup in the RCT; the
 - [Modified Peyton’s four-step approach yields better one-month skill retention than traditional Peyton](modified-peyton-one-month-retention.md) — related
 - [At one-month follow-up the experimental group outperformed controls on six specific checklist tasks](modified-peyton-six-checklist-tasks-retention.md) — related
 - [SDTS requires substantially less total training time than traditional teaching in both skill modules](sdts-shorter-training-duration.md) — related
-- [Peer tutors using Peyton's four-step method taught basic suturing skills to undergraduates as effectively as faculty, with no significant OSCE score difference between PAL and FAL groups](pal-fal-equivalent-suturing-osce.md) — related
+- [Undergraduates taught basic suturing with Peyton's four-step method by peer tutors or by faculty did not differ significantly in OSCE scores](pal-fal-equivalent-suturing-osce.md) — related
 - [A skills-lab session teaching IV catheter insertion to a group of three with the modified Peyton's Approach took about 37.5 minutes for six insertions](modified-peyton-session-time-37-5-min.md) — related
 - [Two days after teaching, the blended approach produced significantly better skill retention than the traditional 4-step approach for pelvic binder application](blended-approach-better-two-day-retention-pelvic-binder.md) — related
 - [The blended approach needed significantly less face-to-face teaching time than the traditional 4-step approach for pelvic binder application](blended-approach-shorter-face-to-face-teaching-time.md) — related

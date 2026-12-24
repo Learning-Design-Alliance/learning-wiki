@@ -39,7 +39,7 @@ Based on their findings, the authors recommend that educational institutions in 
 
 ## Claims
 
-- [A 15-week gamification-based physical activity program improves college students' cardiorespiratory fitness more than traditional lectures](../claims/gamification-program-improves-crf-college-students.md) [+M]
+- [Sport-science students in a 15-week gamified course that set weekly physical activity goals had higher cardiorespiratory fitness afterwards than classmates in traditional lectures (d = 0.94)](../claims/gamification-program-improves-crf-college-students.md) [+M]
 - [Intervention students reported very high satisfaction with the gamified program](../claims/high-satisfaction-gamified-program.md) [+W]
 - [Students attending all gamification lectures were far more likely to meet physical activity recommendations every week](../claims/lecture-attendance-associated-meeting-pa-recommendations.md) [+W]
 - [Meeting physical activity recommendations every week of the program was associated with larger CRF improvement](../claims/meeting-pa-recommendations-all-weeks-larger-crf-gain.md) [+W]

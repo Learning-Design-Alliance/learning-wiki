@@ -47,6 +47,6 @@ Quasi-experimental study of 72 second-year nursing students (36 per group) learn
 ## Related Claims
 - [Digital RPP improves critical thinking disposition more than traditional group practice](rpp-digital-platform-critical-thinking-gains.md) — related
 - [Dimension-specific skill effects: RPP favored material preparation, operational skills, humanistic care, and critical thinking, but not patient assessment or general evaluation](rpp-dimension-specific-skill-effects.md) — a narrower finding that bears on this claim
-- [VR instruction shows a statistically significant difference in nursing students' practical skills versus traditional methods, though the pooled estimate is small (SMD = 0.15)](vr-practical-skills-pooled-effect.md) — a broader claim this one bears on
+- [Pooled trials do not show a clear advantage of VR over traditional teaching for nursing students' practical skills (SMD = 0.15, 95% CI -0.21 to 0.51)](vr-practical-skills-pooled-effect.md) — a broader claim this one bears on
 - [In the same RCT, no significant between-group differences were observed in baseline theoretical knowledge or clinical skills scores before teaching](pbl-virtual-simulation-no-baseline-differences-trauma-orthopedics.md) — related
 - [Both groups gained self-efficacy, but the digital RPP group improved more and more consistently](rpp-digital-platform-self-efficacy-gains.md) — related

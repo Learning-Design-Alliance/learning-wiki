@@ -45,7 +45,7 @@ Null finding from the Solomon four-group experiment, in which one experimental a
 
 
 ## Related Claims
-- [Gamification-supported teaching has a substantive effect on pre-service teachers' concept images of curriculum elements, with large effect sizes for content (d = 1.59) and total score (d = 2.04)](gamification-effect-concept-images-curriculum-elements.md) — related
+- [Pre-service teachers in gamified classes scored higher on concept images of curriculum elements than those in traditionally taught classes (total d = 2.04, content d = 1.59)](gamification-effect-concept-images-curriculum-elements.md) — related
 - [Solomon four-group pilot found significant pre-post gains from EPIGAME play with no testing effects and no pretest-by-treatment interaction](study1-solomon-no-testing-effect.md) — related
 - [Pre-testing produced no significant sensitization effect in either intervention or control groups (Solomon design)](solomon-no-pretest-sensitization.md) — related
 - [Pretesting had no effect on post-instructional conceptual understanding scores in the Solomon four-group design](pretest-sensitization-no-effect-solomon-fractions.md) — related

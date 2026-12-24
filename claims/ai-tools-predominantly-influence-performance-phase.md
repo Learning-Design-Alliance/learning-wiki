@@ -1,7 +1,7 @@
 ---
 type: claim
-title: All AI applications and tools predominantly influence the performance phase of SRL, particularly by facilitating monitoring and control
-description: All AI applications and tools predominantly influence the performance phase of SRL, particularly by facilitating monitoring and control
+title: "AI tools for self-regulated learning in higher education most often support the performance phase, particularly monitoring and control, and few support all three phases"
+description: "AI tools for self-regulated learning in higher education most often support the performance phase, particularly monitoring and control, and few support all three phases"
 id: ai-tools-predominantly-influence-performance-phase
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# All AI applications and tools predominantly influence the performance phase of SRL, particularly by facilitating monitoring and control
+# AI tools for self-regulated learning in higher education most often support the performance phase, particularly monitoring and control, and few support all three phases
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r?` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Across application types, all AI tools predominantly influence the performance phase, especially monitoring and control; evaluation systems focus more on forethought and evaluation while chatbots primarily support the performance phase. [→ Min Lan & Xiaofeng Zhou 2025](#min-lan-xiaofeng-zhou-2025)
+`q3 i?` Of 14 AI applications, 7 concentrated on the performance phase, 4 supported only self-evaluation and 3 supported all three phases; evaluation systems focus more on forethought and evaluation while chatbots primarily support the performance phase. [→ Min Lan & Xiaofeng Zhou 2025](#min-lan-xiaofeng-zhou-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Min Lan & Xiaofeng Zhou. (2025). A qualitative systematic review on AI empowered
 
 `q3 · i?` · `review · r?`
 
-The review's cross-application synthesis (Fig. 3). It reports that "Evaluation systems are more focused on the forethought and evaluation phases... whereas chatbots primarily support the performance phase by providing real-time interaction and guidance".
+The review's cross-application synthesis of 14 studies (Figs. 2 and 3). Its text says all tools mainly influence the performance phase, but its counts show half concentrating there and four supporting only self-evaluation. It reports that "Evaluation systems are more focused on the forethought and evaluation phases... whereas chatbots primarily support the performance phase by providing real-time interaction and guidance".
 
 > "As illustrated in Fig. 3, all applications and tools predominantly inﬂuence the perfor-mance phase, particularly by facilitating monitoring and control."
 

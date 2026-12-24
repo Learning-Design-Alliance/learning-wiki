@@ -49,4 +49,4 @@ Pre-test equivalence check on both groups (42 each) before treatment. Table 5 pr
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
 - [Story-mapping instruction produced higher short story writing post-test scores than traditional instruction in tenth-grade EFL students](story-mapping-improves-short-story-writing-posttest.md) — related
 - [Facebook-based peer comment activities significantly improve students' writing quality over a semester](facebook-peer-comments-improve-writing-quality.md) — related
-- [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
+- [Students taught through short stories scored higher on speaking and writing posttests than an untreated class that had also started lower](short-stories-posttest-mean-difference.md) — related

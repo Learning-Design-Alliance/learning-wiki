@@ -23,7 +23,7 @@ sources:
 # PATHS (Promoting Alternative THinking Strategies)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 9 claims (9 for) · 3 studies (2 causal, 1 theoretical), `q2`–`q4` · 1 of 3 report an effect size · 9 claims rest on one study
+> **Evidence** · 9 claims (9 for) · 3 studies (2 causal, 1 theoretical), `q1`–`q4` · 1 of 3 report an effect size · 9 claims rest on one study
 
 ## Description
 The Promoting Alternative THinking Strategies (PATHS) curriculum is a classroom-delivered social-emotional learning program developed for teaching emotional understanding, communication, friendship skills, self-control, and social problem solving.

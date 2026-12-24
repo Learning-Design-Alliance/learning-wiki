@@ -51,7 +51,7 @@ Thematic analysis of student dialog transcripts identified three themes, includi
 - [Degree of anthropomorphism attributed to the agent was shaped by both interaction modality and, within audio conditions, voice accent](anthropomorphism-shaped-by-modality-and-accent.md) — related
 - [Course syllabi anthropomorphize GenAI — 39% attribute living characteristics such as a GenAI Assistant — a theme absent from institutional guidelines](course-syllabi-anthropomorphize-genai.md) — related
 - [An Indian-accented agent was integrated as a trustworthy conversational peer through repeated, contextually useful contributions](indian-accent-agent-integrated-as-trusted-peer.md) — related
-- [Role ambiguity for a Black-accented agent destabilized trust, culminating in breakdown after the agent inaccurately tracked group decisions](role-ambiguity-black-accent-trust-breakdown.md) — related
+- [In one group of teachers, shifting views of a Black-accented AI agent's role were followed by a breakdown of trust when it kept tracking the group's ranking wrongly](role-ambiguity-black-accent-trust-breakdown.md) — related
 - [Children were split about confiding in the chatbot, with about half willing to share secrets or ask advice and half not](children-split-on-confiding-in-chatbot.md) — related
 - [Some children in a K-8 school study used a 'trust test' strategy, asking a chatbot questions they already knew the answers to, to evaluate it as a credible information source](children-trust-test-chatbot-with-known-answers.md) — related
 - [The lived experience of conversing with a pedagogical agent comprises five interdependent phenomenological themes](five-themes-conversing-pedagogical-agent.md) — related

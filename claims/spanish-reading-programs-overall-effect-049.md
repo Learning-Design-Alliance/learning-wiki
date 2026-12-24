@@ -42,7 +42,7 @@ Meta-regression analysis (full model controlling for grade level and outcome typ
 > "Across the studies included, we obtained a positive, medium, and statistically significant effect (effect size = +0.49, p < 0.05) with a 95% confidence interval of −0.15 to −0.88, suggesting that the reading instructional practices and/or products were generally effective."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text prints the 95% confidence interval of the 0.49 effect as "−0.15 to −0.88", which cannot be right; Table 4 prints 0.17 to 0.80.
 
 ## Related Claims
 -

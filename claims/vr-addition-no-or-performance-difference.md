@@ -46,6 +46,6 @@ Secondary unpaired t-test comparison of OR OSATS performance between non-VR (n =
 
 ## Related Claims
 - [Adding fresh frozen cadaver training to the curriculum shows no significant difference in OR performance versus VR-plus-bench training](ffc-addition-no-or-performance-difference.md) — related
-- [Novice residents show marked OSATS performance improvement across consecutive SIMULATE curriculum scenarios with transfer to the operating room for both semi-rigid and flexible URS](simulate-curriculum-osats-improvement-or-transfer.md) — related
+- [Novice urology residents' ureteroscopy performance ratings rose across the SIMULATE simulation curriculum and into the operating room, in a study without a comparison group](simulate-curriculum-osats-improvement-or-transfer.md) — related
 - [Fresh frozen cadaver use in the SIMULATE ureteroscopy curriculum showed no statistically significant performance advantage over non-cadaver cohorts](ffc-no-performance-advantage-simulate.md) — related
 - [Fresh frozen cadavers are the most highly rated training modality for content validity, while VR is rated relatively inferior to other modalities](content-validity-ffc-highest-rated-vr-inferior.md) — related

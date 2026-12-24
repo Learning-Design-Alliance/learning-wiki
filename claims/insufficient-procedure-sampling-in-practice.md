@@ -47,6 +47,6 @@ Exploratory descriptive analysis of the SIMPL dataset reported in the Discussion
 
 ## Related Claims
 - [Variance attributable to procedures is small, and faculty variance components are consistently smaller than trainee variance components](procedure-variance-small-faculty-less-than-trainee.md) — related
-- [Optimal number of procedures for a reproducible assessment is 10, 17, 15, and 17 for PGY 2, 3, 4, and 5 respectively, with senior years requiring more procedures](optimal-procedures-increase-by-pgy.md) — related
+- [Reliable smartphone (SIMPL) ratings of surgical residents in the operating room need about 10 rated procedures in postgraduate year 2 and 15 to 17 in years 3 to 5](optimal-procedures-increase-by-pgy.md) — related
 - [SIMPL assessment of surgical trainees' intraoperative autonomy and performance achieves reliability above 0.70 with only 3 procedures](simpl-reliability-exceeds-070-three-procedures.md) — related
 - [Trainees consistently assign themselves lower autonomy and performance scores than faculty, with dis-attenuated inter-rater correlations of 0.71–0.88 for autonomy and 0.45–0.63 for performance](trainees-underrate-autonomy-performance-versus-faculty.md) — related

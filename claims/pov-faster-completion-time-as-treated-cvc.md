@@ -65,5 +65,5 @@ As-treated analysis reclassifying participants who failed the cartoon-character 
 
 ## Related Claims
 - [Pre-class instructional videos (POV and F-t-F) yield higher pre-training global rating scores than no video in ultrasound-guided CVC training, with POV highest](pre-class-video-higher-pre-training-global-rating-cvc.md) — related
-- [Pre-class videos raise pre-training checklist scores in ultrasound-guided CVC, with the POV group highest](pre-class-video-higher-pre-training-checklist-cvc.md) — related
+- [Pre-class videos, whether filmed from a first-person or side view, raise pre-training checklist scores in ultrasound-guided CVC compared with no video](pre-class-video-higher-pre-training-checklist-cvc.md) — related
 - [Both video groups report higher pre-training self-rated confidence than controls, with no POV–F-t-F difference](pre-class-video-higher-pre-training-confidence-cvc.md) — related

@@ -51,6 +51,6 @@ Multilevel analysis (students within groups) of 19,889 automatically coded chat 
 - [Automatically coded dialogue acts correlate with manually coded collaborative activities as expected](dac-correlates-with-manual-collaborative-activities.md)
 - [DAC reliability varies by category: Informatives (especially negative evaluations and nonsense statements) code poorly](dac-reliability-varies-by-category-informatives-weak.md)
 - [Gender prompts shift feedback stance: female students receive affective, first-person, empathy-oriented feedback while male students receive objective, task-oriented critique](gender-prompt-emotional-connection-pedagogy.md) — related
-- [Deliberative discussion, detectable through dialogue acts, is characterized by social cooperation and openness to persuasion and should lead to better learning outcomes](deliberative-discussion-dialogue-acts.md) — related
+- [Deliberative discussion, marked by social cooperation and openness to persuasion, is expected to lead to better learning outcomes, and dialogue acts are proposed as indicators of it](deliberative-discussion-dialogue-acts.md) — related
 - [Dialogue acts can distinguish balanced, supportive collaborative learning groups from unbalanced, unsupportive ones](dialogue-acts-distinguish-group-types.md) — related
 - [Male adults (fathers and male educators) act more competitively and lead more, while female adults maintain eye contact and allow children to participate and collaborate](adult-gender-competitive-versus-collaborative-style.md) — related

@@ -51,9 +51,9 @@ This is a self-selected sample (6 of 21 eligible teachers volunteered for the ex
 ## Related Claims
 - (none yet linked)
 - [Reflections from research-practice partnerships credit relational trust and rapid-response adaptation with sustaining them through acute disruption](rpp-adaptive-practices-sustain-partnerships-during-disruption.md) — related
-- [Reflective practice yields deeper understanding of teachers' own teaching style and greater classroom effectiveness](reflective-practice-deeper-understanding-effectiveness.md) — related
+- [An ERIC digest states that reflective practice gives teachers a deeper understanding of their teaching style and makes them more effective, but gives no study results for this](reflective-practice-deeper-understanding-effectiveness.md) — related
 - [Professional learning experiences shift teachers' beliefs away from traditional views toward practice-based science and increase implementation confidence, with gains leveling off after initial workshops](openscied-pd-shifts-teacher-beliefs-confidence.md) — related
-- [Continuous improvement for equity requires trust and courageous conversations; without trusting relationships, the improvement process will not help](ci-equity-requires-trust-and-courageous-conversations.md) — related
+- [Education leaders say continuous improvement for equity depends on trust and courageous conversations, and that it will not help a team without trusting relationships](ci-equity-requires-trust-and-courageous-conversations.md) — related
 - [Socio-emotional and metalevel argument-as-process gains were reported in 48 of 108 pattern studies, concentrated in Patterns 2 and 3](argument-as-process-gains-distribution.md) — related
 - [A mentoring group begins meaningful reflective discourse when a member dares to address a personally challenging topic, and an atmosphere of security and interest is a precondition for this pivotal point](pivotal-point-courage-security-reflective-groups.md) — related
 - [K-12 teacher PD evidence supports a causal link between teachers experiencing instructional strategies in workshops and later shifting their own instruction, but no comparable evidence exists in higher education PD](simulating-strategies-causal-link-teacher-pd.md) — related

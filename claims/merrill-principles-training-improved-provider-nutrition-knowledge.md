@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: The sati
 
 ## Related Claims
 - [Descriptive knowledge gains of 42% in the Merrill group versus 25% in the control group at post-test](merrill-group-42-percent-versus-control-25-percent-gain.md) — possibly the same claim (merge candidate)
-- [Computer game-based instruction produced significantly better nutrition knowledge than multimedia PowerPoint instruction in third graders](game-based-nutrition-knowledge-better-than-powerpoint.md) — related
+- [Third graders taught nutrition with computer games scored higher on a knowledge test than a class taught with PowerPoint](game-based-nutrition-knowledge-better-than-powerpoint.md) — related
 - [Two weeks after Merrill-based training most of the knowledge gain had faded, and the difference from conventional training was no longer statistically significant](merrill-group-two-week-retention-between-group-difference-nonsignificant.md) — related
 - [After controlling for pretest achievement, Treatment students scored significantly higher on posttest mathematics achievement than Control students, with an adjusted mean difference of 5.15 points](cognitively-grounded-blended-math-higher-posttest.md) — a broader claim this one bears on
 - [In a 30-student pilot trial, junior secondary students taught Basic Science with laboratory-based pedagogy had higher adjusted posttest scores than those taught with conventional teacher-centred instruction](lbp-improves-basic-science-achievement.md) — related

@@ -46,6 +46,6 @@ Independent samples comparisons of posttest world history scores by gender withi
 
 ## Related Claims
 - [Boys are significantly more motivated than girls by computer game-based instruction in both the CGBI and NCGBI classes](boys-more-motivated-than-girls.md) — related
-- [Computer game-based instruction produces significantly greater world history learning achievement than non-game-based instruction in Chinese senior high school students](cgbi-greater-world-history-achievement.md) — related
+- [A senior high school class taught World History with a computer game scored slightly higher on the posttest than a class taught without it (18.22 vs 16.92)](cgbi-greater-world-history-achievement.md) — related
 - [Under authentic learning, girls outperformed boys at posttest although both genders improved](authentic-learning-girls-outperform-boys-posttest.md) — related
 - [No significant gender difference in math word problem performance was observed after the intervention in either grade](no-gender-difference-posttest-math-word-problems.md) — related

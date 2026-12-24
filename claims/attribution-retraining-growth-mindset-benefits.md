@@ -45,7 +45,7 @@ The review reports school-based attribution and mind-set intervention research; 
 
 
 ## Related Claims
-- [Prolonged reading failure leads students to attribute failure to fixed low ability and define reading as a failure situation](reading-failure-fixed-ability-attribution.md) — related
+- [Fifth-grade poor readers credited success to luck or task ease more, and to ability less, than better readers did; Walker argues that repeated failure teaches them that reading ability is fixed](reading-failure-fixed-ability-attribution.md) — related
 - [Frustration at not understanding a concept is perceived to motivate exploration and persistence, while frustration attributed to teachers or curriculum impairs motivation](frustration-epistemic-motivates-external-impairs.md) — related
 - [A disposition to attribute success to internal causes is positively correlated with self-concept](success-internal-attribution-positively-correlated-self-concept.md) — related
 - [A single internal-external attribution disposition of the kind proposed in locus-of-control research fails to describe children's academic self-attributions](sas-single-internal-external-model-rejected.md) — related

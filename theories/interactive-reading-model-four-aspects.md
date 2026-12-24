@@ -39,7 +39,7 @@ The paper defines reading as an active thinking process with four interacting as
 
 ### Claims
 
-- [Low reading-group first graders read far fewer words than high-group peers, limiting elaboration](../claims/low-group-first-graders-read-few-words.md) [+W]
+- [First graders in low reading groups read silently only about 12 words a day in one classroom study, far fewer than children in high groups](../claims/low-group-first-graders-read-few-words.md) [+W]
 - [Poor beginning readers overrely on a single information source rather than integrating all available cues](../claims/poor-readers-overrely-single-information-source.md) [+W]
 
 ## Related Theories

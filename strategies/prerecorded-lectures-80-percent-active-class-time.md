@@ -39,8 +39,8 @@ This is the concrete recipe the article used in its blended learning semester. A
 
 ## Claims
 
-- [In a graduate public health course, shifting to a blended learning format significantly raised the overall course point total (d = 0.57) relative to a traditional format, controlling for prior GPA](../claims/blended-learning-raises-course-point-total-d-0-57.md) [+M]
-- [Across the three unit exams, exam performance was significantly higher in the blended learning semester than in the traditional baseline semester (partial η2 = 0.14)](../claims/blended-semester-higher-exam-performance.md) [+M]
+- [In a graduate public health course, course point totals were higher in a blended semester than in the earlier traditional semester (d = 0.57)](../claims/blended-learning-raises-course-point-total-d-0-57.md) [+M]
+- [Exam performance was higher in a blended semester than in the earlier traditional semester (partial η2 = 0.14), on the first two unit exams but not the third](../claims/blended-semester-higher-exam-performance.md) [+M]
 - [The blended-semester exam advantage held for Exams 1 and 2 but not for Exam 3, where the difference across semesters was not significant](../claims/exam-level-blended-differences-mixed.md) [~W]
 - [Closed-ended student ratings of the course and of the instructor did not differ between the traditional and blended semesters](../claims/no-rating-difference-course-instructor.md) [~W]
 - [In open-ended evaluations, 73% of blended-semester students named a blended learning component as effective, while 15% raised problems with the balance of online and in-class components](../claims/open-ended-feedback-favors-blended-elements.md) [~W]

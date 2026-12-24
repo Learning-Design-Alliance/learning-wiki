@@ -49,4 +49,4 @@ Background synthesis in the section optimising the concrete experience, attribut
 - [Teachers reported increased student engagement when using Forms instead of paper-based assessments and surveys](forms-engagement-versus-paper.md) — related
 - [Eighth-standard students taught mathematics through cooperative learning achieved higher gain scores than control-group students taught by lecture method](cooperative-learning-higher-math-gain-scores-eighth-standard.md) — related
 - [Students taught with the Learning Together technique retained significantly more psychology knowledge on a delayed test than lecture-taught students](learning-together-greater-knowledge-retention.md) — related
-- [Bedside teaching is rooted in experiential learning theory and facilitates diverse skill acquisition in clinical contexts](bedside-teaching-rooted-experiential-theory.md) — a narrower finding that bears on this claim
+- [Kolb's experiential learning cycle offers a framework for structuring bedside teaching, but its direct use there still needs empirical testing](bedside-teaching-rooted-experiential-theory.md) — a narrower finding that bears on this claim

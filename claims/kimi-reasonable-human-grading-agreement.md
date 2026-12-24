@@ -47,4 +47,4 @@ Same single-file method-comparison analysis of 32 submissions. The kappa table r
 
 ## Related Claims
 - [ChatGPT in thinking mode shows the strongest agreement with human examiners on essay-style exam grading (weighted kappa 0.718)](chatgpt-thinking-mode-strongest-human-grading-agreement.md) — related
-- [LLM agreement with human examiners is limited in fast mode and improves in reasoning or thinking modes](llm-fast-mode-limited-thinking-mode-better-agreement.md) — a broader claim this one bears on
+- [LLM agreement with human examiners is limited in fast mode and improves in thinking mode for three of four models tested](llm-fast-mode-limited-thinking-mode-better-agreement.md) — a broader claim this one bears on

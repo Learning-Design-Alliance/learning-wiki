@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Role ambiguity for a Black-accented agent destabilized trust, culminating in breakdown after the agent inaccurately tracked group decisions
-description: Role ambiguity for a Black-accented agent destabilized trust, culminating in breakdown after the agent inaccurately tracked group decisions
+title: "In one group of teachers, shifting views of a Black-accented AI agent's role were followed by a breakdown of trust when it kept tracking the group's ranking wrongly"
+description: "In one group of teachers, shifting views of a Black-accented AI agent's role were followed by a breakdown of trust when it kept tracking the group's ranking wrongly"
 id: role-ambiguity-black-accent-trust-breakdown
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2606.12805"
     title: "Ravi, P., Stevens, C., Hurt, B., Hanks, B., Lin, G., and Anderson, E. (2026). Exploring How Agent Voice Accents Shape Human-AI Collaboration in K-12 Group Learning. https://arxiv.org/abs/2606.12805 [doi:10.48550/arxiv.2606.12805](https://doi.org/10.48550/arxiv.2606.12805)"
     author: Ravi, P., Stevens, C., Hurt, B., Hanks, B., Lin, G., and Anderson, E.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Role ambiguity for a Black-accented agent destabilized trust, culminating in breakdown after the agent inaccurately tracked group decisions
+# In one group of teachers, shifting views of a Black-accented AI agent's role were followed by a breakdown of trust when it kept tracking the group's ranking wrongly
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` In the Black-accent case study, Phoenix's role oscillated between peripheral and authoritative, and inaccurate tracking of the group's ranking triggered visible frustration and disengagement. [→ Ravi 2026](#ravi-2026)
+`q1 i?` In the Black-accent case study, Phoenix's role oscillated between peripheral and authoritative, and inaccurate tracking of the group's ranking triggered visible frustration and disengagement. [→ Ravi 2026](#ravi-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Ravi, P., Stevens, C., Hurt, B., Hanks, B., Lin, G., and Anderson, E. (2026). Exploring How Agent Voice Accents Shape Human-AI Collaboration in K-12 Group Learning. https://arxiv.org/abs/2606.12805 [doi:10.48550/arxiv.2606.12805](https://doi.org/10.48550/arxiv.2606.12805)
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Interaction Analysis case study of Group 1 in the Black-accent condition. The group probed Phoenix's role during the icebreaker, later treated it as a validating authority, and after persistent ranking errors questioned its competence, lowered expectations, and disengaged.
+Interaction Analysis case study of Group 1 (three teachers) in the Black-accent condition. The group probed Phoenix's role during the icebreaker, later treated it as a validating authority, and after persistent ranking errors questioned its competence, lowered expectations, and disengaged.
 
 > "However, Pheonix's use as validating authority ultimately led to a trust breakdown when it inaccurately tracked the group's decisions."
 

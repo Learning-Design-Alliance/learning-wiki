@@ -48,4 +48,4 @@ Cross-sectional survey (Mahure 2015, N = 200 across 7 schools, Vadodara, grade 9
 ## Related Claims
 - [Positive school climate characteristics are significantly associated with reduced depression and stress symptoms, improved self-esteem, and better academic performance among Indian secondary school adolescents](school-climate-emotional-health-academic-achievement-india-review.md) — related
 - [Peer victimization is associated with more school absences and lower grades and achievement among school-aged students](peer-victimization-academic-costs.md) — related
-- [Students report peer support and distraction as effective coping, rarely self-regulation or professional help-seeking](students-prefer-peer-support-diversion-over-professional-help.md) — related
+- [Asked what helps in distress, vocational students most often named emotional support and distraction; 12.7% of answers named professional help and 5.3% self-regulation](students-prefer-peer-support-diversion-over-professional-help.md) — related

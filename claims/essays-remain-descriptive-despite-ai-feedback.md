@@ -48,7 +48,7 @@ Coding of essay reflection depth with a Hatton–Smith-derived four-category sch
 - [Expressed helpfulness of AI feedback showed no association with next essay reflection depth](helpfulness-no-association-next-reflection-depth.md) — related
 - [Students found AI feedback helpful and actionable more often than not across a semester of reflective writing](students-find-ai-feedback-helpful-more-often-than-not.md) — related
 - [Student appraisals became more critical over the semester, with actionable-support themes falling from 67% to 43%](ai-feedback-appraisals-shift-negative-over-semester.md) — related
-- [In the graduate course, most individual synthesis artifacts remained at surface level, with format and depth varying by group and reflecting differing conceptions of synthesis](synthesis-artifacts-varied-in-format-and-depth.md) — related
+- [In a graduate course, most of ten students' individual synthesis artifacts stayed at surface level, and the authors suggest that differing conceptions of synthesis may explain the variation](synthesis-artifacts-varied-in-format-and-depth.md) — related
 - [Agency erosion appeared in 88% of student essays, most often as erosion of independent effort](agency-erosion-in-88-percent-of-essays.md) — related
 - [GenAI's default output on a take-home exam question remained at the quantitative, multistructural SOLO phase, producing polished but pedagogically thin responses](genai-default-output-multistructural-pedagogically-thin.md) — related
-- [Teaching and learning activities reported by students shift across categories from memorising facts to independent research reports](tla-progression-across-categories.md) — related
+- [Students with a more complex understanding of research described more independent, research-based learning activities, while those with the simplest understanding described memorising and repeating facts](tla-progression-across-categories.md) — related

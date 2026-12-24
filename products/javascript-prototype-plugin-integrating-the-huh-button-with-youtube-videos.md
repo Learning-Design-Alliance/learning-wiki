@@ -13,7 +13,7 @@ generated:
 # JavaScript prototype plugin integrating the Huh? button with YouTube videos
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A Boris Ruf prototype plugin that adds an on-demand clarification button beneath YouTube lecture videos and retrieves pre-produced explanations for selected timestamps.
@@ -23,7 +23,7 @@ A Boris Ruf prototype plugin that adds an on-demand clarification button beneath
 
 ### Claims
 
-- [Pre-producing LLM explanations enables significant caching and a negligible operational carbon footprint](../claims/preproduced-explanations-caching-carbon-reduction.md) [+W]
+- [Pre-producing LLM explanations for educational videos lets every viewer reuse them, which its developers argue keeps the carbon footprint of operation negligible](../claims/preproduced-explanations-caching-carbon-reduction.md) [+W]
 - [Measured inference-phase carbon emissions of 150.7 kg CO2e for one lecture and 209.4 kg CO2e for another](../claims/llm-inference-emissions-huh-button-development.md) [+W]
 
 ## Related Products and Programmes

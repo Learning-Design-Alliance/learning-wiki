@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Completion rates of direct-to-user digital interventions are low when there is no accompanying support
-description: Completion rates of direct-to-user digital interventions are low when there is no accompanying support
+title: "Completion rates of direct-to-user digital treatments for mental health problems are low when there is no accompanying support"
+description: "Completion rates of direct-to-user digital treatments for mental health problems are low when there is no accompanying support"
 id: low-completion-unsupported-digital-interventions
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Completion rates of direct-to-user digital interventions are low when there is no accompanying support
+# Completion rates of direct-to-user digital treatments for mental health problems are low when there is no accompanying support
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
@@ -45,4 +45,4 @@ Stated in the article's summary of research on digital treatment (Section 5) as 
 
 
 ## Related Claims
-- [Supported digital interventions are more effective than unsupported ones, though the difference is not necessarily great](supported-digital-interventions-more-effective-than-unsupported.md) — a broader claim this one bears on
+- [Supported digital treatments for mental health problems are more effective than unsupported ones, though the difference is not necessarily great](supported-digital-interventions-more-effective-than-unsupported.md) — a broader claim this one bears on

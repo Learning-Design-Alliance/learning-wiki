@@ -17,7 +17,7 @@ sources:
 # Provide extended multi-week concept mapping training with feedback rather than a single brief session
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 4 studies (2 causal, 2 quant-synthesis), `q3`–`q4` · 2 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 4 studies (2 causal, 2 quant-synthesis), `q3`–`q4` · 3 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 Based on their null results and Chiu (2008)'s finding that novice mapmakers are initially frustrated but benefit after a semester of practice, the authors recommend teaching concept mapping over an extended period with corrective feedback. They state that with "a period of three weeks or more to conduct research and fully teach concept mapping" they believe reading comprehension achievement would increase. The strategy involves students constructing maps, receiving corrections, and reconstructing maps after each covered passage.

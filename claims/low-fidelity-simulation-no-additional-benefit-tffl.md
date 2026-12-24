@@ -61,7 +61,7 @@ Group-level comparison across all 65 analyzed learners; Table 4 prints p values 
 > "Data from the simulation group and control group, irrespective of the first and second endoscopy were compared. No significant differences in any of the quantitative or qualitative measures described were identified (Table 4)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 (control vs simulation) prints the same means and SDs as Table 3 (first vs second endoscopy), an apparent printing error; its p values differ and agree with the text, and Table 2 supports the null result.
 
 ## Related Claims
 - [Time to adequate glottic visualization and the number of mucosal contacts fell from the first to the second clinical endoscopy, irrespective of simulator use](repeat-endoscopy-improves-tffl-speed-and-collisions.md) — related

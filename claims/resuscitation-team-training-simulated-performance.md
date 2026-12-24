@@ -68,6 +68,6 @@ The review states that reviews of simulation's impact on neonatal mortality and 
 - [Senior pediatric residents' overall neonatal resuscitation MCQ scores rose from pre-test to post-test after team-based simulation training, in one single-group pre-post study](team-simulation-increases-nrp-knowledge.md) — related
 - [Residents performed neonatal resuscitation at a high level on the NRP megacode checklist after team-based simulation](high-megacode-performance-scores.md) — related
 - [Resuscitation skills were retained four months after training, with all residents passing the OSCE](osce-four-month-skill-retention.md) — related
-- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skills decayed within 4–6 months without maintenance](hbb-simulation-reduced-mortality-skill-decay.md) — related
-- [Rapid cycle deliberate practice improves neonatal resuscitation performance and confidence compared with standard training](rcdp-improves-neonatal-resuscitation-performance.md) — related
+- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skill decay was found 4–6 months after training](hbb-simulation-reduced-mortality-skill-decay.md) — related
+- [In studies cited by a review of neonatal intubation training, residents taught with rapid cycle deliberate practice performed better in neonatal resuscitation than a control group and reported greater confidence](rcdp-improves-neonatal-resuscitation-performance.md) — related
 - [Conducting one or more neonatal resuscitations per month and having more than 5 years in service were associated with reduced competence retention](resuscitation-volume-and-seniority-reduced-retention.md) — related

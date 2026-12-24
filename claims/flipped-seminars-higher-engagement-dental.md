@@ -47,7 +47,7 @@ Observational report from the dental programme's own course evaluations after th
 ## Related Claims
 - [Electronic resources as adjuncts to in-person teaching were associated with increased attendance in three studies](electronic-resources-adjunct-increased-attendance.md) — related
 - [Pre-seminar preparation did not clearly determine flipped-classroom test gains, and unprepared students were noninferior to conventional students](fc-preparation-noninferior-unprepared.md) — related
-- [Students perceived the flipped classroom as more interactive and thought-provoking but rated teachers as less helpful and called preparation time-consuming](fc-student-perception-interactive-time-consuming.md) — related
+- [Students rated flipped pharmacology seminars as more interactive and thought-provoking than conventional ones, but found them time-consuming](fc-student-perception-interactive-time-consuming.md) — related
 - [Flipped classroom performance advantages persisted at two weeks in all topics except FC #2, where only a trend appeared](fc-delayed-two-week-retention.md) — related
 - [Flipped classroom seminars improved immediate topic-specific test performance in three of four pharmacology topics compared with conventional teaching](fc-immediate-test-gains-three-topics.md) — related
 - [Transitioning a dental materials course to a flipped classroom format was followed by positive shifts in student satisfaction feedback across delivery, time, accessibility and content](fc-transition-positive-scef-feedback-dental-materials.md) — related

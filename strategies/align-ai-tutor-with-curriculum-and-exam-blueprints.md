@@ -42,7 +42,7 @@ The article recommends structuring customized GPT tools by uploading official co
 
 - [Students perceive the GPT companion as well aligned with curriculum and effective for explaining reproductive physiology concepts](../claims/perceived-curriculum-alignment-and-concept-explanation-gpt-companion.md) [+W]
 - [Students rate the GPT companion's formative assessment features highly, including question quality, feedback usefulness, and critical thinking support](../claims/positive-perceptions-formative-assessment-features-gpt-companion.md) [+W]
-- [AI-generated homework hints were positively associated with exam performance only when exam questions closely matched the homework content](../claims/ai-hints-aligned-exam-performance-only.md) [+W]
+- [Use of AI-generated homework hints was positively associated with scores on the one exam of three that shared questions with the homework, and not on the other two](../claims/ai-hints-aligned-exam-performance-only.md) [+W]
 
 ## Related Patterns
 - [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): carries out Set criteria and AI role

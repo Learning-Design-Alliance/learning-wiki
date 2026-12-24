@@ -169,7 +169,7 @@ actions:
       quote: Teach one tool, step by step, and only the functions the lesson needs
     evidence:
     - claim: district-provided-tools-single-tool-training
-      marker: ~M
+      marker: ~W
       anchor: Default design, while the relationship is untested
       contrast: descriptive
       scope:
@@ -201,7 +201,7 @@ actions:
       quote: Show the tool doing its job in the teachers' own subject
     evidence:
     - claim: teacher-interviews-obstacles-and-pd-needs
-      marker: +M
+      marker: +W
       anchor: Default design, while the relationship is untested
       contrast: descriptive
       scope:

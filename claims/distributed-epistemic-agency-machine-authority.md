@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Distributed epistemic agency emerges as learners attribute authority to AI outputs and shift responsibility for knowledge validation, though some engage dialogically
-description: Distributed epistemic agency emerges as learners attribute authority to AI outputs and shift responsibility for knowledge validation, though some engage dialogically
+title: "In one observed lower secondary class, students tended to treat AI outputs as reliable authority, though some used them as a tool for inquiry"
+description: "In one observed lower secondary class, students tended to treat AI outputs as reliable authority, though some used them as a tool for inquiry"
 id: distributed-epistemic-agency-machine-authority
 status: review
 generated:
@@ -9,26 +9,25 @@ generated:
   at: 2026-10-11
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-04
 sources:
   - id: voicu-2026
     resource: "https://doi.org/10.61071/jdp.2665"
     title: "Voicu, C.-G. (2026). AI-Mediated Learning and the Restructuring of Interpretive Cognition: A Developmental-Critical Model for Social Sciences and Humanities Education. Journal of Digital Pedagogy, 5(1), 37–51. https://doi.org/10.61071/jdp.2665"
     author: Voicu, C.-G.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Distributed epistemic agency emerges as learners attribute authority to AI outputs and shift responsibility for knowledge validation, though some engage dialogically
+# In one observed lower secondary class, students tended to treat AI outputs as reliable authority, though some used them as a tool for inquiry
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · qualitative `r2` · `q1`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students tend to attribute authority to algorithmic outputs, treating them as reliable sources of knowledge, with expressions such as "the AI says" reflecting a shift toward machine authority and displacement of evaluative responsibility. [→ Voicu 2026](#voicu-2026)
+`q1 i?` In one class of 27 students aged 13–15, students tended to treat AI outputs as reliable sources of knowledge, which the author reads as a shift toward machine authority in which learners may give up the task of evaluation; some students instead used AI for inquiry and reflection. [→ Voicu 2026](#voicu-2026)
 
 ## Evidence
 
@@ -36,9 +35,9 @@ sources:
 
 Voicu, C.-G. (2026). AI-Mediated Learning and the Restructuring of Interpretive Cognition: A Developmental-Critical Model for Social Sciences and Humanities Education. Journal of Digital Pedagogy, 5(1), 37–51. https://doi.org/10.61071/jdp.2665
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Third macro-transformation reported in Section 4.3, drawing on distributed cognition theory. The article reports this redistribution of authority is "accompanied by a displacement of responsibility, as learners may relinquish the task of evaluation, leading to epistemic outsourcing."
+Classroom observation of one class of 27 students aged 13–15 in Romania over six sessions (42 episodes of AI use), read through distributed cognition theory. No count is given for this pattern, and it is supported partly by citations to other work. The article reports this redistribution of authority is "accompanied by a displacement of responsibility, as learners may relinquish the task of evaluation, leading to epistemic outsourcing."
 
 > "Expressions such as "the AI says" reflect a shift toward machine authority, where AI-generated responses are seen as credible, sometimes even surpassing traditional academic sources (Selwyn, 2023; Giannakos et al., 2025)."
 
@@ -62,7 +61,7 @@ Third macro-transformation reported in Section 4.3, drawing on distributed cogni
 - [Client interviews suggest a recurring shift from treating AI as a passive answer machine (\"Oracle\") to engaging it as a collaborative tool under human direction (\"Process Partner\")](oracle-to-process-partner-shift.md) — related
 - [Productive cognitive offloading to AI can shift into cognitive surrender, abdicating learner intellectual agency](cognitive-offloading-shifts-to-cognitive-surrender.md) — related
 - [Delegating intellectual work to generative AI risks eroding epistemic agency through reduced critical effort and cognitive offloading](genai-delegation-erodes-epistemic-agency.md) — related
-- [Automation bias toward fluent LLM output surrenders learners' epistemic agency](automation-bias-surrenders-epistemic-agency.md) — possibly the same claim (merge candidate)
+- [Automation bias toward fluent LLM output may lead learners to stop checking whether it is true, a proposed loss of epistemic agency](automation-bias-surrenders-epistemic-agency.md) — possibly the same claim (merge candidate)
 - [Learners using a GenAI system issued prompts that offloaded tasks that may have been important for them to perform themselves, such as differentiating concepts and deciding what to learn](genai-prompt-offloading-learning-tasks.md) — related
 - [GenAI can most effectively support knowledge building in the Collaboration Zone as a dialogic 'sparring partner'](genai-collaboration-zone-sparring-partner.md) — related
 - [Epistemic overtrust is a key risk: learners may accept AI outputs because they appear authoritative even when reasoning is incomplete, biased, or unsupported](epistemic-overtrust-ai-feedback-risk.md) — related

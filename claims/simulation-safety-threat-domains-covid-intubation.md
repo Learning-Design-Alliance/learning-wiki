@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1016/j.bja.2020.04.001"
     title: "Choi Gordon Y.S., Wan Winnie T.P., Chan Albert K.M., Tong Sau K., Poon Shing T., Joynt Gavin M. (2020). Preparedness for COVID-19: in situ simulation to enhance infection control systems in the intensive care unit. BJA: British Journal of Anaesthesia. https://doi.org/10.1016/j.bja.2020.04.001"
     author: Choi Gordon Y.S., Wan Winnie T.P., Chan Albert K.M., Tong Sau K., Poon Shing T., Joynt Gavin M.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Observed safety threats during simulated COVID-19 intubation clustered in six domains: PPE donning/doffing, intubation preparation, circuit setup, environmental protection, communication, and drug/equipment access
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Safety threats observed during simulations and recorded in debriefing addressed donning and doffing of PPE, advance preparation of intubation and ventilation strategies, technical understanding of circuit setup, environmental protection measures, communication difficulty, and accessibility of key drugs and equipment. [→ Choi Gordon Y.S. 2020](#choi-gordon-ys-2020)
+`q1 i?` Safety threats observed during simulations and recorded in debriefing addressed donning and doffing of PPE, advance preparation of intubation and ventilation strategies, technical understanding of circuit setup, environmental protection measures, communication difficulty, and accessibility of key drugs and equipment. [→ Choi Gordon Y.S. 2020](#choi-gordon-ys-2020)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Choi Gordon Y.S., Wan Winnie T.P., Chan Albert K.M., Tong Sau K., Poon Shing T., Joynt Gavin M. (2020). Preparedness for COVID-19: in situ simulation to enhance infection control systems in the intensive care unit. BJA: British Journal of Anaesthesia. https://doi.org/10.1016/j.bja.2020.04.001
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Findings from the simulation facilitators' observations and structured debriefings, tabulated in Table 1 with matching response actions. The article reports threats "addressed the following key domains" spanning PPE, intubation preparation, circuit setup, environment, communication, and equipment access. No effect sizes are printed.
 

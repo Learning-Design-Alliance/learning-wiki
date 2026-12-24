@@ -26,7 +26,7 @@ SWIM formalizes student writing simulation as proficiency-conditioned essay gene
 - [Supervised fine-tuning on real score–essay pairs substantially outperforms prompting for proficiency-conditioned writing simulation](../claims/sft-improves-proficiency-alignment-over-prompting.md) [+M]
 - [GRPO with the Proficiency Alignment Reward improves alignment over SFT across every writing trait and essay prompt](../claims/grpo-par-improves-alignment-across-all-traits.md) [+M]
 - [SFT and GRPO alignment gains reflect learned proficiency-conditioned generation rather than memorization or output collapse](../claims/no-memorization-or-generation-collapse-in-trained-simulators.md) [+W]
-- [Data scarcity and long-form generation remain bottlenecks: on Prompt 8 prompting outperforms SFT and GRPO](../claims/data-scarcity-and-length-bottleneck-prompt-8.md) [~W]
+- [On the essay prompt with the least training data and longest essays, the best prompted model outperformed fine-tuned and GRPO-trained models at matching target proficiency](../claims/data-scarcity-and-length-bottleneck-prompt-8.md) [~W]
 - [Zero-shot prompting collapses proficiency variation toward an idealized high-scoring student population, while SFT and GRPO match the human score and length distributions](../claims/prompting-collapses-proficiency-variation-toward-idealized-students.md) [+W]
 
 ## Related Research Methods

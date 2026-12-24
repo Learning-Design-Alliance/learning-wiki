@@ -38,7 +38,7 @@ From her observation of the trial, the author concluded that allocating some sco
 
 ## Claims
 
-- [Free choice of book motivated students to read more and gain more enjoyment](../claims/rsa-free-book-choice-motivates.md) [+W]
+- [Students said that choosing their own book motivated them to read more and enjoy it more](../claims/rsa-free-book-choice-motivates.md) [+W]
 - [All 24 students expressed positive attitudes towards specific aspects of RSA in completing extensive reading tasks](../claims/rsa-positive-student-perceptions.md) [+W]
 - [Most students perceived that RSA increased their English reading habit a lot, while some reported no increase](../claims/rsa-reading-habit-increase-perceptions.md) [+W]
 - [Students highly valued the sharing stage for practicing listening, speaking, and writing skills](../claims/rsa-sharing-practice-skills.md) [+W]

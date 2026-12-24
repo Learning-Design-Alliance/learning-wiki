@@ -26,14 +26,14 @@ sources:
 # Solution Development
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 5 claims (3 for, 1 mixed, 1 against) · 14 studies (4 causal, 4 quant-synthesis, 3 theoretical, 2 review, 1 associational), `q1`–`q4` · 4 of 14 report an effect size · 1 claim rests on one study
+> **Evidence** · 5 claims (3 for, 1 mixed, 1 against) · 15 studies (5 quant-synthesis, 4 causal, 3 theoretical, 2 review, 1 associational), `q1`–`q4` · 5 of 15 report an effect size
 
 ## Description
 Solution development asks learners to synthesize information from multiple sources into a proposed solution to an authentic problem, then test, evaluate, and revise that solution against evidence or feedback. It functions as the productive phase of problem-centered instruction — the point where analysis converts into a concrete, defensible artifact or decision.
 
 ## Design Implications
 
-Solution development strengthens analytical reasoning by requiring learners to integrate knowledge rather than recall it, and to justify choices against alternatives [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+W]. Its effectiveness depends on structure: learners need access to relevant information, criteria for evaluating candidate solutions, and opportunities to test proposals and receive feedback. Requiring learners to explain and defend their proposed solution deepens the reasoning the activity is meant to build [Self-explanation improves conceptual understanding.](../claims/self-explanation-improves-conceptual-understanding.md) [+S].
+Solution development strengthens analytical reasoning by requiring learners to integrate knowledge rather than recall it, and to justify choices against alternatives [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]. Its effectiveness depends on structure: learners need access to relevant information, criteria for evaluating candidate solutions, and opportunities to test proposals and receive feedback. Requiring learners to explain and defend their proposed solution deepens the reasoning the activity is meant to build [Self-explanation improves conceptual understanding.](../claims/self-explanation-improves-conceptual-understanding.md) [+S].
 
 ### Context
 #### Requirements
@@ -57,7 +57,7 @@ Solution development strengthens analytical reasoning by requiring learners to i
 - Analytical reasoning: weighing evidence and trade-offs among alternatives
 - Problem-solving strategy: planning, testing, and revising an approach
 - Argumentation: justifying a proposed solution against criteria and counterarguments
-- Transfer: applying concepts to novel, authentic situations [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+W]
+- Transfer: applying concepts to novel, authentic situations [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]
 
 ### Affordances
 - [Constructivism](../principles/cognitive-activation.md) — solution development enacts this principle by making learners generate and test their own knowledge structures rather than receive finished solutions

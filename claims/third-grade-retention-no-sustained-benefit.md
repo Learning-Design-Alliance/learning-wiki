@@ -47,9 +47,9 @@ Quasi-experimental comparisons of third graders just below versus just above the
 ## Related Claims
 - [Mid-year promotions after retention neither helped nor harmed students' tested achievement in basic skills](mid-year-promotions-no-achievement-effect.md) — related
 - [Retained sixth graders had lower achievement growth than promoted low-achieving counterparts](sixth-grade-retention-lowered-achievement-growth.md) — related
-- [Retention under Mississippi's test-based promotion policy led to substantial and sustained 6th-grade ELA gains for retained students](mississippi-retention-sustained-ela-gains.md) — related
-- [The threat of retention produced statistically significant increases in 3rd-grade math and reading performance before the retention decision](retention-threat-raises-grade-3-performance.md) — related
+- [A policy toolkit, citing one study, reports that 3rd graders retained under Mississippi's test-based promotion policy had higher ELA scores in 6th grade, with no significant effect on math scores](mississippi-retention-sustained-ela-gains.md) — related
+- [A policy toolkit, citing one study of test-based promotion, reports that the threat of retention raised 3rd-grade math and reading performance before the retention decision](retention-threat-raises-grade-3-performance.md) — related
 - [Retained students showed smaller three-year achievement gains than previously socially promoted students, though Rasch adjustment erased the gap for once-retained third graders](retained-students-smaller-gains-than-social-promotes.md) — related
 - [Neither promotion nor retention significantly closed the achievement gap of low-achieving students close to the cutoff, and the lowest achievers deteriorated further](retention-social-promotion-no-gap-closing.md) — related
-- [Students who were promoted made larger achievement gains than students with the same propensity for retention who were retained, in almost all grades](retention-associated-smaller-gains-than-promotion-chicago.md) — related
+- [Chicago students who were promoted made larger achievement gains than retained students with a similar propensity for retention, in almost all grades, with third grade the notable exception](retention-associated-smaller-gains-than-promotion-chicago.md) — related
 - [Retention effects differed under different policy contexts: two Chicago studies under the post-1996 accountability policy reported small positive effects while earlier Chicago studies reported moderate negative effects](chicago-policy-context-moderates-retention-effects.md) — related

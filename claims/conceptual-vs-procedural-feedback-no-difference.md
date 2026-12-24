@@ -46,4 +46,4 @@ Linear contrast in the N = 190 multilevel RCT comparing the two elaborated feedb
 
 ## Related Claims
 - [Elaborated feedback did not significantly outperform non-elaborated KR feedback on achievement](elaborated-not-superior-to-kr-feedback.md) — related
-- [Elaborated conceptual and procedural feedback are significantly more conducive to learning than no feedback, while KR feedback is not](elaborated-feedback-beats-no-feedback-kr-not-significant.md) — related
+- [Elaborated conceptual and procedural feedback lead to higher achievement than no feedback, but not to significantly higher achievement than knowledge-of-result feedback](elaborated-feedback-beats-no-feedback-kr-not-significant.md) — related

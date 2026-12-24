@@ -17,7 +17,7 @@ sources:
 # Position ExR-HMD training as a complement to traditional surgical teaching rather than a replacement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (3 for, 4 mixed) · 5 studies (3 review, 1 quant-synthesis, 1 design), `q2` · 0 of 5 report an effect size · 6 claims rest on one study
+> **Evidence** · 7 claims (3 for, 4 mixed) · 5 studies (3 review, 1 quant-synthesis, 1 design), `q2`–`q3` · 0 of 5 report an effect size · 6 claims rest on one study
 
 ## Description
 Despite technical limitations such as fidelity, haptic feedback, and battery life, the review reports that researchers remain optimistic about ExR and recommends integrating it with traditional teaching. It states: "Seven studies suggested that ExR should be viewed as a complement to traditional teaching methods rather than a replacement". The strategy pairs ExR-HMD simulation with conventional lectures, demonstrations, and hands-on practice so each covers the other's weaknesses, such as ExR's slower task speed in emergency scenarios versus traditional training's limited practice opportunities.

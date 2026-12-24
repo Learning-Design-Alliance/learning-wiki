@@ -52,7 +52,7 @@ Survey at study end (τ5) using a six-point Likert cognitive-load instrument dis
 ## Related Claims
 - [ADA use shows a modest non-significant tendency toward increased intrinsic and extrinsic cognitive load, contrary to prior chatbot research](ada-cognitive-load-slightly-increased-non-significant.md) — related
 - [High- and low-prior-knowledge learners differ significantly on an algebra posttest and on intrinsic and germane cognitive load, but not on extraneous load](high-and-low-prior-knowledge-learners-differ-in-posttest-intrinsic-and-germane-load.md) — related
-- [GenAI training leaves total cognitive load comparable while marginally raising intrinsic cognitive load](genai-training-comparable-load-marginal-intrinsic-increase.md) — related
+- [GenAI scaffolding training did not significantly change students' cognitive load during AI-assisted problem solving](genai-training-comparable-load-marginal-intrinsic-increase.md) — related
 - [Cognitive load and positive/negative activating emotions did not differ among feedback conditions, but instructor-led debriefing produced stronger positive deactivating emotions (relief/relaxation)](affective-cognitive-load-equivalence-instructor-relief.md) — related
 - [Learning with AI-generated explanations lowers both intrinsic and extrinsic cognitive load compared with textbook materials](ai-explanations-lower-cognitive-load.md) — related
 - [The high-fidelity simulation game produced higher intrinsic and germane cognitive load than low-fidelity text-based cases, with comparable extraneous load](game-higher-intrinsic-germane-load-than-cases.md) — related

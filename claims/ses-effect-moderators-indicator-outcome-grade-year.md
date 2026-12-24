@@ -53,7 +53,7 @@ The second-order meta-analysis included four moderator variables: types of SES i
 - [The anxiety–achievement correlation varies across educational levels, target languages, and anxiety types](anxiety-achievement-moderators-levels-languages-anxiety-types.md) — related
 - [Predictive accuracy of middle and high school indicators did not vary substantially between student groups](predictive-accuracy-similar-across-groups.md) — related
 - [Writing intervention effects for US ELL students do not vary significantly by study quality indicators, participant characteristics, or intervention characteristics](no-significant-moderators-ell-writing-effects.md) — related
-- [Interventions in higher Grades tend to have somewhat lower effect sizes; other study characteristics show few significant moderator effects](grade-level-moderates-effect-size.md) — related
+- [Interventions in higher Grades tend to have slightly lower effect sizes (about 0.03 less per Grade); other study characteristics show no significant moderation](grade-level-moderates-effect-size.md) — related
 - [Outcome type significantly moderates the FSR–outcome association, with persistence showing stronger correlations than achievement](outcome-type-moderator-fsr-association.md) — a narrower finding that bears on this claim
 - [Neither grade level nor outcome type significantly moderates the effects of Spanish reading programs](no-moderator-effects-grade-or-outcome.md) — related
 - [Teachers' mathematics anxiety is positively associated with the mathematics anxiety of their low-SES students via a teacher-anxiety-by-FARM interaction](teacher-math-anxiety-farm-interaction.md) — related

@@ -46,5 +46,5 @@ Category 2 finding from Elizabeth Boling's interview and questionnaire responses
 
 
 ## Related Claims
-- [Six ID and design experts' ways of experiencing creativity in instructional design resolve into four distinct categories of description](four-categories-creativity-in-id.md) — related
+- [Six instructional design experts experienced creativity in four ways: as a skill needing intention, as fundamental but unacknowledged in the field, as part of the designer's character, and as a challenge to teach](four-categories-creativity-in-id.md) — related
 - [Experts describe reliance on linear, systematic ID process models as a risk that can suppress rather than foster creative thinking](linear-id-models-suppress-creativity.md) — related

@@ -48,4 +48,4 @@ Moderator analysis by prior knowledge (Table 3) in the meta-analysis of N = 143 
 - [Adaptable task progression is descriptively more beneficial than fixed task progression in simulation-based learning](adaptable-task-progression-higher-effects.md) — related
 - [Adaptive scaffolding combined with adaptable task progression is descriptively most effective for high prior knowledge learners but not for low prior knowledge learners](adaptive-scaffolding-adaptable-progression-high-prior-knowledge.md) — related
 - [Fully adaptable learning environments are significantly less beneficial than non-personalized environments](fully-adaptable-environments-less-beneficial.md) — related
-- [Most primary studies in simulation-based learning do not personalize scaffolding or task progression](most-studies-lack-personalization.md) — related
+- [Most simulation-based learning studies that describe their support do not personalize scaffolding or task progression](most-studies-lack-personalization.md) — related

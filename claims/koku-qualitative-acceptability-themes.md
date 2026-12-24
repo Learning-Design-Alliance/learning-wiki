@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Qualitative findings: ease of use supports engagement and confidence, but challenge must be tailored to ability and content must be culturally relatable"
-description: "Qualitative findings: ease of use supports engagement and confidence, but challenge must be tailored to ability and content must be culturally relatable"
+title: "In interviews, older adults said a digital falls-prevention programme's ease of use supported their engagement and confidence and asked for challenge matched to ability, while care staff asked for cultural adaptation"
+description: "In interviews, older adults said a digital falls-prevention programme's ease of use supported their engagement and confidence and asked for challenge matched to ability, while care staff asked for cultural adaptation"
 id: koku-qualitative-acceptability-themes
 status: review
 generated:
@@ -24,19 +24,19 @@ sources:
     author: French Chloe, Parchment Amelia, Odebiyi Bolanle, Shi Chunhu, Bashir Saima, Dowding Dawn, Kislov Roman, Thompson Alexander, Skelton Dawn A, Clarke Margaret, Sylvestre Garcia Yvonne, Ahmed Saima S, Todd Chris J, Bower Peter, Stanmore Emma
     q: 2
     i: "?"
-    kind: causal
+    kind: qualitative
     rigour: 3
 ---
 
-# Qualitative findings: ease of use supports engagement and confidence, but challenge must be tailored to ability and content must be culturally relatable
+# In interviews, older adults said a digital falls-prevention programme's ease of use supported their engagement and confidence and asked for challenge matched to ability, while care staff asked for cultural adaptation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r3` · `q2`
-> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Older adults found KOKU easy to use including those with lower digital literacy, with eCoach demonstrations enhancing confidence and motivation; some faced technical glitches that reduced usability and motivation, and others were confused about exercise dosage and suggested counters, timers or repetition guidance. [→ French Chloe 2026](#french-chloe-2026)
-`q2 i?` Participants and staff recommended more difficult exercises for higher-functioning users and cultural adaptation for ethnically diverse and non-English-speaking older adults. [→ French Chloe 2026 (2)](#french-chloe-2026-2)
+`q2 i?` Most older adults interviewed found KOKU easy to use, including those with lower digital literacy, and some said the eCoach demonstrations raised their confidence and motivation; some faced technical glitches that reduced usability and motivation, and others were confused about exercise dosage and suggested counters, timers or repetition guidance. [→ French Chloe 2026](#french-chloe-2026)
+`q2 i?` Older adults recommended more difficult exercises for higher-functioning users, and care staff suggested cultural adaptation for ethnically diverse and non-English-speaking older adults. [→ French Chloe 2026 (2)](#french-chloe-2026-2)
 
 ## Evidence
 
@@ -54,7 +54,7 @@ Reflexive thematic analysis (Braun and Clarke six-phase approach) of 20 semi-str
 
 French Chloe, Parchment Amelia, Odebiyi Bolanle, Shi Chunhu, Bashir Saima, Dowding Dawn, Kislov Roman, Thompson Alexander, Skelton Dawn A, Clarke Margaret, Sylvestre Garcia Yvonne, Ahmed Saima S, Todd Chris J, Bower Peter, Stanmore Emma. (2026). Effectiveness and cost-effectiveness of the Keep-On-Keep-Up digital falls prevention programme in community-dwelling older adults: results of a randomised controlled trial. Age and Ageing. https://doi.org/10.1093/ageing/afag291
 
-`q2 · i?` · `causal · r3`
+`q2 · i?` · `qualitative · r3`
 
 Theme 3 from older-adult interviews and Theme 2 from care-provider interviews (13 older adults, 10 social care staff): several staff felt KOKU felt relatable only to White Caucasian older adults and suggested cultural adaptation to enhance inclusivity.
 

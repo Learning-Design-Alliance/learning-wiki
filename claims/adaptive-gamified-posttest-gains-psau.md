@@ -66,7 +66,7 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [The adaptive gamified group spent more time on task and completed more modules than the control group](adaptive-gamified-engagement-metrics-higher.md) — related
 - [The adaptive gamified group reported higher post-study intrinsic motivation and self-efficacy than the control group](adaptive-gamification-intrinsic-motivation-self-efficacy-gains.md) — related
-- [LMS process indicators documented adaptive engagement during the eight-week intervention, with most experimental students reaching mastery by unit end](lms-process-indicators-pilot.md) — related
+- [In an adaptive sixth-grade science unit with an 80% mastery threshold, students needed 2–4 remediation cycles each; 60% reached mastery without repeated remediation and all reached it by the end of the unit](lms-process-indicators-pilot.md) — related
 - [Students in the gamified condition attained significantly higher calculus learning gains than control students (d = 0.84)](leaderboard-gamification-higher-calculus-learning-performance.md) — related
 - [A significant time-by-group interaction in repeated-measures ANOVA indicated the AI group improved more substantially than the control group](ai-grammar-anova-time-group-interaction.md) — related
 - [A significant time × group interaction on quantitative performance shows VR training's improvement exceeded the control group's](vr-table-tennis-time-group-interaction.md) — related

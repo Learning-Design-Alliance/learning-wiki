@@ -47,5 +47,4 @@ Program evaluation brief reporting participation counts for SCOE mental health t
 
 ## Related Claims
 - [DNUSD trained 184 mental health workforce members and 757 non-workforce individuals in mental health prevention and awareness strategies from fall 2020 through December 2023](cal-well-dnusd-mental-health-training-reach.md) — related
-- [SCOE supported 3,000 educators in almost 200 schools in receiving SEL training through RULER since 2019](scoe-3000-educators-ruler-sel-training.md) — related
 - [Through Project Cal-Well, SCOE established or renewed 70 community partnerships to improve school-based mental health services](scoe-70-community-partnerships.md) — related

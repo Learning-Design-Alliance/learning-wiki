@@ -47,6 +47,6 @@ Meta-analysis of 40 studies (8 articles, 28 MA theses, 4 PhD theses) published 2
 ## Related Claims
 - [The drama approach has a strong positive effect on students' academic achievement in social studies courses compared with traditional teaching](drama-approach-strong-positive-effect-social-studies-achievement.md) — related
 - [Creative drama-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.712)](creative-drama-large-effect-turkish.md) — related
-- [The creative drama method has a large positive effect on students' skill development](creative-drama-large-effect-skills.md) — related
+- [Across 63 experimental studies, students taught with creative drama scored much higher on skill measures than students taught by other methods, with very uneven results between studies](creative-drama-large-effect-skills.md) — related
 - [Student-centered methods have an overall positive and high-level effect on academic success in Turkish language instruction](student-centered-methods-positive-effect-turkish-instruction.md) — related
 - [Concept mapping instruction has a very large positive effect on Turkish students' academic success compared to traditional teaching (ES=1.119)](concept-mapping-meta-analysis-turkish-academic-success.md) — related

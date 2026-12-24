@@ -45,7 +45,7 @@ ANCOVA of calibration scores (EOL minus performance index) controlling for age, 
 
 
 ## Related Claims
-- [Images significantly improve both performance and EOL judgments among non-native language speakers](images-benefit-non-native-speakers-performance-eol.md) — related
+- [Adding photographs to a medication dosage calculation exam raised both test scores and confidence ratings (ease-of-learning judgments) among non-native language speakers](images-benefit-non-native-speakers-performance-eol.md) — related
 - [Relevant exam images significantly increase perceived ease of learning (EOL) judgments among nursing students](medication-images-increase-eol-judgments.md) — related
 - [In Studies 1a and 2, instructional visuals produced no significant difference in test performance or in test and explain relative metacomprehension accuracy](instructional-visuals-no-effect-test-performance-or-test-explain-accuracy.md) — related
 - [Embedding relevant medication images in a dosage calculation exam significantly improves nursing students' exam performance](medication-images-improve-dosage-exam-performance.md) — related

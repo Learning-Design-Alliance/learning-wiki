@@ -9,13 +9,12 @@ generated:
   at: 2026-11-22
 evidence_strength: moderate
 newest_evidence: 2005
-source_checked: 2026-12-22
 sources:
   - id: noah-d-finkelstein-2005
     resource: "https://doi.org/10.48550/arXiv.physics/0505091"
     title: "Noah D. Finkelstein. (2005). Teaching and learning physics: A model for coordinating physics instruction, outreach, and research. Originally published 2004. [doi:10.48550/arXiv.physics/0505091](https://doi.org/10.48550/arXiv.physics/0505091)"
     author: Noah D. Finkelstein
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -24,11 +23,11 @@ sources:
 # Students in the Teaching and Learning Physics course showed significant average gains on a conceptual electricity and magnetism survey
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2005 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · design `r2` · `q1`
+> **Currency** · newest study 2005 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` All completing students demonstrated improved understanding of E&M concepts, with mean scores rising from 54% to 74% and average individual gains of 51% (p<0.001). [→ Noah D. Finkelstein 2005](#noah-d-finkelstein-2005)
+`q1 i?` All completing students demonstrated improved understanding of E&M concepts, with mean scores rising from 54% to 74% and students gaining on average 51% of the improvement open to them (p<0.001); there was no comparison group. [→ Noah D. Finkelstein 2005](#noah-d-finkelstein-2005)
 
 ## Evidence
 
@@ -36,9 +35,9 @@ sources:
 
 Noah D. Finkelstein. (2005). Teaching and learning physics: A model for coordinating physics instruction, outreach, and research. Originally published 2004. [doi:10.48550/arXiv.physics/0505091](https://doi.org/10.48550/arXiv.physics/0505091)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Pre/post conceptual survey (35 items drawn from CSEM, ECCE, and two original questions) in the first 10-week offering enrolling 14 students; N=13 completers. The article reports "The average of individual student gains is 51%" with p<0.001; no effect size is printed.
+Pre/post conceptual survey (35 items drawn from CSEM, ECCE, and two original questions) in the first 10-week offering enrolling 14 students; N=13 completers. The article reports "The average of individual student gains is 51%" with p<0.001, where gain is (post - pre)/(100 - pre); no effect size is printed.
 
 > "The mean pre- and post-test scores are respectively 54% (σ= 25%) and 74% (σ= 24%).  The average of individual student gains is 51% (σ=30%; N=13; p<0.001)."
 

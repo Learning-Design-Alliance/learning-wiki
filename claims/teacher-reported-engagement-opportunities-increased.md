@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: smith-2021
-    resource: "https://www.bettermathteachingnetwork.org/"
-    title: "Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z. (2021). The Better Math Teaching Network: Lessons Learned From a 5-Year Instructionally Focused NIC. American Institutes for Research & WestEd. https://www.bettermathteachingnetwork.org/"
+    resource: "https://eric.ed.gov/?id=ED627156"
+    title: "Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z. (2021). The Better Math Teaching Network: Lessons Learned From a 5-Year Instructionally Focused NIC. American Institutes for Research & WestEd. https://eric.ed.gov/?id=ED627156"
     author: "Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z."
     q: 2
     i: "?"
     kind: design
     rigour: 3
   - id: smith-2021-2
-    resource: "https://www.bettermathteachingnetwork.org/"
-    title: "Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z. (2021). The Better Math Teaching Network: Lessons Learned From a 5-Year Instructionally Focused NIC. American Institutes for Research & WestEd. https://www.bettermathteachingnetwork.org/"
+    resource: "https://eric.ed.gov/?id=ED627156"
+    title: "Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z. (2021). The Better Math Teaching Network: Lessons Learned From a 5-Year Instructionally Focused NIC. American Institutes for Research & WestEd. https://eric.ed.gov/?id=ED627156"
     author: "Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z."
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Smith 2021
 
-Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z. (2021). The Better Math Teaching Network: Lessons Learned From a 5-Year Instructionally Focused NIC. American Institutes for Research & WestEd. https://www.bettermathteachingnetwork.org/
+Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z. (2021). The Better Math Teaching Network: Lessons Learned From a 5-Year Instructionally Focused NIC. American Institutes for Research & WestEd. https://eric.ed.gov/?id=ED627156
 
 `q2 · i? · the article prints no effect size for this finding` · `design · r3`
 
@@ -52,7 +52,7 @@ Teacher self-report survey (Year 3 lessons learned report) paralleling the stude
 
 ### Smith 2021 (2)
 
-Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z. (2021). The Better Math Teaching Network: Lessons Learned From a 5-Year Instructionally Focused NIC. American Institutes for Research & WestEd. https://www.bettermathteachingnetwork.org/
+Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z. (2021). The Better Math Teaching Network: Lessons Learned From a 5-Year Instructionally Focused NIC. American Institutes for Research & WestEd. https://eric.ed.gov/?id=ED627156
 
 `q2 · i? · the article prints no effect size for this finding` · `design · r3`
 
@@ -64,7 +64,7 @@ Independent developmental evaluator analyses of network activities across Years 
 
 
 ## Related Claims
-- [Networking opportunities were the most valued feature of the network, with 20 of 24 interviewed teachers crediting them as playing the greatest role in changing their instruction](networking-opportunities-greatest-instructional-influence.md) — related
+- [20 of 24 interviewed teachers in a math teaching network said networking opportunities played the greatest role in changing their instruction](networking-opportunities-greatest-instructional-influence.md) — related
 - Large majorities of ILC workshop participants report their ILC experiences influenced curriculum, instruction, assessment, engagement, and learning to a great extent — related
 - [Teachers commonly attribute increased student engagement—active involvement, multiple solution approaches, perseverance, and confidence—to ILC-influenced instruction](ilc-attributed-increases-student-engagement.md) — related
 - [Teachers commonly attribute increased student engagement to ILC-influenced instruction](ilc-attributed-student-engagement-gains.md) — related

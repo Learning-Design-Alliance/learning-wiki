@@ -13,7 +13,7 @@ generated:
 # CETSOL VR Clinic
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 CETSOL VR Clinic is a virtual-reality simulated learning environment developed to provide trainee radiographers and medical imaging practitioners with guided or free-speech practice in empathic MRI patient communication.

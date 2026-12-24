@@ -49,7 +49,7 @@ Thematic analysis under the ITEM debriefing domain of interviews with 11 medical
 - [Group reflection and debriefing after VR simulation is perceived by students as the aspect providing the most learning benefits](group-reflection-debriefing-most-learning-benefit-students.md) — possibly the same claim (merge candidate)
 - [Peer observation and structured debriefing are perceived by students as key opportunities for reflection and learning during simulation](debriefing-peer-observation-reflection.md) — a broader claim this one bears on
 - [Graduate students in a simulated clinical course reported positive experiences with its weekly debriefing and guided exploration of psychometric properties](debriefing-psychometric-instruction-valued.md) — related
-- [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
+- [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
 - [The review reports that embedded analytics, timely feedback, and structured reflection strengthen conceptual consolidation and learning gains](analytics-feedback-reflection-strengthen-learning-gains.md) — related
 - [Several medical students preferred a debrief after an AI patient consultation over in-session interruption, except where an error is severe or safety-critical](feedback-timing-post-session-debrief-preference.md) — related
 - [Students identified hands-on learning, debriefing and facilitator continuity as the key beneficial features of the pre-foundation simulation course](simulation-course-features-hands-on-debriefing-continuity.md) — related
@@ -57,4 +57,4 @@ Thematic analysis under the ITEM debriefing domain of interviews with 11 medical
 - [Teachers highlighted debriefing after each simulation as central to the development of nursing students' critical thinking.](post-simulation-debriefing-central-to-ct-nursing-sbl.md) — related
 - [Learner reactions to IVR technical aspects consume more debriefing time than in mannequin-based simulation; debriefers suggest allocating dedicated feedback channels](ivr-technical-discussions-consume-debriefing-time.md) — related
 - [Debriefing and reflection are absent from LTT courses, and participants did not report on these known benefits of simulation training](ltt-debriefing-absent.md) — related
-- [Nursing students valued the reflective DML debriefing over CRM-principles debriefing for euthanasia simulation](dml-debriefing-preferred-euthanasia-simulation.md) — related
+- [Nursing students in a euthanasia simulation preferred its reflective DML debriefing to the CRM-based debriefing they were used to](dml-debriefing-preferred-euthanasia-simulation.md) — related

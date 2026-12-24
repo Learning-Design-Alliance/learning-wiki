@@ -48,6 +48,6 @@ Validity evidence for relationship to other variables; a repeated measures ANOVA
 ## Related Claims
 - [Objective performance metrics for the SP chicken anastomosis task discriminate expert from novice surgeons on completion time, with novices taking significantly longer (23.8 vs 12.1 min)](sp-chicken-anastomosis-construct-validity-time.md) — related
 - [Novice first-attempt completion times were significantly longer than expert times on all six FRS VR tasks](frs-vr-novice-times-longer-than-experts.md) — related
-- [Expert-derived time- and score-based training benchmarks discriminate between novice learners and expert surgeons on all six FRS VR tasks](frs-vr-benchmarks-discriminate-novice-expert.md) — related
+- [Novices' first attempts fell short of expert-derived time and score benchmarks on all six FRS VR tasks, although scores overlapped on some tasks](frs-vr-benchmarks-discriminate-novice-expert.md) — related
 - [Time pressure increases errors in health-professional performance, with mastery only partially compensating](time-pressure-increases-clinical-errors.md) — related
 - [DKT+ knowledge states discriminate STEM from non-STEM students better than DKT knowledge states for the majority of mathematical skills.](dkt-plus-knowledge-state-better-discrimination-than-dkt.md) — related

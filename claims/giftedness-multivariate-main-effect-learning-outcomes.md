@@ -48,4 +48,4 @@ Multivariate ANOVA in the Results section of the randomized study of 199 seventh
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Giftedness interacts significantly with instruction type on the learning and recall outcomes in the 2×2×2 study](giftedness-instruction-interaction-significant.md) — related
+- [Inventing before instruction led to better far transfer and calculation than studying an example first for gifted seventh graders, but not for non-gifted students](giftedness-instruction-interaction-significant.md) — related

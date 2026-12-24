@@ -47,7 +47,7 @@ Individual-level analysis of MCT score directions for all 47 students (41 at fol
 
 ## Related Claims
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — a narrower finding that bears on this claim
-- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — a narrower finding that bears on this claim
+- [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — a narrower finding that bears on this claim
 - [SKIT shows better 3-month knowledge retention with smaller score declines from baseline](skit-better-knowledge-retention-3-month.md) — related
 - [Both Jigsaw and traditional teaching significantly improve anatomy and physiology knowledge from baseline to post-intervention in higher-education nursing students](jigsaw-and-tt-improve-knowledge-post-intervention.md) — a broader claim this one bears on
 - [No statistically significant differences in anatomy and physiology knowledge between Jigsaw and traditional teaching at post-intervention or three-month follow-up](no-knowledge-difference-jigsaw-vs-tt.md) — related

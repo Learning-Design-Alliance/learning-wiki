@@ -65,7 +65,7 @@ Treatment-by-poverty interaction in the cluster RCT: vocabulary effect specific 
 ## Related Claims
 - [Academic benefits of Tools of the Mind are sustained and increase into first grade, including faster growth in reading](tools-mind-gains-sustain-first-grade.md) — related
 - [Tools of the Mind improves kindergarten children's working memory (backward digit span) relative to control classrooms](tools-mind-improves-working-memory-kindergarten.md) — related
-- [Tools of the Mind curriculum effects are mixed across evaluations: null in prekindergarten, substantial in high-poverty kindergarten schools](tools-of-the-mind-mixed-evaluation-results.md) — related
+- [Tools of the Mind effects are mixed across randomised evaluations: none in a larger prekindergarten trial, substantial in high-poverty kindergarten schools](tools-of-the-mind-mixed-evaluation-results.md) — related
 - [Tools of the Mind speeds children's reaction time on an executive function interference composite, with no overall accuracy effect but larger reaction-time and accuracy effects in high-poverty schools](tools-mind-faster-ef-reaction-time.md) — related
 - [Tools of the Mind alters stress response physiology in high-poverty schools: higher cortisol and lower salivary alpha amylase during assessment](tools-mind-stress-physiology-high-poverty.md) — related
 - [Executive function at 48 months positively predicts mathematics ability at prekindergarten, with effects persisting after cognitive covariate controls](executive-function-predicts-math-persisting-covariates.md) — related

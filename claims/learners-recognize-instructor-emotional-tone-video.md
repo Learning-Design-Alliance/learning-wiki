@@ -46,7 +46,7 @@ Experiment 1 (96 students, 2×2 between-subjects ANOVA on emotion ratings) found
 
 
 ## Related Claims
-- [Recognizing a frustrated instructor's emotional tone required the embodied onscreen agent, contradicting the voice hypothesis for that emotion](frustrated-emotion-recognition-requires-embodied-agent.md) — a narrower finding that bears on this claim
+- [Viewers rated a frustrated instructor as more frustrated than happy or content only when the onscreen agent was visible, not from voice alone](frustrated-emotion-recognition-requires-embodied-agent.md) — a narrower finding that bears on this claim
 - [Voice alone conveys the emotional tone of happy, content, and bored instructors as accurately as voice plus an embodied onscreen agent](voice-alone-conveys-happy-content-bored-emotion.md) — a narrower finding that bears on this claim
 - [Participants detected emotional valence but did not distinguish between discrete emotions of the same valence](valence-detected-without-discrete-emotion-distinction.md) — a narrower finding that bears on this claim
 - [Participants rated happy and content instructors higher on positive than negative emotion scales, supporting the positivity hypothesis](positivity-effect-positive-instructors-rated-higher-on-positive-scales.md) — a narrower finding that bears on this claim

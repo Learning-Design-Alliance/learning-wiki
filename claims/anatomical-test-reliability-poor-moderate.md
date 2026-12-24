@@ -46,9 +46,9 @@ Reliability analysis of the five 40-item multiple-choice tests used in the study
 
 
 ## Related Claims
-- [Cronbach's alpha equals the reliability of the scale score under classical test theory, domain sampling, and generalizability theory, and should be interpreted as a reliability coefficient](alpha-is-reliability-coefficient-knowledge-tests.md) — a broader claim this one bears on
+- [When test items are parallel, Cronbach's alpha equals the reliability of the scale score, so it should be interpreted as a reliability coefficient](alpha-is-reliability-coefficient-knowledge-tests.md) — a broader claim this one bears on
 - [A high Cronbach's alpha across items measuring distinct knowledge aspects indicates the test is not working as intended](high-alpha-indicates-domain-knowledge-test-failure.md) — related
 - [A low alpha does not necessarily indicate high content validity, because reliability and validity can both be high](low-alpha-not-evidence-of-content-validity.md) — related
 - [Students who engaged in no repetition activity scored significantly lower on long-term anatomical retention than all other groups](no-repetition-lower-long-term-anatomical-retention.md) — related
-- [The type of repetition activity (test-only, lecture, e-learning module, or small-group dissession) did not affect long-term retention of anatomical knowledge](repetition-format-no-effect-retention.md) — related
+- [No difference in long-term retention of anatomical knowledge was found between four repetition activities (test only, lecture, e-learning module, or small-group dissection-room session)](repetition-format-no-effect-retention.md) — related
 - [The multiple-choice reading pre-test was standardized with high reliability and a single-factor structure](standardized-reading-pretest-psychometrics.md) — related

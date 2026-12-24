@@ -41,7 +41,7 @@ The article's conclusions section lists concrete recipes for teachers. For game 
 
 - [Among computer science students, knowledge scores rose from pre-test to post-test within both the face-to-face and online groups after teacher-authored educational video games, with statistically significant differences](../claims/teacher-authored-games-significant-gains-both-formats.md) [+M]
 - [Knowledge acquisition with teacher-authored educational video games is similar in face-to-face and online formats (no significant difference)](../claims/gbl-knowledge-gains-similar-face-to-face-online.md) [+M]
-- [Motivation, ease of use, required help, and platform integration show no significant difference between face-to-face and online game-based learning](../claims/motivation-usability-no-format-difference.md) [+M]
+- [Students' ratings of motivation, ease of use, required help and platform integration did not differ significantly between a face-to-face cohort and an online cohort playing the same educational game](../claims/motivation-usability-no-format-difference.md) [+M]
 
 ## Related Strategies
 

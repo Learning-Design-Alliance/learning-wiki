@@ -65,9 +65,9 @@ Qualitative data: a first-year student reflection printed in the Results states 
 
 ## Related Claims
 - [Engagement with online home-kit pipetting resources was low relative to other formative VLE activities in the 2020–2021 first-year cohort](low-vle-engagement-pipetting-resources.md) — related
-- [Custom home experiment kits for remote introductory physics labs met critical learning goals, with students perceiving benefits beyond simulations or instructor-provided data](home-experiment-kits-met-critical-learning-goals.md) — related
+- [Students in a remote introductory physics lab reported learning from home experiment kits in ways simulations or supplied data would not allow, and the instructors judged that the kits met most course learning goals](home-experiment-kits-met-critical-learning-goals.md) — related
 - [First-year bioscience students' pipetting assessment success in 2020–2021 was similar to the two previous years despite reduced on-campus laboratory provision](pipetting-pass-rate-maintained-home-kits.md) — related
 - [Student engagement and satisfaction were maintained in the remote kit-based labs: no tuning out was observed and a majority felt the remote labs were equal to in-person labs](remote-kit-labs-engagement-and-satisfaction-maintained.md) — related
-- [A substantial fraction of students reported increased interest in physics and ability to connect physics to their life science majors and careers](life-science-examples-increase-interest-and-relevance.md) — related
+- [After a physics course built around life science examples, 9 of 15 interviewed students could give specific, physically correct examples linking physics to their interests](life-science-examples-increase-interest-and-relevance.md) — related
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [The microbial growth experiment drew the highest online resource engagement of the home-kit activities (52.4%) but only three students shared experimental data on the discussion boards](microbial-growth-highest-resource-engagement.md) — related

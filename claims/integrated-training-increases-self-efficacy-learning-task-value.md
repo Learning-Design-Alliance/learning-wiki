@@ -67,5 +67,5 @@ Mann–Whitney comparison of task-value increases between the two conditions in 
 ## Related Claims
 - [Students in the integrated training program showed significantly greater performance progress between course assessments than students in the original program](integrated-training-greater-performance-progress.md) — related
 - [The integrated training program did not improve self-assessment accuracy on any of six ATC competences](integrated-training-no-self-assessment-accuracy-gain.md) — related
-- [The integrated training program increased total reported self-regulated learning utterances, specifically planning, monitoring, reflective evaluation, and error analysis, but not orientation, adjusting, positive evaluation, or evaluation of learning and performance](integrated-training-increases-srl-utterances-selectively.md) — related
+- [Air traffic control students in a training program with built-in self-regulation prompts showed a more favorable change in reported self-regulation than an earlier cohort, in monitoring, reflective evaluation, and error analysis](integrated-training-increases-srl-utterances-selectively.md) — related
 - [Teaching a ChatGPT agent improves students' self-regulated learning, specifically self-efficacy and use of cognitive strategies](chatgpt-teaching-self-efficacy-cognitive-strategies.md) — related

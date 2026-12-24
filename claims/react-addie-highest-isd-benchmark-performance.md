@@ -46,5 +46,5 @@ Benchmark experiment on 1,017 test scenarios with three base LLMs (Gemini-3-Flas
 
 ## Related Claims
 - [Coarse-grained tool design (5 phase-level tools) outperforms fine-grained decomposition (14 tools) for LLM-based ISD agents](coarse-grained-phase-level-tools-outperform-fine-grained.md) — related
-- [Theory-based agents significantly outperform non-theory agents on Problem-centered design (d = 0.28) and Activation (d = 0.29), but non-theory agents score higher on Demonstration (d = -0.23)](theory-agents-problem-centered-activation-advantage.md) — related
+- [In ratings by GPT-4o-mini, LLM instructional design agents built on design theory scored slightly higher than non-theory agents on problem-centered design (d = 0.28) and activation (d = 0.29) but lower on demonstration (d = -0.23)](theory-agents-problem-centered-activation-advantage.md) — related
 - [Theoretical quality of agent outputs strongly correlates with benchmark performance (r = 0.656)](theoretical-quality-correlates-benchmark-performance.md) — related

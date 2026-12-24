@@ -17,7 +17,7 @@ sources:
 # Integrate AI and chatbots as a catalyst for enhancing language skills among vulnerable young learners in school
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article advocates integrating AI and chatbots into Early and Primary Language Education for disadvantaged populations, describing them as "a catalyst for enhancing language skills among vulnerable most young learners in the school." The strategy positions chatbot-supported language learning as a route to inclusion, social mobility, and equitable quality education. It is offered as a forward-looking recommendation arising from the review's finding of a research gap, not as a tested intervention.

@@ -47,7 +47,7 @@ The article describes a hybrid design in which, with epsilon = 0.5 probability, 
 - [In a real classroom deployment, Thompson Sampling allocated over 88% of students to a single arm in Experiment 2 despite no statistically significant difference between arms](../claims/classroom-ts-deployment-uneven-allocation.md) [+W]
 - [Instructors valued adaptive experiments using Thompson Sampling for rapidly directing students to better interventions but were concerned about generalizable conclusions](../claims/instructors-value-adaptive-experiments-but-worry-about-inference.md) [~W]
 - [Thompson Sampling and TS† exploit a single arm even when no significant difference exists among arm means](../claims/bandit-exploitation-without-significant-arm-difference.md) [+W]
-- [MAB assignment overestimates effect sizes for normally distributed rewards, with greater overestimation for smaller true effects](../claims/mab-overestimates-effect-sizes.md) [+W]
+- [In simulations, multi-armed bandit assignment overestimated effect sizes for normally distributed rewards, proportionally more so for smaller true effects](../claims/mab-overestimates-effect-sizes.md) [+W]
 
 ## Related Strategies
 

@@ -46,4 +46,4 @@ Between-groups comparison of the collapsed JME dyads with the comparison group's
 ## Related Claims
 - [Instructed and spontaneous parental joint media engagement produced equal deferred imitation recall in 2-year-olds learning from 2D video](instructed-vs-spontaneous-jme-equal-toddler-recall.md) — related
 - [JME groups recalled more target actions than children passively viewing the identical 2D videos with a silent parent](jme-outperforms-passive-2d-viewing-toddlers.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on

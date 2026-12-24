@@ -12,7 +12,7 @@ generated:
 # Address Digital Literacy
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 12 studies (5 review, 3 causal, 2 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 2 of 12 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 15 studies (6 review, 4 causal, 3 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 3 of 15 report an effect size · 1 claim rests on one study
 
 ## Description
 Addressing digital literacy means deliberately teaching the digital skills, vocabulary, and tool conventions a course or program depends on, instead of assuming learners arrive with them. It includes diagnosing actual skill levels, providing direct instruction and practice in the required tools and concepts, and making support available as tasks increase in complexity. The strategy treats digital competence as learnable content, not a prerequisite.

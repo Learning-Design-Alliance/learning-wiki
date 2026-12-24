@@ -47,7 +47,7 @@ Table 3 ANCOVA row for maths posttest with pretest covariate across united inter
 ## Related Claims
 - [GraphoGame exposure significantly improved grade one students' ciNyanja spelling (decoding) scores relative to control in a randomized Lusaka intervention](graphogame-improves-zambian-grade1-spelling.md) — related
 - [GraphoGame exposure showed no significant effect on orthographic awareness, which the authors attribute to limited exposure under 100 minutes](graphogame-no-effect-orthographic-awareness.md) — related
-- [The GraphoGame effect on decoding was greatest when both students and teachers played the game](graphogame-teacher-plus-student-exposure-greatest.md) — related
+- [Zambian first graders outscored controls in spelling when they played GraphoGame and their teachers were also trained intensively with it](graphogame-teacher-plus-student-exposure-greatest.md) — related
 - [Letter-sound knowledge recorded by GraphoGame correlated significantly with paper-and-pencil spelling (decoding) test scores](graphogame-letter-sound-correlates-spelling-test.md) — related
 - [Initial letter knowledge predicted final letter knowledge in GraphoGame logs, with play time adding a further 6% of variance](graphogame-initial-letter-knowledge-predicts-final.md) — related
 - [The Expert Mathematician shows a positive but not statistically significant effect on middle school math achievement (effect size 0.35, improvement index +14 percentile points)](expert-mathematician-potentially-positive-math-achievement.md) — related

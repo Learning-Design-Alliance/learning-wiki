@@ -65,7 +65,7 @@ Observational finding from the same qualitative study: after iPad implementation
 ## Related Claims
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
 - [Students found Myartspace easy to use and reported the visit was more engaging than traditional museum visits](myartspace-easy-to-use-and-engaging.md) — related
-- [Students generally resisted learning topics on their own outside the classroom and preferred instructor-led learning in class](fc-student-resistance-self-learning.md) — reports the opposite
+- [Some students in a flipped computer course said they would rather learn topics from the instructor in class than on their own outside it](fc-student-resistance-self-learning.md) — reports the opposite
 - [iPad use appeared to raise the social status of the physics class and the school, though supporting data were limited](ipads-appeared-to-raise-physics-class-social-status.md) — related
 - [Students consistently report enjoying the observing sessions and learning that measurements can be made from their own images](students-report-enjoyment-and-measurement-learning.md) — related
 - [Introducing iPads and screencasting into an urban high school physics class was followed by increased student social status, opportunities for play, and a sense of agency](ipad-inclusion-social-status-play-agency.md) — related

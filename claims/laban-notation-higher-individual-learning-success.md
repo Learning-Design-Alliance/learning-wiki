@@ -46,6 +46,6 @@ Post-test control group study with 14 students per group from Sakarya University
 
 ## Related Claims
 - [Both groups reached 'very good' average achievement levels, with Laban group means of 4.37–4.57 per section](both-groups-very-good-levels.md) — related
-- [Gender differences in learning success differ by method: favoring females in Laban Section III and males throughout the traditional group](gender-differences-by-method.md) — related
+- [In two small folk dance groups, women scored higher than men in one dance section when taught with Laban notation, and men scored higher overall when taught traditionally](gender-differences-by-method.md) — related
 - [Laban advantage holds for dance Sections I–III but not Section IV in individual learning](laban-section-wise-individual-advantage.md) — a narrower finding that bears on this claim
 - [Team learning achievement also favors the Laban group overall and in Sections I–III](laban-team-achievement-advantage.md) — related

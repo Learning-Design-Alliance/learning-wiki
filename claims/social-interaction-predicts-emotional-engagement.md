@@ -37,7 +37,7 @@ Gherghel, C., Yasuda, S., & Kita, Y. (2023). Interaction during online classes f
 
 `q2 · i?` · `associational · r2`
 
-Path model results (Fig. 2, unstandardized coefficients, N = 1161) from the two-wave questionnaire study. The article reports social interaction "significantly predicted emotional engagement" in both 2020 and 2021; in the concurrent model, social interaction predicted only emotional engagement directly.
+Path model results (Fig. 2, unstandardized coefficients, N = 1161) from questionnaires given once to each of two first-year cohorts (2020 and 2021). The article reports social interaction "significantly predicted emotional engagement" in both 2020 and 2021; in the concurrent model, social interaction predicted only emotional engagement directly.
 
 > "At both time points, opportunities for social interaction during online classes significantly predicted emotional engagement with online learning. Furthermore, emotional engagement was positively associated with behavioral engagement, which positively predicted self-directed study time."
 
@@ -47,7 +47,7 @@ Path model results (Fig. 2, unstandardized coefficients, N = 1161) from the two-
 ## Related Claims
 - [Emotional engagement with online learning has a positive indirect effect on self-directed study time through behavioral engagement, in both pandemic years](emotional-engagement-indirect-effect-behavioral.md) — related
 - [Correlationally, more opportunities for social interaction during class were associated with more engagement and, in 2021 only, with more self-directed study time](interaction-correlations-engagement-self-study.md) — related
-- [Opportunities for social interaction during online classes have a positive indirect effect on self-directed study time through emotional and behavioral engagement, in both the first and second years of the pandemic](social-interaction-indirect-effect-self-directed-study.md) — related
-- [The benefits of social interaction during online classes have limits: more is not always better, quality matters, and some students may find interactive courses burdensome](social-interaction-limits-not-panacea.md) — related
+- [First-year students who report more opportunities for social interaction in online classes also report more self-directed study time, a link that runs through emotional and behavioral engagement, in both the first and second years of the pandemic](social-interaction-indirect-effect-self-directed-study.md) — related
+- [More social interaction in online classes may not always be better: the authors of a survey study caution that quality matters and that some students may find interactive courses burdensome](social-interaction-limits-not-panacea.md) — related
 - [First-year students differed between 2020 and 2021 in interaction opportunities, emotional engagement, and self-directed study time, but not behavioral engagement](year-differences-interaction-engagement-study-time.md) — related
 - [Teacher-student interaction positively influences active learning directly and via emotional engagement](teacher-student-interaction-active-learning.md) — related

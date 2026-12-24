@@ -45,4 +45,4 @@ Descriptive survey results on the feedback item (Item 8) in the 318-student cros
 
 
 ## Related Claims
-- [Most surveyed students actively engaged in resolving coding errors based on automarker feedback](automarker-feedback-active-error-resolution-37.md) — related
+- [Most surveyed students said they actively worked to fix coding errors using automarker feedback](automarker-feedback-active-error-resolution-37.md) — related

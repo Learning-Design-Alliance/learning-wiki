@@ -65,13 +65,15 @@ This meta-analysis synthesised 65 independent evaluations of school tutoring pro
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does preparing to teach a part, and then teaching it, improve the teaching learner's own understanding?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **5 distinct studies** (2 quant-synthesis, 2 causal, 1 associational), `q2`–`q3`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does preparing to teach a part, and then teaching it, improve the teaching learner's own understanding?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **7 distinct studies** (4 causal, 2 quant-synthesis, 1 associational), `q2`–`q3`, 4 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Kobayashi 2019](https://doi.org/10.1111/jpr.12221) | q3 · quant-synthesis · r? | i2 · medium effect, g=0.56 (teaching with preparing-to-teach); g=0.35 (preparing-to-teach alone) | this claim |
 | [Cohen et al. 1982](https://doi.org/10.3102/00028312019002237) | q3 · quant-synthesis · r? | i? | this claim |
-| [Angxuan Chen 2024](https://doi.org/10.48550/arxiv.2412.15226) | q2 · causal · r1 | i3 | [Students who teach a ChatGPT teachable agent in natural language achieve greater knowledge](chatgpt-teachable-agent-knowledge-gains.md) (supports) |
+| [Angxuan Chen 2024](https://doi.org/10.48550/arxiv.2412.15226) | q2 · causal · r1 | i3 | [In one small programming study, students who taught a ChatGPT teachable agent achieved gre](chatgpt-teachable-agent-knowledge-gains.md) (supports) |
+| [Xu et al. 2026](https://doi.org/10.1145/3772318.3790298) | q2 · causal · r2 | i1 · small and not significant, partial eta squared = 0.05 across four groups | [In one small programming study, students who taught a ChatGPT teachable agent achieved gre](chatgpt-teachable-agent-knowledge-gains.md) (supports) |
+| [Jin et al. 2025](https://doi.org/10.48550/arxiv.2504.00636) | q2 · causal · r1 | i3 · large effect, eta squared = 0.35 | [In one small programming study, students who taught a ChatGPT teachable agent achieved gre](chatgpt-teachable-agent-knowledge-gains.md) (supports) |
 | [Xinming Yang 2025](https://doi.org/10.48550/arxiv.2508.05979) | q2 · causal · r1 | i? | [Learning-by-teaching an LLM improved assignment and project performance versus historical ](learning-by-teaching-llm-improves-assignments-projects.md) (qualifies) |
 | [Fathima Ameen 2026](https://doi.org/10.1007/s41237-026-00294-9) | q2 · associational · r1 | i? | [Tutors' proportion of knowledge-building responses to an agent's adaptive follow-up questi](kbr-predicts-tutor-posttest-conceptual-procedural.md) (qualifies) |
 <!-- synthesis:end -->
@@ -145,17 +147,17 @@ This meta-analysis synthesised 65 independent evaluations of school tutoring pro
 - [Non-interactive teaching is more than a special case of retrieval practice, with generative processing and social presence linked to its effects](noninteractive-teaching-beyond-retrieval.md) — related
 - [Teaching expectancy may moderate the non-interactive teaching effect, but this moderation often fails to replicate](teaching-expectancy-moderation-mixed.md) — related
 - [Multi-turn teaching by LLM teacher agents yields larger student gains than knowledge-point exposure alone](multi-turn-teaching-beats-knowledge-point-exposure.md) — related
-- [Pedagogical experts tutoring in biology generated less deep learning than less pedagogically expert, more interactive tutors](pedagogical-experts-less-deep-learning-tutoring.md) — related
+- [Pedagogical experts tutoring in biology fell back on explaining, and less deep learning followed than with less expert but more interactive tutors](pedagogical-experts-less-deep-learning-tutoring.md) — related
 - [The review reports that college tutors who espoused a malleable view of intelligence to their tutees improved their own academic performance, with benefits for tutees as well](tutor-espousing-malleable-intelligence-gains.md) — related
 - [Teaching (writing a verbatim lecture script) produces better create question generation than explaining (writing a textbook explanation)](teaching-beats-explaining-question-generation.md) — related
-- [The competitive Game Show increased students' tutoring engagement relative to baseline](game-show-increases-tutoring-engagement.md) — a narrower finding that bears on this claim
+- [A competitive Game Show led students to answer their simulated tutee more often and more deeply, but they tutored fewer problems in less time and learned no more](game-show-increases-tutoring-engagement.md) — a narrower finding that bears on this claim
 - [Students teaching a digital tutee with low self-efficacy show better in-game math performance than students teaching a high self-efficacy tutee](low-se-tutee-better-in-game-performance.md) — a narrower finding that bears on this claim
 - [Teachers perceived lower ability students benefited most from the paired reading programme, in both tutor and tutee roles](lower-ability-students-benefited-most-peer-tutoring.md) — related
 - [Pre-service teachers attribute their learning from experiencing peer tutoring to leading the process, peer interaction, preparing activities, and motivation](focus-group-tutor-learning-causes.md) — a narrower finding that bears on this claim
 - [Students reported that preparing and presenting their own materials increased their self-confidence and let them experience an educator role](sglm-self-confidence-educator-role.md) — a narrower finding that bears on this claim
 - [Teaching a basic LLM tutee produced knowledge-telling rather than knowledge-building](basic-llm-tutee-yields-knowledge-telling.md) — related
 - [Expert teachers watching AVT interactions could reliably predict when a learner understood material well, but not what the learner did not know—a one-sided signal of understanding](avt-one-sided-understanding-signal.md) — related
-- [Post-test performance was approximately equal regardless of AI explanation quality, suggesting the dialogue process rather than explanation correctness drives the gain](post-test-performance-independent-of-ai-explanation-quality.md) — related
+- [Students discussing their errors with an AI peer answered about 68-71% of matched post-test questions correctly whether the AI had explained the key concept clearly or inaccurately](post-test-performance-independent-of-ai-explanation-quality.md) — related
 - [Each agent role produces a distinct qualitative interaction pattern: Tutee elicits scaffolded cognitive acts, Peer sustains collaborative elaboration, Challenger prompts metacognitive self-monitoring, and Control collapses into turn-closing](role-specific-interaction-patterns.md) — related
 - [Students can learn as much by observing peers learn a task as by performing it themselves (vicarious learning)](vicarious-learning-observing-peers-claim.md) — related
 - [Assuming the peer educator role increases students' self-reported preparation time for small-group sessions (Cohen's d 1.3)](peer-educator-role-increases-preparation-time.md) — related

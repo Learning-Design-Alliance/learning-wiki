@@ -45,5 +45,5 @@ Content-analysis theme of student suggestions from the experimental group's inte
 
 
 ## Related Claims
-- [Self-explanation prompts placed before instruction are more effective than those embedded during or placed after instruction](self-explanation-prompts-before-instruction-most-effective.md) — related
+- [One review reports, second-hand from a meta-analysis, that self-explanation prompts work best when placed before instruction](self-explanation-prompts-before-instruction-most-effective.md) — related
 - [Instructed students allocated more total time to learning, and time was correlated with successful retrieval attempts](instructions-increase-learning-time-allocation.md) — related

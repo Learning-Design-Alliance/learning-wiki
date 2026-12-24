@@ -46,5 +46,5 @@ Section B of the same cross-sectional survey quantified functional demand on a 0
 
 
 ## Related Claims
-- [Assignment support was the highest-rated Class Companion function (83% Effective/Very Effective, M = 3.38), while assessing knowledge and skills was the lowest (71%)](assignment-support-highest-rated-ai-companion-function.md) — related
+- [Students gave an AI course companion their highest mean rating for help with assignments (M = 3.38 of 4) and their lowest for assessing knowledge and skills (M = 2.88)](assignment-support-highest-rated-ai-companion-function.md) — related
 - [CoI survey ratings reveal uneven presence profiles: course organization and exploration rated highest while most facilitation items and three cognitive-presence items (curiosity, reflection, testing and applying knowledge) rated below 4.0](coi-presence-uneven-profile-mba.md) — related

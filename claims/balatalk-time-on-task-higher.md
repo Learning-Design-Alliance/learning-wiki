@@ -47,4 +47,4 @@ Problems in the article itself, found on checking this page against it: The prin
 ## Related Claims
 - [Third-grade pupils using BalaTalk showed larger short-term vocabulary gains than pupils receiving traditional instruction](balatalk-vocabulary-gain-superior-to-traditional.md) — related
 - [Experimental-group pupils showed larger short-term gains in oral speaking rubric performance than control-group pupils](balatalk-oral-rubric-gain-superior.md) — related
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — a broader claim this one bears on
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — a broader claim this one bears on

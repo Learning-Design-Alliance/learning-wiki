@@ -17,7 +17,7 @@ sources:
 # Design curricula for long-term retention using spaced practice with expanding intervals, variable practice, and frequent comprehensive testing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (1 causal, 1 quant-synthesis, 1 review), `q2`–`q4` · 1 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 5 studies (3 causal, 1 quant-synthesis, 1 review), `q2`–`q4` · 2 of 5 report an effect size · 3 claims rest on one study
 
 ## Description
 The review distills the retention literature into four key design issues: "make systematic use of distributed or spaced practice", an expanding ratio of intervals between sessions, as much variable practice as possible, and frequent testing, aiming at overlearning and accessibility of knowledge regardless of retrieval context. Concrete recommendations include brief appropriately spaced sessions, avoiding prolonged massed cramming, grading advanced courses to retroactively reinforce earlier knowledge, and cumulative end-of-course examinations.
@@ -40,7 +40,6 @@ The review distills the retention literature into four key design issues: "make 
 ## Claims
 
 - [Spaced Retrieval Improves Retention](../claims/spaced-retrieval-improves-retention.md) [+W]
-- [Spacing out retrieval practice produces better long-term retention than massing it](../claims/spaced-retrieval-outperforms-restudy.md) [+W]
 - [Uniform two-week spacing between distillations yielded the greatest benefit among the tested schedules, ranking Standard, Mixed, Frontloaded, then Baseline](../claims/two-week-uniform-spacing-greatest-benefit.md) [+W]
 - [Retention of meaningful material follows a negatively accelerated forgetting curve with large early losses that level off](../claims/ebbinghaus-curve-meaningful-material.md) [+W]
 - [Naturalistic studies show a triphasic retention curve including a flat permastore phase from about 6 to 25–30 years after learning](../claims/permastore-triphasic-retention-curve.md) [+W]

@@ -71,14 +71,13 @@ Agreement between human raters computed from public deposits with no model invol
 - [Rubrics improve peer feedback quality.](rubrics-improve-peer-feedback-quality.md) — the intervention that would be expected to raise the ceiling
 - [Six closed-model configurations grade at or below the human inter-grader floor of 2.61/35 on the CV exam, with the best reaching MAE 1.64](closed-llm-graders-below-human-floor.md) — related
 - [Out-of-the-box LLMs agree with human essay grades far less than human raters agree with each other](llm-essay-scoring-weak-human-agreement.md) — related
-- [The TA ground truth was produced under a one-rater-per-item design with co-grading, an exceptions log, instructor audit, and student review, with an estimated grading-error rate of about 0.1% in the student-inspected subsample](ta-ground-truth-one-rater-per-item-error-rate.md) — related
 - [Pooling Repeated LLM Grades Does Not Improve Agreement on Short Answers](pooling-repeated-llm-grades-does-not-improve-agreement.md) — related
 - [Instructor-confirmed grading errors occurred at roughly 0.02–0.04% of rubric line items across the term](lata-instructor-confirmed-error-rate.md) — related
 - [Peer graders in these MOOCs score more leniently and with greater dispersion than the instructor](peer-grading-lenient-high-dispersion-moocs.md) — a narrower finding that bears on this claim
 - [Kappa agreement with human experts shows a system is neither much worse nor much better than experts, but not that experts are a desirable comparison basis](kappa-expert-agreement-limits.md) — related
 - [Expert graders show high agreement among themselves when scoring a written exam on first degree equations](expert-inter-rater-agreement-high-written-exam.md) — related
 - [Peer assessment systems can generate explanatory feedback for students by having graders assess multiple labeled aspects of an answer, not just an overall grade.](peer-assessment-multi-label-feedback.md) — related
-- [A mastery-based grading rubric produces consistent scores when used by untrained graders, with Cohen's kappa of 0.95](ccmi-grading-rubric-untrained-grader-reliability.md) — related
+- [A mastery-based grading rubric for one open-ended mechanics question gave consistent scores with untrained graders, with Cohen's kappa of 0.95](ccmi-grading-rubric-untrained-grader-reliability.md) — related
 - [An untrained grader using the CCMI grading rubric scores student responses reliably](ccmi-untrained-grader-reliability.md) — related
 - [Experts distinguished a strong student submission from a weak one, confirming the rubric separates quality levels](experts-distinguished-strong-weak-submission.md) — related
 - [Peer evaluations of student teaching were reliable and consistent with instructor and TA evaluations, but self-evaluations were not reliable](peer-evaluations-reliable-self-evaluations-not.md) — related

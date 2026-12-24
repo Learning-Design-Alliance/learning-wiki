@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Peer role-play and peer assessment increase course engagement among international medical students, including a 22.5 percentage-point increase in active participation rate
-description: Peer role-play and peer assessment increase course engagement among international medical students, including a 22.5 percentage-point increase in active participation rate
+title: "A cohort of international medical students taught with peer role-play and peer assessment participated more actively in class than the previous cohort (64.2% vs. 41.7%)"
+description: "A cohort of international medical students taught with peer role-play and peer assessment participated more actively in class than the previous cohort (64.2% vs. 41.7%)"
 id: peer-roleplay-increases-gynecology-course-engagement
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Peer role-play and peer assessment increase course engagement among international medical students, including a 22.5 percentage-point increase in active participation rate
+# A cohort of international medical students taught with peer role-play and peer assessment participated more actively in class than the previous cohort (64.2% vs. 41.7%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -38,12 +38,12 @@ Lv Pingping, Chen Jianpeng, Chen Xijing, Wang Xiao, Xu Xiangrong, Li Jingyi. (20
 
 `q2 · i?` · `causal · r1`
 
-Comparative cohort study of course participation in gynecology teaching: the experimental 2020 cohort (n=81) versus the 2019 control cohort (n=72), analyzed with chi-square tests. The article reports "a 22.5% increase in active participation rate (64.2% vs. 41.7%, χ²=8.28, p < 0.01, Cramer's V = 0.23)", a concentration-rate contrast with χ²=9.44, and a post-hoc power (1-β) of 80.2% for n = 153.
+Comparative cohort study of course participation in gynecology teaching: the experimental 2020 cohort (n=81) versus the 2019 control cohort (n=72), analyzed with chi-square tests. The article reports "a 22.5% increase in active participation rate (64.2% vs. 41.7%, χ²=8.28, p < 0.01, Cramer's V = 0.23)", a concentration-rate contrast with χ²=9.44, and a post-hoc power (1-β) of 80.2% for n = 153. Students were not randomly assigned, and the authors say the differences may reflect temporal trends and unmeasured confounders.
 
 > "a 22.5% increase in active participation rate (64.2% vs. 41.7%, χ²=8.28, p < 0.01, Cramer's V = 0.23)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints an early departure rate of 11.1% as 6/72, which is 8.3% (11.1% is 8/72), and its chi-square values do not reproduce from the printed counts. The abstract attaches d = 0.89, a satisfaction item, to communication skills.
 
 ## Related Claims
 - [International medical students receiving peer role-play and peer assessment report significantly higher course satisfaction across all measured dimensions than students in traditional collaborative group learning](peer-roleplay-higher-course-satisfaction-gynecology.md) — related

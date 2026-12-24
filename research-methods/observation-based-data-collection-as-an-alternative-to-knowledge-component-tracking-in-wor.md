@@ -23,7 +23,7 @@ The article argues that existing AIED techniques such as knowledge tracing presu
 
 ### Claims
 
-- [Existing deep sequential knowledge tracing encoders treat concept nodes as isolated deterministic vectors, limiting handling of structural sparsity and epistemic uncertainty](../claims/kt-encoders-entity-isolated-deterministic-limits.md) [+W]
+- [The authors of one knowledge tracing model argue that most deep sequential models treat concepts as isolated and give point estimates, which limits them when data are sparse or noisy](../claims/kt-encoders-entity-isolated-deterministic-limits.md) [+W]
 
 ## Related Research Methods
 -

@@ -45,5 +45,5 @@ Cross-sectional latent profile analysis of 7,226 interest reports from 204 Dutch
 
 
 ## Related Claims
-- [Latent profile analysis of RIASEC interests in Dutch Grade 9 students reveals seven distinct vocational interest profiles](seven-vocational-interest-profiles-grade-9.md) — related
+- [In a sample of 358 Dutch Grade 9 students, vocational interests fell into seven profiles, and about four in ten students had no dominant interest area](seven-vocational-interest-profiles-grade-9.md) — related
 - [Three distinct racial-mathematical identity profiles emerge among Black adolescents and are robust across two time points one year apart](three-racial-mathematical-identity-profiles-lpa.md) — related

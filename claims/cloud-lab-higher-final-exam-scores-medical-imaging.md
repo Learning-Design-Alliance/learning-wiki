@@ -47,6 +47,6 @@ Problems in the article itself, found on checking this page against it: Table 3 
 
 ## Related Claims
 - [Within the cloud laboratory group, the number of cases completed (r = 0.632) and reports written (r = 0.587) were positively correlated with final examination scores](platform-engagement-correlated-final-exam.md) — a narrower finding that bears on this claim
-- [CBL multimodal imaging teaching produced higher multimodal image analysis scores than traditional teaching in postgraduate ophthalmology residents](cbl-multimodal-higher-multimodal-image-analysis-scores.md) — related
+- [Postgraduate ophthalmology residents taught with case-based multimodal imaging scored higher on multimodal image analysis than an earlier cohort taught one imaging mode at a time](cbl-multimodal-higher-multimodal-image-analysis-scores.md) — related
 - [Medical imaging interns receiving the SPOC-based blended package achieve higher department-specific end-of-rotation examination scores than controls, with a more modest absolute difference](spoc-blended-package-higher-end-of-rotation-exam.md) — related
 - [Students in the cloud laboratory group reported more favorable self-assessed competency-related learning outcomes across all five questionnaire dimensions (Cronbach's α = 0.87)](cloud-lab-self-reported-competency-outcomes.md) — related

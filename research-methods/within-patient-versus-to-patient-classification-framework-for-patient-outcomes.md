@@ -25,7 +25,7 @@ The review proposes a novel classification distinguishing patient effects that "
 
 - [A train-the-trainer, mono-professional simulation-based obstetric training program did not change the combined maternal and perinatal mortality rate in a low-resource referral hospital](../claims/mono-professional-obstetric-simulation-no-combined-mortality-change.md) [+W]
 - [Receiving bag and mask ventilation is the only HBB process indicator significantly associated with in-facility neonatal mortality, with lower survival among ventilated neonates](../claims/ventilation-associated-with-lower-survival.md) [+W]
-- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skills decayed within 4–6 months without maintenance](../claims/hbb-simulation-reduced-mortality-skill-decay.md) [+M]
+- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skill decay was found 4–6 months after training](../claims/hbb-simulation-reduced-mortality-skill-decay.md) [+M]
 - [The intervention detected no significant differences in newborn morbidity and mortality indicators, with asphyxia proportions rising and stillbirth rates slightly declining across study periods.](../claims/hbb-no-detectable-mortality-morbidity-change.md) [+W]
 
 ## Related Research Methods

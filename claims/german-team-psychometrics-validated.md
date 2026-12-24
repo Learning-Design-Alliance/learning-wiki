@@ -65,4 +65,3 @@ Principal component analysis conducted independently for novice and expert ratin
 ## Related Claims
 - [Translated and adapted questionnaires showed good reliability for SRIS, PCS and CS but weak separation of SRQ-L-PJ regulation subscales](questionnaire-psychometrics-german-fyms.md) — related
 - [SSE subscales show excellent internal consistency in both language groups (omega and alpha 0.89–0.95)](sse-subscales-excellent-reliability-medical-students.md) — related
-- [The MAKQ dimensions show acceptable internal consistency across both studies (alphas 0.77-0.93)](makq-reliability-alphas.md) — related

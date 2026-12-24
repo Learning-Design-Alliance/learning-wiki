@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Prior Knowledge Determines New Learning
+title: "Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely"
 status: review
 generated:
   by: claude/unspecified
@@ -29,13 +29,13 @@ sources:
     rigour: 3
 ---
 
-# Prior Knowledge Determines New Learning
+# Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r3`, 1 review `r3` · `q4` · `i3` large · n=8,776 effect sizes
-> **Currency** · newest study 2023 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
-New learning is built on what the learner already knows: existing knowledge structures determine what can be understood, how new information is organized, and where misconceptions will interfere. This is a foundational premise of [cognitive load theory](../theories/cognitive-load-theory.md) and schema-based accounts of learning rather than a single experimental finding — its Evidence section therefore awaits a dedicated synthesis of the supporting literature.
+New learning is built on what the learner already knows: existing knowledge shapes what is easy to understand, how new information is organized, and where misconceptions interfere. This is a premise of [cognitive load theory](../theories/cognitive-load-theory.md) and other schema-based accounts of learning. The syntheses below show that it does not mean learners who know more always gain more.
 
 ## Subclaims
 
@@ -66,7 +66,7 @@ The article reports a recent meta-analysis (Simonsmeier, Flaig, Deiglmayr, et al
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does knowing more beforehand mean learning more from the instruction?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **15 distinct studies** (5 causal, 4 associational, 2 review, 2 theoretical, 1 quant-synthesis, 1 design), `q2`–`q4`, 5 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does knowing more beforehand mean learning more from the instruction?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **17 distinct studies** (7 causal, 4 associational, 2 review, 2 theoretical, 1 quant-synthesis, 1 design), `q2`–`q4`, 7 of 17 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -76,8 +76,10 @@ The article reports a recent meta-analysis (Simonsmeier, Flaig, Deiglmayr, et al
 | Gagne 1981 | q2 · causal · r? | i3 · large effect, r = 0.52; i? | [Passage familiarity (prior related knowledge) correlates .52 with recall, and only familia](passage-familiarity-correlates-with-recall.md) (supports); [Passage cohesion showed no effect on delayed recall; means showed greater recall from less](cohesion-no-effect-delayed-recall.md) (qualifies) |
 | Bigenho 1992 | q2 · review · r3 | i? | [Subjects with a more developed schema for a body of knowledge show higher recall for mater](developed-schema-higher-recall.md) (supports) |
 | Pilgrim 2016 | q2 · theoretical · r2 | i? | [Students' prior knowledge about a topic impacts their understanding of text as they read](prior-knowledge-impacts-text-understanding.md) (supports) |
-| [Ramadoni 2022](https://doi.org/10.47750/pegegog.12.03.17) | q2 · causal · r2 | i? | [Calculus conceptual understanding differed by prior achievement level, and the peer-teaching flipped class scored higher than the conventional flipped class with no interaction](prior-achievement-affects-conceptual-understanding.md) (supports) |
-| [Clinton 2017](https://doi.org/10.4018/978-1-5225-1005-5.ch010) | q3 · causal · r2 | i? | [Revisions to visuals had no effect on post-lesson test scores, though prior knowledge pred](revised-visuals-no-learning-effect.md) (supports) |
+| [Ramadoni 2022](https://doi.org/10.47750/pegegog.12.03.17) | q2 · causal · r2 | i? | [Calculus conceptual understanding differed by prior achievement level, and the peer-teachi](prior-achievement-affects-conceptual-understanding.md) (supports) |
+| [Clinton 2017](https://doi.org/10.4018/978-1-5225-1005-5.ch010) | q3 · causal · r2 | i? | [Revising the visuals in an algebra lesson on several design principles made no statistical](revised-visuals-no-learning-effect.md) (supports) |
+| [Eng et al. 2020](https://doi.org/10.1038/s41539-020-00073-5) | q3 · causal · r2 | i3 · large effect, d = 1.05 | [Revising the visuals in an algebra lesson on several design principles made no statistical](revised-visuals-no-learning-effect.md) (supports) |
+| [Scharinger 2024](https://doi.org/10.1007/s00426-024-01939-8) | q3 · causal · r2 | i1 · small effect, partial eta squared = 0.05 (immediate test, four picture conditions, not significant) | [Revising the visuals in an algebra lesson on several design principles made no statistical](revised-visuals-no-learning-effect.md) (supports) |
 | [Gupta 2020](https://doi.org/10.20897/ejsteme/9252) | q3 · causal · r2 | i3; i? | [High- and low-prior-knowledge learners differ significantly on an algebra posttest and on ](high-and-low-prior-knowledge-learners-differ-in-posttest-intrinsic-and-germane-load.md) (supports) |
 | [Elke Peters and Stuart Webb 2018](https://doi.org/10.1017/s0272263117000407) | q2 · causal · r? | i? | [Incidental vocabulary learning through viewing TV was affected by frequency of occurrence,](viewing-vocabulary-learning-affected-by-frequency-prior-knowledge-cognateness.md) (supports) |
 | [Fathima Ameen 2026](https://doi.org/10.1007/s41237-026-00294-9) | q2 · associational · r? | i? | [Procedural prior knowledge predicted conceptual post-test skill, but conceptual prior know](procedural-prior-predicts-conceptual-post.md) (qualifies) |
@@ -134,7 +136,6 @@ This claim is one of the most robust premises in educational psychology, but its
 - [Available prior knowledge affects learning only when it is activated before the task](activation-required-prior-knowledge-effects.md) — related
 - [All-in-one lesson structure with prior knowledge, optional help and challenge, and chunking supported autonomy and competence](all-in-one-lesson-structure-supported-autonomy-competence.md) — related
 - [Small but significant correlations exist between students' incoming beliefs and their conceptual gains in physics courses](incoming-beliefs-correlate-conceptual-gains.md) — related
-- [Teachers in the study context commonly fail to activate students' prior knowledge despite stating it in lesson notes](teachers-fail-to-activate-prior-knowledge.md) — related
 - [E-module effects differed by achievement level: high achievers improved only in application and affective domains, and low achievers showed no significant gain in factual recall](e-module-effects-vary-by-achiever-level.md) — a narrower finding that bears on this claim
 - [Correlations of prior knowledge with posttest knowledge and with knowledge gains differ significantly and are only weakly associated across studies](posttest-and-gain-correlations-partially-independent.md) — a narrower finding that bears on this claim
 - [Prior knowledge on average does not significantly predict normalized knowledge gains (rNG+ = −.059), with a very large spread across studies](prior-knowledge-predictive-power-gains-near-zero.md) — possibly the same claim (merge candidate)

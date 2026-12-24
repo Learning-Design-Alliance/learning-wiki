@@ -47,5 +47,5 @@ Retrospective pre/post questionnaire study of 127 students (2016–2019 conferen
 ## Related Claims
 - [PRiSE students show lasting STEM confidence and skills effects and greater physics and STEM uptake at university three years later](prise-lasting-longitudinal-impacts.md) — related
 - [PRiSE students undertake physics and STEM degrees at significantly higher rates than national statistics for A-Level physics students](prise-physics-stem-degree-destinations.md) — related
-- [Students develop research-relevant skills through PRiSE projects, most commonly teamwork, research, data analysis, programming and presentation](prise-student-skills-development.md) — related
+- [Students and teachers report that PRiSE research projects developed student skills, most often teamwork, research, data analysis, programming and presentation](prise-student-skills-development.md) — related
 - [Students and teachers overwhelmingly rate their overall PRiSE experience as positive](prise-students-teachers-positive-experience.md) — related

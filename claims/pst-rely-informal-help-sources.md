@@ -46,4 +46,4 @@ The review's synthesis of help-source patterns across the 32 included studies st
 
 
 ## Related Claims
-- [Teachers tended to adopt district-provided tools, and single-application step-by-step training supported uptake of Forms](district-provided-tools-single-tool-training.md) — related
+- [Interviewed teachers tended to use the tools their district provided, and one technology coach found training on a single tool, step by step, more effective than showing many tools](district-provided-tools-single-tool-training.md) — related

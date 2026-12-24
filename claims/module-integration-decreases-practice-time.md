@@ -49,6 +49,6 @@ Correlation analysis (Table 1) relating integration and recruitment of brain are
 
 ## Related Claims
 - [Motor-cognitive integration in the beta band decreases as RAS performance level improves](motor-cognitive-beta-integration-performance.md) — related
-- [Longer practice gaps reduce recruitment of motor and visual modules, so RAS learning gains deteriorate with irregular practice](practice-gap-reduces-module-recruitment.md) — related
+- [In novices learning robot-assisted surgery, longer gaps between practice sessions were associated with lower recruitment of motor and visual brain modules](practice-gap-reduces-module-recruitment.md) — related
 - [Functional network strength and communication features are negatively correlated with FSRS performance metrics during RAS learning](network-strength-communication-correlate-fsrs.md) — related
 - [Motor, cognitive and visual brain areas form three functionally cohesive modules whose membership remains consistent throughout robot-assisted surgery skill learning](ras-learning-consistent-module-architecture.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: L1 and L2 academic proficiencies are developmentally interdependent, so instruction in either language can build underlying academic ability
-description: L1 and L2 academic proficiencies are developmentally interdependent, so instruction in either language can build underlying academic ability
+title: "Cummins' interdependence hypothesis holds that first- and second-language academic proficiency develop interdependently, so instruction in either language could build a shared academic proficiency"
+description: "Cummins' interdependence hypothesis holds that first- and second-language academic proficiency develop interdependently, so instruction in either language could build a shared academic proficiency"
 id: l1-l2-academic-interdependence-transfer
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# L1 and L2 academic proficiencies are developmentally interdependent, so instruction in either language can build underlying academic ability
+# Cummins' interdependence hypothesis holds that first- and second-language academic proficiency develop interdependently, so instruction in either language could build a shared academic proficiency
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Older immigrant students (10-12 years old) whose L1 academic proficiency was well-established developed L2 academic proficiency more rapidly than younger immigrant students and attained higher L1 academic proficiency. [→ Rivera 1984](#rivera-1984)
+`q2 i?` In earlier studies that Cummins cites for the hypothesis, older immigrant students (10-12 years old) whose L1 academic proficiency was well-established developed L2 academic proficiency more rapidly than younger immigrant students and attained higher L1 academic proficiency. [→ Rivera 1984](#rivera-1984)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Rivera, Charlene, Ed. (1984). Language Proficiency and Academic Achievement. Mul
 
 `q2 · i?` · `review · r2`
 
-Review of findings reported initially by Skutnabb-Kangas & Toukomaa (1976) and replicated in subsequent studies, as cited in Cummins' framework chapter. The pattern shows "developed L2 academic proficiency more rapidly than younger immigrant students". No effect size is printed.
+Cummins' opening chapter in this edited volume summarises findings reported initially by Skutnabb-Kangas & Toukomaa (1976) and, he says, replicated in later studies: older immigrant students gained second-language academic proficiency faster than younger ones. He offers this in support of the interdependence hypothesis and describes the common underlying proficiency as "theoretically capable of being developed through instruction in either language". The chapter reports no new data and prints no effect size.
 
 > "older immigrant students (10-12 years old), whose academic proficiency (e.g. literacy skills) in LI was well-established, developed L2 academic proficiency more rapidly than younger immigrant students"
 

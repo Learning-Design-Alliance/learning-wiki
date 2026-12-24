@@ -43,4 +43,4 @@ Evaluation of fifty real student questions with GPT-3.5, GPT-4o, and FT2, descri
 
 
 ## Related Claims
-- [GRPO alignment collapses Mathematical-Knowledge-for-Teaching utterances and surges Socratic-style Exploratory questions in tutor output](alignment-shifts-mkt-collapse-exploratory-surge.md) — related
+- [In one 8B tutor model, GRPO alignment cut Mathematical-Knowledge-for-Teaching sentences by about two thirds and raised Exploratory questions about fourfold](alignment-shifts-mkt-collapse-exploratory-surge.md) — related

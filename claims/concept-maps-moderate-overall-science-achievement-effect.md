@@ -9,13 +9,12 @@ generated:
   at: 2026-10-21
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-06
 sources:
   - id: dimitris-anastasiou-clare-nangsin-wirngo-pantelis-bagos-2024
     resource: "https://doi.org/10.1007/s10648-024-09877-y"
     title: "Dimitris Anastasiou · Clare Nangsin Wirngo · Pantelis Bagos. (2024). The Effectiveness of Concept Maps on Students' Achievement in Science: A Meta-Analysis. Educational Psychology Review. https://doi.org/10.1007/s10648-024-09877-y"
     author: Dimitris Anastasiou · Clare Nangsin Wirngo · Pantelis Bagos
-    q: 3
+    q: 4
     i: 2
     kind: quant-synthesis
     rigour: 2
@@ -24,11 +23,11 @@ sources:
 # Concept mapping has a moderate overall positive effect on science achievement for elementary and secondary students (g = 0.776)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2024 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · quant-synthesis `r2` · `q4` · `i2` medium
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Across 58 comparisons from 55 studies, concept mapping yields a pooled moderate effect on science achievement of g = 0.776. [→ Dimitris Anastasiou · Clare Nangsin Wirngo · Pantelis Bagos 2024](#dimitris-anastasiou-clare-nangsin-wirngo-pantelis-bagos-2024)
+`q4 i2` Across 58 comparisons from 55 studies, concept mapping yields a pooled moderate effect on science achievement of g = 0.776. [→ Dimitris Anastasiou · Clare Nangsin Wirngo · Pantelis Bagos 2024](#dimitris-anastasiou-clare-nangsin-wirngo-pantelis-bagos-2024)
 
 ## Evidence
 
@@ -36,9 +35,9 @@ sources:
 
 Dimitris Anastasiou · Clare Nangsin Wirngo · Pantelis Bagos. (2024). The Effectiveness of Concept Maps on Students' Achievement in Science: A Meta-Analysis. Educational Psychology Review. https://doi.org/10.1007/s10648-024-09877-y
 
-`q3 · i2` · `quant-synthesis · r2`
+`q4 · i2` · `quant-synthesis · r2`
 
-Random-effects meta-analysis of 58 comparisons from 55 studies involving 5,364 students in Grades 3–12; the pooled effect size was "estimated at 0.776 (95% CI: 0.597, 0.956; p < 0.0001)", i.e. g = 0.776, a moderate effect. Between-studies heterogeneity was high (I² = 89.1%).
+Random-effects meta-analysis of 58 comparisons from 55 studies involving 5,364 students in Grades 3–12; the pooled effect size was "estimated at 0.776 (95% CI: 0.597, 0.956; p < 0.0001)", i.e. g = 0.776, a moderate effect. Between-studies heterogeneity was high (I² = 89.1%). The authors found signs of publication bias: a trim-and-fill correction lowered the estimate to g = 0.403 (95% CI: 0.198, 0.608), and leaving out the two most influential studies lowered it to g = 0.668.
 
 > "The overall ES based on 58 comparisons was estimated at 0.776 (95% CI: 0.597, 0.956; p < 0.0001), suggesting a moderate to large effect of the intervention"
 

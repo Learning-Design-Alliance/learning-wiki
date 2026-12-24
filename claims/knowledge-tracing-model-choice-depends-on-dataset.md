@@ -55,7 +55,7 @@ The authors compared Markov-process models (Bayesian Knowledge Tracing and a var
 The study compares prediction accuracy only; it does not test whether a more accurate learner model produces more learning when it drives an adaptive system. The datasets were chosen to cover a range of properties, and the dataset characteristics the authors link to each model's lead (learners per item, sequential progression, history length) were identified across nine datasets, with the size explanation tested by subsampling one of them.
 
 ## Related Claims
-- [Current best learner performance models are severely biased outside the interval containing most of the data, hindering downstream adaptive policies and open learner models](learner-models-miscalibrated-outside-data-interval.md) — the same study
+- [On some tutoring datasets, the most accurate learner performance models are severely biased outside the interval containing most of the data, which limits their use in adaptive policies and open learner models](learner-models-miscalibrated-outside-data-interval.md) — the same study
 - [Expert-designed knowledge-component models add little to the accuracy of logistic-regression learner models on most tutoring datasets](expert-kc-models-add-little-to-performance-prediction.md) — the same study
 - [The survey reports, citing Pavlik et al., that no single knowledge tracing model was always the best, and that a better model must consider multiple student features and the learning context.](no-single-knowledge-tracing-model-is-always-best.md) — related
 - [No single learner model was best across the six datasets, justifying a broad multi-model approach](no-single-learner-model-best-across-datasets.md) — related

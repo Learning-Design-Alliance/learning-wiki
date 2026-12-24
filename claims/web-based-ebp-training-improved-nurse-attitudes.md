@@ -46,7 +46,7 @@ The abstract and Fig 2 report the distribution of attitudes toward EBP pre- and 
 
 ## Related Claims
 - [Nurses received the web-based EBP training program positively, rating its information as meaningful, practicable, and accessible](nurse-acceptability-web-based-ebp-program.md) — related
-- [A 40-hour EBP training program produces statistically significant posttest improvements in all five HS-EBP competency domains relative to no intervention in hospital nurses](40-hour-ebp-training-improves-all-five-hs-ebp-domains.md) — related
+- [Hospital nurses who took a 40-hour evidence-based practice training program rated themselves higher in all five HS-EBP domains afterwards than nurses who had no training](40-hour-ebp-training-improves-all-five-hs-ebp-domains.md) — related
 - [EBP interventions significantly increased nursing students' EBP efficacy scores from a mean of 2.30 ('a little confident') to 3.05 ('confident')](nursing-ebp-efficacy-scores-increased.md) — related
 - [Nurses' total EBP knowledge scores rose from pre-test to post-test after a four-week web-based EBP training program, in one uncontrolled quasi-experimental pretest-posttest study](web-based-ebp-training-improved-nurse-knowledge.md) — related
 - [The web-based EBP training program significantly improved nurses' self-reported EBP skills scores](web-based-ebp-training-improved-nurse-skills.md) — related

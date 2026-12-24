@@ -45,9 +45,9 @@ Review of 3 studies measuring suturing, cutting, and cautery skills, finding "si
 
 
 ## Related Claims
-- [Simulation-based training significantly improves surgical trainees' time to completion, technical errors, skills scores and theoretical knowledge in heart valve surgery](sbt-improves-valve-surgery-trainee-outcomes.md) — a broader claim this one bears on
+- [The few studies that measured performance report better times, fewer errors and higher skill and knowledge scores among trainees after heart valve surgery simulation training](sbt-improves-valve-surgery-trainee-outcomes.md) — a broader claim this one bears on
 - [A 2-day endoscopic mitral annuloplasty course significantly improved operative speed, suture accuracy and theoretical knowledge](sardari-nia-endoscopic-mv-course-gains.md) — a narrower finding that bears on this claim
-- [Digital effectiveness depends on the skill taught: virtual training matched face-to-face for suturing and knot-tying, but computer-based learning fell short for CPR](skill-type-moderates-digital-effectiveness-suturing-cpr.md) — related
+- [Live virtual classroom training matched face-to-face training for suturing and knot-tying, but computer-based learning fell short for suturing and CPR](skill-type-moderates-digital-effectiveness-suturing-cpr.md) — related
 - [For lower-stakes basic skills, AR shows noninferiority rather than superiority over traditional instruction](ar-noninferiority-basic-skills.md) — related
 - [Post-training objective assessments show significantly reduced operation time in pattern cutting and suturing tasks and improved suturing quality](objective-task-time-reduction-suturing-quality-gain.md) — a narrower finding that bears on this claim
 - [Approximately 86.61% of trainees prioritize suturing and knot-tying practice as the most critical simulator training component](suturing-knot-tying-most-critical-component.md) — related

@@ -47,7 +47,7 @@ Longitudinal mixed-effect model analysis (PROC MIXED) of pre- and post-intervent
 ## Related Claims
 - [Both high-fidelity simulation and case-based discussion increased theoretical knowledge scores, with no significant difference between groups](hfs-cbd-equal-knowledge-gains.md) — related
 - [High-fidelity simulation outperformed case-based discussion on simulation checklist performance in clinical reasoning, communication, attitude, and leadership, with large effect sizes](hfs-beats-cbd-simulation-checklist-large-effects.md) — related
-- [High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence](hfs-ect-procedural-skills.md) — related
+- [High-fidelity simulation raised psychiatry residents' ECT procedural skills more than traditional training in two small randomised trials, while results for knowledge and confidence were mixed](hfs-ect-procedural-skills.md) — related
 - [The HFS advantage over CBD did not extend to correct diagnosis and anamnesis checklist items, which the authors attribute to reliance on theoretical knowledge](hfs-advantage-limited-diagnosis-anamnesis-items.md) — related
 - [No statistically significant between-group difference in posttest total self-confidence or perceived stress after high-fidelity simulation versus theoretical instruction](hfs-no-posttest-between-group-difference-confidence-stress.md) — related
 - [High-fidelity simulation produced a significantly larger total self-confidence change score than theoretical instruction alone in senior nursing students](hfs-larger-selfconfidence-change-score-rct.md) — related

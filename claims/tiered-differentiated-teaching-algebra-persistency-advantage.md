@@ -49,7 +49,7 @@ Same quasi-experiment: both groups retook the 21-item Algebra Success Test four 
 
 ## Related Claims
 - [Students taught with tiered differentiated algebra teaching report positive cognitive and affective experiences](student-opinions-differentiated-algebra-positive.md) — related
-- [Tiered differentiated teaching in sixth-grade algebra raises corrected posttest achievement more than existing teaching](tiered-differentiated-teaching-algebra-posttest-advantage.md) — related
+- [Sixth graders taught algebra with tiered differentiated teaching scored higher on the corrected posttest than a class taught with existing teaching](tiered-differentiated-teaching-algebra-posttest-advantage.md) — related
 - [Knowledge gained through performing-arts teaching persisted: permanence-test scores four weeks later showed no significant drop from posttest and remained higher than the control group](performing-arts-knowledge-permanence.md) — a broader claim this one bears on
 - [Learning from interactive whiteboard lessons supported by visual materials persisted, with only a small significant decline four weeks after the post-test](iwb-visual-persistence-of-learning.md) — related
 - [The advantage of dual coding elucidation for correct lexical usage persists over a four-week delay](dual-coding-lexical-effects-persist-four-weeks.md) — related

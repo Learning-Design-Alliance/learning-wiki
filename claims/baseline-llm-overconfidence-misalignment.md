@@ -44,5 +44,5 @@ Between-subjects evaluation of Deep3 with 85 participants: the Baseline conditio
 
 ## Related Claims
 - [Adding a second writing agent increased reported cognitive load, and writing confidence did not increase monotonically with support, with the Single condition reporting the lowest confidence](second-agent-increases-cognitive-load-writing.md) — related
-- [Future-self explanations yield the closest alignment between perceived and actual understanding, with faster Task 1 completion but an underconfidence effect](future-self-explanations-calibrated-underconfidence.md) — related
+- [Students asked for future-self explanations by an AI chatbot finished a concept task faster than with a standard chatbot and gave the lowest ratings of their own understanding, though their graded understanding was not significantly higher](future-self-explanations-calibrated-underconfidence.md) — related
 - [Verbalized self-reported confidence is overconfident in the mid-confidence range, while consistency-based confidence shows good average calibration but localized failure regions](verbalizing-overconfidence-consistency-local-failures.md) — a broader claim this one bears on

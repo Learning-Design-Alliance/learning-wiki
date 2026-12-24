@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A DLS with multiple scaffolds improved achievement and SRL attitudes, with high-achieving students beating traditional teaching but not flipped classroom
-description: A DLS with multiple scaffolds improved achievement and SRL attitudes, with high-achieving students beating traditional teaching but not flipped classroom
+title: "In one three-class study, the class using a digital learning system with multiple scaffolds scored higher on achievement and self-regulated learning, and its high achievers outscored those taught traditionally but not those in a flipped classroom"
+description: "In one three-class study, the class using a digital learning system with multiple scaffolds scored higher on achievement and self-regulated learning, and its high achievers outscored those taught traditionally but not those in a flipped classroom"
 id: multiple-scaffolds-dls-achievement-srl
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 3
 ---
 
-# A DLS with multiple scaffolds improved achievement and SRL attitudes, with high-achieving students beating traditional teaching but not flipped classroom
+# In one three-class study, the class using a digital learning system with multiple scaffolds scored higher on achievement and self-regulated learning, and its high achievers outscored those taught traditionally but not those in a flipped classroom
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Using a DLS supported with multiple scaffolds led to better learning achievements and more student activity, and students scored higher on planning, self-monitoring, evaluation, reflection, and effort. [→ Rebecka Rundquist 2024](#rebecka-rundquist-2024)
+`q2 i?` The class using a digital learning system (DLS) supported with multiple scaffolds had better learning achievements and more student activity, and its students scored higher on planning, self-monitoring, evaluation, reflection, and effort. [→ Rebecka Rundquist 2024](#rebecka-rundquist-2024)
 `q2 i?` High-achieving students with multiple scaffolds performed significantly better than high-achieving students with traditional teaching, but not significantly differently from those in the flipped classroom. [→ Rebecka Rundquist 2024 (2)](#rebecka-rundquist-2024-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Rebecka Rundquist, Kristina Holmberg, John Rack, Zeynab Mohseni and Italo Masiel
 
 `q2 · i?` · `review · r2`
 
-The review reports Lin and Yang's (2021) experimental design comparing three classes: multiple scaffolds (SRL, computer supported collaborative learning, group presentation, teacher scaffolding), flipped classroom, and traditional teaching.
+The review reports Lin and Yang's (2021) quasi-experiment with 85 fifth graders, one class from each of three schools, comparing multiple scaffolds (SRL, computer supported collaborative learning, group presentation, teacher scaffolding), flipped classroom, and traditional teaching.
 
 > "The results show that using a DLS supported with multiple scaffolds can lead to better learning achievements and more student activity. Students also had a more positive attitude towards SRL as they scored higher on planning, self-monitoring, evaluation, reflection, and effort (Lin & Yang, 2021)."
 
@@ -69,9 +69,9 @@ The review reports the subgroup contrast within Lin and Yang (2021): the scaffol
 - [Learning paths used for SRL improved accuracy and performance without increasing effort, and tutoring-system benefits required sustained practice](learning-paths-srl-accuracy-without-effort.md) — related
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — a broader claim this one bears on
 - [Personalized SRL scaffolds showed higher compliance than no and non-personalized scaffolds, linked to better essay scores](personalized-scaffolds-compliance-essay-scores.md) — related
-- [Both flipped and AI-enhanced flipped classrooms achieve higher in-class question accuracy than the traditional classroom](flipped-models-higher-question-accuracy.md) — related
+- [International pharmacology students in flipped and AI-enhanced flipped cohorts answered in-class questions more accurately than an earlier traditionally taught cohort](flipped-models-higher-question-accuracy.md) — related
 - [Teacher use of LA for DBDM makes DLS use more effective for learning, and teacher support increases student usage](teacher-dbdm-use-increases-dls-effectiveness.md) — related
-- [Flipped classroom teaching with structured interaction improves learning outcomes more than lecture-based teaching and a video-lecture control](structured-interaction-flipped-classroom-improves-learning.md) — related
+- [In one-to-one laboratory sessions, flipped teaching with structured interaction led to higher post-test scores than lecture-based teaching or a video lecture with spontaneous interaction](structured-interaction-flipped-classroom-improves-learning.md) — related
 - [SRL support modules (progress dashboard and reflection prompts) in a flipped unit produced higher SRL skills, engagement, and learning performance than control](yoon-2021-srl-modules-fc-benefits.md) — related
 - [K-12 flipped classrooms yield neutral or positive effects on student achievement compared with traditional classrooms, with no reported detrimental effect](k12-flipped-classroom-achievement-neutral-or-positive.md) — related
 - [Flipped classroom environments support self-regulated learning when explicit guidance in planning, monitoring, and evaluation is provided](flipped-classroom-self-regulated-learning-scaffolds.md) — related

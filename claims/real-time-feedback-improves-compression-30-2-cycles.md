@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Real-time feedback training improves the compression target and depth control in 30:2 CPR cycles"
-description: "Real-time feedback training improves the compression target and depth control in 30:2 CPR cycles"
+title: "In 30:2 CPR cycles, medical students who trained and were tested with real-time feedback met the compression target more often and controlled depth better than students without feedback"
+description: "In 30:2 CPR cycles, medical students who trained and were tested with real-time feedback met the compression target more often and controlled depth better than students without feedback"
 id: real-time-feedback-improves-compression-30-2-cycles
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Real-time feedback training improves the compression target and depth control in 30:2 CPR cycles
+# In 30:2 CPR cycles, medical students who trained and were tested with real-time feedback met the compression target more often and controlled depth better than students without feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -46,7 +46,7 @@ Piñeros-Alvarez JL, Portuguez-Jaramillo NE, Urbano-Cano AL. (2026). Effect of R
 
 `q3 · i?` · `causal · r2`
 
-In the randomized study's 30-compressions/two-ventilations test, the feedback group's total compression target was "73% (5–83)" vs "0.5% (0–19)" in controls.
+In the randomized study's 30-compressions/two-ventilations test, the feedback group's total compression target was "73% (5–83)" vs "0.5% (0–19)" in controls. The intervention group could also see the device's feedback during this test, while the control group could not, so skill without the device was not measured.
 
 > "the total compression target was significantly higher in the intervention group compared to the control group; intervention group 73% (5–83) vs control group 0.5% (0–19); P < .05"
 
@@ -56,7 +56,7 @@ Piñeros-Alvarez JL, Portuguez-Jaramillo NE, Urbano-Cano AL. (2026). Effect of R
 
 `q3 · i?` · `causal · r2`
 
-In the same 30:2 test, median depth was "5.5 cm (5–5.8)" with feedback vs "6 cm (5.9–6.1)" without; compression rate showed no significant difference (P = .544).
+In the same 30:2 test, median depth was "5.5 cm (5–5.8)" with feedback vs "6 cm (5.9–6.1)" without; compression rate showed no significant difference (P = .544). Pauses in compressions were longer with feedback (mean 6.0 vs 4.8 seconds, P < .05).
 
 > "The median compression depth demonstrated better control in the intervention group: 5.5 cm (5–5.8) vs control group 6 cm (5.9–6.1); P < .05"
 
@@ -65,11 +65,11 @@ In the same 30:2 test, median depth was "5.5 cm (5–5.8)" with feedback vs "6 c
 
 ## Related Claims
 - [The feedback group shows longer hands-off time and total CPR time than the control group in 30:2 cycles](feedback-group-longer-hands-off-time.md) — related
-- [Real-time feedback training increases compliance with the combined compression rate-and-depth target in hands-only CPR among medical students](real-time-feedback-improves-compression-target-hands-only-cpr.md) — related
-- [Real-time feedback training improves compression depth control within the recommended 5–6 cm range in hands-only CPR](real-time-feedback-improves-compression-depth-hands-only.md) — related
+- [Medical students who trained and were tested with real-time feedback met the combined compression rate-and-depth target far more often in hands-only CPR than students without feedback](real-time-feedback-improves-compression-target-hands-only-cpr.md) — related
+- [Medical students who trained and were tested with real-time feedback kept hands-only compression depth within 5–6 cm better than students without feedback](real-time-feedback-improves-compression-depth-hands-only.md) — related
 - [Feedback-based CPR training is associated with more accurate chest compression performance than standard instruction](feedback-based-cpr-training-improves-compression-performance.md) — a broader claim this one bears on
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on
-- [Real-time feedback training does not improve ventilation quality; both groups fail the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — related
+- [Ventilation quality did not differ between medical students with and without real-time CPR feedback, and both groups fell well short of the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — related
 - [Low-dose high-frequency training shortens time to key resuscitation interventions, including CPR initiation, rhythm analysis, supraglottic airway insertion and hands-off time](ldhf-als-shorter-time-to-interventions.md) — related
 - [Simulation-based PBLS training significantly improves specific life-support skills including airway opening, rescue breathing, and chest compression quality](simulation-pbls-improves-specific-pbls-steps.md) — a broader claim this one bears on
 - [The proportion of successful attempts on key PBLS actions rose significantly from pre-test to post-test after training, in one uncontrolled pre-post study](simulation-pbls-increases-successful-attempts.md) — a broader claim this one bears on

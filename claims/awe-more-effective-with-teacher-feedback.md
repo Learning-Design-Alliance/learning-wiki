@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AWE is more effective when complemented by teacher feedback rather than used as a standalone tool
-description: AWE is more effective when complemented by teacher feedback rather than used as a standalone tool
+title: "Two systematic reviews suggest that automated writing evaluation (AWE) is more effective when complemented by teacher feedback than when used alone"
+description: "Two systematic reviews suggest that automated writing evaluation (AWE) is more effective when complemented by teacher feedback than when used alone"
 id: awe-more-effective-with-teacher-feedback
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# AWE is more effective when complemented by teacher feedback rather than used as a standalone tool
+# Two systematic reviews suggest that automated writing evaluation (AWE) is more effective when complemented by teacher feedback than when used alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Systematic reviews converge on the finding that AWE effectiveness increases when combined with teacher feedback. [→ Tseng 2026](#tseng-2026)
+`q2 i?` Two of the systematic reviews synthesised (Nunes et al., 2022; Shi and Aryadoust, 2024) suggest that AWE is more effective when combined with teacher feedback. [→ Tseng 2026](#tseng-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Tseng, W.-T., Chen, S., & Dong, T. H. (2026). A meta-synthesis of automatic writ
 
 `q2 · i?` · `review · r3`
 
-Narrative synthesis of systematic reviews. The article reports that "AWE is more effective when complemented by teacher feedback" based on multiple systematic reviews.
+Narrative synthesis of systematic reviews. The article reports that "AWE is more effective when complemented by teacher feedback" citing two systematic reviews, of 8 and 83 studies. It adds that students working alone often struggle with vague or generic AWE feedback, and it reports no effect size for the comparison with and without teacher feedback.
 
 > "Nunes et al. (2022) and Shi and Aryadoust (2024) suggested that AWE is more effective when complemented by teacher feedback."
 

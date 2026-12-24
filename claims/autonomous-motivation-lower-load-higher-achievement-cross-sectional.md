@@ -50,6 +50,6 @@ The commentary reports, citing Evans et al. (2024) in the special issue, a cross
 ## Related Claims
 - [Autonomous motivation types positively relate to school achievement while controlled types show weak negative or null relations](autonomous-vs-controlled-motivation-achievement.md) — related
 - [Dependent versus autonomous cognitive offloading to GenAI shows opposite motivational and cognitive outcome patterns](dependent-autonomous-offloading-genai.md) — related
-- [Effort was consistently described as willful, motivation-dependent investment, whereas load was described as imposed and difficult to control](effort-willful-load-imposed.md) — related
+- [Interviewees in six languages described effort as willful, motivation-dependent investment; English and French speakers described load as imposed and hard to control](effort-willful-load-imposed.md) — related
 - [Teachers' load-reducing strategies correlate with lower cognitive load and higher motivation, engagement, and achievement, and their motivating styles with lower load and higher motivation and engagement (Evans et al., 2024)](load-reducing-teaching-strategies-motivation-engagement.md) — possibly the same claim (merge candidate)
 - [Teachers' motivating styles of autonomy support and structure correlate with lower extraneous cognitive load, while chaos and domineering control correlate with higher extraneous load, in a sinusoidal circumplex pattern](motivating-style-circumplex-correlates-cognitive-load.md) — related

@@ -83,5 +83,5 @@ Multiple regression (Table 3): online lecture length coefficient 2.92 (p=0.008),
 
 
 ## Related Claims
-- [Students used the online lectures far more than the assigned readings, citing lack of time as the main barrier](lecture-use-high-reading-use-low.md) — related
+- [Medical students in one flipped epidemiology course reported using the online lectures far more than the assigned readings, citing lack of time as the main barrier](lecture-use-high-reading-use-low.md) — related
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related

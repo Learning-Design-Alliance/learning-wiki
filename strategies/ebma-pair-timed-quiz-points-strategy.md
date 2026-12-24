@@ -17,7 +17,7 @@ sources:
 # Pair-based timed quiz game with points as the EBMA reading activity routine
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article's treatment routine embeds EBMA into reading lessons as a paired, turn-taking quiz game with time pressure and points. Students first receive reading material and strategy explanation via handbook and PowerPoint, discuss questions in pairs, then play the game on their smartphones. As printed, "Each student had 30 seconds to answer each question that appeared in the application. Students took turns in answering questions." Correct answers earn points and the right to continue; incorrect answers earn no points.
@@ -39,8 +39,8 @@ The article's treatment routine embeds EBMA into reading lessons as a paired, tu
 
 ## Claims
 
-- [Eighth-grade EFL students taught reading with an Englishgame-based mobile application achieved higher reading post-test scores than students taught conventionally](../claims/ebma-improves-reading-achievement-jhs.md) [+M]
-- [Learning motivation increased significantly more for students taught reading with EBMA than for control students](../claims/ebma-increases-learning-motivation.md) [+M]
+- [Eighth graders who used an English-game mobile app scored higher on a reading post-test than a conventionally taught group, but they had started 11 points ahead and gained less](../claims/ebma-improves-reading-achievement-jhs.md) [+M]
+- [Self-reported learning motivation rose more among eighth graders taught reading with an English-game mobile app than in a conventionally taught group](../claims/ebma-increases-learning-motivation.md) [+M]
 - [The multivariate group effect of EBMA on the combined reading achievement and motivation outcomes was statistically significant](../claims/ebma-omnibus-manova-significant.md) [+M]
 
 ## Related Strategies

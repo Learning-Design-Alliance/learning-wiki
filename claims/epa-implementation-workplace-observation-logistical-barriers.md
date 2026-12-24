@@ -45,7 +45,7 @@ Frequency analysis of EPA implementation methodologies across the included studi
 
 
 ## Related Claims
-- [Global entrustment scales and standardised rubrics dominate EPA assessment, but validation of assessment tools is reported in only a small minority of studies](epa-assessment-tools-validation-gap.md) — related
+- [Global entrustment scales and standardised rubrics are the most often reported EPA assessment tools, but validation of assessment tools is reported in only a small minority of studies](epa-assessment-tools-validation-gap.md) — related
 - [Consensus methods and focus groups are the most common EPA development methodologies, with medical education experts and clinicians the most involved stakeholders](epa-development-consensus-focus-groups-stakeholders.md) — related
 - [Performance-based, simulated, in-person assessment is the most prevalent CSA method (116 studies, 79%), of which 68 are OSCE-based](performance-simulated-inperson-most-prevalent-csa.md) — related
 - [Royal College Entrustable Professional Activities de-emphasize ECG compared with PoCUS, with one ECG milestone versus nine for PoCUS](ecg-deemphasized-in-epas-versus-pocus.md) — related

@@ -45,7 +45,7 @@ Inductive thematic analysis (NVivo 12) of approximately 10-minute semi-structure
 
 
 ## Related Claims
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [VR participants reported high satisfaction and praised hands-on interactivity, but were frustrated by weak knowledge reinforcement and initial control difficulties](vr-qualitative-satisfaction-frustration-firefighter-vrle.md) — related
 - [Thematic analysis of open-ended responses identified four themes: enhanced skill development and safe learning environment, bridging theory with practice, barriers, and looking ahead](four-themes-sbl-oral-radiology-qualitative.md) — related
 - [Qualitative interviews identified a judgment-free practice environment and specific actionable feedback as key mechanisms of SOPHIE's training value](sophie-qualitative-judgment-free-actionable-feedback.md) — related

@@ -65,7 +65,7 @@ Authors' summary of individual progress in the experimental group: "Roughly, 10%
 
 ## Related Claims
 - [Pronunciation gains from instruction plus monitoring are smaller in spontaneous speech than in vocabulary and sentence reading](spontaneous-speech-gains-smaller-than-reading.md) — related
-- [Native-speaker raters of Arabic-accented English speech focused more on prosodic elements (stress, rhythm, intonation, speech rate, sentence melody) than on individual sounds](ns-raters-focus-on-prosodic-elements.md) — related
+- [Researchers concluded from a small pilot that native speakers rating Saudi learners' English attend mainly to stress, rhythm, intonation, and speech rate](ns-raters-focus-on-prosodic-elements.md) — related
 - [Music-based song instruction improves Iranian children's segmental pronunciation (vowels, consonants, diphthongs, triphthongs) more than teacher-read song instruction](music-improves-children-segmental-pronunciation.md) — related
 - [Baseline-adjusted condition associations were significant for all three phonetic test sections, with the largest estimate for the mixed diphthong-word-stress section](section-level-ancova-largest-mixed-diphthong-word-stress.md) — related
 - [After staged chatbot speaking practice, differences from classes only are largest for interactive communication and pronunciation and smallest for grammatical accuracy](chatbot-speaking-practice-larger-differences-interaction-pronunciation-than-grammar-accuracy.md) — related

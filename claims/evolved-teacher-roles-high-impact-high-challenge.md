@@ -46,5 +46,5 @@ Delphi survey ratings by 70 international experts. The article reports the evolv
 
 ## Related Claims
 - [Experts rate AI-related competences for learners and educators as the highest-impact and most important AI-in-education trend](ai-competences-highest-rated-delphi-trend.md) — related
-- [Automated formative assessment and feedback with AI agents ranks second-highest in impact with moderate perceived challenge](automated-ai-assessment-high-impact-moderate-challenge.md) — related
+- [Experts rated automated formative assessment and feedback with AI agents joint second-highest for impact, with moderate challenge](automated-ai-assessment-high-impact-moderate-challenge.md) — related
 - [Explainability/trustworthiness and accessibility/equal access of AI agents rank prominently in impact and importance but carry high challenge ratings](responsible-equitable-ai-themes-prominent-high-challenge.md) — related

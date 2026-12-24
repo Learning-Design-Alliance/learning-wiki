@@ -47,7 +47,7 @@ Random effects model analysis of 6 creative drama studies (95% CI 0.595–2.830;
 ## Related Claims
 - [Computer-based teaching has a large, positive, significant effect on students' academic success compared with traditional teaching methods in Turkish studies from 2006-2014](cbt-large-positive-effect-academic-success-turkey-meta-analysis.md) — related
 - [Collaborative learning has a large positive effect on academic success in Turkish language instruction (REM ES = 0.816)](collaborative-learning-large-effect-turkish.md) — related
-- [The creative drama method has a large positive effect on students' skill development](creative-drama-large-effect-skills.md) — related
+- [Across 63 experimental studies, students taught with creative drama scored much higher on skill measures than students taught by other methods, with very uneven results between studies](creative-drama-large-effect-skills.md) — related
 - [The drama approach has a strong positive effect on students' academic achievement in social studies courses compared with traditional teaching](drama-approach-strong-positive-effect-social-studies-achievement.md) — related
 - [Game-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.538)](game-based-learning-large-effect-turkish.md) — related
 - [The article identifies creative drama, cooperative learning, educational games, and animations as particularly beneficial vocabulary-teaching methods](innovative-methods-beneficial-vocabulary-acquisition.md) — related

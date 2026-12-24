@@ -45,7 +45,7 @@ Anonymous surveys conducted at the end of one of the EPFL courses using OSSCAR n
 
 
 ## Related Claims
-- [Students and teachers respond favorably to embedded aids: approximately 90% of students reported no difficulty understanding or using the aids, and over 75% wanted similar aids throughout the book.](embedded-aids-are-acceptable-to-students-and-teachers.md) — related
+- [Tenth graders found embedded text aids easy to use and rated summaries, vocabulary help and notes highly, but gave low ratings to cloze-like deletions and research ideas](embedded-aids-are-acceptable-to-students-and-teachers.md) — related
 - [Thematic analysis of open-ended feedback found students valued interactive 3D models, concise case presentation, and clinical context, while requesting labeled structures, step-by-step platform guidance, videos, technical fixes, and embedded quizzes](xr-cbl-feedback-thematic-analysis.md) — related
 - [Students strongly endorse online anatomical image repositories and quizzes as learning aids](student-satisfaction-anatomical-image-repository.md) — related
 - [Students perceived that producing visual material outputs helped them understand and explain abstract anatomical course content](sglm-perceived-visual-learning.md) — related

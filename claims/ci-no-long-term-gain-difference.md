@@ -1,7 +1,7 @@
 ---
 type: claim
-title: High and low CI practice do not differ significantly in overall relatively permanent gains (Δ pre-retention)
-description: High and low CI practice do not differ significantly in overall relatively permanent gains (Δ pre-retention)
+title: "High and low contextual interference (CI) practice do not differ significantly in overall relatively permanent gains (Δ pre-retention) in PE and sports skills"
+description: "High and low contextual interference (CI) practice do not differ significantly in overall relatively permanent gains (Δ pre-retention) in PE and sports skills"
 id: ci-no-long-term-gain-difference
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# High and low CI practice do not differ significantly in overall relatively permanent gains (Δ pre-retention)
+# High and low contextual interference (CI) practice do not differ significantly in overall relatively permanent gains (Δ pre-retention) in PE and sports skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i0` negligible
@@ -37,12 +37,12 @@ Achraf Ammar, Khaled Trabelsi, Mohamed Ali Boujelbane, Atef Salem, Omar Boukhris
 
 `q4 · i0` · `quant-synthesis · r3`
 
-Pooled Δ pre-retention comparison in the multilevel meta-analysis of 36 studies: high CI gained 24.56 ± 4.4% versus low CI 21.9 ± 9.8%, a non-significant difference (ES = −0.13, p = 0.18) with a negligible printed effect size.
+Pooled Δ pre-retention comparison in the multilevel meta-analysis (75 effect sizes from 27 of the 36 included studies, after outliers were removed): high CI gained 24.56 ± 4.4% versus low CI 21.9 ± 9.8%, a non-significant difference (ES = −0.13, p = 0.18) with a negligible printed effect size.
 
 > "However, this difference was not large enough (ES =  − 0.35) to produce an overall greater long-term gain following high (24.56 ± 4.4%), compared to low (21.9 ± 9.8%) CI (ES =  − 0.13, p = 0.18)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article is inconsistent: the abstract gives pre-retention gains of 24.56 ± 4.4% (high CI) and 21.9 ± 9.8% (low CI), the discussion 24.40 ± 93.91% and 23.09 ± 60.46%; pre-post means also differ slightly (28.9/27.9 against 28.32/28.08). The pooled effect sizes and p values agree.
 
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it

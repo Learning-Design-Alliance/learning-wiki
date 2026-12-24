@@ -29,7 +29,7 @@ OULAD is an open-source dataset maintained for learning-analytics research, cont
 - **Open University Learning Analytics Dataset (OULAD) used for fairness-audited student performance prediction**: OULAD is an open-source benchmark dataset containing demographics, virtual learning activity, and performance outcomes for adult learners in online courses at The Open University. The article describes it as containing "demographics, virtual learning activity, and performance outcomes for over 35,000 adult learners," of which 25,690 students with nine features were used after aggregating Fail/Withdrawn into a Failed outcome and Distinction/Pass into a Passed outcome. The study used it to train and fairness-audit LR and XGBoost pass/fail predictors across gender, age band, disability, and IMD subgroups. (Raymond A. Opoku et al. (2025))
 
 ### Claims
-- [Standard ML models predicting student pass/fail from VLE data exhibit biased true-positive rates across demographic subgroups](../claims/baseline-ml-models-biased-tpr-oulad.md) [+W]
+- [A baseline logistic-regression model predicting student pass/fail from virtual learning environment data had unequal true-positive rates across demographic subgroups](../claims/baseline-ml-models-biased-tpr-oulad.md) [+W]
 - [Baseline LR and XGBoost models achieve comparable predictive performance on OULAD, with XGBoost slightly higher AUC-ROC](../claims/baseline-model-performance-oulad-lr-xgboost.md) [+W]
 - [Calibrated Equalized Odds Post-processing showed lower balanced accuracy and higher EOD than the preprocessing techniques DIR and RW in student performance prediction](../claims/cpp-postprocessing-accuracy-fairness-tradeoff.md) [+W]
 - [Preprocessing bias mitigation (DIR, RW, SUP) reduced subgroup disparities in TPR on OULAD, with effectiveness varying by demographic attribute](../claims/preprocessing-mitigation-reduces-disparities-oulad.md) [+W]
@@ -71,7 +71,7 @@ OULAD is an open-source benchmark dataset containing demographics, virtual learn
 
 ## Claims
 
-- [Standard ML models predicting student pass/fail from VLE data exhibit biased true-positive rates across demographic subgroups](../claims/baseline-ml-models-biased-tpr-oulad.md) [+W]
+- [A baseline logistic-regression model predicting student pass/fail from virtual learning environment data had unequal true-positive rates across demographic subgroups](../claims/baseline-ml-models-biased-tpr-oulad.md) [+W]
 - [Baseline LR and XGBoost models achieve comparable predictive performance on OULAD, with XGBoost slightly higher AUC-ROC](../claims/baseline-model-performance-oulad-lr-xgboost.md) [+W]
 - [Calibrated Equalized Odds Post-processing showed lower balanced accuracy and higher EOD than the preprocessing techniques DIR and RW in student performance prediction](../claims/cpp-postprocessing-accuracy-fairness-tradeoff.md) [+W]
 - [Preprocessing bias mitigation (DIR, RW, SUP) reduces subgroup disparities in TPR while maintaining acceptable balanced accuracy](../claims/preprocessing-mitigation-reduces-disparities-oulad.md) [+W]

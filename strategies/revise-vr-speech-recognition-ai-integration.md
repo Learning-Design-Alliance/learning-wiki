@@ -17,7 +17,7 @@ sources:
 # Revise virtual patient speech recognition via extended AI integration before further comparative evaluations
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 design), `q1` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends fixing the speech recognition layer of virtual patient systems as the highest-priority design action: the most significant limitation was "the insufficient speech recognition preventing the virtual patient from receiving a fair comparison to the standardized patient", and the authors state that "a revision of the speech recognition is, therefore, urgently needed, which could be achieved through the extended integration of AI". Log data show most errors were system errors, especially short acknowledgments misread as questions.
@@ -39,7 +39,7 @@ The article recommends fixing the speech recognition layer of virtual patient sy
 ## Claims
 
 - [A majority of students (81.4%) preferred the standardized patient unit, most often citing insufficient speech recognition](../claims/students-prefer-standardized-patient-unit.md) [+M]
-- [Log analysis showed only 42.7% of virtual patient answers were correctly allocated, with system errors dominating (75%)](../claims/vr-speech-recognition-error-analysis.md) [+M]
+- [Log analysis showed only 42.7% of virtual patient answers were correctly allocated, with system errors dominating (75%)](../claims/vr-speech-recognition-error-analysis.md) [+W]
 - [First-year AI simulation deployment faced operational challenges: unstable Wi-Fi disrupted sessions, background noise interfered with speech recognition, and missing dynamic nonverbal cues reduced realism](../claims/ai-sim-operational-challenges-uae.md) [+W]
 
 ## Related Strategies

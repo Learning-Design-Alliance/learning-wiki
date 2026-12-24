@@ -47,4 +47,4 @@ Qualitative responses to the three professional identity essays (data not shown)
 ## Related Claims
 - [A PIF-oriented pre-PBL intervention did not significantly improve self-regulated learning (MSLQ-J) in a preclinical year curriculum](pif-intervention-no-srl-improvement-preclinical.md) — related
 - [Realistic simulation gave students insight into future professional responsibilities, communication and teamworking, and asking for help](simulation-realism-professional-responsibility-insight.md) — related
-- [Informants valued realistic scenarios and repetitive practice as learning features that changed clinical PPH behaviour](realism-repetition-valued-pph-simulation.md) — related
+- [Informants valued realistic scenarios and repetitive practice, which they said changed how they handled postpartum haemorrhage in the clinic](realism-repetition-valued-pph-simulation.md) — related

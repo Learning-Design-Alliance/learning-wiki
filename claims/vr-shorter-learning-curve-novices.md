@@ -48,6 +48,6 @@ Task-progression analysis comparing first versus last temporal bone; Fig. 2 plot
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Novices made fewer total errors in VR than in cross-sectional viewing, with a trend approaching significance](novices-fewer-errors-vr-trend.md) — related
+- [Novices' total errors were not significantly lower in VR than in cross-sectional viewing of temporal bones, although their fiducial measurement errors were](novices-fewer-errors-vr-trend.md) — related
 - [In VR, performance of novice and expert surgeons did not differ significantly in errors or time, unlike in cross-sectional viewing](no-group-differences-in-vr-performance.md) — related
 - [Novice surgeons completed temporal bone anatomy tasks significantly faster in VR than in cross-sectional PACS viewing](novices-faster-tb-anatomy-tasks-vr-than-pacs.md) — related

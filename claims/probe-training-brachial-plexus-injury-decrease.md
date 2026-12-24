@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Sustained simulation-based shoulder dystocia team training is associated with a significant decrease in brachial plexus injury at birth, from 73% to 17% of complicated deliveries"
-description: "Sustained simulation-based shoulder dystocia team training is associated with a significant decrease in brachial plexus injury at birth, from 73% to 17% of complicated deliveries"
+title: "After a delivery unit began recurring simulation-based shoulder dystocia team training, brachial plexus injury at birth fell from 73% to 17% of affected deliveries"
+description: "After a delivery unit began recurring simulation-based shoulder dystocia team training, brachial plexus injury at birth fell from 73% to 17% of affected deliveries"
 id: probe-training-brachial-plexus-injury-decrease
 status: review
 generated:
@@ -9,26 +9,25 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-05
 sources:
   - id: dahlberg-johanna-2018
     resource: "https://doi.org/10.1186/s12884-018-2001-0"
     title: "Dahlberg Johanna, Nelson Marie, Dahlgren Madeleine Abrandt, Blomberg Marie. (2018). Ten years of simulation-based shoulder dystocia training- impact on obstetric outcome, clinical management, staff confidence, and the pedagogical practice - a time series study. BMC Pregnancy and Childbirth. https://doi.org/10.1186/s12884-018-2001-0"
     author: Dahlberg Johanna, Nelson Marie, Dahlgren Madeleine Abrandt, Blomberg Marie
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Sustained simulation-based shoulder dystocia team training is associated with a significant decrease in brachial plexus injury at birth, from 73% to 17% of complicated deliveries
+# After a delivery unit began recurring simulation-based shoulder dystocia team training, brachial plexus injury at birth fell from 73% to 17% of affected deliveries
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r1` · `q1`
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In deliveries complicated with shoulder dystocia, the rate of brachial plexus injury at birth fell from 73% pre-intervention to 17% after eight years of recurring training, a significant reduction reported by the time series study. [→ Dahlberg Johanna 2018](#dahlberg-johanna-2018)
+`q1 i?` In deliveries complicated with shoulder dystocia, the rate of brachial plexus injury at birth fell from 73% (8 of 11) before training to 17% (5 of 29) in its fifth to eighth years, a significant reduction. [→ Dahlberg Johanna 2018](#dahlberg-johanna-2018)
 
 ## Evidence
 
@@ -36,14 +35,14 @@ sources:
 
 Dahlberg Johanna, Nelson Marie, Dahlgren Madeleine Abrandt, Blomberg Marie. (2018). Ten years of simulation-based shoulder dystocia training- impact on obstetric outcome, clinical management, staff confidence, and the pedagogical practice - a time series study. BMC Pregnancy and Childbirth. https://doi.org/10.1186/s12884-018-2001-0
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Retrospective time series comparing 11, 20 and 29 shoulder dystocia deliveries across pre-, early and late post-training periods (2004-2015). Table 4 prints 8/11 vs 5/29 injuries, p = 0.001, and the authors call it "a significant reduction".
+Retrospective time series comparing 11, 20 and 29 shoulder dystocia deliveries across pre-, early and late post-training periods (2004-2015). Table 4 prints 8/11 vs 5/29 injuries, p = 0.001, and the authors call it "a significant reduction". Diagnosed shoulder dystocia rose from 1.0 to 2.5 per 1000 deliveries over the same years, and injuries still present at 6 months did not differ (1, 1 and 2 cases). There was no comparison unit.
 
 > "The rate of brachial plexus injuries in deliveries complicated with shoulder dystocia was 73% prePROBE compared to 17% in the late postPROBE group (Table 4), which was a significant reduction."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract prints p > 0.05 for the fall in brachial plexus injury, while Table 4 prints p = 0.001 and the results call it significant (8/11 vs 5/29).
 
 ## Related Claims
 - [No significant differences were found in Apgar scores, umbilical artery pH, or anal sphincter injury between pre- and post-training shoulder dystocia deliveries](no-difference-apgar-ph-sphincter.md) — related

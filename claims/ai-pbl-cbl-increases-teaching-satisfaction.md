@@ -73,5 +73,5 @@ Same satisfaction questionnaire. "No statistically significant difference" in te
 - [PBL+LBL raises satisfactory teaching effect but not general or poor teaching effect ratings](pbl-lbl-teaching-satisfaction-effects.md) — related
 - [AI-assisted trainees rated learning engagement and responsiveness to questions significantly higher, but learning interest and satisfaction did not differ significantly](deepseek-assistant-satisfaction-engagement-higher-interest-not.md) — reports the opposite
 - [Teaching satisfaction is higher among interns taught with OBE-integrated PBL than with lectures](obe-pbl-teaching-satisfaction-psychiatry.md) — related
-- [Resident satisfaction was significantly higher in the PBL+LBL group (96%) than in the LBL-only group (80%)](pbl-lbl-higher-resident-satisfaction-ultrasound.md) — related
+- [Satisfaction with teaching was 96% among ultrasound residents taught with PBL plus lectures and 80% among those taught with lectures alone](pbl-lbl-higher-resident-satisfaction-ultrasound.md) — related
 - [Student satisfaction with real case-based learning does not differ significantly from satisfaction with lecture-based teaching, with both groups reporting high levels](cbl-satisfaction-not-different-lbl-midwifery.md) — related

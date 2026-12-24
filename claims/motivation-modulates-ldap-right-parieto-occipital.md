@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Motivation modulates anticipatory attentional processing: high-interest stimuli produced larger LDAP-period amplitude over right parieto-occipital cortex"
-description: "Motivation modulates anticipatory attentional processing: high-interest stimuli produced larger LDAP-period amplitude over right parieto-occipital cortex"
+title: "Adolescent boys detected targets more accurately with high-interest than low-interest pictures, and brain activity over right parieto-occipital cortex while they waited for the picture was larger"
+description: "Adolescent boys detected targets more accurately with high-interest than low-interest pictures, and brain activity over right parieto-occipital cortex while they waited for the picture was larger"
 id: motivation-modulates-ldap-right-parieto-occipital
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Motivation modulates anticipatory attentional processing: high-interest stimuli produced larger LDAP-period amplitude over right parieto-occipital cortex
+# Adolescent boys detected targets more accurately with high-interest than low-interest pictures, and brain activity over right parieto-occipital cortex while they waited for the picture was larger
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2015 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` A motivation by ROI interaction in the LDAP timeframe was driven by greater amplitude over the right ROI for high versus low interest stimuli. [→ Banerjee Snigdha 2015](#banerjee-snigdha-2015)
+`q3 i?` Target detection sensitivity (d-prime) was higher for high-interest than low-interest pictures (F(1,23) = 12.27, p = .002), and an anticipatory brain response (the late directing attention positivity, LDAP) was larger over the right parieto-occipital region in high-interest blocks. [→ Banerjee Snigdha 2015](#banerjee-snigdha-2015)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Banerjee Snigdha, Frey Hans-Peter, Molholm Sophie, Foxe John J. (2015). Interest
 
 `q3 · i?` · `causal · r1`
 
-Anticipatory ERP ANOVA (motivation × ROI interaction F(1,23) = 5.96, p = .023) in the LDAP timeframe during the cued spatial attention task with 24 adolescents. Motivation and cue did not interact.
+Anticipatory ERP ANOVA (motivation × ROI interaction F(1,23) = 5.96, p = .023) in the LDAP timeframe during the cued spatial attention task with 24 boys aged 12 to 15, who each saw high-interest and low-interest picture sets in separate blocks. Motivation and cue did not interact, so interest did not change how strongly the response favoured the cued side. The gain in reaction time was marginal (p = .062). The picture sets differed in content (such as sports, videogames, anime and flowers) as well as in interest.
 
 > "Follow-up paired t-tests showed that this interaction was driven by greater amplitude over the right ROI for the high versus low interest condition (t(23) =2.49, p = .021)."
 

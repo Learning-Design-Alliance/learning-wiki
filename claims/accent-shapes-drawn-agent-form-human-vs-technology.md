@@ -50,6 +50,6 @@ Analysis of post-activity drawings from the 33-teacher between-subjects study, c
 - [A British-accented agent was framed as a background technological helper and othered rather than integrated as a peer](british-accent-agent-framed-as-technological-helper.md) — related
 - [An Indian-accented agent was integrated as a trustworthy conversational peer through repeated, contextually useful contributions](indian-accent-agent-integrated-as-trusted-peer.md) — related
 - [Agent accent condition showed no statistically significant differences in teachers' ratings of the agent's proficiency, etiquette, or personality](no-significant-accent-differences-casux-subscales.md) — related
-- [Role ambiguity for a Black-accented agent destabilized trust, culminating in breakdown after the agent inaccurately tracked group decisions](role-ambiguity-black-accent-trust-breakdown.md) — related
+- [In one group of teachers, shifting views of a Black-accented AI agent's role were followed by a breakdown of trust when it kept tracking the group's ranking wrongly](role-ambiguity-black-accent-trust-breakdown.md) — related
 - [Students' fossil drawings overwhelmingly focused on the animal category, with a marked preference for dinosaurs](fossil-drawings-focus-on-animals-dinosaurs.md) — related
 - [Prospective physics teachers predominantly misinterpreted ChatGPT’s functionality as a database or search engine, with anthropomorphic attributions and no accurate LLM descriptions](students-misinterpret-chatgpt-functionality.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The HUSP simulator enabled students to reach Kirkpatrick level 2 (acquisition of knowledge and skills)
-description: The HUSP simulator enabled students to reach Kirkpatrick level 2 (acquisition of knowledge and skills)
+title: "Medical students trained on the HUSP ultrasound simulator did not differ significantly from traditionally taught students in success at locating nerves"
+description: "Medical students trained on the HUSP ultrasound simulator did not differ significantly from traditionally taught students in success at locating nerves"
 id: husp-kirkpatrick-level-2
 status: review
 generated:
@@ -9,26 +9,25 @@ generated:
   at: 2026-11-05
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-06
 sources:
   - id: sánchez-poveda-d-2026
     resource: "https://doi.org/10.2196/77702"
     title: "Sánchez-Poveda D, Vicente-Mampel J, Curto B, Moreno V, García-Esteban JA, Hernández-Zaballos F, Alonso-Hernández P. (2026). Comparative Efficacy of Simulation-Based and Traditional Training in Ultrasound-Assisted Regional Anesthesia for Medical Students: Randomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/77702"
     author: Sánchez-Poveda D, Vicente-Mampel J, Curto B, Moreno V, García-Esteban JA, Hernández-Zaballos F, Alonso-Hernández P.
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# The HUSP simulator enabled students to reach Kirkpatrick level 2 (acquisition of knowledge and skills)
+# Medical students trained on the HUSP ultrasound simulator did not differ significantly from traditionally taught students in success at locating nerves
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r1` · `q3`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The authors report that the HUSP simulator enabled students to reach level 2 of the Kirkpatrick evaluation model, focused on knowledge and skill acquisition — specifically identifying anatomical landmarks for nerve block procedures using ultrasound. [→ Sánchez-Poveda D 2026](#sanchez-poveda-d-2026)
+`q3 i?` Two days after training, success in locating nerves with ultrasound did not differ significantly between simulator training and a lecture with audiovisual materials (interscalene approach: 14 of 17 against 17 of 17, P=.07). [→ Sánchez-Poveda D 2026](#sanchez-poveda-d-2026)
 
 ## Evidence
 
@@ -36,15 +35,13 @@ sources:
 
 Sánchez-Poveda D, Vicente-Mampel J, Curto B, Moreno V, García-Esteban JA, Hernández-Zaballos F, Alonso-Hernández P. (2026). Comparative Efficacy of Simulation-Based and Traditional Training in Ultrasound-Assisted Regional Anesthesia for Medical Students: Randomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/77702
 
-`q2 · i?` · `causal · r1`
+`q3 · i?` · `causal · r1`
 
-Authors' interpretation in the discussion of the randomized trial: "the HUSP simulator enabled students to reach level 2 of the Kirkpatrick evaluation model". This is the authors' framing of the skill-acquisition outcome, not a separately tested measure.
+Randomized trial with 34 medical students, assessed by a blinded evaluator two days after training. Success rates did not differ significantly on any nerve approach, and the traditional group was faster on the sciatic nerve division. In the discussion the authors say the simulator brought students to Kirkpatrick level 2 (knowledge and skills); this is their interpretation, not a separately tested measure.
 
 > "In this study, the HUSP simulator enabled students to reach level 2 of the Kirkpatrick evaluation model, focusing on the acquisition of knowledge and skills following educational intervention. Specifically, students learned to identify the relevant anatomical landmarks for nerve block procedures using ultrasound."
 
 ## Discussion
-
-
 ## Related Claims
 - [Simulation-based and traditional training produce no statistically significant differences in ultrasound-guided nerve identification success rates across most anatomical approaches](husp-simulation-no-success-rate-difference.md) — related
 - [Isolated feature comparisons: multiple learning strategies with repetitive practice increased self‐reported block success, and AI‐assisted nerve identification reduced patient complications](usra-isolated-feature-trials.md) — related

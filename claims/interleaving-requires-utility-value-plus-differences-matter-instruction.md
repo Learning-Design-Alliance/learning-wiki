@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In Experiment 1, learners interleaved more only when high utility value of distinguishing was combined with instruction that differences matter, with the two factors interacting rather than showing main effects
-description: In Experiment 1, learners interleaved more only when high utility value of distinguishing was combined with instruction that differences matter, with the two factors interacting rather than showing main effects
+title: "In Experiment 1, telling learners that differences matter increased interleaving only when the learning goal gave distinguishing the categories a high utility value"
+description: "In Experiment 1, telling learners that differences matter increased interleaving only when the learning goal gave distinguishing the categories a high utility value"
 id: interleaving-requires-utility-value-plus-differences-matter-instruction
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# In Experiment 1, learners interleaved more only when high utility value of distinguishing was combined with instruction that differences matter, with the two factors interacting rather than showing main effects
+# In Experiment 1, telling learners that differences matter increased interleaving only when the learning goal gave distinguishing the categories a high utility value
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1`–`i2`
@@ -46,7 +46,7 @@ Roman Abel, Anique de Bruin, Erdem Onan, Julian Roelle. (2024). Why Do Learners 
 
 `q3 · i2` · `causal · r2`
 
-In the 2×2 between-subjects online experiment (N = 190 university students), the informative between-switches analysis showed the instruction main effect: "participants with instruction interleaved more frequently (M = 13.18, SE = 1.59) than participants without instruction (M = 6.07, SE = 1.61)"; ηp2 = 0.05.
+In the 2×2 between-subjects online experiment (N = 190, of whom 181 were students), the informative between-switches analysis showed the instruction main effect: "participants with instruction interleaved more frequently (M = 13.18, SE = 1.59) than participants without instruction (M = 6.07, SE = 1.61)"; ηp2 = 0.05.
 
 > "Differences matter instruction yielded a main effect, F(1, 186) = 9.94, p = 0.002, ηp2 = 0.05, indicating that participants with instruction interleaved more frequently (M = 13.18, SE = 1.59) than participants without instruction (M = 6.07, SE = 1.61)."
 

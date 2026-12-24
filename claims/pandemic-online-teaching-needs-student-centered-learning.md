@@ -47,6 +47,6 @@ The essay's abstract states that its first move is a description of the needs of
 
 ## Related Claims
 - [K-8 teachers responding to the sudden 2020 shift to distance learning engaged in three of the core practices of adaptive experts](covid-distance-teaching-three-adaptive-expert-practices.md) — related
-- [Short online pedagogy courses shifted university teachers’ interpretations of a learning-focused teaching video from knowledge transmission toward learning facilitation](short-online-training-shifts-interpretations-learning-focused-video.md) — related
+- [After short online pedagogy courses, more university teachers interpreted a learning-focused teaching video as learning facilitation rather than knowledge transmission](short-online-training-shifts-interpretations-learning-focused-video.md) — related
 - [Most surveyed teachers planned to transfer what they learned during pandemic distance teaching to adapt future in-person teaching](teachers-plan-transfer-distance-learning-lessons-in-person.md) — related
 - [30% of surveyed K-8 teachers planned to adopt transformative teaching practices after pandemic distance teaching](thirty-percent-teachers-transformative-practices-plans.md) — related

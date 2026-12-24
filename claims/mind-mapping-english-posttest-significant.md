@@ -46,4 +46,4 @@ Post-test comparison in the two-group experiment; Table 3 reports means of 3.83 
 
 ## Related Claims
 - [Fifth-grade female students taught an English unit with e-Mind Maps scored significantly higher on the post achievement test than students taught with the traditional teacher-guide method](e-mind-maps-achievement-posttest-advantage.md) — related
-- [Strategy-trained students significantly outperformed control students on the posttest objective and subjective measures](strategy-training-posttest-group-differences.md) — related
+- [Students trained in reading strategies scored higher than a comparison group on a summarizing posttest, but not reliably higher on an objective reading test](strategy-training-posttest-group-differences.md) — related

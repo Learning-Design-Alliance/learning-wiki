@@ -17,7 +17,7 @@ sources:
 # Provide peer process feedback earlier in the curriculum, when students are still developing their tutorial behavior
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 This strategy recommends delivering midterm peer process feedback to first-year rather than second-year students, because first-year students lack a clear picture of their own individual contributions and are still developing their tutorial behavior, whereas second-year students are already more or less set in their ways and less susceptible to feedback. Students in the focus group proposed this change and suggested first-year students would take the feedback more seriously.
@@ -39,7 +39,7 @@ This strategy recommends delivering midterm peer process feedback to first-year 
 ## Claims
 
 - [The midterm peer feedback intervention produced no overall main effect of time on the quality of individual contributions](../claims/no-main-effect-time-contribution-quality.md) [-W]
-- [Quality of individual contributions in PBL tutorial groups rose from pre-test to post-test only for students with a below-average initial score after midterm peer process feedback combined with goal setting, in one pre-post study with no comparison group](../claims/peer-process-feedback-improves-low-pretest-contributors.md) [+W]
+- [Peer-rated quality of contributions in PBL tutorial groups rose only for students with a low initial rating after midterm peer process feedback combined with goal setting, in one pre-post study with no comparison group](../claims/peer-process-feedback-improves-low-pretest-contributors.md) [+W]
 - [Students perceived the peer feedback as raising awareness of appropriate tutorial behavior, but reported insufficient goal formulation, tutor-stimulated reflection, and a need for face-to-face clarification](../claims/student-perceptions-peer-feedback-awareness-limits.md) [~W]
 
 ## Related Strategies

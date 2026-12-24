@@ -46,5 +46,5 @@ Secondary analysis comparing encounters before versus after the 15th of the mont
 
 ## Related Claims
 - [First-time use of just-in-time iPod touch videos before patient encounters improves medical students' faculty-rated case presentations](first-time-mobile-video-improves-case-presentations.md) — related
-- [No significant difference in case presentation scores when video use is summed across the entire rotation](no-rotation-long-benefit-of-mobile-videos.md) — related
+- [Watching a short video before seeing a patient did not significantly raise medical students' case presentation scores across all encounters in a rotation](no-rotation-long-benefit-of-mobile-videos.md) — related
 - [Overall complication rates do not differ significantly between late and early hip arthroscopy experience phases](hip-arthroscopy-complications-no-experience-difference.md) — related

@@ -48,7 +48,6 @@ Qualitative thematic analysis of one 40-minute focus group with all 11 students,
 ## Related Claims
 - [Flipped-group students perceived the approach positively for class preparation and confidence, though some remained unsure about preferring pre-recorded over live lectures](flipped-learning-positive-perceptions-haematology.md) — related
 - [Tutor implementation variability was the most common barrier to the blended learning approach, and didactic teaching was perceived as promoting only superficial learning](tutor-implementation-barrier-bl-ebm.md) — related
-- [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](fc-questionnaire-high-acceptance-interns.md) — related
 - [Students in courses with guided note-taking and other active learning activities reported less difficulty with motivation and engagement after the shift online](guided-note-taking-supported-remote-engagement.md) — related
 - [Students exposed to the flipped classroom reported largely positive perceptions, with 84% finding pre-class materials helpful and 76% reporting improved understanding](student-perceptions-flipped-classroom-gondar.md) — related
 - [The instructor reports spectacular learning outcomes in student confidence on the topic, attributed to extensive in-class and online discussion and boosted by journal acceptance](student-confidence-gain-from-publication-course.md) — related

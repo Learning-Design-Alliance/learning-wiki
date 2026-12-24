@@ -47,7 +47,7 @@ Systematic review synthesis of 30 effective and six ineffective OSTA interventio
 
 ## Related Claims
 
-- [Structured tutoring was the most common practice element but was ineffective in about 25% of studies using it, illustrating popularity bias in common elements reviews](structured-tutoring-popularity-bias.md)
+- [Structured tutoring was the most common practice element, but about 25% of studies using it found no statistically significant improvement, so how common an element is does not show that it works](structured-tutoring-popularity-bias.md)
 - [The most common combination in effective OSTA interventions was professionals training caregivers in parental school involvement at home and homework support combined with positive reinforcement](common-element-combination-parent-training.md) — related
 - [Quality monitoring was the most common implementation element and regular support to the intervention receiver the most common process element in effective OSTA interventions](quality-monitoring-top-implementation-element.md) — related
 - [Training in parental school involvement at home, positive reinforcement, psychoeducation, and use of explicit goals showed positive frequency values across reading, math, and GPA outcomes](parental-involvement-positive-fv-all-outcomes.md) — related

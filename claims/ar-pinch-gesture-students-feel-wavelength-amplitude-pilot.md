@@ -48,4 +48,4 @@ Pilot attitude survey in a class of 29 second-year medical imaging majors in an 
 ## Related Claims
 - [In the pilot, 93% of students found controlling the wave in the air natural and 86% reported feeling more engaged and focused than in regular learning](ar-gesture-control-felt-natural-and-increased-engagement-pilot.md) — related
 - [Mentored inquiry with staged mechanistic sensemaking supports the transition from intuitive to formal equation reasoning](mentored-inquiry-supports-transition-from-intuitive-to-formal-equation-reasoning.md) — related
-- [Wavelength (and analogously voltage) is a difficult concept for learners: most show no improvement and some regress, even under systematic inquiry](wavelength-voltage-hard-to-learn-simulations.md) — related
+- [Wavelength was hard to learn from a light-absorbance simulation: most learners did not improve and some regressed](wavelength-voltage-hard-to-learn-simulations.md) — related

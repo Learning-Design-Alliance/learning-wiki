@@ -39,7 +39,7 @@ Because the instructional supports in this study were delivered online, the auth
 ## Claims
 
 - [Online professional development offers potential advantages of reduced travel costs, increased convenience, and community building among participants](../claims/online-pd-reduces-travel-supports-community.md) [+W]
-- [Geographic distance and insufficient internet bandwidth can derail rural schools' plans for cross-school professional learning communities](../claims/rural-distance-and-bandwidth-derail-plans-for-cross-school-plcs.md) [-W]
+- [At one remote rural school, too little internet bandwidth delayed an online professional learning community planned to overcome the distance to other schools](../claims/rural-distance-and-bandwidth-derail-plans-for-cross-school-plcs.md) [-W]
 - [Rural TECTA participants faced distinct barriers including travel burden, limited stipends, inconvenient class timing, technology access, and unclear registration](../claims/rural-childcare-structural-barriers-tecta-participation.md) [~W]
 
 ## Related Strategies

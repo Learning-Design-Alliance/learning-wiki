@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Lack of curriculum integration and unharmonized timetables are key structural barriers to implementing Sim-IPE
-description: Lack of curriculum integration and unharmonized timetables are key structural barriers to implementing Sim-IPE
+title: "Staff and students at a Ugandan medical school saw missing curriculum integration and unharmonized timetables as key barriers to interprofessional simulation (Sim-IPE)"
+description: "Staff and students at a Ugandan medical school saw missing curriculum integration and unharmonized timetables as key barriers to interprofessional simulation (Sim-IPE)"
 id: sim-ipe-curriculum-scheduling-barriers
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-06
 sources:
   - id: najjuma-josephine-n-2024
     resource: "https://doi.org/10.1186/s12909-024-06521-9"
@@ -29,15 +28,15 @@ sources:
     rigour: 3
 ---
 
-# Lack of curriculum integration and unharmonized timetables are key structural barriers to implementing Sim-IPE
+# Staff and students at a Ugandan medical school saw missing curriculum integration and unharmonized timetables as key barriers to interprofessional simulation (Sim-IPE)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-06 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Simulation not being in the curriculum means it cannot be prioritized in timetabling. [→ Najjuma Josephine N. 2024](#najjuma-josephine-n-2024)
-`q2 i?` Medical and nursing student simulation sessions are always scheduled separately, preventing joint sessions. [→ Najjuma Josephine N. 2024 (2)](#najjuma-josephine-n-2024-2)
+`q2 i?` An administrator who allocates teaching time said interprofessional simulation cannot be prioritized in timetabling because it is not in the curriculum. [→ Najjuma Josephine N. 2024](#najjuma-josephine-n-2024)
+`q2 i?` Medical and nursing students' simulation sessions were always timetabled separately at this school, and participants asked for the schedules to be harmonized so that joint sessions could happen. [→ Najjuma Josephine N. 2024 (2)](#najjuma-josephine-n-2024-2)
 
 ## Evidence
 

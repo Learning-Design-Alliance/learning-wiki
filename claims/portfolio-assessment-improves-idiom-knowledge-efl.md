@@ -48,7 +48,7 @@ Quasi-experimental study of 30 upper-intermediate EFL learners (15 per group) ta
 - [Drawing mental images of idioms does not significantly improve immediate idiom recall among Iranian EFL learners](drawing-idioms-no-significant-immediate-recall-gain.md) — related
 - [Drawing mental images of idioms significantly improves delayed idiom recall among Iranian EFL learners](drawing-idioms-significant-delayed-recall-gain.md) — related
 - [Before treatment, the two groups showed no significant difference in idiom knowledge](idiom-drawing-groups-homogeneous-pretest.md) — related
-- [Portfolio-based writing assessment produced higher final examination writing scores than traditional non-portfolio assessment in an EFL composition course](portfolio-assessment-higher-efl-writing-exam-scores.md) — related
+- [EFL students whose writing was assessed by portfolio, with feedback and revision, scored higher on a final writing test than students graded essay by essay](portfolio-assessment-higher-efl-writing-exam-scores.md) — related
 - [Portfolio-based instruction improves EFL learners' reading comprehension scores relative to non-portfolio instruction](portfolio-assessment-improves-efl-reading-comprehension.md) — related
 - [Portfolio-based instruction raises EFL learners' motivation in reading comprehension courses](portfolio-assessment-raises-efl-motivation.md) — related
-- [Computer assisted project-based instruction produced significantly higher portfolio assessment scores than traditional project-based instruction](ca-pbi-higher-portfolio-scores.md) — related
+- [Seventh graders in computer assisted project-based instruction received higher portfolio scores than those in traditional project-based instruction, but each group was scored on a different form](ca-pbi-higher-portfolio-scores.md) — related

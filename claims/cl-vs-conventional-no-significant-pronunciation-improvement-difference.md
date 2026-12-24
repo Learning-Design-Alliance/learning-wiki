@@ -49,7 +49,7 @@ Quasi-experiment with pre-post two-treatment design: 19 ELLs taught pronunciatio
 - [Phonetic and phonological instruction delivered in a conventional setting also significantly improved ELLs' pronunciation of target English sounds](conventional-setting-significant-pronunciation-pre-post-gain.md) — related
 - [AI-GFCA students show better pronunciation, fluency and IELTS speaking predictor scores than AI-C students, but no significant difference in intonation was detected](ai-gfca-english-speaking-skills.md) — related
 - [One month of playing the digital information gap game PàN produced no statistically significant improvement in FSL learners' comprehensibility, fluency, or overall pronunciation](pan-game-no-significant-pronunciation-gains.md) — related
-- [Cooperative Learning activities improve EFL university students' oral fluency of speaking compared with conventional instruction](cooperative-learning-activities-improve-efl-oral-fluency.md) — reports the opposite
+- [EFL university students taught through cooperative learning activities for a month scored higher on oral fluency than a control group](cooperative-learning-activities-improve-efl-oral-fluency.md) — reports the opposite
 - [Non-cooperators were far less likely to score below 70% overall in the course (9.1% vs 38.8% of Cooperators)](low-scorers-breakdown-by-game-choice.md) — related
 - [Students reverted to previous pronunciation habits in routine classroom instruction despite test performance gains](aam-gains-not-maintained-routine-classroom.md) — related
 - [Interventions identified as effective yielded moderate to large effects (.40 to .94) for Spanish-speaking ELLs](ell-interventions-moderate-large-effects.md) — related

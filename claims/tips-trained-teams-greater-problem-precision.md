@@ -47,7 +47,7 @@ Direct-observation (DORA) descriptive analysis within a randomized wait-list con
 ## Related Claims
 - [Trained teams are more likely than untrained teams to discuss summative evaluation decisions about solutions](trained-teams-summative-evaluation-decisions.md) — related
 - [Trained teams more often include timelines and implementation-integrity details (what, when, who) in solution action plans than untrained teams](trained-teams-timeline-integrity-plan-features.md) — related
-- [Trained teams specify intended goal changes and timelines far more often than untrained teams (95.8% and 96.8% vs 4.2% and 3.2%)](trained-teams-goals-timelines-specification.md) — related
+- [When school problem-solving teams set a goal or a timeline for a problem, it was nearly always a trained team that did so (95.8% and 96.8% of cases)](trained-teams-goals-timelines-specification.md) — related
 - [Trained teams use more reward elements and fewer system-change elements, and fewer solution steps overall, than untrained teams](trained-teams-solution-element-patterns.md) — related
 - [Trained teams are more likely to report that solutions improved student behavior to goal, while untrained teams more often report worse or unclear status](trained-teams-report-goal-met-status.md) — related
 - [School teams frequently fail to measure whether solutions were implemented or effective before TIPS training, and 15.9% of developed solutions were never implemented](teams-rarely-measure-solution-implementation-effectiveness.md) — related

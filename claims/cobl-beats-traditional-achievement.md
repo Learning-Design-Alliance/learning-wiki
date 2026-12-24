@@ -46,8 +46,8 @@ One-way ANCOVA comparing learning achievement between the traditional classroom 
 
 ## Related Claims
 - [MI-based instruction produced significantly greater overall improvement in General English achievement than traditional instruction among Iranian university students](mi-instruction-improves-general-english-achievement.md) — a broader claim this one bears on
-- [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — a broader claim this one bears on
+- [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — a broader claim this one bears on
 - [Fourth graders taught with creative drama scored higher on a social studies post-test than traditionally taught classes, after adjusting for pre-test scores](creative-drama-improves-social-studies-achievement.md) — a broader claim this one bears on
-- [Vocabulary instruction with the educational marble game produced significantly higher adjusted post-test scores than traditional instruction in a German second-foreign-language course](marble-game-higher-vocabulary-posttest-than-traditional.md) — a broader claim this one bears on
+- [In a beginners' German course, students taught food vocabulary with a marble game scored higher on a vocabulary test, after adjustment for pre-test scores, than students taught traditionally](marble-game-higher-vocabulary-posttest-than-traditional.md) — a broader claim this one bears on
 - [Both groups gained in thinking ability pre-to-post, but CoBl and traditional instruction did not differ in thinking ability (p = .501)](cobl-thinking-ability-no-group-difference.md) — related
 - [The CoBl model comprises four components and a three-phase instructional process with five pre-instruction steps and nine instructional steps](cobl-model-components-and-procedures.md) — related

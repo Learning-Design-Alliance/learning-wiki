@@ -37,7 +37,7 @@ Slavin, R. E. (2014). Cooperative Learning and Academic Achievement: Why Does Gr
 
 `q2 · i?` · `review · r?`
 
-The review reports, from its synthesis of practical classroom research on cooperative learning, that evidence "primarily supports the motivational perspective." No pooled effect size is printed; this is the review's own narrative assessment of the evidence base.
+The review reports, from its synthesis of practical classroom research on cooperative learning, that evidence "primarily supports the motivational perspective." It cites an earlier review of 99 studies of at least four weeks: the median effect size was +.32 where group rewards rested on every member's individual learning, against +.07 where groups were rewarded for a single product or not at all. The review adds that methods from all four perspectives can contribute under some conditions.
 
 > "Evidence from practical classroom research primarily supports the motivational perspective, which emphasizes the use of group goals and individual accountability for group success."
 

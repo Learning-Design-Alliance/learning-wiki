@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adding eleven hours of in-situ applied experience to the course did not increase pedagogical content knowledge achievement over the embedded design course alone
-description: Adding eleven hours of in-situ applied experience to the course did not increase pedagogical content knowledge achievement over the embedded design course alone
+title: "Pre-service teachers whose course added eleven hours of in-school work with students to traditional tutorials scored lower on pedagogical content knowledge than peers in an embedded design course without those hours"
+description: "Pre-service teachers whose course added eleven hours of in-school work with students to traditional tutorials scored lower on pedagogical content knowledge than peers in an embedded design course without those hours"
 id: insitu-hours-no-achievement-gain
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Adding eleven hours of in-situ applied experience to the course did not increase pedagogical content knowledge achievement over the embedded design course alone
+# Pre-service teachers whose course added eleven hours of in-school work with students to traditional tutorials scored lower on pedagogical content knowledge than peers in an embedded design course without those hours
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Lancaster, J., & Bain, A. (2019). Designing University Courses to Improve Pre-Se
 
 `q2 · i?` · `causal · r1`
 
-Comparison of the two conditions in the quasi-experiment: the applied experience cohort received the same 39 contact hours plus 11 hours of weekly one-to-one work with students identified as having learning difficulties, yet scored lower on the posttest and quizzes.
+Comparison of the two conditions in the quasi-experiment: the applied experience cohort received the same 39 contact hours plus 11 hours of weekly one-to-one work with students identified as having learning difficulties, yet scored lower on the posttest and quizzes. Its tutorials followed a more traditional format, so the two courses differed in more than the added hours.
 
 > "The additional eleven hours of in-situ applied experience did not result in increased achievement levels over those recorded in the embedded design condition."
 

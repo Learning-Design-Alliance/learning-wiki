@@ -43,7 +43,7 @@ The review's synthesis of task design across included studies reports that "only
 > "Task design varied, with only two studies tailoring training based on pre-existing skill levels."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract says the most structured programs gave the greatest benefits; the results and discussion say skill gains did not track the number of deliberate-practice elements used.
 
 ## Related Claims
 - [DP-informed simulation-based surgical training is associated with improved psychomotor skill acquisition in laparoscopic surgery](dp-informed-sbst-improves-laparoscopic-psychomotor-skills.md) — related

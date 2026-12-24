@@ -38,7 +38,7 @@ The article proposes that education about pressure injuries should be built on p
 
 ## Claims
 
-- [Among health professionals, a high-fidelity active simulator configuration supported improved performance during hands-on training](../claims/high-fidelity-active-best-for-experienced-professionals.md) [+W]
+- [Health professionals on a high-fidelity simulator with real-time feedback came closest to ventilation targets in practice, but not in the final test](../claims/high-fidelity-active-best-for-experienced-professionals.md) [+W]
 - [Previous reading or training on pressure injuries was not significantly associated with nurses' knowledge scores](../claims/pi-reading-training-not-associated-with-knowledge.md) [+W]
 
 ## Related Strategies

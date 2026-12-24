@@ -13,7 +13,7 @@ generated:
 # Expert-panel-scored MRI empathic communication scenario tool with nine scaffolded steps and 1–3 response scoring
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A study-developed scenario-based assessment and training instrument for trainee radiographers and medical-imaging practitioners to select empathic responses when explaining MRI procedures to anxious patients.

@@ -52,7 +52,7 @@ Randomized controlled trial of 90 eighth-grade students (70 completing pre- and 
 - [GraphoGame exposure showed no significant effect on arithmetic (ZAT-M) scores, consistent with the expectation of no Hawthorne effect](graphogame-no-effect-arithmetic.md) — related
 - [A serious virtual world class does not produce statistically significant differences in learning effectiveness compared with a traditional class of identical learning objectives and contents](svw-no-learning-effectiveness-difference-e-junior.md) — related
 - [Digital storytelling instruction produced no statistically significant posttest achievement difference versus direct instruction, though experimental-group means were higher](digital-storytelling-math-posttest-no-significant-difference.md) — related
-- [A cooperative learning program produced significantly higher mathematics achievement than traditional teaching in fourth-grade students](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
+- [Fourth graders in a cooperative learning class scored higher in mathematics than those in a traditionally taught class](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
 - [Categorization, finding-errors, and equation-instantiation tests showed no significant differences between CPS and traditional classes](cps-null-categorization-finding-errors-instantiation.md) — related
 - [Notebook grades (correctness) do not differ significantly between MOON and control groups, though descriptively higher with MOON](moon-correctness-no-significant-difference.md) — related
 - [Hybrid-PjBL does not significantly increase learning motivation relative to conventional instruction, though descriptive trends favor it](hybrid-pjbl-motivation-null.md) — related

@@ -45,5 +45,5 @@ Observational analysis of coded classroom video from 19 students in the IMPRESS 
 
 
 ## Related Claims
-- [During observed playlist sessions, students were mostly on task and concentrating, though off-task behavior rose when the digital notebook was repeated](bromp-observation-mostly-on-task-concentrating.md) — related
+- [During three of four observed playlist sessions, students were mostly on task and concentrating; off-task behavior was far more frequent in the session where the digital notebook was used for a second day in a row](bromp-observation-mostly-on-task-concentrating.md) — related
 - [Intensive week-long courses cause learning to drop off significantly by the last two days](week-long-courses-learning-dropoff.md) — related

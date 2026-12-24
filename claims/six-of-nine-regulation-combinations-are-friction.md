@@ -45,5 +45,5 @@ Theoretical analysis presented with Table 4, which cross-tabulates three degrees
 
 
 ## Related Claims
-- [Teachers' SRL&T module scores improved modestly over the year, with Adam improving more (three to six points) than Ben (five to six)](srlt-module-scores-improvement-adam-ben.md) — related
+- [Two science teachers' online modules scored slightly higher for supporting self-regulated learning after a year of mentoring (Adam from three to five or six points out of ten, Ben from five to six)](srlt-module-scores-improvement-adam-ben.md) — related
 - [In the meeting, coordination was the most common type of interaction and communication the rarest, indicating reconceptualizing the script was very challenging](coordination-dominates-communication-rare.md) — related

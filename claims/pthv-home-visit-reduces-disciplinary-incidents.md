@@ -66,6 +66,6 @@ Matched comparison group study of structured relationship-building teacher home 
 - [Teachers who took part in funds of knowledge household research are reported to have come to view their minority students as competent and to have raised their expectations of them.](funds-of-knowledge-research-raises-teacher-expectations.md) — the general claim this finding bears on, with the studies behind it
 
 - [Teacher home visits slightly improved student attendance in the following school year (95.28% vs 94.93%; ES = +0.02 in the Evidence for ESSA summary)](pthv-home-visits-improve-attendance-slightly.md) — related
-- [Students in MTSS-coached schools were significantly less likely to have at least one behavior incident](mtss-coaching-lower-likelihood-behavior-incident.md) — related
+- [Students in MTSS-coached schools were significantly less likely than matched students in uncoached schools to have at least one behavior incident](mtss-coaching-lower-likelihood-behavior-incident.md) — related
 - [SWPBIS reduces the odds of receiving an office discipline referral](swpbis-reduces-office-discipline-referrals.md) — related
 - [Home visits improved standardized math scores (ES = +0.11) but showed no difference in ELA scores](pthv-home-visit-math-gain-no-ela-difference.md) — related

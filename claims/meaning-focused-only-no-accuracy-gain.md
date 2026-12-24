@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Purely meaning-focused activity without form-focused treatment did not lead learners to improve oral accuracy
-description: Purely meaning-focused activity without form-focused treatment did not lead learners to improve oral accuracy
+title: "Learners who retold stories without corrective feedback were less accurate in the simple past by the sixth session than classes given feedback"
+description: "Learners who retold stories without corrective feedback were less accurate in the simple past by the sixth session than classes given feedback"
 id: meaning-focused-only-no-accuracy-gain
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Purely meaning-focused activity without form-focused treatment did not lead learners to improve oral accuracy
+# Learners who retold stories without corrective feedback were less accurate in the simple past by the sixth session than classes given feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The control group, which received no feedback, did not significantly improve its oral accuracy scores across the treatment sessions. [→ Farahman Farrokhi 2012](#farahman-farrokhi-2012)
+`q2 i?` The no-feedback class did not differ from the two feedback classes in sessions 1 to 5, but in session 6 its past-tense accuracy was lower than that of the recast class (p = .040) and the delayed explicit feedback class (p = .044). [→ Farahman Farrokhi 2012](#farahman-farrokhi-2012)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Farahman Farrokhi, Mohammad Hassan Chehrazad. (2012). The Effects of Planned Foc
 
 `q2 · i?` · `causal · r1`
 
-Authors' interpretation of the control group's performance across the six story-retelling sessions in the quasi-experiment; the control group's session-to-session scores showed no significant improvement, supporting the claim that meaning-focused activity alone did not raise accuracy.
+Three intact classes (57 male learners aged 15 to 22) retold stories in six sessions with recasts, delayed explicit feedback or no feedback. Accuracy differed only in session 6, when both feedback classes scored about 13 to 14 percentage points above the no-feedback class. The authors conclude that meaning-focused activity alone does not improve accuracy, but they print no test of the no-feedback class's change over time.
 
 > "That the control group, which received no feedback, did not significantly improve their scores on the post tests is also significant in showing that purely meaning focused activities without any kind of form focused treatment do not lead the learners to improve their oral accuracy"
 

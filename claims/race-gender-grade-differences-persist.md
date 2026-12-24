@@ -75,7 +75,7 @@ Coefficients from Model 5a on the CPS grade dataset show these differences exist
 - [Race, ethnicity, and class affect teacher perceptions and teacher behavior, including persistence with struggling students](social-cues-shape-teacher-persistence.md) — related
 - [Validity evidence for the IRLA is disaggregated across grade, program, and race/ethnicity](irla-validity-disaggregated-demographics.md) — related
 - [Student test effort differs substantially across student gender and racial subgroups](test-effort-differs-across-gender-racial-subgroups.md) — related
-- [ACT scores show significant subgroup misprediction by race, ethnicity, and gender that HSGPA models do not, and school-level variance is smaller among students with the same ACT score than the same HSGPA](act-subgroup-misprediction-and-school-variance.md) — related
+- [Models using ACT scores leave significant differences in college graduation for Asian and male students that HSGPA models do not, and school-level variance is smaller among students with the same ACT score than the same HSGPA](act-subgroup-misprediction-and-school-variance.md) — related
 - [Prior gateway course success rates averaged 66 percent with a 14-point gap for students of color](gateway-success-rates-racial-gap-baseline.md) — related
 - [Teacher-perpetuated racial or ethnic discrimination in math classrooms is associated with worse engagement, grades, and test scores for all students](teacher-discrimination-harms-whole-classroom-math-outcomes.md) — related
 - [The peer assessment effect size is comparable in magnitude to a substantial fraction of measured achievement gaps in the course](peer-assessment-effect-size-versus-achievement-gaps.md) — related
@@ -97,7 +97,7 @@ Coefficients from Model 5a on the CPS grade dataset show these differences exist
 - [Additional aptitude measures (HS GPA, standardized test scores) narrow but do not eliminate gendered performance differences](covariates-do-not-explain-gpd.md) — related
 - [Controlling for pretest scores, underserved students score lower on posttests, and students underserved by both gender and race/ethnicity score 7.6% lower](hlm-predicted-gaps-controlling-pretest.md) — related
 - [Equality of Learning was not achieved in either lecture-based or collaborative courses: every marginalized group's gains trailed equally prepared White male peers, and gaps were the same across course types](equality-of-learning-not-achieved-physics.md) — related
-- [The percent grade scale amplifies the racial/ethnic grade gap by over 30% beyond the 4-point-scale base level.](percent-scale-amplifies-grade-gap.md) — related
+- [The racial/ethnic grade gap in introductory physics was over 30% larger in percent-graded classes than in classes graded on a 4-point scale](percent-scale-amplifies-grade-gap.md) — related
 - [Students from underrepresented racial/ethnic groups receive a course grade penalty of 0.225 grade points under 4-point grading compared to their peers.](urm-grade-penalty-clasp4.md) — related
 - [Women outperform men on writing tests, and minority ethnic groups score relatively lower on multiple-choice than on essay formats](writing-test-group-differences-format.md) — related
 - [Tulsa pre-K attendance was not associated with high school ACT/SAT scores, GPA, AP/IB course counts, or advanced math taking](tulsa-prek-no-high-school-achievement-association.md) — related

@@ -17,7 +17,7 @@ sources:
 # Provide self-sufficient introductory resources to ease the transition from lectured courses to research
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article argues that the transition from student to researcher often meets difficulty, wasting limited PhD or master's research time, and addresses this with a package aimed to ease the transition from lectured physics courses to research-oriented helium scattering studies. It states the package "does not require the support of the authors, or the faculty members running the programme, to be effective", so students can use it independently.
@@ -39,7 +39,6 @@ The article argues that the transition from student to researcher often meets di
 - understanding the helium-3 spin-echo spectrometer
 
 ### Claims
-- [Pilot Summer Programme Prototype Assignments 10 Weeks](../claims/pilot-summer-programme-prototype-assignments-10-weeks.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

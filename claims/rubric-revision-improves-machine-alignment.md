@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Revising the rubric to operationalize pedagogical constructs raises human–machine agreement for openness and depth
-description: Revising the rubric to operationalize pedagogical constructs raises human–machine agreement for openness and depth
+title: "Human–machine agreement on openness and depth was higher under a rubric revised to operationalize pedagogical constructs"
+description: "Human–machine agreement on openness and depth was higher under a rubric revised to operationalize pedagogical constructs"
 id: rubric-revision-improves-machine-alignment
 status: review
 generated:
@@ -22,7 +22,7 @@ sources:
     rigour: 1
 ---
 
-# Revising the rubric to operationalize pedagogical constructs raises human–machine agreement for openness and depth
+# Human–machine agreement on openness and depth was higher under a rubric revised to operationalize pedagogical constructs
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -30,7 +30,7 @@ sources:
 > **Design limits** · Pei-Yu Tseng 2026: the intervention came bundled with another change (read from the study by two models, 2026-11-04)
 
 ## Subclaims
-`q2 i?` Under the revised rubric with direct evaluation, openness agreement rose from 55.7% to 83.3% and depth agreement from 70.5% to 95.0%. [→ Pei-Yu Tseng 2026](#pei-yu-tseng-2026)
+`q2 i?` With direct evaluation, openness agreement was 83.3% under the revised rubric against 55.7% under the initial one, and depth agreement was 95.0% against 70.5%; each rubric was applied to its own set of generated questions. [→ Pei-Yu Tseng 2026](#pei-yu-tseng-2026)
 
 ## Evidence
 
@@ -40,7 +40,7 @@ Pei-Yu Tseng, Mahir Akgun, and Peng Liu. (2026). Why Machines Misread Pedagogica
 
 `q2 · i?` · `causal · r1`
 
-Experiment 2 (revised rubric, direct evaluation) re-scored machine-generated question pools against human instructor ratings. The quote reports the printed agreement, bias and MSE changes; no standardised effect size is printed.
+Experiment 2 (revised rubric, direct evaluation) compared machine scores with human instructor ratings on a question pool generated under the revised rubric, so the questions differ from those in Experiment 1. The quote reports the printed agreement, bias and MSE changes; no standardised effect size is printed.
 
 > "openness agreement increased from 55.7% to 83.3%, bias decreased from 0.66 to 0.22, and MSE from 1.08 to 0.32. For depth, agreement increased from 70.5% to 95.0%, with very small remaining error."
 

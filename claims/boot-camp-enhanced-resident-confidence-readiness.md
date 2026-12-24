@@ -45,6 +45,5 @@ Constant comparative qualitative analysis of three narrative questionnaire items
 
 
 ## Related Claims
-- [Most residents (80.40%) agreed that holding the boot camp prior to each NICU rotation would be useful](residents-support-repeat-boot-camp-each-rotation.md) — related
 - [Pediatric residents rated the three-session NICU boot camp highly useful, with 86.95% combined very/extremely useful responses for the overall program](nicu-boot-camp-high-usefulness-ratings.md) — related
 - [Thematic analysis of open-ended responses identified four themes: enhanced skill development and safe learning environment, bridging theory with practice, barriers, and looking ahead](four-themes-sbl-oral-radiology-qualitative.md) — related

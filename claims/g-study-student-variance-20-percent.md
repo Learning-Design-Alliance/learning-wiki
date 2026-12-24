@@ -46,7 +46,7 @@ G-study using a three-way ANOVA (p×i×r design) estimated variance components f
 
 
 ## Related Claims
-- [D-studies indicate three raters suffice in a crossed design, while a nested design reaches Phi 0.83 with two raters and ten items](d-study-raters-items-phi-acls.md) — related
+- [D-studies project acceptable reliability with three raters and ten items in a crossed design, but with two raters and ten items in a nested design (Phi 0.83)](d-study-raters-items-phi-acls.md) — related
 - [Two raters' total scores on the ten-item ACLS simulation rubric correlate 0.70 (p < 0.001) among pre-clinical medical students](acls-rubric-interrater-reliability-070.md) — related
 - [Raters differed significantly in severity/leniency in the MFRM analysis](raters-differed-severity-mfrm.md) — related
 - [Excluding low-loading items yields an eight-item ACLS rubric with better CFA fit than the full ten-item form](cfa-eight-item-acls-rubric-fit.md) — related

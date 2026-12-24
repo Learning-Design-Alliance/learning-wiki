@@ -83,6 +83,6 @@ Across both randomized studies the emotional component of situational interest (
 
 
 ## Related Claims
-- [Secondary school students learn more complex marine ecology content from interactive computer simulations than from hands-on experiments, with a larger advantage for the more complex multidimensional topic](simulations-beat-experiments-complex-content-knowledge.md) — related
-- [Video review raises learning interest under virtual simulation but not under hands-on activity](video-review-raises-interest-only-in-virtual-simulation.md) — related
+- [Secondary students scored higher on marine ecology knowledge after computer simulations than after hands-on experiments, slightly in a 90-minute school session and much more in a 180-minute student-laboratory session on a more complex topic](simulations-beat-experiments-complex-content-knowledge.md) — related
+- [Video review raised students' self-reported interest overall; the gain was significant within virtual simulation but not within hands-on activity, and the interaction was not significant](video-review-raises-interest-only-in-virtual-simulation.md) — related
 - [Without video review, hands-on activities enhance vocational students' practical skill performance more effectively than virtual simulations](hands-on-beats-virtual-simulation-without-video-review.md) — related

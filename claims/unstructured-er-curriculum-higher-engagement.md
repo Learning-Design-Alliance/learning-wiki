@@ -50,5 +50,5 @@ Engagement in the learning process was the third outcome in the quasi-experiment
 - [The authors hypothesised that an unstructured ER curriculum might benefit debugging learning with young learners, but findings partly contradict this](unstructured-er-debugging-hypothesis.md) — related
 - [Young learners in block-based robotics programming make a common list of programming errors regardless of curriculum structure](common-block-based-programming-error-list.md) — related
 - [Structuring the discovery process can outperform unstructured environments, but effects depend on learner characteristics and the knowledge test used](structuring-discovery-process-effects.md) — related
-- [Structured CAI with spaced practice and spaced review produced better recall and retention than unstructured CAI](structured-cai-spacing-improves-recall-and-retention.md) — related
+- [Undergraduates given a computer lesson with spaced practice and spaced review scored higher at once and a week later than those given the same content without them](structured-cai-spacing-improves-recall-and-retention.md) — related
 - [Individual engagement with an educational robot yielded greater divergent-thinking gains than pair work](individual-robot-engagement-beats-pairs-divergent-thinking.md) — related

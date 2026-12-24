@@ -64,6 +64,6 @@ ANOVA comparison of tutor-based evaluation scores across the 3 simulator configu
 
 
 ## Related Claims
-- [Among students, a medium-fidelity passive simulator configuration was associated with improved ventilation frequency and pressure during hands-on training](medium-fidelity-best-for-novice-students.md) — related
+- [Students on a medium-fidelity simulator improved their ventilation rate and held target pressure in practice, but the three set-ups did not differ at the final test](medium-fidelity-best-for-novice-students.md) — related
 - [Simulator acceptability was high with no differences between groups in either population](high-simulator-acceptability-across-groups.md) — related
 - [Simulation-based neonatal ventilation training improved theoretical knowledge in both medical students and health professionals in Tanzania](simulation-training-improves-neonatal-ventilation-knowledge.md) — related

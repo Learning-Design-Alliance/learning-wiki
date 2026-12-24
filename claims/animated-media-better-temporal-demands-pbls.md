@@ -15,7 +15,7 @@ sources:
     title: "Lehmann Ronny, Lutz Thomas, Helling-Bakki Astrid, Kummer Sebastian, Huwendiek Sören, Bosse Hans Martin. (2019). Animation and interactivity facilitate acquisition of pediatric life support skills: a randomized controlled trial using virtual patients versus video instruction. BMC Medical Education. https://doi.org/10.1186/s12909-018-1442-5"
     author: Lehmann Ronny, Lutz Thomas, Helling-Bakki Astrid, Kummer Sebastian, Huwendiek Sören, Bosse Hans Martin
     q: 3
-    i: "?"
+    i: 3
     kind: causal
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # Animated-media instruction (video or animation-enriched VP) yields better adherence to temporal demands of PBLS than static-media VP in a randomized trial
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Self-instruction with animated media (video group 64.5±26.3 and animation-enriched VP group 50.7±25.7) resulted in better adherence to temporal demands than static-media VP (23.8±21.0), with very large effect sizes reported. [→ Lehmann Ronny 2019](#lehmann-ronny-2019)
+`q3 i3` Self-instruction with animated media (video group 64.5±26.3 and animation-enriched VP group 50.7±25.7) resulted in better adherence to temporal demands than static-media VP (23.8±21.0), with very large effect sizes (d = 1.71 for video and d = 1.15 for the animation-enriched VP, each against the static VP). [→ Lehmann Ronny 2019](#lehmann-ronny-2019)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Lehmann Ronny, Lutz Thomas, Helling-Bakki Astrid, Kummer Sebastian, Huwendiek Sören, Bosse Hans Martin. (2019). Animation and interactivity facilitate acquisition of pediatric life support skills: a randomized controlled trial using virtual patients versus video instruction. BMC Medical Education. https://doi.org/10.1186/s12909-018-1442-5
 
-`q3 · i?` · `causal · r2`
+`q3 · i3` · `causal · r2`
 
-Three-group randomized trial (N=103 fifth-year medical students; Vid N=37, VPanim N=35, VPstat N=31) with blinded video rating of PBLS demonstrations. Domain means were 64.5±26.3 (Vid), 50.7±25.7 (VPanim), 23.8±21.0 (VPstat); "Post hoc tests revealed superior and highly significant differences for both groups using animated media" versus static VP. No effect size value is printed in the quoted passage.
+Three-group randomized trial (N=103 fifth-year medical students; Vid N=37, VPanim N=35, VPstat N=31) with blinded video rating of PBLS demonstrations. Domain means were 64.5±26.3 (Vid), 50.7±25.7 (VPanim), 23.8±21.0 (VPstat); "Post hoc tests revealed superior and highly significant differences for both groups using animated media" versus static VP. Table 2 gives d = 1.71 for video against static VP and d = 1.15 for animation-enriched against static VP.
 
 > "Statistical significant differences were found between groups for adherence to temporal demands with F(2,100) = 23.540, p < 0.001. Post hoc tests revealed superior and highly significant differences for both groups using animated media (group Vid and VPanim) compared with group VPstat. Here, very large effect sizes were found."
 

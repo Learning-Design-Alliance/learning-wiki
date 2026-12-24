@@ -42,7 +42,7 @@ Random-effect meta-analysis of 17 group-contrast studies (N = 1,148) computed in
 > "the overall confidence interval (CI) does not include 0, which means that the extensive reading has a very large effect on English vocabulary learning (d = 1.32), and experimental groups perform better than the control groups."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article reads I2 = 96.1% as high homogeneity; it is very high heterogeneity, and single-study effects run from d = -1.77 to 5.18, so the pooled d = 1.32 is an average over very different results.
 
 ## Related Claims
 - [Comprehension questions are the most effective extensive reading treatment for vocabulary learning, followed by dictionary usage and vocabulary exercise](comprehension-questions-most-effective-er-treatment.md) — a narrower finding that bears on this claim

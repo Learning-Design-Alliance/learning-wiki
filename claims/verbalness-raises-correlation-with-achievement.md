@@ -53,4 +53,4 @@ Correlational analysis of group intelligence tests for grades IV-VI (n = 63) and
 - [The more verbal the test material, the higher its correlation with school achievement, with a partial correlation of 0.69 for verbalness alone](verbalness-predicts-school-achievement.md) — a broader claim this one bears on
 - [Verbalness outweighs test length as a factor determining correlations with achievement](verbalness-outweighs-test-length.md) — related
 - [With verbalness equal, longer tests correlate more highly with achievement, with a partial correlation of 0.21 for time](test-length-predicts-achievement.md) — related
-- [Adding the verbal group test to Stanford MA raises the multiple correlation with achievement from 0.54 to 0.605](group-test-adds-to-stanford-ma-prediction.md) — related
+- [Adding a verbal group test to Stanford mental age raises the multiple correlation with achievement from 0.54 to 0.605 in grades IV to VI](group-test-adds-to-stanford-ma-prediction.md) — related

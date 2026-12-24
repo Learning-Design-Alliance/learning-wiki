@@ -42,7 +42,7 @@ The Communicative Approach treats language as "it is interpersonal activity and 
 ### Claims
 
 - [Most teachers in China's middle schools used traditional grammar-focused methods in the late 1980s](../claims/china-middle-school-teachers-used-traditional-methods-late-1980s.md) [~W]
-- [Communicative Approach introduced to China in the 1990s was initially not very communicative](../claims/clt-china-1990s-initial-weak-adoption.md) [~W]
+- [English teaching in China was described as not very communicative in the early 1990s, when the Communicative Approach was introduced there](../claims/clt-china-1990s-initial-weak-adoption.md) [~W]
 
 ## Related Theories
 - 

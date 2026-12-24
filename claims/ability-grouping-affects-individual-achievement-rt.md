@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Ability-grouping composition in reciprocal teaching of collaborative learning significantly affects individual achievement, with the high homogeneous group showing the largest mean gain (19.5) and the low homogeneous group the smallest (11.75)
-description: Ability-grouping composition in reciprocal teaching of collaborative learning significantly affects individual achievement, with the high homogeneous group showing the largest mean gain (19.5) and the low homogeneous...
+title: "In reciprocal teaching, achievement gains differed by ability-group composition: largest in high-ability groups (19.5) and smallest in low-ability groups (11.75)"
+description: "In reciprocal teaching, achievement gains differed by ability-group composition: largest in high-ability groups (19.5) and smallest in low-ability groups (11.75)"
 id: ability-grouping-affects-individual-achievement-rt
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Ability-grouping composition in reciprocal teaching of collaborative learning significantly affects individual achievement, with the high homogeneous group showing the largest mean gain (19.5) and the low homogeneous group the smallest (11.75)
+# In reciprocal teaching, achievement gains differed by ability-group composition: largest in high-ability groups (19.5) and smallest in low-ability groups (11.75)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -38,16 +38,16 @@ Sumadi, I. N. S. Degeng, Sulthon, & Waras. (2017). Effect of Ability Grouping in
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental MANOVA comparing four grouping compositions among Primary School Teacher Education students; the F-test found significant achievement differences (F = 14.111, p = 0.00) between "high group of homogeneous, middle group of homogeneous, low group of homogeneous, and heterogeneous group".
+Quasi-experimental study of students from two classes, comparing four grouping compositions among Primary School Teacher Education students; the F-test found significant achievement differences (F = 14.111, p = 0.00) between "high group of homogeneous, middle group of homogeneous, low group of homogeneous, and heterogeneous group". The homogeneous groups were formed by ability, so differences in gain may reflect the students' ability as well as the grouping.
 
 > "F-test results shows coeficien of 14.111 and the significant value of 0.00. This shows that there are significant differences in students’ individual achievements between high group of homogeneous, middle group of homo geneous, low group of homogeneous, and heterogeneous group in reciprocal teaching of collaborative learning."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article reports no group sizes for achievement, repeats the same LSD p value (.016) for two different contrasts, and prints df1 = 2 for a social skills test it describes as covering four groups.
 
 ## Learner Variables
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [The heterogeneous group ranks second on individual achievement gains, behind the high homogeneous group](heterogeneous-group-second-rank-gains.md) — related
+- [In reciprocal teaching, mixed-ability groups gained less in individual achievement than high-ability groups but more than middle- and low-ability groups](heterogeneous-group-second-rank-gains.md) — related
 - [Grading by heterogeneous groups of four is no more accurate than grading by individuals](group-grading-no-accuracy-advantage.md) — related

@@ -10,10 +10,10 @@ generated:
 evidence_strength: weak
 newest_evidence: 2024
 sources:
-  - id: sebastian-p-2024
+  - id: priest-2024
     resource: "https://doi.org/10.1186/s12909-024-05495-y"
-    title: "Sebastian P, Wells L, Huszka H, Tovell N, Okorie M. (2024). Preparing clinicians for practice: effectiveness and design of on-call simulation. BMC Medical Education. https://doi.org/10.1186/s12909-024-05495-y"
-    author: Sebastian P, Wells L, Huszka H, Tovell N, Okorie M.
+    title: "Priest, S., Wells, L., Huszka, H., Tovell, N., & Okorie, M. (2024). Preparing clinicians for practice: effectiveness and design of on-call simulation. BMC Medical Education, 24, 623. https://doi.org/10.1186/s12909-024-05495-y"
+    author: "Priest, S., Wells, L., Huszka, H., Tovell, N., & Okorie, M."
     q: 2
     i: "?"
     kind: review
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In one longitudinal study, newly graduated doctors reported lower confidence in on-call tasks at 6-month follow-up than immediately following simulation, despite further clinical experience. [→ Sebastian P 2024](#sebastian-p-2024)
+`q2 i?` In one longitudinal study, newly graduated doctors reported lower confidence in on-call tasks at 6-month follow-up than immediately following simulation, despite further clinical experience. [→ Priest 2024](#priest-2024)
 
 ## Evidence
 
-### Sebastian P 2024
+### Priest 2024
 
-Sebastian P, Wells L, Huszka H, Tovell N, Okorie M. (2024). Preparing clinicians for practice: effectiveness and design of on-call simulation. BMC Medical Education. https://doi.org/10.1186/s12909-024-05495-y
+Priest, S., Wells, L., Huszka, H., Tovell, N., & Okorie, M. (2024). Preparing clinicians for practice: effectiveness and design of on-call simulation. BMC Medical Education, 24, 623. https://doi.org/10.1186/s12909-024-05495-y
 
 `q2 · i?` · `review · r2`
 
@@ -48,9 +48,9 @@ The review reports this finding from Carpenter et al.'s longitudinal mixed-metho
 - [In one uncontrolled pre-post study of medical students, confidence scores were higher three months after the SBE ophthalmology workshop than before it, while knowledge scores were lower than immediately after but higher than before the workshop](sbe-ophthalmology-three-month-retention.md) — reports the opposite
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — reports the opposite
 - [On-call simulation improves self-reported confidence and preparedness for on-call tasks immediately after the activity in medical student and newly qualified doctor cohorts](on-call-simulation-improves-self-reported-confidence.md) — related
-- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
+- [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Midwives' knowledge gains from e-learning decay: one-month retention knowledge is significantly lower than immediately post-intervention but still significantly above pre-intervention](knowledge-decays-one-month-after-e-learning-but-stays-above-baseline.md) — related
-- [IVR knowledge benefits appear immediately post-intervention but attenuate at later follow-up](ivr-knowledge-gains-attenuate-at-follow-up.md) — a broader claim this one bears on
+- [The knowledge benefit of IVR simulation was significant immediately after the intervention but not at later follow-up, though the two did not differ significantly](ivr-knowledge-gains-attenuate-at-follow-up.md) — a broader claim this one bears on
 - [Perceived educational quality of the simulation workshop declined between immediately after training and 3 and 6 months later, regardless of simulator type](perceived-educational-impact-declines-three-six-months.md) — related
 - [Confidence in operating a syringe pump declines substantially in the two weeks after e-Learning-based device training, regardless of learning method](confidence-declines-after-device-training.md) — related
 - [Confidence gains from data linkage ethics training persist 8-17 months after the workshop for the majority of respondents](deferred-survey-confidence-gains-persist.md) — reports the opposite

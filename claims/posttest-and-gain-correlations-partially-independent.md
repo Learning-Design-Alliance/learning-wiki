@@ -87,4 +87,4 @@ Same-study-pairs analysis of the association between rP+ and rAG+ (Figure 5b). T
 - [The average correlation between prior knowledge and absolute knowledge gains is negative (rAG+ = −.263)](negative-correlation-absolute-gains.md) — related
 - [Prior knowledge on average does not significantly predict normalized knowledge gains (rNG+ = −.059), with a very large spread across studies](prior-knowledge-predictive-power-gains-near-zero.md) — a narrower finding that bears on this claim
 - [Nine randomized controlled trials support a causal effect of prior knowledge on posttest knowledge (rP+ = .394), not attributable to intelligence confounding](rct-causal-prior-knowledge-posttest-effect.md) — related
-- [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — a broader claim this one bears on
+- [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — a broader claim this one bears on

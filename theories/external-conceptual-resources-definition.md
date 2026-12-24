@@ -16,7 +16,7 @@ sources:
 # External conceptual resources as cross-context frameworks, tools, and concepts in teacher learning ecologies
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article defines external conceptual resources as "frameworks, tools, and concepts that transcend different teacher learning environments, which are external to the local school context and echo voices external to the local team." Examples include teaching practices from workshops, curricula from previous schools, and strategies from conferences. Attending to these resources offers a method to study teacher conversations as embedded in broader learning ecologies rather than only the immediate setting.
@@ -37,7 +37,7 @@ The article defines external conceptual resources as "frameworks, tools, and con
 
 ### Claims
 
-- [External conceptual resources support teachers' pedagogical judgment by affording richer representations and more productive problem frames](../claims/external-resources-support-pedagogical-judgment-alignment.md) [+W]
+- [In two mathematics teacher debrief conversations, ideas brought from a previous school and from workshops supported teachers' pedagogical judgment by giving richer representations of teaching and more productive problem frames](../claims/external-resources-support-pedagogical-judgment-alignment.md) [+W]
 
 ## Related Theories
 

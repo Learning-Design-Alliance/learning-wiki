@@ -46,5 +46,5 @@ Post-task cognitive load questionnaire (eight items, six-point Likert scale, ada
 
 ## Related Claims
 - [Students who analyzed music with the LLM-based teachable agent Chat Melody achieved significantly higher adjusted post-test scores than students who analyzed independently](chat-melody-higher-music-theory-posttest.md) — related
-- [The teachable agent reduced mental effort but not mental load: the groups did not differ significantly on mental load](chat-melody-mental-effort-not-mental-load.md) — a narrower finding that bears on this claim
+- [Students who worked with the teachable agent reported lower mental effort than students who worked alone, while the difference in reported mental load was not significant](chat-melody-mental-effort-not-mental-load.md) — a narrower finding that bears on this claim
 - [Students using ChatGPT 3.5 experience lower intrinsic cognitive load than students using Google during a web research task](llm-search-lower-intrinsic-cognitive-load.md) — related

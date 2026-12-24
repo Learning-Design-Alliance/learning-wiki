@@ -45,7 +45,7 @@ Doctrinal argument from the introduction identifying the first of three analytic
 
 
 ## Related Claims
-- [Undifferentiated GenAI integrity rules convert linguistic disadvantage into integrity risk for EAL students](undifferentiated-genai-rules-convert-language-disadvantage-into-integrity-risk.md) — a narrower finding that bears on this claim
+- [Integrity rules that do not separate language support from substantive substitution by GenAI can put EAL students at greater integrity risk, a legal and ethical analysis argues](undifferentiated-genai-rules-convert-language-disadvantage-into-integrity-risk.md) — a narrower finding that bears on this claim
 - [In the analyzed school setting, black girls experience testimonial injustice as direct discrimination and hermeneutical injustice as indirect, structural discrimination that personal effort cannot erode](black-girls-face-testimonial-and-structural-hermeneutical-injustice-in-school.md) — related
 - [Feedback engagement indirectly associates GAA-LS scores with academic integrity intention in a cross-sectional structural model](gaa-ls-feedback-engagement-indirect-association.md) — related
 - [Proportionality in integrity decisions operates at three connected stages: threshold, evidentiary, and sanction](three-stage-proportionality-integrity-decisions.md) — related

@@ -25,14 +25,14 @@ sources:
 # Whole-task performance
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 4 studies (3 theoretical, 1 causal), `q1`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 7 studies (3 causal, 3 theoretical, 1 quant-synthesis), `q1`–`q3` · 1 of 7 report an effect size · 2 claims rest on one study
 
 ## Description
 Whole-task performance engages learners in authentic, complex tasks that integrate multiple skills and knowledge areas simultaneously, mirroring the conditions of real-world practice. Rather than decomposing learning into isolated components, this element requires learners to coordinate knowledge across domains while solving meaningful, non-trivial problems. 
 
 ## Design Implications
 
-Whole-task performance accelerates skill acquisition and transfer by embedding learning within realistic contexts, allowing learners to understand how component skills operate interdependently [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+M]. By grounding instruction in the authentic cognitive and social demands of a discipline, this approach helps learners overcome the "transfer problem"—the difficulty of applying decontextualized knowledge to novel, complex situations. Effective whole-task design often follows a simple-to-complex sequence, where learners perform a "whole" task from the start but with high levels of support that gradually fade [Scaffolding and Fading](../principles/scaffolding-and-fading.md) [+M].
+Whole-task performance accelerates skill acquisition and transfer by embedding learning within realistic contexts, allowing learners to understand how component skills operate interdependently [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M]. By grounding instruction in the authentic cognitive and social demands of a discipline, this approach helps learners overcome the "transfer problem"—the difficulty of applying decontextualized knowledge to novel, complex situations. Effective whole-task design often follows a simple-to-complex sequence, where learners perform a "whole" task from the start but with high levels of support that gradually fade [Scaffolding and Fading](../principles/scaffolding-and-fading.md) [+M].
 
 ### Context
 #### Requirements

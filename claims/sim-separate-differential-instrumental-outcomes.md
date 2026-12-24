@@ -46,8 +46,7 @@ Summary of results from the longitudinal field experiment with Fitness Castle, r
 
 ## Related Claims
 - [The effectiveness of gamification in medical education is context-dependent, with design choices such as competition versus collaboration and personalization moderating outcomes](gamification-effectiveness-context-dependent.md) — a broader claim this one bears on
-- [Cooperative team-based competition in a gamified course was associated with high reported enjoyment of group work, in contrast to studies using solely competitive elements](cooperative-team-competition-group-work-enjoyment.md) — related
+- [Most students in two gamified courses built on cooperative team competition said they enjoyed group work, though no comparison course was surveyed](cooperative-team-competition-group-work-enjoyment.md) — related
 - [Prior gamification studies show mixed long-term effects, with some reporting declining motivation over time and competition potentially harming satisfaction](mixed-long-term-gamification-motivation-evidence.md) — related
-- [Cooperation compared with individualistic efforts typically results in higher achievement, greater retention, and greater social competence and self-esteem](cooperation-versus-individualistic-effort-outcomes.md) — related
 - [Educational level, methodological quality, and competitiveness of design do not significantly moderate gamification's effect on mathematics motivation](gamification-mathematics-moderators-nonsignificant.md) — related
 - [The 7-week cooperative-games program worked better than the 14-week program](short-program-outperformed-long-program.md) — related

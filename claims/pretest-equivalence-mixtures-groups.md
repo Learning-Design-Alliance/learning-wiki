@@ -46,7 +46,7 @@ Independent-samples t-test on pretest MAT scores (control X = 10,46; experimenta
 
 ## Related Claims
 - [The researcher-built two-stage Mixtures Achievement Test showed high reliability in the pilot and research groups](mixtures-achievement-test-reliability.md) — related
-- [PBL produced significantly higher mixtures achievement than teacher-centered traditional instruction in 10th-grade chemistry](pbl-beats-traditional-mixtures-achievement.md) — related
+- [A 10th-grade chemistry class taught mixtures with problem-based learning scored higher on the achievement test than a class taught by teacher-centered traditional instruction](pbl-beats-traditional-mixtures-achievement.md) — related
 - [The experimental and control groups were statistically equal in achievement on the structure and properties of matter at pretest](pbl-groups-equal-pretest-spmat.md) — related
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
 - [Experimental and control groups were homogeneous in idiom knowledge before treatment](idiom-drawing-groups-homogeneous-pretest.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: weak
 newest_evidence: 2015
+source_checked: 2026-12-23
 sources:
   - id: sinaga-2015
     resource: "https://doi.org/10.12973/iji.2015.812a"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
-> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Questionnaire and interview data showed 87% of students sometimes experienced translation difficulties depending on whether they understood the concept in the initial representation mode, and 76% still had difficulty selecting an intermodal representation. [→ Sinaga 2015](#sinaga-2015)

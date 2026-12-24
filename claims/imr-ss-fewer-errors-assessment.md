@@ -9,7 +9,6 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: qian-he-2025
     resource: "https://doi.org/10.1186/s12909-025-07978-y"
@@ -25,10 +24,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In the assessment session, median procedural errors per participant were 0 in the IMR group versus 2 in the control group (p < 0.01), with fewer errors in all three error categories; safety breaches in the exercise session were 0/16 versus 4/16 (p = 0.051). [→ Qian He 2025](#qian-he-2025)
+`q3 i?` In the assessment session, median procedural errors per participant were 0 in the IMR group versus 2 in the control group (p < 0.01), with fewer participants making errors of each of the three kinds; safety breaches in the exercise session were 0/16 versus 4/16 (p = 0.051). [→ Qian He 2025](#qian-he-2025)
 
 ## Evidence
 
@@ -38,12 +37,12 @@ Qian He, Jiahao Li, Ye Xiao, Jingjing Tian, Ningbo Mao, Sheng Lu, Yu Zhang, Yu Z
 
 `q3 · i?` · `causal · r2`
 
-Safety errors (pedicle breaches, collisions) were auto-flagged by the IMR system during the exercise session: 0/16 IMR vs 4/16 control, p = 0.051, not significant. In the assessment session, two blinded spine surgeons reviewed video and recorded omitted or misused steps as procedural errors; the IMR group's median of 0 errors versus the control group's 2 was significant (p < 0.01), and "the IMR group committed significantly fewer errors in all categories" (instrument-usage, node-task, benchmark).
+Safety errors (pedicle breaches, collisions) were auto-flagged by the IMR system during the exercise session: 0/16 IMR vs 4/16 control, p = 0.051, not significant. In the assessment session, two blinded spine surgeons reviewed video and recorded omitted or misused steps as procedural errors; the IMR group's median of 0 errors versus the control group's 2 was significant (p < 0.01), and "the IMR group committed significantly fewer errors in all categories" (instrument-usage, node-task, benchmark); participants with such errors numbered 0 against 4, 1 against 11 and 0 against 9 of 16, but the printed p values for these categories do not match the counts.
 
 > "The median number of errors per participant was 0 [0, 0] in the IMR group versus 2 [1, 3.8] in the control group (p < 0.01)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints Fisher p values that do not fit its counts of participants with errors: instrument-use 0 vs 4 of 16 as p < 0.01 (exact two-sided p = 0.10), node-task 1 vs 11 as p = 0.037 and benchmark 0 vs 9 as p = 0.043 (both exact p < 0.001). The two retained results (median errors, transverse angle) do not depend on them.
 
 ## Related Claims
 - [IMR-SS trainees achieve significantly higher pedicle screw placement completion rates than digital-textbook trainees in an unassisted assessment session](imr-ss-higher-completion-rate-assessment.md) — related

@@ -46,5 +46,5 @@ Self-reported educator outcome attributed by this article to Rebull et al. (2018
 
 ## Related Claims
 - [Explicitly discussing that feeling stupid is a legitimate part of science reduced educator disengagement in NITARP](nitarp-feeling-stupid-discussion-reduces-disengagement.md) — related
-- [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](flca-linked-with-oral-performance-japanese-efl.md) — related
+- [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](flca-linked-with-oral-performance-japanese-efl.md) — related
 - [Three-quarters of NITARP educator participants self-report some or major change in their understanding of the nature of science after the year-long research experience](nitarp-nature-of-science-self-reported-change.md) — related

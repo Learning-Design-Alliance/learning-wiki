@@ -45,7 +45,7 @@ Null randomized comparison in the third-year Pathophysiology cohort (Table 4 rep
 
 
 ## Related Claims
-- [Students who wrote good-quality MCQ on Respiratory pathophysiology scored significantly better on that section than students who wrote good MCQ on Blood](good-mcq-quality-respiratory-exam-gain.md) — related
+- [Among the few students who wrote good multiple-choice questions, those writing on Respiratory pathophysiology scored higher on that section than those writing on Blood, but the full randomised groups did not differ](good-mcq-quality-respiratory-exam-gain.md) — related
 - [Students who wrote MCQ obtained better exam results than students who did not, but participants also outperformed non-participants on other topics, suggesting self-selection](mcq-writers-outperform-non-writers.md) — related
 - [Second-year medical students who wrote MCQ on Immunopathology scored significantly better on that exam section than students who wrote MCQ on the other section](mcq-writing-immunopathology-exam-gain.md) — related
 - [Randomized and comparison studies show null or module-specific effects of MCQ writing on exam performance](mcq-writing-null-rct-results.md) — related

@@ -48,7 +48,7 @@ Editorial summary of the special issue's first paper: an experimental applicatio
 - [Creativity](../learner-variables/creativity.md) — outcome: instruction changes it
 
 ## Related Claims
-- [A digital board game for genuine communication improved EFL students' learning performance](digital-board-game-efl-performance.md) — related
+- [An experiment summarised in an editorial reported that a digital board game could improve EFL students' learning performance](digital-board-game-efl-performance.md) — related
 - [Students perceive peer assessment-based game development as fostering deep learning in in-depth thinking, creativity and motivation](peer-assessment-game-development-fosters-deep-learning-perceptions.md) — possibly the same claim (merge candidate)
 - [A peer assessment-based game development approach promotes elementary students' learning achievement, learning motivation and problem-solving skills more than conventional game development](peer-assessment-game-development-improves-achievement-motivation-problem-solving.md) — related
 - [Peer assessment-based game development improves students' perceptions of the use of educational computer games](peer-assessment-game-development-improves-perceptions-of-educational-games.md) — related

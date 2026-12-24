@@ -47,5 +47,5 @@ This is the authors' interpretive observation in the Discussion, not a tested co
 
 ## Related Claims
 - [Academic achievement improved across iterations with significant treatment, group and interaction effects, and the HIL environment outperformed both MIL and NIL by the third iteration](achievement-hil-outperformed-mil-nil.md) — related
-- [Instructor questions on ideas increased across the three iterations in both treatments, deepening the level of student inquiry](instructor-questions-on-ideas-increased.md) — related
+- [Over three rounds of online discussion, a chemistry instructor asked more questions that pushed students to deepen ideas they had already posted, most of all where forums were combined with podcasts](instructor-questions-on-ideas-increased.md) — related
 - [Medical students answered more cardiovascular knowledge questions correctly after optional access to an LPM-based e-learning environment than before, in an uncontrolled pre-post test](lpm-ele-improves-cvs-knowledge-questions.md) — related

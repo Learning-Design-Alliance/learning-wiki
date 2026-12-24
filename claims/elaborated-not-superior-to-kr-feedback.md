@@ -47,4 +47,4 @@ Linear contrasts from the same multilevel model of the N = 190 RCT found no stat
 
 ## Related Claims
 - [Conceptual and procedural elaborated feedback do not differ significantly in effectiveness](conceptual-vs-procedural-feedback-no-difference.md) — related
-- [Elaborated conceptual and procedural feedback are significantly more conducive to learning than no feedback, while KR feedback is not](elaborated-feedback-beats-no-feedback-kr-not-significant.md) — related
+- [Elaborated conceptual and procedural feedback lead to higher achievement than no feedback, but not to significantly higher achievement than knowledge-of-result feedback](elaborated-feedback-beats-no-feedback-kr-not-significant.md) — related

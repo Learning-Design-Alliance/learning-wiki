@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Even when no learning occurs, FCI gains rise with pre-test score up to one and losses fall from one to zero
-description: Even when no learning occurs, FCI gains rise with pre-test score up to one and losses fall from one to zero
+title: "Item response theory predicts that, even when no learning occurs, gains on the Force Concept Inventory rise with pre-test score and losses fall"
+description: "Item response theory predicts that, even when no learning occurs, gains on the Force Concept Inventory rise with pre-test score and losses fall"
 id: no-learning-gains-losses-fci
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 3
 ---
 
-# Even when no learning occurs, FCI gains rise with pre-test score up to one and losses fall from one to zero
+# Item response theory predicts that, even when no learning occurs, gains on the Force Concept Inventory rise with pre-test score and losses fall
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
@@ -38,7 +38,7 @@ Jean-François Parmentier and Brahim Lamine. (2015). Interpreting gains and loss
 
 `q2 · i?` · `theoretical · r3`
 
-IRT calculation assuming θpost = θpre, plotted in Fig. 3; the article adds that "For a pre-test score value of 50% both gains and losses have the same value around 35%". This makes the usual interpretation of gains as learning unsecured.
+IRT calculation assuming θpost = θpre, plotted in Fig. 3; the article adds that "For a pre-test score value of 50% both gains and losses have the same value around 35%". In an actual test and retest within one week, reported gains and losses were lower, 18% and 20% at a mean score of 47%, which the authors attribute largely to students remembering their answers. This makes the usual interpretation of gains as learning unsecured.
 
 > "Results are plotted in Fig. 3, which clearly show that even when no learning occurs gain is an increasing function of the pre-test score and raise up to one."
 

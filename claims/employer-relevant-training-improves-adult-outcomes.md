@@ -52,7 +52,7 @@ The fourth principle cites research on job relevance, quoted secondhand: "the mo
 |---|---|---|---|
 | DeSchryver 2015 | q2 · theoretical · r2 | i? | this claim |
 | Jonah Deutsch 2026 | q3 · causal · r? | i? | [Registered apprenticeship programs had large, statistically significant positive impacts o](registered-apprenticeship-ninth-quarter-employment-impacts.md) (supports); [Registered apprenticeship had positive, statistically significant impacts on ninth-quarter](registered-apprenticeship-ninth-quarter-earnings-impacts.md) (supports); [Unregistered apprenticeship programs had positive, statistically significant impacts on ni](unregistered-apprenticeship-ninth-quarter-employment-impacts.md) (supports) |
-| Cotner 2021 | q3 · quant-synthesis · r2 | i? | [Intentionally designed career pathways with multiple entry and exit points and stackable c](career-pathways-design-moderate-evidence.md) (supports) |
+| Cotner 2021 | q3 · quant-synthesis · r2 | i? | [Career pathways at community colleges have moderate evidence of raising credential attainment, short-term employment and earnings, but students in them completed fewer postsecondary degrees](career-pathways-design-moderate-evidence.md) (supports) |
 | Hyslop 2008 | q2 · design · r2 | i1 | [Almost 10 percent of students from the first two cohorts of the CNMCC Breaking Through Con](breaking-through-cohorts-enter-apprenticeships.md) (supports) |
 | [tcsg-hiring](https://doi.org/10.51388/20.500.12265/151) | q2 · qualitative · r3 | i? | [In Georgia, a two-month accelerated manufacturing program with micro-credentials led to re](tcsg-manufacturing-microcredentials-led-to-hiring.md) (supports) |
 <!-- synthesis:end -->
@@ -62,10 +62,10 @@ The fourth principle cites research on job relevance, quoted secondhand: "the mo
 ## Related Claims
 
 - [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — the general claim this finding bears on, with the studies behind it
-- [Finding another job (29.1%) and low apprenticeship pay (13.9%) are the largest barriers to completing the LC101 apprenticeship phase](job-and-pay-largest-apprenticeship-barriers.md) — related
+- [Finding another job (29.1%) and low apprenticeship pay (13.9%) were the reasons most often given for not completing the LC101 apprenticeship phase](job-and-pay-largest-apprenticeship-barriers.md) — related
 - [Interest alignment is highest among course completers while economic motivations (higher pay, better benefits, increased stability) are highest among non-completers](interest-alignment-vs-economic-motivations-persistence.md) — related
 - [Registered apprenticeship had positive, statistically significant impacts on ninth-quarter earnings, ranging from $3,230 to $4,693 depending on the comparison group](registered-apprenticeship-ninth-quarter-earnings-impacts.md) — a narrower finding that bears on this claim
-- [Intentionally designed career pathways with multiple entry and exit points and stackable credentials receive moderate evidence of improving student outcomes](career-pathways-design-moderate-evidence.md) — related
+- [Career pathways at community colleges have moderate evidence of raising credential attainment, short-term employment and earnings, but students in them completed fewer postsecondary degrees](career-pathways-design-moderate-evidence.md) — related
 - [Almost 10 percent of students from the first two cohorts of the CNMCC Breaking Through Construction Apprenticeship Program entered a formal apprenticeship](breaking-through-cohorts-enter-apprenticeships.md) — a narrower finding that bears on this claim
 - [Registered apprenticeship programs had large, statistically significant positive impacts on employment in the ninth quarter following enrollment relative to both community college students and Wagner-Peyser participants](registered-apprenticeship-ninth-quarter-employment-impacts.md) — a narrower finding that bears on this claim
 - [Unregistered apprenticeship programs had positive, statistically significant impacts on ninth-quarter employment, ranging from 3.9 to 4.8 percentage points](unregistered-apprenticeship-ninth-quarter-employment-impacts.md) — a narrower finding that bears on this claim

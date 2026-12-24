@@ -43,7 +43,7 @@ Systematic review of ten studies (five RCTs, five observational) on DP-informed 
 > "DP-informed SBST was consistently associated with improved psychomotor skills, particularly when feedback was immediate, and training incorporated structured task progression."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract says the most structured programs gave the greatest benefits; the results and discussion say skill gains did not track the number of deliberate-practice elements used.
 
 ## Related Claims
 - [Human mentor feedback was often judged superior to automated simulator feedback for guiding skill acquisition](human-feedback-superior-to-automated-feedback-dp-sbst.md) — related
@@ -51,15 +51,15 @@ Systematic review of ten studies (five RCTs, five observational) on DP-informed 
 - [Only a minority of included SBST programs tailored training to pre-existing skill levels or explicitly assessed learner motivation](dp-sbst-tailoring-and-motivation-rarely-assessed.md) — related
 - [Control groups in DP-informed SBST studies also improved but reached performance plateaus earlier and at lower competency levels](dp-sbst-control-groups-plateau-earlier-lower.md) — related
 - [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — a broader claim this one bears on
-- [DP adherence varied widely across studies, with the most structured programs yielding the greatest benefits](dp-adherence-variability-influences-outcomes.md) — related
+- [Laparoscopic simulation programs varied widely in how fully they used deliberate practice, and skill gains did not track the number of its elements used](dp-adherence-variability-influences-outcomes.md) — related
 - [Haptic simulator trials more frequently show superior accuracy outcomes when force-feedback and structured guidance are included](haptic-simulator-force-feedback-accuracy-gains.md) — related
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](vr-enhances-practical-skill-acquisition-with-barriers.md) — related
 - [Feedback based on intraoperative surgical performance improves surgical performance across live and simulated procedures](intraoperative-feedback-improves-surgical-performance.md) — related
 - [Simulation-based training should be incorporated into surgical curricula targeting novice learners](simulation-training-should-be-incorporated-into-curricula.md) — a broader claim this one bears on
 - [Simulation-based training translates laparoscopic surgical skills to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — related
-- [Immediate feedback on incorrect operations and surgical step prompts are the most valued learning resources](cataract-vsim-feedback-prompts-most-valued.md) — related
+- [Medical students using a cataract surgery simulation most often named immediate feedback on errors and surgical step prompts as useful learning resources](cataract-vsim-feedback-prompts-most-valued.md) — related
 - [Randomized controlled trials show automated real-time and AI-based feedback improves surgical skill acquisition, particularly for under-performers](automated-feedback-rct-improves-surgical-skills.md) — a narrower finding that bears on this claim
 - [Ultrasound simulation training improves cognitive and psychomotor skills, provides continuous immediate feedback, and enables standardized reproducible assessment](simulation-benefits-ultrasound-training.md) — a narrower finding that bears on this claim
 - [In physicians, psychomotor skills contribute most to surgical training performance, explaining 27.4% of variance](physicians-psychomotor-skills-drive-surgical-training-performance.md) — related
-- [Simulation training enhances psychomotor skills and supports the transition from classroom learning to clinical practice in obstetrics and gynaecology](simulation-enhances-psychomotor-skills-obgyn.md) — a broader claim this one bears on
+- [The European Board and College of Obstetrics and Gynaecology recommends simulation training as a step between classroom learning and clinical practice](simulation-enhances-psychomotor-skills-obgyn.md) — a broader claim this one bears on
 - [Deliberate practice methods are associated with better medical students' skill acquisition and OSCE performance](deliberate-practice-improves-skill-acquisition.md) — related

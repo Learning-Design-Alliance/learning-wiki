@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students engaged deeply with LLM feedback, with coded evidence of reflection, rebuttal, and acceptance in the large majority of responses
-description: Students engaged deeply with LLM feedback, with coded evidence of reflection, rebuttal, and acceptance in the large majority of responses
+title: "When an assignment required students to respond to an LLM's critique of their argument, most responses showed reflection, rebuttal and acceptance of the feedback"
+description: "When an assignment required students to respond to an LLM's critique of their argument, most responses showed reflection, rebuttal and acceptance of the feedback"
 id: deep-engagement-llm-feedback-reflection-rebuttal-acceptance
 status: review
 generated:
@@ -9,13 +9,12 @@ generated:
   at: 2026-10-12
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-22
 sources:
   - id: daniel-m-oppenheimer-2025
     resource: "https://doi.org/10.1007/s40593-025-00521-6"
     title: "Daniel M. Oppenheimer, Trent N. Cash, Allison E. Connell Pensky. (2025). You've Got AI Friend in Me: LLMs as Collaborative Learning Partners. International Journal of Artificial Intelligence in Education. https://doi.org/10.1007/s40593-025-00521-6"
     author: Daniel M. Oppenheimer, Trent N. Cash, Allison E. Connell Pensky
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -23,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1007/s40593-025-00521-6"
     title: "Daniel M. Oppenheimer, Trent N. Cash, Allison E. Connell Pensky. (2025). You've Got AI Friend in Me: LLMs as Collaborative Learning Partners. International Journal of Artificial Intelligence in Education. https://doi.org/10.1007/s40593-025-00521-6"
     author: Daniel M. Oppenheimer, Trent N. Cash, Allison E. Connell Pensky
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Students engaged deeply with LLM feedback, with coded evidence of reflection, rebuttal, and acceptance in the large majority of responses
+# When an assignment required students to respond to an LLM's critique of their argument, most responses showed reflection, rebuttal and acceptance of the feedback
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Blind coders found evidence of reflection in 92.7% of student responses to LLM feedback. [→ Daniel M. Oppenheimer 2025](#daniel-m-oppenheimer-2025)
-`q2 i?` Coders found evidence of rebuttal in 87.8% and of acceptance in 93.6% of responses. [→ Daniel M. Oppenheimer 2025 (2)](#daniel-m-oppenheimer-2025-2)
+`q1 i?` Blind coders found evidence of reflection in 92.7% of student responses to LLM feedback. [→ Daniel M. Oppenheimer 2025](#daniel-m-oppenheimer-2025)
+`q1 i?` Coders found evidence of rebuttal in 87.8% and of acceptance in 93.6% of responses. [→ Daniel M. Oppenheimer 2025 (2)](#daniel-m-oppenheimer-2025-2)
 
 ## Evidence
 
@@ -45,9 +44,9 @@ sources:
 
 Daniel M. Oppenheimer, Trent N. Cash, Allison E. Connell Pensky. (2025). You've Got AI Friend in Me: LLMs as Collaborative Learning Partners. International Journal of Artificial Intelligence in Education. https://doi.org/10.1007/s40593-025-00521-6
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Two blind undergraduate research assistants coded each student's response on three dimensions, including whether the student reflected by "evaluating the quality of the output, comparing the LLM's output to their own thoughts, or explicitly discussing the LLM's output." Inter-rater reliability was high (ks = 0.81 − 0.89).
+The assignment required students to respond to the LLM's argument, by rebutting it or by updating their own. Two undergraduate research assistants, blind to the hypotheses, coded each student's response on three dimensions, including whether the student reflected by "evaluating the quality of the output, comparing the LLM's output to their own thoughts, or explicitly discussing the LLM's output." Inter-rater reliability was high (ks = 0.81 − 0.89).
 
 > "On average, the coders found evidence of reflection in 92.7% of responses."
 
@@ -55,14 +54,14 @@ Two blind undergraduate research assistants coded each student's response on thr
 
 Daniel M. Oppenheimer, Trent N. Cash, Allison E. Connell Pensky. (2025). You've Got AI Friend in Me: LLMs as Collaborative Learning Partners. International Journal of Artificial Intelligence in Education. https://doi.org/10.1007/s40593-025-00521-6
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 In the same blind coding of student responses, rebuttal was coded as "arguing against any of the feedback" or "explaining why the LLM's response may not be valid/appropriate"; acceptance appeared in 93.6% of responses. The authors conclude students were "making active decisions about what feedback to accept and what feedback to rebut."
 
 > "On average, the coders found evidence of rebuttal in 87.8% of responses."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Self-efficacy comparison is printed as t(177) = 4.25, p = .006, but that t gives p < .001; the direction and significance are unaffected.
 
 ## Related Claims
 - [Text-based reflective use from Copilot Critical Engagement responses does not predict productive engagement, with limited coder reliability and a TA ceiling effect (exploratory null)](copilot-text-reflective-use-null.md) — related

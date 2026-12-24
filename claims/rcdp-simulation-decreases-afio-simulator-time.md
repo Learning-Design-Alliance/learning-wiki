@@ -46,8 +46,8 @@ Objective simulator metric collected automatically from the bronchoscopy simulat
 
 ## Related Claims
 - [Proportion of learners completing intubation in under 120 seconds rose from pre-test to post-test in one uncontrolled pre-post study](rcdp-simulation-increases-under-120-seconds-proportion.md) — related
-- [Checklist scores correlated positively with GRS but not with total procedure time](checklist-grs-correlation-afio.md) — related
-- [Simulation-based rapid-cycle deliberate practice curriculum improved GRS-rated awake fiberoptic intubation performance at three months](rcdp-simulation-improves-afio-grs.md) — related
+- [After an awake fiberoptic intubation course, global ratings rose but checklist scores did not, although the two measures were positively correlated](checklist-grs-correlation-afio.md) — related
+- [Emergency physicians' global ratings on simulated awake fiberoptic intubation were higher three months after a rapid-cycle deliberate practice course than before it, in one uncontrolled pilot study](rcdp-simulation-improves-afio-grs.md) — related
 - [Post-training success rates in observed procedural skills rose markedly, reaching 100% in oxygen administration and fracture stabilization and 90% in endotracheal intubation](post-training-skill-success-rates-gains.md) — related
 - [Hands-on CPR, endotracheal intubation, and defibrillation operational scores rose significantly from pre-test to post-test in paediatric postgraduates after integrated simulation with TBL, in a single-group pre-post study](simulation-tbl-improves-paediatric-cpr-skill-scores.md) — related
 - [Procedural simulation significantly increased learner confidence in performing central lines, intubations, and bronchoscopies](simulation-raises-procedure-confidence.md) — related

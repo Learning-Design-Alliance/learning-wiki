@@ -64,6 +64,6 @@ Two-way ANOVAs with repeated measures compared pre/post change in the PT and No 
 
 
 ## Related Claims
-- [In Study 2, the performance-task section showed significant pre/post improvement in total quantitative-reasoning scores while the No PT section did not](study2-pt-section-total-score-gains.md) — related
+- [Quantitative-reasoning scores rose significantly in a course section using performance tasks and rubric practice and not in a comparison section, but the difference in gains was not significant](study2-pt-section-total-score-gains.md) — related
 - [Study 2 PT-section gains appeared on the evidence, conclusion, and completeness rubric dimensions but not on alternatives](study2-dimension-level-gains.md) — related
 - [Item-level gains favoring PLAN A scenarios are hypothesis-generating, with no significant between-group difference on any individual case](plan-a-item-level-exploratory-gains.md) — related

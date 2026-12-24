@@ -65,5 +65,5 @@ The review reports that "много времени и усилий отнима�
 
 ## Related Claims
 - [Ten Steps design of a workplace PD program is time and resource-intensive, spanning nearly two years for a five-month program](ten-steps-design-cost-time-intensive.md) — possibly the same claim (merge candidate)
-- [Mentorship was important to apprentices, but mentor quality and time with mentors varied across programs](rtap-mentorship-value-and-variability.md) — related
+- [Mentorship was important to teacher apprentices of color, but mentor quality and time with mentors varied between apprentices](rtap-mentorship-value-and-variability.md) — related
 - [IDs used GenAI as a design partner or personal assistant to streamline the design process](genai-design-partner-streamline-process.md) — related

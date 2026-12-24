@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: The lear
 
 ## Related Claims
 - [Immersive and desktop VR produce no statistically significant difference in knowledge acquisition](no-modality-difference-knowledge-acquisition-vr.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [Learning gains do not differ significantly between VR-based and computer-based pedagogical agents](no-significant-learning-gain-difference-vr-vs-desktop-pas.md) — related
 - [No difference in extraneous cognitive load between modality conditions in VR, contrary to the modality principle](vr-modality-no-extraneous-load-difference.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related

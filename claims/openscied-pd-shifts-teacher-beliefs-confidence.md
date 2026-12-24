@@ -60,7 +60,7 @@ Same longitudinal survey analysis (Lowell, 2022); the review notes confidence in
 
 ## Related Claims
 
-- [Professional development needs roughly 50 hours in a specific area, and long-term content-specific support outperforms one-shot sessions](fifty-hours-content-specific-pd.md) — the general claim this finding bears on, with the studies behind it
+- [Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold](fifty-hours-content-specific-pd.md) — the general claim this finding bears on, with the studies behind it
 - [After a two-week SCIS workshop, participants' concerns were lower at the early stages and higher at the later stages than before it, with no comparison group](workshop-shifts-concerns-toward-user-profile.md) — related
 - [Relationship-focused PD shifts teacher conceptions of rigor and safety in argumentation instruction](relationship-focused-pd-shifts-teacher-conceptions-of-rigor-and-safety.md) — related
 - [A half-day workshop featuring the PPH framework significantly increased dietitians' confidence to undertake pro-environmental change in their personal and professional lives](pph-workshop-increases-dietitians-pro-environmental-confidence.md) — related
@@ -68,14 +68,14 @@ Same longitudinal survey analysis (Lowell, 2022); the review notes confidence in
 - [After brief 1–2 day training, participants showed behaviors consistent with movement from Stage 0–1 toward Stage 1–2, and sustained courses were associated with Stage 3–4 behaviors (observational; no pre/post measure or comparison group)](ncstate-brief-training-stage-movement.md) — related
 - [Faculty workshop participants agreed the educational focus should shift toward higher-level skills, naming abstraction, verification, and taking responsibility for systems](faculty-shift-to-abstraction-verification-responsibility.md) — related
 - [Sentiment toward AI in education shifted from negative to positive, with negative descriptors falling from 30% of participants to 0% after the intervention](sentiment-shift-negative-to-positive-ai-education.md) — related
-- [Workshop engagement reaches an inflection point at the first shareback of newly generated text, after which participant questions about LLMs become more incisive](shareback-inflection-point-engagement.md) — related
-- [Short online pedagogy courses shifted university teachers’ interpretations of a learning-focused teaching video from knowledge transmission toward learning facilitation](short-online-training-shifts-interpretations-learning-focused-video.md) — related
+- [A facilitator of hands-on LLM workshops observed that energy rises once groups share the text their models generated, and that questions about LLMs are often more incisive afterwards](shareback-inflection-point-engagement.md) — related
+- [After short online pedagogy courses, more university teachers interpreted a learning-focused teaching video as learning facilitation rather than knowledge transmission](short-online-training-shifts-interpretations-learning-focused-video.md) — related
 - [Teacher design teams in three African studies (Ethiopia, Ghana, Tanzania) were associated with increases in teachers' knowledge and skills](tdt-african-studies-increases-knowledge-skills.md) — related
 - [Non-participation in intensive professional development reflected enjoyment, preparation, and conceptions of professional development, not experience or science background](nonparticipant-barriers-professional-development.md) — related
 - [A teacher's positive initial response to blended delivery was shaped by experience, TELL beliefs and personality](experience-belief-personality-shape-initial-agency-response.md) — related
 - [Belief that a global environmental problem needs addressing was already high before the workshop and did not significantly change](pph-workshop-no-significant-belief-change.md) — related
 - [Post-course survey respondents reported the most growth on rethinking ideas about disability, with 27 of 33 noting definite growth and 17 describing a shift away from deficit thinking](survey-definite-growth-rethinking-disability.md) — a narrower finding that bears on this claim
-- [Short-term creativity interventions can be effective in changing creativity positively](short-term-interventions-change-creativity.md) — related
+- [Fifth graders' creativity scores were higher after a three-week programme than before it, which the authors take as support for short-term creativity interventions, though there was no control group](short-term-interventions-change-creativity.md) — related
 - [Teachers oriented towards students and changing students' conceptions are associated with students reporting deeper approaches to learning](teacher-orientation-deep-approaches.md) — related
 - [Training facilitates belief change particularly when it encourages reflection of beliefs and teachers gain practical experience in inclusive classrooms](belief-change-reflection-plus-practical-inclusive-experience.md) — related
 - [Short-duration TPACK-based professional development improved teachers' ML knowledge and interest (ML4STEM)](ml4stem-teacher-pd-initial-evidence.md) — related
@@ -85,7 +85,7 @@ Same longitudinal survey analysis (Lowell, 2022); the review notes confidence in
 - [Confidence gains after brief RaT workshops do not automatically translate into improved teaching performance](confidence-gains-not-translate-performance.md) — related
 - [Short targeted workshops improve frailty screening use, knowledge, self-confidence, and attitudes](short-workshops-improve-frailty-screening-knowledge.md) — a narrower finding that bears on this claim
 - [Process evaluation found a shift away from teaching procedures towards problem-solving, with increased use of discussion, objects and diagrams, but wide variation across schools](maths-mastery-process-shift-to-problem-solving.md) — related
-- [Teachers' initially negative attitudes toward pre-school cooperative group work changed positively after implementation](teacher-attitudes-toward-cooperative-learning-improve-after-implementation.md) — related
+- [Two pre-school teachers who had doubted group work for young children spoke positively of it after an eight-week cooperative learning programme](teacher-attitudes-toward-cooperative-learning-improve-after-implementation.md) — related
 - [Providers reported increased skill, knowledge, and confidence after training interventions](provider-confidence-knowledge-skill-increased-after-training.md) — related
 - [In one uncontrolled pre-post study, self-reported creative self-efficacy and psychological empowerment responses fell overall from pretest to posttest but rose significantly from pretest to posttest in 2023](hcd-workshop-gains-year-interaction.md) — related
 - [Longer-serving clinical faculty show lower preference for teacher-centeredness, suggesting teaching conceptions shift with experience](longer-serving-faculty-less-teacher-centered.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2019
 sources:
   - id: permatasari-and-gunarhadi-2019
-    resource: "https://iaescore.com/journals/index.php/IJERE"
-    title: "Berti Dyah Permatasari, Gunarhadi, & Riyadi. (2019). The influence of problem based learning towards social science learning outcomes viewed from learning interest. International Journal of Evaluation and Research in Education (IJERE), 8(1), 39-46. https://iaescore.com/journals/index.php/IJERE"
+    resource: "https://eric.ed.gov/?id=EJ1211318"
+    title: "Berti Dyah Permatasari, Gunarhadi, & Riyadi. (2019). The influence of problem based learning towards social science learning outcomes viewed from learning interest. International Journal of Evaluation and Research in Education (IJERE), 8(1), 39-46. https://eric.ed.gov/?id=EJ1211318"
     author: "Berti Dyah Permatasari, Gunarhadi, & Riyadi"
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Permatasari and Gunarhadi 2019
 
-Berti Dyah Permatasari, Gunarhadi, & Riyadi. (2019). The influence of problem based learning towards social science learning outcomes viewed from learning interest. International Journal of Evaluation and Research in Education (IJERE), 8(1), 39-46. https://iaescore.com/journals/index.php/IJERE
+Berti Dyah Permatasari, Gunarhadi, & Riyadi. (2019). The influence of problem based learning towards social science learning outcomes viewed from learning interest. International Journal of Evaluation and Research in Education (IJERE), 8(1), 39-46. https://eric.ed.gov/?id=EJ1211318
 
 `q3 · i?` · `causal · r2`
 
@@ -45,7 +45,7 @@ Two-way ANOVA with unequal cells on 109 fourth-graders classified by questionnai
 
 
 ## Related Claims
-- [No interaction between learning model and learning interest: PBL outperformed DI at every interest level](no-interaction-model-interest-pbl-higher-all-levels.md) — related
-- [PBL produced better social science learning outcomes than Direct Instruction in fourth-grade elementary students](pbl-beats-direct-instruction-social-science-elementary.md) — related
+- [No significant interaction between learning model and learning interest: the PBL group's mean was higher than the Direct Instruction group's at every interest level](no-interaction-model-interest-pbl-higher-all-levels.md) — related
+- [Fourth-grade students taught with PBL scored higher on social science post-tests than students taught with Direct Instruction](pbl-beats-direct-instruction-social-science-elementary.md) — related
 - [Student attributes showed no main effects on outcomes except interest in science in graphing, and did not interact with sequence](attributes-no-interaction-with-sequence.md) — related
 - [Outcome expectations have a stronger direct influence on technology integration intentions than self-efficacy, and interests contribute directly](outcome-expectations-stronger-than-self-efficacy-on-intentions.md) — related

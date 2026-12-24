@@ -45,6 +45,6 @@ Paired-samples t tests on the 27-item teaching efficacy scale in the same quasi-
 
 
 ## Related Claims
-- [OCL produced greater gains in pedagogical knowledge than SBL (significant group × time interaction)](ocl-greater-knowledge-gains-than-sbl.md) — related
+- [Teachers who chose online collaborative learning gained more on a short knowledge test than teachers who chose simulation-based learning](ocl-greater-knowledge-gains-than-sbl.md) — related
 - [Both OCL and SBL significantly improved teachers' pedagogical knowledge after a 3-h digital health education intervention](ocl-sbl-improve-pedagogical-knowledge.md) — related
-- [SBL produced greater gains in teaching efficacy than OCL (significant group × time interaction)](sbl-greater-efficacy-gains-than-ocl.md) — related
+- [Teachers who chose simulation-based learning reported larger gains in teaching efficacy than teachers who chose online collaborative learning, from a lower starting point](sbl-greater-efficacy-gains-than-ocl.md) — related

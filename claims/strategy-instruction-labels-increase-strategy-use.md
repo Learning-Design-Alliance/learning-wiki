@@ -45,7 +45,7 @@ Quasi-experiment comparing two sections of an online master's-level course (n = 
 
 
 ## Related Claims
-- [The strategy-instruction-and-labels intervention increased discussion posts in Phases I and II of the interaction analysis model but produced no significant increase in Phases III to V](intervention-raises-phases-i-ii-not-iii-v.md) — related
+- [Online students taught discussion strategies and post labels wrote more Phase I and II posts than a non-randomised comparison section, with no significant difference in Phases III to V](intervention-raises-phases-i-ii-not-iii-v.md) — related
 - [Students in the experimental group perceived that strategy instruction and labels positively impacted their online discussion and learning](positive-student-perceptions-of-strategy-labels.md) — related
 - [Students adopted the post type labels extensively but did not always label accurately, with building posts correctly labeled only 64% of the time](post-type-label-adoption-and-mislabeling.md) — related
 - [Student comments identified organizing thoughts, establishing discussion expectations, and difficulty differentiating labels or challenging peers as major themes of the approach](student-comment-themes-strategies-labels.md) — related

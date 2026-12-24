@@ -45,6 +45,6 @@ Within-group improvement across the first four instructor-assessed patient place
 
 
 ## Related Claims
-- [Additional mannequin simulation training beyond a brief session does not improve medical students' LMA placement success ratings in real patients](additional-mannequin-training-no-lma-placement-benefit.md) — related
+- [About 20 minutes of additional mannequin training beyond a brief session did not significantly improve medical students' LMA placement ratings in real patients](additional-mannequin-training-no-lma-placement-benefit.md) — related
 - [Agreement between medical students' self-assessments and instructor ratings of LMA placement success is poor to fair](poor-student-instructor-agreement-lma-self-assessment.md) — related
 - [No significant differences between additional-training and control groups on secondary LMA outcomes including ventilation success, handling ratings, time to task and first-attempt success](lma-secondary-outcomes-null-across-groups.md) — related

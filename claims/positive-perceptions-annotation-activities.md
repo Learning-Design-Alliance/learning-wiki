@@ -45,7 +45,7 @@ Grounded-theory analysis of open-ended questionnaire responses from junior stude
 
 
 ## Related Claims
-- [Collaborative annotation of whole slide images significantly improves quiz performance over individual annotation for senior medical students, with a large effect size](collaborative-wsi-annotation-superior-senior-students.md) — related
+- [Twelve senior medical students scored higher on quiz items about slides they had annotated collaboratively than about slides they had annotated individually, while 119 junior students showed no difference](collaborative-wsi-annotation-superior-senior-students.md) — related
 - [Negative feedback on annotation activities focused primarily on insufficient guidance/feedback, insufficient class integration, lack of prior knowledge and technology issues](negative-feedback-insufficient-feedback-technical-issues.md) — related
-- [Students reacted positively to the Modellus activities, found Modellus easy to learn and user-friendly, and preferred working in teams, though they felt content load was too heavy and time insufficient](positive-student-receptivity-modellus-activities.md) — related
+- [Physics students liked the Modellus modelling activities and teamwork but found the content too heavy and time too short, and concept gains matched traditional teaching](positive-student-receptivity-modellus-activities.md) — related
 - [Too-small image size was the most frequent dislike in open-ended online responses, followed by resolution and colour complaints](image-size-and-resolution-top-mobile-dislikes.md) — related

@@ -42,7 +42,7 @@ The article recommends that physical education teachers adopt full immersive VR 
 - [The three groups did not differ significantly in selective attention performance at pre-test](../claims/no-pretest-selective-attention-group-differences.md) [+W]
 - [Both experimental programs significantly reduce reaction time on sport-relevant selective attention questions while the control group does not](../claims/vr-and-typical-training-reduce-rt-relevant-questions.md) [+M]
 - [Both the VR exergame and typical training programs reduce reaction time of correct answers on a selective attention test equally, with a large time effect and no significant difference between programs](../claims/vr-exergames-reduce-selective-attention-reaction-time.md) [+M]
-- [Commitment to and behaviour towards learning is better after a gamified exergaming intervention than after traditional PE teaching](../claims/gamified-exergaming-better-commitment-behaviour-learning.md) [+W]
+- [Teachers rated primary pupils' commitment to learning dance higher in grade levels taught with gamified exergaming than in those taught the traditional way](../claims/gamified-exergaming-better-commitment-behaviour-learning.md) [+W]
 
 ## Related Strategies
 - 

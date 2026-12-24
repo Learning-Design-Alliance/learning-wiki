@@ -47,5 +47,5 @@ Design-iteration observation from in-classroom testing of Gridlock's waypoint sy
 ## Related Claims
 - [First-level participant feedback found the iThinkSmart prototype engaging but flagged movement, navigation, graphics, and device-support issues for improvement](ithinksmart-prototype-feedback-themes.md) — related
 - [Baseline visuospatial ability independently predicted final camera navigation and hand–eye coordination performance](baseline-visuospatial-ability-predicts-laparoscopic-performance.md) — related
-- [Navigational and interactional challenges in VR, such as unintended teleportation and difficulty triggering the capillary refill animation, broke fidelity and shifted attention away from learning objectives](vr-fidelity-breakers-shift-attention.md) — related
+- [In a study of 15 virtual reality simulation sessions, unintended teleportation and trouble triggering the capillary refill animation broke fidelity and drew some participants' attention away from patient care](vr-fidelity-breakers-shift-attention.md) — related
 - [Spatial visualizers (SPAT) outperformed object visualizers and verbalizers across all performance domains on a laparoscopic clip-applying task, pooled across training modalities](spatial-learners-outperform-other-cognitive-styles.md) — related

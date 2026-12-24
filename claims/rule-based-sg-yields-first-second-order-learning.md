@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11251-025-09715-w"
     title: "Marieke de Wijse-van Heeswijk, Etienne A. J. A. Rouwette, Sander V. Meijerink. (2025). The learning effects of first, second, and third order interventions in a rule-based and open simulation game. Instructional Science. https://doi.org/10.1007/s11251-025-09715-w"
     author: Marieke de Wijse-van Heeswijk, Etienne A. J. A. Rouwette, Sander V. Meijerink
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
@@ -23,11 +23,11 @@ sources:
 # In a rule-based simulation game with narrow scope and high distance, facilitator interventions were predominantly first- and second-order and participant learning was mainly first- and second-order
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the rule-based SG case, 39 FOL interventions triggered 70 FOL and 89 SOL responses, and the facilitator conducted mostly FOL and SOL interventions (75) versus few TOL interventions (8 of 83 total). [→ Marieke de Wijse-van Heeswijk 2025](#marieke-de-wijse-van-heeswijk-2025)
+`q1 i?` In the rule-based simulation game (12 participants), the 39 first-order interventions co-occurred with 70 first-order and 89 second-order responses, and the facilitator made mostly first- and second-order interventions (75) and few third-order ones (8 of 83). [→ Marieke de Wijse-van Heeswijk 2025](#marieke-de-wijse-van-heeswijk-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Marieke de Wijse-van Heeswijk, Etienne A. J. A. Rouwette, Sander V. Meijerink. (2025). The learning effects of first, second, and third order interventions in a rule-based and open simulation game. Instructional Science. https://doi.org/10.1007/s11251-025-09715-w
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Qualitative co-occurrence analysis of transcripts from the rule-based case study's second reflection round and debriefing, coded in Atlas ti. The analysis found "39 FOL interventions triggered 70 FOL and 89 SOL responses", indicating process questions intertwined with content issues.
 

@@ -46,5 +46,5 @@ Mixed ANOVA on a per-student mean proxy of history scores (df 1, 138); homogenei
 Problems in the article itself, found on checking this page against it: The reported non-significant H1 comparisons (E1 78.8 ± 35.7, n = 402, against D1 85.2 ± 27.7, n = 242, and D2 88.3 ± 29.5, n = 218) come from a one-tailed test in the opposite direction; the printed values give t of about 2.5 and 3.6, which would be significant in favour of the free-entry chatbot if chats are treated as independent. The abstract also says scores were higher in the free-entry chatbot.
 
 ## Related Claims
-- [The omnibus multivariate effect of the digital game delivery method on the two achievement outcomes was non-significant with a small printed effect size (Partial η² = .04)](manova-omnibus-dgbl-effect-negligible.md) — related
+- [A 10-day digital game on swine diseases gave no significant difference from lecture and discussion in students' animal science or mathematics scores](manova-omnibus-dgbl-effect-negligible.md) — related
 - [A significant time × group interaction on quantitative performance shows VR training's improvement exceeded the control group's](vr-table-tennis-time-group-interaction.md) — related

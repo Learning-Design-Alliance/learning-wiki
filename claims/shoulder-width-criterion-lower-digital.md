@@ -49,4 +49,4 @@ Individual-criterion comparison among the 15 criteria using Fisher's exact test 
 - [The occlusal-reduction criterion was recorded as met in 71.0% of conventional preparations but 0% of digitally assessed preparations, contributing −2.84 points to the score difference](occlusal-reduction-criterion-zero-digital.md) — related
 - [Digital group scored higher than conventional group on width and length criteria across sessions](digital-group-higher-width-length-scores.md) — related
 - [The digitally assisted cohort scored lower on the official total OSPE score than the conventional cohort (median 25.5 vs 30.0 points)](digital-assessment-lower-ospe-scores-onlay.md) — related
-- [Excluding the occlusal-reduction criterion reduced the between-cohort score difference to −1.04 points, and the remaining 14 criteria differed by −0.01 points](excluding-i03-eliminates-score-difference.md) — related
+- [Most of the lower exam score of a digitally trained and graded dental cohort came from one criterion that was measured differently: without it the gap fell from 3.88 to 1.04 points](excluding-i03-eliminates-score-difference.md) — related

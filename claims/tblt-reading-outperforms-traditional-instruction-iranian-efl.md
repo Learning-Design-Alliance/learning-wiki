@@ -37,12 +37,12 @@ Mozhgan Madhkhan & Seyed Mojtaba Mousavi. (2017). The Effect of Implimentation o
 
 `q3 · i?` · `causal · r2`
 
-Controlled experiment: 70 learners randomly assigned to experimental (task-based) and control (traditional) groups, same texts, 20 sessions, reading post-test compared via t-test. The table reports t = 5.9, Sig. (2-tailed) = .000, mean difference 4.7000, showing "a statistically significant difference between the two groups". No effect size printed.
+Controlled experiment: 70 learners randomly assigned to experimental (task-based) and control (traditional) groups, same texts, 20 sessions, reading post-test compared via t-test. The table reports t = 5.9, Sig. (2-tailed) = .000, mean difference 4.7000, showing "a statistically significant difference between the two groups". The test has 48 degrees of freedom, which implies 50 analysed learners rather than 70, and the article does not explain the gap. No effect size or group means are printed.
 
 > "T-test results make it clear that experimental group got higher mean scores than the control group, which indicates a statistically significant difference between the two groups. It implies that using TBLT is superior to the traditional method in reading classes."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text ranks read-and-discuss second, but Table 3 shows it significantly lowest; 70 learners are reported but the t-test (df = 48) and ANOVA (df = 96) imply 50 and 25 per group.
 
 ## Related Claims
 - [Instruction through Telegram groups produces significantly higher intermediate EFL reading comprehension post-test scores than traditional classroom instruction](telegram-group-instruction-improves-reading-comprehension-posttest.md) — related

@@ -28,7 +28,7 @@ An online collaborative self-report survey developed by Orr et al. to assess ind
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Self-reported average level of technology use rose across three administrations of the LoA survey, though not for every technology](../claims/loa-pilot-self-reported-increase-all-20-technologies.md) [+M]
+- [Self-reported average level of technology use rose across three administrations of the LoA survey, though not for every technology](../claims/loa-pilot-self-reported-increase-all-20-technologies.md) [+W]
 - [Loa Revised Ten Level Scale From Respondent Feedback](../claims/loa-revised-ten-level-scale-from-respondent-feedback.md) [+W]
 - [The authors declined requests to name specific technologies or focus the standards on AI, citing rapid technological change](../claims/no-named-technologies-standards-scope.md) [+W]
 

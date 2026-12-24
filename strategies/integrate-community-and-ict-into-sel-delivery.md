@@ -42,7 +42,7 @@ The article recommends redesigning SEL delivery where its moderator analyses sho
 - [Program and delivery characteristics moderate SEL effects: implementation quality, duration, skill practice, and delivery agent](../claims/sel-effects-moderators-implementation-delivery.md) [+M]
 - [Mindfulness-based SEL effects on preschool mental health are larger for boys, older children, and children with low baseline mental health](../claims/mindfulness-sel-heterogeneous-mental-health-effects.md) [+W]
 - [Example-based instructional activities yield larger effects when delivered jointly by ICT and teachers than by teachers alone](../claims/examples-joint-ict-teacher-delivery-larger-effects.md) [+W]
-- [Programme characteristics — longer duration, higher frequency, teacher delivery and older students — were tentatively associated with more significant well-being effects](../claims/meditation-programme-characteristics-moderators.md) [+M]
+- [In a review of school meditation, well-being effects were more often significant in programmes that were longer, practised more than once a day, teacher-led or for senior students](../claims/meditation-programme-characteristics-moderators.md) [+M]
 - [In an interim 2011 meta-regression, implementation quality, shorter program duration and community-based delivery were associated with larger dropout-program effects; the final review confirmed only implementation quality](../claims/implementation-duration-community-moderators.md) [+W]
 
 ## Related Strategies

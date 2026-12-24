@@ -56,7 +56,7 @@ Problems in the article itself, found on checking this page against it: Table 1 
 - [PBL and LBL show no significant difference in comprehensive scores in surgical education](pbl-lbl-no-difference-comprehensive-scores-surgery.md) — reports the opposite
 - [The CBL group performed significantly better on the final exam than the non-CBL group](cbl-improves-final-exam-performance-biochemistry.md) — related
 - [GenAI-assisted progressive-disclosure CBL is associated with modestly higher delayed final exam performance in a nonrandomized class-level comparison](genai-progressive-disclosure-cbl-final-exam.md) — related
-- [Case review-based learning improves orthodontic examination scores compared with lecture-based learning](cbl-improves-orthodontic-exam-scores.md) — related
+- [Orthodontic students randomly assigned to case review-based learning scored higher on the course examination than those assigned to lecture-based learning](cbl-improves-orthodontic-exam-scores.md) — related
 - [Hybrid BOPPPS group achieved modestly higher formative, final exam and comprehensive scores than the LBL group](boppps-higher-comprehensive-grades-radiology.md) — related
 - [Participation in the Pharmacotrophy tournament was associated with 20.1% higher pharmacology exam marks than non-participants, with comparable overall academic levels](pharmacotrophy-higher-pharmacology-marks.md) — a narrower finding that bears on this claim
 - [Fifth-year medical students who chose training with the Serious Game EMERGE scored significantly higher on a key feature examination than those who chose small-group PBL](emerge-higher-key-feature-exam-than-pbl.md) — related

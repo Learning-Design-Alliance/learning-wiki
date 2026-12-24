@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Hint-not-solution is the most challenging rubric dimension, with scores ranging from 6% to 81% across models"
-description: "Hint-not-solution is the most challenging rubric dimension, with scores ranging from 6% to 81% across models"
+title: "Small language models varied widely in giving hints without giving away the solution, scoring from 6% to 81% across 11 models"
+description: "Small language models varied widely in giving hints without giving away the solution, scoring from 6% to 81% across 11 models"
 id: hint-not-solution-most-challenging-dimension
 status: review
 generated:
@@ -12,8 +12,8 @@ newest_evidence: 2026
 recheck_by: 2029
 sources:
   - id: h-chad-lane-2026
-    resource: "https://github.com/InviteInstitute/CSTutorBench"
-    title: "H. Chad Lane, Bryson Kageler. (2026). CSTutorBench: Benchmarking Small Language Models as Tutors for Block-Based Programming. SLM4ED'26: The 1st Workshop of Small Language Models for Education. https://github.com/InviteInstitute/CSTutorBench"
+    resource: "https://doi.org/10.48550/arXiv.2607.05571"
+    title: "H. Chad Lane, Bryson Kageler. (2026). CSTutorBench: Benchmarking Small Language Models as Tutors for Block-Based Programming. SLM4ED'26: The 1st Workshop of Small Language Models for Education. https://doi.org/10.48550/arXiv.2607.05571"
     author: H. Chad Lane, Bryson Kageler
     q: 2
     i: "?"
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Hint-not-solution is the most challenging rubric dimension, with scores ranging from 6% to 81% across models
+# Small language models varied widely in giving hints without giving away the solution, scoring from 6% to 81% across 11 models
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -34,15 +34,16 @@ sources:
 
 ### H. Chad Lane 2026
 
-H. Chad Lane, Bryson Kageler. (2026). CSTutorBench: Benchmarking Small Language Models as Tutors for Block-Based Programming. SLM4ED'26: The 1st Workshop of Small Language Models for Education. https://github.com/InviteInstitute/CSTutorBench
+H. Chad Lane, Bryson Kageler. (2026). CSTutorBench: Benchmarking Small Language Models as Tutors for Block-Based Programming. SLM4ED'26: The 1st Workshop of Small Language Models for Education. https://doi.org/10.48550/arXiv.2607.05571
 
 `q2 · i?` · `design · r2`
 
-Per-criterion scoring of the 8 debugging questions in Trial 2 (Table 2), judged by Claude Sonnet 4 with hybrid review. The lowest scorers "consistently provide direct solutions"; the discussion attributes gpt-oss:20b's 6% to a helpfulness compulsion that completes next steps for the student. No effect sizes are printed.
+Per-criterion scoring of the 8 debugging questions in Trial 2 (Table 2), judged by Claude Sonnet 4 with hybrid review, from one generated response per model and question. The authors call this the most challenging dimension, but in Table 2 most models scored lower on conciseness and on acknowledging student progress. The lowest scorers "consistently provide direct solutions"; the discussion attributes gpt-oss:20b's 6% to a helpfulness compulsion that completes next steps for the student. No effect sizes are printed.
 
 > "Hint_not_solution, which measures whether a model can guide a student toward a solution without giving it away, is the most challenging dimension. Scores range from 6% (gpt-oss:20b and olmo-3:7b, which consistently provide direct solutions) to 81%"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The text calls hint_not_solution the most challenging dimension, but Table 2 averages about 58% for it, against about 39% for conciseness and 37% for acknowledges_progression.
 
 ## Related Claims
 

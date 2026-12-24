@@ -42,7 +42,7 @@ MAIC (Massive AI-empowered Course) is a proposed form of online education in whi
 
 - [Students in MAIC tend to prefer the passive continuous mode over interactive mode](../claims/students-prefer-continuous-mode.md) [+W]
 - [Students reported significant perceived gains in abstract and critical thinking, with other higher-order thinking effects ambiguous](../claims/perceived-higher-order-thinking-gains.md) [+W]
-- [MAIC's script generation function outscores baseline and human script generation on five Likert-rated dimensions](../claims/maic-funcgen-outperforms-baselines.md) [+W]
+- [MAIC's script generation function was rated slightly higher overall than two baseline methods and human-written lecture scripts](../claims/maic-funcgen-outperforms-baselines.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -48,7 +48,7 @@ Case-study note-taking data from one Arabic-speaking EFL learner across three pa
 
 ## Related Claims
 - [Lexical LREs dominate grammar-related LREs in young learners' L2 writing noticing](lexical-lres-dominate-grammar-lres-l2-writing.md) — related
-- [Comparing original texts to model paragraphs prompted noticing that was again focused on lexical features](model-comparison-noticing-lexical.md) — related
-- [Notetaking as a feedback tool facilitates resolution of lexical problems but leaves grammatical problems unresolved, suggesting reformulation as an alternative](notetaking-feedback-limits-grammar-resolution.md) — related
+- [Comparing his own texts with model paragraphs led one EFL learner to notice mainly lexical features](model-comparison-noticing-lexical.md) — related
+- [For one EFL learner, taking notes while comparing his writing with a model text resolved mostly lexical problems and left some grammatical ones unresolved](notetaking-feedback-limits-grammar-resolution.md) — related
 - [Rewriting after noticing gaps and comparing to models produced modified output that solved more lexical gaps than grammatical problems](rewriting-solves-more-lexical-gaps.md) — related
 - [Review-reported experiment found output performed noticing and hypothesis-testing functions but no apparent metalinguistic function in L2 writing](zhao-ping-output-functions-writing-experiment.md) — related

@@ -50,5 +50,5 @@ In the language post-test ANCOVA (Table 2), the GROUP * CS interaction was signi
 ## Related Claims
 - [Cooperative learning benefited all three cognitive style groups equally in mathematics, with no interaction between methodology and cognitive style](cooperative-learning-math-equivalent-across-cognitive-styles.md) — related
 - [The cooperative learning program showed no significant effect on language achievement in fourth-grade students](cooperative-learning-no-language-effect.md) — related
-- [A cooperative learning program produced significantly higher mathematics achievement than traditional teaching in fourth-grade students](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
+- [Fourth graders in a cooperative learning class scored higher in mathematics than those in a traditionally taught class](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
 - [Teaching model and cognitive style interacted in their effect on science learning achievement](teaching-model-cognitive-style-interaction-science-achievement.md) — related

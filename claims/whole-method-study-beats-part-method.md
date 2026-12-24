@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Reading a selection through as a whole gives better study results than studying it part by part
-description: Reading a selection through as a whole gives better study results than studying it part by part
+title: "A 1916 essay for teachers reported that most psychological investigations favoured reading a selection through as a whole over studying it part by part"
+description: "A 1916 essay for teachers reported that most psychological investigations favoured reading a selection through as a whole over studying it part by part"
 id: whole-method-study-beats-part-method
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Reading a selection through as a whole gives better study results than studying it part by part
+# A 1916 essay for teachers reported that most psychological investigations favoured reading a selection through as a whole over studying it part by part
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 1916 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Most psychological investigations indicate that reading a studied selection through as a whole gives better results than studying it part by part. [→ J. D. Heilman 1916](#j-d-heilman-1916)
+`q1 i?` According to a 1916 essay, most psychological investigations of the time indicated that reading a studied selection through as a whole gave better results than studying it part by part. [→ J. D. Heilman 1916](#j-d-heilman-1916)
 
 ## Evidence
 

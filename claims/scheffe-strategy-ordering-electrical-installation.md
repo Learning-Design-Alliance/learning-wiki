@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Scheffe multiple comparisons rank the four strategies: demonstration highest, then inquiry, then discussion, with lecture lowest"
-description: "Scheffe multiple comparisons rank the four strategies: demonstration highest, then inquiry, then discussion, with lecture lowest"
+title: "Among four technical college classes taught electrical installation, the demonstration class scored highest and the lecture class lowest, with no significant difference between the inquiry and discussion classes"
+description: "Among four technical college classes taught electrical installation, the demonstration class scored highest and the lecture class lowest, with no significant difference between the inquiry and discussion classes"
 id: scheffe-strategy-ordering-electrical-installation
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Scheffe multiple comparisons rank the four strategies: demonstration highest, then inquiry, then discussion, with lecture lowest
+# Among four technical college classes taught electrical installation, the demonstration class scored highest and the lecture class lowest, with no significant difference between the inquiry and discussion classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Post hoc Scheffe comparisons place demonstration first, inquiry second, discussion third and lecture last in student performance. [→ Vincent E. Onweh and Udeme Timothy Akpan 2014](#vincent-e-onweh-and-udeme-timothy-akpan-2014)
+`q2 i?` In post hoc Scheffe comparisons the demonstration class scored significantly higher than the other three, and the inquiry and discussion classes scored significantly higher than the lecture class. [→ Vincent E. Onweh and Udeme Timothy Akpan 2014](#vincent-e-onweh-and-udeme-timothy-akpan-2014)
 `q2 i?` The difference between inquiry and discussion was not statistically significant (significance .623). [→ Vincent E. Onweh and Udeme Timothy Akpan 2014](#vincent-e-onweh-and-udeme-timothy-akpan-2014)
 
 ## Evidence
@@ -38,7 +38,7 @@ Vincent E. Onweh and Udeme Timothy Akpan. (2014). Instructional strategies and s
 
 `q2 · i?` · `causal · r2`
 
-Scheffe post hoc analysis across the four strategy groups. Demonstration showed positive mean differences against lecture (7.4268), inquiry (3.1944) and discussion (4.1944), all significant at .000; the inquiry-versus-discussion mean difference of 1.0000 had a significance of .623, so that pair did not differ significantly.
+Scheffe post hoc analysis across four intact classes (231 students), each in a different technical college and taught with one strategy, so strategy cannot be separated from college or teacher. Demonstration showed positive mean differences against lecture (7.4268), inquiry (3.1944) and discussion (4.1944), all significant at .000; the inquiry-versus-discussion mean difference of 1.0000 had a significance of .623, so that pair did not differ significantly.
 
 > "The Multiple (Scheffe) Comparison Analysis indicates that the performance of students in Electrical Installation is highly observed in demonstration group, followed by students taught with inquiry strategy, discussion strategy and the least performance is seen in lecture group."
 

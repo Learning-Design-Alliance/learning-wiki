@@ -44,7 +44,7 @@ Based on their findings, the authors recommend implementing FCI in writing class
 
 ## Claims
 
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](../claims/fci-improves-iraqi-efl-writing-posttest.md) [+W]
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](../claims/fci-improves-iraqi-efl-writing-posttest.md) [+W]
 
 ## Related Strategies
 

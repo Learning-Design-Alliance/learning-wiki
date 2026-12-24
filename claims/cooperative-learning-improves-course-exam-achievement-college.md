@@ -45,7 +45,7 @@ Quasi-experiment with two intact classes (EG n=26, CG n=28) taught by the same i
 
 
 ## Related Claims
-- [Cooperative learning produced significantly higher posttest listening scores than traditional teaching in this study](cl-posttest-higher-than-traditional-listening.md) — related
+- [A class taught listening through cooperative learning scored higher on the posttest than a traditionally taught class](cl-posttest-higher-than-traditional-listening.md) — related
 - [Students taught with the Learning Together technique achieved significantly higher psychology posttest scores than students taught by lecture-based teaching](learning-together-higher-achievement-posttest.md) — related
 - [Eighth-standard students taught mathematics through cooperative learning achieved higher gain scores than control-group students taught by lecture method](cooperative-learning-higher-math-gain-scores-eighth-standard.md) — related
 - [Cooperative learning does not significantly improve overall English competency test scores compared with lecture teaching](cooperative-learning-no-competency-gain.md) — related

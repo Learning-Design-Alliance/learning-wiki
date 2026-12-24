@@ -68,8 +68,8 @@ Same GLMM: AAT (B = 0.349, p = 0.009) and Kmax (B = 0.297, p = 0.044) each posit
 - [Working Memory](../learner-variables/working-memory.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [In the lab study, adding irrelevant information impaired performance only among low-working-memory participants in the distal condition](irrelevant-info-impairs-low-kmax-distal.md) — related
+- [In the lab study, adding irrelevant information impaired performance only among low-working-memory participants in the distal condition, a pattern resting on a marginally significant interaction](irrelevant-info-impairs-low-kmax-distal.md) — related
 - [Examinees score higher on academic aptitude test verbal reasoning questions with proximal than with distal content](proximal-content-higher-aat-accuracy.md) — related
-- [In a high-stakes field exam, proximity improved performance of low-achieving examinees only on questions containing irrelevant details](proximity-helps-low-achievers-irrelevant-details-field.md) — related
+- [In a field experiment within a high-stakes exam, proximity improved performance of low-achieving examinees only on questions containing irrelevant details](proximity-helps-low-achievers-irrelevant-details-field.md) — related
 - [With logical structure held constant, proximity improves accuracy of low-achieving participants by 28%](proximity-low-aat-lab-logical-structure-constant.md) — related
 - [The proximal-content advantage on AAT questions is more pronounced for low-achieving examinees](proximity-advantage-low-achievers-corpus.md) — related

@@ -45,6 +45,6 @@ Paired samples T test of the experimental group's CET4 scores (Table 3), with po
 
 
 ## Related Claims
-- [PBL teaching significantly improves the critical thinking temperament dimensions of analysis, openness and justice in English-major sophomores](pbl-improves-analysis-openness-justice-temperament.md) — related
+- [English-major sophomores taught with PBL for 12 weeks rated themselves higher on the critical thinking dispositions of analysis, openness and justice than a conventionally taught class did](pbl-improves-analysis-openness-justice-temperament.md) — related
 - [Traditional classroom teaching showed no significant improvement in students' critical thinking ability over the same period](traditional-teaching-no-critical-thinking-gain.md) — related
 - [PBL and traditional teaching do not differ significantly in their effect on pre-service teachers’ critical thinking dispositions](pbl-no-difference-critical-thinking-disposition.md) — related

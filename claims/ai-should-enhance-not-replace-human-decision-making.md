@@ -46,8 +46,8 @@ Position-paper argument: AI-generated insights should serve as supportive tools,
 
 ## Related Claims
 - [Teachers retain ultimate control over AI systems because professional responsibility cannot be delegated](teachers-retain-ultimate-control-responsibility-not-delegable.md) — a narrower finding that bears on this claim
-- [Pedagogically scaffolded generative AI in design thinking education augments rather than replaces human judgment](genai-scaffolded-augments-human-judgment-design-thinking.md) — a narrower finding that bears on this claim
-- [Adult learners emphasize human-in-the-loop AI design that keeps final learning decisions with learners and instructors](human-in-the-loop-ai-design-pf.md) — a narrower finding that bears on this claim
+- [Students in a scaffolded design thinking course describe generative AI as supporting rather than replacing their own judgment](genai-scaffolded-augments-human-judgment-design-thinking.md) — a narrower finding that bears on this claim
+- [Adult learners wanted human-in-the-loop AI that leaves final decisions to the learner and is refined by feedback from learners and instructors](human-in-the-loop-ai-design-pf.md) — a narrower finding that bears on this claim
 - [Minority of undergraduate health science students reported using GenAI for reflective writing, mostly to support rather than replace reflection](minority-health-students-genai-reflective-writing.md) — a narrower finding that bears on this claim
 - [Five common AI misconceptions debunked: AI does not think like humans, create original ideas, replace teachers, or guarantee accuracy, and well-designed AI use need not lower rigor](five-ai-misconceptions-for-educators.md) — related
 - [Retrieval-augmented generation reduces but does not eliminate hallucinations in AI-assisted verification](rag-reduces-not-eliminates-hallucinations.md) — a narrower finding that bears on this claim

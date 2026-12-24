@@ -38,7 +38,7 @@ The literature suggests teachers adopt different teaching strategies: completing
 
 ## Claims
 
-- [Lower achieving students who wrote weekly reflective diaries during software design achieved overall course scores statistically comparable to higher achieving students who did not.](../claims/reflective-diary-comparable-overall-scores.md) [+W]
+- [Seven lower-achieving students who wrote weekly reflective diaries during software design had overall course scores not significantly different from those of six higher-achieving students who wrote none](../claims/reflective-diary-comparable-overall-scores.md) [+W]
 
 ## Related Strategies
 

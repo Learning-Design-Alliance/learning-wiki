@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Suture time decreased significantly across the three simulator training stages
-description: Suture time decreased significantly across the three simulator training stages
+title: "In a single group of surgeons, suture time decreased significantly across three consecutive simulator stages"
+description: "In a single group of surgeons, suture time decreased significantly across three consecutive simulator stages"
 id: vats-simulator-suture-time-decrease
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1590/ACB360508"
     title: "Martins Francisco Neto et al. (2021). Development and validation of a simulator for teaching minimally invasive thoracic surgery in Brazil. Acta Cirúrgica Brasileira. https://doi.org/10.1590/ACB360508"
     author: Martins Francisco Neto et al
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Suture time decreased significantly across the three simulator training stages
+# In a single group of surgeons, suture time decreased significantly across three consecutive simulator stages
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Total suture time decreased from 435.7 ± 105 s in stage 1 to 355.6 ± 76.8 s in stage 3, a statistically significant reduction (p = 0.001). [→ Martins Francisco Neto et al 2021](#martins-francisco-neto-et-al-2021)
+`q1 i?` Total suture time decreased from 435.7 ± 105 s in stage 1 to 355.6 ± 76.8 s in stage 3, a statistically significant reduction (p = 0.001). [→ Martins Francisco Neto et al 2021](#martins-francisco-neto-et-al-2021)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Martins Francisco Neto et al. (2021). Development and validation of a simulator for teaching minimally invasive thoracic surgery in Brazil. Acta Cirúrgica Brasileira. https://doi.org/10.1590/ACB360508
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Quasi-experimental repeated-measures study of 25 surgeons performing three consecutive pulmonary suture stages on the simulator, analyzed with generalized linear regression models for repeated measures; the article reports a "significant reduction in the suture time between the three stages". No standardized effect size is printed.
+Quasi-experimental repeated-measures study of 25 surgeons performing three consecutive pulmonary suture stages on the simulator, analyzed with generalized linear regression models for repeated measures; the article reports a "significant reduction in the suture time between the three stages". The results section reports no statistically significant change in technique ratings (OSATS) or errors. There was no control group, and no standardized effect size is printed.
 
 > "There was significant reduction in the suture time between the three stages, ranging from 435.7 ± 105 to 355.6 ± 76.8 s, with a decrease of more than 1 minute between stages I and III, being statistically significant"
 

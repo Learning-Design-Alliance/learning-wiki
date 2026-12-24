@@ -45,7 +45,7 @@ Narrative review attributing this result to Maza et al: surgical simulation of a
 
 
 ## Related Claims
-- [Simulation-based teaching reduces the time required to complete venipuncture and arterial blood gas sampling compared with traditional teaching](simulation-reduces-procedure-completion-time.md) — related
+- [First-semester medical students taught with simulation completed venipuncture and arterial blood gas sampling faster at post-test than students taught with traditional practicals](simulation-reduces-procedure-completion-time.md) — related
 - [Simulation-based teaching produces higher post-intervention technical skill scores and success rates for blood-sampling procedures than traditional teaching](simulation-higher-technical-skills-success-rates.md) — related
 - [Participants could distinguish arterial from venous bleeding patterns and practice digital pressure techniques on the task trainer](trainer-supports-bleed-type-identification.md) — related
 - [In one uncontrolled pre-post study, the volume of simulated blood lost while controlling haemorrhage fell from pre-test to post-test after training with the task simulator and rose at three months but remained below baseline](task-simulator-reduces-blood-volume-lost.md) — a narrower finding that bears on this claim

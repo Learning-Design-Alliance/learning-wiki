@@ -65,9 +65,9 @@ Problems in the article itself, found on checking this page against it: The feed
 
 ## Related Claims
 - [Young children collaboratively develop their own gestures to represent and explain challenging science concepts in a mixed-reality environment](young-children-collaborative-gestures-mr-science.md) — related
-- [Post-interviews with props and embodiment revealed understanding of macro–micro particle changes that the multiple-choice post-test did not capture.](step-interview-surfaces-micro-micro-understanding.md) — related
+- [First- and second-graders showed understanding of particle behavior in interviews with props and gestures that the two hardest multiple-choice items did not capture](step-interview-surfaces-micro-micro-understanding.md) — related
 - [Video-group students self-reported better understanding of the material than textbook-group students (44% vs 36% felt they understood well or very well)](video-group-higher-self-reported-understanding.md) — related
-- [Experiment-group students reported in interviews that caricature animations helped them understand the subjects better](interviews-students-understand-better-with-caricatures.md) — related
+- [Seventh graders whose online science units included caricature animations scored higher on both unit tests than a class using the same environment without them](interviews-students-understand-better-with-caricatures.md) — related
 - [Science students reported that embodying scientific concepts through choreography deepened their understanding of those concepts](embodied-choreography-deepened-science-concept-understanding.md) — related
 - [The authors report that acting out a dance-physics video with gestures and poses helped three students and their teacher understand its physics concepts](bodily-activation-deepened-physics-understanding-digital-performance.md) — related
 - [Many workshop participants could articulate new scientific concepts post-workshop, often grounded in visual or embodied understanding](workshop-learning-gains-embodied-understanding.md) — related

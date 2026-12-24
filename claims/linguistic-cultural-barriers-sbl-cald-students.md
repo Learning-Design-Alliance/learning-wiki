@@ -46,7 +46,7 @@ Thematic synthesis across included studies identified "linguistic and cultural b
 
 
 ## Related Claims
-- [SBL enhances clinical skills and confidence in health professions students from CALD backgrounds](sbl-enhances-cald-student-clinical-skills-confidence.md) — related
+- [Health professions students from culturally and linguistically diverse backgrounds report gains in clinical skills and confidence from simulation-based learning](sbl-enhances-cald-student-clinical-skills-confidence.md) — related
 - [Exclusive use of white manikins heightened CALD students' sense of underrepresentation in SBL](white-manikins-underrepresentation-cald-students.md) — related
 - [The most frequently reported challenge of virtual simulation teaching is its lack of realism, alongside operational complexity, English-language demands, cultural mismatch, and adverse physical reactions](vs-challenges-realism-and-usability.md) — related
 - [CALD students showed significantly greater confidence and skill gains from SBL than domestic students in comparative studies](sbl-greater-gains-cald-than-domestic-students.md) — related

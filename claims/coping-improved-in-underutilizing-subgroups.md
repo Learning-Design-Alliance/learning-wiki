@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/1472-6963-10-72"
     title: "Maunder Robert G, Lancee William J, Mae Reet, Vincent Leslie, Peladeau Nathalie, Beduz Mary Agnes, Hunter Jonathan J, Leszcz Molyn. (2010). Computer-assisted resilience training to prepare healthcare workers for pandemic influenza: a randomized trial of the optimal dose of training. BMC Health Services Research. https://doi.org/10.1186/1472-6963-10-72"
     author: Maunder Robert G, Lancee William J, Mae Reet, Vincent Leslie, Peladeau Nathalie, Beduz Mary Agnes, Hunter Jonathan J, Leszcz Molyn
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1186/1472-6963-10-72"
     title: "Maunder Robert G, Lancee William J, Mae Reet, Vincent Leslie, Peladeau Nathalie, Beduz Mary Agnes, Hunter Jonathan J, Leszcz Molyn. (2010). Computer-assisted resilience training to prepare healthcare workers for pandemic influenza: a randomized trial of the optimal dose of training. BMC Health Services Research. https://doi.org/10.1186/1472-6963-10-72"
     author: Maunder Robert G, Lancee William J, Mae Reet, Vincent Leslie, Peladeau Nathalie, Beduz Mary Agnes, Hunter Jonathan J, Leszcz Molyn
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -31,12 +31,12 @@ sources:
 # Participants who under-used problem-solving or support-seeking showed increased problem-solving or support-seeking coping, and those who used escape-avoidance showed decreased escape-avoidance coping from pre-test to post-test within the reported groups
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q1`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Among participants under-utilizing problem-solving at T1, problem-solving coping increased significantly pre-post. [→ Maunder Robert G 2010](#maunder-robert-g-2010)
-`q3 i?` Among participants reporting any escape-avoidance use at T1, escape-avoidance coping decreased significantly pre-post. [→ Maunder Robert G 2010 (2)](#maunder-robert-g-2010-2)
+`q1 i?` Among participants under-utilizing problem-solving at T1, problem-solving coping increased significantly pre-post. [→ Maunder Robert G 2010](#maunder-robert-g-2010)
+`q1 i?` Among participants reporting any escape-avoidance use at T1, escape-avoidance coping decreased significantly pre-post. [→ Maunder Robert G 2010 (2)](#maunder-robert-g-2010-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Maunder Robert G, Lancee William J, Mae Reet, Vincent Leslie, Peladeau Nathalie, Beduz Mary Agnes, Hunter Jonathan J, Leszcz Molyn. (2010). Computer-assisted resilience training to prepare healthcare workers for pandemic influenza: a randomized trial of the optimal dose of training. BMC Health Services Research. https://doi.org/10.1186/1472-6963-10-72
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 Subgroup pre-post analysis among participants scoring below 1.5 on problem-solving at T1. "a significant pre-post increase" was found (n = 72, p < 0.001); a parallel increase occurred for under-utilizing support-seeking (n = 72, p = 0.003).
 
@@ -54,7 +54,7 @@ Subgroup pre-post analysis among participants scoring below 1.5 on problem-solvi
 
 Maunder Robert G, Lancee William J, Mae Reet, Vincent Leslie, Peladeau Nathalie, Beduz Mary Agnes, Hunter Jonathan J, Leszcz Molyn. (2010). Computer-assisted resilience training to prepare healthcare workers for pandemic influenza: a randomized trial of the optimal dose of training. BMC Health Services Research. https://doi.org/10.1186/1472-6963-10-72
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 Subgroup pre-post analysis among participants reporting any escape-avoidance use at T1 (score > 0). "a pre-post decrease in this mode of coping" was found (n = 135, p = 0.01); no effect size is printed.
 

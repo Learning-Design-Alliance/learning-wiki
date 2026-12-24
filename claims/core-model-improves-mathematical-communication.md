@@ -49,5 +49,5 @@ Non-equivalent control-group quasi-experiment with 42 experimental and 40 contro
 
 ## Related Claims
 - [The CORE learning model improves students' mathematical connection skills more than expository learning in grade X trigonometry](core-model-improves-mathematical-connection.md) — related
-- [Collaboration TPS Learning Model with Android-based m-Learning yields higher understanding of trigonometry concepts than conventional expository teaching](tps-android-mlearning-trigonometry-understanding.md) — related
+- [Pre-service mathematics teachers taught with Think-Pair-Share and Android-based m-learning scored higher on a trigonometry concepts test than those taught by conventional expository teaching](tps-android-mlearning-trigonometry-understanding.md) — related
 - [A management information systems cohort taught with constructive alignment earned higher final grades than the previous, traditionally taught cohort](constructive-alignment-improves-academic-performance-mis.md) — related

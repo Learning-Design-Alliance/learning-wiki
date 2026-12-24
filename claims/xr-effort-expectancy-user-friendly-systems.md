@@ -1,7 +1,7 @@
 ---
 type: claim
-title: User-friendly XR systems are accessible to trainees with various levels of expertise (effort expectancy)
-description: User-friendly XR systems are accessible to trainees with various levels of expertise (effort expectancy)
+title: "Reviews of XR surgical training describe VR and AR interfaces as intuitive for users with different levels of technical expertise"
+description: "Reviews of XR surgical training describe VR and AR interfaces as intuitive for users with different levels of technical expertise"
 id: xr-effort-expectancy-user-friendly-systems
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# User-friendly XR systems are accessible to trainees with various levels of expertise (effort expectancy)
+# Reviews of XR surgical training describe VR and AR interfaces as intuitive for users with different levels of technical expertise
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In terms of effort expectancy, user-friendly XR systems were accessible for trainees with various levels of expertise. [→ Esmaeel T 2024](#esmaeel-t-2024)
+`q2 i?` VR and AR interfaces are commonly regarded as intuitive by users with different degrees of technical expertise, according to an umbrella review of XR in surgical training. [→ Esmaeel T 2024](#esmaeel-t-2024)
 
 ## Evidence
 

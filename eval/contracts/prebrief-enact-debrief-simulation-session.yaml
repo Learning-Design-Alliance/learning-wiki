@@ -163,7 +163,7 @@ actions:
       quote: Where learners are new to simulation, spell out expectations for roles and for spoken communication.
     evidence:
     - claim: presimulation-orientation-novel-learners
-      marker: +M
+      marker: +W
       anchor: Sequence and conditional policy
       contrast: descriptive
       scope:
@@ -241,7 +241,7 @@ actions:
       quote: Use the [Debrief](../elements/debrief.md) element in a structured sequence
     evidence:
     - claim: structured-debriefing-enhances-sbt-outcomes
-      marker: +M
+      marker: +W
       anchor: Choosing configurations from evidence
       contrast: descriptive
       scope:

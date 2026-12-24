@@ -41,7 +41,7 @@ The authors recommend two follow-up actions: encouraging the clinical nurses who
 - [The electronic record system recorded the largest number of items below the quality threshold, with three items statistically below 0.7](../claims/electronic-records-most-items-below-threshold.md) [+W]
 - [Nine of 30 clinical-practice learning activities in the GEPC did not reach the 80% verification standard, mostly in the 11th-week formative evaluation](../claims/nine-gepc-activities-below-80-verification.md) [+W]
 - [In the clinical case defense, only the item \"Use of sources of evidence\" was statistically below the 0.7 quality threshold](../claims/clinical-case-defense-items-below-threshold.md) [+W]
-- [In the practice portfolio, only \"Discussion on basic care and literature\" was statistically below the 0.7 quality threshold](../claims/portfolio-items-below-threshold.md) [+W]
+- [In second-year nursing students' practice portfolios, only "Discussion on basic care and literature" scored statistically below the 0.7 quality threshold](../claims/portfolio-items-below-threshold.md) [+W]
 
 ## Related Strategies
 

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12871-017-0313-7"
     title: "Sun Yanxia, Pan Chuxiong, Li Tianzuo, Gan Tong J. (2017). Airway management education: simulation based training versus non-simulation based training-A systematic review and meta-analyses. BMC Anesthesiology. https://doi.org/10.1186/s12871-017-0313-7"
     author: Sun Yanxia, Pan Chuxiong, Li Tianzuo, Gan Tong J.
-    q: 2
+    q: 3
     i: "?"
     kind: quant-synthesis
     rigour: 3
@@ -23,11 +23,11 @@ sources:
 # Procedure-related complications do not differ significantly between simulation-based and non-simulation based training groups
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q2`
+> **Evidence** · 1 study · quant-synthesis `r3` · `q3`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Three studies reporting procedure-related complications found no statistically significant differences between SBT and NSBT groups; four studies reported no significant adverse effects in either group. [→ Sun Yanxia 2017](#sun-yanxia-2017)
+`q3 i?` Three studies reporting procedure-related complications found no statistically significant differences between SBT and NSBT groups; four studies reported no significant adverse effects in either group. [→ Sun Yanxia 2017](#sun-yanxia-2017)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Sun Yanxia, Pan Chuxiong, Li Tianzuo, Gan Tong J. (2017). Airway management education: simulation based training versus non-simulation based training-A systematic review and meta-analyses. BMC Anesthesiology. https://doi.org/10.1186/s12871-017-0313-7
 
-`q2 · i?` · `quant-synthesis · r3`
+`q3 · i?` · `quant-synthesis · r3`
 
 Narrative synthesis of complication outcomes across seven studies; pooling was deemed impossible due to heterogeneous reporting of outcomes and methods. Three studies reporting complications such as pain, bleeding and esophageal intubation found no statistically significant differences.
 
@@ -49,7 +49,6 @@ Narrative synthesis of complication outcomes across seven studies; pooling was d
 - [Simulation-based training shows no significant benefit over non-simulation based training for time-skill in airway management](sbt-no-time-skill-benefit-airway.md) — related
 - [Simulation-based training shows no significant benefit over non-simulation based training for knowledge acquisition in airway management](sbt-no-knowledge-benefit-airway.md) — related
 - [Simulation-based training produces a small improvement in behavior performance compared with non-simulation based training for airway management](sbt-small-behavior-performance-benefit-airway.md) — related
-- [No significant difference in successful intubation rate or esophageal intubation rate before and after simulation training](simulation-no-significant-success-rate-change.md) — related
 - [Simulator training showed no significant effects on adenoma detection rate, polyp detection rate, or patient pain scores](mikoto-no-detection-outcome-effects.md) — related
 - [Complication rates did not differ significantly between pre- and post-training periods](no-significant-complication-change-after-porcine-training.md) — a narrower finding that bears on this claim
 - [No adverse events or patient-related procedural complications occurred in either training group during live TEE training and assessment](no-adverse-events-during-live-tee-training-assessment.md) — a narrower finding that bears on this claim

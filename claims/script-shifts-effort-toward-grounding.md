@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Scripting shifted student effort toward grounding discussions and away from group-issue discussions
-description: Scripting shifted student effort toward grounding discussions and away from group-issue discussions
+title: "Scripted groups spent a larger share of their messages on grounding discussions and a smaller share on group issues than unscripted groups"
+description: "Scripted groups spent a larger share of their messages on grounding discussions and a smaller share on group issues than unscripted groups"
 id: script-shifts-effort-toward-grounding
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Scripting shifted student effort toward grounding discussions and away from group-issue discussions
+# Scripted groups spent a larger share of their messages on grounding discussions and a smaller share on group issues than unscripted groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
@@ -37,7 +37,7 @@ Judith Schoonenboom. (2008). The effect of a script and a structured interface i
 
 `q2 · i3` · `causal · r1`
 
-Group-level analysis (unit of analysis: group, N=10) of absolute effort (average messages per student) and relative effort (proportion of messages) across three activity categories. The article also reports group-issue messages larger in the nonscripted group (p=0.048, d=2.7; p=0.008, d=4.0).
+Group-level analysis (unit of analysis: group, N=10) of absolute effort (average messages per student) and relative effort (proportion of messages) across three activity categories. The article also reports group-issue messages larger in the nonscripted group (p=0.048, d=2.7; p=0.008, d=4.0). The article does not say that groups were assigned at random, and only three of the ten groups were unscripted.
 
 > "The proportion of messages spent on the grounding discussions is larger in the two scripted groups than in nonscripted group (p=0.004, Cohen 's d=1.6)."
 
@@ -48,6 +48,6 @@ Group-level analysis (unit of analysis: group, N=10) of absolute effort (average
 
 - [Scripted conditions more often produced a discussion phase on differences between group members, but no quality differences in those discussions were detected](script-increases-discussion-on-differences.md)
 - [A three-phased collaboration script leads distance students to provide more and longer input in grounding discussions, with the structured interface further increasing input length](script-increases-grounding-input-amount-length.md)
-- [The script improved adherence to the prescribed order of grounding discussions before group activities, with an additional effect of the structured interface](script-improves-adherence-activity-order.md) — related
+- [Scripted groups kept more closely than unscripted groups to the prescribed order of grounding discussions before group activities, most closely with the structured interface](script-improves-adherence-activity-order.md) — related
 - [Both adaptable and non-adaptable collaboration scripts decreased student planning, while planning increased in the non-scripted condition](collaboration-scripts-decrease-planning-nonscript-increases.md) — related
 - [In Experiment 1, differences-matter instruction shifted learners' self-reported effort allocation toward detecting differences and away from detecting commonalities](differences-matter-instruction-shifts-effort-allocation.md) — related

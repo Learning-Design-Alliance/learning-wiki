@@ -45,4 +45,4 @@ Descriptive statistics (Table 5) from the quasi-experiment's vocabulary test acr
 
 
 ## Related Claims
-- [Bolding target words produced higher L2 vocabulary scores than underlining and capitalizing, and the bolding-versus-capitalizing difference was statistically significant](bolding-outperforms-other-enhancements.md) — related
+- [L2 learners who read texts with target words in bold scored significantly higher on a vocabulary test than learners whose texts underlined or capitalized them](bolding-outperforms-other-enhancements.md) — related

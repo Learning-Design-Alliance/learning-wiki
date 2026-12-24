@@ -27,7 +27,7 @@ TutorBench is a source-grounded benchmark dataset created by Bingxi Zhao et al. 
 - [DeepTutor improves overall first-person interactive tutoring quality by 10.76% over a Naive Tutor baseline on TutorBench](../claims/deeptutor-improves-interactive-tutoring-quality-10-76.md) [+M]
 - [Human raters' preferences align with the LLM judge on TutorBench (Pearson r = 0.82 across metric-level win rates)](../claims/human-llm-judge-preference-alignment-deeptutor.md) [+M]
 - [In the public TutorBench sample, agency-oriented rubric criteria are most concentrated in the active-learning use case (agency-dimension density 0.720, agency-skill density 0.411)](../claims/tutorbench-rubrics-encode-agency-active-learning-highest.md) [+M]
-- [Hint-not-solution is the most challenging rubric dimension, with scores ranging from 6% to 81% across models](../claims/hint-not-solution-most-challenging-dimension.md) [~W]
+- [Small language models varied widely in giving hints without giving away the solution, scoring from 6% to 81% across 11 models](../claims/hint-not-solution-most-challenging-dimension.md) [~W]
 
 ## Related Products and Programmes
 

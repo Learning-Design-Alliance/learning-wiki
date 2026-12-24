@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The intervention increased students' elaborated explanations and cumulative and exploratory talk"
-description: "The intervention increased students' elaborated explanations and cumulative and exploratory talk"
+title: "After a year of a Quality Talk-based literary programme, primary students gave more elaborated explanations and engaged in more cumulative and exploratory talk than students in business-as-usual classes"
+description: "After a year of a Quality Talk-based literary programme, primary students gave more elaborated explanations and engaged in more cumulative and exploratory talk than students in business-as-usual classes"
 id: qt-increases-explanations-cumulative-exploratory-talk
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: dammert-2026
     resource: "https://doi.org/10.1007/s11251-026-09809-z"
@@ -29,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# The intervention increased students' elaborated explanations and cumulative and exploratory talk
+# After a year of a Quality Talk-based literary programme, primary students gave more elaborated explanations and engaged in more cumulative and exploratory talk than students in business-as-usual classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Dammert 2026: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` The frequency of elaborated explanations was 93% higher among intervention-group students, with very strong Bayesian support (ER = 230; hurdle ER = 5999). [→ Dammert 2026](#dammert-2026)
+`q2 i?` At posttest, controlling for pretest, the frequency of elaborated explanations was 93% higher among intervention-group students than among business-as-usual students, with very strong Bayesian support (ER = 230; hurdle ER = 5999). [→ Dammert 2026](#dammert-2026)
 `q2 i?` Among groups that engaged in each kind of talk (the gamma part of hurdle-gamma models), cumulative talk occurred 58% more often and exploratory talk 63% more often in the intervention group at posttest, with very strong support (ER = 137) and strong evidence (ER = 166) respectively. [→ Dammert 2026 (2)](#dammert-2026-2)
 
 ## Evidence

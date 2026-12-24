@@ -12,7 +12,7 @@ generated:
 # Multipurpose Spaces
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 5 studies (2 quant-synthesis, 2 theoretical, 1 causal), `q2`–`q4` · 4 of 5 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 6 studies (2 causal, 2 quant-synthesis, 2 theoretical), `q2`–`q4` · 5 of 6 report an effect size
 
 ## Description
 A multipurpose space is a physical learning environment designed for rapid reconfiguration — movable furniture, writable surfaces, accessible storage, and flexible power/technology — so the same room can host presentation, [class discussion](../elements/class-discussion.md), small-group collaboration, and independent work within a single session. The design goal is that the environment's affordances match the pedagogy of the moment rather than forcing activity to fit a fixed layout.

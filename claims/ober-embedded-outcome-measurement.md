@@ -45,4 +45,4 @@ Demonstration within the split-testing evaluation: mastery data were computed fr
 
 
 ## Related Claims
-- [The three pilots shared online technology for mastery pathways, credit for demonstrated mastery, anytime/anywhere learning, and improved data management](proficiency-pilots-shared-design-attributes.md) — related
+- [Three proficiency-based education pilots differed in approach but shared online technology for mastery pathways, credit for demonstrated mastery, anytime/anywhere learning, and work on better data management](proficiency-pilots-shared-design-attributes.md) — related

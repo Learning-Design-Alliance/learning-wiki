@@ -28,7 +28,7 @@ SCY-Lab is a digital learning environment developed by the SCY project that supp
 
 ### Claims
 - [Cognitively oriented challenges dominated student help requests during computer-supported lab work, with 45.1% conceptual and 28.7% cognitive-regulation requests](../claims/help-requests-mostly-conceptual-cogreg.md) [+M]
-- [Students learning with SCY missions made considerable pre-to-post-test progress in inquiry skills and domain knowledge](../claims/scy-missions-prepost-gains.md) [+M]
+- [Students learning with SCY missions made considerable pre-to-post-test progress in inquiry skills and domain knowledge](../claims/scy-missions-prepost-gains.md) [+W]
 - [Students had little trouble navigating SCY missions, and the mission map was added through iterative design](../claims/scy-navigation-little-trouble.md) [+M]
 - [Three processes were difficult for students reusing peer-created ELOs: deciding what to look for, selecting relevant ELOs, and judging quality](../claims/three-difficult-elo-reuse-processes.md) [~M]
 

@@ -41,7 +41,7 @@ The review's forward-looking recommendations: future studies should evaluate man
 ## Claims
 
 - [Participation in neonatal simulation raises salivary cortisol, but the rise is not dependent on whether the manikin dies](../claims/cortisol-rise-simulation-not-scenario-dependent.md) [+W]
-- [Participants perceive manikin death as reflecting inadequate resuscitation, but facilitator reassurance and debriefing resolve this](../claims/death-perceived-as-failure-mitigated-by-debrief.md) [+W]
+- [Participants tend to see a paediatric manikin's death as a sign of inadequate resuscitation, and report that facilitator reassurance and debriefing help them work through the discomfort](../claims/death-perceived-as-failure-mitigated-by-debrief.md) [+W]
 - [Healthcare professionals report that paediatric manikin death increases the realism of simulation scenarios](../claims/manikin-death-increases-scenario-realism.md) [+W]
 - [Paediatric manikin death does not impair resuscitation performance measured against the NRP algorithm](../claims/manikin-death-no-performance-impairment-nrp.md) [+W]
 - [Prebrief disclosure that the manikin may die was not reported by participants as essential for psychological safety](../claims/prebrief-death-disclosure-not-essential.md) [+W]

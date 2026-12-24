@@ -45,4 +45,4 @@ After a 30-minute structured debriefing led by the assessing nurses, students co
 
 
 ## Related Claims
-- [Among students, a medium-fidelity passive simulator configuration was associated with improved ventilation frequency and pressure during hands-on training](medium-fidelity-best-for-novice-students.md) — related
+- [Students on a medium-fidelity simulator improved their ventilation rate and held target pressure in practice, but the three set-ups did not differ at the final test](medium-fidelity-best-for-novice-students.md) — related

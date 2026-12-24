@@ -41,7 +41,7 @@ For future curricula the article proposes treating VR and IP simulation as compl
 - [No statistically significant differences in mQSAT simulation performance scores between VR and IP simulation groups across any domain](../claims/vr-ip-sepsis-mqsat-no-differences.md) [+W]
 - [No differences between groups in completion of the Sepsis 6 bundle components](../claims/vr-ip-sepsis6-completion-no-differences.md) [+W]
 - [No statistically significant differences between groups in recognition of septic shock](../claims/vr-ip-septic-shock-recognition-no-differences.md) [+W]
-- [Students who completed only VR simulation prior to assessment were more likely to recognize the need for critical care than IP-only students](../claims/vr-only-critical-care-recognition-advantage.md) [+W]
+- [A small pilot found no difference in sepsis simulation scores between students taught by virtual reality and by in-person simulation; more of the virtual reality group recognized the need for critical care, but on very few students](../claims/vr-only-critical-care-recognition-advantage.md) [+W]
 - [Blinded mQSAT reviewers showed only slight-to-moderate interrater agreement, suggesting assessment tools need cross-modality validation](../claims/mqsat-cross-modality-interrater-reliability.md) [~W]
 
 ## Related Strategies

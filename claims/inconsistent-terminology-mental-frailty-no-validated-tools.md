@@ -50,4 +50,4 @@ Thematic analysis across the 20 included sources in this scoping review. The rev
 - [In a Brazilian study, only 29.1% of primary care professionals correctly cited a frailty assessment](brazilian-study-29-percent-cited-frailty-assessment.md) — related
 - [Instruments show conceptual inconsistency: the same terms label different competence aspects, and disciplinary origin does not significantly correlate with definition or terminology choice](inconsistent-terminology-competence-aspects-autism-instruments.md) — related
 - [Pharmacists have limited frailty knowledge, recognizing mainly physical aspects](pharmacists-limited-frailty-knowledge-physical-aspects.md) — related
-- [Frailty education is most effective when it combines practical strategies with online and face-to-face demonstrations or mentoring](blended-practical-frailty-education-effective.md) — related
+- [Frailty education can improve health professionals' knowledge and recognition of frailty, especially when it includes practical strategies and mixes online with face-to-face demonstrations or mentoring](blended-practical-frailty-education-effective.md) — related

@@ -50,4 +50,4 @@ Independent-samples t-tests comparing undergraduate (N = 238) and postgraduate (
 - [Structural paths differ between undergraduate and postgraduate students, but the indirect mediating effects do not differ significantly](multigroup-paths-differ-indirect-similar.md) — related
 - [In a vignette experiment, university students rated an AI-generated summary as more trustworthy, and said they were more likely to use it, when the instructor endorsed it (d = 0.29 to 0.79)](teacher-endorsement-raises-trust-ai-content.md) — related
 - [Nearly all postgraduate research students in the study used GenAI across multiple research stages, positioning it as a supportive assistant with human oversight retained](pgr-genai-supportive-assistant-human-oversight.md) — related
-- [Contextual factors (learner level, discipline, format) moderate Angoff outcomes](angoff-contextual-moderators.md) — related
+- [Angoff standards tend to be more lenient for undergraduates and OSCEs, and stricter for postgraduates and in dentistry](angoff-contextual-moderators.md) — related

@@ -46,7 +46,7 @@ Randomized controlled learning experiment: 24 learners randomly assigned to mech
 
 ## Related Claims
 - [Feedback improves basic practical skills learning, with expert-adapted verbal feedback, video self-review, and real-time force feedback each showing benefits over alternatives](feedback-methods-improve-basic-practical-skills.md) — a broader claim this one bears on
-- [Randomized cadaveric study: mentored cadaver practice after lecture and video doubles accurate subacromial injection rate versus lecture and video alone](cadaver-practice-improves-sai-accuracy.md) — related
+- [Randomised cadaveric study: ten minutes of mentored cadaver practice after a lecture and video gave more accurate subacromial injections (8 of 12) than the lecture and video alone (3 of 12)](cadaver-practice-improves-sai-accuracy.md) — related
 - [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — a broader claim this one bears on
 - [Self-guided and voluntary practice improve basic practical skills, with self-directed suturing schedules sometimes matching or exceeding expert-directed training](self-directed-learning-basic-practical-skills.md) — related
 - [Six learners' expert-rated skill levels rose by 1.23 levels from pre-test to post-test after mechanism-guided feedback over three sessions, with partial loss between sessions, in one single-group pre-post study](mechanism-guided-cumulative-gains-retention.md) — related

@@ -47,4 +47,4 @@ The abstract reports, as a finding from prior research it responds to, that "ins
 ## Related Claims
 - [In Borup et al.'s (2015) blended-course study, students and instructors perceived text and video feedback as equally valuable on quality and delivery, but valued text's efficiency over video's affective benefits](text-video-feedback-equal-value-efficiency-preferred.md) — possibly the same claim (merge candidate)
 - [Borup et al. (2015) found video feedback more convenient for student support and text-based feedback more convenient for exploratory feedback](borup-2015-video-affective-text-efficiency.md) — related
-- [Asynchronous video communication and feedback enhance social presence and helped sustain engagement and connections between socially isolated faculty and students during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — reports the opposite
+- [Asynchronous video is reported to enhance social presence and to have helped keep isolated faculty and students connected during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — reports the opposite

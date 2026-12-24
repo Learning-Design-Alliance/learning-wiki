@@ -14,8 +14,8 @@ sources:
     resource: "https://doi.org/10.1007/s11409-025-09444-y"
     title: "Sunae Kim, Paul L Harris, Benjamin Néher. (2025). Curiosity can influence metacognitive processes. Metacognition and Learning (2025) 20:39. https://doi.org/10.1007/s11409-025-09444-y"
     author: Sunae Kim, Paul L Harris, Benjamin Néher
-    q: 3
-    i: 3
+    q: 2
+    i: 2
     kind: causal
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # Adults report greater curiosity about answers on incorrect-answer trials than on correct-answer trials
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Curiosity ratings were higher on incorrect-answer trials than on correct-answer trials in Experiment 1. [→ Sunae Kim 2025](#sunae-kim-2025)
+`q2 i2` Curiosity ratings were higher on incorrect-answer trials than on correct-answer trials in Experiment 1. [→ Sunae Kim 2025](#sunae-kim-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Sunae Kim, Paul L Harris, Benjamin Néher. (2025). Curiosity can influence metacognitive processes. Metacognition and Learning (2025) 20:39. https://doi.org/10.1007/s11409-025-09444-y
 
-`q3 · i3` · `causal · r2`
+`q2 · i2` · `causal · r2`
 
 Experiment 1 mixed-effects regression (participants as random effect) found curiosity lower on correct trials, "F(1, 2598) = 179, p <.001" with β = −0.57; mean curiosity was 49.6 on correct vs 65.9 on incorrect trials (0–100 scale).
 

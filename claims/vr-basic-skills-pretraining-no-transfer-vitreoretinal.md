@@ -43,7 +43,7 @@ The review attributes this finding to Petersen et al., reporting a study of VR v
 
 
 ## Related Claims
-- [Repeated simulator attempts improve VRS performance, with expert groups showing no further improvement](vrs-simulator-performance-curves-improve.md) — related
+- [Novices' and residents' scores on vitreoretinal surgery simulators rose over repeated attempts, while experienced surgeons' scores did not improve in two small studies](vrs-simulator-performance-curves-improve.md) — related
 - [Virtual-reality simulator training alone failed to show significant transfer to in vivo porcine suturing in a cited prior randomized trial, contrasting with the present physical-simulator findings](vr-simulator-training-no-transfer-porcine-suturing.md) — related
 - [No evidence currently supports transfer of simulator-based VRS training to the operating room](no-evidence-vrs-simulator-transfer-operating-room.md) — related
 - [Any VR training (procedural or basic) yields significantly higher GEARS scores than no training in novices transferring robotic skills to a cadaveric RARP task](any-vr-training-higher-gears-than-no-training.md) — reports the opposite

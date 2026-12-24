@@ -47,4 +47,4 @@ Randomized comparison of 20 participants (VG n = 9, PG n = 11) performing neuroa
 ## Related Claims
 - [Prior angiography experience, not instructional format, showed the most consistent association with objective performance](experience-most-consistent-performance-predictor.md) — related
 - [Among inexperienced participants, video-based instruction led to higher success and fewer path deviations in catheterizing the left vertebral artery with the Vertebralis catheter](video-better-lv-catheterization-novices.md) — related
-- [No significant differences between video and presentation formats were found for the Simmons 2 and Headhunter catheters overall, or among experienced participants](no-format-difference-simmons-headhunter-experienced.md) — related
+- [Video and slide instruction did not differ significantly for the Simmons 2 and Headhunter catheters overall or among experienced participants, but novices had a slight advantage with video on the Headhunter](no-format-difference-simmons-headhunter-experienced.md) — related

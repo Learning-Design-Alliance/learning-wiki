@@ -67,6 +67,6 @@ Post-test between-group comparison of fourth-grade classes; experimental group "
 ## Related Claims
 - [Post-test scores of the project-based INTe-L experimental group were significantly better than those of the traditionally taught control group in 9th-grade physics](intel-project-posttest-significantly-higher.md) — related
 - [Third graders taught with project-based inquiry averaged about 24% higher post-test scores than a non-randomised group taught by instructivist methods](eg-posttest-24-percent-higher-than-cg.md) — related
-- [Grade 10 biology students taught with the GIBLEI guided-inquiry laboratory approach scored significantly higher on science process skills post-tests than students taught with traditional laboratory instruction](giblei-higher-sps-posttest-than-traditional-labs.md) — related
+- [A Grade 10 biology class taught with guided-inquiry laboratory activities scored higher on a science process skills post-test than a class at another school taught with traditional laboratory instruction](giblei-higher-sps-posttest-than-traditional-labs.md) — related
 - [Undergraduates in a blended learning environment achieved significantly higher self-directed learning post-test scores than students in two traditionally taught control groups](blended-learning-higher-sdl-posttest-than-traditional.md) — related
 - [Spaced Learning experimental groups improved significantly from pre-test to post-test in both third and fourth grades, with large effect sizes](sl-prepost-gains-both-grades.md) — related

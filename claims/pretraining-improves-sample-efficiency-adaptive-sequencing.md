@@ -45,7 +45,7 @@ This is the paper's central experimental claim, tested on semi-synthetic data wi
 
 
 ## Related Claims
-- [Existing deep sequential knowledge tracing encoders treat concept nodes as isolated deterministic vectors, limiting handling of structural sparsity and epistemic uncertainty](kt-encoders-entity-isolated-deterministic-limits.md) — related
+- [The authors of one knowledge tracing model argue that most deep sequential models treat concepts as isolated and give point estimates, which limits them when data are sparse or noisy](kt-encoders-entity-isolated-deterministic-limits.md) — related
 - [Classroom-scale data (5-80 samples per misconception) is insufficient for reliable tutor-model misconception acquisition](tutor-model-sample-efficiency-classroom-insufficient.md) — related
 - [The pre-trained model outperformed all baselines in all three prior-knowledge scenarios on final episodic returns](pretrained-model-outperforms-baselines-all-scenarios.md) — possibly the same claim (merge candidate)
 - [A GNN-based RL recommender learns to recover corpus structure and substantially outperforms a uniform random policy in the small-data regime on simulated learners](gnn-rl-policy-beats-random-small-data.md) — related

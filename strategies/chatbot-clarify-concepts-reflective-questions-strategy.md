@@ -42,7 +42,7 @@ The article describes how chatbots supported learning in practice: they "helped 
 
 - [High school students who used AI chatbots in their learning were reported to score higher on a concept test than students taught traditionally](../claims/ai-chatbot-use-increased-conceptual-understanding.md) [+W]
 - [Iterative prompt-crafting to correct chatbot errors fostered critical reflection and developed pedagogical content knowledge](../claims/iterative-prompt-crafting-fosters-pck.md) [+W]
-- [Adult learners perceive conversational AI as thinking partners that support problem exploration without direct instruction](../claims/ai-thinking-partners-support-problem-exploration.md) [+W]
+- [Adult learners designing AI for productive failure saw conversational AI as a possible thinking partner for exploring problems before formal instruction](../claims/ai-thinking-partners-support-problem-exploration.md) [+W]
 
 ## Related Strategies
 - 

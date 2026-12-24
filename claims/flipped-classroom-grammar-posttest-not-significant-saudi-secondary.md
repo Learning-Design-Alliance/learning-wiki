@@ -49,7 +49,7 @@ A nonequivalent, post-test only quasi-experiment with two intact classes of fema
 
 ## Related Claims
 - [Flipped ESL/EFL grammar instruction produced significant achievement gains on a grammar test while nonflipped in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — reports the opposite
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Female English majors' Advanced Writing achievement scores were significantly higher at post-test than pre-test after flipped learning, in one uncontrolled pre-post study](flipped-learning-significant-gain-advanced-writing.md) — related
 - [Flipped classroom instruction produces higher post-test social connectedness scores than traditional lecturing among Saudi preparatory-year university students](flipped-classroom-raises-social-connectedness-preparatory-2019.md) — related
 - [Flipped classroom instruction produces higher post-test self-regulation scores than traditional lecturing among Saudi preparatory-year university students](flipped-classroom-raises-srl-saudi-preparatory-2019.md) — related

@@ -46,7 +46,7 @@ Mixed-design ANOVA of control sequence accuracy at Pre, Post, and FU in 20 healt
 
 
 ## Related Claims
-- [Training sequence accuracy improved in both groups at Post, but only the BCI-SRF group retained a significant improvement at follow-up relative to Pre](bci-srf-training-sequence-retention.md) — related
+- [Training sequence accuracy rose in both groups after training and stayed significantly above baseline one month later only in the BCI-SRF group, but the two groups did not differ significantly at either time](bci-srf-training-sequence-retention.md) — related
 - [BCI-SRF training increased functional connectivity between the left primary sensorimotor cortex and left middle frontal gyrus, and between right-hemisphere intrahemispheric and interhemispheric sensorimotor regions, relative to finger training](bci-srf-fc-increases-sensorimotor-frontal.md) — related
 - [BCI-SRF training increased causal effects along the SM_cortex–cerebellar–thalamus loop and enhanced bidirectional frontal-parietal causal interaction relative to finger training](gca-cortical-subcortical-causal-loops.md) — related
 - [Four specific sensorimotor connections showed significant TIME × GROUP interaction effects, with post-training increases only in the BCI-SRF group](pairwise-fc-interactions-sensorimotor-connections.md) — related

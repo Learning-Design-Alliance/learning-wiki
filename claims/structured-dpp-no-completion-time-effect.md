@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Structured collaboration did not influence assignment completion time compared to free collaboration
-description: Structured collaboration did not influence assignment completion time compared to free collaboration
+title: "Pairs with system-assigned role switches took no longer on programming assignments than freely collaborating pairs, and were significantly faster in only one of five projects"
+description: "Pairs with system-assigned role switches took no longer on programming assignments than freely collaborating pairs, and were significantly faster in only one of five projects"
 id: structured-dpp-no-completion-time-effect
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-03
 evidence_strength: weak
 newest_evidence: 2015
-source_checked: 2026-12-05
 sources:
   - id: tsompanoudi-et-al-2015
     resource: "https://doi.org/10.15388/infedu.2015.17"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Structured collaboration did not influence assignment completion time compared to free collaboration
+# Pairs with system-assigned role switches took no longer on programming assignments than freely collaborating pairs, and were significantly faster in only one of five projects
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Despite the experimental group achieving shorter average completion and driving times in each project, a statistically significant difference appeared only in the last project (t(22) = -3.995, p = 0.001). [→ Tsompanoudi et al. 2015](#tsompanoudi-et-al-2015)

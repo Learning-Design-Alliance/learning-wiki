@@ -64,7 +64,7 @@ Verbatim focus-group comment from participant P2 illustrating the learning theme
 
 
 ## Related Claims
-- [Content analysis of experimental-group journals identifies increased motivation, enhanced conceptual understanding, and interest-curiosity as primary themes of gamified learning experiences](journal-themes-motivation-understanding-curiosity.md) — related
+- [In journals about gamified lessons, pre-service teachers most often wrote of increased motivation, better conceptual understanding, and interest and curiosity](journal-themes-motivation-understanding-curiosity.md) — related
 - [Focus-group participants report that VR-based pedagogical agents positively impacted their learning through engagement and deep understanding](vr-pas-focus-groups-positive-learning-experience.md) — possibly the same claim (merge candidate)
 - [Focus group interviews identify motivation (fun, attractiveness, clarity) and knowledge transfer (real life, speaking) as student themes about UbD](ubd-student-views-motivation-knowledge-transfer.md) — related
 - [The integrated Rain Classroom/CBL approach shifted learning emphasis toward deeper conceptual understanding potentially at the expense of rote memorization](rain-classroom-cbl-shifted-learning-emphasis.md) — related

@@ -45,5 +45,5 @@ First-iteration resident assessment of session learning objectives (Table 4), re
 
 
 ## Related Claims
-- [Residents rated the Calgary Simulation Curriculum highly on educational value, teaching quality, and preparatory materials across three annual iterations](csc-face-validity-high-ratings.md) — related
+- [Residents rated a surgical simulation curriculum highly, and rated its teaching materials higher once every session had preparatory materials and learning objectives](csc-face-validity-high-ratings.md) — related
 - [Introducing explicit learning objectives and preparatory materials between iterations was associated with improved resident ratings of teaching materials and educational value](preparatory-materials-improved-ratings.md) — related

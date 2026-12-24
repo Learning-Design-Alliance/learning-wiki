@@ -48,4 +48,4 @@ Tabulation of average deviations and coefficients of variability across all grad
 - [Error rates in arithmetic fundamentals are lowest in addition and highest in multiplication, with slightly fewer errors in the first minute](error-rates-arithmetic-fundamentals.md) — related
 - [In ten-minute arithmetic practice tests, pupils accomplish 6–21% more work in the first minute than in the average of the later minutes](first-minute-superiority-arithmetic-practice.md) — related
 - [Daily practice over three weeks reduces the first-minute advantage, with first-minute accomplishment sometimes falling below later minutes](extended-practice-reduces-initial-spurt.md) — related
-- [First-minute and last-minute arithmetic performance correlate highly across all fundamentals and grades](high-correlation-first-last-minute.md) — related
+- [First-minute and last-minute scores in a ten-minute arithmetic practice correlate in every fundamental, averaging from .54 in addition to .73 in division across grades 4 to 8](high-correlation-first-last-minute.md) — related

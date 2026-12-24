@@ -45,8 +45,8 @@ Two experiments with university students randomly assigned to explain via video 
 
 
 ## Related Claims
-- [Learning by digital explaining was superior (Experiment 1) or at least equivalent (Experiment 2) to restudy concerning deep-level knowledge](digital-explaining-superior-or-equivalent-deep-knowledge.md) — related
+- [Explaining a lecture in a digital message beat restudy on deep-level knowledge in one experiment but not in a larger second one, and the two combined showed no reliable benefit](digital-explaining-superior-or-equivalent-deep-knowledge.md) — related
 - [Social presence from social cues can improve task performance (social facilitation) but may impair performance on complex tasks (social inhibition)](social-facilitation-social-presence-performance.md) — related
 - [Media-rich videos combining text, pictures and voiceovers are rated more engaging than text-only videos](media-rich-videos-more-engaging-than-text-only.md) — related
-- [Restudy fostered surface-level knowledge compared to learning by digital explaining](restudy-fosters-surface-level-knowledge.md) — related
+- [Restudying lecture slides led to better surface-level knowledge on an immediate test than explaining the lecture in a digital message](restudy-fosters-surface-level-knowledge.md) — related
 - [Explaining to a fictitious student outperformed restudying for conceptual knowledge acquisition, with evidence limited to video and oral explanation modes](explaining-fictitious-student-beats-restudying.md) — related

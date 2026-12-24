@@ -17,7 +17,7 @@ sources:
 # Design CPR education as an ongoing, reinforcement-based process combining spaced intervals, feedback, and cognitive components
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (6 for, 1 mixed) · 8 studies (4 quant-synthesis, 3 causal, 1 review), `q1`–`q4` · 3 of 8 report an effect size · 6 claims rest on one study
+> **Evidence** · 7 claims (6 for, 1 mixed) · 10 studies (5 causal, 4 quant-synthesis, 1 review), `q1`–`q4` · 4 of 10 report an effect size · 5 claims rest on one study
 
 ## Description
 The review recommends treating CPR education as an ongoing, reinforcement-based process rather than a one-time intervention, integrating "optimized training intervals, feedback mechanisms, and cognitive–behavioral components." It advises future research and training design to combine these components instead of evaluating isolated educational elements, with emphasis on long-term retention and real-world implementation in community settings.
@@ -50,7 +50,7 @@ The review recommends treating CPR education as an ongoing, reinforcement-based 
 - [Reflective and cognitively oriented CPR approaches show potential for enhancing long-term skill retention, particularly at follow-up](../claims/reflective-practice-enhances-cpr-retention.md) [+W]
 - [Spaced CPR training is associated with improved skill retention compared with single-session massed instruction](../claims/spaced-cpr-training-improves-retention.md) [+W]
 - [Spaced Practice Improves Retention](../claims/spaced-practice-improves-retention.md) [+M]
-- [Spacing out retrieval practice produces better long-term retention than massing it](../claims/spaced-retrieval-outperforms-restudy.md) [+W]
+- [Spacing out retrieval practice produces better long-term retention than massing it](../claims/spaced-retrieval-improves-retention.md) [+W]
 - [Relearning-to-criterion designs confound distribution of practice with amount of second-session practice](../claims/relearning-confound-distributed-practice-designs.md) [~W]
 
 ## Related Strategies

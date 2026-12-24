@@ -5,10 +5,10 @@ description: Guidance during initial problem solving does not translate into bet
 id: initial-guidance-does-not-improve-learning-from-instruction
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-13
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2016
+newest_evidence: 2023
 sources:
   - id: manu-kapur-2016
     resource: "https://doi.org/10.1080/00461520.2016.1155457"
@@ -26,17 +26,37 @@ sources:
     i: "?"
     kind: theoretical
     rigour: 3
+  - id: glogger-frey-et-al-2022
+    resource: "https://doi.org/10.1007/s11251-022-09577-6"
+    title: "Glogger-Frey, I., Treier, A.-K., & Renkl, A. (2022). How preparation-for-learning with a worked versus an open inventing problem affect subsequent learning processes in pre-service teachers. *Instructional Science, 50*(3), 451-473. [https://doi.org/10.1007/s11251-022-09577-6](https://doi.org/10.1007/s11251-022-09577-6)"
+    author: "Glogger-Frey, I., Treier, A.-K., & Renkl, A."
+    q: 3
+    i: 3
+    n: 45 pre-service teachers
+    kind: causal
+    rigour: 2
+  - id: lim-et-al-2023
+    resource: "https://doi.org/10.1007/s11251-023-09616-w"
+    title: "Lim, S., Jung, J. Y., & Kalyuga, S. (2023). Effectiveness of invention tasks and explicit instruction in preparing intellectually gifted adolescents for learning. *Instructional Science, 51*(6), 921-952. [https://doi.org/10.1007/s11251-023-09616-w](https://doi.org/10.1007/s11251-023-09616-w)"
+    author: "Lim, S., Jung, J. Y., & Kalyuga, S."
+    q: 3
+    i: 1
+    n: 199 seventh graders
+    kind: causal
+    rigour: 2
 ---
 
 # Guidance during initial problem solving does not translate into better learning from subsequent instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · theoretical `r3` · `q3`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 3 studies (4 entries) · 2 causal `r2`, 1 theoretical `r3` · `q3` · `i1`–`i3`
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In Kapur (2011), guided problem-solving students achieved problem-solving success, yet productive failure students outperformed both guided-generation and direct instruction conditions on posttest measures. [→ Manu Kapur 2016](#manu-kapur-2016)
 `q3 i?` Loibl and Rummel (2013) replicated this: despite guidance producing better quality solutions, there was no significant difference between guided and unguided problem-solving conditions on posttest learning. [→ Manu Kapur 2016 (2)](#manu-kapur-2016-2)
+`q3 i3` Giving learners a worked solution instead of asking them to invent one before the same instruction improved transfer, d = 1.24. [→ Glogger-Frey et al. 2022](#glogger-frey-et-al-2022)
+`q3 i1` Seventh graders who began with an unguided invention task did better on far transfer than those who began with a worked example, but only among students identified as gifted. [→ Lim et al. 2023](#lim-et-al-2023)
 
 ## Evidence
 
@@ -60,7 +80,29 @@ An independent replication with three conditions (unguided problem solving, guid
 
 > "in spite of guidance helping students generate better quality solutions, there was no signiﬁcant difference between the guided and unguided problem-solving conditions on procedural or conceptual understanding."
 
+### Glogger-Frey et al. 2022
+
+Glogger-Frey, I., Treier, A.-K., & Renkl, A. (2022). How preparation-for-learning with a worked versus an open inventing problem affect subsequent learning processes in pre-service teachers. *Instructional Science, 50*(3), 451-473. [https://doi.org/10.1007/s11251-022-09577-6](https://doi.org/10.1007/s11251-022-09577-6)
+
+`q3 · randomised experiment` · `i3 · large effect favouring the worked example, d = 1.24` · `n=45 pre-service teachers` · `causal · r2`
+
+Forty-five pre-service teachers prepared for 15 minutes with the same four contrasting extracts. One group invented criteria for judging them on their own; the other studied the criteria and ratings already worked out. Both then learned in the same computer-based environment. The group given the worked solution did much better on a transfer test straight after, d = 1.24. This is full guidance through a worked example, not hints during problem solving.
+
+> "the Bayes factor indicates very strong evidence for the hypothesis that the worked example condition outperformed the inventing condition in transfer"
+
+### Lim et al. 2023
+
+Lim, S., Jung, J. Y., & Kalyuga, S. (2023). Effectiveness of invention tasks and explicit instruction in preparing intellectually gifted adolescents for learning. *Instructional Science, 51*(6), 921-952. [https://doi.org/10.1007/s11251-023-09616-w](https://doi.org/10.1007/s11251-023-09616-w)
+
+`q3 · randomised experiment` · `i1 · partial eta squared = .030 for far transfer, favouring inventing first` · `n=199 seventh graders` · `causal · r2`
+
+Seventh graders (199) were randomly assigned to begin with an invention task on crowdedness or with the same task as a worked example, for 15 minutes; the later practice and study stages were alike. On a far-transfer problem in the same session the group that began without guidance did better, p = .016, partial eta squared = .030. This held for students identified as gifted and not for the others. Near transfer and calculation did not differ reliably overall.
+
+> "students in the invention-first condition performed significantly better than students in the example-first condition on the far transfer task"
+
 ## Discussion
+
+The two studies reported by Kapur added hints or prompts while students solved the problem. The independent studies found here instead gave one group the full solution, which is a stronger kind of guidance, and they point in opposite directions. They differ in learners (student teachers and seventh graders) and in topic, and both tested straight after. An article whose full text could not be read (Holmes et al. 2014) reports in its abstract that guided invention led to better conceptual understanding of some features two months later, so the general statement should be read with care.
 
 ## Related Claims
 
@@ -88,3 +130,6 @@ An independent replication with three conditions (unguided problem solving, guid
 - [Generalization assignment performance did not translate into significantly higher scores on the transfer-situations worksheet assignment](generalization-score-no-difference-transfer-assignment-across-groups.md) — related
 - [Feedback during learning did not hinder students' independent problem-solving in the post-learning phase, with no significant success-rate differences across groups](feedback-does-not-hinder-post-learning-problem-solving.md) — related
 - [Scaffolding and feedback during the posttest produced slightly worse global understanding performance than no scaffolding, so learning potential could not be assessed](scaffolding-deteriorated-posttest-global-understanding.md) — related
+- [Metacognitive scaffolding during guided invention improved conceptual features, dataset ranking accuracy, and learning-strategy behaviors over unguided invention](metacognitive-scaffolding-guided-invention-gains.md) — opposite: prompts improved the quality of invention
+- [Pre-service teachers preparing with a worked example outperform inventing peers on transfer of learning-strategy assessment skills](worked-example-preparation-higher-transfer-than-inventing.md) — opposite: the same Glogger-Frey et al. experiment
+- [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](guidance-improves-inquiry-learning-outcomes.md) — broader and opposite in direction: guidance in inquiry without a separate instruction phase

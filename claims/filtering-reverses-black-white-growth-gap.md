@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Motivation filtering reversed the estimated Black-White fall-to-fall growth gap direction in later grades
-description: Motivation filtering reversed the estimated Black-White fall-to-fall growth gap direction in later grades
+title: "Removing disengaged reading tests changed the estimated Black-White difference in yearly growth from near zero to significantly greater growth for Black students"
+description: "Removing disengaged reading tests changed the estimated Black-White difference in yearly growth from near zero to significantly greater growth for Black students"
 id: filtering-reverses-black-white-growth-gap
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# Motivation filtering reversed the estimated Black-White fall-to-fall growth gap direction in later grades
+# Removing disengaged reading tests changed the estimated Black-White difference in yearly growth from near zero to significantly greater growth for Black students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q2`
 > **Currency** · newest study 2019 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After filtering, Black students showed significantly greater fall-to-fall growth than White students (.43 RIT points); effort-moderated estimates differed from unadjusted by .19 units and were not significantly different. [→ Kuhfeld 2019](#kuhfeld-2019)
+`q2 i?` In unadjusted reading scores from grades 4 to 8, Black and White students grew at about the same yearly rate (difference of -.06 RIT points); after disengaged tests were filtered out, Black students' estimated growth was significantly greater (.43 points a year), while scores adjusted for effort without dropping students gave a difference of only .13 points. [→ Kuhfeld 2019](#kuhfeld-2019)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Kuhfeld, M. & Soland, J. (2019). Using Assessment Metadata to Quantify the Impac
 
 `q2 · i?` · `associational · r3`
 
-The same HLMs re-run on filtered scores reversed the gap: "Black students showed significantly greater fall-to-fall growth than White students (.43 RIT points)." Effort-moderated estimates differed from unadjusted by .19 units and were not significantly different.
+Growth models were fitted to the reading scores of 22,055 students followed from grade 4 to grade 8. The Black-White difference in yearly growth was -.06 RIT points (standard error .20) with unadjusted scores, .43 (.18) after tests with 10% or more rapid guesses were removed, and .13 (.19) with effort-moderated scores. The table note reports no significant differences between the unadjusted and adjusted coefficients. The authors warn that filtering may itself add bias, because it removes students with lower achievement.
 
 > "By comparison, when disengaged scores were filtered out, Black students showed significantly greater fall-to-fall growth than White students (.43 RIT points)."
 

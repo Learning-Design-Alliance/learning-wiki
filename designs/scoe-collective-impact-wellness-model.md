@@ -10,7 +10,7 @@ generated:
 sources:
   - id: sacramento-county-office-of-education-transforming-schools-into-centers-of-wellness-2024
     resource: "https://www.centersofwellness.scoe.net/our-work#collectiveimpact"
-    title: "Sacramento County Office of Education: Transforming Schools Into Centers of Wellness. (2024). WestEd. https://www.centersofwellness.scoe.net/our-work#collectiveimpact"
+    title: "Sacramento County Office of Education: Transforming Schools Into Centers of Wellness. (2024). WestEd. https://eric.ed.gov/?id=ED655787"
     author: "Sacramento County Office of Education: Transforming Schools Into Centers of Wellness"
 ---
 
@@ -47,4 +47,4 @@ SCOE leaders organize their county-wide mental health work through a collective 
 -
 
 ## Key Sources
-- Sacramento County Office of Education: Transforming Schools Into Centers of Wellness. (2024). WestEd. https://www.centersofwellness.scoe.net/our-work#collectiveimpact
+- Sacramento County Office of Education: Transforming Schools Into Centers of Wellness. (2024). WestEd. https://eric.ed.gov/?id=ED655787

@@ -13,7 +13,7 @@ generated:
 # CARES
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 3 studies (2 causal, 1 design), `q2`–`q3` · 2 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 5 studies (4 causal, 1 design), `q2`–`q4` · 2 of 5 report an effect size · 4 claims rest on one study
 
 ## Description
 CARES is a multi-agent conversational AI system developed by Yang et al. that supports construction-safety reporting by retrieving regulatory guidance, guiding users through dialogue, and generating structured daily reports.

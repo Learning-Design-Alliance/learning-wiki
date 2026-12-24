@@ -49,7 +49,7 @@ Meta-regression of intervention duration in weeks across all effect measures com
 - [Writing intervention effects for US ELL students do not vary significantly by study quality indicators, participant characteristics, or intervention characteristics](no-significant-moderators-ell-writing-effects.md) — related
 - [Single-case effects of self-management interventions are not moderated by intervention characteristics (duration, fidelity assessment, fidelity method, or training)](sm-effects-not-moderated-intervention-characteristics.md) — related
 - [Contextual variables (educational level, language context, study design, duration, intensity) do not significantly moderate the effects of ICT-supported writing interventions](contextual-variables-no-moderation-ict-writing.md) — related
-- [Interventions in higher Grades tend to have somewhat lower effect sizes; other study characteristics show few significant moderator effects](grade-level-moderates-effect-size.md) — related
+- [Interventions in higher Grades tend to have slightly lower effect sizes (about 0.03 less per Grade); other study characteristics show no significant moderation](grade-level-moderates-effect-size.md) — related
 - [Training benefits vary by week: the second training week shows a significantly lower effect (31% mean difference)](training-week-second-week-lower-gain.md) — related
 - [Publication year and instructional duration do not significantly predict variation in small-group learning effect sizes in metaregression](metaregression-year-duration-nonsignificant-predictors.md) — related
 - [Research quality, publication year, sample size, and experiment duration do not predict peer learning effect sizes](continuous-variables-do-not-predict-peer-learning-effect.md) — related

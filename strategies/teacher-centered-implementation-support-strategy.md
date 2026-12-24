@@ -43,7 +43,7 @@ The article concludes that tool selection should be guided by classroom context,
 
 - [Workshop and interview feedback named collaboration, content sharing, and tool accessibility as the most valuable aspects, with connectivity, learning curves, and inclusive materials as challenges](../claims/educator-feedback-collaboration-accessibility-challenges.md) [+W]
 - [Piloted tools showed distinct usability trade-offs: Miro's collaboration offset by technical difficulties, Wizer.me limited by public publishing, Formative strong on analytics but weak on visual emphasis](../claims/pilot-tool-specific-usability-tradeoffs.md) [+W]
-- [Simultaneous use of multiple platforms produced a fragmented lesson experience that confused students and teachers](../claims/multi-platform-use-fragmented-lesson-experience.md) [+W]
+- [Switching among several digital platforms in one physics unit was reported as confusing for students and teachers and as fragmenting the lesson](../claims/multi-platform-use-fragmented-lesson-experience.md) [+W]
 
 ## Related Strategies
 

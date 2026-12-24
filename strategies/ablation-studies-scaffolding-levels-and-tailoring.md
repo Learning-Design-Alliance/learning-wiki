@@ -40,7 +40,7 @@ The commentary recommends that "more systematic ablation studies should be condu
 
 - [Computer-based metacognitive scaffolding shows limited evidence of long-term retention or transfer of the scaffolded skills](../claims/limited-evidence-long-term-metacognitive-retention.md) [~W]
 - [Adaptive SE-Coach scaffolding improved problem-solving performance for students in the early stage of learning Newton's Laws, at p<0.05](../claims/se-coach-adaptive-scaffolding-early-stage-learning-gains.md) [+W]
-- [Explicit tutorial interventions successfully stimulated self-explanation in the SE-Coach evaluation](../claims/se-coach-interventions-stimulate-self-explanation.md) [+W]
+- [Log data from the SE-Coach evaluation suggested that explicit tutorial interventions were quite successful at prompting self-explanation](../claims/se-coach-interventions-stimulate-self-explanation.md) [+W]
 
 ## Related Strategies
 

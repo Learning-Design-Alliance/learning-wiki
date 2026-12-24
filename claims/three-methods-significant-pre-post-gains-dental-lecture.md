@@ -56,7 +56,7 @@ Randomized trial of 156 fourth-year dental students, 52 per group, paired t-test
 - [Emerging teaching methods (PBL, CBL, FC) significantly improve dental students' exam scores compared to lecture-based learning](emerging-methods-improve-dental-exam-scores.md) — related
 - [Virtual flipped learning produced no significant difference in short-term recall learning performance compared with virtual traditional live-video lectures in a dental orthodontics pilot crossover trial](vfl-vtl-no-learning-performance-difference-dental-pilot.md) — related
 - [Teaching dental ergonomics significantly improves students' theoretical knowledge regardless of whether live lectures or videos come first](ergonomics-teaching-significant-knowledge-gain.md) — a narrower finding that bears on this claim
-- [Live lectures and videos produce similar learning outcomes in dental ergonomics, with no statistically significant difference between formats](live-lectures-videos-similar-ergonomics-outcomes.md) — related
+- [Live lectures and videos produced similar knowledge test scores in dental ergonomics, with no statistically significant difference between formats](live-lectures-videos-similar-ergonomics-outcomes.md) — related
 - [Both teaching methods significantly improved quiz scores from pre- to post-quiz within each group](both-methods-improve-quiz-scores-pre-to-post.md) — possibly the same claim (merge candidate)
 - [Knowledge scores rose significantly from pre-test to post-test within all three instructional groups](all-groups-significant-within-group-knowledge-gains-caf.md) — related
 - [Theoretical knowledge scores did not differ significantly across live, video and combined demonstration groups](theoretical-essay-scores-no-difference-three-groups.md) — related

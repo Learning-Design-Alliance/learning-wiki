@@ -82,7 +82,7 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [SOM-PBL improves clinical reasoning performance overall and specifically diagnostic cognitive rigor, but not integrative history analysis or time-critical decision-making](som-pbl-clinical-reasoning-gains.md) — reports the opposite
 - [SOM-PBL produces no significant improvement in procedural skills compared with traditional teaching](som-pbl-no-procedural-skills-gain.md) — related
 - [SOM-PBL improves monitoring technology application and adverse-event management subdomains but not clinical decision-making or aseptic technique](som-pbl-subdomain-mixed-results.md) — related
-- [PBL teaching significantly improves the critical thinking skills of analysis and interpretation in English-major sophomores](pbl-improves-analysis-interpretation-skills.md) — reports the opposite
+- [English-major sophomores taught with PBL for 12 weeks rated their own analysis and interpretation skills higher than a conventionally taught class did](pbl-improves-analysis-interpretation-skills.md) — reports the opposite
 - [In students' self-ratings, critical thinking, problem-solving, logical reasoning and creativity were positively related in a structural equation model](sem-paths-among-cognitive-skills-pbl.md) — related
 - [Students in a 15-week PBL geometry course rated their creativity gains significantly higher than students given traditional instruction](pbl-improves-creativity-geometric-construction.md) — related
 - [The ARDESOS-DIAPROVE intervention significantly improved critical thinking skills, with higher PENCRISAL medians after intervention in the total score and all five factors](ardesos-diaprove-improves-pencrisal-scores.md) — reports the opposite

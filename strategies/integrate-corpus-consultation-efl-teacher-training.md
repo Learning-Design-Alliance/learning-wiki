@@ -47,7 +47,7 @@ The article recommends that teacher trainers integrate corpus consultation into 
 - [Corpus-tool instruction significantly improves EFL student teachers' production of verb-noun collocations in writing, with a medium-to-large effect](../claims/corpus-tools-improve-collocation-production-writing.md) [+W]
 - [Corpus-tool instruction produces no statistically significant advantage over traditional instruction on EFL student teachers' verb-noun collocation knowledge](../claims/corpus-tools-no-significant-collocation-knowledge-gain.md) [-W]
 - [EFL student teachers hold positive views of concordancing for collocation learning and most intend future use](../claims/student-teachers-positive-views-concordancing.md) [+W]
-- [Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction](../claims/corpus-based-activities-improve-verb-noun-collocation-learning.md) [+W]
+- [EFL students taught verb-noun collocations with COCA concordance lines scored higher on a collocation recognition test than students taught with dictionary meanings and coursebook exercises](../claims/corpus-based-activities-improve-verb-noun-collocation-learning.md) [+W]
 
 ## Related Strategies
 

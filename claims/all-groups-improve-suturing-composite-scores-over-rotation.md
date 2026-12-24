@@ -47,4 +47,4 @@ Results of a study in which 76 medical students performed four suturing tasks tr
 ## Related Claims
 - [Continuous suturing training alone, added to clinical exposure, did not produce higher composite scores than clinical exposure only at the after-test for three of four tasks](continuous-training-alone-no-aftertest-advantage.md) — related
 - [At the after-test for knot tying by hand, the continuous training and self-assessment groups scored better than the clinical exposure group](knot-tying-aftertest-training-groups-better.md) — related
-- [The self-assessment group showed a smaller improvement delta in time, distance or composite score than the other groups for most suturing tasks](self-assessment-group-smaller-improvement-delta.md) — related
+- [Medical students who studied a self-assessment form before suturing scored better at the pre-test on most tasks but not at the after-test, so they gained less than the other groups](self-assessment-group-smaller-improvement-delta.md) — related

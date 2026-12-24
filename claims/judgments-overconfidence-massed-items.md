@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learners judge massed-presented items as more likely to be recalled than distributed-presented items, although their recall is worse
-description: Learners judge massed-presented items as more likely to be recalled than distributed-presented items, although their recall is worse
+title: "Learners' predictions of recall miss the benefit of spacing: they rated massed items no lower than distributed items, although they recalled massed items worse"
+description: "Learners' predictions of recall miss the benefit of spacing: they rated massed items no lower than distributed items, although they recalled massed items worse"
 id: judgments-overconfidence-massed-items
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Learners judge massed-presented items as more likely to be recalled than distributed-presented items, although their recall is worse
+# Learners' predictions of recall miss the benefit of spacing: they rated massed items no lower than distributed items, although they recalled massed items worse
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`

@@ -42,7 +42,7 @@ Descriptive comparison of ranked individual exam results from the same retrospec
 > "The FC also positively improved student pass rate (> 50%) performance as shown in Figure 2 where 75% of the students taking an FC approach obtained an exam grade greater than 50% compared to 60% of students in the TC approach."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed "mean ± SD" grades (59.38 ± 1.62 and 51.70 ± 1.45) cannot be standard deviations: the quartiles (48.75 to 70 and 40 to 60) imply about 15 points, so these are standard errors.
 
 ## Related Claims
 - [Flipped classroom exam grade distribution shifted rightward, with more students achieving higher grades overall](fc-grade-distribution-rightward-shift.md) — related

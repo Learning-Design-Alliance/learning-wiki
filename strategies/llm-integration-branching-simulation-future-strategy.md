@@ -17,7 +17,7 @@ sources:
 # Future direction: integrate large language models into branching virtual simulations for realistic dialogue generation and adaptive feedback
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 5 studies (4 design, 1 qualitative), `q2` · 0 of 5 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 5 studies (4 design, 1 qualitative), `q1`–`q2` · 0 of 5 report an effect size · 5 claims rest on one study
 
 ## Description
 As a future study perspective, the authors propose integrating Large Scale Language Models such as ChatGPT into virtual simulations. The models "could be used to automatically generate realistic dialogues between characters in simulation scenarios" and could serve as virtual assistants providing evidence-based clinical guidance and immediate feedback on students' decisions, adapting in real time to participants' responses and chosen paths, and personalizing learning to the professional's level of experience.
@@ -40,9 +40,9 @@ As a future study perspective, the authors propose integrating Large Scale Langu
 
 ## Claims
 
-- [LLM integration into virtual patient scenarios enables realistic, context-sensitive medical interviews in a metaverse environment](../claims/llm-virtual-patient-realistic-interviews.md) [+W]
+- [Developers of a metaverse examination prototype report that LLM-driven virtual patients can hold context-sensitive medical interviews; it has not been tested with learners](../claims/llm-virtual-patient-realistic-interviews.md) [+W]
 - [Students perceived the GPT-based virtual patient encounters as realistic and easy to converse with](../claims/ai-virtual-patient-perceived-realistic.md) [+W]
-- [Expert evaluation found the virtual patient realistic and immediate ACT feedback increased therapists' awareness of intervention choices](../claims/expert-evaluation-realism-and-feedback-awareness.md) [+W]
+- [Two psychologists rated an AI virtual patient as realistic and said its immediate ACT feedback made them more aware of their intervention choices](../claims/expert-evaluation-realism-and-feedback-awareness.md) [+W]
 - [Coherence is the weakest Dialogue Authenticity Scale dimension for LLM-based virtual patients, compromised by limited inferential reasoning and role-constraint violations](../claims/coherence-weakest-dimension-limited-inferential-reasoning.md) [~W]
 - [The LLM cooperated with the trainer by improvising scripts and adjusting its attitude on instruction, but sometimes violated timing and role-boundary directives](../claims/llm-cooperates-with-trainer-but-breaks-instructions.md) [~W]
 

@@ -46,7 +46,7 @@ Randomized trial of volunteer medical students of the University of Bologna, ass
 
 ## Related Claims
 - [The model-building group produced far fewer total test mistakes than the lecture group in the first interim block](inguinal-model-total-mistakes-reduced.md) — possibly the same claim (merge candidate)
-- [Mean number of errors per student was lower in the model-building group (0.09) than the lecture group (1.5)](inguinal-model-mean-errors-lower.md) — possibly the same claim (merge candidate)
+- [Medical students who built a low-cost inguinal canal model made fewer errors on an immediate multiple-choice test than students given a slide lecture (mean 0.09 versus 1.5)](inguinal-model-mean-errors-lower.md) — possibly the same claim (merge candidate)
 - [A virtual reality open inguinal hernia model improved medical students' knowledge of the procedure but did not assess technical skill](vr-open-hernia-model-improves-student-knowledge.md) — related
 - [Meta-analyses report better post-test results for 3DPAM instruction, especially for complex anatomical structures and medical students](meta-analyses-favour-3dpam-post-test-results.md) — a broader claim this one bears on
 - [All students in the experimental group succeeded in building the 3D inguinal canal model under teacher supervision in less than 15 minutes](inguinal-model-built-under-15-minutes.md) — related

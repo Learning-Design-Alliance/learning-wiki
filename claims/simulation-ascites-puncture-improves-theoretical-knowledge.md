@@ -46,6 +46,6 @@ Single-group pre-test/post-test comparison of five MCQ scores among 40 DCEM1 stu
 
 ## Related Claims
 - [Learners report high satisfaction with the ascites puncture simulation session, with 82.5% rating overall quality very satisfactory](ascites-simulation-high-learner-satisfaction.md) — related
-- [Technical skill in ascites puncture is maintained or improved at 3 months after simulation training, with median grid scores rising from 7 to 8 out of 10](simulation-ascites-puncture-three-month-skill-retention.md) — related
+- [Medical students' ascites puncture checklist scores were slightly higher three months after a simulation session than at its end (median 8 against 7 out of 10), with no comparison group](simulation-ascites-puncture-three-month-skill-retention.md) — related
 - [At 3 months, mastery of only preparing equipment and wearing sterile gloves was statistically significantly higher than at the initial assessment among the ten checklist steps, in one single-group pre-post study](ascites-checklist-two-items-significant-at-three-months.md) — related
 - [Integrated simulation-and-clinical-practice teaching produced no statistically significant difference in clinical basic skills or theory exam scores compared with traditional teaching](integrated-simulation-clinical-practice-no-score-difference.md) — related

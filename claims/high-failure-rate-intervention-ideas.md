@@ -46,4 +46,4 @@ The article reports, citing [6] (Kohavi et al. on online controlled experiments)
 
 
 ## Related Claims
-- [MOOCs failed to deliver on their proponents' promises of transforming higher education](moocs-failed-to-deliver-on-promises.md) — related
+- [MOOCs failed to deliver on their proponents' promises of transforming higher education, a 2017 commentary argues](moocs-failed-to-deliver-on-promises.md) — related

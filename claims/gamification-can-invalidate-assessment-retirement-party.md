@@ -46,7 +46,7 @@ Review report of Delisle and Braun's comparison of Retirement Party against the 
 
 
 ## Related Claims
-- [Increased motivation eliminated ADHD–TD differences on most attention measures but differences persisted in complex multitasking and commission errors](motivation-reduces-but-not-eliminates-adhd-deficits.md) — related
+- [With rewards and competition added, children with ADHD no longer differed significantly from typically developing children on most attention measures, but gaps remained in multitasking and commission errors](motivation-reduces-but-not-eliminates-adhd-deficits.md) — related
 - [Corrected population effect sizes for children with ADHD's overall CPT performance are large, ranging from δ = 0.61 (RT) to δ = 1.34 (omissions)](large-corrected-cpt-effect-sizes-adhd.md) — related
 - [Gamification boosts participant motivation and engagement, and gamelike training tasks can increase training trial completion and accuracy in children with ADHD](gamification-increases-motivation-and-engagement.md) — related
 - [Children with ADHD perform differently from typically developing children on a Virtual Classroom continuous performance task, including significantly greater distractor-induced body movement](virtual-classroom-cpt-adhd-performance-differences.md) — related

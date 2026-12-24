@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Prior laparoscopic and robotic experience transferred to the Versius platform, enabling proficiency in fewer than 40 cases under structured proctoring
-description: Prior laparoscopic and robotic experience transferred to the Versius platform, enabling proficiency in fewer than 40 cases under structured proctoring
+title: "Learning the Versius robot, one surgeon with prior robotic experience reached proficiency after 23 prostatectomies and one with only laparoscopic experience after 37, while another had not after 36"
+description: "Learning the Versius robot, one surgeon with prior robotic experience reached proficiency after 23 prostatectomies and one with only laparoscopic experience after 37, while another had not after 36"
 id: skill-transfer-prior-experience-versius
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1111/bju.70405"
     title: "Fernández-Conejo G, González Álvarez C, Del Olmo Durán P, Tagalos Muñoz A, Sanz Mayayo E, Diez Nicolás V, García Barreras S, Subiela Henríquez JD, Rodríguez-Patrón R, Pérez-Fernández E, Gómez Dos Santos V, Burgos Revilla FJ. (2026). Learning curve of Versius-assisted radical prostatectomy: role of prior experience and proctoring. BJU International. https://doi.org/10.1111/bju.70405"
     author: Fernández-Conejo G, González Álvarez C, Del Olmo Durán P, Tagalos Muñoz A, Sanz Mayayo E, Diez Nicolás V, García Barreras S, Subiela Henríquez JD, Rodríguez-Patrón R, Pérez-Fernández E, Gómez Dos Santos V, Burgos Revilla FJ
-    q: 3
+    q: 1
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Prior laparoscopic and robotic experience transferred to the Versius platform, enabling proficiency in fewer than 40 cases under structured proctoring
+# Learning the Versius robot, one surgeon with prior robotic experience reached proficiency after 23 prostatectomies and one with only laparoscopic experience after 37, while another had not after 36
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The study demonstrates skill transfer from prior laparoscopic and robotic experience, with structured proctoring facilitating expertise in <40 cases. [→ Fernández-Conejo G 2026](#fernandez-conejo-g-2026)
+`q1 i?` A surgeon with extensive Da Vinci experience met the proficiency criteria after 23 cases; of two proctored surgeons with laparoscopic but no robotic experience, one met them after 37 cases and one had not met them after 36. [→ Fernández-Conejo G 2026](#fernandez-conejo-g-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Fernández-Conejo G, González Álvarez C, Del Olmo Durán P, Tagalos Muñoz A, Sanz Mayayo E, Diez Nicolás V, García Barreras S, Subiela Henríquez JD, Rodríguez-Patrón R, Pérez-Fernández E, Gómez Dos Santos V, Burgos Revilla FJ. (2026). Learning curve of Versius-assisted radical prostatectomy: role of prior experience and proctoring. BJU International. https://doi.org/10.1111/bju.70405
 
-`q3 · i?` · `associational · r2`
+`q1 · i?` · `associational · r2`
 
-Authors' interpretation of the prospective four-surgeon cohort: two surgeons with >500 Da Vinci RPs and two with >100 laparoscopic RPs but no robotic experience, all proctored. The article states the findings "demonstrate a transfer of skills from prior laparoscopic and robotic surgery experience".
+Four-surgeon cohort of 151 operations with no control group: two surgeons with >500 Da Vinci RPs and two with >100 laparoscopic RPs but no robotic experience, all proctored. One of the experienced surgeons had too few cases for the learning-curve analysis. The article states the findings "demonstrate a transfer of skills from prior laparoscopic and robotic surgery experience".
 
 > "The findings demonstrate a transfer of skills from prior laparoscopic and robotic surgery experience, enabling a rapid adaptation to the new system. Furthermore, structured proctoring appears to contribute to reduced setup times and facilitates the achievement of procedural expertise in <40 cases."
 

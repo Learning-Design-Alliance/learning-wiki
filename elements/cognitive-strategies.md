@@ -26,7 +26,7 @@ sources:
 # Cognitive Strategies
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 26 claims (16 for, 9 mixed, 1 against) · 32 studies (14 causal, 10 review, 5 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 7 of 32 report an effect size · 20 claims rest on one study
+> **Evidence** · 26 claims (16 for, 9 mixed, 1 against) · 38 studies (15 causal, 11 review, 6 quant-synthesis, 5 associational, 1 theoretical), `q1`–`q4` · 8 of 38 report an effect size · 19 claims rest on one study
 
 ## Description
 Cognitive strategies are deliberate mental procedures learners apply to process information: **rehearsal** (repeating or copying), **elaboration** (connecting new material to prior knowledge), **organization** (imposing structure such as outlines or hierarchies), and **comprehension monitoring** (checking understanding while working). As an instructional element, cognitive strategy instruction means explicitly teaching these procedures — naming them, modeling them, and prompting their use — rather than assuming learners will discover them independently.
@@ -75,7 +75,7 @@ Strategy instruction improves learning most when strategies are taught explicitl
 - [The imagination effect (cognitive rehearsal of example procedures) enhances learning only for learners with prior knowledge](../claims/imagination-effect-expertise-reversal.md) [~W]
 - [Undergraduate students reported using relatively effective strategies (elaboration, organisation, spacing) more than less effective ones, with elaboration most endorsed and self-testing least endorsed](../claims/nz-undergrads-endorse-effective-strategies-more.md) [+W]
 - [Least-to-most prompting and teaching wh-word meanings meet evidence-based criteria; explicit comprehension-strategy instruction is potentially evidence-based](../claims/evidence-based-strategies-shared-reading-id.md) [+W]
-- [Teaching orientation strategies to final-year medical students new to laparoscopy significantly increased performance and reduced cognitive burden](../claims/orientation-strategies-improve-novice-laparoscopic-performance.md) [+W]
+- [In one reviewed study, teaching orientation strategies to final-year medical students improved their performance on laparoscopic video and reduced cognitive burden](../claims/orientation-strategies-improve-novice-laparoscopic-performance.md) [+W]
 - [Teaching strategy and curiosity interact: INSERT suits high-curiosity students while SQ3R suits low-curiosity students](../claims/strategy-curiosity-interaction-reading.md) [~W] — attached 2026-11-01 from Busmin Gurning et al. (2017), which proposed "SQ3R reading comprehension strategy".
 - [Strategy training improves the quality as well as the quantity of strategies learners deploy](../claims/strategy-training-improves-strategy-quality.md) [+W]
 - [In grade 7 inclusive classrooms, combined strategy instruction outperformed regular instruction on narrative text comprehension](../claims/grade7-combined-strategy-narrative-outperformed.md) [+W] — attached 2026-11-02 from Ghada M. Awada et al. (2017), which proposed "Combined strategy instruction package of ten reading strategies"; tests this page's relationship.

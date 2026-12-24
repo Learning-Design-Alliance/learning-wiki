@@ -14,7 +14,7 @@ sources:
     title: "Stockard, J., Wood, T. W., Coughlin, C., & Rasplica Khoury, C. (2018). The Effectiveness of Direct Instruction Curricula: A Meta-Analysis of a Half Century of Research. *Review of Educational Research, 88*(4), 479-507. [doi:10.3102/0034654317751919](https://doi.org/10.3102/0034654317751919)"
     author: "Stockard, J., Wood, T. W., Coughlin, C., & Rasplica Khoury, C."
     q: 4
-    i: "?"
+    i: 2
     n: 328 studies / ~4,000 effects
     kind: quant-synthesis
     rigour: "?"
@@ -23,15 +23,15 @@ sources:
 # Engelmann's Direct Instruction curricula improve academic outcomes across reading, mathematics, language and spelling
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · n=328 studies / ~4,000 effects
+> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i2` medium · n=328 studies / ~4,000 effects
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-09-30, overstated its evidence): Direct instruction improves learning outcomes -->
 
-Explicit, teacher-led instruction — clear objectives, modeling, guided practice with feedback, and independent practice — produces stronger learning outcomes than discovery-only approaches, particularly for novices and structured domains.
+The finding concerns Direct Instruction in the Engelmann–Becker tradition, not explicit or teacher-led instruction in general. In three fifths of the studies the comparison was the school's usual programme, and most effects came from students in Grade 3 or younger.
 
 ## Subclaims
 
-`q4 i?` A meta-analysis of half a century of research on Direct Instruction curricula finds positive estimated effects on academic, ability and affective outcomes across reading, math, language and spelling, all statistically significant except results from metaregressions involving affective outcomes. [→ Stockard et al. 2018](#stockard-et-al-2018)
+`q4 i2` A meta-analysis of half a century of research on Direct Instruction curricula finds positive estimated effects on academic, ability and affective outcomes across reading, math, language and spelling, all statistically significant except results from metaregressions involving affective outcomes. [→ Stockard et al. 2018](#stockard-et-al-2018)
 
 ## Evidence
 
@@ -39,9 +39,9 @@ Explicit, teacher-led instruction — clear objectives, modeling, guided practic
 
 Stockard, J., Wood, T. W., Coughlin, C., & Rasplica Khoury, C. (2018). The Effectiveness of Direct Instruction Curricula: A Meta-Analysis of a Half Century of Research. *Review of Educational Research, 88*(4), 479-507. [doi:10.3102/0034654317751919](https://doi.org/10.3102/0034654317751919)
 
-`q4 · meta-analysis (328 studies, 413 study designs)` · `i? · described as moderate to large; no pooled effect size in the abstract` · `n=328 studies / ~4,000 effects` · `quant-synthesis · r?`
+`q4 · meta-analysis (328 studies, 413 study designs)` · `i2 · average effect 0.54, 95% CI 0.49 to 0.59; 0.60 after adjustment` · `n=328 studies / ~4,000 effects` · `quant-synthesis · r?`
 
-Quantitative mixed models pooled literature from 1966–2016 on curricula built on Engelmann's Direct Instruction model (explicit, scripted, teacher-led sequences with modeling, guided and independent practice), covering reading, math, language, spelling and other academic subjects as well as ability measures, affective outcomes, and teacher/parent views. Every estimated effect was positive and statistically significant except affective-outcome metaregressions; effects were "educationally significant, moderate to large when using the traditional psychological benchmarks," held up during maintenance, and grew larger with more program exposure.
+Quantitative mixed models pooled literature from 1966–2016 on curricula built on Engelmann's Direct Instruction model (explicit, scripted, teacher-led sequences with modeling, guided and independent practice), covering reading, math, language, spelling and other academic subjects as well as ability measures, affective outcomes, and teacher/parent views. Every estimated effect was positive and statistically significant except affective-outcome metaregressions; effects were "educationally significant, moderate to large when using the traditional psychological benchmarks," showed little decline during maintenance, and were larger for academic subjects with more program exposure. The average effects were 0.51 for reading, 0.55 for math, 0.54 for language, 0.66 for spelling and 0.33 for affective outcomes. Study designs varied, and only some assigned students at random.
 
 ## Studies bearing on this claim
 
@@ -51,7 +51,7 @@ Quantitative mixed models pooled literature from 1966–2016 on curricula built 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Stockard et al. 2018](https://doi.org/10.3102/0034654317751919) | q4 · quant-synthesis · r? | i? | this claim |
-| Bruce Thompson 2006 | q2 · causal · r1 | i? | [Direct Instruction schools' ratings rose significantly only when the program was fully sup](direct-instruction-gains-depend-on-implementation-support.md) (qualifies) |
+| Bruce Thompson 2006 | q2 · causal · r1 | i? | [Milwaukee schools with fully supported Direct Instruction programs (training and coaching) showed rising ratings, while other Direct Instruction schools showed no improvement](direct-instruction-gains-depend-on-implementation-support.md) (qualifies) |
 | [Zucker 2021](https://doi.org/10.1080/10409289.2020.1839288) | q2 · qualitative · r? | i? | [Teachers adhered less to scaffolding than to fully scripted curriculum components in two o](scaffolding-lower-adherence-than-scripted-components.md) (qualifies) |
 | Gall 1994 | q2 · review · r2 | i? | [Widely implemented staff development (Madeline Hunter's ITIP) lacks empirical evidence of ](itip-lacks-empirical-evidence-achievement.md) (qualifies) |
 <!-- synthesis:end -->
@@ -85,5 +85,5 @@ Quantitative mixed models pooled literature from 1966–2016 on curricula built 
 - [Targeted instruction in number and operations improves young children's early math achievement, with a moderate level of supporting evidence](number-operations-instruction-improves-early-math-achievement.md) — a narrower finding that bears on this claim
 - [Formal theory offers advantages over common sense for guiding implementation, but empirical evidence of effectiveness is lacking](formal-theory-advantages-over-common-sense.md) — reports the opposite
 - [Relatively guided instructional procedures are more effective than relatively unguided procedures for novice students](guided-instruction-more-effective-than-unguided-for-novices.md) — related
-- [Direct Instruction schools' ratings rose significantly only when the program was fully supported with training and coaching](direct-instruction-gains-depend-on-implementation-support.md) — related
-- [The reviewed literature indicates mathematically disabled learners' problems can be addressed through appropriate, explicit and early instruction and intervention](early-explicit-intervention-math-disabilities-review.md) — a narrower finding that bears on this claim
+- [Milwaukee schools with fully supported Direct Instruction programs (training and coaching) showed rising ratings, while other Direct Instruction schools showed no improvement](direct-instruction-gains-depend-on-implementation-support.md) — related
+- [Studies cited in one paper report that targeted teaching, such as calculation interventions, step-by-step instruction and multimedia lessons, helps learners with mathematics disabilities](early-explicit-intervention-math-disabilities-review.md) — a narrower finding that bears on this claim

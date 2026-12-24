@@ -46,6 +46,6 @@ Theoretical claim from the conclusion, argued via the architectonic tradition: d
 
 ## Related Claims
 - [Connectivism is an iteration of architectonic/constructivist thought rather than a new theory of learning](connectivism-iteration-of-architectonics.md) — related
-- [Dialogue underpins networked learning: thinking in networks means thinking through collaborative dialogue](dialogue-underpins-networked-learning.md) — related
+- [Dennis, following Ravenscroft, argues that dialogue underpins networked learning, because thinking in networks usually means thinking through collaborative dialogue](dialogue-underpins-networked-learning.md) — related
 - [Hypertextuality extends intertextuality into the digital world, foreshadowing connectivism](hypertextuality-digitizes-intertextuality.md) — related
 - [If writing and thinking are forms of conversation, collaborative learning is an extension of social constructionism into the composition classroom](collaborative-learning-is-an-extension-of-social-constructionism-into-composition.md) — related

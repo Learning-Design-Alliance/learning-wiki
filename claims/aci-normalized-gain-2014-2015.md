@@ -65,4 +65,4 @@ Pre/post administration of the revised 19-question ACI to the 2015 Physics 2 cla
 
 ## Related Claims
 - [Four ACI questions testing complex amplitude, superposition principle, and probability showed particularly low discrimination and difficulty, and interview and homework evidence indicated instruction did not lead students to master these quantum concepts](aci-quantum-questions-low-discrimination.md) — related
-- [Traditional teaching produced normalized gains of only 7–14% while the P&E method with new study materials reached 45%](traditional-low-gain-versus-pe-45-percent.md) — related
+- [Traditionally taught physics groups had normalized gains of 7–14% each year, against 45% for the 2012 group taught with the interactive P&E method and new study materials](traditional-low-gain-versus-pe-45-percent.md) — related

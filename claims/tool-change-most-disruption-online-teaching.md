@@ -50,7 +50,7 @@ In the Discussion, the authors state "the change in tools that caused the most d
 - [In web-based high-school distance education, e-teachers widened the object of their teaching activity toward more independent and engaged forms of learning](e-teachers-widen-object-toward-independent-learning.md) — related
 - [The authors argue formative feedback is critical for making student behaviour 'seen' in asynchronous online learning where the teacher is not physically present](feedback-makes-behaviour-seen-asynchronous.md) — related
 - [Creating community and interacting with students online required deliberate, planned effort unlike spontaneous face-to-face co-presence](online-community-requires-conscious-effort.md) — related
-- [SCMD activity systems exhibit three categories of rules and four types of participant roles](scmd-rules-and-division-of-labor.md) — related
-- [Teachers used Forms to support social-emotional learning through daily well-being check-ins and anonymous voice](forms-sel-checkins-anonymity.md) — related
+- [In one graduate class's text chats, tool, institutional and conversational rules shaped discussion, and members took distinct roles such as technology leader and topic initiator](scmd-rules-and-division-of-labor.md) — related
+- [Individual teachers described using online forms for social-emotional support, through a daily well-being question and a survey that showed which students no classmate chose to work with](forms-sel-checkins-anonymity.md) — related
 - [Moderation of synchronous computer-mediated interaction differs from face-to-face or asynchronous moderation](moderation-synchronous-cmc-differs-from-other-modes.md) — related
 - [Engaging whole-class teaching used simple communication, concrete and visual aids, and simple interactive activities](engaging-teaching-simple-concrete-interactive.md) — related

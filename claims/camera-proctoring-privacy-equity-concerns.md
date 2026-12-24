@@ -48,4 +48,4 @@ Student survey question #7 on comfort using camera/microphone for identification
 ## Related Claims
 - [About 40% of remote-learning students lacked their own undisturbed study space, and fewer than half had printer access with even fewer having scanners or document cameras](remote-students-lack-study-space-and-peripherals.md) — related
 - [Audio-dependent demonstrations lose their intended learning outcome online because of microphone and speaker limitations](audio-dependent-demonstrations-limited-online.md) — related
-- [Passing individual microphones discouraged some students from asking questions during telelectures](microphone-use-discourages-student-questions.md) — related
+- [In an early telelecture seminar, students felt that having to pass individual microphones around discouraged some of them from asking questions](microphone-use-discourages-student-questions.md) — related

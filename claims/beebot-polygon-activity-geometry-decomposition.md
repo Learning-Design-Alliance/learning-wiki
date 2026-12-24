@@ -48,6 +48,6 @@ Qualitative classroom observation from the first intervention year: pairs of sec
 - [Geometric Reasoning](../learner-variables/geometric-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Material arrangement of artifacts (strips centered and ordered by length, worksheets held close) affords and stabilizes the initial pattern of activity; later decentralization enables new patterns](material-arrangement-affords-stability.md) — a broader claim this one bears on
+- [In one group of four physics students, keeping paper strips ordered at the table center helped sustain their first way of reasoning, and separating the strips later opened new ways of working together](material-arrangement-affords-stability.md) — a broader claim this one bears on
 - [Pairs managed mutual awareness through spatial and temporal affordances and developed attention-getting protocols finer-grained than turn-taking](awareness-attention-management-shared-workspaces.md) — related
 - [The physical stability of material artifacts such as stacked tickertape strips and worksheets stabilizes students' attention, action, and knowledge use](material-artifact-stability-stabilizes-thinking.md) — a broader claim this one bears on

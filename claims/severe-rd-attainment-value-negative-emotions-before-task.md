@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11145-018-9922-x"
     title: "Maria Päivinen, Kenneth Eklund, Riikka Hirvonen, Timo Ahonen, & Noona Kiuru. (2019). The role of reading difficulties in the associations between task values, efficacy beliefs, and achievement emotions. Reading and Writing 32, 1723–1746. https://doi.org/10.1007/s11145-018-9922-x"
     author: "Maria Päivinen, Kenneth Eklund, Riikka Hirvonen, Timo Ahonen, & Noona Kiuru"
-    q: 3
+    q: 2
     i: 3
-    kind: causal
+    kind: associational
     rigour: 2
 ---
 
 # Among students with severe reading difficulties, higher attainment value is related to fewer negative emotions before a reading task, while attainment value is unrelated to anticipatory negative emotions for students with No or Mild RD
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · associational `r2` · `q2` · `i3` large
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` RD moderated the association of attainment value with negative emotions prior to the reading task; for Severe RD students higher attainment value predicted fewer negative emotions (β = −.47, p = .004). [→ Maria Päivinen 2019](#maria-paivinen-2019)
+`q2 i3` RD moderated the association of attainment value with negative emotions prior to the reading task; for Severe RD students higher attainment value predicted fewer negative emotions (β = −.47, p = .004). [→ Maria Päivinen 2019](#maria-paivinen-2019)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Maria Päivinen, Kenneth Eklund, Riikka Hirvonen, Timo Ahonen, & Noona Kiuru. (2019). The role of reading difficulties in the associations between task values, efficacy beliefs, and achievement emotions. Reading and Writing 32, 1723–1746. https://doi.org/10.1007/s11145-018-9922-x
 
-`q3 · i3` · `causal · r2`
+`q2 · i3` · `associational · r2`
 
-General linear model results for anticipatory negative emotions in the randomized experiment (N = 128): the attainment value × RD interaction was significant, and follow-ups showed "for students with Severe RD, a higher attainment value was related to fewer negative emotions prior to the reading task (β = − .47" (p = .004), with null relations for No RD (β = −.05, p = .71) and Mild RD (β = −.03, p = .85).
+Sixth-graders (N = 128; 31 with Severe RD) rated their attainment value and emotions before a reading task; attainment value was measured, not assigned. In the general linear model for negative emotions before the task, the attainment value × RD interaction was significant, and follow-ups showed "for students with Severe RD, a higher attainment value was related to fewer negative emotions prior to the reading task (β = − .47" (p = .004), with null relations for No RD (β = −.05, p = .71) and Mild RD (β = −.03, p = .85).
 
 > "However, RD moderated the association of attainment value with negative emotions prior to the reading task, that is, the interaction term (attainment value × RD) was statistically significant: F(1, 121) = 5.12, p = .025, partial η 2 = .04, observed power = .61."
 

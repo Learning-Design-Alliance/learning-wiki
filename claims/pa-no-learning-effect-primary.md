@@ -67,5 +67,5 @@ Same randomized experiment; transfer was measured with four probability-with-rep
 - [Embedding a non-interactive animated human-like pedagogical agent in an instructional video significantly increases primary school pupils' perceived social presence of the virtual instructor](pa-increases-social-presence-primary.md) — related
 - [Social presence does not mediate the effect of learning with a pedagogical agent on primary school pupils' retention or transfer performance](social-presence-no-mediation-pa-learning.md) — related
 - [Agent appearance (iconic vs realistic) shows no significant difference in retention, transfer, or interest](apa-appearance-null-effect.md) — related
-- [Emotional feedback from an animated pedagogical agent produced no significant learning performance gain but made the learning process more engaging](emotional-feedback-engaging-not-performance.md) — related
+- [Emotional feedback from an animated pedagogical agent produced no significant learning performance gain, but students perceived the learning process as more engaging](emotional-feedback-engaging-not-performance.md) — related
 - [Signalling, integrated pictures and words, and pedagogical agents probably improve learning outcomes.](signalling-integrated-pictures-and-pedagogical-agents-probably-improve-learning.md) — reports the opposite

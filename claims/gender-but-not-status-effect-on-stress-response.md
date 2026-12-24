@@ -48,4 +48,4 @@ ANOVA of Holter parameter evolution by status and gender (n = 48; Table 3). Base
 ## Related Claims
 - [Expert and beginner neurointerventionalists differ in HRV metrics during simulated cerebral angiographies, with experts showing decreased short-term HRV](experts-show-decreased-hrv-during-simulated-neuroangiography.md) — reports the opposite
 - [Frequency-domain HRV metrics are associated with expert status but not with age in multivariate regression](hrv-frequency-metrics-track-expert-status-not-age.md) — reports the opposite
-- [Frequent simulation repetition lowers 24-hour sympathetic activity on simulation days: group × time interaction in LF/HF ratio favoring the 9-session group](repeated-simulation-lowers-24h-sympathetic-activity.md) — related
+- [Emergency staff randomised to nine simulations in a year had a lower 24-hour LF/HF ratio, a heart-rate-variability marker of stress, at the later sessions than staff given three, while heart rate did not differ](repeated-simulation-lowers-24h-sympathetic-activity.md) — related

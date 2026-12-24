@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1016/j.learninstruc.2020.101349"
     title: "Goetz, T., Bieleke, M., Gogol, K., van Tartwijk, J., Mainhard, T., Lipnevich, A. A., & Pekrun, R. (2021). Getting along and feeling good: Reciprocal associations between student-teacher relationship quality and students' emotions. Learning and Instruction, 71, 101349. https://doi.org/10.1016/j.learninstruc.2020.101349"
     author: "Goetz, T., Bieleke, M., Gogol, K., van Tartwijk, J., Mainhard, T., Lipnevich, A. A., & Pekrun, R."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1016/j.learninstruc.2020.101349"
     title: "Goetz, T., Bieleke, M., Gogol, K., van Tartwijk, J., Mainhard, T., Lipnevich, A. A., & Pekrun, R. (2021). Getting along and feeling good: Reciprocal associations between student-teacher relationship quality and students' emotions. Learning and Instruction, 71, 101349. https://doi.org/10.1016/j.learninstruc.2020.101349"
     author: "Goetz, T., Bieleke, M., Gogol, K., van Tartwijk, J., Mainhard, T., Lipnevich, A. A., & Pekrun, R."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -31,12 +31,12 @@ sources:
 # Student-teacher relationship quality and students' classroom emotions show reciprocal longitudinal associations over one year
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` T1 positive emotional experience predicted T2 relationship quality (β = 0.088) and T1 relationship quality predicted T2 positive emotional experience (β = 0.027), both significant. [→ Goetz 2021](#goetz-2021)
-`q3 i?` Constraining either or both reciprocal effects to zero significantly impaired model fit, supporting reciprocity. [→ Goetz 2021 (2)](#goetz-2021-2)
+`q2 i?` T1 positive emotional experience predicted T2 relationship quality (β = 0.088) and T1 relationship quality predicted T2 positive emotional experience (β = 0.027), both significant. [→ Goetz 2021](#goetz-2021)
+`q2 i?` Constraining either or both reciprocal effects to zero significantly impaired model fit, supporting reciprocity. [→ Goetz 2021 (2)](#goetz-2021-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Goetz, T., Bieleke, M., Gogol, K., van Tartwijk, J., Mainhard, T., Lipnevich, A. A., & Pekrun, R. (2021). Getting along and feeling good: Reciprocal associations between student-teacher relationship quality and students' emotions. Learning and Instruction, 71, 101349. https://doi.org/10.1016/j.learninstruc.2020.101349
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Cross-lagged panel models (Model 1) on two-wave data from 535 students assessed in grades 10 and 11 across four school domains, controlling for gender, age, and achievement. The article reports "a weaker but still significant association" from relationship quality to emotions. No standardized effect-size category is printed beyond the β coefficients.
 
@@ -54,7 +54,7 @@ Cross-lagged panel models (Model 1) on two-wave data from 535 students assessed 
 
 Goetz, T., Bieleke, M., Gogol, K., van Tartwijk, J., Mainhard, T., Lipnevich, A. A., & Pekrun, R. (2021). Getting along and feeling good: Reciprocal associations between student-teacher relationship quality and students' emotions. Learning and Instruction, 71, 101349. https://doi.org/10.1016/j.learninstruc.2020.101349
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 χ² difference tests compared the baseline reciprocal model against models with each cross-lagged path fixed to zero. The article states these constraints "significantly impaired model fit", supporting reciprocal rather than unidirectional associations.
 

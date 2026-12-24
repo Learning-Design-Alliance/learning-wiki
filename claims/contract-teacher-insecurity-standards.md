@@ -66,4 +66,4 @@ Same argument from the author's teaching experience: contract teachers' continua
 ## Related Claims
 - [Standard instructor evaluation procedures reward dutiful rather than quality teaching and discourage faculty from working on standards and recruitment](evaluation-procedures-discourage-quality-teaching.md) — related
 - [A unilateral grading contract guarantees students a course grade of B based solely on completion of specified activities, not on judged writing quality](contract-guarantees-b-for-completion-not-quality.md) — related
-- [The hybrid grading contract helps resist grade inflation by reserving grades above B for exceptionally high quality](hybrid-contract-resists-grade-inflation.md) — related
+- [Two writing teachers argue that a hybrid grading contract helps resist grade inflation by reserving grades above B for exceptionally high quality](hybrid-contract-resists-grade-inflation.md) — related

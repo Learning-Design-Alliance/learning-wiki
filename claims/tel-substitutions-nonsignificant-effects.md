@@ -52,4 +52,4 @@ Systematic review of meta-analytic effect sizes: nine substitution comparisons (
 - [AI yields overall learning gains that are attenuated or negative for higher-order skills, and decline under prolonged or substitutive use](ai-learning-gains-attenuated-higher-order-skills.md) — related
 - [Within-study contrasts suggest task structure shapes scrutiny, but substitution in convergent tasks remains a hypothesis](task-structure-within-study-contrasts-hypothesis.md) — related
 - [Technology-enhanced stories show no significant additional effect on receptive vocabulary compared with traditional storybook reading](technology-stories-no-receptive-vocabulary-effect.md) — related
-- [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — related
+- [A review of 117 K-12 STEM articles found VR/AR benefits reported most often for academic achievement, then motivation, though AR did not always beat conventional technologies such as digital video](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — related

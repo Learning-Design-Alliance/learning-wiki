@@ -39,7 +39,7 @@ The authors recommend adopting LBLs as an incremental change rather than a cours
 
 ## Claims
 
-- [Learn-before-lecture assignments combined with in-class active learning significantly increase performance on matched exam questions in large introductory biology](../claims/lbl-increases-matched-exam-performance.md) [+W]
+- [Introductory biology students given learn-before-lecture assignments with in-class active learning answered matched exam questions correctly more often than earlier cohorts without them](../claims/lbl-increases-matched-exam-performance.md) [+W]
 - [The one LBL topic students already mastered in lecture showed no significant gain, suggesting LBLs work best for challenging topics](../claims/lbl-least-effective-for-already-learned-topics.md) [+W]
 - [Learning gains from LBLs did not come at the expense of non-LBL material, and cohort composition was similar across years](../claims/lbl-no-cost-to-non-lbl-performance.md) [+W]
 - [Small point incentives yield over 90% LBL completion, and most students report LBLs helped them learn](../claims/lbl-participation-and-perception.md) [+W]

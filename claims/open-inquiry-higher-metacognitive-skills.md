@@ -48,7 +48,7 @@ Quasi-experimental equivalent post-test only control group study of 60 eleventh-
 - [Students with high academic ability show higher metacognitive skills than students with low academic ability](high-ability-higher-metacognitive-skills.md) — related
 - [The integrated approach produced significantly greater critical thinking skill improvement than the conventional method at both universities](integrated-approach-critical-thinking-improvement.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
-- [Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment](structured-inquiry-higher-geometry-concept-understanding.md) — related
+- [A class taught geometry with structured inquiry scored significantly higher on a concept test than a conventionally taught class](structured-inquiry-higher-geometry-concept-understanding.md) — related
 - [Among the four model-by-ability groups, open inquiry with high academic ability scored highest and conventional with low ability lowest](open-inquiry-high-group-highest-metacognitive.md) — related
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
 - [Free inquiry improves students' creating competence more than conventional teaching](free-inquiry-improves-creating-competence.md) — related

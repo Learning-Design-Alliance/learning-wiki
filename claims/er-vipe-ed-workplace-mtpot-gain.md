@@ -67,7 +67,7 @@ Domain-level analysis of the same workplace mTPOT data, printed in the Results s
 
 ## Related Claims
 - [ER-VIPE with co-debriefing significantly increased DSSQ-engagement relative to computer-based SIMBIE without debriefing at 1-month follow-up](ervipe-engagement-increase-versus-control.md) — related
-- [ER-VIPE with co-debriefing significantly lowered burnout relative to computer-based SIMBIE without debriefing, while the VR-based ER-VIPE arm showed no significant burnout differences](ervipe-burnout-reduction-versus-control.md) — related
+- [Health professions students who had a film, an online course and computer simulation with co-debriefing reported lower burnout at follow-up than those who had the simulation alone, while the virtual reality version did not differ from the simulation alone](ervipe-burnout-reduction-versus-control.md) — related
 - [Near-miss prescription error reports in one emergency department rose from 0.8% to 1.1% of visits after ER-VIPE training, with no significant change in harmful medication errors](er-vipe-near-miss-reporting-increase.md) — related
 - [Interprofessional TeamSTEPPS performance rose by +2.00 mTPOT points from pre-test to post-test after co-debriefed virtual SIMBIE simulation in one uncontrolled pre-post study, most for physicians](er-vipe-simulation-mtpot-gain.md) — related
 - [Simulation-based interprofessional education combining medical movies, MOOCs, 3D simulation, and co-debriefing significantly improves TeamSTEPPS team performance versus 3D simulation without preparation or debriefing](multimodal-simbie-codebriefing-improves-teamstepps-performance.md) — related

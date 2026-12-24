@@ -47,5 +47,5 @@ Experiment 1 posttest comprehension (score out of 4, four questions per text) in
 ## Related Claims
 - [Isolated (bottom-up) vocabulary training slowed adult ESL learners' oral reading of a transfer text containing the trained words relative to a control text](bottom-up-training-slower-transfer-text-reading.md) — related
 - [In-context (top-down) vocabulary training improved adult ESL learners' reading fluency on a transfer text containing the trained words](top-down-training-improved-reading-fluency.md) — related
-- [In-context (top-down) vocabulary training had no significant impact on reading comprehension](top-down-training-no-comprehension-impact.md) — related
+- [After in-context (top-down) vocabulary training, adult ESL learners did not understand a text containing the trained words better than a control text](top-down-training-no-comprehension-impact.md) — related
 - [No treatment effects transferred to independent reading: treatment groups performed no better than controls on the transfer passage](no-transfer-to-independent-reading.md) — related

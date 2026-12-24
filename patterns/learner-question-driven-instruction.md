@@ -74,7 +74,7 @@ Ask for three facts when the brief omits them: **the list of required outcomes t
 
 | If the brief says… | Then change… | Basis |
 |---|---|---|
-| `novice` learners with little background on the topic | Give a short exposure or example before eliciting, and scaffold experiment planning; do not rely on research questions alone | [Low prior knowledge learners gained more with the Experiment Design Tool than with research questions alone](../claims/edt-benefits-low-prior-knowledge-learners.md) [~M] |
+| `novice` learners with little background on the topic | Give a short exposure or example before eliciting, and scaffold experiment planning | [Low prior knowledge learners gained more with the Experiment Design Tool than with specific research questions alone](../claims/edt-benefits-low-prior-knowledge-learners.md) [~M], but not significantly more than with only the main research questions |
 | `advanced` learners, university or project setting | Hand over more of the planning: let learners propose and defend their own investigations | [Research proposals in a university course](../claims/research-proposal-participation-and-insights.md) [+W] |
 | Young learners in a `classroom` | Keep the selected set small and the cycles short, and leave room to add a question prompted by an event | [Spontaneous authenticity](../claims/spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) [~W] |
 | The goal is a design or engineering outcome | Sort questions into design-goal challenges rather than into "find out" questions | [Open inquiry supports scientific and design goals](../claims/open-inquiry-definition-two-learning-goals.md) [~W] |
@@ -104,9 +104,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Structured guidance strategies (G1, G3, G4) reduce unrelated student queries to an LLM tutor, while example-based instruction increases them](../claims/structured-guidance-reduces-unrelated-llm-queries.md) [~M]
 - [Question prompts improve learning](../claims/question-prompts-improve-learning.md) [~S]
 - [Vicarious learners hearing deep-level questions before every content sentence outperformed interactive AutoTutor learners and other vicarious conditions](../claims/full-questions-vicarious-outperforms-interactive-autotutor.md) [~S]
-- [Instructor questions on ideas increased across the three iterations in both treatments, deepening the level of student inquiry](../claims/instructor-questions-on-ideas-increased.md) [+M]
+- [Over three rounds of online discussion, a chemistry instructor asked more questions that pushed students to deepen ideas they had already posted, most of all where forums were combined with podcasts](../claims/instructor-questions-on-ideas-increased.md) [+W]
 - [Four reviewed studies examined student-related impacts of LA-supported IBL on learning perception, activity engagement, content knowledge acquisition, and productive discourse](../claims/la-supported-ibl-student-impact-four-studies.md) [+M]
-- [Students' question types shift from confusion-reporting toward procedural and task-oriented inquiry as tasks progress, though the session difference did not reach conventional significance](../claims/inquiry-types-shift-across-cs2-sessions.md) [~M]
+- [CS2 students' prompts to an AI assistant included more procedural and fewer verification questions in the second of two lab sessions, though the session difference did not reach conventional significance](../claims/inquiry-types-shift-across-cs2-sessions.md) [~M]
 
 ## Related Patterns
 - [Emergent Curriculum](../patterns/emergent-curriculum.md): the path follows learners' emerging interests; this pattern curates their questions against outcomes set in advance.

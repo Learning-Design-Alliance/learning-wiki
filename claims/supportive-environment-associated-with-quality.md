@@ -50,6 +50,6 @@ Covariate result from the multilevel regressions in Table 2; the supportive envi
 - [Supervision alone is not significantly associated with clinical quality in sick child healthcare](supervision-alone-not-associated-with-clinical-quality.md) — related
 - [Supervision combined with feedback is significantly associated with better clinical quality](supervision-with-feedback-associated-with-quality.md) — related
 - [Supervision combined with training shows the strongest association with clinical quality among the modalities tested](supervision-with-training-associated-with-quality.md) — related
-- [Supervision alone is positively associated with clinical quality only in facilities with quality assurance activities](quality-assurance-moderates-supervision-effect.md) — related
+- [Supervision alone is associated with better clinical quality in facilities with quality assurance activities, but not in facilities without them](quality-assurance-moderates-supervision-effect.md) — related
 - [Perceived patient safety competencies correlate positively with clinical learning environment quality across all six domains](safety-competencies-correlate-cles-quality.md) — related
 - [The positive effect of supervision alone is largest when both quality assurance and data collection systems are present](both-organisational-contexts-largest-supervision-effect.md) — related

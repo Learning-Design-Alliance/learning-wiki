@@ -66,5 +66,4 @@ Paired-samples t-test of Korean control students' CLASS scores: 'no statisticall
 - [Attitude toward science and self-belief show no significant change in either condition](no-change-attitude-self-belief.md) — related
 - [Traditional introductory laboratory courses showed small decreases in expert-like attitudes about experimental physics from pre to post instruction](traditional-labs-e-class-decreases.md) — related
 - [Both mobile learning and control groups held high attitudes toward mobile learning with no significant pre-post differences](mobile-learning-attitudes-high-both-groups-no-change.md) — related
-- [Computer-assisted STAD and LTM cooperative settings produced significantly higher physics motivation than individualized computer instruction](cooperative-cai-higher-physics-motivation.md) — related
-- [Analogical instruction produced significantly higher electric concept achievement than traditional instruction in 11th-grade physics](analogical-instruction-higher-electric-concept-achievement.md) — related
+- [An 11th-grade physics class taught with analogies scored higher on an electric concept test than a class taught traditionally](analogical-instruction-higher-electric-concept-achievement.md) — related

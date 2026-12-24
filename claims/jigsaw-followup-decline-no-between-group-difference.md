@@ -74,7 +74,7 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [Both intervention groups showed significant performance decline from one week to one month post-intervention](both-groups-decline-one-month.md) — related
 - [At one-month follow-up the experimental group outperformed controls on six specific checklist tasks](modified-peyton-six-checklist-tasks-retention.md) — related
 - [One month after the course, knowledge retention did not differ significantly between the AI-assisted and traditional-teaching groups](deepseek-assistant-no-retention-advantage-one-month.md) — related
-- [The flipped classroom advantage in EBN knowledge disappears by one month after the course](flipped-classroom-knowledge-advantage-fades-one-month.md) — related
+- [Nurses taught evidence-based nursing in a flipped classroom scored higher on knowledge than a lecture group right after the course, but not one month later](flipped-classroom-knowledge-advantage-fades-one-month.md) — related
 - [Positive effects of refutation text persist over time, with no significant difference by outcome test timing](refutation-text-effects-persist-over-time.md) — related
 - [Reading intervention effects decline from a moderate dw = 0.37 at posttest to a small dw = 0.22 at follow-up (M = 11.17 months)](reading-intervention-effects-decline-posttest-to-followup.md) — related
 - [The breakout-group experimental group retained its cognitive achievement one month after teaching stopped, with no significant post-to-follow-up difference](breakout-group-retention-one-month.md) — reports the opposite

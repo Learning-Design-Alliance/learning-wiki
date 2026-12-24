@@ -83,8 +83,8 @@ Schunn, C., Godley, A., & DeMartino, S. (2016). The reliability and validity of 
 | [Andres Karjus 2026](https://doi.org/10.48550/arxiv.2607.16115) | q2 · associational · r2 | i? | [Revising the feedback prompt toward essay-grounded guidance was associated with more speci](prompt-revision-increased-feedback-specificity.md) (qualifies) |
 | [David Carless & David Boud 2018](https://doi.org/10.1080/02602938.2018.1463354) | q2 · review · r2 | i? | [Coached peer review improves the specificity of reviewer comments and receivers' uptake of](coached-peer-review-improves-comment-quality-and-uptake.md) (qualifies) |
 | [Banihashem 2024](https://doi.org/10.1186/s41239-024-00455-4) | q2 · associational · r2 | i1 | [Peers outperformed ChatGPT in identifying problems within essays](peers-better-problem-identification-feedback.md) (qualifies) |
-| [Kulkarni 2015](https://doi.org/10.1007/978-3-319-06823-7_9) | q2 · causal · r1 | i? | [In a large online class, peer grades correlated highly with staff-assigned grades; in the second iteration 42.9% of students' grades were within 5% and 65.5% within 10% of the staff grade](peer-grades-correlate-highly-with-staff-grades-mooc.md) (qualifies); [Aggregating peer grades with the median improves agreement with staff grades compared with](median-aggregation-improves-peer-grade-agreement.md) (qualifies); [Students rated peers' work from their own country 3.6% higher than work from elsewhere](in-group-favoritism-peer-grading-country.md) (qualifies) |
-| [Xie 2025](https://doi.org/10.3390/bs15070884) | q2 · qualitative · r2 | i? | [Doctoral students described peer feedback as prompting critical reflection, collaboration and engagement, but one interviewed student doubted its reliability because peers were statistics beginners](peer-feedback-soft-evaluative-judgement-statistics.md) (qualifies) |
+| [Kulkarni 2015](https://doi.org/10.1007/978-3-319-06823-7_9) | q2 · causal · r1 | i? | [In a large online class, peer grades correlated highly with staff-assigned grades; in the ](peer-grades-correlate-highly-with-staff-grades-mooc.md) (qualifies); [Aggregating peer grades with the median improves agreement with staff grades compared with](median-aggregation-improves-peer-grade-agreement.md) (qualifies); [Students rated peers' work from their own country 3.6% higher than work from elsewhere](in-group-favoritism-peer-grading-country.md) (qualifies) |
+| [Xie 2025](https://doi.org/10.3390/bs15070884) | q2 · qualitative · r2 | i? | [Doctoral students described peer feedback as prompting critical reflection, collaboration ](peer-feedback-soft-evaluative-judgement-statistics.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -108,7 +108,7 @@ Schunn, C., Godley, A., & DeMartino, S. (2016). The reliability and validity of 
 
 ## Related Claims
 
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — the general claim this finding bears on, with the studies behind it
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — the general claim this finding bears on, with the studies behind it
 
 - [In a re-analysis of PBL tutor-background data, neither a meta-regression nor subgroup comparisons found that tutor expertise predicts student learning](tutor-background-meta-regression-not-predictive.md) — the general claim this finding bears on, with the studies behind it
 
@@ -122,7 +122,7 @@ Schunn, C., Godley, A., & DeMartino, S. (2016). The reliability and validity of 
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](peer-assessment-improves-performance.md) — related
 - [Prior knowledge is not significantly related to test performance in this sample](prior-knowledge-not-related-to-performance.md) — related
 - [In two online comparisons, a rubric changed what peer reviewers commented on (one study) and helped peer raters place writing in quality tiers, most for complex criteria (the other); the first study says the rubric restrained reflective thinking](rubrics-improve-peer-feedback-quality.md) — related
-- [Students' application of teacher support predicts accurate answers in small-group work](student-uptake-of-support-predicts-small-group-answer-accuracy.md) — related
+- [Students who apply a teacher's support in small-group work are more likely to give accurate answers afterwards](student-uptake-of-support-predicts-small-group-answer-accuracy.md) — related
 - [Students given AI assistance in peer feedback tended to rely on the AI-generated feedback and struggled to perform the task when the assistance was removed](ai-assistance-peer-feedback-overreliance.md) — related
 - [Students apply precision-of-language as a distinct evaluation criterion, flagging hedging phrases as open to interpretation and proposing concrete substitutions](precision-of-language-evaluation-criterion.md) — related
 - [Giving students feedback about their grading bias increased their subsequent grading accuracy](grading-bias-feedback-increases-accuracy.md) — related

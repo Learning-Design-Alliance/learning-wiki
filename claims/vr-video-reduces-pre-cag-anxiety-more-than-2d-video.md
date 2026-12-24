@@ -48,7 +48,7 @@ Problems in the article itself, found on checking this page against it: The prin
 ## Related Claims
 - [Self-reported anxiety before cardiac catheterization fell after an educational video in both formats, by about 11 points in VR and 5 points in 2D](vr-video-lowers-sai-scores-within-group.md) — related
 - [Immersive stereoscopic VR produced stronger learning gains than an equally interactive 2D flatscreen version of Cellverse](stereoscopic-vr-beats-2d-equally-interactive.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Students who experienced the virtual field trip via a 3D HMD scored higher on a delayed posttest roughly three weeks later than 2D-video students](hmd-virtual-field-trip-better-delayed-retention.md) — related
 - [VR-based OSH training produced significantly larger knowledge gains than lecture intervention among electrical workers](vr-training-larger-knowledge-gains-than-lecture-electrical-workers.md) — related
 - [The 2D video group achieved statistically higher comprehension and recall scores than the 360° video group using virtual reality glasses](2d-video-outperforms-vr-glasses-comprehension-recall.md) — related

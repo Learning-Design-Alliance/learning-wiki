@@ -17,7 +17,7 @@ sources:
 # Use cooperative learning as an alternative to lecture method in biology, supported by teacher training and policy guidelines
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 4 studies (1 causal, 1 quant-synthesis, 1 review, 1 associational), `q2`–`q4` · 1 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends that "biology and science teachers in general are encouraged to use CL approach as an alternative to traditional lecture method", backed by its finding of higher achievement and improved attitudes in the experimental group. It further recommends rigorous in-service and pre-service teacher training on CL, the formulation of policy guidelines for implementation, and curriculum support materials, noting teachers "would require training and reference materials on how to implement CL approach". It also calls for more studies in other subjects and education levels to confirm effectiveness in the Bhutanese context.
@@ -44,7 +44,7 @@ The article recommends that "biology and science teachers in general are encoura
 - [Cooperative learning produced significantly higher biology post-test scores than lecture teaching among tenth-grade Bhutanese students](../claims/cl-raised-grade10-biology-achievement-bhutan.md) [+W]
 - [Control-group students taught by lecture showed no statistically significant attitude change toward biology](../claims/lecture-cg-attitude-change-not-significant.md) [+W]
 - [Observed cooperative lessons enacted the five CL principles, with strongest observer agreement on positive interdependence and individual accountability](../claims/lesson-observation-confirmed-five-cl-principles.md) [+W]
-- [Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies](../claims/student-centred-methods-outperform-teacher-centred.md) [+W]
+- [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](../claims/student-centred-methods-outperform-teacher-centred.md) [+W]
 
 ## Related Strategies
 

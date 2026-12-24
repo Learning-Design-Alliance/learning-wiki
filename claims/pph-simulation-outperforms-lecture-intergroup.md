@@ -81,7 +81,7 @@ Control-group result in the same RCT: nurses receiving lecture plus routine inst
 
 
 ## Related Claims
-- [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — related
+- [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](simulation-higher-osce-scores-zhang.md) — related
 - [E-modules improved first-year medical students' psychomotor (OSCE manipulation) performance compared with lectures alone](e-modules-improve-psychomotor-osce-performance.md) — related
 - [Scenario simulation combined with case teaching improved doctor-patient communication skills more than traditional lecture-based training](scenario-simulation-improves-doctor-patient-communication.md) — related
 - [Candidates receiving additional musculoskeletal training (lectures, workshops, video, spaced education, or SCIM) scored higher or similar on OSCEs compared with controls](additional-msk-training-osce-higher-or-similar.md) — related
@@ -89,7 +89,7 @@ Control-group result in the same RCT: nurses receiving lecture plus routine inst
 - [CCS training produces higher theoretical examination scores than traditional didactic training across all four classes of non-dentistry medical undergraduates](ccs-higher-theoretical-exam-scores-stomatology.md) — related
 - [Previously NIHSS-trained health care professionals who followed an interactive e-learning module scored higher on a knowledge acquisition quiz than those who followed a didactic video](elearning-beats-video-nihss-acquisition.md) — a narrower finding that bears on this claim
 - [At baseline, about 30% of the nurses did not feel prepared to manage postpartum hemorrhage despite most having prior PPH training and about 91% having previously managed a case](nurses-unprepared-baseline-pph.md) — related
-- [Low scorers' knowledge gain was significantly greater with simulation-based teaching than with traditional small group teaching, in a randomized trial with first-year medical students](sbe-low-scorers-greater-gain.md) — related
+- [Low scorers gained more from pre-test to post-test with simulation-based than with small group teaching in a randomized trial, but they started lower and both groups ended with similar scores](sbe-low-scorers-greater-gain.md) — related
 - [Student nurse-midwives' knowledge of postpartum hemorrhage prevention and management rose from pre-test to post-test after simulation-based education, in one uncontrolled pre-post study (Tanzania)](simulation-education-improves-pph-knowledge-tanzanian-nurse-midwives.md) — related
 - [Student nurse-midwives' skills scores in postpartum hemorrhage prevention and management rose from baseline to endline after simulation-based education, in one uncontrolled pre-post study](simulation-education-improves-pph-skills-tanzanian-nurse-midwives.md) — related
 - [Simulator practice produces greater quiz-score improvement than video review after an identical didactic lecture](simulator-practice-beats-video-review-eom-quiz-gain.md) — related

@@ -49,4 +49,4 @@ Descriptive statistics from the 14-week study; interpretation used weighted scor
 - [Laban notation group shows higher overall individual learning success than traditional group in folk dance teaching](laban-notation-higher-individual-learning-success.md) — related
 - [Laban advantage holds for dance Sections I–III but not Section IV in individual learning](laban-section-wise-individual-advantage.md) — related
 - [Team learning achievement also favors the Laban group overall and in Sections I–III](laban-team-achievement-advantage.md) — related
-- [Gender differences in learning success differ by method: favoring females in Laban Section III and males throughout the traditional group](gender-differences-by-method.md) — related
+- [In two small folk dance groups, women scored higher than men in one dance section when taught with Laban notation, and men scored higher overall when taught traditionally](gender-differences-by-method.md) — related

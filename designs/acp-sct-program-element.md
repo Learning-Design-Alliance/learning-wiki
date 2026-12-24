@@ -41,7 +41,7 @@ The ACP-SCT program is a three-week, twelve-hour training program for hemodialys
 
 - [Acp Sct Pilot Full Recruitment Retention](../claims/acp-sct-pilot-full-recruitment-retention.md) [+M]
 - [Acp Sct Benefit Rating Mean 7 8](../claims/acp-sct-benefit-rating-mean-7-8.md) [+M]
-- [Participants reported improved communication skills after ACP-SCT, including patient listening, inferring message meanings, and responding to emotions](../claims/acp-sct-self-reported-communication-gains.md) [+W]
+- [Nurses reported improved communication skills after an advance care planning simulation course (ACP-SCT), including patient listening, inferring message meanings, and responding to emotions](../claims/acp-sct-self-reported-communication-gains.md) [+W]
 - [Expert validation rated the ACP-SCT program content with an average Content Validity Index of 0.89](../claims/acp-sct-cvi-0-89-expert-validity.md) [+W]
 
 ## Sequence

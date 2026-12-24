@@ -46,7 +46,7 @@ Repeated-measures simulation study of 17 medical students trained in a mock oper
 
 ## Related Claims
 - [Time needed to catch the stone in the basket shows no significant improvement across the six ureterorenoscopy simulation sessions](basket-stone-retrieval-time-no-improvement.md) — related
-- [Procedural checklist scores improve over the sessions with similar plateauing, and all steps except the timed basket catch are accomplished](checklist-scores-improve-plateau-steps-mastered.md) — related
+- [Medical students' checklist scores in simulated ureterorenoscopy rose over six sessions and then plateaued, with every step accomplished except the timed basket catch](checklist-scores-improve-plateau-steps-mastered.md) — related
 - [Mental workload is significantly higher for the flexible ureterorenoscopy stone-retrieval task than for the rigid cystoscope preparation task in every session](flexible-ureterorenoscopy-task-higher-workload-than-cystoscopy.md) — related
 - [Subjective mental workload (NASA-TLX) declines continually across repeated ureterorenoscopy simulation sessions without plateauing in both tasks](mental-workload-declines-without-plateau-repeated-simulation.md) — related
 - [Total operative time for both ureterorenoscopy simulation tasks decreases over the training sessions](operative-time-decreases-over-training-sessions.md) — related

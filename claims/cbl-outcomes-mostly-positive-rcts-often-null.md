@@ -44,7 +44,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Of 120 studies assessing knowledge, 90 (75.0%) reported improved knowledge acquisition, 27 found no significant effects, and 3 multicenter randomized controlled trials reported no positive effect. [→ Taveira-Gomes T 2016](#taveira-gomes-t-2016)
-`q2 i?` Of 212 studies, 161 (93.6%) found positive attitudes toward interventions, 8 neutral, and 3 negative. [→ Taveira-Gomes T 2016 (2)](#taveira-gomes-t-2016-2)
+`q2 i?` Of 172 studies assessing attitudes, 161 (93.6%) found positive attitudes toward interventions, 8 neutral, and 3 negative. [→ Taveira-Gomes T 2016 (2)](#taveira-gomes-t-2016-2)
 `q2 i?` The review observes that studies finding no positive effect in any learning outcome were often randomized controlled trials, some multicenter. [→ Taveira-Gomes T 2016 (3)](#taveira-gomes-t-2016-3)
 
 ## Evidence
@@ -75,7 +75,7 @@ Taveira-Gomes T, Ferreira P, Taveira-Gomes I, Severo M, Ferreira MA. (2016). Wha
 
 `q2 · i?` · `review · r3`
 
-The review's discussion-level observation contrasting generally positive uncontrolled findings with null results in randomized controlled trials, attributed to lack of comparable arms.
+The review's discussion observes that studies generally report positive outcomes, while those with no positive effect were often randomized controlled trials. It adds that the lack of comparable arms, such as computer-based learning versus traditional instruction, makes intervention outcomes difficult to assess.
 
 > "Interestingly, studies that found no positive effect in any of the learning outcomes were often randomized controlled trials [66,83-86], some of them running in multiple institutions"
 

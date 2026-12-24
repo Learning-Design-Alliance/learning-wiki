@@ -45,7 +45,7 @@ Meta-regression across five SDL modality categories found no significant moderat
 
 
 ## Related Claims
-- [SDL interventions produce significantly larger effects when SDL is the experimental condition rather than the control condition](sdl-experimental-condition-larger-effects.md) — related
+- [Effect sizes for self-directed learning are significantly larger in studies where it is the experimental condition than in studies where it is the control condition](sdl-experimental-condition-larger-effects.md) — related
 - [Teacher-supported learning scaffolds show the largest effect (ES = 0.92), and longer intervention durations yield larger effects](teacher-scaffolds-and-longer-duration-stronger-cps-effects.md) — related
 - [Neither URM status nor first-generation status moderates the intervention effects on retrieval practice outcomes](no-demographic-moderation-intervention-effects.md) — related
-- [SDL effects are stronger for knowledge/test outcomes than for clinical performance or behavioral outcomes](sdl-stronger-knowledge-than-clinical-performance.md) — related
+- [The effect of self-directed learning did not differ significantly between test scores, behavioral outcomes and clinical performance, though only the test-score estimate was clearly above zero](sdl-stronger-knowledge-than-clinical-performance.md) — related

@@ -46,6 +46,6 @@ Analysis of state standardized-test growth scores for fifth graders (N = 158) vi
 
 ## Related Claims
 - [Four integrative motivational profiles (Moderate-High All, Intrinsic and Confident, Average All, Very High All) were identified among upper elementary students.](study1-four-integrative-motivational-profiles-elementary.md) — related
-- [In Study 1, the Moderate-High All, Intrinsic and Confident, and Very High All profiles showed higher behavioral and cognitive engagement than the Average All profile.](study1-high-motivation-profiles-higher-engagement.md) — related
+- [Fifth graders with moderate-high, very high, or intrinsic and confident motivation profiles report higher behavioral and cognitive engagement than those with an average profile](study1-high-motivation-profiles-higher-engagement.md) — related
 - [Gender differences in mathematics and science achievement are negligible among top-performing math students, while female students show better reading achievement](achievement-gaps-top5-math-negligible-reading-female.md) — related
 - [Among top-performing math students, male students show strongly math-oriented math–reading achievement profiles whereas female students' profiles are more balanced](math-reading-profile-gender-tilt-top5.md) — related

@@ -48,6 +48,5 @@ Qualitative finding from the Level 4 (Results) theme. Students reported that sch
 - [Identity](../learner-variables/identity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Pharmacy students reported applying their learning to personal health behaviours and community outreach beyond the campaign.](pharmacy-students-behavioural-application-and-outreach.md) — related
+- [Pharmacy students who ran a breast cancer awareness campaign said in focus groups that they applied what they learned to their own health habits and to further outreach](pharmacy-students-behavioural-application-and-outreach.md) — related
 - [Pharmacy students reported knowledge acquisition and communication skill development through delivering the campaign.](pharmacy-students-knowledge-and-communication-skill-gains.md) — related
-- [Pharmacy students reported strong engagement and positive reactions to the campaign as an experiential learning activity.](pharmacy-students-strong-engagement-experiential-campaign.md) — related

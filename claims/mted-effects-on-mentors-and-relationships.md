@@ -51,6 +51,6 @@ Synthesis of impact findings across the initial and follow-on systematic reviews
 ## Related Claims
 - [Including mentees in MTED was reported in two programmes that both provided robust evidence of impact](mentee-inclusion-in-mted-robust-impact.md) — related
 - [Senior leaders' understanding of and commitment to mentoring enhances potential MTED effects, while lack of commitment impedes them](senior-leader-support-enhances-mted-effects.md) — related
-- [Undergraduate mentors' self-rated self-efficacy toward research skills (d = 1.5) and research understanding (d = 2.2) rose from pre-test to post-test in PSC II, in one uncontrolled pre-post study](psc-mentor-research-self-efficacy-increase.md) — a narrower finding that bears on this claim
+- [Undergraduate mentors rated their self-efficacy toward research skills (d = 1.5) and research understanding (d = 2.2) higher after PSC II than before it, in one uncontrolled survey](psc-mentor-research-self-efficacy-increase.md) — a narrower finding that bears on this claim
 - [Undergraduate mentors in the PSC showed statistically significant increases in research knowledge, confidence, and collaboration-related skills](psc-undergrad-mentor-gains.md) — a narrower finding that bears on this claim
 - [Across reviewed studies, students who mentored peers with disabilities most often reported building relationships, seeing academic challenges as normal, better communication skills and more commitment to university](mentoring-benefits-mentors-normalising-challenges.md) — related

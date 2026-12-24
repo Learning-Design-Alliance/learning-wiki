@@ -48,6 +48,5 @@ Learning-efficiency outcome reported for the 12-week experiment comparing GAI-ba
 - [GAI-driven animation teaching produces a 25% increase in learning motivation](gai-animation-motivation-increase.md) — related
 - [Module-plus-animation video outperformed traditional teaching on post-course self-evaluation improvement for all suturing methods except SIS, FIS, CMS, and PSS, while module-only video showed no advantage over traditional teaching](ma-beats-te-all-but-four-sutures-mv-does-not.md) — related
 - [GAI-driven personalized teaching paths raise basic animation knowledge test scores relative to traditional uniform teaching](gai-paths-basic-knowledge-test-gain.md) — related
-- [Students taught with the animation model significantly outperformed traditionally taught control students on the ATP generation post-test](animation-outperformed-traditional-instruction-atp-achievement.md) — related
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
 - [GAI-assisted teaching significantly improves analytical and problem-solving skills compared with traditional teaching (SMD = 1.53; OR = 10.28)](gai-teaching-improves-analytical-problem-solving-skills.md) — a broader claim this one bears on

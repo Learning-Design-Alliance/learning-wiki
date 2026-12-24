@@ -42,7 +42,7 @@ Clinical practice assessment (physical examination and skill operations, 100 poi
 > "the experimental group achieved a clinical practice assessment score of 92.25 ± 2.04, which was significantly higher compared to the control group’s score of 88.19 ± 2.23 (P < 0.001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article describes odd/even allocation of 54 numbered residents as simple randomisation, which would give 27 and 27, but reports groups of 28 and 26.
 
 ## Related Claims
 - [ChatGPT-guided PBL residents scored significantly higher on a nephrology theoretical exam than traditionally taught residents](chatgpt-pbl-higher-theoretical-exam-nephrology.md) — related

@@ -39,7 +39,7 @@ Gateway's approach to behavior is restorative rather than punitive. The report s
 
 ## Claims
 
-- [SEL programs cannot produce meaningful long-term growth in authoritarian, punitive, or exclusionary environments; restorative practices are needed](../claims/sel-requires-educative-inclusive-environments.md) [+W]
+- [A Learning Policy Institute report argues that SEL programs cannot support meaningful long-term growth in authoritarian, punitive or exclusionary schools, and recommends restorative practices](../claims/sel-requires-educative-inclusive-environments.md) [+W]
 - [Restorative practices reduce exclusionary discipline and misbehavior and improve school climate, safety, and achievement, though implementation requires sustained investment](../claims/restorative-practices-improve-safety-climate-achievement.md) [+W]
 - [Shifting to restorative practices reduced exclusionary discipline and its racial disparities while improving climate and achievement](../claims/restorative-practices-reduce-exclusionary-discipline.md) [+W]
 

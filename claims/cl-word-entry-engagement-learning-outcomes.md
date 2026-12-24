@@ -42,6 +42,6 @@ Observational analysis of participant interaction volume (Appendix F, Figure 9) 
 
 
 ## Related Claims
-- [Low reading-group first graders read far fewer words than high-group peers, limiting elaboration](low-group-first-graders-read-few-words.md) — related
+- [First graders in low reading groups read silently only about 12 words a day in one classroom study, far fewer than children in high groups](low-group-first-graders-read-few-words.md) — related
 - [Descriptive patterns trend toward the Clicker Group, with higher score variability suggesting clickers may benefit some learners more than others](clicker-group-descriptive-trend-individual-differences.md) — related
 - [Incidental vocabulary exposure produces reliable learning, but learners pick up only a small share of the unknown words they meet](incidental-vocabulary-exposure-limited.md) — related

@@ -41,7 +41,7 @@ Because "The act of watching a video is a passive experience" and watching does 
 
 - [Low-performing students tended to procrastinate more on graded problem-solving exercises and on video watching with formative MCQs](../claims/low-performers-procrastinated-exercises-and-videos.md) [+W]
 - [Students who chose to comment on videos and rate comments (active/constructive) were reported to gain conceptual understanding of presentation skills while passive watchers did not, in self-selected groups](../claims/active-constructive-engagement-improves-video-conceptual-understanding.md) [+W]
-- [Specified aspects acted as micro-scaffolds: comments on example videos were almost equally distributed over the aspects, indicating participants watched with those aspects in mind](../claims/aspects-scaffold-video-commenting-thinking.md) [+W]
+- [Learners' comments on example videos were spread almost equally over the four specified aspects, which the authors take as a sign that aspects guide what learners attend to](../claims/aspects-scaffold-video-commenting-thinking.md) [+W]
 - [Learner control over video playback (pause and rewind) allows students to manage the intrinsic cognitive load of a task](../claims/video-playback-control-manages-intrinsic-load.md) [+W]
 - [Flipped learning using pre-session video is effective, but students report the pre-session video volume can cause cognitive overload](../claims/flipped-learning-video-overload-caution.md) [+W]
 

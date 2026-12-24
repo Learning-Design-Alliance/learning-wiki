@@ -46,7 +46,7 @@ Theoretical argument in Debate 3 drawing on Jarvis's modification of Kolb's cycl
 
 ## Related Claims
 - [Learning in the peer assessment program was facilitated by psychological safety and the quality of feedback](psychological-safety-and-feedback-quality-facilitate-pa-learning.md) — related
-- [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
-- [Video-assisted debriefing enhances precision but risks psychological safety and narrows reflection to individual performance](video-debriefing-precision-safety-tradeoffs.md) — related
+- [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
+- [In mountain rescue training, video-assisted debriefing added precision but brought potential risks to psychological safety and a tendency to focus on individual rather than team performance](video-debriefing-precision-safety-tradeoffs.md) — related
 - [Honours community members perceive a safe and supportive environment that facilitates exploring new ideas](honours-community-safe-supportive-learning-environment.md) — related
 - [Scenarios should challenge participants to experience failures and feelings of inadequacy to drive reflection and learning](failure-driven-scenarios-drive-reflection.md) — related

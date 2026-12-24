@@ -47,5 +47,5 @@ Interview and focus-group data from the school case study. Teachers emphasised t
 
 ## Related Claims
 - [Perceived leader credibility ('walking the talk') shapes teachers' willingness to seek leader support](leader-credibility-shapes-support-seeking.md) — related
-- [Continuous improvement for equity requires trust and courageous conversations; without trusting relationships, the improvement process will not help](ci-equity-requires-trust-and-courageous-conversations.md) — related
+- [Education leaders say continuous improvement for equity depends on trust and courageous conversations, and that it will not help a team without trusting relationships](ci-equity-requires-trust-and-courageous-conversations.md) — related
 - [Interpersonal capabilities — building connectedness and seeking permission — foster trust and psychosocial safety in serious illness conversations](sic-interpersonal-connectedness-permission.md) — related

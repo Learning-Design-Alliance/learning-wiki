@@ -46,7 +46,7 @@ Mann-Whitney U comparison of quiz-score gains between participants without versu
 
 ## Related Claims
 - [OUCAT operational skill scores rose significantly from pre-test to post-test after a 4-hour modular simulation course among inexperienced and experienced obstetric ultrasound residents, and gain scores did not differ significantly between groups in a pre-test–post-test study](obstetric-sim-oucat-score-gains.md) — reports the opposite
-- [Students with more prior ultrasound experience show larger confidence gains from TEE simulator training](prior-ultrasound-experience-moderates-tee-confidence-gains.md) — related
+- [Fourth-year medical students reported larger confidence gains than second-year students after transesophageal echocardiography simulator training, but the difference was not tested](prior-ultrasound-experience-moderates-tee-confidence-gains.md) — related
 - [LIC-LMIC participants had substantially less access to prior ultrasound training than HIC-UMIC participants (37.5% vs 62.1% course attendance, p = 0.002)](ultrasound-training-access-gap-income.md) — related
 - [Prior attendance at non-cadaveric ultrasound courses raises pre-course confidence but not post-course confidence, and non-attendees improve more for hip and ankle but not knee injections](prior-course-attendance-confidence-compensation.md) — related
 - [Cadaveric ultrasound-guided injection workshops significantly increase physicians' self-reported confidence for hip, knee, and ankle injections, with the largest gain for hip injections](cadaveric-workshop-confidence-gains-three-joints.md) — related
@@ -62,7 +62,7 @@ Mann-Whitney U comparison of quiz-score gains between participants without versu
 - [Prior vocational education, prior obstetric emergency experience, and gender showed no significant influence on simulation performance](no-significant-influence-prior-experience-gender-simulation.md) — related
 - [Trainees in the study were genuine novices, averaging 11.5 prior ultrasounds and minimal ocular ultrasound experience](onsd-trainees-novice-baseline.md) — related
 - [Scores for practical obstetric ultrasound skills among novice and lower-level trainees rose from pre-test to post-test after instruction and hands-on practice, in one single-group pre-post study](novice-trainees-learn-practical-ultrasound-skills-with-instruction-and-practice.md) — related
-- [Interactive learning yields a higher post-test knowledge gain than reproductive learning for participants with weak prior knowledge, but not for those with strong prior knowledge](interactive-beats-reproductive-low-prior-knowledge-anatomy.md) — related
+- [Among learners with weak prior knowledge, those who worked out anatomy tasks themselves scored higher on a post-test than those who read the solutions; learners with strong prior knowledge showed no significant difference](interactive-beats-reproductive-low-prior-knowledge-anatomy.md) — related
 - [Level of education and prior knowledge significantly influence anatomy post-test results, with training-completed participants outperforming those still in training](prior-knowledge-and-training-level-influence-post-test.md) — related
 - [The largest hands-on self-efficacy gain was performing hip ultrasound on a neonate, while making a final diagnosis showed the least](largest-se-gain-hip-ultrasound-neonate.md) — related
 - [Networking-skills workshop quiz gains were significantly higher for pre-clinical than clinical students and for students with prior research experience](rw5-networking-quiz-gains-moderators.md) — related

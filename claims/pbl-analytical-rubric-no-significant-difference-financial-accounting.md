@@ -48,7 +48,7 @@ Non-randomized control group quasi-experiment with 41 students (22 experimental,
 ## Related Claims
 - [Problem-based learning has a significant effect on university students' scientific writing skills compared with conventional instruction](pbl-improves-scientific-writing-skills-geography-higher-ed.md) — related
 - [A PBL graduate course improved experimental design ability, reaching statistical significance in the 2021 cohort but not in 2020](pbl-course-improves-experimental-design-post-test.md) — related
-- [Cartoon-supported problem-based learning improves fourth-grade students' achievement on two Science, Technology and Society outcomes in Social Studies](cartoon-pbl-improves-social-studies-achievement.md) — related
+- [A fourth-grade class taught with cartoon-supported problem-based learning scored higher than a comparison class on a test of two Science, Technology and Society outcomes in Social Studies](cartoon-pbl-improves-social-studies-achievement.md) — related
 - [Adding the PLAN A tabletop serious game to standard airway training does not produce a statistically significant between-group difference in total case-based assessment scores in novice trainees](plan-a-no-between-group-difference-total-score.md) — related
 - [PBL scored lower than non-PBL on stimulating students to carry on learning, though not statistically significantly](pbl-lower-stimulated-carry-on-learning-null.md) — related
 - [A management information systems cohort taught with constructive alignment earned higher final grades than the previous, traditionally taught cohort](constructive-alignment-improves-academic-performance-mis.md) — related

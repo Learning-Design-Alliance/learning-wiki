@@ -17,7 +17,7 @@ sources:
 # Design training rotas with consistent, protected time for access to robotic simulators for skill progression
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 associational), `q1`–`q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends that training rotas be designed with protected time for simulation, given the low median simulation exposure reported. It states that "Training rotas could be designed with consistent, protected time to access simulators for skill progression." This addresses the finding that respondents had a median of only 5 hours of simulation training and that restricted access to robotic consoles for simulation was a significant barrier.
@@ -40,7 +40,7 @@ The article recommends that training rotas be designed with protected time for s
 
 - [Respondents reported a median of 5 hours of simulation training on a robotic console, and restricted simulation access was a key barrier](../claims/median-5-hours-simulation-training-restricted-access-barrier.md) [+W]
 - [Thematic analysis identified structured training approach and dual-console access as the most frequently cited improvements trainees want, with 18 and 20 references respectively](../claims/thematic-analysis-structured-training-dual-console-top-improvements.md) [+W]
-- [Robotic simulation technical performance (OSATS) declines significantly after training gaps of roughly three months or more](../claims/robotic-simulation-osats-decay-after-training-gap.md) [+W]
+- [Robotic simulation technical performance (OSATS) was significantly lower after training gaps of at least one month (median about three months)](../claims/robotic-simulation-osats-decay-after-training-gap.md) [+W]
 - [Task completion time worsens after training gaps, with efficiency loss evident by six months](../claims/robotic-simulation-efficiency-loss-by-six-months.md) [+W]
 
 ## Related Strategies

@@ -45,4 +45,4 @@ Cluster-randomized trial, teacher survey; groups were comparable in the Fall (89
 ## Related Claims
 - [The CSRP intervention improved low-income preschoolers' attention/impulse control and executive function from fall to spring of the Head Start year, but not effortful control](csrp-improved-attention-impulse-control-and-ef-not-ec.md) — related
 - [The ISI intervention shows no main effect on first graders' self-regulation gains from fall to spring](isi-no-main-effect-self-regulation-gains.md) — related
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related

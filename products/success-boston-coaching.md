@@ -30,11 +30,11 @@ Success Boston Coaching is a college-access coaching programme run through Bosto
 
 ### Claims
 - [In the Linkow et al. (2019) scale-up QED, coaching showed no statistically significant effect on cumulative college GPA (effect size 0.01, p = 0.82)](../claims/linkow-2019-null-gpa-effect.md) [~W] — (also cited [-W])
-- [In the Linkow et al. (2019) scale-up QED, coaching produced a statistically significant positive effect on second-year college enrollment](../claims/linkow-2019-significant-persistence-effect.md) [+W]
+- [In the Linkow et al. (2019) scale-up QED, coached students were significantly more likely than matched comparison students to enroll in a second year of college (82.6% versus 78.3%)](../claims/linkow-2019-significant-persistence-effect.md) [+W]
 - [In the Linkow et al. (2017) QED, coaching produced a statistically significant positive effect on cumulative college GPA](../claims/linkow-2017-significant-gpa-effect.md) [+W]
 - [In the Linkow et al. (2017) QED, coaching produced a statistically significant positive effect on second-year college enrollment](../claims/linkow-2017-significant-persistence-effect.md) [+W]
 - [Success Boston Coaching has potentially positive effects on academic achievement, with a significant effect in one study and an indeterminate effect in the other](../claims/success-boston-coaching-potentially-positive-academic-achievement.md) [+W]
-- [Success Boston Coaching has potentially positive effects on progressing in college, based on two quasi-experimental studies meeting WWC standards with reservations](../claims/success-boston-coaching-potentially-positive-progressing-in-college.md) [+W]
+- [The What Works Clearinghouse rates Success Boston Coaching as having potentially positive effects on progressing in college, based on two quasi-experimental studies meeting its standards with reservations](../claims/success-boston-coaching-potentially-positive-progressing-in-college.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -69,7 +69,7 @@ The report documents the major resources needed to implement Success Boston Coac
 ## Claims
 
 - [In the Linkow et al. (2019) scale-up QED, coaching showed no statistically significant effect on cumulative college GPA (effect size 0.01, p = 0.82)](../claims/linkow-2019-null-gpa-effect.md) [~W]
-- [In the Linkow et al. (2019) scale-up QED, coaching produced a statistically significant positive effect on second-year college enrollment](../claims/linkow-2019-significant-persistence-effect.md) [+W]
+- [In the Linkow et al. (2019) scale-up QED, coached students were significantly more likely than matched comparison students to enroll in a second year of college (82.6% versus 78.3%)](../claims/linkow-2019-significant-persistence-effect.md) [+W]
 
 ## Related Elements
 
@@ -114,9 +114,9 @@ Success Boston Coaching is "a coaching intervention for students who are traditi
 - [In the Linkow et al. (2017) QED, coaching produced a statistically significant positive effect on cumulative college GPA](../claims/linkow-2017-significant-gpa-effect.md) [+W]
 - [In the Linkow et al. (2017) QED, coaching produced a statistically significant positive effect on second-year college enrollment](../claims/linkow-2017-significant-persistence-effect.md) [+W]
 - [In the Linkow et al. (2019) scale-up QED, coaching showed no statistically significant effect on cumulative college GPA (effect size 0.01, p = 0.82)](../claims/linkow-2019-null-gpa-effect.md) [-W]
-- [In the Linkow et al. (2019) scale-up QED, coaching produced a statistically significant positive effect on second-year college enrollment](../claims/linkow-2019-significant-persistence-effect.md) [+W]
+- [In the Linkow et al. (2019) scale-up QED, coached students were significantly more likely than matched comparison students to enroll in a second year of college (82.6% versus 78.3%)](../claims/linkow-2019-significant-persistence-effect.md) [+W]
 - [Success Boston Coaching has potentially positive effects on academic achievement, with a significant effect in one study and an indeterminate effect in the other](../claims/success-boston-coaching-potentially-positive-academic-achievement.md) [+W]
-- [Success Boston Coaching has potentially positive effects on progressing in college, based on two quasi-experimental studies meeting WWC standards with reservations](../claims/success-boston-coaching-potentially-positive-progressing-in-college.md) [+W]
+- [The What Works Clearinghouse rates Success Boston Coaching as having potentially positive effects on progressing in college, based on two quasi-experimental studies meeting its standards with reservations](../claims/success-boston-coaching-potentially-positive-progressing-in-college.md) [+W]
 
 ## Related Elements
 - 

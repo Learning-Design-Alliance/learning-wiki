@@ -45,7 +45,7 @@ Pre/post knowledge exercise with n = 22 children (11 boys, 11 girls, mean age 12
 
 
 ## Related Claims
-- [Drawing 2D circuit diagrams before crafting served as a crucial visualization step that surfaced misconceptions and enabled early facilitator feedback](circuit-diagram-visualization-step.md) — related
+- [Workshop facilitators judged drawing 2D circuit diagrams before crafting a crucial step, because it surfaced children's misconceptions and let them give early feedback](circuit-diagram-visualization-step.md) — related
 - [Group circuit diagrams triangulated the individual gains: three pairs moved from incorrect to correct designs, seven pairs were correct at both tests, and one pair produced a flawed post-test circuit](group-circuit-diagrams-triangulate-gains.md) — a narrower finding that bears on this claim
 - [The workshop significantly improved matching polarity and reduced missing-connection errors, while other circuit features improved non-significantly](polarity-and-missing-connections-significant-gains.md) — a narrower finding that bears on this claim
 - [The four-hour workshop documented no advancement in children's coding skills, with final code closely resembling the demonstrated sample code](no-coding-skill-gains-short-workshop.md) — related

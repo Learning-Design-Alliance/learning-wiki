@@ -17,7 +17,7 @@ sources:
 # Feuerstein's Mediated Learning Experience (MLE) theory: a human mediator modifies the learner's interaction with stimuli to build cognitive modifiability
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 MLE theory holds that intelligence is modifiable and that learning proceeds most effectively when a human mediator interposes between stimuli and the learner. The article describes it as "an effective interaction of the human organism; that is, the learner, with the environment via a human mediator, which occurs through systematic, experiential and structural exposure to stimuli". The mediator selects and reshapes stimuli, adjusting to the learner's phase, difficulty and needs, so the learner internalizes experiences and becomes independent. The study applies this theory to meaningful foreign language instruction with disadvantaged learners.
@@ -41,8 +41,7 @@ MLE theory holds that intelligence is modifiable and that learning proceeds most
 ### Claims
 
 - [Feuerstein argues learning through direct, unmediated experience cannot yield meaningful learning or full modifiability](../claims/direct-experience-insufficient-for-meaningful-learning.md) [+W]
-- [MLE mediation is reported as applicable and beneficial even when learners receive it late or face environmental, socio-economic or mental barriers](../claims/mle-beneficial-despite-barriers-or-late-mediation.md) [+W]
-- [Students reported greater engagement, motivation and language use after MLE-mediated English lessons](../claims/students-report-engagement-after-mle-lessons.md) [+W]
+- [Four seventh-graders quoted after a mediated (MLE) English lesson described it as enjoyable and purposeful](../claims/students-report-engagement-after-mle-lessons.md) [+W]
 
 ## Related Theories
 

@@ -225,7 +225,7 @@ actions:
       quote: Count simulation practice attempts and keep a rated real-task assessment at the end
     evidence:
     - claim: doubled-practice-attempts-correlate-with-skills-scores
-      marker: +M
+      marker: +W
       anchor: Fitting the design to a situation
       contrast: causal
       scope:
@@ -280,7 +280,7 @@ actions:
       quote: Offer a backup data set so the reconcile phase can go ahead, and say plainly that it is not a real run.
     evidence:
     - claim: home-experiment-kits-met-critical-learning-goals
-      marker: ~M
+      marker: ~W
       anchor: Sequence and conditional policy
       contrast: descriptive
       scope:

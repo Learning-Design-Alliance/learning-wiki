@@ -65,7 +65,7 @@ Participant quotes on the simulated patient: the midwife's body mass index was n
 
 ## Related Claims
 - [Anaesthesia personnel experience interprofessional in situ SBTT as a contributor to enhancing anaesthesia practice and transfer of learning](in-situ-sbtt-contributor-enhance-anaesthesia-practice.md) — a broader claim this one bears on
-- [SBTT increases awareness of teamwork through role clarification and precise communication, including a defined team leader](sbtt-awareness-teamwork-roles-communication.md) — related
+- [Anaesthesia personnel report that in situ simulation-based team training made them more aware of teamwork through role clarification and precise communication, including a defined team leader](sbtt-awareness-teamwork-roles-communication.md) — related
 - [Participants rate in-situ bronchoscopy simulation training positively on relevance, safety, realism, and perceived team competence gains](positive-reaction-to-in-situ-bronchoscopy-simulation.md) — related
 - [The most frequently reported challenge of virtual simulation teaching is its lack of realism, alongside operational complexity, English-language demands, cultural mismatch, and adverse physical reactions](vs-challenges-realism-and-usability.md) — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — reports the opposite

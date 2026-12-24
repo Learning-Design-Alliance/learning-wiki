@@ -47,7 +47,7 @@ In an illustrative study of students in India, Manu Kapur applied Lag-sequential
 ## Related Claims
 
 - [Epistemic network analysis provides a better account of temporal patterns between socio-cognitive events than coding-and-counting](ena-outperforms-coding-and-counting-temporality.md) — related
-- [Video review produces more structured reflective behavior patterns, with modality-specific video interaction sequences](video-review-structured-reflective-behavior-patterns.md) — a narrower finding that bears on this claim
+- [Students who could review a video while practising circuit fault detection showed more recurring action sequences than students who could not, and the sequences differed between virtual and hands-on practice](video-review-structured-reflective-behavior-patterns.md) — a narrower finding that bears on this claim
 - [Sequential analysis methods for discussion forums avoid the loss of sequential interaction information in coded-posting statistics](sequential-analysis-preserves-interaction-information.md)
 - [Student-agent interaction featured a significant Query-Evaluation-Query verification loop (RM-QR-EA), distinct from the linear QR-UN path of student-instructor interaction](query-evaluation-verification-loop.md) — related
 - [T-pattern analysis detected temporal-structure differences between children with specific language disorder and typically developing children that frequency and sequential lag analyses did not](t-pattern-analysis-detects-group-differences-sli.md) — related

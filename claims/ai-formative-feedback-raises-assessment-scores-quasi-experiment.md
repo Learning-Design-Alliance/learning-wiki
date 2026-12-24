@@ -51,5 +51,5 @@ Quasi-experimental pre-test-posttest study with non-equivalent groups: "A total 
 - [University students using the AI-CreWLi writing app rose from 73.91 to 85.59 in creative writing over eight weeks, and a conventionally taught group from 66.09 to 75.13](aicrewli-greater-creative-writing-gains.md) — related
 - [Formative evaluation raised adult ESL learners' achievement scores over one semester while traditional teaching produced no noticeable change](formative-evaluation-raises-adult-esl-achievement.md) — related
 - [AI-generated (GPT-4) feedback produced no greater linguistic progress than human tutor feedback among ENL students over six weeks](gpt4-feedback-no-superior-linguistic-progress-enl.md) — related
-- [AI-generated feedback following social robotic VP interactions improves medical students' total OSCE performance (Cohen d=0.74)](ai-feedback-sari-improves-total-osce.md) — related
+- [Medical students given AI-generated feedback after social robotic virtual patient interactions scored higher on an OSCE than students without it, in one nonrandomized study (Cohen d=0.74)](ai-feedback-sari-improves-total-osce.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related

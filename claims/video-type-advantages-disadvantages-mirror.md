@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1187/cbe.17-12-0288"
     title: "Cooper Katelyn M., Ding Lu, Stephens Michelle D., Chi Michelene T. H., Brownell Sara E. (2018). A Course-Embedded Comparison of Instructor-Generated Videos of Either an Instructor Alone or an Instructor and a Student. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.17-12-0288"
     author: Cooper Katelyn M., Ding Lu, Stephens Michelle D., Chi Michelene T. H., Brownell Sara E.
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Students identify mirrored advantages and disadvantages of instructor-only and instructor–tutee videos
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Student-reported advantages of instructor-only videos were opposites of the disadvantages of instructor–tutee videos, and vice versa. [→ Cooper Katelyn M. 2018](#cooper-katelyn-m-2018)
+`q1 i?` Student-reported advantages of instructor-only videos were opposites of the disadvantages of instructor–tutee videos, and the one disadvantage of instructor-only videos, no student perspective, was the reverse of an advantage of instructor–tutee videos. [→ Cooper Katelyn M. 2018](#cooper-katelyn-m-2018)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Cooper Katelyn M., Ding Lu, Stephens Michelle D., Chi Michelene T. H., Brownell Sara E. (2018). A Course-Embedded Comparison of Instructor-Generated Videos of Either an Instructor Alone or an Instructor and a Student. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.17-12-0288
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 Open-ended survey responses from 207 students were open-coded with interrater reliability of 92–98%. Instructor-only advantages included "straightforward or direct" presentation (47.8%) and being short (19.8%); instructor–tutee disadvantages included being slow or long (32.4%) and confusion (27.5%).
 
@@ -45,4 +45,4 @@ Open-ended survey responses from 207 students were open-coded with interrater re
 
 
 ## Related Claims
-- [The training-by-content interaction is not specific to test question type, indicating transfer between skill and fact learning](no-three-way-interaction-test-question-type-transfer.md) — related
+- [The training-by-content interaction did not differ between fact and skill test questions, which the authors read as some transfer between skill and fact learning](no-three-way-interaction-test-question-type-transfer.md) — related

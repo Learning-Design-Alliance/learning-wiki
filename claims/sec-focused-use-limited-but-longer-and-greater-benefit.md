@@ -45,7 +45,7 @@ Log data and reflection contents from the field trial show "SEC-focused use was 
 
 
 ## Related Claims
-- [Smartphone-based reflection app lowered practical barriers to structural reflection and decreased the mental burden of self-regulated learning for nursing students on clinical placement](reflection-app-lowers-barriers-structural-reflection-nursing-placement.md) — related
+- [Nursing students on clinical placement said a smartphone reflection app made regular reflection easier and lowered their mental workload](reflection-app-lowers-barriers-structural-reflection-nursing-placement.md) — related
 - [13 of 15 students stopped using the app halfway through placement as their attitude shifted from learning to working](app-usage-faded-learning-to-working-attitude-shift.md) — related
 - [Structural engagement with the reflection app made students more aware of their learning process, helped them identify learning opportunities, and gave them a sense of growth](reflection-app-awareness-learning-opportunities-growth.md) — related
 - [Weekly reflections were barely used while learning goals and daily reflections dominated actual app use](weekly-reflections-barely-used-goals-daily-dominant.md) — related

@@ -17,7 +17,7 @@ sources:
 # Optics/Lasers seven-week final project structure
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 In the Optics and Lasers courses at Bethel University, the final 7 weeks of each 14-week course are dedicated to group final projects. Students rank a portfolio of possible projects, instructors assign groups of 2 to 4 students by preference, there are no lab manuals, and projects run in departmental research labs with groups coordinating their own time management and division of labor. Projects culminate in oral presentations and journal-style reports, and the syllabus emphasizes student autonomy.
@@ -42,7 +42,7 @@ In the Optics and Lasers courses at Bethel University, the final 7 weeks of each
 - technical skills with equipment, apparatus design, and data analysis
 
 ### Claims
-- [Division Of Labor Collective Brainstorming Balance Ownership](../claims/division-of-labor-collective-brainstorming-balance-ownership.md) [+M]
+- [Division Of Labor Collective Brainstorming Balance Ownership](../claims/division-of-labor-collective-brainstorming-balance-ownership.md) [+W]
 
 ## Patterns Used
 - [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): dedicating the final seven weeks to open-ended group projects that students choose by ranking a curated portfolio, pursue autonomously in research labs with instructor mentoring instead of lab manuals, and culminate in oral presentations and journal-style reports

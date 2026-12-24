@@ -50,5 +50,5 @@ The review's synthesis of CPR simulation studies (35 articles total) reports the
 - [Complete chest recoil shows a significant theory–practice gap (98.80% theoretical vs 62.97% practical)](cpr-recoil-theory-practice-gap.md) — related
 - [Before training, hospital staff showed poor baseline knowledge of fundamental BLS-D algorithm steps, with only 23.6% correct on chest hand position](baseline-blsd-knowledge-gaps.md) — related
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — related
-- [Real-time feedback training does not improve ventilation quality; both groups fail the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — related
+- [Ventilation quality did not differ between medical students with and without real-time CPR feedback, and both groups fell well short of the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — related
 - [Compression skill success rates among final-year medical students are low despite generally high self-efficacy perceptions](low-compression-success-rates-despite-high-sep.md) — related

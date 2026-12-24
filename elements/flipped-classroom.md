@@ -13,7 +13,7 @@ generated:
 # Flipped Classroom
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 102 claims (64 for, 31 mixed, 7 against) · 68 studies (48 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 18 of 68 report an effect size · 99 claims rest on one study
+> **Evidence** · 101 claims (64 for, 30 mixed, 7 against) · 68 studies (48 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 18 of 68 report an effect size · 98 claims rest on one study
 
 ## Description
 Flipped classroom is the element in which initial content exposure happens before class so in-class time can focus on application and feedback.
@@ -24,28 +24,27 @@ Flipped classroom is the element in which initial content exposure happens befor
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Both flipped and AI-enhanced flipped classrooms achieve higher in-class question accuracy than the traditional classroom](../claims/flipped-models-higher-question-accuracy.md) [+W]
+- [International pharmacology students in flipped and AI-enhanced flipped cohorts answered in-class questions more accurately than an earlier traditionally taught cohort](../claims/flipped-models-higher-question-accuracy.md) [+W]
 - [In one reviewed study, flipped classrooms using AI tools raised cognitive and emotional engagement but behavioral engagement showed no significant difference from traditional methods](../claims/ai-flipped-classroom-behavioral-engagement-null.md) [~W]
 - [No significant difference between flipped and classroom-only groups in belonging or usability ratings](../claims/duda-flipped-classroom-no-difference.md) [~W]
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](../claims/flipped-classroom-higher-grades-than-traditional.md) [+W]
 - [Notable grades were far more common in the cohorts taught with the flipped classroom than in earlier cohorts taught traditionally (39% vs 6%)](../claims/flipped-classroom-notable-grade-odds.md) [+W]
 - [Effect sizes for the flipped classroom are higher in humanities studies than in STEM, but the difference should not be given too much weight](../claims/discipline-moderates-flipped-classroom-effect.md) [~W]
-- [Flipped classroom shows significant positive effects across class sizes, with the largest reported effect for medium-sized classes](../claims/flipped-classroom-class-size-moderation.md) [+W]
+- [Flipped classrooms improved college students' performance in small, medium and large classes, with no significant difference between class sizes](../claims/flipped-classroom-class-size-moderation.md) [+W]
 - [Flipped classroom students have slightly higher pass rates than traditional classroom students (OR = 1.55, risk ratio 1.08)](../claims/traditional-methodology-higher-failure-probability.md) [+W]
-- [Publication bias tests indicate the pooled flipped classroom effect is unlikely to be inflated by publication bias](../claims/flipped-classroom-meta-analysis-publication-bias-robust.md) [~W]
 - [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](../claims/flipped-classroom-moderate-positive-effect-college.md) [+W]
 - [The social nature of learning activities shows no detectable moderating effect on flipped classroom learning gains](../claims/social-activity-no-moderating-effect-flipped.md) [~W]
 - [Testing student preparation is associated with slightly higher learning gains in flipped classroom implementations](../claims/test-of-preparation-moderates-flipped-learning.md) [+W]
 - [STEM education with 7E instruction, flipped learning, problem-based learning or technology-enhanced learning showed no significant effect on learning achievement](../claims/seitla-nonsignificant-approaches.md) [-W]
 - [Smaller, underpowered studies report larger flipped classroom effect sizes, indicating small-study and publication bias](../claims/small-study-bias-inflates-flipped-classroom-effects.md) [~W]
-- [Within the cognitive domain, flipped classrooms show the largest effects on understanding and achievement and a negative effect on evaluation](../claims/flipped-classroom-cognitive-suboutcome-effect-sizes.md) [+W]
+- [Within the cognitive domain, flipped classrooms show the largest effects on understanding and achievement; the negative effect on evaluation rests on a single effect size](../claims/flipped-classroom-cognitive-suboutcome-effect-sizes.md) [+W]
 - [Flipped classrooms are associated with improved self-directed learning ability in medical education (pooled SMD = 2.54), but extreme heterogeneity precludes interpreting this as a uniform effect](../claims/flipped-classroom-self-directed-learning-ability.md) [~W]
 - [Gamified flipped classroom/animation knowledge effects are inconclusive due to few studies and extreme heterogeneity](../claims/gamified-flipped-classroom-inconclusive-knowledge.md) [~W]
 - [Effect sizes do not differ significantly between selected-student and whole-class applications, with class-based applications slightly higher (g = 1.253 vs 1.245)](../claims/no-significant-difference-by-application-type.md) [~W]
 - [A blended flipped classroom produced statistically significantly higher post-test scores than traditional teaching in one included histology study (p < 0.0001)](../claims/blended-flipped-classroom-higher-posttest-scores.md) [+W]
 - [A review suggests putting theory in self-paced e-learning before hands-on practical training in anaesthesia education](../claims/blended-flipped-classroom-anaesthesia.md) [~W]
 - [The flipped classroom effect on knowledge scores does not differ significantly between RCT and observational study designs.](../claims/flipped-classroom-effect-similar-rct-observational.md) [~W]
-- [Flipped classroom advantage is larger in US studies than in non-US (Asian) studies](../claims/flipped-pharmacy-country-subgroup.md) [~W]
+- [Flipped classrooms outperform lecture-based teaching in pharmacy education in both US and Asian studies](../claims/flipped-pharmacy-country-subgroup.md) [~W]
 - [The flipped classroom effect is robust to research design and controls for student and instructor equivalence](../claims/flipped-effect-robust-to-design-and-equivalence-controls.md) [+W]
 - [Flipped classrooms produce a small significant improvement in student learning over traditional classrooms in health professions education (SMD = 0.33)](../claims/flipped-classroom-small-significant-advantage-health-professions.md) [+W]
 - [About 70% of surveyed students prefer flipped to traditional classrooms](../claims/students-prefer-flipped-classroom-survey.md) [+W]
@@ -59,16 +58,16 @@ Flipped classroom is the element in which initial content exposure happens befor
 - [The authors recommend extending the inverted classroom to larger samples, longer implementation periods and other basic or difficult physics topics](../claims/inverted-classroom-future-extension-recommendation.md) [+W]
 - [The difference in ratings of 'The instructor created an environment conducive to the learning process' between flipped and traditional sections was not statistically significant (p = .09)](../claims/environment-item-no-significant-difference.md) [~W]
 - [Pre-service teachers in the flipped-learning group reported high satisfaction with the flipped learning activity's usefulness for video-production skills](../claims/positive-questionnaire-feedback-flipped-activity.md) [+W] — attached 2026-11-02 from Faisal M. Almutairi et al. (2020), which proposed "Six-week flipped video-production workshop course at PAAET's College of Basic Education".
-- [Students generally resisted learning topics on their own outside the classroom and preferred instructor-led learning in class](../claims/fc-student-resistance-self-learning.md) [-W]
+- [Some students in a flipped computer course said they would rather learn topics from the instructor in class than on their own outside it](../claims/fc-student-resistance-self-learning.md) [-W]
 - [Flipped learning produced no statistically significant difference in post-test video-production skill and knowledge scores compared with traditional lectures](../claims/flipped-learning-no-posttest-advantage-video-production.md) [-W]
-- [Experimental-class students gave significantly higher course evaluation ratings than control students on all selected questions](../claims/discussion-week-higher-course-evaluations.md) [+W]
-- [Lesson observations indicated MathsFlip was delivered well, with class behaviour reflecting key components of a flipped learning approach](../claims/mathsflip-fidelity-observations-hots.md) [+W]
+- [Students in a class that spent a week learning about discussions rated the course higher than students in the previous semester's class](../claims/discussion-week-higher-course-evaluations.md) [+W]
+- [Observed lessons in four MathsFlip schools reflected a flipped learning approach, but the evaluators collected no objective fidelity data and could not say definitively how well it was implemented](../claims/mathsflip-fidelity-observations-hots.md) [+W]
 - [No significant difference in teacher–student interaction ratings between the flipped and conventional OCW classroom groups](../claims/no-interaction-difference-flipped-conventional-ocw.md) [-W]
 - [Both flipped and nonflipped ESL/EFL students showed statistically significant increases in self-reported grammar confidence over the semester](../claims/grammar-confidence-increased-both-groups.md) [~W]
 - [In the 2010 posttest the experimental group averaged 57.72% versus 44.41% in the control group (N=70 each)](../claims/2010-posttest-means-experimental-vs-control.md) [+W]
-- [The flipped classroom strategy showed a very large effect size on achievement (d = 3) and a large effect size on self-regulated learning skills (d = 0.8)](../claims/fcrs-effect-sizes-achievement-srls.md) [+W]
+- [From before to after a flipped classroom course, achievement scores rose by d = 3 and self-rated self-regulated learning skills by d = 0.8](../claims/fcrs-effect-sizes-achievement-srls.md) [+W]
 - [Students taught by a teacher with no flipped-learning experience showed statistically significant improvements in EFL composition writing proficiency over a 15-week flipped course](../claims/flipped-learning-significant-writing-gains-nfe-group.md) [+W]
-- [The flipped-learning experimental group improved TOEIC scores significantly more than the paper-based control group](../claims/flipped-course-toeic-gain-exceeds-control.md) [+W]
+- [Students in a flipped TOEIC course with mobile courseware and self-evaluation scored higher on the post-test than students following the same course design on paper (d = .56)](../claims/flipped-course-toeic-gain-exceeds-control.md) [+W]
 - [Class size showed no significant relationship with TPR effect sizes in meta-regression](../claims/tpr-class-size-null-meta-regression.md) [~W]
 - [Out-of-class motivation showed a smaller group difference but greater within-class spread in the flipped class, attributed to client versus translator roles](../claims/flipped-translation-out-of-class-motivation-mixed.md) [+W]
 - [Students in the flipped project-based class rated their translation competence self-evaluation higher than control-class students](../claims/flipped-translation-self-evaluation-higher.md) [+W]
@@ -81,10 +80,10 @@ Flipped classroom is the element in which initial content exposure happens befor
 - [Team collaboration shows the largest perceived-effectiveness advantage for the flipped classroom (2.64 ± 0.53 vs. 2.14 ± 0.83, p < 0.001)](../claims/fc-largest-team-collaboration-advantage.md) [+W]
 - [Both groups improved significantly from pretest to posttest, but improvement was significantly greater in the flipped classroom condition](../claims/flipped-rct-greater-within-group-gain.md) [+M]
 - [Within the flipped learning experimental group, pretest-posttest and pretest-follow-up gains were significant while the posttest-follow-up difference was not](../claims/flipped-group-within-gains-significant-retention.md) [+W]
-- [MANOVA on the seven CUCEI subscales yielded a significant multivariate effect favoring the flipped classroom (Pillai's Trace = 0.93)](../claims/flipped-rct-cucei-manova-omnibus.md) [+W]
-- [Flipped classroom students are nearly twice as likely to meet physical activity recommendations as traditional-instruction students immediately post-course.](../claims/fc-doubles-odds-of-meeting-pa-guidelines.md) [+W]
-- [Self-directed learning ability and autonomous motivation each significantly and partially mediate the effect of flipped classroom on physical activity.](../claims/sdl-and-am-partially-mediate-fc-pa.md) [+W]
-- [A chained indirect effect through self-directed learning ability then autonomous motivation significantly transmits the flipped classroom effect on physical activity.](../claims/chained-sdl-then-am-indirect-effect.md) [+W]
+- [Nursing students randomised to a flipped classroom rated their classroom environment more favourably overall than students taught by lecture (Pillai's Trace = 0.93)](../claims/flipped-rct-cucei-manova-omnibus.md) [+W]
+- [Flipped classroom students had 1.87 times the odds of reporting enough physical activity to meet guidelines, compared with traditional-instruction students, immediately after the course](../claims/fc-doubles-odds-of-meeting-pa-guidelines.md) [+W]
+- [Self-directed learning ability and autonomous motivation each statistically accounted for part of the flipped classroom's association with self-reported physical activity](../claims/sdl-and-am-partially-mediate-fc-pa.md) [+W]
+- [A small part of the flipped classroom's association with self-reported physical activity ran statistically through self-directed learning ability and then autonomous motivation](../claims/chained-sdl-then-am-indirect-effect.md) [+W]
 - [A higher proportion of flipped classroom students passed the pharmacology exam (75% vs 60% above 50%)](../claims/fc-higher-pass-rate-dental-pharmacology.md) [+W]
 - [The AI-enhanced flipped classroom group scored higher on pre-class preparation and PPT quality than the flipped classroom group, with no significant differences in presentation performance or professional knowledge mastery.](../claims/ai-flipped-classroom-pre-class-quality-gains-bounded.md) [~W]
 - [Students taught with a flipped classroom model in live online classes show significantly higher delayed post-test retention than traditionally taught peers](../claims/fcm-loc-higher-delayed-retention.md) [+M] — attached 2026-11-05 from Aslan Seda Aktı et al. (2025), which proposed "Flipped classroom implementation package for live online classes: short expert-reviewed videos, worksheets, and Zoom breakout-room cooperative learning"; tests this page's relationship.

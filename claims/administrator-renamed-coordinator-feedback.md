@@ -45,6 +45,6 @@ Macro cycle one retrospective analysis of coded survey and interview feedback. P
 
 
 ## Related Claims
-- [International faculty feedback revealed that the term service is not clearly recognized outside North America, prompting wording changes for global comprehensibility](service-term-international-comprehensibility.md) — related
+- [International faculty feedback showed that the term service is less clearly recognized in some countries, such as the UK, France and Japan, than in the USA and Canada, prompting clearer wording in a set of faculty standards](service-term-international-comprehensibility.md) — related
 - [Design-based research with 114 participants across two macro cycles produced and refined the faculty technology standards](dbr-two-macro-cycles-114-participants-standards.md) — a broader claim this one bears on
 - [Pilot testing led to two design revisions: adding a post-RCDP debriefing and reordering cases to expose pulseless-patient treatment earlier](rcdp-acls-pilot-design-revisions.md) — related

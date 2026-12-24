@@ -49,7 +49,7 @@ Quasi-experimental comparison of 40 EFL students at IAIN Curup split into a cont
 - [Chatbot-assisted self-regulated learning improves EFL learners' receptive knowledge of collocations more than traditional instruction](chatbot-srl-improves-collocation-knowledge.md) — related
 - [Students taught through traditional lecture-based instruction achieved significantly higher post-test achievement than students taught with an AI assistant](traditional-lectures-outperform-ai-assistants-achievement-test.md) — reports the opposite
 - [Three weeks of chatbot-assisted practice produced a statistically significant pre-to-post score gain in the experimental group](chatbot-practice-significant-gain-experimental-group.md) — related
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [ChatBot-assisted instruction raised EFL students' writing self-efficacy, with scores increasing from 20.46 to 30.38](chatbot-instruction-raises-efl-writing-self-efficacy.md) — related
 - [Decision-tree chatbot support produced no statistically significant improvement in Excel test performance compared with traditional instruction](decision-tree-chatbot-no-significant-achievement-gain.md) — related
 - [Essays that students wrote with AI chatbot assistance scored significantly higher than essays by students writing without it](ai-assisted-students-higher-posttest-than-unassisted.md) — related

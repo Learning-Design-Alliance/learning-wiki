@@ -46,6 +46,6 @@ The review reports, citing Shih et al. (2008), a data mining finding that time s
 
 ## Related Claims
 - [Students frequently used on-demand help ineffectively, and raw help frequency correlated negatively with learning gains](ineffective-help-seeking-log-data-findings.md) — reports the opposite
-- [On-demand ITS features (worked-out examples, on-demand hints) show significant effects, suggesting student choice enhances learning](its-on-demand-features-significant-effects.md) — related
+- [In one meta-analysis of U.S. K-12 studies, tutoring systems that offer worked examples or on-demand hints outperform classroom instruction](its-on-demand-features-significant-effects.md) — related
 - [Conversation features correlate with learning performance: words and learning time positively, help and revision requests negatively](conversation-features-correlate-with-learning-performance.md) — related
 - [High gamers spent significantly less time viewing hints than low gamers, and both groups spent more time on bottom-out than high-level hints](high-gamers-less-hint-viewing-time.md) — related

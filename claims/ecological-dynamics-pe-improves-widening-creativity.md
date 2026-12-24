@@ -49,4 +49,4 @@ Mixed-design 2 × 2 ANOVA (Group × Time) on WCR Widening scores for the experim
 - [Widening scores fell significantly in the prescriptively taught control group, while the exploratory group's scores did not change significantly](control-group-widening-declined.md) — related
 - [Control group showed no significant total creativity gain, improving significantly only on fluency](control-group-no-total-creativity-gain.md) — related
 - [The program's effect on Connecting (idea association) scores did not reach conventional or Bonferroni-adjusted significance, though a same-direction trend was observed](ecological-dynamics-pe-connecting-not-significant.md) — related
-- [Twenty-three 5th graders' creativity scores rise after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (effect size .71)](creact-improves-creative-thinking-drawing-arts.md) — related
+- [Twenty-three 5th graders' creativity scores rose after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (eta squared .71)](creact-improves-creative-thinking-drawing-arts.md) — related

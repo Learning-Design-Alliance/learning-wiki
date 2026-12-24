@@ -58,7 +58,7 @@ Network meta-analysis of 58 RCTs with 5,427 students reporting theoretical test 
 - [Simulation-based learning improves theoretical knowledge scores in endocrinology education compared with non-simulation-based learning](sbl-improves-endocrinology-theoretical-knowledge.md) — related
 - [CBL significantly increases knowledge scores compared with LBL in Chinese dental education (SMD=1.58)](cbl-increases-knowledge-scores-chinese-dental.md) — related
 - [CBL improved exam scores in both basic theory and applied psychology course subgroups, but course type did not explain the heterogeneity](cbl-subgroup-course-types-heterogeneity.md) — a narrower finding that bears on this claim
-- [CBL effects differ between theoretical and practical courses for knowledge, skill and comprehensive ability scores](cbl-subgroup-theoretical-versus-practical-courses.md) — related
+- [The advantage of case-based learning over lectures on knowledge, skill and comprehensive ability scores was larger in theoretical than in practical dental courses](cbl-subgroup-theoretical-versus-practical-courses.md) — related
 - [PBL improves total cell biology examination scores compared with LBL in Chinese medical education (pooled SMD 0.89)](pbl-beats-lbl-total-exam-scores-cell-biology.md) — a narrower finding that bears on this claim
 - [PBL and LBL show no significant difference in theoretical knowledge in surgical education](pbl-lbl-no-difference-theoretical-knowledge-surgery.md) — related
 - [Both PBL-CBL and traditional teaching groups improve theoretical and skills scores after the course](both-groups-improve-scores-after-course.md) — related

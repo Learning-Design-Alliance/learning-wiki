@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual simulation teaching enhances learning outcomes and deepens professional cognition through repeated practice, trial-and-error, and error-correction feedback
-description: Virtual simulation teaching enhances learning outcomes and deepens professional cognition through repeated practice, trial-and-error, and error-correction feedback
+title: "Nursing students report that virtual simulation helps them learn and deepens their understanding of nursing through repeated practice, safe trial and error, and corrective feedback"
+description: "Nursing students report that virtual simulation helps them learn and deepens their understanding of nursing through repeated practice, safe trial and error, and corrective feedback"
 id: vs-advantages-learning-outcomes
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-22
 sources:
   - id: zhang-guoyong-2026
     resource: "https://doi.org/10.3389/fpubh.2026.1863553"
@@ -17,7 +16,7 @@ sources:
     author: Zhang Guoyong, Sun Xianghong, Yang Dan, Shao Qinwen
     q: 2
     i: "?"
-    kind: quant-synthesis
+    kind: review
     rigour: 2
   - id: zhang-guoyong-2026-2
     resource: "https://doi.org/10.3389/fpubh.2026.1863553"
@@ -29,15 +28,15 @@ sources:
     rigour: 3
 ---
 
-# Virtual simulation teaching enhances learning outcomes and deepens professional cognition through repeated practice, trial-and-error, and error-correction feedback
+# Nursing students report that virtual simulation helps them learn and deepens their understanding of nursing through repeated practice, safe trial and error, and corrective feedback
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students reported that VS systems' repetitive practice and timely error-correction feedback enhance knowledge and skill levels, support personalized pathways, and promote reflection and autonomous problem-solving. [→ Zhang Guoyong 2026](#zhang-guoyong-2026)
-`q2 i?` Working through authentic virtual clinical scenarios deepened students' understanding of nursing practice and enhanced their sense of professional responsibility. [→ Zhang Guoyong 2026 (2)](#zhang-guoyong-2026-2)
+`q2 i?` Students reported that the repeated practice and timely error-correction feedback of virtual simulation improve their knowledge and skill levels, support personalized pathways, and promote reflection and autonomous problem-solving. [→ Zhang Guoyong 2026](#zhang-guoyong-2026)
+`q2 i?` Students described working through realistic virtual clinical scenarios as deepening their understanding of nursing practice and their sense of professional responsibility. [→ Zhang Guoyong 2026 (2)](#zhang-guoyong-2026-2)
 
 ## Evidence
 
@@ -45,9 +44,9 @@ sources:
 
 Zhang Guoyong, Sun Xianghong, Yang Dan, Shao Qinwen. (2026). Nursing students’ experiences in virtual simulation teaching: a meta-synthesis of qualitative research. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2026.1863553
 
-`q2 · i?` · `quant-synthesis · r2`
+`q2 · i?` · `review · r2`
 
-Synthesized finding across the 17 qualitative studies; students described learning more from mistakes than from correct answers and rethinking which aspects they had not fulfilled after seeing feedback marks.
+Synthesized finding across 17 qualitative studies of nursing students' experiences, which measured no learning outcomes; students described learning more from mistakes than from correct answers and rethinking which aspects they had not fulfilled after seeing feedback marks.
 
 > "The repetitive practice and timely error-correction feedback mechanisms of VS systems enhance students’ learning outcomes and accelerate the skill acquisition process."
 
@@ -76,5 +75,5 @@ Synthesized professional-cognition finding: students approached virtual patients
 - [The article claims adopting deliberate practice can significantly enhance skill development and accelerate the proficiency timeline in advanced periodontal and implant protocols](deliberate-practice-enhances-skill-development-claim.md) — related
 - [Across 20 virtual patient cases with automated feedback, students' diagnostic justification, test ordering, cognitive errors and misdiagnosis rates improved with case sequence without plateau, in a non-randomised observational study](deliberate-practice-improves-cr-no-plateau.md) — related
 - [Systematic review shows strong evidence for simulation with repetitive practice, mastery learning, and deliberate practice in teaching procedural skills](simulation-competency-based-strong-evidence.md) — related
-- [Participants reported learning from deliberately exploring wrong paths in the virtual patient, taking advantage of corrective and consequential feedback embedded in the scenarios](vp-mooc-learning-from-errors.md) — a narrower finding that bears on this claim
+- [Some participants reported deliberately exploring wrong paths in the virtual patient to learn from the feedback built into the scenarios](vp-mooc-learning-from-errors.md) — a narrower finding that bears on this claim
 - [Simulator use showed no positive impact on the correct diagnostic pathway parameter, as students selected medically nonindicated tests](alice-no-pathway-improvement-test-selection.md) — related

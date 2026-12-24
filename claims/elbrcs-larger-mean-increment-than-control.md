@@ -45,8 +45,8 @@ Descriptive comparison in Table 2 (N = 45 per group): experimental means 53.26 (
 
 
 ## Related Claims
-- [Students taught with intensive practical activities gained far more from pre-test to post-test (mean gain 26.0) than conventionally taught students (mean gain 2.8)](practical-work-mean-gain-26-versus-2-8.md) — related
-- [Explicit morphology instruction raises EFL secondary students' reading comprehension more than regular EFL instruction alone](emi-raises-efl-reading-comprehension.md) — related
+- [Physics classes taught with intensive practical work scored 26.0 points higher on later topic tests than on an earlier term exam, against 2.8 points in conventionally taught classes](practical-work-mean-gain-26-versus-2-8.md) — related
+- [A class of EFL secondary students given explicit morphology instruction outscored a class given regular EFL instruction alone on a reading comprehension post-test](emi-raises-efl-reading-comprehension.md) — related
 - [ELBRCS intervention produced a significant group-by-interval interaction in Reading Comprehension Test scores favouring the experimental group over the control group](elbrcs-significant-interaction-rct-scores.md) — related
 - [Post-test reading comprehension means were 87.72 for the trained group versus 72.32 for the control group](speed-reading-posttest-means-87-72-vs-72-32.md) — related
 - [Experimental group mean scientific literacy score of 21.3967 versus control group mean of 11.8943](experimental-mean-21-4-versus-control-11-9.md) — related

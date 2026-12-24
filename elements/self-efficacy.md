@@ -13,7 +13,7 @@ generated:
 # Self Efficacy
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 126 claims (76 for, 42 mixed, 8 against) · 109 studies (41 associational, 34 causal, 17 review, 8 quant-synthesis, 7 design, 2 qualitative), `q1`–`q4` · 32 of 109 report an effect size · 121 claims rest on one study
+> **Evidence** · 126 claims (76 for, 42 mixed, 8 against) · 110 studies (41 associational, 35 causal, 17 review, 8 quant-synthesis, 7 design, 2 qualitative), `q1`–`q4` · 32 of 110 report an effect size · 120 claims rest on one study
 
 ## Description
 Self efficacy is a learner's belief in their capability to succeed at a specific task or domain, not a general sense of self-worth. It functions as a proximal driver of learning: learners with higher efficacy set more ambitious goals, persist longer through difficulty, and recover faster from failure [Bandura, 1997]. Because it is domain-specific and malleable, it is a design target rather than a fixed learner trait.
@@ -68,13 +68,13 @@ Instructional design shapes self efficacy primarily through the four sources Ban
 - [Repeated rapid guessing across several tests is strongly associated with students' academic self-efficacy and self-management scores](../claims/repeated-rapid-guessing-self-efficacy-self-management.md) [~M]
 - [Middle school SEL shows normative decline in self-efficacy and self-management but an increase in growth mindset](../claims/sel-trajectory-trends-middle-school.md) [~W]
 - [Trust in AI and academic self-efficacy serially mediate the literacy-to-continued-use association (literacy → trust → self-efficacy → use)](../claims/serial-mediation-literacy-trust-efficacy-use.md) [+W]
-- [Students' self-efficacy for using generative AI increased over the semester, with current self-efficacy significantly higher after the fifth assignment than after the first](../claims/self-efficacy-growth-generative-ai-semester.md) [+W]
+- [Students' self-reported confidence in using generative AI was higher after the fifth LLM assignment of a semester than after the first, in one class with no comparison group](../claims/self-efficacy-growth-generative-ai-semester.md) [+W]
 - [Organizational support positively predicts both AI literacy and technological self-efficacy among university faculty](../claims/organizational-support-predicts-ai-literacy-and-self-efficacy.md) [+W]
 - [Time students spend on math test questions is studied as a potential source of information about motivation and self-efficacy](../claims/math-response-times-motivation-self-efficacy.md) [~W]
 - [Agriculture teachers' self-efficacy is positively related to career persistence indicators such as career commitment and job satisfaction](../claims/self-efficacy-positive-career-persistence-agriculture-teachers.md) [+W]
 - [Male secondary students report higher self-efficacy than female students after learning from video modeling examples, without higher performance](../claims/male-students-higher-self-efficacy-video-modeling.md) [~W]
 - [Higher divergent thinking, creative self-efficacy, creative self-concept, and task motivation predict more positive self-assessed creative performance](../claims/predictors-of-self-assessed-creative-performance.md) [+W]
-- [Student-reported SRL promotion is associated with students' self-efficacy, utility value and attainment value for SRL at class and student levels, but not with perceived cost](../claims/student-reported-srl-promotion-linked-to-student-motivation.md) [~W]
+- [Student-reported SRL promotion is associated with students' self-efficacy, utility value and attainment value for SRL at class and student levels, but at most negligibly with perceived cost](../claims/student-reported-srl-promotion-linked-to-student-motivation.md) [~W]
 - [Lower creative achievements, higher creative self-efficacy, and higher task motivation predict more positive bias in self-assessed creative performance](../claims/predictors-of-bias-in-performance-self-assessment.md) [~W]
 - [The review tutorial yields higher post-training task relevance than the control, but no condition effect on self-efficacy](../claims/review-condition-raises-task-relevance-not-self-efficacy.md) [-W]
 - [Belonging, task relevance, and individual mindset together predict classroom self-efficacy, with belonging the strongest predictor](../claims/belonging-task-relevance-mindset-predict-self-efficacy.md) [+W]
@@ -122,14 +122,14 @@ Instructional design shapes self efficacy primarily through the four sources Ban
 - [Gender, teaching experience, and educational level covary with TSE and burnout levels at Time 1](../claims/demographic-covariates-tse-burnout.md) [~W]
 - [In a structural equation model, self-efficacy for procedural knowledge positively predicts intended use of retrieval practice, while perceived cost negatively predicts reported use](../claims/self-efficacy-predicts-intent-cost-predicts-usage.md) [+W]
 - [Student-reported teacher neuroticism negatively predicts student performance self-efficacy, with effects that differ across mathematics and English](../claims/teacher-neuroticism-predicts-performance-self-efficacy.md) [~W]
-- [Improvement in parent-child relationships during suspension is associated with girls' greater emotional regulation and self-efficacy and less digital entertainment use, but shows no significant associations for boys](../claims/pcr-protects-girls-not-boys.md) [~W]
+- [Improvement in parent-child relationships during school suspension is associated with girls' greater emotional regulation and online learning self-efficacy and less leisure digital activity, but shows no significant associations for boys](../claims/pcr-protects-girls-not-boys.md) [~W]
 - [Perceived robot softness relates to generalized task self-efficacy and confidence, per the authors' discussion-level interpretation](../claims/perceived-softness-generalized-self-efficacy.md) [+W]
 - [Positivity of parent-adolescent interaction and self-efficacy did not significantly predict autonomous motivation during home-based learning](../claims/relatedness-and-self-efficacy-null-during-home-based-learning.md) [-W]
 - [The review reports, citing Yilmaz (2023), that incorporating LLMs into weekly programming exercises was associated with enhanced students' programming self-efficacy and motivation](../claims/llm-programming-exercises-self-efficacy-motivation-yilmaz.md) [+W]
 - [Maths self-efficacy predicted STEM career choice in females but not males, though the association was explained by maths achievement after adjustment](../claims/maths-self-efficacy-female-only-stem-choice.md) [~W]
 - [Motivational agent roles (Motivator and Mentor) were perceived as more human-like and improved learner self-efficacy](../claims/motivational-agents-improved-self-efficacy.md) [+W]
 - [The self-efficacy manipulation of the digital tutee was validated: students perceived the low-SE tutee as less confident than the high-SE tutee](../claims/se-manipulation-validated.md) [+W]
-- [The intervention improves focus-related mindsets, self-efficacy, and (in Study 1) emotion regulation](../claims/focus-coach-mindset-self-efficacy-emotion-regulation-gains.md) [+W]
+- [After an attention course and focus tool, students reported higher growth mindset about focus, self-efficacy, and (in Study 1) emotion regulation than before, with no comparison group](../claims/focus-coach-mindset-self-efficacy-emotion-regulation-gains.md) [+W]
 - [Video tutorials significantly and substantially raised self-efficacy, with no effect of condition](../claims/video-tutorials-raise-self-efficacy-no-condition-effect.md) [+W]
 - [A significant time-by-condition-by-gender interaction in self-efficacy during training: girls rose in experimental conditions and fell in control, boys the opposite](../claims/time-condition-gender-interaction-self-efficacy.md) [~W]
 - [Self-efficacy increases significantly over the first interval of inquiry training and stays higher through and after training](../claims/self-efficacy-rises-early-inquiry-training.md) [+W]

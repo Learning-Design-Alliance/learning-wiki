@@ -84,4 +84,4 @@ The interest question of the same instructor-created survey, on a Likert scale f
 
 ## Related Claims
 - [Students' interest in physics increased significantly in both the fully in-person fall and the partially remote spring semesters, rising slightly less in spring](claim-physics-interest-increased-remote-semester.md) — related
-- [Custom home experiment kits for remote introductory physics labs met critical learning goals, with students perceiving benefits beyond simulations or instructor-provided data](home-experiment-kits-met-critical-learning-goals.md) — related
+- [Students in a remote introductory physics lab reported learning from home experiment kits in ways simulations or supplied data would not allow, and the instructors judged that the kits met most course learning goals](home-experiment-kits-met-critical-learning-goals.md) — related

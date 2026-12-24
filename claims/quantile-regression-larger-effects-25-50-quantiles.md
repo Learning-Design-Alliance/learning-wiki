@@ -83,7 +83,7 @@ Same quantile regression analysis of both comprehension measures. The article re
 
 
 ## Related Claims
-- [Students' relative rank order in reading remained stable across fourth grade on most measures, with GMRT reading comprehension the exception (r = .16)](rank-order-stability-reading-measures-fourth-grade.md) — related
+- [Among fourth graders with very low reading comprehension, relative rank order stayed stable from fall to spring on most reading measures, but not on GMRT reading comprehension (r = .16)](rank-order-stability-reading-measures-fourth-grade.md) — related
 - [Effect sizes for the intervention were less than g = .03 on most outcomes, with small comprehension effects of g = 0.15 and g = 0.19](small-comprehension-effect-sizes-g-015-019.md) — related
 - [GAMLSS is preferred over quantile regression when the total outcome distribution is of interest, while quantile regression suits specific quantile regions](gamlss-preferred-over-quantile-regression-total-distribution.md) — related
 - [SKILL does not improve standardized reading comprehension overall, with a small low-average effect at follow-up](skill-no-reading-comprehension-effect.md) — related

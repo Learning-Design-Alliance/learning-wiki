@@ -48,7 +48,7 @@ The review's synthesis of the 12 studies' durations groups them into blocks belo
 ## Related Claims
 
 - [TGfU school-implementation research 2014–2019 comprises only 12 school-based studies despite many publications](tgfu-review-12-school-implementation-studies.md)
-- [Game implementations were mostly single-institution and single-setting, limiting evidence quality and diffusion](single-institution-single-setting-implementations.md) — related
+- [Most serious-game projects in medical education were implemented at only one institution, which lowered the rated quality of their evidence](single-institution-single-setting-implementations.md) — related
 - [Motor and cognitive domains are the most frequent TGfU learning outcomes studied; the social domain is rare and often negative](tgfu-outcomes-motor-cognitive-dominant-social-rare.md) — related
 - [TGfU studies generally report positive results for game performance and understanding, but reveal weaknesses in the social domain relative to other models](tgfu-positive-results-with-social-domain-weakness.md) — related
 - [Teaching Games for Understanding improves tactical decision-making more than traditional physical education instruction.](teaching-games-for-understanding-improves-tactical-decision-making.md) — related

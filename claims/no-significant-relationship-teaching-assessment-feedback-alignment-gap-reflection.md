@@ -47,5 +47,5 @@ Abstract-level null findings from the logistic regression in the cross-sectional
 ## Related Claims
 - [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — related
 - [Modified Mini-CEX combined with SBAR teaching improves clinical skills scores but not theoretical exam scores](mini-cex-sbar-improves-clinical-skills-not-theory.md) — reports the opposite
-- [High-fidelity simulation particularly enhances core clinical competencies such as CPR, infection control, and diagnostic reasoning](high-fidelity-simulation-enhances-core-competencies.md) — reports the opposite
+- [A systematic review reports gains in nursing students' clinical judgement, including CPR, infection control and diagnostic reasoning, after high-fidelity or scenario-based simulation](high-fidelity-simulation-enhances-core-competencies.md) — reports the opposite
 - [Blended learning has the potential to improve healthcare learners' clinical competencies and bridge the gap between theory and practice](blended-learning-bridges-theory-practice-clinical-competencies.md) — reports the opposite

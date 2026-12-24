@@ -12,7 +12,7 @@ generated:
 # Multisensory Teaching
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 3 studies (3 causal), `q3` · 1 of 3 report an effect size
 
 ## Description
 Multisensory teaching engages multiple sensory channels — typically visual, auditory, kinesthetic (movement), and tactile (touch) — in the same lesson, so that learners see, say, hear, and physically manipulate content rather than receiving it through one channel. The approach originated in structured literacy for dyslexia (Orton-Gillingham) and is now applied across subjects, from tracing sandpaper letters to manipulating physical models in science.

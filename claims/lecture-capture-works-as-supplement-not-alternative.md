@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Lecture capture works well if and only if students use it as a supplementary resource rather than an alternative to live lectures
-description: Lecture capture works well if and only if students use it as a supplementary resource rather than an alternative to live lectures
+title: "A review concludes that lecture capture seems to work well only when students use it to supplement live lectures rather than replace them"
+description: "A review concludes that lecture capture seems to work well only when students use it to supplement live lectures rather than replace them"
 id: lecture-capture-works-as-supplement-not-alternative
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Lecture capture works well if and only if students use it as a supplementary resource rather than an alternative to live lectures
+# A review concludes that lecture capture seems to work well only when students use it to supplement live lectures rather than replace them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`

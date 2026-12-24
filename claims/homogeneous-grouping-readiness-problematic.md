@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Homogeneous readiness-based grouping is problematic: research warns it may decrease student self-efficacy and teacher expectations"
-description: "Homogeneous readiness-based grouping is problematic: research warns it may decrease student self-efficacy and teacher expectations"
+title: "Homogeneous grouping by readiness level may be problematic, particularly if practiced often, because it may lower students' self-efficacy and teachers' expectations"
+description: "Homogeneous grouping by readiness level may be problematic, particularly if practiced often, because it may lower students' self-efficacy and teachers' expectations"
 id: homogeneous-grouping-readiness-problematic
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Homogeneous readiness-based grouping is problematic: research warns it may decrease student self-efficacy and teacher expectations
+# Homogeneous grouping by readiness level may be problematic, particularly if practiced often, because it may lower students' self-efficacy and teachers' expectations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Research on homogeneous grouping, as cited by Hattie and by Muijs and Reynolds, argues against it, and the article judges that homogeneous grouping based on readiness levels may be problematic through decreased self-efficacy and expectations, particularly if practiced often. [→ Smets 2017](#smets-2017)
+`q2 i?` Hattie and Muijs and Reynolds, as cited in the article, argue against homogeneous grouping, and the article judges that homogeneous grouping based on readiness levels may be problematic through decreased self-efficacy and expectations, particularly if practiced often. [→ Smets 2017](#smets-2017)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Wouter Smets. (2017). High Quality Differentiated Instruction – A Checklist fo
 
 `q2 · i?` · `design · r2`
 
-Narrative synthesis of the effectivity literature on homogeneous grouping, citing Hattie and Muijs and Reynolds as arguing against it. The article reports no effect sizes; the finding is an attributed literature-based caution within a DI context.
+Narrative synthesis of the effectivity literature on homogeneous grouping, citing Hattie and Muijs and Reynolds as arguing against it. The article reports no effect sizes; the finding is an attributed literature-based caution. The article doubts whether that research, done in other contexts, applies fully to differentiated instruction, and is unsure whether grouping by interest is a problem.
 
 > "Still it emerges that homogeneous grouping based on readiness levels may be problematic as a result of decreasing students’ self-efficacy and teachers’ expectations, particularly if this kind of grouping is often practiced."
 

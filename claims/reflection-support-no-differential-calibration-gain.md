@@ -50,11 +50,11 @@ Multilevel analysis of the year-long quasi-experiment comparing Practice-only, G
 
 ## Related Claims
 - [Secondary students' French exam performance improved over the school year, but this improvement was not attributable to the intervention groups](exam-performance-improved-not-due-to-intervention.md) — related
-- [Providing grade estimates after each exam improved secondary students' calibration accuracy over a school year, regardless of the level of reflection support](grade-estimates-improve-calibration-secondary.md) — possibly the same claim (merge candidate)
+- [Secondary students who estimated their grade after each French exam became better calibrated over a school year, whatever the level of reflection support](grade-estimates-improve-calibration-secondary.md) — possibly the same claim (merge candidate)
 - [Calibration accuracy improvements on French did not transfer to German and Math courses without the intervention, arguing against a maturation explanation](no-calibration-transfer-german-math.md) — related
 - [Students in the Reflection condition became more confident in their grade estimates over the school year, unlike students in the Practice and Grade comparison conditions](reflection-condition-increased-second-order-judgements.md) — related
 - [Bias scores did not improve over the school year, but school year level mattered: year 1 students became less overconfident while year 3 students improved their underconfidence](bias-no-change-year-level-effects.md) — related
-- [The Monitoring Exercise protected against overconfidence in the second exam score prediction but showed no significant effect on exam scores](monitoring-exercise-reduced-overconfidence-only.md) — related
+- [The Monitoring Exercise had no significant main effect on the accuracy of exam score predictions or on exam scores, although only the group without any intervention was reliably overconfident near the exam](monitoring-exercise-reduced-overconfidence-only.md) — related
 - [Exam score predictions decreased from the start to the end of the course for all performance quartiles, leaving poor performers overconfident and high performers underconfident](predictions-decrease-over-course-quartiles.md) — related
 - [Incentives significantly improved calibration accuracy only among lower-achieving students in a college-course quasi-experiment](incentives-improve-calibration-lower-achievers.md) — related
 - [Monitoring accuracy interventions are less effective for secondary school students than for elementary students and adults](monitoring-accuracy-interventions-least-effective-secondary-students.md) — related

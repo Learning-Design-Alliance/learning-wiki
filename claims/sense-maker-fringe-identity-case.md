@@ -47,5 +47,5 @@ In the fifth semi-structured clinical interview (March 17, 2010) in this case st
 ## Related Claims
 - [Michael's epistemological stance leads him to seek physically and mathematically convincing explanations while many classmates seek the \"right answer\"](sense-maker-different-warrants-peers.md) — possibly the same claim (merge candidate)
 - [A student committed to sense-making learns to compartmentalize deep learning as a \"hobby\" to protect his GPA within the existing system](sense-making-compartmentalized-as-hobby.md) — related
-- [Typical engineering assessment practices reward regurgitation and speed and designate conceptual reasoning as peripheral \"extra credit,\" in Michael's experience](engineering-assessment-rewards-regurgitation.md) — related
+- [One electrical engineering student felt that his programme's assessment rewarded regurgitation and speed and treated conceptual reasoning as peripheral "extra credit"](engineering-assessment-rewards-regurgitation.md) — related
 - [Standard PER assessment paradigms do not capture coherence-seeking, leaving mathematical sensemaking outcomes undetected](standard-per-assessments-miss-coherence-seeking.md) — related

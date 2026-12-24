@@ -46,7 +46,6 @@ Fourth thematic macro-category from the qualitative corpus (diaries, interviews,
 Problems in the article itself, found on checking this page against it: The article contradicts itself on its qualitative sample: 40 interviews in the design and findings sections, but 20 students plus 10 teachers in the tools section; Table 1's values are missing from the source text, so the means quoted in the claims could not be checked.
 
 ## Related Claims
-- [Cooperation compared with individualistic efforts typically results in higher achievement, greater retention, and greater social competence and self-esteem](cooperation-versus-individualistic-effort-outcomes.md) — a broader claim this one bears on
 - [Role rotation created opportunities for perspective-taking and collaborative accountability, but also produced difficulty adapting to unfamiliar roles and uneven participation](role-rotation-perspective-taking-and-challenges.md) — related
 - [Cooperative Learning in physical education develops interpersonal skills, empathy, and leadership, occurring alongside academic gains](cl-pe-social-learning-outcomes.md) — related
 - [Students perceive that interacting with others in experiential learning fosters empathy and a sense of community by enhancing perspective-taking (beauty)](students-interaction-empathy-perspective-taking.md) — related

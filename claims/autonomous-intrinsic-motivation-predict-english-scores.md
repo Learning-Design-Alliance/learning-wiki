@@ -52,5 +52,5 @@ Multivariate linear regression analysis taking the four motivation factors as in
 - [Autonomous regulation correlates positively with self-efficacy, learning strategies, and behavioral engagement, while controlled regulation shows no significant linear relations with these outcomes](autonomous-regulation-correlations-outcomes.md) — related
 - [The flipped classroom significantly increased instrumental, integrative and intrinsic motivation factors](flipped-classroom-raises-other-motivation-factors.md) — related
 - [AI Prompting Literacy is indirectly and significantly associated with Deep Revision Engagement through Perceived Competence, Intrinsic Motivation, and Psychological Safety](apl-parallel-mediation-deep-revision.md) — related
-- [The flipped classroom significantly increased autonomous learning motivation, the largest motivation-factor gain](flipped-classroom-raises-autonomous-learning-motivation.md) — related
+- [College students in a flipped English class reported higher autonomous learning motivation after four months than a traditionally taught class, the largest gap of four motivation factors](flipped-classroom-raises-autonomous-learning-motivation.md) — related
 - [The four motivation factors correlated significantly and positively with English scores](motivation-factors-correlate-english-scores.md) — related

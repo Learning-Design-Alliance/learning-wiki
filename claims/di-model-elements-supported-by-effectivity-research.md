@@ -45,5 +45,5 @@ Document-analysis comparison of eight operational characteristics from two DI mo
 
 
 ## Related Claims
-- [GURU, a tutor embodying expert-teacher behaviour, produced learning gains similar to small-group human teaching and better than classroom teaching alone](guru-evaluation-similar-gains-to-human-augmentation.md) — related
+- [Classroom teaching plus sessions with GURU, a tutor modelled on expert teachers, gave learning gains similar to classroom teaching plus small-group human teaching, and better than classroom teaching alone](guru-evaluation-similar-gains-to-human-augmentation.md) — related
 - [Augmenting review of student evaluations with expert teaching consultation improves teaching effectiveness](teaching-consultation-improves-teaching-effectiveness.md) — related

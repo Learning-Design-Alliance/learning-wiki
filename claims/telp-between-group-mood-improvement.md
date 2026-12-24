@@ -45,5 +45,5 @@ Kruskal-Wallis between-group analysis of pretest-to-post-test change scores in t
 
 
 ## Related Claims
-- [Computer-assisted errorless learning memory training produced significant within-group improvements in general cognition, dementia rating, and prospective memory in patients with early Alzheimer's disease](celp-within-group-cognitive-gains-early-alzheimers.md) — related
+- [Patients with early Alzheimer's disease scored higher on two general cognitive tests after computer-assisted errorless learning memory training, but their gains did not differ significantly from a waiting-list group's](celp-within-group-cognitive-gains-early-alzheimers.md) — related
 - [Training gains were not maintained at three-month follow-up, with no significant carry-forward differences between groups and deterioration in many outcome scores](no-carry-forward-effect-three-months.md) — related

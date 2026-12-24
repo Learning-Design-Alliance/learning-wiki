@@ -47,7 +47,7 @@ Comparison of SFT against prompting on the same Qwen2.5-7B-Instruct backbone and
 
 
 ## Related Claims
-- [Data scarcity and long-form generation remain bottlenecks: on Prompt 8 prompting outperforms SFT and GRPO](data-scarcity-and-length-bottleneck-prompt-8.md) — reports the opposite
+- [On the essay prompt with the least training data and longest essays, the best prompted model outperformed fine-tuned and GRPO-trained models at matching target proficiency](data-scarcity-and-length-bottleneck-prompt-8.md) — reports the opposite
 - [GRPO with the Proficiency Alignment Reward improves alignment over SFT across every writing trait and essay prompt](grpo-par-improves-alignment-across-all-traits.md) — related
 - [Models reproduce high-proficiency writing more faithfully than authentic low-proficiency linguistic form, with distinct failure modes by method](low-proficiency-linguistic-form-bottleneck.md) — related
 - [Rubric-grounded prompting alone provides limited proficiency control, aligning far better on content-oriented traits than on form-oriented traits](prompting-limited-uneven-proficiency-control-writing-simulation.md) — related

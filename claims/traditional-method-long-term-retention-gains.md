@@ -52,7 +52,7 @@ Within-group comparisons across the three assessment points (Table 4) showed the
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
 - [Long-term retention of high-fidelity simulation benefits is controversial: one RCT found no difference at 3 months while another found improvement after a median of 107 days](hf-simulation-retention-controversial.md) — related
 - [Evidence on SBL retention of knowledge and skills is mixed and limited to two-to-five-month follow-ups](sbl-retention-mixed-limited-followup.md) — related
-- [Knowledge gains from a one-day simulation curriculum persist at three months among pre-health students who completed follow-up.](simulation-knowledge-retention-three-months.md) — related
+- [Pre-health students' knowledge test scores were still higher three months after a one-day lecture and simulation course than before it, in a study with no comparison group](simulation-knowledge-retention-three-months.md) — related
 - [Tutorials with an electronic voting system produced small but significant benefits in long-term retention of problem-solving understanding for both tutorial topics](evs-small-significant-retention-problem-solving.md) — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [Six months after flipped seminars, students retained more topic knowledge than conventionally taught students](fc-six-month-long-term-retention.md) — related

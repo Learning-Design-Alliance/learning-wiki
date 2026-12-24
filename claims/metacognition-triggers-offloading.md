@@ -45,7 +45,7 @@ The review reports Gilbert et al. (2020, Experiment 3), which manipulated practi
 
 
 ## Related Claims
-- [In Experiment 1, lower confidence predicted greater offloading beyond objective performance in the no-feedback group, but not in the feedback group](confidence-predicts-offloading-no-feedback-only.md) — a narrower finding that bears on this claim
+- [People less confident in their memory used more reminders than their performance justified; in Experiment 1 this held only without feedback, but in Experiment 2 it held in every group](confidence-predicts-offloading-no-feedback-only.md) — a narrower finding that bears on this claim
 - [Metacognitive evaluations of effort and performance, rather than objective performance, drive spontaneous offloading](subjective-expectations-drive-offloading.md) — a broader claim this one bears on
 - [Individuals systematically overuse reminders relative to the optimal offloading level, and reminder bias correlates with confidence and metacognitive bias](reminder-bias-overuse-external-aids.md) — related
 - [Feedback interventions show phase-specific effects: advice feedback reduces reminder bias, but ranking feedback alters beliefs without increasing offloading](feedback-effects-on-offloading-mixed.md) — related

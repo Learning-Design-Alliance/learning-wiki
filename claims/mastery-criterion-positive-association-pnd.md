@@ -46,7 +46,7 @@ Nonparametric correlation (Kendall's tau-b) across 140 observed cases categorize
 
 ## Related Claims
 - [Conducting maintenance and generalization phases was significantly associated with higher PND scores than treatment-only cases](maintenance-generalization-phases-associated-with-pnd.md) — related
-- [A higher proportion of dysfunctional behaviors during micro-failures is significantly negatively correlated with posttest scores, while the proportion of functional behaviors shows a non-significant positive correlation](dysfunctional-behaviors-negative-posttest-correlation.md) — related
+- [Across 20 dyads, a higher share of dysfunctional behaviors during micro-failures went with lower posttest scores (one-tailed), but no single behavior correlated significantly with scores](dysfunctional-behaviors-negative-posttest-correlation.md) — related
 - [Mobile device-based interventions are very effective for individuals with intellectual disabilities, with a mean PND of 91.8 across 140 observed cases](mobile-devices-very-effective-id-mean-pnd-91-8.md) — related
 - [PND outcomes were not significantly affected by participant characteristics, device types/functions, intervention strategies, or target skill types](pnd-not-moderated-by-characteristics-device-strategy-skill.md) — reports the opposite
 - [Kendall's tau analysis identified six significant relationships between Reason's ten error types and Round's five error types, two among participants and four among tutors](six-cross-taxonomy-error-correlations.md) — related

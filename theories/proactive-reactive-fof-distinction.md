@@ -41,7 +41,7 @@ The article presents the proactive/reactive distinction (attributed to Doughty a
 - [Proactive Fof Advantage Both Proficiency Levels](../claims/proactive-fof-advantage-both-proficiency-levels.md) [+M]
 - [Beginner EFL learners taught with proactive FOF scored significantly higher on a grammar posttest than learners taught with reactive FOF](../claims/proactive-fof-beats-reactive-beginners-grammar.md) [+W]
 - [Upper-intermediate EFL learners taught with proactive FOF scored significantly higher on a grammar posttest than learners taught with reactive FOF](../claims/proactive-fof-beats-reactive-upper-intermediate-grammar.md) [+W]
-- [Preselection of grammar points in proactive FOF reduced learners' repetition and fossilization of erroneous forms](../claims/proactive-fof-reduces-error-fossilization.md) [+W]
+- [Teaching preselected grammar points may keep learners from picking up each other's errors: in one study the teacher saw fewer repeated peer errors than in classes corrected reactively](../claims/proactive-fof-reduces-error-fossilization.md) [+W]
 - [Reactive FOF is more time-consuming than proactive FOF, reducing opportunities to elaborate on preselected grammar points](../claims/reactive-fof-time-cost-fewer-opportunities.md) [+W]
 
 ## Related Theories

@@ -47,7 +47,7 @@ Chi-square comparisons of satisfaction rates (Table 5): satisfied rates of 85.7%
 ## Related Claims
 - [Both SDL and SCL significantly improve biomedical waste management knowledge, with no significant between-group difference](bmwm-improves-both-methods-no-group-difference.md) — related
 - [Students in the SCL group report greater satisfaction than those in the LBL group](scl-greater-student-satisfaction.md) — a narrower finding that bears on this claim
-- [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
+- [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
 - [Students in flipped college algebra rated 'Overall, the instructor effectively facilitated my learning' significantly lower despite higher exam achievement (p = .04)](flipped-lower-facilitation-rating-despite-higher-achievement.md) — reports the opposite
 - [SDL produces significantly higher post-test hand hygiene scores than SCL among medical students](sdl-higher-post-test-hand-hygiene-scores.md) — related
 - [In video-conferencing environments, instructors' positive attitude toward technology and interactive teaching style relate to perceived learning effectiveness, with teaching style most influential](instructor-interactive-style-videoconferencing-engagement.md) — related

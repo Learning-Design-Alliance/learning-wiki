@@ -55,7 +55,7 @@ Argumentation supports learning by requiring learners to coordinate evidence wit
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Students became better able to develop arguments even prior to interacting with LLMs, per the authors' interpretation of initial-draft gains](../claims/argument-gains-without-llm-support.md) [+W]
 - [Students in a scaffolded LLM-collaboration course improved significantly on initial argument quality, prompt engineering, and response to AI feedback from the first to the fifth assignment](../claims/argumentative-writing-gains-scaffolded-llm-assignments.md) [+W]
-- [Disengaged teenage boys engaged in quality argumentation in 81% of their argumentative exchanges while chatting in World of Warfare](../claims/wow-chat-quality-argumentation-81-percent.md) [+W]
+- [Teenage boys identified as disengaged at school engaged in quality argumentation in 81% of their argumentative exchanges while chatting in the online game WoW](../claims/wow-chat-quality-argumentation-81-percent.md) [+W]
 - [Interactions kindle similar-level interactions: argumentation triggers high-cognitive exchanges while sharing and discussing without reasoning keep interactions low-cognitive](../claims/high-cognitive-kindles-high-cognitive.md) [+W]
 - [Forum discussion shows more argumentation and confirmation, partly mediated by its opinion-oriented subject matter](../claims/argumentation-mediated-by-message-subject.md) [~W]
 

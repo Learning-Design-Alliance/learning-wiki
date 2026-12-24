@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The restudy advantage in Experiment 1 was not explained by longer exposure during the memory rating: restudy participants spent the least time on the rating."
-description: "The restudy advantage in Experiment 1 was not explained by longer exposure during the memory rating: restudy participants spent the least time on the rating."
+title: "The restudy advantage in Experiment 1 was not explained by longer exposure during the memory rating: participants spent the least time on the rating in restudy trials."
+description: "The restudy advantage in Experiment 1 was not explained by longer exposure during the memory rating: participants spent the least time on the rating in restudy trials."
 id: restudy-advantage-not-explained-by-rating-exposure
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# The restudy advantage in Experiment 1 was not explained by longer exposure during the memory rating: restudy participants spent the least time on the rating.
+# The restudy advantage in Experiment 1 was not explained by longer exposure during the memory rating: participants spent the least time on the rating in restudy trials.
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3` · `i3` large

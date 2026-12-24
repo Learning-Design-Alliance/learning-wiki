@@ -64,6 +64,6 @@ Secondary outcome with 41 participants analysed at 12 weeks; means 29.7 vs 29.2 
 
 
 ## Related Claims
-- [Immediate experiential advantages in knowledge of cognition and engagement converged with the instructional group by five weeks](five-week-convergence-aie-mkc.md) — related
-- [ANCOVA adjusting for pre-test scores showed a significant group effect favouring the peer instruction group on post-test comprehension](ancova-group-effect-peer-instruction-posttest.md) — related
+- [Immediate advantages of a hands-on session in self-reported knowledge of cognition and AI engagement were no longer significant after five weeks](five-week-convergence-aie-mkc.md) — related
+- [Peer instruction students scored higher than lecture students on post-test comprehension after adjusting for pre-test scores](ancova-group-effect-peer-instruction-posttest.md) — related
 - [E-learning as pre-course preparation yields higher pre-course knowledge than written course material in resident anaesthetists (mean difference 1.8 points, p = .002)](elearning-precourse-knowledge-superiority.md) — related

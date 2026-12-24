@@ -12,7 +12,7 @@ newest_evidence: 2010
 sources:
   - id: wang-2010
     resource: "https://doi.org/10.5539/elt.v3n2p162"
-    title: "Yushan Wang. (2010). To Give Control to Learners or Not? A Comparative Study of Two Ways of Teaching Listening. English Language Teaching, Vol. 3, No. 2. http://www.ccsenet.org/elt [doi:10.5539/elt.v3n2p162](https://doi.org/10.5539/elt.v3n2p162)"
+    title: "Yushan Wang. (2010). To Give Control to Learners or Not? A Comparative Study of Two Ways of Teaching Listening. English Language Teaching, Vol. 3, No. 2. https://eric.ed.gov/?id=EJ1081596 [doi:10.5539/elt.v3n2p162](https://doi.org/10.5539/elt.v3n2p162)"
     author: Yushan Wang
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Wang 2010
 
-Yushan Wang. (2010). To Give Control to Learners or Not? A Comparative Study of Two Ways of Teaching Listening. English Language Teaching, Vol. 3, No. 2. http://www.ccsenet.org/elt [doi:10.5539/elt.v3n2p162](https://doi.org/10.5539/elt.v3n2p162)
+Yushan Wang. (2010). To Give Control to Learners or Not? A Comparative Study of Two Ways of Teaching Listening. English Language Teaching, Vol. 3, No. 2. https://eric.ed.gov/?id=EJ1081596 [doi:10.5539/elt.v3n2p162](https://doi.org/10.5539/elt.v3n2p162)
 
 `q2 · i?` · `causal · r1`
 
@@ -50,4 +50,4 @@ Paired-samples T-test on the experimental group's (N=51) pretest and posttest sc
 - [The zero class hour group and the traditionally taught group made statistically similar listening gains after two months](zero-class-hour-equivalent-to-traditional-listening-gains.md) — a broader claim this one bears on
 - [The CL class improved significantly from pretest to posttest while the traditional-taught class did not](cl-gain-significant-control-null.md) — related
 - [The experimental class taught with OTIL lessons in Moodle scored significantly higher on the listening post-test than the control class](otil-moodle-significant-posttest-advantage.md) — related
-- [The cooperative learning group improved significantly from pretest to posttest](cooperative-group-pretest-posttest-gain.md) — a narrower finding that bears on this claim
+- [General science scores rose more from pretest to posttest in a cooperative learning group than in a traditionally taught group](cooperative-group-pretest-posttest-gain.md) — a narrower finding that bears on this claim

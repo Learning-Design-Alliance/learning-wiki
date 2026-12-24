@@ -45,6 +45,6 @@ Qualitative semi-structured interviews with bilingual participants in five langu
 
 
 ## Related Claims
-- [Effort was consistently described as willful, motivation-dependent investment, whereas load was described as imposed and difficult to control](effort-willful-load-imposed.md) — a narrower finding that bears on this claim
-- [The 'heart and soul' effort item is suitable for learning contexts in Mandarin Chinese and Spanish but not in the other interviewed cultures](lifeblood-item-culture-limited.md) — related
+- [Interviewees in six languages described effort as willful, motivation-dependent investment; English and French speakers described load as imposed and hard to control](effort-willful-load-imposed.md) — a narrower finding that bears on this claim
+- [Interviewees judged a 'heart and soul' effort item suitable for learning only in Mandarin Chinese and Spanish, yet it later improved the effort scale in English, Chinese and German samples](lifeblood-item-culture-limited.md) — related
 - [Students could define patient-centeredness but none recalled all four parts of the patient's perspective](students-define-patient-centeredness-incomplete-perspective.md) — related

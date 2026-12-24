@@ -14,7 +14,7 @@ sources:
     resource: "https://eric.ed.gov/?id=ED455810"
     title: "Wu, Yann-Shya. (2000). Guidelines for Instructional Sequencing in Emotional Literacy Learning Using PATHS Curriculum as an Example. https://eric.ed.gov/?id=ED455810"
     author: Wu, Yann-Shya
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
@@ -23,12 +23,12 @@ sources:
 # PATHS spiral sequencing treats basic emotions as prerequisites for complex emotions across four levels of complexity
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2000 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` In PATHS, understanding of basic emotions is treated as a prerequisite for learning about complex emotions, implying a hierarchical relationship, with the fifty-six lessons divided into four levels of complexity. [→ Wu 2000](#wu-2000)
+`q1 i?` In PATHS, understanding of basic emotions is treated as a prerequisite for learning about complex emotions, implying a hierarchical relationship, with the fifty-six lessons divided into four levels of complexity. [→ Wu 2000](#wu-2000)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Wu, Yann-Shya. (2000). Guidelines for Instructional Sequencing in Emotional Literacy Learning Using PATHS Curriculum as an Example. https://eric.ed.gov/?id=ED455810
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
 Document analysis of the PATHS Feelings and Relationships Unit, which Greenberg and associates divide into 4 levels of complexity from basic and intermediate emotions (lessons 1-21) to advanced emotions (lessons 48-54), shows a "hierarchical relationship" of basic-to-complex emotions.
 

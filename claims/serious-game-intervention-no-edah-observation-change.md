@@ -46,7 +46,7 @@ Parent-completed EDAH scale scores (attention deficit, hyperactivity/impulsivity
 
 ## Related Claims
 - [Small pilot studies provide preliminary evidence that exercise interventions improve behavioral symptoms and neuropsychological functioning in children with ADHD](exercise-pilots-improve-adhd-symptoms-cognition.md) — related
-- [A 28-session serious-game intervention based on multiple intelligences produced significantly higher posttest visual attention performance than control in students with ADHD and SLD](serious-game-mi-intervention-improves-d2-attention.md) — related
+- [A 28-session serious-game programme based on multiple intelligences gave higher posttest scores on a visual attention test than no training in students with ADHD and SLD, but family ratings of attention did not differ](serious-game-mi-intervention-improves-d2-attention.md) — related
 - [NAT significantly reduced homeroom teacher-rated inattention and hyperactivity/impulsivity relative to control](nat-teacher-rated-symptoms-improvement.md) — related
 - [Cog-Fun intervention significantly reduced impulsive near-miss errors on the Children's Color Trails Test in school-aged children with ADHD](cctt-near-misses-decreased-cog-fun.md) — related
 - [Adaptive working-memory and cognitive-flexibility game training showed no statistically significant group differences over mock training in children with ASD, with a 26% attrition rate](braingame-brian-executive-function-training-no-group-differences.md) — related

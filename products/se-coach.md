@@ -13,7 +13,7 @@ generated:
 # SE-Coach
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 SE-Coach is an intelligent learning environment developed to scaffold college students’ self-explanation of worked-out introductory-physics examples through solution-graph representations, incremental interface support, and probabilistic student modeling.
@@ -25,7 +25,7 @@ SE-Coach is an intelligent learning environment developed to scaffold college st
 
 ### Claims
 - [Adaptive SE-Coach scaffolding improved problem-solving performance for students in the early stage of learning Newton's Laws, at p<0.05](../claims/se-coach-adaptive-scaffolding-early-stage-learning-gains.md) [+M]
-- [Explicit tutorial interventions successfully stimulated self-explanation in the SE-Coach evaluation](../claims/se-coach-interventions-stimulate-self-explanation.md) [+M]
+- [Log data from the SE-Coach evaluation suggested that explicit tutorial interventions were quite successful at prompting self-explanation](../claims/se-coach-interventions-stimulate-self-explanation.md) [+W]
 
 ## Related Products and Programmes
 -

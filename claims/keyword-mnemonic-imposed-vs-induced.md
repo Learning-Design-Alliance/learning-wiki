@@ -47,7 +47,7 @@ King-Sears, Mercer, and Sindelar (1992), narrated in the review: 37 students wit
 ## Related Claims
 - [Mnemonic Instruction Improves Recall For Students With Disabilities](mnemonic-instruction-improves-recall-for-students-with-disabilities.md) — a broader claim this one bears on
 - [Final test performance did not significantly differ between the KimposedTT (imposed-keyword) and KinducedTT (induced-keyword) retrieval groups](induced-imposed-keyword-retrieval-no-difference.md) — related
-- [A review chapter (Karpicke 2017) reports, second-hand, experiments in which retrieval practice produced more learning than concept mapping (Karpicke & Blunt 2011) and than imagery strategies such as the keyword mnemonic (Karpicke & Smith 2012)](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) — related
+- [Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no difference from concept mapping once concept mappers had equal time to memorise](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) — related
 - [Summarization, highlighting, the keyword mnemonic, imagery for text, and rereading receive low utility assessments](five-techniques-low-utility.md) — related
 - [Mnemonic instruction improves recall of science facts in students with learning disabilities compared with questioning, free-study, and non-mnemonic instruction](mnemonic-instruction-science-facts-recall-ld.md) — related
 - [Mnemonic instruction improves recall of social studies content in students with learning disabilities compared with traditional instruction](mnemonic-instruction-social-studies-recall-ld.md) — related

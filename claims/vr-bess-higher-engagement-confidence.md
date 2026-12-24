@@ -52,7 +52,7 @@ Post-training UX questionnaire with 20 Likert-scale items adapted from the unifi
 - [Qualitative findings indicate SVVR immersion enhanced engagement, concentration, perceived realism, patient assessment, clinical decision-making, and interdisciplinary collaboration](qualitative-immersion-enhanced-engagement-realism.md) — related
 - [AR and 2D methods boosted knowledge similarly, but the 3D AR method drew greater satisfaction and student preference (Lopez et al.)](lopez-ar-similar-knowledge-higher-satisfaction.md) — related
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Immersive VR training produced higher spatial understanding of BESS equipment layout than video-based training in engineering students](vr-bess-spatial-understanding-advantage.md) — related
 - [VR and video training produced similar step and sequence recall of the BESS shutdown procedure](vr-video-similar-sequence-recall.md) — related
 - [Twelve users rated a virtual museum somewhat more engaging and immersive in VR than on a desktop, but no better for learning something new](vr-enhances-engagement-virtual-museum.md) — related

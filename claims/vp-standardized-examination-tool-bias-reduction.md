@@ -46,5 +46,5 @@ Qualitative follow-up telephone interviews (10 of 11 participants, 15-30 minutes
 
 ## Related Claims
 - [Most participating clinicians rated the virtual patient as better than paper cases for training](vp-rated-better-than-paper-cases.md) — related
-- [LLM integration into virtual patient scenarios enables realistic, context-sensitive medical interviews in a metaverse environment](llm-virtual-patient-realistic-interviews.md) — related
+- [Developers of a metaverse examination prototype report that LLM-driven virtual patients can hold context-sensitive medical interviews; it has not been tested with learners](llm-virtual-patient-realistic-interviews.md) — related
 - [Clinicians with no prior virtual patient experience could run the RTSim system without major problems, suggesting VPs are feasible for CME without facilitators](vp-feasible-self-directed-cme-clinical-settings.md) — related

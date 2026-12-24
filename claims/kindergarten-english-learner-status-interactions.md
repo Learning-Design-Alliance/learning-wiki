@@ -11,24 +11,24 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: foorman-2017
-    resource: "http://ies.ed.gov/ncee/edlabs"
-    title: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. http://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED572933"
+    title: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. https://eric.ed.gov/?id=ED572933"
     author: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y."
     q: 3
     i: 1
     kind: causal
     rigour: 2
   - id: foorman-2017-2
-    resource: "http://ies.ed.gov/ncee/edlabs"
-    title: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. http://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED572933"
+    title: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. https://eric.ed.gov/?id=ED572933"
     author: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y."
     q: 3
     i: 1
     kind: causal
     rigour: 3
   - id: foorman-2017-3
-    resource: "http://ies.ed.gov/ncee/edlabs"
-    title: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. http://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED572933"
+    title: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. https://eric.ed.gov/?id=ED572933"
     author: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y."
     q: 3
     i: 1
@@ -51,7 +51,7 @@ sources:
 
 ### Foorman 2017
 
-Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. http://ies.ed.gov/ncee/edlabs
+Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. https://eric.ed.gov/?id=ED572933
 
 `q3 · i1` · `causal · r2`
 
@@ -61,7 +61,7 @@ Kindergarten reading outcomes by English learner status and intervention group (
 
 ### Foorman 2017 (2)
 
-Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. http://ies.ed.gov/ncee/edlabs
+Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. https://eric.ed.gov/?id=ED572933
 
 `q3 · i1` · `causal · r3`
 
@@ -71,7 +71,7 @@ Same kindergarten subgroup analysis (table 4); the SESAT Word Reading outcome wa
 
 ### Foorman 2017 (3)
 
-Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. http://ies.ed.gov/ncee/edlabs
+Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. https://eric.ed.gov/?id=ED572933
 
 `q3 · i1` · `causal · r2`
 

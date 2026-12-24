@@ -45,7 +45,6 @@ Thematic synthesis in the review: ten included articles addressed IVE for "incre
 
 
 ## Related Claims
-- [Students respond positively to e-mail exchanges, guest speaker interviews, and video projects aimed at cross-cultural awareness](positive-student-response-cross-cultural-activities.md) — related
 - [Synchronous videoconferencing projects fostered intercultural awareness and perspective taking in isolated communities](videoconferencing-intercultural-perspective-taking.md) — a narrower finding that bears on this claim
 - [Students perceive that interacting with others in experiential learning fosters empathy and a sense of community by enhancing perspective-taking (beauty)](students-interaction-empathy-perspective-taking.md) — related
 - [Synthetic cultural environments promoted intercultural competence when combined with suitable classroom instruction (reported by Hall et al., 2014)](synthetic-cultures-promote-intercultural-competence.md) — related

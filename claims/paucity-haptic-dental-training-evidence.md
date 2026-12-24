@@ -46,10 +46,10 @@ The commentary cites a scoping review of haptic simulation in early restorative 
 
 ## Related Claims
 - [Early student evaluation after initial pre-clinical haptics training suggested enhanced satisfaction and improved confidence, based on immediate findings only](early-haptics-training-satisfaction-confidence.md) — a narrower finding that bears on this claim
-- [Virtual haptic drilling training achieved outcomes similar to conventional practice in less time in restorative dentistry](ir-shortens-dental-training-duration.md) — related
+- [In one restorative dentistry trial, practice on a haptic virtual simulator took less drilling time than practice on plastic teeth, with similar outcomes reported](ir-shortens-dental-training-duration.md) — related
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](ir-dental-equivalence-mixed-findings.md) — related
 - [Recurring features across XR-simulation in dentistry are stereoscopic vision, immersion, interaction, modification and haptic feedback](xr-recurring-features-dental-simulation.md) — related
 - [AR/VR training shows equal or superior outcomes versus conventional training in dental and OMFS education](arvr-noninferior-or-superior-dental-omfs-training.md) — related
 - [Haptic virtual reality simulation reduces procedural time for pulpotomy training compared with conventional simulators](ir-reduces-procedural-time-dental.md) — related
-- [Immersive reality training produced higher knowledge and skill scores than conventional training in dental studies](ir-improves-dental-knowledge-skill-scores.md) — related
+- [In two dental education trials, students trained with virtual simulation scored higher on pulpotomy or periodontal scaling than students trained without it](ir-improves-dental-knowledge-skill-scores.md) — related
 - [Virtual reality improved manual clinical skills in restorative dentistry training more consistently than theoretical knowledge](vr-restorative-dentistry-manual-skills.md) — related

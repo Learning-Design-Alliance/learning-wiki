@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Repeated VR exposure shortens time to correct working diagnosis and time to first IM epinephrine administration in the assessment scenario
-description: Repeated VR exposure shortens time to correct working diagnosis and time to first IM epinephrine administration in the assessment scenario
+title: "Repeated exposure to an identical VR anaphylaxis scenario shortens time to correct working diagnosis and to first IM epinephrine when the same scenario is repeated"
+description: "Repeated exposure to an identical VR anaphylaxis scenario shortens time to correct working diagnosis and to first IM epinephrine when the same scenario is repeated"
 id: repeated-vr-exposure-faster-diagnosis-and-epinephrine
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Repeated VR exposure shortens time to correct working diagnosis and time to first IM epinephrine administration in the assessment scenario
+# Repeated exposure to an identical VR anaphylaxis scenario shortens time to correct working diagnosis and to first IM epinephrine when the same scenario is repeated
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
@@ -66,7 +66,7 @@ Welch's t-test comparison of time to first IM epinephrine in VR2; the article re
 ## Related Claims
 - [Repeated exposure to an identical VR anaphylaxis scenario yields higher guideline-based checklist performance in the common assessment scenario than first-time exposure](repeated-identical-vr-exposure-higher-checklist-score.md) — related
 - [Time-based outcomes correlate strongly and negatively with overall checklist performance](time-outcomes-negative-correlation-performance.md) — related
-- [In thyroid surgery training, simulation and virtual-reality training improved technical performance and task completion time, and simulators were rated as realistic](simulation-vr-improves-thyroid-surgery-technical-performance.md) — a broader claim this one bears on
+- [In thyroid surgery training, virtual-reality simulation gave faster task completion and higher technical-skill scores than textbook learning in one small randomised trial, and simulators were rated as realistic](simulation-vr-improves-thyroid-surgery-technical-performance.md) — a broader claim this one bears on
 - [SBS-trained students outperform VBT-trained students on technical skills in a simulated perioperative anaphylaxis scenario one week after training](sbs-better-technical-skills-simulated-scenario.md) — related
 - [Adding a hardware podcast and tutorial reduced the time students needed for the VR simulation](preparatory-podcast-tutorial-reduced-simulation-time.md) — related
 - [VR training after crossover was associated with a significantly shorter diagnosis-to-delivery time, driven by the control group](vr-training-shorter-diagnosis-to-delivery-time.md) — related

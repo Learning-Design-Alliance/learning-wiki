@@ -45,6 +45,6 @@ Cohen's d effect size calculation for the same post-test only control group expe
 
 
 ## Related Claims
-- [Local culture-based storybook instruction produced a statistically significant effect on sixth graders' reading competence compared with text-based story instruction](storybook-significant-effect-reading-competence.md) — related
+- [Sixth graders taught with a local culture-based picture storybook scored higher on a reading test than those taught with the same story as text only, though the teaching method also differed](storybook-significant-effect-reading-competence.md) — related
 - [The storybook group's post-test descriptive statistics outperformed the control group's, with a higher mean and lower variability](storybook-group-descriptives-outperformed-control.md) — related
 - [The insertion of Balinese local culture helped both groups find the English reading content easier to understand](local-culture-insertion-eases-reading-both-groups.md) — related

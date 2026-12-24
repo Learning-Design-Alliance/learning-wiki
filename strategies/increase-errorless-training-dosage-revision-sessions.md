@@ -38,7 +38,7 @@ The authors recommend strengthening the training program's intensity and consoli
 
 ## Claims
 
-- [Computer-assisted errorless learning memory training produced significant within-group improvements in general cognition, dementia rating, and prospective memory in patients with early Alzheimer's disease](../claims/celp-within-group-cognitive-gains-early-alzheimers.md) [+W]
+- [Patients with early Alzheimer's disease scored higher on two general cognitive tests after computer-assisted errorless learning memory training, but their gains did not differ significantly from a waiting-list group's](../claims/celp-within-group-cognitive-gains-early-alzheimers.md) [+W]
 - [Training gains were not maintained at three-month follow-up, with no significant carry-forward differences between groups and deterioration in many outcome scores](../claims/no-carry-forward-effect-three-months.md) [+W]
 
 ## Related Strategies

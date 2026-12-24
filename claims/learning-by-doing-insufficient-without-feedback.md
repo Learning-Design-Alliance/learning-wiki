@@ -45,7 +45,7 @@ Authors' interpretive conclusion in the Discussion, grounded in the randomized t
 
 
 ## Related Claims
-- [Providing books and a single workshop without ongoing coaching did not improve prekindergarten classroom quality](minimal-books-workshop-intervention-insufficient.md) — related
+- [Prekindergarten classrooms given a few books and a single workshop had lower observed quality than classrooms in a professional development program with ongoing coaching](minimal-books-workshop-intervention-insufficient.md) — related
 - [Reflection that is insufficiently structured tends to be minimally useful, and evaluative rubric-based observation tools can create barriers to thoughtful reflection and self-motivated improvement](evaluative-observation-tools-hinder-reflective-improvement.md) — related
 - [AI assistance that substitutes for learning activities may improve immediate performance while impeding long-term skill development](ai-substitution-impedes-long-term-skill-development.md) — related
 - [Students given AI assistance in peer feedback tended to rely on the AI-generated feedback and struggled to perform the task when the assistance was removed](ai-assistance-peer-feedback-overreliance.md) — related

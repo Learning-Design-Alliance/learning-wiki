@@ -47,7 +47,7 @@ Secondary-outcome correlation analysis across all 22 participants in the RCT (Ta
 
 
 ## Related Claims
-- [Simulation-based training transferred to real clinical settings: the simulator group improved on assessments with pregnant volunteers from 53.5 ± 8.8 to 74.1 ± 12.0](sbme-transfers-to-real-clinical-obstetric-ultrasound-performance.md) — related
+- [Residents trained only on a simulator scored higher when scanning real pregnant volunteers (53.5 to 74.1), a larger gain than residents trained on volunteers (53.3 to 62.9)](sbme-transfers-to-real-clinical-obstetric-ultrasound-performance.md) — related
 - [Residents scored significantly higher on simulator assessments than on assessments with pregnant volunteers at both pre-test and post-test](simulator-scores-higher-than-real-patient-scores.md) — related
 - [OSCE validity correlations with other measures range from very weak to strong, suggesting OSCEs resemble narrow course examinations more than broad clinical practice](pt-osce-validity-correlations-mixed.md) — related
 - [Simulator-based training was more effective than traditional training at improving obstetric ultrasound performance, with large ANCOVA effect sizes](simulator-training-outperforms-traditional-training-obstetric-ultrasound.md) — related

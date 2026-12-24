@@ -49,6 +49,6 @@ Quasi-experimental study during the 2023-24 academic year in a large parochial s
 - [Intensity of SES services and other provider characteristics are not significantly related to estimated impacts](ses-provider-characteristics-not-related-to-impacts.md) — related
 - [Math 180 randomized study: 6th graders receiving Math 180 showed greater growth on NWEA MAP mathematics than business-as-usual comparison students (ES +0.31)](math-180-rct-grade6-map-es-031.md) — related
 - [Math 180 matched comparison study: intervention-eligible students in grades 5-8 showed significantly greater NWEA MAP gains than matched comparison students (ES +0.23)](math-180-matched-comparison-es-023.md) — related
-- [The intervention significantly benefited 6th-grade students but showed no significant effects for 7th or 8th graders](assistments-grade-6-differential-impact.md) — related
+- [With ASSISTments, 6th graders scored slightly higher than matched comparison students (effect size 0.07), while 7th and 8th graders showed no significant difference](assistments-grade-6-differential-impact.md) — related
 - [vPLC-augmented ASSISTments did not significantly improve overall middle school math achievement relative to a virtual comparison group](vplc-assistments-no-significant-overall-effect.md) — related
 - [Across the full sample, students receiving the ASSISTments intervention performed comparably to their virtual comparison peers on end-of-year MAP Growth](assistments-full-sample-no-significant-effect.md) — related

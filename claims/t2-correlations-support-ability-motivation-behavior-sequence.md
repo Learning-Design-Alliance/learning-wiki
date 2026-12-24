@@ -48,8 +48,8 @@ Pearson correlation analysis using T2 data in the quasi-experimental sample supp
 - [Motivation](../learner-variables/motivation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [A chained indirect effect through self-directed learning ability then autonomous motivation significantly transmits the flipped classroom effect on physical activity.](chained-sdl-then-am-indirect-effect.md) — related
-- [Self-directed learning ability and autonomous motivation each significantly and partially mediate the effect of flipped classroom on physical activity.](sdl-and-am-partially-mediate-fc-pa.md) — related
+- [A small part of the flipped classroom's association with self-reported physical activity ran statistically through self-directed learning ability and then autonomous motivation](chained-sdl-then-am-indirect-effect.md) — related
+- [Self-directed learning ability and autonomous motivation each statistically accounted for part of the flipped classroom's association with self-reported physical activity](sdl-and-am-partially-mediate-fc-pa.md) — related
 - [Autonomous regulation correlates positively with self-efficacy, learning strategies, and behavioral engagement, while controlled regulation shows no significant linear relations with these outcomes](autonomous-regulation-correlations-outcomes.md) — related
 - [Psychological needs correlate more strongly with more self-determined motivation types, from intrinsic motivation down to near-zero with external regulation](needs-gradient-correlations-motivation-types.md) — related
 - [Experimental sequence studies using the rigorous transfer method support hypothesized prerequisite relations among elements](rigorous-sequence-studies-support-hierarchies.md) — related

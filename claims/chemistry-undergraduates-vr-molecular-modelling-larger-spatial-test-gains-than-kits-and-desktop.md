@@ -52,5 +52,5 @@ Table of gains in the quasi-experiment, VR group first: "MRT +29% +11% PSVT:R +3
 ## Related Claims
 - [Chemistry Undergraduates Vr Group Reported Better At 3D Geometry And Enantiomers](chemistry-undergraduates-vr-group-reported-better-at-3d-geometry-and-enantiomers.md)
 - [Immersive and desktop VR produce no statistically significant difference in knowledge acquisition](no-modality-difference-knowledge-acquisition-vr.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Undergraduate aeronautical engineering students in an immersive VR flight-simulation condition achieved higher posttest theory scores than students in an instructionally equivalent desktop condition](vr-flight-sim-higher-posttest-theory.md) — related

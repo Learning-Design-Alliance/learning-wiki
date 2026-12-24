@@ -41,8 +41,8 @@ This strategy sequences vocabulary work before and during storytelling: learners
 ## Claims
 
 - [Control-group learners also improved significantly from pretest to posttest, but less than the storytelling group](../claims/control-group-significant-prepost-improvement-outperformed.md) [+W]
-- [A storytelling approach produced significantly higher vocabulary posttest scores than traditional instruction for young Iranian EFL learners](../claims/storytelling-approach-vocabulary-posttest-advantage-young-efl.md) [+W]
-- [Storytelling instruction was followed by an interest-rate boost for nearly all experimental-group learners](../claims/storytelling-boosts-young-efl-learner-interest-rate.md) [+W]
+- [Young Iranian EFL learners taught with a storytelling approach scored higher on a vocabulary posttest than a control group](../claims/storytelling-approach-vocabulary-posttest-advantage-young-efl.md) [+W]
+- [The teacher-researcher rated 12 of 15 young EFL learners as more interested in English after storytelling lessons than before, with no comparison group reported](../claims/storytelling-boosts-young-efl-learner-interest-rate.md) [+W]
 - [Experimental-group learners' vocabulary knowledge rose significantly from pretest to posttest after storytelling instruction, measured within the experimental group](../claims/storytelling-experimental-group-prepost-vocabulary-gain.md) [+W]
 
 ## Related Patterns

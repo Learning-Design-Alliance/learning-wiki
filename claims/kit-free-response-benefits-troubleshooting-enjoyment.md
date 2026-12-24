@@ -64,7 +64,7 @@ Same binned free-response item: "9 students indicated that they enjoyed the hand
 
 
 ## Related Claims
-- [Custom home experiment kits for remote introductory physics labs met critical learning goals, with students perceiving benefits beyond simulations or instructor-provided data](home-experiment-kits-met-critical-learning-goals.md) — a broader claim this one bears on
+- [Students in a remote introductory physics lab reported learning from home experiment kits in ways simulations or supplied data would not allow, and the instructors judged that the kits met most course learning goals](home-experiment-kits-met-critical-learning-goals.md) — a broader claim this one bears on
 - [AI-supported lab manual design increased students' confidence in troubleshooting and data analysis](ai-lab-manual-design-increased-confidence-troubleshooting.md) — related
 - [Troubleshooting was a significant part of UREs, often cited as where the most learning occurred, and the most common response for needed preparation](troubleshooting-central-ure-learning.md) — related
 - [After a 1-day ECMO simulation course, most delegates reported perceived gains in technical skills such as circuit troubleshooting and pump familiarity](ecmo-simulation-course-technical-skill-gains.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Maternal contingent interventions led to children's successful actions at 12 and 18 months but not at 24 months, while children's success led to contingent withdrawal of support at every time-point"
-description: "Maternal contingent interventions led to children's successful actions at 12 and 18 months but not at 24 months, while children's success led to contingent withdrawal of support at every time-point"
+title: "At 12 and 18 months, but not 24 months, mothers' contingent interventions were followed by children's success more often than non-contingent ones; children's success was followed by contingent withdrawal of support at every age"
+description: "At 12 and 18 months, but not 24 months, mothers' contingent interventions were followed by children's success more often than non-contingent ones; children's success was followed by contingent withdrawal of support at every age"
 id: sequential-contingency-success-bidirectional
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# Maternal contingent interventions led to children's successful actions at 12 and 18 months but not at 24 months, while children's success led to contingent withdrawal of support at every time-point
+# At 12 and 18 months, but not 24 months, mothers' contingent interventions were followed by children's success more often than non-contingent ones; children's success was followed by contingent withdrawal of support at every age
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Chi-square sequential analyses showed contingent interventions led to child success more than chance at 12 and 18 months but not at 24 months. [→ Dave Neale & David Whitebread 2019](#dave-neale-david-whitebread-2019)
-`q2 i?` Children's successful actions led to contingent maternal interventions more than unsuccessful actions with both toys at every time-point, indicating mothers withdrew support after success more than they increased support after struggle. [→ Dave Neale & David Whitebread 2019 (2)](#dave-neale-david-whitebread-2019-2)
+`q2 i?` Chi-square sequential analyses showed contingent interventions were followed by child success more often than non-contingent interventions at 12 and 18 months but not at 24 months. [→ Dave Neale & David Whitebread 2019](#dave-neale-david-whitebread-2019)
+`q2 i?` Children's successful actions were followed by contingent maternal interventions more often than unsuccessful actions were, with both toys at every time-point, indicating mothers withdrew support after success more than they increased support after struggle. [→ Dave Neale & David Whitebread 2019 (2)](#dave-neale-david-whitebread-2019-2)
 
 ## Evidence
 

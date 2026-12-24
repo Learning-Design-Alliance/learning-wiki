@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Slow video presentation speed reduces invested mental effort for medium and high complexity basketball tactical content, but not for low complexity content
-description: Slow video presentation speed reduces invested mental effort for medium and high complexity basketball tactical content, but not for low complexity content
+title: "Slow video presentation speed reduces self-rated mental effort for medium and high complexity basketball tactical content, with no significant difference for low complexity content"
+description: "Slow video presentation speed reduces self-rated mental effort for medium and high complexity basketball tactical content, with no significant difference for low complexity content"
 id: slow-speed-reduces-mental-effort-medium-high-complexity
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     title: "Jarraya M, Rekik G, Belkhir Y, Chtourou H, Nikolaidis PT, Rosemann T and Knechtle B (2019). Which Presentation Speed Is Better for Learning Basketball Tactical Actions Through Video Modeling Examples? The Influence of Content Complexity. Front. Psychol. 10:2356. https://doi.org/10.3389/fpsyg.2019.02356"
     author: Jarraya M, Rekik G, Belkhir Y, Chtourou H, Nikolaidis PT, Rosemann T and Knechtle B
     q: 3
-    i: 2
+    i: 3
     kind: causal
     rigour: 2
 ---
 
-# Slow video presentation speed reduces invested mental effort for medium and high complexity basketball tactical content, but not for low complexity content
+# Slow video presentation speed reduces self-rated mental effort for medium and high complexity basketball tactical content, with no significant difference for low complexity content
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` For medium and high complexity content, students invest less mental effort with a slow presentation speed than with a normal presentation speed (d = 1.4 and d = 1.2). [→ Jarraya M 2019](#jarraya-m-2019)
-`q3 i?` For low complexity content, students invest the same mental effort at both presentation speeds (p > 0.05). [→ Jarraya M 2019](#jarraya-m-2019)
+`q3 i3` For medium and high complexity content, students reported investing less mental effort with a slow presentation speed than with a normal presentation speed (d = 1.4 and d = 1.2). [→ Jarraya M 2019](#jarraya-m-2019)
+`q3 i?` For low complexity content, self-rated mental effort did not differ significantly between presentation speeds (p > 0.05). [→ Jarraya M 2019](#jarraya-m-2019)
 
 ## Evidence
 
@@ -36,14 +36,14 @@ sources:
 
 Jarraya M, Rekik G, Belkhir Y, Chtourou H, Nikolaidis PT, Rosemann T and Knechtle B (2019). Which Presentation Speed Is Better for Learning Basketball Tactical Actions Through Video Modeling Examples? The Influence of Content Complexity. Front. Psychol. 10:2356. https://doi.org/10.3389/fpsyg.2019.02356
 
-`q3 · i2` · `causal · r2`
+`q3 · i3` · `causal · r2`
 
-Two-way ANOVA in a quasi-randomized between-subjects experiment with 120 secondary school novices in six conditions (slow vs. normal speed × low/medium/high complexity). The speed × complexity interaction was significant (F(2.38) = 3.80, p < 0.05, η2p = 0.09), and "students invest less mental effort with a slow presentation speed than with a normal presentation speed" for medium and high complexity.
+Two-way ANOVA in a quasi-randomized between-subjects experiment with 120 secondary school novices in six conditions (slow vs. normal speed × low/medium/high complexity), with mental effort self-rated on a 9-point scale. The speed × complexity interaction was significant (F(2.38) = 3.80, p < 0.05, η2p = 0.09), and "students invest less mental effort with a slow presentation speed than with a normal presentation speed" for medium and high complexity.
 
 > "Further analysis indicated that when the content complexity was low, students invest the same mental effort whatever the levels of presentation speed ( p > 0.05). However, for contents with medium and high complexity, students invest less mental effort with a slow presentation speed than with a normal presentation speed (medium complexity: p < 0.01, d = 1.4; high complexity: p < 0.001, d = 1.2)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANOVA degrees of freedom (1,19 and 2,38) fit a repeated-measures design, not the between-subjects design with 120 students that the methods describe, and a "non-significant" effect of complexity is printed with p < 0.01. The pairwise d values do agree with the means and SDs in Table 1.
 
 ## Related Claims
 - [Slow video presentation speed yields higher game performance scores for medium and high complexity basketball tactical content, but not for low complexity content](slow-speed-improves-game-performance-complex-content.md) — related

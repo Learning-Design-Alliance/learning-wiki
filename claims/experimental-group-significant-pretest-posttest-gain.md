@@ -45,7 +45,7 @@ Wilcoxon Signed Ranks Test on the 44-student experimental group's pre- and post-
 
 
 ## Related Claims
-- [Experimental (ABSI) group's achievement scores increased significantly from pre-test to post-test, while the control group's did not](absi-within-group-gain-significant.md) — related
+- [The classes taught with argument-based inquiry gained significantly from pre-test to post-test and the control class did not, but their post-test scores did not differ](absi-within-group-gain-significant.md) — related
 - [No significant difference in achievement between ABSI and control groups on pre-test or post-test scores](absi-control-posttest-no-difference.md) — related
 - [Within the experimental group, achievement scores rose significantly from pre-test to post-test after Multiple Intelligence Theory-based instruction](mi-group-pretest-posttest-gain.md) — related
 - [The experimental group's academic achievement rose significantly from pre-test to post-test under activity-based poster teaching](poster-group-significant-pre-post-gain.md) — related

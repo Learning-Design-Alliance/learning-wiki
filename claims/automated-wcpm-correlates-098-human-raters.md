@@ -62,8 +62,6 @@ Aggregate error-estimate comparison on the same 165 recordings (Table 5): human 
 > "Additionally, the WER results between human and model transcriptions are strongly correlated. We take these results as an indication that Whisper V2 is producing broadly similar but not identical transcriptions"
 
 ## Discussion
-
-
 ## Related Claims
 - [Off-the-shelf speech models preserve and correct reading errors differently: wav2vec 2.0 preserves errors phonetically, Whisper V2 often corrects them](asr-models-differ-in-preserving-reading-errors.md) — related
 - [The automated scoring system's agreement with human raters varied widely by dimension, with information fidelity showing a weak, non-significant correlation](yunyi-human-agreement-varies-by-dimension.md) — related

@@ -45,7 +45,7 @@ Meta-analysis of five educational-program studies for nurses. The review reports
 
 
 ## Related Claims
-- [A blended learning program did not differ in effectiveness from face-to-face lessons for nurses' fever management learning, but produced higher satisfaction](blended-vs-face-to-face-fever-education-no-effectiveness-difference.md) — related
+- [In one quasi-experimental study of 59 paediatric nurses, a blended fever-management programme was as effective as face-to-face lessons, and nurses were more satisfied with it](blended-vs-face-to-face-fever-education-no-effectiveness-difference.md) — related
 - [Educational programs for nurses produce a statistically significant change in attitudes toward fever management, per the review's meta-analysis](educational-programs-significant-attitude-change-fever.md) — related
 - [The review assigns recommendation grade D to educational programs for modifying attitudes, perceptions, and knowledge about fever in children](grade-d-recommendation-fever-educational-programs.md) — related
 - [Educational programs for nurses produce a statistically significant change in knowledge about fever in children, per the review's meta-analysis](educational-programs-significant-knowledge-change-fever.md) — related

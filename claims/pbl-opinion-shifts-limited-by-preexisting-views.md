@@ -67,6 +67,6 @@ The review's synthesis of two included studies (Agrawal et al.; Colenda et al.) 
 - [PBL in family medicine residency programs is associated with high learner satisfaction, though not always rated above lectures](pbl-high-learner-satisfaction-family-medicine-pgme.md) — related
 - [Objective knowledge assessments show no significant improvement after PBL in family medicine residency, with gains comparable to lectures](pbl-no-significant-objective-knowledge-gains-pgme.md) — related
 - [Elementary students expressed significantly more opinion statements supporting the other-side when reading the other-side historical account than when reading their own-side account](more-other-side-support-reading-other-side-text.md) — related
-- [After the intervention, some students shifted from one-sided to two-sided reasoning: comments against their own side doubled and own-side support halved when reading the other-side text](shift-to-two-sided-reasoning-after-intervention.md) — related
+- [After an argumentation programme, some pupils moved from one-sided to two-sided comments on a contested history, but the changes in comment counts were small and not significant](shift-to-two-sided-reasoning-after-intervention.md) — related
 - [Facebook-based digital storytelling helped cross-national students overcome stereotypes and share opinions](facebook-digital-storytelling-overcame-stereotypes.md) — related
 - [What students were taught in high school shapes their views on what should be taught in high school](high-school-experience-shapes-should-be-taught-views.md) — related

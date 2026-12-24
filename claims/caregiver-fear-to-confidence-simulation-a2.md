@@ -45,7 +45,7 @@ Descriptive-exploratory qualitative study A2 (level VI) with 15 caregivers of ch
 
 
 ## Related Claims
-- [Students' emotions evolve positively across simulation-based experience, from initial nervousness toward calm, control, and self-confidence](positive-emotional-evolution-across-simulation.md) — a broader claim this one bears on
+- [Many first-year nursing students describe moving from initial nervousness toward calm, control and self-confidence over a simulation-based experience](positive-emotional-evolution-across-simulation.md) — a broader claim this one bears on
 - [Repeated clinical exposure reduces fear and develops professional self-efficacy in nursing students managing delirium](repeated-exposure-builds-delirium-self-efficacy.md) — related
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](vs-positive-emotional-experiences.md) — related
 - [Male nursing students experience initial anxiety with maternal-newborn mannequins that decreases through instructor support and repeated practice](hfs-initial-anxiety-eased-by-instructors-and-repetition.md) — related

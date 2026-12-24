@@ -45,5 +45,5 @@ Classroom activity with the teacher's collection of 17 pinecones of varied sizes
 
 
 ## Related Claims
-- [Preschool children demonstrate behavioral knowledge of classification, one-to-one correspondence, and seriation during everyday free play with everyday materials](free-play-reveals-behavioral-math-knowledge.md) — related
+- [In one free-play episode, two preschool children showed behavioral knowledge of classification, one-to-one correspondence, and seriation with everyday materials](free-play-reveals-behavioral-math-knowledge.md) — related
 - [The number-ordering game was harder for preschool children than the shape-recognition game](number-ordering-game-harder-than-shape-recognition.md) — related

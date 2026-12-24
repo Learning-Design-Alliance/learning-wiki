@@ -47,7 +47,7 @@ Quasi-experiment with 40 seventh-level physical education students randomly assi
 ## Related Claims
 - [Breakout Group Retention One Month](breakout-group-retention-one-month.md)
 - [Control Group Lecture Only Decline One Month](control-group-lecture-only-decline-one-month.md)
-- [A cooperative learning program produced significantly higher mathematics achievement than traditional teaching in fourth-grade students](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
+- [Fourth graders in a cooperative learning class scored higher in mathematics than those in a traditionally taught class](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
 - [The Guru tutor's collaborative lecturing strategy produced approximately 0.72 σ biology learning gains over classroom instruction only](guru-collaborative-lecturing-gains.md) — a broader claim this one bears on
 - [Most students in a hybrid PA programme agreed that live online classes, questions, and breakout rooms encouraged engagement, but only half felt connected to other class members](hybrid-pa-survey-connection-engagement.md) — related
 - [The experimental group showed statistically significant pre-to-post achievement gains in the EFL teaching methods course after Blackboard-based instruction](blackboard-instruction-significant-prepost-gains-efl-methods.md) — related

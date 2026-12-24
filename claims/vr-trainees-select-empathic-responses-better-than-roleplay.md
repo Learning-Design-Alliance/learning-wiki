@@ -9,14 +9,13 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-10
 sources:
   - id: sapkaroski-daniel-2021
     resource: "https://doi.org/10.1002/jmrs.555"
     title: "Sapkaroski Daniel, Mundy Matthew, Dimmock Matthew Richard. (2021). Immersive virtual reality simulated learning environment versus role‐play for empathic clinical communication training. Journal of Medical Radiation Sciences. https://doi.org/10.1002/jmrs.555"
     author: Sapkaroski Daniel, Mundy Matthew, Dimmock Matthew Richard
     q: 3
-    i: "?"
+    i: 2
     kind: causal
     rigour: 2
 ---
@@ -24,11 +23,11 @@ sources:
 # Trainee radiographers trained in an immersive VR SLE selected empathic responses significantly better on average than role-play trainees (5% higher, P < 0.05)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Trainee participants in the VR group scored higher on the expert-scored empathic response selection scenario than trainees in the role-play group, a statistically significant difference. [→ Sapkaroski Daniel 2021](#sapkaroski-daniel-2021)
+`q3 i2` Trainee participants in the VR group scored higher on the expert-scored empathic response selection scenario than trainees in the role-play group, a statistically significant difference. [→ Sapkaroski Daniel 2021](#sapkaroski-daniel-2021)
 
 ## Evidence
 
@@ -36,9 +35,9 @@ sources:
 
 Sapkaroski Daniel, Mundy Matthew, Dimmock Matthew Richard. (2021). Immersive virtual reality simulated learning environment versus role‐play for empathic clinical communication training. Journal of Medical Radiation Sciences. https://doi.org/10.1002/jmrs.555
 
-`q3 · i?` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
-Intergroup comparison of mean communication scenario scores in a split-cohort training study (trainee n = 32 per arm). The study reports that "the results were only statistically significant for the trainees: P < 0.05", with VR trainees scoring 5% higher on average; Table 3 reports d = 0.51 for the trainee comparison.
+Intergroup comparison of mean communication scenario scores in a split-cohort training study (trainee n = 32 per arm). The study reports that "the results were only statistically significant for the trainees: P < 0.05", with VR trainees scoring 5% higher on average; Table 3 reports d = 0.51 for the trainee comparison. The scored choices came from the same MRI scenario used in training.
 
 > "Both VR training groups (TVR and CVR) performed better on average than their role‐play counterparts (5% and 11%); however, the results were only statistically significant for the trainees: P < 0.05."
 

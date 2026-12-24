@@ -47,5 +47,5 @@ Problems in the article itself, found on checking this page against it: The t va
 ## Related Claims
 - [Kindergarten children taught with interactive story techniques for six weeks had higher total Arabic language-skill post-test scores than a group without that instruction](interactive-story-total-language-skills-gain.md) — a broader claim this one bears on
 - [Interactive multimedia materials using Wondershare Quizcreator produced significantly higher posttest listening scores than audio materials in a quasi-experiment with 72 undergraduates](wondershare-quizcreator-multimedia-higher-posttest-listening.md) — related
-- [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
+- [Students taught through short stories scored higher on speaking and writing posttests than an untreated class that had also started lower](short-stories-posttest-mean-difference.md) — related
 - [Technology-enhanced stories (any digital addition, not multimedia alone) significantly improve expressive vocabulary for children disadvantaged by environmental factors such as low parental education](multimedia-expressive-vocabulary-environmentally-disadvantaged.md) — related

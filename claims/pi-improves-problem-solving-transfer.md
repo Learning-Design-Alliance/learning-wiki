@@ -67,6 +67,6 @@ Comparison of PI and non-PI groups in a nonmajors entomology course on a near-tr
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Adding self-explanation prompts to tutored practice produced greater explanation ability and conceptual transfer without extra instructional time](self-explanation-prompts-improve-transfer.md) — related
+- [Adding self-explanation prompts to tutored practice, without extra time, was reported to produce greater explanation ability and conceptual transfer (Aleven & Koedinger, 2002)](self-explanation-prompts-improve-transfer.md) — related
 - [Both PI and SE improve transfer performance versus no intervention, with no significant difference between them](pi-se-transfer-versus-control.md) — related
 - [In Experiment 3, the proportion of participants solving both novel structurally analogous transfer problems correctly rose from 22% at initial individual performance to 39% after group discussion, in one pre-test–post-test group with no comparison group](transfer-group-discussion-understanding.md) — related

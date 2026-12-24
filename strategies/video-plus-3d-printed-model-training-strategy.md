@@ -42,7 +42,7 @@ The article's training recipe: all groups first viewed a standard instructional 
 - [Surgeons trained on a 3D-printed biliary-enteric anastomosis model earn higher anastomosis quality scores than surgeons trained by video observation or general suture practice](../claims/3d-printed-model-training-higher-operative-score.md) [+M]
 - [Surgeons trained on a 3D-printed biliary-enteric anastomosis model complete the procedure on an animal model faster than surgeons trained by video observation or general suture practice](../claims/3d-printed-model-training-shorter-transfer-operation-time.md) [+M]
 - [Operation time on the 3D-printed simulation model decreases across repeated training sessions and plateaus by the fifth session](../claims/repeated-3d-simulation-training-reduces-operation-time.md) [+W]
-- [High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings](../claims/high-fidelity-simulation-associated-with-superior-acquisition-retention.md) [+M]
+- [In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite](../claims/high-fidelity-simulation-associated-with-superior-acquisition-retention.md) [+M]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See (show expert performance): Demonstration, Practice (rehearse with feedback): Simulation

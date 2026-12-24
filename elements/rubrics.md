@@ -14,7 +14,7 @@ generated:
 # Rubrics
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 54 claims (25 for, 23 mixed, 6 against) · 47 studies (17 causal, 12 design, 7 review, 6 associational, 3 quant-synthesis, 2 qualitative), `q1`–`q3` · 7 of 47 report an effect size · 51 claims rest on one study
+> **Evidence** · 53 claims (25 for, 22 mixed, 6 against) · 46 studies (17 causal, 11 design, 7 review, 6 associational, 3 quant-synthesis, 2 qualitative), `q1`–`q3` · 7 of 46 report an effect size · 50 claims rest on one study
 
 ## Description
 Rubrics are the element in which criteria and performance levels are made explicit to guide quality work and evaluation.
@@ -58,21 +58,20 @@ Rubrics are the element in which criteria and performance levels are made explic
 - [Research-informed and ML-based rubrics assess students' mechanistic reasoning comparably, supporting ML techniques in rubric development](../claims/ml-and-research-informed-rubrics-assess-comparably.md) [~W]
 - [Text-based rubrics alone provide insufficient contextual, dynamic and procedural information to support rich mental model development of complex skills](../claims/text-rubrics-lack-contextual-dynamic-procedural-information.md) [~W] — attached 2026-10-28 from Kevin Ackermans et al. (2019), which proposed "Video Enhanced Rubric (VER): a digital multimedia application combining video-modeling examples with analytic rubrics".
 - [By the final assessment, 82% of artefacts demonstrated mapping between content descriptors, assessment tasks, and success criteria aligned with AITSL Graduate Standards 2.1, 2.2, and 3.2](../claims/artefact-pedagogical-alignment-improvement.md) [+W]
-- [Global entrustment scales and standardised rubrics dominate EPA assessment, but validation of assessment tools is reported in only a small minority of studies](../claims/epa-assessment-tools-validation-gap.md) [~W]
+- [Global entrustment scales and standardised rubrics are the most often reported EPA assessment tools, but validation of assessment tools is reported in only a small minority of studies](../claims/epa-assessment-tools-validation-gap.md) [~W]
 - [Students and faculty generally view rubrics positively but emphasize different functions](../claims/positive-student-faculty-perceptions-of-rubrics.md) [~W]
-- [Rubrics enhance grading consistency and inter-rater reliability in dental education assessment](../claims/rubrics-enhance-grading-consistency-dental-education.md) [+W]
-- [Training reviewers and using rubrics reduces inconsistent evaluation and bias in CBA/HA](../claims/reviewer-training-rubrics-reduce-bias.md) [+W]
+- [Rubric-based grading in dental education mostly showed high inter-rater reliability, especially among faculty](../claims/rubrics-enhance-grading-consistency-dental-education.md) [+W]
+- [Health professions programmes use reviewer training, explicit instructions and rubrics to counter inconsistent and biased admissions review, though the review reports no measured effect on bias](../claims/reviewer-training-rubrics-reduce-bias.md) [+W]
 - [Rubric-guided grading pipelines can approach human-level agreement when explicit rubrics, exemplars, and calibration are used](../claims/rubric-guided-grading-human-agreement.md) [~W]
 - [Year-averaged classroom observation scores provided reliable information to distinguish overall teacher performance (reliabilities .53–.61 and .70–.77), but dimension-level differences had limited reliability (.35–.43 and .18–.30)](../claims/observation-scores-reliable-overall-not-dimension.md) [~W]
 - [Study 2 PT-section gains appeared on the evidence, conclusion, and completeness rubric dimensions but not on alternatives](../claims/study2-dimension-level-gains.md) [~W]
 - [Inter-rater reliability of the GOALS total score was good (ICC = 0.795) in blinded porcine cholecystectomy assessment](../claims/goals-good-inter-rater-reliability-porcine-model.md) [+W]
 - [Model choice, prompting configuration, and rubric component all significantly affect LLM-human agreement, with significant interactions](../claims/mixed-effects-model-significant-main-and-interaction-effects.md) [~W]
-- [The six-point rating scale achieved slightly better inter-observer reliability than the five-point scale in real-time piloting](../claims/optis-six-point-scale-better-real-time-reliability.md) [~W]
 - [Brief written rubric-based assessments may have limited sensitivity to detect incremental effects of serious-game add-ons due to potential ceiling effects](../claims/brief-rubric-assessment-limited-sensitivity-ceiling.md) [~W]
 - [Most participants preferred the modified Ottawa-scale over the AMC 3-point scale for greater differentiation and more clinically intuitive descriptors](../claims/ottawa-scale-preferred-over-amc-scale.md) [+W]
 - [Rubric group scored significantly higher on every individual crown preparation parameter post-training](../claims/rubric-group-higher-all-individual-crown-parameters.md) [+M] — attached 2026-11-04 from Chen Marie Fung Ying et al. (2026), which proposed "Adapted analytical rubric for preclinical crown preparation assessment"; tests this page's relationship.
 - [Both groups improved from baseline, with substantially greater gains in the rubric group](../claims/rubric-group-greater-pre-post-gains-crown-preparation.md) [+W]
-- [Rubric-based assessment yields significantly higher total crown preparation scores than conventional evaluation in preclinical dental training](../claims/rubric-assessment-higher-crown-preparation-total-scores.md) [+W]
+- [Dental students given a structured rubric scored much higher on a crown preparation marked against that rubric than students evaluated conventionally](../claims/rubric-assessment-higher-crown-preparation-total-scores.md) [+W]
 - [Final impression was the only rubric parameter with a significant gender difference, favouring female students](../claims/final-impression-significant-gender-difference.md) [~W] — attached 2026-11-06 from Alshehri Abdulkarim H. et al. (2025), which proposed "39-point analytic rubric for all-ceramic crown preparation assessment".
 - [Two raters' total scores on the ten-item ACLS simulation rubric correlate 0.70 (p < 0.001) among pre-clinical medical students](../claims/acls-rubric-interrater-reliability-070.md) [+W] — attached 2026-11-06 from Lertsakulbunlue et al. (2025), which proposed "Simulation-based ACLS course with ten-item three-domain assessment rubric for pre-clinical medical students".
 - [The ten-item ACLS simulation rubric shows overall Cronbach's alpha of 0.76](../claims/acls-rubric-cronbach-alpha-076.md) [+W] — attached 2026-11-06 from Lertsakulbunlue et al. (2025), which proposed "Simulation-based ACLS course with ten-item three-domain assessment rubric for pre-clinical medical students".

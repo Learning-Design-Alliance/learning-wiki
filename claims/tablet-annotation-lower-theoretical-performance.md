@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1016/j.compedu.2018.03.013"
     title: "Wakefield, J., Frawley, J. K., Tyler, J., & Dyson, L. E. (2018). The impact of an iPad-supported annotation and sharing technology on university students’ learning. Computers & Education. https://doi.org/10.1016/j.compedu.2018.03.013"
     author: "Wakefield, J., Frawley, J. K., Tyler, J., & Dyson, L. E."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Tablet-supported annotation and sharing is associated with lower performance on theoretical, extended-response exam questions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Tablet use is negatively and significantly associated with performance on the theoretically complex question (coefficient -0.290; p-value 0.000). [→ Wakefield 2018](#wakefield-2018)
+`q2 i?` Tablet use is negatively and significantly associated with performance on the theoretically complex question (coefficient -0.290; p-value 0.000). [→ Wakefield 2018](#wakefield-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Wakefield, J., Frawley, J. K., Tyler, J., & Dyson, L. E. (2018). The impact of an iPad-supported annotation and sharing technology on university students’ learning. Computers & Education. https://doi.org/10.1016/j.compedu.2018.03.013
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-OLS regression from the same study of 741 students, using the accounting theory question as the dependent variable. The tablet dummy was negative and significant, with "coefficient -0.290; p-value 0.000".
+OLS regression on 741 first-year accounting students of one instructor (197 in tutorials that used the tablet, 544 in tutorials before it was introduced, not randomly assigned), using the accounting theory exam question as the dependent variable. The tablet dummy was negative and significant, with "coefficient -0.290; p-value 0.000".
 
 > "these results indicate that the tablet is negatively and significantly associated with lower student performance in the final exam (coefficient -0.290; p-value 0.000)."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The assessment violates IRT assumptions of unidimensionality and local independence, which the authors identify as a likely cause of the method discrepancy
-description: The assessment violates IRT assumptions of unidimensionality and local independence, which the authors identify as a likely cause of the method discrepancy
+title: "The assessment violates IRT assumptions of unidimensionality and local independence, which the authors identify as one possible cause of the discrepancy between DIF methods"
+description: "The assessment violates IRT assumptions of unidimensionality and local independence, which the authors identify as one possible cause of the discrepancy between DIF methods"
 id: irt-assumption-violations-cause-dif-method-discrepancy
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# The assessment violates IRT assumptions of unidimensionality and local independence, which the authors identify as a likely cause of the method discrepancy
+# The assessment violates IRT assumptions of unidimensionality and local independence, which the authors identify as one possible cause of the discrepancy between DIF methods
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q1`
@@ -39,7 +39,7 @@ Holweger, Nancy; Weston, Timothy. (1998). Differential Item Functioning: An Appl
 
 `q1 · i?` · `associational · r2`
 
-Authors' diagnostic discussion (type e): five items assess science and reading concurrently, seven science and math, and items cluster into soil-test, lever, and salinity content sets, so related items "cannot actually be considered separate items in the item response theory sense." They conclude the ICC method's errors are more likely affected than LDF's.
+Authors' diagnostic discussion (type e): five items assess science and reading concurrently, seven science and math, and items cluster into soil-test, lever, and salinity content sets, so related items "cannot actually be considered separate items in the item response theory sense." They give a second possible cause, that the ICC method does not account for nonuniform DIF, and conclude that the ICC method's errors are more likely affected than LDF's.
 
 > "The most glaring problem with this assessment is that it most likely measures more than one construct,thus violating the assumption of unidimensionality."
 

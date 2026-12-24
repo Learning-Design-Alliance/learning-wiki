@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teachers tended to adopt district-provided tools, and single-application step-by-step training supported uptake of Forms
-description: Teachers tended to adopt district-provided tools, and single-application step-by-step training supported uptake of Forms
+title: "Interviewed teachers tended to use the tools their district provided, and one technology coach found training on a single tool, step by step, more effective than showing many tools"
+description: "Interviewed teachers tended to use the tools their district provided, and one technology coach found training on a single tool, step by step, more effective than showing many tools"
 id: district-provided-tools-single-tool-training
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Teachers tended to adopt district-provided tools, and single-application step-by-step training supported uptake of Forms
+# Interviewed teachers tended to use the tools their district provided, and one technology coach found training on a single tool, step by step, more effective than showing many tools
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Most teachers relied on tools provided by their district rather than seeking out new tools, especially in Scotland where Glow provides Office 365. [→ Digital Promise 2018](#digital-promise-2018)
-`q2 i?` A technology coach found trainings targeting one tool with step-by-step walkthrough produced uptake where multi-tool trainings did not. [→ Digital Promise 2018 (2)](#digital-promise-2018-2)
+`q2 i?` One technology coach said that showing teachers all the tools at once led to no uptake, and that in her experience the most effective trainings target one tool and walk teachers through it step by step. [→ Digital Promise 2018 (2)](#digital-promise-2018-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Digital Promise. (2018). Meeting Learners Where They Are: Using Microsoft Forms 
 
 `q2 · i?` · `qualitative · r2`
 
-Interview evidence from a technology coach whose district enabled Office 365 without training; she trained nearly the entire teaching staff on single tools over several months.
+Interview evidence from a technology coach whose district enabled Office 365 without training; she trained nearly the entire teaching staff over several months. Uptake was not measured.
 
 > "When we were showing them all the tools we weren’t finding any uptake,” she explained, “because that’s what we did at the beginning. Now when teachers attend a training we start with one tool and actually walk them step-by-step on how to use it."
 

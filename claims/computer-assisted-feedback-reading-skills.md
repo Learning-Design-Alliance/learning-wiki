@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Computer-assisted elaborative feedback with partner exchange sharpened Japanese EFL majors' reading skills"
-description: "Computer-assisted elaborative feedback with partner exchange sharpened Japanese EFL majors' reading skills"
+title: "A review reports that computer-assisted elaborative feedback with partner exchange helped Japanese EFL majors sharpen their reading skills"
+description: "A review reports that computer-assisted elaborative feedback with partner exchange helped Japanese EFL majors sharpen their reading skills"
 id: computer-assisted-feedback-reading-skills
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Computer-assisted elaborative feedback with partner exchange sharpened Japanese EFL majors' reading skills
+# A review reports that computer-assisted elaborative feedback with partner exchange helped Japanese EFL majors sharpen their reading skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
@@ -37,7 +37,7 @@ L. Quentin Dixon & Shuang Wu. (2014). Understanding Language Learning: Review of
 
 `q2 · i?` · `review · r3`
 
-The review reports, citing Murphy (2010), a study of 267 first-year university EFL majors in Japan using web-based collaborative reading exercises with computer-mediated feedback. The review states computer-assisted elaborative feedback "helped the students sharpen their reading skills"; no effect size is printed.
+The review reports, citing Murphy (2010), a study of 267 first-year university EFL majors in Japan using web-based collaborative reading exercises with computer-mediated feedback. The review states computer-assisted elaborative feedback "helped the students sharpen their reading skills"; it does not describe how students were assigned or how reading was measured, and no effect size is printed.
 
 > "In a study of 267 ﬁrst-year university EFL majors in Japan, Murphy (2010) found that by enabling the students to self-check their mistakes and exchange ideas between partners, computer-assisted elaborative feedback helped the students sharpen their reading skills, and produce more quality interaction between pairs."
 
@@ -46,6 +46,5 @@ The review reports, citing Murphy (2010), a study of 267 first-year university E
 
 ## Related Claims
 - [LLMs act as catalysts for collaboration by aiding idea generation, organization and peer feedback, and by democratizing access to knowledge in large-class settings](llms-catalyze-collaboration-idea-generation-peer-feedback.md) — related
-- [Students respond positively to e-mail exchanges, guest speaker interviews, and video projects aimed at cross-cultural awareness](positive-student-response-cross-cultural-activities.md) — related
 - [Gender shaped interaction styles, with same-gender pairing favoring scaffolding conversations in Iran](gender-effects-on-interaction-styles.md) — related
 - [Culture-based activities stimulate interaction and more efficient target language use](culture-activities-stimulate-interaction.md) — related

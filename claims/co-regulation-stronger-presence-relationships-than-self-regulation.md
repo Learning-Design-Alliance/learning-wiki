@@ -55,5 +55,5 @@ Problems in the article itself, found on checking this page against it: Table 3 
 - [Interactivity, information sharing, and collaborative environment are each positively associated with perceived social presence in agentic AI-supported online learning](affordances-positive-social-presence-agentic-ai.md) — related
 - [Students in higher SRL profiles perceive significantly higher teaching, social, and cognitive presence than students in lower SRL profiles](higher-srl-profiles-higher-coi-perceptions.md) — related
 - [SRL sub-constructs correlate substantially with all three CoI presences, and a seven-factor OSLQ model fits better than the original six-factor model](srl-coi-correlations-seven-factor-oslq.md) — related
-- [Teaching, social, and cognitive presence each significantly positively predict learning performance in blended learning](three-presences-predict-performance-blended.md) — related
+- [Students who report more teaching, social, and cognitive presence in blended learning also rate their own learning performance higher](three-presences-predict-performance-blended.md) — related
 - [Higher social presence is strongly positively correlated with e-learning satisfaction](social-presence-positive-e-learning-satisfaction.md) — related

@@ -260,7 +260,7 @@ actions:
         - concept
         - complex-skill
     - claim: focused-task-disciplinary-understanding-drives-design
-      marker: +M
+      marker: +W
       anchor: Sequence and conditional policy
       contrast: descriptive
       scope:

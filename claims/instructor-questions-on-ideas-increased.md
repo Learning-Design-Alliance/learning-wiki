@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Instructor questions on ideas increased across the three iterations in both treatments, deepening the level of student inquiry
-description: Instructor questions on ideas increased across the three iterations in both treatments, deepening the level of student inquiry
+title: "Over three rounds of online discussion, a chemistry instructor asked more questions that pushed students to deepen ideas they had already posted, most of all where forums were combined with podcasts"
+description: "Over three rounds of online discussion, a chemistry instructor asked more questions that pushed students to deepen ideas they had already posted, most of all where forums were combined with podcasts"
 id: instructor-questions-on-ideas-increased
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Instructor questions on ideas increased across the three iterations in both treatments, deepening the level of student inquiry
+# Over three rounds of online discussion, a chemistry instructor asked more questions that pushed students to deepen ideas they had already posted, most of all where forums were combined with podcasts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The proportion of instructor questions on ideas increased across the three iterations in both treatments, with the most in the third iteration of the HIL environment. [→ Sydney Enock Msonde 2017](#sydney-enock-msonde-2017)
+`q2 i?` Instructor questions on ideas (asking students to deepen ideas already stated) went from 8 to 14 to 14 over three cycles with discussion forums alone, and from 11 to 18 to 24 with forums plus podcasts. [→ Sydney Enock Msonde 2017](#sydney-enock-msonde-2017)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Sydney Enock Msonde, Jan Van Aalst. (2017). Designing for interaction, thinking 
 
 `q2 · i?` · `design · r3`
 
-Content analysis of instructor questions in the discussion forums of both treatments (Table 7), categorized as questions for ideas and questions on ideas. The pattern is reported descriptively from coded message counts; no inferential test or effect size is printed for this trend.
+Content analysis of instructor questions in the discussion forums of both treatments (Table 7), categorized as questions for ideas and questions on ideas. The pattern is reported descriptively from coded message counts; no inferential test or effect size is printed for this trend. The authors say the increase deepened student inquiry, but the study did not test that link.
 
 > "The data shows that questions on ideas increased across the three iterations for both treatments. The instructor asked a few questions for ideas but more questions on ideas, which were numerous in the third iteration of the HIL environment."
 

@@ -22,7 +22,7 @@ sources:
     resource: "https://arxiv.org/abs/2608.12278"
     title: "Avijit Roy, Proma Roy. (2026). Structural Silence: When AI Infrastructure Fails Speakers of Underrepresented Languages — A Case Study in Bengali, the Digital Divide, and the Hidden Cost of English-Centric Design. arXiv preprint. https://arxiv.org/abs/2608.12278"
     author: Avijit Roy, Proma Roy
-    q: 3
+    q: 2
     i: "?"
     kind: review
     rigour: 2
@@ -31,7 +31,7 @@ sources:
 # Content taught only in a foreign language produced lower learning outcomes than native-language or bilingual instruction in two studies, which a preprint extends by argument to English-only AI tutors
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · review `r2` · `q2`–`q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
@@ -54,7 +54,7 @@ This article reports, citing Roussel et al. (2017), a controlled experiment with
 
 Avijit Roy, Proma Roy. (2026). Structural Silence: When AI Infrastructure Fails Speakers of Underrepresented Languages — A Case Study in Bengali, the Digital Divide, and the Hidden Cost of English-Centric Design. arXiv preprint. https://arxiv.org/abs/2608.12278
 
-`q3 · i?` · `review · r2`
+`q2 · i?` · `review · r2`
 
 This article reports, citing Soosai Raj et al. (2018), that bilingual English–Tamil instruction outperformed English-only instruction for non-English-dominant students; no effect size is printed here.
 

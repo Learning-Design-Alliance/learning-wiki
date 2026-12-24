@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Theory-based EBP teaching improved EBP skills, with fluctuations over time and mixed results for distinguishing credibility of online sources
-description: Theory-based EBP teaching improved EBP skills, with fluctuations over time and mixed results for distinguishing credibility of online sources
+title: "Health students' self-reported evidence-based practice skills were higher after theory-based teaching, but the gains rose and fell over time"
+description: "Health students' self-reported evidence-based practice skills were higher after theory-based teaching, but the gains rose and fell over time"
 id: ebp-skills-gains-fluctuations
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: mixed
 newest_evidence: 2019
-source_checked: 2026-12-22
 sources:
   - id: ramis-mary-anne-2019
     resource: "https://doi.org/10.1186/s12909-019-1698-4"
@@ -29,15 +28,15 @@ sources:
     rigour: 3
 ---
 
-# Theory-based EBP teaching improved EBP skills, with fluctuations over time and mixed results for distinguishing credibility of online sources
+# Health students' self-reported evidence-based practice skills were higher after theory-based teaching, but the gains rose and fell over time
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Significant improvement in overall research/EBP skills was reported for nursing and nutrition students using a web-based tool, while ability to distinguish credibility of online sources showed no significant difference in the nursing arm. [→ Ramis Mary-Anne 2019](#ramis-mary-anne-2019)
-`q2 i?` EBM skills fluctuated over time, increasing at week one and at 37 weeks post intervention after students were given time for individual learning. [→ Ramis Mary-Anne 2019 (2)](#ramis-mary-anne-2019-2)
+`q2 i?` Self-reported overall research skills rose from pre-test to post-test among nursing students using a web-based tool, and nutrition students using it gained more than a control group, while nursing students' ability to distinguish the credibility of online sources did not change significantly. [→ Ramis Mary-Anne 2019](#ramis-mary-anne-2019)
+`q2 i?` In one-group studies, medical students' self-reported evidence-based medicine (EBM) skills were higher than baseline at week one, fell at weeks 5 and 13 in one study, and were again above baseline at 37 weeks, after time for individual learning. [→ Ramis Mary-Anne 2019 (2)](#ramis-mary-anne-2019-2)
 
 ## Evidence
 
@@ -47,7 +46,7 @@ Ramis Mary-Anne, Chang Anne, Conway Aaron, Lim David, Munday Judy, Nissen Lisa. 
 
 `q2 · i?` · `review · r2`
 
-Review reports Long et al.'s mixed-methods study measuring overall research skills via self-report Likert items from the Research Readiness Self-Assessment tool; nursing cohorts improved (p = 0.001) and the nutrition RCT arm improved (p = 0.002).
+Review reports Long et al.'s mixed-methods study measuring overall research skills via self-report Likert items from the Research Readiness Self-Assessment tool; nursing cohorts, who had no control group, improved from pre-test to post-test (p = 0.001), and in the nutrition arm, a randomised trial, the intervention group differed from the control group (p = 0.002).
 
 > "Significant improvement from pre-test to post-test results was noted in nursing students using the tool (p = 0.001), as well as in the second arm of the study which was an RCT comprising intervention and control groups of undergraduate students studying nutrition (p = 0.002)."
 
@@ -62,7 +61,7 @@ Review reports Liabsuetrakul et al.'s one-group pre-test/post-test studies measu
 > "Overall scores for EBM skills were significantly higher from baseline to week one (p < 0.001) [47, 48] and at 37 weeks post intervention (p = 0.003) [48], after students were given more time to reflect and conduct some individual learning."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review prints two p values inconsistently between Table 2 and the text: nursing credibility 0.070 vs 0.70, nutrition credibility 0.039 vs 0.39 (called significant).
 
 ## Related Claims
 

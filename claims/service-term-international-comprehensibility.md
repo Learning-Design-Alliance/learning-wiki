@@ -1,7 +1,7 @@
 ---
 type: claim
-title: International faculty feedback revealed that the term service is not clearly recognized outside North America, prompting wording changes for global comprehensibility
-description: International faculty feedback revealed that the term service is not clearly recognized outside North America, prompting wording changes for global comprehensibility
+title: "International faculty feedback showed that the term service is less clearly recognized in some countries, such as the UK, France and Japan, than in the USA and Canada, prompting clearer wording in a set of faculty standards"
+description: "International faculty feedback showed that the term service is less clearly recognized in some countries, such as the UK, France and Japan, than in the USA and Canada, prompting clearer wording in a set of faculty standards"
 id: service-term-international-comprehensibility
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# International faculty feedback revealed that the term service is not clearly recognized outside North America, prompting wording changes for global comprehensibility
+# International faculty feedback showed that the term service is less clearly recognized in some countries, such as the UK, France and Japan, than in the USA and Canada, prompting clearer wording in a set of faculty standards
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The word service is well recognized in countries such as the USA and Canada but not clearly recognized in the UK, France, and Japan, leading the authors to add examples of service activities and rename the standard Contributor. [→ Helen Crompton 2026](#helen-crompton-2026)
+`q2 i?` The word service is well recognized in countries such as the USA and Canada but not as clearly recognized in the UK, France, and Japan, leading the authors to add examples of service activities and to name the standard Contributor. [→ Helen Crompton 2026](#helen-crompton-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Helen Crompton, Diane Burke and Christine Nickel. (2026). Designing faculty stan
 
 `q2 · i?` · `design · r2`
 
-Macro cycle two retrospective analysis drawing on international faculty feedback (12 international faculty from 11 countries participated overall). Examples such as committees and peer review were added to the standard description, and the standard was named Contributor as a more recognizable term.
+Macro cycle two retrospective analysis drawing on international faculty feedback (7 international faculty in this cycle; 12 from 11 countries across the study). Examples such as committees and peer review were added to the standard description, and the standard was named Contributor as a more recognizable term.
 
 > "The word "service" is well recognized in countries, such as the USA and Canada, but is not recognized as clearly in the UK, France, and Japan. This is important as these international standards should be comprehensible to faculty across the world."
 

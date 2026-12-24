@@ -48,7 +48,7 @@ Experiment 1 ANOVA on problem-solving transfer: the narration group outperformed
 - [Concurrent animation with narration improved problem-solving transfer over all other presentation formats in the pump lesson](mayer-anderson-1992-concurrent-problem-solving-pumps.md) — related
 - [Modality principle: graphics with spoken text beat graphics with printed text for transfer](modality-principle-mayer-2008.md) — a broader claim this one bears on
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — a broader claim this one bears on
-- [Redundancy principle: animation plus narration beats animation, narration, and on-screen text for transfer](redundancy-principle-mayer-2008.md) — related
+- [In Mayer's five experiments, animation with narration beat animation with narration and on-screen text for transfer](redundancy-principle-mayer-2008.md) — related
 - [Integrating on-screen text with the animation improves retention and transfer over separated text, with no matching difference (Experiment 1)](integrated-text-beats-separated-text-exp1.md) — related
 - [Concurrent animation with narration improved problem-solving transfer over all other formats in the brake lesson replication](mayer-anderson-1992-concurrent-problem-solving-brakes.md) — related
 - [Component-model pre-training improved problem-solving transfer from narrated animations in Experiments 1 and 2](pretraining-transfer-benefit-brakes-experiments-1-2.md) — related

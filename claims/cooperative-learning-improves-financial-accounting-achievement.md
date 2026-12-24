@@ -42,7 +42,7 @@ ANCOVA on post-test scores with pre-test as covariate in a randomized pre-test-p
 > "The Results shows in Table 3 reveals that there was a statistically significant difference between the financial accounting achievement of students who were exposed to the cooperative learning approach and that of those who were exposed to the conventional approach, F (1,117) = 1526.442, p = .000, partial eta squared = .929."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The result is implausibly large: post-test means 67.87 and 48.13 with SDs 3.24 and 4.26 are a d of about 5.2 (partial eta squared .929) after four weeks. The pre-test p of .255 does not match its t(118) = 1.221 (about .22). Teachers were assigned to six schools, and clustering was not analysed.
 
 ## Related Claims
 - [After treatment, demonstration-method students significantly outperform conventional-approach students in financial accounting achievement, with a large effect](demonstration-method-posttest-advantage-financial-accounting.md) — related

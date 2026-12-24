@@ -47,4 +47,4 @@ Writing-time logs from the randomized three-group pilot. The article reports tha
 ## Related Claims
 - [Unlimited-access essays show higher cosine similarity to LLM output (0.552 vs. 0.444) than limited-access essays, though the difference is not statistically significant.](unlimited-llm-higher-ai-similarity.md) — related
 - [Limited LLM access yields higher perceived ownership than unlimited access, with 62.5% vs. 25% willing to submit the essay as independent work.](limited-llm-access-higher-essay-ownership.md) — related
-- [Limited-access participants concentrate prompts on major revisions while unlimited-access participants concentrate on minor mechanical revisions.](prompt-type-allocation-limited-vs-unlimited.md) — related
+- [In a small trial, students with limited LLM access spent a larger share of prompts on major revisions, and students with unlimited access a larger share on minor revisions](prompt-type-allocation-limited-vs-unlimited.md) — related

@@ -45,4 +45,4 @@ Descriptive comparison of national survey responses (Table IV) between outreach 
 
 
 ## Related Claims
-- [Students successfully planned and conducted a public outreach observing session independently](students-public-outreach-session.md) — related
+- [After a two-week astronomy summer camp, three students prepared and ran a public telescope observing session by themselves](students-public-outreach-session.md) — related

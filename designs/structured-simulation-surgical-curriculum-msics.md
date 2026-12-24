@@ -40,7 +40,7 @@ The experimental curriculum is a structured, reproducible training program for s
 ### Claims
 
 - [Simulation Training Reduced Major Errors Significantly](../claims/simulation-training-reduced-major-errors-significantly.md) [+M]
-- [The authors attribute the observed error reduction to guided deliberate practice on the simulator, in which trainees repeated each tunnel-construction step until competent](../claims/guided-deliberate-practice-explanation-error-reduction.md) [+W]
+- [The authors of a small randomized trial attribute fewer major surgical errors after simulator training to guided deliberate practice, an explanation the trial did not test](../claims/guided-deliberate-practice-explanation-error-reduction.md) [+W]
 - [Dry-lab training promotes technical skill development more than VR training](../claims/dry-lab-training-exceeds-vr-robotic-skills.md) [+W]
 
 ## Sequence

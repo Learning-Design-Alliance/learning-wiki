@@ -45,5 +45,5 @@ Assistance preferences at 12-month follow-up compared between groups using Fishe
 
 
 ## Related Claims
-- [Active learning students report higher confidence in independently managing high-risk patients at 12 months (46.7% vs. 6%, r = 0.467)](active-learning-higher-confidence-managing-high-risk-patients.md) — related
+- [Dental students taught with active learning more often reported, 12 months later, that they could manage a high-risk patient independently than the previous year's lecture cohort (46.7% vs. 6%, r = 0.467)](active-learning-higher-confidence-managing-high-risk-patients.md) — related
 - [Anesthesia trainees who first learned vascular access using ultrasound are more likely to prefer ultrasound guidance than those who first learned landmark-based techniques](initial-ultrasound-training-associated-with-ultrasound-preference.md) — related

@@ -13,7 +13,7 @@ generated:
 # 25-item Chemistry Achievement Test (CAT) on stoichiometry and mole concept
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A 25-item researcher-developed chemistry achievement test measuring Senior Secondary 2 students' understanding of stoichiometry and the mole concept, used as a pre-test and post-test in the study.

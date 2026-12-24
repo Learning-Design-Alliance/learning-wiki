@@ -42,7 +42,7 @@ The program follows a two-phase, five-step structure for procedural skill traini
 ### Claims
 - [Cadaver Training Reduced Sl Chest Tube Insertion](../claims/cadaver-training-reduced-sl-chest-tube-insertion.md) [+M]
 - [Cadaver Training Reduced Sl Pericardiocentesis](../claims/cadaver-training-reduced-sl-pericardiocentesis.md) [+M]
-- [Cadaver Training Reduced Sl Cricothyroidotomy](../claims/cadaver-training-reduced-sl-cricothyroidotomy.md) [+M]
+- [Cadaver Training Reduced Sl Cricothyroidotomy](../claims/cadaver-training-reduced-sl-cricothyroidotomy.md) [+W]
 
 ## Patterns Used
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): Sequences emergency procedural skill training for ICU fellows as cognitive pre-learning (readings, videos, SOPs), expert video demonstration, feedback-rich cadaver-lab practice with formative assessment, a summative supervision-level performance assessment, and subsequent performance on real patients, with periodic repetition to maintain the skill

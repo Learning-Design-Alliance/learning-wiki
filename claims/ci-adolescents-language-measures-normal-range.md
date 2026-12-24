@@ -54,6 +54,6 @@ Results section reports the standardized language battery for the CI-HS sample (
 - [Adolescent CI users perform weakest on connected discourse comprehension and abstract verbal reasoning subtests](ci-weak-connected-discourse-abstract-reasoning.md) — related
 - [Adolescents with cochlear implants implanted by preschool age score just below the average range on standardized reading tests, with 47-66% within or above hearing norms](ci-adolescents-reading-within-or-near-average-range.md) — related
 - [Verbal reasoning subtest scores of long-term CI users increased from elementary grades to high school beyond expected age-related growth](ci-verbal-reasoning-gains-exceed-expected-growth.md) — related
-- [Most adolescents with cochlear implants maintain their reading standing relative to hearing norms from elementary school to high school](ci-students-maintain-reading-standing-over-time.md) — related
+- [Most adolescents with cochlear implants kept the same reading standing relative to hearing peers, average or below average, from elementary school to high school](ci-students-maintain-reading-standing-over-time.md) — related
 - [Sample selection bias may have led the study to overestimate language outcomes for adolescents with long-term CI use](ci-study-selection-bias-overestimate.md) — related
 - [Adolescents in flexible education settings and state care show very high rates of language and literacy impairment](vulnerable-adolescents-language-literacy-impairment.md) — related

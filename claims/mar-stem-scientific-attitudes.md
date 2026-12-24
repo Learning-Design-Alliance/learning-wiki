@@ -48,5 +48,4 @@ Descriptive analysis from the science attitude observation sheet (Figure 2) comp
 - [MAR-assisted STEM-based learning produces significantly higher science learning achievement than conventional learning](mar-stem-higher-science-achievement.md) — related
 - [MAR-assisted STEM-based learning produces significantly higher scientific literacy than conventional learning in elementary teacher-education science courses](mar-stem-higher-scientific-literacy.md) — related
 - [MAR-assisted STEM-based learning differs significantly from conventional learning on scientific literacy and achievement simultaneously (multivariate effect)](mar-stem-multivariate-difference.md) — related
-- [Students taught with structured inquiry report more favourable attitudes and perceptions than conventionally taught students](structured-inquiry-favourable-student-attitudes-perceptions.md) — related
 - [MAR-assisted STEM-based learning has an effect size of 0.5 (sufficient category) on both scientific literacy and science achievement](mar-stem-effect-size-half.md) — related

@@ -280,7 +280,7 @@ actions:
       quote: Do not count on frequency of discussion alone.
     evidence:
     - claim: immigration-discussion-null-critical-consciousness
-      marker: ~M
+      marker: ~W
       anchor: Default design, while the relationship is untested
       contrast: descriptive
       scope:
@@ -290,7 +290,7 @@ actions:
         outcome:
         - conceptual-understanding
     - claim: gsa-collective-discussion-null-group-level
-      marker: ~M
+      marker: ~W
       anchor: Default design, while the relationship is untested
       contrast: descriptive
       scope:

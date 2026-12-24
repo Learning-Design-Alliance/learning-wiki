@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mentors provided intensive interventions to a majority of students regardless of whether students were designated high risk
-description: Mentors provided intensive interventions to a majority of students regardless of whether students were designated high risk
+title: "Mentors provided intensive interventions in a majority of cases whether or not they had designated the student as high risk"
+description: "Mentors provided intensive interventions in a majority of cases whether or not they had designated the student as high risk"
 id: intensive-interventions-regardless-of-risk-designation
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Mentors provided intensive interventions to a majority of students regardless of whether students were designated high risk
+# Mentors provided intensive interventions in a majority of cases whether or not they had designated the student as high risk
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Mentors provided intensive services to 66%, 85%, and 80% of students they identified as high risk in Years 1-3, but also to 53%, 68%, and 70% of students not designated high risk. [→ Heppen 2017](#heppen-2017)
+`q2 i?` Intensive services were recorded on 66%, 85%, and 80% of the monthly monitoring forms for students whom mentors identified as high risk in Years 1-3, and on 53%, 68%, and 70% of the forms for students not designated high risk. [→ Heppen 2017](#heppen-2017)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Heppen, J. B., Zeiser, K., Holtzman, D. J., O'Cummings, M., Christenson, S., & P
 
 `q2 · i?` · `causal · r2`
 
-Descriptive analysis of monitoring forms indicating provision of intensive services by mentor-designated risk status (Table 7). The article reports the printed percentages for both designated and non-designated students across three years.
+Descriptive analysis of monitoring forms indicating provision of intensive services by mentor-designated risk status (Table 7). The percentages in the table are shares of monthly monitoring forms (2,210 to 2,831 forms a year), not of students, although the article's text describes them as students.
 
 > "mentors provided intensive services to a majority of the students they identiﬁed as high risk (66% of treatment students in Year 1, 85% in Year 2, and 80% in Year 3), but they also provided intensive intervention to a majority of their students who were not designated as high risk (53% in Year 1, 68% in Year 2, and 70% in Year 3)."
 

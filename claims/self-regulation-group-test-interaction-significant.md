@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The teaching-method effect on self-regulation differed across the three groups, with a significant group-by-test interaction
-description: The teaching-method effect on self-regulation differed across the three groups, with a significant group-by-test interaction
+title: "Self-reported self-regulation in geometry changed differently across traditional, cooperative, and cooperative-plus-self-assessment classes, and was highest afterwards with self-assessment added"
+description: "Self-reported self-regulation in geometry changed differently across traditional, cooperative, and cooperative-plus-self-assessment classes, and was highest afterwards with self-assessment added"
 id: self-regulation-group-test-interaction-significant
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# The teaching-method effect on self-regulation differed across the three groups, with a significant group-by-test interaction
+# Self-reported self-regulation in geometry changed differently across traditional, cooperative, and cooperative-plus-self-assessment classes, and was highest afterwards with self-assessment added
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The interaction between group (between subjects) and test occasion (within subjects) on self-motivated learning strategies was statistically significant, indicating the change over time was not identical across the traditional, cooperative, and self-regulated groups. [→ Hatami 2015](#hatami-2015)
+`q2 i?` Change from pretest to posttest on a self-report questionnaire of motivated learning strategies differed significantly between the classes; posttest scores were lowest in the traditional class and highest in the class that added self-assessment to cooperative learning. [→ Hatami 2015](#hatami-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Ali Hatami. (2015). The effect of collaborative learning and self-assessment on 
 
 `q2 · i?` · `causal · r1`
 
-Repeated-measures ANOVA on the three-group quasi-experiment; Table 1 prints the interaction term with F = 32.09 and significance level 0. The article states the effect of teaching method on motivation scores "is not statistically identical" across groups.
+Repeated-measures ANOVA on a quasi-experiment with three intact classes of 25 eleventh-grade girls: traditional teaching, cooperative (jigsaw) learning, or cooperative learning with self-assessment (called the self-regulated group); Table 1 prints the interaction term with F = 32.09 and significance level 0. The article states the effect of teaching method on motivation scores "is not statistically identical" across groups.
 
 > "The significant level for interactions within and between groups is equal to zero and less than .05. That is, the effect of learning teaching method on the motivation scores of students in traditional, self-regulated, and cooperative groups is not statistically identical."
 

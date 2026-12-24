@@ -303,7 +303,7 @@ actions:
         in:
         - assessment-accuracy
     - claim: module-quiz-scores-weaker-on-appraisal-and-mesh
-      marker: ~M
+      marker: ~W
       anchor: Choosing configurations from evidence
       contrast: descriptive
       scope:
@@ -412,7 +412,7 @@ actions:
       quote: Run a multi-component course with practice and mentored consultation across several cycles, and measure by domain
     evidence:
     - claim: 40-hour-ebp-training-improves-all-five-hs-ebp-domains
-      marker: +M
+      marker: +W
       anchor: Choosing configurations from evidence
       contrast: causal
       scope:

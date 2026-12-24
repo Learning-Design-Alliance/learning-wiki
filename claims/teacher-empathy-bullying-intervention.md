@@ -48,6 +48,6 @@ Systematic review of 41 records; nine of twelve studies on bullying intervention
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Teachers' perceived severity of bullying predicts their likelihood of reacting to incidents of aggression](perceived-severity-predicts-teacher-reaction.md) — related
+- [The more serious teachers judged bullying vignettes to be, the more likely they said they would respond](perceived-severity-predicts-teacher-reaction.md) — related
 - [Teachers' antibullying attitudes are positively associated with intervention likelihood in hypothetical bullying scenarios (r = 0.48)](antibullying-attitudes-intervention-likelihood-positive.md) — a broader claim this one bears on
 - [Antibullying attitudes are positively related to disciplining bullies, victim support, parental involvement, and involving peer bystanders](attitudes-positive-active-responses.md) — related

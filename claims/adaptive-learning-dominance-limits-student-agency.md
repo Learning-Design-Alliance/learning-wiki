@@ -47,7 +47,7 @@ An untested assertion in the review's discussion, attributed to Bates et al. (20
 
 ## Related Claims
 - [Overreliance on AI is the most prevalent pedagogical limitation (27 studies, 50%), followed by reduced critical thinking (25 studies, 46%)](overreliance-reduced-critical-thinking-ai-efl.md) — related
-- [The review reports AI-driven personalization improves student engagement and learning outcomes, and virtual teaching assistants support diverse learning needs](ai-personalized-learning-reported-benefits.md) — reports the opposite
+- [The review reports that AI-driven personalization can improve student engagement and learning outcomes, and that intelligent tutoring systems and virtual teaching assistants can support diverse learning needs](ai-personalized-learning-reported-benefits.md) — reports the opposite
 - [Understandings of valued thinking have been dominated by the voices of White, predominantly male scholars](white-male-scholars-dominated-valued-thinking.md) — related
 - [The educational value of GAI is contingent on pedagogical integration, not on the technology itself](gai-value-contingent-on-pedagogical-integration.md) — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — related

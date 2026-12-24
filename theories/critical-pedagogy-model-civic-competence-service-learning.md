@@ -10,7 +10,7 @@ generated:
 sources:
   - id: stokamer-2013
     resource: "https://www.proquest.com/docview/3468983"
-    title: "Stokamer, S. (2013). Pedagogical Catalysts of Civic Competence: The Development of a Critical Epistemological Model for Community-Based Learning. Journal of Higher Education Outreach and Engagement, 17(1). https://www.proquest.com/docview/3468983"
+    title: "Stokamer, S. (2013). Pedagogical Catalysts of Civic Competence: The Development of a Critical Epistemological Model for Community-Based Learning. Journal of Higher Education Outreach and Engagement, 17(1). https://eric.ed.gov/?id=EJ1005302"
     author: Stokamer, S
 ---
 
@@ -51,4 +51,4 @@ A pedagogical model representing the relationship between community-based learni
 - [Add a service-learning element to a science course to connect learning to practical action for others](../strategies/service-learning-action-element-strategy.md)
 
 ## Key Sources
-- Stokamer, S. (2013). Pedagogical Catalysts of Civic Competence: The Development of a Critical Epistemological Model for Community-Based Learning. Journal of Higher Education Outreach and Engagement, 17(1). https://www.proquest.com/docview/3468983
+- Stokamer, S. (2013). Pedagogical Catalysts of Civic Competence: The Development of a Critical Epistemological Model for Community-Based Learning. Journal of Higher Education Outreach and Engagement, 17(1). https://eric.ed.gov/?id=EJ1005302

@@ -64,8 +64,8 @@ Case analysis within the same video data: Ava's matrix synthesis was checked "30
 
 
 ## Related Claims
-- [The three groups exhibited three distinct collaboration forms—a centralized model, loosely coordinated collaboration, and balanced and regulated collaboration—with group 3 showing the highest regulative-action percentage (40% during synthesis)](three-discourse-patterns-across-groups.md) — related
+- [In one graduate class session, three student groups drawing on individual syntheses collaborated in three ways: led by one student, loosely coordinated, or balanced and regulated](three-discourse-patterns-across-groups.md) — related
 - [Individual synthesis artifacts facilitated collaborative discourse by guiding the flow of group work and by supporting knowledge sharing, building shared understanding, and generating and advancing ideas](synthesis-artifacts-facilitated-discourse-progression-and-epistemic-actions.md) — related
-- [In the graduate course, most individual synthesis artifacts remained at surface level, with format and depth varying by group and reflecting differing conceptions of synthesis](synthesis-artifacts-varied-in-format-and-depth.md) — related
-- [Material arrangement of artifacts (strips centered and ordered by length, worksheets held close) affords and stabilizes the initial pattern of activity; later decentralization enables new patterns](material-arrangement-affords-stability.md) — related
-- [Partner work was most successful grouping format for primary students](partner-work-most-successful-primary.md) — related
+- [In a graduate course, most of ten students' individual synthesis artifacts stayed at surface level, and the authors suggest that differing conceptions of synthesis may explain the variation](synthesis-artifacts-varied-in-format-and-depth.md) — related
+- [In one group of four physics students, keeping paper strips ordered at the table center helped sustain their first way of reasoning, and separating the strips later opened new ways of working together](material-arrangement-affords-stability.md) — related
+- [Two teacher candidates observed that partner work kept grades 1–3 students more engaged than groups of three or more](partner-work-most-successful-primary.md) — related

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1038/s44271-026-00402-1"
     title: "Emily Zohar, Paul Bloom & Michael Inzlicht. (2026). Against frictionless AI. Communications Psychology 4:39. https://doi.org/10.1038/s44271-026-00402-1"
     author: "Emily Zohar, Paul Bloom & Michael Inzlicht"
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Struggling to encode, retrieve, and reorganize information produces deeper comprehension and retention, and AI-supplied ready-made solutions short-circuit these processes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Desirable difficulties from active engagement, persistence, and adjustment produce deeper comprehension and retention, whereas AI-supplied ready-made solutions short-circuit these processes. [→ Emily Zohar 2026](#emily-zohar-2026)
+`q1 i?` Desirable difficulties from active engagement, persistence, and adjustment produce deeper comprehension and retention, whereas AI-supplied ready-made solutions short-circuit these processes. [→ Emily Zohar 2026](#emily-zohar-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Emily Zohar, Paul Bloom & Michael Inzlicht. (2026). Against frictionless AI. Communications Psychology 4:39. https://doi.org/10.1038/s44271-026-00402-1
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
 Theoretical argument in a comment article, citing research on desirable difficulties. The authors argue that "when AI removes the struggle and supplies ready-made solutions,it short-circuits these processes" of encoding, retrieval, and reorganization. No new empirical data are reported here.
 

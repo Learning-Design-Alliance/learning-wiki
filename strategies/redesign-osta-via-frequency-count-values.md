@@ -45,7 +45,7 @@ The review recommends using its frequency count values to optimize interventions
 - [Training in parental school involvement at home, positive reinforcement, psychoeducation, and use of explicit goals showed positive frequency values across reading, math, and GPA outcomes](../claims/parental-involvement-positive-fv-all-outcomes.md) [+W]
 - [The most common combination in effective OSTA interventions was professionals training caregivers in parental school involvement at home and homework support combined with positive reinforcement](../claims/common-element-combination-parent-training.md) [+W]
 - [Quality monitoring was the most common implementation element and regular support to the intervention receiver the most common process element in effective OSTA interventions](../claims/quality-monitoring-top-implementation-element.md) [+W]
-- [Structured tutoring was the most common practice element but was ineffective in about 25% of studies using it, illustrating popularity bias in common elements reviews](../claims/structured-tutoring-popularity-bias.md) [-W]
+- [Structured tutoring was the most common practice element, but about 25% of studies using it found no statistically significant improvement, so how common an element is does not show that it works](../claims/structured-tutoring-popularity-bias.md) [-W]
 
 ## Related Strategies
 - 

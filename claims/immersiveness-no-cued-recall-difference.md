@@ -47,7 +47,7 @@ Kruskal-Wallis test on cued recall sum scores across the three conditions found 
 ## Related Claims
 - [Higher post-treatment negative affect predicts lower cued recall of the presented content](negative-affect-predicts-lower-cued-recall.md) — related
 - [Immersive HMD viewing of a 360° video improves incidental cued recall compared to non-immersive touchscreen viewing](ivr-360-video-hmd-incidental-recall-advantage.md) — reports the opposite
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [Prior single-exposure IVR studies show mixed cognitive outcomes: affective gains without cognitive benefits (Parong & Mayer) and short-lived retention gains (Christopoulos)](ivr-single-exposure-mixed-cognitive-outcomes.md) — related
 - [After a delayed post-test, IVR experience of a complex building yields significantly higher spatial recall of correctly placed features than real-world field trip or video walkthrough experience](ivr-outperforms-real-world-video-spatial-recall.md) — related
 - [Non-immersive 360° video viewed on computers shows no statistically significant difference from 2D video in comprehension and recall of news content](360-computer-video-no-recall-comprehension-deficit.md) — related

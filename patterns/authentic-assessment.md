@@ -21,7 +21,7 @@ sources:
 # Authentic Assessment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (15 for, 9 mixed, 1 against) · 32 studies (10 quant-synthesis, 8 causal, 6 review, 4 qualitative, 2 associational, 1 design, 1 theoretical), `q1`–`q4` · 10 of 32 report an effect size · 18 claims rest on one study
+> **Evidence** · 25 claims (15 for, 9 mixed, 1 against) · 42 studies (17 causal, 11 quant-synthesis, 6 review, 4 qualitative, 2 associational, 1 design, 1 theoretical), `q1`–`q4` · 14 of 42 report an effect size · 14 claims rest on one study
 
 ## Description and scope
 
@@ -123,7 +123,7 @@ Claims this page cited before the 2026-10-05 rewrite and not used above. Each ke
 
 - [One-session checklist (CRAAP) instruction in source evaluation did no better than the alternative methods it was compared with](../claims/checklist-evaluation-ineffective-online.md) [~M] — does not bear on this pattern. The earlier page cited it for "mechanical rubric application can substitute compliance for judgment", but the claim is about teaching students a checklist for judging websites in one library session (two quasi-experiments and a think-aloud study), not about rubrics used to assess performance. Kept for the record.
 - [The paper argues authenticity in AI-mediated assessment is achieved through design rather than detection](../claims/authenticity-through-design-not-detection.md) [+W] — attached 2026-10-12 from Kickbusch et al. (2025), which proposed "AI-as-collaborator assessment patterns requiring critique, adaptation and verification of AI outputs".
-- [Emergency medicine residents assessed during real clinical practice achieved satisfactory image acquisition, satisfactory image interpretation, and good clinical integration after a mandatory POCUS course](../claims/pocus-real-practice-competence-satisfactory-overall.md) [+W] — attached 2026-11-07 from Ienghong Kamonwon et al. (2022), which proposed "Assess POCUS trainees in the workplace on real patients in real time, because simulated assessments miss real clinical contexts".
+- [After a mandatory POCUS course, emergency medicine residents' scans on shift were rated satisfactory overall for image quality and interpretation, but poor for obstetric and gynecologic scans](../claims/pocus-real-practice-competence-satisfactory-overall.md) [+W] — attached 2026-11-07 from Ienghong Kamonwon et al. (2022), which proposed "Assess POCUS trainees in the workplace on real patients in real time, because simulated assessments miss real clinical contexts".
 
 ## Illustrative design instance and observation record
 
@@ -147,7 +147,7 @@ This pattern is scoped to judging a performance capability through an extended, 
 - [Students perceived CCS tasks as authentic problems whose answers teachers did not already know (52.2%) versus everyday school (8%)](../claims/ccs-tasks-authentic-teacher-no-answer.md) [+W]
 - [Most reviewed studies pursued real-life-experience authenticity, and no study combined all four intentions of authenticity](../claims/intentions-of-authenticity-implemented-studies.md) [~W]
 - [OSCE validity correlations with other measures range from very weak to strong, suggesting OSCEs resemble narrow course examinations more than broad clinical practice](../claims/pt-osce-validity-correlations-mixed.md) [~W]
-- [Commercialized critical thinking measures have limited validity for nursing-specific contextual performance](../claims/commercialized-ct-measures-limited-validity.md) [+W]
+- [Authors of a nursing education meta-analysis argue that the CCTDI and CCTST capture only part of critical thinking and cannot show how students reason in specific patient situations](../claims/commercialized-ct-measures-limited-validity.md) [+W]
 - [Educators perceived mini-CEX and DOPS as giving a more accurate representation of novice nurses' clinical abilities than written examinations](../claims/mini-cex-dops-true-reflection-abilities.md) [+W]
 
 ## Related Patterns

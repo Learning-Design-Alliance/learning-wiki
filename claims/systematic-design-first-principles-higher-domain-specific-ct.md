@@ -47,4 +47,4 @@ A pretest–posttest quasi-experiment with 45 experimental and 44 control first-
 ## Related Claims
 - [Domain-specific CT performance (CTEM) significantly predicted domain-general CT performance (posttest HCTA)](ctem-predicts-posttest-hcta.md) — related
 - [The systematically designed learning environment did not produce a significantly greater pretest–posttest improvement in domain-general CT than regular instruction](first-principles-no-domain-general-ct-gain.md) — related
-- [The type of CT measure employed (standardized vs. non-standardized; item format) influences evaluation of intervention effectiveness](ct-measure-type-influences-effectiveness-evaluation.md) — related
+- [Studies of critical thinking instruction reported significant gains more often when they used researcher-made tests than when they used standardized tests](ct-measure-type-influences-effectiveness-evaluation.md) — related

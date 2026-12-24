@@ -16,7 +16,7 @@ sources:
 # Pedagogical judgment as three interrelated components: action, reasoning, and responsibility
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 qualitative), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 Drawing on Horn (2020), the article treats teacher learning as the development of pedagogical judgment, defined as "three interrelated but analytically distinct components": pedagogical action (choices teachers make, intentional or not), pedagogical reasoning (interpretations and rationales supporting actions), and pedagogical responsibility (teachers' sense of ethical or situational obligations). The analysis looks for evidence of teachers' efforts toward aligning these components during collaborative sensemaking.
@@ -37,8 +37,8 @@ Drawing on Horn (2020), the article treats teacher learning as the development o
 
 ### Claims
 
-- [External conceptual resources support teachers' pedagogical judgment by affording richer representations and more productive problem frames](../claims/external-resources-support-pedagogical-judgment-alignment.md) [+W]
-- [Contrasting workshop practices (random vs. purposeful grouping) framed the problem of labeling students around local context and teacher agency](../claims/grouping-practices-framed-labeling-problem.md) [+W]
+- [In two mathematics teacher debrief conversations, ideas brought from a previous school and from workshops supported teachers' pedagogical judgment by giving richer representations of teaching and more productive problem frames](../claims/external-resources-support-pedagogical-judgment-alignment.md) [+W]
+- [In one middle school debrief, comparing random with purposeful grouping led teachers to treat the labeling of students as a problem of their school that they could act on](../claims/grouping-practices-framed-labeling-problem.md) [+W]
 - [Teachers actively synthesize professional-development practices with their own context rather than transferring them intact](../claims/teachers-synthesize-pd-practices-with-context-not-just-transfer-them.md) [+W]
 
 ## Related Theories

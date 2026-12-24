@@ -47,7 +47,7 @@ The review concludes that several types of school-based PA can be recommended to
 - [Acute PA before mathematics testing shows mixed effects: 10- and 20-min exercise breaks raised math scores but 5-min breaks did not, and pre-test PA sessions helped in two of four studies](../claims/acute-pa-timing-dose-math-performance.md) [~W]
 - [Evidence for effects of acute bouts of physical activity on children's attention is weak and inconclusive](../claims/acute-physical-activity-children-attention-weak-evidence.md) [~W]
 - [Type of PA may moderate acute effects: coordinative exercises outperformed a normal PE lesson of the same intensity](../claims/coordinative-exercises-attention-advantage.md) [~W]
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+M]
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+M]
 
 ## Related Patterns
 - [Physically Active Lessons](../patterns/physically-active-lessons.md): carries out the whole pattern

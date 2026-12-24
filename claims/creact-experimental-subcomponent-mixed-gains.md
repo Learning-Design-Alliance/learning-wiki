@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Within the CREACT group, flexibility and originality improved significantly while fluency and elaboration did not
-description: Within the CREACT group, flexibility and originality improved significantly while fluency and elaboration did not
+title: "Seventh graders taught ecosystem topics with the creative reversal act scored higher on flexibility and originality after the unit than before, while fluency and elaboration did not change significantly"
+description: "Seventh graders taught ecosystem topics with the creative reversal act scored higher on flexibility and originality after the unit than before, while fluency and elaboration did not change significantly"
 id: creact-experimental-subcomponent-mixed-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Within the CREACT group, flexibility and originality improved significantly while fluency and elaboration did not
+# Seventh graders taught ecosystem topics with the creative reversal act scored higher on flexibility and originality after the unit than before, while fluency and elaboration did not change significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Tulin KARACA, Ozlem KORAY. (2017). The Effect of Using the Creative Reversal Act
 
 `q2 · i?` · `causal · r1`
 
-Dependent samples t-tests on the experimental group's TTCT subcomponent pre- and post-test scores. Flexibility rose from M=10.36 to M=15.26 and originality from M=12.00 to M=14.21 significantly; elaboration rose descriptively from M=10.47 to M=11.57 without significance.
+Dependent samples t-tests on the TTCT subcomponent pre- and post-test scores of the 19 seventh graders in the experimental group. In the 20-student control group, flexibility and originality did not change significantly, while fluency rose. Flexibility rose from M=10.36 to M=15.26 and originality from M=12.00 to M=14.21 significantly; elaboration rose descriptively from M=10.47 to M=11.57 without significance.
 
 > "Table 5 shows that there is no significan t difference between the fluency pre- and post-test scores (t (18)=1.06, p>.05) of the experime ntal group, which underwent CREACT practices. However, the experimental group fluency post-test scores (M=22.52) were higher than their pre-test scores (M=21.52)."
 

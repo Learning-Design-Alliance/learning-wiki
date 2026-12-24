@@ -47,7 +47,7 @@ One-way ANOVA comparison of game-based versus traditional teaching stations in a
 ## Related Claims
 - [Crossover intervention arms A and B did not differ significantly on OSCE performance](crossover-arms-a-b-similar-osce-performance.md) — related
 - [Game-based learning showed no significant OSCE 2 to OSCE 3 decline while traditional-group scores declined significantly](game-based-retention-osce2-osce3-no-decline.md) — related
-- [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — a broader claim this one bears on
+- [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](simulation-higher-osce-scores-zhang.md) — a broader claim this one bears on
 - [VR-trained students outperformed control students in all three assessed competency modules in both assessment modes](vr-cataract-three-module-subscore-advantage.md) — related
 - [Repeated-measures ANOVA showed game-based learning significantly improved ability to distinguish surgical instruments](repeated-measures-game-based-improved-instrument-discrimination.md) — related
 - [Undergraduates trained on a VR cataract simulation platform scored significantly higher total scores than traditionally trained peers in both traditional and VR assessments](vr-cataract-simulation-higher-total-scores.md) — related

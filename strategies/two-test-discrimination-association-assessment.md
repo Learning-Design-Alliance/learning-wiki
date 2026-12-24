@@ -17,7 +17,7 @@ sources:
 # Assess discrimination and strategy association separately with a two-test sequence to diagnose which skill interleaving improved
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 6 studies (5 causal, 1 quant-synthesis), `q3`–`q4` · 5 of 6 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 9 studies (8 causal, 1 quant-synthesis), `q2`–`q4` · 7 of 9 report an effect size · 2 claims rest on one study
 
 ## Description
 A proposed two-test sequence: a discrimination-only task (spot the odd problem out), then a test where students choose but do not execute strategies. The score difference diagnoses association: 'larger differences between the two test scores reflecting a poorer ability to associate a kind of problem and its strategy'. The article offers this as a way to tease apart the two skills and reports no test of it.
@@ -43,7 +43,7 @@ A proposed two-test sequence: a discrimination-only task (spot the odd problem o
 
 - [Interleaving Improves Discrimination](../claims/interleaving-improves-discrimination.md) [+S]
 - [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](../claims/interleaving-improves-inductive-learning.md) [+M]
-- [Interleaved practice yields better category learning than blocked practice, and students who choose interleaved practice outperform those who choose blocked practice on novel materials](../claims/interleaving-effect-category-learning-paintings.md) [+M]
+- [Interleaved practice yields better category learning than blocked practice, and students who chose to interleave new material also scored higher than those who chose to block it](../claims/interleaving-effect-category-learning-paintings.md) [+M]
 - [Interleaved mathematics practice nearly doubled delayed test scores compared with blocked practice in a grade 7 classroom experiment using superficially dissimilar problems](../claims/interleaved-practice-doubled-delayed-test-scores-grade7.md) [+M]
 
 ## Related Strategies

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Active learning in flipped in-class sessions was of low prevalence and did not add to flipped learning effects
-description: Active learning in flipped in-class sessions was of low prevalence and did not add to flipped learning effects
+title: "In a meta-analysis, flipped classes with active learning in class had an average effect only slightly larger than those without it (g = 0.42 versus g = 0.33)"
+description: "In a meta-analysis, flipped classes with active learning in class had an average effect only slightly larger than those without it (g = 0.42 versus g = 0.33)"
 id: active-learning-in-class-no-added-flipped-effect
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Active learning in flipped in-class sessions was of low prevalence and did not add to flipped learning effects
+# In a meta-analysis, flipped classes with active learning in class had an average effect only slightly larger than those without it (g = 0.42 versus g = 0.33)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2`–`r3` · `q2`–`q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Presence or absence of active learning in flipped in-class sessions made no difference to effect sizes (g = 0.42 with vs g = 0.33 without). [→ Kapur et al. 2022](#kapur-et-al-2022)
-`q2 i?` Active learning was of low prevalence in flipped implementations and, when present, did not add to the effect, questioning implementation quality against flipped learning's core claim. [→ Kapur et al. 2022 (2)](#kapur-et-al-2022-2)
+`q3 i?` Average effects of flipped over traditional teaching were close whether in-class sessions included active learning (g = 0.42) or not (g = 0.33); the authors describe this as no difference, although the test they print is significant. [→ Kapur et al. 2022](#kapur-et-al-2022)
+`q2 i?` The authors conclude that active learning was of low prevalence in flipped implementations and did not add to the effect when present, and they question how well many flipped classes were implemented. [→ Kapur et al. 2022 (2)](#kapur-et-al-2022-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Manu Kapur, John Hattie, Irina Grossman and Tanmay Sinha (2022). Fail, flip, fix
 
 `q3 · i?` · `quant-synthesis · r3`
 
-Coding of the nature (active vs. passive) of in-class activities across the meta-analysis's effect sizes. The article reports "no diﬀerences related to the presence (g = 0.42, SE = 0.036, N = 271) or absence (g = 0.33, SE = 0.044, N = 421) of active learning".
+Coding of the nature (active vs. passive) of in-class activities across the meta-analysis's effect sizes. The article reports "no diﬀerences related to the presence (g = 0.42, SE = 0.036, N = 271) or absence (g = 0.33, SE = 0.044, N = 421) of active learning", but the test printed beside it (t = 4.11, p < 0.001) is significant, so the text and the statistic disagree. The comparison is between studies, not a test within them.
 
 > "However, there were no diﬀerences related to the presence (g = 0.42, SE = 0.036, N = 271) or absence (g = 0.33, SE = 0.044, N = 421) of active learning in the in-class sessions ( t = 4.11, df = 690, p < 0.001)."
 
@@ -61,7 +61,7 @@ Authors' interpretation in the Discussion of the coded implementations: "a low p
 > "Not only did we ﬁnd a low prevalence of active learning in ﬂipped learning implementations, but also that active learning when present did not add to the eﬀect."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The active-learning contrast is printed as "no differences" with t = 4.11, df = 690, p < 0.001; the printed means and SEs (0.42, 0.036; 0.33, 0.044) give t of about 1.6. Text and statistic cannot both be right.
 
 ## Related Claims
 - [Extra instructional time raised flipped learning effects, while formative assessment and feedback and instructor consistency showed no effects](flipped-confounds-time-feedback-instructor.md) — related

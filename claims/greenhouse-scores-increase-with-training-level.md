@@ -46,7 +46,7 @@ Construct-validity comparison using a low-fidelity mitral valve replacement trai
 
 ## Related Claims
 - [In a 39-session simulation curriculum, first-year cardiothoracic residents improved their aortic valve replacement skill scores from the first to the final session](feins-39-session-sbt-avr-likert-gains.md) — related
-- [A 3-week high-fidelity mitral valve repair simulation program improved residents' scores on all 11 OSATS assessment points and reduced completion time](joyce-mvr-osats-improvement.md) — related
+- [Residents scored higher on all 11 points of a surgical skills assessment and worked faster after a 3-week mitral valve repair simulation program than before it](joyce-mvr-osats-improvement.md) — related
 - [Weisser et al. 3D-printed pediatric MIS curriculum: expert surgeons outperformed residents on all tasks with high interrater reliability](susiped1-experts-outperform-residents.md) — a broader claim this one bears on
 - [A 2-day endoscopic mitral annuloplasty course significantly improved operative speed, suture accuracy and theoretical knowledge](sardari-nia-endoscopic-mv-course-gains.md) — related
 - [Experienced participants scored significantly higher than novices on both OSATS and TSMs in simulated crural repair](experienced-outperform-novices-osats-tsm.md) — a narrower finding that bears on this claim
@@ -56,7 +56,7 @@ Construct-validity comparison using a low-fidelity mitral valve replacement trai
 - [On a baseline vaginal cuff suturing task, experts perform significantly faster and score significantly better than novices](maisurge-baseline-suturing-experts-faster.md) — related
 - [IVR and control groups do not differ in attending-surgeon interventions, verbal answers to composite questions, or safety cessations](ivr-null-surgeon-intervention-questions-safety.md) — related
 - [Operation times on the DNH hydrogel ESD model discriminate between physicians of different experience levels](dnh-model-operation-times-discriminate-experience-levels.md) — a narrower finding that bears on this claim
-- [Gamified simulation-based training improved resident competency, engagement, and narrowed baseline skill disparities across residency programs](gamification-improves-resident-training-engagement.md) — related
+- [Residents' skills or knowledge scores rose after two gamified simulation programmes described in a review, and in one the initial skill gap between residents closed](gamification-improves-resident-training-engagement.md) — related
 - [A five-level scale of progression of skill and proficiency in suture video surgery classified trainees by task completion time, showing residents and young surgeons need additional training time](scale-progression-skill-proficiency-baraitric-suture.md) — related
 - [The 3D-printed thoracic and cardiac model permitted full simulation of minimally invasive mitral valve repair procedures with real MICS instruments and a robot](mimvr-simulation-feasibility-with-real-mics-tools.md) — related
 - [Expert surgeons substantially outperformed the combined student group on the script concordance test](sct-experts-outperform-students.md) — related

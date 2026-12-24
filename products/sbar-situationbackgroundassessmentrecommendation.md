@@ -23,7 +23,7 @@ SBAR is a standardized healthcare communication framework, originating in the U.
 - **SBAR as a structured communication framework for clinical handover**: SBAR (situation, background, assessment, recommendation) is a structured communication tool comprising "the communication of the patient's current situation, the background and causes of the situation, the assessment of the current condition, and the reporter's recommendations for further treatment." The review describes it as reliable, validated, easily implemented in hospital practice, and enabling clear communication in a short time. It is the intervention core of the simulation programs reviewed, embedded in scenarios, role-play, and reports. (Yun Jungmi et al. (2023))
 
 ### Claims
-- [SBAR-based simulation programs produce significant improvements in communication clarity for nursing students in six of twelve reviewed studies](../claims/sbar-simulation-improves-communication-clarity-nursing-students.md) [+M]
+- [In a review of twelve mostly quasi-experimental studies, six found significantly clearer communication among nursing students given SBAR-based simulation](../claims/sbar-simulation-improves-communication-clarity-nursing-students.md) [+M]
 - [Earlier studies of SBAR reported 71–87% fidelity with moderate to considerable clarity gains in classrooms, and 53–83% fidelity with no or moderate gains in clinical settings](../claims/sbar-fidelity-moderates-clarity-gains.md) [~W]
 
 ## Related Products and Programmes

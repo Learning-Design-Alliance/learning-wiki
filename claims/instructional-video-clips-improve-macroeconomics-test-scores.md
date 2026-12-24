@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Instructional video clips improved macroeconomics test scores relative to control
-description: Instructional video clips improved macroeconomics test scores relative to control
+title: "A week of access to an instructional video clip raised scores on a short macroeconomics test more than two extra chalk-and-talk lectures did"
+description: "A week of access to an instructional video clip raised scores on a short macroeconomics test more than two extra chalk-and-talk lectures did"
 id: instructional-video-clips-improve-macroeconomics-test-scores
 status: review
 generated:
@@ -12,33 +12,33 @@ newest_evidence: 2020
 sources:
   - id: expósito-2020
     resource: "https://doi.org/10.1016/j.compedu.2019.103709"
-    title: "Expósito, A., Sánchez-Rivas, J., Gómez-Calero, M. P., & Pablo-Romero, M. P. (2020). Examining the use of instructional video clips for teaching macroeconomics. Computers & Education, 143, 103705. https://doi.org/10.1016/j.compedu.2019.103709"
+    title: "Expósito, A., Sánchez-Rivas, J., Gómez-Calero, M. P., & Pablo-Romero, M. P. (2020). Examining the use of instructional video clips for teaching macroeconomics. Computers & Education, 144, 103709. https://doi.org/10.1016/j.compedu.2019.103709"
     author: "Expósito, A., Sánchez-Rivas, J., Gómez-Calero, M. P., & Pablo-Romero, M. P."
     q: 3
-    i: "?"
+    i: 2
     kind: causal
     rigour: 2
 ---
 
-# Instructional video clips improved macroeconomics test scores relative to control
+# A week of access to an instructional video clip raised scores on a short macroeconomics test more than two extra chalk-and-talk lectures did
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Expósito 2020: the intervention came bundled with another change (read from the study by two models, 2026-10-29)
 
 ## Subclaims
-`q3 i?` Students using instructional video clips achieved higher macroeconomics test scores than control students. [→ Expósito 2020](#exposito-2020)
+`q3 i2` Students given a week of online access to an instructional video clip scored higher on a four-question macroeconomics test (predicted mean 2.66 of 4) than students who attended two extra lectures on the same content (1.57 of 4). [→ Expósito 2020](#exposito-2020)
 
 ## Evidence
 
 ### Expósito 2020
 
-Expósito, A., Sánchez-Rivas, J., Gómez-Calero, M. P., & Pablo-Romero, M. P. (2020). Examining the use of instructional video clips for teaching macroeconomics. Computers & Education, 143, 103705. https://doi.org/10.1016/j.compedu.2019.103709
+Expósito, A., Sánchez-Rivas, J., Gómez-Calero, M. P., & Pablo-Romero, M. P. (2020). Examining the use of instructional video clips for teaching macroeconomics. Computers & Education, 144, 103709. https://doi.org/10.1016/j.compedu.2019.103709
 
-`q3 · i?` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
-Quasi-experimental study of 120 undergraduates at the University of Seville comparing an experimental group given access to instructional videos with a control group; the abstract reports "the superiority of using instructional video-clips to achieve higher test scores."
+Experiment with 120 undergraduates at the University of Seville, randomly assigned after stratification by gender and semester score. One group had a week of online access to a video on the Keynesian cross and multiplier; the other attended two chalk-and-talk lectures and received written material on the same content. Scores on a four-question multiple-choice test favoured the video group (F = 14.82, p = .001, eta-squared = 0.118), and the abstract reports "the superiority of using instructional video-clips to achieve higher test scores."
 
 > "The findings confirm the superiority of using instructional video-clips to achieve higher test scores."
 
@@ -49,6 +49,5 @@ Quasi-experimental study of 120 undergraduates at the University of Seville comp
 - [Literature reports mixed and contradictory findings on video effectiveness](mixed-findings-on-video-effectiveness.md) — a broader claim this one bears on
 - [Experimental and control groups differed only in use of instructional videos](experimental-control-groups-differed-only-in-video-use.md) — related
 - [Gender showed no significant effect on test outcomes](gender-no-significant-effect-on-test-outcomes.md) — related
-- [Segmentation of instructional videos enhances learning outcomes](segmentation-enhances-video-learning.md) — related
-- [Audio-visual lecture clips produce better comprehension than audio-only clips, and the multimedia advantage holds at accelerated speed](audio-visual-outperforms-audio-only-at-speed.md) — related
+- [Audio-visual lecture clips produce better comprehension than audio-only clips, with no significant interaction between format and playback speed (1x or 2x)](audio-visual-outperforms-audio-only-at-speed.md) — related
 - [Exposure to TV-series video clips did not produce a statistically significant advantage in immediate learning of formulaic sequences](tv-clips-no-significant-fs-learning-difference.md) — related

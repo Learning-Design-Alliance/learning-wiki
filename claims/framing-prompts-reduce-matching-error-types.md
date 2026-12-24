@@ -51,6 +51,6 @@ MANCOVA on Chem Tutor log data from N = 180 students in the model and draw condi
 ## Related Claims
 - [The framing-prompt effect on transfer gains was marginally significant only among students with low spatial skills](framing-effect-limited-to-low-spatial-skills.md) — related
 - [Students made more model-errors than draw-errors overall](more-model-errors-than-draw-errors.md) — related
-- [Instructors preferred the drawing-focused framing practice that was less effective than the control condition](instructors-prefer-less-effective-draw-framing.md) — related
+- [Four teaching assistants interviewed all recommended that students draw molecules on paper, although the drawing-focused prompt had yielded lower transfer gains than the control condition](instructors-prefer-less-effective-draw-framing.md) — related
 - [Model-focused framing prompts yield higher transfer learning gains than business-as-usual, while drawing-focused prompts yield lower gains than the control condition](model-framing-higher-transfer-gains-draw-lower.md) — related
 - [Framing prompts showed no effect on reproduction of chemistry knowledge](no-framing-effect-reproduction-test.md) — related

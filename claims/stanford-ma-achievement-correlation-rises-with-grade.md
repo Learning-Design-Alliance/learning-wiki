@@ -46,6 +46,6 @@ Grade-by-grade comparison of achievement correlations with Stanford MA and verba
 
 
 ## Related Claims
-- [Adding the verbal group test to Stanford MA raises the multiple correlation with achievement from 0.54 to 0.605](group-test-adds-to-stanford-ma-prediction.md) — related
+- [Adding a verbal group test to Stanford mental age raises the multiple correlation with achievement from 0.54 to 0.605 in grades IV to VI](group-test-adds-to-stanford-ma-prediction.md) — related
 - [Stanford-Binet mental age correlations with reading rise from grade III to grade VI](mental-age-reading-correlation-rises-with-grade.md) — a narrower finding that bears on this claim
 - [With verbalness equal, longer tests correlate more highly with achievement, with a partial correlation of 0.21 for time](test-length-predicts-achievement.md) — related

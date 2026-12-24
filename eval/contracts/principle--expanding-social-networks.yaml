@@ -228,7 +228,7 @@ actions:
       quote: Begin with peers in the same situation, and keep the group stable.
     evidence:
     - claim: repeated-convenings-trust-enables-critique
-      marker: +M
+      marker: +W
       anchor: Default design, while the relationship is untested
       contrast: descriptive
       scope:
@@ -237,7 +237,7 @@ actions:
         - days-weeks
         - term-plus
     - claim: cop-relationships-combat-aie-director-isolation
-      marker: +M
+      marker: +W
       anchor: Default design, while the relationship is untested
       contrast: descriptive
       scope:

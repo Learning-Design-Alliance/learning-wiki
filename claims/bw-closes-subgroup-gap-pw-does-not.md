@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Under the BW intervention the two student subgroups grew similarly (no significant difference), whereas under PW general education students outperformed special education/at-risk students
-description: Under the BW intervention the two student subgroups grew similarly (no significant difference), whereas under PW general education students outperformed special education/at-risk students
+title: "With blueprint writing (BW) special education/at-risk and general education students grew similarly in writing, whereas with standard process writing (PW) general education students grew more"
+description: "With blueprint writing (BW) special education/at-risk and general education students grew similarly in writing, whereas with standard process writing (PW) general education students grew more"
 id: bw-closes-subgroup-gap-pw-does-not
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Under the BW intervention the two student subgroups grew similarly (no significant difference), whereas under PW general education students outperformed special education/at-risk students
+# With blueprint writing (BW) special education/at-risk and general education students grew similarly in writing, whereas with standard process writing (PW) general education students grew more
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -46,7 +46,7 @@ Fontenot, J., Carney, K. J., & Hansen, K. (2015). Conspicuous Strategies in Teac
 
 `q2 · i?` · `causal · r1`
 
-Bonferroni post hoc row (Table 3) comparing the two student populations within the BW intervention of the 133-student quasi-experiment: mean growth 12.38 (special education/at risk) versus 11.48 (general education), t = 0.64, marked "no" for significance; equivalence was not tested.
+Bonferroni post hoc row (Table 3) comparing the two student populations within the BW intervention of the 133-student quasi-experiment, in which one school used BW and another used PW: mean growth 12.38 (special education/at risk) versus 11.48 (general education), t = 0.64, marked "no" for significance; equivalence was not tested.
 
 > "BW 12.38 11.48 0.64  no"
 

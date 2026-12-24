@@ -46,9 +46,9 @@ Simulation-based study reported in the review: 10 cardiovascular surgery residen
 
 ## Related Claims
 - [In a 39-session simulation curriculum, first-year cardiothoracic residents improved their aortic valve replacement skill scores from the first to the final session](feins-39-session-sbt-avr-likert-gains.md) — related
-- [A 3-week high-fidelity mitral valve repair simulation program improved residents' scores on all 11 OSATS assessment points and reduced completion time](joyce-mvr-osats-improvement.md) — related
+- [Residents scored higher on all 11 points of a surgical skills assessment and worked faster after a 3-week mitral valve repair simulation program than before it](joyce-mvr-osats-improvement.md) — related
 - [A 2-day endoscopic mitral annuloplasty course significantly improved operative speed, suture accuracy and theoretical knowledge](sardari-nia-endoscopic-mv-course-gains.md) — related
-- [Simulation-based training significantly improves surgical trainees' time to completion, technical errors, skills scores and theoretical knowledge in heart valve surgery](sbt-improves-valve-surgery-trainee-outcomes.md) — a broader claim this one bears on
+- [The few studies that measured performance report better times, fewer errors and higher skill and knowledge scores among trainees after heart valve surgery simulation training](sbt-improves-valve-surgery-trainee-outcomes.md) — a broader claim this one bears on
 - [Four weeks of minimally invasive mitral valve simulation training reduced task completion time and raised skills scores for both students and residents](jebran-mimv-simulator-time-and-skills-gains.md) — related
 - [Construct validity evidence shows statistically significant proficiency differences favouring junior over senior groups across modalities, though junior and senior residents did not differ on some metrics](simulation-construct-validity-junior-senior-differences.md) — related
 - [The 3D-printed thoracic and cardiac model permitted full simulation of minimally invasive mitral valve repair procedures with real MICS instruments and a robot](mimvr-simulation-feasibility-with-real-mics-tools.md) — related

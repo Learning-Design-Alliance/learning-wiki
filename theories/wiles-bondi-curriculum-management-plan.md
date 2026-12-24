@@ -42,7 +42,7 @@ The CMP is a management framework for implementing and sustaining middle school 
 
 ### Claims
 
-- [A standing committee structure sustains middle school change despite personnel turnover](../claims/committee-structure-sustains-change-despite-turnover.md) [+W]
+- [Wiles and Bondi argue that a standing committee structure can sustain middle school change despite personnel turnover](../claims/committee-structure-sustains-change-despite-turnover.md) [+W]
 
 ## Related Theories
 - 

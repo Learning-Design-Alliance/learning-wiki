@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80), with larger effects among residents and in theoretical-course settings
-description: Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80), with larger effects among residents and in theoretical-course settings
+title: "Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80 across four studies), with very wide variation between studies"
+description: "Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80 across four studies), with very wide variation between studies"
 id: flipped-classroom-procedural-skills-medical-education
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09526-8"
     title: "Wu Yaqiu, Cheng Meixiong. (2026). Effectiveness of the flipped classroom in medical education: a systematic review and meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-026-09526-8"
     author: Wu Yaqiu, Cheng Meixiong
-    q: 3
+    q: 4
     i: 3
     kind: quant-synthesis
     rigour: 2
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09526-8"
     title: "Wu Yaqiu, Cheng Meixiong. (2026). Effectiveness of the flipped classroom in medical education: a systematic review and meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-026-09526-8"
     author: Wu Yaqiu, Cheng Meixiong
-    q: 2
+    q: 4
     i: "?"
     kind: quant-synthesis
     rigour: 2
@@ -31,22 +31,22 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09526-8"
     title: "Wu Yaqiu, Cheng Meixiong. (2026). Effectiveness of the flipped classroom in medical education: a systematic review and meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-026-09526-8"
     author: Wu Yaqiu, Cheng Meixiong
-    q: 2
+    q: 4
     i: 3
     kind: quant-synthesis
     rigour: 3
 ---
 
-# Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80), with larger effects among residents and in theoretical-course settings
+# Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80 across four studies), with very wide variation between studies
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · quant-synthesis `r2`–`r3` · `q2`–`q3` · `i3` large
+> **Evidence** · 1 study (3 entries) · quant-synthesis `r2`–`r3` · `q4` · `i3` large
 > **Currency** · newest study 2026 · checked against its sources 2026-10-31 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Pooled across four studies, flipped teaching significantly improved procedural/technical skills (SMD = 1.80, 95% CI 0.19–3.41) with very high heterogeneity (I² = 97.0%). [→ Wu Yaqiu 2026](#wu-yaqiu-2026)
-`q3 i?` The effect on procedural/technical skills differed significantly by learner group (p = 0.0131), with a more pronounced improvement among residents than undergraduates. [→ Wu Yaqiu 2026 (2)](#wu-yaqiu-2026-2)
-`q3 i?` The effect differed significantly by course type (p < 0.0001): one theoretical-course study reported SMD = 4.11 versus SMD = 1.03 pooled across three practice-course studies. [→ Wu Yaqiu 2026 (3)](#wu-yaqiu-2026-3)
+`q4 i3` Pooled across four studies, flipped teaching significantly improved procedural/technical skills (SMD = 1.80, 95% CI 0.19–3.41) with very high heterogeneity (I² = 97.0%). [→ Wu Yaqiu 2026](#wu-yaqiu-2026)
+`q4 i?` The effect on procedural/technical skills differed significantly by learner group (p = 0.0131), with a more pronounced improvement among residents than undergraduates. [→ Wu Yaqiu 2026 (2)](#wu-yaqiu-2026-2)
+`q4 i3` The effect differed significantly by course type (p < 0.0001): one theoretical-course study reported SMD = 4.11 versus SMD = 1.03 pooled across three practice-course studies. [→ Wu Yaqiu 2026 (3)](#wu-yaqiu-2026-3)
 
 ## Evidence
 
@@ -54,7 +54,7 @@ sources:
 
 Wu Yaqiu, Cheng Meixiong. (2026). Effectiveness of the flipped classroom in medical education: a systematic review and meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-026-09526-8
 
-`q3 · i3` · `quant-synthesis · r2`
+`q4 · i3` · `quant-synthesis · r2`
 
 Meta-analysis of four studies (185 intervention, 182 control participants). The review reports "a pooled SMD of 1.80 (95% CI: 0.19–3.41)" with very high heterogeneity (I² = 97.0%, p < 0.0001).
 
@@ -64,7 +64,7 @@ Meta-analysis of four studies (185 intervention, 182 control participants). The 
 
 Wu Yaqiu, Cheng Meixiong. (2026). Effectiveness of the flipped classroom in medical education: a systematic review and meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-026-09526-8
 
-`q2 · i?` · `quant-synthesis · r2`
+`q4 · i?` · `quant-synthesis · r2`
 
 Learner-type subgroup analysis for procedural/technical skills (Fig. 3D): a significant between-subgroup difference (p = 0.0131), with larger improvement among residents; subgroups partly based on single studies.
 
@@ -74,7 +74,7 @@ Learner-type subgroup analysis for procedural/technical skills (Fig. 3D): a sign
 
 Wu Yaqiu, Cheng Meixiong. (2026). Effectiveness of the flipped classroom in medical education: a systematic review and meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-026-09526-8
 
-`q2 · i3` · `quant-synthesis · r3`
+`q4 · i3` · `quant-synthesis · r3`
 
 Course-type subgroup analysis (Fig. 3C): theoretical-course SMD = 4.11 (95% CI 3.42–4.80) from a single study versus SMD = 1.03 (95% CI 0.14–1.93) pooled across three practice-course studies; between-subgroup p < 0.0001.
 
@@ -95,6 +95,6 @@ Course-type subgroup analysis (Fig. 3C): theoretical-course SMD = 4.11 (95% CI 3
 - [Flipped classroom instruction is associated with higher final knowledge scores than traditional instruction in medical education (SMD 0.90).](flipped-classroom-higher-knowledge-scores-medical-education.md) — related
 - [Flipped classroom instruction is associated with higher student satisfaction than traditional instruction in medical education (SMD 0.82), but a trim-and-fill adjustment for publication bias reduces it to SMD 0.07](flipped-classroom-higher-student-satisfaction-medical-education.md) — related
 - [Flipped classroom advantages appear across outcome measures, with the largest for exam scores and smaller for course grades](flipped-pharmacy-outcome-measure-subgroups.md) — related
-- [Flipped classroom group scored significantly higher on Satisfaction, Involvement, Task Orientation, and Innovation, but not on Personalization, Student Cohesiveness, or Individualization](flipped-rct-cucei-four-of-seven-subscales.md) — related
+- [Nursing students in a flipped classroom rated Satisfaction, Involvement, Task Orientation and Innovation higher than lecture students did, but not Personalization, Student Cohesiveness or Individualization](flipped-rct-cucei-four-of-seven-subscales.md) — related
 - [Performance differences favoring the blended model are larger in practical skill-focused Refractive Classroom than memory-based Amblyopia Classroom](mooc-hfs-larger-effects-practical-refractive-classroom.md) — a narrower finding that bears on this claim
 - [Students rated OSCEai favourably compared to lecture-based teaching methods (4.14/5, P < 0.0001)](osceai-favoured-over-lecture-teaching.md) — related

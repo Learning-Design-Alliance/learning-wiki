@@ -45,7 +45,7 @@ Subsection analysis grouping the 35 studies by VSWM type; the largest mean effec
 
 
 ## Related Claims
-- [Type of mathematics assessed (Numerical Operations vs Mathematical Reasoning) does not significantly influence effect sizes](math-type-no-significant-influence.md) — related
+- [The link between visuospatial working memory and maths performance did not differ significantly between calculation and mathematical reasoning tasks, though only two studies tested reasoning alone](math-type-no-significant-influence.md) — related
 - [Participant age shows no significant correlation with VSWM–mathematics effect sizes](participant-age-no-correlation-effect-size.md) — related
 - [Standardised and non-standardised VSWM measures perform equally in relating VSWM to mathematics performance](standardised-vswm-measure-no-advantage.md) — related
 - [VSWM shows an overall positive relationship with mathematics performance in school-aged children](vswm-positive-association-mathematics-performance.md) — related

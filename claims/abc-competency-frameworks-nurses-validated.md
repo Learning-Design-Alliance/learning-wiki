@@ -46,6 +46,6 @@ Descriptive methodological study (no experiment): seven experts built the framew
 
 
 ## Related Claims
-- [Expert-constructed competence frameworks for nurse airway training achieved a Content Validation Index of at least 0.85 on all items after Delphi revision](competence-frameworks-cvi-085-all-items.md) — a narrower finding that bears on this claim
+- [Expert nurses agreed on competence frameworks for training nurses in emergency airway care, with every item reaching a Content Validation Index of at least 0.85 after one revision](competence-frameworks-cvi-085-all-items.md) — a narrower finding that bears on this claim
 - [A two-round modified Delphi process with an integrated workshop produced consensus on 97 of 120 formulated competencies for a delirium e-learning curriculum](delphi-consensus-97-of-120-delirium-competencies.md) — related
 - [A two-round modified Delphi process with 19 emergency experts produced a three-tier core competency indicator system of 5 first-level, 14 second-level and 34 third-level indicators for emergency residency training in China](delphi-emergency-residency-indicator-system-5-14-34.md) — related

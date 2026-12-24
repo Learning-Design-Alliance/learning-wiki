@@ -66,5 +66,5 @@ Snyder, S. S. & Feldman, D. H. (1975). An Experimental Test of the Effects of In
 
 
 ## Related Claims
-- [Higher internal disequilibrium is associated with more regressive (minus) changes as well as more progressive changes](high-mixture-increases-regressive-changes.md) — related
+- [Learners who mixed developmental levels more (higher internal disequilibrium) moved up a level more often but also made more backward changes](high-mixture-increases-regressive-changes.md) — related
 - [One-level and two-level external disequilibrium conditions did not differ significantly, and all Modal Level advances occurred to exactly one level above the subject's mode](one-step-advance-regardless-of-discrepancy-size.md) — related

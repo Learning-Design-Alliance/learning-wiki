@@ -83,11 +83,11 @@ Independent t test on the intrinsic motivation factor between the flipped experi
 
 
 ## Related Claims
-- [The flipped classroom significantly increased autonomous learning motivation, the largest motivation-factor gain](flipped-classroom-raises-autonomous-learning-motivation.md) — related
+- [College students in a flipped English class reported higher autonomous learning motivation after four months than a traditionally taught class, the largest gap of four motivation factors](flipped-classroom-raises-autonomous-learning-motivation.md) — related
 - [Autonomous learning motivation and intrinsic motivation significantly predict English scores](autonomous-intrinsic-motivation-predict-english-scores.md) — related
 - [The flipped classroom significantly increased English test scores versus traditional teaching](flipped-classroom-raises-english-test-scores.md) — related
 - [A four-month flipped classroom significantly improved Chinese college students' total English learning motivation versus traditional teaching](flipped-classroom-raises-total-english-motivation.md) — a broader claim this one bears on
 - [Students in a hybrid flipped medical terminology course rated all positive intrinsic motivation dimensions significantly above the neutral midpoint, with perceived tension significantly below it](positive-imi-hybrid-flipped-medical-terminology.md) — related
 - [Learning with a ChatGPT-based flipped learning guiding approach significantly improves students’ performance, self-efficacy, learning attitudes, intrinsic motivation and creative thinking in a courseware project](chatgpt-flga-improves-performance-and-perceptions.md) — related
-- [ChatGPT in a flipped classroom with hands-on coding significantly increased computational thinking, self-efficacy, and motivation](chatgpt-flipped-classroom-increased-ct-self-efficacy-motivation.md) — related
+- [One study cited in a review observed gains in computational thinking, programming self-efficacy, and motivation among students using ChatGPT in a flipped classroom with hands-on coding](chatgpt-flipped-classroom-increased-ct-self-efficacy-motivation.md) — related
 - [GCLA does not bolster motivational aspects of SRL: traditional ChatGPT users showed higher intrinsic motivation and higher amotivation than GCLA users](gcla-no-motivation-advantage.md) — related

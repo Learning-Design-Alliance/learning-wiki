@@ -46,7 +46,6 @@ The bibliography's annotation of Haines (1915, Psychol. Rev. 22: 104-109) states
 
 
 ## Related Claims
-- [Modified point and year scales with norms were developed for measuring the intelligence of the blind](binet-scales-adapted-for-blind-norms.md) — related
 - [Low intelligence test scores alone cannot account for delinquency, since many non-delinquent adolescents show no more intelligence, per Haines](low-intelligence-insufficient-explanation-delinquency.md) — related
 - [Scattering on the Binet scales does not support the claim that unequal development is the specific characteristic of the feeble-minded; normal pupils scatter most and imbeciles least](scattering-not-pathognomonic-of-feeble-mindedness.md) — related
 - [Large majorities of delinquent and reformatory girls tested with the Binet scale were classified feeble-minded](reformatory-girls-binet-feeble-minded-majorities.md) — related

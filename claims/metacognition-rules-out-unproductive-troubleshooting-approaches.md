@@ -66,8 +66,8 @@ Qualitative coding of interview transcript lines 1-8 shows a student refining ex
 ## Related Claims
 - [The Socially Mediated Metacognition Framework coding scheme adequately captures students' metacognitive interactions during circuit troubleshooting](smmf-suitable-for-troubleshooting-analysis.md) — related
 - [PIA groups follow a strategic generate-options-to-implement cycle with fewer random idea attempts, while TFA groups loop through repeated metacognitive interactions and unproductive idea testing](pia-strategic-cycle-tfa-random-ideas.md) — related
-- [Model Construction enables Prediction, which in turn facilitates the Split-Half troubleshooting strategy](model-construction-enables-prediction-and-split-half.md) — related
-- [Student pairs demonstrated model-based reasoning during strategic and evaluative stages of troubleshooting, with twelve excerpts (five isolation-type and seven evaluation-type events) analyzed line-by-line using Modeling Framework codes.](model-based-reasoning-during-troubleshooting.md) — related
+- [For one pair of physics students, constructing a model of the circuit enabled a prediction, which facilitated the Split-Half troubleshooting strategy](model-construction-enables-prediction-and-split-half.md) — related
+- [All eight student pairs repairing a faulty circuit used model-based reasoning, whether in isolating the faulty stage, evaluating the repair, or both](model-based-reasoning-during-troubleshooting.md) — related
 - [Reciprocated metacognitive dialogue (clusters) arose when students were collectively strategizing about measurements or reaching a shared understanding of circuit behavior](clusters-arise-collective-strategizing-shared-understanding.md) — related
 - [Pairs of students engage in socially mediated metacognition while collaboratively troubleshooting a malfunctioning electric circuit](pairs-engage-smm-collaborative-circuit-troubleshooting.md) — a broader claim this one bears on
 - [Students suggested approaches in every episode but assessed them in relatively few; clarification was the most common transactive move](suggest-approaches-assess-few-clarify-common.md) — related

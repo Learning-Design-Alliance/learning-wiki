@@ -48,5 +48,5 @@ Experiment 2, the same classroom quasi-experiment with contextual (top-down) tra
 - [Isolated (bottom-up) vocabulary training was associated with lower comprehension on the transfer text than on the control text](bottom-up-training-lower-comprehension.md) — related
 - [Isolated (bottom-up) vocabulary training slowed adult ESL learners' oral reading of a transfer text containing the trained words relative to a control text](bottom-up-training-slower-transfer-text-reading.md) — related
 - [In Experiment 2 the two classes differed significantly in transfer-text reading speed, with Class 2 faster than Class 1](class-difference-reading-speed-experiment-2.md) — related
-- [In-context (top-down) vocabulary training had no significant impact on reading comprehension](top-down-training-no-comprehension-impact.md) — related
+- [After in-context (top-down) vocabulary training, adult ESL learners did not understand a text containing the trained words better than a control text](top-down-training-no-comprehension-impact.md) — related
 - [The authors tentatively suggest fast-paced reading may potentially improve reading comprehension for adult ESL learners](fast-paced-reading-may-improve-comprehension.md) — related

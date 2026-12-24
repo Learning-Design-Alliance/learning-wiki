@@ -17,7 +17,7 @@ sources:
 # Implement flipped learning via pre-class audiovisual content, in-class practical activities, and post-class digital reinforcement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 2 against) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 against) · 2 studies (2 causal), `q1`–`q2` · 0 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 The article describes the FL instructional procedure as a sequence: students first view teacher-generated audiovisual material stored on a content platform "anywhere outside the school environment and before the classroom session"; class time is then devoted to research, teamwork, and problem solving with teacher guidance; and digital media are used again afterwards to resolve doubts and preview new content. This frees longer class time for activities and makes students active agents in knowledge construction.

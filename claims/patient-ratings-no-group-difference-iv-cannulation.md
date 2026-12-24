@@ -48,5 +48,5 @@ Patient-rating outcome of the randomized trial: volunteer students acting as pat
 - [Skills laboratory training produces better IPPI sub-ratings for both technical and communication skills](ippi-technical-communication-subcategory-advantage.md) — related
 - [Skills laboratory training of IV cannulation yields better video-assessed clinical performance than bedside teaching in first-year medical students](skills-lab-iv-cannulation-transfer-superior-video-ratings.md) — related
 - [Standardized patients rate student venipuncture communication skills lower than real patients do](sp-patients-rate-communication-differently.md) — related
-- [Skills laboratory training shortens the time needed for successful IV cannulation on a patient compared with bedside teaching](skills-lab-training-shorter-cannulation-time.md) — related
+- [Skills laboratory training led to more successful IV cannulation attempts, and somewhat faster ones, on student volunteers acting as patients than bedside teaching](skills-lab-training-shorter-cannulation-time.md) — related
 - [Clinical competence distribution on the IPPI overall-ability item favours the skills laboratory group](competence-distribution-favors-skills-lab-group.md) — related

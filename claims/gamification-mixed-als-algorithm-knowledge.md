@@ -46,8 +46,8 @@ The review reports this finding from a cluster randomised controlled trial of ga
 
 ## Related Claims
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
-- [Playing the gamified security modules raised students' self-reported confidence and understanding of online security](gamified-security-games-confidence-understanding.md) — related
-- [In a prior comparative evaluation, gamified phishing-detection modules produced better learning effects than Mimecast training](gamified-modules-beat-mimecast-phishing.md) — related
+- [After playing gamified security modules, most students said they felt more confident about avoiding security risks (90%) and better understood how to stay secure online (78%)](gamified-security-games-confidence-understanding.md) — related
+- [In a small comparison, college participants trained with gamified phishing modules averaged higher on a phishing quiz (93.33) than those trained with Mimecast (85.33), with no significance test reported](gamified-modules-beat-mimecast-phishing.md) — related
 - [After gamified security training, female students gave more positive confidence and format-preference ratings than male students (descriptive survey percentages, no inferential test)](gender-differences-gamified-security-training.md) — related
 - [Individual reviewed studies reported statistically significant knowledge and skill gains from e-learning interventions compared with controls](elearning-significant-gains-individual-studies.md) — related
 - [Gamified interactive multimedia and PowerPoint show modules produce no significant difference in knowledge or competence gain](im-vs-pps-no-difference-in-gains.md) — related

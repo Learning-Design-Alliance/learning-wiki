@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student sense of community of inquiry in flipped classrooms increases significantly in teaching, social, and cognitive presence
-description: Student sense of community of inquiry in flipped classrooms increases significantly in teaching, social, and cognitive presence
+title: "Medical students' ratings of teaching, social and cognitive presence rose from the first to the last week of one flipped course with no comparison group"
+description: "Medical students' ratings of teaching, social and cognitive presence rose from the first to the last week of one flipped course with no comparison group"
 id: flipped-classroom-coi-all-three-presences-increase
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-018-1347-3"
     title: "Lee Young Hwan, Kim Kyong-Jee. (2018). Enhancement of student perceptions of learner-centeredness and community of inquiry in flipped classrooms. BMC Medical Education, 18, 242. https://doi.org/10.1186/s12909-018-1347-3"
     author: Lee Young Hwan, Kim Kyong-Jee
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Student sense of community of inquiry in flipped classrooms increases significantly in teaching, social, and cognitive presence
+# Medical students' ratings of teaching, social and cognitive presence rose from the first to the last week of one flipped course with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Participants' sense of community of inquiry increased significantly over time in all three presences (teaching, social, cognitive), each at p < .001. [→ Lee Young Hwan 2018](#lee-young-hwan-2018)
+`q1 i?` Participants' sense of community of inquiry increased significantly over time in all three presences (teaching, social, cognitive), each at p < .001. [→ Lee Young Hwan 2018](#lee-young-hwan-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Lee Young Hwan, Kim Kyong-Jee. (2018). Enhancement of student perceptions of learner-centeredness and community of inquiry in flipped classrooms. BMC Medical Education, 18, 242. https://doi.org/10.1186/s12909-018-1347-3
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Pre-post paired t-tests on the 34-item Revised Community of Inquiry instrument with 55 students (n = 55). Total post-course means were 3.73 (teaching), 3.70 (social), and 3.80 (cognitive), each with t(p) <.001 in Table 2; no effect sizes printed.
+Pre-post paired t-tests on the 34-item Revised Community of Inquiry instrument with 55 students (n = 55). Means rose from 3.39 to 3.73 (teaching), 3.34 to 3.70 (social), and 3.14 to 3.80 (cognitive), each p < .001 in Table 2. Among higher-performing students the rise in teaching presence was not significant (p = 0.32). There was no comparison group, and no effect sizes are printed.
 
 > "The participants’ sense of community of inquiry increased significantly over time in all three presences."
 

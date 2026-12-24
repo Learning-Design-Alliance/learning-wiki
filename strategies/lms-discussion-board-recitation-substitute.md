@@ -40,7 +40,7 @@ Replace traditional classroom recitation with asynchronous discussion board acti
 
 ## Claims
 
-- [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](../claims/flca-linked-with-oral-performance-japanese-efl.md) [+W]
+- [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](../claims/flca-linked-with-oral-performance-japanese-efl.md) [+W]
 - [Learners perceived face-to-face speaking tasks as more useful than asynchronous online tasks, citing lack of interaction and naturalness](../claims/learners-prefer-face-to-face-over-asynchronous-vt-tasks.md) [-W]
 
 ## Related Strategies

@@ -45,7 +45,7 @@ Review reports Sánchez and Schmitt (2010): 20 Spanish EFL students read the aut
 
 
 ## Related Claims
-- [Adult ESL students who read a short story could use incidentally acquired words in sentences, while students who learned word meanings in isolation could not](incidental-reading-enables-productive-word-use.md) — related
+- [Adult ESL students who read a short story gained in using its words in sentences, while students who studied dictionary meanings of the words did not gain significantly](incidental-reading-enables-productive-word-use.md) — related
 - [Incidental vocabulary exposure produces reliable learning, but learners pick up only a small share of the unknown words they meet](incidental-vocabulary-exposure-limited.md) — a broader claim this one bears on
 - [Participants incidentally acquired an average of 3.19 of 20 target words after reading two passages](incidental-acquisition-rate-3-of-20-words.md) — related
 - [Reading proficiency level moderates incidental vocabulary gains: higher-proficiency readers gained more, consistent with i+1](proficiency-level-moderates-incidental-vocabulary-gains.md) — related

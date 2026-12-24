@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Pooled satisfaction and self-confidence effects are sensitive to individual studies, while knowledge, performance and self-efficacy effects are robust in leave-one-out analysis
-description: Pooled satisfaction and self-confidence effects are sensitive to individual studies, while knowledge, performance and self-efficacy effects are robust in leave-one-out analysis
+title: "High-fidelity simulation's pooled advantage for nursing students' knowledge and performance held whichever study was left out, while the non-significant satisfaction and self-confidence results depended on single studies"
+description: "High-fidelity simulation's pooled advantage for nursing students' knowledge and performance held whichever study was left out, while the non-significant satisfaction and self-confidence results depended on single studies"
 id: hfps-leave-one-out-sensitivity-pattern
 status: review
 generated:
@@ -29,14 +29,14 @@ sources:
     rigour: 3
 ---
 
-# Pooled satisfaction and self-confidence effects are sensitive to individual studies, while knowledge, performance and self-efficacy effects are robust in leave-one-out analysis
+# High-fidelity simulation's pooled advantage for nursing students' knowledge and performance held whichever study was left out, while the non-significant satisfaction and self-confidence results depended on single studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2`–`r3` · `q3`
 > **Currency** · newest study 2019 · checked against its sources 2026-11-01 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Removing single studies made the satisfaction pooled effect significant (0.51, p=0.002; 0.48, p=0.018; 0.42, p=0.047), while objective outcomes remained robust (knowledge 0.38–0.58; performance 0.43–0.57). [→ La Cerra Carmen 2019](#la-cerra-carmen-2019)
+`q3 i?` Removing single studies made the satisfaction pooled effect significant (0.51, p=0.002; 0.48, p=0.018; 0.42, p=0.047), and the self-confidence effect also became significant when any one of five studies was removed (0.25 each time), while the objective outcomes stayed significant throughout (knowledge 0.38–0.58; performance 0.43–0.57). [→ La Cerra Carmen 2019](#la-cerra-carmen-2019)
 `q3 i?` Self-efficacy showed no change in leave-one-out analysis, remaining non-significant in all cases (ranging from −0.13 to 0.26). [→ La Cerra Carmen 2019 (2)](#la-cerra-carmen-2019-2)
 
 ## Evidence
@@ -69,7 +69,7 @@ Leave-one-out sensitivity analysis for self-efficacy: the effect "remained not s
 - [The CBL exam-score advantage is robust to subgroup and leave-one-out sensitivity analyses but shows potential publication bias](cbl-exam-effect-robustness-publication-bias.md) — related
 - [Removing 5 heterogeneous studies leaves the PBL advantage intact (SMD 0.79) with reduced heterogeneity, and the Liu et al study most affects stability](sensitivity-analysis-pbl-pooled-smd-stable.md) — related
 - [Leave-one-out sensitivity analysis confirms the pooled productivity effect is robust (g = 0.24–0.38, all p < 0.05), with two studies (P002, P004) exerting disproportionate influence.](leave-one-out-productivity-robustness.md) — related
-- [Sensitivity and publication-bias analyses indicate the pooled CBL effect is stable despite slight publication bias](cbl-meta-analysis-stability-publication-bias.md) — related
+- [The pooled benefit of case-based learning on psychology exam scores stayed significant in sensitivity analyses, but there were signs of slight publication bias](cbl-meta-analysis-stability-publication-bias.md) — related
 - [Flipped classrooms are associated with improved case analysis/problem-solving ability in medical education (pooled SMD = 1.50), though statistical significance was not retained in all leave-one-out analyses](flipped-classroom-case-analysis-problem-solving.md) — related
 - [HFPS based on life-threatening clinical scenarios produces significantly larger knowledge gains than other teaching methods in nursing students (d=0.49)](hfps-life-threatening-scenarios-knowledge-gains.md) — related
 - [HFPS based on life-threatening clinical scenarios produces significantly larger performance gains than other teaching methods in nursing students (d=0.50)](hfps-life-threatening-scenarios-performance-gains.md) — related

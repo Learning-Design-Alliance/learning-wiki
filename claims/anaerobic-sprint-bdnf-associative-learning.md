@@ -49,7 +49,7 @@ Cross-over study (Winter et al.) of 27 males aged 19 to 27 completing relaxation
 
 ## Related Claims
 - [The timing of acute exercise relative to learning modulates memory consolidation](acute-exercise-timing-memory.md) — related
-- [Exercise Increases Hippocampal Volume](exercise-increases-hippocampal-volume.md) — related
+- [Aerobic exercise helps older adults keep hippocampal volume compared with controls, but a meta-analysis finds no significant effect on total hippocampal volume](exercise-increases-hippocampal-volume.md) — related
 - [Duration and intensity of PA bouts may moderate attention effects, consistent with an inverted-U hypothesis](pa-duration-intensity-inverted-u-attention.md) — related
 - [Upper-limb strength and sprint speed show no correlation with academic performance in schoolchild handball players](upper-limb-strength-sprint-no-correlation-academic.md) — related
 - [Evidence is insufficient to determine optimal PA dose parameters (volume, duration, frequency, intensity) for cognitive improvements](insufficient-evidence-optimal-pa-dose.md) — related

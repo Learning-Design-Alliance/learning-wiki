@@ -45,6 +45,6 @@ Observational comparison within class B after the ILM pedagogy: 12 of 19 student
 
 
 ## Related Claims
-- [Students given explicit grade incentives to correct midterm exam mistakes significantly outperform comparison students on identical problems repeated on the final exam](grade-incentives-to-correct-mistakes-improve-final-exam-performance.md) — related
+- [Quantum mechanics classes given grade incentives to correct midterm exam mistakes scored higher than classes without the incentive on the same problems repeated on the final exam](grade-incentives-to-correct-mistakes-improve-final-exam-performance.md) — related
 - [The incentive to correct mistakes had the greatest impact on students who performed poorly on the midterm exam, shrinking the low-high performance gap](mistake-correction-incentive-greatest-benefit-low-performers.md) — related
 - [The incentive to correct mistakes had greater impact on final exam performance of students who had not performed well on the midterm exam](mistake-correction-incentives-benefit-low-performers-most.md) — related

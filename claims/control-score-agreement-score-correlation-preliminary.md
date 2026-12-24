@@ -46,7 +46,6 @@ Descriptive analysis of coded transcripts from 14 students, where the agreement 
 
 ## Related Claims
 - [Minimal participation lowers both control and agreement scores because brief agreement responses code as one-down](minimal-participation-lowers-dominance-scores.md) — related
-- [A collective unit of subjects emerges when two utterances form a dialogical pair in SCMD](collective-subject-emergence-dialogical-pair.md) — related
 - [Interactive engagement requires both partners' utterances to be primarily constructive and a sufficient degree of turn taking](interactive-requires-constructive-turn-taking.md) — related
 - [In three coded transcripts per condition, a robot tutor with knowledge-based design asked more Socratic questions and tied most claims to the slides, while the control robot made ten false statements and cited no sources](kbd-manipulation-check-behavioral-differences-transcripts.md) — related
 - [Students tend to assert dominance over a teachable robot positioned in a low-power role](students-assert-dominance-over-teachable-robot.md) — related

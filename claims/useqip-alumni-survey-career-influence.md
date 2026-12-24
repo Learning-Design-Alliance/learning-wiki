@@ -48,7 +48,7 @@ Survey sent in early 2026 to all 198 alumni from 2018-2025, receiving 36 respons
 ## Related Claims
 - [75% of USEQIP alumni with completed undergraduate degrees and findable information continued into quantum-related graduate studies](useqip-alumni-75-percent-quantum-graduate-studies.md) — related
 - [The scGY program affirmed or strengthened most participants' intent to pursue a healthcare career, while helping a few rule the path out](scgy-career-affirmation-and-exploration.md) — related
-- [A majority of surveyed former IAYC participants report that the camp influenced their career choice in some way](iayc-survey-career-choice-influence.md) — related
+- [Just under half of surveyed former IAYC participants (145 of 307) said the camp influenced their career choice in some way](iayc-survey-career-choice-influence.md) — related
 - [UAT alumni report increased research interest and self-knowledge, and 91% of alumni with known status pursue STEM careers](uat-alumni-outcomes-interest-and-stem-retention.md) — related
 - [Post-program surveys show most students felt more likely to pursue STEM, more comfortable in university labs, and found the program appropriately challenging](discovery-survey-attitudes-comfort-pursuit.md) — related
 - [A graduate astronomy course can reverse brain drain into brain gain by attracting professionals to posts in the host region and preparing students for diverse career paths](astronomy-graduate-course-brain-gain.md) — related

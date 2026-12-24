@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a pilot experiment with 32 college-educated participants, fully relying on AI for writing tasks dropped learning-outcome accuracy by 25.1% after controls, and the AI vs Manual difference was statistically significant (p = 0.002459). [→ QiRui Ju 2023](#qirui-ju-2023)
+`q2 i?` In a pilot experiment with 32 college-educated participants, comprehension accuracy averaged 48.4% when AI wrote the summary and 66.7% when participants wrote it themselves (p = 0.002459); after controls the author reports a drop of 25.1%. [→ QiRui Ju 2023](#qirui-ju-2023)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ QiRui Ju. (2023). Experimental Evidence on Negative Impact of Generative AI on S
 
 `q2 · i?` · `causal · r1`
 
-Regression analysis of the pilot experiment (N = 32 college-educated Prolific participants, three reading-writing cycles) controlling background knowledge, reading difficulty, and demographics found "the accuracy of learning outcomes dropped by 25.1%" under full AI reliance, statistically significant.
+Pilot experiment with 32 college-educated Prolific participants, each of whom read three passages under three conditions (manual summary, AI-written summary, optional AI chat while reading) and answered five multiple-choice questions after each. The article does not say how participants were assigned to the pairings of passage and condition. Regression analysis controlling background knowledge, reading difficulty, and demographics found "the accuracy of learning outcomes dropped by 25.1%" under full AI reliance, statistically significant.
 
 > "when entirely relying on AI , the accuracy of learning outcomes dropped by 25.1% and when partly relying on AI, the accuracy dropped by 12%. Both drops are statistically significant."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Its sample figures disagree: 32 participants with three tasks each gives 96 results, but Table 2 counts 135, and the demographic percentages in Table 1 fit 45 people.
 
 ## Related Claims
 - [AI-assisted guided active reading lowers comprehension accuracy by 12% on average relative to manual writing, with the most variable (bimodal) outcomes across participants](ai-assisted-reading-accuracy-decline-bimodal.md) — related

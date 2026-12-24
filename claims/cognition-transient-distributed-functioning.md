@@ -50,4 +50,4 @@ Theoretical argument in the paper's introductory section, citing neuroscientific
 
 - [A review from the expert-performance perspective argues that early training produces neural and physiological adaptations that are mistaken for innate talent](early-training-adaptations-misread-as-talent.md) — related
 - [Monkey neurophysiology shows adolescent-to-adult antisaccade improvement reflects enhanced representation of the goal and vector inversion, not stronger filtering of the stimulus](monkey-goal-representation-enhancement-not-filtering.md) — related
-- [Students describe acquiring evidence-based stress management skills whose adoption was grounded in psychoeducation about stress physiology and the autonomic nervous system](stress-skills-psychoeducation-grounding.md) — related
+- [Undergraduates in wellness courses reported learning stress management techniques, and several said that understanding how stress works in the brain and nervous system changed how they saw anxiety](stress-skills-psychoeducation-grounding.md) — related

@@ -65,7 +65,7 @@ These two intervention-specific items were completed only by the experimental gr
 Problems in the article itself, found on checking this page against it: The control group's competency attainment (14/20, 70%) cannot be right: it required DOPS >= 4.0, practical >= 88 and theory >= 85, yet the control means are 3.2 (SD 0.4), 84.1 (SD 3.3) and 82.3 (SD 3.8). The article also reports control-group baseline-to-end changes in practical and DOPS scores while stating that these "could not be calculated".
 
 ## Related Claims
-- [Radar charts after feedback helped novice nurses identify strengths, weaknesses and track progress across clinical domains](mini-cex-dops-radar-charts-progress-tracking.md) — related
+- [Educators said radar charts of assessment scores show novice nurses their strengths, weaknesses and progress](mini-cex-dops-radar-charts-progress-tracking.md) — related
 - [Teaching-related, novice personal, patient-related and feedback-related factors affected mini-CEX and DOPS implementation efficacy](mini-cex-dops-multifactor-efficacy.md) — related
 - [Experimental-group residents report significantly higher satisfaction than control-group residents across the seven measured teaching dimensions](boppps-flipped-higher-teaching-satisfaction.md) — a broader claim this one bears on
 - [Residents in the integrated MES and DOPS programme scored higher on the 100-point practical examination than residents receiving traditional apprenticeship training](mes-dops-programme-higher-practical-examination-score.md) — related

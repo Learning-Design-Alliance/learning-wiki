@@ -40,7 +40,7 @@ The article recommends concrete tactics for raising the reliability of simulatio
 
 - [The ten-item ACLS simulation rubric shows overall Cronbach's alpha of 0.76](../claims/acls-rubric-cronbach-alpha-076.md) [+W]
 - [Two raters' total scores on the ten-item ACLS simulation rubric correlate 0.70 (p < 0.001) among pre-clinical medical students](../claims/acls-rubric-interrater-reliability-070.md) [+W]
-- [D-studies indicate three raters suffice in a crossed design, while a nested design reaches Phi 0.83 with two raters and ten items](../claims/d-study-raters-items-phi-acls.md) [+W]
+- [D-studies project acceptable reliability with three raters and ten items in a crossed design, but with two raters and ten items in a nested design (Phi 0.83)](../claims/d-study-raters-items-phi-acls.md) [+W]
 - [Expert content validation rated all rubric items above 0.50 on the item-objective congruence index, ranging from 0.67 to 1.00](../claims/ioc-content-validity-acls-rubric.md) [+W]
 - [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](../claims/expert-triad-high-inter-rater-reliability-bash-grading.md) [+W]
 - [Excluding low-loading items yields an eight-item ACLS rubric with better CFA fit than the full ten-item form](../claims/cfa-eight-item-acls-rubric-fit.md) [+W]

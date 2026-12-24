@@ -13,7 +13,7 @@ generated:
 # MORE tutoring system
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 MORE is a problem-solving intelligent tutoring system that monitors learner behaviour and adapts its tutoring tactics using simplified effort, confidence, and independence estimates.
@@ -24,7 +24,7 @@ MORE is a problem-solving intelligent tutoring system that monitors learner beha
 - **MORE: a domain-independent motivational reactive planner implemented as production rules**: MORE is a reactive planner: 'The set of production rules detects the student's motivational state and reacts in order to maintain the student's motivation, producing a "MOtivational REactive plan".' Its primitives, student modellers and planners 'are domain-independent, although it is assumed that the domain can be organised in a particular problem-solving pattern.' The motivational planner comprises 20 production rules. (TERESA DEL SOLDATO et al. (1994))
 
 ### Claims
-- [A tutoring system can adjust its behaviour in response to a dynamically modelled motivational state, though some motivational rules are not appreciated by learners](../claims/more-system-adjusted-behavior-to-motivational-state.md) [+M]
+- [A tutoring system can adjust its behaviour in response to a dynamically modelled motivational state, though some motivational rules are not appreciated by learners](../claims/more-system-adjusted-behavior-to-motivational-state.md) [+W]
 
 ## Related Products and Programmes
 -

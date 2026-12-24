@@ -46,6 +46,6 @@ Between-group GEE comparisons of GI-S and DMFT in the same trial found no differ
 
 ## Related Claims
 - [Both experiential learning and traditional lecturing programs significantly improved children's oral health knowledge at 6 and 18 months](both-el-and-tl-improved-knowledge.md) — related
-- [Experiential learning oral health education produced statistically significant better oral hygiene than traditional lecturing at 6 months, but not at 18 months](el-better-hygiene-than-tl-at-6-months.md) — related
+- [Children whose teachers ran a three-month experiential oral health program after a dentist's lecture had better oral hygiene at 6 months than children given only the lecture, but not at 18 months](el-better-hygiene-than-tl-at-6-months.md) — related
 - [Plaque index improved in trained groups while gingival index showed no statistically significant change](plaque-improved-gingival-unchanged-after-oral-health-education.md) — related
 - [Both educational methods significantly improved oral health knowledge and reduced plaque and gingival scores within clusters over 12 weeks.](both-methods-improved-knowledge-and-oral-hygiene.md) — related

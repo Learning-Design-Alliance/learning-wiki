@@ -61,7 +61,7 @@ Meta-analysis of 16 RCTs (1,267 students, interns and residents) in neurology ed
 - [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — related
 - [Team-based learning outperforms LBL in improving practical test scores of internal medicine residents](tbl-outperforms-lbl-practical-scores-residents.md) — related
 - [3D-PBL showed the greatest improvement in communication skills versus lecture-based learning, rated high-quality evidence](3d-pbl-greatest-communication-skills-gains.md) — related
-- [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](blended-boppps-favorable-subjective-outcomes.md) — related
+- [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](blended-boppps-favorable-subjective-outcomes.md) — related
 - [In the RCT, PBL students rated their own communication skills and critical thinking significantly higher on a questionnaire than LBL students did](pbl-rct-higher-communication-critical-thinking.md) — related
 - [More PBL than LBL students report satisfaction with improved self-study ability (RR = 1.44)](pbl-satisfaction-self-study-ability.md) — related
 - [Freshmen, academically weaker students, undergraduates, Chinese female students and nursing students appear to benefit most from TBL](tbl-beneficiary-groups.md) — related
@@ -83,7 +83,6 @@ Meta-analysis of 16 RCTs (1,267 students, interns and residents) in neurology ed
 - [Students' self-rated attitudes toward team-based learning rose significantly from pre-test to post-test after a TBL course, except satisfaction with group member evaluation, in one uncontrolled pre-post study](tbl-improves-teamwork-attitudes-except-peer-assessment.md) — related
 - [FC-TBL students reported greater perceived gains in independent learning, teamwork, thinking, communication and problem-solving than LBL students](fc-tbl-perceived-competency-gains.md) — related
 - [Students perceived PBL as more effective than TBL for knowledge acquisition, teamwork support, and higher marks](pbl-perceived-more-effective-learning-tbl-nu-survey.md) — related
-- [About 75% of students endorsed promoting integrated PBL, with >80% satisfaction and perceived gains in independent learning and problem-solving](integrated-pbl-student-satisfaction-feedback.md) — related
 - [Students mostly preferred TBL over IL, particularly valuing team application, and perceived TBL as better for clinical reasoning skills](students-prefer-tbl-team-application-clinical-reasoning.md) — related
 - [PBL shows significant pooled advantages over LBL on learning attitude, problem-solving skill, self-directed learning skill and collaborative skill](pbl-attitude-skills-outcomes-china.md) — related
 - [TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials](tbl-competency-effects-mixed.md) — related
@@ -94,6 +93,6 @@ Meta-analysis of 16 RCTs (1,267 students, interns and residents) in neurology ed
 - [Majority of SPOC&TBL students reported the model improved motivation, self-directed learning, teamwork, communication and clinical thinking](spoc-tbl-students-report-eight-ability-gains.md) — related
 - [Teachers rated peer feedback's contribution to competence development highest for teamwork (M = 4.9), followed by critical reflective thinking and communication (M = 4.80)](peer-feedback-highest-agreement-teamwork-nursing-teachers.md) — related
 - [PBL is associated with improved communication, discussion, and teamwork skills in pharmacy students](pbl-strengthens-communication-teamwork-pharmacy.md) — related
-- [TBL shows mixed results against other active learning methods: no difference versus standardized patients, better short-term gains than seminars, but task-based learning outperformed TBL on clinical evaluation](tbl-iran-mixed-vs-other-active-methods.md) — related
+- [In Iranian medical universities, team-based learning showed no consistent advantage over other active methods: no significant difference from standardized patients, and lower clinical evaluation scores than task-based learning](tbl-iran-mixed-vs-other-active-methods.md) — related
 - [TBL is positively associated with personal and professional skills including critical thinking, self-directed learning, study habits, communication, self-efficacy, psychological empowerment, and self-reflection](tbl-iran-personal-professional-skills-gains.md) — related
 - [SPOC+TBL students perceive larger gains in teamwork, communication, creativity, critical thinking and clinical practice skills](spoc-tbl-perceived-skill-improvements.md) — a narrower finding that bears on this claim

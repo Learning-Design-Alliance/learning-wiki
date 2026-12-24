@@ -1,7 +1,7 @@
 ---
 type: claim
-title: No significant differences between video and presentation formats were found for the Simmons 2 and Headhunter catheters overall, or among experienced participants
-description: No significant differences between video and presentation formats were found for the Simmons 2 and Headhunter catheters overall, or among experienced participants
+title: "Video and slide instruction did not differ significantly for the Simmons 2 and Headhunter catheters overall or among experienced participants, but novices had a slight advantage with video on the Headhunter"
+description: "Video and slide instruction did not differ significantly for the Simmons 2 and Headhunter catheters overall or among experienced participants, but novices had a slight advantage with video on the Headhunter"
 id: no-format-difference-simmons-headhunter-experienced
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# No significant differences between video and presentation formats were found for the Simmons 2 and Headhunter catheters overall, or among experienced participants
+# Video and slide instruction did not differ significantly for the Simmons 2 and Headhunter catheters overall or among experienced participants, but novices had a slight advantage with video on the Headhunter
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` No significant differences were observed between the video-based and presentation-based groups for the Simmons 2 and Headhunter catheters. [→ Stolze Franka 2026](#stolze-franka-2026)
+`q3 i?` No significant differences were observed between the video-based and presentation-based groups as a whole for the Simmons 2 and Headhunter catheters, although novices in the video group had a slight advantage with the Headhunter. [→ Stolze Franka 2026](#stolze-franka-2026)
 `q3 i?` Among experienced participants only, there were no significant differences between formats in objective performance or subjective evaluation. [→ Stolze Franka 2026 (2)](#stolze-franka-2026-2)
 
 ## Evidence
@@ -56,7 +56,7 @@ Stolze Franka, Lehm Manuel, Behme Daniel, Fuchs Erelle, Schwab Roland. (2026). C
 
 `q3 · i?` · `causal · r2`
 
-Experienced-participant subgroup analyses (n = 10) found no significant VG-PG differences (p > 0.050) in objective or subjective outcomes; the authors explicitly state these nulls are inconclusive, not evidence of equivalence.
+Experienced-participant subgroup analyses (n = 10; 4 video, 6 slides) found no significant VG-PG differences (p > 0.050) in objective or subjective outcomes; the authors explicitly state these nulls are inconclusive, not evidence of equivalence.
 
 > "However, there were no significant differences between the VG and the PG when only the results of experienced participants were analyzed (p > 0.050). Given the exploratory sample size and the absence of an a priori power calculation, these null findings are inconclusive and should not be interpreted as evidence of equivalence between the instructional formats."
 

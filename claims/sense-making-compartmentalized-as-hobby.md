@@ -47,4 +47,4 @@ In the March 17, 2010 interview Michael reports getting "straight A's last semes
 ## Related Claims
 - [A high-performing engineering student who prioritizes sense-making experiences himself as a marginalized \"fringe\" member of his program because of his epistemological stance](sense-maker-fringe-identity-case.md) — related
 - [Michael's epistemological stance leads him to seek physically and mathematically convincing explanations while many classmates seek the \"right answer\"](sense-maker-different-warrants-peers.md) — related
-- [Typical engineering assessment practices reward regurgitation and speed and designate conceptual reasoning as peripheral \"extra credit,\" in Michael's experience](engineering-assessment-rewards-regurgitation.md) — related
+- [One electrical engineering student felt that his programme's assessment rewarded regurgitation and speed and treated conceptual reasoning as peripheral "extra credit"](engineering-assessment-rewards-regurgitation.md) — related

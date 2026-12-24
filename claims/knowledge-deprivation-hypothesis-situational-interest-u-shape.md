@@ -69,6 +69,6 @@ The article defines the knowledge-deprivation hypothesis as a four-element proce
 ## Related Claims
 - [In the control condition, no arousal or decrease of either measure occurred because prior knowledge eliminated the knowledge gap](control-condition-no-arousal.md) — related
 - [In the treatment condition, both epistemic curiosity and situational interest increased after problem presentation and decreased after the explanatory text](treatment-condition-arousal-decrease.md) — related
-- [Holistic retrieval increases situational interest, with better recall performance predicting greater interest, contrary to the knowledge-deprivation hypothesis](free-recall-increases-situational-interest-performance-mediated.md) — reports the opposite
+- [Students rate their situational interest higher after free-recall than after short-answer retrieval practice, and better recall performance predicts greater interest](free-recall-increases-situational-interest-performance-mediated.md) — reports the opposite
 - [Element-level PBL studies show that problem quality, group functioning and prior knowledge predict interest, and familiar, learning-aligned, critical-reasoning problems raise interest and autonomous motivation](element-level-pbl-studies-predictors-of-interest.md) — related
 - [A special-issue study examined under which conditions students in PBL feel more autonomous and engage more cognitively](pbl-cognitive-engagement-autonomy-study.md) — related

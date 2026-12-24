@@ -65,6 +65,6 @@ Experiment 1 category-learning judgments made after study by 48 undergraduates; 
 
 ## Related Claims
 - [Category-learning judgments track differences in classification difficulty across families, and self-paced study eliminates age differences in classification](clj-difficulty-sensitivity-and-no-age-differences.md) — related
-- [Learners judge massed-presented items as more likely to be recalled than distributed-presented items, although their recall is worse](judgments-overconfidence-massed-items.md) — reports the opposite
+- [Learners' predictions of recall miss the benefit of spacing: they rated massed items no lower than distributed items, although they recalled massed items worse](judgments-overconfidence-massed-items.md) — reports the opposite
 - [Learners accurately judge that twice-presented items are more likely to be recalled than once-presented items](accurate-jol-repetition-benefit.md) — related
 - [Across item types, items given high recall-likelihood ratings are recalled with greater probability than items given lower ratings](jol-predicts-relative-recall-within-types.md) — related

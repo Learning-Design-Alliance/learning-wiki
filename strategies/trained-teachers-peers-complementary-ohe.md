@@ -17,7 +17,7 @@ sources:
 # Train teachers and peer leaders as complementary educators who can periodically repeat and reinforce health education messages
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends that trained teachers and peers serve as complementary deliverers of repeated and reinforced oral health education, acting as "all-time available experts in the school system to periodically repeat and reinforce OHE messages." This strategy leverages the sustained presence of teachers and peers in schools to provide ongoing reinforcement without requiring dentist involvement for every session, enhancing cost-effectiveness, sustainability, and availability of school-based health education.
@@ -40,8 +40,8 @@ The article recommends that trained teachers and peers serve as complementary de
 ## Claims
 
 - [Knowledge gains from RR-OHE in dentist-led and peer-led groups declined significantly at 12-month evaluation while teacher-led group knowledge was sustained](../claims/knowledge-decline-differential-by-strategy.md) [+W]
-- [Repeated and reinforced OHE produced sustained improvements in oral health behavior and oral hygiene status across all educator strategies](../claims/rr-ohe-behavior-hygiene-gains.md) [+W]
-- [Repeated and reinforced oral health education produced significantly larger and more sustained gains in oral health knowledge than one-time OHE](../claims/rr-ohe-sustained-knowledge-gains.md) [+W]
+- [After monthly reinforced oral health education, the same pupils reported better oral health behavior and had better oral hygiene than after a single session, whether dentists, teachers or peers led it](../claims/rr-ohe-behavior-hygiene-gains.md) [+W]
+- [After monthly reinforced oral health education, the same pupils scored much higher on oral health knowledge than after a single session, though part of the gain had faded a year later](../claims/rr-ohe-sustained-knowledge-gains.md) [+W]
 - [One-time teacher-led OHE was ineffective in improving adolescents' oral health knowledge and behavior](../claims/one-time-teacher-led-ohe-ineffective.md) [+W]
 
 ## Related Strategies

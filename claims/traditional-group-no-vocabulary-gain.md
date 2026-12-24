@@ -49,7 +49,7 @@ Paired-sample t-test on the 25 control-group students taught technical vocabular
 - [The control group instructed through the traditional method showed no statistically significant improvement in writing from pre-test to post-test](traditional-method-no-significant-writing-gain.md) — possibly the same claim (merge candidate)
 - [Traditional reading comprehension instruction produced no statistically significant pre-test to post-test improvement in the control group](traditional-method-no-significant-reading-gains.md) — related
 - [Sixth-grade EFL students taught through multiple intelligences activities showed a statistically significant pre-test to post-test improvement in essay writing scores](mi-activities-significant-within-group-writing-gain.md) — related
-- [Traditional instruction also significantly improves Iranian EFL learners' writing ability from pre-test to post-test](ti-significant-pre-post-writing-gain-iranian-efl.md) — reports the opposite
+- [Iranian EFL learners' writing scores also rose significantly from pre-test to post-test under traditional instruction](ti-significant-pre-post-writing-gain-iranian-efl.md) — reports the opposite
 - [Both blended and traditionally trained teacher groups improved significantly on all four TPACK-based ICT knowledge dimensions from pretest to posttest](both-groups-pre-post-tpack-gains.md) — related
 - [The combined (traditional plus active learning) teaching method significantly improved pre-to-post knowledge scores](combined-method-significant-pre-post-gain.md) — related
 - [The traditional lecture-only method's pre-to-post gain was small and its significance is inconsistently reported](control-group-small-pre-post-gain.md) — reports the opposite

@@ -13,7 +13,7 @@ generated:
 # Narrative Construction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 12 claims (9 for, 3 mixed) · 10 studies (6 causal, 2 qualitative, 1 review, 1 design), `q1`–`q3` · 2 of 10 report an effect size · 11 claims rest on one study
+> **Evidence** · 12 claims (9 for, 3 mixed) · 10 studies (6 causal, 2 qualitative, 1 review, 1 design), `q1`–`q3` · 3 of 10 report an effect size · 11 claims rest on one study
 
 ## Description
 
@@ -93,7 +93,7 @@ No claim in this wiki tests narrative construction as a whole, including fading 
 - Chao-Ming Yang & Tzu-Fan Hsu. (2017). New Perspective on Visual Communication Design Education: An Empirical Study of Applying Narrative Theory to Graphic Design Courses. International Journal of Higher Education, 6(2). https://doi.org/10.5430/ijhe.v6n2p188
 - David James Woo, Kai Guo, Hengky Susanto. (2024). Exploring EFL Students’ Prompt Engineering in Human-AI Story Writing: An Activity Theory Perspective. [doi:10.1080/10494820.2024.2361381](https://doi.org/10.1080/10494820.2024.2361381)
 - Ying Cao. (2017). Making Sense of Physics through Stories: High School Students' Narratives about Electric Charges and Interactions. Originally published 2013. [doi:10.48550/arXiv.1707.00175](https://doi.org/10.48550/arXiv.1707.00175)
-- Vanes Mešić, Sabaheta Mahmutović, Elvedin Hasović, Nataša Erceg. (2017). Free-Body Diagrams and Problem Solving in Mechanics: An Example of The Effectiveness of Self-Constructed Representations. European J of Physics Education, Volume 7 Issue 3. https://portal.issn.org/resource/ISSN/1309-7202
+- Vanes Mešić, Sabaheta Mahmutović, Elvedin Hasović, Nataša Erceg. (2017). Free-Body Diagrams and Problem Solving in Mechanics: An Example of The Effectiveness of Self-Constructed Representations. European J of Physics Education, Volume 7 Issue 3. https://eric.ed.gov/?id=EJ1174568
 - Idol, L. (1987). Group story mapping: A comprehension strategy for both skilled and unskilled readers. *Journal of Learning Disabilities, 20*(4), 196–205. [doi:10.1177/002221948702000401](https://doi.org/10.1177/002221948702000401)
 - Boulineau, T., Fore, C., III, Hagan-Burke, S., & Burke, M. D. (2004). Use of story-mapping to increase the story-grammar text comprehension of elementary students with learning disabilities. *Learning Disability Quarterly, 27*(2), 105–121. [doi:10.2307/1593645](https://doi.org/10.2307/1593645)
 - Salem Saleh Khalaf Ibnian. (2010). The Effect of Using the Story-Mapping Technique on Developing Tenth Grade Students' Short Story Writing Skills in EFL. English Language Teaching, Vol. 3, No. 4. http://www.ccsenet.org/elt [doi:10.5539/elt.v3n4p181](https://doi.org/10.5539/elt.v3n4p181)

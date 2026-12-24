@@ -67,7 +67,7 @@ Same preregistered experiment; hypothesis 2 tested change in self-efficacy betwe
 - [Contact time (accuracy) and completion time (speed) on a virtual fine motor task fell from pre-test to post-test after IVR-based training, in one single-group pre-post study](ivr-training-improves-virtual-performance.md) — related
 - [On the real wire, accuracy rose but speed fell from pre-test to post-test in one group with no comparison group after IVR training](limited-skill-transfer-ivr-to-physical.md) — related
 - [Self-efficacy significantly decreased after IVR training despite performance gains](self-efficacy-decreased-after-ivr-training.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [IVR headset training produces better (lower) overall set-up scores than e-learning for robot-naive learners in operating room configuration of the CMR Versius](ivr-beats-e-learning-robot-setup-overall-score.md) — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — a broader claim this one bears on
 - [Time to complete the operating room set-up tasks did not differ between IVR and e-learning groups](no-time-difference-ivr-e-learning-setup.md) — related

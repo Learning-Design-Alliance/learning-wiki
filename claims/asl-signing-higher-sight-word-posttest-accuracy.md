@@ -15,7 +15,7 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ959527"
     title: "Sherman, J. (2011). Signing for Success: Using American Sign Language to Learn Sight Vocabulary. SRATE Journal, 20(2). https://eric.ed.gov/?id=EJ959527"
     author: Sherman, J.
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 1
@@ -24,11 +24,11 @@ sources:
 # First graders taught sight words with ASL signs achieved higher posttest accuracy than students taught without ASL
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2011 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Group B students taught the ASL sign with each sight word read 96% of required words correctly on the posttest, compared with 76% for Group A students taught without ASL. [→ Sherman 2011](#sherman-2011)
+`q3 i?` Group B students taught the ASL sign with each sight word read 96% of required words correctly on the posttest, compared with 76% for Group A students taught without ASL. [→ Sherman 2011](#sherman-2011)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Sherman, J. (2011). Signing for Success: Using American Sign Language to Learn Sight Vocabulary. SRATE Journal, 20(2). https://eric.ed.gov/?id=EJ959527
 
-`q2 · i?` · `causal · r1`
+`q3 · i?` · `causal · r1`
 
 Small modified inquiry comparison in a Professional Development School: eleven struggling first graders randomly divided into Group A (five students, no ASL) and Group B (six students, with ASL), one word per week for five weeks. The article reports "76% accuracy rate" for Group A and 96% for Group B; no effect size or significance test is printed.
 
@@ -49,7 +49,7 @@ Small modified inquiry comparison in a Professional Development School: eleven s
 - [Decoding](../learner-variables/decoding.md) — outcome: instruction changes it
 
 ## Related Claims
-- [ASL proficiency correlates positively with English reading comprehension among deaf adults](asl-proficiency-correlates-reading-comprehension-deaf.md) — related
+- [ASL proficiency correlates positively with English reading comprehension among deaf university students and graduates](asl-proficiency-correlates-reading-comprehension-deaf.md) — related
 - [Adult ASL-fluent participants significantly improved STEM test scores by about 22% after watching four-to-six-minute ASL video lessons](asl-stem-video-lessons-pre-post-learning-gain.md) — related
 - [Native signers of ASL show more proficient bilingual abilities than non-native signers](native-signers-higher-bilingual-abilities.md) — related
 - [At-risk first graders required an average of 5.65 exposures to master a high-frequency sight word in a daily timed reading activity](five-point-six-five-exposures-average-sight-word-mastery.md) — related

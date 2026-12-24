@@ -45,5 +45,5 @@ Qualitative content analysis of learning diaries kept by experimental-group stud
 Problems in the article itself, found on checking this page against it: Printed subscale means (vigor 23.18, dedication 26.93, absorption 24.83) exceed 18, the highest score a three-item UWES-9S subscale rated 0-6 can give. The dedication difference is called non-significant in the text but has p = 0.013 in Table 6, and Table 7 gives n = 313 where 91 students answered the scale.
 
 ## Related Claims
-- [Diary keeping has no significant effect on cognitive strategies such as rehearsal, elaboration, organization, and critical thinking](diaries-no-effect-cognitive-strategies.md) — related
+- [Pre-service science teachers who kept self-regulation diaries for a semester did not report significantly more use of rehearsal, elaboration, organization or critical thinking strategies than a control group](diaries-no-effect-cognitive-strategies.md) — related
 - [Neither diary-keeping nor diary-plus-instruction improved university students' academic performance](no-academic-performance-improvement.md) — related

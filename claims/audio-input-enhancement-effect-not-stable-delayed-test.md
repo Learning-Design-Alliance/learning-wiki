@@ -45,6 +45,6 @@ Paired samples t-test on the experimental group (n=23) comparing immediate post-
 
 
 ## Related Claims
-- [Audio input enhancement produces a significant short-term advantage over conventional instruction in EFL learners' knowledge of English intensifiers](audio-input-enhancement-improves-intensifier-posttest.md) — related
+- [EFL students who heard English intensifiers in amplified audio before reading them scored higher on an immediate test than a class that only read them](audio-input-enhancement-improves-intensifier-posttest.md) — related
 - [Both structured input and structured output instruction produced durable gains in -ed knowledge maintained over a three-week delayed posttest](structured-input-output-durable-gains.md) — related
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — related

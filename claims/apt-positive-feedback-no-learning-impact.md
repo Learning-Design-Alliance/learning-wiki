@@ -47,6 +47,6 @@ In the same 2×2 factorial study, the APT Feedback behavior (positive reinforcem
 ## Related Claims
 - [Revoicing support from an APT conversational agent significantly increases learning gains in 9th grade biology collaborative discussions](revoicing-agent-significant-learning-gains-9th-grade.md) — reports the opposite
 - [The effectiveness of specific APT facilitation strategies is context-specific, depending on material difficulty and learner skill level](apt-strategy-effectiveness-context-specific.md) — a broader claim this one bears on
-- [Feedback type shifts engagement by question type: educator feedback yields more MCQ submissions while AI feedback trends toward more open-ended revisions, with no overall difference](feedback-type-shifts-engagement-by-question-type.md) — related
+- [Learners given educator feedback submit more attempts on multiple-choice items than learners given AI feedback, with no significant difference on open-ended items or overall](feedback-type-shifts-engagement-by-question-type.md) — related
 - [In the Academically Productive Talk system, review material and higher student skill level normally yielded better learning results](apt-moderators-material-and-skill-level.md) — a broader claim this one bears on
-- [Immediate post-feedback improvement is near zero on average and does not differ significantly across feedback conditions](baseline-post-feedback-gains-near-zero-no-condition-differences.md) — related
+- [Pass-rate change right after feedback was near zero on average, and the chance of improving did not differ significantly between AI hints, AI test cases and no AI feedback](baseline-post-feedback-gains-near-zero-no-condition-differences.md) — related

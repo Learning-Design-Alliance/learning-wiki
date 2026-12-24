@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment
-description: Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment
+title: "A class taught geometry with structured inquiry scored significantly higher on a concept test than a conventionally taught class"
+description: "A class taught geometry with structured inquiry scored significantly higher on a concept test than a conventionally taught class"
 id: structured-inquiry-higher-geometry-concept-understanding
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment
+# A class taught geometry with structured inquiry scored significantly higher on a concept test than a conventionally taught class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -38,18 +38,17 @@ Salim, K. & Tiawa, D.H. (2015). Implementation of Structured Inquiry Based Model
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental posttest-only control study with 58 students (29 experimental, 29 control) at SMAN 3 Tanjungpinang; the experimental class mean was 78.62 versus 65.21 in the control class, and the Kruskal-Wallis test gave "Chi-Square 35.20" with Asym. sig. 0.000.
+Quasi-experimental posttest-only control study with 58 students in two classes (29 experimental, 29 control) at SMAN 3 Tanjungpinang, sampled from ten classes. The classes did not differ on an earlier test of ability, but the experimental class had higher attitude and perception scores before teaching began (91.12 versus 74.52); the experimental class mean was 78.62 versus 65.21 in the control class, and the Kruskal-Wallis test gave "Chi-Square 35.20" with Asym. sig. 0.000.
 
 > "There are significant differences between students' understanding of concepts that get structured inquiry learning with understanding the concept of learning by students who received conventional models."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Prints statistics that cannot be right: Table 5 gives SD 0.10 for 34 scores ranging from 50.51 to 88.75, and its low and high columns are swapped against the text; Table 9 gives p = 0.445 for chi-square 0.737 with 1 df (should be about 0.39). The concept-test means and main test are plausible.
 
 ## Learner Variables
 - [Geometric Reasoning](../learner-variables/geometric-reasoning.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Students taught with structured inquiry report more favourable attitudes and perceptions than conventionally taught students](structured-inquiry-favourable-student-attitudes-perceptions.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Learning physics with the interactive Motion and Vector Analysis software produced higher conceptual understanding than traditional instruction in a quasi-experiment with XI-grade students](interactive-motion-vector-software-improves-conceptual-understanding.md) — related
 - [The inquiry-based integrated thematic model was implemented at a very good level (mean RPP implementation score 92) versus good (83) for thematic instruction](implementation-fidelity-inquiry-thematic-model.md) — related
@@ -57,7 +56,7 @@ Quasi-experimental posttest-only control study with 58 students (29 experimental
 - [Van Hiele model instruction improves students' attitudes towards geometry more than conventional teaching](van-hiele-improves-attitudes-towards-geometry.md) — related
 - [In the high-level school (SMAN 1 Singaraja), students taught with the local culture-based 7E learning cycle scored higher in critical thinking than discovery-learning students (70.0 vs 58.4).](culture-based-7e-higher-critical-thinking-high-level-school.md) — related
 - [Grade 8 students taught with a GeoGebra-aided REACT strategy show higher understanding of geometry concepts than students taught with conventional expository teaching](geogebra-react-higher-geometry-concept-understanding.md) — a narrower finding that bears on this claim
-- [Mastery learning approach significantly improves senior school students' achievement in circle geometry compared with conventional teaching](mastery-learning-improves-circle-geometry-achievement.md) — related
+- [Senior school classes taught circle geometry with mastery learning scored much higher on the posttest than classes taught conventionally](mastery-learning-improves-circle-geometry-achievement.md) — related
 - [Open inquiry instruction produces significantly higher metacognitive skills than conventional teaching in high school biology](open-inquiry-higher-metacognitive-skills.md) — related
 - [Structured inquiry improves students' analyzing competence more than conventional teaching](structured-inquiry-improves-analyzing-competence.md) — related
 - [A guided inquiry class scored higher than a conventional class on interpreting, exemplifying, inferring, and explaining physics concepts, but not significantly on comparing](guided-inquiry-concept-indicators-null-comparing.md) — related

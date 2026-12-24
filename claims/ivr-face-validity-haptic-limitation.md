@@ -46,7 +46,7 @@ Face-validity Likert ratings collected only from the IVR group after the operati
 
 
 ## Related Claims
-- [VR neurosurgical simulators show favourable visual realism but low haptic fidelity, with only 12% of participants in one study agreeing haptics were realistic](vr-neurosurgical-simulators-low-haptic-fidelity.md) — possibly the same claim (merge candidate)
+- [Users rate VR neurosurgical simulators favourably for visual realism but often low for haptic realism, with only 12% in one study agreeing the haptics matched real surgery](vr-neurosurgical-simulators-low-haptic-fidelity.md) — possibly the same claim (merge candidate)
 - [Neurosurgical simulation models across 18 included studies received favourable face validity ratings for visual realism, but haptic realism was a key limitation](neurosurgical-simulation-face-validity-visual-favourable-haptic-limited.md) — possibly the same claim (merge candidate)
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](vr-enhances-practical-skill-acquisition-with-barriers.md) — a broader claim this one bears on
 - [Medical students experienced strong immersion in VR simulation due to realistic environments, but reduced interactivity constrained authenticity](vr-immersion-strong-but-interactivity-limited.md) — related
@@ -65,7 +65,7 @@ Face-validity Likert ratings collected only from the IVR group after the operati
 - [Surveyed fetal surgeons confirmed face validity, with all subspecialties rating the live model realistic and recommending it for its realism](rabbit-fsba-model-face-validity-survey.md) — related
 - [Students rated the VR system as more realistic and immersive than theoretical coursework and complementary to it](vr-system-rated-realistic-immersive-complementary.md) — related
 - [VR-enhanced anatomy training improves overall ultrasonography task performance in novice medical students](vr-anatomy-improves-ultrasound-task-performance.md) — related
-- [A VR hip arthroscopy simulator achieves acceptable realism ratings in all assessed domains except soft-tissue tactile feedback](vr-hip-arthroscopy-simulator-face-validity-realism.md) — possibly the same claim (merge candidate)
+- [Surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue](vr-hip-arthroscopy-simulator-face-validity-realism.md) — possibly the same claim (merge candidate)
 - [NOViSE shows good face validity, with realism endorsed for graphics, tissue behavior, and overall realism](novise-good-face-validity.md) — related
 - [Experts rate a web-based otoscopy simulator as an acceptably realistic representation of ear anatomy (face validity)](ototrain-face-validity-expert-survey.md) — related
 - [Moulage is rated an important contributor to immersion and engagement in simulation, with VR delivery showing human-interaction trade-offs](moulage-immersion-engagement-contribution.md) — related

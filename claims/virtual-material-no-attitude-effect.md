@@ -45,7 +45,7 @@ Attitude Scale for Science and Technology lesson (27 items, Cronbach-α 0.919) a
 
 
 ## Related Claims
-- [The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change](animation-5e-attitude-change-experimental-only.md) — related
+- [Seventh graders' attitudes toward Turkish lessons changed significantly over a unit taught with animation-supported 5E lessons but not over a unit taught with the usual programme](animation-5e-attitude-change-experimental-only.md) — related
 - [Attitudes toward mathematics did not differ significantly between the VM-enriched ePBL group and the traditional PBL group after the intervention](vm-enriched-pbl-no-attitude-difference.md) — related
 - [Professional attitudes toward physiotherapy did not change under any instructional model](no-attitude-change-any-instructional-model.md) — related
 - [PBL instruction produced no significant difference in students' motivation or attitudes towards chemistry compared with the control group](pbl-no-motivation-attitude-difference.md) — related

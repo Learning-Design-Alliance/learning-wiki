@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Undergraduate students’ genAI knowledge contains specific confident misconceptions, most prevalently that AI chatbots perform web searches
-description: Undergraduate students’ genAI knowledge contains specific confident misconceptions, most prevalently that AI chatbots perform web searches
+title: "Psychology undergraduates held few confident misconceptions about genAI, the most common being that AI chatbots perform web searches, an item the authors consider outdated"
+description: "Psychology undergraduates held few confident misconceptions about genAI, the most common being that AI chatbots perform web searches, an item the authors consider outdated"
 id: genai-misconceptions-web-search-item
 status: review
 generated:
@@ -22,14 +22,14 @@ sources:
     rigour: 2
 ---
 
-# Undergraduate students’ genAI knowledge contains specific confident misconceptions, most prevalently that AI chatbots perform web searches
+# Psychology undergraduates held few confident misconceptions about genAI, the most common being that AI chatbots perform web searches, an item the authors consider outdated
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
-`q2 i?` 97.0% of participants incorrectly believed that “AI chatbots perform web searches,” and items 4, 10, and 11 had negative misconception scores indicating actual misconceptions. [→ Markus H. Hefter 2026](#markus-h-hefter-2026)
+`q2 i?` 97.0% of participants answered that “AI chatbots perform web searches,” which the test scored as wrong; this item and two others of the 12 had negative mean misconception scores, indicating actual misconceptions. [→ Markus H. Hefter 2026](#markus-h-hefter-2026)
 `q2 i?` Only 9.0% of participants had a misconception score below zero, indicating few actual misconceptions and mostly missing conceptions. [→ Markus H. Hefter 2026](#markus-h-hefter-2026)
 
 ## Evidence
@@ -40,7 +40,7 @@ Markus H. Hefter, Benjamin Paaßen, Kirsten Berthold. (2026). GenAI Knowledge, E
 
 `q2 · i?` · `associational · r2`
 
-Exploratory item-level analysis of the 12-item objective knowledge test with certainty ratings in the same sample. The authors report that “97.0% of the participants believed that ‘AI chatbots perform web searches’” while only 9.0% had misconception scores below zero.
+Exploratory item-level analysis of the 12-item objective knowledge test with certainty ratings in a sample of 67 undergraduate psychology students. The authors report that “97.0% of the participants believed that ‘AI chatbots perform web searches’” while only 9.0% had misconception scores below zero. They caution that the web-search item can be considered surpassed by current chatbots, which can trigger a web search and use its results.
 
 > "the correctness rates for our 12 items ranged from 3.0% (Item 4) to 91.0% (Item 2). In other words, 97.0% of the participants believed that “AI chatbots perform web searches.” (Item 4). However, when looking at the misconception score, which combines correctness and certainty ratings, only 9.0% of participants had a misconception score below zero."
 

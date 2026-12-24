@@ -320,7 +320,7 @@ actions:
       quote: Keep the embedded design and tie teaching to the course content rather than adding unconnected hours.
     evidence:
     - claim: insitu-hours-no-achievement-gain
-      marker: -M
+      marker: -W
       anchor: Fitting the design to a situation
       contrast: causal
       scope:

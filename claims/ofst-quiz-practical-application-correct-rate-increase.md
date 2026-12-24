@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-07412-3"
     title: "Wang Ting-Huai, Xu Xiao-Dan, Long Zhi-Yuan, Cao Ying-Nan, Lai Ning-Yi, Ma Yong-Hong, Tan Xiao-Qiu, Xin Min, Jiang Jin-Yan, Yang Da-Ya. (2025). Exploring the integration of OFST and IPE in cross-regional physiology teaching-a novel approach. BMC Medical Education. https://doi.org/10.1186/s12909-025-07412-3"
     author: Wang Ting-Huai, Xu Xiao-Dan, Long Zhi-Yuan, Cao Ying-Nan, Lai Ning-Yi, Ma Yong-Hong, Tan Xiao-Qiu, Xin Min, Jiang Jin-Yan, Yang Da-Ya
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Correct rates on practical application questions increased significantly from Quiz 1 to Quiz 2 during interprofessional OFST
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Correct rates on practical application questions rose from 22.8% to 55.7% (χ² = 33.79, P < 0.001) after the team learning phase. [→ Wang Ting-Huai 2025](#wang-ting-huai-2025)
+`q1 i?` Correct rates on practical application questions rose from 22.8% to 55.7% (χ² = 33.79, P < 0.001) after the team learning phase. [→ Wang Ting-Huai 2025](#wang-ting-huai-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Wang Ting-Huai, Xu Xiao-Dan, Long Zhi-Yuan, Cao Ying-Nan, Lai Ning-Yi, Ma Yong-Hong, Tan Xiao-Qiu, Xin Min, Jiang Jin-Yan, Yang Da-Ya. (2025). Exploring the integration of OFST and IPE in cross-regional physiology teaching-a novel approach. BMC Medical Education. https://doi.org/10.1186/s12909-025-07412-3
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Same pre-post quiz comparison (n = 149) as the fundamental-question analysis, using the chi-square test on identical checkpoints. The article reports the correct rate "improved from 22.8% (34/149) in Quiz 1 to 55.7% (83/149) in Quiz 2".
+Same pre-post quiz comparison (n = 149) as the fundamental-question analysis, using the chi-square test on identical checkpoints. One group of students took both quizzes, and there was no comparison group. The article reports the correct rate "improved from 22.8% (34/149) in Quiz 1 to 55.7% (83/149) in Quiz 2".
 
 > "For practical application questions, such as those involving the “application of the ventricular pressure-volume loop for cardiac function evaluation,” the correct rate improved from 22.8% (34/149) in Quiz 1 to 55.7% (83/149) in Quiz 2 (χ² = 33.79, P < 0.001)"
 

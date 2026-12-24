@@ -17,7 +17,7 @@ sources:
 # Simulation-based education as a scaffolded learning environment bridging classroom and clinical settings across three stages of placement preparedness
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article organizes its findings as a framework in which SBE scaffolds learning of essential clinical skills before practice placement across three critical stages of learning: priming for clinical environments, enhancing feedback literacy, and tackling complexity of clinical practice. The simulated learning environment "links classroom and clinical settings, providing learners with opportunities to practice the skills essential for their professional roles," underpinned by experiential learning. The authors contend SBE offers "the perhaps ideal scaffolded learning environment to gain these skills without patient risk."
@@ -41,7 +41,7 @@ The article organizes its findings as a framework in which SBE scaffolds learnin
 
 ### Claims
 - [Sbe Three Pathways Transition To Practice](../claims/sbe-three-pathways-transition-to-practice.md) [+M]
-- [Sbe Suited Prerequisite Clinical Skills](../claims/sbe-suited-prerequisite-clinical-skills.md) [+M]
+- [Sbe Suited Prerequisite Clinical Skills](../claims/sbe-suited-prerequisite-clinical-skills.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

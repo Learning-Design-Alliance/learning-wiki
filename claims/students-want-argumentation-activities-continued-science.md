@@ -49,7 +49,7 @@ Content analysis of experimental-group students' answers on whether similar acti
 
 ## Related Claims
 - [Students reported that ABSL activities helped them understand subjects better, learn permanently, become more active, and increased their interest and attitudes towards social studies](absl-student-views-positive-outcomes.md) — related
-- [Students reported difficulties with the ABSL implementation, most commonly problems in the discussion process and difficulties creating arguments in concept cartoon and migration story activities](absl-student-views-difficulties.md) — related
+- [In interviews, students taught with argumentation-based science learning (ABSL) most often reported problems in the discussion process and difficulty creating arguments, mainly in concept cartoon activities](absl-student-views-difficulties.md) — related
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
 - [Most experimental-group students liked the digital-storytelling mathematics courses and wanted the application to continue](students-liked-digital-storytelling-math-courses.md) — related
 - [Students judged mathematics unsuitable for performing-arts teaching (f = 13) while endorsing social studies, theology, science, Turkish, and English](student-views-subject-suitability-performing-arts.md) — related

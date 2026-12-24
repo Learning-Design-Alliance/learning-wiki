@@ -47,7 +47,7 @@ Measured with a 28-item self-directed learning scale (self-management, informati
 ## Related Claims
 - [Nursing interns randomised to PBL combined with comparative nursing rounds scored higher on a health education ability questionnaire than traditionally taught interns (P = 0.003)](pbl-higher-health-education-ability-nursing-interns.md) — related
 - [PBL teaching produced significantly higher post-intervention critical thinking ability scores than traditional teaching among nursing interns (P = 0.002)](pbl-higher-critical-thinking-nursing-interns.md) — related
-- [PBL teaching produced significantly higher post-test assessment scores than traditional teaching among nursing interns (P = 0.006)](pbl-higher-post-test-assessment-scores-nursing-interns.md) — related
+- [Nursing interns randomised to PBL combined with comparative nursing rounds scored higher on post-test assessments than interns taught with lectures (80.4 vs 77.4 out of 100, P = 0.006)](pbl-higher-post-test-assessment-scores-nursing-interns.md) — related
 - [3DIPT-assisted teaching produces higher self-directed anatomy learning scores than traditional teaching after 6 months](3dipt-higher-self-directed-anatomy-learning.md) — related
 - [Video-assisted PBL enhances self-directed learning readiness more than traditional PBL](video-assisted-pbl-enhances-self-directed-learning-readiness.md) — related
 - [Health education ability, self-directed learning, and critical thinking were significantly positively intercorrelated among nursing interns (r = 0.478–0.854)](positive-correlations-three-nursing-competencies.md) — related

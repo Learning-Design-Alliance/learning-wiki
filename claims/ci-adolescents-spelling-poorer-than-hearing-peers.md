@@ -54,5 +54,5 @@ Group comparison on the Picture Spelling Test between 112 CI-HS students and 46 
 - [Adolescents with cochlear implants implanted by preschool age score just below the average range on standardized reading tests, with 47-66% within or above hearing norms](ci-adolescents-reading-within-or-near-average-range.md) — related
 - [Shorter duration of deafness, higher performance IQ, and lack of sign enhancement predict higher literacy in adolescents with cochlear implants](duration-of-deafness-piq-sign-enhancement-predict-literacy.md) — related
 - [Phonological processing skills account for 38.3% of variance in adolescent literacy after controlling for child, family, and implant characteristics](phonological-processing-predicts-ci-literacy-variance.md) — related
-- [Most adolescents with cochlear implants maintain their reading standing relative to hearing norms from elementary school to high school](ci-students-maintain-reading-standing-over-time.md) — related
+- [Most adolescents with cochlear implants kept the same reading standing relative to hearing peers, average or below average, from elementary school to high school](ci-students-maintain-reading-standing-over-time.md) — related
 - [No significant age effect on reading performance of pupils with hearing impairment taught with the embossed picture technique](no-age-effect-embossed-picture-reading.md) — related

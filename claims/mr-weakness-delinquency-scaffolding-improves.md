@@ -48,4 +48,4 @@ The review's narrative synthesis across studies using MR proxies (self-efficacy,
 ## Related Claims
 - [Emotion regulation difficulties are reliably associated with maladaptive trajectories including non-suicidal self-injury, aggression, bullying, and social withdrawal in at-risk adolescents](er-difficulties-maladaptive-trajectories-at-risk-adolescents.md) — related
 - [Whether EF gains are produced depends on how an activity is done: traditional tae kwon do reduced aggression while modern competitive martial arts worsened outcomes in juvenile delinquents](how-activity-done-matters-ef.md) — related
-- [Interventions with high schoolers and young adults show strong consistent improvement in cognitive regulation and small but significant improvements in health, mental health, and delinquency](sr-interventions-improve-cognitive-regulation-young-adults.md) — a broader claim this one bears on
+- [A practice brief reports, without printed effects, that self-regulation programmes improve cognitive regulation in high school students and young adults](sr-interventions-improve-cognitive-regulation-young-adults.md) — a broader claim this one bears on

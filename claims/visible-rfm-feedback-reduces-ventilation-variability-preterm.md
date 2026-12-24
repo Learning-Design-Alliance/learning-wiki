@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In hidden-first participants ventilating a preterm manikin, visible RFM feedback significantly reduced breath-to-breath variability in tidal volume and mask leak
-description: In hidden-first participants ventilating a preterm manikin, visible RFM feedback significantly reduced breath-to-breath variability in tidal volume and mask leak
+title: "Clinicians who first ventilated a preterm manikin without monitor feedback were steadier once the display became visible; no such change appeared with a term manikin"
+description: "Clinicians who first ventilated a preterm manikin without monitor feedback were steadier once the display became visible; no such change appeared with a term manikin"
 id: visible-rfm-feedback-reduces-ventilation-variability-preterm
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# In hidden-first participants ventilating a preterm manikin, visible RFM feedback significantly reduced breath-to-breath variability in tidal volume and mask leak
+# Clinicians who first ventilated a preterm manikin without monitor feedback were steadier once the display became visible; no such change appeared with a term manikin
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` During 30-s ventilation periods with the preterm manikin, the hidden-first group's SD of Vte decreased from 1.54 to 0.5 mL/kg (p=0.005; r=−0.43) and SD of leak decreased from 21.25% to 9.15% (p=0.028; r=−0.33) when feedback was visible. [→ alrashed Latifah; Bodanese Eliane 2026](#alrashed-latifah-bodanese-eliane-2026)
+`q3 i?` During 30-s ventilation periods with the preterm manikin, the hidden-first group's SD of Vte decreased from 1.54 to 0.5 mL/kg (p=0.005; r=−0.43) and SD of leak decreased from 21.25% to 9.15% (p=0.028; r=−0.33) when feedback was visible; variability did not differ significantly in the visible-first group or with the term manikin. [→ alrashed Latifah; Bodanese Eliane 2026](#alrashed-latifah-bodanese-eliane-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ alrashed Latifah; Bodanese Eliane. (2026). Impact of real-time respiratory funct
 
 `q3 · i?` · `causal · r2`
 
-Multicentre crossover simulation study of 49 analysed clinicians; Wilcoxon signed-rank comparison of hidden versus visible conditions in the hidden-first group during 30-s ventilation periods with the preterm manikin. The article reports "the SD of Vte decreased from 1.54 mL/kg to 0.5 mL/kg (p=0.005; r=−0.43)" and the SD of leak decrease with p=0.028; r=−0.33.
+Multicentre crossover simulation study of 49 analysed clinicians; Wilcoxon signed-rank comparison of hidden versus visible conditions in the hidden-first group during 30-s ventilation periods with the preterm manikin. The article reports "the SD of Vte decreased from 1.54 mL/kg to 0.5 mL/kg (p=0.005; r=−0.43)" and the SD of leak decrease with p=0.028; r=−0.33. In this group the visible condition always came second, so practice may account for part of the change.
 
 > "During ventilation, the SD of Vte decreased from 1.54 mL/kg to 0.5 mL/kg (p=0.005; r=−0.43), and the SD of leak decreased from 21.25% to 9.15% (p=0.028; r=−0.33)."
 
@@ -46,7 +46,7 @@ Multicentre crossover simulation study of 49 analysed clinicians; Wilcoxon signe
 
 ## Related Claims
 - [More than 90% of participants perceived the RFM as helpful, confidence-boosting and valuable for future training](participants-perceive-rfm-helpful-for-training.md) — related
-- [Participants who first trained with visible RFM feedback maintained high ventilation performance after feedback removal, suggesting a carry-over learning effect](rfm-carryover-learning-effect-after-feedback-removal.md) — related
+- [Clinicians who began with visible monitor feedback kept up their ventilation of a preterm manikin when the display was hidden minutes later](rfm-carryover-learning-effect-after-feedback-removal.md) — related
 - [Most ventilation adjustments occurred when RFM feedback was visible, suggesting real-time feedback prompted corrective action](ventilation-adjustments-occur-under-visible-rfm-feedback.md) — related
 - [In hidden-first participants ventilating a preterm manikin, visible RFM feedback significantly increased the proportion of breaths with leak≤30%](visible-rfm-feedback-increases-low-leak-breaths-preterm.md) — related
 - [In hidden-first participants ventilating a term manikin, visible RFM feedback significantly increased mean expired tidal volume](visible-rfm-feedback-increases-mean-vte-term-manikin.md) — related

@@ -48,5 +48,5 @@ SEM interaction analyses tested intervention condition by minoritized group stat
 ## Related Claims
 - [Metacognition+TM participants showed greater increases in degree commitment than Metacognition-only participants](metacognition-tm-degree-commitment-gains.md) — a broader claim this one bears on
 - [Metacognition+TM workshop participants showed greater exam score increases than Metacognition-only participants](metacognition-tm-greater-exam-gains.md) — related
-- [On the final exam, interleaving reduced gaps for URM students, first-generation students, students with lower mother's education, and students with weaker high school mathematics preparation](interleaving-reduces-prior-knowledge-gaps-final-exam.md) — related
+- [On a calculus final exam, gaps by URM status, first-generation status, mother's education and high school mathematics preparation were smaller or reversed in the section with interleaved homework than in the section with blocked homework](interleaving-reduces-prior-knowledge-gaps-final-exam.md) — related
 - [Fixed mindset peer cultures are theorized to erode belonging via identity threat, especially for minoritized students](fixed-mindset-peer-culture-identity-threat.md) — related

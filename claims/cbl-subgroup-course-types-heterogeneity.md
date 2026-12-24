@@ -42,7 +42,7 @@ Subgroup analysis of the 15 RCTs split into basic theory courses (n = 2) and app
 > "in basic theory courses, the students in the CBL group had significantly higher exam scores than did those in the control group [Hedges’ g = 0.61, 95%CI (0.33, 0.89), p < 0.00]. Likewise, in the applied psychological courses, the exam scores in the CBL group were obviously higher than those in the traditional lecture group [Hedges’ g = 0.69, 95%CI (0.47, 0.92), p < 0.00]."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Trim-and-fill result printed as Hedges' g = 1.69 (1.41, 2.04) against an unadjusted 0.68 (0.49, 0.88): filling missing studies should not raise it so far. The three numbers are close to exp(0.53), exp(0.34), exp(0.71), so they are probably exponentiated. Do not cite 1.69 as an effect size. Five of the 15 'RCTs' did not describe randomisation (Table 2).
 
 ## Related Claims
 - [Case-based learning yields significantly higher psychology exam scores than lecture-based teaching, with a pooled Hedges' g of 0.68 under a random effects model](cbl-psychology-exam-scores-pooled-effect.md) — a broader claim this one bears on

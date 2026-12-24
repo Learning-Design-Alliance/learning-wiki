@@ -55,7 +55,7 @@ Selinger, B., Hutson, B., & Fortune, J. (1993). *Starting at the top: Using hier
 
 `q2 · randomized experiment, unpublished conference paper (not peer-reviewed)` · `i? · no standardized effect size reported (R²/percent-variance figures only)` · `n=58 developmental community-college students` · `causal · r?`
 
-58 community college students in developmental English classes were randomly assigned to a summarization-training group (explicit instruction in identifying central thesis, major concepts and supporting details, ~1.25 hrs/week for 5 weeks) or an active-reading-strategies control group receiving the same amount of vocabulary/comprehension instruction. Both groups were tested on summarization and reading immediately after training, and on delayed recall of the last passage one week later. Training group membership accounted for 40% of the variance in final summarization scores (p < .001), independent of cognitive ability, and 73% of trained students captured at least 70% of the required information in their summaries versus 14% of controls. The training effect on one-week delayed recall was only marginal (p < .10, 12% of variance), and there was no significant transfer to a standardized reading-comprehension test.
+58 community college students in developmental English classes were randomly assigned to a summarization-training group (explicit instruction in identifying central thesis, major concepts and supporting details, ~1.25 hrs/week for 5 weeks) or an active-reading-strategies control group receiving the same amount of vocabulary/comprehension instruction. Both groups were tested on summarization and reading immediately after training, and on delayed recall of the last passage one week later. Training group membership accounted for 40% of the variance in final summarization scores (p < .001), independent of cognitive ability, and 73% of trained students captured at least 70% of the required information in their summaries versus 14% of controls. The training effect on one-week delayed recall was not significant at .05 (p < .10); training group, summary score and their interaction together accounted for only 12% of its variance, and there was no significant transfer to a standardized reading-comprehension test.
 
 ### McNamara et al. 2024
 
@@ -68,15 +68,18 @@ McNamara, D. S., Watanabe, M., Huynh, L., McCarthy, K. S., Allen, L. K., & Magli
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does writing summaries improve learning more than rereading or other study activities, and does training learners to summarize matter?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 causal, 1 quant-synthesis, 1 review, 1 associational), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does writing summaries improve learning more than rereading or other study activities, and does training learners to summarize matter?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **9 distinct studies** (5 causal, 2 quant-synthesis, 1 review, 1 associational), `q2`–`q4`, 3 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Selinger et al. 1993 | q2 · causal · r? | i? | this claim |
 | [McNamara et al. 2024](https://doi.org/10.1016/j.cedpsych.2023.102238) | q3 · causal · r? | i? | this claim |
 | [Donoghue & Hattie 2021](https://doi.org/10.3389/feduc.2021.581216) | q3 · quant-synthesis · r? | i2 · medium effect, overall d = 0.56; 0.85 distributed practice, 0.74 practice testing | [Across ten learning techniques, distributed practice and practice testing have the largest](ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md) (supports) |
+| [Ruitenburg et al. 2026](https://doi.org/10.1007/s10648-026-10225-5) | q4 · quant-synthesis · r3 | i1 · small average effect for spacing, g = 0.20; testing g = 0.37, interleaving g = 0.40 | [Across ten learning techniques, distributed practice and practice testing have the largest](ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md) (supports) |
 | [Dunlosky 2013](https://doi.org/10.1177/1529100612453266) | q2 · review · r3 | i? | [Summarization, highlighting, the keyword mnemonic, imagery for text, and rereading receive](five-techniques-low-utility.md) (supports) |
-| Eylon 1979 | q2 · causal · r2 | i? | [After the same reading and interspersed tasks, learners who then rebuilt the organization as a chart internalized it better than learners who wrote a structured summary](strong-acquisition-tasks-improve-internalization.md) (supports) |
+| Eylon 1979 | q2 · causal · r2 | i? | [After the same reading and interspersed tasks, learners who then rebuilt the organization ](strong-acquisition-tasks-improve-internalization.md) (supports) |
+| [Amante et al. 2025](https://doi.org/10.1007/s11251-025-09764-1) | q3 · causal · r2 | i3 · large effect across the four tasks, η2 = 0.20 | [After the same reading and interspersed tasks, learners who then rebuilt the organization ](strong-acquisition-tasks-improve-internalization.md) (supports) |
+| [Soleimani & Nabizadeh 2012](https://doi.org/10.5539/elt.v5n9p78) | q2 · causal · r1 | i? | [After the same reading and interspersed tasks, learners who then rebuilt the organization ](strong-acquisition-tasks-improve-internalization.md) (supports) |
 | Lallé 2017 | q3 · associational · r1 | i? | [Compliance with MetaTutor's summarize, stay-on-subgoal, move-to-next-subgoal, and open-dia](no-learning-effect-for-four-explicit-srl-prompts.md) (supports); [Higher compliance with MetaTutor's revise-summary prompt is associated with larger proport](revise-summary-compliance-predicts-learning-gains.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -117,7 +120,7 @@ Open questions include how summarization compares with other generative strategi
 - [Cognitive overload degrades learning](cognitive-overload-degrades-learning.md) — summarization can overload novices if the source material exceeds working-memory capacity.
 - [Cognitive load theory](../theories/cognitive-load-theory.md) — the theoretical framework for managing the demands summarization imposes.
 - [Information at higher levels of an acquired hierarchical organization is recalled better than information at lower levels](higher-hierarchy-levels-recalled-better.md) — related
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — related
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — related
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](peer-assessment-improves-performance.md) — related
 - [Activation improves learning](activation-improves-learning.md) — prior knowledge supports identifying main ideas in a text
 - [Group-level scaffolding training increases teacher process support and student participation](group-level-scaffolding-training-increases-teacher-process-support-and-student-participation.md) — related

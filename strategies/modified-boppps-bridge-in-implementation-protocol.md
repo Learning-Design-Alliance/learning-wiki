@@ -42,7 +42,7 @@ A reproducible recipe for the experiential Bridge-in: a 45-minute ward visit (5-
 ## Claims
 
 - [Bedside teaching faces practical limitations of group size, patient burden and clinical unpredictability requiring a pragmatic approach](../claims/bedside-teaching-practical-limitations.md) [~W]
-- [Alternating simulation scenarios with bedside teaching lets students practice less harmful examinations on real patients and invasive or rejected items on simulators, ensuring patient safety](../claims/alternating-simulation-bedside-patient-safety.md) [+W]
+- [One internal medicine course had students practise less harmful examinations on real patients and invasive or often-refused ones on simulators, with the aim of protecting patients](../claims/alternating-simulation-bedside-patient-safety.md) [+W]
 
 ## Related Patterns
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Bridge-in

@@ -37,7 +37,7 @@ Gupta, K. (2026). The friction paradox: generative AI and the educational value 
 
 `q2 · i?` · `theoretical · r3`
 
-The article reports, citing Ma et al. (2025), that generative AI use was "associated with improved sociocultural adaptation". It further notes Qu and Chen (2026) found voice-based AI interlocutors improved intercultural communicative competence and reduced speaking anxiety. These are second-hand reports of cross-sectional studies, not findings tested here.
+The article reports, citing Ma et al. (2025), that generative AI use was "associated with improved sociocultural adaptation". It further notes Qu and Chen (2026) found voice-based AI interlocutors improved intercultural communicative competence and reduced speaking anxiety. These are second-hand reports, not findings tested here, and the article notes that the study designs are predominantly cross-sectional and rely on self-report.
 
 > "Ma et al. (2025), applying a cognitive-affective model, found generative AI use associated with improved sociocultural adaptation."
 

@@ -39,7 +39,7 @@ The article lists example interventions a pedagogical agent can make during coll
 
 ## Claims
 
-- [Deliberative discussion, detectable through dialogue acts, is characterized by social cooperation and openness to persuasion and should lead to better learning outcomes](../claims/deliberative-discussion-dialogue-acts.md) [+W]
+- [Deliberative discussion, marked by social cooperation and openness to persuasion, is expected to lead to better learning outcomes, and dialogue acts are proposed as indicators of it](../claims/deliberative-discussion-dialogue-acts.md) [+W]
 - [Machine learning, including neural nets, can detect localized instances of good or poor collaboration during collaborative learning](../claims/neural-nets-detect-collaboration-quality.md) [+W]
 - [LLM participant agents clarify stage goals, keep discussions on topic, and prompt deeper ethical reflection](../claims/llm-participants-stage-goal-clarification.md) [+W]
 - [Dialogue acts can distinguish balanced, supportive collaborative learning groups from unbalanced, unsupportive ones](../claims/dialogue-acts-distinguish-group-types.md) [+W]

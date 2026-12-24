@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Blended-model students performed about twice as many suturing practice attempts as controls, and simulation attempts correlated with skills scores
-description: Blended-model students performed about twice as many suturing practice attempts as controls, and simulation attempts correlated with skills scores
+title: "Blended-model students made about twice as many practice attempts on a virtual simulator as controls made in physical practice, and simulation attempts correlated with skills scores"
+description: "Blended-model students made about twice as many practice attempts on a virtual simulator as controls made in physical practice, and simulation attempts correlated with skills scores"
 id: doubled-practice-attempts-correlate-with-skills-scores
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Blended-model students performed about twice as many suturing practice attempts as controls, and simulation attempts correlated with skills scores
+# Blended-model students made about twice as many practice attempts on a virtual simulator as controls made in physical practice, and simulation attempts correlated with skills scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The experimental group performed substantially more suturing attempts (18.4 ± 4.7) than controls (9.2 ± 3.1), a 2.0-fold increase (p < 0.001). [→ Zhang Wang 2025](#zhang-wang-2025)
+`q2 i?` The experimental group made more practice attempts, on the virtual simulation platform (18.4 ± 4.7), than controls made in physical practice (9.2 ± 3.1), a 2.0-fold difference (p < 0.001). [→ Zhang Wang 2025](#zhang-wang-2025)
 `q2 i3` Simulation attempts showed a significant positive correlation with Structured Clinical Skills Assessment scores (r = 0.68, p < 0.001). [→ Zhang Wang 2025 (2)](#zhang-wang-2025-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Zhang Wang, Li Zonghuan, Li Pengcheng, Liu Changhuan, Wang Zheng, Liu Yuping, Zh
 
 `q2 · i?` · `causal · r2`
 
-Procedural repetition metrics comparing practice counts between the blended and control groups. The blended group's "18.4 ± 4.7" suturing attempts versus "9.2 ± 3.1" in controls was reported as significant; similar differentials were observed across all assessment stations.
+Procedural repetition metrics comparing practice counts between the blended and control groups. The blended group's "18.4 ± 4.7" suturing attempts versus "9.2 ± 3.1" in controls was reported as significant; the article states that the first figure counts virtual simulation attempts and the second physical practice attempts; similar differentials were observed across all assessment stations.
 
 > "the experimental group performed substantially more suturing attempts (18.4 ± 4.7) compared to controls (9.2 ± 3.1), constituting a 2.0-fold increase (p < 0.001)."
 
@@ -61,7 +61,7 @@ Correlational analysis of the experimental group's virtual simulation engagement
 > "Significant positive correlation was observed between simulation attempts and Structured Clinical Skills Assessment scores (r = 0.68, p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Statistics do not agree with each other: the mediation analysis gives a total effect of 8.40 points where Table 2 gives a difference of 4.50; a matched difference of 7.3 points is said to be 83% of the original; t = 0.531 is printed with p = 0.287.
 
 ## Related Claims
 - [Hybrid simulation-based training yields higher post-intervention suturing skill scores than routine mannequin training (P = 0.013, Cohen's d > 0.80)](hybrid-simulation-higher-suturing-scores-than-routine-training.md) — related

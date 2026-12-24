@@ -68,7 +68,7 @@ Between-group AttrakDiff2 comparison in the same RCT: all four scales showed no 
 - [Qualitative feedback showed the 360° VR module was fun but caused mild dizziness, while the 2D module was easy to follow but tedious](qualitative-feedback-vr-fun-dizziness-2d-tedious.md) — related
 - [VR module matched a textbook on anatomy knowledge at pre-, post- and retention testing while being rated more engaging and motivating (Stepan et al.)](stepan-vr-equal-knowledge-higher-motivation.md) — related
 - [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [Overall subjective rating of the two video formats does not differ significantly, but evaluations of 360° videos are more heterogeneous](360-video-rating-null-heterogeneous-evaluations.md) — related
 - [MAR n-back training did not produce significantly higher immersion than traditional 2D n-back training on the modified IEQ](mar-nback-no-immersion-advantage-over-2d.md) — related
 - [Intention to use 360° videos does not differ significantly from conventional videos](360-video-conventional-video-no-intention-difference.md) — related

@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` Dewey holds that separating morals from the common problems of living creates social ills, and that administrative practice is chiefly a matter of reflective appraisal of the values served by decision options. [→ Willower 1992](#willower-1992)
+`q1 i?` Dewey holds that separating morals from the common problems of living creates social ills; Willower draws from this that administrative practice is chiefly a matter of reflective appraisal of the values served by decision options. [→ Willower 1992](#willower-1992)
 
 ## Evidence
 

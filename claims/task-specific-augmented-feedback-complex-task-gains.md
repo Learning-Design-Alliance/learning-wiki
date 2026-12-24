@@ -45,6 +45,6 @@ Randomized trial reviewed in Table 2 training a simple bimanual-carrying task, a
 
 
 ## Related Claims
-- [Real-time augmented reality speed overlays nearly doubled novice instrument velocity in bimanual carrying, with gains retained at two weeks](ar-speed-overlay-instrument-velocity-retention.md) — related
+- [Novices' instrument velocity in bimanual carrying nearly doubled after training with real-time augmented reality speed overlays, and the gain was still present at two weeks](ar-speed-overlay-instrument-velocity-retention.md) — related
 - [Skills trained in the FLS suture-with-intracorporeal-knot exercise did not easily transfer to the more complex SUTT1 stitching and knot-tying task](fls-suture-skills-poor-transfer-sutt1.md) — related
 - [The authors propose skill complexity as an explanation for heterogeneous Mental Training effects across studies](mental-training-complexity-moderator-hypothesis.md) — related

@@ -71,7 +71,7 @@ Further item-level comparisons in the same exam-phase analysis showed the medica
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — a broader claim this one bears on
 - [Scaffolding level provides no consistent additional predictive information about subsequent exam performance beyond prior achievement and observed dialogue behavior](scaffolding-little-incremental-exam-prediction.md) — related
 - [Strengthening an agent's empathic persona did not translate into broader knowledge delivery: the revised family-member agent had high role-play quality but the lowest knowledge coverage](empathy-revision-did-not-improve-knowledge-coverage.md) — related
-- [Some VSP history-taking behaviors correlated with clinical reasoning metrics](vsp-behaviors-correlate-clinical-reasoning.md) — related
+- [Some history-taking behaviours with a virtual standardised patient correlated weakly with clinical reasoning measures](vsp-behaviors-correlate-clinical-reasoning.md) — related
 - [Empathy and communication interventions show short-term gains but evidence on persistence over time is inconsistent](soft-skills-intervention-gains-not-sustained.md) — related
 - [AI-VPs delivering immediate, targeted feedback improve empathic communication in subsequent human-based interviews](ai-vp-feedback-improves-empathic-communication.md) — related
 - [AI-SP training was associated with higher simulated clinical interview scores in information collection, communication, and diagnostic reasoning, but not empathy](ai-sp-interview-performance-empathy-null.md) — related

@@ -45,5 +45,5 @@ Umbrella review meta-analysis (DerSimonian-Laird random effects) of nine review-
 
 
 ## Related Claims
-- [Effects are consistent across intervention types: clinical simulation (SMD 0.46), VR (SMD 0.47), and AR/MR (SMD 0.44) with no statistically significant subgroup differences](empathy-effect-consistent-across-modalities.md) — a narrower finding that bears on this claim
+- [Clinical simulation (SMD 0.46), VR (SMD 0.47) and AR/MR (SMD 0.44) show similar pooled effects on mostly self-reported empathy in health care education, with no significant subgroup differences](empathy-effect-consistent-across-modalities.md) — a narrower finding that bears on this claim
 - [All three ECE modalities show significant positive effects, with real clinical interactions showing the largest pooled effect](ece-types-subgroup-effects.md) — related

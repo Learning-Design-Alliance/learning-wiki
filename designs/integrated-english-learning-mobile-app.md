@@ -39,9 +39,9 @@ A mobile learning application developed to address the fragmentation of learner 
 - English vocabulary
 
 ### Claims
-- [Cw Success Rate 89 23 To 96 92](../claims/cw-success-rate-89-23-to-96-92.md) [+M]
-- [Sus Scores 71 8 To 78 6 Good](../claims/sus-scores-71-8-to-78-6-good.md) [+M]
-- [Ueq Dimensions Enhanced Average 1 92](../claims/ueq-dimensions-enhanced-average-1-92.md) [+M]
+- [Cw Success Rate 89 23 To 96 92](../claims/cw-success-rate-89-23-to-96-92.md) [+W]
+- [Sus Scores 71 8 To 78 6 Good](../claims/sus-scores-71-8-to-78-6-good.md) [+W]
+- [Ueq Dimensions Enhanced Average 1 92](../claims/ueq-dimensions-enhanced-average-1-92.md) [+W]
 
 ## Related Designs
 - 

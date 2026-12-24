@@ -38,8 +38,8 @@ To test whether a teaching intervention serves both high and low scorers, the ar
 
 ## Claims
 
-- [Low scorers' knowledge gain was significantly greater with simulation-based teaching than with traditional small group teaching, in a randomized trial with first-year medical students](../claims/sbe-low-scorers-greater-gain.md) [+M]
-- [First-year medical students taught respiratory physiology with simulation-based education showed significantly greater knowledge gain than students receiving traditional small group teaching](../claims/sbe-greater-knowledge-gain-than-tsgt-first-year-physiology.md) [+M]
+- [Low scorers gained more from pre-test to post-test with simulation-based than with small group teaching in a randomized trial, but they started lower and both groups ended with similar scores](../claims/sbe-low-scorers-greater-gain.md) [+M]
+- [First-year medical students gained about 3 points on a respiratory physiology test after simulation-based teaching and about 2 after small group teaching, but the reported test of the difference is unreliable](../claims/sbe-greater-knowledge-gain-than-tsgt-first-year-physiology.md) [+M]
 
 ## Related Strategies
 

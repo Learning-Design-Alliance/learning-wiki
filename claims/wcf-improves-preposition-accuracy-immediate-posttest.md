@@ -47,7 +47,7 @@ Quasi-experiment with 25 experimental and 25 control students in intact classes;
 
 ## Related Claims
 - [Most students judge written corrective feedback alone insufficient and want accompanying metalinguistic explanation](wcf-alone-insufficient-need-metalinguistic-explanation.md) — related
-- [Preposition accuracy gains from written corrective feedback are retained two weeks after treatment](wcf-gains-retained-delayed-posttest.md) — related
+- [Students given written corrective feedback with an oral grammar tutorial still used prepositions more accurately than a comparison group two weeks later](wcf-gains-retained-delayed-posttest.md) — related
 - [In a study of four intact EFL classes, the class given metalinguistic feedback outscored the class given recasts on an immediate wh-question grammaticality test, but not significantly on the delayed test](metalinguistic-beats-recasts-immediate-not-delayed.md) — related
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — a broader claim this one bears on
 - [Child EFL learners receiving recasts in task-based lessons improve their production of third person singular -s from pretest to posttest, in a study with no no-recast comparison group](recasts-facilitate-child-efl-third-person-s-development.md) — related

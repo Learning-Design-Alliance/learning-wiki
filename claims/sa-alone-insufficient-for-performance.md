@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-assessment alone may not significantly impact academic performance; effects depend on integration into a broader formative framework
-description: Self-assessment alone may not significantly impact academic performance; effects depend on integration into a broader formative framework
+title: "A review of self-assessment in medical education found two studies with little association between self-assessment and academic performance, and advises combining it with feedback and reflection"
+description: "A review of self-assessment in medical education found two studies with little association between self-assessment and academic performance, and advises combining it with feedback and reflection"
 id: sa-alone-insufficient-for-performance
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-10
 sources:
   - id: zheng-b-2024
     resource: "https://doi.org/10.1080/07853890.2024.2421441"
@@ -21,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Self-assessment alone may not significantly impact academic performance; effects depend on integration into a broader formative framework
+# A review of self-assessment in medical education found two studies with little association between self-assessment and academic performance, and advises combining it with feedback and reflection
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The review indicates SA on its own might not significantly impact students' academic performance. [→ Zheng B 2024](#zheng-b-2024)
+`q3 i?` Two of the 39 reviewed studies suggested a scant association between self-assessment (SA) and academic performance, while two others linked it to better knowledge retention or examination scores; the authors conclude that SA on its own might not significantly affect academic performance. [→ Zheng B 2024](#zheng-b-2024)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Zheng B, He Q, Lei J. (2024). Informing factors and outcomes of self-assessment 
 
 `q3 · i?` · `review · r3`
 
-In the discussion, the review synthesizes that SA alone "might not significantly impact students’ academic performance", citing two reviewed studies; the authors recommend integrating SA with reflective practice, goal setting, peer feedback, and video recordings.
+In the discussion, the review synthesizes that SA alone "might not significantly impact students’ academic performance", citing two reviewed studies that found a scant association. The results section also reports two studies with positive findings, for knowledge retention and for examination scores. The authors recommend integrating SA with reflective practice, goal setting, peer feedback, and video recordings.
 
 > "Our review indicates that SA, on its own, might not significantly impact students’ academic performance [38,56]."
 

@@ -25,7 +25,7 @@ A standalone computer-assisted physics learning package developed by Gambari et 
 
 - [Both Jigsaw II and ICI groups improved from pre-test to post-test, indicating both benefited from computer-assisted instruction.](../claims/both-groups-improved-cai.md) [+W]
 - [All three groups gained from pretest to posttest, with the computer-assisted STAD group showing the highest mean gain score in physics achievement](../claims/stad-highest-mean-gain-achievement.md) [+W]
-- [Computer-assisted Jigsaw II cooperative learning produced significantly higher physics post-test achievement than individualized computer instruction.](../claims/caj2-achievement-gains-over-ici.md) [+W]
+- [Students taught physics with computer-assisted Jigsaw II cooperative learning scored significantly higher on the post-test than students taught with individualized computer instruction](../claims/caj2-achievement-gains-over-ici.md) [+W]
 
 ## Related Products and Programmes
 -

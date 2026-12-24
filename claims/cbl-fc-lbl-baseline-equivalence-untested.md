@@ -45,7 +45,7 @@ Baseline 30-item single-choice test administered three days before the intervent
 
 
 ## Related Claims
-- [CBL-FC students achieve significantly higher post-intervention test scores than LBL students in pulmonary imaging education](cbl-fc-higher-post-test-scores-pulmonary-imaging.md) — related
+- [In a quasi-randomized study of 26 students, those taught pulmonary imaging with case-based flipped classes scored higher on the post-test than those taught by lecture, with no difference on the theoretical knowledge questions](cbl-fc-higher-post-test-scores-pulmonary-imaging.md) — related
 - [No significant baseline differences between BOPPPS/FC-CBL and LBL groups on demographics or entry-level scores](boppps-fc-cbl-lbl-no-baseline-differences.md) — related
 - [BOPPPS-CBL instruction is associated with significantly higher adjusted post-test knowledge scores than lecture-based learning in undergraduate HAI education](boppps-cbl-higher-adjusted-posttest-hai-knowledge.md) — related
 - [No significant difference between CBL-FC and LBL groups in theoretical knowledge after intervention](cbl-fc-no-gain-theoretical-knowledge.md) — related

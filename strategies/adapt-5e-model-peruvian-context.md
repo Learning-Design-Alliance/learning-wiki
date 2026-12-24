@@ -41,7 +41,7 @@ The article's concluding recommendation is that, because well-structured didacti
 - [Achievement on every 5E phase rose from pretest to posttest in the Pasco study, for example explore from 36% to 73% and explain from 41% to 77%](../claims/5e-phase-achievement-pretest-posttest-pasco.md) [+M]
 - [Posttest scores exceeded pretest scores on all printed descriptive statistics (mean 15.27 to 17.36, median 15.50 to 18.00, minimum 8 to 11, maximum 19 to 20)](../claims/pretest-posttest-descriptives-5e-pasco.md) [+W]
 - [The 5E instructional model was followed by significantly higher scores on a six-item Likert instrument for meaningful learning of Science and Technology (Wilcoxon p = 0.008) in a pre-experimental study of 22 Peruvian secondary students](../claims/wilcoxon-p008-5e-meaningful-learning-pasco.md) [+W]
-- [The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change](../claims/animation-5e-attitude-change-experimental-only.md) [+W]
+- [Seventh graders' attitudes toward Turkish lessons changed significantly over a unit taught with animation-supported 5E lessons but not over a unit taught with the usual programme](../claims/animation-5e-attitude-change-experimental-only.md) [+W]
 - [The 5E intervention produced no significant differences on any of the three attitude-scale subfactors](../claims/5e-attitude-scale-no-significant-differences.md) [~W]
 
 ## Related Patterns

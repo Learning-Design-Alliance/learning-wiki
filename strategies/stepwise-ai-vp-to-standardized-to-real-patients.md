@@ -17,7 +17,7 @@ sources:
 # Sequence interview training stepwise from AI-VPs to standardized patients to real patients
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 3 studies (2 review, 1 quant-synthesis), `q2`–`q3` · 1 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 8 studies (5 causal, 2 review, 1 quant-synthesis), `q2`–`q3` · 2 of 8 report an effect size · 3 claims rest on one study
 
 ## Description
 The review proposes a progressive training pathway in which learners begin clinical interview practice with AI-VPs, move to standardized patients, and finish with real patient encounters. The authors state "A stepwise training pathway could be implemented, whereby students initiate their learning of clinical interviews with AI-VPs, subsequently progress to standardized patients, and ultimately transition to real patient encounters." This sequencing is intended to promote gradual complexity increase, reduce initial anxiety, allow consequence-free repetition, and consolidate interpersonal and clinical skills, aligning with experiential learning principles.

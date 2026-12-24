@@ -41,7 +41,7 @@ The article recommends video training as an alternative to face-to-face instruct
 
 ## Claims
 
-- [Video-group participants largely watched the training videos on the assessment day, amounting to just-in-time training](../claims/just-in-time-video-viewing-assessment-day.md) [~W]
+- [Most trainees given a month's free access to protective-equipment training videos watched them again on the day they were assessed](../claims/just-in-time-video-viewing-assessment-day.md) [~W]
 - [Video training consumed roughly one-third of the time of instructor-led training in this trial](../claims/video-training-one-third-time-instructor.md) [+W]
 - [Video training and instructor-led training produce no statistically significant difference in PPE doffing scores one month after training](../claims/video-vs-instructor-doffing-no-significant-difference.md) [+W]
 - [Video training and instructor-led training produce no statistically significant difference in PPE donning scores one month after training](../claims/video-vs-instructor-donning-no-significant-difference.md) [+W]

@@ -64,7 +64,7 @@ Random-effects meta-analysis of 61 primary studies (N = 7036) comparing animated
 - [Animations can be superior to static graphics for learning tasks involving human motor movement](human-movement-effect-animations-motor-tasks.md) — a narrower finding that bears on this claim
 - [Dynamic slides did not improve knowledge acquisition compared to static slides](dynamic-slides-no-knowledge-benefit.md) — reports the opposite
 - [Animation outperforms static pictures for learning about a biological process with spoken narration](animation-outperforms-static-pictures-photosynthesis.md) — a narrower finding that bears on this claim
-- [Static and dynamic graphics produce equivalent learning gains for children learning from a multimedia science lesson](static-dynamic-graphics-equivalent-gains.md) — reports the opposite
+- [Static and dynamic graphics led to similar gains in children's knowledge of water molecules from a multimedia science lesson](static-dynamic-graphics-equivalent-gains.md) — reports the opposite
 - [Animation-enriched virtual patients produce more overall 'competent' PBLS ratings than video instruction, which outperforms static-media VP](animation-enriched-vp-more-competent-ratings-pbls.md) — a narrower finding that bears on this claim
 - [Animation-enriched VP yields superior procedural quality compared with static-media VP, while video instruction does not differ from either](animation-enriched-vp-procedural-quality-pbls.md) — a narrower finding that bears on this claim
 - [The dynamic-over-static advantage varies by learning domain: strongest for geology/other sciences and nonsyllabi manipulative-procedural tasks, near zero for syllabi tasks](learning-domain-moderates-dynamic-static-effect.md) — a narrower finding that bears on this claim

@@ -46,9 +46,9 @@ Wilcoxon signed-rank within-group analyses in the RCT show both conditions impro
 
 ## Related Claims
 - [Personalised video-assisted feedback raises confidence in learning but not satisfaction with current learning](personalised-video-feedback-confidence-not-satisfaction-subdimension.md) — related
-- [Personalised video-assisted feedback in simulation significantly increases student satisfaction and self-confidence compared to structured self-debriefing](personalised-video-feedback-raises-satisfaction-self-confidence.md) — related
+- [Personalised video-assisted feedback after simulation raises students' self-confidence in learning, but not their satisfaction, compared with structured self-debriefing](personalised-video-feedback-raises-satisfaction-self-confidence.md) — related
 - [High-fidelity simulation yields higher student satisfaction and self-confidence in learning than low-fidelity models](hfs-3d-printer-moulage-higher-satisfaction-selfconfidence.md) — related
-- [High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence](hfs-ect-procedural-skills.md) — reports the opposite
+- [High-fidelity simulation raised psychiatry residents' ECT procedural skills more than traditional training in two small randomised trials, while results for knowledge and confidence were mixed](hfs-ect-procedural-skills.md) — reports the opposite
 - [HF simulation shows no significant benefit for satisfaction, confidence, or teamwork behaviors, and no long-term knowledge retention benefit](hf-simulation-null-secondary-outcomes.md) — reports the opposite
 - [High-fidelity simulation produced a significantly larger total self-confidence change score than theoretical instruction alone in senior nursing students](hfs-larger-selfconfidence-change-score-rct.md) — related
 - [Simulation-assisted application increases nursing students' satisfaction and self-confidence in learning compared with clinical practice alone](simulation-raises-nursing-satisfaction-self-confidence.md) — related

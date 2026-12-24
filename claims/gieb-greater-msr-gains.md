@@ -52,6 +52,6 @@ ANCOVA on the same 60-student quasi-experiment using the 12-item self-report MSL
 - [Metacognitive questioning raises eighth-graders' post-intervention metacognition scores relative to regular classroom activities](metacognitive-questioning-metacognition-gains.md) — related
 - [Open inquiry instruction produces significantly higher metacognitive skills than conventional teaching in high school biology](open-inquiry-higher-metacognitive-skills.md) — related
 - [Training metacognitive self-regulation (self-testing plus selective restudy) produced greater paired-associate learning improvements in older adults than traditional encoding-strategy training when study was self-paced](metacognitive-selfregulation-training-beats-strategy-training.md) — related
-- [Integrating jigsaw teaching into SRL cycle instruction improves nursing students' total self-regulated learning ability more than traditional lecture teaching](jigsaw-srl-instruction-raises-srl-ability-nursing.md) — related
+- [Nursing students taught with jigsaw teaching built into a self-regulated learning cycle rated their self-regulated learning ability higher than students taught by traditional lectures](jigsaw-srl-instruction-raises-srl-ability-nursing.md) — related
 - [GIEB students showed significantly greater improvement in physics achievement than traditional-lecture students receiving oral metacognitive strategy instruction](gieb-greater-physics-achievement-gains.md) — related
 - The traditional-lecture group showed no significant gains on any of the three outcome measures — related

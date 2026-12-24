@@ -46,7 +46,7 @@ Questionnaire administered to 41 students randomly chosen from five classes at t
 
 
 ## Related Claims
-- [Learners did not gain more vocabulary from favored-context (sport) passages than from disfavored-context (geography) passages; the favored-context hypothesis was rejected](favored-context-hypothesis-rejected-sport-vs-geography.md) — related
+- [Learners' vocabulary scores rose after lessons on both a favored topic (sport) and a disfavored topic (geography); the authors reported no advantage for the favored topic, but their printed scores show a larger gain for sport](favored-context-hypothesis-rejected-sport-vs-geography.md) — related
 - [Reading as a pastime peaked at about one-fifth of preferences among thirteen-to-fourteen-year-old girls](reading-peaks-early-adolescence-girls-1920.md) — related
 - [Among 800 girls aged six to twenty interviewed in 1917-18, active games and sports constituted at least half of recreational preferences across the entire age range](active-games-dominate-girls-recreation-1920.md) — related
 - [Students' favourable attitudes towards sports were positively associated with higher academic achievement](student-sports-attitudes-academic-achievement.md) — related

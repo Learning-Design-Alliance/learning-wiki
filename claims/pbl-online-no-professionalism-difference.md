@@ -46,8 +46,8 @@ Post-internship professionalism comparison of 68 students (N = 30 vs N = 38) in 
 
 ## Related Claims
 - [Before the cardiac surgery internship, the PBL-online and traditional groups showed no significant differences in self-learning ability scale scores](pbl-online-no-pre-internship-difference.md) — related
-- [During the cardiac surgery internship, PBL-plus-Tencent-Conference teaching produced higher participation, teacher-student interaction and acceptance/understanding scores than traditional teaching, with no difference in concentration](pbl-online-during-internship-engagement.md) — related
-- [PBL-plus-Tencent-Conference teaching produced higher post-internship mastery of cardiac surgical history taking and ancillary tests than traditional teaching, with no differences on overall satisfaction items](pbl-online-post-internship-skills.md) — related
+- [During a cardiac surgery internship, a class taught with PBL plus Tencent Conference rated its participation, teacher-student interaction and understanding higher than a class taught traditionally, with no difference in concentration](pbl-online-during-internship-engagement.md) — related
+- [After a cardiac surgery internship, a class taught with PBL plus Tencent Conference rated its mastery of history taking and ancillary tests higher than a class taught traditionally, with no difference on overall satisfaction or the other mastery items](pbl-online-post-internship-skills.md) — related
 - [PBL plus Tencent Conference online teaching did not significantly differ from traditional teaching on the total cardiac surgery teaching questionnaire score, despite a descriptively higher PBL-group mean](pbl-online-no-total-score-difference.md) — related
 - [Students in the PBL-online group had significantly higher grade point averages in their internship semester than the traditional group, but the two groups were not equivalent at baseline](pbl-online-group-gpa-difference.md) — related
 - [Integrated online-PBL-CBL teaching improves overall Mini-CEX clinical competence but not its individual sub-dimensions](online-pbl-cbl-minicex-overall-competence-gain.md) — related

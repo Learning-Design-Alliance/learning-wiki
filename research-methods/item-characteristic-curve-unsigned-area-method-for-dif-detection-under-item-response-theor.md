@@ -18,7 +18,7 @@ sources:
 # Item characteristic curve (unsigned area) method for DIF detection under item response theory
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 associational), `q1`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 associational), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The ICC method compares item characteristic curves estimated separately for reference and focal groups, computing the unsigned area between the male and female curves as a DIF index, using a probability index developed by Linn. Item parameters come from Samejima's graded-response model with random MML estimation, with a linear transformation placing groups on a common scale. A randomly split reference-group baseline estimates DIF attributable to sampling variation. The article notes this procedure yields one index per pair of rating categories rather than a simultaneous estimate.
@@ -29,8 +29,8 @@ The ICC method compares item characteristic curves estimated separately for refe
 - **Differential item functioning as a psychometric procedure for detecting potential item bias across test-taker groups**: Differential item functioning (DIF) is a psychometric procedure for detecting whether items function differently across groups of test-takers with equal latent ability, indicating possible construct-irrelevant variance and bias. The article defines it: "DIF occurs when test-takers with the same latent ability but from different groups have an unequal probability of correctly answering a test item." It distinguishes uniform DIF (difficulty differences) from nonuniform DIF (discrimination differences), and treats statistical flagging as a first stage followed by expert sensitivity review to conclude potential bias. (Dale Esther Dasari et al. (2025))
 
 ### Claims
-- [The assessment violates IRT assumptions of unidimensionality and local independence, which the authors identify as a likely cause of the method discrepancy](../claims/irt-assumption-violations-cause-dif-method-discrepancy.md) [+W]
-- [Statistically significant DIF appears in 20%, 15%, and 11% of items on anatomy, histology, and physiology preclinical exams respectively](../claims/dif-prevalence-three-preclinical-courses.md) [+M]
+- [The assessment violates IRT assumptions of unidimensionality and local independence, which the authors identify as one possible cause of the discrepancy between DIF methods](../claims/irt-assumption-violations-cause-dif-method-discrepancy.md) [+W]
+- [At one medical school, 20% of anatomy, 15% of histology and 11% of physiology exam items functioned differently by sex or race](../claims/dif-prevalence-three-preclinical-courses.md) [+M]
 
 ## Related Research Methods
 -

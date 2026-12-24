@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adding 10 minutes of VR training to conventional training yields overall LP proficiency comparable to 30 minutes of purely conventional training in preclinical medical students
-description: Adding 10 minutes of VR training to conventional training yields overall LP proficiency comparable to 30 minutes of purely conventional training in preclinical medical students
+title: "Replacing 10 of 30 minutes of conventional lumbar puncture training with VR made no significant difference to overall proficiency in preclinical medical students"
+description: "Replacing 10 of 30 minutes of conventional lumbar puncture training with VR made no significant difference to overall proficiency in preclinical medical students"
 id: vr-supplemented-lp-training-comparable-overall-proficiency
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Adding 10 minutes of VR training to conventional training yields overall LP proficiency comparable to 30 minutes of purely conventional training in preclinical medical students
+# Replacing 10 of 30 minutes of conventional lumbar puncture training with VR made no significant difference to overall proficiency in preclinical medical students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The total number of key points completed did not differ significantly between the VRT and CT groups at the first LP assessment (7.79 vs 8.29, P = 0.282). [→ Zou Xinyang 2026](#zou-xinyang-2026)
+`q3 i?` The total number of key points completed did not differ significantly between the VRT and CT groups at the first LP assessment (7.79 vs 8.29 of 12, P = 0.282), though the CT group did better on three individual steps and the VRT group on one. [→ Zou Xinyang 2026](#zou-xinyang-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Zou Xinyang, Chen Lina, Shi Yisen, Yang Kaitai, Chen Xinyan, Zeng Aiying, Peng X
 
 `q3 · i?` · `causal · r2`
 
-Randomized controlled trial of 88 medical students randomly assigned to CT (N=45, 30 min conventional) or VRT (N=43, 20 min conventional plus 10 min VR); blinded neurologists scored an independent simulator-based LP. "The total number of key points completed did not differ significantly" with a mean difference (VRT − CT) of −0.50 points (95% CI: −1.41 to 0.42).
+Randomized controlled trial of 88 medical students randomly assigned to CT (N=45, 30 min conventional) or VRT (N=43, 20 min conventional plus 10 min VR); blinded neurologists scored an independent simulator-based LP. "The total number of key points completed did not differ significantly" with a mean difference (VRT − CT) of −0.50 points (95% CI: −1.41 to 0.42). The CT group more often succeeded at preparation and donning gloves, administering anesthesia and completing the procedure, and the VRT group at measuring CSF pressure. The VRT group also had a 5-minute VR familiarisation session, and the trial was not described as an equivalence test.
 
 > "The total number of key points completed did not differ significantly between the VRT and CT groups (VRT group vs CT group: 7.79 ± 2.23 vs 8.29 ± 2.08, P = 0.282)"
 

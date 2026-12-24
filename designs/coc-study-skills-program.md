@@ -43,7 +43,7 @@ An 8-week voluntary program meeting once weekly for 80 minutes on Fridays, led b
 ### Claims
 - [Full participants in an 8-week cocurricular study-skills program scored higher than nonparticipants on exam 2 at low and medium preparedness, and on final grade only at medium preparedness, in introductory biology](../claims/coc-improves-grades-low-medium-preparedness.md) [+M]
 - [Coc Improves Course Retention](../claims/coc-improves-course-retention.md) [+M]
-- [Coc Shift Passive To Active Strategies](../claims/coc-shift-passive-to-active-strategies.md) [+M]
+- [Coc Shift Passive To Active Strategies](../claims/coc-shift-passive-to-active-strategies.md) [+W]
 
 ## Related Designs
 - 

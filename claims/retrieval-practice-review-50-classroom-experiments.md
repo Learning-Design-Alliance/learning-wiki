@@ -9,7 +9,6 @@ generated:
   at: 2026-10-19
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-05
 sources:
   - id: dillon-h-murphy-2023
     resource: "https://doi.org/10.1007/s10648-023-09808-3"
@@ -33,10 +32,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r3` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Retrieval practice yielded medium to large benefits in most (57%) of 50 classroom experiments, across education levels, content areas, designs, delays, and formats. [→ Dillon H. Murphy 2023](#dillon-h-murphy-2023)
+`q3 i?` In a review of 50 classroom experiments, retrieval practice yielded medium to large benefits in most cases (57%), with positive effects seen across education levels, content areas, designs, delays, and formats. [→ Dillon H. Murphy 2023](#dillon-h-murphy-2023)
 `q3 i?` Only 6% of the reviewed experiments were conducted in non-WEIRD countries, leaving generalizability to more diverse contexts undetermined. [→ Dillon H. Murphy 2023 (2)](#dillon-h-murphy-2023-2)
 
 ## Evidence

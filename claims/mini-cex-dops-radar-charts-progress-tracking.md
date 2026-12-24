@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Radar charts after feedback helped novice nurses identify strengths, weaknesses and track progress across clinical domains
-description: Radar charts after feedback helped novice nurses identify strengths, weaknesses and track progress across clinical domains
+title: "Educators said radar charts of assessment scores show novice nurses their strengths, weaknesses and progress"
+description: "Educators said radar charts of assessment scores show novice nurses their strengths, weaknesses and progress"
 id: mini-cex-dops-radar-charts-progress-tracking
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-06
 sources:
   - id: nie-shengxiao-2026
     resource: "https://doi.org/10.1136/bmjopen-2025-113912"
@@ -21,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Radar charts after feedback helped novice nurses identify strengths, weaknesses and track progress across clinical domains
+# Educators said radar charts of assessment scores show novice nurses their strengths, weaknesses and progress
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Educator-completed radar charts of competency scores serve a dual purpose of helping nurses identify strengths and weaknesses and highlighting specific areas for improvement. [→ Nie Shengxiao 2026](#nie-shengxiao-2026)
+`q2 i?` Educators who completed radar charts of competency scores after feedback said the charts show nurses what they do well and what they need to improve; whether the charts changed performance was not measured. [→ Nie Shengxiao 2026](#nie-shengxiao-2026)
 
 ## Evidence
 

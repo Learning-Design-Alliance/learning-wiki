@@ -47,4 +47,4 @@ The same linear mixed model on log-transformed post-test fractions knowledge rep
 ## Related Claims
 - [Adaptive task difficulty significantly improved fraction knowledge for students in the inattentive unfavorable (lower-SES-associated) profile compared to no scaffolding](adaptive-task-difficulty-benefits-unfavorable-profile.md) — related
 - [Adaptive task difficulty significantly improved performance for students at non-academic-track schools compared to control](adaptive-task-difficulty-benefits-nonacademic-track.md) — related
-- [None of the three scaffolds showed a significant main effect on fraction knowledge across the whole sample](no-main-effects-of-scaffolds.md) — related
+- [None of the three scaffolds showed a significant main effect on students' fraction knowledge](no-main-effects-of-scaffolds.md) — related

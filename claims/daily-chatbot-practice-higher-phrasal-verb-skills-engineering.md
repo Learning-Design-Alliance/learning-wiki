@@ -50,6 +50,6 @@ Two groups formed from placement testing, not randomly: the authors report "бо
 - [In engineering students who added daily chatbot practice, productive phrasal-verb skills rose more from entry to final test than receptive ones](chatbot-group-productive-phrasal-verb-gains-exceed-receptive.md) — related
 - [Korean college students who chat with an English chatbot as homework score higher on a standardized listening test than classmates who do not](chatbot-homework-higher-toeic-listening-korean-college.md) — related
 - [Linking the sound of phrasal verbs to meaning and building word associations remained weak spots even with daily chatbot practice](chatbot-practice-listening-and-associations-remain-weak.md) — related
-- [Cognitive-linguistic instruction of phrasal verbs outperforms translation for exposed phrasal verbs among intermediate Iranian EFL learners](cognitive-linguistics-outperforms-translation-exposed-pvs.md) — related
-- [Cognitive-linguistic instruction transfers to unexposed phrasal verbs with the same particles](cognitive-linguistics-transfer-unexposed-pvs.md) — related
+- [Intermediate Iranian EFL students taught phrasal verbs through cognitive-linguistic explanation scored higher on the taught verbs than a translation group](cognitive-linguistics-outperforms-translation-exposed-pvs.md) — related
+- [Students taught phrasal verbs through cognitive-linguistic explanation scored higher than a translation group on untaught verbs with the same particles](cognitive-linguistics-transfer-unexposed-pvs.md) — related
 - [Cognitive-linguistic approach fosters learner autonomy and motivation in phrasal-verb learning](cognitive-linguistics-fosters-autonomy-motivation.md) — related

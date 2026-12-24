@@ -46,5 +46,5 @@ Analysis of ToTAL trial outcomes in Haitian Creole and French. The article descr
 
 ## Related Claims
 - [Reviews and clinical guidance recommend supporting a bilingual student's heritage language alongside English; no study cited here tests whether doing so aids English acquisition](heritage-language-preservation-supports-english-acquisition.md) — a broader claim this one bears on
-- [Failure to use mother tongue as the medium of instruction during at least the fundamental years has lasting detrimental impacts on students](mother-tongue-fundamental-years-detrimental-impact.md) — related
+- [A literature review states, citing Dutcher (2004), that not teaching in the mother tongue in the fundamental years does lasting harm to students' cognitive competence and emotional stability](mother-tongue-fundamental-years-detrimental-impact.md) — related
 - [Language of instruction is a barrier in Nepal, with basic-education textbooks published in only 24 of 123 identified languages](language-barrier-textbooks-24-languages-nepal.md) — related

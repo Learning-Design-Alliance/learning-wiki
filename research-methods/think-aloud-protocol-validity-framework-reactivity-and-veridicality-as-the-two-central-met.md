@@ -12,7 +12,7 @@ generated:
 # Think-aloud protocol validity framework: reactivity and veridicality as the two central methodological concerns
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The review organizes methodological concerns about think-aloud protocols around two constructs. Reactivity "concerns whether reporting cognitive/metacognitive processes alters the processes being reported (e.g., reading process) and/or its outcomes (e.g., comprehension or remembering of reading texts)", while veridicality "concerns whether the cognitive/metacognitive processes can be accurately and completely reported". The framework explains why design choices like training and prompting involve trade-offs: solutions to one concern may create risks for the other, a dilemma the authors highlight for self-regulated reading research.

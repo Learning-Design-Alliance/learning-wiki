@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An outdoor education program produced higher post-test environmental attitudes, uses and concern than traditional lecturing among pre-service classroom teachers
-description: An outdoor education program produced higher post-test environmental attitudes, uses and concern than traditional lecturing among pre-service classroom teachers
+title: "Pre-service classroom teachers in an outdoor environmental education course reported stronger environmental attitudes, uses and concern afterward than those in a lecture course on another campus"
+description: "Pre-service classroom teachers in an outdoor environmental education course reported stronger environmental attitudes, uses and concern afterward than those in a lecture course on another campus"
 id: outdoor-education-posttest-advantage-attitudes-uses-concern
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1118368"
     title: "Aysegul Derman, Elvan Sahin, Esme Hacieminoglu. (2016). Does Outdoor Education Make any Difference in Environmental Literacy of Pre-service Classroom Teachers? INTERNATIONAL JOURNAL OF ENVIRONMENTAL & SCIENCE EDUCATION, 11(15), 8491-8506. https://eric.ed.gov/?id=EJ1118368"
     author: Aysegul Derman, Elvan Sahin, Esme Hacieminoglu
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# An outdoor education program produced higher post-test environmental attitudes, uses and concern than traditional lecturing among pre-service classroom teachers
+# Pre-service classroom teachers in an outdoor environmental education course reported stronger environmental attitudes, uses and concern afterward than those in a lecture course on another campus
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Post-test scores differed significantly between the experimental and control groups in favor of the experimental group on environmental attitudes, uses, and concern (p<.05 for each). [→ Derman et al. 2016](#derman-et-al-2016)
+`q2 i?` Post-test scores differed significantly between the experimental and control groups in favor of the experimental group on environmental attitudes, uses, and concern (p<.05 for each), but not on environmental knowledge (p = .141). [→ Derman et al. 2016](#derman-et-al-2016)
 
 ## Evidence
 
@@ -35,19 +35,19 @@ sources:
 
 Aysegul Derman, Elvan Sahin, Esme Hacieminoglu. (2016). Does Outdoor Education Make any Difference in Environmental Literacy of Pre-service Classroom Teachers? INTERNATIONAL JOURNAL OF ENVIRONMENTAL & SCIENCE EDUCATION, 11(15), 8491-8506. https://eric.ed.gov/?id=EJ1118368
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Independent samples t-tests on post-test scores of a true-experimental pretest-posttest study with 45 experimental and 54 control pre-service teachers (27 control at post-test). The article reports "statistically significant difference" on the three dimensions, "in favor of experimental group"; no effect sizes are printed.
+Independent samples t-tests on post-test scores of a pretest-posttest study with 45 experimental and 54 control pre-service teachers (27 control at post-test). The authors call it a true experiment, but the groups were the classroom teaching programs of two different campuses. Outcomes came from a self-report environmental literacy scale. Within the experimental group, attitudes and uses rose significantly from pre-test to post-test, and concern did not (p = .078). The article reports "statistically significant difference" on the three dimensions, "in favor of experimental group"; no effect sizes are printed.
 
 > "When post test scores of experimental and control group were compared results revealed statistically significant difference between experimental and control group with respect to environmental attitudes (p<.05), environmental uses (p<.05), and environmental concern (p<.05) in favor of experimental group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Reports 54 control students at pre-test but only 27 at post-test, with no explanation of the loss.
 
 ## Related Claims
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — reports the opposite
-- [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
-- [Case-study-based teaching in 6th-grade social studies produces higher post-test environmental attitudes than existing-curriculum teaching](case-study-teaching-higher-environmental-attitudes.md) — related
+- [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — related
+- [A 6th-grade class taught social studies with case studies had higher post-test environmental attitude scores than a class taught with the existing curriculum](case-study-teaching-higher-environmental-attitudes.md) — related
 - [Outdoor learning furthers deeper learning and demonstrates the practicality of taught skills, per the Rickinson et al. review](outdoor-classroom-deeper-learning.md) — a broader claim this one bears on
 - [Environmental attitude N-gain after Ethno-STEM learning does not differ significantly between any pair of achievement groups, and all groups' N-gain is low](ethno-stem-environmental-attitude-n-gain-group-null.md) — related
 - [VR game-based learning significantly improved environmental attitudes, with the VR group outperforming the Web group after pre-test adjustment](vr-dgbl-improves-environmental-attitudes.md) — related

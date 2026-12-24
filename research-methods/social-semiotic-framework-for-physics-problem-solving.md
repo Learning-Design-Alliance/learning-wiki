@@ -26,7 +26,7 @@ The article sketches a theoretical framework in which student meaning-making dur
 - [A student solving a complex physics problem builds compound representations by linking semiotic resources across multiple modes](../claims/compound-representations-built-by-coordinating-resources.md) [+W]
 - [The disciplinary affordance of one semiotic resource can hinder the use of another during problem solving](../claims/disciplinary-affordances-can-hinder-other-resources.md) [~W]
 - [Different semiotic resources in the same mode carry different disciplinary affordances that access different aspects of physics knowledge](../claims/semiotic-resources-different-disciplinary-affordances.md) [+W]
-- [Students build new meaning onto durable representations using evanescent representations during problem solving](../claims/students-build-meaning-on-durable-representations-with-evanescent.md) [+W]
+- [In one case study, an upper-division physics student used gestures and words to build new meaning onto his diagram while solving a problem](../claims/students-build-meaning-on-durable-representations-with-evanescent.md) [+W]
 - [Recording the loop's direction as an arrow, not merely gesturing or drawing the loop, enabled Larry to simplify the Ampere's law integral](../claims/arrow-as-vector-loop-direction-enables-integral.md) [+W]
 - [A student can stand fast on a developed durable representation and later translate to a second durable representation (mathematics)](../claims/stand-fast-then-translate-to-mathematics.md) [+W]
 

@@ -45,7 +45,7 @@ Viewers-only analysis (Table 4) comparing students who watched presentation A wi
 
 
 ## Related Claims
-- [Multimedia presentation effects are strongest for procedural knowledge (technical and contextual)](multimedia-strongest-effect-procedural-knowledge.md) — related
-- [Intelligent Tutoring Systems in VET foster declarative and procedural knowledge](its-vet-foster-declarative-procedural-knowledge.md) — related
+- [Economics students who chose to watch a multimedia presentation were more likely to answer procedural knowledge questions correctly than similar students who did not, but not reliably so among viewers only](multimedia-strongest-effect-procedural-knowledge.md) — related
+- [Studies of intelligent tutoring systems in vocational training report learning gains, but without comparison groups](its-vet-foster-declarative-procedural-knowledge.md) — related
 - [Watching a multimedia presentation increases the probability of answering mid-term test questions correctly](multimedia-presentation-increases-probability-correct-answers.md) — a broader claim this one bears on
 - [Watching a pertinent multimedia presentation has a positive effect on evaluative knowledge](pertinent-multimedia-positive-effect-evaluative-knowledge.md) — related

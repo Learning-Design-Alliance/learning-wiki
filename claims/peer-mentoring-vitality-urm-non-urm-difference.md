@@ -44,6 +44,6 @@ Interaction analysis of URM status by intervention on vitality in the controlled
 
 ## Related Claims
 - [Group Peer Mentoring Improved Vitality Self Efficacy](group-peer-mentoring-improved-vitality-self-efficacy.md)
-- [On the final exam, interleaving reduced gaps for URM students, first-generation students, students with lower mother's education, and students with weaker high school mathematics preparation](interleaving-reduces-prior-knowledge-gaps-final-exam.md) — related
+- [On a calculus final exam, gaps by URM status, first-generation status, mother's education and high school mathematics preparation were smaller or reversed in the section with interleaved homework than in the section with blocked homework](interleaving-reduces-prior-knowledge-gaps-final-exam.md) — related
 - [On the midterm, interleaving significantly reduced the gap between URM and non-URM students relative to blocked homework](interleaving-reduces-urm-gap-midterm.md) — related
 - [Within the experimental group, all four motivation evaluation variables improved significantly from pre- to post-test, with vitality interest and active input very significant (p < 0.01)](eg-motivation-prepost-increase.md) — related

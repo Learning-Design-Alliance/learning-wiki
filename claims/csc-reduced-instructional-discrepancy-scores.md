@@ -46,5 +46,5 @@ Paired-samples t test comparing baseline and postintervention IS discrepancy sco
 
 ## Related Claims
 - [Delayed CSC coaching significantly improved waitlist control teachers' standardized behavior management strategy counts (d = .42)](csc-coaching-improved-behavior-management-counts.md) — related
-- [CSC coaching produced no statistically significant improvement in standardized instructional strategy counts](csc-coaching-no-significant-instructional-count-gains.md) — related
+- [Teachers' use of instructional strategies, counted by observers, did not change significantly after brief CSC coaching](csc-coaching-no-significant-instructional-count-gains.md) — related
 - [CSC coaching significantly reduced teachers' need for change in behavior management practices (BMS discrepancy scores, d = .68)](csc-reduced-behavior-management-discrepancy-scores.md) — related

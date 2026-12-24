@@ -47,5 +47,5 @@ The article's discussion-level summary of the differential patterns across quest
 ## Related Claims
 - [Clinical case discussion cohorts outperformed the national average on integrated clinical-anatomy questions in the Proficiency Test, peaking at +3.37](cbl-integrated-proficiency-test-outperformed-national-average.md) — related
 - [The 2021 cohort's integrated Proficiency Test differential sharply declined to −5.34, coinciding with stagnation of the case repository](cbl-2021-cohort-decline-case-repository-stagnation.md) — related
-- [Sensitivity and publication-bias analyses indicate the pooled CBL effect is stable despite slight publication bias](cbl-meta-analysis-stability-publication-bias.md) — related
+- [The pooled benefit of case-based learning on psychology exam scores stayed significant in sensitivity analyses, but there were signs of slight publication bias](cbl-meta-analysis-stability-publication-bias.md) — related
 - [The CBL exam-score advantage is robust to subgroup and leave-one-out sensitivity analyses but shows potential publication bias](cbl-exam-effect-robustness-publication-bias.md) — related

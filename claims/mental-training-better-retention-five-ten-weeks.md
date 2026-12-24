@@ -48,6 +48,6 @@ Curricular formative OSCE (8 stations) taken 5–10 weeks after training by all 
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Mental Training produced significantly better structured facial examination performance than See One, Do One immediately after training](mental-training-beats-sodo-immediate-facial-examination.md) — related
-- [The See One, Do One group improved significantly between T1 and T2 while the Mental Training group maintained an already high level](sodo-improved-t1-t2-mental-training-maintained.md) — related
+- [Thirty minutes of supervised practice plus mental rehearsal led to better facial examination performance right after training than 60 minutes of See One, Do One practice (quasi-randomised)](mental-training-beats-sodo-immediate-facial-examination.md) — related
+- [See One, Do One students scored higher 5–10 weeks after training than directly after it (significant for one of two raters), while the Mental Training group kept its already high level](sodo-improved-t1-t2-mental-training-maintained.md) — related
 - [No statistically significant differences between the four teaching methods at the five-to-seven-week long-term memory test](no-long-term-memory-differences-four-methods.md) — related

@@ -69,7 +69,7 @@ The final questionnaire item asked Class 2019 students about their future teachi
 
 ## Related Claims
 - [The HBOPPPS cohort had a significantly higher rate of excellence and a significantly lower rate of poor or failure scores than the other two cohorts](hboppps-score-distribution-excellence-failure.md) — related
-- [HBOPPPS raised subjective-question scores significantly, but objective-question scores did not improve over offline BOPPPS](hboppps-subjective-not-objective-score-gains.md) — related
+- [Medical students taught physiology with hybrid online and offline BOPPPS scored higher on essay questions than an earlier cohort taught offline BOPPPS, but not on objective questions](hboppps-subjective-not-objective-score-gains.md) — related
 - [Perceived learning-ability benefit of hybrid teaching declined from 2020 to 2022, and students who perceived little improvement preferred offline teaching](learning-ability-perception-declined-prefers-offline.md) — related
 - [Students taught with the fully developed HBOPPPS hybrid model earned significantly higher final examination total scores than students taught with offline BOPPPS or the immature hybrid model](hboppps-higher-final-exam-total-scores.md) — related
 - [Most undergraduate dental students preferred blended teaching, and a majority reported it reduced their study load](students-prefer-blended-teaching-orthodontics.md) — related

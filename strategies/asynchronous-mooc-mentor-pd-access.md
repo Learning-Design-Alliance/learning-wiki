@@ -17,7 +17,7 @@ sources:
 # Offer mentor PD as an online asynchronous MOOC to fit teachers' working conditions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 2 studies (1 qualitative, 1 theoretical), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 against) · 2 studies (1 qualitative, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors recommend delivering subject-specific mentor PD as a short online asynchronous course on a MOOC platform, so teachers can participate at a time and pace suiting their contexts. They argue that the asynchronous mode "successfully facilitates access to practicing mathematics teachers on a full-time teaching timetable, as the work can be carried out from any geographical location and at times convenient to each participant". Six optional live sessions per year supplement the asynchronous design.
@@ -39,7 +39,7 @@ The authors recommend delivering subject-specific mentor PD as a short online as
 ## Claims
 
 - [The VAS steps encouraged explicit engagement with mathematics education research, reflection on teaching practices, and application of research-informed strategies among mentor course participants](../claims/vas-steps-encouraged-research-engagement-and-reflection.md) [+W]
-- [MOOCs failed to deliver on their proponents' promises of transforming higher education](../claims/moocs-failed-to-deliver-on-promises.md) [-W]
+- [MOOCs failed to deliver on their proponents' promises of transforming higher education, a 2017 commentary argues](../claims/moocs-failed-to-deliver-on-promises.md) [-W]
 
 ## Related Strategies
 

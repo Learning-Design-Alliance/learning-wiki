@@ -13,14 +13,14 @@ generated:
 # Problem Presentation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 6 claims (4 for, 2 mixed) · 15 studies (4 quant-synthesis, 4 theoretical, 3 causal, 2 review, 1 associational, 1 design), `q1`–`q4` · 5 of 15 report an effect size · 2 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 mixed) · 16 studies (5 quant-synthesis, 4 theoretical, 3 causal, 2 review, 1 associational, 1 design), `q1`–`q4` · 6 of 16 report an effect size · 1 claim rests on one study
 
 ## Description
 Problem presentation is the instructional element in which learners are confronted with an authentic, ill-structured problem before receiving instruction on how to solve it. The problem functions as the organizing stimulus for inquiry: it activates prior knowledge, creates a need to know, and situates subsequent learning in a meaningful context. It is the opening move of [Problem-Based Learning](../patterns/problem-based-learning.md) and [Goal-Based Scenarios](../patterns/anchored-instruction.md), where the quality of the problem largely determines the quality of the learning that follows.
 
 ## Design Implications
 
-A well-presented problem engages learners in authentic problem-solving by making the task feel consequential and by requiring them to identify what they need to learn rather than applying a pre-taught procedure [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+W]. The presentation should specify the problem context, constraints, and success criteria while deliberately withholding the solution path. Because learners must analyze the situation before acting, prompting them to articulate their reasoning during analysis strengthens conceptual understanding [Self-explanation improves conceptual understanding.](../claims/self-explanation-improves-conceptual-understanding.md) [+S].
+A well-presented problem engages learners in authentic problem-solving by making the task feel consequential and by requiring them to identify what they need to learn rather than applying a pre-taught procedure [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]. The presentation should specify the problem context, constraints, and success criteria while deliberately withholding the solution path. Because learners must analyze the situation before acting, prompting them to articulate their reasoning during analysis strengthens conceptual understanding [Self-explanation improves conceptual understanding.](../claims/self-explanation-improves-conceptual-understanding.md) [+S].
 
 ### Context
 #### Requirements

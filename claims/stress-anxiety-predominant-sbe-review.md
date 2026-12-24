@@ -49,6 +49,6 @@ Integrative review synthesis (Whittemore & Knafl method) of 16 studies on emotio
 
 ## Related Claims
 - [Students' emotions vary before, during and after simulation, unfolding in a rollercoaster from negatively to positively loaded across the session](emotional-rollercoaster-during-simulation.md) — related
-- [Moderate stress and anxiety can facilitate health professional students' learning in simulation, improving preparedness and performance](moderate-stress-anxiety-facilitates-simulation-learning.md) — reports the opposite
+- [Reviewed studies link moderate stress and anxiety in simulation with better preparation and performance among health professional students, but findings are mixed](moderate-stress-anxiety-facilitates-simulation-learning.md) — reports the opposite
 - [Negative emotions, most commonly stress, were inversely correlated with clinical performance in some simulated or educational acute care settings](negative-emotions-inversely-correlated-performance-simulated-acute-care.md) — a narrower finding that bears on this claim
 - [Humiliation narratives show SBE can negatively impact learners' emotions for years, and that without appropriate design and facilitation, experiencing error may cause damage](sbe-humiliation-risk-error-damage.md) — related

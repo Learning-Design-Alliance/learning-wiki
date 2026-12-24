@@ -17,7 +17,7 @@ sources:
 # Stepwise digital-CBL training sequence: theory, case analysis, digital planning, then model-based operation
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's instructional pattern arranges implant training as a graduated sequence in which digital tools are introduced early and reused throughout. As printed, "The training process was arranged step by step, starting with digitally assisted theoretical learning, followed by real case analysis, digital planning on the navigation platform, and finally model-based operation." The first two hours of the course were taught beside the chair using a typical case with the navigation system's digital design module, showing three-dimensional reconstructed anatomy and implant plan design, after which trainees could independently practice on the digital platform and complete navigation-assisted and free-hand model procedures.
@@ -39,7 +39,7 @@ The article's instructional pattern arranges implant training as a graduated seq
 - clinical case analysis and treatment planning
 
 ### Claims
-- [Digital Cbl Significant Pre Post Theoretical Gain](../claims/digital-cbl-significant-pre-post-theoretical-gain.md) [+M]
+- [Digital Cbl Significant Pre Post Theoretical Gain](../claims/digital-cbl-significant-pre-post-theoretical-gain.md) [+W]
 - [Digital Cbl Dops Scores Comparable](../claims/digital-cbl-dops-scores-comparable.md) [+M]
 
 ## Sequence

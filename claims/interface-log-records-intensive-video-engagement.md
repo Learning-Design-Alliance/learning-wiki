@@ -45,6 +45,6 @@ Descriptive analysis of log records from the online-based formative assessment i
 
 
 ## Related Claims
-- [An online-based formative assessment interface with feedback and adaptive assignments helped increase pre-service teachers' performance in a sustainable and flipped STEM course](formative-assessment-interface-increased-pst-performance.md) — related
+- [Pre-service teachers' mean grade rose from 6.93 to 7.54 of 10 in a flipped STEM course using an online formative assessment interface, with no comparison-group result reported](formative-assessment-interface-increased-pst-performance.md) — related
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related
 - [Viewing of the personalized AI videos declined sharply across the quarter, with views of the first week-9 video set suggesting fewer than 10% of the course population was watching voluntarily by the end of the course](video-views-declined-across-quarter.md) — related

@@ -48,7 +48,7 @@ Two-group survey comparison of 217 Natural Sciences teachers (gamified n = 90, t
 - [No confirmed difference in effective use of class time between gamified and traditional examinations](gamified-exams-class-time-not-confirmed.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [In one mixed-methods study of university students, reported in a review, gamified vocabulary learning gave better test results, motivation and satisfaction than traditional instruction](gamification-raises-motivation-satisfaction.md) — related
-- [Content analysis of experimental-group journals identifies increased motivation, enhanced conceptual understanding, and interest-curiosity as primary themes of gamified learning experiences](journal-themes-motivation-understanding-curiosity.md) — related
+- [In journals about gamified lessons, pre-service teachers most often wrote of increased motivation, better conceptual understanding, and interest and curiosity](journal-themes-motivation-understanding-curiosity.md) — related
 - [Gamified examinations allow learning during the test, especially in the peer-correction process](gamified-exams-learning-during-test.md) — related
 - [Teachers find little difference in student performance between gamified and traditional examinations](gamified-exams-performance-little-difference.md) — related
 - [The study cannot confirm or rule out higher teacher professional satisfaction with gamified examinations](gamified-exams-teacher-satisfaction-inconclusive.md) — related

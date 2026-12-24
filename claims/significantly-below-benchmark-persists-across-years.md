@@ -28,8 +28,8 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Two thirds (67%) of students identified as at significant risk at end of year were still at significant risk the following year, and 84% were still at significant risk another year later. [→ Lemke 2025](#lemke-2025)
-`q2 i?` Students at or above benchmark largely stayed there (90% after 1 year, 93% after 2 years), while about half of students below but not significantly below benchmark reached benchmark within 2 years. [→ Lemke 2025](#lemke-2025)
+`q2 i?` Two thirds (67%) of students identified as at significant risk at end of year were still at significant risk the following year, and 84% of those students were still at significant risk another year later; in total about 65% were still at significant risk 2 years on. [→ Lemke 2025](#lemke-2025)
+`q2 i?` Students at or above benchmark largely stayed there (90% after 1 year, and 93% of those after 2 years), while of students below but not significantly below benchmark about 50% were at benchmark 1 year later and just under 50% 2 years later. [→ Lemke 2025](#lemke-2025)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Lemke, M., Soo Ping Chow, A., LeBeau, B., & Quesen, S. (2025). Stuck at red: Per
 
 `q2 · i?` · `associational · r2`
 
-Longitudinal tracking of Massachusetts early literacy screening data: over 37,000 students had EOY scores across 2 school years and over 4,000 across 3 years. The brief reports "84 percent of those students were still at significant risk another year later". Students at/above benchmark persisted at 90% and 93%.
+Longitudinal tracking of Massachusetts early literacy screening data: over 37,000 students had EOY scores across 2 school years and over 4,000 across 3 years. The brief reports "84 percent of those students were still at significant risk another year later". Of students at or above benchmark, 90% stayed there after 1 year, and 93% of those stayed there after 2.
 
 > "Two thirds of students (67%) who were identified as at significant risk at EOY in 1 year were still at significant risk the following year, and 84 percent of those students were still at significant risk another year later"
 

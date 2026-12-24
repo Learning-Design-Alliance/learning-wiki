@@ -17,7 +17,7 @@ sources:
 # Standardized small-group skills-lab course structure: theory, demonstration, and hands-on practice with teacher feedback
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The UC skills course was highly standardized and conducted in a skills laboratory: an experienced student teacher taught students in groups of no more than six, and after a theoretical introduction the skill was demonstrated and all students were allowed to practice once on a mannequin with feedback from the teacher. Students were then post-tested on a mannequin with an actor playing the patient, so communication was rehearsed alongside the technical procedure. This structure preceded the successful transfer to real-patient performance reported in the study.

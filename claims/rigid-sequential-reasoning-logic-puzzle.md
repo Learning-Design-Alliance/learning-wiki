@@ -45,5 +45,5 @@ A qualitative observation during the third problem: "young schoolchildren were n
 
 ## Related Claims
 - [No significant difference between digital and non-digital groups on the propositional logic puzzle](no-difference-house-logic-problem.md) — related
-- [Students using visual representations (cards or computer) solved a logic word problem at higher rates than students using the traditional paper-and-pencil method.](visual-representations-improve-word-problem-solving.md) — related
+- [All students given physical cards solved a logic puzzle, against about 63% using paper and pencil and 64% using virtual cards on a computer](visual-representations-improve-word-problem-solving.md) — related
 - [Students struggle with the 'not' operator and logical operator precedence when evaluating conditional statements](students-struggle-operator-precedence-conditionals.md) — related

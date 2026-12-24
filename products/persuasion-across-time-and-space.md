@@ -29,7 +29,7 @@ A five-week, Common Core State Standards-aligned English language arts curriculu
 
 ### Claims
 
-- [Field testing the Persuasion across Time and Space unit changed teachers' beliefs about ELL students' capabilities](../claims/complex-texts-unit-changed-teacher-beliefs.md) [+W]
+- [The developer of the Persuasion across Time and Space unit reports that teachers who field-tested it came to see English language learners as more capable](../claims/complex-texts-unit-changed-teacher-beliefs.md) [+W]
 
 ## Related Products and Programmes
 -

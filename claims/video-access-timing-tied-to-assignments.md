@@ -66,7 +66,7 @@ Per-video daily access analysis (Figure 7) of 161 students. "only about one-fift
 ## Related Claims
 - [In a blended introductory mechanics course, students accessed laboratory videos far more consistently than lecture-oriented videos, with lecture access falling below 40% late in the semester while lab access remained above 84%](lab-videos-accessed-more-than-lecture-videos.md) — related
 - [Students revisited laboratory videos repeatedly throughout the semester while lecture-oriented videos were usually accessed by each student only once](lab-videos-reaccessed-more-than-lecture-videos.md) — related
-- [Within videos, students concentrated access and pauses on concrete, assignment-required content (actions, formulas, problem-solving techniques) and engaged less with conceptual or epistemological sections](students-focus-on-concrete-assignment-content-in-videos.md) — related
+- [In two physics course videos, students paused most at concrete, assignment-relevant content (actions, formulas, problem-solving techniques) and engaged less with conceptual or epistemological sections](students-focus-on-concrete-assignment-content-in-videos.md) — related
 - [Website analytics showed module traffic spiking in the 1-3 days before examinations and around laboratory sessions](analytics-traffic-spikes-exams-labs.md) — related
 - [In examination weeks, students revisited prior topics and used exercises, whose deadlines had passed, as formative practice for the exams](exam-weeks-exercises-as-formative-practice.md) — related
 - [PR usage spiked immediately before scheduled exams, with activity peaking at 800 problems served per hour on exam day, and no formal course credit was attached to use.](pr-usage-spikes-before-exams.md) — related

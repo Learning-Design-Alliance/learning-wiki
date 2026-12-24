@@ -12,8 +12,8 @@ newest_evidence: 2016
 source_checked: 2026-11-18
 sources:
   - id: sáez-lópez-2016
-    resource: "http://greav.ub.edu/der/"
-    title: "Sáez-López, J.-M., & Rodriguez-Torres, J. (2016). Reviews of Educational Policy regarding one laptop per child: Escuela 2.0 program in Castilla-La Mancha, Spain. Digital Education Review, 29. http://greav.ub.edu/der/"
+    resource: "https://eric.ed.gov/?id=EJ1106190"
+    title: "Sáez-López, J.-M., & Rodriguez-Torres, J. (2016). Reviews of Educational Policy regarding one laptop per child: Escuela 2.0 program in Castilla-La Mancha, Spain. Digital Education Review, 29. https://eric.ed.gov/?id=EJ1106190"
     author: "Sáez-López, J.-M., & Rodriguez-Torres, J."
     q: 1
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Sáez-López 2016
 
-Sáez-López, J.-M., & Rodriguez-Torres, J. (2016). Reviews of Educational Policy regarding one laptop per child: Escuela 2.0 program in Castilla-La Mancha, Spain. Digital Education Review, 29. http://greav.ub.edu/der/
+Sáez-López, J.-M., & Rodriguez-Torres, J. (2016). Reviews of Educational Policy regarding one laptop per child: Escuela 2.0 program in Castilla-La Mancha, Spain. Digital Education Review, 29. https://eric.ed.gov/?id=EJ1106190
 
 `q1 · i?` · `associational · r2`
 

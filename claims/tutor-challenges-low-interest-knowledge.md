@@ -45,6 +45,6 @@ From tutor post-design interviews and reflections in the qualitative study: with
 
 
 ## Related Claims
-- [Analogical bridges were the most frequently used mechanism of interest integration, with illustrative examples and contextualizing scenarios also employed](interest-integration-mechanisms-frequency.md) — related
+- [Tutors asked to teach through a student's interest used analogies most often (38 of 71 instances), then illustrative examples (23) and scenarios (10)](interest-integration-mechanisms-frequency.md) — related
 - [Students and tutors perceived interest integration positively — students found lessons more casual, familiar, and engaging, while tutors valued the resulting interactivity](positive-perceptions-interest-integration.md) — related
 - [Tutors integrated interests either peripherally (inserted into prepared content at specific points) or centrally (interest as the lesson's organizing frame), with central integration used in most sessions](central-versus-peripheral-interest-integration.md) — related

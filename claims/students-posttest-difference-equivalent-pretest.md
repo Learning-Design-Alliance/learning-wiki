@@ -45,7 +45,7 @@ Reported in the abstract's results for the stratified RCT; the student stratum s
 
 
 ## Related Claims
-- [An e-learning course on breast imaging improves senology knowledge of radiographers and radiology students in a stratified RCT](elearning-breast-imaging-knowledge-gain.md) — a broader claim this one bears on
+- [An e-learning course on breast imaging improved radiographers' knowledge test scores compared with no course in a randomized trial, while the gain among radiology students was unclear](elearning-breast-imaging-knowledge-gain.md) — a broader claim this one bears on
 - [At 12-month follow-up, professional rescuers' knowledge scores rose from 69% at initial pretest to 77% at follow-up pretest (p = 0.023), while volunteers' scores remained unchanged at 69% (p = 0.106), in one uncontrolled pre-post study.](one-year-retention-professionals-partial-volunteers-none.md) — related
 - [Cooperative learning showed a significant cross-level interaction with pretest computation competence at posttest, with higher-pretest students benefiting more from CL than control peers](cl-pretest-cross-level-interaction-posttest.md) — related
 - [Experimental and control groups were statistically equivalent in ICT knowledge before the intervention](groups-equivalent-pretest-tpack.md) — related

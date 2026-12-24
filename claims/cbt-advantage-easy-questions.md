@@ -47,4 +47,4 @@ Bonferroni-adjusted post-hoc comparisons in the repeated-measures study showed t
 ## Related Claims
 - [Testing mode and question difficulty interact on test scores, with paper advantaged as difficulty increases](mode-difficulty-interaction-test-score.md) — a broader claim this one bears on
 - [Secondary students score higher on difficult paper-based questions than on equivalent difficult computer-based questions](pbt-outperforms-cbt-difficult-questions.md) — related
-- [Students invest more mental effort in paper-based questions than in equivalent computer-based questions](greater-mental-effort-paper-questions.md) — related
+- [Students report investing more mental effort in paper-based questions than in equivalent computer-based questions](greater-mental-effort-paper-questions.md) — related

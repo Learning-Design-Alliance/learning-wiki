@@ -46,5 +46,5 @@ Limitations themes from the evaluation-of-the-exercise category. One patient sai
 
 
 ## Related Claims
-- [Interviews with intervention-group interns yield 9 core themes in four clusters about how situational simulation with CBL supported learning](qualitative-nine-themes-four-clusters-simulation-cbl.md) — related
+- [Interns trained in CPR with simulation and case-based learning said that taking different team roles, correcting one another's errors and working in realistic scenarios helped them learn](qualitative-nine-themes-four-clusters-simulation-cbl.md) — related
 - [Non-clinicians at high risk of opioid overdose experienced the overdose simulation as realistic due to physical fidelity, emotional activation, and memory reactivation](overdose-simulation-realism-lived-experience.md) — related

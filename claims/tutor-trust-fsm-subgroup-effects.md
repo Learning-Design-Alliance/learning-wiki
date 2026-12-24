@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Subgroup effects for FSM-eligible pupils were small and positive for mathematics (+0.09) and near zero for English (−0.03), with no security rating awarded
-description: Subgroup effects for FSM-eligible pupils were small and positive for mathematics (+0.09) and near zero for English (−0.03), with no security rating awarded
+title: "Tutored pupils eligible for free school meals did not differ significantly from comparison pupils in GCSE mathematics (+0.09) or English (−0.03) in a non-randomised evaluation"
+description: "Tutored pupils eligible for free school meals did not differ significantly from comparison pupils in GCSE mathematics (+0.09) or English (−0.03) in a non-randomised evaluation"
 id: tutor-trust-fsm-subgroup-effects
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Subgroup effects for FSM-eligible pupils were small and positive for mathematics (+0.09) and near zero for English (−0.03), with no security rating awarded
+# Tutored pupils eligible for free school meals did not differ significantly from comparison pupils in GCSE mathematics (+0.09) or English (−0.03) in a non-randomised evaluation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i0` negligible
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i0` In subgroup analysis, FSM-eligible pupils showed an effect size of +0.09 (about one month) in mathematics and −0.03 (about one month) in English, with security rated not applicable. [→ Buchanan 2015](#buchanan-2015)
+`q2 i0` In subgroup analysis, FSM-eligible pupils showed an effect size of +0.09 (about one month) in mathematics and −0.03 (about one month) in English, neither statistically significant and with security rated not applicable. [→ Buchanan 2015](#buchanan-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Buchanan, E., Morrison, J., Walker, M., Aston, H., & Cook, R. (2015). Tutor Trus
 
 `q2 · i0` · `causal · r1`
 
-Subgroup analysis conducted in line with EEF guidance to assess tutoring effectiveness for pupils eligible for free school meals, reported in the results table. Both printed effect sizes are below 0.2 in magnitude and both FSM rows carry no security rating. The evaluators do not report significance tests for these subgroup contrasts in the quoted material.
+Subgroup analysis conducted in line with EEF guidance to assess tutoring effectiveness for pupils eligible for free school meals, reported in the results table. Both printed effect sizes are below 0.2 in magnitude and both FSM rows carry no security rating. Neither difference was significant: the 95% confidence intervals were −0.008 to 0.188 for mathematics (220 tutored pupils) and −0.22 to 0.17 for English (123 tutored pupils). Pupils were not randomised, and the evaluators say differences cannot be attributed to the tutoring.
 
 > "FSM pupils (mathematics) +0.09 +1 months na na FSM pupils (English) −0.03 −1 months na na"
 
@@ -45,7 +45,7 @@ Subgroup analysis conducted in line with EEF guidance to assess tutoring effecti
 
 
 ## Related Claims
-- [Mathematics effects on FSM pupils differed by outcome status: near-zero as primary outcome (0.01) and negative as secondary outcome (-0.07)](fsm-maths-primary-secondary-outcome-split.md) — related
+- [Pooled effects of EEF trials on the maths attainment of pupils on free school meals were near zero as a primary outcome (0.01) and slightly negative, but uncertain, as a secondary outcome (-0.07)](fsm-maths-primary-secondary-outcome-split.md) — related
 - [No evidence of a positive impact on Key Stage 2 scores for FSM pupils, and a similar null result for boys and girls](chess-primary-schools-null-fsm-gender.md) — related
 - [In a re-analysis of 48 EEF-funded RCTs covering 84 outcomes, only 6 outcomes are statistically significant for FSM students](only-6-of-84-eef-outcomes-significant-fsm.md) — a broader claim this one bears on
 - [Using the Inspire Maths materials and teaching approach from September produced a small but significant positive effect on Year 1 pupils' mathematics progress by Term 3](inspire-maths-term3-significant-progress-gain.md) — related

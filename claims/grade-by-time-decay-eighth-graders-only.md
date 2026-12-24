@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s10648-021-09648-z"
     title: "Brian Mathias, Christian Andrä, Anika Schwager, Manuela Macedonia, Katharina von Kriegstein. (2022). Twelve- and Fourteen-Year-Old School Children Differentially Benefit from Sensorimotor- and Multisensory-Enriched Vocabulary Training. Educational Psychology Review. https://doi.org/10.1007/s10648-021-09648-z"
     author: Brian Mathias, Christian Andrä, Anika Schwager, Manuela Macedonia, Katharina von Kriegstein
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Eighth graders show significant vocabulary decline from 3 days to 2 months post-learning, which sixth graders do not
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` A grade × time point interaction driven by eighth graders' significant reduction in performance at 2 months versus 3 days (d = 1.23), not seen in sixth graders. [→ Brian Mathias 2022](#brian-mathias-2022)
+`q2 i?` A grade × time point interaction driven by eighth graders' significant reduction in performance at 2 months versus 3 days (d = 1.23), not seen in sixth graders. [→ Brian Mathias 2022](#brian-mathias-2022)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Brian Mathias, Christian Andrä, Anika Schwager, Manuela Macedonia, Katharina von Kriegstein. (2022). Twelve- and Fourteen-Year-Old School Children Differentially Benefit from Sensorimotor- and Multisensory-Enriched Vocabulary Training. Educational Psychology Review. https://doi.org/10.1007/s10648-021-09648-z
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
 Mixed effects modeling of composite scores across time points in the 75-child intervention; the time point main effect was χ2 (2, N = 75) = 25.57, p < 0.001, v = 0.41, attributed to reports of memory decay over time.
 

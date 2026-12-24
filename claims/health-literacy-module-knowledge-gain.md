@@ -52,5 +52,5 @@ Quasi-experimental GEE analysis of 98 experimental and 99 control fifth-year med
 - [The module improved medical students' attitudes toward health literacy more than no treatment (0.27 points per question greater progress margin)](health-literacy-module-attitude-gain.md) — related
 - [The module improved medical students' health literacy communication skill confidence more than no treatment (0.35 points per question greater progress margin)](health-literacy-module-skill-gain.md) — related
 - [A 2-hour near-peer otolaryngology bootcamp significantly improves medical students' knowledge quiz scores](near-peer-bootcamp-knowledge-quiz-gain.md) — related
-- [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — related
+- [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](simulation-higher-osce-scores-zhang.md) — related
 - [Students taught with a progressive blended case-based model scored significantly higher on the post-test than lecture-taught students in an integrated urology module](blended-cbl-higher-posttest-urology.md) — related

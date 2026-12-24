@@ -46,6 +46,6 @@ Kruskal-Wallis comparison of examination performance across all objective-associ
 
 ## Related Claims
 - [In an online graduate anatomy course, overall examination performance did not significantly differ between the four active learning technique groups and the control group for units 1-4 and final course performance.](active-learning-online-anatomy-no-overall-performance-difference.md) — related
-- [Across five units and 15 objectives, students scored higher on the examination question for the objective they had prepared and taught than students who taught other objectives, in non-randomised groups analysed per student](peer-teachers-outperform-peer-learners-assigned-objective.md) — related
+- [In an online anatomy course, students who had prepared and taught an objective had the highest or tied-highest mean on its examination question, but groups differed significantly on only 8 of 15 objectives](peer-teachers-outperform-peer-learners-assigned-objective.md) — related
 - [Difficulty-index differences between active learning technique groups appeared only in units 2 and 5, with TLM showing a higher unit-2 difficulty index and jigsaw a higher unit-5 index than QC.](difficulty-index-group-differences-units-2-and-5.md) — related
 - [In unit 5 of the online anatomy course, the question-constructing, jigsaw, and control groups outperformed the team-learning module group, and jigsaw and control outperformed the concept-mapping group.](unit5-qc-jigsaw-control-outperformed-tlm-cm.md) — related

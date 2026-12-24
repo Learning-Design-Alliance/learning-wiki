@@ -43,7 +43,7 @@ After initial in-person Helping Babies Breathe training, provide healthcare work
 - [Six-month neonatal resuscitation pass rates did not differ significantly between VR, video and control refresher-training groups](../claims/ehbb-no-between-group-difference-6-month-pass-rates.md) [~W]
 - [OSCE B pass rates in the VR group were numerically higher than the immediate postcourse baseline at 3 and 6 months, while video and control declined](../claims/ehbb-osce-b-vr-numerically-higher-over-time.md) [+W]
 - [On post hoc item-level analysis at 6 months, the VR group outperformed the control group on three OSCE B ventilation steps, while video versus control differences were not significant](../claims/ehbb-post-hoc-osce-b-item-differences-vr-control.md) [+W]
-- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skills decayed within 4–6 months without maintenance](../claims/hbb-simulation-reduced-mortality-skill-decay.md) [+M]
+- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skill decay was found 4–6 months after training](../claims/hbb-simulation-reduced-mortality-skill-decay.md) [+M]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain

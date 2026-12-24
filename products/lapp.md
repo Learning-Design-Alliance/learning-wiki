@@ -25,8 +25,8 @@ Lapp is a React Native mobile app, React teacher web app, and AWS cloud backend 
 ### Claims
 - [Remote asynchronous feedback through Lapp produces no significant differences in competency levels compared with in-person synchronous feedback](../claims/lapp-remote-asynchronous-feedback-no-competency-difference.md) [+M]
 - [Lapp received mostly positive usability ratings from the remote-feedback group, with some reported navigation problems](../claims/lapp-positive-usability-survey-navigation-problems.md) [+M]
-- [An AI algorithm shows almost perfect agreement with expert evaluators in pass/fail assessment of peg transfer laparoscopic simulation videos](../claims/ai-almost-perfect-agreement-peg-transfer-assessment.md) [+M]
-- [AI agreement with expert evaluators is moderate for the bean drop exercise, lower than for peg transfer](../claims/ai-moderate-agreement-bean-drop-assessment.md) [+M]
+- [An AI algorithm shows almost perfect agreement with expert evaluators in time-based pass/fail assessment of peg transfer laparoscopic simulation videos](../claims/ai-almost-perfect-agreement-peg-transfer-assessment.md) [+M]
+- [AI agreement with expert evaluators on time-based pass/fail is moderate for the bean drop exercise, lower than for peg transfer](../claims/ai-moderate-agreement-bean-drop-assessment.md) [+M]
 
 ## Related Products and Programmes
 -

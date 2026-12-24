@@ -48,5 +48,5 @@ Pearson correlation analysis of the number of trials needed to reach proficiency
 ## Related Claims
 - [Novices reached expert-set proficiency levels for all six tasks within about two weeks of at-home training](proficiency-reached-two-weeks-home-training.md) — related
 - [Learning curves for mean force during tissue manipulation (MeanForceNZ) were less present than for time, path length and max force parameters](meanforcenz-learning-curves-less-present.md) — related
-- [Force-based parameters distinguish novices, intermediates and experts on a robotic suturing task, establishing construct validity](force-parameters-distinguish-robotic-surgery-experience-groups.md) — related
+- [On a robotic suturing task, completion time, mean force, maximum impulse and force volume differed between novices, intermediates and experts, supporting their use in assessing tissue handling](force-parameters-distinguish-robotic-surgery-experience-groups.md) — related
 - [Force parameters decrease over trials for novices and experts but not intermediates](force-decrease-learning-curve-novices-experts-only.md) — related

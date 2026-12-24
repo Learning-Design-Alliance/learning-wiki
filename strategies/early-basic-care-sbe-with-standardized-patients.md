@@ -44,7 +44,7 @@ The authors recommend integrating simulation-based experiences centered on basic
 
 - [First clinical simulation encounters with standardized patients evoke intense initial emotions in first-year nursing students, chiefly nervousness and fear of error](../claims/first-sp-simulation-evokes-intense-initial-emotions.md) [~W]
 - [The consequence-free, non-punitive simulated environment gives error a formative value, enabling rehearsal, correction, and learning from peers' mistakes](../claims/simulation-safe-environment-learning-from-errors.md) [+W]
-- [Students' emotions evolve positively across simulation-based experience, from initial nervousness toward calm, control, and self-confidence](../claims/positive-emotional-evolution-across-simulation.md) [+W]
+- [Many first-year nursing students describe moving from initial nervousness toward calm, control and self-confidence over a simulation-based experience](../claims/positive-emotional-evolution-across-simulation.md) [+W]
 - [First simulation experiences with standardized patients strengthen practical self-confidence and contribute to professional identity development in novice nursing students](../claims/simulation-builds-self-confidence-and-professional-identity.md) [+W]
 - [Simulation with standardized patients supports theoretical-practical integration and spontaneous activation of clinical reasoning in first-year nursing students](../claims/simulation-supports-theory-practice-integration.md) [+W]
 - [Scenario realism and interaction with standardized patients, rather than mannequins, generate immersion and emotional involvement in novice nursing students](../claims/sp-realism-drives-immersion-and-involvement.md) [+W]

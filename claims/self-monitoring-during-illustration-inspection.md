@@ -72,5 +72,5 @@ Activity-level ANOVAs also found no significant condition differences during rea
 - [Drawing conditions detected more comprehension errors than reading control, with prompted comparison highest](drawing-increases-self-monitoring-events.md) — related
 - [Prompted illustration comparison improved free recall but not recognition relative to reading control](pic-free-recall-not-recognition-benefit.md) — related
 - [The majority of self-monitoring events occurred during drawing construction in the draw condition](self-monitoring-events-during-drawing-majority.md) — related
-- [In Study 2, scaffolded prompts before error-based self-explanation improved self-explanation quality and monitoring accuracy relative to comparisons, with no comprehension differences across prompt conditions](scaffolded-prompts-error-based-self-explanation-study2.md) — related
+- [In Study 2, scaffolded prompts before error-based self-explanation improved explanation quality over standard and no prompts, and monitoring accuracy over no prompts only, with no comprehension differences](scaffolded-prompts-error-based-self-explanation-study2.md) — related
 - [Prompted illustration comparison participants constructed more accurate drawings than draw-only or unprompted comparison participants](pic-most-accurate-drawings.md) — related

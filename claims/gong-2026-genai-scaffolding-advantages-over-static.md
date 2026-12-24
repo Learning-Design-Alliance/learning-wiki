@@ -45,4 +45,4 @@ The article reports this two-condition comparison between "GenAI scaffolding" an
 ## Related Claims
 - [Evidence suggests over-reliance on generative AI may negatively affect students' self-regulated learning behaviors, potentially harming retention and transfer to novel contexts](genai-overreliance-harms-self-regulated-learning.md) — related
 - [AI benefits higher-order learning only within metacognitively scaffolded pedagogy; without scaffolds students use AI passively](ai-benefits-require-metacognitive-scaffolding.md) — related
-- [Unscaffolded GenAI access did not significantly change pre-service teachers' self-regulated learning relative to traditional learning](unscaffolded-genai-no-srl-change.md) — reports the opposite
+- [Pre-service teachers allowed to use GenAI without scaffolding did not differ in self-reported self-regulated learning from a class that did not use it](unscaffolded-genai-no-srl-change.md) — reports the opposite

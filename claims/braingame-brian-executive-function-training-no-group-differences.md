@@ -70,7 +70,7 @@ Randomized controlled trial in which 121 children with ASD (8-12 years, IQ > 80)
 ## Related Claims
 
 - [Brain games produce statistically significant cognitive performance gains in older adults, but gains are modest and do not detect improvements over control tasks or produce far transfer](brain-gains-modest-no-far-transfer.md) — a broader claim this one bears on
-- [Playing modern board games in class produced greater pre-post improvement in working-memory updating than regular classes, in both first-grade and second-to-sixth-grade samples](board-games-improve-updating-primary.md) — related
+- [Playing modern board games in class produced greater gains in working-memory updating than regular classes in grades two to six; in first grade the gain appeared only on the hardest block of the task](board-games-improve-updating-primary.md) — related
 - [Adaptive computerized math training (XtraMath) produced higher teacher-rated academic growth than active working-memory control immediately after intervention in preterm first graders](xtramath-short-term-taas-growth-preterm.md) — related
 - [Controlled trials of computer- and robot-assisted social skills therapy for children with ASD split into robot interventions (11 studies) and serious computer game interventions (7 studies), with most showing promising results](eighteen-controlled-studies-robot-serious-game-asd-social-skills.md) — related
 - [In a randomized controlled pilot study, rhythmic movement games produced the most social attention improvement in children with ASD, followed by robot and sedentary comparison groups](rhythm-intervention-greatest-social-attention-asd-children.md) — related

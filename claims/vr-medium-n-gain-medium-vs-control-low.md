@@ -49,7 +49,7 @@ Problems in the article itself, found on checking this page against it: Control 
 - [Student participation rose from low to high across five indicators after VR media use in the experimental class](vr-media-participation-low-to-high-five-indicators.md) — related
 - [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related
 - [Hake's average gain index classified both the ImAP treatment and traditional lecturing as medium effective for kinematics graph understanding](hake-gain-index-medium-both-treatments-kinematics.md) — related
-- [NHT learning yields a higher normalized gain in mathematical creative thinking ability than conventional learning](nht-higher-normalized-gain-than-conventional.md) — related
+- [In one high-ranking school, a Numbered Heads Together class had a slightly higher normalized gain in mathematical creative thinking than a conventional class (0.50 against 0.44)](nht-higher-normalized-gain-than-conventional.md) — related
 - [A median class normalized gain of 0.25 is adopted as the holistic threshold of an effective course, following Hake (1998)](median-normalized-gain-025-effective-course-threshold.md) — related
 - [Pre-service teachers taught with the CEL-BaDiS model achieved a higher creative-thinking N-gain than the existing class on the simple food biotechnology topic](cel-badis-higher-creative-thinking-n-gain.md) — related
 - [Gain score was higher in the experimental class (0.66) than the existing class (0.51), both in the medium category, with gains in every critical-thinking aspect](stim-hots-gain-score-066-vs-051-medium.md) — related

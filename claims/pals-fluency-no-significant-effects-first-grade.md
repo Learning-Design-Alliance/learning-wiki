@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PALS showed no statistically significant effects on near-transfer and far-transfer reading fluency for first graders
-description: PALS showed no statistically significant effects on near-transfer and far-transfer reading fluency for first graders
+title: "For first-grade nonresponders, PALS showed no statistically significant difference from one-on-one adult tutoring in near-transfer and far-transfer reading fluency"
+description: "For first-grade nonresponders, PALS showed no statistically significant difference from one-on-one adult tutoring in near-transfer and far-transfer reading fluency"
 id: pals-fluency-no-significant-effects-first-grade
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# PALS showed no statistically significant effects on near-transfer and far-transfer reading fluency for first graders
+# For first-grade nonresponders, PALS showed no statistically significant difference from one-on-one adult tutoring in near-transfer and far-transfer reading fluency
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2012 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` McMaster et al. (2005) did not find statistically significant effects on Near-Transfer Fluency or Far-Transfer Fluency for first graders; the WWC domain average effect was –0.21 (improvement index –8), not statistically significant and below the substantively-important threshold. [→ Peer-Assisted Learning/Literacy Strategies 2012](#peer-assisted-learningliteracy-strategies-2012)
+`q3 i?` McMaster et al. (2005) found no statistically significant difference between PALS and one-on-one adult tutoring on Near-Transfer Fluency or Far-Transfer Fluency for first graders who had responded poorly to earlier PALS; the WWC domain average effect was –0.21 (improvement index –8), not statistically significant and below the substantively-important threshold. [→ Peer-Assisted Learning/Literacy Strategies 2012](#peer-assisted-learningliteracy-strategies-2012)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Peer-Assisted Learning/Literacy Strategies. (2012). WWC Intervention Report, Beg
 
 `q3 · i?` · `causal · r2`
 
-Fluency findings from the same randomized field trial of 41 first graders in eight schools; the WWC calculated a domain average effect size of –0.21 with an improvement index of –8, described as not statistically significant and not substantively important. No affirmative evidence of effects.
+Fluency findings from the randomized field trial by McMaster et al. (2005), with 41 first-grade nonresponders in eight schools assigned to PALS or one-on-one adult tutoring; the WWC calculated a domain average effect size of –0.21 with an improvement index of –8, described as not statistically significant and not substantively important. No affirmative evidence of effects.
 
 > "McMaster et al. (2005) did not find statistically significant effects on the Near-Transfer Fluency and Far-Transfer Fluency outcomes for students in grade 1."
 

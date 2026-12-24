@@ -45,7 +45,7 @@ Member-check survey using a gamified Kahoot tool during focus group 2 sessions i
 
 
 ## Related Claims
-- [A university-wide Deliberative Democracy process enabled higher education stakeholders to integrate situated knowledge through structured dialogue to co-produce AAI-EdTech ethical principles](dd-co-production-situated-knowledge.md) — related
+- [Students, educators and leaders interviewed after a university deliberative democracy consultation described it as a structured dialogue that drew on their situated knowledge to co-produce ethical principles for AI and analytics in educational technology](dd-co-production-situated-knowledge.md) — related
 - [Stakeholders viewed the co-produced principles as distinct across organisational, sectoral and policy levels](principles-distinct-across-levels.md) — related
 - [Stakeholders strongly endorse a trusted achievement record: 93.64% agreed or strongly agreed it is beneficial](stakeholders-endorse-trusted-achievement-record.md) — related
 - [Kahoot!-based formative assessment in a Romanian pre-university college fostered motivation and class participation during the pandemic](kahoot-formative-assessment-motivation-romania.md) — related

@@ -40,7 +40,7 @@ The researchers created a coding framework of 35 metacognitive behaviors, skills
 ### Claims
 
 - [Predicting Contextual Analysis Rereading Most Frequent](../claims/predicting-contextual-analysis-rereading-most-frequent.md) [+M]
-- [Upper-level students most often reported contextual analysis, setting the purpose for reading, monitoring comprehension, and rereading](../claims/secondary-students-top-metacognitive-behaviors.md) [+W]
+- [After their teachers were trained in reading strategies, students in grades 7-12 most often named contextual analysis, setting a purpose for reading, monitoring comprehension and rereading](../claims/secondary-students-top-metacognitive-behaviors.md) [+W]
 
 ## Related Theories
 - 

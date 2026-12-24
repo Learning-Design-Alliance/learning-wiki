@@ -50,5 +50,5 @@ On the details-per-image measure, indexing memory quality/precision, the ANOVA s
 - [Descriptive reactivations significantly improve free recall of images compared with distractor and no-reactivation controls](descriptive-reactivation-mitigates-forgetting-images.md) — related
 - [Reactivations do not increase false memories: no reactivation effect on falsely recalled images or details](reactivation-no-effect-false-memories.md) — related
 - [Component (category-cueing) reactivations mitigate forgetting relative to distractor controls but do not beat no-reactivation controls on image recall](component-reactivation-image-recall-vs-controls.md) — related
-- [Retention declines with interval (time-dependent forgetting) across images, details, and details-per-image measures](time-dependent-forgetting-across-intervals.md) — related
+- [People recalled fewer images and details 9 or 28 days after viewing than after 1 hour, but only image recall fell significantly further between 9 and 28 days](time-dependent-forgetting-across-intervals.md) — related
 - [Weekly brief reactivations during a 30-day retention interval reduce forgetting of numeric facts relative to controls](weekly-reactivations-reduce-long-term-forgetting.md) — related

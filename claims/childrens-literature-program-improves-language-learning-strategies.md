@@ -46,6 +46,6 @@ One-way ANOVA on the language learning strategies questionnaire post-test yielde
 
 ## Related Claims
 - [A children-literature-based EFL program significantly improved fifth-grade pupils' cognitive life skills versus control](childrens-literature-program-improves-cognitive-life-skills.md) — related
-- [Pupils' life skills and language learning strategies improved significantly from pre-test to post-test within both experimental groups](within-group-pre-post-gains-life-skills-strategies.md) — related
+- [Two classes of Egyptian fifth graders scored higher on life skills measures and a learning strategies questionnaire after an eight-week English programme using stories and songs](within-group-pre-post-gains-life-skills-strategies.md) — related
 - [Teacher pre-training enhanced program effects on most measures but not on the cognitive situation test](teacher-pretraining-enhances-program-effects-except-cognitive.md) — related
 - [The program significantly improved linguistic life skills (oral interpersonal communication) versus control](childrens-literature-program-improves-oral-communication.md) — related

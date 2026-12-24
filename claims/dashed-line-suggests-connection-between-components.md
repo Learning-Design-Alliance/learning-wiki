@@ -46,6 +46,6 @@ From the nine individual interviews: students viewed each revised visualization 
 
 
 ## Related Claims
-- [Different colors in the two superposition components led five of nine students to interpret Visualization IV as two half-energy photons](distinct-colors-suggest-half-energy-photons.md) — related
+- [Five of nine interviewed students read a two-color depiction of a single-photon superposition as two half-energy photons](distinct-colors-suggest-half-energy-photons.md) — related
 - [Among four revised photon depictions, Visualization III most often suggested productive ideas about superposition and was chosen least often for incorrect statements](visualization-iii-most-productive-superposition-interviews.md) — related
 - [Revising the simulation to display each input particle's state helped students distinguish mixed states from superposition states](iterative-revision-mixed-state-display.md) — related

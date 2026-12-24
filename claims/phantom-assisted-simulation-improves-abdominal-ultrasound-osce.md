@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09395-1"
     title: "Wei Tianhong, Ke Mujing, Zhang Bo, He Zhiyou, Xie Xiuyun. (2026). Structured phantom-assisted simulation for early abdominal ultrasound skill training in ultrasound medicine residents: a quasi-experimental study. BMC Medical Education. https://doi.org/10.1186/s12909-026-09395-1"
     author: Wei Tianhong, Ke Mujing, Zhang Bo, He Zhiyou, Xie Xiuyun
-    q: 3
+    q: 2
     i: 3
     kind: causal
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # Integrating a structured phantom-assisted simulation module into residency teaching is associated with higher SP-based abdominal ultrasound OSCE scores among novice residents
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` PGY2 residents receiving the phantom-assisted module achieved significantly higher OSCE total scores than the historical comparison cohort (mean difference 3.12 points, P = 0.004, Cohen's d = 0.80). [→ Wei Tianhong 2026](#wei-tianhong-2026)
+`q2 i3` PGY2 residents receiving the phantom-assisted module achieved significantly higher OSCE total scores than the historical comparison cohort (mean difference 3.12 points, P = 0.004, Cohen's d = 0.80). [→ Wei Tianhong 2026](#wei-tianhong-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Wei Tianhong, Ke Mujing, Zhang Bo, He Zhiyou, Xie Xiuyun. (2026). Structured phantom-assisted simulation for early abdominal ultrasound skill training in ultrasound medicine residents: a quasi-experimental study. BMC Medical Education. https://doi.org/10.1186/s12909-026-09395-1
 
-`q3 · i3` · `causal · r1`
+`q2 · i3` · `causal · r1`
 
 Quasi-experimental study with a historical comparison cohort of 58 PGY2 ultrasound medicine residents (intervention n = 32; comparison n = 26). The intervention cohort scored higher on the SP-based OSCE, with "a mean difference of 3.12 points (95% CI 1.06–5.18; P = 0.004; Cohen’s d = 0.80)".
 

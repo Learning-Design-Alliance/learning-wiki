@@ -46,5 +46,5 @@ Mann-Whitney U testing of the adapted Witmer presence questionnaire (21 desktop,
 
 ## Related Claims
 - [The augmented-cues group reported significantly higher presence at the end of virtual training, driven primarily by the sensory subscale](atv-higher-presence-sensory-subscale.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Social presence elicited by virtual humans did not differ significantly between the VH-VR and VH-MR conditions](social-presence-vh-vr-vh-mr-no-difference.md) — related

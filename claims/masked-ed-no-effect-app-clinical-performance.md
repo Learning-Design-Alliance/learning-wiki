@@ -52,5 +52,5 @@ Single-blind cluster randomized trial with intention-to-treat analysis at an Aus
 - [Post-hoc analysis suggested a trend towards better Communication scores with MASK-ED™ among low-GPA students (p = 0.09), which the authors state is not a definitive finding](masked-ed-low-gpa-communication-trend-post-hoc.md) — related
 - [Experimental students perceived MASK-ED™ simulation as somewhat helpful for clinical preparation, and 82% recommended continuing it with improvements](masked-ed-students-perceived-somewhat-helpful.md) — related
 - [Students reported the group setting limited individual practice time with the MASK-ED™ character, preferring one-on-one encounters](masked-ed-group-setting-limited-individual-practice.md) — related
-- [Peer role-playing simulation improves mini-CEX-rated physical examination and clinical reasoning performance in real MSK outpatient encounters](peer-roleplay-improves-msk-mini-cex-scores.md) — related
+- [Medical students who did a supervised peer role-play the day before were rated higher on physical examination and clinical reasoning with real MSK outpatients than students whose schedule left it out](peer-roleplay-improves-msk-mini-cex-scores.md) — related
 - [Peer role-play did not significantly improve mini-CEX history-taking, communication, professionalism, or management scores](peer-roleplay-null-domains-mini-cex.md) — related

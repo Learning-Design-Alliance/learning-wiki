@@ -43,7 +43,7 @@ The article offers research-driven guidelines in which specific learning environ
 
 - [Research-driven guidelines exist for promoting student responsibility for learning in PBL](../claims/research-driven-guidelines-promote-responsibility-pbl.md) [+W]
 - [Success in PBL requires students to set goals, monitor, reflect, and sustain motivation across the whole project, yet many students do not do these processes naturally](../claims/pbl-success-requires-srl-processes-not-natural.md) [+W]
-- [AI-driven PBL environments enhance educator and student collaboration via real-time feedback, intelligent scaffolding, and data-informed instructional decisions](../claims/ai-pbl-enhances-educator-student-collaboration.md) [+M]
+- [A systematic review of AI in problem-based learning states that AI supports educator and student collaboration through real-time feedback, scaffolding and data-informed decisions, but reports no outcome data](../claims/ai-pbl-enhances-educator-student-collaboration.md) [+M]
 
 ## Related Strategies
 

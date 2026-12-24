@@ -17,7 +17,7 @@ sources:
 # Tiered ECE implementation: virtual and case-based learning first, then simulated patient interaction, then supervised real patient contact
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (2 quant-synthesis), `q3`–`q4` · 2 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 5 studies (3 causal, 2 quant-synthesis), `q2`–`q4` · 2 of 5 report an effect size · 4 claims rest on one study
 
 ## Description
 The authors recommend a sequenced implementation model: "It is recommended to actively utilise digital and AI technologies early on, building foundational knowledge and decision-making skills through virtual simulations and case-based learning; then enhancing procedural proficiency through structured simulated patient interactions; and finally progressing to supervised, incremental patient contact in real clinical settings." They state this tiered approach manages patient safety, alleviates student anxiety and addresses resource constraints, and suggest combining modalities to reduce costs.

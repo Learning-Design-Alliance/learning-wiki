@@ -46,7 +46,7 @@ One-way MANOVA comparing experimental (DR-TA) and control groups in a randomized
 
 
 ## Related Claims
-- [DR-TA through tales of virtue produced significantly higher ethical awareness than the traditional approach](dr-ta-higher-ethical-awareness-than-traditional.md) — related
+- [Seventh graders taught with DR-TA rated their ethical awareness significantly higher than those taught the same tales of virtue with a traditional approach](dr-ta-higher-ethical-awareness-than-traditional.md) — related
 - [The experimental group's English reading comprehension improved significantly from pretest to posttest after DR-TA instruction](dr-ta-pretest-posttest-reading-gain.md) — related
 - [The experimental group's ethical awareness improved significantly from pretest to posttest after DR-TA instruction](dr-ta-pretest-posttest-ethical-gain.md) — related
 - [Seventh-grade Thai students taught with applied instruction through the genre-based approach achieved significantly higher English reading comprehension post-test scores than students taught with the teacher's manual](genre-based-approach-reading-comprehension-thai-grade7.md) — related

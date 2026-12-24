@@ -44,5 +44,5 @@ Adjusted ITT mixed-effects model comparing mean score change between the In-pers
 
 ## Related Claims
 - [Both the Hybrid and In-person wheelchair service training courses produced statistically significant pre-to-post knowledge gains (p<0.0001)](both-hybrid-and-in-person-wheelchair-training-increase-knowledge.md) — related
-- [Hybrid training produces a larger effect on nurses' skills than onsite training](hybrid-training-larger-skill-effects-than-onsite.md) — reports the opposite
+- [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](hybrid-training-larger-skill-effects-than-onsite.md) — reports the opposite
 - [Onsite training skill effects are larger at immediate post‐intervention than at follow‐up, while hybrid skill effects do not differ by assessment point](onsite-skill-effects-larger-immediate-post-intervention.md) — related

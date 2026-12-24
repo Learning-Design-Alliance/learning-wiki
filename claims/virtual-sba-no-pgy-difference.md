@@ -47,5 +47,5 @@ Kirkpatrick level 3 analysis of virtual SBA performance among the 81 completing 
 ## Related Claims
 - [Baseline multiple-choice examination score, not post-graduate year, is significantly associated with virtual simulation-based assessment score](baseline-mce-predicts-virtual-sba.md) — related
 - [A competency-based mechanical ventilation course with virtual simulation significantly increases residents' knowledge, with a multiple-choice examination gain of 1.19 points on a 10-point scale](mce-score-increase-mv-virtual-simulation-course.md) — related
-- [The pork-based simulation model stratifies surgical competency across PGY levels](pork-model-stratifies-competency-pgy-levels.md) — reports the opposite
+- [Scores on a pork-based surgical simulation separated first-year residents from second- and third-year residents, but not second-year from third-year residents](pork-model-stratifies-competency-pgy-levels.md) — reports the opposite
 - [Virtual simulation-based assessment performance correlates positively but weakly with final multiple-choice examination score (r = 0.31)](weak-correlation-virtual-sba-mce.md) — related

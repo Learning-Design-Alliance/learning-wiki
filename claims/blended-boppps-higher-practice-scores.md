@@ -46,7 +46,7 @@ Meta-analysis of 14 studies with 1565 students evaluating practical problem-solv
 
 ## Related Claims
 - [Blended BOPPPS teaching is associated with higher medical theory knowledge scores than LBL](blended-boppps-higher-knowledge-scores.md) — related
-- [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](blended-boppps-favorable-subjective-outcomes.md) — related
+- [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](blended-boppps-favorable-subjective-outcomes.md) — related
 - [TBL alone and TBL combined with other methods both outperform LBL, with no significant difference between the two TBL formats](tbl-alone-versus-blended-no-significant-difference.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
 - [Subgroup analyses show some blended BOPPPS effects are not significant for specific specialties and platforms](blended-boppps-subgroup-null-results.md) — a narrower finding that bears on this claim

@@ -65,7 +65,7 @@ Problems in the article itself, found on checking this page against it: The post
 ## Related Claims
 - [ISO 15189-based teaching interns score significantly higher than traditionally taught interns on simulated quality-management problem-solving tasks across all seven assessed capabilities](iso15189-teaching-higher-problem-solving-scores.md) — related
 - All interns in the ISO 15189 teaching group reported enhanced learning effectiveness, with majorities reporting gains in data management, employability, professional responsibility, participation, and perceived teaching effectiveness — related
-- [Medical students using a virtual simulation experiment system achieved higher operational skill scores than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
+- [Medical students who used a virtual simulation system before hands-on experiments were rated higher on operational skills than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
 - [Students trained with the virtual simulation platform report higher learning satisfaction than traditionally taught students](virtual-simulation-higher-learning-satisfaction.md) — related
 - [Undergraduates trained on a VR cataract simulation platform scored significantly higher total scores than traditionally trained peers in both traditional and VR assessments](vr-cataract-simulation-higher-total-scores.md) — related
 - [Medical interns taught via the smartphone application scored significantly higher than traditionally taught peers on pediatric, cardiovascular and respiratory exam topics](mobile-app-interns-higher-exam-scores-three-topics.md) — related

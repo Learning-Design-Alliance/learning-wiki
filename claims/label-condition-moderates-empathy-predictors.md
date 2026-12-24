@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Attitudes and demographics predicted empathy in the prostitute-label group but not the trafficking-label group
-description: Attitudes and demographics predicted empathy in the prostitute-label group but not the trafficking-label group
+title: "Counselor race predicted overall self-reported empathy in the group shown 'prostitute' labels, while no overall prediction was found in the group shown 'sex trafficking' labels"
+description: "Counselor race predicted overall self-reported empathy in the group shown 'prostitute' labels, while no overall prediction was found in the group shown 'sex trafficking' labels"
 id: label-condition-moderates-empathy-predictors
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.15241/sdal.9.4.396"
     title: "Litam, S. D. A. (2019). She's Just a Prostitute: The Effects of Labels on Counselor Attitudes, Empathy, and Rape Myth Acceptance. The Professional Counselor, 9(4), 396-415. https://doi.org/10.15241/sdal.9.4.396"
     author: Litam, S. D. A.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.15241/sdal.9.4.396"
     title: "Litam, S. D. A. (2019). She's Just a Prostitute: The Effects of Labels on Counselor Attitudes, Empathy, and Rape Myth Acceptance. The Professional Counselor, 9(4), 396-415. https://doi.org/10.15241/sdal.9.4.396"
     author: Litam, S. D. A.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: "?"
 ---
 
-# Attitudes and demographics predicted empathy in the prostitute-label group but not the trafficking-label group
+# Counselor race predicted overall self-reported empathy in the group shown 'prostitute' labels, while no overall prediction was found in the group shown 'sex trafficking' labels
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In the APPS group, race significantly predicted overall empathy (R2 = .07, F(6,186) = 2.357, p < .01); in the ATTS group the regression was not significant (R2 = .05, F(6,194) = 1.829, p > .05). [→ Litam 2019](#litam-2019)
-`q3 i?` Subscale results were condition-specific: race and gender predicted Perspective Taking only in the APPS group, while gender and attitude predicted Affective Response only in the ATTS group. [→ Litam 2019 (2)](#litam-2019-2)
+`q2 i?` In the APPS ('prostitute' labels) group, race significantly predicted overall empathy (R2 = .07, F(6,186) = 2.357, p < .01); in the ATTS ('sex trafficking' labels) group the regression was not significant (R2 = .05, F(6,194) = 1.829, p > .05). [→ Litam 2019](#litam-2019)
+`q2 i?` Subscale results differed by group: race and gender predicted Perspective Taking only in the APPS group, while gender and attitude predicted Affective Response only in the ATTS group. [→ Litam 2019 (2)](#litam-2019-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Litam, S. D. A. (2019). She's Just a Prostitute: The Effects of Labels on Counselor Attitudes, Empathy, and Rape Myth Acceptance. The Professional Counselor, 9(4), 396-415. https://doi.org/10.15241/sdal.9.4.396
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Hierarchical regressions predicting overall EAI empathy scores separately in each randomly assigned label group. The predictor set was significant only under prostitute labels; the article does not report an effect size beyond R2.
+Hierarchical regressions predicting overall EAI empathy scores separately in each label group (alphabetical halves of an email list). For overall empathy the regression was significant only under prostitute labels, with race the significant predictor; the difference between the groups was not itself tested, and the article does not report an effect size beyond R2.
 
 > "The results of the regression overall indicated that race was a significant predictor of empathy (R2 = .07, F(6,186) = 2.357, p < .01) and explained 7% of the variance for empathy within the APPS group. The results of the regression were not significant (R2 = .05, F(6,194) = 1.829, p > .05) for the ATTS group."
 
@@ -54,7 +54,7 @@ Hierarchical regressions predicting overall EAI empathy scores separately in eac
 
 Litam, S. D. A. (2019). She's Just a Prostitute: The Effects of Labels on Counselor Attitudes, Empathy, and Rape Myth Acceptance. The Professional Counselor, 9(4), 396-415. https://doi.org/10.15241/sdal.9.4.396
 
-`q3 · i?` · `causal · r?`
+`q2 · i?` · `causal · r?`
 
 Subscale-level regressions showed divergent patterns across label conditions; the article also reports gender and attitude predicting Affective Response only in the ATTS group (R2 = .089), and no significant predictors for Self-Other Awareness in either group.
 
@@ -65,7 +65,7 @@ Subscale-level regressions showed divergent patterns across label conditions; th
 ## Related Claims
 
 - [Building Empathy Improves Intergroup Attitudes](building-empathy-improves-intergroup-attitudes.md) — the general claim this finding bears on, with the studies behind it
-- [Attitudes, gender, and age predict counselors' rape myth acceptance in both label conditions](attitudes-demographics-predict-counselor-rape-myth-acceptance.md) — related
+- [Male counselors accepted rape myths more than female counselors in both label groups, while age and attitudes predicted acceptance only in the group shown 'prostitute' labels](attitudes-demographics-predict-counselor-rape-myth-acceptance.md) — related
 - [Counselors exposed to 'sex trafficking' labels reported more victimization-oriented attitudes than counselors exposed to 'prostitute' labels](trafficking-labels-shift-counselor-attitudes-toward-victimization.md) — related
 - [Male counselors reported more rape myth acceptance and lower empathy than female counselors](male-counselors-more-rape-myths-less-empathy.md) — related
 - [Counselors without prior training on prostitution/sex trafficking endorsed more stigmatizing beliefs and more rape myths](lack-of-trafficking-training-linked-stigma-rape-myths.md) — related

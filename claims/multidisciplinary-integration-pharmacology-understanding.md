@@ -47,5 +47,5 @@ Realist synthesis of integration studies. The review demonstrated that "multidis
 
 ## Related Claims
 - [Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on a case-analysis assignment than classes taught with static CBL, a large difference (d = 1.51) in a nonrandomized comparison](genai-progressive-disclosure-cbl-case-analysis.md) — related
-- [Stakeholders preferred integrated case-study teaching of medical conditions over compartmentalised module-by-module content](integrated-case-study-module-design-cep.md) — related
+- [Stakeholders in UK clinical exercise physiology courses favoured integrated teaching of medical conditions over isolated module-by-module teaching](integrated-case-study-module-design-cep.md) — related
 - [Medical students taught with PA-PBL added to lectures scored significantly higher than lecture-only controls on the final examination total score and on knowledge-recall MCQs, case-based MCQs, and MEQs](pa-pbl-higher-final-exam-scores-than-lecture.md) — related

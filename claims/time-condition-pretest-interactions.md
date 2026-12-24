@@ -46,6 +46,6 @@ Omnibus mixed ANCOVA on d-prime scores from the randomized experiment, with pret
 
 ## Related Claims
 - [Prior knowledge moderates the benefit of interleaved practice: learners with lower pretest scores gained more from interleaving](prior-knowledge-moderates-interleaving.md) — related
-- [Agent-condition learning gains trended higher (marginal), with Agent LPK students gaining significantly more than Non-Agent HPK students](agent-condition-learning-gains-trend-lpk.md) — related
+- [Motivational pedagogical agents did not significantly raise learning gains in an adaptive algebra system (p = .064), and students with low prior knowledge gained more than those with high prior knowledge](agent-condition-learning-gains-trend-lpk.md) — related
 - [Tutors showed a marginally significant improvement in performance from pretest to posttest after the equity-focused scenario-based lesson](equity-lesson-marginal-learning-gains.md) — related
 - [GPA, pretest score, and self-generated elaboration jointly predict intellectual skills but not procedural knowledge or attitudes](gpa-pretest-elaboration-interaction-intellectual-skills.md) — related

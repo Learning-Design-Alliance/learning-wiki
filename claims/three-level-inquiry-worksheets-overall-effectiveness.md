@@ -48,7 +48,7 @@ Authors' synthesis of the three Mann-Whitney analyses in the Discussion; the art
 - [Creativity](../learner-variables/creativity.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Guided inquiry-based worksheets in plant ecology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](guided-inquiry-worksheets-critical-creative-thinking.md) — a narrower finding that bears on this claim
+- [Biology education students who used guided inquiry worksheets in plant ecology scored higher on critical and creative thinking post-tests than a class using conventional worksheets](guided-inquiry-worksheets-critical-creative-thinking.md) — a narrower finding that bears on this claim
 - [Open inquiry-based worksheets in plant physiology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](open-inquiry-worksheets-critical-creative-thinking.md) — a narrower finding that bears on this claim
-- [Structured inquiry-based worksheets in plant morphology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](structured-inquiry-worksheets-critical-creative-thinking.md) — a narrower finding that bears on this claim
+- [Biology education students who used structured inquiry worksheets in plant morphology scored higher on critical and creative thinking post-tests than a class using conventional worksheets](structured-inquiry-worksheets-critical-creative-thinking.md) — a narrower finding that bears on this claim
 - [Within the inquiry-creative group, the analysis indicator showed a high increase while inference, evaluation, and decision-making increased at moderate levels](analysis-indicator-highest-gain-inquiry-creative.md) — a narrower finding that bears on this claim

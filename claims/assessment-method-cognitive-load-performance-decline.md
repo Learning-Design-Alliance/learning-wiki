@@ -56,12 +56,12 @@ Howard, S. J., Burianová, H., Calleia, A., Fynes-Clinton, S., Kervin, L. and Bo
 
 `q2 · i3` · `causal · r1`
 
-Post-hoc pairwise ordering of the same repeated-measures experiment, in the Results behavioural section. Descriptive means support the hypothesised decline "with decreasing WM demands"; the η2 = .78 omnibus effect anchors impact.
+Post-hoc pairwise ordering of the same repeated-measures experiment, in the Results behavioural section. The means match the hypothesis that test performance "increased with decreasing WM demands"; the authors note that guessing may also have raised multiple-choice scores; the η2 = .78 omnibus effect anchors impact.
 
 > "post- hoc analyses indicated that accuracy was greatest in the multiple- choice condition ( M = 0.74, SD = 0.20), followed by the cloze dictation condition ( M = 0.57, SD = 0.28), and then the proof- reading condition ( M = 0.46, SD = 0.29)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Sample figures disagree: 14 children recruited and one removed for motion, but "72.7% male (n = 8)" implies 11, and F(2, 26) implies 14.
 
 ## Related Claims
 - [Cross-condition spelling accuracies correlate highly but non-perfectly, indicating shared and method-specific components of performance](spelling-condition-correlations-non-perfect.md) — related

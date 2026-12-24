@@ -39,7 +39,7 @@ EQUIP is a classroom observation tool that counts relatively low-inference indic
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [EQUIP data reports surfaced participation inequities that teachers were unaware of and motivated instructional change](../claims/equip-data-surfaces-unseen-participation-inequities.md) [+W]
+- [Users of EQUIP reported that its data reports showed teachers participation patterns they had not noticed and prompted them to change instruction](../claims/equip-data-surfaces-unseen-participation-inequities.md) [+W]
 
 ## Related Elements
 - 

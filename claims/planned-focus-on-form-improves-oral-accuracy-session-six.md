@@ -48,10 +48,10 @@ Quasi-experimental study of three intact classes (control n=17, recast n=19, del
 ## Related Claims
 - [Corrective feedback effects on partially acquired structures may emerge only on delayed measures, not immediately](delayed-emergence-of-cf-effects-partially-acquired-structures.md) — a broader claim this one bears on
 - [Delayed explicit and metalinguistic feedback outperforms no feedback on oral accuracy in the final session (p = .044)](delayed-explicit-metalinguistic-feedback-outperforms-no-feedback.md) — a narrower finding that bears on this claim
-- [Purely meaning-focused activity without form-focused treatment did not lead learners to improve oral accuracy](meaning-focused-only-no-accuracy-gain.md) — related
+- [Learners who retold stories without corrective feedback were less accurate in the simple past by the sixth session than classes given feedback](meaning-focused-only-no-accuracy-gain.md) — related
 - [Recasts on simple past tense errors outperform no feedback on oral accuracy in the final session (p = .040)](recasts-outperform-no-feedback-oral-accuracy.md) — a narrower finding that bears on this claim
 - [Written corrective feedback with an oral metalinguistic tutorial significantly improves Arabic EFL learners' preposition accuracy on an immediate post-test](wcf-improves-preposition-accuracy-immediate-posttest.md) — related
 - [Both explicit correction and or-choice feedback improved beginner EFL learners' accurate use of English tense markers over a ten-session instructional period](both-feedback-types-improve-tense-markers.md) — related
-- [Explicit correction was more effective than implicit or-choice feedback for beginner Iranian EFL learners' production of English tense markers](explicit-correction-outperforms-or-choice-tense-markers.md) — related
+- [Beginner Iranian EFL learners given explicit correction scored higher on an English tense-marker test than a class given implicit or-choice feedback](explicit-correction-outperforms-or-choice-tense-markers.md) — related
 - [Most participants preferred the focus on formS approach and deemed it the most effective tense-teaching method](students-prefer-focus-on-forms-tense-teaching.md) — related
 - [Incidental focus on form improves accuracy of pronouns and tenses](incidental-fof-improves-pronoun-tense-accuracy.md) — related

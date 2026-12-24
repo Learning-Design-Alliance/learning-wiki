@@ -47,7 +47,6 @@ Experiment 2 randomized 313 sixth graders, fully scrambled across classes, to ji
 ## Related Claims
 - [An internal meta-analysis across the five experiments estimated the jigsaw effect on learning at ES = 0.00, 95% CI (-0.10, 0.09)](internal-meta-analysis-jigsaw-es-zero.md) — a broader claim this one bears on
 - [In a two-hour randomized experiment, sixth graders in a jigsaw condition did not outperform those in an individualistic condition on a mathematics learning test](jigsaw-vs-individualistic-null-math-e1.md) — related
-- [Cooperation compared with individualistic efforts typically results in higher achievement, greater retention, and greater social competence and self-esteem](cooperation-versus-individualistic-effort-outcomes.md) — reports the opposite
 - [The review reports that jigsaw classrooms produced gains in self-esteem, interpersonal attraction, empathy, and minority academic achievement without cost to majority students](jigsaw-classroom-benefits-reported.md) — related
 - [Equivalence testing (TOST) indicated the observed jigsaw effect sizes were statistically equivalent to zero in the single-session experiments](tost-equivalence-zero-jigsaw-effect.md) — possibly the same claim (merge candidate)
 - [Three practitioner digests report, second-hand, Johnson and Johnson's finding that cooperative learning tends to promote higher achievement than competitive and individualistic learning across ages, subjects, and types of learning](cooperative-learning-higher-achievement-than-competitive-individualistic.md) — reports the opposite

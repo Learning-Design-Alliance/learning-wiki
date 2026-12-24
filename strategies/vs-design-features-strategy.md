@@ -17,7 +17,7 @@ sources:
 # Design virtual simulations with ease-of-use features, haptic technology, moderate immersion, and postscenario feedback
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 3 studies (2 quant-synthesis, 1 review), `q2` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (2 for, 2 mixed) · 3 studies (2 quant-synthesis, 1 review), `q2`–`q3` · 0 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 The article's discussion derives design recommendations from its subgroup and literature findings. For usability, it recommends features that "enhance ease of use and users' level of satisfaction (eg, step-by-step instructions, user-friendly interfaces)" so students spend time learning rather than wrestling with software. For skills, it suggests adding haptic technology for realistic hands-on experiences and warns that too much immersion can cause cognitive overload; for clinical reasoning it cites beneficial elements including training duration over 30 minutes, varied clinical scenarios, nonimmersive 2D environments, and postscenario feedback.

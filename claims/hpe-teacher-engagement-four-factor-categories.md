@@ -46,7 +46,7 @@ Thematic classification of driving factors across the reviewed studies, summariz
 
 
 ## Related Claims
-- [Perceived individual and class-directed autonomy support positively predict students' intrinsic motivation, effort, and persistence](autonomy-support-predicts-intrinsic-motivation-effort-persistence.md) — related
+- [Students who perceive more choice, and more acceptance of their own frustration, from their teacher report higher intrinsic motivation, effort and persistence](autonomy-support-predicts-intrinsic-motivation-effort-persistence.md) — related
 - [The study concludes a positive relationship between students' self-efficacy and academic performance in Kazo District secondary schools, and that intrinsic motivation positively influences performance](kazo-positive-psychological-patterns-performance.md) — related
 - [Teachers' expectancy beliefs about successfully using AI applications shape their motivation to use them (theoretical argument).](teacher-expectancy-beliefs-shape-motivation-to-use-ai.md) — related
 - [Positive teacher-student relationships fulfill relatedness needs and support internalization of learning](relatedness-care-support-internalization.md) — related

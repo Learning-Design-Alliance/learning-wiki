@@ -45,6 +45,6 @@ Moderated mediation analysis (Model 3) with 5,000 bootstrap resamples and BCa co
 
 
 ## Related Claims
-- [Feedback-based pedagogy significantly improves knowledge mastery in nanomedicine education compared to traditional didactic instruction](feedback-pedagogy-improves-nanomedicine-knowledge-mastery.md) — related
+- [Graduate students who engaged more with structured feedback scored higher on a nanomedicine knowledge test, in a regression within one trial](feedback-pedagogy-improves-nanomedicine-knowledge-mastery.md) — related
 - [Open science engagement significantly moderates the mediated pathway, amplifying the indirect effect by 58% under high-engagement conditions](open-science-moderates-mediated-pathway-58-percent.md) — related
 - [Open science practice significantly amplifies the effect of feedback-based pedagogy on innovation capacity through a positive interaction](open-science-amplifies-feedback-innovation-effect.md) — related

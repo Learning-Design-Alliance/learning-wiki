@@ -45,7 +45,7 @@ Student's t-test comparison of the current 30-resident cohort with the prior 201
 
 
 ## Related Claims
-- [MCQ scores correlated moderately with observed bHIT ability while video interpretation did not, so neither can substitute for direct observation](indirect-assessment-does-not-substitute-bhit-observation.md) — related
+- [Among 30 senior otolaryngology residents, MCQ scores correlated moderately with observed bedside head impulse test (bHIT) skill and video-interpretation scores did not, and the authors advise assessing the skill by direct observation](indirect-assessment-does-not-substitute-bhit-observation.md) — related
 - [Knowledge scores from the video-and-MCQ phase showed no significant relationship with pre-practice rubric scores (r = 0.052, p = 0.827)](sbml-mcq-knowledge-no-rubric-correlation.md) — related
 - [Residents were weakest at unpredictability of thrusts, positioning, and amplitude when performing the bHIT](bhit-weakest-components-unpredictability-positioning-amplitude.md) — related
 - [Most fourth-year Canadian Otolaryngology residents are not competent in performing the bedside head impulse test as judged by two expert examiners](pgy4-otl-residents-not-competent-bhit.md) — related

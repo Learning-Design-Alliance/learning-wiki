@@ -46,5 +46,5 @@ Meta-analysis of 14 EQI publications available for academic achievement meta-ana
 
 ## Related Claims
 - [EQI effects on psychosocial outcomes range from 0.23 SD for externalising behaviour to 0.46 SD for social skills, with prediction intervals including the null](eqi-psychosocial-outcomes-0-23-0-46.md) — related
-- [SEL interventions improve attitudes, self-regulation, behaviour, and academic performance across reported effect-size ranges](sel-interventions-improve-school-outcomes.md) — related
+- [A review of meta-analyses links socio-emotional learning interventions with better attitudes, behaviour and academic performance, with effects from near zero to large](sel-interventions-improve-school-outcomes.md) — related
 - [SEL programs improve students' engagement and academic performance, with an 11-percentile-point achievement gain in the Durlak meta-analysis](sel-programs-improve-academic-performance.md) — related

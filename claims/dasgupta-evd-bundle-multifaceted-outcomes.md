@@ -45,7 +45,7 @@ Before-and-after quality-improvement study in UK neurosurgical trainees implemen
 
 
 ## Related Claims
-- [Simulation-based education increases post-registration nurses' odds of satisfactory observed delirium-care practice at 6 weeks in a cluster RCT](sbe-delirium-odds-satisfactory-practice-rct.md) — related
+- [Adding a one-to-one simulated-patient exercise with feedback to group education raised the share of nurses giving satisfactory delirium care at 6 weeks (51.3% against 34.9%) in one cluster trial](sbe-delirium-odds-satisfactory-practice-rct.md) — related
 - [A team-focused, video-reviewed ED CPR bundle combining mechanical compression device training, in situ simulation, and multidisciplinary video review was followed by higher ROSC](ed-cpr-bundle-higher-rosc.md) — related
 - [Content validity of the EVD KAP questionnaire is satisfactory, with I-CVI from 0.861 to 1.000 and S-CVI of 0.950](evd-kap-scale-content-validity.md) — related
 - [Integrating simulation-based training into a CLABSI prevention bundle reduced CLABSI rates from 13.9 to 4.7 per 1000 catheter days in a NICU](simulation-clabsi-reduction-nicu.md) — related

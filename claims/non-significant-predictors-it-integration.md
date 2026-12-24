@@ -47,5 +47,5 @@ The final HLM model of PISA 2012 data found no significant relationships between
 ## Related Claims
 - [Within schools, principal leadership relates to individual teachers' instruction through multiple pathways, with the strongest via program quality (professional development and coherence)](leadership-instruction-within-schools-program-quality.md) — related
 - [Between schools, principal leadership has small positive indirect relationships with test-score gains and GPA through the learning climate and classroom instruction](leadership-achievement-between-schools-via-climate.md) — related
-- [Teachers' Grow use is strongly influenced by technology professional development, their own use of technology, and principal support for Grow](tech-pd-own-use-influence-grow.md) — reports the opposite
+- [Teachers who report more technology professional development, more technology use of their own, and stronger principal support also report greater use of and belief in the Grow data reports](tech-pd-own-use-influence-grow.md) — reports the opposite
 - [Students in schools with more positive teacher-related school learning climate report lower levels of IT integration](positive-teacher-climate-lower-it-integration.md) — related

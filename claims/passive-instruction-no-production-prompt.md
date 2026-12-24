@@ -46,5 +46,5 @@ A definitional/interpretive note distinguishing passive instructional events fro
 
 ## Related Claims
 - [Student narratives complicated the educator assumption that copied AI answers imply no learning, revealing invisible post-AI learning activities](invisible-learning-beyond-ai-answers.md) — related
-- [Comparing original texts to model paragraphs prompted noticing that was again focused on lexical features](model-comparison-noticing-lexical.md) — related
+- [Comparing his own texts with model paragraphs led one EFL learner to notice mainly lexical features](model-comparison-noticing-lexical.md) — related
 - [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) — a broader claim this one bears on

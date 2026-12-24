@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The effectiveness of dropout schedules depends critically on the length of the interval between presentations of an item
-description: The effectiveness of dropout schedules depends critically on the length of the interval between presentations of an item
+title: "The effectiveness of dropout retrieval schedules may depend on the interval between presentations of an item: a 23-item initial interval matched conventional recall in fewer trials, a 5-item interval lowered recall"
+description: "The effectiveness of dropout retrieval schedules may depend on the interval between presentations of an item: a 23-item initial interval matched conventional recall in fewer trials, a 5-item interval lowered recall"
 id: dropout-effectiveness-depends-on-interval
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The effectiveness of dropout schedules depends critically on the length of the interval between presentations of an item
+# The effectiveness of dropout retrieval schedules may depend on the interval between presentations of an item: a 23-item initial interval matched conventional recall in fewer trials, a 5-item interval lowered recall
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` A dropout schedule with a longer initial ISI was more effective overall than conventional schedules, whereas a dropout schedule with a shorter initial ISI was not. [→ Pyc 2007](#pyc-2007)
+`q3 i?` A dropout schedule with a longer initial interval (23 items) reached recall similar to conventional schedules in significantly fewer trials, whereas one with a shorter initial interval (5 items) used fewer trials but gave lower recall. [→ Pyc 2007](#pyc-2007)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Pyc, M. A., & Rawson, K. A. (2007). Examining the efficiency of schedules of dis
 
 `q3 · i?` · `causal · r2`
 
-Across both experiments (227 undergraduates total), the 23-drop schedule matched conventional performance in fewer trials while the 5-drop schedule yielded lower final test performance, supporting the article's conclusion that "dropout can be a more efficient schedule for studying to-be-learned materials" only under a sufficiently long initial interval.
+In both experiments (227 undergraduates total), the 23-drop schedule matched conventional performance in fewer trials; the 5-drop schedule, used only in Experiment 1, yielded lower final test performance. The two dropout schedules were not directly compared. This supports the article's conclusion that "dropout can be a more efficient schedule for studying to-be-learned materials" only under a sufficiently long initial interval.
 
 > "Our results suggest that the overall effectiveness of dropout schedules may depend critically on the length of the interval between presentations of a given item."
 
@@ -51,7 +51,7 @@ Across both experiments (227 undergraduates total), the 23-drop schedule matched
 - [A short-ISI dropout schedule (5-drop) used significantly fewer trials but yielded lower final test performance than conventional schedules in Experiment 1](short-isi-dropout-lower-performance.md) — a narrower finding that bears on this claim
 - [Expanding interstudy intervals led to better recall than fixed intervals, but conclusions are tentative](expanding-isis-better-than-fixed-tentative.md) — related
 - [Expanding retrieval schedules have not shown consistent advantages over equally spaced or contracting schedules matched on total spacing](expanding-retrieval-schedules-are-not-superior-to-equal-or-contracting-schedules.md) — related
-- [The authors' findings add to evidence that expanding-interval schedules are not more effective than fixed-interval schedules of practice](expanding-not-better-than-fixed-interval.md) — related
+- [An expanding retrieval schedule (1-5-9) gave no better final recall of word pairs than a fixed schedule (5-5-5) with the same number of trials](expanding-not-better-than-fixed-interval.md) — related
 - [Expanding and uniform spaced practice better for long retention intervals; contracting better for short intervals](expanding-uniform-spacing-retention-interval-moderator.md) — related
 - [The distributed practice effect appears to depend on task type and task complexity as well as the interval between sessions](distributed-practice-effect-depends-on-task-type-complexity.md) — related
 - [Expanding inter-study intervals tend to produce better retention than fixed intervals, but conclusions are tentative due to large between-study variability](expanding-versus-fixed-isi-tentative-benefit.md) — related

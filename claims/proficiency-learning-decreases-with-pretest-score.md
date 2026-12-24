@@ -46,5 +46,5 @@ Secondary analysis of Lasry et al. data from more than 13,000 students who took 
 
 ## Related Claims
 - [IRT fairly well predicts observed gains and losses on the FCI as functions of pre-test score](irt-predicts-fci-gains-losses.md) — related
-- [Even when no learning occurs, FCI gains rise with pre-test score up to one and losses fall from one to zero](no-learning-gains-losses-fci.md) — related
+- [Item response theory predicts that, even when no learning occurs, gains on the Force Concept Inventory rise with pre-test score and losses fall](no-learning-gains-losses-fci.md) — related
 - [FCI raw score and IRT-derived proficiency have an approximately linear relationship with R2 equal to 0.994](fci-raw-score-linear-with-irt-proficiency.md) — related

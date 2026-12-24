@@ -50,7 +50,7 @@ Single-center randomized open-label superiority trial of internal medicine resid
 - [Structured tutoring improves self-assessed heart ultrasound competency at 6 months, but the self-assessed lung competency difference is not statistically significant](tutoring-self-assessed-heart-competency.md) — related
 - [Blinded experts rate tutored residents as more autonomous and more competent in image acquisition and optimisation](expert-rated-autonomy-and-image-competency.md) — related
 - [PGY-1 e-learning users performed more clinical FAST examinations than PGY-2 residents despite the PGY-2 having more PoCUS experience](elearning-users-more-fast-exams-than-pgy2.md) — related
-- [Emergency medicine residents assessed during real clinical practice achieved satisfactory image acquisition, satisfactory image interpretation, and good clinical integration after a mandatory POCUS course](pocus-real-practice-competence-satisfactory-overall.md) — related
+- [After a mandatory POCUS course, emergency medicine residents' scans on shift were rated satisfactory overall for image quality and interpretation, but poor for obstetric and gynecologic scans](pocus-real-practice-competence-satisfactory-overall.md) — related
 - [Over seven years the expertise reached by peer tutors and peer learners was generally satisfactory](seven-year-satisfactory-expertise-pts-pls.md) — related
 - [Two months of clinical training alone was insufficient to ensure competence at a predefined basic level](clinical-training-alone-insufficient-competence.md) — related
 - [Intervention and control groups had equivalent clinical exposure during the 2 months before assessment](equal-clinical-exposure-between-groups.md) — related

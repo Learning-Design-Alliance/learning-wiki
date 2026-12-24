@@ -46,7 +46,7 @@ Clinical skills assessment on standardized four-point rubrics across five core p
 ## Related Claims
 - [The grade-category distribution did not differ significantly between the traditional and three-step teaching cohorts](grade-distribution-no-significant-difference.md) — reports the opposite
 - [Self-reported proficiency after the three-step model was mixed and did not consistently parallel objective clinical performance](self-reported-proficiency-mixed.md) — reports the opposite
-- [Far more simulation-trained students reached good or excellent skill levels than controls](simulation-group-good-excellent-skill-levels.md) — related
+- [More simulation-trained midwifery students than controls were rated good or excellent at vaginal birth skills, with the widest gap in the first semester assessed](simulation-group-good-excellent-skill-levels.md) — related
 - [Students taught with the project-driven offline–chairside–digital three-step model achieved higher overall pediatric dentistry course grades than students taught with traditional instruction](three-step-model-higher-course-grades.md) — related
 - [Failure rates fell and excellent grades rose markedly in the post-simulation cohort](sbl-reduces-failure-rate-raises-excellent-grades.md) — related
 - [PBL students achieve significantly higher excellent-rate proportions on EBERs-ISH theoretical assessments than LBL students, with no significant differences in good or fail rates](pbl-higher-theoretical-excellent-rate-ebers-ish.md) — related

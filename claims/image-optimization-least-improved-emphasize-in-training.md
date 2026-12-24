@@ -45,4 +45,4 @@ Authors' interpretation (type e) from the Discussion of the pre-post study: trai
 
 
 ## Related Claims
-- [All mannequin-based practical parameters of echocardiographic view acquisition improved significantly after training, with median view-obtaining time at or under 10 seconds](mannequin-practice-parameters-improved-after-sim-training.md) — related
+- [Residents obtained echocardiographic views on a mannequin faster and with higher ratings after a theory and simulator course than before it, in a single group with no comparison](mannequin-practice-parameters-improved-after-sim-training.md) — related

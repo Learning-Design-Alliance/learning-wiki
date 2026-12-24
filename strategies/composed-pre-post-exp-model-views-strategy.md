@@ -17,7 +17,7 @@ sources:
 # Use composed PRE–POST–EXP process model views to give feedback on rework, order, and time performance
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 design), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 design), `q1`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 For each objective the authors compose a view of three models — the student's PRE and POST executions and an expert model — applying activity, case-selection, and collapsing filters. The rework view shows which activities the student repeated; the order view shows activities performed in the wrong order or not at all; the performance view highlights activities "performed too slowly" and transitions that took too long, benchmarked against average expert times. These views let instructors focus deliberate practice on specific difficult steps.
@@ -42,8 +42,8 @@ For each objective the authors compose a view of three models — the student's 
 
 ## Claims
 
-- [Process-oriented feedback reduces rework (repetition of procedural steps) in simulated central venous catheter placement, unlike the control condition](../claims/process-mining-feedback-reduces-rework-cvc.md) [+W]
-- [Video tagging was rated most helpful for detecting repeated activities (100% of students), while the feedback report was the least favorably evaluated intervention](../claims/video-tagging-detecting-repeated-activities-100-percent.md) [+W]
+- [Residents who received process-oriented feedback during simulation training repeated fewer procedural steps in central venous catheter placement at the end of training than residents who trained without it](../claims/process-mining-feedback-reduces-rework-cvc.md) [+W]
+- [In a survey of 12 trainees, tagging one's own procedure video was rated most helpful for noticing repeated steps, and the feedback report drew some 'not so helpful' ratings for every purpose](../claims/video-tagging-detecting-repeated-activities-100-percent.md) [+W]
 
 ## Related Strategies
 

@@ -45,7 +45,7 @@ Retention analysis of the simulation study: three additional unrefreshed attempt
 
 
 ## Related Claims
-- [In one group with no comparison group, all participants crossed the procedural proficiency threshold in simulated preterm airway endoscopy within 12 assessed trials, with most crossing by the second trial](lc-cusum-proficiency-preterm-airway-endoscopy-simulation.md) — related
+- [All 39 neonatologists and medical students crossed the procedural proficiency threshold in simulated preterm airway endoscopy across 12 assessed trials, most by the second trial](lc-cusum-proficiency-preterm-airway-endoscopy-simulation.md) — related
 - [Procedure duration does not differ significantly between neonatologists and medical students in simulated preterm airway endoscopy](no-duration-difference-experts-students-endoscopy.md) — related
 - [Bronchoscopy manipulation skills may decay over time, necessitating periodic practice to maintain proficiency](bronchoscopy-skill-decay-periodic-practice.md) — related
 - [VSP training effects on MI fidelity are maintained at 3-month follow-up without human instruction](vsp-skill-maintenance-three-months.md) — related

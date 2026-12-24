@@ -66,5 +66,5 @@ Students' reflections on the yes-or-no per-criterion grading strategy: it 'provi
 ## Related Claims
 - [Students rated the fairness of their own marking and the benefit of peer assessment highly while reporting difficulty and moderate pressure in assessing peers' works](peer-assessment-perception-ratings-statistical-methods-course.md) — reports the opposite
 - [Students found peer feedback more honest, constructive and easier to receive than lecturer feedback, though some questioned same-level peers' credibility](peer-feedback-honest-constructive-credibility-caution.md) — related
-- [Students found peer evaluation the most challenging aspect of TBL, citing difficulty of honest review and relationship-dependent fairness.](tbl-peer-evaluation-challenge.md) — related
+- [In focus groups, medical students described peer evaluation as the most challenging aspect of TBL, citing difficulty of honest review and relationship-dependent fairness](tbl-peer-evaluation-challenge.md) — related
 - [Trainees judged assessor credibility by domain expertise and the credibility and constructiveness of feedback, not by whether they knew the assessor](credibility-depends-on-domain-expertise-and-feedback-quality.md) — related

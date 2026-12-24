@@ -64,7 +64,7 @@ End-of-semester survey item SU23: "a majority of the students felt that the remo
 
 
 ## Related Claims
-- [Custom home experiment kits for remote introductory physics labs met critical learning goals, with students perceiving benefits beyond simulations or instructor-provided data](home-experiment-kits-met-critical-learning-goals.md) — related
+- [Students in a remote introductory physics lab reported learning from home experiment kits in ways simulations or supplied data would not allow, and the instructors judged that the kits met most course learning goals](home-experiment-kits-met-critical-learning-goals.md) — related
 - [Students rated remote labs better for working at their own pace but the same or worse for procedure design and tool-choice agency](remote-labs-own-pace-agency.md) — related
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](motivation-and-lost-interaction-challenges-remote.md) — related
 - [Interviewed students reported learning the most in the student-defined project lab; 75% would assign the project lab and the other 25% a mix of the project and virtual-experiment labs](claim-project-lab-learned-most-interviews.md) — related

@@ -46,14 +46,13 @@ Multi-group measurement invariance testing across the two language groups (Table
 
 
 ## Related Claims
-- [The EF measurement model showed configural and metric but not full scalar invariance across gender](ef-scale-configural-metric-invariance-only.md) — related
 - [The GenAI-SRL scale achieves measurement invariance across gender groups at metric and scalar levels](genai-srl-measurement-invariance-gender.md) — related
 - [Longitudinal partial strong measurement invariance of the four-item self-efficacy survey justifies fitting growth models to its scores](self-efficacy-survey-partial-longitudinal-invariance.md) — related
 - [SFAILQ shows scalar measurement invariance across adolescents, young adults, and middle-aged adults](sfailq-scalar-invariance-age-groups.md) — related
 - [Measurement invariance across gender is supported, but full structural equivalence is rejected, with differences localized to transformational-leadership paths](measurement-invariance-gender-structural-equivalence-rejected.md) — related
 - [Scalar measurement invariance of the GenAI-RTS holds across gender, first-generation status, and STEM/non-STEM majors](genai-rts-scalar-invariance-demographic-groups.md) — related
 - [Measurement invariance across test and questionnaire versions held at least at metric level, allowing versions to be combined in one analysis](measurement-invariance-test-versions.md) — related
-- [Multigroup CFA supports configural and loading invariance across gender groups, but scalar and strict invariance could not be evaluated conclusively](multigroup-cfa-gender-invariance-partial.md) — related
+- [The Teachers' Generative AI Professional Competence Scale has the same factor structure and loadings for men and women, but whether their mean scores can be compared was not established](multigroup-cfa-gender-invariance-partial.md) — related
 - [Teamwork satisfaction and perceptions of collaborative learning measures failed measurement invariance across group formation treatments, preventing comparison of student attitudes](attitude-measures-noninvariant-group-formation.md) — related
 - [Measurement invariance of the C-Scale-I across education levels is supported by ΔCFI and ΔSRMR criteria](c-scale-i-measurement-invariance-education-level.md) — related
 - [The CAPS-14 shows configural and full metric invariance, partial scalar invariance, and structural invariance across middle and high school students](caps14-measurement-invariance-grade-levels.md) — related

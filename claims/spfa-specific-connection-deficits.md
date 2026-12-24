@@ -66,5 +66,5 @@ Same observational coding of output and society connections; the article also re
 
 ## Related Claims
 - [Without intervention, undergraduates across majors and class ranks rate near novice on the scientific process, with no significant differences by major or between college seniors and high school students](spfa-baseline-novice-no-major-differences.md) — related
-- [After a summer program's curriculum and authentic research experience, the percent of 13 students' flowcharts with key input, output, and society connections rose markedly, in an uncontrolled pre/post comparison](spfa-connection-increases-pre-post.md) — related
+- [After a summer program with curriculum and authentic research experience, more of 13 middle and high school students' flowcharts linked science to its questions, to communication and to society than before, in an uncontrolled pre/post comparison](spfa-connection-increases-pre-post.md) — related
 - [The Discussion phase, comprising Reflection and Communication, can occur at any point during inquiry-based learning and connects to all other phases](discussion-phase-occurs-at-any-point.md) — related

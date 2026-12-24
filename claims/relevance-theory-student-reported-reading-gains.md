@@ -46,4 +46,4 @@ Post-experiment questionnaire survey of the two classes, reported alongside exam
 
 ## Related Claims
 - [Relevance Theory-guided reading teaching produced higher reading scores than traditional reading teaching over one school year](relevance-theory-reading-teaching-higher-scores.md) — related
-- [Strategy-trained students significantly outperformed control students on the posttest objective and subjective measures](strategy-training-posttest-group-differences.md) — related
+- [Students trained in reading strategies scored higher than a comparison group on a summarizing posttest, but not reliably higher on an objective reading test](strategy-training-posttest-group-differences.md) — related

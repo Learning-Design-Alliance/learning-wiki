@@ -47,6 +47,6 @@ A theoretical argument in the introduction, not an empirical test: the authors a
 ## Related Claims
 - [The proposed system adapts content, presentation method and learner level dynamically during training based on learner feedback](dynamic-adaptation-during-training-feedback.md) — related
 - [Goddard's book argues that intelligence level is the determining factor in human efficiency, with other traits treated as subsidiary](goddard-intelligence-determining-factor-efficiency.md) — related
-- [Current serious games give all learners the same unregulated scaffolding, which the authors argue contradicts the notion of scaffolding](blanket-scaffolding-in-serious-games-contradicts-scaffolding-notion.md) — related
+- [Serious games used in classrooms tend to give every learner the same scaffolding; a 2013 conceptual paper argues that this contradicts the notion of scaffolding and that support should fade to fit each learner](blanket-scaffolding-in-serious-games-contradicts-scaffolding-notion.md) — related
 - [Metacognitive awareness is weakly correlated with intelligence and independently predicts performance (review-reported)](metacognitive-awareness-independently-predicts-performance.md) — related
 - [Brighter pupils tend to work below capacity: the authors argue the greatest wastage exists among the brightest children, who may keep up to group averages while working under their ability](bright-children-below-capacity.md) — related

@@ -45,7 +45,7 @@ Pooled effect sizes from the same three-level meta-analysis, broken down by outc
 
 
 ## Related Claims
-- [Feedback in course design predicts larger SRL training effects for metacognitive strategies, resource management strategies, and motivation](feedback-moderates-srl-training-effects.md) — related
+- [Teacher feedback in SRL training programs predicts larger effects on self-reported metacognitive strategies, resource management strategies, and motivation](feedback-moderates-srl-training-effects.md) — related
 - [Provision of learning protocols predicts larger SRL training effects for resource management strategies](learning-protocols-moderate-resource-management-effects.md) — related
 - [The pooled effect of self-regulated learning does not differ significantly by strategy type (cognitive, metacognitive, resource management, motivational)](srl-effect-no-strategy-type-difference.md) — reports the opposite
 - [The combined training-plus-diary condition improved specific SRL components: SRL knowledge, metacognitive strategies, cognitive strategies (elaboration, organisation, critical thinking), and resource management strategies (time-management, effort regulation)](combined-condition-improved-specific-srl-components.md) — related
@@ -54,13 +54,13 @@ Pooled effect sizes from the same three-level meta-analysis, broken down by outc
 - [SRL interventions combining metacognitive, cognitive, and motivational components were most frequent and, per the authors, had the greatest impact](mixed-srl-strategy-interventions-greatest-impact.md) — related
 - [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — related
 - [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — related
-- [Extended SRL training programs enhance university students' academic performance, SRL strategies, and motivation (overall g = .38)](srl-training-university-students-overall-g38.md) — related
-- [SRL training programs targeting older students and students with lower prior academic achievement show larger effects on resource management strategies](student-characteristics-moderate-resource-management-effects.md) — related
+- [Extended SRL training programs enhance university students' academic performance, self-reported SRL strategies, and motivation (overall g = .38)](srl-training-university-students-overall-g38.md) — related
+- [SRL training programs targeting older students and underachieving students show larger effects on self-reported resource management strategies](student-characteristics-moderate-resource-management-effects.md) — related
 - [SRL training programs based on a metacognitive theoretical background show larger effects on academic achievement than programs based on cognitive theories](metacognitive-theory-background-larger-achievement-effects.md) — related
 - [All metacognitive strategy factors and critical thinking subfactors were significantly and positively correlated with each other and with academic writing](metacognition-critical-thinking-writing-correlations.md) — related
-- [Training effects vary across specific SRL strategies, ranging from .23 (rehearsal) to .61 (attention and concentration)](srl-strategy-specific-effects-range.md) — related
+- [Average SRL training effects on specific strategies ranged from .23 (rehearsal) to .61 (attention and concentration), but the differences within strategy categories were not significant](srl-strategy-specific-effects-range.md) — related
 - [Metacognition positively affects the use of all four study strategies, with medium effects on metacognitive, deep cognitive and resource management strategies and a small effect on surface strategies](metacognition-positive-effect-four-strategies.md) — related
-- [Cooperative learning arrangements predict larger SRL training effects for cognitive and metacognitive strategies](cooperative-learning-moderates-srl-training-effects.md) — related
+- [Cooperative learning arrangements predict larger SRL training effects on self-reported cognitive and metacognitive strategy use](cooperative-learning-moderates-srl-training-effects.md) — related
 - [Cognitive, metacognitive, and strategic learning supports show the largest intervention-category benchmarks, while assessment and contextual interventions show the smallest](intervention-category-benchmark-heterogeneity.md) — related
 - [The largest reported effects came from interventions training reflection on own learning and teaching through metacognitive judgements (Michalsky 2021: d = 3.12; Pieschl et al. 2021: d = 2.9)](metacognitive-judgement-reflection-interventions-largest-effects.md) — related
 - [SRL strategy interventions improve academic achievement, with meta-analytic effects that vary by domain](srl-interventions-improve-achievement-domain-effects.md) — related

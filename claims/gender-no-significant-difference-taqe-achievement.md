@@ -45,5 +45,5 @@ Secondary analysis reported in the same quasi-experimental study of 210 SS3 econ
 
 
 ## Related Claims
-- [Diagnostic testing produced a significant treatment effect on SS3 students’ achievement in quantitative economics in favor of the DQEST with feedback and remediation group only](dqest-feedback-remediation-achievement-effect.md) — related
+- [SS3 students given a diagnostic test with feedback and remediation scored higher in quantitative economics than those given the test with feedback only, the test only, or no test](dqest-feedback-remediation-achievement-effect.md) — related
 - [Female students in the experimental group showed significantly higher maths gains than female controls, while males did not differ](mobile-math-gains-female-students-only.md) — related

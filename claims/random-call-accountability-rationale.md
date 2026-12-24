@@ -46,5 +46,5 @@ Interview study of 12 instructors; this participant quote from the costs-and-ben
 
 ## Related Claims
 - [Expert active-learning instructors notice how instructors hold students accountable significantly more often than novices do](experts-notice-student-accountability-more.md) — related
-- [Predominantly lecture-based courses are associated with less engagement, while class discussion and group work time are associated with more](lecture-decreases-discussion-groupwork-increase-engagement.md) — related
+- [Students who report more lecture time in a course report less engagement, while those who report more class discussion and group work report more](lecture-decreases-discussion-groupwork-increase-engagement.md) — related
 - [Random call users are motivated primarily by improving equity and diversity of voices heard in class, a benefit they weigh above anxiety costs](random-call-diversity-of-voices-motivation.md) — related

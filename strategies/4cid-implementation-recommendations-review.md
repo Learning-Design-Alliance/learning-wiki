@@ -46,7 +46,7 @@ The review formulates recommendations for teachers, program leaders and instruct
 - [Review reports cases sequenced task support stepwise from worked-out demonstration toward independent execution of the full procedure](../claims/4cid-case-support-fading-to-independent-execution.md) [+W]
 - [Review reports that 4C/ID design is labor-intensive, support- and mentoring-heavy, and carries expert-projection risks](../claims/4cid-design-labor-and-support-burdens.md) [~W]
 - [Review reports that 4C/ID implementation significantly improved learners' academic performance, citing a meta-analysis of 1992–2022 studies](../claims/4cid-implementation-improves-academic-performance.md) [+W]
-- [4C/ID shifts instruction from fragmented teaching toward integrated, holistic learning of complex professional skills](../claims/4cid-integrated-holistic-complex-skill-teaching.md) [+W]
+- [A review names as the main advantage of 4C/ID the possibility of moving from fragmented teaching toward integrated, holistic learning of complex professional skills](../claims/4cid-integrated-holistic-complex-skill-teaching.md) [+W]
 - [Review reports that three higher-education cases across IT, the humanities and medicine successfully built authentic tasks and varied support; part-task practice could be absent](../claims/4cid-three-cases-authentic-tasks-part-task-optional.md) [+W]
 
 ## Related Strategies

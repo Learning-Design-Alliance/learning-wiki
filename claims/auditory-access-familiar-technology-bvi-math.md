@@ -70,7 +70,7 @@ The review reports, citing Beal & Rosenblum (2018), that BVI students felt motiv
 | Steinbach 2022 | q2 · review · r2 | i? | this claim |
 | [score-1](https://doi.org/10.48550/arxiv.2607.18598) | q2 · qualitative · r3 | i? | [Score-access barriers push musicians with BLV toward memorization and listening-based lear](blv-score-access-memorization-default.md) (qualifies) |
 | score-2 | q2 · qualitative · r3 | i? | [Score-access barriers push musicians with BLV toward memorization and listening-based lear](blv-score-access-memorization-default.md) (qualifies) |
-| Carder 1996 | q1 · theoretical · r1 | i? | [Hearing-impaired students learn library skills quickly via the \"showand do\" demonstratio](show-and-do-method-hearing-impaired-students.md) (supports) |
+| Carder 1996 | q1 · theoretical · r1 | i? | [Librarians assert, without data, that hearing-impaired students learn library skills quickly through "show and do" demonstration and may be mistaken for unready](show-and-do-method-hearing-impaired-students.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -17,7 +17,7 @@ sources:
 # Five-class workshop sequence for developing creativity through C-K theory-based design projects
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The lesson plans aim to develop learners' creativity through designing projects or other types of work activities based on C-K theory. The sequence consists of five classes: 1) photo design, 2) identifying and formulating problems, 3) reviewing problems, 4) creating a photo design based on C-K theory, and 5) designing a film poster based on C-K theory. Each class includes an introduction, main lesson, and wrap-up with assignments that progressively build creative design skills.

@@ -67,7 +67,7 @@ Thematic analysis of MD open-ended survey feedback on technological characterist
 - [Most surveyed PA/DPT and MD students reported using the modules 1-2 hours per week, both with the donor and as a stand-alone study tool](module-usage-survey-hours-and-contexts.md) — related
 - [Online delivery was reported to enhance geographical access, enable flexible student-led learning, and increase teaching efficiency](online-delivery-facilitators-access-flexibility.md) — a broader claim this one bears on
 - [Qualitative analysis identifies realism, usability, technical performance, social presence, and engagement as key experience themes with the VP system](qualitative-vp-experience-themes.md) — related
-- [User experience challenges include poor matching, inadequate scaffolding, and suboptimal interface design](user-experience-challenges-srl-recommenders.md) — related
+- [Recommender systems meant to support self-regulated learning face user experience challenges: poor matching, inadequate scaffolding and weak interface design](user-experience-challenges-srl-recommenders.md) — related
 - [Qualitative findings indicate SVVR immersion enhanced engagement, concentration, perceived realism, patient assessment, clinical decision-making, and interdisciplinary collaboration](qualitative-immersion-enhanced-engagement-realism.md) — related
 - [Digital learning platforms and virtual learning environments enhance knowledge retention and flexibility in orthodontic education](digital-platforms-enhance-orthodontic-knowledge-retention.md) — a broader claim this one bears on
 - [Student reflections identified understanding, motivation, flexibility, and feedback as key benefits of the online modules](student-reflections-positive-module-themes.md) — related

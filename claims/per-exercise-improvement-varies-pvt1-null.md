@@ -45,7 +45,7 @@ Per-exercise analysis of entry vs exit examinations (Table 4, Welch's t-test). P
 
 
 ## Related Claims
-- [All three simulators trained the same basic laparoscopic skills efficiently, but path-length improvement did not reach significance in the LaparoS-first group](all-three-simulators-efficient-path-length-mixed-laparos.md) — related
+- [Exercise time fell from entry to exit whichever of three virtual reality simulators trainees started on, but path length did not fall significantly in the LaparoS-first group](all-three-simulators-efficient-path-length-mixed-laparos.md) — related
 - [Secondary motion parameters show a mixed pattern: digitally trained novices used shorter path length in suturing, but greater left-hand motion volume in circle cutting and lower depth perception in balloon resection](digital-training-secondary-motion-parameters-mixed.md) — related
 - [Knot quality improved much more slowly than time efficiency in laparoscopic knotting training](knot-quality-improves-slower-than-time-efficiency.md) — related
 - [Instrument handling outcomes (time and motion parameters) decreased significantly in five of six tasks after at-home training](time-motion-parameters-decreased-after-training.md) — related

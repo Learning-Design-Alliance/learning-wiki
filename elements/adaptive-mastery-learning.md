@@ -13,7 +13,7 @@ generated:
 # Adaptive Mastery Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 25 claims (15 for, 9 mixed, 1 against) · 36 studies (11 review, 10 causal, 7 quant-synthesis, 3 qualitative, 3 theoretical, 2 design), `q1`–`q4` · 8 of 36 report an effect size · 21 claims rest on one study
+> **Evidence** · 25 claims (15 for, 9 mixed, 1 against) · 44 studies (15 causal, 12 review, 9 quant-synthesis, 3 qualitative, 3 theoretical, 2 design), `q1`–`q4` · 12 of 44 report an effect size · 19 claims rest on one study
 
 ## Description
 Adaptive mastery learning combines Bloom's mastery learning model — requiring demonstrated proficiency before advancing — with adaptive systems that adjust task difficulty, sequencing, and feedback to individual performance. The system continuously estimates what each learner knows and serves the next challenge at the frontier of their competence, advancing only when mastery criteria are met.
@@ -66,20 +66,20 @@ Adaptive mastery systems ensure that foundational gaps are closed before higher-
 - [The review argues that the dominance of adaptive learning within AI integration undermines educational goals and limits student agency and creativity](../claims/adaptive-learning-dominance-limits-student-agency.md) [-W]
 - [AI is implemented in SRL research primarily as an intervention, most often through adaptive systems and personalization](../claims/ai-implemented-as-intervention-adaptive-systems-personalization.md) [~W]
 - [Teachers in the formative study agreed lesson plans need adjustment when student ability diverges, with STEM subjects more amenable to difficulty scaling than humanities subjects](../claims/stem-more-amenable-difficulty-scaling.md) [~W]
-- [A multi-site randomized controlled trial found Woot Math's adaptivity contributed significant effects in learning and retention](../claims/woot-math-rct-adaptivity-significant-effects.md) [+W]
+- [Woot Math reports that a multi-site randomized trial found significant effects of its adaptivity on learning and retention](../claims/woot-math-rct-adaptivity-significant-effects.md) [+W]
 - [Adaptive learning showed a statistically significant effect on learning skills but not on building factual knowledge in a meta-analysis of 21 Health & Welfare studies](../claims/adaptive-learning-effect-learning-skills-not-factual-knowledge.md) [~W]
-- [Most primary studies in simulation-based learning do not personalize scaffolding or task progression](../claims/most-studies-lack-personalization.md) [~W]
+- [Most simulation-based learning studies that describe their support do not personalize scaffolding or task progression](../claims/most-studies-lack-personalization.md) [~W]
 - [Teaching efficiency is impossible without continuous adjustment of the work to pupils' advancing attainments](../claims/continuous-adjustment-attainments-teaching-efficiency.md) [+W]
 - [Log analysis shows adaptive condition concentrates practice on unmastered concepts while random condition over-practices easy ones](../claims/bkt-adaptivity-log-practice-allocation.md) [+W]
-- [The student model rapidly adapts to a child's knowledge level, reaching the first key skill after about 148 tasks](../claims/rapid-adaptation-to-learner-knowledge-level.md) [+W]
+- [Children using an adaptive maths trainer that started everyone at the easiest skill solved about 148 tasks on average before reaching their first difficult skill](../claims/rapid-adaptation-to-learner-knowledge-level.md) [+W]
 - [Difficulty adaptation significantly changed task correctness according to the strength and direction of adaptation (manipulation check)](../claims/difficulty-adaptation-manipulation-check-task-correctness.md) [~W]
 - [Knowledge-tracing mastery decisions are more equitable than fixed practice but can still under-serve some students when the learner model is fit to the aggregate population or makes wrong assumptions](../claims/knowledge-tracing-equity-depends-on-model-accuracy.md) [~W] — attached 2026-11-05 from Doroudi & Brunskill (2019), a simulation study: check that the mastery model's parameters suit each group of students, not only the population average.
 
 ## The evidence by question
 
-- *Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing?* [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [+M]
+- *Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing?* [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]
 - *Does adaptive instruction raise achievement over non-individualised instruction or the same content in a fixed sequence?* [Intelligent tutoring systems improve achievement over non-individualised instruction](../claims/adaptive-learning-improves-outcomes.md) [+S]
-- *What does it cost in time and coverage, and what happens when learners do not reach the criterion?* [Teachers trained in mastery learning reported covering as much material as in prior years, contradicting the Robin Hood contention](../claims/mastery-learning-did-not-slow-pace-or-scope.md) [+M]
+- *What does it cost in time and coverage, and what happens when learners do not reach the criterion?* [Teachers trained in mastery learning reported covering as much material as in prior years, though other studies found mastery classes took longer or spent more days on tests](../claims/mastery-learning-did-not-slow-pace-or-scope.md) [+M]
 
 ## Related Elements
 - [Mastery Learning](mastery-learning.md) — the underlying model; adaptive systems automate its pacing and remediation decisions

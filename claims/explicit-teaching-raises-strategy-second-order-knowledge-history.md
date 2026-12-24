@@ -50,4 +50,4 @@ Randomized pretest-posttest experiment (N = 95) with a treatment and a control c
 - [Explicit teaching does not improve overall quality of written causal explanations but improves use of second-order language and causal connections](explicit-teaching-second-order-language-explanation-criterion.md) — related
 - [Explicit teaching increases students' endorsement of criterialist epistemological beliefs about history](explicit-teaching-raises-criterialist-epistemological-beliefs.md) — related
 - [Concept map teaching significantly raised Form Two students' interest in learning History compared with conventional teaching](concept-maps-raise-interest-in-history.md) — related
-- [Concept map teaching significantly raised Form Two students' structured-question History scores compared with conventional teaching](concept-maps-raise-structured-question-history-scores.md) — related
+- [Form Two students taught History with concept maps scored higher on structured questions than students taught conventionally at another school](concept-maps-raise-structured-question-history-scores.md) — related

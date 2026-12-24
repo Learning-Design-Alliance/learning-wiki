@@ -46,4 +46,4 @@ Within-trial subgroup comparison of the 66 SWSP students, redistributed into 33 
 
 ## Related Claims
 - [Both SWSP and RCDP significantly improve nursing students' knowledge of initial stroke care, with no difference between the two strategies](swsp-rcdp-equal-knowledge-gains-stroke.md) — related
-- [Directed observer and active participant roles produced statistically comparable knowledge gains in bowel preparation counselling in an interprofessional simulation trial](observer-role-knowledge-gains-equivalent-rct.md) — related
+- [Knowledge gains in bowel preparation counselling did not differ significantly between directed observers and active participants in a small randomised interprofessional simulation trial](observer-role-knowledge-gains-equivalent-rct.md) — related

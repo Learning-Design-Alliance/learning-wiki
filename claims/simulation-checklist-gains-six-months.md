@@ -48,5 +48,5 @@ Results analysis of checklist ratings collected at the initial simulation (PRE) 
 - [Scores improved significantly at six-month re-evaluation in the three simulator-based scenarios (hypertensive crisis, asthmatic crisis, chronic renal failure)](simulator-scenarios-significant-gains.md) — a narrower finding that bears on this claim
 - [Scores improved significantly at six-month re-evaluation in the three standardized-patient scenarios (hypoglycemia, epileptic seizure, cerebral palsy)](standardized-patient-scenarios-significant-gains.md) — a narrower finding that bears on this claim
 - [No significant improvement in procedural checklist scores was observed](rcdp-simulation-no-checklist-score-improvement.md) — reports the opposite
-- [Technical and non-technical ACLS skills decline by 12 months post-training across all simulation groups](acls-skill-decline-at-twelve-months.md) — related
+- [ACLS skills appeared to decline by 12 months after simulation training in all three training groups, a descriptive trend based on the 11 of 62 trainees still assessed](acls-skill-decline-at-twelve-months.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related

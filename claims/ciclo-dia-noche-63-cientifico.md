@@ -46,6 +46,6 @@ Pregunta 4 del cuestionario (65 datos totales según anexo 1: 41 respuestas por 
 
 
 ## Related Claims
-- [Para el ciclo día-noche el modelo más frecuente coincide con el científico aceptado, aunque algunas alumnas apelaron a un modelo geocéntrico](ciclo-dia-noche-modelo-cientifico-frecuente.md) — possibly the same claim (merge candidate)
+- [En una prueba piloto con 16 futuras docentes, el modelo más frecuente para explicar el ciclo día-noche coincidió con el científico, aunque algunas apelaron a un modelo geocéntrico](ciclo-dia-noche-modelo-cientifico-frecuente.md) — possibly the same claim (merge candidate)
 - [Los futuros docentes muestran serias dificultades con términos astronómicos del lenguaje cotidiano: menos del 20% identificó correctamente qué es una estrella fugaz y solo 3 de 51 identificaron el lucero con Venus](estrella-fugaz-lucero-dificultad-cultural.md) — related
 - [Separar la pregunta sobre rotación y traslación terrestres en dos preguntas simples elevó las respuestas científicamente correctas del 10% en los pilotos a casi el 80% en la prueba final](separar-pregunta-rotacion-traslacion-mejora-respuestas.md) — related

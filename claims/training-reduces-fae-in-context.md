@@ -64,6 +64,6 @@ The same ANOVA on in-context FAE scores found no significant main effect of Cont
 
 ## Related Claims
 - [Fundamental-attribution-error training effects did not transfer to independent out-context posttests](fae-training-no-transfer.md) — related
-- [Training did not reduce confirmation bias on in-context measurements embedded in the second murder case](no-cb-reduction-in-context.md) — related
+- [Bias training made no significant difference to confirmation bias within the second murder case, although it reduced it on a separate questionnaire](no-cb-reduction-in-context.md) — related
 - [Training in critical-reflective thinking produced no change on the Cognitive Reflection Test](no-crt-effect-of-training.md) — related
 - [Contrasting examples, correct examples, erroneous examples, and practice problems produced no differences in learning gains or transfer of unbiased-reasoning skills](no-condition-differences-ct-practice-formats.md) — related

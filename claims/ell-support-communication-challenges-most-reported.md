@@ -48,5 +48,5 @@ Descriptive survey results on challenges supporting ELL students (Figure 15), si
 ## Related Claims
 - [Just under half of New York charter schools (45.8%) reported no challenges supporting ELL/MLL students remotely; high-poverty schools were more likely to report challenges](ell-mll-remote-support-challenges.md) — related
 - [Limited English fluency and low native-language literacy among parents hinder school communication in ELL communities](ell-parent-language-literacy-barrier.md) — related
-- [More than half of surveyed LEAs employ dedicated family liaisons who bridge schools and multilingual families](sv-leas-family-liaisons-bridge-multilingual-families.md) — related
+- [In a small study of Silicon Valley school districts and charter networks, more than half of respondents employed dedicated family liaisons, who link schools and multilingual families](sv-leas-family-liaisons-bridge-multilingual-families.md) — related
 - [Translanguaging is commonly used by Foundation Phase teachers in multilingual classrooms but is not an official pedagogical approach](translanguaging-common-but-not-official-pedagogy.md) — related

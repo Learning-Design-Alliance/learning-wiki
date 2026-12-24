@@ -48,7 +48,7 @@ Thematic analysis of interviews with 23 prenatal clinicians found that "particip
 ## Related Claims
 - [Prenatal clinicians describe inadequate, generic, and disengaging TIC training relying heavily on self-directed learning](inadequate-generic-tic-training-prenatal.md) — related
 - [Prenatal clinicians show a gap between TIC knowledge and practice despite favorable attitudes](tic-knowledge-practice-gap-prenatal-clinicians.md) — related
-- [Forums were perceived as serial monologues with mandatory participation and were rarely a preferred tool](forums-serial-monologues-mandatory-participation.md) — related
+- [Trainees were divided on course forums: some found them motivating, others took part only because they had to, and few named them as a favourite tool](forums-serial-monologues-mandatory-participation.md) — related
 - [Prenatal clinicians identify lack of protected time and competing priorities as barriers to TIC training](tic-training-barriers-time-prenatal.md) — related
 - [Prenatal clinicians recommend system-wide TIC training targeting the whole workforce including leadership](tic-system-wide-training-recommendation.md) — related
 - [Students prefer working together live on exercise sheets over handouts of solutions, and perceive forums as ineffective for recitations](live-problem-solving-preferred-over-handouts.md) — related

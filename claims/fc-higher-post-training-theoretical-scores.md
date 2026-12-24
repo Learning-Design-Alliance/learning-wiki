@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped classroom residents achieve higher post-training theoretical test scores, with equivalent pre-training baseline scores
-description: Flipped classroom residents achieve higher post-training theoretical test scores, with equivalent pre-training baseline scores
+title: "Flipped classroom residents scored higher on a post-training theory test than lecture-taught residents, after similar pre-training scores"
+description: "Flipped classroom residents scored higher on a post-training theory test than lecture-taught residents, after similar pre-training scores"
 id: fc-higher-post-training-theoretical-scores
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Flipped classroom residents achieve higher post-training theoretical test scores, with equivalent pre-training baseline scores
+# Flipped classroom residents scored higher on a post-training theory test than lecture-taught residents, after similar pre-training scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

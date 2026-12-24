@@ -46,9 +46,9 @@ Study of 48 dyads of 10th grade students (15–17 year-old) using a computer sim
 
 ## Related Claims
 - [RIDE communication instruction and RIDE plus CHT both increase team regulation relative to no support](support-increases-team-regulation.md) — related
-- [Team regulation correlates positively with learning results only in the CHT condition](team-regulation-learning-results-correlation-cht.md) — reports the opposite
+- [Team regulation correlated positively with learning results only among pairs given both collaboration instruction and a hypothesis tool](team-regulation-learning-results-correlation-cht.md) — reports the opposite
 - [In collaborative inquiry learning, dyads use more team regulation than task regulation in all support conditions](team-regulation-exceeds-task-regulation-collaborative-inquiry.md) — related
-- [Provided support does not influence task regulation between conditions](support-does-not-influence-task-regulation.md) — related
+- [Tenth-grade pairs given collaboration instruction or a hypothesis tool did not differ significantly in task regulation from unsupported pairs](support-does-not-influence-task-regulation.md) — related
 - [Support conditions did not differ from control in learning scores within the environment](no-condition-differences-learning-scores-swlep.md) — related
 - [Instruction about collaboration rules alone has limited utility; explicit scaffolding via joint reflection tools during collaboration adds unique value](instruction-alone-limited-joint-reflection-tool-values.md) — a broader claim this one bears on
 - [Instruction plus the reflection tool improved vocational students' actual collaborative chat behavior compared with control, but instruction alone did not demonstrate any desired collaborative behaviors more often than control](instruction-with-tool-improved-actual-collaborative-behavior.md) — related

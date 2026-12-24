@@ -69,4 +69,4 @@ Same randomized trial's emotion encoding outcome. Post-test "d = 0.61" and follo
 ## Related Claims
 - [Controlled trials of computer- and robot-assisted social skills therapy for children with ASD split into robot interventions (11 studies) and serious computer game interventions (7 studies), with most showing promising results](eighteen-controlled-studies-robot-serious-game-asd-social-skills.md) — related
 - [The FaceSay face-processing software significantly improved affect recognition and mentalizing scores in elementary school children with HFA relative to control](facesay-improved-affect-recognition-mentalizing-hfa.md) — related
-- [SEE+ training improves 7- to 10-year-olds' performance on socio-emotional emotion recognition and theory of mind tasks relative to active and teaching-as-usual controls](see-plus-improves-socio-emotional-task-performance.md) — related
+- [SEE+ training slightly improves 7- to 10-year-olds' emotion recognition and theory of mind on tasks using the programme's own cartoon characters, with no strong evidence of transfer to photographs of real children](see-plus-improves-socio-emotional-task-performance.md) — related

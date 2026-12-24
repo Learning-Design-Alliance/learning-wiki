@@ -47,6 +47,6 @@ Wilcoxon Signed-Rank Tests on individual checklist items in the ten-caregiver pi
 ## Related Claims
 - [The one-step checklist item for checking chest expansion showed no statistically significant change from pre-test to post-test in one group after training, with no comparison group](chest-expansion-check-not-significant.md) — related
 - [Caregivers of children with Rett syndrome have limited baseline PBLS proficiency prior to training](rett-caregivers-low-baseline-pbls-proficiency.md) — related
-- [Overall PBLS performance scores of caregivers of children with Rett syndrome were higher after simulation-based PBLS training in one uncontrolled pre-post study](simulation-pbls-improves-rett-caregiver-performance.md) — related
+- [Ten caregivers of children with Rett syndrome scored higher on a pediatric basic life support checklist right after a one-day simulation training than before it, in a study with no comparison group](simulation-pbls-improves-rett-caregiver-performance.md) — related
 - [Simulation-based PBLS training significantly improves specific life-support skills including airway opening, rescue breathing, and chest compression quality](simulation-pbls-improves-specific-pbls-steps.md) — related
 - [The proportion of successful attempts on key PBLS actions rose significantly from pre-test to post-test after training, in one uncontrolled pre-post study](simulation-pbls-increases-successful-attempts.md) — related

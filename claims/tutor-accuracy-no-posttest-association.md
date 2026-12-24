@@ -47,4 +47,4 @@ Exploratory correlational analysis (N = 63) of contingent-condition sessions rel
 
 ## Related Claims
 - [In the replication, children's posttest outcome scores did not significantly differ across the four instructional conditions, failing to replicate the contingent-instruction advantage of D. Wood et al. (1978)](contingent-instruction-no-outcome-advantage-replication.md) — related
-- [The replication successfully reproduced the original study's execution of contingent instruction, with tutors applying the contingency rule in 68.9% of interventions versus 70% in 1978](tutor-adherence-contingency-rule-replicated.md) — related
+- [Trained tutors following a contingent-help rule applied it correctly in 68.9% of interventions, close to the 70% reported for the original 1978 tutor](tutor-adherence-contingency-rule-replicated.md) — related

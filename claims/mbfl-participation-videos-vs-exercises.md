@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students sustained video watching across the six weeks but sharply reduced online exercise completion after the second week
-description: Students sustained video watching across the six weeks but sharply reduced online exercise completion after the second week
+title: "In a six-week MOOC-based flipped chemistry class, most students kept watching the videos but far fewer completed all the online exercises after the second week"
+description: "In a six-week MOOC-based flipped chemistry class, most students kept watching the videos but far fewer completed all the online exercises after the second week"
 id: mbfl-participation-videos-vs-exercises
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1186/s41239-019-0163-0"
     title: "Wang, K., & Zhu, C. (2019). MOOC-based flipped learning in higher education: students' participation, experience and learning performance. International Journal of Educational Technology in Higher Education (2019) 16:33. https://doi.org/10.1186/s41239-019-0163-0"
     author: "Wang, K., & Zhu, C."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Students sustained video watching across the six weeks but sharply reduced online exercise completion after the second week
+# In a six-week MOOC-based flipped chemistry class, most students kept watching the videos but far fewer completed all the online exercises after the second week
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Micro-lecture completion exceeded 60% and about 80% of students reported watching more than half the videos, while exercise completion fell sharply after week two. [→ Wang 2019](#wang-2019)
+`q1 i?` Micro-lecture completion exceeded 60% and about 80% of students reported watching more than half the videos, while exercise completion fell sharply after week two. [→ Wang 2019](#wang-2019)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Wang, K., & Zhu, C. (2019). MOOC-based flipped learning in higher education: students' participation, experience and learning performance. International Journal of Educational Technology in Higher Education (2019) 16:33. https://doi.org/10.1186/s41239-019-0163-0
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 Descriptive log analysis of platform participation over six weeks (Figs. 4 and 5). Video completion stayed above 60%, while all-exercise completion fell from 33 students in week two to about 11 in later weeks; the authors attribute the decline to missing answer explanations.
 

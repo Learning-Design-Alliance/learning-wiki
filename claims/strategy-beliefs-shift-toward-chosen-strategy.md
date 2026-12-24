@@ -69,7 +69,7 @@ Within-subjects ANOVA on efficacy beliefs for the 60 participants who chose inte
 
 ## Related Claims
 - [Qualitative findings: students initially held inaccurate beliefs about strategy efficacy, and high effort from interleaved practice was misinterpreted as a sign of poor learning](effort-misinterpreted-as-poor-learning.md) — related
-- [Interleaved practice yields better category learning than blocked practice, and students who choose interleaved practice outperform those who choose blocked practice on novel materials](interleaving-effect-category-learning-paintings.md) — related
+- [Interleaved practice yields better category learning than blocked practice, and students who chose to interleave new material also scored higher than those who chose to block it](interleaving-effect-category-learning-paintings.md) — related
 - [The share of students choosing interleaved practice rose from 13% to 40% across the session, but the visual feedback prompt did not further increase interleaved practice choices](vfp-did-not-improve-strategy-choices.md) — related
 - [Perceived effort is higher and perceived learning lower for interleaving than blocking, and experience-mediated increases in perceived learning raise interleaving choices](interleaving-effort-learning-ratings-onan.md) — related
-- [The intervention corrects erroneous strategy beliefs: perceived effectiveness of blocked practice falls and interleaved practice rises in the intervention condition](intervention-corrects-interleaving-beliefs.md) — related
+- [The intervention shifts strategy beliefs: students rate blocked practice as less effective and interleaved practice as more effective, though the between-group difference for interleaving is not significant after a delay](intervention-corrects-interleaving-beliefs.md) — related

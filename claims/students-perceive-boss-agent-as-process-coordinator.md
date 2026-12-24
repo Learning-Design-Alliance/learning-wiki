@@ -46,7 +46,7 @@ Reflexive thematic analysis (Cohen's κ = .80) of semi-structured interviews wit
 
 ## Related Claims
 - [MIRACLE significantly improves fifth-graders' Planning and Monitoring SSRL abilities relative to a general GPT assistant in a 120-minute collaborative project](miracle-improves-planning-monitoring-ssrl.md) — related
-- [Adult learners emphasize human-in-the-loop AI design that keeps final learning decisions with learners and instructors](human-in-the-loop-ai-design-pf.md) — related
+- [Adult learners wanted human-in-the-loop AI that leaves final decisions to the learner and is refined by feedback from learners and instructors](human-in-the-loop-ai-design-pf.md) — related
 - [Explicit group regulation in online PBL was infrequent, emerged in response to challenges, and often involved teacher support](explicit-regulation-infrequent-challenge-responsive.md) — related
 - [AI integration shifted staff roles from direct instruction to facilitation and increased workload](ai-integration-shifted-staff-roles-facilitation.md) — related
 - [Participants reported logistical and administrative burdens associated with orchestrating teaching events.](pedagogical-internship-track-administrative-burden.md) — related

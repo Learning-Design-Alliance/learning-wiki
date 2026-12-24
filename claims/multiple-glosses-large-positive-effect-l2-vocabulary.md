@@ -66,4 +66,4 @@ The meta-analysis reports the 95% confidence interval for the overall effect; be
 - [In Yoshii's study, text + picture glosses beat text-only glosses only on a definition-supply test, with no L1 versus L2 gloss difference](yoshii-text-picture-definition-supply-only.md) — related
 - [Earlier meta-analyses, as reported second-hand, find that glosses improve L2 vocabulary learning and that text-and-picture glosses outperform single-mode glosses](glossing-medium-large-effects-l2-vocabulary.md) — a broader claim this one bears on
 - [In Chun and Plass's CyberBuch studies, the text + picture annotation group significantly outperformed text-definition and text + video groups on a vocabulary test](chun-plass-text-picture-outperformed-text-video.md) — related
-- [Video annotations outperform picture and text-only annotations for learning difficult vocabulary words](video-annotations-outperform-pictures-for-difficult-words.md) — related
+- [Seventh-graders who read with video annotations scored higher on difficult English words than classes given picture or text-only annotations](video-annotations-outperform-pictures-for-difficult-words.md) — related

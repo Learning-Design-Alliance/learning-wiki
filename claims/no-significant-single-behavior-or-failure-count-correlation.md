@@ -45,5 +45,5 @@ Kendall's tau two-tailed correlations of dyad posttest scores with failure-episo
 
 
 ## Related Claims
-- [A higher proportion of dysfunctional behaviors during micro-failures is significantly negatively correlated with posttest scores, while the proportion of functional behaviors shows a non-significant positive correlation](dysfunctional-behaviors-negative-posttest-correlation.md) — related
+- [Across 20 dyads, a higher share of dysfunctional behaviors during micro-failures went with lower posttest scores (one-tailed), but no single behavior correlated significantly with scores](dysfunctional-behaviors-negative-posttest-correlation.md) — related
 - [Contrasting cases show the highest-scoring dyad (Select) engaged in inquiry, questioning, explaining, and argumentation to consensus during micro-failures, while the lowest-scoring dyad (Generate) showed dominance, unexplained disagreement, and off-task behavior](contrasting-cases-inquiry-versus-dominance.md) — related

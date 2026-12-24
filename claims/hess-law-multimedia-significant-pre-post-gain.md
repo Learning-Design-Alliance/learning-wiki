@@ -46,4 +46,4 @@ Paired-samples t-test of field-trial pre- and post-test scores, run in SPSS afte
 
 ## Related Claims
 - [In all ten multimedia conditions, post-test electricity scores were higher than pre-test scores (d = .34 to .86); no untaught comparison group was included](all-treatments-produced-significant-gains.md) — a broader claim this one bears on
-- [Android-based learning media with local cultural content produced a statistically significant difference in the increase of learners' diagrammatic and argumentative representation competence between experimental and control classes](android-local-culture-media-improves-representation-competence.md) — related
+- [Students using an Android physics app with local cultural content gained more in diagrammatic and argumentative representation, taken together, than a control class](android-local-culture-media-improves-representation-competence.md) — related

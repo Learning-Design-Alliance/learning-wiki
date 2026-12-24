@@ -17,7 +17,7 @@ sources:
 # Implement a cumulative assessment program to benefit students' study progress
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The authors conclude that schools can integrate evidence-based assessment principles into a program: schedule mandatory subtests at fixed intervals across a module, make each subtest cumulative over preceding content, allow compensation across subtests, increase items and weight per subtest, and publish correct answers and item counts shortly after each subtest. They argue that "implementing a cumulative assessment program may benefit students' study progress" and that cumulative assessment shows how several evidence-based principles of assessment can be integrated for the benefit of student learning.
@@ -40,7 +40,7 @@ The authors conclude that schools can integrate evidence-based assessment princi
 ## Claims
 
 - [In a cumulative assessment program, initially low-scoring students' scores improved significantly more than initially high-scoring students' scores decreased between the first and second subtests in three of four modules](../claims/cumulative-assessment-low-scorers-improve-subtest-1-2.md) [+W]
-- [Effects of cumulative assessment between subtests two and three were inconsistent across modules: significant in two modules (one in the expected direction, one opposite) and non-significant in two modules](../claims/cumulative-assessment-subtest-2-3-inconsistent.md) [~W]
+- [In a cumulative assessment program, initially low scorers' gains relative to high scorers between subtests two and three were inconsistent: as expected in one module, the opposite in another, and not significant in two](../claims/cumulative-assessment-subtest-2-3-inconsistent.md) [~W]
 - [The authors suggest that perceived imminence, impact and workload of the third subtest may explain the inconsistent subtest 2–3 results](../claims/imminence-impact-workload-moderate-cumulative-assessment.md) [~W]
 
 ## Related Strategies

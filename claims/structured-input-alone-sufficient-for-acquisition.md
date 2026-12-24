@@ -48,4 +48,4 @@ Narrative review of processing instruction studies (e.g., VanPatten & Oikennon 1
 ## Related Claims
 - [Mental representation is not amenable to direct explicit instruction because UG and parsers operate only on input data](mental-representation-not-directly-instructable.md) — related
 - [Form-focused instruction can contribute to the acquisition of second language implicit knowledge, as shown in studies measuring learners' free production](ffi-contributes-to-implicit-l2-knowledge.md) — related
-- [Successes of form-focused manipulation of input in adult L2 are illusory with respect to linguistic competence, affecting only performance](form-focused-input-manipulation-illusory-for-competence.md) — reports the opposite
+- [A 1999 conference paper argues that gains from form-focused manipulation of input in adult L2 learning change performance but not underlying linguistic competence](form-focused-input-manipulation-illusory-for-competence.md) — reports the opposite

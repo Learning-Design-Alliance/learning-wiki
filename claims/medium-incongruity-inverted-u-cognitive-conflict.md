@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Only medium-level incongruity between individual knowledge and wiki information causes cognitive conflict that motivates equilibration
-description: Only medium-level incongruity between individual knowledge and wiki information causes cognitive conflict that motivates equilibration
+title: "A model of learning with wikis proposes that only medium-level incongruity between a person's knowledge and the wiki's information causes the cognitive conflict that motivates equilibration"
+description: "A model of learning with wikis proposes that only medium-level incongruity between a person's knowledge and the wiki's information causes the cognitive conflict that motivates equilibration"
 id: medium-incongruity-inverted-u-cognitive-conflict
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: weak
 newest_evidence: 2008
-source_checked: 2026-12-05
 sources:
   - id: ulrike-cress-joachim-kimmerle-2008
     resource: "https://doi.org/10.1007/s11412-007-9035-z"
@@ -21,11 +20,11 @@ sources:
     rigour: 3
 ---
 
-# Only medium-level incongruity between individual knowledge and wiki information causes cognitive conflict that motivates equilibration
+# A model of learning with wikis proposes that only medium-level incongruity between a person's knowledge and the wiki's information causes the cognitive conflict that motivates equilibration
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
-> **Currency** · newest study 2008 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Following Hunt (1965), the article proposes an inverted u-shaped relation between incongruity and cognitive conflict: very small incongruity leaves no need for equilibration, very large incongruity reduces that need because the wiki and the learner's knowledge are hardly perceived as one topic, and medium incongruity motivates assimilation or accommodation. [→ Ulrike Cress & Joachim Kimmerle 2008](#ulrike-cress-joachim-kimmerle-2008)

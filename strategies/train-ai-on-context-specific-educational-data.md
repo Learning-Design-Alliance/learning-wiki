@@ -17,7 +17,7 @@ sources:
 # Train AI feedback models on context-specific educational data including student, course and instructor data
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (1 for, 3 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (1 for, 3 mixed) · 4 studies (4 causal), `q2`–`q3` · 2 of 4 report an effect size · 3 claims rest on one study
 
 ## Description
 The authors recommend moving beyond generic language models by developing AI systems that "can ingest and understand the unique characteristics of a course, students and course instructors." They specify that training data should include student strengths, weaknesses and progress, course content such as syllabus and assessment rubrics, and examples of the instructor's feedback and teaching methods so the AI can emulate the instructor's voice.
@@ -39,7 +39,7 @@ The authors recommend moving beyond generic language models by developing AI sys
 ## Claims
 
 - [Both instructor and AI-generated feedback were perceived positively, with instructor feedback rated higher descriptively on all four perception dimensions](../claims/both-feedback-types-perceived-positively.md) [~W]
-- [Students receiving instructor feedback showed significantly greater improvements in lab assignment scores than students receiving AI-generated feedback, after controlling for initial knowledge](../claims/instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) [~W]
+- [In one small programming course, instructor feedback improved lab scores more than AI feedback; trials in other subjects find a teacher advantage on some outcomes and equivalence on others](../claims/instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) [~W]
 - [Students perceived instructor feedback as significantly more useful than AI-generated feedback, with no significant differences on fairness, developmental value or encouragement](../claims/instructor-feedback-perceived-more-useful-than-ai-feedback.md) [~W]
 - [Students' initial knowledge level (midterm scores) did not significantly influence improvement in lab scores, indicating it did not confound the feedback-source difference](../claims/midterm-knowledge-did-not-confound-feedback-use.md) [+W]
 

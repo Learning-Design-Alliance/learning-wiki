@@ -48,4 +48,3 @@ Study protocol power calculation for the stepped-wedge trial: 24 clusters and fi
 - [Blended digital training improves lay health care workers' knowledge of HIV index case testing modestly more than standard in-person training alone](blended-digital-training-modest-knowledge-gains-index-testing.md) — related
 - [Lay health workers reported increased TB and HIV knowledge and job-specific knowledge after the training](lhw-reported-knowledge-gains-tb-hiv.md) — related
 - [Lay health workers reported improved clinical skills — patient-provider relationships, patient education, follow-up — plus increased confidence and satisfaction with their work](lhw-reported-clinical-skill-gains-confidence.md) — related
-- [The trial will test whether increased simulation-based team training is related to decreased sick leave, enhanced patient safety culture, improved Apgar scores, and cost-related benefits](sbtt-trial-four-planned-outcomes.md) — related

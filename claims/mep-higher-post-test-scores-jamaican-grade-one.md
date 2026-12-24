@@ -86,5 +86,5 @@ Pearson chi-squared test of the association between progress scores and group me
 ## Related Claims
 - [MEP participation shifted grade one students' survey responses towards liking mathematics more and finding mathematics less hard, relative to the comparison group](mep-attitude-survey-shifts-liking-mathematics.md) — related
 - [Pre-to-post mathematics gains showed a large effect size (d = 1.21) for the MEP intervention group versus a near-zero effect size (d = 0.045) for the comparison group](mep-d-121-versus-d-045-gain-effect-sizes.md) — related
-- [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — a broader claim this one bears on
+- [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — a broader claim this one bears on
 - [Grade 10 learners taught financial mathematics with a group approach significantly outperformed learners taught with conventional non-group instruction](group-approach-outperforms-non-group-grade10-financial-maths.md) — related

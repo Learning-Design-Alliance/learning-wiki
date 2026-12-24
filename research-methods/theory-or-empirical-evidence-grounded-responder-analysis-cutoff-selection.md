@@ -23,7 +23,7 @@ The article acknowledges the criticism that cutoffs for classifying students' pe
 
 ### Claims
 
-- [The chi-square significance test for NC-DIF is overly sensitive at large sample sizes, requiring an empirical cutoff value](../claims/nc-dif-chi-square-overly-sensitive-large-samples.md) [+W]
+- [Earlier work found the chi-square test for NC-DIF overly sensitive at large sample sizes, so an empirically set cutoff is suggested instead](../claims/nc-dif-chi-square-overly-sensitive-large-samples.md) [+W]
 - [Sample selection criteria moderate MLD effect sizes: stricter cutoffs, specificity, and age change group differences](../claims/selection-criteria-moderate-mld-effect-sizes.md) [+W]
 
 ## Related Research Methods

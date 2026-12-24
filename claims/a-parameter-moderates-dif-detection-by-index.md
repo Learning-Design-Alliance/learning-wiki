@@ -48,6 +48,6 @@ Per-item detection rates from Table 5 for studied items with a-parameters of .55
 
 ## Related Claims
 - [Lord's chi-square identified more DIF items than Raju's unsigned area in the without-purification condition](lords-chi-square-flags-more-dif-items-than-raju-ua.md) — related
-- [The chi-square significance test for NC-DIF is overly sensitive at large sample sizes, requiring an empirical cutoff value](nc-dif-chi-square-overly-sensitive-large-samples.md) — related
+- [Earlier work found the chi-square test for NC-DIF overly sensitive at large sample sizes, so an empirically set cutoff is suggested instead](nc-dif-chi-square-overly-sensitive-large-samples.md) — related
 - [Type I error rates of all three polytomous DIF indices increase as the number of DIF items and DIF magnitude increase](dif-type-i-error-increases-with-dif-items-and-magnitude.md) — related
-- [Test length, focal group distribution, number of DIF items, and direction of DIF had little effect on detection rates](polytomous-dfit-factors-little-effect.md) — related
+- [In a simulation of the polytomous DFIT method, test length, focal group distribution, number of DIF items and direction of DIF had little effect on detection rates, while the type of DIF did](polytomous-dfit-factors-little-effect.md) — related

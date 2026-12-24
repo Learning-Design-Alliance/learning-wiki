@@ -46,7 +46,7 @@ Cross-sectional associations from Model 1 of the mixed linear regression: CP inc
 
 ## Related Claims
 - [Baseline concentration performance, error percentage, and academic results each strongly predict post-intervention values in this cohort (p<0.001)](baseline-outcomes-predict-post-intervention-outcomes.md) — related
-- [A 20-week school-based physical activity intervention significantly predicted better end-of-year academic results in disadvantaged South African primary school children (B = 0.34, p = 0.032), operating through maintenance of grades rather than gains](pa-intervention-maintains-academic-performance-cluster-rct.md) — related
+- [In an eight-school cluster trial, disadvantaged South African primary pupils given a 20-week physical activity program kept their school grades while control pupils' grades fell (adjusted B = 0.34, p = 0.032), though control pupils had started about one grade point higher](pa-intervention-maintains-academic-performance-cluster-rct.md) — related
 - [Cardiorespiratory fitness (VO2max) is the physical fitness measure most strongly correlated with cognitive functioning in adolescents](vo2max-best-correlated-cognition.md) — related
 - [VO2max is the main linear-regression predictor of attention and concentration, with strength also predictive in boys](vo2max-main-predictor-attention-concentration.md) — related
 - [The 20-week physical activity intervention had no statistically significant effect on selective attention, measured as concentration performance or error percentage](pa-intervention-no-effect-selective-attention.md) — related

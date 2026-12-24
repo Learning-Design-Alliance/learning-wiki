@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Mean accuracy was nearly identical for dynamic (0.76) and static (0.76 vs 0.75) visual designs, with no general advantage of the dynamic design. [→ Tim Kühl 2022](#tim-kuhl-2022)
+`q3 i?` Mean accuracy was nearly identical for dynamic (0.76) and static (0.75) visual designs, with no general advantage of the dynamic design. [→ Tim Kühl 2022](#tim-kuhl-2022)
 
 ## Evidence
 

@@ -46,4 +46,4 @@ Analytical calculation using the expected difference and standard deviation with
 
 ## Related Claims
 - [Pupils whose true scores lie just above a classification boundary are misclassified downward almost half the time, and one-step errors remain frequent for midcategory pupils even as the standard error shrinks](misclassification-frequent-near-cut-scores.md) — related
-- [Classification accuracy declines near the median score threshold due to overlap between low‐ and high‐skill feature distributions](accuracy-declines-near-median-threshold.md) — related
+- [A deep-learning classifier of surgical skill is less accurate for scores near the median that separates low from high skill, probably because the two groups overlap there](accuracy-declines-near-median-threshold.md) — related

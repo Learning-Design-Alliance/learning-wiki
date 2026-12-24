@@ -45,7 +45,7 @@ Correlational analysis linking each student's question specificity (fraction of 
 
 
 ## Related Claims
-- [Survey scores show directional consistency with dialogue behavior: students with higher knowledge-based survey scores tended to have above-average question specificity and higher expected grades](survey-dialogue-directional-consistency-chatbot.md) — related
-- [Students' questions shift from broad to specific during Socratic AI tutoring, from about 10–15% specific in the first turn to all students asking specific questions by the final turn](question-specificity-rises-over-socratic-ai-dialogue.md) — related
-- [The correlation between number of questions answered and attainment shift was only very slight (r = 0.13; r = 0.10), so the relationship was not clearly linear](weak-correlation-questions-attainment-shift.md) — related
+- [Physics students who rated an AI tutor as more helpful for knowledge-based skills often asked more specific questions and expected higher grades, though no statistics were reported](survey-dialogue-directional-consistency-chatbot.md) — related
+- [During one Socratic AI tutoring session, the share of students asking specific rather than broad questions rose from about 10–15% in the first turn to about 58% by the fourth](question-specificity-rises-over-socratic-ai-dialogue.md) — related
+- [In a voluntary mobile mathematics service, the number of questions answered was only very slightly correlated with Grade 10 attainment (r = 0.13) and with the shift in attainment from Grade 9 (r = 0.10)](weak-correlation-questions-attainment-shift.md) — related
 - [Student achievement was positively correlated with the quality of student questions after some tutoring experience, but not with question frequency](achievement-correlates-with-question-quality-not-frequency.md) — related

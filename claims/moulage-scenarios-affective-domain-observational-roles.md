@@ -47,6 +47,6 @@ The editorial cites the author's own pilot study (Shiner) on first-year diagnost
 ## Related Claims
 - [Fear of embarrassment and lack of psychological safety reduce nursing students' participation and retention in active learning activities](psychological-safety-barrier-active-learning-nursing.md) — related
 - [Simulation-based BLS training evokes strong emotional engagement and builds nursing students' confidence through repeated practice in a safe, mistake-tolerant environment](simulation-bls-emotional-engagement-confidence.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Moulage is rated an important contributor to immersion and engagement in simulation, with VR delivery showing human-interaction trade-offs](moulage-immersion-engagement-contribution.md) — related
 - [Moulage improves self-reported preparedness for practice, though one study reported increased distraction after seeing an open wound](moulage-preparedness-gains-with-distraction-caveat.md) — a broader claim this one bears on

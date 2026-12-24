@@ -17,7 +17,7 @@ sources:
 # Use the Meaning-making Influence to nurture online learners' sense of belonging
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 'Meaning-making' is the second Influence in the article's adapted Community of Inquiry Framework, an overlap of the three Presences through which tutors can promote SoB. The article offers "guidance illustrated by examples" for each Influence, leading to particular suggestions concentrating on the promotion of a sense of belonging. Tutors apply this guidance when facilitating meaning-making among online learners.
@@ -43,7 +43,7 @@ sources:
 
 ## Claims
 
-- [A sense of belonging can help promote and consolidate online learning](../claims/sob-promotes-consolidates-online-learning.md) [+W]
+- [Peacock and Cowan argue that a sense of belonging can help promote and consolidate online learning](../claims/sob-promotes-consolidates-online-learning.md) [+W]
 
 ## Related Strategies
 

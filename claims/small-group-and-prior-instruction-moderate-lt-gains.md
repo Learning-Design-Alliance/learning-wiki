@@ -48,6 +48,6 @@ Implementation-survey finding: of five asynchronous courses, one preceded the PF
 ## Related Claims
 - [Learning gains differ significantly across instructional methods (lecture-only, PFLT, in-person PFOLT, asynchronous PFOLT)](anova-learning-gains-instructional-methods-planet-formation.md) — related
 - [Asynchronous online LT gains are lower than in-person implementations and not significantly above lecture-only](asynchronous-pfolt-gains-not-above-lecture.md) — related
-- [Observed group differences likely reflect the combined influence of modality, self-directed structure, feedback format, and instructor involvement, not VR technology alone](vr-acupuncture-confounded-comparison.md) — a broader claim this one bears on
+- [The advantage of VR acupuncture training over instructor-led teaching cannot be credited to VR alone, because self-direction, feedback and instructor involvement also differed](vr-acupuncture-confounded-comparison.md) — a broader claim this one bears on
 - [Media comparison studies produce uninterpretable "no significant difference" findings.](media-comparison-studies-produce-uninterpretable-results.md) — a broader claim this one bears on
 - [The observed effects reflect the combined educational package, not the BOPPPS-CBL model itself, because instructor identity was confounded with group and dosage was unequal](instructor-confounding-unequal-dosage-limit-package-interpretation.md) — a narrower finding that bears on this claim

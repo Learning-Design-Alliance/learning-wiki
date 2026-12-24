@@ -50,4 +50,4 @@ Randomized controlled trial of 50 fourth-year medical students randomized 1:1 to
 - [The podcast group showed a significantly greater improvement in cumulative OSCE score than controls over the intervention period](osce-podcast-greater-score-improvement.md) — related
 - [Most students in the podcast group found the OSCE preparation podcast useful and would use it again](osce-podcast-high-satisfaction-and-reuse.md) — related
 - [AI-assisted CBL+FC residents achieve higher OSCE total scores than lecture controls, driven by history collection and physical examination stations](ai-assisted-cbl-fc-osce-total-scores.md) — a broader claim this one bears on
-- [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — related
+- [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](simulation-higher-osce-scores-zhang.md) — related

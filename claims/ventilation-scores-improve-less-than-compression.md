@@ -46,4 +46,4 @@ Test-session ventilation-score Tukey comparisons in the same factorial study. Th
 
 ## Related Claims
 - [CPR overall and compression scores rose by roughly 30% from pre-test to follow-up after training with a feedback device, in one uncontrolled pre-post study, with skills largely retained at 3 months](feedback-device-training-30-percent-gain-retained-3-months.md) — related
-- [Real-time feedback training does not improve ventilation quality; both groups fail the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — reports the opposite
+- [Ventilation quality did not differ between medical students with and without real-time CPR feedback, and both groups fell well short of the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — reports the opposite

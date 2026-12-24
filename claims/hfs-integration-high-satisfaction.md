@@ -12,7 +12,7 @@ newest_evidence: 2026
 sources:
   - id: ismail-ahmad-2026
     resource: "https://doi.org/10.1155/jonm/3985380"
-    title: "Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd ElHamed. (2026). The Impact of High‐Fidelity Simulation and Curriculum Integration on Nursing Students’ Competence and Satisfaction: A Quasiexperimental Study. Journal of Nursing Management. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13140285/ [doi:10.1155/jonm/3985380](https://doi.org/10.1155/jonm/3985380)"
+    title: "Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd ElHamed. (2026). The Impact of High‐Fidelity Simulation and Curriculum Integration on Nursing Students’ Competence and Satisfaction: A Quasiexperimental Study. Journal of Nursing Management. https://doi.org/10.1155/jonm/3985380"
     author: Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd ElHamed
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Ismail Ahmad 2026
 
-Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd ElHamed. (2026). The Impact of High‐Fidelity Simulation and Curriculum Integration on Nursing Students’ Competence and Satisfaction: A Quasiexperimental Study. Journal of Nursing Management. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13140285/ [doi:10.1155/jonm/3985380](https://doi.org/10.1155/jonm/3985380)
+Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd ElHamed. (2026). The Impact of High‐Fidelity Simulation and Curriculum Integration on Nursing Students’ Competence and Satisfaction: A Quasiexperimental Study. Journal of Nursing Management. https://doi.org/10.1155/jonm/3985380
 
 `q2 · i?` · `causal · r1`
 
@@ -45,6 +45,6 @@ Self-reported 14-item satisfaction questionnaire (5-point agreement scale, CVI =
 
 
 ## Related Claims
-- [HFS/curriculum-integrated sessions produce significantly higher total knowledge scores than traditional curriculum in third-year nursing students](hfs-curriculum-integration-higher-total-knowledge.md) — related
+- [Third-year nursing students who attended integrated high-fidelity simulation sessions had higher total knowledge scores than a non-randomised group taught the traditional curriculum](hfs-curriculum-integration-higher-total-knowledge.md) — related
 - [HFS/curriculum integration significantly improves knowledge of nursing care during vaginal delivery (86% vs. 46%)](hfs-integration-vaginal-delivery-knowledge.md) — related
 - [First-year Biology students report high satisfaction with a QR-based active learning bioinformatics lesson, with 94.6% finding the lesson important and about 89% finding it effective for information-management skills](qr-gymkhana-bioinformatics-high-student-satisfaction.md) — related

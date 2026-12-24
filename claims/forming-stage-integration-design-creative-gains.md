@@ -46,4 +46,3 @@ Forming-stage comparison between experimental groups taught with the created lab
 
 ## Related Claims
 - [Cognitive and creative results were 12% higher at the university with better laboratory equipment than at the two comparison universities](better-equipment-12-percent-higher-results.md) — related
-- [Before the experiment, most students lacked sufficient knowledge for cross-disciplinary integration and were unfamiliar with the target equipment](baseline-low-technological-preparation.md) — related

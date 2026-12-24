@@ -68,7 +68,7 @@ Bootstrapped mediation tests (5,000 resamples) in the base model; direct behavio
 - [Students with visible notifications check their phones more frequently in class than students with hidden notifications](notification-revealed-higher-phone-use-frequency.md)
 - [Phone-use behavior under hidden notifications is highly heterogeneous: about half of NH students abstained entirely, and most NR checks were brief glances](heterogeneous-phone-use-under-hidden-notifications.md)
 - [Smartphone settings moderate how vigilance translates into phone use: vigilance raises checking frequency more when notifications are revealed, and use duration more when notifications are hidden](settings-moderate-vigilance-phone-use-link.md)
-- [Notification-hidden students showed longer average phone-use duration and no performance difference versus notification-revealed students](no-performance-difference-notification-settings.md) — related
+- [Hiding phone notifications made no significant difference to quiz performance or to how long each phone use lasted](no-performance-difference-notification-settings.md) — related
 - [Habitual phone use heightens smartphone vigilance but does not directly increase checking frequency; it lengthens use duration only when notifications are hidden](habitual-use-acts-through-vigilance.md) — related
 - [Computer-based distractions (phone calls, texts, emails, notifications) do not significantly impair comprehension of lecture videos at 1x or 2x speed](on-screen-distractions-no-comprehension-cost.md) — reports the opposite
 - [Students who played a smartphone game during a lecture video with push notifications enabled showed lower quiz performance than a non-gaming control group](push-notifications-gaming-lower-quiz-performance.md) — related

@@ -65,4 +65,4 @@ Reported R² from the final multi-group SEM for the two policy groups. The artic
 
 ## Related Claims
 - [Structural relationships between self-regulated learning, participation and performance are invariant across the two assessment policies](srl-performance-relationships-invariant-across-policies.md) — related
-- [Self-efficacy and motivation positively predict self-directed learning, with motivation the strongest direct predictor](se-mov-positive-predict-sdl.md) — related
+- [In a cross-sectional survey of undergraduates, self-reported self-efficacy and motivation are positively associated with self-reported self-directed learning, motivation most strongly](se-mov-positive-predict-sdl.md) — related

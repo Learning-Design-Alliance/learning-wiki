@@ -45,7 +45,7 @@ Qualitative thematic category 3 (qualified listening as a therapeutic process), 
 
 
 ## Related Claims
-- [Participatory action research with active learning methods led final-term dental students to identify clinical practice challenges concentrated in the work process, productivity, and infrastructure.](action-research-dental-students-identify-work-process-productivity-infrastructure-challenges.md) — related
+- [In participatory action research using active learning methods, final-term dental students identified clinical practice challenges concerning the work process, productivity, and infrastructure](action-research-dental-students-identify-work-process-productivity-infrastructure-challenges.md) — related
 - [Small, discussion-based course formats are described by students as fostering psychological safety, validation, and peer connection that function as a central learning mechanism](small-discussion-formats-psychological-safety.md) — related
 - [Students enact agency toward groups by fostering relational awareness, building interpersonal relationships, holding dialogue, and seeing from other perspectives](agency-toward-groups-actions.md) — related
 - [Teacher education students in PBL identified valuing others' perspectives, interdependence, and learning about self as attitudes necessary for collaborative learning](pbl-attitudes-valuing-interdependence-self.md) — related

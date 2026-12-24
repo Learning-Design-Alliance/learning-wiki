@@ -60,6 +60,6 @@ Post-hoc effect-size analysis with "95% bootstrapped confidence intervals based 
 
 
 ## Related Claims
-- [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
+- [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — related
 - [A 10-week SEL-oriented emotional intelligence training program significantly increased pre-service primary teachers' emotional intelligence scores relative to the existing program, with a large effect size](eq-training-sel-ancova-large-effect.md) — related
 - [Attitude-component learning effectiveness differed significantly by instructional strategy after covariate adjustment, favoring competence-oriented instruction](ancova-attitude-component-competence-oriented-significant.md) — related

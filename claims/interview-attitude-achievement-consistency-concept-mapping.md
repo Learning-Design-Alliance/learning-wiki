@@ -64,5 +64,5 @@ Within the same interview analysis, the authors note that "Despite all the inter
 
 
 ## Related Claims
-- [Undergraduate students taught circular and rotational motion with concept mapping achieved significantly higher post-test scores than students taught with tutorial sheets](concept-mapping-outperforms-tutorial-sheets-achievement.md) — related
+- [First-year physics students who worked on circular and rotational motion by building concept maps in tutorials scored significantly higher on a post-test than students who used tutorial sheets](concept-mapping-outperforms-tutorial-sheets-achievement.md) — related
 - [Descriptive post-test means numerically favoured the spider concept mapping group, though not significantly](spider-concept-map-descriptive-mean-advantage.md) — related

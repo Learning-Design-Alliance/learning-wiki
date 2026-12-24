@@ -12,7 +12,7 @@ newest_evidence: 2020
 sources:
   - id: expósito-2020
     resource: "https://doi.org/10.1016/j.compedu.2019.103709"
-    title: "Expósito, A., Sánchez-Rivas, J., Gómez-Calero, M. P., & Pablo-Romero, M. P. (2020). Examining the use of instructional video clips for teaching macroeconomics. Computers & Education, 143, 103705. https://doi.org/10.1016/j.compedu.2019.103709"
+    title: "Expósito, A., Sánchez-Rivas, J., Gómez-Calero, M. P., & Pablo-Romero, M. P. (2020). Examining the use of instructional video clips for teaching macroeconomics. Computers & Education, 144, 103709. https://doi.org/10.1016/j.compedu.2019.103709"
     author: "Expósito, A., Sánchez-Rivas, J., Gómez-Calero, M. P., & Pablo-Romero, M. P."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Expósito 2020
 
-Expósito, A., Sánchez-Rivas, J., Gómez-Calero, M. P., & Pablo-Romero, M. P. (2020). Examining the use of instructional video clips for teaching macroeconomics. Computers & Education, 143, 103705. https://doi.org/10.1016/j.compedu.2019.103709
+Expósito, A., Sánchez-Rivas, J., Gómez-Calero, M. P., & Pablo-Romero, M. P. (2020). Examining the use of instructional video clips for teaching macroeconomics. Computers & Education, 144, 103709. https://doi.org/10.1016/j.compedu.2019.103709
 
 `q3 · i?` · `causal · r2`
 
@@ -53,4 +53,4 @@ The authors report that "the gender variable does not show any significant effec
 - [No significant gender differences in end-activity usability ratings or in within-group maths gains](mobile-math-no-gender-differences-ratings-or-gains.md) — related
 - [No significant gender differences were found on any model variable](no-gender-differences-model-variables.md) — a broader claim this one bears on
 - [CT self-efficacy gains varied by gender, grade, and prior Minecraft experience, with significant increases for female students, Grade 8 students, and students with limited Minecraft experience](gbl-ct-self-efficacy-moderators.md) — related
-- [Instructional video clips improved macroeconomics test scores relative to control](instructional-video-clips-improve-macroeconomics-test-scores.md) — related
+- [A week of access to an instructional video clip raised scores on a short macroeconomics test more than two extra chalk-and-talk lectures did](instructional-video-clips-improve-macroeconomics-test-scores.md) — related

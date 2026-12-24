@@ -17,7 +17,7 @@ sources:
 # Tailor SEL programming to developmental level, from preschool skill practice through adolescent status-and-respect opportunities
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 8 studies (5 quant-synthesis, 2 review, 1 causal), `q3`–`q4` · 5 of 8 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 8 studies (5 quant-synthesis, 2 review, 1 causal), `q3`–`q4` · 6 of 8 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends matching SEL approaches to children's developmental stage: young children benefit from programs focused on "skill development, skill supplementation and skill revision" using sharing, sociodramatic play, and teacher feedback; elementary practices include Morning Meetings and inquiry formats; adolescent programs build on desires for status and respect through community service and student-led discussions of developmental topics.

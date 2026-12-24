@@ -58,7 +58,7 @@ Ulfa Yunefit, Igarashi Yukari, Takahata Kaori, Shishido Eri, Horiuchi Shigeko. (
 
 `q3 · i3` · `causal · r1`
 
-Cluster randomized controlled trial with 115 second-year midwifery students in two Indonesian schools (62 TBL, 53 LBL), three 90-minute sessions each. Unpaired t-tests showed "significantly higher" clinical reasoning in TBL at both time points, with large effect sizes d = 1.41 and d = 1.50.
+Cluster randomized controlled trial with 115 second-year midwifery students in two Indonesian schools (62 TBL, 53 LBL), one school per arm, so school and teaching method cannot be separated; three 90-minute sessions each. Unpaired t-tests showed "significantly higher" clinical reasoning in TBL at both time points, with large effect sizes d = 1.41 and d = 1.50.
 
 > "the mean clinical reasoning on PPH scores of the TBL group were significantly higher than those of the control group at post-test (t = 7.52; p < .001, Cohen's d = 1.41) and 2 weeks post-test (t = 8.0; p < .001, Cohen's d = 1.50)"
 
@@ -68,7 +68,7 @@ Ulfa Yunefit, Igarashi Yukari, Takahata Kaori, Shishido Eri, Horiuchi Shigeko. (
 
 `q3 · i?` · `causal · r1`
 
-Baseline comparison in the same cluster RCT found no significant pre-test difference between the TBL and LBL groups (t = 1.86; p = .65). The printed d = 0.35 is a descriptive baseline difference, not a treatment effect; equivalence was not tested.
+Baseline comparison in the same cluster RCT found no significant pre-test difference between the TBL and LBL groups (t = 1.86; printed p = .65, although that t value gives about .065). The printed d = 0.35 is a descriptive baseline difference, not a treatment effect; equivalence was not tested.
 
 > "There was no significant difference in the mean clinical scores at pre-test between the intervention group and the control group (t = 1.86; p = .65, Cohen's d = 0.35)"
 
@@ -83,13 +83,12 @@ Cluster RCT in Indonesian midwifery students (TBL = 62; LBL = 53) reported in th
 > "The mean clinical reasoning on postpartum hemorrhage scores were significantly higher in the TBL students than in the LBL students at post-test ( p < 0.001; Cohen's d = 1.41) and 2 weeks post-test ( p < 0.001; Cohen's d = 1.50)."
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: The article prints p = .65 for the pre-test comparison with t = 1.86 (n = 115), which gives p of about .065. Each arm was a single school, so the trial has one cluster per arm.
 
 ## Related Claims
 
 - [Knowledge of postpartum hemorrhage correlates positively with clinical reasoning on postpartum hemorrhage](knowledge-correlates-with-clinical-reasoning-pph.md) — related
-- [TBL students report significantly higher classroom engagement than LBL students across all three class sessions](tbl-higher-classroom-engagement-than-lbl.md) — related
+- [In a trial with one school per arm, team-based learning students reported significantly higher classroom engagement than lecture students in all three class sessions](tbl-higher-classroom-engagement-than-lbl.md) — related
 - [TBL students maintain clinical reasoning scores above the accomplishment rate at 2 weeks while LBL students fall below it](tbl-maintains-clinical-reasoning-above-accomplishment-rate.md) — related
 - [TBL's positive effect on students' perception of the methodology disappeared one month later in the Sakamoto trial](tbl-perception-benefit-fades-one-month.md) — related
 - [Team-based learning is associated with higher student attainment and practice development, especially amongst lower achieving nursing and midwifery students](tbl-higher-student-attainment-and-practice-development.md) — related

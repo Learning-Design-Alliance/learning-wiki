@@ -55,7 +55,7 @@ Cognitive conflict supports learning by making naive or partial conceptions visi
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Both constructive-conflict conditions produced substantially more idea editing between design iterations than unsupported self-reflection](../claims/constructive-conflict-increases-idea-editing.md) [+M]
 - [Conflict with a machine-learning decision support system's output induces deeper reflection than confirmation](../claims/conflict-seed-induces-deeper-reflection.md) [+W]
-- [Only medium-level incongruity between individual knowledge and wiki information causes cognitive conflict that motivates equilibration](../claims/medium-incongruity-inverted-u-cognitive-conflict.md) [~W]
+- [A model of learning with wikis proposes that only medium-level incongruity between a person's knowledge and the wiki's information causes the cognitive conflict that motivates equilibration](../claims/medium-incongruity-inverted-u-cognitive-conflict.md) [~W]
 - [Anger does not mediate the effect of concessive refutation statements on conceptual change or transfer](../claims/anger-does-not-mediate-concession-effects.md) [~W]
 - [Readers with misconceptions engage in more conceptual change strategies than readers without misconceptions, but only when reading a refutation text](../claims/misconception-refutation-conceptual-change-strategies.md) [+W]
 - [Discrepant peer feedback leads to more transitions between feedback and essay, but only for students who report the discrepancy afterwards](../claims/discrepant-peer-feedback-more-transitions-only-reporters.md) [~W]

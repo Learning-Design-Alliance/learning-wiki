@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Retention programs interpreted as meeting all three SDT needs show higher persistence and standing
-description: Retention programs interpreted as meeting all three SDT needs show higher persistence and standing
+title: "Students who took part in voluntary retention programs that a review judged to meet all three SDT needs persisted at higher rates than non-participants"
+description: "Students who took part in voluntary retention programs that a review judged to meet all three SDT needs persisted at higher rates than non-participants"
 id: retention-programs-meeting-all-three-needs-higher-persistence
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Retention programs interpreted as meeting all three SDT needs show higher persistence and standing
+# Students who took part in voluntary retention programs that a review judged to meet all three SDT needs persisted at higher rates than non-participants
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` The review reports that participants in a voluntary probation course interpreted as meeting all three needs had higher GPAs, higher return-to-good-standing rates, and higher enrollment persistence than comparison groups. [→ Zak-Moskal 2020](#zak-moskal-2020)
+`q2 i?` The review reports that participants in a voluntary probation course interpreted as meeting all three needs had higher GPAs, higher return-to-good-standing rates, and higher enrollment persistence than students who did not participate or did not complete it. [→ Zak-Moskal 2020](#zak-moskal-2020)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Zak-Moskal, A. D., & Garrison, M. J. (2020). Can Self-determination Theory be Us
 
 `q2 · i?` · `review · r2`
 
-Narrative review attributing this to Hanger et al. (2011), a semester-long voluntary course for students on academic probation. Course participants "had the highest rate (58%) of returning to good academic standing" versus 29.8% and 27%, and enrollment persistence of 78% versus 43% and 46%. No effect size is printed.
+Narrative review attributing this to Hanger et al. (2011), a semester-long voluntary course for students on academic probation. Course participants "had the highest rate (58%) of returning to good academic standing" versus 29.8% and 27%, and enrollment persistence of 78% versus 43% and 46%. Students chose whether to take the course, and the review included only studies that reported some positive effect. No effect size is printed.
 
 > "Course participants sustained higher GPAs over time and had the highest rate (58%) of returning to good academic standing compared to the other two groups (29.8% for non-participants and 27% for course non-completers)."
 

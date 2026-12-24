@@ -38,7 +38,7 @@ Betty Turnip, Ida Wahyuni, Yul Ifda Tanjung. (2016). The Effect of Inquiry Train
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experiment with two-group pretest-posttest design; experimental class used IT-JITT, control class used cooperative learning, sampled by cluster random sampling. One-way ANOVA on posttest problem-solving scores gave "F = 55.725 and sig. = 0.000"; no effect size is printed.
+Quasi-experiment with two-group pretest-posttest design; experimental class used IT-JITT, control class used cooperative learning, sampled by cluster random sampling. One-way ANOVA on posttest problem-solving scores gave "F = 55.725 and sig. = 0.000"; the article states that the IT-JITT average was higher but prints no class means, class sizes, pre-test results or effect size.
 
 > "From the results of hypothesis testing data in Tabl e 2 is shown posttes obtained F = 55.725 and sig. = 0.000, it means H a received and H 0 is rejected"
 
@@ -52,6 +52,6 @@ Quasi-experiment with two-group pretest-posttest design; experimental class used
 - [Nigerian SS II physics students taught with computer-assisted STAD cooperative learning achieved significantly higher post-test scores than students taught with Individualized Computer Instruction](computer-assisted-stad-beats-ici-physics-achievement.md) — related
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
 - [10th-grade students taught with a problem solving strategy scored higher in mathematical problem solving than students taught with the scientific approach in a quasi-experiment](problem-solving-strategy-more-effective-problem-solving.md) — related
-- [Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies](student-centred-methods-outperform-teacher-centred.md) — related
+- [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](student-centred-methods-outperform-teacher-centred.md) — related
 - [Inquiry learning combined with an advance organizer improves high-school students' physics problem-solving skills more than inquiry alone](inquiry-advance-organizer-improves-problem-solving.md) — related
 - [High school students taught with the SSCS model show higher mathematical problem-solving ability than students taught conventionally](sscs-improves-problem-solving-ability.md) — related

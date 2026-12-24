@@ -48,12 +48,12 @@ Across three field studies, the abstract states they "show no effects on extrane
 - [No effects of visible instructor on extraneous processing across three field studies](no-visible-instructor-extraneous-processing.md) — related
 - [No effects of visible instructor on motivation across three field studies](no-visible-instructor-motivation-effects.md) — related
 - [No effects of visible instructor on social presence in Studies 2 and 3](no-visible-instructor-social-presence-studies23.md) — related
-- [A visible instructor increased social presence in an exploratory field study (d = 0.85)](visible-instructor-social-presence-study1.md) — related
+- [Students randomly given a lecture video with a visible instructor rated social presence higher in a small exploratory field experiment (n = 18, d = 0.85), but two follow-up experiments found no significant difference](visible-instructor-social-presence-study1.md) — related
 - [Instructor video presence produced no significant difference in retention or transfer of Mandarin tone distinction among true-beginner learners](instructor-presence-no-retention-transfer-effect.md) — a narrower finding that bears on this claim
 - [Skin conductance level did not differ significantly between instructor-presence conditions, though arousal patterns appeared to vary with content difficulty](instructor-presence-no-scl-difference.md) — related
 - [Instructor video presence produced no significant difference in tone production correctness, acceptability, or confidence, though with-condition means were descriptively higher on correctness and acceptability](instructor-presence-no-production-effect.md) — related
 - [Agent appearance (iconic vs realistic) shows no significant difference in retention, transfer, or interest](apa-appearance-null-effect.md) — related
-- [A visible instructor increased well-being in Study 3 (d = 1.01)](visible-instructor-wellbeing-study3.md) — related
+- [Students randomly given a lecture video with a visible instructor rated their well-being higher in one of three field experiments (d = 1.01), with no difference in learning](visible-instructor-wellbeing-study3.md) — related
 - [Temporary instructor presence on lecture slides did not enhance retention or transfer learning outcomes across two preregistered experiments](temporary-instructor-presence-no-learning-benefit.md) — a narrower finding that bears on this claim
 - [Instructor visibility in video is mixed: a visible talking head may add distraction and lower retention, though brief on-camera introductions may increase engagement](talking-head-mixed-evidence.md) — related
 - [Undergraduate students receiving video-feedback with audible or visible instructor presence outperformed those receiving written feedback on course achievement, with no significant difference between the two video formats](video-feedback-outperforms-written-academic-achievement.md) — related

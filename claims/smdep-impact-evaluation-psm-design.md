@@ -46,4 +46,4 @@ The report's own summary states the evaluation design: a quasi-experimental stud
 
 ## Related Claims
 - [In a propensity-score-matched QED, DCMP students passed college-level math at much higher rates than a two-to-three-semester sequence comparison](dcmp-qed-schudde-keisler-college-math.md) — related
-- [Success Boston Coaching has potentially positive effects on progressing in college, based on two quasi-experimental studies meeting WWC standards with reservations](success-boston-coaching-potentially-positive-progressing-in-college.md) — related
+- [The What Works Clearinghouse rates Success Boston Coaching as having potentially positive effects on progressing in college, based on two quasi-experimental studies meeting its standards with reservations](success-boston-coaching-potentially-positive-progressing-in-college.md) — related

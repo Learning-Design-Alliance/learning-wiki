@@ -47,4 +47,3 @@ Anonymous Likert evaluations from the six fellows participating in the status ep
 ## Related Claims
 - [Fellows strongly agreed that fellow-developed simulation cases were relevant, challenging, and would improve their clinical practice (cases 1 and 2)](pcc-fellow-simulation-relevant-challenging-ratings.md) — related
 - [Learners rated the multidisciplinary simulation favorably on faculty competence, case relevance, and realism](simulation-learner-feedback-favorable.md) — related
-- [Pediatric sedation simulation participants rated the scenarios as clinically relevant, comfort-improving, and the debrief as valuable and safe, with means above 4 on a 5-point Likert scale](sedation-simulation-likert-ratings-favorable.md) — related

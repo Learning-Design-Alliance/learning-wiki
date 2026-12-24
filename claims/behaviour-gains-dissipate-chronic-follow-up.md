@@ -45,6 +45,6 @@ Narrative synthesis of the two included studies reporting longer-term follow-up 
 Problems in the article itself, found on checking this page against it: Several printed intervals cannot be right: SMD = -1.13 (95% CI -0.72 to 0.46) for national standardised tests lies outside its own interval; the lower limit for progress monitoring tools is 0.22 in the abstract and -0.22 in the results; the lower limit for physical activity is -1.15 in the abstract and -0.15 in the results; and the passive-break coefficient B = 0.27 is printed with an interval of -0.35 to -0.18. The claims use the results-section values.
 
 ## Related Claims
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [Acute exercise produces an overall small positive effect on cognition, with executive functions benefiting most and effects lasting up to two hours post-exercise](acute-exercise-small-positive-executive-cognition-effect.md) — related
-- [Classroom energizers improved on-task behaviour, but PA during a classroom task showed no improvement](energizers-on-task-behaviour-effect.md) — related
+- [On-task behaviour rose after classroom energizers in one observational study; activity built into a classroom task did not raise it but kept it from falling in another](energizers-on-task-behaviour-effect.md) — related

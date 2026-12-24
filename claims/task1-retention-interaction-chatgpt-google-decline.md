@@ -52,4 +52,4 @@ Repeated-measures ANOVA comparing immediate assessment and three-week retention 
 - [No significant assessment-to-retention changes for Task 2 or Task 3 in any group](no-significant-retention-changes-task2-task3.md) — related
 - [The experimental group showed no significant score decline between post-test and four-week retention test, while the control group declined significantly](smart-board-group-retention-stable-control-declined.md) — related
 - [Knowledge gained through performing-arts teaching persisted: permanence-test scores four weeks later showed no significant drop from posttest and remained higher than the control group](performing-arts-knowledge-permanence.md) — related
-- [Active learning-based education shows a more permanent effect on achievement than traditional methods four weeks after instruction](active-learning-permanence-effect-my-town-unit.md) — related
+- [Fifth graders taught an English unit with active learning still scored higher than a matched class taught by direct instruction four weeks after the post-test](active-learning-permanence-effect-my-town-unit.md) — related

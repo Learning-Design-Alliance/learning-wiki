@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Included research studies suggest TES with land-based and experiential pedagogies deepens student engagement in post-secondary education
-description: Included research studies suggest TES with land-based and experiential pedagogies deepens student engagement in post-secondary education
+title: "A review of a few mostly qualitative studies reports that Two-Eyed Seeing taught with experiential and land-based learning deepened student engagement"
+description: "A review of a few mostly qualitative studies reports that Two-Eyed Seeing taught with experiential and land-based learning deepened student engagement"
 id: tes-land-based-experiential-engagement
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Included research studies suggest TES with land-based and experiential pedagogies deepens student engagement in post-secondary education
+# A review of a few mostly qualitative studies reports that Two-Eyed Seeing taught with experiential and land-based learning deepened student engagement
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Four of the six research studies revealed the value of holistic, immersive curriculum and the effectiveness of land-based and experiential pedagogies in post-secondary education. [→ Gardner-Vandy 2025](#gardner-vandy-2025)
+`q2 i?` The review concluded that four of its six research studies showed the value of a holistic, immersive curriculum and of land-based and experiential pedagogies in post-secondary education, though only one of the six asked about effectiveness as a research question. [→ Gardner-Vandy 2025](#gardner-vandy-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Gardner-Vandy, K., Utley, J., Just, A., Hathcock, S., & Stansberry, S. (2025). A
 
 `q2 · i?` · `review · r2`
 
-The review's summary of the six included research studies reports that "Four of these studies revealed the value of holistic, immersive curriculum" and of land-based and experiential pedagogies in post-secondary education, plus the value of reflecting on differences between knowledge systems.
+The review's summary of the six included research studies reports that "Four of these studies revealed the value of holistic, immersive curriculum" and of land-based and experiential pedagogies in post-secondary education, plus the value of reflecting on differences between knowledge systems. It also says that experiential learning with Two-Eyed Seeing deepened student engagement, citing four studies. Five of the six studies were qualitative and one used mixed methods.
 
 > "Four of these studies revealed the value of holistic, immersive curriculum and the effectiveness of using land-based and experiential pedagogies in post-secondary education. They also revealed the strength of reflecting on the differences between Indigenous knowledge and academic knowledge."
 

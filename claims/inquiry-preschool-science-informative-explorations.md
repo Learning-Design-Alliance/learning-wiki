@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Inquiry-based preschool science intervention increased informative explorations relative to controls
-description: Inquiry-based preschool science intervention increased informative explorations relative to controls
+title: "Preschoolers in classrooms given inquiry-based science activities made more informative explorations than children in comparison classrooms"
+description: "Preschoolers in classrooms given inquiry-based science activities made more informative explorations than children in comparison classrooms"
 id: inquiry-preschool-science-informative-explorations
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Inquiry-based preschool science intervention increased informative explorations relative to controls
+# Preschoolers in classrooms given inquiry-based science activities made more informative explorations than children in comparison classrooms
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Children receiving the inquiry-based intervention executed significantly more informative explorations at post-test than controls. [→ Dejonckheere 2016](#dejonckheere-2016)
+`q2 i?` Children in two classrooms given the inquiry activities made more informative explorations than children in two comparison classrooms, and the group difference changed significantly from pre-test to post-test. [→ Dejonckheere 2016](#dejonckheere-2016)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Dejonckheere, P. J. N., De Wit, N., Van de Keere, K., & Vervaet, S. (2016). Expl
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental study with 57 children across four preschool classrooms; intervention group (n=27) received 15 inquiry activities over 7 weeks while controls (n=30) followed normal classes. The MANOVA on informative explorations showed a "main effect of group, F(1, 52) = 7.8; p<0.007, partial η²= 0.13".
+Quasi-experimental study with 57 children across four preschool classrooms; intervention group (n=27) received 15 inquiry activities over 7 weeks while controls (n=30) followed normal classes. The MANOVA on informative explorations showed a "main effect of group, F(1, 52) = 7.8; p<0.007, partial η²= 0.13" across both tests, and a significant interaction of test and group, F(1, 52) = 31.58.
 
 > "Results revealed a main effect of group, F(1, 52) = 7.8; p<0.007, partial η²= 0.13."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Post-test means for percent uninformative explorations (Mcontr = 10.79, Mexp = 34.63) contradict the article's abstract, discussion and account of Figure 5; the labels look swapped. The partial eta squared of 0.20 for total explorations does not fit F(1,56) = 9.74 (about 0.15).
 
 ## Related Claims
 - [Intervention group explored more overall at post-test relative to controls](inquiry-preschool-science-overall-exploration-increase.md) — related
@@ -50,4 +50,4 @@ Quasi-experimental study with 57 children across four preschool classrooms; inte
 - [Percentage of uninformative explorations decreased from pre-test to post-test in the intervention group but not controls](inquiry-preschool-science-uninformative-decrease.md) — related
 - [Post-test percentage of uninformative explorations was significantly lower for experimentals than controls](inquiry-preschool-science-uninformative-posttest-difference.md) — related
 - [Inquiry-based science activities increased spontaneous exploratory play in preschoolers relative to controls](inquiry-based-science-increases-preschool-exploratory-play.md) — a broader claim this one bears on
-- [An inquiry-based programme increased children's observed informative explorations targeting specific variables, compared with two control classrooms whose allocation is not described as random](inquiry-programme-increases-informative-explorations-cvs.md) — possibly the same claim (merge candidate)
+- [Children in two classrooms given an inquiry-based science programme gained more in informative explorations of specific variables than children in two control classrooms](inquiry-programme-increases-informative-explorations-cvs.md) — possibly the same claim (merge candidate)

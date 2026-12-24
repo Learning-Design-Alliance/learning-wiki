@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Halving practice-period duration from 10 s to 5 s leaves micro-offline gains unchanged, arguing against recovery from motor fatigue
-description: Halving practice-period duration from 10 s to 5 s leaves micro-offline gains unchanged, arguing against recovery from motor fatigue
+title: "Micro-offline gains were equivalent with 5 s and 10 s practice periods, which argues against recovery from motor fatigue as their source"
+description: "Micro-offline gains were equivalent with 5 s and 10 s practice periods, which argues against recovery from motor fatigue as their source"
 id: micro-offline-gains-independent-of-practice-duration
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1038/s41539-020-0066-9"
     title: "Marlene Bönstrup, Iñaki Iturrate, Martin N. Hebart, Nitzan Censor and Leonardo G. Cohen. (2020). Mechanisms of offline motor learning at a microscale of seconds in large-scale crowdsourced data. npj Science of Learning. https://doi.org/10.1038/s41539-020-0066-9"
     author: Marlene Bönstrup, Iñaki Iturrate, Martin N. Hebart, Nitzan Censor and Leonardo G. Cohen
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Halving practice-period duration from 10 s to 5 s leaves micro-offline gains unchanged, arguing against recovery from motor fatigue
+# Micro-offline gains were equivalent with 5 s and 10 s practice periods, which argues against recovery from motor fatigue as their source
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Total early learning and microscale learning did not differ between a 5 s practice period group and a 10 s practice period group, and microscale learning was statistically equivalent (TOST). [→ Marlene Bönstrup 2020](#marlene-bonstrup-2020)
+`q2 i?` Total early learning and microscale learning did not differ between a 5 s practice period group and a 10 s practice period group, and microscale learning was statistically equivalent (TOST). [→ Marlene Bönstrup 2020](#marlene-bonstrup-2020)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Marlene Bönstrup, Iñaki Iturrate, Martin N. Hebart, Nitzan Censor and Leonardo G. Cohen. (2020). Mechanisms of offline motor learning at a microscale of seconds in large-scale crowdsourced data. npj Science of Learning. https://doi.org/10.1038/s41539-020-0066-9
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Experiment 3: 181 participants trained 48 trials of alternating 5 s practice and 10 s rest, compared with the 10 s practice group. Micro-offline gains remained substantial in both groups (5 s: 1.89 ± 0.23; 10 s: 1.48 ± 0.17 keypresses/s, P < 0.001), inconsistent with a substantial contribution of motor slowing.
+Experiment 3: participants (118 after exclusions) trained 48 trials of alternating 5 s practice and 10 s rest, and were compared with the 10 s practice group of Experiment 1, a separate sample rather than a randomly assigned group. Micro-offline gains remained substantial in both groups (5 s: 1.89 ± 0.23; 10 s: 1.48 ± 0.17 keypresses/s, P < 0.001), inconsistent with a substantial contribution of motor slowing.
 
 > "No signi ﬁcant differences in total early learning or microscale learning were evident ( P > 0.05) and microscale learning between groups was statistically equivalent (TOST for equivalence)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article gives two sample sizes for Experiment 3: 181 in the results text, 118 in the methods and figure caption; 118 fits its total of 951.
 
 ## Related Claims
 - [Micro-offline gains are inconsistent with a dominant contribution of latent motor slowing, supporting consolidation as their driver](micro-offline-gains-support-consolidation-not-fatigue-recovery.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Three- and five-option MCQ tests show comparable reliability in senior medical student assessments
-description: Three- and five-option MCQ tests show comparable reliability in senior medical student assessments
+title: "Cutting multiple-choice questions from five options to three did not significantly change test reliability for senior medical students"
+description: "Cutting multiple-choice questions from five options to three did not significantly change test reliability for senior medical students"
 id: three-vs-five-option-mcq-comparable-reliability
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Three- and five-option MCQ tests show comparable reliability in senior medical student assessments
+# Cutting multiple-choice questions from five options to three did not significantly change test reliability for senior medical students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` A three-option MCQ test achieved reliability (Cronbach's alpha 0.89) statistically comparable to a five-option version (0.81) on the same items, p = 0.19. [→ Al-lawama Manar 2023](#al-lawama-manar-2023)
+`q3 i?` A three-option MCQ test achieved reliability (Cronbach's alpha 0.89) not significantly different from that of a five-option version (0.81) of the same items, p = 0.19. [→ Al-lawama Manar 2023](#al-lawama-manar-2023)
 `q3 i?` The standard error of measurement was slightly lower for the three-option test (2.6) than for the five-option test (2.8). [→ Al-lawama Manar 2023 (2)](#al-lawama-manar-2023-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Al-lawama Manar, Kumwenda Ben. (2023). Decreasing the options’ number in multi
 
 `q3 · i?` · `causal · r2`
 
-Randomized comparison in which 23 students sat the three-option test and 30 sat the five-option test; the difference in Cronbach's alpha was not statistically significant ("p-value = 0.19"). No effect size for the alpha difference is printed, so impact is coded i? (no magnitude reported; not a null effect).
+Randomized comparison in which 23 of the 41 students assigned to the three-option test and 30 of the 43 assigned to the five-option test completed it; the difference in Cronbach's alpha was not statistically significant ("p-value = 0.19"). No effect size for the alpha difference is printed, so impact is coded i? (no magnitude reported; not a null effect).
 
 > "The three-option test was more reliable than the five-option one, with reliability coefficients of 0.89 and 0.81, respectively, p-value = 0.19."
 

@@ -44,7 +44,7 @@ The implemented strategy embedded tutoring within the 50-minute English class: t
 
 ## Claims
 
-- [The tutored group also obtained significantly higher final (indicative exam) grades than the non-tutored group after the 11-week intervention](../claims/peer-tutoring-final-grade-advantage.md) [+W]
+- [Low-scoring high school English students who accepted in-class peer tutoring had higher final exam grades after 11 weeks than low-scoring students who declined it](../claims/peer-tutoring-final-grade-advantage.md) [+W]
 - [Low-performing high school students who received peer tutoring obtained significantly higher first partial exam grades in English than low-performing students who did not](../claims/peer-tutoring-first-partial-grade-advantage.md) [+W]
 - [Within the tutored group, grades rose significantly from baseline to both the first partial and final exams, then held steady between the two intervention measurements](../claims/tutee-within-group-grade-gains.md) [+W]
 

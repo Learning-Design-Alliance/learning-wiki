@@ -45,7 +45,7 @@ GLM repeated-measures on faculty SEGUE ratings of first interviews with standard
 
 
 ## Related Claims
-- [Faculty-rated basic communication skills with standardized patients increase significantly during the program in both the 2008 and 2009 cohorts](faculty-rated-sp-communication-skills-increase-both-cohorts.md) — related
+- [Faculty-rated communication skills with standardized patients rose during a nine-month program in both the 2008 and 2009 cohorts, in a study with no comparison group](faculty-rated-sp-communication-skills-increase-both-cohorts.md) — related
 - [Standardized-patient (ICSC) ratings of communication skills improve significantly for the 2009 cohort but not for the 2008 cohort](sp-icsc-ratings-improve-2009-not-2008.md) — related
 - [Patients rated students who trained with a simulated patient as significantly more empathetic than students who trained with a real patient](care-sp-vs-real-patient-higher-empathy-rating.md) — related
 - [External empathy ratings do not differ significantly between students who trained with an incognito simulated patient and those who trained with a real patient](care-incognito-vs-real-patient-no-difference.md) — related

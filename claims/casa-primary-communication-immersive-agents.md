@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learners in immersive media environments tend to treat pedagogical agents as real people, relying primarily on biologically primary communication patterns
-description: Learners in immersive media environments tend to treat pedagogical agents as real people, relying primarily on biologically primary communication patterns
+title: "Learners in immersive media environments are expected to treat pedagogical agents much like real people, relying mainly on biologically primary communication such as speech and gesture"
+description: "Learners in immersive media environments are expected to treat pedagogical agents much like real people, relying mainly on biologically primary communication such as speech and gesture"
 id: casa-primary-communication-immersive-agents
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-12
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: ross-2026
     resource: "https://doi.org/10.31234/osf.io/e6smh_v1"
@@ -21,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Learners in immersive media environments tend to treat pedagogical agents as real people, relying primarily on biologically primary communication patterns
+# Learners in immersive media environments are expected to treat pedagogical agents much like real people, relying mainly on biologically primary communication such as speech and gesture
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Learners in immersive media environments tend to treat pedagogical agents as if they were real people, primarily relying on biologically primary communication patterns, so social interaction closely resembles real-life human-human interaction. [→ Ross 2026](#ross-2026)
+`q1 i?` The review concludes from theory that learners in immersive media environments tend to treat pedagogical agents as if they were real people, relying mainly on biologically primary communication patterns, and that it is therefore plausible that the interaction closely resembles real-life human-human interaction. [→ Ross 2026](#ross-2026)
 
 ## Evidence
 

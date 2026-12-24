@@ -13,7 +13,7 @@ generated:
 # Prior Knowledge Activation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 5 studies (2 causal, 2 review, 1 quant-synthesis), `q2`–`q3` · 1 of 5 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (1 for, 2 mixed) · 7 studies (3 causal, 2 quant-synthesis, 2 review), `q2`–`q4` · 3 of 7 report an effect size · 1 claim rests on one study
 
 ## Description
 Prior knowledge activation is the element in which learners recall, surface, or organize what they already know before engaging with new material. It is useful when new learning depends on connection to existing ideas or experiences.

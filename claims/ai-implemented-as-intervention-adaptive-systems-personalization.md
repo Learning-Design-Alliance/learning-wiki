@@ -46,7 +46,7 @@ Classification of the 84 studies using the Bond et al. (2024) typology found "AI
 
 
 ## Related Claims
-- [AI supporting SRL aims at end outcomes beyond SRL itself, most frequently improved academic performance](ai-srl-end-outcomes-academic-performance-most-frequent.md) — related
+- [In 84 reviewed studies of AI support for self-regulated learning, improved academic performance was the most often reported end outcome (40 studies)](ai-srl-end-outcomes-academic-performance-most-frequent.md) — related
 - [Adult learners expect AI to enhance autonomy through choices, flexible learning spaces, metacognitive awareness, and structured self-assessment](ai-enhances-adult-learner-autonomy.md) — related
 - [Teachers most often perceived AI tutors and study buddies as academic support at a scale no single teacher can provide](ai-tutor-scale-benefit-teachers-perceive.md) — related
 - [AI chatbots enable flexible personalized learning by adapting teaching strategies to individual student needs](chatbot-flexible-personalized-learning.md) — related

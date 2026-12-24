@@ -66,7 +66,7 @@ Null subgroup findings from the same practical-versus-theoretical course-type su
 ## Related Claims
 
 - [PBL+LBL significantly increases skill scores compared with LBL alone](pbl-lbl-increases-skill-scores.md)
-- [CBL effects differ between theoretical and practical courses for knowledge, skill and comprehensive ability scores](cbl-subgroup-theoretical-versus-practical-courses.md)
+- [The advantage of case-based learning over lectures on knowledge, skill and comprehensive ability scores was larger in theoretical than in practical dental courses](cbl-subgroup-theoretical-versus-practical-courses.md)
 - [Hybrid PBL+LBL pedagogy yields significantly better clinical skills assessment scores than LBL alone](pbl-lbl-hybrid-better-skills-scores.md) — related
 - [Hybrid PBL+LBL pedagogy yields significantly better clinical theoretical knowledge assessment scores than LBL alone in Chinese medical students](pbl-lbl-hybrid-better-theory-scores-china.md) — related
 - [PBL+LBL significantly increases medical writing scores compared with LBL alone](pbl-lbl-increases-medical-writing-scores.md) — related

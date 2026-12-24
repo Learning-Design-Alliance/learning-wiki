@@ -46,7 +46,7 @@ In the 180-student curriculum study, Group 2 took only the pre-repetition test o
 
 ## Related Claims
 - [Students who engaged in no repetition activity scored significantly lower on long-term anatomical retention than all other groups](no-repetition-lower-long-term-anatomical-retention.md) — related
-- [The type of repetition activity (test-only, lecture, e-learning module, or small-group dissession) did not affect long-term retention of anatomical knowledge](repetition-format-no-effect-retention.md) — related
+- [No difference in long-term retention of anatomical knowledge was found between four repetition activities (test only, lecture, e-learning module, or small-group dissection-room session)](repetition-format-no-effect-retention.md) — related
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — related
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — related
 - [Spaced retrieval practice produces better final retention than massed retrieval even though spacing lowers initial retrieval success, and more absolute spacing enhances long-term retention](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) — related

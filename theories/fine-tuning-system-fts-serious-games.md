@@ -10,14 +10,14 @@ generated:
 sources:
   - id: obikwelu-2013
     resource: "https://www.ejel.org"
-    title: "Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://www.ejel.org"
+    title: "Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://eric.ed.gov/?id=EJ1012872"
     author: Obikwelu, C, Read, J, and Sim, G
 ---
 
 # The Fine-Tuning System (FTS): a scaffolding regulator that generates and fades learning support in serious games
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 2 claims (2 for) · 6 studies (4 review, 2 causal), `q1`–`q3` · 0 of 6 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (2 for) · 9 studies (5 review, 3 causal, 1 quant-synthesis), `q1`–`q4` · 1 of 9 report an effect size · 1 claim rests on one study
 
 ## Description
 The Fine-Tuning System (FTS) is the paper's proposed mechanism for calibrating scaffolding in serious games to learners' changing needs. "The FTS works with a scaffolding regulator which facilitates the generation and fading of support", and the adjustment "can be made by the player -learner, teacher or an internal decision process". The system couples fading with game progress and knowledge gained, distinguishing expert from non-expert peers and triggering peer-tutoring collaboration. It is grounded in the ZPD and the fading concept, and is intended for classroom serious-game use with children.
@@ -41,7 +41,7 @@ The Fine-Tuning System (FTS) is the paper's proposed mechanism for calibrating s
 - Completing tasks independently after scaffolds fade
 
 ### Claims
-- [Blanket Scaffolding In Serious Games Contradicts Scaffolding Notion](../claims/blanket-scaffolding-in-serious-games-contradicts-scaffolding-notion.md) [+M]
+- [Blanket Scaffolding In Serious Games Contradicts Scaffolding Notion](../claims/blanket-scaffolding-in-serious-games-contradicts-scaffolding-notion.md) [+W]
 - [Expertise Reversal Effect Redundant Support Harms Experts](../claims/expertise-reversal-effect.md) [+M]
 
 ## Related Theories
@@ -51,4 +51,4 @@ The Fine-Tuning System (FTS) is the paper's proposed mechanism for calibrating s
 -
 
 ## Key Sources
-- Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://www.ejel.org
+- Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://eric.ed.gov/?id=EJ1012872

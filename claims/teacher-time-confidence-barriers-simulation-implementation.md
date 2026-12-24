@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The review reports that insufficient prep time, curriculum-alignment difficulty, and low teacher confidence with new technologies are barriers to implementing simulations in K-12
-description: The review reports that insufficient prep time, curriculum-alignment difficulty, and low teacher confidence with new technologies are barriers to implementing simulations in K-12
+title: "The review reports that insufficient prep time, curriculum-alignment difficulty, and low teacher confidence with new technologies are barriers to game-based implementations in K-12"
+description: "The review reports that insufficient prep time, curriculum-alignment difficulty, and low teacher confidence with new technologies are barriers to game-based implementations in K-12"
 id: teacher-time-confidence-barriers-simulation-implementation
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The review reports that insufficient prep time, curriculum-alignment difficulty, and low teacher confidence with new technologies are barriers to implementing simulations in K-12
+# The review reports that insufficient prep time, curriculum-alignment difficulty, and low teacher confidence with new technologies are barriers to game-based implementations in K-12
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teachers report insufficient prep and planning time, difficulty aligning to curriculum and standards, and low confidence with new technologies and pedagogies as implementation barriers. [→ Kelly McNeil 2026](#kelly-mcneil-2026)
+`q2 i?` Teachers report insufficient prep and planning time, difficulty aligning to curriculum and standards, and low confidence with new technologies and pedagogies as barriers to game-based implementations in K-12. [→ Kelly McNeil 2026](#kelly-mcneil-2026)
 
 ## Evidence
 

@@ -17,7 +17,7 @@ sources:
 # Teach a detailed pre-exam Plan of Study with weekly intention setting and accountability check-ins
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Within the CoC program, students completed a "Plan of Study" — a detailed schedule adapted from Steiner (2016) for the 7 days before an exam outlining what, how, and on which day they would study. At the end of each weekly meeting students set intentions about which strategies they would use, and at the next meeting the group discussed whether they upheld them and what parameters helped or hindered success. The authors believe this accountability, with a comfortable atmosphere, fostered belonging.

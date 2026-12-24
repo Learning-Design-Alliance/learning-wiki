@@ -65,6 +65,6 @@ A chi-square test of independence related training environment (2D, audio, VR sh
 
 
 ## Related Claims
-- [Students' question types shift from confusion-reporting toward procedural and task-oriented inquiry as tasks progress, though the session difference did not reach conventional significance](inquiry-types-shift-across-cs2-sessions.md) — related
+- [CS2 students' prompts to an AI assistant included more procedural and fewer verification questions in the second of two lab sessions, though the session difference did not reach conventional significance](inquiry-types-shift-across-cs2-sessions.md) — related
 - [Facilitator questioning during debriefing is perceived as mostly open-ended and encouraging of self-reflection, though perceptions are mixed](open-ended-questioning-perceived-mixed.md) — related
 - [Among individual communication skills, only asking parents open-ended questions was significantly higher after the workshop](only-open-ended-questions-individually-significant.md) — related

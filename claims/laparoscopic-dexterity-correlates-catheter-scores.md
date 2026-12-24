@@ -66,4 +66,4 @@ Correlational analysis across the same cohort linking index catheter score to 4-
 
 ## Related Claims
 - [Multivariate analysis identifies teaching method, spatial awareness and laparoscopic task time as associated with index scores, and teaching method and original score with retention](multivariate-predictors-catheter-acquisition-retention.md) — related
-- [Hands-on simulator practice (interactive teaching) yields higher urinary catheterisation scores at index examination than observation-only or lecture-only teaching](hands-on-simulator-practice-higher-index-catheter-scores.md) — related
+- [Medical students who practised on a simulator scored higher on urinary catheterisation straight after teaching than those who only observed or only had a lecture](hands-on-simulator-practice-higher-index-catheter-scores.md) — related

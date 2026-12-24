@@ -47,7 +47,7 @@ Pre- and post-assessment of feedback value on six-point Likert questionnaires at
 ## Related Claims
 - [High-frequency intermittent expert feedback yields smoother global procedural performance than low-frequency feedback after repetitive mannequin training](high-frequency-feedback-smoother-global-procedural-performance.md) — related
 - [Skill-specific self-efficacy improves substantially over training with no difference between feedback-frequency groups](self-efficacy-improves-regardless-of-feedback-frequency.md) — related
-- [Repetitive deliberate practice with intermittent feedback significantly improves early procedural skill performance regardless of feedback frequency](repetitive-practice-intermittent-feedback-improves-procedural-skills.md) — related
+- [Students' nasogastric tube checklist scores rose from the first to the sixth practice repetition under both high- and low-frequency feedback](repetitive-practice-intermittent-feedback-improves-procedural-skills.md) — related
 - [Perceived cognitive workload decreases over the training in both feedback groups without between-group differences](workload-decreases-over-training-both-groups.md) — related
 - [Task-specific checklist performance improves in both feedback groups with only a non-significant trend favoring high-frequency feedback](checklist-performance-no-significant-group-difference.md) — related
 - [The authors hypothesize that the cognitive load of complex procedures dilutes the additional visual repetitions of Peyton's 4-step approach](cognitive-load-hypothesis-peyton-complex-procedures.md) — related

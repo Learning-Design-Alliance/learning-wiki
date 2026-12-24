@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The serious game intervention produced statistically significant post-intervention improvements in all seven Mini-CEX skill domains with large effect sizes (partial η² 0.71–0.90)
-description: The serious game intervention produced statistically significant post-intervention improvements in all seven Mini-CEX skill domains with large effect sizes (partial η² 0.71–0.90)
+title: "Medical students given a serious burn-management game on top of standard training were rated higher than controls in all seven Mini-CEX skill domains (partial η² 0.71–0.90)"
+description: "Medical students given a serious burn-management game on top of standard training were rated higher than controls in all seven Mini-CEX skill domains (partial η² 0.71–0.90)"
 id: serious-game-all-seven-mini-cex-domains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The serious game intervention produced statistically significant post-intervention improvements in all seven Mini-CEX skill domains with large effect sizes (partial η² 0.71–0.90)
+# Medical students given a serious burn-management game on top of standard training were rated higher than controls in all seven Mini-CEX skill domains (partial η² 0.71–0.90)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -37,7 +37,7 @@ Deldar Kolsoum, Tavousi Seyed Hasan, Ahmadabadi Ali, Rakhsha Mohsen, Khodabandel
 
 `q3 · i3` · `causal · r2`
 
-In the RCT of 70 medical students, domain-level ANCOVA comparisons of intervention versus control were "statistically significant for every skill (all corrected P-values < 0.001)" with printed effect sizes of partial η² = 0.71 to 0.90, reported as secondary outcomes.
+In the RCT of 70 medical students, domain-level ANCOVA comparisons of intervention versus control were "statistically significant for every skill (all corrected P-values < 0.001)" with printed effect sizes of partial η² = 0.71 to 0.90, reported as secondary outcomes. Both groups improved from baseline, and the authors advise caution because effects this large are uncommon in educational interventions.
 
 > "An ANCOVA, adjusted for baseline scores and corrected for multiple comparisons using the Holm-Bonferroni method, confirmed that the post-intervention differences were statistically significant for every skill (all corrected P-values < 0.001). The effect sizes for these differences were consistently large, as indicated by partial eta squared values ranging from 0.71 to 0.90"
 

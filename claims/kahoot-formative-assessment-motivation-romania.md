@@ -50,5 +50,5 @@ The review reports, citing Toma, Diaconu, and Popescu (2021), use of the game-ba
 - [Virtual-world-based teaching helped lecturers deliver courses more interactively than pure online video-based modes during the pandemic.](vw-more-interactive-than-video-only-mode.md) — related
 - [Stakeholder participants largely endorsed that the co-designed pedagogical design principles foster learning and motivation towards STEM](fg2-member-check-endorses-stem-design-principles.md) — related
 - [Participation in the voluntary gamified quizzes was very high, with 93% of students taking part](high-voluntary-participation-kahoot-quizzes.md) — related
-- [Team-based Kahoot® quizzes yield significantly higher quiz scores than individual play in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related
+- [Teams scored higher than individual players on in-class Kahoot® quizzes in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related
 - [Gamified teaching produced comparable skill outcomes with higher reported motivation](gamification-pocus-comparable-skills-higher-motivation.md) — related

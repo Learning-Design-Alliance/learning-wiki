@@ -45,7 +45,7 @@ Theoretical argument in the introduction, citing prior work (Ubben, 2020; Ubben 
 
 
 ## Related Claims
-- [Test type determines realism benefits: realistic detail aids retention as retrieval cues, schematic visuals aid transfer](test-type-moderates-realism-benefits.md) — related
+- [The type of test may decide whether realistic visuals help: realistic detail can aid retention as a retrieval cue, while schematic visuals suit transfer](test-type-moderates-realism-benefits.md) — related
 - [Realism effects on learning depend on knowledge type: advantages for surface learning, disadvantages for abstract content](knowledge-type-moderates-realism-effects.md) — a broader claim this one bears on
 - [Transforming quantum-mechanics concepts into concrete computer representations is proposed as a route to deeper understanding than abstract representations allow](computer-representations-deeper-quantum-understanding.md) — reports the opposite
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related

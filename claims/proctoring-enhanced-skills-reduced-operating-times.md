@@ -46,11 +46,11 @@ Retrospective telephone-interview study of 40 surgeons in a single-center roboti
 
 
 ## Related Claims
-- [Prior laparoscopic and robotic experience transferred to the Versius platform, enabling proficiency in fewer than 40 cases under structured proctoring](skill-transfer-prior-experience-versius.md) — related
+- [Learning the Versius robot, one surgeon with prior robotic experience reached proficiency after 23 prostatectomies and one with only laparoscopic experience after 37, while another had not after 36](skill-transfer-prior-experience-versius.md) — related
 - [Three of four studies demonstrated transfer of surgical skills from robotic VR simulators to the operating room measured by time and technical surgical performance](vr-simulator-skill-transfer-three-of-four-studies.md) — related
 - [Surgeons achieved proficiency in Versius-assisted radical prostatectomy within 40 cases, with experienced surgeons reaching proficiency after 23 cases and novice surgeons after 37](versius-rp-proficiency-under-40-cases.md) — related
 - [Post-training objective assessments show significantly reduced operation time in pattern cutting and suturing tasks and improved suturing quality](objective-task-time-reduction-suturing-quality-gain.md) — related
-- [Among consultant paediatric surgeons, operative time fell significantly from before to after a 12-week porcine-model laparoscopic training programme in one uncontrolled pre-post study](porcine-model-training-reduces-operative-time-consultants.md) — a broader claim this one bears on
+- [Among six consultant paediatric surgeons, operative times for hernia repair and varicocelectomy, but not orchiopexy, were shorter after a 12-week porcine-model laparoscopic training programme than before it, in one uncontrolled study](porcine-model-training-reduces-operative-time-consultants.md) — a broader claim this one bears on
 - [Console time decreased substantially with increasing surgical experience, with an estimated reduction of 33.2 min over the first 14 procedures](console-time-decreases-with-experience-versius.md) — related
 - [As surgeons' professional experience increased, they rated proctoring in conventional laparoscopy as less beneficial (p = 0.02)](experienced-surgeons-rate-laparoscopy-proctoring-less-beneficial.md) — related
 - [Rating of proctoring duration for learning needs depended on frequency of robotic surgery (p = 0.0019)](learning-needs-adequacy-depends-on-robotic-frequency.md) — related

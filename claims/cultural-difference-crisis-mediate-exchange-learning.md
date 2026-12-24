@@ -64,6 +64,5 @@ Three descriptive process items in the quasi-experimental survey of 29 participa
 
 
 ## Related Claims
-- [Students respond positively to e-mail exchanges, guest speaker interviews, and video projects aimed at cross-cultural awareness](positive-student-response-cross-cultural-activities.md) — related
 - [Students valued experiential learning most about how they learned, citing community interviews and intercultural teamwork as powerful learning moments](experiential-learning-valued-most-sis.md) — related
 - [Qualitative interviews identify the doctor-patient relationship as the most prominent area of perceived exchange learning](interviews-doctor-patient-relationship-prominent.md) — related

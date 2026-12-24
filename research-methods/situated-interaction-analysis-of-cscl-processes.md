@@ -12,7 +12,7 @@ generated:
 # Situated-interaction analysis of CSCL processes
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (2 qualitative, 1 theoretical), `q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 3 studies (2 qualitative, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 The editorial's closing design recommendation for CSCL research: computer-supported collaborative learning opens a multi-dimensional shared world in an evolving, co-created context, where "Knowledge, roles, space, and time are not simple givens whose characteristics can be assumed". Each must be studied in each case through detailed analysis of the situated interaction. The editorial adds that many research questions can still be rigorously pursued within established perspectives, and the journal welcomes both kinds of studies.

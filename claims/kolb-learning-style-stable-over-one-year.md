@@ -51,5 +51,4 @@ The review reports Cahill and Madigan's pretest–posttest study in an occupatio
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — outcome: instruction changes reported style
 
 ## Related Claims
-- [A four-quadrant FEA-supported experiential module was implemented across three heat transfer topics without formal assessment](elt-fea-module-implemented-three-topics-unassessed.md) — related
 - [Kolb's inventory showed no association with medical career choices, and its personality-type predictions were contradicted](kolb-inventory-limited-validity-career-and-personality.md) — related

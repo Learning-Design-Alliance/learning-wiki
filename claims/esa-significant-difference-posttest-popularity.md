@@ -46,5 +46,5 @@ Multiple comparisons of mean ranks for item 1POST: ESA R:48.269 vs ESB R:30.979 
 
 ## Related Claims
 - [Multimedia-assisted physics teaching significantly reduced students' negative attitudes to physics across all five measured aspects](multimedia-teaching-reduced-negative-physics-attitudes.md) — a broader claim this one bears on
-- [Multimedia materials alone are insufficient: attitude changes required interactivity and hands-on use](interactivity-hands-on-required-attitude-change.md) — related
+- [Students' attitudes to physics improved in a class using interactive simulations hands-on, but not in a class taught with less interactive multimedia presentations](interactivity-hands-on-required-attitude-change.md) — related
 - [Perceived difficulty of physics showed the greatest pre-post shift in the interactive multimedia group](perceived-difficulty-greatest-shift-esa.md) — related

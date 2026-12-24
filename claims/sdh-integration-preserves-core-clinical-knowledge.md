@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SDH integration does not compromise theoretical knowledge, physical examination, or diagnostic analysis versus CBL alone
-description: SDH integration does not compromise theoretical knowledge, physical examination, or diagnostic analysis versus CBL alone
+title: "Adding social determinants of health to CBL made no significant difference to theoretical knowledge, physical examination or diagnostic analysis versus CBL alone"
+description: "Adding social determinants of health to CBL made no significant difference to theoretical knowledge, physical examination or diagnostic analysis versus CBL alone"
 id: sdh-integration-preserves-core-clinical-knowledge
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Wen Zhi, Chen Peirui, Lyu Jing, Wu Jianqiang, Qin Biyuan, Yang Yong, Huang Guofei, Wu Changxue. (2026). CBL with integrated SDH versus CBL alone in esophageal surgery internship: a randomized controlled trial on clinical competence development. BMC Medical Education. https://doi.org/10.1186/s12909-026-09914-0"
     author: Wen Zhi, Chen Peirui, Lyu Jing, Wu Jianqiang, Qin Biyuan, Yang Yong, Huang Guofei, Wu Changxue
     q: 3
-    i: "?"
+    i: 0
     kind: causal
     rigour: 2
 ---
 
-# SDH integration does not compromise theoretical knowledge, physical examination, or diagnostic analysis versus CBL alone
+# Adding social determinants of health to CBL made no significant difference to theoretical knowledge, physical examination or diagnostic analysis versus CBL alone
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` No statistically significant differences between groups on theoretical knowledge, physical examination, or diagnosis and medical analysis (P > 0.05), with effect sizes below 0.2. [→ Wen Zhi 2026](#wen-zhi-2026)
+`q3 i0` No statistically significant differences between groups on theoretical knowledge, physical examination, or diagnosis and medical analysis (P > 0.05), with effect sizes of d = 0.15, 0.12 and 0.17. [→ Wen Zhi 2026](#wen-zhi-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Wen Zhi, Chen Peirui, Lyu Jing, Wu Jianqiang, Qin Biyuan, Yang Yong, Huang Guofei, Wu Changxue. (2026). CBL with integrated SDH versus CBL alone in esophageal surgery internship: a randomized controlled trial on clinical competence development. BMC Medical Education. https://doi.org/10.1186/s12909-026-09914-0
 
-`q3 · i?` · `causal · r2`
+`q3 · i0` · `causal · r2`
 
-Objective assessments in the RCT (n = 124) showed no significant group differences on these three dimensions; the discussion notes "effect sizes all below 0.2". Equivalence was not tested.
+Objective assessments in the RCT (n = 124) showed no significant group differences on these three dimensions; Table 2 prints d = 0.15 for theoretical knowledge, 0.12 for physical examination and 0.17 for diagnosis and medical analysis. Equivalence was not tested.
 
 > "Notably, no significant differences were found between the two groups in foundational medical dimensions such as theoretical knowledge, physical examination, and diagnosis and medical analysis (P > 0.05), with effect sizes all below 0.2."
 

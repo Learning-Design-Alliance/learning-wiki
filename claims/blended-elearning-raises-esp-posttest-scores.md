@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Supplementing classroom instruction with e-learning raises post-test achievement more than classroom-only instruction
-description: Supplementing classroom instruction with e-learning raises post-test achievement more than classroom-only instruction
+title: "Students whose business-English class was supplemented with required e-learning scored higher on the post-test than a classroom-only group, in a non-randomised comparison"
+description: "Students whose business-English class was supplemented with required e-learning scored higher on the post-test than a classroom-only group, in a non-randomised comparison"
 id: blended-elearning-raises-esp-posttest-scores
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1107134"
     title: "Banditvilai, C. (2016). Enhancing Students’ Language Skills through Blended Learning. The Electronic Journal of e-Learning, Volume 14 Issue 3, pp220-229. https://eric.ed.gov/?id=EJ1107134"
     author: Banditvilai, C.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Supplementing classroom instruction with e-learning raises post-test achievement more than classroom-only instruction
+# Students whose business-English class was supplemented with required e-learning scored higher on the post-test than a classroom-only group, in a non-randomised comparison
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The experimental group (M=41.43) scored significantly higher than the control group (M=37.28) on the post-test (t=-3.38, p<0.05). [→ Banditvilai 2016](#banditvilai-2016)
+`q2 i?` The experimental group (M=41.43) scored significantly higher than the control group (M=37.28) on the post-test (t=-3.38, p<0.05). [→ Banditvilai 2016](#banditvilai-2016)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Banditvilai, C. (2016). Enhancing Students’ Language Skills through Blended Learning. The Electronic Journal of e-Learning, Volume 14 Issue 3, pp220-229. https://eric.ed.gov/?id=EJ1107134
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Quasi-experiment with 60 Thai undergraduates in a Communicative Business English course, assigned to control (n=30) or e-learning supplemented (n=30) groups. Post-test means favored the experimental group, with a significant t-test difference ("t = -3.38, p < 0.05").
+Quasi-experiment with 60 Thai undergraduates in a Communicative Business English course, placed by pre-test score, not at random, in a control group (n=30) or an e-learning supplemented group (n=30). Both groups attended the same three hours of class a week, and the e-learning came on top. Post-test means favored the experimental group, with a significant t-test difference ("t = -3.38, p < 0.05").
 
 > "From the post-test results, the experimental group had a higher mean score than the control group (37.28 and 41.43, respectively) and the results of t-test indicated that there was significant difference between the two groups (t = -3.38, p < 0.05)."
 

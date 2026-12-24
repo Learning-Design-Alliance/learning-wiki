@@ -46,8 +46,8 @@ Perception data from the quasi-experimental comparison showed students found the
 
 ## Related Claims
 - [All students appreciated the inverted classroom approach because it freed seminar time for interactive, practice-based learning](inverted-classroom-appreciated-interactive-time.md) — related
-- [A blended/hybrid flipped calculus course with an FC Orientation module improved student learning performance and perceptions significantly over the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — related
+- [Students in a blended/hybrid flipped calculus course with a flipped-classroom orientation module performed better and had more favourable perceptions than in the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — related
 - [A technology-enhanced flipped classroom better facilitated spreadsheet learning than simulation-based training in an introductory college information systems course](flipped-classroom-beat-simulation-spreadsheet-learning.md) — related
-- [A First Principles of Instruction-based flipped approach produced greater student achievement in three of four high school subject areas](lo-2018-fpi-fc-greater-achievement.md) — related
+- [High school courses flipped with a First Principles of Instruction approach showed greater student achievement in three of four subject areas](lo-2018-fpi-fc-greater-achievement.md) — related
 - [A flipped classroom approach produces greater pre-to-post gains than traditional teaching in overall self-directed learning readiness, including the active learning subscale](flipped-classroom-self-directed-learning-readiness-gain.md) — related
 - [Simulation-based spreadsheet instruction was highly scalable but less effective than regular and flipped classroom approaches for student learning](simulation-spreadsheet-instruction-scalable-less-effective.md) — related

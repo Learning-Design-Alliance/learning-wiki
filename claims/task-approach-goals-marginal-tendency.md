@@ -46,4 +46,4 @@ Wilcoxon-Rank test in the same one-group pre-test-post-test study; Table 2 print
 
 ## Related Claims
 - [An 8-week cooperative learning intervention in physical education significantly increased primary students' self-approach goals (d = 0.32)](cooperative-learning-increases-self-approach-goals.md) — related
-- [Cooperative learning reduced emotional problems and increased peer relatedness for all students, not only marginalized students](cooperative-learning-main-effects-emotional-problems-relatedness.md) — related
+- [Cooperative learning reduced students' self-reported emotional problems and raised peer relatedness across the whole sample, not mainly among marginalized students](cooperative-learning-main-effects-emotional-problems-relatedness.md) — related

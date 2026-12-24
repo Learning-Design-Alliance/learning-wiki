@@ -43,14 +43,12 @@ Experimental study comparing a prompted experimental group with an unsupported c
 > "Data regarding learning processes were obtained by concurrent think-aloud protocols. The EG exhibited significantly more metacognitive learning events than did the CG."
 
 ## Discussion
-
-
 ## Learner Variables
 - [Metacognition](../learner-variables/metacognition.md) — outcome: measured as an outcome of the instruction studied
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on
-- [Regulatory activities correspond positively with learning outcomes](regulatory-activities-correspond-positively-learning-outcomes.md) — related
+- [Learners who show more metacognitive activity, especially monitoring, during computer-based learning score higher on transfer](regulatory-activities-correspond-positively-learning-outcomes.md) — related
 - [Metacognitive prompting increases domain-general metacognitive SRL activities (goal specification and strategic planning) in young learners in a CBLE](prompting-increases-domain-general-metacognitive-srl.md) — related
 - [Prompts for adaptive action-related error responses increase metacognitive strategy use (Study 2)](action-related-prompts-increase-metacognitive-strategy-use.md) — related

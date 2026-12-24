@@ -86,6 +86,6 @@ Review synthesis of 18 brain-function studies (EEG in 12, fMRI in 6). Interventi
 - [Aerobic fitness and diet affect hippocampal volume and predict episodic memory differences, with effects possibly magnified in childhood](aerobic-fitness-diet-hippocampus-episodic-memory.md) — related
 - [Individual responses to eight weeks of math training are predicted by pre-training hippocampus and basal ganglia anatomy and connectivity, not parietal areas](pre-training-brain-indices-predict-math-training-response.md) — related
 - [The authors attribute the yoga effects to physical-activity-related brain changes, while noting research on mechanisms in children is very limited](yoga-mechanism-brain-changes-hypothesis.md) — related
-- [Exercise Increases Hippocampal Volume](exercise-increases-hippocampal-volume.md) — related
+- [Aerobic exercise helps older adults keep hippocampal volume compared with controls, but a meta-analysis finds no significant effect on total hippocampal volume](exercise-increases-hippocampal-volume.md) — related
 - [Physical well-being — exercise, sleep, and nutrition — impacts learning](physical-wellbeing-impacts-learning.md) — a broader claim this one bears on
 - [Hippocampal volume relates to episodic memory differently across development: adults show head/body associations, children show tail associations](developmental-dissociation-hippocampal-volume-episodic-memory.md) — related

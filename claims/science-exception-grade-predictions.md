@@ -51,4 +51,4 @@ Pre-registered Hypothesis 2A analysis in Experiment 3 tested grade predictions a
 - [Parents and teachers predict visual learners earn higher grades in core subjects and hands-on learners higher grades in non-core subjects (pre-registered)](grade-predictions-core-versus-non-core-subjects.md) — a broader claim this one bears on
 - [Parents and teachers spontaneously list different school subjects as strengths for visual versus hands-on learners](open-ended-subject-strengths-by-learning-style.md) — related
 - [Hands-on learners are predicted higher grades in art, gym, and music, and are picked as working harder, replicating the smarter judgment](hands-on-advantage-non-core-and-effort.md) — related
-- [Alpha of knowledge tests is higher for language and mathematics than for science and social sciences/humanities](knowledge-test-alpha-domain-differences.md) — related
+- [Alpha of knowledge tests is higher for language than for science, and higher for language and mathematics than for social sciences and humanities](knowledge-test-alpha-domain-differences.md) — related

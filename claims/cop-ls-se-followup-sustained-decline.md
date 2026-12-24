@@ -65,7 +65,7 @@ Wilcoxon signed-ranks comparison of post-test and 8-week follow-up self-efficacy
 
 ## Related Claims
 - [Pre-service teachers in the CoP plus LS group showed significantly higher post-test self-efficacy than the conventional group](cop-ls-higher-se-post-test.md) — related
-- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
+- [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [Within the experimental group, self-efficacy rose significantly from pretest to posttest and follow-up, with no significant drop from posttest to follow-up](experimental-group-within-group-self-efficacy-gain.md) — related
 - [Friedman test indicated significant differences in self-efficacy across pre-test, post-test, and follow-up in the CoP plus LS group](cop-ls-se-friedman-omnibus.md) — related

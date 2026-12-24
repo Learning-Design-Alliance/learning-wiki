@@ -13,7 +13,7 @@ generated:
 # Courtis standardized tests
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A set of standardized arithmetic tests developed by Stuart A. Courtis for measuring performance in the four fundamental operations and simple reasoning against age- and grade-based standards.
@@ -24,7 +24,7 @@ A set of standardized arithmetic tests developed by Stuart A. Courtis for measur
 
 ### Claims
 
-- [Individual records revealed contrasting specific disabilities within the same pupil across arithmetic operations](../claims/individual-records-specific-disabilities.md) [+W]
+- [One seventh-grade boy's arithmetic test record showed consistent strength in subtraction but no high score in multiplication](../claims/individual-records-specific-disabilities.md) [+W]
 
 ## Related Products and Programmes
 -

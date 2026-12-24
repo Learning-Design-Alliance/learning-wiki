@@ -43,7 +43,7 @@ The article recommends embedding research into residency training so that physic
 - [Brazilian ENT physicians and residents answered a mean of 46.1% of theoretical scientific-knowledge questions correctly](../claims/ent-physicians-low-scientific-knowledge-46-percent.md) [~W]
 - [Most surveyed Brazilian ENT physicians and residents had participated in undergraduate research or authored a paper](../claims/high-rates-undergraduate-research-participation.md) [+W]
 - [Physicians with research-project experience felt more able to interpret papers without assistance and to plan projects with assistance](../claims/research-experience-self-assessed-ability.md) [+W]
-- [Involvement in undergraduate research-support activities (e.g., research monitoring) did not improve theoretical science performance](../claims/research-monitor-involvement-no-theory-benefit.md) [-W]
+- [Among Brazilian ENT physicians, past work as a research monitor or in scientific initiation was not linked to better scores on science theory questions, while past participation in research projects was](../claims/research-monitor-involvement-no-theory-benefit.md) [-W]
 - [Prior participation in research projects was associated with higher theoretical science scores among Brazilian ENT physicians and residents](../claims/research-participation-higher-theory-scores.md) [+W]
 
 ## Related Strategies

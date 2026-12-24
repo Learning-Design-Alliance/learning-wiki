@@ -48,5 +48,5 @@ Descriptive analysis of the 207-teacher sample found "mastery, relational, and a
 ## Related Claims
 
 - [Mastery goals are associated with task and recognition practices, with recognition shared by both goal types](lao-mastery-goals-task-recognition-shared.md) — related
-- [Relational goals are associated with recognition, grouping, and classroom mutual respect practices](lao-relational-goals-targets-recognition-grouping-respect.md) — related
+- [Lao secondary teachers' relational goals are associated with their self-reported recognition, grouping, and mutual respect practices](lao-relational-goals-targets-recognition-grouping-respect.md) — related
 - [Work-avoidance goals are not statistically significantly linked to differences among teachers in the assessed teaching practices](work-avoidance-goals-null-link-practices.md) — related

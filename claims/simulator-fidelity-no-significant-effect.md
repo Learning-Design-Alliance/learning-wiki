@@ -47,6 +47,6 @@ Subgroup analysis comparing score improvement between high-fidelity and low-fide
 ## Related Claims
 - [Junior and non-cardiothoracic residents show larger time improvements from coronary anastomosis simulation than senior residents](junior-residents-gain-more-time-from-simulation.md) — related
 - [The coronary anastomosis learning curve on a simulator stabilizes after about 30 anastomoses](learning-curve-stabilizes-after-30-anastomoses.md) — related
-- [Simulation improves trainee scores on individual technical subtasks of coronary anastomosis](simulation-improves-anastomosis-subtask-scores.md) — related
+- [Trainees' scores on individual technical subtasks of coronary anastomosis were higher after simulation training than before it](simulation-improves-anastomosis-subtask-scores.md) — related
 - [Coronary anastomosis simulation training is associated with higher objective skill scores than no formal simulation training](simulation-improves-coronary-anastomosis-skill-score.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — related

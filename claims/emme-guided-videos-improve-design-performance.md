@@ -46,7 +46,7 @@ Pre-test post-test control group experiment with 30 matched novice Photoshop stu
 
 ## Related Claims
 - [EMME-guided and unguided video groups did not differ significantly on post-test knowledge scores](emme-no-posttest-knowledge-difference.md) — related
-- [Fading the signaling elements after the fourth video preserved a significant performance advantage in the second half of training](fading-signaling-preserves-second-half-advantage.md) — related
+- [Photoshop novices whose videos carried expert-based signals still outperformed novices without signals on weekly tasks after the signals were faded](fading-signaling-preserves-second-half-advantage.md) — related
 - [Most EMME experiments that measured immediate learning scores reported at least one positive effect of gaze visualization on immediate learning](emme-positive-immediate-learning-effects.md) — a broader claim this one bears on
 - [Prior knowledge may moderate EMME effectiveness, but support for novices benefiting more is inconsistent across studies](emme-prior-knowledge-moderation-inconsistent.md) — related
 - [Assessors giving higher versus lower scores exhibit different eye movement patterns, with the higher scorers' fixations matching experts on the best-designed site and lower scorers' fixations matching experts on the worst-designed site](score-level-differentiates-eye-movement-patterns.md) — related

@@ -17,7 +17,7 @@ sources:
 # Constructivist course design pattern: repeated varied cases, learning by doing, safe error, and permanent feedback around a VP
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The course was structured around five stated constructivist principles: "Learning is a process of individual construction" through activity and interaction with others; meaningful learning anchored on prior experiences; "To confront repeatedly the same problem with different variations"; learning by doing in situations similar to the real professional environment; and the chance of making mistakes and getting proper permanent feedback. Each weekly two-hour session centered on a VP abdominal-pain case targeting a specific aspect of history taking and clinical reasoning, followed by small group question-guided discussions.
@@ -38,7 +38,7 @@ The course was structured around five stated constructivist principles: "Learnin
 - history taking
 
 ### Claims
-- [Vp Course Improves History Taking Clinical Reasoning](../claims/vp-course-improves-history-taking-clinical-reasoning.md) [+M]
+- [Vp Course Improves History Taking Clinical Reasoning](../claims/vp-course-improves-history-taking-clinical-reasoning.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

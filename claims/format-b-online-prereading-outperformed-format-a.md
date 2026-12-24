@@ -43,7 +43,7 @@ Post-test comparison after a six-week quasi-experiment with 30 and 28 first-year
 Problems in the article itself, found on checking this page against it: Tables 4 and 5 give N = 58 for Format A and N = 58 for Format B (20, 29 and 9 per level in each), but only 58 students took part, 30 in one format and 28 in the other; and p = .013 is called non-significant.
 
 ## Related Claims
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Elementary EFL learners taught through web-based instruction significantly outperform traditionally taught learners in reading comprehension](web-based-instruction-outperforms-traditional-reading.md) — related
 - [EFL listening scores rose significantly in the flipped classroom group but not in the active-learning group, though the groups' adjusted means overlapped](flipped-efl-listening-significant-gain.md) — related
 - [Saudi EFL preparatory students taught through a blended e-learning approach for 8 weeks outperformed a traditionally taught control group on an achievement test](blended-elearning-outperforms-traditional-efl-preparatory.md) — related

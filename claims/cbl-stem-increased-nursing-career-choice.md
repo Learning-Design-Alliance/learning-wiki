@@ -45,7 +45,7 @@ Chi-square comparison of career-choice responses between the STEM (n = 42) and c
 
 
 ## Related Claims
-- [CBL combined with the STEM education concept improved undergraduate nursing students' overall critical thinking disposition, self-directed learning and self-efficacy compared with traditional education over one semester](cbl-stem-improved-ctdi-cv-overall.md) — related
+- [Undergraduate nursing students in a class taught by CBL combined with the STEM education concept scored higher on self-reported critical thinking disposition, self-directed learning and self-efficacy after one semester than a traditionally taught class](cbl-stem-improved-ctdi-cv-overall.md) — related
 - [Critical thinking subscales open-mindedness, analyticity, self-confidence, maturity and truth-seeking improved with CBL combined with the STEM education concept versus control, while systematicity and inquisitiveness did not develop significantly](cbl-stem-critical-thinking-subscale-gains-mixed.md) — related
 - [Within the STEM group, critical thinking, self-directed learning and self-efficacy improved significantly from baseline to posttest after the CBL combined with STEM education concept intervention](cbl-stem-within-group-gains-three-outcomes.md) — related
 - [No significant difference between groups in self-confidence in learning or total satisfaction-and-confidence scores](no-self-confidence-difference-game-simulation.md) — related

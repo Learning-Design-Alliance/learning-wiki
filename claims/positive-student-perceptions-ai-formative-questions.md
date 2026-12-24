@@ -46,4 +46,4 @@ Anonymous postcourse survey of 12 of 17 participants (70.6% response rate) using
 
 ## Related Claims
 - [Claude 3.5 Sonnet–generated formative questions achieved an 86.3% expert acceptance rate in a specialized immunomonitoring course](ai-generated-questions-86-percent-expert-acceptance.md) — related
-- [In an exploratory pilot (n=8), students rated LEA's usability, Chat Mode, Quiz Mode, learning outcomes, and trust mostly positively, with Chat Mode the strongest performer](lea-pilot-positive-usability-chat-quiz-trust.md) — related
+- [In an exploratory pilot (n=8), students rated an AI tutor's course-grounded Chat Mode and Quiz Mode more favourably than its Socratic Tutor Mode](lea-pilot-positive-usability-chat-quiz-trust.md) — related

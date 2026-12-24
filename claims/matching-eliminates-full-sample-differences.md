@@ -47,4 +47,3 @@ Comparison of ANCOVA results for the full unmatched sample (370 charter, 1,865 t
 ## Related Claims
 - [Matched charter school teachers report a higher climate of expectations for student performance and a more supportive teaching environment than matched traditional public school teachers](charter-higher-expectations-supportive-environment.md) — related
 - [Charter and traditional public school teachers show no significant differences on leadership, need for support, access to professional development, materials, advanced-skills teaching, responsiveness, data use, self-efficacy, or job satisfaction in the matched sample](charter-matched-null-organizational-factors.md) — possibly the same claim (merge candidate)
-- [Propensity score matching produced baseline-equivalent treatment and comparison groups on all measured variables](psm-baseline-equivalence-mtss-study.md) — related

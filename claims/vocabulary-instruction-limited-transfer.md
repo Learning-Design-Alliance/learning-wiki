@@ -54,4 +54,4 @@ Narrative synthesis of studies of vocabulary instruction ranging from teaching w
 - [Vocabulary Instruction Improves Comprehension](vocabulary-instruction-improves-comprehension.md) — related
 - [Transfer effects on Grade 2 science reading comprehension varied by passage-item type defined by exposure to taught vocabulary networks](more-transfer-varied-by-passage-type.md) — related
 - [The short-term intervention significantly improves spelling growth, representing far transfer to untaught words](short-term-intervention-spelling-far-transfer-growth.md) — related
-- [RAVE instruction did not produce significant gains on a text comprehension recall task in Year 1](rave-no-text-recall-effect-year1.md) — related
+- [Sixth graders taught with RAVE did not recall significantly more than control students from a text containing the taught words](rave-no-text-recall-effect-year1.md) — related

@@ -49,5 +49,5 @@ Post-study essay task with 68 Study 2 students (34 high-scoring, 34 low-scoring 
 
 ## Related Claims
 - [Graph centrality of students' sorting-task networks showed no relationship to expert-network overlap or to posttest scores in either study](gcent-unrelated-to-overlap-and-scores.md) — related
-- [Sorting tasks elicited networks with more expert overlap than essay writing, suggesting sorting better captures nascent conceptual structures](sorting-elicits-more-overlap-than-essays.md) — related
+- [Sorting supplied key terms right after reading gave networks closer to an expert's than essays written from memory a month later](sorting-elicits-more-overlap-than-essays.md) — related
 - [Under self-directed learning, sorting-task network overlap correlates significantly with immediate and one-month-delayed posttest scores](sorting-overlap-correlates-self-directed-posttests.md) — related

@@ -50,5 +50,5 @@ Two-month follow-up of 14 of the original 30 novices in the simulation study; ti
 - [Most final-year medical students fail to retain minimum passing standards on multiple simulation-taught clinical skills 12–24 months after initial training](skills-decay-unannounced-retest-12-24-months.md) — a broader claim this one bears on
 - [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — a broader claim this one bears on
 - [Skill gains from the Pavlik harness simulation module are retained at one month with no evidence of competency decay](pavlik-harness-simulation-skill-retention-one-month.md) — related
-- [Novices can be trained to a basic proficiency level of lung isolation skills on a human airway anatomy simulator, reaching success rates similar to experts](novices-trained-to-basic-lung-isolation-proficiency-simulator.md) — related
+- [After about 90 minutes of video or simulator training, 93% of novices correctly placed lung isolation devices on an airway simulator, close to the rate of five experts](novices-trained-to-basic-lung-isolation-proficiency-simulator.md) — related
 - [Video-didactic training is comparable to simulation-based training for teaching novices basic lung isolation skills](video-didactic-comparable-simulation-lung-isolation.md) — related

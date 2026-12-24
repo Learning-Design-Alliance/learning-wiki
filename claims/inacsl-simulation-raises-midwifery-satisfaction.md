@@ -45,7 +45,7 @@ Quasi-experimental study with a historical control design at one Chinese univers
 
 
 ## Related Claims
-- [INACSL-standard-based training improves perceived simulation design, especially objectives/information and guided reflection/feedback](inacsl-simulation-improves-design-perceptions.md) — related
+- [Midwifery students trained to INACSL simulation standards rated the simulation's objectives/information and guided reflection/feedback higher than the previous year's cohort did](inacsl-simulation-improves-design-perceptions.md) — related
 - [INACSL-standard-based training shows no significant differences on EPSS collaboration, diverse ways of learning, high expectations, or total score](inacsl-simulation-null-epss-dimensions.md) — related
 - [INACSL-standard-based simulation training does not significantly improve midwifery students' self-confidence compared with standard training](inacsl-simulation-no-self-confidence-gain.md) — related
 - [INACSL-standard-based simulation training increases active learning scores versus standard simulation training](inacsl-simulation-raises-active-learning.md) — related

@@ -49,4 +49,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [Students taught with narrative theory scored higher on thematic concept in poster design than a matched group taught by the case method](narrative-theory-improved-thematic-concept-scores.md) — a narrower finding that bears on this claim
 - [Students taught with narrative theory scored higher on visual aesthetics in poster design than a matched group taught by the case method](narrative-theory-improved-visual-aesthetic-scores.md) — a narrower finding that bears on this claim
 - [Narrative theory instruction did not significantly change expressive technique scores for poster design](narrative-theory-no-significant-expressive-technique-difference.md) — related
-- [Digital-poster production improved EFL college students' engagement more than regular instruction over 12 weeks](digital-posters-improve-efl-engagement.md) — related
+- [Digital-poster production raised EFL college students' self-reported engagement more than regular instruction over 12 weeks](digital-posters-improve-efl-engagement.md) — related

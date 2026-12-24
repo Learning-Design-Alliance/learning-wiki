@@ -66,7 +66,7 @@ The same quasi-experiment's pre-test comparison using the Mann Whitney U test fo
 ## Related Claims
 - [Pre-service teachers taught with flipped learning scored significantly higher than lecture-taught peers on the first, second and final exams, but not on final grade](flipped-learning-higher-exam-scores-preservice-teachers.md) — reports the opposite
 - [Pre-service teachers in the flipped-learning group reported high satisfaction with the flipped learning activity's usefulness for video-production skills](positive-questionnaire-feedback-flipped-activity.md) — related
-- [Participation in the flipped classroom model does not significantly improve university students' self-directed learning skills](fcm-loc-no-sls-improvement.md) — related
+- [University students in an online flipped class did not rate their self-directed learning skills significantly differently from a traditionally taught class](fcm-loc-no-sls-improvement.md) — related
 - [Flipped classroom and lecture-based teaching showed no significant difference in learning scores](fc-vs-lbt-no-learning-difference.md) — possibly the same claim (merge candidate)
 - [First-year nursing students taught with a flipped classroom scored significantly higher on knowledge post-test and persistence tests than students taught by traditional lecture](fcm-higher-knowledge-posttest-persistence-nursing.md) — related
 - [In a cake-decorating art club, students taught with a flipped classroom strategy scored significantly higher on creative product post-tests than students taught with traditional strategies.](flipped-classroom-outperforms-traditional-cake-decorating-creativity.md) — related

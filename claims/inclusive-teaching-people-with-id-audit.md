@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Nine of twelve schools (75%) involved people with intellectual disability in designing and teaching intellectual disability content, though the extent varied; people with intellectual disability were involved in delivery for 24% of all units. [→ Trollor JN 2018](#trollor-jn-2018)
-`q2 i?` The percentage of compulsory units using inclusive teaching strategies rose compared with the 1999 audit, which the authors link to increased awareness of disability rights under the UNCRPD. [→ Trollor JN 2018 (2)](#trollor-jn-2018-2)
+`q2 i?` The authors report more inclusive teaching in compulsory units than in the 1999 audit, and suggest that awareness of disability rights under the UNCRPD may be influencing this. [→ Trollor JN 2018 (2)](#trollor-jn-2018-2)
 
 ## Evidence
 
@@ -57,7 +57,7 @@ Trollor JN, Eagleson C, Turner B, Tracy J, Torr JJ, Durvasula S, Iacono T, Cveji
 
 `q2 · i?` · `associational · r2`
 
-Comparison in the Discussion between the current audit and the 1999 Lennox and Diggens audit; the authors attribute the rise partly to increased awareness of the rights of people with disability championed in the UNCRPD.
+Comparison in the Discussion between the current audit and the 1999 Lennox and Diggens audit; the authors suggest that increased awareness of the rights of people with disability championed in the UNCRPD may be influencing it. The two figures are not on the same base: the 1999 figure is 30% of schools, while the current audit found involvement in 9 of 42 compulsory units, across 7 of 12 schools.
 
 > "Of note was a rise in the percentage of compulsory units that incorporated teaching strategies that were inclusive of people with intellectual disability (30% of schools in Lennox and Diggens [29])."
 

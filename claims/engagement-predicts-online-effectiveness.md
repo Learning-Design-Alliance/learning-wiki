@@ -46,5 +46,5 @@ Survey regression analysis across 19 DDS online courses; the article reports r2 
 
 
 ## Related Claims
-- [Students reported high engagement perceptions, including feeling connected with the university through Facebook conversations with classmates](facebook-course-engagement-perceptions.md) — related
+- [Most students in Facebook-supported English classes said conversations with classmates on Facebook made them feel connected with the university](facebook-course-engagement-perceptions.md) — related
 - [Feeling comfortable asking questions in class is the strongest classroom-climate predictor of students' behavioral academic engagement in introductory STEM courses](comfort-asking-questions-predicts-engagement.md) — related

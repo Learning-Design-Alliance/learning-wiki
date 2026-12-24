@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Requiring students to author multiple-choice questions is associated with higher course performance after controlling for prior academic performance
-description: Requiring students to author multiple-choice questions is associated with higher course performance after controlling for prior academic performance
+title: "In a course that required students to write multiple-choice questions, higher levels of question authorship went with higher exam performance after controlling for prior grades"
+description: "In a course that required students to write multiple-choice questions, higher levels of question authorship went with higher exam performance after controlling for prior grades"
 id: mcq-authoring-course-performance
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Requiring students to author multiple-choice questions is associated with higher course performance after controlling for prior academic performance
+# In a course that required students to write multiple-choice questions, higher levels of question authorship went with higher exam performance after controlling for prior grades
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Course performance differed significantly by level of question authorship, and quiz participation scored in combination with authorship was highly correlated with test performance. [→ Riggs C. Daniel 2020](#riggs-c-daniel-2020)
+`q2 i?` Course performance differed significantly by level of question authorship, and quiz participation scored in combination with authorship was highly correlated with test performance; every student was required to write questions, so there was no comparison with a course without authoring. [→ Riggs C. Daniel 2020](#riggs-c-daniel-2020)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ Riggs C. Daniel, Kang Sohee, Rennie Olivia. (2020). Positive Impact of Multiple-
 
 `q2 · i?` · `associational · r2`
 
-ANCOVA on combined data from the two terms, in which each student was required to author two questions worth 4% of the final grade. The article reports "highly significant course performance differences by the different levels of authorship" controlling for incoming GPA.
+ANCOVA on combined data from the two terms, in which every student was required to author two questions, each worth 4% of the final grade. Course performance was the average of the formal exams. The article reports "highly significant course performance differences by the different levels of authorship" controlling for incoming GPA.
 
 > "ANCOVA revealed that there are highly significant course performance differences by the different levels of authorship after we control for previous academic performance (p = 2 × 10−16, F = 98.6; see Supplemental Table S1)."
 

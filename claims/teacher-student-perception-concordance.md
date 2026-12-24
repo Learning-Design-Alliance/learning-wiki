@@ -65,6 +65,6 @@ Multilevel regressions tested accuracy of teacher perceptions of student motivat
 
 ## Related Claims
 - [Student perceptions of autonomy support, structure, and involvement positively predict student self-determination, mediated by autonomy and competence need satisfaction](student-perceived-strategies-predict-sdi.md) — related
-- [Teachers' perceptions of class average self-determination predict their reported use of autonomy support, involvement, and structure](teacher-perceptions-class-sdi-predict-strategies.md) — related
+- [Physical education teachers who saw their class as more self-determined reported using more autonomy support and involvement; the link with structure was very small](teacher-perceptions-class-sdi-predict-strategies.md) — related
 - [Teacher-reported strategies show a different pattern: involvement positively predicts student self-determination via relatedness, autonomy support negatively predicts it, and structure does not predict it](teacher-reported-strategies-student-sdi.md) — related
 - [Teachers' self-determination does not predict students' self-determination or corresponding motivational regulations](teacher-sdi-no-student-sdi-link.md) — related

@@ -43,7 +43,7 @@ Descriptive survey of 1409 student teachers at a Turkish university in 2015-2016
 > "A group of 1409 student teachers were found to score higher on entity theory and performance goal orientation, as compared to incremental theory and learning goal orientation respectively."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article says the scales run from 1 (strongly agree) to 6 (strongly disagree) and does not say whether scores were reversed. If they were not, higher entity and performance scores would mean less agreement, the opposite of how the authors read them.
 
 ## Related Claims
 - [Entity theory correlates positively with performance goal orientation and incremental theory with learning goal orientation among student teachers](mindset-goal-orientation-correlation-student-teachers.md) — related

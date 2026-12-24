@@ -46,4 +46,4 @@ End-of-initiative reflection data reported in the inflection point 5 section. Mo
 
 ## Related Claims
 - [Districts implemented most components of the performance-based compensation system throughout all four years, but fewer than half planned to keep offering performance bonuses once the grant ended](tif-implementation-sustained-but-bonus-continuation-uncertain.md) — related
-- [Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
+- [District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related

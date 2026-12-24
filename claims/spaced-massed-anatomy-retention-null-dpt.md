@@ -65,13 +65,12 @@ ANCOVA on improvement factor in the same two-cohort prospective study, with cova
 
 ## Related Claims
 - [Massed instruction may potentiate learning in certain circumstances, particularly those involving motor learning](massed-learning-motor-learning-circumstances.md) — related
-- [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-outperforms-restudy.md) — a broader claim this one bears on
+- [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-improves-retention.md) — a broader claim this one bears on
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a broader claim this one bears on
-- [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — a broader claim this one bears on
 - [The spacing benefit holds even at very short retention intervals, contradicting the Peterson paradox](spacing-benefit-short-retention-no-peterson-paradox.md) — related
-- [Supplemental computer-based spaced repetition activities nearly triple long-term vocabulary retention in EFL students compared with conventional instruction alone](spaced-repetition-supplement-triples-vocabulary-retention.md) — related
+- [Adding computer-based spaced repetition practice improves vocabulary over usual English classes, with long-term retention nearly tripled in one study](spaced-repetition-supplement-triples-vocabulary-retention.md) — related
 - [Spaced recall quizzing improves long-term retention even when immediate feedback is not provided](testing-effect-persists-without-immediate-feedback.md) — related
 - [Pre-test anatomy score correlated strongly and negatively with improvement factor across the combined cohorts](pretest-improvement-negative-correlation-anatomy.md) — related
-- [Self-directed learning and instruction-based learning produce equal knowledge and performance outcomes at the end of year two in physical therapy education](sdl-ibl-equal-study-outcomes-pt.md) — related
+- [Self-directed and instruction-based learning showed no significant difference in knowledge or performance at the end of year two in physical therapy education](sdl-ibl-equal-study-outcomes-pt.md) — related
 - [Age at retrieval is not reliably associated with very long-term retention of course knowledge, with retention and confidence measures failing to load on a factor defined by retention interval and age.](age-at-retrieval-not-associated-retention.md) — reports the opposite
 - [Reported spacing versus massing of study and cramming were not significantly related to college GPA](spacing-not-related-to-gpa.md) — related

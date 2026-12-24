@@ -13,7 +13,7 @@ generated:
 # Decoding
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 227 claims (147 show a difference, 41 mixed, 39 no difference) · 150 studies (70 causal, 33 associational, 26 quant-synthesis, 15 review, 4 design, 2 theoretical), `q1`–`q4` · 56 of 150 report an effect size · 218 claims rest on one study
+> **Evidence** · 227 claims (147 show a difference, 41 mixed, 39 no difference) · 150 studies (70 causal, 33 associational, 26 quant-synthesis, 15 review, 4 design, 2 theoretical), `q1`–`q4` · 55 of 150 report an effect size · 218 claims rest on one study
 
 ## Description
 Decoding is using knowledge of letters and their sounds to work out how an unfamiliar written word is pronounced, and so what it is. This page also covers the related word-level skills the LVN describes separately: sight recognition (knowing a word immediately, without sounding it out, which is necessary for common words that do not follow regular spelling patterns, such as *said* or *could*), orthographic processing (recognising, storing and retrieving the written form of words from memory), and, for adults, the foundational reading skills of phonics and decoding as a whole. Typical measures are reading pseudowords scored by phonics rules, timed word recognition, spelling tasks and lists of high-frequency words.
@@ -42,7 +42,7 @@ It builds on [phonological awareness](phonological-awareness.md) and [alphabet k
 ## Claims
 <!-- Claims reporting findings about this variable, with evidence tags -->
 - [A critical mass of roughly 10,000-12,000 words is needed for fluent reading, from which ESL strategies can begin](../claims/vocabulary-critical-mass-10000-12000-words.md) [+W] — instruction changes it
-- [Automated speech recognition tutoring supports early reading in three areas: word identification, attention to meaning, and motivation](../claims/asr-tutoring-supports-word-identification-attention-motivation.md) [+W] — instruction changes it
+- [A 2024 vendor white paper describes three ways speech-recognition reading tutors may help early readers: word identification, attention to meaning, and motivation](../claims/asr-tutoring-supports-word-identification-attention-motivation.md) [+W] — instruction changes it
 - [Automatic word recognition frees resources for comprehension](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) [+W] — learners who differ on it differ in outcomes
 - [Boys taught by synthetic phonics showed better word reading than girls in their classes, with spelling and reading comprehension as good as the girls'](../claims/synthetic-phonics-boys-better-word-reading.md) [+M] — instruction changes it
 - [Corrective Reading showed statistically significant positive effects on two of four alphabetics outcomes, but the alphabetics domain average effect was neither significant nor substantively important](../claims/corrective-reading-alphabetics-mixed-outcomes.md) [~M] — instruction changes it
@@ -64,7 +64,7 @@ It builds on [phonological awareness](phonological-awareness.md) and [alphabet k
 - [In Torgesen et al. (2010), LiPS produced statistically significant positive effects on word accuracy/fluency, phonemic decoding, phonological awareness, and spelling versus a basal reading program](../claims/torgesen-2010-positive-alphabetics-effects.md) [+M] — instruction changes it
 - [L2 oral language proficiency predicts reading comprehension more strongly than decoding skills](../claims/oral-proficiency-predicts-l2-reading-comprehension.md) [+M] — learners who differ on it differ in outcomes
 - [Literacy First shows strong ESSA evidence of positive effects in phonics and related alphabetics, reading fluency, and reading comprehension for grades K–2](../claims/literacy-first-strong-evidence-phonics-fluency-comprehension.md) [+M] — instruction changes it
-- [Low reading-group first graders read far fewer words than high-group peers, limiting elaboration](../claims/low-group-first-graders-read-few-words.md) [+W] — learners who differ on it differ in outcomes
+- [First graders in low reading groups read silently only about 12 words a day in one classroom study, far fewer than children in high groups](../claims/low-group-first-graders-read-few-words.md) [+W] — learners who differ on it differ in outcomes
 - [Efficiency in phonological and orthographic processing contributes significantly to individual differences in adult ESL reading measures](../claims/phonological-orthographic-efficiency-predicts-esl-reading.md) [+M] — learners who differ on it differ in outcomes
 - [Mean foundational-skills scores rise from fall to spring with the largest gains in kindergarten and grade 1, and growth flattens by grades 2-3](../claims/spanish-foundational-skills-fall-to-spring-gain-pattern.md) [+M] — instruction changes it
 - [Morphological awareness contributes to pseudoword reading and reading comprehension beyond phonological awareness](../claims/morphological-awareness-contributes-reading-development.md) [+M] — instruction changes it

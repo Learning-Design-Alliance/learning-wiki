@@ -44,10 +44,10 @@ Randomized controlled trial in which 140 undergraduates were randomly assigned t
 .05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: For post-test scores the text gives M difference = 0.112 (p < .01) as AI over MOOC, but Table 2 labels the same 0.112 "MOOC-human" beside "AI-human" 0.128. Both cannot be right; if the table is right, AI and MOOC differ by about 0.016 and only the human-teacher contrast stands. The conclusion claims an advantage over the MOOC group only for perceived control.
 
 ## Related Claims
-- [Students taught by the AI instructional agent achieved significantly higher post-test scores than the human teacher and MOOC groups](ai-agent-higher-posttest-scores-rct.md) — related
+- [Students randomly assigned to an AI instructional agent scored higher on an immediate post-test than students taught in person by a human teacher](ai-agent-higher-posttest-scores-rct.md) — related
 - [AI agent students interacted more frequently with the system and completed the learning task in less time than the other groups](ai-agent-higher-interaction-shorter-duration.md) — related
 - [The three instructional conditions did not differ significantly in cognitive, emotional, or behavioral engagement](no-group-differences-engagement.md) — related
 - [The chatbot group scored significantly higher than both the traditional group and the control group, while the traditional group did not differ significantly from the control group](chatbot-beats-traditional-and-control-tukey.md) — related

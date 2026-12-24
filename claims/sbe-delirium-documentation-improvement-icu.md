@@ -45,9 +45,9 @@ This was a quality-improvement project using Lean Six Sigma with PDSA cycles in 
 
 
 ## Related Claims
-- [Simulation-based education consistently improved nurses' confidence in delirium recognition and assessment across included studies](sbe-delirium-confidence-gains.md) — related
+- [Nurses' self-rated confidence in delirium care rose after simulation-based education, but a randomised trial found it no higher than after group education alone](sbe-delirium-confidence-gains.md) — related
 - [In an RCT of ICU nurses summarised by a scoping review, the simulation-based education group improved within-group in knowledge, confidence and competence but did not differ from the video-only control at 6 weeks](sbe-icu-within-group-gains-no-between-group.md) — related
-- [Simulation-based education increases post-registration nurses' odds of satisfactory observed delirium-care practice at 6 weeks in a cluster RCT](sbe-delirium-odds-satisfactory-practice-rct.md) — related
+- [Adding a one-to-one simulated-patient exercise with feedback to group education raised the share of nurses giving satisfactory delirium care at 6 weeks (51.3% against 34.9%) in one cluster trial](sbe-delirium-odds-satisfactory-practice-rct.md) — related
 - [Delirium knowledge gains from simulation-based education were sustained over time in repeated-survey and delayed-assessment studies](sbe-delirium-knowledge-sustained-gains.md) — related
 - [Positive patient outcomes were reported in 14 of 17 included CPD studies](cpd-positive-outcomes-14-of-17-studies.md) — related
 - [System-level supports such as electronic alerts, EHR templates, and documentation access increase goals-of-care conversation occurrence and documentation](gopc-system-supports-increase-conversations.md) — a narrower finding that bears on this claim

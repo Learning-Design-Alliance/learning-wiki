@@ -48,6 +48,6 @@ Content analysis of 313 images sampled from two chapters each of the three most 
 ## Related Claims
 
 - [Intervening visual units were moderately common and appeared more often in structure diagrams than process diagrams](intervening-units-more-common-structure-diagrams.md)
-- [Comparison prompts are strongly concentrated in process diagrams (93%) and rare in photos (20%)](comparison-frequency-varies-by-image-type.md)
+- [In middle school science textbooks, 93% of process diagrams prompted students to make a comparison, against 20% of photos](comparison-frequency-varies-by-image-type.md)
 - [Fewer than half of textbook images requiring comparison have an optimal spatial layout (direct placement) for structural alignment](fewer-than-half-images-direct-placement.md)
-- [Anatomy images were more likely than evolution images to have direct placement only](anatomy-more-direct-placement-than-evolution.md)
+- [In middle school science textbooks, comparison images in anatomy chapters were more likely than those in evolution chapters to place matched parts directly for comparison](anatomy-more-direct-placement-than-evolution.md)

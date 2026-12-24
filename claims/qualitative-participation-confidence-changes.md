@@ -46,7 +46,7 @@ Authors' observational report of qualitative changes in participation and perfor
 
 ## Related Claims
 - [Participants became much more confident using SonoUno in the second session, indicating a fast learning curve, but requested training in both the tool and the sonification technique](sonouno-fast-learning-curve-training-needs.md) — related
-- [Students' emotions evolve positively across simulation-based experience, from initial nervousness toward calm, control, and self-confidence](positive-emotional-evolution-across-simulation.md) — related
+- [Many first-year nursing students describe moving from initial nervousness toward calm, control and self-confidence over a simulation-based experience](positive-emotional-evolution-across-simulation.md) — related
 - [During classroom observation, think-talk-write students appeared more enthusiastic and confident in mathematics than expository-taught students](ttw-classroom-observation-enthusiasm-confidence.md) — related
 - [The simulation increased teacher candidates' confidence and self-efficacy for addressing sensitive topics, but did not alleviate concerns about parent and administrator backlash](simulation-confidence-gain-persistent-backlash-concerns.md) — related
 - [Most participants in the STAR blended learning program reported increased awareness of antibiotic resistance, greater self-confidence, and at least some change in consultation style and prescribing behaviour](star-gps-reported-awareness-confidence-prescribing-change.md) — related

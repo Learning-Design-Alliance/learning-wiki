@@ -47,5 +47,5 @@ Thematic content analysis using grounded-theory principles of open-ended respons
 ## Related Claims
 - [Nursing students in an interprofessional simulation-based education program had more positive self-reported attitudes toward interprofessional learning on four of nineteen RIPLS items from pre-test to post-test within the IPSE group](ipse-improved-ripls-attitudes-four-items.md) — related
 - [Thematic analysis of open-ended responses identified four themes: enhanced skill development and safe learning environment, bridging theory with practice, barriers, and looking ahead](four-themes-sbl-oral-radiology-qualitative.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Free-text feedback on the US-PIVC course clusters around technical skills, improved confidence, clinical utility and future use, with praise for interactivity and repeated practice](us-pivc-course-feedback-themes.md) — related

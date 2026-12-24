@@ -49,7 +49,7 @@ GEE analysis of total tactical actions in 3v3 small-sided games (two six-minute 
 - [A 30-minute incongruent Stroop task successfully induced mental fatigue in basketball players](stroop-induced-mental-fatigue-successfully.md) — related
 - [Pass decision-making and execution differed from Pre-intervention 1 to Intervention 1 in average skill-level youth footballers during a small-sided games program with numerical superiority in attack (single-group pre-post observation)](numerical-superiority-improves-tactical-behaviour-average-skill.md) — related
 - [A small-sided games program with numerical equality produces no significant improvement in decision-making or pass execution in either skill-level group](numerical-equality-no-improvement-tactical.md) — related
-- [Both skill-level groups showed significant overall change across the four study phases in decision-making and execution](omnibus-multivariate-change-both-groups.md) — related
+- [Passing decisions and execution changed across four phases that included games-based training in both an average-skill and a low-skill under-12 football team](omnibus-multivariate-change-both-groups.md) — related
 - [Mental fatigue impaired specific basketball tactical elements (ball reversal, dribble penetration, on-ball and off-ball screens) at post-test](mental-fatigue-impaired-tactical-elements-post-test.md) — related
 - [Mindfulness training preserved attention focus and shift and raised mindfulness state scores under mental fatigue](mindfulness-preserved-attention-and-mindfulness-state.md) — related
 - [VR tactical training showed shorter hesitation time than tablet-based training but no statistical test was reported](vr-vs-tablet-basketball-tactics-null.md) — related

@@ -45,7 +45,7 @@ Main-effects multilevel model (Model 2) of 6,465 students in 25 schools, which t
 
 
 ## Related Claims
-- [The association between perceiving science as interesting and emotional engagement is stronger in grades 4, 6, 7, 8, and 12 than in grade 3, with the steepest increase in the grade-6 transition year](grade-moderates-interesting-instruction-engagement-link.md) — related
+- [The association between perceiving science instruction as interesting and emotional engagement is stronger in grades 4, 6, 7, 8, and 12 than in grade 3](grade-moderates-interesting-instruction-engagement-link.md) — related
 - [Students' perception of science instruction as interesting is positively associated with their emotional engagement in science](interesting-science-instruction-associated-emotional-engagement.md) — related
 - [No statistically significant differences between grade levels in the association between perceiving science as understandable and emotional engagement](understandable-instruction-engagement-link-does-not-vary-by-grade.md) — related
 - [Emotional engagement is moderately correlated with perceptions of interesting (r = 0.55) and understandable (r = 0.48) science instruction, and the two perceptions correlate at r = 0.65](perceptions-engagement-correlations.md) — related

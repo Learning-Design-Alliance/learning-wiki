@@ -39,7 +39,7 @@ Because university teachers follow a non-systematic, cyclic design process, the 
 ## Claims
 
 - [The reported teacher design process is not specifically for online learning design, but may inform best practices for supporting faculty's online learning design](../claims/design-process-not-specific-to-online-learning.md) [+W]
-- [A qualitative study of 30 university teachers reported three design practices that are incremental and iterative](../claims/three-incremental-iterative-design-practices-university-teachers.md) [+W]
+- [University teachers in an interview study designed units from broad to specific and revised them before, during and after teaching, in no fixed order of steps](../claims/three-incremental-iterative-design-practices-university-teachers.md) [+W]
 
 ## Related Strategies
 

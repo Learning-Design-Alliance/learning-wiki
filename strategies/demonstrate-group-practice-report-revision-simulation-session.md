@@ -17,7 +17,7 @@ sources:
 # Structured simulation practice session: teacher demonstration, group case practice, individual reporting, and peer-informed revision
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 In the experimental group's practical training, the session followed a fixed sequence: "The practical operational training was first explained and demonstrated by the training teacher, followed by selecting typical cases, assigning tasks, and allowing the group to freely discuss and practice." After completion, "the learning results were reported one by one, with other members listening to the report, and the training teacher providing guidance. Finally, the group members refer to the results of others to improve their answers." This combines demonstration, collaborative practice, individual reporting, instructor feedback, and peer comparison within 45-minute group sessions of five nurses.
@@ -40,7 +40,6 @@ In the experimental group's practical training, the session followed a fixed seq
 
 - [ICU nurses trained with ultrasound simulation achieve significantly higher practical operation scores than nurses taught traditionally](../claims/simulation-training-higher-practical-scores-icu-nurses.md) [+W]
 - [ICU nurses trained with ultrasound simulation achieve significantly higher theoretical test scores than nurses taught with the classic method](../claims/simulation-training-higher-theoretical-scores-icu-nurses.md) [+W]
-- [Teaching satisfaction after training is significantly higher among nurses trained with ultrasound simulation than among traditionally taught nurses](../claims/simulation-training-higher-teaching-satisfaction-icu-nurses.md) [+W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice

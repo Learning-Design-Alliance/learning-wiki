@@ -26,7 +26,7 @@ An online higher-education student-support tool that integrates learner, campus,
 
 - [Stakeholder and literature analysis yields seven IDSA requirement groups covering functionalities, contact options, data-based individuality, testing, marketing, data protection, and usability](../claims/seven-idsa-requirement-groups-stakeholder-analysis.md) [+W]
 - [In a three-month field test, exploration and learning-organization functionalities were the most used, while social and data-ethics functionalities were used least](../claims/idsa-field-test-functionality-usage-rankings.md) [+W]
-- [Integrating the IDSA into an existing learning management system limited usability, as the platform predefined frontend structure and navigation](../claims/idsa-lms-integration-usability-tradeoff.md) [-W]
+- [Integrating a digital study assistant into an existing learning management system limited its usability, its developers report, because the platform partly predefined the frontend structure and navigation](../claims/idsa-lms-integration-usability-tradeoff.md) [-W]
 
 ## Related Products and Programmes
 -

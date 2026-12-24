@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1016/j.bja.2025.03.043"
     title: "Gutersohn Caterina, Schweingruber Sandra, Haudenschild Maximilian, Huber Markus, Greif Robert, Fuchs Alexander. (2025). Self-directed learning versus traditional instructor-led learning for education on a new anaesthesia workstation: a noninferiority, randomised, controlled trial. BJA: British Journal of Anaesthesia 135: 990-996. https://doi.org/10.1016/j.bja.2025.03.043"
     author: Gutersohn Caterina, Schweingruber Sandra, Haudenschild Maximilian, Huber Markus, Greif Robert, Fuchs Alexander
-    q: 3
+    q: 4
     i: "?"
     kind: causal
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Majorities in both arms preferred traditional teacher-led workshops over the self-directed video format, with the instructor-led arm preferring it more
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q4`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Teaching-method preference differed significantly (P<0.001): 83.3% of the instructor-guided arm and 60.5% of the self-directed arm favoured the traditional teacher-led workshop. [→ Gutersohn Caterina 2025](#gutersohn-caterina-2025)
+`q4 i?` Teaching-method preference differed significantly (P<0.001): 83.3% of the instructor-guided arm and 60.5% of the self-directed arm favoured the traditional teacher-led workshop. [→ Gutersohn Caterina 2025](#gutersohn-caterina-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Gutersohn Caterina, Schweingruber Sandra, Haudenschild Maximilian, Huber Markus, Greif Robert, Fuchs Alexander. (2025). Self-directed learning versus traditional instructor-led learning for education on a new anaesthesia workstation: a noninferiority, randomised, controlled trial. BJA: British Journal of Anaesthesia 135: 990-996. https://doi.org/10.1016/j.bja.2025.03.043
 
-`q3 · i?` · `causal · r2`
+`q4 · i?` · `causal · r2`
 
 Secondary endpoint asked at the end of the competency test in the randomised trial: '83.3% (n=90/108) in the instructor-guided treatment arm favoured traditional teacher-led workshop' versus 60.5% (n=69/114) of the self-directed group (P<0.001).
 

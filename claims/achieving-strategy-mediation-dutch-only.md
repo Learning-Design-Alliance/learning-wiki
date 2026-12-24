@@ -49,7 +49,7 @@ Multi-group SEM across Dutch (n = 477), Western (n = 52), and non-Western (n = 8
 
 ## Related Claims
 - [Non-Western minority students report higher autonomous motivation and deeper study strategy than Dutch majority students](non-western-students-higher-autonomous-motivation-deep-strategy.md) — related
-- [Autonomous motivation is related to GPA only indirectly, via achieving strategy, in medical students](autonomous-motivation-achieving-strategy-gpa-path.md) — related
+- [Among Dutch medical students, autonomous motivation is related to GPA only indirectly, through an achieving study strategy, and in separate group models that path was significant only for ethnic-majority students](autonomous-motivation-achieving-strategy-gpa-path.md) — related
 - [Controlled motivation is positively associated with surface strategy only among non-Western minority students](controlled-motivation-surface-strategy-non-western.md) — related
 - [Autonomous motivation, controlled motivation, and study strategy are not associated with clerkship performance](motivation-strategy-not-associated-clerkship-performance.md) — related
 - [Autonomous motivation is positively associated with GPA for Dutch students in pre-clinical education and for Western minority students in clinical education, but not for non-Western students](autonomous-motivation-gpa-association-ethnic-groups.md) — related

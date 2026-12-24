@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Screening assessment benchmarks indicating significant risk shift up and down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times
-description: Screening assessment benchmarks indicating significant risk shift up and down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times
+title: "Some literacy screening benchmarks for significant risk shift up or down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times"
+description: "Some literacy screening benchmarks for significant risk shift up or down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times"
 id: benchmark-cut-scores-shift-on-mcas-scale
 status: review
 generated:
@@ -22,7 +22,7 @@ sources:
     rigour: 2
 ---
 
-# Screening assessment benchmarks indicating significant risk shift up and down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times
+# Some literacy screening benchmarks for significant risk shift up or down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
@@ -39,7 +39,7 @@ Mariann Lemke, Dan Murphy, Aaron Soo Ping Chow, and Angela Acuña. (2024). Early
 
 `q2 · i?` · `associational · r2`
 
-Linking analysis using equipercentile linking of grade 3 (and additional grade) screening benchmark cut scores to MCAS ELA scale scores and performance levels, extending prior MCAS comparison work to more grades.
+Linking analysis using equipercentile linking of grade 3 (and additional grade) screening benchmark cut scores to MCAS ELA scale scores and performance levels, extending prior MCAS comparison work to more grades. In grade 3, linked cut scores moved by between -11 and +14 MCAS points from the beginning to the end of the year, while other benchmarks stayed fairly constant; the authors note that some change may be linking error.
 
 > "some benchmarks shift from higher to lower (or vice versa) on the MCAS scale within and across grades. These shifts mean that students with the same skills might be classified differently at different time periods, and changes in the percentages of students identified as significantly below benchmark over time may be due in part to changes in the benchmarks themselves."
 

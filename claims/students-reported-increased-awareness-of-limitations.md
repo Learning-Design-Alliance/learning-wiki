@@ -47,4 +47,4 @@ Self-reported perception from students in a descriptive implementation report wi
 ## Related Claims
 - [After simulation-based instruction, prospective teachers gave more flexible answers accounting for variability and revised incorrect probability ideas](simulation-post-variability-answers.md) — related
 - [Structural engagement with the reflection app made students more aware of their learning process, helped them identify learning opportunities, and gave them a sense of growth](reflection-app-awareness-learning-opportunities-growth.md) — related
-- [A computer-based simulation game helped students apply theoretical team-role knowledge to identify team roles in practice and evaluate their own performance in a role](simulation-game-team-role-self-reflection.md) — related
+- [After a computer-based teamwork game, students used team-role theory in their written reflections to identify roles in their team and evaluate their own performance in a role](simulation-game-team-role-self-reflection.md) — related

@@ -47,5 +47,5 @@ Large-scale national assessment data (NAEP 2005) cited as the article's motivati
 
 ## Related Claims
 
-- [Low reading-group first graders read far fewer words than high-group peers, limiting elaboration](low-group-first-graders-read-few-words.md) — related
+- [First graders in low reading groups read silently only about 12 words a day in one classroom study, far fewer than children in high groups](low-group-first-graders-read-few-words.md) — related
 - [A large share of black fourth-graders score below NAEP Basic in reading, and the article argues many are children with undiagnosed dyslexia](naep-below-basic-black-fourth-graders-dyslexia.md) — related

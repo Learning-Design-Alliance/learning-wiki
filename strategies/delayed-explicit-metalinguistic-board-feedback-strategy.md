@@ -41,7 +41,7 @@ The article demonstrates a concrete feedback procedure: after each learner finis
 
 - [Corrective feedback effects on partially acquired structures may emerge only on delayed measures, not immediately](../claims/delayed-emergence-of-cf-effects-partially-acquired-structures.md) [~W]
 - [Delayed explicit and metalinguistic feedback outperforms no feedback on oral accuracy in the final session (p = .044)](../claims/delayed-explicit-metalinguistic-feedback-outperforms-no-feedback.md) [+W]
-- [Purely meaning-focused activity without form-focused treatment did not lead learners to improve oral accuracy](../claims/meaning-focused-only-no-accuracy-gain.md) [~W]
+- [Learners who retold stories without corrective feedback were less accurate in the simple past by the sixth session than classes given feedback](../claims/meaning-focused-only-no-accuracy-gain.md) [~W]
 - [Planned focus on form via corrective feedback on simple past tense errors improves Iranian EFL learners' oral accuracy by the final treatment session](../claims/planned-focus-on-form-improves-oral-accuracy-session-six.md) [+W]
 - [Recasts on simple past tense errors outperform no feedback on oral accuracy in the final session (p = .040)](../claims/recasts-outperform-no-feedback-oral-accuracy.md) [+W]
 

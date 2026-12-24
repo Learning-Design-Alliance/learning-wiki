@@ -46,4 +46,4 @@ Authors' unpublished experience reported in the review: students receiving extra
 
 ## Related Claims
 - [Scaffolding supports involving an analogical tension problem significantly improved introductory physics students' performance on a friction problem involving a strong alternative conception, except for calculus-based intervention group 1](scaffolding-improves-friction-problem-performance.md) — related
-- [Experimental-group students with learning disabilities scored higher on a reading comprehension test after the group story-mapping intervention than control-group students](group-story-mapping-higher-comprehension-scores.md) — related
+- [In a four-student study, the two students with learning disabilities taught with group story-mapping scored higher on a reading comprehension test than the two who were not](group-story-mapping-higher-comprehension-scores.md) — related

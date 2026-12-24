@@ -27,7 +27,7 @@ The article proposes using structured trace information, analogous to on-line re
 - [Trace data from MuTAT can detect arithmetic strategy selection, with place-value strategy use varying across questions](../claims/mutat-detects-strategy-selection-place-value.md) [+M]
 - [Strategies inferred from MuTAT trace data appear consistent with strategies used on paper for examined students](../claims/strategy-consistency-across-mutat-and-paper.md) [+W]
 - [Process-oriented feedback based on process mining increases residents' similarity to the reference process model for ultrasound-guided central venous catheter placement in simulation](../claims/process-mining-feedback-increases-similarity-reference-model-cvc.md) [+M]
-- [Process-oriented feedback reduces rework (repetition of procedural steps) in simulated central venous catheter placement, unlike the control condition](../claims/process-mining-feedback-reduces-rework-cvc.md) [+M]
+- [Residents who received process-oriented feedback during simulation training repeated fewer procedural steps in central venous catheter placement at the end of training than residents who trained without it](../claims/process-mining-feedback-reduces-rework-cvc.md) [+M]
 - [Classic procedural assessment indicators (global rating scale, checklist, execution time) show no intergroup difference despite process-level gains from process-oriented feedback](../claims/classic-indicators-miss-process-level-gains.md) [+M]
 - [LLM-derived rubric scores show strong agreement with expert judgments in a field study of middle school students](../claims/llm-rubric-scores-agree-with-expert-judgments.md) [+M]
 

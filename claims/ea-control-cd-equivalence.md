@@ -47,5 +47,5 @@ Equivalence analysis of compression depth in the randomized equivalence trial (n
 ## Related Claims
 - [Compression-rate performance is significantly equivalent across EM, EA, and no-instruction control arms after BLS training](cr-significant-equivalence-all-arms.md) — related
 - [Error Management framing during BLS training yields compression-depth performance statistically equivalent to Error Avoidance, with a trend toward EM superiority](em-framing-cd-equivalence-trend-superiority.md) — related
-- [Error Management framing refutes the assumption that encouraging errors during training leads learners to make more performance errors](em-not-detrimental-to-performance.md) — related
+- [CPR trainees told that errors are part of learning performed chest compressions at least as well a week later as trainees told to avoid errors or told nothing about errors](em-not-detrimental-to-performance.md) — related
 - [Self-confidence in CPR performance and emergency situations is significantly equivalent across all three error-framing arms](self-confidence-equivalence-all-arms.md) — related

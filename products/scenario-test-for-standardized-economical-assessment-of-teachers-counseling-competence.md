@@ -13,7 +13,7 @@ generated:
 # Scenario test for standardized, economical assessment of teachers’ counseling competence
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A paper-and-pencil scenario-based assessment developed by Gerich et al. to measure prospective and practicing teachers’ counseling competence in parent-teacher discussions about supporting students’ learning processes.
@@ -23,7 +23,7 @@ A paper-and-pencil scenario-based assessment developed by Gerich et al. to measu
 
 ### Claims
 - [Intervention effects measured by the counseling talk simulations are consistent with measurements from the established scenario test for almost all variables](../claims/simulation-scenario-test-consistency.md) [+M]
-- [Coping-skills scores did not change significantly from pre-test to post-test on the simulation measure but rose significantly with a large pre-post difference on the scenario test, in one group with no comparison group](../claims/coping-skills-instrument-divergence.md) [~M]
+- [Coping-skills scores did not change significantly from pre-test to post-test on the simulation measure but rose significantly with a large pre-post difference on the scenario test, in one group with no comparison group](../claims/coping-skills-instrument-divergence.md) [~W]
 
 ## Related Products and Programmes
 -

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1371/journal.pone.0089900"
     title: "Galuschka Katharina, Ise Elena, Krick Kathrin, Schulte-Körne Gerd. (2014). Effectiveness of Treatment Approaches for Children and Adolescents with Reading Disabilities: A Meta-Analysis of Randomized Controlled Trials. PLoS ONE. https://doi.org/10.1371/journal.pone.0089900"
     author: Galuschka Katharina, Ise Elena, Krick Kathrin, Schulte-Körne Gerd
-    q: 3
+    q: 4
     i: 1
     kind: quant-synthesis
     rigour: 2
@@ -23,12 +23,12 @@ sources:
 # Phonics instruction is the only treatment approach whose effectiveness on reading performance in children and adolescents with reading disabilities is statistically confirmed
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i1` small
+> **Evidence** · 1 study · quant-synthesis `r2` · `q4` · `i1` small
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Phonics instruction shows a small but statistically significant mean effect size on reading performance (Hedges g = 0.322). [→ Galuschka Katharina 2014](#galuschka-katharina-2014)
-`q3 i?` The mean effect sizes of the remaining treatment approaches did not reach statistical significance for reading performance. [→ Galuschka Katharina 2014](#galuschka-katharina-2014)
+`q4 i1` Phonics instruction shows a small but statistically significant mean effect size on reading performance (Hedges g = 0.322). [→ Galuschka Katharina 2014](#galuschka-katharina-2014)
+`q4 i?` The mean effect sizes of the remaining treatment approaches did not reach statistical significance for reading performance. [→ Galuschka Katharina 2014](#galuschka-katharina-2014)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Galuschka Katharina, Ise Elena, Krick Kathrin, Schulte-Körne Gerd. (2014). Effectiveness of Treatment Approaches for Children and Adolescents with Reading Disabilities: A Meta-Analysis of Randomized Controlled Trials. PLoS ONE. https://doi.org/10.1371/journal.pone.0089900
 
-`q3 · i1` · `quant-synthesis · r2`
+`q4 · i1` · `quant-synthesis · r2`
 
 Random-effects meta-analysis of 29 phonics instruction comparisons from randomized controlled trials in children and adolescents with reading disabilities. The pooled Hedges g effect size was g = 0.322 with a 95% CI of [0.177, 0.467] and zero heterogeneity, described as "a small but statistically significant effect".
 

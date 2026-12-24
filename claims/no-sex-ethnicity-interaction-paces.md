@@ -47,6 +47,6 @@ Interaction test reported in the UK graduates subgroup regression; the article r
 ## Related Claims
 - [Air Reading's benefits were broadly distributed, with no significant differential impacts by grade, gender, ethnicity, English learner status, special education status, or economic disadvantage](air-reading-no-significant-subgroup-differences.md) — related
 - [Male and female candidates differed significantly in ethnicity, PMQ region, GMC registration and examination centre location](candidate-demographics-differ-by-sex.md) — related
-- [National demographic data show significant differential attainment on prescribing-related assessments by age, sex and ethnicity](differential-attainment-national-prescribing-assessments.md) — related
+- [In one national pharmacist recruitment programme, White and Chinese candidates scored higher than Asian, Black, Mixed and Other candidates on numeracy and situational judgement tests, while differences by age and sex were small](differential-attainment-national-prescribing-assessments.md) — related
 - [Female non-UK graduates registered with the GMC had nearly one and a half times the odds of passing PACES compared with male counterparts](non-uk-gmc-registered-female-advantage-or-1-47.md) — related
 - [The intervention effect did not differ across sex, province, language, or urban/rural location of centres](hsds-no-subgroup-interaction-differences.md) — related

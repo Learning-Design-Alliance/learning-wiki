@@ -17,7 +17,7 @@ sources:
 # Structure astronomy training around progressive hands-on telescope operation with decreasing supervision
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Begin with explicit instruction on telescope collimation and focusing on the first night, then have students repeat these procedures nightly with progressively less supervisor intervention until they operate independently. The article reports that "By the start of the second week they were able to operate the eVscope by themselves." This scaffolded approach builds practical competence and confidence for public outreach.
@@ -43,8 +43,8 @@ Begin with explicit instruction on telescope collimation and focusing on the fir
 
 ## Claims
 
-- [Students gained independent telescope operation skills through repeated practice over two weeks](../claims/students-independent-evscope-operation.md) [+W]
-- [Students successfully planned and conducted a public outreach observing session independently](../claims/students-public-outreach-session.md) [+W]
+- [Three students at a two-week astronomy summer camp could operate a digital telescope by themselves by the start of the second week, after nightly practice with decreasing supervisor help](../claims/students-independent-evscope-operation.md) [+W]
+- [After a two-week astronomy summer camp, three students prepared and ran a public telescope observing session by themselves](../claims/students-public-outreach-session.md) [+W]
 
 ## Related Strategies
 

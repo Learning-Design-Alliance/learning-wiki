@@ -12,7 +12,7 @@ generated:
 # Take Home_Practice_Sets
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 2 against) · 21 studies (10 causal, 9 quant-synthesis, 2 review), `q3`–`q4` · 12 of 21 report an effect size · 1 claim rests on one study
+> **Evidence** · 6 claims (4 for, 2 against) · 22 studies (11 causal, 9 quant-synthesis, 2 review), `q2`–`q4` · 12 of 22 report an effect size
 
 ## Description
 Take-home practice sets are curated collections of problems, exercises, or tasks assigned for completion outside of instructional sessions. They extend the [Practice](../elements/practice.md) cycle beyond limited class time, typically pairing items at varied difficulty with feedback mechanisms such as answer keys, worked solutions, or automated grading.

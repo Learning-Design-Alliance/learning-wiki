@@ -17,7 +17,7 @@ sources:
 # Three-part submission structure: prompt record, commentary on AI responses, and concluding statement
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The AI-integrated take-home exam requires each submission to contain three characteristic components: a raw record of the handling of ChatGPT through prompts and responses, comments on the AI-generated answers, and the learners' own concluding thoughts. The author states these components "are evaluated to gauge the learning", with the prompts reflecting understanding and analysis, the comments necessitating in-depth evaluation of the response content, and the concluding statement applying ChatGPT's response alongside other sources.
@@ -37,7 +37,7 @@ The AI-integrated take-home exam requires each submission to contain three chara
 - evaluating AI-generated content and formulating an independent, source-informed answer
 
 ### Claims
-- [Majority Groups Adopted Probing Approach](../claims/majority-groups-adopted-probing-approach.md) [+M]
+- [Majority Groups Adopted Probing Approach](../claims/majority-groups-adopted-probing-approach.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped classroom shows significant positive effects across class sizes, with the largest reported effect for medium-sized classes
-description: Flipped classroom shows significant positive effects across class sizes, with the largest reported effect for medium-sized classes
+title: "Flipped classrooms improved college students' performance in small, medium and large classes, with no significant difference between class sizes"
+description: "Flipped classrooms improved college students' performance in small, medium and large classes, with no significant difference between class sizes"
 id: flipped-classroom-class-size-moderation
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Flipped classroom shows significant positive effects across class sizes, with the largest reported effect for medium-sized classes
+# Flipped classrooms improved college students' performance in small, medium and large classes, with no significant difference between class sizes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2021 · checked against its sources 2026-10-31 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Effects were positive and significant for small, medium, and large classes (Z = 9.344, p = 0.000), with no significant between-group difference (QBET = 3.286, p = 0.193); the text reports the medium-sized effect as largest (SMD = 0.81). [→ Zhang 2021](#zhang-2021)
+`q3 i2` Effects were positive and significant for small, medium, and large classes (Z = 9.344, p = 0.000), with no significant between-group difference (QBET = 3.286, p = 0.193); effect sizes ranged from SMD = 0.52 to 0.81. [→ Zhang 2021](#zhang-2021)
 
 ## Evidence
 
@@ -43,7 +43,7 @@ Moderator analysis of class size (Table 4) across the included studies. The arti
 > "the combined effect size of small-sized classes (SMD = 0.52), the combined effect size of large-sized classes (SMD = 0.66), and the co m-bined effect size of medium-sized classes (SMD = 0.81)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Appendix Table 1 prints implausible standardised effects for classroom studies (9.22, 5.92 and 5.50). The text gives small classes 0.52 and medium classes 0.81, while Table 4 gives small 0.81 and medium 0.52. Heterogeneity is high (I2 = 75%).
 
 ## Related Claims
 - [Flipped classroom effects do not differ significantly between theoretical and practical knowledge, though practical knowledge shows a slightly larger effect](flipped-classroom-knowledge-type-no-significant-difference.md) — related

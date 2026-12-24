@@ -17,7 +17,7 @@ sources:
 # Use extended real-life scenario analogies for RAM versus permanent storage and for logic gates
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article gives two extended verbal analogies. For storage, a school workbench represents RAM and a cupboard the hard drive: materials on the workbench allow quick work but space runs out and are cleared when leaving, showing that "all information in RAM will be removed when the computer is shut down and that RAM is a temporary storage area". For logic gates, AND and OR gates are analogized to a bus crossing bridges A and B to reach school, with codes 0 and 1 as bridge states. These detailed, narrated scenarios make unobservable mechanisms concrete.
@@ -39,7 +39,7 @@ The article gives two extended verbal analogies. For storage, a school workbench
 ## Claims
 
 - [Detailed analogies produce significantly higher post-test success in learning computer hardware than traditional instruction](../claims/detailed-analogies-improve-computer-hardware-learning.md) [+M]
-- [Most students taught with detailed analogies evaluated the technique positively, though some misinterpreted analogies](../claims/students-view-detailed-analogies-positively.md) [~M]
+- [Most students taught with detailed analogies rated the technique very good, but average-scoring students reported misunderstanding some of the analogies](../claims/students-view-detailed-analogies-positively.md) [~W]
 
 ## Related Strategies
 - Human Body Analogy Computer Hardware

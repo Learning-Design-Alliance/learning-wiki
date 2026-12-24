@@ -48,7 +48,7 @@ Motivation scale scores in the quasi-experiment (Table 3): the game group mean w
 - [The game group reported higher perceived cognitive load (NASA-TLX 59 vs 50), with no significance test reported](serious-game-higher-cognitive-load-untested.md) — related
 - [Adding a serious game to standard burn training produces a large improvement in Mini-CEX total clinical competence scores relative to standard training alone](serious-game-burn-mini-cex-total-score.md) — related
 - [Teacher satisfaction with the clinical encounter was significantly higher in the serious game group than in the control group](serious-game-burn-teacher-satisfaction.md) — related
-- [The serious game intervention produced statistically significant post-intervention improvements in all seven Mini-CEX skill domains with large effect sizes (partial η² 0.71–0.90)](serious-game-all-seven-mini-cex-domains.md) — related
+- [Medical students given a serious burn-management game on top of standard training were rated higher than controls in all seven Mini-CEX skill domains (partial η² 0.71–0.90)](serious-game-all-seven-mini-cex-domains.md) — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — related
 - [More serious-game-assessed medical students obtain a total score ≥50% than clinical case-MCQ-assessed students on the same STEMI case](sg-higher-total-score-passage-than-mcq.md) — related
 - [The game-enhanced group's advantage was most evident in recognizing and dealing with insufflator malfunctions, problems outside the participants' direct task focus](serious-game-insufflator-subgroup-advantage.md) — related

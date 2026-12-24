@@ -49,7 +49,7 @@ The article reports, citing Redish and colleagues' multi-institution MPEX study 
 
 ## Related Claims
 - [CLASS Personal Interest and Real World Connection clusters typically show negative shifts, though some instructional approaches produce positive shifts](class-relevance-clusters-typically-negative-shifts.md) — a narrower finding that bears on this claim
-- [Ordinary physics courses produce negative or zero shifts in students' expert-like beliefs, while model-building and explicit belief-development courses produce positive shifts](physics-instruction-belief-shifts-meta-analysis.md) — a broader claim this one bears on
+- [Students' expert-like beliefs about physics fell on average in ordinary physics courses and rose in courses focused on model-building or on developing beliefs](physics-instruction-belief-shifts-meta-analysis.md) — a broader claim this one bears on
 - [CLASP students' expert-like epistemologies (MPEX-II) were statistically unchanged over the quarter, unlike the declines reported for most standard and many reformed physics classes](clasp-mpex-epistemologies-unchanged.md) — related
 - [Pre-post survey results show students enter introductory science classes with epistemological expectations about two-thirds in accord with their instructor's, and leave with expectations unchanged or deteriorated](mpex-pre-post-expectations-deteriorate.md) — a broader claim this one bears on
 - [Attitudes toward science may be less deeply ingrained than attitudes toward learning, which prior studies found tend to decline or remain unchanged](attitudes-toward-science-less-deeply-ingrained.md) — related

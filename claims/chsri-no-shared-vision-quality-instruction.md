@@ -66,7 +66,7 @@ Interview finding from the 2004 study; while some schools maintained their theme
 
 
 ## Related Claims
-- [Some CHSRI small schools struggle to align their themes with CPS graduation standards and PSAE content, and accountability pressure is reshaping instruction](chsri-theme-standards-psae-alignment-difficulty.md) — related
+- [Some CHSRI small schools had difficulty aligning their themes with CPS graduation standards and PSAE content, and some principals described pressure to raise PSAE scores](chsri-theme-standards-psae-alignment-difficulty.md) — related
 - [Shared and well-communicated mission, vision, and goals are critical to district and CMO performance](shared-mission-vision-goals-critical-districts-cmos.md) — a broader claim this one bears on
 - [Building a strong learning climate by supporting and guiding teacher collaboration around common goals is highlighted as a key finding](learning-climate-teacher-collaboration-common-goals.md) — related
 - [Accountability strengths lie in school climate and communication while stakeholder-involved vision evaluation scores lowest](accountability-indicator-strengths-weaknesses.md) — related

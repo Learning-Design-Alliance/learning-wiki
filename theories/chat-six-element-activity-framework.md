@@ -17,7 +17,7 @@ sources:
 # Activity theory frames human activity as a system of six interacting elements (subject, object, tools, community, rules, division of labor)
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article presents activity theory as a socio-cultural and historical lens for holistically analyzing human activity systems. It states that "The basic elements of an activity include subject, object, tools, community, rules, and division of labor" and that internal tensions among these elements drive transformation of knowledge. In technology integration research, the framework directs attention to dynamic relationships among individuals, goals, tools, community members, and mediating factors rather than to the technology alone.
@@ -38,8 +38,8 @@ The article presents activity theory as a socio-cultural and historical lens for
 
 ### Claims
 
-- [SCMD activity systems exhibit three categories of rules and four types of participant roles](../claims/scmd-rules-and-division-of-labor.md) [+W]
-- [SCMD discourse activity is best understood as an ecology of nested activity systems within and beyond the classroom](../claims/ecology-of-activity-systems-scmd.md) [+W]
+- [In one graduate class's text chats, tool, institutional and conversational rules shaped discussion, and members took distinct roles such as technology leader and topic initiator](../claims/scmd-rules-and-division-of-labor.md) [+W]
+- [A graduate class's text chat discussions were shaped from outside the chat by the instructor's course design, university rules and the tool's features](../claims/ecology-of-activity-systems-scmd.md) [+W]
 
 ## Related Theories
 

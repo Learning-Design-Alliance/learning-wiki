@@ -45,7 +45,7 @@ Post-stimulus VEP analysis of bilateral non-targets (average 85 trials per condi
 
 
 ## Related Claims
-- [Motivation modulates anticipatory attentional processing: high-interest stimuli produced larger LDAP-period amplitude over right parieto-occipital cortex](motivation-modulates-ldap-right-parieto-occipital.md) — related
+- [Adolescent boys detected targets more accurately with high-interest than low-interest pictures, and brain activity over right parieto-occipital cortex while they waited for the picture was larger](motivation-modulates-ldap-right-parieto-occipital.md) — related
 - [Adolescents show higher target-detection sensitivity (d-prime) for high-interest than low-interest stimuli, with better performance in the right hemifield](interest-boosts-adolescent-detection-sensitivity.md) — related
 - [Cognitive deficits in children with ADHD are not permanent neuropsychological impairments and cognitive capacity can be modulated by motivation](adhd-cognitive-capacity-modulated-by-motivation.md) — related
 - [Post-hoc finding: P1 latency was increased for attended versus unattended unilateral stimuli, selectively over the ipsilateral ROI](p1-latency-increased-attended-ipsilateral.md) — related

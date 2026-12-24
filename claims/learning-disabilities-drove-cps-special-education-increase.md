@@ -49,4 +49,4 @@ Disability-category trend analysis of CPS ninth graders, 1993–94 to 1999–00 
 - [Learning Disabilities and Developmental Differences](../learner-variables/learning-disabilities.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Eleven struggling neighborhood high schools saw special education entry rise from 16 to 30 percent, and learning-disabled ninth graders were increasingly separated in English classrooms](cps-eleven-high-change-schools-concentration-and-separation.md) — related
+- [Eleven struggling Chicago neighborhood high schools saw special education entry rise from 16 to 30 percent, while across the city's high schools ninth graders with learning disabilities were increasingly taught English in separate classrooms](cps-eleven-high-change-schools-concentration-and-separation.md) — related

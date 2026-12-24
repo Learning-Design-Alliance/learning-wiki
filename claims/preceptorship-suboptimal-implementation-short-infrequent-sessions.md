@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Preceptorship implementation was suboptimal: most sessions were short and fewer than two meetings per week"
-description: "Preceptorship implementation was suboptimal: most sessions were short and fewer than two meetings per week"
+title: "In a preceptorship trial, most residents met their preceptor less than the planned twice a week, and over a third reported sessions shorter than 30 minutes"
+description: "In a preceptorship trial, most residents met their preceptor less than the planned twice a week, and over a third reported sessions shorter than 30 minutes"
 id: preceptorship-suboptimal-implementation-short-infrequent-sessions
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Preceptorship implementation was suboptimal: most sessions were short and fewer than two meetings per week
+# In a preceptorship trial, most residents met their preceptor less than the planned twice a week, and over a third reported sessions shorter than 30 minutes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 61.9% of sessions lasted 30 minutes or more and 71.4% of participants experienced fewer than two meetings per week, which the authors link to the limited SCT effect. [→ Setyoningrum Retno Asih 2026](#setyoningrum-retno-asih-2026)
+`q2 i?` The plan was two meetings a week of at least 30 minutes; 71.4% of participants had fewer than two meetings per week and 38.1% reported sessions shorter than 30 minutes, which the authors suggest may explain why Script Concordance Test (SCT) scores differed in only one of 14 topics. [→ Setyoningrum Retno Asih 2026](#setyoningrum-retno-asih-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Setyoningrum Retno Asih, Susilo Astrid Pratidina, Hasan Helmia, Rehatta Nancy Ma
 
 `q2 · i?` · `causal · r2`
 
-Descriptive implementation data from meeting logbooks and end-of-program questionnaires in the preceptorship group (n=21); sessions were "relatively short" and infrequent, which the authors suggest reduced opportunities to apply cognitive apprenticeship techniques.
+Descriptive implementation data from meeting logbooks and end-of-program questionnaires in the preceptorship group (n=21); 61.9% reported sessions of 30 minutes or more, though the authors call the meetings "relatively short", and 28.6% had two or more meetings per week, which the authors suggest reduced opportunities to apply cognitive apprenticeship techniques.
 
 > "Implementation data showed that most preceptorship meetings were relatively short (61.9% of sessions lasted ≥30 minutes) and infrequent (28.6% of participants received ≥2 meetings per week)."
 

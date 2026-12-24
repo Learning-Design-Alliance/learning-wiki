@@ -45,7 +45,7 @@ Pre-test-post-test control group experiment with 26 experiment and 28 control fo
 
 
 ## Related Claims
-- [Regular curriculum instruction improved intratextual and nontextual comprehension but not intertextual comprehension in control students](curriculum-instruction-no-intertextual-gain.md) — related
+- [Fourth graders taught with the regular curriculum gained in intratextual and nontextual comprehension over 11 weeks, but not significantly in intertextual comprehension](curriculum-instruction-no-intertextual-gain.md) — related
 - [Experiment and control groups were equivalent on all RCES dimensions before the intervention](pretest-equivalence-rces-groups.md) — related
 - [The experiment group teacher credited small-group work, interaction, modelling and student question-writing for improved comprehension and recall](teacher-opinions-reciprocal-teaching-benefits.md) — related
 - [Most experiment students judged reciprocal teaching more effective than their previous comprehension activities, citing ease, effectiveness and fun](student-opinions-reciprocal-teaching-effectiveness.md) — related

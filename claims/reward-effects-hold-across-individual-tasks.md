@@ -49,5 +49,4 @@ Per-task analyses of covariance replicate the combined-task pattern: nonsignific
 
 - [Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not](rewards-undermine-intrinsic-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Concrete reward increases children's mean ideational fluency on creativity tasks relative to control conditions](concrete-reward-increases-mean-ideational-fluency.md) — a broader claim this one bears on
-- [Rewarding only 'good' ideas in a final task produced no incentive effect, but this condition was confounded and excluded from the main analysis](good-idea-reward-no-incentive-effect.md) — related
-- [Ideation training benefits transfer by domain: verbal training raised verbal and figural creativity, figural training only figural](ideation-training-domain-specific-transfer.md) — related
+- [After verbal ideation training, primary pupils gained in both verbal and figural creativity; after figural training, only on a figural task](ideation-training-domain-specific-transfer.md) — related

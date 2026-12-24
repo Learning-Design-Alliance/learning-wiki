@@ -48,4 +48,4 @@ Meta-synthesis of 33 empirical studies. The review reports that "poor user exper
 ## Related Claims
 - [Current algorithmic approaches typically address isolated problems and fail to break the recursive constraint](isolated-fixes-fail-break-recursive-constraint.md) — related
 - [A formative study with 7 students and 3 instructors identified five key challenges impeding exploratory learning in existing supply chain simulations.](five-barriers-exploratory-scm-simulation.md) — related
-- [User experience challenges include poor matching, inadequate scaffolding, and suboptimal interface design](user-experience-challenges-srl-recommenders.md) — related
+- [Recommender systems meant to support self-regulated learning face user experience challenges: poor matching, inadequate scaffolding and weak interface design](user-experience-challenges-srl-recommenders.md) — related

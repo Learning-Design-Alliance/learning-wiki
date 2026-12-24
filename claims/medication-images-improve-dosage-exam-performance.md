@@ -48,6 +48,6 @@ In a randomized controlled trial, 120 nursing students were assigned to an exam 
 - [Relevant exam images significantly increase perceived ease of learning (EOL) judgments among nursing students](medication-images-increase-eol-judgments.md) — related
 - [Native language speakers outperform non-native speakers on medication dosage calculation exams](native-speakers-outperform-non-native-on-dosage-exams.md) — related
 - [BSN track students achieve higher dosage calculation performance than second-degree BSN students](bsn-track-higher-dosage-calculation-performance.md) — related
-- [Images significantly improve both performance and EOL judgments among non-native language speakers](images-benefit-non-native-speakers-performance-eol.md) — a narrower finding that bears on this claim
+- [Adding photographs to a medication dosage calculation exam raised both test scores and confidence ratings (ease-of-learning judgments) among non-native language speakers](images-benefit-non-native-speakers-performance-eol.md) — a narrower finding that bears on this claim
 - [Images in the exam did not significantly improve calibration accuracy between EOL judgments and actual performance](images-no-significant-calibration-improvement.md) — related
 - [The effect of images on exam performance is moderated by academic semester, with a markedly larger benefit for early-semester students](semester-moderates-image-effect-on-performance.md) — related

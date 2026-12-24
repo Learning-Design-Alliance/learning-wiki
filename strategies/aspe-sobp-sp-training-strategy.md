@@ -17,7 +17,7 @@ sources:
 # Structured SP training following ASPE Standards of Best Practice before geriatric scenario simulations
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Before implementation, the study trained six standardized patients in a structured 2-h session grounded in the Association of Standardized Patient Educators (ASPE) Standards of Best Practice. The protocol comprised case familiarization and script review with content experts, independent development of each SP's character backstory and verbal responses, paired role-play rehearsal with coaching on acting techniques and emotional expression, and a full dress rehearsal with faculty verification of role authenticity. This preparation aimed to ensure SPs could consistently and authentically portray the physical and emotional challenges of aging.
@@ -42,7 +42,7 @@ Before implementation, the study trained six standardized patients in a structur
 
 ## Claims
 
-- [Age-simulation standardized patients are perceived as authentic and evoke familial associations that heighten empathetic engagement](../claims/sp-age-simulation-authenticity-familial-associations.md) [+W]
+- [Nursing students found age-simulated standardized patients realistic, and some were reminded of older relatives; those with eldercare experience engaged more empathetically](../claims/sp-age-simulation-authenticity-familial-associations.md) [+W]
 
 ## Related Strategies
 

@@ -45,4 +45,4 @@ Post hoc Gabriel comparison of the two non-movement control conditions on practi
 
 
 ## Related Claims
-- [Movement conditions outperform non-movement controls during the practice phase on both position and instruction scores](movement-training-better-practice-phase.md) — related
+- [First-graders who practised building two-digit numbers with body movements outperformed non-moving controls during the practice phase on both position and instruction scores](movement-training-better-practice-phase.md) — related

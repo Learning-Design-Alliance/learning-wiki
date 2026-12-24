@@ -48,6 +48,6 @@ Randomized controlled trial of 51 interns allocated to a traditional PowerPoint 
 - [The eBook and PowerPoint groups did not differ in pre-test cell identification scores](no-pretest-difference-ime-tpp.md) — related
 - [Interns using the interactive multimedia eBook reported more positive attitudes, enjoyment, perceived skill support, intuitiveness and confidence than PowerPoint users](ime-ebook-more-positive-attitudes-than-powerpoint.md) — related
 - [Simulator-based teaching produced higher overall knowledge scores than traditional PowerPoint-based teaching in medical students](simulator-teaching-higher-total-score-than-lecture.md) — related
-- [Computer game-based instruction produced significantly better nutrition knowledge than multimedia PowerPoint instruction in third graders](game-based-nutrition-knowledge-better-than-powerpoint.md) — related
+- [Third graders taught nutrition with computer games scored higher on a knowledge test than a class taught with PowerPoint](game-based-nutrition-knowledge-better-than-powerpoint.md) — related
 - [Both groups improved from pretest to posttest in blood cell morphology performance](both-groups-improved-morphology-pretest-posttest.md) — related
 - [Medical laboratory technologists using the RZX platform achieved significantly higher posttest morphology scores than those using conventional textbook- and atlas-based self-directed learning](rzx-higher-posttest-morphology-scores.md) — related

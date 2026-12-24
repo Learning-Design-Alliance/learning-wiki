@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Transition probabilities showed moderate stability with notable upward transitions: 43% of Disengaged students moved to Developing and 21% directly to Self-Determined, while the Self-Determined profile was most stable (80%). [→ Liang 2026](#liang-2026)
+`q2 i?` Transition probabilities showed moderate stability with notable upward transitions: 43% of Disengaged students moved to Developing and 21% directly to Self-Determined, while the Self-Determined profile was most stable (80% in the text, 76% in the article's table). [→ Liang 2026](#liang-2026)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Liang, S., Yau, K. W., Meng, H., Chiu, T. K. F., King, I., Yam, Y., & Chai, C. S
 
 `q2 · i?` · `associational · r3`
 
-Latent transition analysis of 2,086 students across one academic year estimated T1-to-T2 transition probabilities (Table 7). The quote reports the "substantial upward trend" out of the Disengaged profile; the article also reports 64% stability for Developing, 80% for Self-Determined, and only 2% downward from Self-Determined to Disengaged.
+Latent transition analysis of 2,086 students across one academic year, with no comparison group, estimated T1-to-T2 transition probabilities (Table 7). The quote reports the "substantial upward trend" out of the Disengaged profile; the article also reports 64% stability for Developing, 80% for Self-Determined (0.76 in Table 7), and only 2% downward from Self-Determined to Disengaged.
 
 > "Students in the Disengaged group showed substantial upward trend, with 43% transitioning to the Developing profile and 21% progressing directly to the Self-Determined profile, while 36% remained in the same profile."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text and Table 7 disagree on the Self-Determined row: 80%, 18%, 2% in the text and 0.76, 0.23, 0.02 in the table.
 
 ## Related Claims
 - [Students who transitioned into or remained in the Self-Determined profile showed the greatest improvements in AI literacy](self-determined-profile-transitions-ai-literacy-gains.md) — related

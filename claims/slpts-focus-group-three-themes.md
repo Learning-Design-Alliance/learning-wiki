@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Focus groups identified three themes about the SLPTS: high level of organization, creation of a comfortable learning environment, and effective peer teaching"
-description: "Focus groups identified three themes about the SLPTS: high level of organization, creation of a comfortable learning environment, and effective peer teaching"
+title: "In focus groups, preclinical medical students valued a student-led procedure training session for its organization, its comfortable learning environment and its peer teaching"
+description: "In focus groups, preclinical medical students valued a student-led procedure training session for its organization, its comfortable learning environment and its peer teaching"
 id: slpts-focus-group-three-themes
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Focus groups identified three themes about the SLPTS: high level of organization, creation of a comfortable learning environment, and effective peer teaching
+# In focus groups, preclinical medical students valued a student-led procedure training session for its organization, its comfortable learning environment and its peer teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`

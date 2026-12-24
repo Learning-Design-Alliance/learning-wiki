@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The standalone intervention significantly improved grade 2 FRA Sentence Comprehension only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)
-description: The standalone intervention significantly improved grade 2 FRA Sentence Comprehension only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)
+title: "The standalone early literacy intervention raised grade 2 FRA Sentence Comprehension more than the embedded intervention only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)"
+description: "The standalone early literacy intervention raised grade 2 FRA Sentence Comprehension more than the embedded intervention only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)"
 id: grade2-sentence-comprehension-low-vocabulary-cohort1
 status: review
 generated:
@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2017
 sources:
   - id: foorman-2017
-    resource: "http://ies.ed.gov/ncee/edlabs"
-    title: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. http://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED572933"
+    title: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. https://eric.ed.gov/?id=ED572933"
     author: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y."
     q: 3
     i: 1
@@ -20,20 +20,20 @@ sources:
     rigour: 3
 ---
 
-# The standalone intervention significantly improved grade 2 FRA Sentence Comprehension only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)
+# The standalone early literacy intervention raised grade 2 FRA Sentence Comprehension more than the embedded intervention only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3` · `i1` small
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Among grade 2 cohort 1 students with an FRA Vocabulary Pairs baseline one standard deviation below the mean, the standalone intervention produced a 38-point higher FRA Sentence Comprehension outcome, equivalent to 0.38 standard deviation and 15 percentile rank points. [→ Foorman 2017](#foorman-2017)
+`q3 i1` Among grade 2 cohort 1 students with an FRA Vocabulary Pairs baseline one standard deviation below the mean, the standalone intervention produced a 38-point higher FRA Sentence Comprehension outcome than the embedded intervention, equivalent to 0.38 standard deviation and 15 percentile rank points. [→ Foorman 2017](#foorman-2017)
 
 ## Evidence
 
 ### Foorman 2017
 
-Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. http://ies.ed.gov/ncee/edlabs
+Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. https://eric.ed.gov/?id=ED572933
 
 `q3 · i1` · `causal · r3`
 

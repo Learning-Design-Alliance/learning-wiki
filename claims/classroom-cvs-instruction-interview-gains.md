@@ -70,5 +70,5 @@ Same classroom study, consistency analysis: consistent CVS use (correct on at le
 - [Students' experiment-evaluation strategies shifted toward correct CVS after instruction, though 23% still used incorrect strategies](evaluation-strategies-shift-to-cvs.md) — related
 - [CVS skill is the strongest predictor of performing valid (unconfounded) experiments in simulation-based inquiry](cvs-predicts-proportion-valid-experiments.md) — related
 - [Instruction increased students' ability to evaluate experiments designed by others on a paper-and-pencil test](experiment-evaluation-gains.md) — related
-- [Physical and virtual instructional materials are equally effective for teaching fourth- and fifth-graders to design unconfounded experiments when instructional method is controlled](physical-virtual-materials-equal-cvs-learning.md) — related
+- [Fourth- and fifth-graders taught to design unconfounded experiments with physical or virtual materials did not differ reliably when the instruction was the same](physical-virtual-materials-equal-cvs-learning.md) — related
 - [Medical students' exposure-identification scores and CVS assessment scores showed large, significant rises from pre-test to post-test after learning with SurgGraphQA, in one single-group pre-post study](surggraphqa-learning-gains.md) — related

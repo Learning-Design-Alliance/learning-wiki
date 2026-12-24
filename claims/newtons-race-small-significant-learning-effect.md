@@ -45,7 +45,7 @@ Pre/posttest comparison of five matched Force-Concept-Inventory-based questions 
 
 
 ## Related Claims
-- [Embedding the intrinsically integrated game Newton's Race in a lesson produced a large significant learning gain on game-related force and motion questions](embedded-newtons-race-lesson-large-learning-gain.md) — related
+- [Ninth graders scored much higher on game-related force and motion questions after a lesson built around the game Newton's Race than before it](embedded-newtons-race-lesson-large-learning-gain.md) — related
 - [Players found Newton's Race fun but difficult, with both ratings significantly above neutral](newtons-race-fun-but-difficult-ratings.md) — related
 - [Knowledge gained in Newton's Race transfers only to situations closely resembling the game environment, not to different situations](newtons-race-transfer-limited-to-game-like-situations.md) — related
 - [Improvement in conceptually-laden in-game challenges over gameplay is strongly moderated by prior physics knowledge](challenge-improvement-moderated-by-prior-knowledge.md) — related

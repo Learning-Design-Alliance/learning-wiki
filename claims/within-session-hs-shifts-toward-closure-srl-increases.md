@@ -5,11 +5,10 @@ description: "Within a single LLM session, students' help-seeking shifts toward 
 id: within-session-hs-shifts-toward-closure-srl-increases
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-10
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-10-16
 sources:
   - id: abdelghani-2026
     resource: "https://doi.org/10.48550/arxiv.2606.28472"
@@ -27,17 +26,27 @@ sources:
     i: "?"
     kind: associational
     rigour: "?"
+  - id: ma-et-al-2026
+    resource: "https://doi.org/10.48550/arxiv.2606.22809"
+    title: "Ma, B., Li, H., Li, G., Chen, L., Shimada, A., & Konomi, S. (2026). AI-Assisted Help-Seeking Trajectories in Programming Education from an SRL-Informed Perspective. arXiv. [https://doi.org/10.48550/arxiv.2606.22809](https://doi.org/10.48550/arxiv.2606.22809)"
+    author: "Ma, B., Li, H., Li, G., Chen, L., Shimada, A., & Konomi, S."
+    q: 2
+    i: "?"
+    n: 71 university students, 1,290 prompts in 635 sessions
+    kind: associational
+    rigour: 2
 ---
 
 # Within a single LLM session, students' help-seeking shifts toward answer- and verification-seeking while explicit self-regulation modestly increases
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r?` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-10-16 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 2 studies (3 entries) · 2 associational `r2` · `q2` · n=71 university students, 1,290 prompts in 635 sessions
+> **Currency** · newest study 2026 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Help-seeking shifted away from conceptual and procedural assistance toward answer- and verification-seeking as the interaction progressed (population slope = -.40, p < .001). [→ Abdelghani 2026](#abdelghani-2026)
 `q2 i?` SRL functions shifted modestly away from request-dominated interaction toward greater explicit planning, monitoring, or evaluation (population slope = .26, p < .001). [→ Abdelghani 2026 (2)](#abdelghani-2026-2)
+`q2 i?` In university programming tasks, students' requests to an AI assistant were mostly for debugging from the first turn and tended to stay the same kind, with little reflection. [→ Ma et al. 2026](#ma-et-al-2026)
 
 ## Evidence
 
@@ -61,7 +70,19 @@ Same mixed-effects analysis of within-session position for SRL functions. The au
 
 > "In contrast, SRL functions shifted modestly away from request-dominated interaction toward greater explicit planning, monitoring, or evaluation (population slope=.26,p < .001)."
 
+### Ma et al. 2026
+
+Ma, B., Li, H., Li, G., Chen, L., Shimada, A., & Konomi, S. (2026). AI-Assisted Help-Seeking Trajectories in Programming Education from an SRL-Informed Perspective. arXiv. [https://doi.org/10.48550/arxiv.2606.22809](https://doi.org/10.48550/arxiv.2606.22809)
+
+`q2 · observational analysis of chat and submission logs, preprint` · `i? · no effect size reported` · `n=71 university students, 1,290 prompts in 635 sessions` · `associational · r2`
+
+Researchers coded 1,290 prompts that 71 Japanese university students sent to an AI assistant while solving Python tasks, and looked at the order of requests within each task. Requests for help with errors, code correction or checking made up 67.0% of prompts and were the largest group from the first turn onward. Students tended to repeat the same kind of request, and moves from conceptual to debugging requests were rarer than expected by chance (z = −3.9). Reflective requests were only 1.6% of prompts. Over half of the sessions (53.1%) had a single prompt. The study did not test a trend over the session, and the categories, task and age group differ from the mathematics study.
+
+> "Debugging dominated from the first turn and remained the largest stream throughout later turns"
+
 ## Discussion
+
+The one independent study found on the order of requests within a session does not show the same drift. University programming students asked mainly for help with errors from the start and tended to repeat the same kind of request. Some requests in that group, such as asking the AI to check code, resemble the verification-seeking seen in the mathematics study, but the two coding schemes do not match. The programming sessions were also very short, and no trend across turns was tested. The shift toward answers and checking, and the small rise in self-regulation, therefore rest on one study of Grade 9 mathematics.
 
 ## Learner Variables
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: instruction changes it
@@ -76,12 +97,12 @@ Same mixed-effects analysis of within-session position for SRL functions. The au
 - [Within-session SRL change shows no detectable association with unaided post-test performance](srl-change-no-posttest-association.md) — related
 - [Students use the integrated AI assistant differently across writing stages: clarification early, verification late](assistant-use-varies-by-writing-stage.md) — related
 - [Low comment rewriting does not imply a smooth process: students describe the main effort as verifying generated code rather than revising prompts](verification-burden-shifts-work-from-rewriting-to-reviewing.md) — related
-- [Student GenAI use patterns shifted across assessments: Learning and Formatting dominated under purpose-specific use, and under open use Learning dominated the second assessment (83.3%) before Feedback became the dominant use (66.7%) in the third](genai-use-functions-shift-toward-feedback-across-assessments.md) — related
+- [Students' declared GenAI uses differed across three assessments: Learning and Formatting were most common in a purpose-specific presentation, Learning in an open-use laboratory workbook (83.3%), and Feedback in an open-use take-home quiz (66.7%)](genai-use-functions-shift-toward-feedback-across-assessments.md) — related
 - [LLM scaffolding level is associated with the student's next dialogue act, and the association persists within broad request categories](scaffolding-associated-with-next-student-move.md) — related
 - [LLM scaffolding level varies systematically across student request types and across assignments, but high-assistance responses remain dominant](scaffolding-varies-by-request-and-assignment.md) — related
 - [Students' help requests to the AI tutor were predominantly instrumental rather than executive, with procedural content and low verification](instrumental-help-seeking-procedural-low-verification.md) — related
 - [Students' written descriptions of their AI use mentioned guided step-by-step workflows, deliberate prompt constraints and skepticism about AI output more often at the end of the semester than at the start](ai-workflows-shifted-toward-guided-use.md) — related
-- [Educators redefined AI's educational role from answer provider to learning partner and tutor supporting conceptual understanding](ai-learning-partner-tutor-redefinition.md) — related
+- [In dialogue, two programming educators came to see AI as a learning partner and tutor rather than an answer provider](ai-learning-partner-tutor-redefinition.md) — related
 - [Direct student requests for answers significantly increased the AI's provision of direct answers (26.1% vs. 12.5% baseline; r = 0.14), though the AI maintained scaffolding in most cases](student-pressure-shifts-ai-toward-answers.md) — related
 - [Robot embodiment changes verification and debugging: learners treat robot execution as perceptual evidence for hypothesis-driven revisions, while AI-Only learners rely on generic help-seeking](robot-embodiment-perceptual-evidence-debugging.md) — related
 - [As high-school novices moved through a scaffolded task progression, their observed reasoning shifted from local completion toward diagnosis and systematic debugging](scaffolded-task-progression-diagnostic-shift.md) — related
@@ -103,3 +124,4 @@ Same mixed-effects analysis of within-session position for SRL functions. The au
 - [Think-aloud statements or requests for explanations of physical meaning, absent in earlier discussion sessions, appeared in 25% of end-of-term assignment dialogue episodes](think-aloud-explanation-requests-emerged-end-of-term.md) — related
 - [Student-GPT-5 dialogue episodes shifted from predominantly procedural answer-making requests in discussion sessions to more sensemaking-oriented interactions on the end-of-term assignment.](dialogue-episodes-shift-answer-making-to-sensemaking.md) — related
 - [IRF-like dialogue patterns with GPT-5 emerged only when students initiated episodes with their own ideas or assumptions rather than closed-ended answer requests.](irf-dialogue-emerges-when-students-initiate-ideas.md) — related
+- [Next-turn recovery from impasses declines steadily as impasse depth increases, with help-seeking impasses declining most sharply](recovery-declines-with-impasse-depth.md) — another within-conversation change, in how often students recover from being stuck

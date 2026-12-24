@@ -28,7 +28,7 @@ A focused branching interview developed by Loucks (1977) that assigns overall an
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [LoU Interview ratings correlated .65 with readers' ratings of written ethnographic protocols, which the author read as support for the interview's validity tempered by second-hand information](../claims/lou-interview-validated-against-ethnography.md) [+W]
+- [LoU Interview ratings correlated .98 with ratings by ethnographers who observed the teacher for a day, and .65 with ratings by readers of the written protocols](../claims/lou-interview-validated-against-ethnography.md) [+W]
 - [The LoU Interview shows high interrater reliability, and the rating procedure was streamlined over two years without loss of agreement](../claims/lou-interview-interrater-reliability-high.md) [+W]
 
 ## Related Products and Programmes
@@ -66,7 +66,7 @@ The LoU Interview is a focused interview procedure that measures Levels of Use. 
 
 ### Claims
 <!- - Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] - ->
-- [LoU Interview ratings correlated .65 with readers' ratings of written ethnographic protocols, which the author read as support for the interview's validity tempered by second-hand information](../claims/lou-interview-validated-against-ethnography.md) [+W]
+- [LoU Interview ratings correlated .98 with ratings by ethnographers who observed the teacher for a day, and .65 with ratings by readers of the written protocols](../claims/lou-interview-validated-against-ethnography.md) [+W]
 - [The LoU Interview shows high interrater reliability, and the rating procedure was streamlined over two years without loss of agreement](../claims/lou-interview-interrater-reliability-high.md) [+W]
 
 ## Related Elements

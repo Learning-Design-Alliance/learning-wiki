@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students experienced ethically scaffolded AI tools as cognitive partners, metacognitive mirrors, and equity tools in EFL writing
-description: Students experienced ethically scaffolded AI tools as cognitive partners, metacognitive mirrors, and equity tools in EFL writing
+title: "In interviews, eight EFL students described ethically scaffolded AI tools as writing partners, as prompts to reflect on their own AI use, and as a source of individual feedback in large classes"
+description: "In interviews, eight EFL students described ethically scaffolded AI tools as writing partners, as prompts to reflect on their own AI use, and as a source of individual feedback in large classes"
 id: ai-cognitive-partner-metacognitive-mirror-equity-roles
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 1
 ---
 
-# Students experienced ethically scaffolded AI tools as cognitive partners, metacognitive mirrors, and equity tools in EFL writing
+# In interviews, eight EFL students described ethically scaffolded AI tools as writing partners, as prompts to reflect on their own AI use, and as a source of individual feedback in large classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
@@ -45,7 +45,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Interview participants described AI tools as collaborative partners supporting active knowledge construction rather than mere tools. [→ Rashid S 2025](#rashid-s-2025)
-`q2 i?` Weekly ethical reflection prompts promoted metacognitive awareness of when students were over-relying on AI versus using it to enhance their own ideas. [→ Rashid S 2025 (2)](#rashid-s-2025-2)
+`q2 i?` Interviewed students said weekly ethical reflection prompts made them notice when they were over-relying on AI and when they were using it to enhance their own ideas. [→ Rashid S 2025 (2)](#rashid-s-2025-2)
 `q2 i?` Students reported that AI tools provided individualized feedback and scaffolding otherwise unattainable in large, resource-poor classes. [→ Rashid S 2025 (3)](#rashid-s-2025-3)
 
 ## Evidence
@@ -66,7 +66,7 @@ Rashid S, Malik S, Ghauri F. (2025). The Active Learning–GenAI Synergy Framewo
 
 `q2 · i?` · `causal · r1`
 
-Thematic analysis of the eight interviews reported that weekly ethical reflection prompts built awareness of AI dependence; one student reported noticing "when I was depending too much on AI suggestions".
+In the eight interviews, students said the weekly ethical reflection prompts made them more aware of depending on AI; awareness was not measured separately in the interviews. One student reported noticing "when I was depending too much on AI suggestions".
 
 > "The weekly ethical reflection prompts successfully promoted metacognitive awareness and reflective observation—key components of both active learning and cognitive partnership development."
 
@@ -76,7 +76,7 @@ Rashid S, Malik S, Ghauri F. (2025). The Active Learning–GenAI Synergy Framewo
 
 `q2 · i?` · `causal · r1`
 
-Interviews reported AI tools acted as equity tools, supplying personalized feedback "anytime it was necessary" in large classes, and increased student confidence and independent working.
+Interviewed students said AI tools gave them individual feedback "anytime it was necessary" in large classes, and one said they felt more confident about writing and working independently. The authors describe this as AI acting as an equity tool.
 
 > "Students highlighted the ways AI tools solved age-old resource constraints in bigger EFL/ESL classes by providing individual learning experiences that would be otherwise unattainable in resource-poor settings."
 

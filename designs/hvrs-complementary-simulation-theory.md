@@ -17,7 +17,7 @@ sources:
 # HVRS as a complementary simulation-based learning environment grounded in experiential learning and deliberate practice
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 4 claims (1 for, 3 mixed) · 3 studies (2 review, 1 quant-synthesis), `q2` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (1 for, 3 mixed) · 3 studies (2 review, 1 quant-synthesis), `q2`–`q3` · 0 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 The article frames haptic virtual reality simulation as a training tool that "combines three-dimensional visualization with tactile feedback," offering students "a realistic, interactive, and repeatable learning environment." It positions preclinical training models, including HVRS, as "structured learning environments grounded in experiential learning, deliberate practice, and simulation-based education principles." The mechanism proposed is that repeated practice in a controlled setting reduces cognitive load during the transition to clinical practice, allowing students to automatize procedural steps before treating real patients. The authors explicitly frame HVRS as complementary to, not a replacement for, conventional preclinical education.

@@ -4,12 +4,11 @@ title: "Peer assessment improves academic performance by a small average amount 
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: peer-assessment-improves-performance
 aliases: [peer-assessment-improves-academic-performance, peer-assessment-improves-achievement, peer-feedback-improves-work-quality]
 evidence_strength: unverified
-newest_evidence: 2020
-source_checked: 2026-12-04
+newest_evidence: 2025
 sources:
   - id: double-et-al-2020
     resource: "https://doi.org/10.1007/s10648-019-09510-3"
@@ -20,13 +19,40 @@ sources:
     n: 54 studies (k=141 effect sizes)
     kind: quant-synthesis
     rigour: "?"
+  - id: yan-et-al-2022
+    resource: "https://doi.org/10.1016/j.edurev.2022.100484"
+    title: "Yan, Z., Lao, H., Panadero, E., Fernández-Castilla, B., Yang, L., & Yang, M. (2022). Effects of self-assessment and peer-assessment interventions on academic performance: A meta-analysis. *Educational Research Review, 37*, 100484. [https://doi.org/10.1016/j.edurev.2022.100484](https://doi.org/10.1016/j.edurev.2022.100484)"
+    author: "Yan, Z., Lao, H., Panadero, E., Fernández-Castilla, B., Yang, L., & Yang, M."
+    q: 4
+    i: 2
+    n: 99 studies (338 effect sizes) comparing peer assessment with a control
+    kind: quant-synthesis
+    rigour: 2
+  - id: erman-aslanoğlu-2022
+    resource: "https://doi.org/10.21449/ijate.1127815"
+    title: "Erman Aslanoğlu, A. (2022). Examining the effect of peer and self assessment practices on writing skills. *International Journal of Assessment Tools in Education, 9*(Special Issue), 179–196. [https://doi.org/10.21449/ijate.1127815](https://doi.org/10.21449/ijate.1127815)"
+    author: Erman Aslanoğlu, A.
+    q: 2
+    i: "?"
+    n: 102 ninth graders in three classes of 34
+    kind: causal
+    rigour: 2
+  - id: weidlich-et-al-2025
+    resource: "https://doi.org/10.1016/j.caeo.2025.100300"
+    title: "Weidlich, J., Gotsch, F., Schudel, K., Marusic-Würscher, C., Mazzarella, J., Bolten, H., Bütler, D., Luger, S., Wohlfender, B., & Maag Merki, K. (2025). Teacher, peer, or AI? Comparing effects of feedback sources in higher education. *Computers and Education Open, 9*, 100300. [https://doi.org/10.1016/j.caeo.2025.100300](https://doi.org/10.1016/j.caeo.2025.100300)"
+    author: "Weidlich, J., Gotsch, F., Schudel, K., Marusic-Würscher, C., Mazzarella, J., Bolten, H., Bütler, D., Luger, S., Wohlfender, B., & Maag Merki, K."
+    q: 4
+    i: "?"
+    n: 90 university students
+    kind: causal
+    rigour: 2
 ---
 
 # Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i1` small · n=54 studies (k=141 effect sizes)
-> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 2 causal `r2`, 2 quant-synthesis `r2` · `q2`–`q4` · `i1`–`i2`
+> **Currency** · newest study 2025 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Peer Assessment Improves Performance -->
 
 When learners evaluate one another's work, their subsequent academic performance improves by a small average amount (g = 0.31 against no assessment in one meta-analysis of 54 control-group studies). The claim covers both directions of the exchange — assessing peers and being assessed by peers — and the recorded evidence does not separate them. <!-- deprecated (2026-10-05, stale and overstated: an entry had been added, and it does not test the mechanism): When learners evaluate one another's work against explicit criteria, the act of judging quality deepens their own understanding and can improve subsequent performance. The claim covers both directions of the exchange — gains from assessing peers and gains from being assessed by peers — and is currently unverified pending Evidence entries. -->
@@ -34,6 +60,9 @@ When learners evaluate one another's work, their subsequent academic performance
 ## Subclaims
 
 `q4 i1` A meta-analysis of 54 experimental/quasi-experimental control-group studies (k = 141) finds peer assessment produces a small-to-medium improvement in students' academic performance (essay writing, tests, and practical skills) relative to no assessment, and a comparable improvement relative to teacher assessment. [→ Double et al. 2020](#double-et-al-2020)
+`q4 i2` Across 99 studies peer assessment had a positive average effect on academic performance (g = 0.613), and a small one (g = 0.290) in the studies that compared groups. [→ Yan et al. 2022](#yan-et-al-2022)
+`q2 i?` In one quasi-experiment, a ninth-grade class that practised peer assessment for 7 weeks wrote better at posttest than a class assessed only by the teacher. [→ Erman Aslanoğlu 2022](#erman-aslanoglu-2022)
+`q4 i?` In a randomised experiment with 90 university students, revisions made after peer feedback and after teacher feedback did not differ reliably in quality. [→ Weidlich et al. 2025](#weidlich-et-al-2025)
 
 ## Evidence
 
@@ -45,14 +74,48 @@ Double, K. S., McGrane, J. A., & Hopfenbeck, T. N. (2020). The impact of peer as
 
 A meta-analysis of 54 control-group studies (141 effect sizes; the abstract's figures — the Methods report 55 articles with 143 effect sizes, two of them removed as outliers before analysis) spanning primary, secondary and tertiary students across subjects, comparing peer-assessment interventions (grading, peer dialogue, written feedback) against no-assessment and teacher-assessment control conditions on academic performance (test scores, essay/writing quality, practical skills). Peer assessment improved performance relative to no assessment (g = 0.31, p = .004) and relative to teacher assessment (g = 0.28, p = .007), and its effect did not differ significantly from self-assessment (g = 0.23, p = .209). Meta-regressions found no significant moderation by online/offline delivery, assessment frequency or education level, though the subgroup of studies applying peer assessment only once did not show a significant effect on its own (g = 0.19, p = .103; multiple occasions g = 0.37, p < .001).
 
+### Yan et al. 2022
+
+Yan, Z., Lao, H., Panadero, E., Fernández-Castilla, B., Yang, L., & Yang, M. (2022). Effects of self-assessment and peer-assessment interventions on academic performance: A meta-analysis. *Educational Research Review, 37*, 100484. [https://doi.org/10.1016/j.edurev.2022.100484](https://doi.org/10.1016/j.edurev.2022.100484)
+
+`q4 · three-level meta-analysis` · `i2 · medium pooled effect, g = 0.613; small in group-comparison studies, g = 0.290` · `n=99 studies (338 effect sizes) comparing peer assessment with a control` · `quant-synthesis · r2`
+
+A three-level meta-analysis pooled 338 effect sizes from 99 studies of peer assessment and academic performance, at all levels of education. Peer assessment had a positive average effect (g = 0.613). That figure mixes studies with a comparison group and studies that only compared students before and after. In studies comparing groups the effect was smaller (g = 0.290) than in repeated-measures studies (g = 0.877). Small studies tended to report larger effects, and the estimate adjusted for possible publication bias was 0.406. Not independent confirmation on its own. It searched the same literature as Double et al. 2020 (54 studies), cites that review as incomplete, and must share many of its primary studies. The share is not printed in the text read (the overlap it does print, 28 studies, is between Double et al. and Li et al. 2020).
+
+> "in experimental-group comparison studies, the overall effect was smaller (g = 0.290) than that in repeated measures studies (g = 0.877, p-value of the difference <0.05)."
+
+### Erman Aslanoğlu 2022
+
+Erman Aslanoğlu, A. (2022). Examining the effect of peer and self assessment practices on writing skills. *International Journal of Assessment Tools in Education, 9*(Special Issue), 179–196. [https://doi.org/10.21449/ijate.1127815](https://doi.org/10.21449/ijate.1127815)
+
+`q2 · quasi-experiment with three classes` · `i? · no effect size reported` · `n=102 ninth graders in three classes of 34` · `causal · r2`
+
+A quasi-experiment compared three ninth-grade classes in one state high school in Ankara (102 students, 34 per class) over 7 weeks: peer assessment, self-assessment, or ordinary teaching in which the teacher rated essays with a rubric and gave feedback. Two raters scored writing tasks before and after. The classes were equal at pretest. After the programme the peer-assessment class (mean 19.53) scored higher than the self-assessment class (16.09) and the control class (13.18), F = 20.857, with both comparisons significant (p < .05). There was only one class per condition, and the effect size the article prints for this comparison (Cohen's f = .30) does not fit its own F value, so no effect size is coded.
+
+> "The results suggest that writing skills of the students who attended to the 1st Experimental Group (peer assessment) were significantly higher than those of the 2nd Experimental Group (peer assessment) (p < .05) and Control Group (p< .05)."
+
+### Weidlich et al. 2025
+
+Weidlich, J., Gotsch, F., Schudel, K., Marusic-Würscher, C., Mazzarella, J., Bolten, H., Bütler, D., Luger, S., Wohlfender, B., & Maag Merki, K. (2025). Teacher, peer, or AI? Comparing effects of feedback sources in higher education. *Computers and Education Open, 9*, 100300. [https://doi.org/10.1016/j.caeo.2025.100300](https://doi.org/10.1016/j.caeo.2025.100300)
+
+`q4 · preregistered randomised field experiment` · `i? · no effect size reported` · `n=90 university students` · `causal · r2`
+
+A preregistered field experiment randomly assigned 90 bachelor's students to receive feedback on a written assignment from a teacher, a peer or an AI model, without being told the source. Every student first gave feedback to a peer, so the comparison is about receiving feedback only, and there was no group without feedback. The revised assignments were scored for content, argumentation and formal quality. Peer and teacher feedback did not differ reliably on any of the three; for formal quality the means were 4.65 and 4.64. The sample could detect only medium to large differences, so this does not show that the two are equal.
+
+> "Tukey-adjusted comparisons showed a significant difference between teacher feedback (M = 3.04, 95 % CI [2.84, 3.24]) and LLM feedback (M = 2.59, 95 % CI [2.38, 2.79]), t (84) = 3.15, p = .006, Cohen’s d = 0.82. The remaining comparisons were not statistically significant."
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Can peers give the feedback, and how does peer feedback compare with none and with a teacher's?* This table gathers the studies behind this claim and the 16 narrower claims that bear on it: **16 distinct studies** (5 quant-synthesis, 5 causal, 4 associational, 2 review), `q2`–`q4`, 6 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should learners assess each other's work, and does it need a rubric or script?* This table gathers the studies behind this claim and the 16 narrower claims that bear on it: **22 distinct studies** (10 causal, 6 quant-synthesis, 4 associational, 2 review), `q2`–`q4`, 7 of 22 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Double et al. 2020](https://doi.org/10.1007/s10648-019-09510-3) | q4 · quant-synthesis · r? | i1 · small-to-medium effect, g=0.31; i0 · moderator effect below d=0.2, non-significant | this claim; [Structured criteria in peer assessment are not shown to improve its effect on academic per](peer-assessment-structured-criteria-improve-learning.md) (qualifies) |
+| [Yan et al. 2022](https://doi.org/10.1016/j.edurev.2022.100484) | q4 · quant-synthesis · r2 | i2 · medium pooled effect, g = 0.613; small in group-comparison studies, g = 0.290; i? | this claim; [Structured criteria in peer assessment are not shown to improve its effect on academic per](peer-assessment-structured-criteria-improve-learning.md) (qualifies) |
+| [Erman Aslanoğlu 2022](https://doi.org/10.21449/ijate.1127815) | q2 · causal · r2 | i? | this claim; [Peer feedback improves university students' writing compared with no feedback; adding it t](peer-feedback-improves-writing.md) (supports) |
+| [Weidlich et al. 2025](https://doi.org/10.1016/j.caeo.2025.100300) | q4 · causal · r2 | i? | this claim |
+| [Gielen & De Wever 2015](https://doi.org/10.1016/j.compedu.2015.07.012) | q3 · causal · r2 | i? | [Structured criteria in peer assessment are not shown to improve its effect on academic per](peer-assessment-structured-criteria-improve-learning.md) (qualifies) |
 | [Fusco 2025](https://doi.org/10.51388/20.500.12265/252) | q3 · review · r1 | i? | [Peer and self-assessment both show significant effects on academic performance with no sig](peer-self-assessment-improve-performance-equally.md) (supports) |
 | [Li et al. 2022](https://doi.org/10.1145/3543321.3543344) | q2 · causal · r1 | i? | [In two online comparisons, a rubric changed what peer reviewers commented on (one study) a](rubrics-improve-peer-feedback-quality.md) (qualifies) |
 | [Ashton And Davies 2015](https://doi.org/10.1080/01587919.2015.1081733) | q2 · causal · r? | i? | [In two online comparisons, a rubric changed what peer reviewers commented on (one study) a](rubrics-improve-peer-feedback-quality.md) (qualifies) |
@@ -60,7 +123,7 @@ A meta-analysis of 54 control-group studies (141 effect sizes; the abstract's fi
 | [Schunn et al. 2016](https://doi.org/10.1002/jaal.525) | q2 · associational · r2 | i? | [In two secondary-school writing studies, peer reviewers' own performance predicted how hel](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
 | [Li et al. 2020](https://doi.org/10.1080/02602938.2019.1620679) | q4 · quant-synthesis · r? | i1 · small effect, d=0.291 | [The quality of feedback students give peers predicts gains in their own work, but no recor](peer-assessment-benefits-assessor.md) (supports) |
 | [Li et al. 2010](https://doi.org/10.1111/j.1467-8535.2009.00968.x) | q2 · associational · r2 | i? | [The quality of feedback students give peers predicts gains in their own work, but no recor](peer-assessment-benefits-assessor.md) (supports) |
-| [Huisman et al. 2019](https://doi.org/10.1080/02602938.2018.1545896) | q4 · quant-synthesis · r? | i3 · large effect vs. no-feedback control, g=0.91 | [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) (supports) |
+| [Huisman et al. 2019](https://doi.org/10.1080/02602938.2018.1545896) | q4 · quant-synthesis · r? | i3 · large effect vs. no-feedback control, g=0.91 | [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) (supports) |
 | [Peters 2018](https://doi.org/10.1007/s10212-017-0344-y) | q2 · causal · r2 | i? | [A formative assessment script increases the quantity and quality of peer feedback vocation](fas-improves-peer-feedback-generation.md) (supports) |
 | [Wisniewski B 2020](https://doi.org/10.3389/fpsyg.2019.03087) | q3 · quant-synthesis · r2 | i? | [Feedback direction moderates effects: student-to-student feedback is most effective (d = 0](feedback-direction-moderator-student-student-highest.md) (supports) |
 | [Sun DL 2015](https://doi.org/10.1371/journal.pone.0143177) | q3 · causal · r2 | i0; i? | [Participating in peer assessment produced a statistically significant but small improvemen](peer-assessment-improves-unit-quiz-achievement.md) (supports); [A significant but negligible benefit of peer assessment (d = .122) persisted to the final ](peer-assessment-gains-persist-to-final-exam.md) (supports); [Students' self-reported perception of peer assessment's benefit is virtually uncorrelated ](perception-of-peer-assessment-benefit-uncorrelated-with-actual-benefit.md) (qualifies); [The peer assessment effect size is comparable in magnitude to a substantial fraction of me](peer-assessment-effect-size-versus-achievement-gaps.md) (supports) |
@@ -107,6 +170,8 @@ A meta-analysis of 54 control-group studies (141 effect sizes; the abstract's fi
 
 **Open questions.** How much training is needed before peer feedback reaches useful quality, how receiver uptake should be assessed, and how peer feedback compares to instructor feedback across domains remain open. The one meta-analysis recorded above measured academic performance (tests, writing, practical skills) rather than the quality of the revised work itself, and found no moderator it tested, including delivery mode, frequency and education level, changed the effect. The scaffolding moderators described above are not among those it tested.
 
+Two meta-analyses by separate teams agree that peer assessment has a positive average effect, and they agree on its size only where groups are compared: g = 0.31 in Double et al. (2020) and g = 0.290 in the group-comparison studies of Yan et al. (2022). They draw on overlapping studies, so this is a check on the method more than new evidence. The advantage over teacher assessment is less settled. One ninth-grade class did better with peer than with teacher assessment, while a preregistered experiment found no reliable difference between receiving peer and receiving teacher feedback; in that experiment every student also gave feedback, so any benefit of the assessor role was held constant. Another study on this question was found but could not be read in full, so it is not weighed here: Khonbi & Sadeghi (2012).
+
 ## Related Claims
 
 - [Assessment for learning improves achievement.](assessment-for-learning-improves-achievement.md) — peer assessment is a formative-assessment practice; this claim supplies the broader evidence base
@@ -121,7 +186,7 @@ A meta-analysis of 54 control-group studies (141 effect sizes; the abstract's fi
 - [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](peer-assessment-benefits-assessor.md) — related
 - [Structured criteria in peer assessment are not shown to improve its effect on academic performance over freeform review](peer-assessment-structured-criteria-improve-learning.md) — related
 - [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](peer-feedback-accuracy-depends-on-expertise.md) — related
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — a narrower finding that bears on this claim
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — a narrower finding that bears on this claim
 - [Training in text structure improves college students' summaries, but summarizing has not been shown here to improve recall or writing more than rereading or other active reading](summarization-improves-learning.md) — related
 - [Authentic audiences improve student work.](authentic-audiences-improve-student-work.md) — a real peer audience raises the stakes and quality of work
 - [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — related
@@ -151,7 +216,9 @@ A meta-analysis of 54 control-group studies (141 effect sizes; the abstract's fi
 - [Anonymous online peer feedback can enhance writing performance and feedback quality, though evidence is mixed](anonymity-enhances-peer-feedback-quality.md) — a narrower finding that bears on this claim
 - [Formative self-assessment is positively associated with student achievement, including self-grading effects on test performance and writing quality](formative-self-assessment-achievement-association.md) — related
 - [Student perceptions of self-assessment are more positive when it is formative, with higher-education students finding it useful for revision, responsibility, and self-regulation](student-perceptions-formative-self-assessment.md) — related
-- [Self-assessment alone may not significantly impact academic performance; effects depend on integration into a broader formative framework](sa-alone-insufficient-for-performance.md) — related
+- [A review of self-assessment in medical education found two studies with little association between self-assessment and academic performance, and advises combining it with feedback and reflection](sa-alone-insufficient-for-performance.md) — related
 - [Students' trust in the other as an assessor was positively correlated with their performance gain on the 'relevance of the situation' criterion](trust-other-correlated-relevance-grade-gain.md) — a narrower finding that bears on this claim
 - [Most studies used peer feedback formatively, and multiple evaluations across contexts are recommended](peer-feedback-formative-use-multiple-evaluations.md) — related
 - [ASSESSMENT conditions how feedback is experienced and acted upon, and can both enhance and hinder feedback](assessment-conditions-how-feedback-is-experienced.md) — related
+- [Students perceived benefits from both assessor and assessed roles, with global means of 4.15 and 4.18 on a 1–5 scale](assessor-assessed-role-benefits-similar.md) — bears on whether giving or receiving drives the gain
+- [Use of online technology increases the effect of PA interventions but not SA interventions](online-technology-moderates-pa-not-sa.md) — a moderator reported by Yan et al. 2022

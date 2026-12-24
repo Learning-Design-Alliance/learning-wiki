@@ -43,7 +43,7 @@ The article recommends a basic experimental design using SPFA: collect a pre flo
 ## Claims
 
 - [Without intervention, undergraduates across majors and class ranks rate near novice on the scientific process, with no significant differences by major or between college seniors and high school students](../claims/spfa-baseline-novice-no-major-differences.md) [+W]
-- [After a summer program's curriculum and authentic research experience, the percent of 13 students' flowcharts with key input, output, and society connections rose markedly, in an uncontrolled pre/post comparison](../claims/spfa-connection-increases-pre-post.md) [+W]
+- [After a summer program with curriculum and authentic research experience, more of 13 middle and high school students' flowcharts linked science to its questions, to communication and to society than before, in an uncontrolled pre/post comparison](../claims/spfa-connection-increases-pre-post.md) [+W]
 - [The largest pre-to-post gains in the summer program occurred in the nature-of-science and interconnectivity dimensions](../claims/spfa-nos-interconnectivity-gains.md) [+W]
 - [Pre- to post-instruction flowchart item counts and rubric ratings rose significantly in one group with no comparison group in a summer STEM research program](../claims/spfa-pre-post-significant-improvement.md) [+W]
 - [Separate, unintegrated structures within flowcharts decreased after the summer program intervention, from 31% pre to 15% post](../claims/spfa-separate-structures-decrease.md) [+W]

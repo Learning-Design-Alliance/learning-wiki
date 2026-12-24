@@ -47,5 +47,5 @@ The abstract reports the observed classroom outcome: "a statistically significan
 ## Related Claims
 - [CARE for Teachers improved teachers' adaptive emotion regulation, mindfulness, psychological distress, and time urgency in a cluster randomized trial](care-teachers-improves-teacher-social-emotional-outcomes.md) — related
 - [Only three reviewed SEL studies measured classroom-level outcomes, and effects on CLASS-measured classroom environments ranged from moderate to large](sel-classroom-level-class-effects.md) — related
-- [Providing books and a single workshop without ongoing coaching did not improve prekindergarten classroom quality](minimal-books-workshop-intervention-insufficient.md) — related
+- [Prekindergarten classrooms given a few books and a single workshop had lower observed quality than classrooms in a professional development program with ongoing coaching](minimal-books-workshop-intervention-insufficient.md) — related
 - [Pooled effects of teacher-targeted SEL interventions are not statistically significant for physical distress or for classroom climate and instructional practices](sel-teachers-no-effect-physical-distress-classroom-climate.md) — related

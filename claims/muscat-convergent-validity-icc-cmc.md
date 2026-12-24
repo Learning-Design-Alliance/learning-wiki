@@ -47,6 +47,6 @@ Correlation analysis in the same cross-sectional survey assessing criterion-rela
 
 ## Related Claims
 - [Only 16% of validated measures examined construct validity; none tested criterion validity](few-measures-construct-validity-none-criterion.md) — related
-- [Criterion validity testing related QCGE-SAS subscale correlations and a regression on objectively graded group products for a laboratory subsample](qcge-sas-criterion-validity-learning-outcomes.md) — related
+- [Of four self-rated group engagement dimensions, only conceptual-to-consequential engagement predicted graded group products, and social engagement was unrelated to self-reported learning](qcge-sas-criterion-validity-learning-outcomes.md) — related
 - [No statistically significant association between QCGE dimension ratings and the collaborative product grade](qcge-dimensions-nonsignificant-learning-outcome-grade.md) — related
 - [The COA-CBIC showed criterion-related validity through moderate to strong correlations with two established nursing competency scales](coa-cbic-criterion-related-validity.md) — related

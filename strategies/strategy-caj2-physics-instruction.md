@@ -42,7 +42,7 @@ The article recommends that physics teachers use a computer-assisted Jigsaw II s
 ## Claims
 
 - [Both Jigsaw II and ICI groups improved from pre-test to post-test, indicating both benefited from computer-assisted instruction.](../claims/both-groups-improved-cai.md) [+W]
-- [Computer-assisted Jigsaw II cooperative learning produced significantly higher physics post-test achievement than individualized computer instruction.](../claims/caj2-achievement-gains-over-ici.md) [+W]
+- [Students taught physics with computer-assisted Jigsaw II cooperative learning scored significantly higher on the post-test than students taught with individualized computer instruction](../claims/caj2-achievement-gains-over-ici.md) [+W]
 - [Achievement level significantly influenced performance within computer-assisted Jigsaw II, with high achievers outperforming medium and low achievers.](../claims/caj2-achievement-level-moderation.md) [+W]
 - [Computer-assisted Jigsaw II students retained physics concepts significantly better than ICI students on a delayed test.](../claims/caj2-retention-gains-over-ici.md) [+W]
 

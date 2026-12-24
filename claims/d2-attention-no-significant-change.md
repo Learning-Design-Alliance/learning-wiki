@@ -49,7 +49,7 @@ GEE analysis of the paper-and-pencil d2 test of attention pre/post in the cluste
 
 ## Related Claims
 - [A 16-week integrated structured breakfast and morning sport program was associated with greater improvement in Stroop Test performance (selective attention and inhibitory control) than ordinary school routine](breakfast-morning-sport-improves-stroop-selective-attention.md) — related
-- [No significant differences in attention or working memory were found between intervention and control groups at either follow-up](no-attention-working-memory-effects-social-media-training.md) — related
+- [A 4-week social media workshop produced no significant differences in older adults' attention or working memory compared with a wait-list group at 4 weeks or 4 months](no-attention-working-memory-effects-social-media-training.md) — related
 - [Omissions, commissions and variation index of the d2 test are not related to any physical fitness variable](d2-error-measures-unrelated-to-fitness.md) — related
 - [Physical fitness measures correlate with selective attention and concentration in adolescents, with VO2max showing moderate correlations](fitness-correlates-attention-concentration-adolescents.md) — related
 - [Commissions scores do not differ significantly between fitness clusters in either gender](commissions-no-cluster-difference.md) — related

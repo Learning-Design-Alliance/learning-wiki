@@ -48,4 +48,4 @@ Five-point Likert user-experience ratings (motivation, fun, interactivity, engag
 - [In a pilot fNIRS study, the game-based learning group showed descriptively higher overall prefrontal ∆HbO than the video group, with no statistically significant difference](gbl-higher-pfc-hbo-pilot-fnirs.md) — related
 - [Students rated the game positively, most often citing fun/interactive features, visuals, and new information learned](losing-the-lake-positive-student-feedback.md) — related
 - [Four of six activity groups are rated better in multimedia format, but quizzes and picture descriptions are rated equally across formats](activity-format-moderates-motivational-ratings.md) — related
-- [Motivation, participation, encouragement, fun and interest rated high during the intervention; critical thinking more modest](mbot-motivation-engagement-high.md) — related
+- [During an mBot programming unit, observers rated sixth-graders' fun, participation, encouragement, interest and motivation mostly good or excellent, but critical thinking much less often, with no comparison group for these ratings](mbot-motivation-engagement-high.md) — related

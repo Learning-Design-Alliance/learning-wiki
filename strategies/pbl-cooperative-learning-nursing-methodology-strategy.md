@@ -39,7 +39,7 @@ After finding that traditional lectures were used to explain the nursing process
 ## Claims
 
 - [Findings from other postgraduate specialties suggest PBL and CBL improve performance, knowledge and confidence, but overall RCT quality in this field is deemed unsatisfactory](../claims/other-postgraduate-specialty-reviews-pbl-cbl-quality-unsatisfactory.md) [+W]
-- [A cooperative learning program produced significantly higher mathematics achievement than traditional teaching in fourth-grade students](../claims/cooperative-learning-improves-math-achievement-fourth-grade.md) [+W]
+- [Fourth graders in a cooperative learning class scored higher in mathematics than those in a traditionally taught class](../claims/cooperative-learning-improves-math-achievement-fourth-grade.md) [+W]
 
 ## Related Patterns
 - [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern

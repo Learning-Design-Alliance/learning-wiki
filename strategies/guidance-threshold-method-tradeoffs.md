@@ -38,7 +38,7 @@ The article's stated purpose is to "help provide guidance to developers and admi
 
 ## Claims
 
-- [Threshold-setting methods are compared using reading scores from over 728,923 students on a computer-adaptive test of nearly 12,000 items](../claims/large-scale-cat-threshold-method-comparison.md) [+W]
+- [On a large computer-adaptive reading test, response-time methods for flagging low effort disagreed: the cumulative-proportion method often set no threshold, while the 30% normative and mixture methods flagged many responses that were correct well above chance](../claims/large-scale-cat-threshold-method-comparison.md) [+W]
 - [Prior threshold-method comparison studies typically used simulated or small-scale data, or non-CAT large-scale data with few items](../claims/prior-threshold-studies-limited-scale.md) [+W]
 - [Detecting noneffortful responses requires setting response time thresholds that separate effortful from noneffortful responses](../claims/rt-thresholds-separate-noneffortful-responses.md) [+W]
 - [Response-time threshold-setting methods for detecting noneffortful item responses were compared using reading scores from over 728,923 US students in 2,056 schools](../claims/threshold-methods-compared-large-scale-reading-data.md) [+W]

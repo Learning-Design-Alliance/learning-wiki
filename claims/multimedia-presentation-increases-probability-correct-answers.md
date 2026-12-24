@@ -45,7 +45,7 @@ Quasi-experimental analysis of 568 first-year economics students (22,720 questio
 
 
 ## Related Claims
-- [Multimedia presentation effects are strongest for procedural knowledge (technical and contextual)](multimedia-strongest-effect-procedural-knowledge.md) — related
+- [Economics students who chose to watch a multimedia presentation were more likely to answer procedural knowledge questions correctly than similar students who did not, but not reliably so among viewers only](multimedia-strongest-effect-procedural-knowledge.md) — related
 - [Watching a pertinent multimedia presentation has a positive effect on evaluative knowledge](pertinent-multimedia-positive-effect-evaluative-knowledge.md) — related
 - [Viewers-only analysis shows positive effects on declarative and contextual knowledge](viewers-only-positive-effects-declarative-contextual.md) — a narrower finding that bears on this claim
 - [No overall multimedia effect on problem-solving performance in vector calculus: graphs did not significantly improve correctness](no-overall-multimedia-effect-vector-calculus.md) — reports the opposite

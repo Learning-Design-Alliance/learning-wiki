@@ -65,5 +65,5 @@ Same observational study, full-output analysis: the review reports "about 85% of
 
 ## Related Claims
 - [PICO versus PICOS and SPIDER: PICO gave higher sensitivity and lower precision, but with different numbers of search blocks per model](pico-vs-picos-spider-blocks-confound.md) — related
-- [The number of search blocks impacts search quality: fewer blocks yield higher sensitivity and lower precision](search-block-count-impacts-sensitivity-precision.md) — related
+- [Literature searches built from fewer search blocks tend to have higher sensitivity and lower precision, on limited evidence](search-block-count-impacts-sensitivity-precision.md) — related
 - [In a randomized crossover trial, PICO searching yielded higher average sensitivity and lower average precision than unguided searching, not statistically significant](pico-vs-unguided-sensitivity-precision.md) — related

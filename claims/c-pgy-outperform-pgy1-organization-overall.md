@@ -46,5 +46,5 @@ One-way ANOVA across the three trainee groups (PGY1 n=25, PGY2 n=20, C-PGY n=8) 
 
 ## Related Claims
 - [PGY2 trainees scored significantly better than PGY1 trainees in organization and efficiency, communication skills, and overall performance on the pharmacist Mini-CEX](pgy2-outperform-pgy1-mini-cex-domains.md) — possibly the same claim (merge candidate)
-- [The pork-based simulation model stratifies surgical competency across PGY levels](pork-model-stratifies-competency-pgy-levels.md) — related
+- [Scores on a pork-based surgical simulation separated first-year residents from second- and third-year residents, but not second-year from third-year residents](pork-model-stratifies-competency-pgy-levels.md) — related
 - [End-of-year PGY1 residents with module access scored significantly better GRS than a control class at the same training level without module access, across all modules](module-access-end-of-year-outperformed-control.md) — related

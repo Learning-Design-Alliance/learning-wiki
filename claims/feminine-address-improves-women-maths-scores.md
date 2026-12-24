@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Addressing women in the feminine rather than the masculine in Hebrew improves their maths test scores and reduces the maths gender gap
-description: Addressing women in the feminine rather than the masculine in Hebrew improves their maths test scores and reduces the maths gender gap
+title: "Women addressed in the feminine in Hebrew scored about 5 points higher on a maths test than women addressed in the masculine, a difference just short of significance, and the gender gap was smaller"
+description: "Women addressed in the feminine in Hebrew scored about 5 points higher on a maths test than women addressed in the masculine, a difference just short of significance, and the gender gap was smaller"
 id: feminine-address-improves-women-maths-scores
 status: review
 generated:
@@ -29,14 +29,14 @@ sources:
     rigour: 2
 ---
 
-# Addressing women in the feminine rather than the masculine in Hebrew improves their maths test scores and reduces the maths gender gap
+# Women addressed in the feminine in Hebrew scored about 5 points higher on a maths test than women addressed in the masculine, a difference just short of significance, and the gender gap was smaller
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2021 · checked against its sources 2026-10-27 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Women addressed in the feminine scored higher on an SAT-type maths test than women addressed in the masculine (54.5 vs. 59.5), while men scored lower when addressed in the feminine (70.1 vs. 64.0). [→ Tamar Kricheli-Katz and Tali Regev 2021](#tamar-kricheli-katz-and-tali-regev-2021)
+`q3 i?` Women addressed in the feminine averaged 59.5 on an SAT-type maths test against 54.5 for women addressed in the masculine (p = 0.059), while men addressed in the feminine averaged 64.0 against 70.1 for men addressed in the masculine (p = 0.032). [→ Tamar Kricheli-Katz and Tali Regev 2021](#tamar-kricheli-katz-and-tali-regev-2021)
 `q3 i?` When women were addressed in the feminine and men in the masculine, the gender gap in maths scores shrank to 9.9 percentage points; the gap became statistically nonsignificant when both were addressed in the feminine. [→ Tamar Kricheli-Katz and Tali Regev 2021 (2)](#tamar-kricheli-katz-and-tali-regev-2021-2)
 
 ## Evidence
@@ -47,7 +47,7 @@ Tamar Kricheli-Katz and Tali Regev. (2021). The effect of language on performanc
 
 `q3 · i?` · `causal · r2`
 
-In the main online experiment with native Hebrew speakers randomly assigned to masculine or feminine address forms, women addressed in the feminine scored higher; the article also reports men's scores fell from 70.1 to 64.0 when addressed in the feminine. Descriptive t-tests are reported, no standardized effect size.
+In the main online experiment with native Hebrew speakers randomly assigned to masculine or feminine address forms, women addressed in the feminine scored higher; the article also reports men's scores fell from 70.1 to 64.0 when addressed in the feminine. The difference for women fell just short of significance in the t-test (p = 0.059) and in the regression with demographic controls (6.14 points, p = 0.066), and was not significant without controls (p = 0.129). No standardized effect size is reported.
 
 > "Whereas the average score of women who were addressed in the masculine was 54.5, the average score of women who were addressed in the feminine was 59.5 ( t-test, p = 0.059, N = 383)."
 
@@ -57,7 +57,7 @@ Tamar Kricheli-Katz and Tali Regev. (2021). The effect of language on performanc
 
 `q3 · i?` · `causal · r2`
 
-OLS regression (Model 1) on native Hebrew speakers born in Israel shows the male-female gap narrows to 9.9 percentage points under feminine address for women, versus a 15-point gap under masculine address; when both genders were addressed in the feminine the gap became statistically nonsignificant.
+OLS regression (Model 1) on native Hebrew speakers born in Israel shows the male-female gap narrows to 9.9 percentage points under feminine address for women, versus a 15-point gap under masculine address; when both genders were addressed in the feminine the gap became statistically nonsignificant. The interaction between gender and form of address was significant (p < 0.05).
 
 > "When women were addressed in the feminine and men in the masculine, women received scores that are lower only by 9.9 percentage points on average than men’s (Model 1; F(1,755) = 13.90, p < 0.001, N = 759)."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Instruction with visual materials rectified more global warming misconceptions than traditional instruction (about 40% versus about 12% success)"
-description: "Instruction with visual materials rectified more global warming misconceptions than traditional instruction (about 40% versus about 12% success)"
+title: "Preservice teachers taught with visual materials and workshop activities corrected more of their misconceptions and knowledge gaps about global warming than a lecture-taught group (about 40% versus about 12%)"
+description: "Preservice teachers taught with visual materials and workshop activities corrected more of their misconceptions and knowledge gaps about global warming than a lecture-taught group (about 40% versus about 12%)"
 id: visual-materials-rectify-global-warming-misconceptions
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Instruction with visual materials rectified more global warming misconceptions than traditional instruction (about 40% versus about 12% success)
+# Preservice teachers taught with visual materials and workshop activities corrected more of their misconceptions and knowledge gaps about global warming than a lecture-taught group (about 40% versus about 12%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Preservice teachers taught with visual materials reduced misconceptions about the reasons for global warming from 14 to 6, while the control group reduced them only from 10 to 9. [→ Aykut Emre Bozdogan 2011](#aykut-emre-bozdogan-2011)
+`q2 i?` Among preservice teachers taught with visual materials and workshop activities, the number holding misconceptions about the reasons for global warming fell from 14 to 6 of 23, against 10 to 9 of 24 in the lecture-taught control group. [→ Aykut Emre Bozdogan 2011](#aykut-emre-bozdogan-2011)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Aykut Emre Bozdogan. (2011). The Effects of Instruction with Visual Materials on
 
 `q2 · i?` · `causal · r1`
 
-Analysis of open-ended question answers (Table 2) in a quasi-experimental pretest-posttest study of 47 preservice teachers: experimental group misconceptions fell from 14 to 6, deficient knowledge from 4 to 3; control group misconceptions fell only from 10 to 9. The article reports "approximately 40%" versus "approximately 12%" success.
+Analysis of open-ended question answers (Table 2) in a quasi-experimental pretest-posttest study of 47 preservice teachers: experimental group misconceptions fell from 14 to 6, deficient knowledge from 4 to 3; control group misconceptions fell only from 10 to 9. The article reports "approximately 40%" versus "approximately 12%" success, counting misconceptions and deficient knowledge together, with no significance test on these counts. The groups were matched on questionnaire and attitude scores, and the experimental group also made presentations and posters in workshop groups, so the visual materials were not tested alone.
 
 > "The number of preservice teachers who had misconceptions about the reasons for global warming decreased from 14 to 6. The number of those with deficient information decreased from 4 to 3."
 

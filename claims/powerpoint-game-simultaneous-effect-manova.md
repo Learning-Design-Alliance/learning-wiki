@@ -46,5 +46,5 @@ MANOVA multivariate test on the same 84 fourth-grade students (Pillai's Trace .9
 
 ## Related Claims
 - [Fourth-grade EFL students taught with a Power Point game show significantly higher learning motivation than students taught with visualization through pictures](powerpoint-game-higher-learning-motivation.md) — related
-- [The omnibus multivariate effect of the digital game delivery method on the two achievement outcomes was non-significant with a small printed effect size (Partial η² = .04)](manova-omnibus-dgbl-effect-negligible.md) — related
+- [A 10-day digital game on swine diseases gave no significant difference from lecture and discussion in students' animal science or mathematics scores](manova-omnibus-dgbl-effect-negligible.md) — related
 - [One-way MANOVA shows the integrated instructional approach has a simultaneous, statistically significant effect on both critical thinking and literary appreciation](manova-joint-effect-reflective-collaborative.md) — related

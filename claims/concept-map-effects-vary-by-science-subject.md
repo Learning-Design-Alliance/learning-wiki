@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Concept-mapping effect sizes vary by science subject (physics/earth science g = 1.040, biology g = 0.671, chemistry g = 0.590) but not significantly
-description: Concept-mapping effect sizes vary by science subject (physics/earth science g = 1.040, biology g = 0.671, chemistry g = 0.590) but not significantly
+title: "Concept-mapping effects on science achievement did not differ significantly between physics/earth science (g = 1.040), biology (g = 0.671) and chemistry (g = 0.590)"
+description: "Concept-mapping effects on science achievement did not differ significantly between physics/earth science (g = 1.040), biology (g = 0.671) and chemistry (g = 0.590)"
 id: concept-map-effects-vary-by-science-subject
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s10648-024-09877-y"
     title: "Dimitris Anastasiou · Clare Nangsin Wirngo · Pantelis Bagos. (2024). The Effectiveness of Concept Maps on Students' Achievement in Science: A Meta-Analysis. Educational Psychology Review. https://doi.org/10.1007/s10648-024-09877-y"
     author: Dimitris Anastasiou · Clare Nangsin Wirngo · Pantelis Bagos
-    q: 3
-    i: 2
+    q: 4
+    i: "?"
     kind: quant-synthesis
     rigour: 2
 ---
 
-# Concept-mapping effect sizes vary by science subject (physics/earth science g = 1.040, biology g = 0.671, chemistry g = 0.590) but not significantly
+# Concept-mapping effects on science achievement did not differ significantly between physics/earth science (g = 1.040), biology (g = 0.671) and chemistry (g = 0.590)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · quant-synthesis `r2` · `q4`
 > **Currency** · newest study 2024 · checked against its sources 2026-10-31 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Mean effect sizes were moderate to large by subject area, with physics/earth science largest and chemistry smallest, but between-subject differences were not statistically significant (p = 0.220). [→ Dimitris Anastasiou · Clare Nangsin Wirngo · Pantelis Bagos 2024](#dimitris-anastasiou-clare-nangsin-wirngo-pantelis-bagos-2024)
+`q4 i?` Mean effect sizes were moderate to large by subject area, with physics/earth science largest and chemistry smallest and not significant on its own, but between-subject differences were not statistically significant (p = 0.220). [→ Dimitris Anastasiou · Clare Nangsin Wirngo · Pantelis Bagos 2024](#dimitris-anastasiou-clare-nangsin-wirngo-pantelis-bagos-2024)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Dimitris Anastasiou · Clare Nangsin Wirngo · Pantelis Bagos. (2024). The Effectiveness of Concept Maps on Students' Achievement in Science: A Meta-Analysis. Educational Psychology Review. https://doi.org/10.1007/s10648-024-09877-y
 
-`q3 · i2` · `quant-synthesis · r2`
+`q4 · i?` · `quant-synthesis · r2`
 
 Subgroup analysis by subject: biology g = 0.671 (k = 31), chemistry g = 0.590 (k = 7, non-significant, I² = 95.0%), physics/earth science "g = 1.040". Differences among subjects were not significant (p = 0.220).
 
@@ -46,7 +46,7 @@ Subgroup analysis by subject: biology g = 0.671 (k = 31), chemistry g = 0.590 (k
 
 
 ## Related Claims
-- [LLM teaching effectiveness varies substantially across subject domains, strongest where knowledge points apply directly and weakest in physics and chemistry](llm-teaching-effectiveness-varies-by-domain.md) — related
+- [When LLMs taught a simulated student (another LLM), its exam accuracy rose in mathematics, history and politics but fell in physics, chemistry, biology and geography](llm-teaching-effectiveness-varies-by-domain.md) — related
 - [Positive subject-specific effects of Medly in Physics, Chemistry and Biology, with no evidence the effect differed across subjects](medly-positive-effects-all-three-science-subjects.md) — related
 - [GenAI's motivational effect varies by subject domain, largest for language learning and smallest for science (exploratory)](genai-motivation-effect-varies-subject-domain-language-largest.md) — related
 - [Science-related subject areas (mathematics, science, medical science) show larger effects than programming technology and other fields](subject-area-moderates-cps-critical-thinking-effects.md) — related

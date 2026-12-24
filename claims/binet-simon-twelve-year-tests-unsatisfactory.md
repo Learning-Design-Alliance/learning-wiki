@@ -65,7 +65,7 @@ For the thirty-two twelve-year-old children, the average mental-minus-chronologi
 
 
 ## Related Claims
-- [The Binet-Simon scale accurately graded fairly minute individual differences in mental ability within same-age groups, as validated against teacher and principal judgments](binet-simon-grades-individual-differences.md) — related
+- [In 194 children under twelve, average Binet-Simon results fell in step with teachers' ratings from very bright to very dull](binet-simon-grades-individual-differences.md) — related
 - [The Binet-Simon scale measured intelligence development from ages seven to eleven with at least 96 per cent efficiency under the study's conditions](binet-simon-accurate-ages-7-11.md) — related
 - [Exceptional Binet-Simon test outcomes were rare (4 per cent) and mostly attributable to error in adult judgments rather than the scale](binet-simon-exceptional-cases-4-percent.md) — related
 - [Twelve-year-old pupils score a median of 23 on all three test forms](wilson-twelve-year-old-median-23-all-forms.md) — related

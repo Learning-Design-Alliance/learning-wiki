@@ -45,6 +45,6 @@ Design-validation analysis in the Results section comparing test-order groups A 
 
 
 ## Related Claims
-- [First-language heterogeneity in CSCL groups reduces students' precourse–postcourse gains in online interaction self-efficacy, independent of students' own language status](first-language-heterogeneity-reduces-online-interaction-self-efficacy-gains.md) — related
+- [Students in online groups that mixed native and non-native speakers gained slightly less online interaction self-efficacy than students in groups of native speakers only](first-language-heterogeneity-reduces-online-interaction-self-efficacy-gains.md) — related
 - [First-language heterogeneity in CSCL groups lowered online interaction self-efficacy gains, moderated by early task-related communication time](first-language-heterogeneity-lowered-self-efficacy-gains.md) — related
 - [Among GPs and internists, test-based clinical decision-making scores and pass rates rose from pre-test to post-test after informed AI use following a tailored AI training course, in one uncontrolled pre-post study](informed-ai-use-raises-clinical-competence-scores.md) — related

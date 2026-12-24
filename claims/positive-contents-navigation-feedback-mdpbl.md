@@ -66,4 +66,3 @@ Questionnaire survey of the mDPBL group (n=136). All navigation items showed mea
 ## Related Claims
 - [Students gave positive feedback on the usefulness of the mDPBL multimedia learning for Computer Networks](positive-usefulness-feedback-mdpbl-multimedia.md) — related
 - [Students reported that multimedia learning motivated them and was more effective and interactive than traditional teaching](multimedia-learning-motivation-and-effectiveness-computer-networks.md) — related
-- [Students reported that the DPBL approach improved knowledge, creative thinking and teamwork skills](dpbl-improves-knowledge-creative-thinking-teamwork.md) — related

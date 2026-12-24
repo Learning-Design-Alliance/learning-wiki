@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1002/pits.22513"
     title: "Rosenbach, S. B., Sherwood, S. H., Poteat, V. P., Yoshikawa, H., & Calzo, J. P. (2022). Benefits for Immigrant-Origin and Non-Immigrant-Origin Youth of Discussing Immigration in Gender and Sexuality Alliances. Psychology in the Schools. https://doi.org/10.1002/pits.22513"
     author: "Rosenbach, S. B., Sherwood, S. H., Poteat, V. P., Yoshikawa, H., & Calzo, J. P."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # More frequent immigration discussion predicts increased hope for immigrant-origin GSA members but not non-immigrant-origin members
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Immigrant-origin youth, but not non-immigrant-origin youth, reported increased hope at the school year's end when discussing immigration more frequently, per a significant discussion × immigrant-origin interaction. [→ Rosenbach 2022](#rosenbach-2022)
+`q2 i?` Immigrant-origin youth, but not non-immigrant-origin youth, reported increased hope at the school year's end when discussing immigration more frequently, per a significant discussion × immigrant-origin interaction. [→ Rosenbach 2022](#rosenbach-2022)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Rosenbach, S. B., Sherwood, S. H., Poteat, V. P., Yoshikawa, H., & Calzo, J. P. (2022). Benefits for Immigrant-Origin and Non-Immigrant-Origin Youth of Discussing Immigration in Gender and Sexuality Alliances. Psychology in the Schools. https://doi.org/10.1002/pits.22513
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Model 2 interaction test in the multilevel SEM of the two-wave GSA survey (580 youth, 38 GSAs), adjusting for baseline hope and covariates. The article prints the interaction contrast "b = 0.354, p = 0.039 for immigrant-origin youth vs. b = 0.029, p = 0.760 for non-immigrant-origin youth"; no standardized effect size is printed.
+Model 2 interaction test in the multilevel SEM of the two-wave GSA survey (580 youth, 38 GSAs), adjusting for baseline hope and covariates. The article prints the interaction contrast "b = 0.354, p = 0.039 for immigrant-origin youth vs. b = 0.029, p = 0.760 for non-immigrant-origin youth"; Table 5 lists 0.354 as the coefficient of the discussion by immigrant-origin interaction (SE 0.171, 95% CI 0.019 to 0.689). No standardized effect size is printed.
 
 > "immigrant-origin youth, but not non-immigrant-origin youth, reported increased hope at the school year’s end when discussing immigration more frequently over the school year (b = 0.354, p = 0.039 for immigrant-origin youth vs. b = 0.029, p = 0.760 for non-immigrant-origin youth)"
 

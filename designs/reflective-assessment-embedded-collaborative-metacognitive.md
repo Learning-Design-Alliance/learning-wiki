@@ -17,7 +17,7 @@ sources:
 # Reflective assessment as collaborative, embedded metacognitive assessment for knowledge building
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Reflective assessment is a framework in which students reflect on criteria or learning goals, generate their own feedback, and improve ongoing learning. The article states it "does not merely evaluate what students have done and point to the next predetermined step, but involves student directing their efforts to improve their ongoing learning." It is collaborative: "not everyone in the community needs to be highly metacognitive for the process to be effective." Students scaffold one another's metacognitive development through social modeling. The study deployed it with KCA to support knowledge building in low-achieving students.
@@ -44,7 +44,7 @@ Reflective assessment is a framework in which students reflect on criteria or le
 
 ### Claims
 - [Low Achievers Collective Responsibility Knowledge Building](../claims/low-achievers-collective-responsibility-knowledge-building.md) [+M]
-- [Discourse Improved During Reflective Assessment](../claims/discourse-improved-during-reflective-assessment.md) [+M]
+- [Discourse Improved During Reflective Assessment](../claims/discourse-improved-during-reflective-assessment.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

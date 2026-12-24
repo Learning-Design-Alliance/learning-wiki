@@ -46,7 +46,6 @@ Interaction analysis in the randomized trial adding study condition and a condit
 
 ## Related Claims
 - [Students who report more disruptive behavior in the Fall receive lower Spring teacher projections of their educational attainment](disruptive-behavior-lowers-teacher-attainment-projections.md) — related
-- [Teachers' Fall and Spring projections of the same student are strongly correlated within students](fall-spring-projection-correlation.md) — related
 - [Disruptive student behavior is associated with less academic engaged time and lower achievement](disruptive-behavior-lowers-engagement-and-achievement.md) — related
 - [Children's challenging behaviour, not ability (IQ), is the major source of demand on teachers, and one child's disruptive behaviour can reduce classmates' access to the educator](challenging-behaviour-major-teacher-demand.md) — related
 - [Teachers' ratings of student disruptions change more when they teach a different student group, whereas no such effect was detected on ratings of their own instructional behaviors](student-group-effects-disruption-versus-self-ratings.md) — related

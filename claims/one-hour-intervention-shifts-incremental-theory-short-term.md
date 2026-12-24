@@ -48,5 +48,5 @@ Randomised experiment with 80 first-year psychology students assigned to interve
 - [Before the presentation, intervention and control groups did not differ on theory of intelligence, task intentions or goal orientation](baseline-equivalence-intervention-control-groups.md) — related
 - [The intervention increases students' intention to choose complex tasks and shifts goal orientation toward learning goals](intervention-increases-complex-task-intention-and-learning-goals.md) — related
 - [Intelligence-perception scores differ by class year, with fourth-year students more incremental and second-year students more entity-oriented](class-level-mindset-differences.md) — related
-- [Short-term creativity interventions can be effective in changing creativity positively](short-term-interventions-change-creativity.md) — a broader claim this one bears on
+- [Fifth graders' creativity scores were higher after a three-week programme than before it, which the authors take as support for short-term creativity interventions, though there was no control group](short-term-interventions-change-creativity.md) — a broader claim this one bears on
 - [Metacognitive instruction increased mastery-approach goals and incremental theories of intelligence](metacognitive-instruction-mastery-goals-incremental-views.md) — related

@@ -41,8 +41,8 @@ A concrete SDL recipe the article describes: the facilitator briefly introduces 
 
 ## Claims
 
-- [Knowledge retention measured 4 weeks after instruction is higher for topics learned through self-directed learning than for topics learned through didactic lecture](../claims/sdl-four-week-retention-exceeds-didactic-lecture.md) [+W]
-- [First-year medical students score higher on immediate post-session MCQs after a self-directed learning session than after a didactic lecture on the same clinical anatomy topics](../claims/sdl-posttest-scores-exceed-didactic-lecture-clinical-anatomy.md) [+W]
+- [Four weeks after instruction, medical students taught by self-directed learning scored higher on retention MCQs than students taught by didactic lecture](../claims/sdl-four-week-retention-exceeds-didactic-lecture.md) [+W]
+- [First-year medical students scored higher on an immediate MCQ after self-directed learning than after a lecture on radial nerve injury, with a much smaller difference on median nerve injury](../claims/sdl-posttest-scores-exceed-didactic-lecture-clinical-anatomy.md) [+W]
 
 ## Related Strategies
 

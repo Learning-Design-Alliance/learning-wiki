@@ -46,6 +46,6 @@ Independent-samples t-test on oral presentation scores (idea units recalled) for
 
 ## Related Claims
 - [Video-enhanced analytic rubrics did not significantly outperform text-based analytic rubrics on oral presentation performance, though a marginal trend favored video-enhanced rubrics](video-enhanced-no-significant-advantage-over-text-rubrics.md) — related
-- [Formative assessment with validated analytic rubrics in the Viewbrics tool produced higher oral presentation performance than conventional rating-scale rubrics in Dutch secondary education](analytic-rubrics-outperform-conventional-rubrics-oral-presentation.md) — possibly the same claim (merge candidate)
+- [Dutch secondary classes using validated analytic rubrics in the Viewbrics tool scored higher on oral presentations than classes using conventional rating-scale rubrics, but only the conventional-rubric classes improved significantly between presentations](analytic-rubrics-outperform-conventional-rubrics-oral-presentation.md) — possibly the same claim (merge candidate)
 - [Oral presentation performance improved significantly over time, but only control-group students showed statistically significant growth between the two presentations](performance-growth-over-time-only-control-significant.md) — related
 - [Experimental group taught with oral communicative tasks significantly outperformed the control group on all post-task speaking components](oct-post-task-outperformed-control.md) — related

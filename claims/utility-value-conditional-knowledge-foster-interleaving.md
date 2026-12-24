@@ -65,7 +65,7 @@ Same two-experiment study by Abel et al. (2024), reporting the null effect of th
 
 
 ## Related Claims
-- [In Experiment 1, learners interleaved more only when high utility value of distinguishing was combined with instruction that differences matter, with the two factors interacting rather than showing main effects](interleaving-requires-utility-value-plus-differences-matter-instruction.md) — possibly the same claim (merge candidate)
+- [In Experiment 1, telling learners that differences matter increased interleaving only when the learning goal gave distinguishing the categories a high utility value](interleaving-requires-utility-value-plus-differences-matter-instruction.md) — possibly the same claim (merge candidate)
 - [Even when motivated to distinguish and informed that differences matter, learners in Experiment 1 blocked 68% of their study sequence choices](blocking-persists-despite-motivation-and-instruction.md) — related
 - [In Experiment 1, metacognitive preference for interleaving showed main effects of utility value and differences-matter instruction without an interaction](metacognitive-preference-main-effects-exp1.md) — related
 - [In Experiment 1, the extent of informative interleaving did not correlate with category assignment performance, which the authors interpret as a utilization deficiency](spontaneous-interleaving-no-performance-correlation-exp1.md) — related

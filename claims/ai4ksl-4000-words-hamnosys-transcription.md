@@ -45,4 +45,4 @@ Descriptive outcome of the Phase 2 transcription work, reported in section 4.3. 
 
 
 ## Related Claims
-- [Authors attribute the integrated component's limited efficacy to cognitive load from transcribing between notations for at-risk learners](cognitive-load-transcribing-limits-integrated-benefit.md) — related
+- [Authors suggest, without testing it, that switching between fraction and decimal notations overloads at-risk fourth graders and may explain why integrated teaching had no clear advantage over fractions-only teaching](cognitive-load-transcribing-limits-integrated-benefit.md) — related

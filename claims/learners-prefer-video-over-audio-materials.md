@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learners value classroom listening practice and prefer video or equal weighting over audio-only materials
-description: Learners value classroom listening practice and prefer video or equal weighting over audio-only materials
+title: "Most of 36 surveyed learners of Spanish had no preference between audio and video for classroom listening practice; those who did chose video more often (31%) than audio (11%)"
+description: "Most of 36 surveyed learners of Spanish had no preference between audio and video for classroom listening practice; those who did chose video more often (31%) than audio (11%)"
 id: learners-prefer-video-over-audio-materials
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.4995/eurocall.2017.7062"
     title: "Casañ Núñez, J. C. (2017). Testing audiovisual comprehension tasks with questions embedded in videos as subtitles: a pilot multimethod study. The EUROCALL Review, 25(1). https://doi.org/10.4995/eurocall.2017.7062"
     author: Casañ Núñez, J. C.
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# Learners value classroom listening practice and prefer video or equal weighting over audio-only materials
+# Most of 36 surveyed learners of Spanish had no preference between audio and video for classroom listening practice; those who did chose video more often (31%) than audio (11%)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` All 36 respondents rated classroom listening/audiovisual practice as very (44.4%) or very much (55.6%) important; 58.3% had no audio/video preference, 30.6% preferred video, 11.1% audio. [→ Núñez 2017](#nunez-2017)
+`q1 i?` All 36 respondents rated classroom listening/audiovisual practice as very (44.4%) or very much (55.6%) important; 58.3% had no audio/video preference, 30.6% preferred video, 11.1% audio. [→ Núñez 2017](#nunez-2017)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Casañ Núñez, J. C. (2017). Testing audiovisual comprehension tasks with questions embedded in videos as subtitles: a pilot multimethod study. The EUROCALL Review, 25(1). https://doi.org/10.4995/eurocall.2017.7062
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
 Frequency analysis of the first questionnaire completed by 36 of the 41 informants; the article says the results support the idea that video should prevail over audio or at least have similar weight.
 
@@ -47,7 +47,7 @@ Frequency analysis of the first questionnaire completed by 36 of the 41 informan
 ## Related Claims
 - [Embedded questions in video as synchronized subtitles do not affect SFL audiovisual comprehension test performance](embedded-subtitled-questions-no-test-performance-effect.md) — related
 - [Most learners report that visual input helps them understand speakers](visual-input-helps-comprehension-perceptions.md) — related
-- [Video-based listening instruction produced a larger score improvement than audio-based instruction in an Indonesian EFL high-school experiment](video-beats-audio-listening-gain.md) — related
+- [An Indonesian high-school class taught EFL listening with video gained more on a listening test (21 points) than a class taught with audio (8 points)](video-beats-audio-listening-gain.md) — related
 - [Interactive multimedia materials using Wondershare Quizcreator produced significantly higher posttest listening scores than audio materials in a quasi-experiment with 72 undergraduates](wondershare-quizcreator-multimedia-higher-posttest-listening.md) — related
 - [PowerPoint-enhanced teaching (visual input) produced significantly better listening comprehension post-test scores than traditional teaching for Iranian intermediate EFL learners](powerpoint-visual-input-improves-efl-listening-comprehension.md) — related
 - [Video-group students self-reported better understanding of the material than textbook-group students (44% vs 36% felt they understood well or very well)](video-group-higher-self-reported-understanding.md) — related

@@ -46,7 +46,7 @@ Post-questionnaire analysis (instrument adapted from Lin et al., 5-point Likert 
 
 ## Related Claims
 - [CS students who learned CT concepts through the iThinkSmart VR game-based application demonstrated significantly better CT competency scores than students in the control group](ithinksmart-vr-better-ct-competency-scores.md) — related
-- [Students who played iThinkSmart VR mini games reported higher interest in learning CT concepts than students who did not use the educational game](ithinksmart-vr-higher-learning-interest.md) — related
+- [Students who played iThinkSmart VR mini games reported higher interest in learning CT concepts than students taught by lecture with Kahoot! quizzes](ithinksmart-vr-higher-learning-interest.md) — related
 - [Students who played iThinkSmart mini games showed a significantly higher CT learning attitude than those who did not play the mini games](ithinksmart-vr-higher-learning-attitude.md) — related
 - [First-level participant feedback found the iThinkSmart prototype engaging but flagged movement, navigation, graphics, and device-support issues for improvement](ithinksmart-prototype-feedback-themes.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on

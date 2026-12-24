@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Activity order influences strategy adoption: starting with the easier Beer's Law Lab doubles the rate of moving to a systematic strategy on the second simulation"
-description: "Activity order influences strategy adoption: starting with the easier Beer's Law Lab doubles the rate of moving to a systematic strategy on the second simulation"
+title: "Among learners who began with free exploration, 51% moved to a systematic strategy when the easier Beer's Law Lab came first, against 26% when the harder Capacitor Lab came first"
+description: "Among learners who began with free exploration, 51% moved to a systematic strategy when the easier Beer's Law Lab came first, against 26% when the harder Capacitor Lab came first"
 id: activity-order-influences-strategy-adoption
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Activity order influences strategy adoption: starting with the easier Beer's Law Lab doubles the rate of moving to a systematic strategy on the second simulation
+# Among learners who began with free exploration, 51% moved to a systematic strategy when the easier Beer's Law Lab came first, against 26% when the harder Capacitor Lab came first
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
@@ -37,7 +37,7 @@ Jade Mai Cock · Ido Roll · Käser Tanja. (2025). Different Topics, Similar Pat
 
 `q2 · i?` · `associational · r1`
 
-Analysis of cluster flow by activity order (Fig. 8) found "51% of the learners starting infree-beer... moved on tosystematic-cap", whereas the article reports only 26% of free-cap learners moved to systematic-beer. The authors attribute this to Beer's Law Lab being easier (both non-complex variables linear).
+Analysis of cluster flow by activity order (Fig. 8) found "51% of the learners starting infree-beer... moved on tosystematic-cap", whereas the article reports only 26% of free-cap learners moved to systematic-beer. The order of the two labs was randomized, but the article reports no significance test for this difference, and the second lab also differed between the two orders. The authors attribute the pattern to Beer's Law Lab being easier (both non-complex variables linear).
 
 > "51% of the learners starting infree-beer (learners using a free strategy on Beer's Law Lab), moved on tosystematic-cap"
 

@@ -46,5 +46,5 @@ Classification framing of the essay scoring task with a threshold of .5 to disti
 
 
 ## Related Claims
-- [The DistilBERT model shows indications of fairness violations when comparing human and AI scores across different topics](distilbert-fairness-violations-across-topics.md) — related
+- [A DistilBERT essay-scoring model agreed with human raters less well on some essay topics than others and over-scored some topics](distilbert-fairness-violations-across-topics.md) — related
 - [A DistilBERT essay-scoring model shows sufficiently high internal consistency with Spearman-Brown coefficients from .77 to .92](distilbert-internal-consistency-spearman-brown-77-92.md) — related

@@ -48,5 +48,4 @@ Preference item in the same 46-teacher questionnaire on which teaching method su
 - [Most nurses are willing to attend frailty training and prefer blended online-offline formats, short sessions, and practice-oriented content](nurses-frailty-training-preferences.md) — related
 - [Teachers rated online live-streaming oral medicine courses lower than traditional offline courses across teaching-quality dimensions](teachers-rated-online-lower-than-offline-oral-medicine.md) — related
 - [Students rated traditional offline courses more effective than online live-streaming courses for interaction, review efficiency, information access and class management](students-rated-offline-superior-online-oral-medicine.md) — related
-- [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](fc-questionnaire-high-acceptance-interns.md) — related
 - [Most surveyed dental educators in China judge online self-directed learning best suited to graduate oral biomaterials teaching, with theory and practice in equal shares](dental-educators-prefer-online-self-directed-balanced-theory-practice.md) — related

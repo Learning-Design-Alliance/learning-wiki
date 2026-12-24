@@ -47,6 +47,6 @@ Implementation data from the 12-month crossover study, in which training was del
 ## Related Claims
 - [PCP debriefings lasted longer on average than DISCERN debriefings (18.1 vs 11.1 minutes) in the crossover study](pcp-debriefs-longer-than-discern.md) — related
 - [The PCP debriefing tool was rated as providing emotional support by more participants than DISCERN (65.2% vs 50%) in pediatric acute care settings](pcp-greater-emotional-support-than-discern.md) — related
-- [Structured debriefing after simulation sessions enhances learning outcomes and improves clinical performance](structured-debriefing-enhances-sbt-outcomes.md) — a broader claim this one bears on
+- [A narrative review states that debriefing after simulation sessions improves learning and clinical performance, but the reference it gives there is a study of virtual reality training](structured-debriefing-enhances-sbt-outcomes.md) — a broader claim this one bears on
 - [Students evaluate structured debriefing positively across knowledge, emotional attitude, and nursing skills](debriefing-positive-student-evaluations.md) — related
 - [In situ fall simulation can be run within a typical nursing home shift, averaging 16.3 minutes including debrief](in-situ-fall-simulation-feasible-within-shift.md) — related

@@ -47,7 +47,7 @@ Results section of the 120-patient two-group study (60 per arm); the χ2 compari
 ## Related Claims
 - [Simulation-tool training shortens the detailed teaching and mastery stages of insulin injection learning compared with traditional training](simulation-tool-shortens-insulin-injection-learning-time.md) — related
 - [Subcutaneous fat hyperplasia incidence is lower with simulation-tool training (3.3%) than traditional training (15.0%)](simulation-training-lower-fat-hyperplasia.md) — related
-- [Simulation-tool training yields higher injection skill scores at first injection, pre-discharge, and one month after discharge](simulation-training-higher-injection-skill-scores.md) — related
+- [Diabetic patients trained with a simulation tool scored higher on insulin injection skills than traditionally trained patients at first injection, before discharge and one month after discharge](simulation-training-higher-injection-skill-scores.md) — related
 - [Simulation training raises primary care physicians' post-testing self-confidence in subacromial injection more than lecture and video alone](simulation-training-raises-injection-self-confidence.md) — related
 - [Simulated cadaver practice does not significantly improve observed injection technique scores over lecture and video alone](no-technique-score-difference-simulation.md) — reports the opposite
 - [Productive failure plus debriefing training improves one-time PICC puncture success rate; complication reductions are not consistently significant](productive-failure-debriefing-puncture-success-complications.md) — related

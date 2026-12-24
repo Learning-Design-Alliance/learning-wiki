@@ -48,4 +48,4 @@ Blinded chief physicians rated trainees performing endoscopy on standardized pat
 - [VR advantages in skills scores concentrate in manipulation smoothness, operational proficiency, and visual field stability](vr-skills-advantage-specific-dimensions.md) — a narrower finding that bears on this claim
 - [VR-based training yields higher overall training satisfaction than model simulation](vr-training-higher-satisfaction.md) — related
 - [VR-based training yields higher standardized knowledge examination scores than model simulation for otorhinolaryngology residents](vr-training-higher-knowledge-examination-scores-ent-residents.md) — related
-- [Simulation-based training significantly improves surgical trainees' time to completion, technical errors, skills scores and theoretical knowledge in heart valve surgery](sbt-improves-valve-surgery-trainee-outcomes.md) — a broader claim this one bears on
+- [The few studies that measured performance report better times, fewer errors and higher skill and knowledge scores among trainees after heart valve surgery simulation training](sbt-improves-valve-surgery-trainee-outcomes.md) — a broader claim this one bears on

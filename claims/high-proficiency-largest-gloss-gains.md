@@ -51,5 +51,5 @@ Descriptive comparison of test means by proficiency level in the results section
 - [Students of different proficiency levels use computer textual glosses in a similar pattern, with no statistically significant difference in number of clicks](gloss-use-no-proficiency-difference-clicks.md) — related
 - [Vocabulary gains from textual gloss use occur immediately but are not maintained over three weeks across all proficiency levels](gloss-gains-not-maintained-three-weeks.md) — related
 - [Reading proficiency level moderates incidental vocabulary gains: higher-proficiency readers gained more, consistent with i+1](proficiency-level-moderates-incidental-vocabulary-gains.md) — related
-- [Proficiency moderates gloss effects: vocabulary benefits appear at Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related
+- [In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related
 - [Format B readers had higher median scores than Format A readers at low, mid and high proficiency; the authors call the high-proficiency difference non-significant although its p-value was .013](proficiency-moderates-format-b-advantage.md) — related

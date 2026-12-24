@@ -34,7 +34,7 @@ BCIRC is a bilingual adaptation of the Cooperative Integrated Reading and Compos
 - [BCIRC has potentially positive effects on English language development (effect size 0.29, not statistically significant)](../claims/bcirc-potentially-positive-english-language-development.md) [+W]
 - [BCIRC has potentially positive effects on reading achievement for Spanish-speaking English language learners (effect size 0.61, not statistically significant after clustering correction)](../claims/bcirc-potentially-positive-reading-achievement.md) [+W]
 - [Two years of BCIRC exposure is associated with larger reading gains than one year (effect size 0.87 significant versus 0.33 non-significant)](../claims/bcirc-two-years-larger-reading-gains-than-one-year.md) [+W]
-- [Contrary to program guidelines, English acquisition was given priority over Spanish acquisition in practice](../claims/english-priority-over-spanish-in-practice.md) [-W]
+- [In one dual-language program, an observer found signs that English was favoured over Spanish, contrary to the program's guidelines](../claims/english-priority-over-spanish-in-practice.md) [-W]
 - [In a five-year quasi-experimental study, the intervention program showed a statistically significant positive effect on fifth-grade reading performance assessment but not on the CTBS Reading subtest](../claims/ic-ll-longitudinal-reading-quasi-experiment.md) [~W]
 
 ## Related Products and Programmes
@@ -76,7 +76,7 @@ BCIRC is an adaptation of the Cooperative Integrated Reading and Composition (CI
 - [BCIRC has potentially positive effects on English language development (effect size 0.29, not statistically significant)](../claims/bcirc-potentially-positive-english-language-development.md) [+W]
 - [BCIRC has potentially positive effects on reading achievement for Spanish-speaking English language learners (effect size 0.61, not statistically significant after clustering correction)](../claims/bcirc-potentially-positive-reading-achievement.md) [+W]
 - [Two years of BCIRC exposure is associated with larger reading gains than one year (effect size 0.87 significant versus 0.33 non-significant)](../claims/bcirc-two-years-larger-reading-gains-than-one-year.md) [+W]
-- [Contrary to program guidelines, English acquisition was given priority over Spanish acquisition in practice](../claims/english-priority-over-spanish-in-practice.md) [-W]
+- [In one dual-language program, an observer found signs that English was favoured over Spanish, contrary to the program's guidelines](../claims/english-priority-over-spanish-in-practice.md) [-W]
 - [In a five-year quasi-experimental study, the intervention program showed a statistically significant positive effect on fifth-grade reading performance assessment but not on the CTBS Reading subtest](../claims/ic-ll-longitudinal-reading-quasi-experiment.md) [~W]
 
 ## Related Elements

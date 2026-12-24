@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Experiential learning interventions improve physical activity behaviour in school-aged children, with six of eight studies showing medium to large effects
-description: Experiential learning interventions improve physical activity behaviour in school-aged children, with six of eight studies showing medium to large effects
+title: "Six of eight trials of experiential learning interventions showed medium to large effects on school-aged children's physical activity behaviour or fitness"
+description: "Six of eight trials of experiential learning interventions showed medium to large effects on school-aged children's physical activity behaviour or fitness"
 id: experiential-learning-improves-child-pa-behaviour
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Experiential learning interventions improve physical activity behaviour in school-aged children, with six of eight studies showing medium to large effects
+# Six of eight trials of experiential learning interventions showed medium to large effects on school-aged children's physical activity behaviour or fitness
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Six of eight school-aged studies showed medium to large effects on physical activity behaviour (ES range 0.3–0.9). [→ Varman Sumantla D. 2023](#varman-sumantla-d-2023)
+`q3 i?` Six of eight school-aged studies showed medium to large effects on physical activity behaviour or fitness (ES range 0.3–0.9). [→ Varman Sumantla D. 2023](#varman-sumantla-d-2023)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Varman Sumantla D., Jones Rachel A., Kelly Bridget, Hammersley Megan L., Parrish
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Systematic review of 12 RCTs/cluster RCTs in children birth–12 years; effect sizes calculated with Cohen's d comparing intervention and control groups. The review reports "six of eight studies showed medium to large effects" for behaviour outcomes, with a printed ES range of 0.3–0.9; no single pooled effect size is printed for this finding.
+Systematic review of 12 RCTs/cluster RCTs in children birth–12 years; effect sizes calculated with Cohen's d comparing intervention and control groups. The review reports "six of eight studies showed medium to large effects" for behaviour outcomes, with a printed ES range of 0.3–0.9; no single pooled effect size is printed for this finding. The largest value (0.9) is for flexibility and muscular fitness; the same study's effect on physical activity level was 0. Ten of the 12 included studies were rated at high risk of bias.
 
 > "For behavioural outcomes, six of eight studies showed medium to large effects (effects size (ES) range: 0.3–0.9)"
 
@@ -46,6 +46,6 @@ Systematic review of 12 RCTs/cluster RCTs in children birth–12 years; effect s
 
 ## Related Claims
 - [Experiential learning interventions improve children's physical activity knowledge with medium to large effects](experiential-learning-child-pa-knowledge.md) — related
-- [Experiential learning interventions among children under five show small to medium effects on behaviour, with evidence needing strengthening](experiential-learning-under-five-pa-behaviour.md) — related
+- [Two parent-facilitated experiential learning interventions showed small to medium effects on infants' tummy time](experiential-learning-under-five-pa-behaviour.md) — related
 - [Experiential learning interventions show medium effects on children's physical activity attitudes in two of three studies](experiential-learning-child-pa-attitudes.md) — related
-- [Heterogeneity of experiential learning intervention effects is high for behaviour outcomes and low for attitude outcomes, with minimal publication bias](heterogeneity-publication-bias-experiential-pa.md) — related
+- [Effects of experiential learning interventions on children's physical activity behaviour vary widely between studies (I2 = 79.9%), while effects on attitudes vary little](heterogeneity-publication-bias-experiential-pa.md) — related

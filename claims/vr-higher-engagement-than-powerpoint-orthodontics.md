@@ -1,7 +1,7 @@
 ---
 type: claim
-title: VR simulation of orthodontic treatment produced higher student engagement and learning satisfaction than PowerPoint analysis
-description: VR simulation of orthodontic treatment produced higher student engagement and learning satisfaction than PowerPoint analysis
+title: "Students reported higher engagement and learning satisfaction with a VR simulation of orthodontic treatment than with PowerPoint analysis"
+description: "Students reported higher engagement and learning satisfaction with a VR simulation of orthodontic treatment than with PowerPoint analysis"
 id: vr-higher-engagement-than-powerpoint-orthodontics
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# VR simulation of orthodontic treatment produced higher student engagement and learning satisfaction than PowerPoint analysis
+# Students reported higher engagement and learning satisfaction with a VR simulation of orthodontic treatment than with PowerPoint analysis
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a randomized cross-over study, VR simulating orthodontic treatment showed higher student engagement and learning satisfaction compared to PowerPoint analysis. [→ Baxmann Martin 2024](#baxmann-martin-2024)
+`q2 i?` In a randomized cross-over study, students reported higher engagement and learning satisfaction with VR simulating orthodontic treatment than with PowerPoint analysis. [→ Baxmann Martin 2024](#baxmann-martin-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Baxmann Martin, Baráth Zoltán, Kárpáti Krisztina. (2024). Efficacy of typodo
 
 `q2 · i?` · `review · r3`
 
-The review reports, citing Chen et al. (2023), a randomized cross-over study of 102 students using VR simulating orthodontic treatment, measuring learning motivation and learning experience; "VR showed higher student engagement and learning satisfaction compared to PowerPoint analysis".
+The review reports, citing Chen et al. (2023), a randomized cross-over study of 102 students using VR simulating orthodontic treatment, measuring self-reported learning motivation and learning experience, not knowledge or skill; "VR showed higher student engagement and learning satisfaction compared to PowerPoint analysis".
 
 > "VR showed higher student engagement and learning satisfaction compared to PowerPoint analysis"
 

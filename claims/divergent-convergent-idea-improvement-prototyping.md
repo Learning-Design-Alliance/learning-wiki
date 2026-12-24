@@ -55,4 +55,4 @@ tSSNA analysis of TDC over time for three teams during 30-minute prototyping ses
 - [Collaborative writing develops through distinct phases, is non-linear and non-cumulative, with sharing of opinions emerging in the last phase](collaborative-writing-phases-nonlinear-opinion-sharing-last.md)
 - [First-generation AR games produced strong collaboration within teams but limited or non-existent collaboration between teams](ar-gen1-strong-within-team-weak-between-team-collaboration.md) — related
 - [Design team members reported that a prototyping exercise promoted exchange of ideas for HLC development, and the workshop it was part of seemed to enhance a shared image of the HLC](prototyping-exercise-promotes-idea-exchange-shared-image.md) — related
-- [Requiring each discipline's contribution from the first assignment improved team cohesion and later collaboration](discipline-interaction-improved-team-cohesion.md) — related
+- [A biophysics instructor reported more cohesive, collaborative student teams when the first assignment needed each discipline's knowledge](discipline-interaction-improved-team-cohesion.md) — related

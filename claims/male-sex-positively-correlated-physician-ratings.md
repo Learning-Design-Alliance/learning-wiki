@@ -45,7 +45,7 @@ Multiple linear regression of questionnaire ratings from 124 second-year medical
 
 
 ## Related Claims
-- [Case/Caucasian race was associated with students' ratings, negatively for appropriateness of actions and professionalism but positively for competence](case-race-associated-with-physician-ratings.md) — related
+- [Medical students' ratings of pictured physicians differed between the white physician's case and the others, but race could not be separated from the clinical case](case-race-associated-with-physician-ratings.md) — related
 - [Male sex and case/Caucasian race were negatively correlated with students' perception that a medical error was committed](gender-race-perceived-medical-error.md) — related
 - [White coats did not alter medical students' ratings of physicians in simulated clinical-error scenarios](white-coat-no-effect-student-ratings.md) — related
 - [Male physicians report higher achalasia knowledge and diagnostic recognition, while female physicians report more self-perceived deficiencies](gender-differences-achalasia-knowledge-turkiye.md) — related

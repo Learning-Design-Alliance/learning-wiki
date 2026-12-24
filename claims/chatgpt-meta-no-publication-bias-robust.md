@@ -65,8 +65,8 @@ Leave-one-out sensitivity analysis in which the meta-analysis was repeated exclu
 
 ## Related Claims
 - [The pooled PBL effect is robust to exclusion of any single study, and no publication bias is detected](pbl-pooled-effect-robust-no-publication-bias.md) — related
-- [The pooled gamification effect is robust across dependence assumptions, quality thresholds, and model specifications, with no evidence of publication bias](gamification-mathematics-robustness-publication-bias.md) — related
-- [Sensitivity and publication-bias analyses indicate the pooled CBL effect is stable despite slight publication bias](cbl-meta-analysis-stability-publication-bias.md) — related
+- [The pooled gamification effect on mathematics motivation holds across dependence assumptions and shows no sign of publication bias, but it shrinks to a non-significant g = 0.107 when lower-quality studies are excluded](gamification-mathematics-robustness-publication-bias.md) — related
+- [The pooled benefit of case-based learning on psychology exam scores stayed significant in sensitivity analyses, but there were signs of slight publication bias](cbl-meta-analysis-stability-publication-bias.md) — related
 - [The pooled effect of writing instruction for US ELL students is robust to sensitivity analyses but funnel plot asymmetry suggests possible missing positive effect sizes](sensitivity-and-bias-checks-ell-writing-meta.md) — related
 - [Publication bias is unlikely to explain the consistency of SRL intervention effect sizes](srl-meta-analysis-no-publication-bias.md) — related
 - [Pooled FC effects on theoretical scores are robust in sensitivity analysis with only minor publication bias](fc-pooled-effects-robust-sensitivity-minor-publication-bias.md) — related

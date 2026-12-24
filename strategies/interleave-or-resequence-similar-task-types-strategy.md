@@ -17,7 +17,7 @@ sources:
 # Interleave practice of highly similar task types that require different strategic responses, or sequence blocked instruction from simpler to more complex subskills, guided by cognitive task analysis
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (5 for, 2 mixed) · 5 studies (4 causal, 1 quant-synthesis), `q3`–`q4` · 3 of 5 report an effect size · 6 claims rest on one study
+> **Evidence** · 7 claims (5 for, 2 mixed) · 8 studies (7 causal, 1 quant-synthesis), `q2`–`q4` · 5 of 8 report an effect size · 5 claims rest on one study
 
 ## Description
 The article recommends that when task types share highly similar surface features but require different responses, practice should be interleaved so students explicitly practice recognizing which procedure applies. Alternatively, blocked instruction can be restructured to "progress from simpler subskills to more complex skills", such as practicing multiplication before adding fractions with different denominators. Because benefits depend on the knowledge structure, the authors "recommend careful cognitive task analysis to support the decision of when to block or interleave".

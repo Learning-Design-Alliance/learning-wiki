@@ -37,7 +37,7 @@ Kühl Susanne J., Schneider Achim, Kestler Hans A., Toberer Matthias, Kühl Mich
 
 `q3 · i?` · `causal · r2`
 
-Quasi-experimental comparison of three assigned study groups (basic n=42, individual n=76, collaborative n=78) in a biochemistry seminar; formative tests at the start of on-site phases. The collaborative group beat both others, with "both p < 0.00001"; no effect size printed.
+Comparison of three study groups in a biochemistry seminar, with whole classes assigned at random (two classes to basic, n=42; four to individual, n=76; four to collaborative, n=78); formative tests at the start of on-site phases. The collaborative group beat both others, with "both p < 0.00001"; no effect size printed. Only 64% (first phase) and 58.7% (second phase) of the collaborative group actually prepared in pairs.
 
 > "students in the collaborative group experienced a significantly higher acquisition of knowledge, divided equally between both conceptual and conditional knowledge, compared to students in the basic and individual groups (Fig. 2a; both p < 0.00001)"
 
@@ -48,6 +48,6 @@ Quasi-experimental comparison of three assigned study groups (basic n=42, indivi
 - [The dyadic-learning advantage is not explained by pairing a more knowledgeable student with a less knowledgeable one; both students benefit](dyad-advantage-not-knowledgeable-partner-effect.md) — related
 - [Students instructed to learn in dyads spend more time on task during the self-study phase than students in the other groups](dyadic-instruction-increases-time-on-task.md) — related
 - [Collaborative dyadic learning in the self-study phase increases students' motivation and interest in the topic](dyadic-learning-raises-motivation-interest.md) — related
-- [The preparatory study material provided matters less than the learning instructions, since almost all students prepared regardless of material](instructions-outweigh-material-inverted-classroom.md) — related
+- [Adding comprehension questions to self-study videos did not significantly raise combined knowledge-test scores in an inverted classroom, while instructing students to prepare in pairs did](instructions-outweigh-material-inverted-classroom.md) — related
 - [Collaborative versus individual problem solving during PF showed no significant benefit for young students' conceptual knowledge or number of generated solution ideas](collaboration-null-effects-pf-young-students.md) — reports the opposite
-- [Collaboration format (individual vs. dyad) was experimentally manipulated alongside feedback format in simulation-based teacher learning](individual-versus-dyad-simulation-collaboration.md) — related
+- [Pre-service teachers who worked in dyads with static expert-solution feedback diagnosed less accurately than those working alone or in dyads with adaptive feedback](individual-versus-dyad-simulation-collaboration.md) — related

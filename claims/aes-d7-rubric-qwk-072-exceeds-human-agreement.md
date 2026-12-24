@@ -46,7 +46,7 @@ Study of six MLP architectures trained on 1567 ASAP D7 essays (80/20 train/test 
 
 
 ## Related Claims
-- [The two human raters of ASAP D7 showed an average inter-rater agreement of 0.60 QWK across rubrics, with rubric-level agreements ranging from 0.46 (Ideas–Conventions) to 0.79 (Ideas–Organization)](d7-human-rater-agreement-qwk-060.md) — related
+- [Two human raters of the ASAP D7 essays agreed at 0.60 QWK on average across four rubrics, from 0.54 for Style to 0.69 for Ideas](d7-human-rater-agreement-qwk-060.md) — related
 - [Among six tested MLP architectures, classifiers achieved higher exact-match accuracy on rubric scores, while regression and ensemble variants achieved higher QWK on some rubrics](aes-architecture-comparison-d7.md) — a narrower finding that bears on this claim
 - [Out-of-the-box LLMs agree with human essay grades far less than human raters agree with each other](llm-essay-scoring-weak-human-agreement.md) — related
 - [The introduction reports that deep learning and NLP techniques predicted fine-grained rubric scores of student essays with success well beyond the agreement level between two human raters](deep-learning-essay-scoring-beyond-human-rater-agreement.md) — possibly the same claim (merge candidate)

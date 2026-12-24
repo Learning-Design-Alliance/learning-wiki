@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2016
 sources:
   - id: sáez-lópez-2016
-    resource: "http://greav.ub.edu/der/"
-    title: "Sáez-López, J.-M., & Rodriguez-Torres, J. (2016). Reviews of Educational Policy regarding one laptop per child: Escuela 2.0 program in Castilla-La Mancha, Spain. Digital Education Review, 29. http://greav.ub.edu/der/"
+    resource: "https://eric.ed.gov/?id=EJ1106190"
+    title: "Sáez-López, J.-M., & Rodriguez-Torres, J. (2016). Reviews of Educational Policy regarding one laptop per child: Escuela 2.0 program in Castilla-La Mancha, Spain. Digital Education Review, 29. https://eric.ed.gov/?id=EJ1106190"
     author: "Sáez-López, J.-M., & Rodriguez-Torres, J."
     q: 1
     i: "?"
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Perceived alignment and relevance of professional development activities increases teachers' likelihood of integrating technology into their teaching. [→ Sáez-López 2016](#saez-lopez-2016)
+`q1 i?` The article cites Kanaya, Light and Culp (2005), who found that teachers who saw professional development as aligned with the content they were expected to teach, and as relevant and useful, were more likely to integrate technology. [→ Sáez-López 2016](#saez-lopez-2016)
 
 ## Evidence
 
 ### Sáez-López 2016
 
-Sáez-López, J.-M., & Rodriguez-Torres, J. (2016). Reviews of Educational Policy regarding one laptop per child: Escuela 2.0 program in Castilla-La Mancha, Spain. Digital Education Review, 29. http://greav.ub.edu/der/
+Sáez-López, J.-M., & Rodriguez-Torres, J. (2016). Reviews of Educational Policy regarding one laptop per child: Escuela 2.0 program in Castilla-La Mancha, Spain. Digital Education Review, 29. https://eric.ed.gov/?id=EJ1106190
 
 `q1 · i?` · `associational · r2`
 

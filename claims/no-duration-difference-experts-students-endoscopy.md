@@ -45,7 +45,7 @@ Group comparison in the training-outcomes analysis of the simulation study (13 n
 
 
 ## Related Claims
-- [In one group with no comparison group, all participants crossed the procedural proficiency threshold in simulated preterm airway endoscopy within 12 assessed trials, with most crossing by the second trial](lc-cusum-proficiency-preterm-airway-endoscopy-simulation.md) — related
+- [All 39 neonatologists and medical students crossed the procedural proficiency threshold in simulated preterm airway endoscopy across 12 assessed trials, most by the second trial](lc-cusum-proficiency-preterm-airway-endoscopy-simulation.md) — related
 - [Both groups maintain proficiency at a retention session 7–14 days after training without refresher instruction](retention-maintained-seven-to-fourteen-days-endoscopy.md) — related
 - [Assessment of simulated endoscopy performance shows high inter-rater reliability for success classifications and time measures](high-inter-rater-reliability-endoscopy-assessment.md) — related
 - [Fewer non-critical Errors and no procedure-duration difference: PBP advantage did not extend to every measure](pbp-noncritical-errors-and-duration-not-significant.md) — related

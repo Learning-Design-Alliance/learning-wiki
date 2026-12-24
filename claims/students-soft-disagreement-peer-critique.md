@@ -50,4 +50,4 @@ Conversation-analytic coding of gallery walk breakout-room video in a 5th-grade 
 - [Collaboration was sustained after both direct and soft disagreements, with no rude behaviors observed](collaboration-sustained-after-disagreements.md)
 - [Nearly all peer critique disagreements were resolved, mostly through concession, with co-construction appearing only in soft and mixed disagreements](disagreement-resolution-consensus-concession.md) — related
 - [Mixed and exclusively soft disagreement episodes featured more extended turns and more perspectives than exclusively direct episodes](mixed-soft-episodes-longer-more-perspectives.md) — related
-- [Students' resolution of both direct and soft disagreements promoted collective knowledge advancement while maintaining a positive socio-emotional climate](resolution-promotes-collective-knowledge-advancement.md) — related
+- [In an online science club, fifth graders who resolved direct and soft disagreements during peer critique went on to correct misunderstandings and improve their group models](resolution-promotes-collective-knowledge-advancement.md) — related

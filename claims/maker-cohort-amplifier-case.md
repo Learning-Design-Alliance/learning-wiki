@@ -47,5 +47,5 @@ Case study of the Maker Learning @ Home cohort, an amplifier structure in which 
 - [In the Learner Variability Navigator case, feedback loops across multiple partners generated an output of need that the authors say simple surveys may not have produced](lvn-generator-feedback-loop-case.md) — related
 - [Some initiatives fit no single generalized structure: the OER for Racial Justice project required a novel generator-plus-catalyzer combination](oer-racial-justice-novel-structure.md) — related
 - [AI-supported prototyping combined with educator feedback loops accelerated development and surfaced usability issues early in one K-2 literacy tool project](ai-prototyping-accelerates-development-with-feedback-loops.md) — related
-- [Presenting prototypes to community partners created a sense of accountability among students that extended beyond grading](community-presentation-created-accountability-pressure.md) — related
+- [Two undergraduates who presented a prototype to community partners reported pressure to make it work for the community, not just for the grade](community-presentation-created-accountability-pressure.md) — related
 - [In a three-month field test, exploration and learning-organization functionalities were the most used, while social and data-ethics functionalities were used least](idsa-field-test-functionality-usage-rankings.md) — related

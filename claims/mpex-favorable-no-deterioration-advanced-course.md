@@ -12,7 +12,7 @@ newest_evidence: 2002
 sources:
   - id: michael-c-wittmann-2002
     resource: "https://doi.org/10.48550/arXiv.physics/0209006"
-    title: "Michael C. Wittmann. (2002). Limitations in predicting student performance on standardized tests. Originally published 1998. [doi:10.48550/arXiv.physics/0209006](https://doi.org/10.48550/arXiv.physics/0209006)"
+    title: "Michael C. Wittmann. (2002). Limitations in predicting student performance on standardized tests. [doi:10.48550/arXiv.physics/0209006](https://doi.org/10.48550/arXiv.physics/0209006)"
     author: Michael C. Wittmann
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Michael C. Wittmann 2002
 
-Michael C. Wittmann. (2002). Limitations in predicting student performance on standardized tests. Originally published 1998. [doi:10.48550/arXiv.physics/0209006](https://doi.org/10.48550/arXiv.physics/0209006)
+Michael C. Wittmann. (2002). Limitations in predicting student performance on standardized tests. [doi:10.48550/arXiv.physics/0209006](https://doi.org/10.48550/arXiv.physics/0209006)
 
 `q2 · i?` · `associational · r1`
 
@@ -53,5 +53,5 @@ MPEX administered to the same 10 matched students pre and post instruction. The 
 - [Pre-post survey results show students enter introductory science classes with epistemological expectations about two-thirds in accord with their instructor's, and leave with expectations unchanged or deteriorated](mpex-pre-post-expectations-deteriorate.md) — a broader claim this one bears on
 - [Traditional lecture science courses tend to deteriorate student epistemic expectations, while epistemology-focused pedagogies produce positive gains](lecture-courses-deteriorate-expectations-epistemology-pedagogies-gain.md) — a broader claim this one bears on
 - [CLASS Personal Interest and Real World Connection clusters typically show negative shifts, though some instructional approaches produce positive shifts](class-relevance-clusters-typically-negative-shifts.md) — related
-- [Ordinary physics courses produce negative or zero shifts in students' expert-like beliefs, while model-building and explicit belief-development courses produce positive shifts](physics-instruction-belief-shifts-meta-analysis.md) — a broader claim this one bears on
+- [Students' expert-like beliefs about physics fell on average in ordinary physics courses and rose in courses focused on model-building or on developing beliefs](physics-instruction-belief-shifts-meta-analysis.md) — a broader claim this one bears on
 - [Student attitudes (MPEX) showed very little change over the semester in the algebra-based PI course, while instructor evaluation scores dropped significantly in that course](pi-mpex-attitudes-little-change.md) — related

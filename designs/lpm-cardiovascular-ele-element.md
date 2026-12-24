@@ -17,7 +17,7 @@ sources:
 # Interactive e-learning environment embedding a lumped-parameter cardiovascular model with virtual clinical cases
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The e-learning environment (ELE) was built in Microsoft Powerpoint, published as a PDF and hosted on the Sheffield Minerva managed learning environment. It combined physiology modules, three pathology areas with interactive pre-computed lumped-parameter model results, and "Three virtual cases ... developed for each pathology to map the model information and help the students place the physiology and model results in clinical context", with built-in questions on diagnosis, treatment, pathophysiology and severity. Outputs were pre-computed rather than solved in real time.
@@ -39,7 +39,7 @@ The e-learning environment (ELE) was built in Microsoft Powerpoint, published as
 
 ### Claims
 - [Lpm Ele Improves Cvs Knowledge Questions](../claims/lpm-ele-improves-cvs-knowledge-questions.md) [+M]
-- [Lpm Ele Positive Student Feedback](../claims/lpm-ele-positive-student-feedback.md) [+M]
+- [Lpm Ele Positive Student Feedback](../claims/lpm-ele-positive-student-feedback.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

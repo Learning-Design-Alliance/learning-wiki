@@ -17,7 +17,7 @@ sources:
 # Use detailed, comprehensive system prompts and patient-like prompt language to optimize LLM virtual patient performance
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 design, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 design, 1 theoretical), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 In the Future Directions section the author recommends refinements informed by the study's limitations: "performance might be improved if the system prompt is more detailed and comprehensive, reducing the demand on inferential reasoning", and prompts should "adopt language that matches how real patients communicate" to improve Humanlike ratings. For limitations not addressable through prompting, the author suggests a 2-stage cascaded architecture with a gatekeeper, fine-tuning on real doctor-patient interactions, and adding voice and visual capabilities.

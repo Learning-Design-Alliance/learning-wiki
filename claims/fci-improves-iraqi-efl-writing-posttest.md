@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores
-description: Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores
+title: "Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class"
+description: "Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class"
 id: fci-improves-iraqi-efl-writing-posttest
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores
+# Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
@@ -48,7 +48,7 @@ Ramyar O. Qader and Fadime Yalcin Arslan. (2019). THE EFFECT OF FLIPPED CLASSROO
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental non-equivalent control group study of 66 Iraqi sophomore EFL students; independent-sample t-test on post-test writing scores showed a significant difference between the flipped (x =6.17, N=34) and traditional (x =5.31, N=32) groups, with the printed result "(T=2.013, P=0.048)". No effect size is reported.
+Quasi-experimental non-equivalent control group study of 66 Iraqi sophomore EFL students in two intact classes taught by the same instructor; independent-sample t-test on post-test writing scores showed a significant difference between the flipped (x =6.17, N=34) and traditional (x =5.31, N=32) groups, with the printed result "(T=2.013, P=0.048)". No effect size is reported.
 
 > "an independent-sample t-test revealed that at the end of the FCI program there was a significant difference betw een the mean scores of the experimental group ( x =6.17, N=34, SD=1.72) and the control group ( x =5.31, N=32, SD=1.76)"
 
@@ -67,16 +67,16 @@ Descriptive statistics (Table 2) for the same quasi-experiment show the experime
 
 ## Related Claims
 - [Iraqi EFL learners reported infrastructure, technology, and social barriers to flipped classroom implementation](fci-implementation-barriers-iraq.md) — related
-- [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
+- [EFL student teachers taught a course with YouTube videos, discussion and slides scored higher on a content test than a group taught by lecture](youtube-integration-higher-efl-posttest-scores.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
 - [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
-- [A sixteen-week process-based writing intervention produced significantly higher writing performance than product-based instruction in Vietnamese grade-10 EFL classes](process-approach-improves-efl-writing-vietnamese-secondary.md) — related
+- [Vietnamese grade-10 EFL students in a class taught writing with a process approach for sixteen weeks scored significantly higher at post-test than a class taught with a product approach](process-approach-improves-efl-writing-vietnamese-secondary.md) — related
 - [Flipped ESL/EFL grammar instruction produced significant achievement gains on a grammar test while nonflipped in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — related
 - [Flipped classroom instruction produces higher functional writing skills than traditional teaching among third-year ESP business majors](flipped-classroom-improves-functional-writing-esp-business-majors.md) — related
-- [Experimental-group students' achievement scores rose significantly from pre-test to post-test under the flipped classroom strategy](fcrs-pre-post-achievement-gain.md) — related
+- [Students in a flipped classroom section scored higher on an achievement test after the course than before it, and higher than a traditionally taught section](fcrs-pre-post-achievement-gain.md) — related
 - [Students taught by a teacher with no flipped-learning experience showed statistically significant improvements in EFL composition writing proficiency over a 15-week flipped course](flipped-learning-significant-writing-gains-nfe-group.md) — related
-- [Posttest writing means favored the discussion group descriptively but the difference was not statistically significant](posttest-descriptive-means-not-significant.md) — related
+- [The group discussion class's higher posttest writing mean was not significant and was no larger than its lead at pretest](posttest-descriptive-means-not-significant.md) — related
 - [Wiki-based instruction improved business writing more than traditional instruction among 60 second-year Business Administration EFL students at one Saudi university](wikis-improve-business-writing-skills-efl.md) — related
 - [Prior EFL flipped-classroom studies report positive but partly non-significant performance effects](prior-flipped-efl-studies-mixed-performance-evidence.md) — related
 - [A class taught with a project-based flipped model averaged higher on a Business English translation test than a traditionally taught class after one 16-week semester (84.4 vs 79.8)](flipped-translation-competence-posttest-gain.md) — related
@@ -93,8 +93,8 @@ Descriptive statistics (Table 2) for the same quasi-experiment show the experime
 - [Flipped classroom instruction produces higher post-test self-regulation scores than traditional lecturing among Saudi preparatory-year university students](flipped-classroom-raises-srl-saudi-preparatory-2019.md) — related
 - [Simulation-based flipped instruction produced significantly greater progress in EFL written production than traditional instruction, regardless of pre-treatment level](simulation-instruction-greater-writing-progress.md) — related
 - [In a cake-decorating art club, students taught with a flipped classroom strategy scored significantly higher on creative product post-tests than students taught with traditional strategies.](flipped-classroom-outperforms-traditional-cake-decorating-creativity.md) — related
-- [Flipped instruction produces significantly higher grammatical competence posttest scores than non-flipped instruction among basic EFL users (very large effect).](flipped-vs-nonflipped-grammar-posttest.md) — related
-- [Flipped instruction produces significantly higher paragraph writing posttest scores than non-flipped instruction among basic EFL users (small effect).](flipped-vs-nonflipped-writing-posttest.md) — related
+- [Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult beginners in English](flipped-vs-nonflipped-grammar-posttest.md) — related
+- [Flipped instruction produced higher paragraph writing posttest scores than lecture-based instruction among low-achieving adult beginners in English](flipped-vs-nonflipped-writing-posttest.md) — related
 - [Flipped instruction produced significantly higher sixth-grade science post-test scores than traditional instruction in a UAE quasi-experimental pilot](flipped-instruction-higher-grade6-science-posttest.md) — related
 - [Flipped classroom implementation improves grade 9 students' Math achievement but not Science, English or IT achievement](fc-improves-math-not-other-subjects.md) — related
 - [Flipped classroom instruction improves undergraduate course success more than traditional instruction](flipped-classroom-improves-course-success.md) — related

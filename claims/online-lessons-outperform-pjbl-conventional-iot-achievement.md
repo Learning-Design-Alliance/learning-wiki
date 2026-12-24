@@ -52,4 +52,4 @@ A quasi-experimental post-test comparison with 125 Thai Grade 9 students in thre
 - [At post-test the STEM PjBL group scored significantly higher in all three test sections after Holm correction, with the largest difference in quantitative problem solving (Section B)](pjbl-optics-section-level-posttest-differences.md) — related
 - [PjBL students achieved higher physics achievement than DI students in a grade X quasi-experiment](pjbl-higher-physics-achievement-than-di.md) — related
 - [A vocational class taught wireframing with project-based blended learning scored higher than a conventionally taught class, but it already had higher wireframe scores beforehand](pjbl-improves-wireframe-learning-outcomes.md) — related
-- [Blended problem-based learning produced significantly higher posttest academic achievement than PBL and traditional lecture instruction](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
+- [Nursing students in a blended problem-based learning class scored significantly higher on the course exam than those in problem-based or lecture classes](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related

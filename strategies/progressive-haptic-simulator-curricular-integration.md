@@ -17,7 +17,7 @@ sources:
 # Progressively integrate haptic simulators from basic skills to complex surgical tasks across the curriculum
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 4 studies (2 review, 1 quant-synthesis, 1 associational), `q2` · 0 of 4 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 4 studies (2 review, 1 quant-synthesis, 1 associational), `q2`–`q3` · 0 of 4 report an effect size · 5 claims rest on one study
 
 ## Description
 The review recommends a staged curricular integration of haptic virtual simulators so learners gain familiarity with the technology over time before tackling complex procedures. It proposes starting "with basic skill (eg, knot tying) at early stages of curricular training followed by progression to complex surgical tasks (eg, tumor resection in a haptic-enabled VS) at later stages". Curricular integration should be complemented with hands-on simulator practice prior to training sessions.

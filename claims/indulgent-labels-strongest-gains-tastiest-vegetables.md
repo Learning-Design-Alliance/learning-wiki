@@ -45,5 +45,5 @@ Narrative review reporting Turnwald and colleagues' (2019) multi-site randomized
 
 
 ## Related Claims
-- [Taste-testing showed large effects on behavioral outcomes but was usually combined with other experiential strategies](taste-testing-large-behavioral-effects-usually-combined.md) — related
-- [Experiential learning approaches improve fruit and vegetable consumption or preference (Md = 0.68), within the Zone of Desired Effects](experiential-learning-fv-consumption-md-0-68.md) — related
+- [Most programmes that included taste-testing had small effects on children's eating behaviour, and the one with a large effect also involved gardening](taste-testing-large-behavioral-effects-usually-combined.md) — related
+- [School healthy-eating programmes using experiential learning, such as gardening and cooking, had a mean effect of d = 0.68 on fruit and vegetable consumption or preference, though over half of the effect sizes were minimal](experiential-learning-fv-consumption-md-0-68.md) — related

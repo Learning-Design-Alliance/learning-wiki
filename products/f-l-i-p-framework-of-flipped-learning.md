@@ -13,7 +13,7 @@ generated:
 # F-L-I-P framework of flipped learning
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The Flipped Learning Network's framework for implementing flipped learning through flexible environments, a student-centered learning culture, intentional content, and professional educators.

@@ -42,7 +42,7 @@ Based on its findings, the study recommends that "English teachers have to use b
 
 - [Brainstorming instruction raised 10th-grade students' total creative-thinking posttest scores in English relative to conventional teaching](../claims/brainstorming-improves-creative-thinking-posttest-english.md) [+W]
 - [Brainstorming instruction raised English-language achievement-test scores relative to conventional teaching](../claims/brainstorming-improves-english-achievement.md) [+W]
-- [Brainstorming instruction improved each creative-thinking skill — fluency, flexibility and originality — on the posttest](../claims/brainstorming-improves-fluency-flexibility-originality.md) [+W]
+- [Tenth graders taught English with brainstorming scored higher than conventionally taught students on fluency, flexibility and originality after instruction](../claims/brainstorming-improves-fluency-flexibility-originality.md) [+W]
 
 ## Related Strategies
 

@@ -44,5 +44,5 @@ The article reports, citing the meta-analysis by Cai et al. (2022), that "GBL sc
 
 ## Related Claims
 - [GBL shows a moderate-to-large effect on cognitive outcomes (g = 0.67) but no significant improvement in metacognitive outcomes (reported by Barz et al., 2024)](barz-2024-gbl-cognitive-g-0-67-no-metacognitive-gain.md) — related
-- [In Study 2, scaffolded prompts before error-based self-explanation improved self-explanation quality and monitoring accuracy relative to comparisons, with no comprehension differences across prompt conditions](scaffolded-prompts-error-based-self-explanation-study2.md) — related
+- [In Study 2, scaffolded prompts before error-based self-explanation improved explanation quality over standard and no prompts, and monitoring accuracy over no prompts only, with no comprehension differences](scaffolded-prompts-error-based-self-explanation-study2.md) — related
 - [Flipped learning shows a small overall advantage over traditional instruction (g = 0.37) with very large heterogeneity across studies](flipped-learning-overall-effect-heterogeneity.md) — related

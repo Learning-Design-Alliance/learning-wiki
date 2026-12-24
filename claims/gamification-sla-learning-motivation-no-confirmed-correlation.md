@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Gamification studies in SLA show positive results on learning achievement and motivation but without confirmed correlation between the two
-description: Gamification studies in SLA show positive results on learning achievement and motivation but without confirmed correlation between the two
+title: "Studies of gamification in university second-language courses mostly report better motivation and engagement, but few confirm a link to learning outcomes"
+description: "Studies of gamification in university second-language courses mostly report better motivation and engagement, but few confirm a link to learning outcomes"
 id: gamification-sla-learning-motivation-no-confirmed-correlation
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Gamification studies in SLA show positive results on learning achievement and motivation but without confirmed correlation between the two
+# Studies of gamification in university second-language courses mostly report better motivation and engagement, but few confirm a link to learning outcomes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Kétyi (2016) showed positive results on learning and motivation but could not confirm any correlation between the two variables; the review concludes results suggest a lack of solid correlations between gamification, motivation and cognitive processes. [→ Boudadi 2020](#boudadi-2020)
+`q2 i?` One reviewed study, Kétyi (2016), showed positive results on learning and motivation but could not confirm any correlation between the two variables; the review concludes results suggest a lack of solid correlations between gamification, motivation and cognitive processes. [→ Boudadi 2020](#boudadi-2020)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Boudadi, N. A., & Gutiérrez-Colón, M. (2020). Effect of Gamification on studen
 
 `q2 · i?` · `review · r2`
 
-One reviewed study gamified four language courses using Busuu and Lifeline and "showed positive results on learning and motivation but could not confirm any correlation between the two variables."
+The review covers 15 papers from 2011 to 2019 and finds results mostly positive for motivation and engagement, with only a few studies confirming clear links to learning outcomes; one paper reported a negative effect on learning. One reviewed study gamified courses in four languages using Busuu and Lifeline and "showed positive results on learning and motivation but could not confirm any correlation between the two variables."
 
 > "Kétyi (2016) gamified courses of four different languages using Busuu and Lifeline. After the experiment, the author showed positive results on learning and motivation but could not confirm any correlation between the two variables."
 

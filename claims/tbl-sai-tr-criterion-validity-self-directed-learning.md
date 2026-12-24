@@ -49,4 +49,4 @@ Criterion validity correlation analysis between TBL-SAI-TR and the Turkish Self-
 - [The Turkish TBL-SAI shows high internal consistency with a Cronbach's α of 0.90 after item refinement](tbl-sai-tr-cronbach-alpha-090.md) — related
 - [The TBL-SAI-TR shows stable test–retest measurements over two weeks with intraclass correlations between 0.88 and 0.90](tbl-sai-tr-test-retest-icc-088-090.md) — related
 - [Expert panel content validation of the TBL-SAI-TR yields an average content validity index of 0.95](tbl-sai-tr-content-validity-cvi-095.md) — related
-- [Criterion validity testing related QCGE-SAS subscale correlations and a regression on objectively graded group products for a laboratory subsample](qcge-sas-criterion-validity-learning-outcomes.md) — related
+- [Of four self-rated group engagement dimensions, only conceptual-to-consequential engagement predicted graded group products, and social engagement was unrelated to self-reported learning](qcge-sas-criterion-validity-learning-outcomes.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Rubric application boosts student performance and skill acquisition across dental disciplines
-description: Rubric application boosts student performance and skill acquisition across dental disciplines
+title: "Rubric use was associated with better student performance and skill acquisition in ten of 23 dental education studies"
+description: "Rubric use was associated with better student performance and skill acquisition in ten of 23 dental education studies"
 id: rubrics-boost-student-performance-skill-acquisition
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Rubric application boosts student performance and skill acquisition across dental disciplines
+# Rubric use was associated with better student performance and skill acquisition in ten of 23 dental education studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Rubric use was most frequently associated with improved student performance and skill acquisition, reported in ten of the included studies. [→ Gadbail Amol Ramchandra 2026](#gadbail-amol-ramchandra-2026)
+`q3 i?` Rubric use was most frequently associated with improved student performance and skill acquisition, reported in ten of the 23 included studies, most of which were cross-sectional or observational. [→ Gadbail Amol Ramchandra 2026](#gadbail-amol-ramchandra-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Gadbail Amol Ramchandra, Gondivkar Shailesh M., Yuwanati Monal B., Sonone Archan
 
 `q3 · i?` · `review · r3`
 
-Narrative synthesis across the review's 23 studies of educational impact. The review states rubric application demonstrated "significant instructional advantages, most significantly in boosting student performance and skill acquisition"; no effect sizes were pooled.
+Narrative synthesis across the review's 23 studies of educational impact. The review states rubric application demonstrated "significant instructional advantages, most significantly in boosting student performance and skill acquisition"; no effect sizes were pooled. Most included studies were cross-sectional or observational, and several had no comparison group.
 
 > "rubric application within dental education demonstrated significant instructional advantages, most significantly in boosting student performance and skill acquisition (10 studies)"
 
@@ -45,4 +45,4 @@ Narrative synthesis across the review's 23 studies of educational impact. The re
 
 
 ## Related Claims
-- [Rubrics enhance grading consistency and inter-rater reliability in dental education assessment](rubrics-enhance-grading-consistency-dental-education.md) — related
+- [Rubric-based grading in dental education mostly showed high inter-rater reliability, especially among faculty](rubrics-enhance-grading-consistency-dental-education.md) — related

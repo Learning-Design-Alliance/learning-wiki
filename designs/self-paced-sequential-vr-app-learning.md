@@ -17,7 +17,7 @@ sources:
 # Self-paced sequential mobile learning with mandatory theme progression
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 5 studies (2 causal, 1 review, 1 qualitative, 1 design), `q2`–`q3` · 0 of 5 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 5 studies (2 qualitative, 1 causal, 1 review, 1 design), `q1`–`q3` · 0 of 5 report an effect size · 5 claims rest on one study
 
 ## Description
 A mobile learning design in which nursing students work through patient safety themes on a smartphone application at their own pace, asked "to use the application more than three times for 2 weeks while learning the five themes at their own pace". To counter reduced concentration in app-based education, "the participants had to complete one theme prior to proceeding to the next one", enforcing sequential progression through the themes.
@@ -41,7 +41,7 @@ A mobile learning design in which nursing students work through patient safety t
 
 - [Vr App Patient Safety Knowledge Gain](../claims/vr-app-patient-safety-knowledge-gain.md) [+M]
 - [Tutors and students identified advantages of the fully online format, including participation from across Africa, cost-effectiveness and learning at one's own time and pace](../claims/online-ebm-module-advantages-global-access-flexibility.md) [+W]
-- [E-learning fosters learner autonomy and self-directed learning by enabling students to control pace, time, and content](../claims/elearning-fosters-learner-autonomy-self-direction.md) [+W]
+- [Thai business-English students interviewed after a blended course said its e-learning let them control the time and pace of study and take responsibility for their own learning](../claims/elearning-fosters-learner-autonomy-self-direction.md) [+W]
 - [Nursing students raised concerns about group formation, teaching pace, evaluation methods, and off-task risk during self-directed study](../claims/concerns-grouping-pace-evaluation-self-discipline.md) [~W]
 - [Learners appreciated pace control and topic repetition in a technology-enhanced language learning program](../claims/pace-flexibility-appreciated-language-learning-study.md) [+W]
 

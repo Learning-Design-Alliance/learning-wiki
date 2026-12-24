@@ -45,7 +45,7 @@ Narrative synthesis across the five HTKS studies in the review; the HTKS require
 
 
 ## Related Claims
-- [No significant effects of the intervention were detected on children's behavioral self-regulation (HTKS)](transmedia-math-supplement-no-htks-effect.md) — reports the opposite
+- [A preschool math supplement of videos, digital games, and hands-on activities had no detectable effect on children's behavioral self-regulation](transmedia-math-supplement-no-htks-effect.md) — reports the opposite
 - [Body-oriented programs increase preschoolers' behavioral self-regulation (HTKS) within groups over 12 weeks](body-oriented-programs-increase-preschool-self-regulation-htks.md) — related
 - [YMP participation was associated with improvements in attentional capacities in five of six studies](ymp-improve-attentional-capacities.md) — related
 - [Children whose mothers took the RoR parent programme scored higher on a behavioral regulation task at post-test than a non-randomised control group (large effect)](ror-improved-children-behavioral-regulation.md) — related

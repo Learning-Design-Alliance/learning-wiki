@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Video review raises learning interest under virtual simulation but not under hands-on activity
-description: Video review raises learning interest under virtual simulation but not under hands-on activity
+title: "Video review raised students' self-reported interest overall; the gain was significant within virtual simulation but not within hands-on activity, and the interaction was not significant"
+description: "Video review raised students' self-reported interest overall; the gain was significant within virtual simulation but not within hands-on activity, and the interaction was not significant"
 id: video-review-raises-interest-only-in-virtual-simulation
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Video review raises learning interest under virtual simulation but not under hands-on activity
+# Video review raised students' self-reported interest overall; the gain was significant within virtual simulation but not within hands-on activity, and the interaction was not significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
@@ -56,7 +56,7 @@ Zhanyong Qi, Jiayi Wang, Yue Du, Xinyue Zhang. (2026). The effect of blended lea
 
 `q3 · i?` · `causal · r2`
 
-Pairwise contrast from the same ANCOVA showing the video-review interest benefit only "under virtual simulation conditions"; the discussion states there was no significant interest difference between video and non-video students in hands-on activities.
+Pairwise contrast from the same ANCOVA showing a significant video-review interest benefit "under virtual simulation conditions"; the interaction was not significant, so the two gains were not shown to differ; the discussion states there was no significant interest difference between video and non-video students in hands-on activities.
 
 > "Under virtual simulation conditions, participants with video exposure demonstrated higher interest perception than those without (MD = 1.12, p = 0.008)."
 
@@ -66,7 +66,7 @@ Pairwise contrast from the same ANCOVA showing the video-review interest benefit
 ## Related Claims
 - [Without video review, hands-on activities enhance vocational students' practical skill performance more effectively than virtual simulations](hands-on-beats-virtual-simulation-without-video-review.md) — related
 - [Video review enhances practical skill performance in both modalities and eliminates the hands-on versus virtual simulation difference](video-review-eliminates-modality-performance-gap.md) — related
-- [Video review produces more structured reflective behavior patterns, with modality-specific video interaction sequences](video-review-structured-reflective-behavior-patterns.md) — related
+- [Students who could review a video while practising circuit fault detection showed more recurring action sequences than students who could not, and the sequences differed between virtual and hands-on practice](video-review-structured-reflective-behavior-patterns.md) — related
 - [Video review scaffolds self-regulated learning, and hands-on activity groups show greater self-regulation than virtual simulation groups](video-review-scaffolds-self-regulated-learning.md) — related
 - [Hands-on activity groups show fewer erroneous operations than correct ones, and hands-on with video review students use video more than virtual simulation peers](hands-on-lower-error-frequency-higher-video-use.md) — related
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related

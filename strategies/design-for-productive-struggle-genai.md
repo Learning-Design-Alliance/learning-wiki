@@ -45,7 +45,7 @@ Among the review's actionable takeaways, it recommends that instructors "Design 
 
 - [Across the reviewed corpus, explanation-first and solution-withholding designs, graduated hints, and test- and rubric-grounded assessment are consistently associated with more positive reported outcomes than unconstrained chat interfaces](../claims/genai-design-patterns-outcome-valence.md) [+W]
 - [Classroom deployments report faster help and higher perceived understanding when assistance emphasizes explanation, pseudocode, and staged hints while withholding final solutions by default](../claims/tutoring-deployment-outcome-signals.md) [+W]
-- [Hint-not-solution is the most challenging rubric dimension, with scores ranging from 6% to 81% across models](../claims/hint-not-solution-most-challenging-dimension.md) [~W]
+- [Small language models varied widely in giving hints without giving away the solution, scoring from 6% to 81% across 11 models](../claims/hint-not-solution-most-challenging-dimension.md) [~W]
 - [Positive GenAI personalization outcomes commonly co-occur with artifact grounding, quality assurance loops, graduated scaffolding, and AI literacy integration](../claims/implementation-conditions-positive-outcomes.md) [+W]
 
 ## Related Patterns

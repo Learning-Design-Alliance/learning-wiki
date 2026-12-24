@@ -45,7 +45,7 @@ Authors' stated boundary condition in the Discussion: the effect may have been e
 
 
 ## Related Claims
-- [SBTT increases awareness of teamwork through role clarification and precise communication, including a defined team leader](sbtt-awareness-teamwork-roles-communication.md) — related
+- [Anaesthesia personnel report that in situ simulation-based team training made them more aware of teamwork through role clarification and precise communication, including a defined team leader](sbtt-awareness-teamwork-roles-communication.md) — related
 - [Prior studies associate named caps with improved perceived teamwork and communication, but objective performance assessment was lacking before this study](named-caps-prior-perceived-benefits.md) — related
 - [The observed performance benefit corresponds to approximately a 10% increase in TEAM score, consistent with prior simulation studies of positive communication, cognitive aids, and structured role allocation](named-caps-ten-percent-team-score-increase.md) — related
 - [Wearing named caps is associated with higher instructor-assessed team performance (TEAM score) in simulated critical care scenarios](named-caps-higher-team-performance-simulation.md) — related

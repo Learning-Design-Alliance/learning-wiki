@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Participants required GSR user-knowledge of learning goals, progress, learning type, emotions, and background, with privacy safeguards and informed consent
-description: Participants required GSR user-knowledge of learning goals, progress, learning type, emotions, and background, with privacy safeguards and informed consent
+title: "Participants wanted generative social robots (GSRs) to know students' learning goals, progress, learning type and grades, with privacy safeguards and informed consent, but were divided on emotion detection"
+description: "Participants wanted generative social robots (GSRs) to know students' learning goals, progress, learning type and grades, with privacy safeguards and informed consent, but were divided on emotion detection"
 id: gsr-user-knowledge-personalization-requirements
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 3
 ---
 
-# Participants required GSR user-knowledge of learning goals, progress, learning type, emotions, and background, with privacy safeguards and informed consent
+# Participants wanted generative social robots (GSRs) to know students' learning goals, progress, learning type and grades, with privacy safeguards and informed consent, but were divided on emotion detection
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` All participants agreed the robot needs access to user information related to learning, including goals, progress, learning type, and grades. [→ S. Vonschallen 2026](#s-vonschallen-2026)
+`q2 i?` All participants agreed the robot needs access to user information related to learning; the items individual participants named were goals, progress, learning type, and grades. [→ S. Vonschallen 2026](#s-vonschallen-2026)
 `q2 i?` Support for emotion detection was divided: some participants wanted the robot to understand user emotions, while others opposed it as not useful or too intrusive for privacy. [→ S. Vonschallen 2026 (2)](#s-vonschallen-2026-2)
 
 ## Evidence

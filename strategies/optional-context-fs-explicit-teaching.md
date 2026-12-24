@@ -39,8 +39,8 @@ Because the study found "no significant differences in learning gains between te
 ## Claims
 
 - [Adding sentence context to explicit teaching of formulaic sequences does not improve learning gains compared to explicit teaching without context for low-proficiency learners.](../claims/no-context-benefit-explicit-fs-low-proficiency.md) [+W]
-- [Explicit teaching of formulaic sequences added to a traditional coursebook course produces significantly better receptive form-meaning learning than traditional coursebook instruction alone, with large effect sizes.](../claims/explicit-fs-teaching-beats-coursebook-only.md) [+W]
-- [Explicit teaching combined with incidental exposure to formulaic sequences in the coursebook is superior to traditional coursebook instruction alone in a classroom setting.](../claims/explicit-plus-incidental-fs-superior.md) [+W]
+- [Low-proficiency EFL students explicitly taught formulaic sequences on top of a coursebook course scored higher on receptive form-meaning tests than students taught with the coursebook alone, with large effect sizes](../claims/explicit-fs-teaching-beats-coursebook-only.md) [+W]
+- [Students given about 160 minutes of explicit teaching of formulaic sequences alongside their coursebook knew more of them than students who only met them in the coursebook, and still did three weeks later](../claims/explicit-plus-incidental-fs-superior.md) [+W]
 - [The degree of salience of formulaic sequences embedded in traditional coursebook instruction (occurrence in vocabulary exercises vs. meaning-focused input only) has no significant effect on learning gains.](../claims/coursebook-salience-no-effect-fs-learning.md) [~W]
 
 ## Related Strategies

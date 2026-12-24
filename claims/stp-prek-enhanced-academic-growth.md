@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adding social–emotional and self-regulation training to an intensive summer readiness class yields greater growth in academic achievement than parent training or standard summer programming
-description: Adding social–emotional and self-regulation training to an intensive summer readiness class yields greater growth in academic achievement than parent training or standard summer programming
+title: "Adding social–emotional and self-regulation training to an intensive summer readiness class yields greater growth on a standardized achievement test than parent training or standard summer programming"
+description: "Adding social–emotional and self-regulation training to an intensive summer readiness class yields greater growth on a standardized achievement test than parent training or standard summer programming"
 id: stp-prek-enhanced-academic-growth
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Adding social–emotional and self-regulation training to an intensive summer readiness class yields greater growth in academic achievement than parent training or standard summer programming
+# Adding social–emotional and self-regulation training to an intensive summer readiness class yields greater growth on a standardized achievement test than parent training or standard summer programming
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Children in the STP-PreK Enhanced group experienced greater growth across time in academic achievement compared to children in the other groups. [→ Graziano 2016](#graziano-2016)
+`q3 i?` Children in the STP-PreK Enhanced group experienced greater growth across time in academic achievement, measured with the Woodcock–Johnson III, compared to children in the other groups. [→ Graziano 2016](#graziano-2016)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Graziano, P. A., & Hart, K. (2016). Beyond behavior modification: Benefits of so
 
 `q3 · i?` · `causal · r?`
 
-Linear mixed models on data from a randomized trial of 45 preschoolers with externalizing behavior problems randomized to three intervention packages showed "greater growth across time in academic achievement" for the enhanced group; the article prints no standardized effect size for this group difference.
+Linear mixed models on data from a randomized trial of 45 preschoolers with externalizing behavior problems randomized to three intervention packages showed "greater growth across time in academic achievement" for the enhanced group; the article prints no standardized effect size for this group difference. Growth did not differ between groups on the Bracken school readiness test or on parent and teacher ratings of kindergarten readiness.
 
 > "Children in the STP-PreK Enhanced group, however, experienced greater growth across time in academic achievement, emotion knowledge, emotion regulation, and executive functioning compared to children in the other groups."
 

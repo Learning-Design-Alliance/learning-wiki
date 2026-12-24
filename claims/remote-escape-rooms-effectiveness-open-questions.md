@@ -45,7 +45,7 @@ The authors' own discussion, citing a meta-analysis (reference 14) as the articl
 
 
 ## Related Claims
-- [A remote educational escape room for databases produced a statistically significant pre-to-post knowledge increase with a large effect size (r=0.69)](remote-escape-room-database-learning-gains.md) — a narrower finding that bears on this claim
+- [Students scored higher on a database test right after a remote educational escape room than right before it (r=0.69), in a study with no comparison group](remote-escape-room-database-learning-gains.md) — a narrower finding that bears on this claim
 - [Students liked the escape room more than computer lab sessions but only slightly agreed they learned more from it](escape-room-vs-lab-sessions-preference.md) — related
-- [About half of teams (89 of 185) completed the escape room within the time limit, with a mean completion time of 93.4 minutes, and the last puzzle was the hardest](escape-room-team-performance-completion.md) — related
+- [About half of teams (89 of 185) completed the two-hour database escape room, taking 93.4 minutes on average, and the last puzzle, which required writing application code, needed the most hints](escape-room-team-performance-completion.md) — related
 - [Virtual escape rooms face challenges of technical malfunction, low survey response rates, missing in-person moderators, and narrow topical focus](virtual-escape-room-challenges.md) — related

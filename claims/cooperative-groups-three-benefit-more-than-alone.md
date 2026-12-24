@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students using explicit strategies in mixed-ability collaborative groups of three with rotating roles benefit more in problem-solving than when working alone
-description: Students using explicit strategies in mixed-ability collaborative groups of three with rotating roles benefit more in problem-solving than when working alone
+title: "Students who solve physics problems with explicit strategies in mixed-ability groups are reported to benefit more than when working alone, and groups of three with rotating roles are recommended"
+description: "Students who solve physics problems with explicit strategies in mixed-ability groups are reported to benefit more than when working alone, and groups of three with rotating roles are recommended"
 id: cooperative-groups-three-benefit-more-than-alone
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Students using explicit strategies in mixed-ability collaborative groups of three with rotating roles benefit more in problem-solving than when working alone
+# Students who solve physics problems with explicit strategies in mixed-ability groups are reported to benefit more than when working alone, and groups of three with rotating roles are recommended
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Working on problem-solving with explicit strategies in mixed-ability collaborative groups benefited students more than working alone. [→ Singh 2023](#singh-2023)
-`q2 i?` Groups of three with Manager, Skeptic and Checker/Recorder roles were arrived at as optimal via qualitative video research; members and roles rotate to discourage free-riding. [→ Singh 2023 (2)](#singh-2023-2)
+`q2 i?` Groups of three, with Manager, Skeptic and Checker/Recorder roles, were chosen after qualitative video research on groups of various sizes; the authors advise changing roles every week and group members about every 3 weeks to discourage free-riding. [→ Singh 2023 (2)](#singh-2023-2)
 
 ## Evidence
 

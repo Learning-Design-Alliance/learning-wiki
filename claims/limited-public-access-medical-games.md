@@ -48,5 +48,5 @@ Authors' observation from the reviewed corpus: "We did not detect any standard f
 ## Related Claims
 
 - [Educational game adoption is hindered along socio-cultural, educational, and technological dimensions, including social rejection, limited accessibility to games and technology, and high development costs.](barriers-to-educational-games-three-dimensions.md)
-- [Game implementations were mostly single-institution and single-setting, limiting evidence quality and diffusion](single-institution-single-setting-implementations.md)
+- [Most serious-game projects in medical education were implemented at only one institution, which lowered the rated quality of their evidence](single-institution-single-setting-implementations.md)
 - [Behaviourism and cognitivism are the predominant pedagogical strategies among medical-game developers](behaviourism-cognitivism-predominant-game-pedagogy.md) — related

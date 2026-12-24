@@ -46,7 +46,7 @@ Subgroup multilevel regression comparing facilities with a data collection syste
 
 ## Related Claims
 - [The positive effect of supervision alone is largest when both quality assurance and data collection systems are present](both-organisational-contexts-largest-supervision-effect.md) — related
-- [Supervision alone is positively associated with clinical quality only in facilities with quality assurance activities](quality-assurance-moderates-supervision-effect.md) — related
+- [Supervision alone is associated with better clinical quality in facilities with quality assurance activities, but not in facilities without them](quality-assurance-moderates-supervision-effect.md) — related
 - [Supervision alone is not significantly associated with clinical quality in sick child healthcare](supervision-alone-not-associated-with-clinical-quality.md) — reports the opposite
 - [Supervision combined with feedback is significantly associated with better clinical quality](supervision-with-feedback-associated-with-quality.md) — related
 - [A perceived supportive work environment is positively associated with higher-quality care](supportive-environment-associated-with-quality.md) — related

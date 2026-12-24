@@ -45,6 +45,6 @@ The same multilevel meta-analysis of 36 studies found "An overall significant di
 
 
 ## Related Claims
-- [High and low CI practice do not differ significantly in overall relatively permanent gains (Δ pre-retention)](ci-no-long-term-gain-difference.md) — related
+- [High and low contextual interference (CI) practice do not differ significantly in overall relatively permanent gains (Δ pre-retention) in PE and sports skills](ci-no-long-term-gain-difference.md) — related
 - [Only 20% of pooled performance outcomes agree with the paradoxical contextual interference effects](ci-paradox-supported-in-20-percent-outcomes.md) — related
 - [Low (blocked) and high (random/serial) contextual interference practice do not differ significantly in acute skill gains (Δ pre-post) in PE and sports contexts](ci-no-acquisition-advantage-difference.md) — related

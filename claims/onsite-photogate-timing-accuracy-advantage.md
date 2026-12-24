@@ -47,4 +47,4 @@ Authors' summary of technical performance across students' submissions in the on
 ## Related Claims
 - [Students' courses of action differed by instrumentation: photogate and tape-timer groups centred on numbers and dots with motion concepts rare, while probeware groups centred on motion concepts](lab-discourse-differs-by-instrumentation.md) — related
 - [Overlaying mass times calculated acceleration with net force from force plates provides a compelling visual connection to Newton's Second Law](ma-overlay-net-force-visual-connection-second-law.md) — related
-- [Custom home experiment kits for remote introductory physics labs met critical learning goals, with students perceiving benefits beyond simulations or instructor-provided data](home-experiment-kits-met-critical-learning-goals.md) — related
+- [Students in a remote introductory physics lab reported learning from home experiment kits in ways simulations or supplied data would not allow, and the instructors judged that the kits met most course learning goals](home-experiment-kits-met-critical-learning-goals.md) — related

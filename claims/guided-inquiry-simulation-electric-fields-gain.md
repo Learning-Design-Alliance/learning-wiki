@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Guided inquiry with electric field simulations significantly improves AP physics students' electric field content performance"
-description: "Guided inquiry with electric field simulations significantly improves AP physics students' electric field content performance"
+title: "AP physics students' electric field scores rose from pre-test to next-day post-test after guided inquiry with electric field simulations, in one study without a comparison group"
+description: "AP physics students' electric field scores rose from pre-test to next-day post-test after guided inquiry with electric field simulations, in one study without a comparison group"
 id: guided-inquiry-simulation-electric-fields-gain
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.19044/esj.2020.v16n33p1"
     title: "Espinoza, F. (2020). Impact of Guided Inquiry with Simulations on Knowledge of Electricity and Wave Phenomena. European Scientific Journal, ESJ, 16 (33), 1. https://doi.org/10.19044/esj.2020.v16n33p1"
     author: Espinoza, F.
-    q: 2
+    q: 1
     i: 3
     kind: causal
     rigour: 1
 ---
 
-# Guided inquiry with electric field simulations significantly improves AP physics students' electric field content performance
+# AP physics students' electric field scores rose from pre-test to next-day post-test after guided inquiry with electric field simulations, in one study without a comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r1` · `q1` · `i3` large
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` AP physics students showed a statistically significant pre-to-post improvement in electric field content performance after field-line sketching and Electric Field Hockey activities. [→ Espinoza 2020](#espinoza-2020)
+`q1 i3` AP physics students' electric field scores rose significantly from pre-test to post-test after field-line sketching and Electric Field Hockey activities; there was no comparison group. [→ Espinoza 2020](#espinoza-2020)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Espinoza, F. (2020). Impact of Guided Inquiry with Simulations on Knowledge of Electricity and Wave Phenomena. European Scientific Journal, ESJ, 16 (33), 1. https://doi.org/10.19044/esj.2020.v16n33p1
 
-`q2 · i3` · `causal · r1`
+`q1 · i3` · `causal · r1`
 
-Study II: 24 students completed an 8-question electric fields pre/post assessment after sketching field lines in an online simulator and playing Electric Field Hockey. The paired t-test was significant, "t = 6.70, p <.001", with a large Cohen's d = 1.98 reported in Table 5.
+Study II, which had no comparison group: 24 students completed an 8-question electric fields pre/post assessment after sketching field lines in an online simulator and playing Electric Field Hockey. The paired t-test was significant, "t = 6.70, p <.001", with a large Cohen's d = 1.98 reported in Table 5.
 
 > "for the Electric Fields it is t = 6.70, p <.001, and for the wave characteristics  t = 5.28, p <.001"
 
@@ -52,4 +52,4 @@ Study II: 24 students completed an 8-question electric fields pre/post assessmen
 - [Social tensions were frequent and heated on Day 1 and decreased on Days 2 and 3, with students shifting toward exploring phenomena more broadly](efh-social-tensions-decreased-over-days.md) — related
 - [Students conflate magnetic poles with electric charges, failing to distinguish a bar magnet from an electric dipole](electric-magnetic-dipole-confusion.md) — related
 - [Disturbances were frequent and illustrated all three tension types when the new tool was introduced, then reduced over time without disappearing](efh-disturbances-frequent-at-onset.md) — related
-- [Guided inquiry with wave simulations significantly improves AP physics students' wave characteristics content performance](guided-inquiry-simulation-wave-characteristics-gain.md) — related
+- [AP physics students' wave characteristics scores rose from pre-test to next-day post-test after guided inquiry with wave simulations, in one study without a comparison group](guided-inquiry-simulation-wave-characteristics-gain.md) — related

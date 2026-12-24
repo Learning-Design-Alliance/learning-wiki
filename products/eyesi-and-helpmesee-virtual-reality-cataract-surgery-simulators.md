@@ -32,7 +32,7 @@ EyeSi and HelpMeSee are virtual-reality cataract-surgery simulation systems deve
 ### Claims
 - [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](../claims/vrs-safer-than-supervised-cataract-training.md) [+M]
 - [The EyeSi Surgical Simulator can differentiate VRS novices from experts, providing construct validity evidence](../claims/eyesi-differentiates-novices-from-experts-vrs.md) [+M]
-- [Repeated simulator attempts improve VRS performance, with expert groups showing no further improvement](../claims/vrs-simulator-performance-curves-improve.md) [+M]
+- [Novices' and residents' scores on vitreoretinal surgery simulators rose over repeated attempts, while experienced surgeons' scores did not improve in two small studies](../claims/vrs-simulator-performance-curves-improve.md) [+M]
 - [No evidence currently supports transfer of simulator-based VRS training to the operating room](../claims/no-evidence-vrs-simulator-transfer-operating-room.md) [~M]
 - [Twenty-eight studies of the Eyesi cataract training modules collectively demonstrated all five sources of validity evidence, with strong data for each parameter except response processes.](../claims/eyesi-cataract-all-five-validity-sources-28-studies.md) [+M]
 - [In a randomised controlled trial reported within the review, trainees who trained with the Eyesi achieved significant improvements in wet-lab capsulorhexis performance compared with a no-training control group.](../claims/eyesi-training-improved-capsulorhexis-versus-no-training-control.md) [+M]

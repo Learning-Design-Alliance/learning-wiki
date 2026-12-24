@@ -47,7 +47,7 @@ Semi-structured interviews (45–60 minutes) with 15 CALD-background occupationa
 
 ## Related Claims
 - [CALD students negotiate cultural differences in Australian simulation norms while drawing on cultural background as a strength](cald-cultural-identity-negotiation-sbl.md) — related
-- [SBL enhances clinical skills and confidence in health professions students from CALD backgrounds](sbl-enhances-cald-student-clinical-skills-confidence.md) — a broader claim this one bears on
+- [Health professions students from culturally and linguistically diverse backgrounds report gains in clinical skills and confidence from simulation-based learning](sbl-enhances-cald-student-clinical-skills-confidence.md) — a broader claim this one bears on
 - [CALD students showed significantly greater confidence and skill gains from SBL than domestic students in comparative studies](sbl-greater-gains-cald-than-domestic-students.md) — related
 - [Linguistic and cultural barriers are the most frequently mentioned challenges CALD students face in SBL](linguistic-cultural-barriers-sbl-cald-students.md) — related
 - [Language barriers impose internal translation, delayed responses and hesitation to speak for CALD students in simulation-based learning](language-barriers-delayed-translation-sbl.md) — related

@@ -50,5 +50,5 @@ Agreement analysis (Bland-Altman) of paired checklist and GRS percentage scores 
 - [ChatGPT 3.5 grading with the best prompt was significantly lower than official IELTS examiner grades, indicating systematic bias in absolute grading](llm-grades-significantly-lower-than-examiners.md) — related
 - [Error distributions differed directionally across LLMs: Claude produced more false positives (14.2%), whereas Gemini and ChatGPT produced more false negatives (25.9% and 47.9%, respectively)](llm-ospe-asymmetric-error-patterns.md) — related
 - [Checklist and GRS scores correlate very strongly in a high-stakes undergraduate OSCE](checklist-grs-strong-correlation-osce.md) — related
-- [GRS identifies station-level failures that checklist scores do not capture in a high-stakes OSCE](grs-discriminates-station-failures-checklists-miss.md) — related
+- [In one 15-station OSCE, examiners' global ratings recorded six station failures where checklist scores recorded none, although global ratings were higher overall](grs-discriminates-station-failures-checklists-miss.md) — related
 - [GRS scores are significantly higher than checklist scores in a high-stakes undergraduate exit OSCE](grs-scores-higher-than-checklist-osce.md) — possibly the same claim (merge candidate)

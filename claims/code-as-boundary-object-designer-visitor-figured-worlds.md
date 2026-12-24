@@ -48,5 +48,5 @@ Thematic, phenomenographic analysis of visitor interactions in the single-case s
 ## Related Claims
 - [In a public computation space, visitors appropriate designers' code, producing figured worlds dissonant from the designers' intent](visitor-appropriation-of-code-dissonant-figured-worlds.md) — related
 - [Public code play supports visitors' multi-level explanations of emergent patterns in agent-level terms](public-code-play-supports-agent-level-explanations.md) — related
-- [The bilingual cultural map functioned as a boundary object supporting divergent interpretations across students, museum educators, and end-users without requiring semantic consensus](cultural-map-boundary-object-distributed-cognition.md) — related
+- [The authors of a two-student case study interpret their bilingual cultural map as a boundary object that students, museum educators and end-users can each read differently without needing to agree on its meaning](cultural-map-boundary-object-distributed-cognition.md) — related
 - [The authors report that visitors to public computation spaces, many strangers to science, can engage creatively and authentically with scientific work](public-computation-visitors-engage-creatively-and-authentically.md) — related

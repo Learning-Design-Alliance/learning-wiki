@@ -66,9 +66,8 @@ Same end-of-term survey (176 respondents). The article contrasts the two DP2 sub
 ## Related Claims
 - [Students reported positive usability and acceptance of MentorChat](mentorchat-positive-usability-acceptance.md) — related
 - [Students rated ChatGPT highly for completing activities more quickly, among the highest-scoring survey items in both courses](chatgpt-rated-high-for-speed-of-completion.md) — related
-- [Undergraduate learners rated CyberAGENTS positively, with scenario authenticity highest and challenge difficulty alignment lowest](cyberagents-positive-learner-perceptions.md) — related
 - [Students rated the flipped-learning component highest and the GenAI module lower, with GenAI rated stronger for ideation than for time saving or direct output use](genai-rated-for-ideation-not-time-saving.md) — related
-- [Qualitative interviews with 23 students support the survey results, indicating the digital tutor supported students' learning processes](qualitative-interviews-support-learning-support.md) — a narrower finding that bears on this claim
+- [In 23 interviews, students generally said the digital tutor supported their learning](qualitative-interviews-support-learning-support.md) — a narrower finding that bears on this claim
 - [Students report learning from tutor-web quizzes: 53 of 60 surveyed students found last questions easier than first](student-survey-learning-quizzes.md) — related
 - [Students rated the peer-assisted simulation workshops highly, with mean satisfaction scores above 4 of 5](high-satisfaction-peer-simulation-workshops.md) — related
 - [Students rated the 2-day mCLEIMS course very highly, with global satisfaction of 4.93 on a 5-point scale and item scores from 4.79 to 4.96](mcleims-high-satisfaction-ratings.md) — related

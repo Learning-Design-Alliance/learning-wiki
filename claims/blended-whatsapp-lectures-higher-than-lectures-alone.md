@@ -42,7 +42,7 @@ Review's Table 1 summary of the Khan et al. prospective cluster randomisation st
 > "Knowledge outcomes significantly higher in W/L and L/W/L than lectures but no difference between W/L and L/W/L"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review gives two durations for the Gon et al. study: 2 months in the text and 5 months in Table 1.
 
 ## Related Claims
 

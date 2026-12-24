@@ -46,6 +46,5 @@ A statement in the Introduction motivating the proposal, attributed by the autho
 
 ## Related Claims
 - [Using quotes from mythical historical figures as a motivating educational resource is proposed as one of the fundamental contributions of an electromagnetism teaching approach](historical-quotes-motivating-resource-electromagnetism.md) — related
-- [Project/problem-based learning in an introductory electromagnetism course has students take an active role in constructing their own knowledge while developing soft and social skills](pbl-active-role-electromagnetism-course.md) — related
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](students-report-hands-on-learning-most-effective.md) — related
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — related

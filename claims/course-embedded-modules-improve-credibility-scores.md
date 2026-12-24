@@ -51,7 +51,7 @@ Single-group pretest–posttest study of 87 undergraduates in two sections of an
 - [Gains in source evaluation held regardless of the order in which students took the two assessment forms](gains-robust-to-test-form-order.md) — possibly the same claim (merge candidate)
 - [After the modules, students engaged in lateral reading far more often, rising from 3 of 87 students at pretest to 67 of 87 at posttest](lateral-reading-increased-post-intervention.md) — related
 - [Objective nutrition knowledge increased significantly after the 'Eat This!' online lecture series](eat-this-objective-knowledge-increase-significant.md) — related
-- [Theory-based EBP teaching improved EBP skills, with fluctuations over time and mixed results for distinguishing credibility of online sources](ebp-skills-gains-fluctuations.md) — related
+- [Health students' self-reported evidence-based practice skills were higher after theory-based teaching, but the gains rose and fell over time](ebp-skills-gains-fluctuations.md) — related
 - [A web-based EBP tool usable from computer, smartphone, or iPad significantly improved overall research skills among nursing and nutrition student groups](web-based-ebp-tool-improved-research-skills.md) — related
 - [Medical students taught via an asynchronous online learning module achieved significantly higher knowledge test scores than students taught via an in-person lecture in nutritional medicine](olm-higher-test-scores-than-ipl-nutritional-medicine.md) — related
 - [Each repeated enrollment in the emergency module adds on average 0.88 points to the final exam score](repeated-module-enrollment-raises-exam-score.md) — related

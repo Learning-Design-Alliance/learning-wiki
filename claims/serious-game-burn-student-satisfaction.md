@@ -46,4 +46,4 @@ Student satisfaction ANCOVA from the randomized trial (Table 4): adjusted differ
 
 ## Related Claims
 - [Teacher satisfaction with the clinical encounter was significantly higher in the serious game group than in the control group](serious-game-burn-teacher-satisfaction.md) — related
-- [Students' perceived usability of the game declined significantly across lessons while focused attention, aesthetics, and satisfaction remained stable](gbl-perceived-usability-declined-across-lessons.md) — related
+- [Among 19 middle school students playing a computational thinking game, perceived usability ratings fell across the lessons, while focused attention, aesthetics, and satisfaction did not change significantly](gbl-perceived-usability-declined-across-lessons.md) — related

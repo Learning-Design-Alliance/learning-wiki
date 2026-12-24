@@ -47,7 +47,7 @@ Interview study of 34 academic physicians; the authors report that broader domai
 
 ## Related Claims
 - [Emotionally sensitive communication and interpersonal relationship skills are the least represented themes with limited systematic longitudinal development](emotional-competencies-least-represented.md) — possibly the same claim (merge candidate)
-- [Tutoring participation fostered tutors' metacognitive development, relational skills, empathy, and emerging professional identity](tutor-development-through-peer-tutoring.md) — related
+- [Senior medical students who tutored in a near-peer program described growth in metacognition, relational skills, empathy and professional identity](tutor-development-through-peer-tutoring.md) — related
 - [Students report that EI supports interpersonal relationships and teamwork through empathy, active listening, and conflict management](ei-teamwork-empathy-conflict-management.md) — related
 - [Physicians engage in lifelong learning through contextual, social, and independent processes](contextual-social-independent-lifelong-learning-processes.md) — related
 - [Academic physicians conceptualize lifelong learning as serving three purposes: maintaining competence, personal growth and fulfillment, and professional stewardship](three-purposes-physician-lifelong-learning.md) — related

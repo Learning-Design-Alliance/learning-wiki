@@ -306,7 +306,7 @@ actions:
         practice
     evidence:
     - claim: dbss-reduces-clinical-practice-error-rates
-      marker: +M
+      marker: +W
       anchor: Fitting the design to a situation
       contrast: causal
       scope:
@@ -365,7 +365,7 @@ actions:
       quote: Build consequential and corrective feedback into the scenario and give each error a written debrief screen.
     evidence:
     - claim: vp-mooc-learning-from-errors
-      marker: +M
+      marker: +W
       anchor: Fitting the design to a situation
       contrast: descriptive
       scope:

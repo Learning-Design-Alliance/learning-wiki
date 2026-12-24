@@ -53,4 +53,4 @@ Mixed ANOVA in the same classroom-level RCT on the SSIS social skills subscale f
 - [PTR-YC reduces preschool children's directly observed challenging behavior more than business-as-usual](ptr-yc-reduces-observed-challenging-behavior-vs-bau.md) — related
 - [Typical early childhood providers implemented PTR-YC with very high fidelity, while BAU classrooms completed almost none of the process steps](ptr-yc-high-fidelity-by-typical-providers.md) — related
 - [The treatment effect on social skills was moderated by a significant Condition × Pretest × State interaction, significant only in State A](social-skills-condition-pretest-state-interaction.md) — related
-- [SSIS-CIP produces small-to-medium positive effects on teacher-rated social skills in primary-grade classrooms](ssis-cip-teacher-rated-social-skills-effects.md) — related
+- [SSIS-CIP raised teacher-rated social skills by a small amount in primary classrooms, mainly in classes that started low, with no difference in independently observed social behavior](ssis-cip-teacher-rated-social-skills-effects.md) — related

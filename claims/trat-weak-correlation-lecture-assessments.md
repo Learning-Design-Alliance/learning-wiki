@@ -1,7 +1,7 @@
 ---
 type: claim
-title: TRAT scores correlate only very low-to-low with lecture assessment scores, with significance limited to a few topics
-description: TRAT scores correlate only very low-to-low with lecture assessment scores, with significance limited to a few topics
+title: "TRAT scores mostly correlate weakly with lecture assessment scores, with significant correlations for only two of the eight topics"
+description: "TRAT scores mostly correlate weakly with lecture assessment scores, with significant correlations for only two of the eight topics"
 id: trat-weak-correlation-lecture-assessments
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# TRAT scores correlate only very low-to-low with lecture assessment scores, with significance limited to a few topics
+# TRAT scores mostly correlate weakly with lecture assessment scores, with significant correlations for only two of the eight topics
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
@@ -38,7 +38,7 @@ Bell, E. C. (2022). Individual Vs. team based readiness assurance testing in pha
 
 `q2 · i?` · `associational · r1`
 
-Spearman correlation analysis of the same 69-student cohort's TRAT scores against lecture assessments. The study reports "predominantly weak ( -.2 < r < .3) correlations"; Table 1 shows significance only for TRAT 1 with Exam 1 (p < .05) and Final Exam (p < .005), and TRAT 5 with Final Exam (p < .05). No single effect size is printed for the overall pattern.
+Spearman correlation analysis of the same 69-student cohort's TRAT scores against lecture assessments. The study reports "predominantly weak ( -.2 < r < .3) correlations"; Table 1 shows significance only for TRAT 1 with Exam 1 (p < .05) and Final Exam (r = .41, p < .005), and TRAT 5 with Final Exam (p < .05). No single effect size is printed for the overall pattern.
 
 > "In contrast, team readiness assurance tests exhibited predominantly weak ( -.2 < r < .3) correlations with lecture assessment scores."
 
@@ -50,5 +50,5 @@ Spearman correlation analysis of the same 69-student cohort's TRAT scores agains
 - [IRAT performance shows a stronger association with final exam performance than TRAT performance does](irat-stronger-final-exam-association-than-trat.md) — related
 - [Neither IRAT nor TRAT distinguishes itself in correlation with module high scores, with isolated significant correlations on difficult topics](rat-module-high-scores-no-distinction.md) — related
 - [Topic-level assistant question volume correlates significantly with student self-reported topic difficulty (Spearman ρ = 0.491, p = 0.008, 28 matched topics)](question-volume-correlates-self-reported-difficulty.md) — related
-- [Preclass preparation, measured as average iRAT performance, was the only significant predictor of exam performance in each course unit.](irat-preparation-predicts-exam-performance.md) — related
+- [In a team-based biochemistry course, average iRAT score, used as a proxy for preclass preparation, predicted performance on every unit exam, while gender, historically marginalized status and generational status did not](irat-preparation-predicts-exam-performance.md) — related
 - [Individual scores correlated significantly with team scores across tests in both gamified cohorts, with correlations becoming stronger as the tests progress.](team-scores-correlate-individual-scores.md) — related

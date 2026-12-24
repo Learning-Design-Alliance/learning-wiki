@@ -49,7 +49,7 @@ Independent samples t tests on the cognitive load questionnaire (post-test only)
 - [VR game-based learning imposed lower perceived cognitive load than the Web platform on both mental effort and mental load](vr-dgbl-lower-cognitive-load-than-web.md) — related
 - [Perceived mental workload does not differ between 3D VR and 2D video acclimatisation groups](nasa-tlx-no-difference-3d-vr.md) — related
 - [Self-reported mental effort increased less across tasks in the ChatGPT condition while perceived difficulty rose equally in both groups](chatgpt-flatter-mental-effort-trajectory.md) — related
-- [The teachable agent reduced mental effort but not mental load: the groups did not differ significantly on mental load](chat-melody-mental-effort-not-mental-load.md) — related
+- [Students who worked with the teachable agent reported lower mental effort than students who worked alone, while the difference in reported mental load was not significant](chat-melody-mental-effort-not-mental-load.md) — related
 - [AI assistance reduces subjective mental effort across all tasks even when it does not reduce completion time, dissociating time and effort](ai-effort-reduction-time-effort-dissociation.md) — related
 - [Students perceived IVR-based 3D modeling as more intuitive, natural, and immersive, and as improving spatial ability, more than CVR-based 3D modeling](ivr-3d-modeling-student-perceptions.md) — related
 - [IVR-based social studies lessons lowered both Mental Load and Mental Effort dimensions of cognitive load relative to conventional teaching](ivr-lower-mental-load-and-effort.md) — related

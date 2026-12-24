@@ -17,7 +17,7 @@ sources:
 # Reconsider assigned problem-set size and stop collecting problem solutions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 Based on students performing comparably while completing only a small number of reported out-of-class problems each week, the article recommends that 'instructors may wish to reconsider the size of their assigned problem sets'. It further suggests that moving away from collecting problem solutions, which did not degrade performance, is a route for instructors who want to avoid plagiarism issues in introductory courses.
@@ -41,7 +41,7 @@ Based on students performing comparably while completing only a small number of 
 
 - [Final exam performance in the learner-controlled section did not differ statistically significantly from prior sections that used required weekly problem sets.](../claims/learner-controlled-homework-comparable-exam-performance.md) [+W]
 - [A learner-controlled homework section showed a statistically significant larger FCI normalized gain than prior sections with required weekly problem sets (0.57 vs 0.45).](../claims/learner-controlled-homework-larger-fci-gain.md) [+W]
-- [Most students engaged only superficially with the reflective homework reports, and report quality and practice quantity did not correlate with grades or problem-solving proficiency.](../claims/superficial-reflection-no-correlation-with-grades.md) [+W]
+- [In one physics section of 24 students, most reflected only superficially in homework reports, and neither report quality nor amount of reported practice correlated with grades](../claims/superficial-reflection-no-correlation-with-grades.md) [+W]
 
 ## Related Strategies
 

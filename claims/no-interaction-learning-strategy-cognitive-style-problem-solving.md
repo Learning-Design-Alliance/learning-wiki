@@ -49,7 +49,7 @@ Multivariate interaction test (Model * Cognitive Style) in the quasi-experiment:
 
 ## Related Claims
 - [Field-independent students show higher problem-solving ability than field-dependent students in junior high social studies](field-independent-higher-problem-solving-than-field-dependent.md) — related
-- [Junior high students taught with Problem-Based Learning show higher problem-solving ability than students taught with Direct Instruction](pbl-higher-problem-solving-than-direct-instruction-social-studies.md) — related
+- [Seventh graders taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest](pbl-higher-problem-solving-than-direct-instruction-social-studies.md) — related
 - [Learning strategy shows a significant multivariate effect on problem-solving ability measures](learning-strategy-significant-multivariate-effect-problem-solving.md) — related
 - [PBL and traditional teaching have different effects on pre-service teachers’ perceptions of problem-solving ability, with PBL more influential](pbl-difference-problem-solving-perception.md) — related
-- [Giftedness interacts significantly with instruction type on the learning and recall outcomes in the 2×2×2 study](giftedness-instruction-interaction-significant.md) — related
+- [Inventing before instruction led to better far transfer and calculation than studying an example first for gifted seventh graders, but not for non-gifted students](giftedness-instruction-interaction-significant.md) — related

@@ -47,4 +47,4 @@ Chi-squared comparison of first-assessment correctness distributions across grad
 
 ## Related Claims
 - [Content-area difficulty is non-uniform: students perform better on energy-based mechanics than force-based mechanics and struggle most with momentum](content-area-difficulty-momentum-hardest.md) — related
-- [Adopting diversified formative assessment significantly improved grade discrimination among BOPPPS-PBL cohorts, unlike the subjective pre-reform daily-performance evaluation](diversified-formative-assessment-improved-grade-discrimination.md) — related
+- [Formative assessment scores were more spread out in the cohorts assessed with diversified methods during BOPPPS-PBL teaching than in the earlier cohorts graded on subjective daily performance](diversified-formative-assessment-improved-grade-discrimination.md) — related

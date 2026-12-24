@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.18608/jla.2026.9143"
     title: "Hilliger, I., Pérez-Sanagustín, M., González, C., Villalobos, E. and Celis, S. (2026). A GAI-Based Chatbot for Scaffolding Self-Regulated Learning: Insights from a Design-Based Research Approach. Journal of Learning Analytics, 13(1), 74–88. https://doi.org/10.18608/jla.2026.9143"
     author: Hilliger, I., Pérez-Sanagustín, M., González, C., Villalobos, E. and Celis, S.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
@@ -24,11 +24,11 @@ sources:
 # Chatbot engagement was highly uneven: 8 of 15 voluntary users interacted continuously while 7 interacted superficially
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Interaction-log analysis in the third cycle showed a small subset of students (8 out of 15) interacted continuously, averaging 23.6 messages and 10.9 conversational runs, while the rest averaged 1.3 messages and almost no conversational runs. [→ Hilliger 2026](#hilliger-2026)
+`q1 i?` Interaction-log analysis in the third cycle showed a small subset of students (8 out of 15) interacted continuously, averaging 23.6 messages and 10.9 conversational runs, while the rest averaged 1.3 messages and almost no conversational runs. [→ Hilliger 2026](#hilliger-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Hilliger, I., Pérez-Sanagustín, M., González, C., Villalobos, E. and Celis, S. (2026). A GAI-Based Chatbot for Scaffolding Self-Regulated Learning: Insights from a Design-Based Research Approach. Journal of Learning Analytics, 13(1), 74–88. https://doi.org/10.18608/jla.2026.9143
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
 Analysis of interaction logs from 15 of 34 enrolled students who voluntarily used the web-based chatbot in Education and Society during first semester 2024. Superficial users (7 of 15) averaged 1.3 messages (95% CI = [0.59, 1.98]) and 0.14 conversational runs.
 

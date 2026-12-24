@@ -55,7 +55,7 @@ Discussion supports learning primarily when learners are doing generative cognit
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Evidence-based rubric scripting produced more high-quality discussion than future-thinking scripting in long-term small-group collaboration.](../claims/evidence-based-rubric-scripting-more-quality-discussion.md) [+W]
+- [Groups asked to back their collaboration rubric scores with evidence had more high-quality discussion than groups asked to plan improvements](../claims/evidence-based-rubric-scripting-more-quality-discussion.md) [+W]
 - [Preschoolers judge peers who contribute more to class discussions as more intelligent, higher-achieving, nicer, and more liked by the teacher](../claims/frequent-contributors-judged-more-competent-warm.md) [~W]
 
 ## Related Elements

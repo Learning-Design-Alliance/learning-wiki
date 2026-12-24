@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Explicit vocabulary instruction produced higher ESP reading comprehension posttest scores than implicit vocabulary instruction
-description: Explicit vocabulary instruction produced higher ESP reading comprehension posttest scores than implicit vocabulary instruction
+title: "Mechatronics students in a class taught vocabulary explicitly scored higher on ESP reading comprehension than a class taught it implicitly"
+description: "Mechatronics students in a class taught vocabulary explicitly scored higher on ESP reading comprehension than a class taught it implicitly"
 id: explicit-vocabulary-instruction-higher-esp-reading-comprehension-than-implicit
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Explicit vocabulary instruction produced higher ESP reading comprehension posttest scores than implicit vocabulary instruction
+# Mechatronics students in a class taught vocabulary explicitly scored higher on ESP reading comprehension than a class taught it implicitly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Kusumawati, E., & Widiati, U. (2017). The Effects of Vocabulary Instructions on 
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental pretest–posttest study of 54 Mechatronics students at the Electronic Engineering Polytechnic Institute of Surabaya; independent samples t-test and one-way ANOVA showed the explicit group “outperformed the group receiving implicit vocabulary instruction in comprehending ESP reading.” Posttest means were 77.4074 (EVI) vs 67.6852 (IVI).
+Quasi-experimental pretest–posttest study of 54 Mechatronics students at the Electronic Engineering Polytechnic Institute of Surabaya; independent samples t-test and one-way ANOVA showed the explicit group “outperformed the group receiving implicit vocabulary instruction in comprehending ESP reading.” Posttest means were 77.4074 (EVI) vs 67.6852 (IVI). The groups were two existing classes of 27, not randomly assigned, and the explicit class also used the PANORAMA reading strategy while the implicit class used conventional reading strategies, so the difference cannot be credited to vocabulary instruction alone.
 
 > "Independent samples t-test and one way ANOVA used in analyzing the data revealed that the group receiving explicit vocabulary instruction outperformed the group receiving implicit vocabulary instruction in comprehending ESP reading."
 
@@ -46,4 +46,4 @@ Quasi-experimental pretest–posttest study of 54 Mechatronics students at the E
 
 ## Related Claims
 - [NLP instruction significantly improves ESP reading comprehension of Iranian undergraduate EFL learners](nlp-instruction-improves-esp-reading-comprehension.md) — related
-- [Explicit instruction of metacognitive reading strategies produced significantly higher post-test reading comprehension scores than traditional instruction among low-proficiency Jordanian EFL university students](metacognitive-strategy-instruction-raises-efl-reading-posttest.md) — related
+- [Low-proficiency Jordanian EFL university students in a class taught metacognitive reading strategies explicitly scored higher on a reading post-test than a class taught traditionally](metacognitive-strategy-instruction-raises-efl-reading-posttest.md) — related

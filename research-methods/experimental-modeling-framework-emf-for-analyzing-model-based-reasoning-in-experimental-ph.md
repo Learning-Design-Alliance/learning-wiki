@@ -12,7 +12,7 @@ generated:
 # Experimental Modeling Framework (EMF) for analyzing model-based reasoning in experimental physics
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 10 claims (9 for, 1 mixed) · 7 studies (6 qualitative, 1 causal), `q2` · 0 of 7 report an effect size · 10 claims rest on one study
+> **Evidence** · 10 claims (9 for, 1 mixed) · 7 studies (6 qualitative, 1 causal), `q1`–`q2` · 0 of 7 report an effect size · 10 claims rest on one study
 
 ## Description
 The EMF describes how physicists iteratively revise system models, physical apparatus, and measurement tools in response to discrepant measurements and predictions. It defines models as "abstract representations used to explain aspects of the real world and predict scientific phenomena" and divides systems into a Physical System and a Measurement System. Modeling proceeds through five phases: Model Construction, Prediction, Comparison, Proposal, and Revision. The authors use it as an a priori analysis scheme for think-aloud troubleshooting interviews.
@@ -30,11 +30,11 @@ The EMF describes how physicists iteratively revise system models, physical appa
 - **Modeling Framework for Experimental Physics**: The Modeling Framework for Experimental Physics describes the process by which physicists bring measurements and predictions from models into agreement. It is "composed of several interconnected subtasks": making measurements, constructing models, making comparisons between data and predictions to identify discrepancies, proposing causes for those discrepancies, and enacting revisions to resolve them. The framework distinguishes physical models/apparatus from measurement models/apparatus, and in this article it serves as the a priori basis for the coding scheme and for designing the think-aloud assessment activity. (Laura Ríos et al. (2019))
 
 ### Claims
-- [Students engage in model-based reasoning throughout the troubleshooting process, with EMF phases interacting within a troubleshooting cycle](../claims/students-model-based-reasoning-throughout-troubleshooting.md) [+M]
-- [Model Construction enables Prediction, which in turn facilitates the Split-Half troubleshooting strategy](../claims/model-construction-enables-prediction-and-split-half.md) [+M]
+- [In an analysed excerpt, one pair of physics students used model-based reasoning throughout troubleshooting, moving between model construction, prediction, comparison and proposal](../claims/students-model-based-reasoning-throughout-troubleshooting.md) [+W]
+- [For one pair of physics students, constructing a model of the circuit enabled a prediction, which facilitated the Split-Half troubleshooting strategy](../claims/model-construction-enables-prediction-and-split-half.md) [+W]
 - [Collaborative negotiation about whether and when to move between modeling phases lies beyond the scope of the EMF](../claims/phase-navigation-negotiation-beyond-emf.md) [~M]
 - [Students in a transformed electronics lab course (which made the prompt to compare model and measurement explicit, among many other changes) refined their measurement models far more often than students in the traditional course](../claims/explicit-prompting-increases-model-refinement.md) [+M]
-- [Student pairs demonstrated model-based reasoning during strategic and evaluative stages of troubleshooting, with twelve excerpts (five isolation-type and seven evaluation-type events) analyzed line-by-line using Modeling Framework codes.](../claims/model-based-reasoning-during-troubleshooting.md) [+M]
+- [All eight student pairs repairing a faulty circuit used model-based reasoning, whether in isolating the faulty stage, evaluating the repair, or both](../claims/model-based-reasoning-during-troubleshooting.md) [+W]
 - [In two of three lab activities the comparison step was the least documented component of the modeling process, and students used unsophisticated criteria that did not distinguish good from poor agreement](../claims/comparison-step-least-documented-unsophisticated-criteria.md) [+M]
 - [Instructors of optics and electronics labs, mostly upper-division, identify every Modeling Framework subtask as an important learning outcome](../claims/instructors-identify-all-modeling-subtasks-important.md) [+M]
 - [Some students who cannot immediately propose a cause for an observed discrepancy converge on one post hoc through continuous, iterative measurements and revisions](../claims/iterative-measure-revise-post-hoc-cause-pathway.md) [+M]

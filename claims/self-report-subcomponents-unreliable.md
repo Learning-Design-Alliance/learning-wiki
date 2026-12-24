@@ -50,5 +50,4 @@ Systematic review of 22 factor-structure studies. Component analysis "varied wid
 - [Self-report factors correlate weakly with metacognitive behavior while within-factor subcomponent correlations are larger, per studies reviewed for the meta-analysis](self-report-factors-weakly-relate-to-behavior.md)
 - [Schellings' questionnaire-thinking-aloud convergent correlation of .51 rests on a small sample and is questionable against other studies](schellings-convergent-validity-n16-correlation-51.md) — related
 - [LLM-human factor-structure similarity is consistently lower than human-human similarity on both assessments](llm-human-factor-congruence-lower-than-human-human.md) — related
-- [The MAKQ dimensions show acceptable internal consistency across both studies (alphas 0.77-0.93)](makq-reliability-alphas.md) — related
 - [The Stochastic Detection and Retrieval Model can unpack distinct causes of metacognitive inaccuracy that meta-d′ cannot separate](sdrm-models-causes-of-metacognitive-inaccuracy.md) — related

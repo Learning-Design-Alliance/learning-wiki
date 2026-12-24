@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Feedback neutralizes the effect of prior study on final cued recall performance
-description: Feedback neutralizes the effect of prior study on final cued recall performance
+title: "Feedback on a multiple-choice test removes the effect of prior study on later lure intrusions, and delayed feedback also removes it for correct cued recall responses"
+description: "Feedback on a multiple-choice test removes the effect of prior study on later lure intrusions, and delayed feedback also removes it for correct cued recall responses"
 id: feedback-neutralizes-prior-study-effects
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Feedback neutralizes the effect of prior study on final cued recall performance
+# Feedback on a multiple-choice test removes the effect of prior study on later lure intrusions, and delayed feedback also removes it for correct cued recall responses
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Prior study increased correct responses and decreased intrusions only in the no-feedback condition; feedback made performance roughly equal across study conditions. [→ Andrew C. Butler and Henry L. Roediger III 2008](#andrew-c-butler-and-henry-l-roediger-iii-2008)
+`q3 i3` Prior study substantially increased correct responses in the no-feedback condition, but with delayed feedback performance was roughly the same in all three study conditions. [→ Andrew C. Butler and Henry L. Roediger III 2008](#andrew-c-butler-and-henry-l-roediger-iii-2008)
 `q3 i3` Prior study decreased intrusions in the no-feedback condition but was neutralized by feedback. [→ Andrew C. Butler and Henry L. Roediger III 2008 (2)](#andrew-c-butler-and-henry-l-roediger-iii-2008-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Andrew C. Butler and Henry L. Roediger III. (2008). Feedback enhances the positi
 
 `q3 · i3` · `causal · r2`
 
-Interaction of feedback condition and prior study on correct responses, F(4,138) = 5.77, ηp² = .14. Correct responses rose with prior study in the no-feedback condition but not with delayed feedback, where "performance was roughly the same in all three of the study conditions".
+Interaction of feedback condition and prior study on correct responses, F(4,138) = 5.77, ηp² = .14. Correct responses rose with prior study in the no-feedback condition but not with delayed feedback, where "performance was roughly the same in all three of the study conditions"; with immediate feedback there was a small rise (.42, .43 and .50).
 
 > "in the delayed-feedback con dition, it did not matter w hether stu dents had previously studied the mater ial at a ll; performance was roughly the same in all three of the study conditions."
 

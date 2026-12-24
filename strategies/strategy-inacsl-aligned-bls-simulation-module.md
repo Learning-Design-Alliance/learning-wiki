@@ -39,7 +39,7 @@ The article describes a structured simulation-based BLS training module "aligned
 ## Claims
 
 - [Simulation-based BLS training evokes strong emotional engagement and builds nursing students' confidence through repeated practice in a safe, mistake-tolerant environment](../claims/simulation-bls-emotional-engagement-confidence.md) [+W]
-- [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](../claims/simulation-bls-facilitator-debriefing-quality.md) [+W]
+- [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](../claims/simulation-bls-facilitator-debriefing-quality.md) [+W]
 - [Nursing students perceive simulation-based BLS scenarios as realistic and clinically relevant, which enhances their understanding of BLS procedures and readiness for emergencies](../claims/simulation-bls-perceived-realism-clinical-relevance.md) [+W]
 - [Peer observation anxiety, limited practice time, and large group sizes are perceived barriers to optimal learning in simulation-based BLS training](../claims/simulation-bls-perceived-barriers.md) [+W]
 

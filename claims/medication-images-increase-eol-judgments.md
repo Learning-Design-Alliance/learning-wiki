@@ -45,6 +45,6 @@ ANCOVA controlling for age, gender, and native language showed EOL estimated mar
 
 
 ## Related Claims
-- [Images significantly improve both performance and EOL judgments among non-native language speakers](images-benefit-non-native-speakers-performance-eol.md) — related
+- [Adding photographs to a medication dosage calculation exam raised both test scores and confidence ratings (ease-of-learning judgments) among non-native language speakers](images-benefit-non-native-speakers-performance-eol.md) — related
 - [Images in the exam did not significantly improve calibration accuracy between EOL judgments and actual performance](images-no-significant-calibration-improvement.md) — related
 - [Embedding relevant medication images in a dosage calculation exam significantly improves nursing students' exam performance](medication-images-improve-dosage-exam-performance.md) — related

@@ -48,5 +48,5 @@ One-tailed pre-to-post t-tests on word problems showed "Both Hands- On and Hands
 - [Control group children reported higher training engagement than either spatial training group](control-group-higher-engagement.md) — related
 - [Hands-On spatial training produced larger calculation gains than Hands-Off training and control](hands-on-calculation-beats-hands-off-control.md) — related
 - [Both embodied and non-embodied spatial training improved trained spatial skills compared to active control](spatial-training-near-transfer-both-modalities.md) — related
-- [Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores](time-by-group-interaction-problem-solving-plan.md) — related
+- [In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second](time-by-group-interaction-problem-solving-plan.md) — related
 - [Hands-On training outperformed control on the overall mathematics composite, with no significant Hands-On–Hands-Off difference](hands-on-math-composite-vs-control.md) — related

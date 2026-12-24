@@ -47,7 +47,7 @@ Thorndike's analytical argument in the symposium essay states that across data d
 
 
 ## Related Claims
-- [MI theory lacks empirical theory-testing research supporting its intelligences as autonomous faculties](mi-lacks-empirical-theory-testing.md) — related
+- [Critics of multiple intelligences theory argue that little empirical research has tested whether its intelligences are autonomous faculties](mi-lacks-empirical-theory-testing.md) — related
 - [The association between musical training and school performance appears general and non-specific across subjects, with no evidence for special links to single domains](music-school-association-non-specific-no-special-links.md) — related
 - [Embedded figures test performance differed by sex and correlated relatively highly with intelligence](embedded-figures-test-sex-difference-intelligence-correlation.md) — related
 - [Digit span running loaded on the focus of attention factor rather than the phonological factor, supporting Cowan's claim that running span performance reflects attentional capacity](digit-span-running-loads-focus-of-attention.md) — related

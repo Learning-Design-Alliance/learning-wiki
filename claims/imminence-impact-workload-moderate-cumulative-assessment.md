@@ -45,4 +45,4 @@ Authors' interpretation in the Discussion, citing Cilliers et al. on how imminen
 
 
 ## Related Claims
-- [Effects of cumulative assessment between subtests two and three were inconsistent across modules: significant in two modules (one in the expected direction, one opposite) and non-significant in two modules](cumulative-assessment-subtest-2-3-inconsistent.md) — related
+- [In a cumulative assessment program, initially low scorers' gains relative to high scorers between subtests two and three were inconsistent: as expected in one module, the opposite in another, and not significant in two](cumulative-assessment-subtest-2-3-inconsistent.md) — related

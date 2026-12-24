@@ -64,4 +64,4 @@ Exploratory Pearson correlation analysis within group A before baseline adjustme
 
 
 ## Related Claims
-- [Some VSP history-taking behaviors correlated with clinical reasoning metrics](vsp-behaviors-correlate-clinical-reasoning.md) — related
+- [Some history-taking behaviours with a virtual standardised patient correlated weakly with clinical reasoning measures](vsp-behaviors-correlate-clinical-reasoning.md) — related

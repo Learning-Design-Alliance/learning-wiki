@@ -45,7 +45,7 @@ Findings from the three-week debate study of 19 students; the article states the
 
 
 ## Related Claims
-- [Behaviorally, the asynchronous and quasi-synchronous debates were more alike each other than either was to the synchronous debate](async-quasi-sync-behaviorally-alike.md) — related
+- [In one course's three online debates, the interaction networks of the asynchronous and quasi-synchronous debates were more alike than either was to the synchronous debate](async-quasi-sync-behaviorally-alike.md) — related
 - [The time students had to prepare responses before interacting was connected with all three dimensions of online learner engagement across asynchronous, synchronous, and quasi-synchronous debates](time-to-prepare-connected-all-ole-dimensions.md) — a broader claim this one bears on
 - [Several students voluntarily used Zoom's recording and transcription features asynchronously after the live debate to support cognitive engagement](zoom-recording-transcription-cognitive-engagement.md) — related
 - [Affectively, the quasi-synchronous Discord modality showed the most positive and least negative sentiment profile of the three modalities](quasi-synchronous-discord-most-positive-affect.md) — related

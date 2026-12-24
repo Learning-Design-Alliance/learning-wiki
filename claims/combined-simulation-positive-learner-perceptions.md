@@ -45,7 +45,7 @@ Post-simulation learner experience survey (Table 3) in the pilot: all seven item
 
 
 ## Related Claims
-- [Residents rated the Calgary Simulation Curriculum highly on educational value, teaching quality, and preparatory materials across three annual iterations](csc-face-validity-high-ratings.md) — related
+- [Residents rated a surgical simulation curriculum highly, and rated its teaching materials higher once every session had preparatory materials and learning objectives](csc-face-validity-high-ratings.md) — related
 - [Students rated the human standardized patient customer discovery simulation highly, with 85% agreeing it met learning objectives](human-sp-customer-discovery-simulation-high-acceptability.md) — related
 - [Medical students rate immersive VR simulation for chest tube insertion training as highly usable (median SUS 82.5 of 100)](immersive-vr-chest-tube-high-usability-sus.md) — related
 - [Expert clinicians rate the VR-based airway training system positively on feasibility, perceived usefulness and ease of use](vr-airway-tam-positive-ratings.md) — related

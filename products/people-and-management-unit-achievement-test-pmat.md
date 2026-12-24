@@ -13,7 +13,7 @@ generated:
 # People and Management Unit Achievement Test (PMAT)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A researcher-developed 18-item multiple-choice assessment created for Orhan Dağdelen’s 2015 study to measure fourth-grade students’ learning and misconceptions about social studies concepts.

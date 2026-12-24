@@ -52,7 +52,7 @@ Quasi-experimental comparison of two intact SHS 2 classes: experimental GeoGebra
 - Cl 002
 - [Among senior high school students taught with GeoGebra®, circle theorem scores rose significantly from pre-test to post-test, a within-group change in a two-class study](geogebra-experimental-group-significant-sign-test-improvement.md) — related
 - [Students perceived GeoGebra®-based dynamic visualization as enhancing conceptual understanding, reasoning, problem-solving and engagement in circle theorems](students-perceive-geogebra-enhances-circle-theorem-understanding-engagement.md) — related
-- [Mastery learning approach significantly improves senior school students' achievement in circle geometry compared with conventional teaching](mastery-learning-improves-circle-geometry-achievement.md) — related
+- [Senior school classes taught circle geometry with mastery learning scored much higher on the posttest than classes taught conventionally](mastery-learning-improves-circle-geometry-achievement.md) — related
 - [Grade 8 students taught with a GeoGebra-aided REACT strategy show higher understanding of geometry concepts than students taught with conventional expository teaching](geogebra-react-higher-geometry-concept-understanding.md) — related
 - [Students in intact classes taught with GeoGebra-supported instruction scored higher in geometry achievement than conventionally taught classes, with a small difference](geogebra-instruction-higher-geometry-achievement.md) — related
 - [GeoGebra-supported problem-based learning leads to higher 3D geometry post-test scores than lecture-based teaching among in-service primary mathematics teachers at one Ugandan college](geogebra-pbl-inservice-primary-teachers-3d-geometry-uganda.md) — related

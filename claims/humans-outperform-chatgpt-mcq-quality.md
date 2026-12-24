@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In the one human-vs-LLM comparison, human-written MCQs outperformed ChatGPT-generated MCQs in quality and validity, while AI was far faster
-description: In the one human-vs-LLM comparison, human-written MCQs outperformed ChatGPT-generated MCQs in quality and validity, while AI was far faster
+title: "In the one human-versus-LLM comparison a review found, human-written MCQs scored higher overall than ChatGPT-generated ones (30 versus 20 of 50), while the AI was far faster"
+description: "In the one human-versus-LLM comparison a review found, human-written MCQs scored higher overall than ChatGPT-generated ones (30 versus 20 of 50), while the AI was far faster"
 id: humans-outperform-chatgpt-mcq-quality
 status: review
 generated:
@@ -29,14 +29,14 @@ sources:
     rigour: 2
 ---
 
-# In the one human-vs-LLM comparison, human-written MCQs outperformed ChatGPT-generated MCQs in quality and validity, while AI was far faster
+# In the one human-versus-LLM comparison a review found, human-written MCQs scored higher overall than ChatGPT-generated ones (30 versus 20 of 50), while the AI was far faster
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Human-written MCQs outperformed Chat-GPT 3.5-generated MCQs, scoring 30 (60%) eligible versus the AI's 20 (40%). [→ Artsi Yaara 2024](#artsi-yaara-2024)
+`q2 i?` The review reports that human-written MCQs outperformed Chat-GPT 3.5-generated MCQs, with an overall score of 30 (60%) versus the AI's 20 (40%). [→ Artsi Yaara 2024](#artsi-yaara-2024)
 `q2 i?` Chat-GPT 3.5 generated 50 MCQs in 21 minutes, about 10% of the 211 minutes human writing required. [→ Artsi Yaara 2024 (2)](#artsi-yaara-2024-2)
 
 ## Evidence
@@ -47,7 +47,7 @@ Artsi Yaara, Sorin Vera, Konen Eli, Glicksberg Benjamin S., Nadkarni Girish, Kla
 
 `q2 · i?` · `review · r2`
 
-The review reports Cheung et al., the only study comparing LLM to human MCQ writing, evaluated by five international medical experts with no post-generation modification allowed. Humans scored "30 (60%) eligible MCQs" versus the AI's 20 (40%).
+The review reports Cheung et al., the only study comparing LLM to human MCQ writing, evaluated by five international medical experts with no post-generation modification allowed. Humans scored "30 (60%) eligible MCQs" versus the AI's 20 (40%). The review's table gives a mean difference of −0.80 ± 4.82 and no significance test.
 
 > "However, the questions written by humans were far better. Both in terms of quality and validity, outperforming the AI in a total score of 30 (60%) eligible MCQs"
 

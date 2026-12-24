@@ -64,7 +64,7 @@ Using the same isomorphic-question-pair clicker technique, this study compared t
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does discussing a committed answer with peers improve a later individual answer on a new question?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **5 distinct studies** (3 causal, 1 design, 1 associational), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does discussing a committed answer with peers improve a later individual answer on a new question?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (3 causal, 2 associational, 1 design), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -73,6 +73,7 @@ Using the same isomorphic-question-pair clicker technique, this study compared t
 | [Crouch 2007](https://doi.org/10.1119/revperv1.1.3) | q2 · causal · r1 | i? | [In Harvard's introductory physics course, average FCI posttest scores and normalized gain ](fci-gain-increased-peer-instruction-harvard.md) (supports) |
 | Miller 2013 | q2 · design · r2 | i? | [Students attributed improved understanding to the discussion process of the implementation](learning-attributed-to-process-not-technology.md) (supports) |
 | [Dana L. Kirkwood-Watts 2022](https://doi.org/10.1128/jmbe.00038-22) | q3 · associational · r2 | i? | [Students answering both clicker votes correctly score significantly higher on isomorphic e](correct-correct-clicker-pattern-higher-exam-performance.md) (qualifies); [Overall, students with any clicker vote pattern scored higher on related exam questions th](any-clicker-pattern-beats-absence-except-lowest-quartile.md) (qualifies); [Clicker vote patterns show no significant effect on homework explanation quality, though c](clicker-vote-patterns-null-on-homework-explanations.md) (qualifies); [Clicker participation and homework completion each significantly predict performance on is](clicker-participation-and-homework-completion-predict-exam-performance.md) (qualifies) |
+| [Rosa Tavares Rodrigues 2024](https://doi.org/10.17918/00010620) | q2 · associational · r2 | i? | [Overall, students with any clicker vote pattern scored higher on related exam questions th](any-clicker-pattern-beats-absence-except-lowest-quartile.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -94,7 +95,7 @@ An open question is how much of the benefit comes from the discussion itself ver
 - [Accountable talk](../strategies/accountable_talk.md) — a discourse protocol for keeping peer talk reasoning-focused
 - [Active and collaborative approaches promote higher-order thinking and complex reasoning (attributed to earlier studies in a framework paper)](active-collaborative-approaches-higher-order-thinking.md) — related
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — related
-- [Inquiry-first teaching stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — related
+- [A teacher educator reports from experience that asking about students' existing ideas on language first stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — related
 - [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](misconceptions-interfere-with-new-learning.md) — related
 - [In this inquiry, student pairs work better than groups of three because larger groups risk disengaging members](pairs-better-than-triads-in-stellar-inquiry.md) — related
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — related
@@ -115,7 +116,6 @@ An open question is how much of the benefit comes from the discussion itself ver
 - [Students in an open science citizen science platform gained understanding of experimental design and research ethics but struggled with peer review and aligning methods to questions](open-science-platform-students-gain-design-ethics-struggle-peer-review.md) — related
 - [Students who discussed the prompts answered them more often and gave more domain-related answers, and domain-relatedness predicted learning gain](domain-related-prompt-answers-predict-learning-gain.md) — a narrower finding that bears on this claim
 - [Active participation in interaction matters for second language developmental outcomes](active-participation-in-interaction-drives-development.md) — a narrower finding that bears on this claim
-- [An editorial describes a study of peer-to-peer prompts on collaborative argumentation, consensus and perceived efficacy as having promising results, without reporting its effects](peer-prompts-argumentation-consensus-efficacy.md) — related
 - [The learning cycle is reported as an effective means for learning science concepts and processes](learning-cycle-effective-science-learning.md) — related
 - [Students answering both clicker votes correctly score significantly higher on isomorphic exam questions than all other vote patterns](correct-correct-clicker-pattern-higher-exam-performance.md) — related
 - [Overall, students with any clicker vote pattern scored higher on related exam questions than absent students, but by quartile only answering both votes correctly was significantly better, and only for the second and fourth quartiles](any-clicker-pattern-beats-absence-except-lowest-quartile.md) — related
@@ -144,8 +144,8 @@ An open question is how much of the benefit comes from the discussion itself ver
 - [Pairs of students produced higher-quality videos than students working alone, with a few exceptions](pairs-produce-higher-quality-videos.md) — a narrower finding that bears on this claim
 - [Reading-play recollection was split: just over half of participants recalled the play or a concept while the rest recalled nothing](reading-play-recollection-split.md) — related
 - [Peer discussion after individual work and hints increased scientifically correct isobaric-process explanations from 52% to 80%](peer-discussion-isobaric-explanations-52-to-80.md) — a narrower finding that bears on this claim
-- [Post-test performance was approximately equal regardless of AI explanation quality, suggesting the dialogue process rather than explanation correctness drives the gain](post-test-performance-independent-of-ai-explanation-quality.md) — related
-- [A proactive Proberbot (VoiceViz) that intervenes with open-ended questions when teams appear stuck engendered more collaborative interactions, deeper discussions and more hypotheses](proberbot-probing-engenders-deeper-discussion.md) — related
+- [Students discussing their errors with an AI peer answered about 68-71% of matched post-test questions correctly whether the AI had explained the key concept clearly or inaccurately](post-test-performance-independent-of-ai-explanation-quality.md) — related
+- [In an early study, teams using VoiceViz, a proactive Proberbot that asks open-ended questions when they appear stuck, were reported to have deeper discussions and generate more hypotheses](proberbot-probing-engenders-deeper-discussion.md) — related
 - [A one-time talk-distribution seating diagnostic is associated with more balanced think-pair-share participation by end of term, per unquantified practitioner observation](talk-distribution-seating-diagnostic-observation.md) — related
 - [Collaborative group work gives students opportunities to hone arguments and explanations and builds confidence to share reasoning class-wide](a2l-group-work-confronts-models.md) — related
 - [Students can learn as much by observing peers learn a task as by performing it themselves (vicarious learning)](vicarious-learning-observing-peers-claim.md) — related

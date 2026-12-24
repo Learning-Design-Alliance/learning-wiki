@@ -64,7 +64,7 @@ The review reports cited timelines: attitude shifts of "one to three years" and 
 
 
 ## Related Claims
-- [Restorative practices outcomes follow a slow trajectory: quick low-level successes after training, high-level success in three to five years or more](restorative-practices-three-to-five-year-timeline.md) — possibly the same claim (merge candidate)
+- [A practitioner guide advises expecting quick low-level successes after restorative practices training, but three to five years or more for improved behavior, academic growth and cultural shifts](restorative-practices-three-to-five-year-timeline.md) — possibly the same claim (merge candidate)
 - [Qualitative studies report district-provided professional development and adequate preparation time as necessary factors for effective restorative justice implementation](rj-pd-and-time-necessary-for-implementation.md) — related
 - [Time, funding, competing priorities, culture change, resistance, measurement gaps, and sustainability are the main challenges to implementing RJ in schools](rj-implementation-challenges-time-funding-sustainability.md) — related
 - [Experts report reduced suspensions and expulsions and improved school climate as RJ implementation successes](rj-successes-reduced-suspensions-improved-climate.md) — related

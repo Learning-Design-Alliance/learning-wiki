@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Structured tutoring was the most common practice element but was ineffective in about 25% of studies using it, illustrating popularity bias in common elements reviews"
-description: "Structured tutoring was the most common practice element but was ineffective in about 25% of studies using it, illustrating popularity bias in common elements reviews"
+title: "Structured tutoring was the most common practice element, but about 25% of studies using it found no statistically significant improvement, so how common an element is does not show that it works"
+description: "Structured tutoring was the most common practice element, but about 25% of studies using it found no statistically significant improvement, so how common an element is does not show that it works"
 id: structured-tutoring-popularity-bias
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Structured tutoring was the most common practice element but was ineffective in about 25% of studies using it, illustrating popularity bias in common elements reviews
+# Structured tutoring was the most common practice element, but about 25% of studies using it found no statistically significant improvement, so how common an element is does not show that it works
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`

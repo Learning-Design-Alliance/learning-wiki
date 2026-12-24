@@ -40,7 +40,7 @@ The article recommends incorporating instructional design features shown to favo
 ## Claims
 
 - [Web-based simulation significantly improved hospital nurses' clinical performance in managing deteriorating patients within the experimental group](../claims/web-simulation-improves-nurse-clinical-performance-within-group.md) [+W]
-- [Experimental group achieved significantly higher clinical performance posttest scores than the control group after controlling for pretest scores](../claims/web-simulation-outperforms-control-ancova.md) [+W]
+- [Nurses randomised to a web-based simulation scored higher than a control group on clinical performance in a simulated deteriorating-patient assessment, after controlling for pretest scores](../claims/web-simulation-outperforms-control-ancova.md) [+W]
 
 ## Related Patterns
 - [Practice with Simulated People](../patterns/practice-with-simulated-people.md): carries out Repeat the scenario

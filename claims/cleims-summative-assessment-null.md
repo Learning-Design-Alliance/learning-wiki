@@ -49,7 +49,7 @@ Year 3 and Year 4 summative comparisons (SDP3, SOV3, SDP4, SOS4, SOV4) all NS in
 - [State anxiety showed no significant correlation with summative OSCE performance](no-correlation-state-anxiety-osce-performance.md) — related
 - [BOPPPS-plus-scenario-simulation teaching was associated with significantly higher summative assessment and total scores than traditional lecture-based instruction](boppps-simulation-higher-summative-total-scores.md) — related
 - [Undergraduate medical laboratory students taught with the BOPPPS-PBL model achieved significantly higher summative assessment scores than students taught with traditional methods](boppps-pbl-higher-summative-scores-hematology.md) — related
-- [Assessment for learning significantly improves pre-medical ESP students' final exam achievement compared with summative assessment](afl-improves-esp-achievement-premedical.md) — related
+- [A pre-medical ESP class taught with assessment for learning scored higher on the final exam than a similar class taught with summative assessment](afl-improves-esp-achievement-premedical.md) — related
 - [Summative OSCE scores were numerically higher in the peer-led mock OSCE group but did not reach statistical significance](mock-osce-osce-performance-non-significant-trend.md) — related
 - [Across both institutions, GATs showed no significant effect on long-term summative exam performance](gats-no-long-term-exam-effect.md) — related
 - [Total number of score, checklist, and video reviews during the year was not associated with end-of-year summative OSCE performance for either year group](cumulative-data-review-not-associated-s-osce.md) — related

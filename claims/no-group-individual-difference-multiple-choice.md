@@ -45,6 +45,6 @@ Same two-section quasi-experiment; multiple-choice percent scores compared by AN
 
 
 ## Related Claims
-- [Students who complete active-learning exercises in cooperative groups significantly outperform students who complete the same exercises individually on higher-level essay questions.](cooperative-groups-outperform-individual-on-essay-questions.md) — related
+- [In a nonmajors biology course, the section doing active-learning exercises in cooperative groups included more correct concepts in exam essays than the section doing them individually, with no difference on multiple-choice questions](cooperative-groups-outperform-individual-on-essay-questions.md) — related
 - [Both cooperative and individual sections improved significantly on a key concepts test, with no significant difference between treatments at pretest or posttest.](key-concepts-test-no-treatment-difference.md) — related
 - [Self-testing via answering PeerWise questions showed no significant effect on the molecular biology multiple-choice exam section](no-significant-self-testing-effect-mcq-section.md) — related

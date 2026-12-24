@@ -48,5 +48,5 @@ Qualitative emergent coding of video- and audio-recorded group interviews, analy
 ## Related Claims
 - [In group think-aloud interviews, students collaboratively solved conceptual spherical-unit-vector problems that previous students had found difficult to solve individually](groups-solve-difficult-spherical-unit-vector-problems.md) — a narrower finding that bears on this claim
 - [Embodiment functioned as a social act: children built on and extended a partner's embodiment, used embodied turn-taking signals, and expressed emotions toward the robot with their bodies](embodied-collaboration-and-emotion.md) — related
-- [A network of three mutually overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) stabilizes students' initial thinking](network-of-intuitive-ideas-stabilizes-thinking.md) — related
+- [In one group of four physics students, three overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) helped sustain a mistaken first interpretation of motion](network-of-intuitive-ideas-stabilizes-thinking.md) — related
 - [Math students bring reliable linear-function covariational resources, with emerging non-linear resources among calculus students](math-student-covariation-resources-linear-reliable.md) — related

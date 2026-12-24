@@ -65,7 +65,7 @@ Two-way mixed ANOVA (n = 31) on theoretical knowledge scores across the three ti
 
 ## Related Claims
 - [No Difference Post Test 2 Month Pocus Scores](no-difference-post-test-2-month-pocus-scores.md)
-- [No statistically significant interaction between educational approach (gamified vs conventional) and time of testing on theoretical knowledge or practical skills scores in POCUS training](gamified-conventional-no-interaction-pocus.md) — related
+- [Gamified and conventional point-of-care ultrasound courses did not differ significantly in junior doctors' knowledge or practical skills scores](gamified-conventional-no-interaction-pocus.md) — related
 - [No statistically significant main effect of educational approach on mean theoretical knowledge or practical skills scores irrespective of time measures](no-main-effect-educational-approach-pocus.md) — related
 - [CPR overall and compression scores rose by roughly 30% from pre-test to follow-up after training with a feedback device, in one uncontrolled pre-post study, with skills largely retained at 3 months](feedback-device-training-30-percent-gain-retained-3-months.md) — related
 - [Skills competency dropped in both arms at the three-month assessment after the immediate post-training peak](three-month-skills-drop-both-arms.md) — related

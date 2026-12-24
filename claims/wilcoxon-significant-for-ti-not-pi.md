@@ -47,4 +47,4 @@ Paired samples Wilcoxon test (used instead of the t-test because neither Q1 nor 
 ## Related Claims
 - [Teacher's instruction yields about twice the normalized gain of peer instruction for a highly challenging pair of similar Lenz's law questions in the authors' protocol](ti-higher-normalized-gain-than-pi-similar-lenz-questions.md) — related
 - [Peers slightly under-mark their comrades' papers while self-assessors over-mark their own](peers-undermark-self-assessors-overmark.md) — related
-- [The evolution teaching interventions significantly improved student understanding with effect sizes above the 0.40 implementation threshold in both tranches](evolution-sow-improve-understanding-large-effect.md) — related
+- [Primary and middle school students scored higher on an evolution test after four lessons than before, with effect sizes above 0.40 in both tranches and no untaught comparison group](evolution-sow-improve-understanding-large-effect.md) — related

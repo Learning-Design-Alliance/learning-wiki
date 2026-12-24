@@ -45,4 +45,4 @@ Modified FIAS activity indices from the same 240 minutes of observation; the FC 
 
 
 ## Related Claims
-- [Teacher talk dropped from 96% of verbal behavior in LBL classes to 21% in flipped classes, while student talk rose from 2.6% to 75%](fc-shifts-teacher-student-talk-ratios.md) — related
+- [Teachers did 21% of the talking in flipped classes against 96% in lecture classes, and students 75% against 2.6%](fc-shifts-teacher-student-talk-ratios.md) — related

@@ -256,7 +256,7 @@ actions:
       quote: Shorten phase 1 to the gaps a pre-check shows; make the problem more open
     next_observation: Use individual work from the pre-check to identify the gaps before problem-solving.
   group-application-and-justification:
-    status: evidence-supported
+    status: untested
     roles:
     - instructional
     - evidential
@@ -280,16 +280,6 @@ actions:
     source:
       anchor: Sequence and conditional policy
       quote: small groups apply the taught content to develop and justify a solution
-    evidence:
-    - claim: dpbl-improves-knowledge-creative-thinking-teamwork
-      marker: +W
-      anchor: Choosing configurations from evidence
-      contrast: descriptive
-      scope:
-        slot: outcome
-        in:
-        - conceptual-understanding
-        - motivation-affect
     next_observation: Ask each member to explain the group's solution and sample the group's reasoning.
   individual-new-problem-followup:
     status: untested
@@ -455,7 +445,7 @@ briefs:
     full-dpbl-sequence: evidence-supported-in-scope
     teach-required-content-first: evidence-supported-in-scope
     shorten-teaching-for-advanced-learners: excluded
-    group-application-and-justification: evidence-supported-in-scope
+    group-application-and-justification: untested-default
     individual-new-problem-followup: untested-default
     tutorless-large-class-groups: extrapolated
     online-individual-replacement: excluded
@@ -478,7 +468,7 @@ briefs:
     full-dpbl-sequence: excluded
     teach-required-content-first: excluded
     shorten-teaching-for-advanced-learners: untested-default
-    group-application-and-justification: extrapolated
+    group-application-and-justification: untested-default
     individual-new-problem-followup: excluded
     tutorless-large-class-groups: evidence-supported-in-scope
     online-individual-replacement: excluded

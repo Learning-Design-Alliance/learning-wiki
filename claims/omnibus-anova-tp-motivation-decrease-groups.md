@@ -45,6 +45,6 @@ One-way ANOVA comparing the motivation decrease between the TP treatment group a
 
 
 ## Related Claims
-- [Learning motivation increased significantly more for students taught reading with EBMA than for control students](ebma-increases-learning-motivation.md) — related
+- [Self-reported learning motivation rose more among eighth graders taught reading with an English-game mobile app than in a conventionally taught group](ebma-increases-learning-motivation.md) — related
 - [Teaching presence enhanced listening performance: the TP group improved significantly from pre-test to post-test while the control group did not](tp-enhanced-listening-performance-gamified-efl.md) — related
 - [Teaching presence minimized, but did not prevent, the decrease of all motivation subscales over one semester](tp-minimized-emusic-motivation-decrease.md) — possibly the same claim (merge candidate)

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Animations often do not produce more effective learning than static visualizations, partly because their transience creates high working memory load
-description: Animations often do not produce more effective learning than static visualizations, partly because their transience creates high working memory load
+title: "Animations often teach no better than static pictures, partly because they are transient and load working memory, though they can help with human movements"
+description: "Animations often teach no better than static pictures, partly because they are transient and load working memory, though they can help with human movements"
 id: animations-transience-working-memory-load
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Animations often do not produce more effective learning than static visualizations, partly because their transience creates high working memory load
+# Animations often teach no better than static pictures, partly because they are transient and load working memory, though they can help with human movements
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2011 · checked against its sources 2026-10-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Animations often do not result in more effective learning than static visualizations, and their transient nature is proposed as one reason, because learners must process new information while remembering and integrating earlier information. [→ Björn B. de Koning & Huib K. Tabbers 2011](#bjorn-b-de-koning-huib-k-tabbers-2011)
+`q2 i?` Animations often do not result in more effective learning than static visualizations, and their transient nature is proposed as one reason, because learners must process new information while remembering and integrating earlier information. The review adds that animations did better than static graphics in some cases, especially for procedural motor knowledge and tasks involving human movement. [→ Björn B. de Koning & Huib K. Tabbers 2011](#bjorn-b-de-koning-huib-k-tabbers-2011)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Björn B. de Koning & Huib K. Tabbers. (2011). Facilitating Understanding of Mov
 
 `q2 · i?` · `review · r2`
 
-The review's synthesis of animation research, citing Tversky et al. and Ayres and Paas, reports that "animations often do not result in more effective learning than static visualizations" and attributes this to the transience of animations creating high working memory load. No effect size is printed.
+The review's introduction, citing Tversky et al. and Ayres and Paas, reports that "animations often do not result in more effective learning than static visualizations" and attributes this to the transience of animations creating high working memory load. No effect size is printed.
 
 > "research has shown that animations often do not result in more effective learning than static visualizations (Tversky et al. 2002). According to Ayres and Paas (2007), one of the reasons that animations are not so effective is because they are transient by nature"
 

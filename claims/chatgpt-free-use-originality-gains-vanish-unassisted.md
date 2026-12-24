@@ -67,12 +67,14 @@ The paper reports this secondhand, citing Wong and Qiu (2026): university studen
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does using generative AI while producing creative work leave learners more original when they later work without it?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (2 review, 1 causal, 1 theoretical, 1 design, 1 associational), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does using generative AI while producing creative work leave learners more original when they later work without it?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **8 distinct studies** (3 causal, 2 review, 1 theoretical, 1 design, 1 associational), `q2`–`q4`, 2 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Wong 2026](https://doi.org/10.1007/s10648-026-10118-7) | q3 · causal · r3 | i0 · negligible difference on the unassisted task, d = 0.04 (the assisted-task d = 0.79 is not what this code reads); i2 · medium effect, d = 0.52 and 0.48 | this claim; [The regulated 'think first, ChatGPT later' group outperformed both other groups in indepen](regulated-ai-outperforms-independent-originality.md) (qualifies) |
 | [Halani 2026](https://doi.org/10.35542/osf.io/t4cd2_v1) | q2 · theoretical · r2 | i? | this claim |
+| [Kumar et al. 2025](https://doi.org/10.1145/3706598.3714198) | q4 · causal · r3 | i? | [The regulated 'think first, ChatGPT later' group outperformed both other groups in indepen](regulated-ai-outperforms-independent-originality.md) (qualifies) |
+| [Qin et al. 2025](https://doi.org/10.1145/3706598.3713146) | q3 · causal · r2 | i2 · medium effect, d = 0.747, for overlap with AI ideas | [The regulated 'think first, ChatGPT later' group outperformed both other groups in indepen](regulated-ai-outperforms-independent-originality.md) (qualifies) |
 | [Gres 2026](https://doi.org/10.31943/wej.v10i2.572) | q3 · review · r2 | i? | [Overreliance on AWE may lower learners' critical thinking and creativity](awe-overreliance-lowers-critical-thinking-creativity.md) (supports) |
 | [Mahbub Ul Alam 2026](https://doi.org/10.48550/arxiv.2609.13155) | q2 · design · r1 | i? | [LLM access boosts individual story creativity while significantly homogenising output acro](llm-access-homogenises-creative-output.md) (qualifies) |
 | [Niu T 2026](https://doi.org/10.3389/fpsyg.2026.1880052) | q2 · review · r3 | i? | [Primary studies report possible benefits of GenAI for children's divergent thinking, narra](genai-possible-benefits-children-creative-thinking.md) (qualifies) |

@@ -49,7 +49,7 @@ Quantitative analysis of district survey and administrative data reports that av
 ## Related Claims
 - [School-related factors influence teachers' digital data use only indirectly, mediated by teacher will-skill-tool characteristics, in a model explaining 50% of variance](school-factors-mediated-by-teacher-characteristics.md) — related
 - [Most U.S. schools report teachers are not sufficiently trained to use technology, and half of teachers cite lack of training as a major obstacle](teacher-technology-training-gap.md) — related
-- [Teachers' Grow use is strongly influenced by technology professional development, their own use of technology, and principal support for Grow](tech-pd-own-use-influence-grow.md) — related
+- [Teachers who report more technology professional development, more technology use of their own, and stronger principal support also report greater use of and belief in the Grow data reports](tech-pd-own-use-influence-grow.md) — related
 - [The West-European context of the TPD review limits its international generalisability, since about half the world's students lack household computer access](tpd-review-west-european-context-limit.md) — related
 - [Teacher beliefs explain variance in computer use comparable to technology-related variables](beliefs-explain-variance-comparable-to-technology-variables.md) — related
 - [IT integration predictors explain 15.90% of school-level variance, with IT resources and teacher beliefs/practices as the most important determinants](predictors-explain-school-level-variance-it-integration.md) — related

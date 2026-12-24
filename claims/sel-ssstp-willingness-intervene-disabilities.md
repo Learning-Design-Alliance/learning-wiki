@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students with disabilities in SS-SSTP schools report greater willingness to intervene in bullying situations than control students after 2 years
-description: Students with disabilities in SS-SSTP schools report greater willingness to intervene in bullying situations than control students after 2 years
+title: "Students with disabilities in SS-SSTP schools reported greater willingness to intervene in bullying than control students after 2 years, but not significantly so after 3"
+description: "Students with disabilities in SS-SSTP schools reported greater willingness to intervene in bullying than control students after 2 years, but not significantly so after 3"
 id: sel-ssstp-willingness-intervene-disabilities
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Students with disabilities in SS-SSTP schools report greater willingness to intervene in bullying situations than control students after 2 years
+# Students with disabilities in SS-SSTP schools reported greater willingness to intervene in bullying than control students after 2 years, but not significantly so after 3
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` After 2 years of SEL instruction, students with disabilities in SS-SSTP schools reported a statistically and clinically significant increase in willingness to intervene in bullying situations relative to control students (g = .67). [→ Espelage 2016](#espelage-2016)
+`q3 i2` After 2 years of SEL instruction, students with disabilities in SS-SSTP schools reported a statistically and clinically significant increase in willingness to intervene in bullying situations relative to control students (g = .67); after the third year the difference was small and not significant (g = .13). [→ Espelage 2016](#espelage-2016)
 
 ## Evidence
 

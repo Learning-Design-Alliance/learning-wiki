@@ -46,6 +46,6 @@ A pilot study of the author's transformational-learning teaching approach in und
 
 ## Related Claims
 - [Periodic in-class surveys showed improved self-confidence in all identified skills, with lab and class activities cited far more often than the blog](in-class-surveys-confidence-improved-lab-and-activities-cited.md) — related
-- [A substantial fraction of students reported increased interest in physics and ability to connect physics to their life science majors and careers](life-science-examples-increase-interest-and-relevance.md) — related
+- [After a physics course built around life science examples, 9 of 15 interviewed students could give specific, physically correct examples linking physics to their interests](life-science-examples-increase-interest-and-relevance.md) — related
 - [Pre-to-post CLASS percent favorable scores rose in every category in the blog semester, with Personal Interest the one statistically significant shift](blog-semester-class-personal-interest-significant-increase.md) — related
 - [Post-instruction interviews confirmed students read the blog more than they commented, citing time constraints, and reported interest rose most when material applied to aviation](interviews-read-more-than-commented-aviation-relevance.md) — related

@@ -38,7 +38,7 @@ The article recommends that nontechnical skills objectives, "including communica
 
 ## Claims
 
-- [Nontechnical skills performance improved after scenario distractors were removed, as measured by the NOTSS scale](../claims/notss-improvement-after-scenario-simplification.md) [+W]
+- [Resident cohorts that took an airway simulation after its excessive distractors were removed were rated higher on nontechnical skills (NOTSS) than earlier cohorts, though the raters also changed](../claims/notss-improvement-after-scenario-simplification.md) [+W]
 - [Simulation-based training is associated with communication and teamwork gains of approximately 2–3 points and NOTSS domain means of 2.8–3.5 on 4-point scales](../claims/simulation-communication-teamwork-gains-notss.md) [+W]
 
 ## Related Patterns

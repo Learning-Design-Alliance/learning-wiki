@@ -46,5 +46,5 @@ Systematic review of 166 articles. The abstract states "little evidence demonstr
 
 ## Related Claims
 - [CBA and HA implementation is associated with increased diversity of admitted students](cba-ha-increased-diversity.md) — related
-- [Training reviewers and using rubrics reduces inconsistent evaluation and bias in CBA/HA](reviewer-training-rubrics-reduce-bias.md) — related
+- [Health professions programmes use reviewer training, explicit instructions and rubrics to counter inconsistent and biased admissions review, though the review reports no measured effect on bias](reviewer-training-rubrics-reduce-bias.md) — related
 - [Wide variation exists in definitions of competency-based and holistic admissions across health professions programs](wide-variation-cba-ha-definitions.md) — related

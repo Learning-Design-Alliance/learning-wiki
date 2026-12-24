@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Integrating socio-scientific issues in biology lessons significantly improves Grade 8 students' bioethical decision-making skills compared with conventional instruction"
-description: "Integrating socio-scientific issues in biology lessons significantly improves Grade 8 students' bioethical decision-making skills compared with conventional instruction"
+title: "A Grade 8 class taught biology through socio-scientific issues scored higher on a bioethical decision-making questionnaire than a class taught conventionally"
+description: "A Grade 8 class taught biology through socio-scientific issues scored higher on a bioethical decision-making questionnaire than a class taught conventionally"
 id: ssi-integration-improves-bioethical-decision-making
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-22
 sources:
   - id: sally-b-gutierez-2015
     resource: "https://doi.org/10.5539/ies.v8n1p142"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Integrating socio-scientific issues in biology lessons significantly improves Grade 8 students' bioethical decision-making skills compared with conventional instruction
+# A Grade 8 class taught biology through socio-scientific issues scored higher on a bioethical decision-making questionnaire than a class taught conventionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After the intervention, the SSI Group's mean posttest DMSS score (M = 22.39) was significantly higher than the Conventional Group's (M = 18.29). [→ Sally B. Gutierez 2015](#sally-b-gutierez-2015)
@@ -38,12 +37,12 @@ Sally B. Gutierez. (2015). Integrating Socio-Scientific Issues to Enhance the Bi
 
 `q2 · i?` · `causal · r2`
 
-Independent samples t-test on the DMSS in a quasi-experiment with two intact Grade 8 classes randomly assigned to the SSI or Conventional group; the posttest favored the SSI Group with "M = 22.39, p = .00" (Table 2 reports t-ratio 10.78, df 72).
+Independent samples t-test on the DMSS in a quasi-experiment with two intact Grade 8 classes randomly assigned to the SSI or Conventional group; the posttest favored the SSI Group with "M = 22.39, p = .00" (Table 2 reports t-ratio 10.78, df 72). Pretest scores did not differ significantly (11.03 vs. 10.39). With one class in each condition, the result cannot be separated from other differences between the classes.
 
 > "As hypothesized, the mean posttest scores show that there was a significant difference in the performance of the two groups in favor of the SSI Group ( M = 22.39, p = .00)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract gives 72 students, but the degrees of freedom (72 between groups; 35 and 37 within) imply 74. Table 3's rows are mislabelled: it prints both groups' pretest means in the SSI row and both posttest means in the conventional row.
 
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied

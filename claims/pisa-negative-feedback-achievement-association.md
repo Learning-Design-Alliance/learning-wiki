@@ -45,5 +45,5 @@ The review reports on three secondary analyses of PISA data (Cunha et al. 2019; 
 
 
 ## Related Claims
-- [Student-led inquiry-based investigation is identified as the least effective instructional element in PISA 2015 analyses](student-led-inquiry-least-effective-instructional-element.md) — related
+- [In an analysis of PISA 2015, highly student-driven inquiry, especially investigation activities, was the dimension of inquiry least often associated with high science achievement](student-led-inquiry-least-effective-instructional-element.md) — related
 - [Correlational studies using large international datasets find negative associations between inquiry-based investigation involvement and science achievement](correlational-studies-negative-inquiry-achievement-association.md) — related

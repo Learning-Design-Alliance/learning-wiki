@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In chemistry cycle 1, students actively engaged in experimentation still did worse on the volume-rate item, with correct answers falling 6% from pre-test to post-test"
-description: "In chemistry cycle 1, students actively engaged in experimentation still did worse on the volume-rate item, with correct answers falling 6% from pre-test to post-test"
+title: "In one chemistry class, students who were active in an experiment still did worse on the volume-and-rate item after the lesson (48% to 42% correct)"
+description: "In one chemistry class, students who were active in an experiment still did worse on the volume-and-rate item after the lesson (48% to 42% correct)"
 id: active-engagement-insufficient-cycle1-volume-item
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11251-011-9191-4"
     title: "Ming Fai Pang, Lo Mun Ling. (2011). Learning study: helping teachers to use theory, develop professionally, and produce new knowledge to be shared. Instructional Science. https://doi.org/10.1007/s11251-011-9191-4"
     author: Ming Fai Pang, Lo Mun Ling
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# In chemistry cycle 1, students actively engaged in experimentation still did worse on the volume-rate item, with correct answers falling 6% from pre-test to post-test
+# In one chemistry class, students who were active in an experiment still did worse on the volume-and-rate item after the lesson (48% to 42% correct)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Class 4A students, though actively involved in experiments and rate-curve plotting, answered the volume-effect item less well after the lesson: correct answers fell by 6% from pre-test to post-test. [→ Ming Fai Pang 2011](#ming-fai-pang-2011)
+`q1 i?` Class 4A students, though actively involved in experiments and rate-curve plotting, answered the volume-effect item less well after the lesson: correct answers fell from 48% to 42%. [→ Ming Fai Pang 2011](#ming-fai-pang-2011)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Ming Fai Pang, Lo Mun Ling. (2011). Learning study: helping teachers to use theory, develop professionally, and produce new knowledge to be shared. Instructional Science. https://doi.org/10.1007/s11251-011-9191-4
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
-Post-lesson diagnostic test in class 4A of the secondary four chemistry learning study (VITAL project). The lesson 'basically reﬂects generally accepted science teaching strategies' with active experimentation, yet the counter-intuitive volume aspect was not learned; the authors explain this via the pattern of variation enacted.
+Post-lesson diagnostic test in class 4A of the secondary four chemistry learning study (VITAL project). The lesson 'basically reﬂects generally accepted science teaching strategies' with active experimentation, yet the counter-intuitive volume aspect was not learned; the authors explain this by each group having worked with one fixed volume and concentration. In the next cycle, class 4B compared results across groups that had used different volumes, and correct answers rose from 11% to 80%.
 
 > "However, they did badly in part C (which tested their understanding of the effect of volume on the rate) as the number of students who answered this item correctly in the post-test fell by 6% in com- parison with the pre-test."
 

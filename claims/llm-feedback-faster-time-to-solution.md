@@ -47,9 +47,9 @@ Observational analysis of assignment–user pairs from an online introductory We
 ## Related Claims
 
 - [Advanced students showed reduced attempts with all hint types, while novices did not clearly benefit and made slightly more submissions with Single-Issue Feedback](advanced-students-attempt-reduction-novices-not.md) — related
-- [Attempt-reduction patterns differed across course parts: Diagnostic and General Feedback were associated with fewer attempts for New Content, Single-Issue for Old Content](attempt-reduction-varies-by-course-part.md) — related
+- [On newer course content, Diagnostic and General LLM feedback were associated with fewer attempts than no feedback and Single-Issue feedback was not; Single-Issue feedback reduced attempts more on older content](attempt-reduction-varies-by-course-part.md) — related
 - [Feedback type did not affect whether students solved assignments; solution rates were very similar across all conditions](feedback-type-no-effect-solution-rates.md) — related
-- [Feedback effectiveness varied by content recency: guidance-heavy feedback performed less consistently on newer material released after the model's knowledge cutoff](content-recency-moderates-feedback-effectiveness.md) — related
+- [On newer course material only diagnostic LLM feedback, which names errors without suggesting fixes, significantly shortened time to a correct solution, while single-issue feedback worked better on older material](content-recency-moderates-feedback-effectiveness.md) — related
 - [Feedback effects on time to solution did not differ significantly between novice and advanced students, though predicted trends suggest feedback was more beneficial for advanced students](no-significant-feedback-expertise-interaction.md) — related
 - [Natural language AI feedback is associated with faster convergence to correct solutions](nl-feedback-faster-convergence-correctness.md) — related
 - [All three LLM feedback types credibly reduced attempts to success relative to the baseline, with the largest reduction for Diagnostic Feedback](llm-feedback-fewer-attempts.md) — related

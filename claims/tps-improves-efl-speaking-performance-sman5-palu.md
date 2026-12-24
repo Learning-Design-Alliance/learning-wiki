@@ -46,7 +46,6 @@ Independent-samples t-test on post-test scores of two intact classes of 35 stude
 
 
 ## Related Claims
-- [Think–Pair–Share instruction produces a large statistically significant achievement advantage over traditional teaching in third-grade science](tps-large-achievement-advantage-third-grade-science.md) — related
 - [EFL teacher trainees' oral achievement scores in fluency, pronunciation and total grades rose after self-study with text-to-speech websites, in one uncontrolled pre-post study](tts-self-study-improved-pronunciation-scores.md) — related
 - [Students taught with WSDC debate significantly outperformed control students on both critical thinking and speaking posttests](debate-outperforms-control-ct-and-speaking.md) — related
 - [Think Pair Share cooperative learning produced significantly higher speaking-skill scores than conventional learning among first-year university students](tps-higher-speaking-skill-than-conventional.md) — related

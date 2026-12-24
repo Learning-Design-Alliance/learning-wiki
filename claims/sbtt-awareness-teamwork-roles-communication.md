@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SBTT increases awareness of teamwork through role clarification and precise communication, including a defined team leader
-description: SBTT increases awareness of teamwork through role clarification and precise communication, including a defined team leader
+title: "Anaesthesia personnel report that in situ simulation-based team training made them more aware of teamwork through role clarification and precise communication, including a defined team leader"
+description: "Anaesthesia personnel report that in situ simulation-based team training made them more aware of teamwork through role clarification and precise communication, including a defined team leader"
 id: sbtt-awareness-teamwork-roles-communication
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# SBTT increases awareness of teamwork through role clarification and precise communication, including a defined team leader
+# Anaesthesia personnel report that in situ simulation-based team training made them more aware of teamwork through role clarification and precise communication, including a defined team leader
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`

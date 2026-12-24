@@ -12,7 +12,7 @@ generated:
 # Break Tasks Into Pieces
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 10 claims (8 for, 2 mixed) · 28 studies (10 review, 9 causal, 5 theoretical, 4 quant-synthesis), `q1`–`q4` · 3 of 28 report an effect size · 2 claims rest on one study
+> **Evidence** · 10 claims (8 for, 2 mixed) · 34 studies (12 causal, 11 review, 6 quant-synthesis, 5 theoretical), `q1`–`q4` · 5 of 34 report an effect size
 
 ## Description
 Breaking tasks into pieces means decomposing a complex task into smaller, sequenced sub-tasks, each with a clear goal, completion criterion, and checkpoint. Learners complete one piece at a time — often with a short break or review between pieces — rather than attempting the whole task in a single sitting. The strategy reduces perceived workload and overwhelm, and is especially useful for learners with attention or executive-function difficulties.

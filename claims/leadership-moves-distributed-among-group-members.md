@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Leadership moves are distributed among members of children's collaborative learning groups rather than concentrated in a single leader"
-description: "Leadership moves are distributed among members of children's collaborative learning groups rather than concentrated in a single leader"
+title: "Leadership moves are spread across members in most of children's collaborative learning groups, though many groups have one main leader"
+description: "Leadership moves are spread across members in most of children's collaborative learning groups, though many groups have one main leader"
 id: leadership-moves-distributed-among-group-members
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Leadership moves are distributed among members of children's collaborative learning groups rather than concentrated in a single leader
+# Leadership moves are spread across members in most of children's collaborative learning groups, though many groups have one main leader
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` In study one, leadership moves were distributed among group members, with some groups showing balanced leadership and others one or two emergent leaders. [→ E. M. Mercier 2014](#e-m-mercier-2014)
-`q2 i?` In study two, 1,377 leadership moves were identified across 22 groups and 82% were accepted, with groups varying between one leader, main-plus-secondary leaders, and shared leadership. [→ E. M. Mercier 2014 (2)](#e-m-mercier-2014-2)
+`q2 i?` In study two, 1,377 leadership moves were identified across 22 groups and 82% were accepted, with three groups showing one leader, ten a main leader plus one or more secondary leaders, and nine shared leadership. [→ E. M. Mercier 2014 (2)](#e-m-mercier-2014-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ E. M. Mercier, S. E. Higgins, Laura da Costa. (2014). Different leaders: Emergen
 
 `q2 · i?` · `qualitative · r2`
 
-Coding of 22 groups in a multi-touch classroom study. The article reports "1,377 leadership moves were identified from 11,126 utterances across the 22 groups" and that 82% were accepted, with groups categorized as one leader, main and secondary leaders, or shared leadership.
+Coding of 22 groups in a multi-touch classroom study. The article reports "1,377 leadership moves were identified from 11,126 utterances across the 22 groups" and that 82% were accepted, with groups categorized as one leader (3 groups), one main and secondary leader(s) (10 groups), or shared leadership (9 groups).
 
 > "A total of 1,377 leadership moves were identified from 11,126 utterances across the 22 groups (12 % of utterances were coded as leadership moves); 1,127 or 82 % of leadership moves were accepted."
 

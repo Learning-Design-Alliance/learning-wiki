@@ -12,8 +12,8 @@ newest_evidence: 2023
 sources:
   - id: patall-2023
     resource: "https://eric.ed.gov/?id=ED631356"
-    title: "Patall, E. A., Yates, N., Lee, J., Chen, S., Bhat, P., Lee, K., Beretvas, S. N., Guan, S., Cohen, M., Zhai, F., Brecht-Heitz, S., DeLorenzo, D., & Gonzales, K. (2023). A meta-analysis of teachers’ provision of structure in the classroom and students’ academic competence beliefs, engagement, and achievement. Educational Psychologist. https://eric.ed.gov/?id=ED631356"
-    author: "Patall, E. A., Yates, N., Lee, J., Chen, S., Bhat, P., Lee, K., Beretvas, S. N., Guan, S., Cohen, M., Zhai, F., Brecht-Heitz, S., DeLorenzo, D., & Gonzales, K."
+    title: "Patall, E. A., Yates, N., Lee, J., Chen, M., Bhat, B. H., Lee, K., Beretvas, S. N., Lin, S., Yang, S. M., Jacobson, N. G., Harris, E., & Hanson, D. J. (2023). A meta-analysis of teachers’ provision of structure in the classroom and students’ academic competence beliefs, engagement, and achievement. Educational Psychologist. https://eric.ed.gov/?id=ED631356"
+    author: "Patall, E. A., Yates, N., Lee, J., Chen, M., Bhat, B. H., Lee, K., Beretvas, S. N., Lin, S., Yang, S. M., Jacobson, N. G., Harris, E., & Hanson, D. J."
     q: 3
     i: "?"
     kind: quant-synthesis
@@ -33,7 +33,7 @@ sources:
 
 ### Patall 2023
 
-Patall, E. A., Yates, N., Lee, J., Chen, S., Bhat, P., Lee, K., Beretvas, S. N., Guan, S., Cohen, M., Zhai, F., Brecht-Heitz, S., DeLorenzo, D., & Gonzales, K. (2023). A meta-analysis of teachers’ provision of structure in the classroom and students’ academic competence beliefs, engagement, and achievement. Educational Psychologist. https://eric.ed.gov/?id=ED631356
+Patall, E. A., Yates, N., Lee, J., Chen, M., Bhat, B. H., Lee, K., Beretvas, S. N., Lin, S., Yang, S. M., Jacobson, N. G., Harris, E., & Hanson, D. J. (2023). A meta-analysis of teachers’ provision of structure in the classroom and students’ academic competence beliefs, engagement, and achievement. Educational Psychologist. https://eric.ed.gov/?id=ED631356
 
 `q3 · i?` · `quant-synthesis · r2`
 
@@ -42,8 +42,6 @@ In the Data Extraction section, the research team coded the nature of the struct
 > "We categorized the components of structure into the following groups: (1) expectation/goal-setting, (2) establishing rules, routines, and procedures, (3) organization of lessons and materials, (4) monitoring and signals, (5) feedback, (6) use of rewards and punishment, and (7) eliciting student involvement."
 
 ## Discussion
-
-
 ## Related Claims
 - [Clear Structure Improves Learning](clear-structure-improves-learning.md) — related
 - [Feedback that answers three questions (Where am I going? How am I doing? Where to next?) improves learning](feedback-answers-three-questions-improves-learning.md) — related

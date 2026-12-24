@@ -15,8 +15,8 @@ sources:
     title: "Carpenter, S. K., Wilford, M. M., Kornell, N., & Mullaney, K. M. (2013). Appearances can be deceiving: Instructor fluency increases perceptions of learning without increasing actual learning. *Psychonomic Bulletin & Review, 20*(6), 1350–1356. [doi:10.3758/s13423-013-0442-z](https://doi.org/10.3758/s13423-013-0442-z)"
     author: "Carpenter, S. K., Wilford, M. M., Kornell, N., & Mullaney, K. M."
     q: 3
-    i: "?"
-    n: not stated in the abstract read
+    i: 3
+    n: 112 undergraduates (42 and 70)
     kind: causal
     rigour: "?"
   - id: rhodes-castel-2008
@@ -33,15 +33,15 @@ sources:
 # Fluent Illusions Mislead Self Assessment
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r?` · `q3`
-> **Currency** · newest study 2013 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 2 studies · 2 causal `r?` · `q3` · `i3` large
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 The subjective ease of processing information (fluency) is often mistaken by learners for evidence of learning, producing overconfident self-assessments. The two experiments recorded here show fluency raising judgments of learning without raising recall; neither shows the misjudgment changing how learners go on to study (Carpenter et al. 2013 found no difference in study time).
 <!-- deprecated wording (2026-10-05, overstated its evidence): The subjective ease of processing information (fluency) is often mistaken by learners for evidence of learning, producing overconfident self-assessments that misdirect further study. -->
 
 ## Subclaims
 
-`q3 i?` Undergraduates who watched a fluent instructor predicted they had learned more than those who watched a disfluent one, but recalled no more. Their study time did not change either, so this study shows the illusion misleading self-assessment and does not show it redirecting later study. [→ Carpenter et al. 2013](#carpenter-et-al-2013)
+`q3 i3` Undergraduates who watched a fluent instructor predicted they would recall more than those who watched a disfluent one (d = 1.03), but recalled no more. Their study time did not change either, so this study shows the illusion misleading self-assessment and does not show it redirecting later study. [→ Carpenter et al. 2013](#carpenter-et-al-2013)
 
 `q3 i?` Words shown in a larger font received higher judgments of learning but were recalled no better. The bias survived repeated study-test cycles and an explicit warning, and it disappeared when the large-font words were made harder to read, which points to encoding fluency as the cause. [→ Rhodes & Castel 2008](#rhodes-castel-2008)
 
@@ -51,9 +51,9 @@ The subjective ease of processing information (fluency) is often mistaken by lea
 
 Carpenter, S. K., Wilford, M. M., Kornell, N., & Mullaney, K. M. (2013). Appearances can be deceiving: Instructor fluency increases perceptions of learning without increasing actual learning. *Psychonomic Bulletin & Review, 20*(6), 1350–1356. [doi:10.3758/s13423-013-0442-z](https://doi.org/10.3758/s13423-013-0442-z)
 
-`q3 · peer-reviewed experiment (two experiments)` · `i? · no effect size in the abstract read` · `n=not stated in the abstract read` · `causal · r?`
+`q3 · peer-reviewed experiment (two experiments)` · `i3 · large effect on predicted recall, d = 1.03; no significant effect on actual recall` · `n=112 undergraduates (42 and 70)` · `causal · r?`
 
-Participants watched one of two short videos of an instructor explaining a science concept. In one video the instructor spoke fluently, stood upright and kept eye contact. In the other, the same instructor slumped, looked away and read haltingly from notes. Perceived learning was significantly higher after the fluent lecture (Experiment 1), and the fluent instructor was rated as more prepared and effective in both experiments. However, lecture fluency did not significantly change how much was learned, and when participants were given the script to study (Experiment 2), their study time did not differ significantly either. This supports the miscalibration half of the claim but not the "misdirects further study" half.
+Participants were randomly assigned to watch one of two 65-second videos of an instructor explaining a science concept. In one video the instructor spoke fluently, stood upright and kept eye contact. In the other, the same instructor slumped, looked away and read haltingly from notes. Predicted recall was significantly higher after the fluent lecture (Experiment 1, d = 1.03), students in both experiments felt they had learned the material better (d = 1.78 and 1.08), and the fluent instructor was rated as more prepared and effective in both experiments. However, lecture fluency did not significantly change how much was learned, and when participants were given the script to study (Experiment 2), their study time did not differ significantly either. This supports the miscalibration half of the claim but not the "misdirects further study" half.
 
 ### Rhodes & Castel 2008
 
@@ -191,7 +191,7 @@ Participants studied words printed in different font sizes for a free-recall tes
 - [Learners' self-efficacy judgments during problem-solving shift from being informed by accuracy to being increasingly informed by fluency over time](self-efficacy-shifts-accuracy-to-fluency.md) — related
 - [Students' perceptions of the tool's impact on learning were partly consistent with their self-reported metacognitive gains and logged tool use](perceived-impact-partly-corroborated-by-gains.md) — related
 - [Learners' judgments of learning track actual test performance in single-evaluation mode but not in joint-evaluation mode](jol-divergence-single-vs-joint-evaluation.md) — related
-- [Learning was more comprehensive in the classroom setting than from a recorded video, even with the same instructor](classroom-learning-more-comprehensive-than-recorded-video.md) — related
+- [Physiology students answered more comprehension questions correctly on live-lecture topics than on pre-recorded-lecture topics, but overall scores did not differ](classroom-learning-more-comprehensive-than-recorded-video.md) — related
 - [The author proposes that students in flipped classes perceive less learning because they experience difficulty during class-time problem solving, whereas lecture students perceive understanding while following lectures](difficulty-in-class-lowers-perceived-learning.md) — related
 - [Control learners perceive higher CRM skill improvement than scripted learners, suggesting the script counteracts a fluency-based illusion of competency](script-adjusts-illusion-of-competency.md) — a narrower finding that bears on this claim
 - [Self-perceived competence is a limited proxy for actual competence because perceived competencies do not always match objectively measured competencies](self-perceived-competence-limited-proxy-objective-competence.md) — related

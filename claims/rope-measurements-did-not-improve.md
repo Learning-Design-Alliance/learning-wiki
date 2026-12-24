@@ -51,5 +51,5 @@ Friedman test comparison of repeated rope measurements across the three time poi
 - [Simulation-based training translates laparoscopic surgical skills to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — related
 - [Most studies in a review found that simulation-based training shortened laparoscopic performance time in the operating room or on a porcine model](simulation-training-improves-performance-time.md) — related
 - [Box-trainer training improved veterinary novices' scores on all box laparoscopic tasks from pretraining to post-training assessment](box-training-improved-all-box-task-scores.md) — reports the opposite
-- [Basic skills acquired on the box trainer transferred to the VR system, but VR skills did not transfer to the box system](box-skills-transferred-to-vr-not-vice-versa.md) — related
+- [In a small trial, box-trained students matched VR-trained students on three of four VR tasks, while VR-trained students scored lower on every box task, suggesting that skills transferred from box to VR but not back](box-skills-transferred-to-vr-not-vice-versa.md) — related
 - [Surgical residents who practiced sufficiently improved laparoscopic small bowel length measurement accuracy significantly in an ex vivo model](sufficient-exvivo-practice-improves-bowel-measurement-accuracy.md) — related

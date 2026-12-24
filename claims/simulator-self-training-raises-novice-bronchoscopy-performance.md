@@ -46,7 +46,7 @@ Prospective cohort study: eight novice residents completed autonomous simulator 
 
 ## Related Claims
 - [Post-self-training novices reach overall performance scores comparable to moderately and highly experienced bronchoscopists](post-self-training-novices-comparable-to-experienced-bronchoscopists.md) — related
-- [Novices' median total procedure time fell from 561 s to 216 s from pre-test to post-test in the novice group after self-training (p = 0.002)](self-training-halves-novice-procedure-time.md) — related
+- [Eight novice bronchoscopists' median procedure time on a simulator was 561 s before self-training and 216 s after it (p = 0.002), with no untrained comparison group](self-training-halves-novice-procedure-time.md) — related
 - [Initial simulator evaluation discriminates novices from experienced bronchoscopists on identification score, procedure time and overall performance, but not visualization score](simulator-discriminates-novices-except-visualization-score.md) — related
 - [After self-training, novices visualize more structures than moderately experienced bronchoscopists and identify more than highly experienced ones](post-training-novices-exceed-experienced-on-visualization-identification.md) — related
 - [A one-day introductory bronchoscopy course significantly improves technical skill scores in novice bronchoscopists](one-day-bronchoscopy-course-technical-skill-gain.md) — related

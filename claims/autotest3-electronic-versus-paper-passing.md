@@ -46,5 +46,5 @@ Analysis of one of the nine taken tests (test no. 3), an interactive task in whi
 
 ## Related Claims
 - [Students earn significantly higher scores on interactive electronic tests than on the same tests in paper form](interactive-tests-higher-scores-than-paper.md) — a broader claim this one bears on
-- [In repeated testing after one month, paper-form students did not reach their earlier score while electronic-form students had no problems gaining a satisfactory score](repeated-testing-electronic-satisfactory-score.md) — related
+- [Students who had taken an interactive electronic test did not reach the same score when they retook it on paper a month later, but gained a satisfactory score when they retook it electronically](repeated-testing-electronic-satisfactory-score.md) — related
 - [Interactive electronic tests take significantly longer to complete than equivalent paper tests](interactive-tests-slower-than-paper-tests.md) — related

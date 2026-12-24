@@ -50,7 +50,7 @@ Five studies (373 students in all) assessed communication and collaboration skil
 
 ## Related Claims
 - [CBL significantly enhances clinical practice skills compared with LBL (RR = 2.39)](cbl-enhances-clinical-practice-skills.md) — related
-- [CBL significantly improves problem-solving abilities compared with LBL (RR = 2.19)](cbl-improves-problem-solving-abilities.md) — related
+- [Pharmacy students taught with case-based learning were about twice as likely as lecture-taught students to report improved problem-solving abilities (RR = 2.19, two trials)](cbl-improves-problem-solving-abilities.md) — related
 - [Students report higher class satisfaction with CBL than with LBL (RR = 1.63)](cbl-higher-class-satisfaction-than-lbl.md) — related
 - [CBL produces significantly higher exam scores than LBL in pharmacy education (SMD = 0.58)](cbl-higher-exam-scores-than-lbl-pharmacy.md) — related
 - [CBL is the highest-ranked strategy for enhancing medical students' theoretical test scores, with CBL, PBL, SBL and FC each significantly outperforming LBL](cbl-highest-ranked-theoretical-test-scores-nma.md) — related

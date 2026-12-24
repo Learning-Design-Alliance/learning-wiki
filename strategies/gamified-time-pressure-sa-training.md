@@ -17,7 +17,7 @@ sources:
 # Use gamified time pressure and team-based competition to simulate clinical urgency during situational awareness training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (1 review, 1 design), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 review, 1 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 A concrete activity recipe: place interprofessional teams in a realistic virtual scene, require accurate identification and documentation of patient safety hazards under strict time constraints, and use team-based competition and a red-flashing final-minute countdown to heighten stress. The article states that "gamification, including time constraints and team-based competition, introduces pressure and engagement mechanisms intended to simulate aspects of clinical urgency and support the training of SA under realistic conditions".
@@ -41,7 +41,6 @@ A concrete activity recipe: place interprofessional teams in a realistic virtual
 ## Claims
 
 - [Prior physical Room of Error evaluations found participants detected fewer than half of embedded hazards, with interprofessional group interaction enhancing error detection](../claims/physical-roe-hazard-detection-under-half.md) [+W]
-- [A prototype virtual Room of Error pilot with 14 interprofessional students was positively received, with all participants reporting benefit from interprofessional exchange and 86% finding the hazards relevant](../claims/virtual-roe-prototype-pilot-positive-reception.md) [+W]
 - [VR communication training faces challenges of scenario realism, lack of clinical urgency in virtual characters, and language barriers](../claims/vr-communication-training-challenges-realism-urgency-language.md) [~W]
 
 ## Related Strategies

@@ -13,7 +13,7 @@ generated:
 # The von Restorff effect in text marking
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 6 claims (4 for, 2 against) · 9 studies (6 causal, 1 quant-synthesis, 1 review, 1 theoretical), `q1`–`q4` · 2 of 9 report an effect size · 5 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 against) · 11 studies (8 causal, 1 quant-synthesis, 1 review, 1 theoretical), `q1`–`q4` · 3 of 11 report an effect size · 3 claims rest on one study
 
 ## Description
 The von Restorff effect (also called the isolation effect) is the finding that an item that stands out from its surroundings — through distinctiveness in color, size, or form — is remembered better than items that blend in. Hedwig von Restorff first demonstrated the effect in 1933: when one item in a homogeneous list was made distinctive, recall for that item improved substantially. Applied to text marking, the effect explains how underlining and highlighting function: marked text is isolated against an unmarked background, and readers "tend to study and remember that information better than nonunderlined information."

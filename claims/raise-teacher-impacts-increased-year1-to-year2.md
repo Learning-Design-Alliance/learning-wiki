@@ -42,7 +42,7 @@ Authors' interpretation of the year-1-to-year-2 pattern in teacher survey impact
 > "The size of the effects increased between year 1 and 2, suggesting that the additional professional development received by teachers in the summer following their first year of implementation, along with the subsequent on-site support during year 2, increased teachers' ability to implement RAISE."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Its text lists "participation in metacognitive conversations" as non-significant while Exhibit 4 shows metacognitive conversations significant (p = .004) and class-discussion participation not (p = .102); it also gives the full-sample literacy effect as 0.11 in the text and 0.14 in Exhibit 5. Its title page reads "Developing Content-Area Academic Literacy: A Randomized Control Trial of the Reading Apprenticeship Improving Secondary Education (RAISE) project".
 
 ## Related Claims
 - [Many teachers' knowledge of students' GC and CoV increased in sophistication over the school year, and teachers reported the professional learning and just-in-time supports were helpful](teacher-knowledge-and-pl-supports-grew.md) — related

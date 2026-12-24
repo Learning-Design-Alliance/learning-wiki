@@ -69,7 +69,7 @@ The models included treatment-by-covariate and covariate interactions; the artic
 
 ## Related Claims
 
-- [Executive function performance significantly predicts semantic fluency in preschool children](ef-significant-effect-semantic-fluency-preschool.md) — the general claim this finding bears on, with the studies behind it
+- [Preschool children who pass an executive function card-sorting test score higher on semantic fluency than children who fail it](ef-significant-effect-semantic-fluency-preschool.md) — the general claim this finding bears on, with the studies behind it
 
 - [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](ef-predicts-preschool-math-growth.md) — the general claim this finding bears on, with the studies behind it
 - [Pretest, attendance, and EB status showed distinct covariate effects on specific literacy outcomes](covariate-effects-pretest-attendance-eb-gains.md) — related

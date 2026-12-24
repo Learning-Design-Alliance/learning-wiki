@@ -67,7 +67,7 @@ The synthesis reports that autonomy and meaningful goals improve intrinsic motiv
 - [Autonomy-supportive versus controlling instructions have limited main effects, enhancing autonomy satisfaction only](instructional-style-main-effect-limited-autonomy-satisfaction.md) — related
 - [Providing meaningful choice during a lesson increases perceived autonomy and triggered situational interest in undergraduates learning statistics](choice-increases-autonomy-triggered-situational-interest.md) — a narrower finding that bears on this claim
 - [Students perceive DPBL tasks as providing ownership, autonomy, and flexibility](dpbl-tasks-ownership-autonomy-flexibility.md) — a narrower finding that bears on this claim
-- [Free choice of book motivated students to read more and gain more enjoyment](rsa-free-book-choice-motivates.md) — a narrower finding that bears on this claim
+- [Students said that choosing their own book motivated them to read more and enjoy it more](rsa-free-book-choice-motivates.md) — a narrower finding that bears on this claim
 - [Freedom to choose cases supported residents' sense of autonomy and motivation, while mandatory learning objectives decreased motivation for some](autonomy-case-choice-vr-motivation.md) — a narrower finding that bears on this claim
 - [The most valued motivational item was autonomy or freedom of choice of the skills to acquire (M = 8.33)](maes-autonomy-choice-main-motivational-stimulus.md) — a narrower finding that bears on this claim
 - [The review reports that constructivist approaches foster intrinsic motivation through autonomy over learning](constructivist-approaches-foster-intrinsic-motivation.md) — related

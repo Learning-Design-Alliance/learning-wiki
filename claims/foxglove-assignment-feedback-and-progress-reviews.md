@@ -42,7 +42,7 @@ Case-study interview evidence from Foxglove Elementary. Principal Delaney monito
 > "Every five weeks, she looks at student progress reports to look for trends. In grade-level meetings, she asks teachers to pull up their assignments so she can understand what they did in class and asks them why they did it that way."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The document names no author; it says the case studies were shared at a 2019 presentation by Elaine Allensworth, so naming her as author is not supported by the text.
 
 ## Related Claims
 - [Foxglove Elementary distributes leadership across staff roles but has few mechanisms to coordinate the work](foxglove-decentralized-leadership-weak-coordination.md) — related

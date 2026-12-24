@@ -46,5 +46,5 @@ Qualitative analysis of yearly interviews (24 interviews, 10 instructors) coded 
 
 ## Related Claims
 - [Individual instructors' shifts toward interaction- and assessment-focused perceptions coincided with increases in their active-learning use](perception-shifts-aligned-with-practice-increases.md) — related
-- [Interviews with intervention-group interns yield 9 core themes in four clusters about how situational simulation with CBL supported learning](qualitative-nine-themes-four-clusters-simulation-cbl.md) — related
+- [Interns trained in CPR with simulation and case-based learning said that taking different team roles, correcting one another's errors and working in realistic scenarios helped them learn](qualitative-nine-themes-four-clusters-simulation-cbl.md) — related
 - [In web-based high-school distance education, e-teachers widened the object of their teaching activity toward more independent and engaged forms of learning](e-teachers-widen-object-toward-independent-learning.md) — related

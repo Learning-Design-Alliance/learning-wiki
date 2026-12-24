@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Tutor interaction parameters show mixed or statistically insignificant correlations with performance, and small cohesive groups with limited tutor role tended to perform better
-description: Tutor interaction parameters show mixed or statistically insignificant correlations with performance, and small cohesive groups with limited tutor role tended to perform better
+title: "In online problem-based learning groups, more tutor interaction went with lower grades within most courses but was unrelated to grades across all courses combined"
+description: "In online problem-based learning groups, more tutor interaction went with lower grades within most courses but was unrelated to grades across all courses combined"
 id: tutor-interaction-parameters-mixed-correlation
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Tutor interaction parameters show mixed or statistically insignificant correlations with performance, and small cohesive groups with limited tutor role tended to perform better
+# In online problem-based learning groups, more tutor interaction went with lower grades within most courses but was unrelated to grades across all courses combined
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Parameters corresponding to tutor role (average tutor degree, number of S-T and T-S interactions) showed mixed results among courses, and were weakly and statistically insignificant when all students were combined. [→ Saqr M 2018](#saqr-m-2018)
+`q2 i?` Parameters corresponding to tutor role (average tutor degree, number of S-T and T-S interactions) were negatively correlated with grades within the four courses, mostly significantly, but not correlated with grades when all students were combined. [→ Saqr M 2018](#saqr-m-2018)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Saqr M, Fors U, Nouri J. (2018). Using social network analysis to understand onl
 
 `q2 · i?` · `associational · r2`
 
-RQ1 Pearson correlation tests of tutor-role parameters against grades (Table 3). Tutor parameters showed mixed results among courses, weakly and statistically insignificant overall; for example overall tutor degree r = -0.02, p = 0.77.
+RQ1 Pearson correlation tests of tutor-role parameters against grades (Table 3). Within courses every tutor correlation was negative, and 10 of 12 were significant (tutor degree r = -0.20 to -0.69); overall they were near zero (tutor degree r = -0.02, p = 0.77). In the regression, tutor out-degree was a small negative predictor of grades. The authors suggest that tutors stepped in more with inactive, lower-performing groups, so this does not show that tutor activity harms learning.
 
 > "Parameters corresponding to tutor role (average tutor degree, number of S-T interactions, number of T-S interactions) showed mixed results among courses, with either negative or statistically insignificant outcomes. Nonetheless, using data from all students, the tutor parameters correlation with performance were weakly and statistically insignificant."
 

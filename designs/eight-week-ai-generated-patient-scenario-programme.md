@@ -40,7 +40,7 @@ The article describes an eight-week educational intervention in which second-yea
 
 - [AI-supported scenario training improves rehabilitation students' digital competence more than traditional-only training](../claims/ai-scenario-training-improves-digital-competence-rehabilitation-students.md) [+W]
 - [Scenario simulation combined with case teaching improved doctor-patient communication skills more than traditional lecture-based training](../claims/scenario-simulation-improves-doctor-patient-communication.md) [+W]
-- [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](../claims/simulation-higher-osce-scores-zhang.md) [+W]
+- [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](../claims/simulation-higher-osce-scores-zhang.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

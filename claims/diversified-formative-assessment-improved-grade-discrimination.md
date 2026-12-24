@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adopting diversified formative assessment significantly improved grade discrimination among BOPPPS-PBL cohorts, unlike the subjective pre-reform daily-performance evaluation
-description: Adopting diversified formative assessment significantly improved grade discrimination among BOPPPS-PBL cohorts, unlike the subjective pre-reform daily-performance evaluation
+title: "Formative assessment scores were more spread out in the cohorts assessed with diversified methods during BOPPPS-PBL teaching than in the earlier cohorts graded on subjective daily performance"
+description: "Formative assessment scores were more spread out in the cohorts assessed with diversified methods during BOPPPS-PBL teaching than in the earlier cohorts graded on subjective daily performance"
 id: diversified-formative-assessment-improved-grade-discrimination
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Adopting diversified formative assessment significantly improved grade discrimination among BOPPPS-PBL cohorts, unlike the subjective pre-reform daily-performance evaluation
+# Formative assessment scores were more spread out in the cohorts assessed with diversified methods during BOPPPS-PBL teaching than in the earlier cohorts graded on subjective daily performance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Formative assessment scores differed significantly among the 2017–2019 BOPPPS-PBL cohorts after diversified formative assessment was adopted, whereas control-cohort scores did not differ significantly. [→ Feng Xinrui 2024](#feng-xinrui-2024)
+`q2 i?` Formative scores had standard deviations of 3.74 to 4.50 in the 2017–2019 BOPPPS-PBL cohorts, which used diversified formative assessment, against 0.83 and 1.05 in the 2015 and 2016 control cohorts, whose daily performance was graded subjectively. [→ Feng Xinrui 2024](#feng-xinrui-2024)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Feng Xinrui, Wu Weiru, Bi Qinghua. (2024). Reform of teaching and practice of th
 
 `q2 · i?` · `causal · r1`
 
-Results comparison of formative assessment scores across five cohorts (Table 4, Fig. 2). The article reports no significant difference between the 2015 and 2016 control grades (p > 0.05) but a significant difference among the three BOPPPS-PBL cohorts (p < 0.05), improving grade discrimination.
+Results comparison of formative assessment scores across five cohorts (Table 4, Fig. 2). The article reports no significant difference between the 2015 and 2016 control grades (p > 0.05) but a significant difference among the three BOPPPS-PBL cohorts (p < 0.05), which the authors read as better grade discrimination. The clearer sign is the spread: scores ran from 93 to 98 in the control cohorts (19 students) and from 77 to 100 in the BOPPPS-PBL cohorts (51 students). The cohorts were not randomised, and the teaching method changed along with the assessment.
 
 > "There was no statistically significant difference in formative evaluation scores between grades 2015 and 2016 (p > 0.05). Yet, the BOPPPS-PBL group’s subsequent adoption of diverse formative assessment methods, and the difference in formative assessment scores between the three groups from 2017 to 2019 was statistically significant (p < 0.05), which significantly improved their grade discrimination."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 prints 94.10 (SD 0.83, n=10) and 96.00 (SD 1.05, n=9) for the 2015 and 2016 control cohorts, yet the text says p > 0.05; those figures give t of about 4.4, so the stated p value cannot be right.
 
 ## Related Claims
 - [After the BOPPPS-PBL reform, the proportion of high-scoring students in the final evaluation significantly increased compared with the control group](boppps-pbl-high-scorer-proportion-increased.md) — related

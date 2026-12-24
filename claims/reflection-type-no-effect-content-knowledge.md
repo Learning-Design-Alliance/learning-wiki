@@ -45,7 +45,7 @@ A two-way independent ANOVA in a completely randomized factorial 2x2 design with
 
 
 ## Related Claims
-- [Students' cognitive style (adaptive vs. innovative) did not significantly affect content knowledge scores](cognitive-style-no-effect-content-knowledge.md) — related
+- [Students' biofuels knowledge scores did not differ significantly between more adaptive and more innovative cognitive styles](cognitive-style-no-effect-content-knowledge.md) — related
 - [The interaction between reflection type and cognitive style did not significantly affect content knowledge scores](reflection-cognitive-style-interaction-null.md) — related
 - [Verbal engagement correlated more strongly with science learning in the interactive condition (response rate r = .485) than in the pseudo-interactive condition (r = .193)](engagement-learning-correlation-stronger-interactive.md) — related
 - [No pre-treatment differences in biofuels content knowledge existed between adaptive and innovative students before the treatment](pretest-equivalence-adaptive-innovative-groups.md) — related

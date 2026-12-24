@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Baseline equivalence held between conditions, but both groups scored far below the grade 8 proficiency cut score
-description: Baseline equivalence held between conditions, but both groups scored far below the grade 8 proficiency cut score
+title: "Schools assigned to use ASSISTments in grade 7 scored slightly higher in grade 8 math (g = 0.10), but their average stayed 8 points below the proficiency cut score"
+description: "Schools assigned to use ASSISTments in grade 7 scored slightly higher in grade 8 math (g = 0.10), but their average stayed 8 points below the proficiency cut score"
 id: assistments-baseline-equivalence-proficiency-gap
 status: review
 generated:
@@ -12,34 +12,34 @@ newest_evidence: 2023
 recheck_by: 2028
 sources:
   - id: feng-2023
-    resource: "https://osf.io/exqpn"
-    title: "Feng, M., Huang, C.-W., & Collins, K. (2023). Technology-based support shows promising long-term impact on math learning: Initial results from a randomized controlled trial in middle schools. WestEd. https://osf.io/exqpn"
+    resource: "https://eric.ed.gov/?id=ED630781"
+    title: "Feng, M., Huang, C.-W., & Collins, K. (2023). Technology-based support shows promising long-term impact on math learning: Initial results from a randomized controlled trial in middle schools. WestEd. https://eric.ed.gov/?id=ED630781"
     author: "Feng, M., Huang, C.-W., & Collins, K."
-    q: 2
-    i: "?"
+    q: 4
+    i: 0
     kind: causal
     rigour: 3
 ---
 
-# Baseline equivalence held between conditions, but both groups scored far below the grade 8 proficiency cut score
+# Schools assigned to use ASSISTments in grade 7 scored slightly higher in grade 8 math (g = 0.10), but their average stayed 8 points below the proficiency cut score
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q2`
+> **Evidence** · 1 study · causal `r3` · `q4` · `i0` negligible
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2028: baselines and conditions change
 > **Design limits** · Feng 2023: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` Intervention and comparison groups performed equivalently at baseline (Hedges' g = 0.08, not significant), and after the intervention both remained about 8 points below the Level 3 proficiency cut score. [→ Feng 2023](#feng-2023)
+`q4 i0` One year after grade 7 use of ASSISTments, students in intervention schools averaged 535.13 on the grade 8 state math test against 534.33 in comparison schools (Hedges' g = 0.10, p = 0.011); both averages were 8 to 9 points below the Level 3 proficiency cut score of 543. [→ Feng 2023](#feng-2023)
 
 ## Evidence
 
 ### Feng 2023
 
-Feng, M., Huang, C.-W., & Collins, K. (2023). Technology-based support shows promising long-term impact on math learning: Initial results from a randomized controlled trial in middle schools. WestEd. https://osf.io/exqpn
+Feng, M., Huang, C.-W., & Collins, K. (2023). Technology-based support shows promising long-term impact on math learning: Initial results from a randomized controlled trial in middle schools. WestEd. https://eric.ed.gov/?id=ED630781
 
-`q2 · i?` · `causal · r3`
+`q4 · i0` · `causal · r3`
 
-Baseline equivalency test of grade 6 EOG math scores between randomized groups. Authors also note the estimated intervention mean (535) is 8 points short of the Level 3 "Proficient" cut score of 543, highlighting urgency of pandemic learning-loss recovery.
+Preregistered trial that randomly assigned 63 North Carolina schools to ASSISTments or usual practice in grade 7, with 5,991 students tested at the end of grade 8. Grade 6 scores did not differ significantly between the groups. The authors note the estimated intervention mean (535) is 8 points short of the Level 3 "Proficient" cut score of 543, highlighting urgency of pandemic learning-loss recovery.
 
 > "The difference is small and not statistically significant at the 0.05 level (545.70 for intervention versus 545.03 for comparison, Hedges' g = 0.08), indicating that both groups performed equally at the end of 6th grade prior to participating in the study."
 
@@ -49,11 +49,10 @@ Baseline equivalency test of grade 6 EOG math scores between randomized groups. 
 ## Related Claims
 
 - [In the full-sample analysis, baseline demographic and prior-achievement differences between treatment and matched comparison groups were minimal, with effect sizes below the WWC threshold](air-tutors-full-sample-baseline-equivalence.md) — related
-- [Propensity score matching produced baseline-equivalent treatment and comparison groups on all measured variables](psm-baseline-equivalence-mtss-study.md) — related
 - [Across the full sample, students receiving the ASSISTments intervention performed comparably to their virtual comparison peers on end-of-year MAP Growth](assistments-full-sample-no-significant-effect.md) — related
 - [ASSISTments use in seventh grade produces a statistically significant long-term math achievement effect of 0.10 SD one year after implementation ends](assistments-long-term-eog-effect-0-10.md) — related
 - [ASSISTments use in grade 7 math homework produces a statistically significant long-term positive effect on grade 8 state test scores one year after the intervention ends](assistments-long-term-math-impact-grade-8.md) — related
-- [Standardized reading and math test scores showed no treatment effect](ssstp-no-test-score-effect.md) — related
+- [A three-year social-emotional learning program showed no effect on standardized reading and math scores of middle school students with disabilities](ssstp-no-test-score-effect.md) — related
 - [Randomization checks showed no imbalance between treatment and control conditions on student characteristics](randomization-balance-no-imbalance-set-experiment.md) — related
 - [Baseline equivalence checks show treatment and control groups did not differ in prior grades or gender distribution](baseline-equivalence-checks-fa-experiment.md) — related
 - [Baseline demographic balance held except computer gaming history, where the control group had a significantly greater proportion with a gaming history](baseline-balance-gaming-history-imbalance.md) — related

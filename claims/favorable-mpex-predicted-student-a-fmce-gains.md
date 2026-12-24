@@ -12,7 +12,7 @@ newest_evidence: 2002
 sources:
   - id: michael-c-wittmann-2002
     resource: "https://doi.org/10.48550/arXiv.physics/0209006"
-    title: "Michael C. Wittmann. (2002). Limitations in predicting student performance on standardized tests. Originally published 1998. [doi:10.48550/arXiv.physics/0209006](https://doi.org/10.48550/arXiv.physics/0209006)"
+    title: "Michael C. Wittmann. (2002). Limitations in predicting student performance on standardized tests. [doi:10.48550/arXiv.physics/0209006](https://doi.org/10.48550/arXiv.physics/0209006)"
     author: Michael C. Wittmann
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Michael C. Wittmann 2002
 
-Michael C. Wittmann. (2002). Limitations in predicting student performance on standardized tests. Originally published 1998. [doi:10.48550/arXiv.physics/0209006](https://doi.org/10.48550/arXiv.physics/0209006)
+Michael C. Wittmann. (2002). Limitations in predicting student performance on standardized tests. [doi:10.48550/arXiv.physics/0209006](https://doi.org/10.48550/arXiv.physics/0209006)
 
 `q1 · i?` · `qualitative · r1`
 

@@ -38,7 +38,7 @@ The article's recommendations call for building capacity around the child with A
 
 ## Claims
 
-- [Peer tutoring produced statistically significant post-test gains in non-verbal communication for children with ASD relative to a control group](../claims/peer-tutoring-improves-nonverbal-communication-asd-posttest.md) [+M]
+- [Children with autism who had peer tutoring were rated higher on non-verbal communication afterwards than a comparison group, in a study of ten children](../claims/peer-tutoring-improves-nonverbal-communication-asd-posttest.md) [+M]
 
 ## Related Strategies
 

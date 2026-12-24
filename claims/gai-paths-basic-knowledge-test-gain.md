@@ -48,6 +48,5 @@ A 12-week controlled experiment with 120 animation students randomly assigned to
 - [Animation teaching in a GAI environment shows a 21.4% learning-efficiency improvement over traditional methods](gai-animation-efficiency-gain.md) — related
 - [GAI-driven personalized teaching paths raise application skills test scores relative to traditional teaching](gai-paths-application-skills-gain.md) — related
 - [GAI-driven personalized learning paths accelerate learning progress and raise learning satisfaction relative to traditional teaching](gai-paths-progress-satisfaction-gain.md) — related
-- [Students taught with the animation model significantly outperformed traditionally taught control students on the ATP generation post-test](animation-outperformed-traditional-instruction-atp-achievement.md) — related
 - [GAI-driven animation teaching produces a 25% increase in learning motivation](gai-animation-motivation-increase.md) — related
 - [GenAI-assisted education produces significantly higher higher-order thinking abilities than non-GenAI approaches (g = 0.72)](genai-higher-order-thinking-g072.md) — related

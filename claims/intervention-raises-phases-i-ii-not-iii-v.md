@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The strategy-instruction-and-labels intervention increased discussion posts in Phases I and II of the interaction analysis model but produced no significant increase in Phases III to V
-description: The strategy-instruction-and-labels intervention increased discussion posts in Phases I and II of the interaction analysis model but produced no significant increase in Phases III to V
+title: "Online students taught discussion strategies and post labels wrote more Phase I and II posts than a non-randomised comparison section, with no significant difference in Phases III to V"
+description: "Online students taught discussion strategies and post labels wrote more Phase I and II posts than a non-randomised comparison section, with no significant difference in Phases III to V"
 id: intervention-raises-phases-i-ii-not-iii-v
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# The strategy-instruction-and-labels intervention increased discussion posts in Phases I and II of the interaction analysis model but produced no significant increase in Phases III to V
+# Online students taught discussion strategies and post labels wrote more Phase I and II posts than a non-randomised comparison section, with no significant difference in Phases III to V
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` MANOVA on final-module posts revealed an overall group effect (p < .05) with significant increases in Phase I and Phase II posts, but no significant increase in Phases III–V. [→ Fei Gao 2013](#fei-gao-2013)
+`q2 i?` In the final module, the section taught discussion strategies and labels (n = 17) wrote significantly more Phase I and Phase II posts than the comparison section (n = 22; MANOVA, p < .05), but not significantly more in Phases III–V; students were not randomly assigned to sections. [→ Fei Gao 2013](#fei-gao-2013)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Fei Gao. (2013). Exploring the Use of Discussion Strategies and Labels in Asynch
 
 `q2 · i?` · `causal · r1`
 
-Posts coded with Gunawardena, Lowe, and Anderson's (1997) interaction analysis model by two coders (Cohen's kappa .76, 83.8% exact agreement). "But there was no significant increase in Phase III –V." Posts in Phases I–II (83 in Section B's final module) far outnumbered Phases III–V (18).
+Two sections of one online course were compared, without random assignment. Posts were coded with Gunawardena, Lowe, and Anderson's (1997) interaction analysis model by two coders (Cohen's kappa .76, 83.8% exact agreement). "But there was no significant increase in Phase III –V." Posts in Phases I–II (83 in Section B's final module) far outnumbered Phases III–V (18).
 
 > "The result revealed an overall effect of group ( p < .05, power  = .817), and the follow -up tests of between -subject effects suggested a statistically significant increase in Phase I ( p < .05, power  = .682) and Phase II ( p < .05, power = .508)."
 

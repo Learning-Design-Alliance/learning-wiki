@@ -267,8 +267,7 @@ actions:
         - sample-available
     source:
       anchor: Fitting the design to a situation
-      quote: Give a short exposure or example before eliciting, and scaffold experiment planning; do not rely on research
-        questions alone
+      quote: Give a short exposure or example before eliciting, and scaffold experiment planning
     next_observation: Collect a new sample of learner questions after the short exposure.
   advanced-method-handover:
     status: evidence-supported

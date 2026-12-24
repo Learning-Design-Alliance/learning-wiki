@@ -46,6 +46,6 @@ Qualitative observation from the 2024 SIAPeC Quiz session. The article reports t
 
 
 ## Related Claims
-- [The 2024 SIAPeC Quiz achieved its dual objectives of educational value and participant engagement](siapec-quiz-achieved-educational-and-engagement-objectives.md) — related
+- [Organisers of a live 27-question pathology quiz report that many junior pathologists said they learned at least one new concept](siapec-quiz-achieved-educational-and-engagement-objectives.md) — related
 - [Participant performance in the SIAPeC Quiz varied widely, with correct response rates ranging from 0% to 100% across questions](siapec-quiz-performance-variation.md) — related
 - [AI in adult education risks reinforcing existing inequalities via the digital divide, particularly for rural, low-income, and marginalized learners](ai-digital-divide-reinforces-inequality.md) — related

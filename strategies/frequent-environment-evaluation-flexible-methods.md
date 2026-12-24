@@ -17,7 +17,7 @@ sources:
 # Medical schools should frequently evaluate students' perceptions of the educational environment and adapt methods flexibly
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 quant-synthesis), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 3 studies (2 associational, 1 quant-synthesis), `q2`–`q3` · 1 of 3 report an effect size · 2 claims rest on one study
 
 ## Description
 Based on their finding that the educational environment is dynamic and influenced by many factors, the authors recommend that medical schools "evaluate their students' perceptions of the medical educational environment frequently, and develop educational methods with flexibility and the effectiveness necessary to accommodate the challenges they face". This treats environment measurement (e.g., DREEM) as an ongoing diagnostic practice rather than a one-time evaluation, with teaching methods adjusted in response.

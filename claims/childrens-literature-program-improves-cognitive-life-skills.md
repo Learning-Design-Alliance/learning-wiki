@@ -49,5 +49,5 @@ Quasi-experimental study of 90 fifth-grade EFL pupils in three schools; ANOVA on
 - [The program significantly improved pupils' use of language learning strategies versus control](childrens-literature-program-improves-language-learning-strategies.md) — related
 - [The program significantly improved linguistic life skills (oral interpersonal communication) versus control](childrens-literature-program-improves-oral-communication.md) — related
 - [Teacher pre-training enhanced program effects on most measures but not on the cognitive situation test](teacher-pretraining-enhances-program-effects-except-cognitive.md) — related
-- [Pupils' life skills and language learning strategies improved significantly from pre-test to post-test within both experimental groups](within-group-pre-post-gains-life-skills-strategies.md) — related
+- [Two classes of Egyptian fifth graders scored higher on life skills measures and a learning strategies questionnaire after an eight-week English programme using stories and songs](within-group-pre-post-gains-life-skills-strategies.md) — related
 - [Pupils reported high satisfaction with the children-literature program](pupil-satisfaction-children-literature-program.md) — related

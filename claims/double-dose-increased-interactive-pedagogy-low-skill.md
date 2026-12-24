@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Double-dose algebra substantially increased interactive pedagogy for low-skill students (.55 SD, p<.001), unexplained by classroom compositional changes
-description: Double-dose algebra substantially increased interactive pedagogy for low-skill students (.55 SD, p<.001), unexplained by classroom compositional changes
+title: "After the double-dose algebra policy, low-skill students reported much more interactive teaching (0.55 SD), and class composition did not explain it"
+description: "After the double-dose algebra policy, low-skill students reported much more interactive teaching (0.55 SD), and class composition did not explain it"
 id: double-dose-increased-interactive-pedagogy-low-skill
 status: review
 generated:
@@ -15,21 +15,21 @@ sources:
     resource: "https://consortium.uchicago.edu/publications/effects-tracking-supports-instructional-climate-and-student-outcomes-high-school"
     title: "Takako Nomi, Elaine M. Allensworth. (2010). The Effects of Tracking with Supports on Instructional Climate and Student Outcomes in High School Algebra. Consortium on Chicago School Research, University of Chicago. https://consortium.uchicago.edu/publications/effects-tracking-supports-instructional-climate-and-student-outcomes-high-school"
     author: Takako Nomi, Elaine M. Allensworth
-    q: 3
-    i: "?"
+    q: 2
+    i: 2
     kind: causal
     rigour: 2
 ---
 
-# Double-dose algebra substantially increased interactive pedagogy for low-skill students (.55 SD, p<.001), unexplained by classroom compositional changes
+# After the double-dose algebra policy, low-skill students reported much more interactive teaching (0.55 SD), and class composition did not explain it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2010 · checked against its sources 2026-10-17 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Takako Nomi 2010: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i?` Post-policy below-norm students reported much more frequent interactive pedagogy than pre-policy below-norm students, a .55 SD difference versus above-norm students' change (P<.001). [→ Takako Nomi 2010](#takako-nomi-2010)
+`q2 i2` Below-norm students reported much more frequent interactive pedagogy after the policy than before it; their change was .55 SD larger than the change among above-norm students (P<.001). [→ Takako Nomi 2010](#takako-nomi-2010)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Takako Nomi, Elaine M. Allensworth. (2010). The Effects of Tracking with Supports on Instructional Climate and Student Outcomes in High School Algebra. Consortium on Chicago School Research, University of Chicago. https://consortium.uchicago.edu/publications/effects-tracking-supports-instructional-climate-and-student-outcomes-high-school
 
-`q3 · i?` · `causal · r2`
+`q2 · i2` · `causal · r2`
 
-Survey-based Rasch measures of interactive pedagogy in the cross-cohort discontinuity analysis. The article attributes this to professional development, curricular resources, and added instructional time; compositional controls did not change the coefficients.
+Survey-based Rasch measures of interactive pedagogy in the cross-cohort discontinuity analysis. The article attributes this to professional development, curricular resources, and added instructional time; controlling for class composition changed the coefficient little (0.55 to 0.43, still significant).
 
 > "Post-policy, below-norm students reported much more frequent use of interactive pedagogy than below-norm students pre-policy, the difference in the post-policy changes between below- and above-norm students was .55 SD (P<.001)."
 

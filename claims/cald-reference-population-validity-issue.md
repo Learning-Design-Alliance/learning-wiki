@@ -46,7 +46,7 @@ The article narrates, citing a study it references, an example in which non-CALD
 
 
 ## Related Claims
-- [Populations most exposed to agentic AI risks are least served by AI literacy research: no scale has been tested for cross-cultural validity](equity-gap-ai-literacy-scales-cross-cultural-validity.md) — a narrower finding that bears on this claim
+- [No AI literacy scale had been tested for cross-cultural validity by a 2024 systematic review, and one author argues that the people most exposed to agentic AI risks are therefore the least served](equity-gap-ai-literacy-scales-cross-cultural-validity.md) — a narrower finding that bears on this claim
 - [AI systems are non-neutral socio-technical artifacts embedding cultural assumptions and power relations](ai-non-neutral-embeds-power-relations.md) — a broader claim this one bears on
 - [CALD students negotiate cultural differences in Australian simulation norms while drawing on cultural background as a strength](cald-cultural-identity-negotiation-sbl.md) — related
 - [A 2024 systematic review identified 22 studies validating 16 AI literacy scales, most of them self-report rather than performance-based](review-22-studies-16-ai-literacy-scales.md) — related

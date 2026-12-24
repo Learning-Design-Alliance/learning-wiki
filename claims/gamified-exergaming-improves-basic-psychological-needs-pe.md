@@ -45,8 +45,8 @@ Non-randomised controlled natural experiment in four primary schools comparing 1
 
 
 ## Related Claims
-- [Commitment to and behaviour towards learning is better after a gamified exergaming intervention than after traditional PE teaching](gamified-exergaming-better-commitment-behaviour-learning.md) — related
-- [Rhythmic motor skill academic performance is better after a gamified exergaming intervention than after traditional PE teaching](gamified-exergaming-better-rhythmic-motor-skill.md) — related
-- [A gamified exergaming intervention improves the time transformation and autotelic experience flow dimensions, but not overall dispositional flow](gamified-exergaming-flow-dimensions-time-transformation-autotelic.md) — related
+- [Teachers rated primary pupils' commitment to learning dance higher in grade levels taught with gamified exergaming than in those taught the traditional way](gamified-exergaming-better-commitment-behaviour-learning.md) — related
+- [Primary pupils in grade levels taught dance with gamified exergaming scored higher on a rhythmic motor skill exam than those taught it the traditional way](gamified-exergaming-better-rhythmic-motor-skill.md) — related
+- [Pupils' reported time transformation rose with gamified exergaming and fell with traditional dance teaching, and autotelic experience fell only with traditional teaching; overall flow did not differ](gamified-exergaming-flow-dimensions-time-transformation-autotelic.md) — related
 - [Gamified exergaming shows no intrinsic-motivation harm: intrinsic motivation and amotivation changed adversely only in the control group, and external regulation fell only in the experimental group](gamified-exergaming-motivation-sdt-outcomes.md) — related
 - [First-year sport sciences students in a gamified ORDER (drawing-based) anatomy program reported higher basic psychological needs satisfaction than students at another university taught conventionally](gamified-order-raises-bpns-sport-sciences.md) — a narrower finding that bears on this claim

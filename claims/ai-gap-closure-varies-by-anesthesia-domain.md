@@ -65,7 +65,7 @@ The authors' novel Experience Gap Reduction Index, computed per clinical domain:
 
 ## Related Claims
 - [AI-assisted junior performance approached the senior expert level with no statistically significant difference in any scored dimension](junior-ai-approached-senior-expert-level-ns.md) — reports the opposite
-- [Simulation-based training appears to reduce the junior-senior performance gap, which persisted after theory-only training but was no longer significant after simulation](simulation-reduces-junior-senior-performance-gap.md) — related
+- [In a 17-resident pilot, seniors still outscored juniors significantly after theory-only training but not after added simulation, though juniors’ gains did not differ between the two groups](simulation-reduces-junior-senior-performance-gap.md) — related
 - [Attending physicians achieved higher first-pass intubation success rates than medical students, postgraduate trainees and residents in simulated difficult airway scenarios](seniority-predicts-simulated-intubation-success-rate.md) — related
 - [Senior residents report greater DAA familiarity and more often retry with a different blade, but intubation success does not differ by seniority](senior-junior-daa-behavior-differences.md) — related
 - [DeepSeek-R1 assistance significantly improved junior anesthesiologists' decision scores versus unassisted juniors across accuracy, comprehensiveness, and safety](deepseek-r1-improved-junior-decision-scores.md) — related

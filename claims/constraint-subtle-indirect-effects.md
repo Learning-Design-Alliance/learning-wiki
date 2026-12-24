@@ -46,6 +46,6 @@ The article's summary of its comparison between the ICNF and LCNF versions, whic
 
 
 ## Related Claims
-- [Immediate feedback has a direct positive effect on student learning of experimental design in the UED tutorial](feedback-improves-experimental-design-learning.md) — related
+- [Biology students who got immediate feedback in an experimental-design tutorial more often designed a fully correct follow-up experiment than students without it](feedback-improves-experimental-design-learning.md) — related
 - [Subtle indirect cueing feedback tends to have higher impacts on learning outcomes than other forms of feedback, per research the review cites](subtle-cueing-feedback-higher-impact.md) — related
 - [Using the AIED-U system yielded a positive indirect effect on learning gains through a reduction in the effort teachers reported](aied-u-positive-indirect-effect-via-effort-reduction.md) — related

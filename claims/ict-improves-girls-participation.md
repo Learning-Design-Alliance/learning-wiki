@@ -68,4 +68,4 @@ The review reports, citing Khan et al. (2017), Yang & Quadir (2018) and Tsai (20
 - [ICT-enabled learning improves schoolgirls' access to resources, knowledge, and skills](ict-improves-girls-access-resources.md) — related
 - [ICT-enabled learning may change beliefs and perceptions about girls' capacity and ICT's value](ict-changes-beliefs-perceptions-girls.md) — related
 - [Fewer reviewed studies align with the policy dimension, and policies ignoring gender differences may deter girls' participation](policies-accommodate-inclusiveness.md) — related
-- [EQUIP data reports surfaced participation inequities that teachers were unaware of and motivated instructional change](equip-data-surfaces-unseen-participation-inequities.md) — reports the opposite
+- [Users of EQUIP reported that its data reports showed teachers participation patterns they had not noticed and prompted them to change instruction](equip-data-surfaces-unseen-participation-inequities.md) — reports the opposite

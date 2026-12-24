@@ -46,4 +46,4 @@ Review narration of Klein et al. (2011), an LSA system using student answers as 
 
 
 ## Related Claims
-- [Automated concept-based scoring for c-rater model building achieved kappa comparable to manually built models in 11 of 12 scenarios](c-rater-automated-concept-scoring-comparable-kappa.md) — related
+- [Building c-rater scoring models with an automatically generated lexicon gave kappa comparable to manually built models in 11 of 12 scenarios](c-rater-automated-concept-scoring-comparable-kappa.md) — related

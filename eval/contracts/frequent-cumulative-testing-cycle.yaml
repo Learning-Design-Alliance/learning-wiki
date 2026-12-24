@@ -342,7 +342,7 @@ actions:
         in:
         - classroom
     - claim: testing-effect-endodontics-final-exam
-      marker: +M
+      marker: +W
       anchor: Fitting the design to a situation
       contrast: causal
       scope:

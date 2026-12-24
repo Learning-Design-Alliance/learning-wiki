@@ -17,7 +17,7 @@ sources:
 # Enhance virtual laboratory platforms with live experiment videos, mobile-friendly versions, and adaptive learning pathways
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 Based on student feedback and best practices in simulation-based learning, the authors recommend three forward-looking enhancements for virtual laboratory platforms. Embedding high-quality video demonstrations of real laboratory procedures can bridge the gap between virtual and physical experiences; optimizing for mobile devices increases accessibility; and implementing adaptive features that tailor content and feedback to individual student progress can enhance engagement, address diverse learning needs, and promote mastery of laboratory skills.
@@ -44,8 +44,7 @@ Based on student feedback and best practices in simulation-based learning, the a
 - [Students rated the platform highly usable and realistic, though only a minority gave realism the highest rating](../claims/openphys-ease-realism-ratings.md) [+W]
 - [All students reported that pre-lab simulations helped them set up and execute physical experiments more efficiently](../claims/openphys-lab-efficiency-ratings.md) [+W]
 - [Students most valued the realistic experimental interface, interactive parameter adjustment, and self-paced learning flexibility](../claims/openphys-most-valued-features.md) [+W]
-- [Undergraduate physics students unanimously rated online pre-lab simulations as beneficial and would recommend them as a regular pre-lab practice tool](../claims/openphys-unanimous-benefit-recommendation.md) [+W]
-- [Students reported that pre-lab simulations improved conceptual understanding and confidence before physical experiments](../claims/openphys-understanding-confidence-gains.md) [+W]
+- [Physics students at one college reported that pre-lab simulations helped them understand concepts and feel more confident before physical experiments, with no test of learning reported](../claims/openphys-understanding-confidence-gains.md) [+W]
 
 ## Related Strategies
 

@@ -49,7 +49,7 @@ Narrative review synthesis of studies of active learning and studio physics cour
 
 ## Related Claims
 - [Reformed pedagogies and a values-affirmation exercise reduced or eliminated gender gaps in some studies, with replication failures reported](reformed-pedagogy-gender-gap-reduction-mixed-replication.md) — a narrower finding that bears on this claim
-- [The flipped classroom significantly reduced, but did not eliminate, the gender gap in introductory physics performance](flipped-classroom-reduced-gender-gap.md) — a narrower finding that bears on this claim
+- [The gender gap in introductory physics scores was generally smaller in flipped than in traditional classes by the same instructors, except in mechanics, and it remained in every flipped course](flipped-classroom-reduced-gender-gap.md) — a narrower finding that bears on this claim
 - [Interactive engagement teaching methods show both increases and decreases in the gender gap from pre- to posttest, so they do not reliably reduce it](interactive-engagement-not-reliably-reduce-gap.md) — possibly the same claim (merge candidate)
 - [Modern physics courses are predominantly lecture-based (74.9%) with low adoption of interactive pedagogical approaches](modern-physics-pedagogy-lecture-dominant-low-interactivity.md) — related
 - [Interactive engagement alone may not reduce gender gaps in physics performance and can increase them without intentional equity efforts](interactive-engagement-alone-not-reduce-gender-gaps.md) — possibly the same claim (merge candidate)

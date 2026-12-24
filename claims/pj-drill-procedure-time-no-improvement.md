@@ -46,4 +46,4 @@ One-way repeated-measures ANOVA on procedure time across the five drills in the 
 
 ## Related Claims
 - [Repeated execution of a biotissue pancreatico-jejunostomy drill improves surgical fellows' OSATS-rated technical proficiency](biotissue-pj-drill-improves-osats-proficiency.md) — related
-- [Virtual haptic drilling training achieved outcomes similar to conventional practice in less time in restorative dentistry](ir-shortens-dental-training-duration.md) — related
+- [In one restorative dentistry trial, practice on a haptic virtual simulator took less drilling time than practice on plastic teeth, with similar outcomes reported](ir-shortens-dental-training-duration.md) — related

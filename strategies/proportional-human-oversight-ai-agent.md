@@ -42,7 +42,7 @@ The governance model makes oversight proportional to risk, autonomy and conseque
 ## Claims
 
 - [Panelists strongly agreed human oversight must remain central in academic decisions involving GenAI, with clear accountability assignments](../claims/human-oversight-central-genai-academic-decisions.md) [+W]
-- [Adult learners emphasize human-in-the-loop AI design that keeps final learning decisions with learners and instructors](../claims/human-in-the-loop-ai-design-pf.md) [+W]
+- [Adult learners wanted human-in-the-loop AI that leaves final decisions to the learner and is refined by feedback from learners and instructors](../claims/human-in-the-loop-ai-design-pf.md) [+W]
 - [AI in accountability-oriented policy risks automated decision-making replacing human judgment and poor-quality data driving high-stakes decisions](../claims/aied-policy-automated-accountability-risks.md) [+W]
 - [Open tasks in the three-course use concentrated in decisions reserved for the teacher, and no task that only an authorized person can perform was completed by the agent](../claims/teacher-reserved-decisions-stopped-agent-tasks.md) [+W]
 

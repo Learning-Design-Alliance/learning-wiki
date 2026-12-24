@@ -54,7 +54,7 @@ Conceptual, framework-development article on differentiated instruction in secon
 | Higgin 2025 | q2 · qualitative · r2 | i? | [Students want ongoing targeted formative feedback, but faculty time constraints and large ](formative-feedback-constraints-gateway-math.md) (supports) |
 | [anchor-formative](https://doi.org/10.51388/20.500.12265/309) | q2 · qualitative · r1 | i? | [Educators see AI as having potential to increase capacity for high-quality formative asses](ai-formative-assessment-capacity-demand.md) (supports) |
 | [Cynthia J. Miller 2015](https://doi.org/10.5430/wje.v5n4p1) | q2 · causal · r1 | i? | [Dental students in a revised low-stress TBL format scored higher on the individual summati](low-stress-tbl-higher-isat-scores.md) (qualifies) |
-| [Rwitajit Majumdar 2026](https://doi.org/10.1016/j.caeo.2026.100405) | q2 · associational · r1 | i? | [Automated formative assessment and feedback with AI agents ranks second-highest in impact ](automated-ai-assessment-high-impact-moderate-challenge.md) (qualifies) |
+| [Rwitajit Majumdar 2026](https://doi.org/10.1016/j.caeo.2026.100405) | q2 · associational · r1 | i? | [Experts rated automated formative assessment and feedback with AI agents joint second-highest for impact, with moderate challenge](automated-ai-assessment-high-impact-moderate-challenge.md) (qualifies) |
 | [Cohn 2025](https://doi.org/10.48550/arxiv.2504.02323) | q1 · qualitative · r? | i? | [Teacher and student feedback indicates LLM-based formative assessment can reduce grading b](stakeholder-feedback-llm-formative-assessment.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -68,7 +68,7 @@ Conceptual, framework-development article on differentiated instruction in secon
 - [Formative assessment practices coherent with OpenSciEd are constrained by grading expectations misaligned with formative goals and by the time cost of evaluating and giving feedback on three-dimensional tasks.](openscied-formative-assessment-feasibility-challenges.md) — related
 - [Students want ongoing targeted formative feedback, but faculty time constraints and large class sizes limit providing it](formative-feedback-constraints-gateway-math.md) — related
 - [Teachers viewed district pacing calendars and standardized assessments as impediments when they pressured rushing through material regardless of mastery](pacing-calendars-standardized-assessments-impediments.md) — related
-- [Automated formative assessment and feedback with AI agents ranks second-highest in impact with moderate perceived challenge](automated-ai-assessment-high-impact-moderate-challenge.md) — related
+- [Experts rated automated formative assessment and feedback with AI agents joint second-highest for impact, with moderate challenge](automated-ai-assessment-high-impact-moderate-challenge.md) — related
 - [Teachers use Microsoft Forms for real-time formative assessment to make in-the-moment instructional adjustments](forms-realtime-formative-assessment-uses.md) — related
 - [Assessment pressure acts as a second-order barrier discouraging teachers from changing methodology](assessment-second-order-barrier-methodology.md) — related
 - [Early self-assessment research sought mark equivalence but foundered because student marks were insufficiently accurate and summative use incentivised inaccurate reporting](summative-self-assessment-mark-equivalence-founded.md) — related

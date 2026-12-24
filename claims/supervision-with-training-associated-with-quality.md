@@ -45,7 +45,7 @@ Multilevel regression on the SPA sample testing supervision with training agains
 
 
 ## Related Claims
-- [Supervision alone is positively associated with clinical quality only in facilities with quality assurance activities](quality-assurance-moderates-supervision-effect.md) — related
+- [Supervision alone is associated with better clinical quality in facilities with quality assurance activities, but not in facilities without them](quality-assurance-moderates-supervision-effect.md) — related
 - [Supervision alone is not significantly associated with clinical quality in sick child healthcare](supervision-alone-not-associated-with-clinical-quality.md) — related
 - [Supervision combined with feedback is significantly associated with better clinical quality](supervision-with-feedback-associated-with-quality.md) — related
 - [Supervision alone is positively associated with clinical quality in facilities with data collection systems](data-collection-systems-moderate-supervision-effect.md) — related

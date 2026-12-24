@@ -17,7 +17,7 @@ sources:
 # Gradually reduce teacher guidance of AI use to hand regulation over to learners
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Teachers progressively withdrew support for AI-mediated reading so students took over regulation. "Over time, teacher guidance was gradually reduced to encourage more autonomous reading behavior." The strategy enacts the framework's shift from AI- and teacher-led toward learner-led control, and observations tracked students' independent strategy use and verification behavior.
@@ -39,7 +39,7 @@ Teachers progressively withdrew support for AI-mediated reading so students took
 
 ## Claims
 
-- [Progressive scaffold fading moved teachers from guided participation toward independent justification, generalization, and task design](../claims/ai-scaffold-fading-independent-justification.md) [+W]
+- [Teachers described AI-guided modules that gave explicit guidance early and later asked them to justify and generalize without hints as like a coach fading away](../claims/ai-scaffold-fading-independent-justification.md) [+W]
 
 ## Related Strategies
 

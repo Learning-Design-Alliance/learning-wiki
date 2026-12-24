@@ -47,7 +47,7 @@ Notebook-based implementation analysis across 10 sampled classrooms in the main 
 ## Related Claims
 - [Close assessments are more sensitive to pre-to-post instructional impact than proximal assessments in hands-on science units](close-assessments-more-sensitive-than-proximal.md) — related
 - [Curriculum coverage measures show mixed sensitivity findings across studies](coverage-measures-mixed-sensitivity.md) — related
-- [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — a broader claim this one bears on
+- [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](personalized-learning-effects-vary-with-fidelity.md) — a broader claim this one bears on
 - [Instructors' pre-intervention iPad experience varied widely and this range corresponded with variable student use of the intervention](instructor-ipad-experience-range-corresponds-variable-student-use.md) — related
 - [In the pilot study, close assessments detected significant pre-post gains while proximal assessments did not, with effects decreasing with distance](pilot-study-close-proximal-sensitivity.md) — related
 - [Instruction with reform-based FOSS units produced significant pre-to-post gains on both close and proximal performance assessments](foss-instruction-significant-occasion-effect.md) — related

@@ -12,7 +12,7 @@ newest_evidence: 2026
 sources:
   - id: lyu-jie-2026
     resource: "https://doi.org/10.3389/fpubh.2026.1920309"
-    title: "Lyu Jie, Yang Jun, Kong Ling-Na, Xie Fen, Huang Ying, Liao Ping. (2026). Nurses‚Äô knowledge, attitudes, practices, and educational needs regarding frailty: a multicenter cross-sectional survey in southwestern China. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2026.1920309"
+    title: "Lyu Jie, Yang Jun, Kong Ling-Na, Xie Fen, Huang Ying, Liao Ping. (2026). Nurses’ knowledge, attitudes, practices, and educational needs regarding frailty: a multicenter cross-sectional survey in southwestern China. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2026.1920309"
     author: Lyu Jie, Yang Jun, Kong Ling-Na, Xie Fen, Huang Ying, Liao Ping
     q: 2
     i: "?"
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Of 610 respondents, 558 (91.48%) were willing to participate in frailty-management training; 66.85% preferred a blended online-offline format, and the most favored content included prevention, intervention, health education, and nutritional and exercise intervention. [→ Lyu Jie 2026](#lyu-jie-2026)
+`q2 i?` Of 610 respondents, 558 (91.48%) were willing to participate in frailty-management training; of those 558, 66.85% preferred a blended online-offline format, and the most favored content included prevention, intervention, health education, and nutritional and exercise intervention. [→ Lyu Jie 2026](#lyu-jie-2026)
 
 ## Evidence
 
 ### Lyu Jie 2026
 
-Lyu Jie, Yang Jun, Kong Ling-Na, Xie Fen, Huang Ying, Liao Ping. (2026). Nurses‚Äô knowledge, attitudes, practices, and educational needs regarding frailty: a multicenter cross-sectional survey in southwestern China. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2026.1920309
+Lyu Jie, Yang Jun, Kong Ling-Na, Xie Fen, Huang Ying, Liao Ping. (2026). Nurses’ knowledge, attitudes, practices, and educational needs regarding frailty: a multicenter cross-sectional survey in southwestern China. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2026.1920309
 
 `q2 · i?` · `associational · r2`
 
@@ -47,7 +47,7 @@ Descriptive analysis of an 11-item educational-needs questionnaire among the 558
 ## Related Claims
 - [New nurse managers most request training in risk management and leadership (94.1%) and prefer face-to-face, short-term, in-house training delivered by academic staff with management experience](nurse-manager-training-preferences-risk-leadership.md) — related
 - [Nurses in southwestern China show moderately high frailty-management KAP, with attitude scoring highest and practice lowest relative to its maximum](nurses-frailty-kap-attitude-high-practice-low.md) — related
-- [Frailty education is most effective when it combines practical strategies with online and face-to-face demonstrations or mentoring](blended-practical-frailty-education-effective.md) — related
+- [Frailty education can improve health professionals' knowledge and recognition of frailty, especially when it includes practical strategies and mixes online with face-to-face demonstrations or mentoring](blended-practical-frailty-education-effective.md) — related
 - [Short targeted workshops improve frailty screening use, knowledge, self-confidence, and attitudes](short-workshops-improve-frailty-screening-knowledge.md) — related
 - [Coaching can be effective in all delivery modes: face-to-face, distance, and a combination](coaching-effective-all-delivery-modes.md) — related
 - [Most included asynchronous e-learning studies used pure online delivery rather than blended learning](pure-online-delivery-dominates-nurse-elearning.md) — related

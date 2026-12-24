@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1177/0271121418812675"
     title: "Ragan H. McLeod, Ann P. Kaiser, and Jessica K. Hardy. (2019). The Relation Between Teacher Vocabulary Use in Play and Child Vocabulary Outcomes. Topics in Early Childhood Special Education. https://doi.org/10.1177/0271121418812675"
     author: Ragan H. McLeod, Ann P. Kaiser, and Jessica K. Hardy
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Teacher use of vocabulary support strategies during EMT play sessions is significantly related to child target word use within the session
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` For every additional teacher vocabulary support, child target vocabulary word tokens increased by 0.25 (SE = 0.06; p < .001). [→ McLeod et al. 2019](#mcleod-et-al-2019)
+`q2 i?` For every additional teacher vocabulary support, child target vocabulary word tokens increased by 0.25 (SE = 0.06; p < .001). [→ McLeod et al. 2019](#mcleod-et-al-2019)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Ragan H. McLeod, Ann P. Kaiser, and Jessica K. Hardy. (2019). The Relation Between Teacher Vocabulary Use in Play and Child Vocabulary Outcomes. Topics in Early Childhood Special Education. https://doi.org/10.1177/0271121418812675
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Mixed model analysis of the 53 EMT sessions; supports included physical supports (point, show, give) and verbal supports (word association, definition, expansion, prompt), combined into one category for analysis due to minimal examples of each. The article reports child target tokens "increased by 0.25 (SE = 0.06; p < .001)" per support.
+Mixed model analysis of the 53 EMT sessions; supports included physical supports (point, show, give) and verbal supports (word association, definition, expansion, prompt), combined into one category for analysis due to minimal examples of each. The article reports child target tokens "increased by 0.25 (SE = 0.06; p < .001)" per support. Supports were not significantly related to expressive vocabulary scores after the intervention, and were negatively related to receptive vocabulary scores (PPVT-4: 0.41 points lower per support, p < .05).
 
 > "For every additional teacher vocabulary support, child tar -get vocabulary word tokens increased by 0.25 (SE = 0.06; p < .001)."
 

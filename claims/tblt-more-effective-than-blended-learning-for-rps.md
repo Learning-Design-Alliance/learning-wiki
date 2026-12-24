@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The task-based method produced a more noticeable posttest effect on resumptive-pronoun learning than blended learning, though no between-group significance test is reported
-description: The task-based method produced a more noticeable posttest effect on resumptive-pronoun learning than blended learning, though no between-group significance test is reported
+title: "Learners taught with a task-based method scored higher on a resumptive-pronoun posttest than learners taught with blended learning, though no between-group significance test is reported"
+description: "Learners taught with a task-based method scored higher on a resumptive-pronoun posttest than learners taught with blended learning, though no between-group significance test is reported"
 id: tblt-more-effective-than-blended-learning-for-rps
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# The task-based method produced a more noticeable posttest effect on resumptive-pronoun learning than blended learning, though no between-group significance test is reported
+# Learners taught with a task-based method scored higher on a resumptive-pronoun posttest than learners taught with blended learning, though no between-group significance test is reported
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The article states that whereas blended learning had a great effect on learning resumptive pronouns, the task-based method's effect was even more noticeable on the posttest. [→ Rajabi 2015](#rajabi-2015)
+`q2 i?` The article states that whereas blended learning had a great effect on learning resumptive pronouns, the task-based method's effect was even more noticeable on the posttest (mean 17.70 vs 15.70, from pretest means of 13.05 and 12.65). [→ Rajabi 2015](#rajabi-2015)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Rajabi, B., & Hashemian, M. (2015). A Comparative Study of the Effectiveness of 
 
 `q2 · i?` · `causal · r1`
 
-Authors' comparative interpretation in the Conclusion, contrasting the blended learning group with the task-based method group on the posttest. The comparison is asserted descriptively; the Results section reports no between-group ANOVA or significance test on posttest scores, and no effect size is printed.
+Authors' comparative interpretation in the Conclusion, contrasting the blended learning group with the task-based method group (20 learners each) on the posttest. The article does not say how learners were assigned to the groups. The comparison is asserted descriptively; the Results section reports no between-group ANOVA or significance test on posttest scores, and no effect size is printed.
 
 > "It worth mentioning that whereas blended learning had a gr eat effect on the learning of the RPs, the effect of task-based method was even more noticea ble in the posttest."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1 does not add up: the total mean is 12.83 where two groups of 20 with means 12.65 and 13.05 give 12.85, and the total standard error (.222) fits about 60 learners, not 40. The two groups' posttest standard deviations are also printed as identical (2.12999).
 
 ## Related Claims
 - [Iranian EFL learners' correct use of resumptive pronouns in writing rose from pretest to posttest in the blended learning group](blended-learning-improves-resumptive-pronoun-writing.md) — related

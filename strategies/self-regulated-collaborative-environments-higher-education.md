@@ -41,7 +41,7 @@ Based on the finding that self-regulated jigsaw IV increased achievement, the au
 - [Self-regulated jigsaw IV did not significantly increase students' attitudes towards the English course; the significant gain-score difference reflected a control-group decline](../claims/jigsaw-iv-attitude-no-significant-increase.md) [+W]
 - [Interviewed experimental-group students reported using self-regulated learning strategies across forethought, performance and self-reflection phases in their independent studies](../claims/jigsaw-iv-students-report-srl-phases.md) [+W]
 - [Both groups improved significantly on the achievement test from pre-test to post-test, with the experimental group reaching a much higher post-test mean](../claims/jigsaw-iv-within-group-achievement-gains.md) [+W]
-- [Self-regulated jigsaw IV produced significantly higher achievement gain scores than traditional teaching in a university EFL grammar unit](../claims/self-regulated-jigsaw-iv-achievement-gains.md) [+W]
+- [A university EFL class taught a grammar unit with self-regulated jigsaw IV gained more on the achievement test than a class taught traditionally](../claims/self-regulated-jigsaw-iv-achievement-gains.md) [+W]
 - [Sixth graders' science achievement scores rose significantly from pre-test to post-test in the experiment group taught with Jigsaw IV](../claims/jigsaw-iv-significant-pre-post-gain.md) [+W]
 
 ## Related Patterns

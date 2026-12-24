@@ -49,7 +49,7 @@ In the cluster randomized trial's linear mixed models, the perceived stress inte
 - [Safety](../learner-variables/safety.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Cooperative learning reduced emotional problems and increased peer relatedness for all students, not only marginalized students](cooperative-learning-main-effects-emotional-problems-relatedness.md) — related
+- [Cooperative learning reduced students' self-reported emotional problems and raised peer relatedness across the whole sample, not mainly among marginalized students](cooperative-learning-main-effects-emotional-problems-relatedness.md) — related
 - [Cooperative learning significantly reduced bullying among marginalized (low-engagement) middle school students in a cluster randomized trial](cooperative-learning-reduces-bullying-marginalized-students.md) — related
 - [Cooperative learning is associated with greater peer acceptance and cross-group friendships and has been shown to reduce bullying and perceived stress among marginalized students](cooperative-learning-promotes-inclusion.md) — a broader claim this one bears on
 - [Cooperative learning significantly reduced victimization among marginalized middle school students](cooperative-learning-reduces-victimization-marginalized.md) — related

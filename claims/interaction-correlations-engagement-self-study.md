@@ -47,7 +47,7 @@ Bivariate correlations from Table 1 (2020 below diagonal, 2021 above), from self
 
 ## Related Claims
 - [Emotional engagement with online learning has a positive indirect effect on self-directed study time through behavioral engagement, in both pandemic years](emotional-engagement-indirect-effect-behavioral.md) — related
-- [Opportunities for social interaction during online classes have a positive indirect effect on self-directed study time through emotional and behavioral engagement, in both the first and second years of the pandemic](social-interaction-indirect-effect-self-directed-study.md) — related
+- [First-year students who report more opportunities for social interaction in online classes also report more self-directed study time, a link that runs through emotional and behavioral engagement, in both the first and second years of the pandemic](social-interaction-indirect-effect-self-directed-study.md) — related
 - [First-year students differed between 2020 and 2021 in interaction opportunities, emotional engagement, and self-directed study time, but not behavioral engagement](year-differences-interaction-engagement-study-time.md) — related
 - [Opportunities for social interaction during online classes significantly predicted emotional engagement with online learning at both time points](social-interaction-predicts-emotional-engagement.md) — related
-- [The benefits of social interaction during online classes have limits: more is not always better, quality matters, and some students may find interactive courses burdensome](social-interaction-limits-not-panacea.md) — related
+- [More social interaction in online classes may not always be better: the authors of a survey study caution that quality matters and that some students may find interactive courses burdensome](social-interaction-limits-not-panacea.md) — related

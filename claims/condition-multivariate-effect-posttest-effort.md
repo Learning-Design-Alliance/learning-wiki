@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Post-baseline practice condition has a significant multivariate effect on combined posttest performance and observed practice effort after adaptive AI-assisted pretesting
-description: Post-baseline practice condition has a significant multivariate effect on combined posttest performance and observed practice effort after adaptive AI-assisted pretesting
+title: "After adaptive AI-assisted pretesting, adaptive and fixed spaced retrieval both drew more observed practice effort than learner-directed AI study, but only adaptive retrieval gave significantly higher posttest scores"
+description: "After adaptive AI-assisted pretesting, adaptive and fixed spaced retrieval both drew more observed practice effort than learner-directed AI study, but only adaptive retrieval gave significantly higher posttest scores"
 id: condition-multivariate-effect-posttest-effort
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Post-baseline practice condition has a significant multivariate effect on combined posttest performance and observed practice effort after adaptive AI-assisted pretesting
+# After adaptive AI-assisted pretesting, adaptive and fixed spaced retrieval both drew more observed practice effort than learner-directed AI study, but only adaptive retrieval gave significantly higher posttest scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i3` MANCOVA revealed a statistically significant multivariate effect of condition on the combined outcomes, with approximately 18.5% of variance attributable to condition after adjusting for baseline. [→ Mahir Akgun and Sacip Toker 2026](#mahir-akgun-and-sacip-toker-2026)
+`q3 i3` MANCOVA revealed a statistically significant multivariate effect of condition on the combined outcomes, with approximately 18.5% of variance attributable to condition after adjusting for baseline; practice effort was higher with adaptive (d = 1.33) and fixed (d = 0.83) spaced retrieval than with learner-directed study, and posttest scores were significantly higher only with adaptive retrieval (d = 0.92). [→ Mahir Akgun and Sacip Toker 2026](#mahir-akgun-and-sacip-toker-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Mahir Akgun and Sacip Toker. (2026). Do Gains from Generative AI–Enabled Adapt
 
 `q3 · i3` · `causal · r2`
 
-MANCOVA on data from 89 undergraduates (G1: n = 27; G2: n = 28; G3: n = 34) in an applied statistics course, with baseline as covariate. The article reports "Wilks’Λ=.664" and "partialη2 =.185". Pretest performance did not significantly predict the combined outcomes (p = .918).
+MANCOVA on data from 89 undergraduates (G1: n = 27; G2: n = 28; G3: n = 34) in an applied statistics course, with baseline as covariate. The article reports "Wilks’Λ=.664" and "partialη2 =.185". Baseline performance did not significantly predict the combined outcomes (p = .918). Practice effort was scored by two raters from students' AI conversation logs; its variances were unequal across groups, so the authors interpret that result with caution.
 
 > "MANCOVA revealed a statistically significant multivariate effect of condition,Wilks’Λ=.664,F(4,168) = 9.56, p < .001, partialη2 =.185, indicating that approximately 18.5% of the vari- ance in the combined outcome space was attributable to condition after adjust- ing for baseline."
 

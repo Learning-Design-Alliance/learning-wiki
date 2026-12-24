@@ -42,9 +42,9 @@ The paper's coaching tool prompts GPT-4 with a system text containing the GMSL G
 ## Claims
 
 - [GPT-4 reframings of unsupportive teacher utterances are rated as more growth mindset supportive than the original utterances across all survey dimensions](../claims/gpt4-reframings-outperform-original-utterances.md) [+W]
-- [Model reframings consistently receive better ratings than expert-teacher reframings, including 23% higher challenge-seeking behavior](../claims/model-reframings-beat-expert-teacher-reframings.md) [+W]
+- [Teachers and students rated GPT-4's reframings of unsupportive teacher utterances better than two expert teachers' reframings, and students were more likely to say they would choose a harder assignment](../claims/model-reframings-beat-expert-teacher-reframings.md) [+W]
 - [Reframings contain more explicit growth mindset supportive language than original utterances, with model reframings using the most GMSL diction](../claims/reframings-contain-more-gmsl-lexicon.md) [+W]
-- [One round of self-critique improves GPT-4's GMSL reframings, and nearly doubles students' hypothetical challenge-seeking relative to original utterances](../claims/self-critique-improves-gmsl-reframings.md) [+W]
+- [One round of self-critique raised ratings of GPT-4's growth-mindset reframings only slightly (1-6%), and the reframings nearly doubled students' hypothetical choice of a hard assignment relative to the original utterances](../claims/self-critique-improves-gmsl-reframings.md) [+W]
 - [About 22.8% of task-related teacher utterances in the elementary math transcripts contained unsupportive language](../claims/high-rate-unsupportive-language-transcripts.md) [+W]
 
 ## Related Strategies

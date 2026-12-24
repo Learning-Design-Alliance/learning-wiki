@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The 5-item DPCC-MS matches a longer validated scale on internal consistency and convergent validity but shows better inter-rater reliability
-description: The 5-item DPCC-MS matches a longer validated scale on internal consistency and convergent validity but shows better inter-rater reliability
+title: "The 5-item DPCC-MS matches a longer validated scale on internal consistency and convergent validity, with higher average inter-rater reliability that varied widely between rater pairs"
+description: "The 5-item DPCC-MS matches a longer validated scale on internal consistency and convergent validity, with higher average inter-rater reliability that varied widely between rater pairs"
 id: dpcc-ms-compares-favorably-to-longer-scale
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-017-1026-9"
     title: "Renaud Jean-Sébastien; Côté Luc. (2017). Validation of the 5-item doctor-patient communication competency instrument for medical students (DPCC-MS) using two years of assessment data. BMC Medical Education. https://doi.org/10.1186/s12909-017-1026-9"
     author: Renaud Jean-Sébastien; Côté Luc
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# The 5-item DPCC-MS matches a longer validated scale on internal consistency and convergent validity but shows better inter-rater reliability
+# The 5-item DPCC-MS matches a longer validated scale on internal consistency and convergent validity, with higher average inter-rater reliability that varied widely between rater pairs
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2020**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` In an OSCE video study, the DPCC-MS and the Côté et al. instrument had similar internal consistency (both above .90) and convergent validity with a global rating, but the DPCC-MS had higher mean inter-rater reliability (mean ICC = .61 vs .45). [→ Renaud Jean-Sébastien; Côté Luc 2017](#renaud-jean-sebastien-cote-luc-2017)
+`q2 i?` In an OSCE video study, the DPCC-MS and the Côté et al. instrument had similar internal consistency (both above .90) and convergent validity with a global rating, but the DPCC-MS had higher mean inter-rater reliability (mean ICC = .61 vs .45) across four rater pairs, one of which had poor agreement. [→ Renaud Jean-Sébastien; Côté Luc 2017](#renaud-jean-sebastien-cote-luc-2017)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Renaud Jean-Sébastien; Côté Luc. (2017). Validation of the 5-item doctor-patient communication competency instrument for medical students (DPCC-MS) using two years of assessment data. BMC Medical Education. https://doi.org/10.1186/s12909-017-1026-9
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Phase 2 comparison in which eleven clinical teachers assessed 35 OSCE videos with the DPCC-MS, the 13-item Côté et al. instrument, and a 2-item global assessment. "the DPCC-MS resulted in higher levels of inter-rater reliability than the Côté et al. scale", with mean ICC .61 versus .45.
 

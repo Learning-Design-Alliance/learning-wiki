@@ -65,6 +65,6 @@ Same simulation study (Results, Research question 1): at the 50% theoretical thr
 
 
 ## Related Claims
-- [Adding PGS as an either-cutoff screener alongside progress monitoring raises negative predictive value (fewer false negatives) at all effectiveness levels, while generally lowering PPV](either-cutoff-pgs-reduces-false-negatives.md) — related
+- [In a simulation, adding a polygenic score as an either-cutoff screener alongside progress monitoring raised negative predictive value (fewer missed students) by 0.3 to 3.4 percentage points, while generally lowering positive predictive value](either-cutoff-pgs-reduces-false-negatives.md) — related
 - [At its current predictive level of about 2% of variance, PGS adds very little to predicting end-of-year achievement beyond progress monitoring](pgs-2-percent-adds-little-variance-beyond-progress-monitoring.md) — related
 - [Polygenic score predictions of education strengthen as GWAS discovery sample sizes increase](pgs-prediction-strength-grows-gwas-sample-size.md) — a broader claim this one bears on

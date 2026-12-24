@@ -40,7 +40,7 @@ The article's method combines a theoretical questionnaire with practical mannequ
 ## Claims
 
 - [Among fifth- and sixth-year medical students, overall CPR performance, compression depth, and compression rate were higher after practice with a feedback-equipped CPR simulator than at baseline practice without feedback, with change measured within one group from pre-test to post-test](../claims/feedback-cpr-simulator-improves-performance-baseline.md) [+M]
-- [Real-time feedback training increases compliance with the combined compression rate-and-depth target in hands-only CPR among medical students](../claims/real-time-feedback-improves-compression-target-hands-only-cpr.md) [+W]
+- [Medical students who trained and were tested with real-time feedback met the combined compression rate-and-depth target far more often in hands-only CPR than students without feedback](../claims/real-time-feedback-improves-compression-target-hands-only-cpr.md) [+W]
 - [Feedback-based CPR training is associated with more accurate chest compression performance than standard instruction](../claims/feedback-based-cpr-training-improves-compression-performance.md) [+W]
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](../claims/real-time-feedback-improves-cpr-quality-simulation.md) [+M]
 

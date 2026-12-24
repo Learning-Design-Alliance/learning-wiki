@@ -50,5 +50,5 @@ Narrative review asserting, citing Dhina et al., that integrating physics into p
 ## Related Claims
 - [Higher engagement with case-based learning is significantly associated with greater satisfaction, better understanding, and enhanced perceived skills](cbl-engagement-associated-with-satisfaction-and-perceived-benefits.md) — related
 - [FC-TBL students reported greater perceived gains in independent learning, teamwork, thinking, communication and problem-solving than LBL students](fc-tbl-perceived-competency-gains.md) — related
-- [CBL significantly improves problem-solving abilities compared with LBL (RR = 2.19)](cbl-improves-problem-solving-abilities.md) — related
+- [Pharmacy students taught with case-based learning were about twice as likely as lecture-taught students to report improved problem-solving abilities (RR = 2.19, two trials)](cbl-improves-problem-solving-abilities.md) — related
 - [A 15-week small-group PBL model in clinical practice sites significantly increased 5th-year pharmacy students' self-assessed competencies on all 17 evaluated items (P < 0.05)](pbl-clinical-model-increased-pharmacy-competencies-all-items.md) — related

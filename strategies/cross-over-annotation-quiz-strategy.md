@@ -43,7 +43,7 @@ The article's trial structure alternates the initial annotation condition betwee
 
 - [Students' perceived understanding of microscopic morphology rose from before to after annotation activities in one uncontrolled pre-post study, in both junior and senior cohorts](../claims/annotation-activities-improve-perceived-understanding.md) [+W]
 - [Collaborative annotation is equivalent to individual annotation for junior medical science students' quiz performance (no significant difference)](../claims/collaborative-wsi-annotation-equivalent-junior-students.md) [+W]
-- [Collaborative annotation of whole slide images significantly improves quiz performance over individual annotation for senior medical students, with a large effect size](../claims/collaborative-wsi-annotation-superior-senior-students.md) [+W]
+- [Twelve senior medical students scored higher on quiz items about slides they had annotated collaboratively than about slides they had annotated individually, while 119 junior students showed no difference](../claims/collaborative-wsi-annotation-superior-senior-students.md) [+W]
 - [Negative feedback on annotation activities focused primarily on insufficient guidance/feedback, insufficient class integration, lack of prior knowledge and technology issues](../claims/negative-feedback-insufficient-feedback-technical-issues.md) [+W]
 - [Students' open-ended feedback most frequently praised the ability to annotate, the user-friendly interface, improved understanding, collaboration and engagement](../claims/positive-perceptions-annotation-activities.md) [+W]
 - [Senior students rated learning effectiveness through collaboration significantly higher than junior students](../claims/senior-students-rate-collaboration-effectiveness-higher.md) [+W]

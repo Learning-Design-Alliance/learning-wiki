@@ -64,7 +64,7 @@ One-way ANOVA with Scheffe test among the three groups (exposure A n=20, exposur
 
 
 ## Related Claims
-- [A 40-hour EBP training program produces statistically significant posttest improvements in all five HS-EBP competency domains relative to no intervention in hospital nurses](40-hour-ebp-training-improves-all-five-hs-ebp-domains.md) — related
+- [Hospital nurses who took a 40-hour evidence-based practice training program rated themselves higher in all five HS-EBP domains afterwards than nurses who had no training](40-hour-ebp-training-improves-all-five-hs-ebp-domains.md) — related
 - [K-means cluster analysis of HS-EBP change scores regrouped the training group into a lower-competence cluster (exposure A) and a higher-competence cluster (exposure B), each of 20 nurses](kmeans-cluster-split-exposure-a-b.md) — related
 - [Higher-baseline nurses (exposure B) did not improve significantly across domains after training but showed gains in beliefs-attitudes (MD=6.30), while the control group declined descriptively in science (MD=−0.86)](exposure-b-beat-gain-control-science-decline.md) — related
 - [Knowledge gains from the e-learning program were significant in all subgroups (effect sizes above r = 0.50), with the largest increase among nurses holding management functions (Δ = +9, r = 0.90)](elearning-delirium-knowledge-subgroup-effects.md) — related

@@ -46,7 +46,7 @@ A 2 (treatment) x 2 (question type) ANCOVA controlling for pretest comprehension
 
 ## Related Claims
 - [iSTART training enhanced deep comprehension on a transfer task, shown by higher bridging inference scores](istart-transfer-bridging-inference-gains.md) — related
-- [iSTART training improved high school students' self-explanation quality at posttest](istart-improved-self-explanation-quality.md) — related
+- [iSTART training improved the quality of high school students' prompted self-explanations at posttest compared with no training](istart-improved-self-explanation-quality.md) — related
 - [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — a broader claim this one bears on
 - [Neither metacognitive support (performance threshold or self-assessment) enhanced learning outcomes](metacognitive-supports-no-effect-istart.md) — related
 - [iSTART training is as effective as human-delivered SERT in improving self-explanation quality and delayed comprehension](istart-as-effective-as-sert.md) — related

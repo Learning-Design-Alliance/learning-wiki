@@ -66,4 +66,4 @@ The review reports the UG-STAT validation study's printed group means (49.3 novi
 
 ## Related Claims
 - [OSCE test scores discriminate between novice, intermediate and experienced basic thoracic ultrasound operators](osce-tus-scores-discriminate-experience-groups.md) — related
-- [A contrasting-groups pass/fail score of 71 points on the OSCE produced no false positives or false negatives](osce-tus-pass-fail-71-no-false-classifications.md) — related
+- [A contrasting-groups pass/fail score of 71 points on a thoracic ultrasound OSCE misclassified none of 4 novices and 13 experienced operators](osce-tus-pass-fail-71-no-false-classifications.md) — related

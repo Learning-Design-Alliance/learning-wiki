@@ -43,10 +43,10 @@ ANCOVA on the standardized oral comprehension test for young children (25 items)
 > "Analysis results showed a main eﬀect [ F(2,46) = 6.17, p = 0.004, η2 = 0.212, observed power = 0.89], indicating signiﬁcant contributory eﬀects of diﬀerent teaching strategies on children’s oral comprehension."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article has a published corrigendum (10.3389/fpsyg.2020.00804), which is not in the text given.
 
 ## Related Claims
-- [Repeated read-aloud with embedded Q&A teaching or EF activities improves preschoolers' receptive vocabulary more than repeated read-aloud alone](embedded-read-aloud-improves-receptive-vocabulary.md) — related
+- [Repeated read-aloud combined with vocabulary teaching and embedded Q&A or EF activities improved preschoolers' receptive vocabulary more than repeated read-aloud alone](embedded-read-aloud-improves-receptive-vocabulary.md) — related
 - [Neither embedded Q&A teaching nor embedded EF activities significantly improves preschoolers' inferential comprehension relative to read-aloud alone](embedded-read-aloud-no-inferential-comprehension-gain.md) — related
 - [The two embedded interventions did not differ significantly from each other on any oral language outcome](qa-and-ef-embeddings-equally-effective.md) — related
 - [Preschoolers hearing stories with embedded vocabulary and comprehension lessons did not score significantly higher on story comprehension than children hearing the stories alone](no-comprehension-effect-asc.md) — related

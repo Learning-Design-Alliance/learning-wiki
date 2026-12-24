@@ -46,4 +46,4 @@ Quasi-experiment with two intact classes of 25 English majors each; post-test co
 
 ## Related Claims
 - [Supplementary exercises targeting outlining, coherence, and unity developed experimental-group students' writing skills to some extent in a controlled pre/post-test experiment](supplementary-exercises-improve-organized-efl-writing.md) — related
-- [Traditional instruction also significantly improves Iranian EFL learners' writing ability from pre-test to post-test](ti-significant-pre-post-writing-gain-iranian-efl.md) — related
+- [Iranian EFL learners' writing scores also rose significantly from pre-test to post-test under traditional instruction](ti-significant-pre-post-writing-gain-iranian-efl.md) — related

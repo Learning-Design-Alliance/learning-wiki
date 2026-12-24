@@ -23,7 +23,7 @@ sources:
     title: "Zambo, Ron; Hess, Robert. (1994). The Gender Differential Effects of a Procedural Plan for Solving Mathematical Word Problems. ERIC. https://eric.ed.gov/?id=ED375005"
     author: Zambo, Ron; Hess, Robert
     q: 2
-    i: 0
+    i: "?"
     kind: causal
     rigour: 1
 ---
@@ -31,7 +31,7 @@ sources:
 # No significant gender difference in word-problem performance on either formatted or unformatted test forms
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i0` negligible
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 1994 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
@@ -54,7 +54,7 @@ t-test on formatted-form scores by gender in the counterbalanced sixth-grade stu
 
 Zambo, Ron; Hess, Robert. (1994). The Gender Differential Effects of a Procedural Plan for Solving Mathematical Word Problems. ERIC. https://eric.ed.gov/?id=ED375005
 
-`q2 · i0` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
 Main-effect t-tests of gender on pretest and posttest scores; both non-significant as printed. The authors concluded gender "without consideration for the pattern of testing did not result in any significant difference".
 
@@ -68,12 +68,12 @@ Main-effect t-tests of gender on pretest and posttest scores; both non-significa
 ## Related Claims
 
 - [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](pisa-sex-differences-math-small-reading-three-times-larger.md) — the general claim this finding bears on, with the studies behind it
-- [Fourth-graders perform substantially better on computation tests than on word problems using the same numbers](computation-outperforms-word-problems-same-numbers.md) — related
+- [One fourth-grade class scored substantially higher on a computation test than on word problems using the same numbers](computation-outperforms-word-problems-same-numbers.md) — related
 - [In one word-problem study, females' scores rose significantly from pre-test to post-test in the unformatted-to-formatted sequence and fell from pre-test to post-test in the formatted-to-unformatted sequence, based on within-group pre-post measurements](females-benefit-free-exploration-then-plan.md) — related
 - [Prior research attributes growing male superiority in word problem solving to age, with onset debated between sixth grade and high school](gender-gap-word-problems-increases-with-age.md) — reports the opposite
 - [Student interviews indicate the formatted plan demanded more work and time, with mixed perceptions of step helpfulness](interview-perceptions-problem-solving-plan-steps.md) — related
-- [Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores](time-by-group-interaction-problem-solving-plan.md) — related
-- [Sixth graders scored significantly higher on posttests that included the seven-step problem-solving plan than on unformatted posttests](formatted-problem-solving-plan-posttest-advantage.md) — related
+- [In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second](time-by-group-interaction-problem-solving-plan.md) — related
+- [Sixth-grade classes whose word-problem posttest had a seven-step plan printed on each page scored higher than classes given the posttest without it, though a testing effect could not be ruled out](formatted-problem-solving-plan-posttest-advantage.md) — related
 - [Pre-experimental knowledge and education level relate to specific knowledge categories](prior-knowledge-education-relate-knowledge-categories.md) — related
 - [No significant gender differences in CTAT performance within either educational pathway](no-gender-differences-ctat-performance.md) — related
 - [No significant gender differences on anxiety or reading measures at either time point](no-gender-differences-anxiety-reading-measures.md) — related

@@ -49,4 +49,4 @@ Manipulation check comparing text versions on two coherence indices computed ove
 - [Coherence textual changes improve tenth graders' main-idea performance on a scientific text](coherence-changes-improve-main-ideas.md) — related
 - [Neither textual change significantly improves recall of low-level idea units, contradicting the recall hypothesis](low-level-recall-null.md) — related
 - [Each kind of textual change selectively aids recall of the idea units it itself highlights](each-change-highlights-its-own-ideas.md) — related
-- [Textual material treated with embedded aids produced 10-15% higher reading comprehension scores than conventional text, statistically significant at the .01 level, in a science-material study with approximately 200 tenth graders across three schools.](embedded-aids-improve-reading-comprehension.md) — related
+- [Embedded text aids went with 10-15% higher comprehension scores in a chemistry-text study of about 200 tenth graders, but a larger social studies replication found no significant difference](embedded-aids-improve-reading-comprehension.md) — related

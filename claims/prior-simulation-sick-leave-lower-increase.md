@@ -45,5 +45,4 @@ The protocol's Feasibility section reports, citing the authors' own prior cohort
 
 
 ## Related Claims
-- [The trial will test whether increased simulation-based team training is related to decreased sick leave, enhanced patient safety culture, improved Apgar scores, and cost-related benefits](sbtt-trial-four-planned-outcomes.md) — related
 - [Nurse assistants' sick leave fell significantly in the SBTT intervention ICU but not in the control ICU](sbtt-nurse-assistant-sick-leave-reduction.md) — related

@@ -46,7 +46,7 @@ The article supports integrating low-barrier virtual simulators into structured 
 - [Content validity of the Endonix simulator is merely sufficient, with realism ratings lowest among experienced endoscopists](../claims/endonix-limited-content-validity-realism.md) [-W]
 - [Perceived task load on the NASA-TLX is higher for novices than beginners and experienced endoscopists](../claims/endonix-nasa-tlx-higher-novices.md) [+W]
 - [The Endonix simulator achieves a median SUS score of 75, indicating good usability across experience levels](../claims/endonix-sus-good-usability.md) [+W]
-- [Virtual endoscopy simulator training is superior to no-simulator control for independent procedure completion in gastroscopy training of novices (RR 1.25, 95% CI 1.13–1.39, P<0.0001)](../claims/simulator-training-improves-gastroscopy-independent-completion.md) [+M]
+- [In one small trial, novices trained on a virtual endoscopy simulator completed gastroscopy independently more often than controls (RR 1.25, 95% CI 1.13–1.39, P<0.0001)](../claims/simulator-training-improves-gastroscopy-independent-completion.md) [+M]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice

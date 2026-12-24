@@ -46,6 +46,6 @@ Survey-based evaluation of the three-round DBR process with the EG. After round 
 
 ## Related Claims
 - [Across a three-round revision of a flipped design, students’ reported pre-class learning time fell from 2–3 hours to 30–50 minutes](three-round-iteration-reduced-preclass-time-raised-accuracy.md) — related
-- [Pilot data drove iterative revisions: photograph-based lessons clarified word meanings and pre-story questions were replaced with embedded inferential questions](story-friends-iterative-revision-findings.md) — related
+- [Earlier trials of Story Friends led its developers to favour photographs in word lessons, move questions into the story, and replace literal questions with inferential ones](story-friends-iterative-revision-findings.md) — related
 - [Switching from strategy building to puzzle solving overcame the implementation impasse](puzzle-solving-overcame-implementation-impasse.md) — related
 - [Computational modelling activities with Modellus identified and resolved student difficulties with key physical and mathematical concepts during class](modellus-activities-identify-resolve-student-difficulties.md) — related

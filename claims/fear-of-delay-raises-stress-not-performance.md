@@ -49,4 +49,4 @@ Results section of the PLS-SEM analysis: fear of delay's significant path was to
 - [Parental support reduces doctoral students' stress levels but has no significant direct effect on their academic performance](parental-support-reduces-stress-no-direct-performance-effect.md) — related
 - [Stress level negatively affects doctoral students' well-being, and well-being positively affects academic performance, giving stress an indirect negative effect on performance](stress-wellbeing-indirect-performance-effect.md) — related
 - [Late identification of SpLDs is associated with poorer academic outcomes, increased stress, and higher burnout risk among medical students](delayed-spld-diagnosis-poorer-outcomes.md) — reports the opposite
-- [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](flca-linked-with-oral-performance-japanese-efl.md) — related
+- [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](flca-linked-with-oral-performance-japanese-efl.md) — related

@@ -45,7 +45,7 @@ Descriptive finding from the three-week feedback survey of the 2022 virtual PURS
 
 
 ## Related Claims
-- [Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
+- [District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
 - [Interns' written reflections highlight appreciation of the interactive format, teamwork and communication, and confidence building](qps-reflections-themes-engagement-confidence.md) — related
 - [The review reports that real-world experiential simulations offer affordances beyond virtual-only formats, including heightened presence through embodiment, place, and face-to-face social immersion](real-world-simulations-embodiment-affordances.md) — related
 - [In-person participation in the 2023 internship produced superior learning-status feedback compared with the fully online 2022 pilot internship](in-person-internship-superior-learning-online-pilot.md) — related

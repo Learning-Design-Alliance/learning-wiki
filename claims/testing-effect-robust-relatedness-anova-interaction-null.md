@@ -69,7 +69,7 @@ Same mixed-factors ANOVA on final test proportion correct. The article reports "
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Item-level generalized linear mixed model finds no Testing Condition × Semantic Relatedness interaction, and item-level proportions correct show no pervasive ceiling effect](item-level-glimmix-no-relatedness-compression.md) — related
+- [Within a set of highly related word pairs, the benefit of testing over restudy did not shrink as item relatedness rose, and no pervasive item-level ceiling effect appeared](item-level-glimmix-no-relatedness-compression.md) — related
 - [The quadratic relation between restudy and test performance masks the relatedness effect in mean testing-effect magnitudes, because more high-relatedness participants fall in the PCR range where testing effects are largest](quadratic-relation-masks-relatedness-interaction.md) — related
 - [Model-based analysis shows the relative efficacy of testing is reduced for highly related word pairs, with the dual-memory model overpredicting test performance only in the high-relatedness group](retrieval-efficacy-reduced-high-relatedness-model-fit.md) — related
 - [Cumulative distribution analysis shows the dual-memory model systematically overpredicts test performance at all restudy levels for high-relatedness pairs, ruling out a participant-level ceiling effect](cumulative-distribution-overprediction-high-relatedness.md) — related

@@ -22,7 +22,7 @@ An open-source Python package developed by Goscinski et al. for building Jupyter
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Ancillary boilerplate code in notebooks dilutes students' focus and repetitive rerun actions hinder learning in computational experiments](../claims/boilerplate-code-dilutes-student-focus.md) [+W]
+- [Developers of a notebook widget library argue that boilerplate code dilutes students' focus and that repeated rerun steps hinder learning in computational experiments](../claims/boilerplate-code-dilutes-student-focus.md) [+W]
 
 ## Related Products and Programmes
 -

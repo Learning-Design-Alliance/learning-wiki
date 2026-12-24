@@ -50,6 +50,6 @@ CTT reliability analysis of the 941-student Ugandan FCI dataset: "alpha = 0.15" 
 - [Cronbach's alpha for FASCI scores (FA 0.62, SCI 0.51) falls well below the 0.80 target for an open-ended scenario-based instrument](fasci-cronbach-alpha-below-target.md) — related
 - [The SUN-modified STEBI-A shows acceptable reliability overall and for the PSTE subscale, but the STOE subscale falls below the accepted threshold](sun-modified-stebi-a-reliability.md) — related
 - [The 8-item DialogPR shows acceptable-to-good internal consistency (Cronbach's alpha = 0.82) and SEM = 2.0 in a combined sample of 49 mother-child dyads](dialogpr-internal-consistency-alpha-082.md) — related
-- [Cronbach's alpha values for OSCE scores vary widely across studies, ranging from 0.43 to 0.93, with most studies not reaching good internal consistency](osce-cronbach-alpha-wide-variability.md) — related
+- [Cronbach's alpha values for OSCE scores vary widely, from 0.43 to 0.93, with 15 of 26 reported values below the 0.8 threshold for good internal consistency](osce-cronbach-alpha-wide-variability.md) — related
 - [Ugandan Senior Four students scored an average of 5.76 of 30 on the FCI, indicating the test was very challenging in this context](fci-uganda-mean-5-76-very-challenging.md) — related
 - [73.3% of FCI items showed poor discrimination and eight items had negative discrimination indices in the Ugandan sample](fci-uganda-poor-discrimination-73-percent.md) — related

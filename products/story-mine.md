@@ -31,7 +31,7 @@ STORY MINE is a digital recovery-narrative module in the Minddistrict client por
 ### Claims
 
 - [STORY MINE is rated feasible and acceptable as a supplement to specialized mental health care, with positive user-friendliness ratings](../claims/story-mine-feasible-acceptable-pilot.md) [+W]
-- [Intervention engagement (narratives consumed) showed no clear association with outcome changes](../claims/story-mine-engagement-outcome-null-association.md) [~W]
+- [In a pilot of a digital recovery-narrative programme, the number of narratives viewed showed no clear association with changes in self-reported recovery outcomes among 14 users](../claims/story-mine-engagement-outcome-null-association.md) [~W]
 - [Engagement with the unguided STORY MINE module was low, averaging fewer than 3 active login days over 12 weeks](../claims/story-mine-low-engagement-unguided.md) [-W]
 - [Qualitative findings indicate perceived benefits of recognition, meaning-making, and practical tips, alongside mixed emotional responses including distress](../claims/story-mine-qualitative-mixed-experiences.md) [+W]
 - [Excluding two participants in acute crisis reduced the negative effect estimates to very small or small](../claims/story-mine-sensitivity-crisis-exclusion.md) [~W]

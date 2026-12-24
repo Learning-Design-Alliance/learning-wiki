@@ -40,7 +40,7 @@ The review recommends that immersive technologies like VR and AR be used as supp
 
 ## Claims
 
-- [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](../claims/vr-ar-advantages-achievement-motivation-with-null-contrast.md) [~W]
+- [A review of 117 K-12 STEM articles found VR/AR benefits reported most often for academic achievement, then motivation, though AR did not always beat conventional technologies such as digital video](../claims/vr-ar-advantages-achievement-motivation-with-null-contrast.md) [~W]
 - [The review reports that real-world experiential simulations offer affordances beyond virtual-only formats, including heightened presence through embodiment, place, and face-to-face social immersion](../claims/real-world-simulations-embodiment-affordances.md) [+W]
 
 ## Related Strategies

@@ -47,7 +47,7 @@ The article's recommendation for educational practice is to embed single bouts o
 - [Acute physical activity improves mathematics performance in school-aged youth (Hedge's g = 0.29 multivariate)](../claims/acute-physical-activity-improves-mathematics-performance.md) [+W]
 - [Acute physical activity increases on-task classroom behavior, with off-task behavior patterns differing by time of day](../claims/acute-physical-activity-increases-on-task-behavior.md) [+W]
 - [Age, setting, design, number of conditions, activity type, duration, intensity and test timing showed no significant moderation of acute physical activity effects on academic outcomes](../claims/no-significant-moderators-other-than-behavior-change-techniques.md) [~W]
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+M]
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+M]
 - [Evidence for effects of acute bouts of physical activity on children's attention is weak and inconclusive](../claims/acute-physical-activity-children-attention-weak-evidence.md) [~W]
 
 ## Related Patterns

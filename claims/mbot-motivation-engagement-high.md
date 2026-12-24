@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Motivation, participation, encouragement, fun and interest rated high during the intervention; critical thinking more modest
-description: Motivation, participation, encouragement, fun and interest rated high during the intervention; critical thinking more modest
+title: "During an mBot programming unit, observers rated sixth-graders' fun, participation, encouragement, interest and motivation mostly good or excellent, but critical thinking much less often, with no comparison group for these ratings"
+description: "During an mBot programming unit, observers rated sixth-graders' fun, participation, encouragement, interest and motivation mostly good or excellent, but critical thinking much less often, with no comparison group for these ratings"
 id: mbot-motivation-engagement-high
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11423-019-09648-5"
     title: "Sáez-López, J.-M., Sevillano-García, M.-L., & Vazquez-Cano, E. (2019). The effect of programming on primary school students’ mathematical and scientific understanding: educational use of mBot. Education Tech Research Dev, 67, 1405–1425. https://doi.org/10.1007/s11423-019-09648-5"
     author: "Sáez-López, J.-M., Sevillano-García, M.-L., & Vazquez-Cano, E."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Motivation, participation, encouragement, fun and interest rated high during the intervention; critical thinking more modest
+# During an mBot programming unit, observers rated sixth-graders' fun, participation, encouragement, interest and motivation mostly good or excellent, but critical thinking much less often, with no comparison group for these ratings
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Dimension 3 observation ratings exceeded 60% good/excellent for fun, commitment, participation, interest and motivation, while critical thinking showed positive but modest values. [→ Sáez-López 2019](#saez-lopez-2019)
+`q1 i?` Observers' ratings were good or excellent for more than 60% of ratings on fun, encouragement, participation, interest and motivation, but for only 29.5% on critical thinking. [→ Sáez-López 2019](#saez-lopez-2019)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Sáez-López, J.-M., Sevillano-García, M.-L., & Vazquez-Cano, E. (2019). The effect of programming on primary school students’ mathematical and scientific understanding: educational use of mBot. Education Tech Research Dev, 67, 1405–1425. https://doi.org/10.1007/s11423-019-09648-5
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Dimension 3 used participant observation with an estimation scale (no control comparison reported for these items). Fun reached 78.3% good/excellent; critical thinking only 29.5%.
 
@@ -47,7 +47,6 @@ Dimension 3 used participant observation with an estimation scale (no control co
 ## Related Claims
 - [Multimedia introductory activities are rated as more interesting and instructive than fun, while traditional activities are rated similarly on all three features](multimedia-activities-less-fun-than-instructive.md) — related
 - [The review reports a positive relationship between gamification and motivation in learning processes](gamification-motivation-positive-relationship-review.md) — related
-- [A research-based escape room was rated 3.7 ± 0.31 out of 5 for overall experience by health professions student participants](morad-escape-overall-experience-rating.md) — related
 - [Participants reported similar engagement and motivation ratings for the game and video conditions, with no significant effects found](similar-engagement-ratings-game-video.md) — related
 - [Both interventions were very well accepted, with significantly more game participants finding the activity fun](insuonline-both-activities-well-accepted.md) — related
 - [Classroom observation: collaborative TPS/m-Learning lessons showed more active students, presentation courage, and a fun learning atmosphere](observed-engagement-gains-tps-mlearning.md) — related

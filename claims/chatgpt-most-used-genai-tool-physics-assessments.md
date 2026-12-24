@@ -46,4 +46,4 @@ Descriptive analysis of declared tool use in the case study cohort (31, 31, and 
 
 ## Related Claims
 - [Across three physics assessments, students who declared GenAI use scored slightly higher than non-users, but none of the differences were statistically significant](genai-users-slightly-higher-scores-not-significant-physics.md) — related
-- [Student GenAI use patterns shifted across assessments: Learning and Formatting dominated under purpose-specific use, and under open use Learning dominated the second assessment (83.3%) before Feedback became the dominant use (66.7%) in the third](genai-use-functions-shift-toward-feedback-across-assessments.md) — related
+- [Students' declared GenAI uses differed across three assessments: Learning and Formatting were most common in a purpose-specific presentation, Learning in an open-use laboratory workbook (83.3%), and Feedback in an open-use take-home quiz (66.7%)](genai-use-functions-shift-toward-feedback-across-assessments.md) — related

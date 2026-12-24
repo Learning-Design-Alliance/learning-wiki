@@ -37,8 +37,8 @@ A web platform whose UI/UX was developed to support the three SRL phases and eva
 - Self-regulated learning support, particularly metacognitive self-reflection
 
 ### Claims
-- [Sus Score Improvement Srl Web Platform](../claims/sus-score-improvement-srl-web-platform.md) [+M]
-- [Ueq Short Excellent Overall Score Srl Platform](../claims/ueq-short-excellent-overall-score-srl-platform.md) [+M]
+- [Sus Score Improvement Srl Web Platform](../claims/sus-score-improvement-srl-web-platform.md) [+W]
+- [Ueq Short Excellent Overall Score Srl Platform](../claims/ueq-short-excellent-overall-score-srl-platform.md) [+W]
 
 ## Related Designs
 - 

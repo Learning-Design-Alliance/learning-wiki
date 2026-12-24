@@ -45,5 +45,5 @@ Follow-up questionnaire 3–6 months after the simulation: four residents and th
 
 
 ## Related Claims
-- [All participants reported satisfaction and perceived gains in knowledge and skills, and 78% judged the simulator effective at replicating anatomical structures](oasis-simulator-satisfaction-and-anatomical-fidelity.md) — related
+- [After practising on a low-cost sphincter-repair simulator, 65% of participants said they felt ready to do the repair, compared with 17% before, and 78% judged the model effective at replicating the anatomy](oasis-simulator-satisfaction-and-anatomical-fidelity.md) — related
 - [Self-reported preparedness to repair OASIS increased after simulation training, with most participants moving from not ready to ready](oasis-simulator-self-rated-preparedness-increase.md) — related

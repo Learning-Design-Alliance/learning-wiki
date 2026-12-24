@@ -49,5 +49,5 @@ Pertinent-presentation analysis (Table 3) where the treatment indicator equals o
 
 ## Related Claims
 - [Watching a multimedia presentation increases the probability of answering mid-term test questions correctly](multimedia-presentation-increases-probability-correct-answers.md) — related
-- [Multimedia presentation effects are strongest for procedural knowledge (technical and contextual)](multimedia-strongest-effect-procedural-knowledge.md) — related
+- [Economics students who chose to watch a multimedia presentation were more likely to answer procedural knowledge questions correctly than similar students who did not, but not reliably so among viewers only](multimedia-strongest-effect-procedural-knowledge.md) — related
 - [Viewers-only analysis shows positive effects on declarative and contextual knowledge](viewers-only-positive-effects-declarative-contextual.md) — related

@@ -45,7 +45,7 @@ Category-level ICC analysis of the four evaluators' scores for the two portfolio
 
 
 ## Related Claims
-- [An analytic rubric yields higher inter-evaluator agreement than a numeric rating scale when assessing preclinical endodontic portfolios](analytic-rubric-higher-inter-evaluator-agreement-endodontics.md) — related
+- [Evaluators agreed more with each other when scoring preclinical endodontic work with an analytic rubric than with a numeric rating scale](analytic-rubric-higher-inter-evaluator-agreement-endodontics.md) — related
 - [Using an analytic rubric lowers students' overall portfolio scores compared with a numeric rating scale](analytic-rubric-lowers-overall-scores.md) — related
 - [Inter-rater agreement among pre-service teachers is low regardless of grading approach or essay quality](low-inter-rater-agreement-preservice-grading.md) — a broader claim this one bears on
 - [Trained SPs achieved moderate-to-substantial inter-rater reliability across history-taking subscales, with lowest agreement for Professionalism & Communication](sp-inter-rater-reliability-kappa.md) — related

@@ -48,5 +48,5 @@ Focus group finding from the regional referral hospital: staff adopted their own
 ## Related Claims
 - [Educators used social networks to guide reflection on engagement, roles, and shared mindset during debriefing](educators-used-social-networks-for-engagement-roles-reflection.md) — related
 - [Physiotherapy students report that group-based work during a simulation-based placement enhanced teamwork skills that transferred to subsequent practice placements](sbl-group-work-teamwork-transfer.md) — related
-- [Perceived realism and transferability to clinical practice influenced residents' motivation to use VR simulation](realism-transferability-shape-vr-motivation.md) — related
+- [First-year residents interviewed described realism and transferability to clinical practice as important to their motivation to use VR simulation](realism-transferability-shape-vr-motivation.md) — related
 - [Maternity staff in northern Tanzania perceived multi-professional team training as the most important learning feature of PPH simulation training](team-training-most-valued-pph-simulation-feature.md) — related

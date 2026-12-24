@@ -17,7 +17,7 @@ sources:
 # Extend two-way faculty-student blinding to small-group case-based learning sessions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 4 studies (3 causal, 1 associational), `q2`–`q3` · 3 of 4 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors recommend adapting the blinded format to traditional small-group case-based learning: an unblinded facilitator supplies case information sequentially in chunks to a blinded discussant and small blinded student groups, with the discussant guiding and moderating discussion. They argue: "This format of two-way blinding of the faculty instructor and students would allow a prospective approach to cases without risk of hindsight bias impacting the discussion."

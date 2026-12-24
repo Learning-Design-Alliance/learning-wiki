@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Structured GenAI scaffolding training raises sophomore STEM students' posttest CSEM electromagnetism scores over problem-solving training (d = 0.81)"
-description: Structured GenAI scaffolding training raises sophomore STEM students' posttest CSEM electromagnetism scores over problem-solving training (d = 0.81)
+title: "Structured GenAI scaffolding training raises sophomore STEM students' scores on electromagnetism answers revised with AI help, compared with problem-solving training (d = 0.81)"
+description: "Structured GenAI scaffolding training raises sophomore STEM students' scores on electromagnetism answers revised with AI help, compared with problem-solving training (d = 0.81)"
 id: genai-scaffolding-training-improves-revision-performance
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Structured GenAI scaffolding training raises sophomore STEM students' posttest CSEM electromagnetism scores over problem-solving training (d = 0.81)
+# Structured GenAI scaffolding training raises sophomore STEM students' scores on electromagnetism answers revised with AI help, compared with problem-solving training (d = 0.81)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -29,7 +29,7 @@ sources:
 <!-- title before 2026-10-15: Structured GenAI scaffolding training improves students' AI-assisted revision performance on CSEM electromagnetism problems -->
 
 ## Subclaims
-`q3 i3` The experimental group achieved a significantly higher posttest CSEM score than the control group (d = 0.814). [→ Huang 2026](#huang-2026)
+`q3 i3` The experimental group achieved a significantly higher posttest CSEM score than the control group after both groups revised their answers with the help of a GenAI chatbot (d = 0.814). [→ Huang 2026](#huang-2026)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Huang, B., Xie, L., Liu, Y., Liu, X., Tang, H., Feng, X., Qiao, C., Guo, Q., Wu,
 
 `q3 · i3` · `causal · r2`
 
-RCT with 95 sophomore STEM students randomly assigned to structured GenAI training (n = 50) or problem-solving training (n = 45). Independent samples t test on posttest CSEM scores showed "d = 0.814" favoring the trained group.
+RCT with 95 sophomore STEM students randomly assigned to structured GenAI training (n = 50) or problem-solving training (n = 45). Independent samples t test on posttest CSEM scores showed "d = 0.814" favoring the trained group. The posttest was the students' own pretest answers revised during a 20-minute discussion with the chatbot Doubao, so it measures AI-assisted performance, not unaided knowledge.
 
 > "students in the experimental group achieved a significantly higher posttest CSEM score than did those in the control group [ t (93) = 3.964, p < 0.001, d = 0.814]"
 

@@ -13,7 +13,7 @@ generated:
 # CyberAGENTS
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 A custom orchestrator-worker framework developed by Hornung et al. that coordinates Challenge, Buddy, Critic, and Reward agents to deliver adaptive cybersecurity learning challenges, support, feedback, and progression.
@@ -25,9 +25,8 @@ A custom orchestrator-worker framework developed by Hornung et al. that coordina
 ### Claims
 
 - [LLM-as-judge evaluation scored CyberAGENTS highest on domain grounding (4.46) and agent role fidelity (4.35)](../claims/cyberagents-llm-judge-high-domain-grounding.md) [+W]
-- [Ablating expert-informed structural components lowered LLM-judge scores on all dimensions, with largest drops in challenge quality, intent alignment, and domain grounding](../claims/ablation-structural-components-lower-judge-scores.md) [+W]
+- [Transcripts from a tutoring-agent system without its competency map and ontology constraints scored lower with an LLM judge than transcripts from the full system, most of all on challenge quality, intent alignment and domain grounding](../claims/ablation-structural-components-lower-judge-scores.md) [+W]
 - [Open-ended learner feedback revealed four themes: trust in AI scaffolding, feedback clarity, engagement, and task authenticity](../claims/cyberagents-qualitative-four-themes.md) [+W]
-- [Undergraduate learners rated CyberAGENTS positively, with scenario authenticity highest and challenge difficulty alignment lowest](../claims/cyberagents-positive-learner-perceptions.md) [+W]
 
 ## Related Products and Programmes
 

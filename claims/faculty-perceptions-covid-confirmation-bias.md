@@ -48,4 +48,4 @@ Authors' interpretive argument in the Introduction, citing Nickerson (1998) on c
 - [Positive average grade effects appear only under COVID-laden treatment anchors, indicating such readings reflect the COVID shock rather than ChatGPT](covid-laden-anchors-produce-spurious-positive-grade-effect.md) — related
 - [Self-perceived competence is a limited proxy for actual competence because perceived competencies do not always match objectively measured competencies](self-perceived-competence-limited-proxy-objective-competence.md) — a broader claim this one bears on
 - [Student perceptions of AI technology may negatively influence satisfaction with synthetic voices](ai-perception-affects-satisfaction.md) — related
-- [Training did not reduce confirmation bias on in-context measurements embedded in the second murder case](no-cb-reduction-in-context.md) — related
+- [Bias training made no significant difference to confirmation bias within the second murder case, although it reduced it on a separate questionnaire](no-cb-reduction-in-context.md) — related

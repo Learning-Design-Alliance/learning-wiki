@@ -46,5 +46,5 @@ Decay was measured with 40 consecutive channel trials per session and fit with e
 
 ## Related Claims
 - [Angular generalization of the motor memory narrowed over sessions in one group with no comparison group, with Gaussian width decreasing from around 30° to 20° while peak compensation rose](generalization-narrows-with-training.md) — related
-- [A learning-curve offset method estimates augmented-cues VR training as equivalent to 0.93 real tyre-change sessions versus 0.37 for conventional VR training](equivalent-training-sessions-learning-curve-offset.md) — related
+- [A learning-curve offset method credits augmented-cues VR training with 0.93 and conventional VR training with 0.37 of a real tyre-change session, though overall completion times did not differ significantly between groups](equivalent-training-sessions-learning-curve-offset.md) — related
 - [Inter-trial variability decay showed reward-like signatures in the error-feedback condition, especially when learning was matched across conditions (Round 2)](itv-decay-reward-like-signatures-error-condition.md) — related

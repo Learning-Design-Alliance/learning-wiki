@@ -45,5 +45,5 @@ Qualitative sub-theme 'Likeness in demonstration method' from the four-student i
 
 
 ## Related Claims
-- [Interviewed students reported enjoying the demonstration method because of step-by-step explanation and verbal explanation with examples](students-enjoy-demonstration-method-step-by-step-explanation.md) — related
+- [Four interviewed secondary accounting students said they enjoyed the demonstration method because of step-by-step explanation or verbal explanation with examples](students-enjoy-demonstration-method-step-by-step-explanation.md) — related
 - [Students perceived they achieved better under the demonstration method because they could see and hear the teacher's step-by-step explanations and were encouraged to ask questions](students-perceive-better-achievement-see-hear-ask-questions.md) — related

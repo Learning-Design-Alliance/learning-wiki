@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Expert-derived time- and score-based training benchmarks discriminate between novice learners and expert surgeons on all six FRS VR tasks
-description: Expert-derived time- and score-based training benchmarks discriminate between novice learners and expert surgeons on all six FRS VR tasks
+title: "Novices' first attempts fell short of expert-derived time and score benchmarks on all six FRS VR tasks, although scores overlapped on some tasks"
+description: "Novices' first attempts fell short of expert-derived time and score benchmarks on all six FRS VR tasks, although scores overlapped on some tasks"
 id: frs-vr-benchmarks-discriminate-novice-expert
 status: review
 generated:
@@ -16,19 +16,19 @@ sources:
     title: "Deravi Noosha D., Behrens Nathan, Warnock Brielle, Hunt Maya L., Stefanidis Dimitrios, Holmstrom Amy, Maxey Katie Stanton, Tarras Samantha, Ritter E. Matthew. (2026). Training benchmarks for the Fundamentals of Robotic Surgery virtual reality tasks. Surgical Endoscopy. https://doi.org/10.1007/s00464-026-12957-5"
     author: Deravi Noosha D., Behrens Nathan, Warnock Brielle, Hunt Maya L., Stefanidis Dimitrios, Holmstrom Amy, Maxey Katie Stanton, Tarras Samantha, Ritter E. Matthew
     q: 2
-    i: "?"
+    i: 3
     kind: associational
     rigour: 1
 ---
 
-# Expert-derived time- and score-based training benchmarks discriminate between novice learners and expert surgeons on all six FRS VR tasks
+# Novices' first attempts fell short of expert-derived time and score benchmarks on all six FRS VR tasks, although scores overlapped on some tasks
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Differences between novice first-attempt performance and expert-derived benchmarks were statistically discernible (p < 0.05) with large effect sizes for all tasks. [→ Deravi Noosha D. 2026](#deravi-noosha-d-2026)
+`q2 i3` Differences between novice first-attempt performance and expert-derived benchmarks were statistically discernible (p < 0.05) with large effect sizes for all tasks (d = 1.2 to 2.4 for time). [→ Deravi Noosha D. 2026](#deravi-noosha-d-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Deravi Noosha D., Behrens Nathan, Warnock Brielle, Hunt Maya L., Stefanidis Dimitrios, Holmstrom Amy, Maxey Katie Stanton, Tarras Samantha, Ritter E. Matthew. (2026). Training benchmarks for the Fundamentals of Robotic Surgery virtual reality tasks. Surgical Endoscopy. https://doi.org/10.1007/s00464-026-12957-5
 
-`q2 · i?` · `associational · r1`
+`q2 · i3` · `associational · r1`
 
-Known-group standard setting study comparing 16 fourth-year medical students' first attempts to benchmarks from five expert surgeons on the da Vinci SimNow platform. The article reports "statistically discernible (p < 0.05) with a large effect size for all tasks."
+Known-group standard setting study comparing 16 fourth-year medical students' first attempts to benchmarks from five expert surgeons on the da Vinci SimNow platform. Effect sizes were d = 1.2 to 2.4 for time and r = 0.7 to 0.9 for total score. Scores of novices and experts overlapped on Fourth Arm Cutting, Puzzle Piece Dissection and Vessel Energy Dissection, and three first attempts by novices met both benchmarks, so the authors advise using time as well as score. The article reports "statistically discernible (p < 0.05) with a large effect size for all tasks."
 
 > "The differences between novice performance and expert measures of central tendency were statistically discernible (p < 0.05) with a large effect size for all tasks."
 

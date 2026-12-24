@@ -46,6 +46,6 @@ Analysis of variance on tutors' recorded session durations in the randomized tri
 
 ## Related Claims
 - [Both moderate and high adaptivity significantly increase total VR session time compared with a non-adaptive baseline in Neapolitan Pizza VR](adaptive-gen-ai-increases-session-duration-vr.md) — related
-- [Time-on-task rose from 31.8 minutes under traditional video to 54.5 minutes with the AI tutor (71.1%), measured sequentially within the same group](ai-tutor-increased-engagement-duration-71-percent.md) — related
+- [Learners spent 54.5 minutes on a video lecture with an AI tutor, against 31.8 minutes on the plain video they had all watched first](ai-tutor-increased-engagement-duration-71-percent.md) — related
 - [Tutor usage concentrates in the course unit with the highest tutor-topic coverage, exceeding combined usage of all other units](tutor-usage-concentrates-highest-coverage-unit.md) — related
 - [Both hint conditions took more time-on-task than control, but ChatGPT and human tutor conditions did not differ in session time](hint-conditions-time-on-task.md) — related

@@ -47,6 +47,6 @@ Independent-samples t-test comparing total bump pass success scores between the 
 ## Related Claims
 - [The mind map group's total overhand pass success score was significantly higher than the control group's](mind-map-overhand-pass-success.md) — related
 - [The mind map group's total volleyball success score was significantly higher than the control group's, with a large printed effect size](mind-map-total-volleyball-success.md) — related
-- [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
-- [Undergraduate students taught circular and rotational motion with concept mapping achieved significantly higher post-test scores than students taught with tutorial sheets](concept-mapping-outperforms-tutorial-sheets-achievement.md) — related
+- [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
+- [First-year physics students who worked on circular and rotational motion by building concept maps in tutorials scored significantly higher on a post-test than students who used tutorial sheets](concept-mapping-outperforms-tutorial-sheets-achievement.md) — related
 - [Underhand serve success scores did not differ significantly between the mind map and conventional-method groups](mind-map-underhand-serve-null.md) — related

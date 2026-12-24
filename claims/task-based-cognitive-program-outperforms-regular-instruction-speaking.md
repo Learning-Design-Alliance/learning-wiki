@@ -46,5 +46,5 @@ Independent-samples t-test on PET speaking post-test scores of 36 experimental a
 
 ## Related Claims
 - [The experimental group improved significantly from pre-test to post-test in overall speaking proficiency, with a large within-group effect](experimental-group-prepost-speaking-gain.md) — related
-- [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
+- [Students taught through short stories scored higher on speaking and writing posttests than an untreated class that had also started lower](short-stories-posttest-mean-difference.md) — related
 - [OPS-English intervention produced a significant post-test difference in speaking scores favouring the experimental group over the control group](ops-english-post-test-significant-speaking-gain.md) — related

@@ -17,7 +17,7 @@ sources:
 # Implementing school-wide SEL curricula such as Second Step to improve school culture, climate, engagement, and achievement in high-need schools
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 4 studies (4 quant-synthesis), `q3`–`q4` · 3 of 4 report an effect size
+> **Evidence** · 2 claims (1 for, 1 mixed) · 4 studies (4 quant-synthesis), `q3`–`q4` · 4 of 4 report an effect size
 
 ## Description
 The authors conclude that "implementing programs such as Second Step in schools appears to be a worthwhile investment to improve school culture and climate to support school engagement, learning, and achievement especially for high-need or high-poverty schools". The strategy involves school-wide adoption of a comprehensive SEL curriculum over multiple consecutive semesters, supported by teacher training and systematic behavioral observation systems.

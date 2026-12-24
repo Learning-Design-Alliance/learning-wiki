@@ -17,7 +17,7 @@ sources:
 # Engage observers as active learners throughout the post-simulation debrief, seeking their input before the performing participant
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article holds that observer learning "pivots on the effectiveness of the debrief, where the debriefer must ensure constant engagement of the observer alongside the active participant". In the trial, debriefs used plus/delta followed by the Advocacy/Inquiry framework; observers were asked for input on strengths before the performing participant, then discussed what they would do differently, and each debrief closed with take-home lessons from each participant.
@@ -39,9 +39,9 @@ The article holds that observer learning "pivots on the effectiveness of the deb
 
 ## Claims
 
-- [Directed observer and active participant roles produced statistically comparable knowledge gains in bowel preparation counselling in an interprofessional simulation trial](../claims/observer-role-knowledge-gains-equivalent-rct.md) [+W]
+- [Knowledge gains in bowel preparation counselling did not differ significantly between directed observers and active participants in a small randomised interprofessional simulation trial](../claims/observer-role-knowledge-gains-equivalent-rct.md) [+W]
 - [Participants and faculty responded positively to the observer-inclusive simulation activity for bowel preparation counselling](../claims/observer-role-positive-perceptions-bowel-prep.md) [+W]
-- [Self-efficacy gains from directed observer participation matched those of active participation in bowel preparation counselling training](../claims/observer-role-self-efficacy-gains-equivalent-rct.md) [+W]
+- [Self-efficacy gains in bowel preparation counselling did not differ significantly between directed observers and active participants in a small randomised simulation trial](../claims/observer-role-self-efficacy-gains-equivalent-rct.md) [+W]
 
 ## Related Patterns
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief

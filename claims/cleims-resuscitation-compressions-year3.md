@@ -48,7 +48,7 @@ Team-based resuscitation exercise timed from video recording post hoc; 14 Interv
 - [Extended immersive simulation improved prescribing-test performance at the end of the first simulation week (75% vs 70%)](cleims-prescribing-end-year3.md) — related
 - [Earlier chest compression initiation in the control group during ventricular fibrillation is the only notable ALS performance difference](control-earlier-chest-compressions-vf.md) — reports the opposite
 - [The second simulation week improved a new prescribing exercise and sped initiation of fluid resuscitation in a paediatric scenario](cleims-year4-prescribing-fluid-resuscitation.md) — related
-- [App-guided laypersons significantly delayed the call for help and first chest compression compared with unassisted controls in a simulated cardiac arrest](app-use-delays-call-and-first-compression.md) — related
+- [In a simulated cardiac arrest, pupils allowed or required to use a CPR app called for help and began chest compressions later than pupils without the app](app-use-delays-call-and-first-compression.md) — related
 - [Time to first defibrillation is numerically shorter in the app group but not statistically significant](app-numerical-earlier-defibrillation-trend.md) — related
 - [Secondary task times (e.g., time to defibrillation) improved then decayed, with no between-group differences; compression quality showed no group differences](secondary-outcomes-no-group-differences.md) — related
 - [In the pilot simulation study, median time to first epinephrine administration was significantly longer for teams using the PediAppRREST app than for control teams](pediaprrrest-longer-epinephrine-time.md) — related

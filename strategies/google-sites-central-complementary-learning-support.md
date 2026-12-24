@@ -42,7 +42,7 @@ The authors recommend using Google Sites as a central learning resource alongsid
 ## Claims
 
 - [Access to a dedicated Google Sites ECG-learning platform added to conventional teaching improves post-rotation ECG interpretation test scores among pre-graduate medical students.](../claims/google-sites-ecg-platform-improves-interpretation-scores.md) [+W]
-- [Access to a structured Google Sites learning pathway increases consistent use of the faculty-recommended nine-step ECG interpretation worksheet.](../claims/google-sites-increases-worksheet-use.md) [+W]
+- [Students given a Google Sites ECG learning pathway more often reported using the nine-step interpretation worksheet than students taught as usual](../claims/google-sites-increases-worksheet-use.md) [+W]
 - [Use of the nine-step ECG interpretation worksheet is associated with higher evaluation test scores among pre-graduate medical students.](../claims/nine-step-ecg-worksheet-associated-with-higher-scores.md) [+W]
 - [CAI is not better than face-to-face teaching for acquiring ECG competence overall, with high heterogeneity among studies](../claims/cai-no-overall-advantage-ecg-competence.md) [~W]
 

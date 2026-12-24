@@ -49,6 +49,6 @@ Linear regression predicting Midterm 2 condition-topic scores (0–100) for 295 
 - [The PF section's midterm advantage over active learning was largest among low-achieving students, at about eight points](pf-largest-gain-low-achievers-midterm.md) — a narrower finding that bears on this claim
 - [Medium- and high-achieving students in the PF section, taken together, also scored higher on the midterm topics than their AL peers](pf-effect-med-high-combined.md) — a narrower finding that bears on this claim
 - [PF advantage on condition topics did not reach significance on the final exam overall](pf-final-exam-null-overall.md) — related
-- [Daily assessments improved final exam performance on five of eight topics](daily-assessments-improved-final-exam-topics.md) — related
+- [Accounting students given daily assessments scored higher than the previous year's students on five of eight final exam topics and lower on two](daily-assessments-improved-final-exam-topics.md) — related
 - [Training type has a significant positive effect on examination scores independent of gender and academic year (ANCOVA)](ancova-training-effect-independent-gender-year.md) — related
 - [Midterm-exam pass-rate differences between AL and TL sections were not statistically supported at the 95% level](cl-al-tl-midterm-differences-not-significant.md) — related

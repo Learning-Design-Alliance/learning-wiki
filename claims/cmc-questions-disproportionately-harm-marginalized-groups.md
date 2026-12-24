@@ -1,7 +1,7 @@
 ---
 type: claim
-title: CMC questions disproportionately harm female, low-income, and domestic students relative to their peers
-description: CMC questions disproportionately harm female, low-income, and domestic students relative to their peers
+title: "Female students had a wider accuracy gap on complex multiple-choice physics questions than male students, while evidence for other groups is limited and depends on the model"
+description: "Female students had a wider accuracy gap on complex multiple-choice physics questions than male students, while evidence for other groups is limited and depends on the model"
 id: cmc-questions-disproportionately-harm-marginalized-groups
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# CMC questions disproportionately harm female, low-income, and domestic students relative to their peers
+# Female students had a wider accuracy gap on complex multiple-choice physics questions than male students, while evidence for other groups is limited and depends on the model
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · associational `r2` · `q2`
@@ -45,7 +45,7 @@ sources:
 ## Subclaims
 `q2 i?` Descriptively, the CMC-non-CMC gap was smallest for international students (4%) and largest for B/H/M/N students and female students (about 11% each). [→ Nicholas T. Young 2023](#nicholas-t-young-2023)
 `q2 i?` In simple regression models, only the sex-by-question-type interaction was statistically significant (odds ratio 0.81). [→ Nicholas T. Young 2023 (2)](#nicholas-t-young-2023-2)
-`q2 i?` In the full model, the socioeconomic status and international status interactions with question type were statistically significant, with sex and race interactions only marginally significant. [→ Nicholas T. Young 2023 (3)](#nicholas-t-young-2023-3)
+`q2 i?` In the preprint's full model, the socioeconomic status and international status interactions with question type were statistically significant and the sex and race interactions only marginally so; the later journal version kept a smaller model, where the sex interaction was marginal (p = 0.051), and found limited evidence for the other groups. [→ Nicholas T. Young 2023 (3)](#nicholas-t-young-2023-3)
 
 ## Evidence
 
@@ -75,7 +75,7 @@ Nicholas T. Young, Mark Mills, Rebecca L. Matz, Eric F. Bell, and Caitlin Haywar
 
 `q2 · i?` · `associational · r2`
 
-Single full mixed effects model with all demographics, GPAO, ACT, and interactions (Table V). SES interaction OR 1.22 and international interaction OR 1.43 were significant; sex (0.85) and race (0.79) interactions were marginal (p < .10). No standardized effect size printed.
+Single full mixed effects model with all demographics, GPAO, ACT, and interactions (Table V). SES interaction OR 1.22 and international interaction OR 1.43 were significant; sex (0.85) and race (0.79) interactions were marginal (p < .10). The journal version (PLOS One, 2025) found no statistical support for adding income, race or residency to the model; in its selected model, which controls for grades and ACT score, the sex interaction had an odds ratio of 0.82 (p = 0.051). The authors also note that the complex questions were all conceptual while the others were a mix. No standardized effect size printed.
 
 > "The interactions between socioeconomic status and question type and between international status and question type are statistically different from one while the interactions between sex and question type and between race and question type are marginally significant."
 

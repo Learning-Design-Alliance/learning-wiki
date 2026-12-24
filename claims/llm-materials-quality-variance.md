@@ -46,4 +46,4 @@ The review's descriptive outcome signals for personalized materials report that 
 
 ## Related Claims
 - [LLMs support the shift from memorization-focused to competency-based assessment by generating rubrics, varied assessment items and authentic scenario-based tasks](llms-support-competency-based-assessment-design.md) — related
-- [Feedback effectiveness varied by content recency: guidance-heavy feedback performed less consistently on newer material released after the model's knowledge cutoff](content-recency-moderates-feedback-effectiveness.md) — related
+- [On newer course material only diagnostic LLM feedback, which names errors without suggesting fixes, significantly shortened time to a correct solution, while single-issue feedback worked better on older material](content-recency-moderates-feedback-effectiveness.md) — related

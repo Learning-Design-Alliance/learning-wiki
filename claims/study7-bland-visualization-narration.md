@@ -67,5 +67,5 @@ Study 7's Bayesian model found a visualization × text-type interaction (Generic
 - [Elementary school children generalize most broadly when the text is generic and the visualization is rich](children-generic-rich-visualization-interaction.md) — related
 - [In Studies 2-6, the perceptual richness of visualizations had no effect on undergraduates' generalization](no-visualization-effect-studies-2-6.md) — related
 - [Dual-mode (auditory plus visual) presentation of worked examples enhances subsequent problem-solving efficiency, except under high visual-search conditions without attention cues](dual-mode-worked-example-presentation.md) — related
-- [Step-linked visual grounding externalizes spatial reasoning: synchronized diagrams that reveal auxiliary lines step by step reduce split-attention effort](step-linked-visualization-externalizes-reasoning.md) — related
+- [Students using a geometry AI tutor valued diagrams that draw auxiliary lines step by step with the text, and one said this spared scrolling back and forth to the figure](step-linked-visualization-externalizes-reasoning.md) — related
 - [Material-oriented interventions such as complexity reduction, cueing/signaling, and text-picture integration are empirically tested support procedures for visual displays](material-oriented-interventions-tested.md) — a broader claim this one bears on

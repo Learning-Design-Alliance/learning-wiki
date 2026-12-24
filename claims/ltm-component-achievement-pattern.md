@@ -37,7 +37,7 @@ Alireza Badeleh. (2011). The Effect of Laboratory Training Model of Teaching and
 
 `q2 · i?` · `causal · r1`
 
-Independent sample t-tests on the four achievement components (Table 7), n = 60 per group. Means show Traditional higher on knowledge (1.2974 vs 1.1436) and Laboratory higher on comprehension (1.6606 vs .8486), application (1.5194 vs .4396) and skills (4.9000 vs 1.1889). No effect sizes printed.
+Independent sample t-tests on the four achievement components (Table 7), n = 60 per group. Means show Traditional higher on knowledge (1.2974 vs 1.1436) and Laboratory higher on comprehension (1.6606 vs .8486), application (1.5194 vs .4396) and skills (4.9000 vs 1.1889). No effect sizes printed. Classes, not students, were drawn by lottery to each method, and scores were analysed by student. The abstract reports this pattern, but the article's discussion and conclusion say the laboratory model was better on all four components.
 
 > "Components of knowledge the t-value of -4.272, Components of comprehension the t-value of 12.205, Components of Application the t-value of 22.402and Components of Skills the t-value of 21.590 were found to be statistically significant as the p-value of .000 were smaller than the cut-off .05"
 

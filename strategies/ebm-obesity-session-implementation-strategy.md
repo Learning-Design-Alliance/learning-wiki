@@ -44,7 +44,7 @@ This strategy specifies the concrete steps for running the session: assign readi
 
 ## Claims
 
-- [Students showed uneven critical-appraisal skills on ARS questions, with only 2% correctly identifying the EBM article's main purpose](../claims/ars-appraisal-question-performance-gaps.md) [~W]
+- [After reading a meta-analysis, only 2% of second-year medical students correctly identified its main purpose, though 96% identified the comparison group and 86% the funding source](../claims/ars-appraisal-question-performance-gaps.md) [~W]
 - [Second-year medical students perceived an active collaborative EBM-based obesity lifestyle session as a positive, engaging learning experience](../claims/ebm-obesity-session-positive-perception.md) [+W]
 - [Group work on a shared clinical scenario led students to integrate social-history elements into personalized weight-loss program recommendations](../claims/group-scenario-personalized-recommendations.md) [+W]
 

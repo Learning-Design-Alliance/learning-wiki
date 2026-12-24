@@ -5,11 +5,10 @@ description: Controlled GenAI virtual-patient and communication studies reported
 id: genai-virtual-patient-short-term-gains-mixed
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-10
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: mixed
 newest_evidence: 2026
-source_checked: 2026-12-04
 sources:
   - id: zhao-j-2026
     resource: "https://doi.org/10.3389/feduc.2026.1907589"
@@ -27,17 +26,47 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: haut-et-al-2026
+    resource: "https://doi.org/10.2196/93034"
+    title: "Haut, K. G., Hasan, M., Carroll, T., Epstein, R. M., Sen, T., & Hoque, E. (2026). Effects of a generative AI virtual patient on serious illness communication skills: Randomized controlled trial. *JMIR Medical Education, 12*, e93034. [https://doi.org/10.2196/93034](https://doi.org/10.2196/93034)"
+    author: "Haut, K. G., Hasan, M., Carroll, T., Epstein, R. M., Sen, T., & Hoque, E."
+    q: 3
+    i: "?"
+    n: 51 health care students and clinicians
+    kind: causal
+    rigour: 2
+  - id: dang-et-al-2026
+    resource: "https://doi.org/10.1186/s12909-026-09305-5"
+    title: "Dang, H. N. N., Luong, T. V., Vo, H. T. H., Nguyen, L. T. K., Tran, T. N., Pham, H. T. A., Truong, H. T., Tran, H., Tran, T. T., Hoang, T. A., Doan, T. C., Huynh, Q., & Marwick, T. H. (2026). Artificial intelligence–powered virtual standardized patients in teaching history-taking skills to medical students: a randomized controlled trial. *BMC Medical Education, 26*(1), 984. [https://doi.org/10.1186/s12909-026-09305-5](https://doi.org/10.1186/s12909-026-09305-5)"
+    author: "Dang, H. N. N., Luong, T. V., Vo, H. T. H., Nguyen, L. T. K., Tran, T. N., Pham, H. T. A., Truong, H. T., Tran, H., Tran, T. T., Hoang, T. A., Doan, T. C., Huynh, Q., & Marwick, T. H."
+    q: 3
+    i: "?"
+    n: 67 third-year medical students
+    kind: causal
+    rigour: 2
+  - id: wu-et-al-2026
+    resource: "https://doi.org/10.1038/s41746-026-03372-0"
+    title: "Wu, P., Han, Y., Zhang, J., Li, Y., Jiang, M., Lu, X., Zhang, H., Xu, D., Ming, H., Wang, L., & Wen, Q. (2026). From simulation to pedagogy: multi-model and randomized evaluation of structured AI standardized patients. *npj Digital Medicine*. [https://doi.org/10.1038/s41746-026-03372-0](https://doi.org/10.1038/s41746-026-03372-0)"
+    author: "Wu, P., Han, Y., Zhang, J., Li, Y., Jiang, M., Lu, X., Zhang, H., Xu, D., Ming, H., Wang, L., & Wen, Q."
+    q: 3
+    i: 1
+    n: 58 medical students analysed (21 AI patient, 18 human patient, 19 control)
+    kind: causal
+    rigour: 2
 ---
 
 # Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 4 studies (5 entries) · 3 causal `r2`, 1 review `r3` · `q2`–`q3` · `i1` small
+> **Currency** · newest study 2026 · 2 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Several controlled studies reported short-term objective gains for history taking, communication, and OSCE practice with GenAI patients. [→ Zhao J 2026](#zhao-j-2026)
 `q2 i?` Human or conventional cases were sometimes rated as more educational or authentic than AI cases, and automated scoring agreed less well for communication than information-gathering domains. [→ Zhao J 2026 (2)](#zhao-j-2026-2)
+`q3 i?` In a randomised trial, 30 minutes with a generative AI virtual patient improved same-day communication skills more than reading about the same skills. [→ Haut et al. 2026](#haut-et-al-2026)
+`q3 i?` In a class-randomised trial, history-taking exam scores after practice with AI virtual patients did not differ reliably from scores after practice with human standardised patients. [→ Dang et al. 2026](#dang-et-al-2026)
+`q3 i1` In a small three-arm pilot trial, clinical examination gains after AI patient practice did not differ reliably from gains after human patient practice or no extra practice. [→ Wu et al. 2026](#wu-et-al-2026)
 
 ## Evidence
 
@@ -61,7 +90,39 @@ The review reports countervailing findings in the same category, including that 
 
 > "However, positive findings were not universal. Some single-arm implementations measured confidence or usability without objective change. Human or conventional cases were sometimes rated as more educational or authentic than AI cases (Fąferek et al., 2025; Karampinis et al., 2025; Sheth et al., 2025)."
 
+### Haut et al. 2026
+
+Haut, K. G., Hasan, M., Carroll, T., Epstein, R. M., Sen, T., & Hoque, E. (2026). Effects of a generative AI virtual patient on serious illness communication skills: Randomized controlled trial. *JMIR Medical Education, 12*, e93034. [https://doi.org/10.2196/93034](https://doi.org/10.2196/93034)
+
+`q3 · single-blind randomised controlled trial` · `i? · no effect size reported` · `n=51 health care students and clinicians` · `causal · r2`
+
+In this single-blind trial, 51 medical, nursing and physician assistant students and practising clinicians were randomised to 30 minutes with a generative AI virtual patient that gave automated feedback, or to 30 minutes of reading on the same communication framework. Each person talked with a trained actor before and after training, and the actor and four blinded raters scored the conversation. The AI patient group improved more on the overall communication score (β = .09, 95% CI .04-.14, P = .001) and on all three skills. Everything took place in one session, and the comparison was reading, so the trial shows a short-term gain over passive study and not over practice with a person.
+
+> "The SOPHIE arm showed greater pre-to-post improvement than the control arm for Empower"
+
+### Dang et al. 2026
+
+Dang, H. N. N., Luong, T. V., Vo, H. T. H., Nguyen, L. T. K., Tran, T. N., Pham, H. T. A., Truong, H. T., Tran, H., Tran, T. T., Hoang, T. A., Doan, T. C., Huynh, Q., & Marwick, T. H. (2026). Artificial intelligence–powered virtual standardized patients in teaching history-taking skills to medical students: a randomized controlled trial. *BMC Medical Education, 26*(1), 984. [https://doi.org/10.1186/s12909-026-09305-5](https://doi.org/10.1186/s12909-026-09305-5)
+
+`q3 · class-randomised controlled trial` · `i? · no effect size reported` · `n=67 third-year medical students` · `causal · r2`
+
+Four existing classes at one Vietnamese medical school, 67 third-year students in all, were randomised to practise history taking with AI-powered virtual patients or with trained human standardised patients. Both groups improved from pre-test to post-test. At the end of the course, scores on a history-taking station marked by blinded examiners did not differ reliably (6.5 ± 1.5 with AI patients, 6.3 ± 1.7 with human patients, p = 0.543). The comparison is an active one, so it shows no added gain over human patients, not that AI patients have no effect.
+
+> "The mean OSCE scores were 6.5 ± 1.5 for the AI-VSP group and 6.3 ± 1.7 for the SP group (p = 0.543)."
+
+### Wu et al. 2026
+
+Wu, P., Han, Y., Zhang, J., Li, Y., Jiang, M., Lu, X., Zhang, H., Xu, D., Ming, H., Wang, L., & Wen, Q. (2026). From simulation to pedagogy: multi-model and randomized evaluation of structured AI standardized patients. *npj Digital Medicine*. [https://doi.org/10.1038/s41746-026-03372-0](https://doi.org/10.1038/s41746-026-03372-0)
+
+`q3 · pilot randomised trial, three arms` · `i1 · small and not significant, d = 0.38 for AI against human patients` · `n=58 medical students analysed (21 AI patient, 18 human patient, 19 control)` · `causal · r2`
+
+In this three-arm pilot trial, medical students practised with structured AI standardised patients, practised with human standardised patients, or had no extra practice. Blinded examiners scored a clinical examination before training and right after it. Checklist gains did not differ reliably among the 58 students (+1.4 with AI patients, +0.9 with human patients, +1.0 with no extra practice, p = 0.483). The authors say the trial had under 25 per cent power for an effect of this size, so it cannot show that the options are equal.
+
+> "all three groups (AI-SP, human SP, and untrained controls) achieved comparable OSCE skill gains"
+
 ## Discussion
+
+The trials below are not among the studies the scoping review cites. They fit its mixed picture, and the comparison matters. A virtual patient beat reading about the same skills on the same day, but AI patients did not reliably beat human standardised patients in two trials, and in one small pilot they did not reliably beat having no extra practice. None of these results shows that AI and human patients are equally good, and none measures skills with real patients or beyond the end of the course.
 
 ## Learner Variables
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: instruction changes it
@@ -86,7 +147,7 @@ The review reports countervailing findings in the same category, including that 
 - [CLT-aligned e-learning modules improved cognitive load profiles and OSCE performance in simulation-based medical training (review-attributed to Gutierrez et al., 2023)](clt-aligned-e-learning-modules-improve-osce-performance.md) — related
 - [In an evaluative study, medical learners interpreted MedEasy as a connected consultation environment and used its components together to judge case coherence](learners-interpret-medeasy-connected-environment.md) — related
 - [Patient simulation is the most prevalent role in higher education, concentrated in medical training contexts](higher-education-patient-simulator-role.md) — related
-- [Some VSP history-taking behaviors correlated with clinical reasoning metrics](vsp-behaviors-correlate-clinical-reasoning.md) — related
+- [Some history-taking behaviours with a virtual standardised patient correlated weakly with clinical reasoning measures](vsp-behaviors-correlate-clinical-reasoning.md) — related
 - [Learner self-reported improvement after AI-generated virtual patient training is sometimes discordant with observed or cohort-comparison performance](ai-virtual-patient-self-report-performance-discordance.md) — related
 - [AI-generated virtual patients in HPE are used mainly for teaching and learning communication skills, diagnostic reasoning and management reasoning, with assessment a minority use case](ai-virtual-patients-hpe-use-case-range.md) — related
 - [Clearest LLM-teaching signals appear in settings with clearly defined tasks, immediate feedback, and repeated practice, such as simulated patients and structured feedback](llm-teaching-benefits-task-defined-feedback-settings.md) — related
@@ -112,7 +173,7 @@ The review reports countervailing findings in the same category, including that 
 - [Multiple-choice question scores may not fully represent medical students' overall performance](mcq-scores-limited-assessment-scope.md) — related
 - [OSCE use in orthodontic education improves diagnostic accuracy, procedural proficiency, and communication skills through simulated patient interactions](osce-improves-orthodontic-clinical-competence.md) — related
 - [Structured clinical assessments such as Mini-CEX and OSCE improve diagnostic accuracy, patient communication, and procedural skills in orthodontic postgraduate education](structured-assessments-mini-cex-osce-improve-orthodontic-competencies.md) — related
-- [Virtual patient simulators show construct validity for assessing psychopharmacology proficiency](virtual-patient-simulator-construct-validity-psychopharmacology.md) — related
+- [Scores on one virtual patient simulator correlated, at class level, with residents' exam scores in somatic therapies, which suggests construct validity for assessing psychopharmacology proficiency](virtual-patient-simulator-construct-validity-psychopharmacology.md) — related
 - [ChatGPT-4 outscored two human candidates in an MRCOG Part 3 virtual OSCE, as the review reports citing Li et al.](chatgpt-4-outscored-humans-virtual-osce.md) — related
 - [Faculty and standardized patient evaluations of student professionalism differed significantly in relationship-building and information-sharing domains](faculty-sp-professionalism-score-discrepancies.md) — related
 - [Scenario simulation combined with case teaching improved doctor-patient communication skills more than traditional lecture-based training](scenario-simulation-improves-doctor-patient-communication.md) — related
@@ -141,14 +202,14 @@ The review reports countervailing findings in the same category, including that 
 - [Post hoc analysis suggests OSCE equivalence and non-inferiority of AI-VSP for other learning outcomes and satisfaction](ai-vsp-equivalence-non-inferiority-post-hoc.md) — related
 - [AI-VSP teaching of history-taking skills achieves learning outcomes not significantly different from conventional SP in a randomized controlled trial](ai-vsp-non-inferior-to-sp-history-taking.md) — a narrower finding that bears on this claim
 - [In the OSCE, the intervention group outperformed the control group most clearly in AI tool counselling and appropriate closing, contributing substantially to a two-point total difference](osce-largest-differences-ai-counselling-closing.md) — a narrower finding that bears on this claim
-- [LLM integration into virtual patient scenarios enables realistic, context-sensitive medical interviews in a metaverse environment](llm-virtual-patient-realistic-interviews.md) — related
+- [Developers of a metaverse examination prototype report that LLM-driven virtual patients can hold context-sensitive medical interviews; it has not been tested with learners](llm-virtual-patient-realistic-interviews.md) — related
 - [The metaverse environment enables delivery of consistent and reproducible scenarios supporting objective assessment of communication and diagnostic reasoning skills](metaverse-consistent-reproducible-scenarios.md) — related
 - [OSCE results validate improvements in technical accuracy and patient communication after training](osce-validates-bpm-skill-improvement.md) — related
 - [The evidence base for AI-assisted formative assessment is promising but uneven, concentrated in short-term single-setting studies](ai-formative-assessment-evidence-uneven-early.md) — a broader claim this one bears on
 - [LLM-based standardized virtual patient responses are largely authentic in dental history-taking simulations](llm-virtual-patients-largely-authentic-dialogue.md) — related
 - [AI-generated counseling dialogues appeared staged and did not capture the emotional complexity of real consultations with families](ai-dialogues-staged-lack-emotional-complexity.md) — related
 - [Use of the AI virtual patient tool was associated with improved self-perceived structured diagnostic approach, initial-diagnosis confidence, and patient-explanation confidence](ai-virtual-patient-structured-approach-gains.md) — a narrower finding that bears on this claim
-- [AI-generated feedback following social robotic VP interactions improves medical students' total OSCE performance (Cohen d=0.74)](ai-feedback-sari-improves-total-osce.md) — a narrower finding that bears on this claim
+- [Medical students given AI-generated feedback after social robotic virtual patient interactions scored higher on an OSCE than students without it, in one nonrandomized study (Cohen d=0.74)](ai-feedback-sari-improves-total-osce.md) — a narrower finding that bears on this claim
 - [Educator observations found that AI role-play facilitated peer discussion, highlighted gaps in history-taking, and promoted peer learning in dental tutorials](ai-roleplay-peer-discussion-gaps-observations.md) — related
 - [The authors report that AI-led simulated patients in an OSCE ensured assessment consistency by eliminating variability associated with live or standardized patient performances, though the implementation was not formally validated](ai-osce-standardization-assertion.md) — related
 - [Clinical interview skills improved significantly from baseline to post-intervention only in the VSP group, not in the control group](vsp-group-within-group-interview-skill-gain.md) — a narrower finding that bears on this claim
@@ -171,15 +232,15 @@ The review reports countervailing findings in the same category, including that 
 - [Trainees reported the case-based modules improved their knowledge and confidence in history-taking, differentials, and medication techniques](trainee-feedback-knowledge-confidence-gains.md) — related
 - [Training with standardized patients improves diagnostic accuracy, patient interaction skills, and overall clinical performance](standardized-patients-improve-diagnostic-accuracy.md) — a narrower finding that bears on this claim
 - [Dental students rated their communication skills slightly but not significantly higher after targeted communication training with simulated patients, in one uncontrolled pre-post study, although the abstract reports a significant improvement](targeted-training-simulated-patients-improved-communication-skills.md) — a narrower finding that bears on this claim
-- [Blended simulation using virtual environments and simulated patients improved students' patient communication on placement](blended-simulation-improved-patient-communication.md) — related
+- [An editorial reports that students' communication with patients on radiotherapy placement improved after simulations using a virtual environment and simulated patients](blended-simulation-improved-patient-communication.md) — related
 - [Diagnostic accuracy in standardized role-plays at 16 months was 78.1% in RESHAPE versus 66.7% in control in a pilot trial](reshape-roleplay-diagnostic-accuracy.md) — related
 - [Peer role-play did not significantly improve mini-CEX history-taking, communication, professionalism, or management scores](peer-roleplay-null-domains-mini-cex.md) — related
-- [Role-play scores did not correlate with next-day patient-encounter scores when the complaint was the same](same-complaint-no-correlation-roleplay-encounter.md) — related
+- [Role-play scores for history-taking and physical examination did not track next-day patient-encounter scores when the complaint was the same (13 students), though communication scores did](same-complaint-no-correlation-roleplay-encounter.md) — related
 - [Students judged the virtual patient platform realistic for clinical assessment, diagnostic activity and treatment management](virtual-platform-realism-ratings.md) — a narrower finding that bears on this claim
 - [Pre-registration trainees who used virtual patients reported communication skill development not reported by non-interactive case study users](vp-communication-skills-self-reported.md) — related
 - [Interactive e-case questions target three foci: symptom patterns, clinical reasoning, and clinical decision making](e-case-questions-three-foci.md) — related
 - [Within the CST-behav group of medical students, five of seven observed communication domains rose significantly from pre-test to post-test after communication skills training with specific behavior-oriented feedback, with the largest gain in handling patient's emotions (ES = 1.26)](cst-behav-improves-five-of-seven-communication-domains.md) — a narrower finding that bears on this claim
-- [Volunteer simulated patient communication skills training produced higher total OSCE scores than student roleplay training among second-year medical students](volunteer-sp-cst-higher-osce-total-than-roleplay.md) — related
+- [A cohort of second-year medical students trained in communication with volunteer simulated patients had higher total OSCE scores than an earlier cohort trained with student roleplay](volunteer-sp-cst-higher-osce-total-than-roleplay.md) — related
 - [Gains in ED physicians' non-clinical skills from individualized feedback and communication training were short-lived, dropping close to baseline by the third evaluation cycle](training-gains-short-lived-without-refresher.md) — related
 - [A second-year doctor-patient communication course is associated with significant self-assessed learning gains on all seven key learning objectives, largest for history taking (mean difference +1.7 'to know how', +1.8 'to show how')](communication-course-self-assessed-gains-all-objectives.md) — related
 - [Communication skill outcomes for semi-structured interviewed versus non-interviewed students are mixed, with one study showing higher OSCE failure among non-interviewed candidates](semi-structured-interview-communication-osce-mixed.md) — related
@@ -193,3 +254,4 @@ The review reports countervailing findings in the same category, including that 
 - [Evidence for diagnostic accuracy is variable: only 1 of 3 studies (33%) favored AI, and one crossover study found no significant difference between ChatGPT-based simulation and real-patient interaction](ai-vp-diagnostic-accuracy-variable.md) — related
 - [AI-assisted platform training was followed by a substantial pre-to-post diagnostic score gain in the experimental resident group (P = 0.002, Cohen’s d=-1.44)](ai-platform-breast-ultrasound-experimental-gain.md) — related
 - [A scoping review of 21 included studies identified five training modes for virtual consultation training: simulation with standardised participants, avatar simulation, peer simulation, in situ training and Objective Structured Clinical Examination](five-training-modes-virtual-consultation-training.md) — related
+- [OSCE performance did not differ significantly between AI-VSP and SP groups](ai-vsp-sp-osce-scores-similar.md) — the Vietnamese trial's exam result, no reliable difference from human patients

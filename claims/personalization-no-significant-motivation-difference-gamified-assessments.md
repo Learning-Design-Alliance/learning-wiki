@@ -50,5 +50,5 @@ Confirmatory robust (20% trimmed means) mixed ANOVAs on 58 students across three
 - [Students with a technical degree reported higher intrinsic motivation with personalized design than with OSFA](technical-degree-personalization-intrinsic-motivation.md) — related
 - [Performance moderated personalization's effect on external motivation, correlating positively with external motivation only in the OSFA condition](performance-moderates-external-motivation.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — related
-- [Gamification produces a statistically significant small-to-moderate positive effect on motivation in secondary and higher education mathematics (g = .383)](gamification-motivation-mathematics-meta-effect.md) — related
+- [Students in gamified mathematics classes report somewhat higher motivation than students taught traditionally in secondary and higher education (g = .383), in mostly quasi-experimental studies](gamification-motivation-mathematics-meta-effect.md) — related
 - [Gamification did not change intrinsic motivation or amotivation in university PE students](gamification-no-intrinsic-motivation-amotivation-change.md) — related

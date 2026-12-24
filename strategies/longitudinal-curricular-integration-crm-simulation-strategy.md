@@ -41,7 +41,7 @@ Participants recommended embedding simulation-based CRM training into standard c
 
 ## Claims
 
-- [Participants regard post-simulation debriefing, role allocation, and interprofessional knowledge-sharing as critical to learning CRM skills](../claims/fgd-debriefing-role-allocation-knowledge-sharing-crm.md) [+W]
+- [Participants regard post-simulation debriefing as critical to learning CRM skills, and see role allocation, closed-loop communication and teamwork as crucial to reducing errors](../claims/fgd-debriefing-role-allocation-knowledge-sharing-crm.md) [+W]
 - [Scores for pediatric interprofessional teams' collaboration and satisfaction about care decisions on the CSACD rose from pre-workshop to post-workshop in one uncontrolled pre-post study of a simulation-based CRM workshop](../claims/simulation-crm-workshop-improves-csacd-collaboration-satisfaction.md) [+W]
 - [A simulation-based CRM workshop significantly improves situational awareness, decision-making, and role responsibility ratings on the Clinical Teamwork Scale](../claims/simulation-crm-workshop-improves-cts-awareness-decision-role.md) [+W]
 - [Overall teamwork and team communication ratings on the Clinical Teamwork Scale rose from pre-test to post-test in pediatric interprofessional teams after a simulation-based CRM workshop, in one uncontrolled pre-post study](../claims/simulation-crm-workshop-improves-cts-teamwork-communication.md) [+W]

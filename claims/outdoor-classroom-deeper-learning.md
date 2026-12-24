@@ -46,5 +46,5 @@ The article cites the Rickinson et al. (2004) review of research on outdoor lear
 
 ## Related Claims
 - [Outdoor school ground lessons produce significantly higher post-test science process skills than conventional classroom teaching in Year Five students](outdoor-lessons-improve-science-process-skills.md) — a narrower finding that bears on this claim
-- [An outdoor education program produced higher post-test environmental attitudes, uses and concern than traditional lecturing among pre-service classroom teachers](outdoor-education-posttest-advantage-attitudes-uses-concern.md) — a narrower finding that bears on this claim
+- [Pre-service classroom teachers in an outdoor environmental education course reported stronger environmental attitudes, uses and concern afterward than those in a lecture course on another campus](outdoor-education-posttest-advantage-attitudes-uses-concern.md) — a narrower finding that bears on this claim
 - [Nature exposure relieves stress in learners, including experimentally demonstrated reductions in heart rate and self-reported stress](nature-exposure-reduces-learner-stress.md) — related

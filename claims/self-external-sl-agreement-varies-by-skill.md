@@ -47,6 +47,6 @@ Spearman rank correlation analysis comparing fellows' and consultants' supervisi
 
 ## Related Claims
 - [Cadaver-based emergency skill training reduced externally assessed required supervision levels for chest tube insertion in ICU fellows](cadaver-training-reduced-sl-chest-tube-insertion.md) — related
-- [Cadaver-based skill training reduced externally assessed supervision levels for cricothyroidotomy in all assessed fellows](cadaver-training-reduced-sl-cricothyroidotomy.md) — related
+- [Consultants rated all 29 assessed ICU fellows as needing less supervision for cricothyroidotomy after cadaver-based skill training than before it](cadaver-training-reduced-sl-cricothyroidotomy.md) — related
 - [Cadaver-based skill training reduced externally assessed supervision levels for pericardiocentesis in all assessed fellows](cadaver-training-reduced-sl-pericardiocentesis.md) — related
 - [Dedicated chest tube insertion training was estimated to save attending consultants about 12 hours compared with conventional bedside ICU teaching](dedicated-skill-training-time-saving-chest-tube.md) — related

@@ -47,4 +47,4 @@ Robustness analysis of the same study adding answer format as a control. Tests c
 
 ## Related Claims
 - [Meta-analyses report a small but significant advantage of non-interactive teaching over control, with large between-study variability](meta-analytic-small-advantage-non-interactive-teaching.md) — related
-- [Subject domain moderates the adaptive teaching effect: benefits in languages, none in STEM or humanities](domain-moderates-adaptive-teaching-effect.md) — related
+- [Classes taught with technology-supported adaptive units outperformed parallel classes in languages, but not in STEM or humanities](domain-moderates-adaptive-teaching-effect.md) — related

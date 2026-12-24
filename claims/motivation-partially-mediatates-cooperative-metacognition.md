@@ -45,8 +45,8 @@ The article reports that "motivation partially mediates the cooperative treatmen
 
 
 ## Related Claims
-- [A cooperative feedback treatment combining peer discussions with teacher feedback during Socrative polling significantly improves secondary students' metacognitive skills](cooperative-polling-feedback-improves-metacognition.md) — related
-- [The cooperative polling feedback treatment significantly improves secondary students' motivation to learn physics](cooperative-polling-feedback-improves-motivation.md) — related
+- [Peer discussion combined with teacher feedback during Socrative polling raises secondary students' self-reported metacognitive skills](cooperative-polling-feedback-improves-metacognition.md) — related
+- [Peer discussion combined with teacher feedback during Socrative polling raises secondary students' self-reported motivation to learn physics](cooperative-polling-feedback-improves-motivation.md) — related
 - [Students with low metacognitive skills benefit significantly more from the cooperative polling feedback treatment than students with high metacognitive skills](low-metacognition-students-benefit-more-cooperative-treatment.md) — related
 - [Motivation's effect on later mathematical performance is indirect, mediated by executive functioning and early numeracy skills](motivation-indirect-effect-mediated-by-ef-and-numeracy.md) — related
 - [Direct effect of critical thinking dispositions on perceptions of success remains significant after adding mediators](ctd-direct-effect-success-remains.md) — related

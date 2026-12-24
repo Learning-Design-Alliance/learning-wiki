@@ -17,7 +17,7 @@ sources:
 # Build collaborative LO components for producing, testing and comparing arguments, and form heterogeneous groups of about three
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends that LOs intended for pairs include facilities that keep records of collaboration and let students "produce arguments and counter-arguments", "conduct experiments to support arguments", and "compare different arguments and opinions", so both partners' ideas are entered and sequentially tested. It further recommends assigning three students per group rather than two, and forming groups heterogeneous in gender, culture, language background and ability.
@@ -38,7 +38,7 @@ The article recommends that LOs intended for pairs include facilities that keep 
 
 ## Claims
 
-- [Individual and collaborative study modes of learning objects produced no significant pre-post gain differences in three of four learning units](../claims/lo-modes-no-significant-difference-three-of-four-units.md) [~W]
+- [Grade 7 and 9 students' gains did not differ significantly between individual and paired study of digital learning objects in three of four units; in the fourth, individual study gained more](../claims/lo-modes-no-significant-difference-three-of-four-units.md) [~W]
 
 ## Related Patterns
 - [Collaborative Learning](../patterns/collaborative-learning.md): carries out Joint-reasoning task

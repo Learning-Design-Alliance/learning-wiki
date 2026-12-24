@@ -17,7 +17,7 @@ sources:
 # Extend gamified POCUS training research using digital game elements and broader populations and assessment
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (4 for, 2 mixed, 2 against) · 4 studies (3 causal, 1 review), `q2`–`q3` · 1 of 4 report an effect size · 8 claims rest on one study
+> **Evidence** · 7 claims (3 for, 2 mixed, 2 against) · 4 studies (3 causal, 1 review), `q2`–`q3` · 1 of 4 report an effect size · 7 claims rest on one study
 
 ## Description
 The article recommends future work applying "digital technology in streamlining game elements such as points, badges, live leader boards, avatars and virtual rewards and game mechanics like quizzes with immediate feedback and video clips", and testing the approach in populations beyond the junior doctors studied, with more comprehensive assessment than the short theory test and one OSCE case used here.
@@ -41,8 +41,7 @@ The article recommends future work applying "digital technology in streamlining 
 
 ## Claims
 
-- [CRUSH participants reported positive perceptions of gamification and unanimously found the hands-on ultrasound games enjoyable](../claims/crush-participants-positive-gamification-perceptions.md) [+W]
-- [No statistically significant interaction between educational approach (gamified vs conventional) and time of testing on theoretical knowledge or practical skills scores in POCUS training](../claims/gamified-conventional-no-interaction-pocus.md) [-M]
+- [Gamified and conventional point-of-care ultrasound courses did not differ significantly in junior doctors' knowledge or practical skills scores](../claims/gamified-conventional-no-interaction-pocus.md) [-M]
 - [No statistically significant difference between post-test and 2 months post-training scores for theoretical knowledge or practical skills](../claims/no-difference-post-test-2-month-pocus-scores.md) [~M]
 - [No statistically significant main effect of educational approach on mean theoretical knowledge or practical skills scores irrespective of time measures](../claims/no-main-effect-educational-approach-pocus.md) [-M]
 - [Theoretical knowledge and practical skills scores improved significantly across pre-test, post-test and 2 months post-training (main effect of time) in both arms](../claims/pocus-scores-improved-main-effect-time.md) [+M]

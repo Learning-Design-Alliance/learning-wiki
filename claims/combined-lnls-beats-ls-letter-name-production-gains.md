@@ -48,7 +48,7 @@ Randomized experiment with 58 preschoolers blocked by letter knowledge and assig
 - [Alphabet Knowledge and Print Awareness](../learner-variables/alphabet-knowledge-and-print-awareness.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Combined letter name and sound instruction produced greater letter sound gains than number instruction, with a trend over letter sound only instruction](combined-lnls-letter-sound-gains-over-control.md) — related
+- [Combined letter name and sound instruction produced greater letter sound gains than number instruction, with a non-significant trend over letter sound only instruction](combined-lnls-letter-sound-gains-over-control.md) — related
 - [Letter sound only instruction may interfere with letter name learning relative to incidental exposure](ls-only-possible-letter-name-interference.md) — related
 - [Experimental letter names plus sounds instruction produced greater growth in taught letter names and sounds than typical preschool LN+LS instruction](experimental-lnls-beats-typical-lnls.md) — related
 - [Preschoolers in all four alphabet instruction conditions made significant growth from pretest to posttest on alphabet learning outcomes](significant-alphabet-growth-all-four-conditions.md) — related

@@ -42,7 +42,7 @@ Anonymous end-of-year Qualtrics survey with a trichotomous scale (good, satisfac
 > "Despite this, a Chi‐square test of raw count responses did not show a significant difference (p = 0.3365) in the response satisfaction ratings when comparing the 2 teaching approaches."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed "mean ± SD" grades (59.38 ± 1.62 and 51.70 ± 1.45) cannot be standard deviations: the quartiles (48.75 to 70 and 40 to 60) imply about 15 points, so these are standard errors.
 
 ## Related Claims
 - [Flipped classroom students achieved significantly higher mean pharmacology exam grades than traditional classroom students](fc-higher-mean-exam-grade-dental-pharmacology.md) — related

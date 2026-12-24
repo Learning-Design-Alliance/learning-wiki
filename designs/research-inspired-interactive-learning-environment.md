@@ -17,7 +17,7 @@ sources:
 # Interactive, research-inspired learning environments in which students work as teams of scientists do
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article frames physics learning on the model of scientific research as a dynamic and exploratory process of creation, testing and improvement of mathematical models. It argues that physics may be more successfully taught in interactive and exploratory environments where students, helped by teachers, work as teams of scientists do, promoting knowledge performance and fighting common sense beliefs and incorrect scientific notions, with computation given a central role alongside theory and experiment.
@@ -40,7 +40,7 @@ The article frames physics learning on the model of scientific research as a dyn
 
 ### Claims
 
-- [Students reacted positively to the Modellus activities, found Modellus easy to learn and user-friendly, and preferred working in teams, though they felt content load was too heavy and time insufficient](../claims/positive-student-receptivity-modellus-activities.md) [+W]
+- [Physics students liked the Modellus modelling activities and teamwork but found the content too heavy and time too short, and concept gains matched traditional teaching](../claims/positive-student-receptivity-modellus-activities.md) [+W]
 
 ## Patterns Used
 - [Modeling Cycle](../patterns/modeling-cycle.md): runs its introductory-physics units as cycles in which student teams construct mathematical models, test their predictions against experiment with computation (Modellus) alongside theory, and iteratively improve the models

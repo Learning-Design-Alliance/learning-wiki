@@ -17,7 +17,7 @@ sources:
 # Artificially exaggerate the conductor's magnetic field in the AR visualization so learners can compare it with the external field at comparable strengths.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Because the conductor's field is far weaker than the external field except very close to the wire, the AR environment includes an option to artificially exaggerate the conductor's field, effectively turning up the current, so both fields are comparable in strength near the conductor. The authors state this lets learners "interact more extensively with the visualizations provided by the AR learning environment, thereby increasing their opportunity to learn about the Lorentz force and improve their representational competence".
@@ -40,7 +40,7 @@ Because the conductor's field is far weaker than the external field except very 
 
 ## Claims
 
-- [The AR learning environment achieved excellent usability among secondary school students, with an average SUS score of 80.18 (SD: 12.06).](../claims/ar-lorentz-force-sus-80-excellent-usability.md) [+W]
+- [Secondary school students rated a hands-on Lorentz force experiment with augmented reality smartglasses as easy to use (mean System Usability Scale score 80.18, SD 12.06)](../claims/ar-lorentz-force-sus-80-excellent-usability.md) [+W]
 
 ## Related Strategies
 

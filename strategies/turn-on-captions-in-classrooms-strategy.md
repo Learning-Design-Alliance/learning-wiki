@@ -17,7 +17,7 @@ sources:
 # Turn on same-language captions whenever videos are shown in classrooms and higher education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 9 claims (8 for, 1 mixed) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size · 9 claims rest on one study
+> **Evidence** · 9 claims (8 for, 1 mixed) · 2 studies (1 causal, 1 review), `q1`–`q3` · 0 of 2 report an effect size · 9 claims rest on one study
 
 ## Description
 The article recommends that educators display captions on videos by default, because captions improve comprehension, memory, and attention for all viewers. Given rising international enrollment, "it would behoove professors to turn on captions," since captions particularly benefit non-native speakers while also helping highly literate hearing adults. The strategy requires only enabling existing caption tracks on captioned videos and requires no additional instructional redesign.
@@ -55,7 +55,7 @@ The article recommends that educators display captions on videos by default, bec
 - [Most surveyed K-12 educators had never turned on captions despite frequently showing videos](../claims/educators-rarely-turn-on-captions.md) [+W]
 - [Same-language subtitling of broadcast music videos accelerated adult literacy growth in India](../claims/same-language-subtitling-accelerates-adult-literacy.md) [+W]
 - [Same-language (English) captions yield better second-language recall than native-language (Japanese) captions](../claims/same-language-captions-beat-native-language-captions-l2-recall.md) [+W]
-- [EFL learners perceive captioned instructional videos as helpful for vocabulary acquisition but not as a distraction to comprehension.](../claims/captions-perceived-as-vocabulary-aid-not-distraction.md) [+W]
+- [EFL learners who watched captioned videos all felt captions increased their vocabulary, and most did not feel they missed the story, but few felt captions improved their understanding](../claims/captions-perceived-as-vocabulary-aid-not-distraction.md) [+W]
 
 ## Related Strategies
 

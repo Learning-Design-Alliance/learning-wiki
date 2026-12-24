@@ -1,7 +1,7 @@
 ---
 type: claim
-title: GERQN v3.0 meets classical test theory benchmarks for reliability and test-retest stability
-description: GERQN v3.0 meets classical test theory benchmarks for reliability and test-retest stability
+title: "The GERQN v3.0, a test of quantitative reasoning in algebra-based physics, has internal consistency near the recommended 0.7 (Cronbach's alpha 0.67 to 0.73)"
+description: "The GERQN v3.0, a test of quantitative reasoning in algebra-based physics, has internal consistency near the recommended 0.7 (Cronbach's alpha 0.67 to 0.73)"
 id: gerqn-single-factor-validation-statistics
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-05
 recheck_by: 2028
 sources:
   - id: charlotte-zimmerman-2025
@@ -22,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# GERQN v3.0 meets classical test theory benchmarks for reliability and test-retest stability
+# The GERQN v3.0, a test of quantitative reasoning in algebra-based physics, has internal consistency near the recommended 0.7 (Cronbach's alpha 0.67 to 0.73)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` All courses meet the recommended Cronbach's alpha of 0.7 or above within a 95% confidence range, and Pearson correlations across quarters are near or exceed the 0.9 benchmark. [→ Charlotte Zimmerman 2025](#charlotte-zimmerman-2025)
+`q2 i?` Cronbach's alpha was 0.67, 0.69 and 0.73 in the three courses, so two fell just below the recommended 0.7 and reached it only within the 95% confidence range; correlations of score distributions across quarters were 0.89 to 0.95, against a benchmark of 0.9. [→ Charlotte Zimmerman 2025](#charlotte-zimmerman-2025)
 
 ## Evidence
 
@@ -39,7 +38,7 @@ Charlotte Zimmerman, Alexis Olsho, Trevor I. Smith, Philip Eaton, and Suzanne Wh
 
 `q2 · i?` · `design · r3`
 
-Statistical validation of GERQN v3.0 administrations across the introductory sequence (PreMech N = 746, PostMech N = 573, PostEM) reports Cronbach's alpha of "0.67 ± 0.05", 0.69 ± 0.06, and 0.73 ± 0.07, Ferguson's δ of 0.95-0.96, and Pearson correlations of 0.95, 0.91, and 0.89.
+Statistical validation of GERQN v3.0 administrations across the introductory sequence (PreMech N = 746, PostMech N = 573, PostEM N = 293) at one university reports Cronbach's alpha of "0.67 ± 0.05", 0.69 ± 0.06, and 0.73 ± 0.07, Ferguson's δ of 0.95-0.96, and Pearson correlations of 0.95, 0.91, and 0.89. The correlations compare the share of students at each score in different quarters of the same course, not the same students tested twice.
 
 > "In general, a Cronbach's α of 0.7 or above is recommended; each course meets this benchmark within a 95% confidence range."
 
@@ -47,7 +46,7 @@ Statistical validation of GERQN v3.0 administrations across the introductory seq
 
 
 ## Related Claims
-- [Physics instructor experts uniformly endorse the GERQN items as representing valued course learning outcomes](gerqn-expert-validation-alignment.md) — related
+- [All five physics instructors interviewed to validate the GERQN, a test of quantitative reasoning in algebra-based physics, said its items represent learning outcomes they want](gerqn-expert-validation-alignment.md) — related
 - [CU's upper-division assessments meet standard Classical Test Theory validation criteria, with overall scores of 45-55% enabling discrimination](cu-assessments-ctt-validation-statistics.md) — related
 - [Classical test theory validation of SPRUCE showed evidence of validity and reliability at the couplet, AO, and whole-assessment levels](spruce-ctt-validation-couplet-ao-assessment-levels.md) — related
 - [The BSEC demonstrates good reliability: subscale Cronbach's alphas of .79–.90, total alpha of .82, and test-retest ICC of .92](bsec-reliability-alpha-icc.md) — related

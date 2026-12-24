@@ -48,4 +48,4 @@ Dependent-sample comparison of pretest and posttest scores within the same quasi
 - [Students taught bio-inspired optics with the LENS activity scored significantly higher on the post-test than students taught with traditional methods](lens-activity-significant-posttest-difference.md) — possibly the same claim (merge candidate)
 - [A converging-lens simulation activity produced no improvement in optics content performance, likely because the task did not match the assessment](optics-simulation-no-improvement-mismatch.md) — related
 - [Only 9% of surveyed students reported sufficient prior knowledge of the image-formation topics covered by the exhibit](holographic-exhibit-low-prior-knowledge-9-percent.md) — related
-- [Guided inquiry with wave simulations significantly improves AP physics students' wave characteristics content performance](guided-inquiry-simulation-wave-characteristics-gain.md) — related
+- [AP physics students' wave characteristics scores rose from pre-test to next-day post-test after guided inquiry with wave simulations, in one study without a comparison group](guided-inquiry-simulation-wave-characteristics-gain.md) — related

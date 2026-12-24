@@ -69,4 +69,4 @@ Objective skill assessment comparison between B1 and B2 after the 8-hour program
 - [Absence of suitable training models and psychological anxiety are the predominant barriers novice ophthalmology residents report to lacrimal irrigation skill mastery](training-model-absence-and-anxiety-barriers-to-mastery.md) — related
 - [Most novice ophthalmology residents voluntarily choose Technique 1 for perceived ease of use after watching demonstrations of both techniques](technique-one-preferred-by-novice-residents.md) — related
 - [Procedural checklist competence after simulation training does not differ significantly between residents and practicing clinicians](pudendal-block-checklist-no-difference-residents-clinicians.md) — related
-- [High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence](hfs-ect-procedural-skills.md) — related
+- [High-fidelity simulation raised psychiatry residents' ECT procedural skills more than traditional training in two small randomised trials, while results for knowledge and confidence were mixed](hfs-ect-procedural-skills.md) — related

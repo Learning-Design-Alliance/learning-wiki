@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Instructors preferred the drawing-focused framing practice that was less effective than the control condition
-description: Instructors preferred the drawing-focused framing practice that was less effective than the control condition
+title: "Four teaching assistants interviewed all recommended that students draw molecules on paper, although the drawing-focused prompt had yielded lower transfer gains than the control condition"
+description: "Four teaching assistants interviewed all recommended that students draw molecules on paper, although the drawing-focused prompt had yielded lower transfer gains than the control condition"
 id: instructors-prefer-less-effective-draw-framing
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Instructors preferred the drawing-focused framing practice that was less effective than the control condition
+# Four teaching assistants interviewed all recommended that students draw molecules on paper, although the drawing-focused prompt had yielded lower transfer gains than the control condition
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` TA interviews showed instructors favored generating intermediate drawings on paper, in contrast to the learning-gains results. [→ Sally P.W. Wu 2019](#sally-pw-wu-2019)
+`q1 i?` All four teaching assistants interviewed recommended drawing on paper, in contrast to the transfer-test results, where the drawing-focused prompt did worse than the control condition. [→ Sally P.W. Wu 2019](#sally-pw-wu-2019)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Sally P.W. Wu, Jainaba Corr, Martina A. Rau. (2019). How instructors frame stude
 
 `q1 · i?` · `causal · r2`
 
-Qualitative analysis of semi-structured interviews with four TAs, two from each experimental condition. The article reports that all TAs recommended students draw on paper and that instructors favored the drawing-focused practice despite its lower measured effectiveness.
+Qualitative analysis of semi-structured interviews with four TAs, two from each experimental condition. The article reports that all TAs recommended students draw on paper while the drawing-focused prompt had yielded lower gains on the transfer test than the control condition. One of the four realized near the end of the interview that students in the computer-based section had understood the questions more easily.
 
 > "In contrast to our results, instructors seemed to favor the practice of generating intermediate drawings on paper: the framing practice that was less effective than the control condition."
 

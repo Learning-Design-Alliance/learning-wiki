@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Video-group participants largely watched the training videos on the assessment day, amounting to just-in-time training
-description: Video-group participants largely watched the training videos on the assessment day, amounting to just-in-time training
+title: "Most trainees given a month's free access to protective-equipment training videos watched them again on the day they were assessed"
+description: "Most trainees given a month's free access to protective-equipment training videos watched them again on the day they were assessed"
 id: just-in-time-video-viewing-assessment-day
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1017/dmp.2020.56"
     title: "Christensen L, Rasmussen CS, Benfield T, Franc JM. (2020). A Randomized Trial of Instructor-Led Training Versus Video Lesson in Training Health Care Providers in Proper Donning and Doffing of Personal Protective Equipment. Disaster Medicine and Public Health Preparedness. https://doi.org/10.1017/dmp.2020.56"
     author: Christensen L, Rasmussen CS, Benfield T, Franc JM
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Video-group participants largely watched the training videos on the assessment day, amounting to just-in-time training
+# Most trainees given a month's free access to protective-equipment training videos watched them again on the day they were assessed
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Most video-group participants watched the videos on the assessment day, which the authors suggest may have benefited their performance. [→ Christensen L 2020](#christensen-l-2020)
+`q1 i?` Most video-group participants watched the videos on the assessment day, which the authors suggest may have benefited their performance. [→ Christensen L 2020](#christensen-l-2020)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Christensen L, Rasmussen CS, Benfield T, Franc JM. (2020). A Randomized Trial of Instructor-Led Training Versus Video Lesson in Training Health Care Providers in Proper Donning and Doffing of Personal Protective Equipment. Disaster Medicine and Public Health Preparedness. https://doi.org/10.1017/dmp.2020.56
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Observation from viewing calendars submitted after evaluation in the pilot trial: videos were watched on average 4.9 times (donning) and 5.2 times (doffing), and were "most watched on the first and last days." The authors suggest just-in-time viewing may explain some video-group participants outperforming instructor-trained peers.
+Observation from viewing calendars submitted after evaluation in the pilot trial: videos were watched on average 4.9 times (donning) and 5.2 times (doffing), and were "most watched on the first and last days." The authors suggest just-in-time viewing may explain why some video-group participants outperformed instructor-trained peers; overall, donning and doffing scores did not differ significantly between the groups, and the effect of same-day viewing was not tested.
 
 > "Although video group participants could watch the videos as many times as they wished and whenever they wanted, it was observed that most of them had watched the video on the assessment day, effectively receiving “just-in-time” training."
 

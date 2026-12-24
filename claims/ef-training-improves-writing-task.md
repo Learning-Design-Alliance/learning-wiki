@@ -48,5 +48,5 @@ Repeated measures LMM on the spontaneous handwriting task (scored 1–6 per pict
 - [A short-term EF training administered by regular preschool teachers improves 5-year-olds' interference suppression more than usual practice](teacher-delivered-ef-training-improves-interference-suppression.md) — related
 - [Universal self-regulation interventions improve self-regulation in children and adolescents, with a pooled effect size of d = 0.42 (95% CI, 0.32-0.53) on task performance scores.](universal-sr-interventions-improve-sr-pooled-d-042.md) — a broader claim this one bears on
 - [Tools of the Mind and Montessori curricula improve children's EFs, with Tools children outperforming controls especially on more EF-demanding conditions](tools-montessori-curricula-improve-efs.md) — related
-- [Executive function performance significantly predicts semantic fluency in preschool children](ef-significant-effect-semantic-fluency-preschool.md) — related
+- [Preschool children who pass an executive function card-sorting test score higher on semantic fluency than children who fail it](ef-significant-effect-semantic-fluency-preschool.md) — related
 - [EF training increases preschool children's overall emotional competence more than no-training over 2 months](ef-training-improves-preschool-emotional-competence.md) — related

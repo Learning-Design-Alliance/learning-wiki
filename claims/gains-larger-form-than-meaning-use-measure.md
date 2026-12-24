@@ -47,5 +47,5 @@ Comparison of eta squared effect sizes across the two written scoring schemes in
 ## Related Claims
 - [Both instructional options fostered use of the target structures in controlled and spontaneous performance with large within-group gains](both-instruction-options-effective-voices.md) — related
 - [No significant differences between STAN and COG on the two written tests](no-significant-written-between-group-differences.md) — related
-- [Traditional instruction was more successful than CG-based instruction on the more spontaneous oral test](traditional-instruction-superior-oral-spontaneous.md) — related
+- [Students taught the English passive voice with standard rules scored higher on a timed oral test than students taught with cognitive grammar explanations](traditional-instruction-superior-oral-spontaneous.md) — related
 - [CG-based instruction's gains continued increasing between the immediate and delayed posttest while traditional-instruction gains were only maintained](cg-gains-kept-increasing-delayed-posttest.md) — related

@@ -17,7 +17,7 @@ sources:
 # Structure blended learning as pre-class online input, in-class offline internalization, and post-class online-offline consolidation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 against) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article describes its intervention as a "pre-class input—in-class internalization—post-class consolidation" teaching process: online pre-class task assignment and self-study, offline lectures, skills training and group case discussions, then post-class online review, summative testing and teacher adjustment based on platform data and questionnaire feedback. The authors suggest this sequence helped explain improvements in theoretical and daily performance scores.
@@ -48,7 +48,6 @@ The article describes its intervention as a "pre-class input—in-class internal
 - [Blended learning is associated with a slight increase in total critical thinking tendency, with open-mindedness the only subscale remaining significant after Holm correction](../claims/blended-learning-critical-thinking-tendency-open-mindedness.md) [+W]
 - [Blended learning produced no significant difference in practical skills scores or teaching satisfaction versus traditional teaching](../claims/blended-learning-no-difference-practical-skills-satisfaction.md) [-W]
 - [Blended online-offline teaching is associated with higher self-reported self-directed learning ability in nursing interns (Cohen's d = 0.46)](../claims/blended-learning-self-directed-learning-nursing-interns.md) [+W]
-- [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](../claims/fc-questionnaire-high-acceptance-interns.md) [+W]
 
 ## Related Strategies
 - 

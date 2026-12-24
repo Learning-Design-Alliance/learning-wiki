@@ -45,7 +45,7 @@ Randomized controlled trial of 43 anesthesia residents randomized to clock-model
 
 
 ## Related Claims
-- [Both clock-model and manikin training improve bronchoscopic performance, with posttraining success rates near 100% in both airway tests](both-training-models-improve-bronchoscopic-performance.md) — related
+- [After 60 minutes of practice on either a clock model or an airway manikin, anesthesia residents reached the carina of a normal-airway manikin faster than before training](both-training-models-improve-bronchoscopic-performance.md) — related
 - [Manikin-trained residents visualize the carina faster than clock-model-trained residents in a simulated normal airway posttest](clock-model-slower-normal-airway-carina-visualization.md) — related
 - [Training interest is higher with the 12-hole clock model, while confidence rises and satisfaction, acceptance, and difficulty ratings are comparable between models](clock-model-higher-interest-comparable-satisfaction.md) — related
 - [Clock-model training elicits longer self-recorded hands-on practice time than manikin training within a fixed 60-minute session](clock-model-longer-hands-on-practice-time.md) — related

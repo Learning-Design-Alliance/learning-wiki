@@ -46,7 +46,7 @@ Exploratory factor analysis of the adapted simulation rubric reported in Results
 
 
 ## Related Claims
-- [Exploratory Graph Analysis identified three distinct communities fully consistent with the theoretical three-factor model, supporting the structural validity and multidimensional nature of the CRCDCS.](crcdc-ega-network-structure.md) — related
+- [In a survey of Iranian ICU nurses, a scale of critical reflection in delirium care separated into three dimensions: analytical–evaluative, person-centred ethical, and risk-oriented preventive reflection](crcdc-ega-network-structure.md) — related
 - [Both the competence test and the cognitive load ratings fit two-dimensional Rasch models significantly better than unidimensional models, supporting separate modeling of the two load dimensions](two-dimensional-rasch-models-fit-better.md) — related
 - [Exploratory factor analysis with 350 ICU nurses identified a three-factor structure (AECR, PCER, ROPR) explaining 57.34% of variance, with all 19 items loading strongly (0.633–0.853) and no substantial cross-loadings.](crcdc-efa-three-factor-structure.md) — related
 - [Ignoring testlet effects by fitting a unidimensional 2PL model produced mild shrinkage of item intercept and loading estimates toward zero relative to the bifactor model](ignoring-testlet-effects-shrinks-parameter-estimates.md) — related

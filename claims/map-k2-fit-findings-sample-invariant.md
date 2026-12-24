@@ -48,7 +48,6 @@ Comparison of results across the two samples defined in the study (AllYr and Lat
 ## Related Claims
 - [Only about half of misfit items were flagged in common by the AllYr and LatestYr samples, which the authors found surprising](misfit-flagging-inconsistent-across-samples.md) — reports the opposite
 - [Adjusting MAP Growth K–2 item difficulties improved item fit, with old infit and outfit statistics more scattered than new ones in both samples](rit-adjustment-improves-k2-item-fit.md) — related
-- [At least 97.5% of Reading items and 92.5% of Mathematics items passed the fit check, with 7 Reading and 23 Mathematics items flagged for misfit](map-k2-misfit-flagging-rates.md) — related
 - [Mathematics items showed more variation in fit statistics than Reading items, and outfit statistics varied more than infit statistics](math-outfit-more-variable-than-reading-infit.md) — related
 - [New and old fit statistics are highly correlated after difficulty adjustment, with outfit correlations near 0.99 for Mathematics and infit correlations around 0.7 for Mathematics and mid-to-high 0.8–0.9 for Reading](map-k2-new-old-fit-statistic-correlations.md) — related
 - [New and old fit statistics are moderately correlated, with Pearson coefficients mostly between 0.50 and 0.79](new-old-fit-statistics-moderately-correlated.md) — related

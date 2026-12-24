@@ -22,7 +22,7 @@ STP-PreK Enhanced is an intensive eight-week summer kindergarten-readiness progr
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Adding social–emotional and self-regulation training to an intensive summer readiness class yields greater growth in academic achievement than parent training or standard summer programming](../claims/stp-prek-enhanced-academic-growth.md) [+M]
+- [Adding social–emotional and self-regulation training to an intensive summer readiness class yields greater growth on a standardized achievement test than parent training or standard summer programming](../claims/stp-prek-enhanced-academic-growth.md) [+M]
 
 ## Related Products and Programmes
 

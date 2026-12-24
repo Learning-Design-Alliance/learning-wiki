@@ -46,6 +46,6 @@ The review reports, citing Ding et al. (2023) and Belghith et al. (2024), focus-
 
 
 ## Related Claims
-- [Undergraduate students’ genAI knowledge contains specific confident misconceptions, most prevalently that AI chatbots perform web searches](genai-misconceptions-web-search-item.md) — related
+- [Psychology undergraduates held few confident misconceptions about genAI, the most common being that AI chatbots perform web searches, an item the authors consider outdated](genai-misconceptions-web-search-item.md) — related
 - [Students analyzing ChatGPT-generated endings were somewhat more likely than peer-text readers to believe the ending could be Orwell's original](chatgpt-endings-deemed-more-credible-orwell.md) — related
 - [Middle school students enter AI workshops already aware of and familiar with AI, but misattribute AI status to everyday technologies and view their relationship with AI as symbiotic](middle-school-students-prior-ai-perceptions-workshops.md) — related

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1016/j.learninstruc.2023.101873"
     title: "Flunger, B., Verdonschot, A., Zitzmann, S., Hornstra, L., & van Gog, T. (2024). A Bayesian approach to students' perceptions of teachers' autonomy support. Learning and Instruction, 91, 101873. https://doi.org/10.1016/j.learninstruc.2023.101873"
     author: "Flunger, B., Verdonschot, A., Zitzmann, S., Hornstra, L., & van Gog, T."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Students' perceived relative lack of autonomy support positively predicts extrinsic regulation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students who perceive they receive less autonomy support than their classmates report higher extrinsic regulation. [→ Flunger 2024](#flunger-2024)
+`q2 i?` Students who perceive they receive less autonomy support than their classmates report higher extrinsic regulation. [→ Flunger 2024](#flunger-2024)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Flunger, B., Verdonschot, A., Zitzmann, S., Hornstra, L., & van Gog, T. (2024). A Bayesian approach to students' perceptions of teachers' autonomy support. Learning and Instruction, 91, 101873. https://doi.org/10.1016/j.learninstruc.2023.101873
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Bayesian Multilevel-SEM for the extrinsic regulation outcome in the same 446-student, 22-class sample. The relative-lack-of-autonomy-support factor (e.g., items about the teacher investing more effort for other students) was a positive student-level predictor of extrinsic regulation.
 
@@ -45,5 +45,5 @@ Bayesian Multilevel-SEM for the extrinsic regulation outcome in the same 446-stu
 
 
 ## Related Claims
-- [Perceived individual and class-directed autonomy support positively predict students' intrinsic motivation, effort, and persistence](autonomy-support-predicts-intrinsic-motivation-effort-persistence.md) — a broader claim this one bears on
+- [Students who perceive more choice, and more acceptance of their own frustration, from their teacher report higher intrinsic motivation, effort and persistence](autonomy-support-predicts-intrinsic-motivation-effort-persistence.md) — a broader claim this one bears on
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — a broader claim this one bears on

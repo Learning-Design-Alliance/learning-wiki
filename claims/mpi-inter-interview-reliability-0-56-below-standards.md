@@ -47,4 +47,4 @@ The article's generalization-level critique reports the MPI's inter-interview re
 
 ## Related Claims
 - [A D study indicates eight MPI stations would raise inter-interview reliability from 0.56 to above 0.70, within accepted limits](eight-station-mpi-reliability-above-0-70.md) — related
-- [Existing online SRL questionnaires show reliability problems, with most having at least one scale outside the acceptable Cronbach's alpha range](existing-online-srl-scales-reliability-issues.md) — a broader claim this one bears on
+- [Most existing online SRL questionnaires have at least one scale outside the ideal Cronbach's alpha range of 0.70 to 0.90](existing-online-srl-scales-reliability-issues.md) — a broader claim this one bears on

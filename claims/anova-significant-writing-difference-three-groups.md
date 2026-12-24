@@ -45,6 +45,6 @@ One-way ANOVA on post-test scores from 60 students across three groups (buzz gro
 
 
 ## Related Claims
-- [Buzz group pre-writing technique improves descriptive writing scores more than conventional teaching](buzz-group-improves-descriptive-writing-scores.md) — related
+- [In one small study, a class using buzz-group pre-writing gained more in writing scores than a conventionally taught class](buzz-group-improves-descriptive-writing-scores.md) — related
 - [Conventional teaching produces a smaller writing score gain than either experimental technique](conventional-teaching-smaller-writing-gain.md) — related
 - [Clustering pre-writing technique improves descriptive writing scores more than conventional teaching](clustering-improves-descriptive-writing-scores.md) — related

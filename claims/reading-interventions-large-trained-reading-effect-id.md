@@ -47,6 +47,6 @@ Random-effects meta-analysis of three trained-reading effect sizes nested in thr
 ## Related Claims
 - [No included RCT or QED study targeted writing skills as the primary outcome for students with disorders of ID](no-rct-qed-writing-interventions-id.md) — related
 - [Reading interventions transfer to untrained reading words with a small-to-moderate effect (g = 0.49) for students with disorders of ID](reading-interventions-transfer-untrained-words-id.md) — related
-- [Transfer to untrained words occurs for spelling but not for reading outcomes](morphology-transfer-untrained-words-spelling-not-reading.md) — related
+- [Morphology instruction shows a significant effect on spelling untrained words, but the effect on reading untrained words is not statistically reliable](morphology-transfer-untrained-words-spelling-not-reading.md) — related
 - [Reading interventions show no effect on transfer writing for students with disorders of ID (g = 0.04)](reading-interventions-no-transfer-writing-effect-id.md) — related
 - [Phonics instruction has a small but statistically confirmed effect for children with reading disabilities, while Orton-Gillingham structured-literacy programs show positive but non-significant effects](structured-literacy-interventions-help-struggling-readers.md) — related

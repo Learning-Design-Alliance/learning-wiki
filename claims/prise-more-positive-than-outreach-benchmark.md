@@ -48,6 +48,6 @@ Comparison of PRiSE survey ratings against the Vennix et al. (2017) benchmark of
 - [PRiSE participation moderately increases physics aspirations and confirms or maintains already-high STEM aspirations, with 80 ± 8% of students reporting positive influence](prise-aspirations-physics-stem.md) — related
 - [PRiSE has served schools with significantly more disadvantaged students than comparable UK research-in-schools programmes IRIS and HiSPARC in free school meals and deprivation measures](prise-more-disadvantaged-schools-than-iris-hisparc.md) — related
 - [Students and teachers overwhelmingly rate their overall PRiSE experience as positive](prise-students-teachers-positive-experience.md) — related
-- [Students rate teacher support highly, above outreach benchmarks, but teachers alone could not have sustained the projects](prise-teacher-support-and-external-mentoring.md) — related
+- [Students in a university-supported physics research programme rated teacher support above a published outreach benchmark, but comments suggest teachers alone would likely not have been able to support the projects](prise-teacher-support-and-external-mentoring.md) — related
 - [PRiSE reaches more schools and students per institution than other physical-science research-in-schools programmes, with efficient researcher time use](prise-reach-and-scalability.md) — related
 - [Teachers value the diversity and equity of PRiSE and attribute it to the high level of support the programme provides](teachers-value-prise-diversity-via-support.md) — related

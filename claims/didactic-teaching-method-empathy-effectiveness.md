@@ -49,5 +49,5 @@ Univariate mixed-effects meta-regression within the random-effects pairwise meta
 - [Interventions using two teaching methods outperformed those using three, though based on few studies with wide confidence intervals](two-teaching-methods-beat-three-empathy.md) — related
 - [Behavioural empathy interventions for physicians and medical students improve empathy skills with a moderate pooled effect (d = 0.50)](empathy-interventions-physicians-moderate-effect.md) — a broader claim this one bears on
 - [Intervention effects on empathy were larger on objective measures than on self-report measures](objective-measures-larger-empathy-effects.md) — related
-- [In-person group formats were more effective than online or independent formats for empathy training](in-person-group-format-empathy-training.md) — related
+- [Across trials of empathy training for physicians and medical students, in-person group formats had larger average effects than online or independent formats](in-person-group-format-empathy-training.md) — related
 - [Empathy and compassion training curricula for physicians and physicians-in-training improved empathy or compassion on at least one outcome measure in 75% of included studies](empathy-compassion-training-curricula-effective-75-percent.md) — related

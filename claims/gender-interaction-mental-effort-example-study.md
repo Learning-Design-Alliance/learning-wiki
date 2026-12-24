@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Model-observer gender combination affects mental effort invested during example study: male students invest less effort with a male model, female students more effort with a male model"
-description: "Model-observer gender combination affects mental effort invested during example study: male students invest less effort with a male model, female students more effort with a male model"
+title: "Male students reported less mental effort studying a video example with a male model than with a female model, and less than female students reported with the male model"
+description: "Male students reported less mental effort studying a video example with a male model than with a female model, and less than female students reported with the male model"
 id: gender-interaction-mental-effort-example-study
 status: review
 generated:
@@ -36,16 +36,16 @@ sources:
     rigour: 2
 ---
 
-# Model-observer gender combination affects mental effort invested during example study: male students invest less effort with a male model, female students more effort with a male model
+# Male students reported less mental effort studying a video example with a male model than with a female model, and less than female students reported with the male model
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i1`–`i2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` The Gender Model x Gender Observer interaction on invested mental effort during example study was significant (gp 2 = .031). [→ Vincent Hoogerheide 2016](#vincent-hoogerheide-2016)
-`q3 i2` For male students, studying a male model example was less effortful than a female model (d = 0.486). [→ Vincent Hoogerheide 2016 (2)](#vincent-hoogerheide-2016-2)
-`q3 i2` For the male model, female students invested more effort than male students (d = 0.585). [→ Vincent Hoogerheide 2016 (3)](#vincent-hoogerheide-2016-3)
+`q3 i1` The Gender Model x Gender Observer interaction on self-rated mental effort during example study was significant (partial η² = .031). [→ Vincent Hoogerheide 2016](#vincent-hoogerheide-2016)
+`q3 i2` Male students rated studying an example by a male model as less effortful than one by a female model (d = 0.486). [→ Vincent Hoogerheide 2016 (2)](#vincent-hoogerheide-2016-2)
+`q3 i2` With the male model, female students reported more effort than male students (d = 0.585); model gender made no significant difference for female students. [→ Vincent Hoogerheide 2016 (3)](#vincent-hoogerheide-2016-3)
 
 ## Evidence
 
@@ -75,7 +75,7 @@ Vincent Hoogerheide, Sofie M. M. Loyens, Tamara van Gog. (2016). Learning from v
 
 `q3 · i2` · `causal · r2`
 
-Follow-up comparison within the male-model condition: female students (M = 3.11) invested more effort than male students (M = 2.24), "d = 0.585" (medium effect).
+Follow-up comparison within the male-model condition: female students (M = 3.11) reported more effort than male students (M = 2.24), "d = 0.585" (medium effect).
 
 > "observing a male model was more effortful for female students (M = 3.11, SD = 1.69) than male students (M = 2.24, SD = 1.28), t(80) = 2.62, p = .011, d = 0.585 (medium effect; Cohen 1988)."
 
@@ -84,7 +84,7 @@ Follow-up comparison within the male-model condition: female students (M = 3.11)
 
 ## Related Claims
 - [Expert example standards increase subjective task difficulty and mental effort during example evaluation](expert-standards-increase-difficulty-effort.md) — related
-- [Model gender and observer gender do not affect learning outcomes or near transfer from video modeling examples](no-gender-effects-learning-transfer-video-modeling.md) — related
+- [No effects of model gender or observer gender were detected on learning or near transfer from video modeling examples](no-gender-effects-learning-transfer-video-modeling.md) — related
 - [Judgment-of-learning accuracy after video modeling examples does not differ by model or observer gender, and students of both genders predict their performance accurately](jol-accuracy-unaffected-by-gender-video-modeling.md) — related
 - [Learning from a male model is more enjoyable and leads to greater willingness to receive similar instruction for male students than for female students](gender-interaction-instruction-enjoyment.md) — related
 - [Observing a male model enhances perceived competence more from pretest to posttest than observing a female model, for both male and female observers](male-model-boosts-perceived-competence.md) — related

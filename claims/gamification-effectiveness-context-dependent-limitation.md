@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Gamification effectiveness varies by task type, population and cultural context, limiting generalization
-description: Gamification effectiveness varies by task type, population and cultural context, limiting generalization
+title: "Review authors caution that gamification's effectiveness can vary with the type of task, the population and the cultural context"
+description: "Review authors caution that gamification's effectiveness can vary with the type of task, the population and the cultural context"
 id: gamification-effectiveness-context-dependent-limitation
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-10
 sources:
   - id: gamarra-vargas-nm-2025
     resource: "https://doi.org/10.12688/f1000research.164232.1"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Gamification effectiveness varies by task type, population and cultural context, limiting generalization
+# Review authors caution that gamification's effectiveness can vary with the type of task, the population and the cultural context
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q1`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The review states gamification effectiveness can vary depending on the type of task, the population studied and the cultural context. [→ Gamarra-Vargas NM 2025](#gamarra-vargas-nm-2025)

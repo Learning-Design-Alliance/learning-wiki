@@ -71,5 +71,5 @@ Secondary correlational analysis in the GLM comparison among age groups. The GLM
 - [\"Learning, Thinking & Conveying\" training with experiential learning improves critical thinking disposition in 5 of 7 CTDI-CV dimensions but not systematicity or cognitive maturity](ltc-training-improves-ctdi-cv-critical-thinking-partially.md) — related
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](hots-teaching-improves-ct-dispositions.md) — related
 - [CCTDI subscale improvements favour non-traditional methods on six of seven dispositions, with maturity not reaching significance](cctdi-subscales-favour-non-traditional-methods.md) — related
-- [MOOC-based blended teaching improves most critical thinking subdomains but is inferior for open mindedness and systemic capacity](mooc-blended-critical-thinking-mixed.md) — related
+- [A nursing class taught with MOOC-based blended teaching gained more than a face-to-face class on four of seven self-reported critical thinking dispositions, but less on open mindedness and systemic capacity](mooc-blended-critical-thinking-mixed.md) — related
 - [Medical students score higher than nursing students on open-mindedness and systematicity/analyticity](medical-higher-than-nursing-open-mindedness-systematicity.md) — related

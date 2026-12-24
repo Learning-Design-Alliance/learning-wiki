@@ -68,6 +68,6 @@ Classroom-setting theme on enhancing content knowledge notes that “a few stude
 - [Trainees judged assessor credibility by domain expertise and the credibility and constructiveness of feedback, not by whether they knew the assessor](credibility-depends-on-domain-expertise-and-feedback-quality.md) — related
 - [Balancing honest feedback with empathy was a challenge: students' feedback to peers was biased towards positivity despite expecting constructive criticism themselves](peer-feedback-positivity-bias-dilemma.md) — related
 - [Student peer-to-peer feedback is perceived as beneficial but raises concerns about honesty and accuracy](peer-feedback-benefits-and-concerns.md) — related
-- [Students found peer evaluation the most challenging aspect of TBL, citing difficulty of honest review and relationship-dependent fairness.](tbl-peer-evaluation-challenge.md) — related
+- [In focus groups, medical students described peer evaluation as the most challenging aspect of TBL, citing difficulty of honest review and relationship-dependent fairness](tbl-peer-evaluation-challenge.md) — related
 - [Students expressed negative attitudes toward the fairness and credibility of peer grading and found the number-of-errors grading strategy inflexible](peer-grading-credibility-fairness-skepticism.md) — related
 - [Educators reported that students learn better from one another than from lecturers, while the quality of feedback students received was mixed](student-near-peer-learning-emonc-kenya.md) — related

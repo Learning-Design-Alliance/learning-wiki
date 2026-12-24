@@ -47,6 +47,6 @@ Competence scores compared by practice-exposure level, split at each procedure's
 ## Related Claims
 - [Performance in the VR suture training improved with practice repetitions but reached a plateau after 2 to 4 practices](vr-suture-practice-plateau.md) — related
 - [Most trainees never performed several procedures: 90% skipped intraosseous access, 88.5% skipped paracentesis](most-trainees-skip-rare-procedures.md) — related
-- [Repeated practice in a case-based VR suture simulation significantly improved stomatology undergraduates' item and total scores from formative to final test](vr-facial-wound-suture-score-improvement.md) — related
+- [Stomatology undergraduates' scores in a case-based VR facial wound suture simulation rose from formative to final test over five days of daily practice, in a study with no comparison group](vr-facial-wound-suture-score-improvement.md) — related
 - [Competence was lowest in hands-on clinical procedures, and large proportions of students had never performed key procedures](lowest-competence-in-hands-on-clinical-procedures.md) — related
 - [Cumulative exposure (total simulation time and repetitions) shows no significant association with final suturing performance](exposure-not-associated-with-suturing-proficiency.md) — reports the opposite

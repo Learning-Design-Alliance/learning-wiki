@@ -46,4 +46,4 @@ Random-effects meta-analysis of standardized mean change from two single-group p
 
 ## Related Claims
 - [In controlled studies, e-learning shows a favorable but statistically non-significant pooled effect on knowledge in maternal and neonatal health education (very low-certainty evidence)](elearning-maternal-neonatal-knowledge-pooled-not-significant.md) — related
-- [Mean intubation time fell from 149.81±108 sec before to 51±96 sec after the simulation session in one uncontrolled pre-post study (p<0.001)](simulation-reduces-vl-intubation-time.md) — related
+- [Mean videolaryngoscope intubation time on a simulator fell from 149.81±108 sec before to 51±96 sec after a simulation session in one uncontrolled pre-post study (p<0.001)](simulation-reduces-vl-intubation-time.md) — related

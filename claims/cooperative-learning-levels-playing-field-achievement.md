@@ -48,4 +48,4 @@ Correlational analysis of classroom-level demographics and quiz scores across th
 - [Implementation intentions did not affect final exam performance, whereas prior performance strongly predicted exam grade](implementation-intentions-no-exam-performance-effect.md) — related
 - [Opportunity gaps in incoming chemistry content knowledge are present: prequiz scores varied widely and were predicted by coursework, PEER/first-generation status, and gender](prequiz-opportunity-gaps-chemistry-knowledge.md) — related
 - [Higher Quizzical quiz-participation engagement is associated with higher formal exam performance after controlling for prior GPA](quizzical-participation-exam-performance.md) — related
-- [Interdependent cooperative-learning modules did not raise weekly quiz achievement once between-classroom variance was controlled](interdependent-cooperative-learning-no-quiz-gain.md) — related
+- [Undergraduates in interdependent cooperative-learning lab sections did not score higher on weekly quizzes than those in unstructured sections, once between-classroom variance was controlled](interdependent-cooperative-learning-no-quiz-gain.md) — related

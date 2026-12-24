@@ -48,7 +48,7 @@ Same quasi-experiment; Table 4 reports normalized gains for critical thinking, e
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Writing teaching materials for secondary students produced larger conceptual-mastery gains than writing a paper for the lecturer in modern physics](teaching-material-writing-larger-conceptual-gains.md) — related
+- [Pre-service physics teachers who wrote teaching materials for secondary students gained more in modern physics concept mastery than physics students who wrote a paper for the lecturer](teaching-material-writing-larger-conceptual-gains.md) — related
 - [Posttest critical thinking scores averaged 11.64 in the e-book class versus 9.41 in the control class, with pretest means of 4.42 and 4.31](posttest-means-ebook-1164-vs-control-941.md) — related
 - [Learner-centeredness of in-class instruction (RTOP) explains variation in students' higher-order cognitive skill gains, with RTOP level III outperforming level I](rtop-learner-centeredness-predicts-critical-thinking-gains.md) — related
 - [The writing domain influenced the level of increased conceptual understanding](writing-domain-influences-conceptual-gains.md) — related

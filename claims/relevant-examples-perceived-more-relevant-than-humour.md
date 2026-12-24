@@ -50,5 +50,5 @@ Contrast analysis on the perceived-relevance scale in Study 2 (n = 151). The mai
 ## Related Claims
 - [Relevant humour does not outperform no additional elements on learning outcomes](relevant-humour-no-benefit-vs-control.md) — related
 - [Humorous elements increase perceived instructor likability but show inconsistent effects on situational interest and learning atmosphere](humour-instructor-likability-effect.md) — related
-- [Mediation hypotheses via extraneous cognitive load and mental effort are unsupported](humour-mediation-cognitive-load-unsupported.md) — related
+- [Extraneous cognitive load did not explain the lower transfer caused by irrelevant humour, and relevant humour did not raise learning through mental effort](humour-mediation-cognitive-load-unsupported.md) — related
 - [Evidence for a seductive-details effect of irrelevant humour versus control is inconsistent across studies](seductive-humour-effect-inconsistent.md) — related

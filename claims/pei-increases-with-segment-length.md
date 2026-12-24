@@ -45,7 +45,7 @@ Descriptive numerical analysis across 500-word categories (23, 16, and 8 segment
 
 
 ## Related Claims
-- [Students pause the video after a few sequences to consult a segment menu and judge workload by segment count](students-pause-video-to-view-segment-menu.md) — related
+- [Most students using a segmented-video language tool paused after three or four segments to see the segment menu and gauge the work ahead, its developer reports](students-pause-video-to-view-segment-menu.md) — related
 - [MOOC video engagement declines with video length, with median engagement under half the duration for videos longer than nine minutes](mooc-engagement-declines-with-video-length.md) — related
 - [Domain-prompted Whisper and institutional Kaltura transcripts were similar in aggregate word counts but differed in contextual fidelity](kaltura-whisper-transcript-comparison-contextual-fidelity.md) — related
 - [Multi-paragraph educational contexts require key content identification for useful NQG](key-content-identification-long-educational-contexts.md) — related

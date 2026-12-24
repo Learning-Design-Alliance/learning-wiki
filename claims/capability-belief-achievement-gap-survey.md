@@ -46,6 +46,6 @@ National online probability-panel survey (Ipsos KnowledgePanel, April 5-16, 2019
 
 
 ## Related Claims
-- [Vast majorities prefer tailored instruction over whole group instruction, but only a minority think schools currently do a good job supporting learner variability](tailored-instruction-preferred-schools-fall-short.md) — related
-- [Field testing the Persuasion across Time and Space unit changed teachers' beliefs about ELL students' capabilities](complex-texts-unit-changed-teacher-beliefs.md) — related
+- [Large majorities prefer tailored instruction over whole group instruction, but only 35 percent of the public, 42 percent of parents and 53 percent of teachers think schools do a good job supporting learner variability](tailored-instruction-preferred-schools-fall-short.md) — related
+- [The developer of the Persuasion across Time and Space unit reports that teachers who field-tested it came to see English language learners as more capable](complex-texts-unit-changed-teacher-beliefs.md) — related
 - [Roughly eight in ten of the public, parents, and teachers perceive a great deal or good amount of learner variability across students and across school subjects](learner-variability-perceived-widespread.md) — related

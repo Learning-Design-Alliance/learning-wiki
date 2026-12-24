@@ -40,7 +40,7 @@ Although writing outperformed discussion-only on exam essays, the article does n
 
 ## Claims
 
-- [Writing-containing active-learning treatments (writing-only and discussion+writing) yield higher exam essay performance than discussion-only treatment](../claims/writing-treatments-higher-exam-essay-than-discussion-only.md) [+M]
+- [Students scored higher on exam essays about topics they had practised with individual writing, with or without discussion, than with peer discussion only](../claims/writing-treatments-higher-exam-essay-than-discussion-only.md) [+M]
 - [No significant difference between writing-only and discussion+writing treatments on in-class activity writing](../claims/no-wo-dw-difference-in-class-writing.md) [~M]
 - [No significant treatment effect on clicker-question improvement from pre- to postactivity](../claims/no-treatment-effect-clicker-improvement.md) [~M]
 - [Instructor identity significantly affects student performance on in-class and exam writing during active learning](../claims/instructor-effect-active-learning-writing.md) [~M]

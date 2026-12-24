@@ -46,7 +46,7 @@ Null chi-square result on the planning task in the six-month quasi-experiment; p
 
 ## Related Claims
 - [Heuristic-methodological instruction increases fourth-grade pupils' reported connecting of previously acquired knowledge with new content](heuristic-instruction-connecting-previous-knowledge.md) — related
-- [Heuristic-methodological instruction increases pupils' reported strategies for overcoming work difficulties](heuristic-instruction-overcoming-difficulties.md) — related
+- [Fourth graders taught with heuristic instruction more often named ways to overcome difficulties than pupils taught as usual](heuristic-instruction-overcoming-difficulties.md) — related
 - [Heuristic-methodological instruction increases pupils' checking of answer correctness](heuristic-instruction-checking-answer-correctness.md) — related
 - [Heuristic-methodological instruction changes how pupils check answers, favouring rereading and rethinking over not checking](heuristic-instruction-way-of-checking.md) — related
 - [Parents' educational level shows no significant influence on pupils' metacognitive-ability test results](parents-education-no-influence-metacognitive-results.md) — related

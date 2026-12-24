@@ -46,7 +46,7 @@ Weighted aggregation of CLO-to-PLO links (Table 7) applied to intended and deliv
 
 
 ## Related Claims
-- [ISAC-to-ITU ratios indicate delivered assessments align with delivered teaching across all CLOs and PLOs](isac-itu-ratios-confirm-tu-sac-alignment.md) — a broader claim this one bears on
+- [In a worked example from one course, dividing each learning outcome's share of assessment by its share of teaching showed all outcomes within a 0.85-1.15 alignment band](isac-itu-ratios-confirm-tu-sac-alignment.md) — a broader claim this one bears on
 - [ITU-CLO analysis of delivered teaching units identifies CLO4 as underemphasized relative to its intended weight](itu-clo-clo4-underemphasis.md) — related
 - [Student-performance analysis shows five of six CLOs meet the 80% achievement threshold, with CLO4 at 78% flagged for adjustment](isp-clo-clo4-below-80-percent-threshold.md) — related
 - [Applying the weighted CLO–PLO mapping to a worked course example reveals unmapped program outcomes and uncovered course outcomes](weighted-mapping-reveals-unmapped-plos-worked-example.md) — related

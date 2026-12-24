@@ -46,4 +46,4 @@ One-way ANOVA on the five-point confidence rank survey appended to the conceptua
 
 ## Related Claims
 - [ISIA students gained significantly more conceptual understanding of forces and motion than conventional-instruction peers](isia-greater-conceptual-understanding-gains.md) — related
-- [ISIA students developed significantly greater inquiry process skills than conventional-instruction peers](isia-greater-inquiry-process-skills.md) — related
+- [Students taught physics with the ISIA rated their own inquiry process skills higher than conventionally taught students did](isia-greater-inquiry-process-skills.md) — related

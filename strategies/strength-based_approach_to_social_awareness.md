@@ -13,7 +13,7 @@ generated:
 # Strength-Based Approach to Social Awareness
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 1 mixed, 1 against) · 13 studies (5 causal, 5 quant-synthesis, 2 review, 1 theoretical), `q1`–`q4` · 5 of 13 report an effect size
+> **Evidence** · 5 claims (3 for, 1 mixed, 1 against) · 13 studies (5 causal, 5 quant-synthesis, 2 review, 1 theoretical), `q1`–`q4` · 6 of 13 report an effect size
 
 ## Description
 This strategy identifies a student's existing social-emotional strengths (e.g., strong verbal skills, humor, leadership, empathy in familiar contexts) and deliberately uses them as an entry point for developing weaker social-awareness skills — understanding social norms, taking others' perspectives, and reading emotional cues. Instruction proceeds through explicit discussion of perspectives, [modeling](../elements/act-it-out.md) of empathic responses, structured conversations about emotions and social issues, and analysis of current events or fictional characters whose social dilemmas can be examined at a safe distance.

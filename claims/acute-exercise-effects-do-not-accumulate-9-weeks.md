@@ -46,5 +46,5 @@ Authors' interpretation of the cluster-RCT null cognitive results: the trial did
 - [Only one study found acute inhibition benefits from a cognitively engaged 20-min active break, with effects lasting less than 40 minutes](acute-inhibition-benefit-transient-cognitively-engaged.md) — related
 - [Evidence is insufficient to determine optimal PA dose parameters (volume, duration, frequency, intensity) for cognitive improvements](insufficient-evidence-optimal-pa-dose.md) — a broader claim this one bears on
 - [Dose-response evidence suggests 10-minute active breaks, moderate intensity, and twice-daily frequency favour academic-related outcomes](active-break-dose-response-academic-outcomes.md) — related
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [A 9-week daily 10-min classroom exercise break program did not improve 9–12-year-old children's cognitive performance in selective attention, inhibition, or memory retrieval](daily-10-min-exercise-breaks-no-cognitive-improvement.md) — possibly the same claim (merge candidate)

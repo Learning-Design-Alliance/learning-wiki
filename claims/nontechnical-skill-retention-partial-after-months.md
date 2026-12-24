@@ -1,7 +1,7 @@
 ---
 type: claim
-title: After a 107–161 day interval, resident teams retained leadership and teamwork from simulation training, but not task management or global non-technical performance
-description: After a 107–161 day interval, resident teams retained leadership and teamwork from simulation training, but not task management or global non-technical performance
+title: "After a 107–161 day interval, resident teams' leadership and teamwork scores were higher than at the end of the first simulation day, and task management and global scores had not changed significantly"
+description: "After a 107–161 day interval, resident teams' leadership and teamwork scores were higher than at the end of the first simulation day, and task management and global scores had not changed significantly"
 id: nontechnical-skill-retention-partial-after-months
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1016/j.jped.2024.12.003"
     title: "Friedlaender Rafaella Fadel, Gubert Eduardo Maranhão, Fernandes Cláudia Maria Baroni, Mello Rosiane Guetter, Coelho Izabel Cristina Meister Martins. (2025). Evaluation of acquisition and retention of non-technical skills of residents submitted to interprofessional simulation-based training in pediatric cardiopulmonary resuscitation. Jornal de Pediatria. https://doi.org/10.1016/j.jped.2024.12.003"
     author: Friedlaender Rafaella Fadel, Gubert Eduardo Maranhão, Fernandes Cláudia Maria Baroni, Mello Rosiane Guetter, Coelho Izabel Cristina Meister Martins
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# After a 107–161 day interval, resident teams retained leadership and teamwork from simulation training, but not task management or global non-technical performance
+# After a 107–161 day interval, resident teams' leadership and teamwork scores were higher than at the end of the first simulation day, and task management and global scores had not changed significantly
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Comparing the second (M1) and delayed third (M2) simulations, leadership and teamwork means differed significantly, while task management and global assessment showed no statistical relevance. [→ Friedlaender Rafaella Fadel 2025](#friedlaender-rafaella-fadel-2025)
+`q1 i?` From the second simulation (M1) to the delayed third (M2), mean scores rose for leadership (2.44 to 3.29) and teamwork (2.77 to 3.19), and did not change significantly for task management (3.00 to 2.96) or global performance (7.62 to 8.00). [→ Friedlaender Rafaella Fadel 2025](#friedlaender-rafaella-fadel-2025)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Friedlaender Rafaella Fadel, Gubert Eduardo Maranhão, Fernandes Cláudia Maria Baroni, Mello Rosiane Guetter, Coelho Izabel Cristina Meister Martins. (2025). Evaluation of acquisition and retention of non-technical skills of residents submitted to interprofessional simulation-based training in pediatric cardiopulmonary resuscitation. Jornal de Pediatria. https://doi.org/10.1016/j.jped.2024.12.003
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Retention analysis in the same prospective cohort: at M2, held 107–161 days after M0/M1, 58 residents in 12 teams were compared with M1. Table 2 prints leadership p < 0.05, teamwork p < 0.001, task management p = 0.83, global p = 0.4; the authors conclude there was "no retention of these skills after the second approach" for task management and global assessment.
+Retention analysis in one prospective cohort with no comparison group: at M2, held 107–161 days after M0/M1, 58 residents in 12 teams were compared with M1. Table 2 prints leadership p < 0.05, teamwork p < 0.001, task management p = 0.83, global p = 0.4; the significant differences are increases. The authors read the non-significant results as "no retention of these skills after the second approach", but the task management and global means did not fall significantly.
 
 > "When comparing the average responses between M1 and M2, there was a significant difference between leadership and teamwork, while there was no statistical relevance between the variables of task management and global assessment"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The authors call unchanged scores (task management 3.00 to 2.96, global 7.62 to 8.00) "no retention" and significant increases "retention"; the statistics do not support that reading.
 
 ## Related Claims
 - [Teams' global non-technical performance improved after the first training day but did not improve further at the delayed third simulation](global-nontechnical-performance-gain-not-retained.md) — related

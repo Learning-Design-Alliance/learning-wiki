@@ -46,5 +46,5 @@ Binning N = 2118 v3.0 responses into 2-minute intervals (Fig. 4) showed score an
 
 
 ## Related Claims
-- [GERQN v3.0 meets classical test theory benchmarks for reliability and test-retest stability](gerqn-single-factor-validation-statistics.md) — related
+- [The GERQN v3.0, a test of quantitative reasoning in algebra-based physics, has internal consistency near the recommended 0.7 (Cronbach's alpha 0.67 to 0.73)](gerqn-single-factor-validation-statistics.md) — related
 - [When station number varies widely, duration time per station is not a major factor affecting OSCE internal consistency](osce-duration-not-major-factor-when-station-number-varies.md) — related

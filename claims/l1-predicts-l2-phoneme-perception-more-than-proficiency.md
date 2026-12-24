@@ -54,7 +54,7 @@ Pešková, A. (2026). Identification of consonant length in L2 Italian: the role
 **A difficulty ordering derived from proficiency alone will be wrong for a mixed-L1 cohort.** The
 same item is a different task for a Finnish learner and a German one, and adaptive sequencing that
 models only level cannot see the difference. This is the perception-side counterpart of a more
-general point: [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md)
+general point: [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md)
 [+S], where the relevant prior knowledge is a phonological inventory rather than domain content.
 
 **It separates two failures that look identical in the data.** A learner who does not know a
@@ -77,7 +77,7 @@ some configurations.
 - [Game-based practice outperforms traditional L2 vocabulary instruction](game-based-practice-outperforms-traditional-l2-vocabulary-instruction.md) — carries the parallel finding that Italian articles are disproportionately hard for learners whose L1 has no article system
 - [Fluent bilingualism is linked to metalinguistic awareness of how the two languages relate](bilingual-fluency-enhances-metalinguistic-awareness.md) — the other direction: what a learner's language background gives them rather than costs them
 - [Phoneme awareness is a stronger predictor of reading development than rhyme awareness](phoneme-awareness-stronger-predictor-than-rhyme.md) — phonemic sensitivity as a predictor, in first-language reading
-- [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — the general principle this instantiates
+- [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — the general principle this instantiates
 - [Preservation of the mother tongue predicts second-language achievement among migrant children](mother-tongue-preservation-predicts-l2-achievement.md) — related
 - [A learner's mother language affects second language acquisition, particularly in production of absent sounds](mother-tongue-affects-sla-production.md) — related
 - [Efficiency in phonological and orthographic processing contributes significantly to individual differences in adult ESL reading measures](phonological-orthographic-efficiency-predicts-esl-reading.md) — related

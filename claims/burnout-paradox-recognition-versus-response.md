@@ -46,4 +46,4 @@ A comparative finding from the concept analysis's synthesis of consequences repo
 
 ## Related Claims
 - [ECNs are perceived to underestimate the cumulative emotional demands of mental health nursing, increasing risk of distress and early burnout](ecn-underestimate-cumulative-emotional-demands-burnout.md) — related
-- [Addressing organizational factors is at least equally important as individual-level interventions for sustaining humanistic practice and countering physician burnout.](organizational-change-as-important-as-individual-humanism-interventions.md) — related
+- [Medical faculty describe organizational culture, leadership, time and practice structures as helping or hindering humanistic practice, and the study's authors judge organizational change at least as important as work with individuals](organizational-change-as-important-as-individual-humanism-interventions.md) — related

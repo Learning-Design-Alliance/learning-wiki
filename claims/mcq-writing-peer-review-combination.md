@@ -46,5 +46,5 @@ The review's Findings section contrasts studies on peer review: "Four Studies al
 
 ## Related Claims
 - [MCQ writing appears more beneficial for low-performing students than for high performers in some studies](mcq-writing-benefits-low-performers-more.md) — related
-- [Students engaged only shallowly in peer feedback on student-generated MCQs despite the opportunity](shallow-peer-feedback-student-mcqs.md) — related
+- [Most student-generated MCQs received no peer comment, and most comments were brief praise, although peer feedback was encouraged](shallow-peer-feedback-student-mcqs.md) — related
 - [The examination advantage of the multiple-choice group varied across semesters, with no significant difference in the 2014 summer term](mcq-effect-varied-by-semester-null-2014-summer.md) — related

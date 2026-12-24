@@ -46,4 +46,4 @@ One-way ANCOVA on the 35-item Learning Motivation Scale in the quasi-experiment.
 
 ## Related Claims
 - [The combined escape room intervention significantly improved figural creative thinking across all four TTCT dimensions versus control, including elaboration](escape-room-improves-figural-creative-thinking.md) — related
-- [Motivation, participation, encouragement, fun and interest rated high during the intervention; critical thinking more modest](mbot-motivation-engagement-high.md) — related
+- [During an mBot programming unit, observers rated sixth-graders' fun, participation, encouragement, interest and motivation mostly good or excellent, but critical thinking much less often, with no comparison group for these ratings](mbot-motivation-engagement-high.md) — related

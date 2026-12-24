@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Randomising the presentation order of clinical case 1 attenuated its previously observed special role in predicting ECG interpretation skills
-description: Randomising the presentation order of clinical case 1 attenuated its previously observed special role in predicting ECG interpretation skills
+title: "When the order of training cases was randomised, clinical case 1 predicted ECG interpretation skills less strongly than in the earlier fixed-order study"
+description: "When the order of training cases was randomised, clinical case 1 predicted ECG interpretation skills less strongly than in the earlier fixed-order study"
 id: randomised-case-order-attenuates-case1-effect
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Randomising the presentation order of clinical case 1 attenuated its previously observed special role in predicting ECG interpretation skills
+# When the order of training cases was randomised, clinical case 1 predicted ECG interpretation skills less strongly than in the earlier fixed-order study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -37,7 +37,7 @@ Scherff Aline D., Kääb Stefan, Fischer Martin R., Berndt Markus. (2025). EYE-E
 
 `q2 · i?` · `causal · r2`
 
-Stepwise backward multiple regression model-fitting (AIC-based, replicating EYE-ECG1's analytical strategy) showed that randomising case order attenuated the distinctive predictive role of clinical case 1, removing it from the best-fitting BS and RS models. No effect size was printed.
+Stepwise backward multiple regression model-fitting (AIC-based, replicating EYE-ECG1's analytical strategy) found that, with case order randomised, clinical case 1 predicted post-test skill less strongly than in EYE-ECG1 and dropped out of the best-fitting models for the basic and relative scores. The authors take this to mean that success on whichever case comes first matters more than the content of case 1. No effect size was printed.
 
 > "randomising the order of presentation of clinical case 1 resulted in an attenuated effect and even in the removal of case 1 from the best-fitting model for both the BS and RS model (for predictors included in the final models refer to table 1 (Tab. 1))."
 

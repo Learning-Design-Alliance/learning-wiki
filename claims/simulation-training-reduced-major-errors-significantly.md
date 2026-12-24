@@ -46,7 +46,7 @@ Adjusted analysis from the same RCT (10 simulation vs 9 control trainees) using 
 
 
 ## Related Claims
-- [The authors attribute the observed error reduction to guided deliberate practice on the simulator, in which trainees repeated each tunnel-construction step until competent](guided-deliberate-practice-explanation-error-reduction.md) — related
+- [The authors of a small randomized trial attribute fewer major surgical errors after simulator training to guided deliberate practice, an explanation the trial did not test](guided-deliberate-practice-explanation-error-reduction.md) — related
 - [The simulation-based curriculum showed no statistically significant reduction in minor errors compared with conventional training](simulation-training-minor-errors-not-significant.md) — related
 - [Novice surgeons trained with the VR simulation-based curriculum committed fewer total errors across their first 20 tunnel-construction procedures than conventionally trained surgeons, though the group effect was not statistically significant for total errors](vr-simulation-curriculum-fewer-total-errors-msics.md) — related
 - [Digital laparoscopy training on a low-cost simulator produces no significant difference in overall task errors compared with in-person training in laparoscopic novices](digital-in-person-laparoscopy-training-equal-errors-novices.md) — related

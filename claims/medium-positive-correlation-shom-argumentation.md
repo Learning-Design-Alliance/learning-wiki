@@ -47,4 +47,4 @@ Pearson product-moment correlation between SHOM Survey post-test scores and fina
 
 ## Related Claims
 - [VA strategy does not enhance teacher candidates' SHOM; scores slightly and non-significantly decrease](va-strategy-fails-to-enhance-shom.md) — related
-- [Suspension of belief was the only SHOM dimension enhanced by the argumentation process](suspension-of-belief-enhanced.md) — related
+- [Science teacher candidates' scientific habits of mind did not improve significantly after online argumentation, and their curiosity scores fell](suspension-of-belief-enhanced.md) — related

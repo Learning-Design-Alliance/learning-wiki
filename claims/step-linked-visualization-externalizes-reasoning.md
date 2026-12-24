@@ -1,33 +1,32 @@
 ---
 type: claim
-title: "Step-linked visual grounding externalizes spatial reasoning: synchronized diagrams that reveal auxiliary lines step by step reduce split-attention effort"
-description: "Step-linked visual grounding externalizes spatial reasoning: synchronized diagrams that reveal auxiliary lines step by step reduce split-attention effort"
+title: "Students using a geometry AI tutor valued diagrams that draw auxiliary lines step by step with the text, and one said this spared scrolling back and forth to the figure"
+description: "Students using a geometry AI tutor valued diagrams that draw auxiliary lines step by step with the text, and one said this spared scrolling back and forth to the figure"
 id: step-linked-visualization-externalizes-reasoning
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-10-10
 evidence_strength: moderate
-source_checked: 2026-12-05
 sources:
   - id: visual-theme
     resource: "https://doi.org/10.48550/arxiv.2607.01692"
     title: visual-theme
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Step-linked visual grounding externalizes spatial reasoning: synchronized diagrams that reveal auxiliary lines step by step reduce split-attention effort
+# Students using a geometry AI tutor valued diagrams that draw auxiliary lines step by step with the text, and one said this spared scrolling back and forth to the figure
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · no dated study recorded · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · design `r2` · `q1`
+> **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students valued diagrams that change with the text so lines, angles, and points appear step by step, eliminating back-and-forth scrolling. [→ visual-theme](#visual-theme)
-`q2 i?` When the system failed to visually anchor a label introduced in text, students' reasoning immediately broke down. [→ visual-theme](#visual-theme)
+`q1 i?` Students valued diagrams that change with the text so lines, angles, and points appear step by step; one student said this meant no longer scrolling back and forth to the figure. [→ visual-theme](#visual-theme)
+`q1 i?` When the system failed to visually anchor a label introduced in text, the authors report that students' reasoning immediately broke down. [→ visual-theme](#visual-theme)
 
 ## Evidence
 
@@ -35,9 +34,9 @@ sources:
 
 Harry Feng, Yuan Tian, and Erica Zhao. 2026. From Answer Generators to Reasoning Facilitators: Designing AI Tutors for Mathematical Reasoning in High-Stakes Environments. https://arxiv.org/abs/2607.01692 [doi:10.48550/arxiv.2607.01692](https://doi.org/10.48550/arxiv.2607.01692)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Interview quote from participant P02 in the field study's visualization theme, describing how synchronous diagram updates reduced the effort of matching proof lines to the drawing.
+Interview quote from participant P02 in the field study's visualization theme, describing how synchronous diagram updates reduced the effort of matching proof lines to the drawing. The deployment had 12 students, 10 of them interviewed, and no comparison group; learning and attention were not measured.
 
 > "If the figure changes with the text and the lines, angles, and points appear step by step, I do not have to scroll back and forth."
 

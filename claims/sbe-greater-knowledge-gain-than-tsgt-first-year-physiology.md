@@ -1,7 +1,7 @@
 ---
 type: claim
-title: First-year medical students taught respiratory physiology with simulation-based education showed significantly greater knowledge gain than students receiving traditional small group teaching
-description: First-year medical students taught respiratory physiology with simulation-based education showed significantly greater knowledge gain than students receiving traditional small group teaching
+title: "First-year medical students gained about 3 points on a respiratory physiology test after simulation-based teaching and about 2 after small group teaching, but the reported test of the difference is unreliable"
+description: "First-year medical students gained about 3 points on a respiratory physiology test after simulation-based teaching and about 2 after small group teaching, but the reported test of the difference is unreliable"
 id: sbe-greater-knowledge-gain-than-tsgt-first-year-physiology
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# First-year medical students taught respiratory physiology with simulation-based education showed significantly greater knowledge gain than students receiving traditional small group teaching
+# First-year medical students gained about 3 points on a respiratory physiology test after simulation-based teaching and about 2 after small group teaching, but the reported test of the difference is unreliable
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i?` The intervention group's post-test scores were significantly higher than pre-test scores, while the control group's improvement was not statistically significant. [→ Channegowda Nalini Yelahanka 2025](#channegowda-nalini-yelahanka-2025)
-`q3 i?` Knowledge gain (post-test minus pre-test) differed significantly between the intervention and control groups by independent t-test. [→ Channegowda Nalini Yelahanka 2025 (2)](#channegowda-nalini-yelahanka-2025-2)
+`q3 i?` Mean knowledge gain was 3.22 points with simulation and 1.60 with small group teaching; the authors report the difference as significant, but the standard deviations behind that test do not fit the other printed results. [→ Channegowda Nalini Yelahanka 2025 (2)](#channegowda-nalini-yelahanka-2025-2)
 
 ## Evidence
 
@@ -56,15 +56,15 @@ Channegowda Nalini Yelahanka, Pai Dinker Ramanand, Manivasakan Shivasakthy. (202
 
 `q3 · i?` · `causal · r2`
 
-Independent t-test comparing knowledge gain between groups: intervention gain 3.22±1.2 versus control gain 1.60±0.3, t=9.38 (P=0.01), as reported in the trial's results table.
+Independent t-test comparing knowledge gain between groups: intervention gain 3.22±1.2 versus control gain 1.60±0.3, t=9.38 (P=0.01), as reported in the trial's results table. The gain standard deviations (1.2 and 0.3) are far smaller than the paired t-values allow (gains of 3.22 and 1.60 with t=–2.64 and –1.48 imply standard deviations of about 9 and 8), so this test overstates the evidence for a difference.
 
 > "A comparison of knowledge gain (post-test minus pre-test scores) between the intervention and control groups revealed a statistically significant difference using an independent t-test"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Statistics cannot be right: gain SDs of 1.2 and 0.3 (Table 3) conflict with the paired t values in Table 2, which imply SDs of about 9 and 8 and a non-significant group difference (t about 1); and subgroup pre-test means in Table 4 (21.57 and 17.4; 20.07 and 20.92) cannot average to the group means in Table 2 (23.49; 24.17).
 
 ## Related Claims
-- [Low scorers' knowledge gain was significantly greater with simulation-based teaching than with traditional small group teaching, in a randomized trial with first-year medical students](sbe-low-scorers-greater-gain.md) — related
+- [Low scorers gained more from pre-test to post-test with simulation-based than with small group teaching in a randomized trial, but they started lower and both groups ended with similar scores](sbe-low-scorers-greater-gain.md) — related
 - [Mid-term exam scores favored the experimental group (79.8 ± 7.0 vs 71.5 ± 7.3, mean difference 8.3, P < 0.001) with baseline prerequisite scores equivalent between groups](ai-kg-midterm-and-baseline-equivalence.md) — related
 - [Within the high-fidelity simulation group, cardiac auscultation knowledge, skill, and overall scores improved significantly from pretest to post-test, while the traditional-instruction control group's gains were not statistically significant](hfs-within-group-gains-control-null.md) — possibly the same claim (merge candidate)
 - [Post-knowledge test scores did not differ significantly between the E-learning group and the traditional teaching group](no-significant-posttest-difference-elearning-vs-traditional.md) — related

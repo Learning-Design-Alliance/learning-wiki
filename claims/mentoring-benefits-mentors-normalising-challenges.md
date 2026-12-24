@@ -49,7 +49,7 @@ Benefits-to-mentors synthesis in the REA of eleven studies. The review reports t
 
 ## Related Claims
 - [MTED most frequently produces positive effects on mentors' understanding, confidence, skills and on mentoring relationships and practices](mted-effects-on-mentors-and-relationships.md) — related
-- [Positive relationships with professors, community partners, and peer mentors are associated with increased intention to be civically engaged](positive-relationships-increase-civic-engagement-intention.md) — related
-- [Professor-student relationship quality correlates with multiple civic engagement outcomes in both directions](professor-relationship-quality-civic-engagement-bidirectional.md) — related
+- [Service-learning students who rate their relationships with professors, community partners and peer mentors more positively report greater intention to be civically engaged](positive-relationships-increase-civic-engagement-intention.md) — related
+- [Professor-student relationship quality correlates with civic attitudes: guidance, satisfaction and reassurance of competence positively with civic action and political awareness, conflict and antagonism negatively with social justice and diversity attitudes](professor-relationship-quality-civic-engagement-bidirectional.md) — related
 - [Peer tutoring challenges included passive tutee study habits, lack of punctuality and commitment, and limited time for relationship building in online sessions](peer-tutoring-barriers-commitment-passive-learning.md) — related
 - [Mentoring programmes for students with disabilities face challenges including mentor rapport and boundary difficulties, limited disability-role-model availability, and weak evaluation designs](mentoring-challenges-disability-programmes.md) — related

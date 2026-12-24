@@ -46,6 +46,6 @@ Quasi-experimental posttest comparison of 71 seventh-graders in three intact sch
 
 ## Related Claims
 - [Jigsaw II and animations improved epistemological beliefs more than reading-writing-presentation](jigsaw-ii-animations-improve-epistemological-beliefs.md) — related
-- [Jigsaw II produced significantly higher retention of knowledge than both reading-writing-presentation and animations](jigsaw-ii-highest-knowledge-retention.md) — related
+- [Seventh graders taught the Light unit with Jigsaw II scored higher on a knowledge test two months later than those taught with reading-writing-presentation or animations](jigsaw-ii-highest-knowledge-retention.md) — related
 - [Computer animations produced more positive attitude gains toward science than Jigsaw II and reading-writing-presentation](animations-most-positive-attitude-gains.md) — related
 - [All three methods created positive attitudes toward science among students](all-three-methods-positive-attitudes.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Gains from the 7E model were significant for low- and average-intelligence students but not for high-intelligence students, with gain magnitude decreasing across intelligence levels
-description: Gains from the 7E model were significant for low- and average-intelligence students but not for high-intelligence students, with gain magnitude decreasing across intelligence levels
+title: "The 7E class's lead over the traditional class in science gains was significant among low- and average-intelligence students but not among high-intelligence students"
+description: "The 7E class's lead over the traditional class in science gains was significant among low- and average-intelligence students but not among high-intelligence students"
 id: 7e-gains-vary-by-intelligence-level
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-06
 sources:
   - id: samaresh-adak-2017
     resource: "https://doi.org/10.5897/ERR2017.3298"
@@ -21,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Gains from the 7E model were significant for low- and average-intelligence students but not for high-intelligence students, with gain magnitude decreasing across intelligence levels
+# The 7E class's lead over the traditional class in science gains was significant among low- and average-intelligence students but not among high-intelligence students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Mean difference in gain score was 4.86 for low-intelligence students, 3.42 for average, and 1.9 for high-intelligence students. [→ Samaresh Adak 2017](#samaresh-adak-2017)
+`q2 i?` The 7E class's gain exceeded the traditional class's by 4.86 points for low-intelligence students, 3.42 for average, and 1.9 for high-intelligence students. [→ Samaresh Adak 2017](#samaresh-adak-2017)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Samaresh Adak. (2017). Effectiveness of constructivist approach on academic achi
 
 `q2 · i?` · `causal · r1`
 
-Intelligence-level subgroup analysis of gain scores in the quasi-experiment: low-intelligence students gained most (4.86), average next (3.42), high least (1.9). The author explains that high-intelligence students scored higher at pre-test, so post-intervention scores became more similar across levels.
+Intelligence-level subgroup analysis of gain scores in the quasi-experiment: the difference in gain between the 7E and traditional classes was largest for low-intelligence students (4.86, p = .005), then average (3.42, p = .003), and was not significant for high-intelligence students (1.9, p = .281). The author explains that high-intelligence students scored higher at pre-test, so post-intervention scores became more similar across levels.
 
 > "Mean difference gain score between experimental and control groups by low intelligent students (4.86) is higher than the gain by average intelligence students (3.42), which is also higher than gain by high intelligent students (1.9)."
 

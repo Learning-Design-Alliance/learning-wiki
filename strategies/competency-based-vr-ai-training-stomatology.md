@@ -17,7 +17,7 @@ sources:
 # Prioritize competency-based training models integrating VR-based surgical practice and AI-assisted procedural assessments in dental education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends that educators translate bibliometric insights on virtual reality and artificial intelligence into practice by prioritizing "competency-based training models that integrate VR-based surgical practice and AI-assisted procedural assessments". It cites supporting studies such as Huang et al, where repeated VR training significantly enhanced students' implantology skills, and simulator work showing students practicing with an inferior alveolar nerve block simulator were more confident during first clinical injections.
@@ -42,7 +42,7 @@ The article recommends that educators translate bibliometric insights on virtual
 ## Claims
 
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](../claims/ir-dental-equivalence-mixed-findings.md) [~W]
-- [Immersive reality training produced higher knowledge and skill scores than conventional training in dental studies](../claims/ir-improves-dental-knowledge-skill-scores.md) [+W]
+- [In two dental education trials, students trained with virtual simulation scored higher on pulpotomy or periodontal scaling than students trained without it](../claims/ir-improves-dental-knowledge-skill-scores.md) [+W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice, Prove

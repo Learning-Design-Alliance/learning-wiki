@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Programme characteristics — longer duration, higher frequency, teacher delivery and older students — were tentatively associated with more significant well-being effects
-description: Programme characteristics — longer duration, higher frequency, teacher delivery and older students — were tentatively associated with more significant well-being effects
+title: "In a review of school meditation, well-being effects were more often significant in programmes that were longer, practised more than once a day, teacher-led or for senior students"
+description: "In a review of school meditation, well-being effects were more often significant in programmes that were longer, practised more than once a day, teacher-led or for senior students"
 id: meditation-programme-characteristics-moderators
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Programme characteristics — longer duration, higher frequency, teacher delivery and older students — were tentatively associated with more significant well-being effects
+# In a review of school meditation, well-being effects were more often significant in programmes that were longer, practised more than once a day, teacher-led or for senior students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Programmes longer than 24 weeks had 83% significant effects versus 38% for 6–24 weeks; more-than-daily practice 67% versus 40% daily; teacher-delivered programmes 75% versus 30% for other instructors; senior students 64% versus middle school 25%. [→ Lea Waters 2015](#lea-waters-2015)
+`q2 i?` Of the well-being effects, 83% were significant in programmes longer than 24 weeks, 38% in those of 6–24 weeks and 50% in those under 6 weeks; 67% with practice more than once a day, 40% with daily and 50% with weekly practice; 75% with teachers and 30% with other instructors; 64% with senior students and 25% with middle school students. [→ Lea Waters 2015](#lea-waters-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Lea Waters, Adam Barsky, Amanda Ridd, Kelly Allen. (2015). Contemplative Educati
 
 `q2 · i?` · `quant-synthesis · r1`
 
-The review's percentage-of-significant-effects analysis of programme characteristics (duration, frequency, age, facilitator) across well-being outcomes, described as tentative because formal moderator analyses were impossible with so few studies. Duration is one of several characteristics reported in Table 3 categories.
+The review's percentage-of-significant-effects analysis of programme characteristics (duration, frequency, age, facilitator) across well-being outcomes, described as tentative because formal moderator analyses were impossible with so few studies. Each percentage rests on only 4 to 14 effects, and Transcendental Meditation was typically used in the longer programmes, so the characteristics cannot be separated.
 
 > "Programmes that went for a longer duration (i.e. longer than 24 weeks) tended to have more consistent significant findings with 83 % ( n= 6 )o f t h e interventions that were more than 24 weeks reported as significant while only 38 % ( n=8) of interventions that lasted between 6 and 24 weeks being significant."
 

@@ -49,7 +49,7 @@ Descriptive statistics in Table 1 show D2 gains in both groups (e.g., D2-TOT exp
 
 ## Related Claims
 - [Selective attention (d2 test accuracy) showed no significant changes in either group over the 16-week intervention](d2-attention-no-significant-change.md) — reports the opposite
-- [A 28-session serious-game intervention based on multiple intelligences produced significantly higher posttest visual attention performance than control in students with ADHD and SLD](serious-game-mi-intervention-improves-d2-attention.md) — possibly the same claim (merge candidate)
+- [A 28-session serious-game programme based on multiple intelligences gave higher posttest scores on a visual attention test than no training in students with ADHD and SLD, but family ratings of attention did not differ](serious-game-mi-intervention-improves-d2-attention.md) — possibly the same claim (merge candidate)
 - [The experimental group showed significant pre-to-post improvements in D2 total effectiveness (d = 0.62) and concentration (d = 0.48)](d2-tet-con-improved-experimental-group.md) — related
 - [Eight weeks of soroban abacus training improved concentration but not selective attention in primary school children](abacus-concentration-improved-attention-not.md) — related
 - [Rope-skipping improved d2 attention accuracy (TN-E) relative to control, with a medium interaction effect](rope-skipping-improves-d2-tn-e-accuracy.md) — related

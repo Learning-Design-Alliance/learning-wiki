@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: Some pri
 
 ## Related Claims
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
 - [Nursing students taught anatomy with immersive VR reported higher learning engagement than those taught traditionally, partly because control ratings fell](vr-simulation-increases-anatomy-engagement-nursing.md) — possibly the same claim (merge candidate)
 - [Nursing students taught anatomy with immersive VR reported higher situational motivation than those taught traditionally (η²=0.256)](vr-simulation-increases-anatomy-motivation-nursing.md) — related
 - [VR module matched a textbook on anatomy knowledge at pre-, post- and retention testing while being rated more engaging and motivating (Stepan et al.)](stepan-vr-equal-knowledge-higher-motivation.md) — related

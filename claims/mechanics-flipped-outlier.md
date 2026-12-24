@@ -67,7 +67,7 @@ Gender-gap parameter comparison across flipped and traditional courses (Figure 3
 ## Related Claims
 - [The flipped format alleviates the gender disparity in exam scores: female students underperform males in the standard class but do not differ significantly on two of three exams in the flipped class](flipped-format-alleviates-gender-disparity-exam-scores.md) — related
 - [Flipped-format students answer online homework more accurately, and this accuracy partially mediates the relationship between class type and exam scores](homework-accuracy-partially-mediates-flipped-exam-gain.md) — related
-- [The flipped classroom significantly reduced, but did not eliminate, the gender gap in introductory physics performance](flipped-classroom-reduced-gender-gap.md) — related
+- [The gender gap in introductory physics scores was generally smaller in flipped than in traditional classes by the same instructors, except in mechanics, and it remained in every flipped course](flipped-classroom-reduced-gender-gap.md) — related
 - [Students in large-enrollment flipped introductory physics classes performed significantly better than students in traditional classes by the same instructors on identical quiz and final-exam questions](flipped-identical-questions-significant-gains.md) — related
 - [The same student cohorts show no statistically significant gender gap in end-of-course examination performance](no-exam-gender-gap-same-cohorts.md) — reports the opposite
 - [Quizzical participation showed no gender difference even though males outperformed females on course exams in both cohorts](no-gender-difference-quizzical-participation.md) — related

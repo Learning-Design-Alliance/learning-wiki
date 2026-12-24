@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Composition scores based on only two compositions are too unreliable for measurement, requiring roughly 17 compositions to match the Terman test's reliability"
-description: "Composition scores based on only two compositions are too unreliable for measurement, requiring roughly 17 compositions to match the Terman test's reliability"
+title: "Scores based on only two compositions were too unreliable to measure pupils' writing ability, with about 17 compositions estimated as needed for a reliability of 0.85"
+description: "Scores based on only two compositions were too unreliable to measure pupils' writing ability, with about 17 compositions estimated as needed for a reliability of 0.85"
 id: composition-reliability-requires-many-samples
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1037/h0068454"
     title: "Wyman, J. B., & Wendle, M. (1921). What is Reading Ability? The Journal of Educational Psychology, 518-531. https://eric.ed.gov/?q=%22What+is+Reading+Ability%22. [doi:10.1037/h0068454](https://doi.org/10.1037/h0068454)"
     author: "Wyman, J. B., & Wendle, M."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# Composition scores based on only two compositions are too unreliable for measurement, requiring roughly 17 compositions to match the Terman test's reliability
+# Scores based on only two compositions were too unreliable to measure pupils' writing ability, with about 17 compositions estimated as needed for a reliability of 0.85
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3`
+> **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 1921 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1924**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` The reliability of Composition based on two compositions was 0.25 ± 0.10; applying Brown's formula, 17 compositions would be needed to reach 0.85. [→ Wyman 1921](#wyman-1921)
+`q2 i?` Among 36 grade VIII pupils, the reliability of Composition based on two compositions was 0.25 ± 0.10; applying Brown's formula, 17 compositions would be needed to reach 0.85. [→ Wyman 1921](#wyman-1921)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Wyman, J. B., & Wendle, M. (1921). What is Reading Ability? The Journal of Educational Psychology, 518-531. https://eric.ed.gov/?q=%22What+is+Reading+Ability%22. [doi:10.1037/h0068454](https://doi.org/10.1037/h0068454)
 
-`q3 · i?` · `associational · r1`
+`q2 · i?` · `associational · r1`
 
 Grade VIII reading study reliability analysis: composition (two written topics) yielded the lowest reliability coefficient in the battery. The general conclusion adds that "the average score on from 15 to 20 compositions must be taken" if compositions measure ability. Reliability coefficients are printed, but no standardised effect size, so no magnitude is coded.
 
@@ -46,6 +46,6 @@ Grade VIII reading study reliability analysis: composition (two written topics) 
 
 
 ## Related Claims
-- [Rate tests that mechanically control comprehension yield more reliable results than uncontrolled rate tests](comprehension-controlled-rate-tests-more-reliable.md) — related
+- [Gates judged reading-rate tests that mechanically control comprehension to be best, although all the rate tests agreed about equally well with his rate criterion](comprehension-controlled-rate-tests-more-reliable.md) — related
 - [Comprehension strategy instruction shows a large overall effect, but reliability is undermined by few standardized measures](comprehension-strategy-large-effect-unreliable.md) — related
 - [At least 7–10 SETs per teacher are needed for reliable ratings, making SET feedback in small programs infrequent and unreliable](seven-to-ten-sets-needed-reliable-ratings.md) — related

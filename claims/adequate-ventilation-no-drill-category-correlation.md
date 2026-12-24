@@ -47,4 +47,4 @@ Observational analysis of 331 drills performed by 47 nurses on the feedback mani
 
 ## Related Claims
 - [Participants averaging about 8 skill drills over 3 months achieved effective ventilation, and drill count was associated with effective ventilation (p = 0.032)](eight-skill-drills-effective-ventilation.md) — related
-- [Among students, a medium-fidelity passive simulator configuration was associated with improved ventilation frequency and pressure during hands-on training](medium-fidelity-best-for-novice-students.md) — related
+- [Students on a medium-fidelity simulator improved their ventilation rate and held target pressure in practice, but the three set-ups did not differ at the final test](medium-fidelity-best-for-novice-students.md) — related

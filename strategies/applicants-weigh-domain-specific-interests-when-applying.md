@@ -39,7 +39,7 @@ A concrete guidance strategy aimed at high-school students applying to universit
 ## Claims
 
 - [The effect of academic interest on academic performance varies across disciplines, largest in natural sciences and smallest in social sciences](../claims/academic-interest-effect-varies-by-discipline.md) [+W]
-- [Academic interest has a statistically significant positive effect on undergraduate academic performance after propensity score matching on demographic and family covariates](../claims/academic-interest-positive-effect-academic-performance-psm.md) [+W]
+- [Chinese undergraduates who said they were interested in their major reported grades about 2.5 points higher than matched students who did not, in a cross-sectional survey](../claims/academic-interest-positive-effect-academic-performance-psm.md) [+W]
 - [Success in medical sciences requires more academic interest than in humanities or social sciences, but not more than in natural sciences or engineering](../claims/medical-sciences-interest-requirement-between-disciplines.md) [+W]
 
 ## Related Strategies

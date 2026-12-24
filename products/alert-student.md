@@ -23,7 +23,7 @@ ALERT STUDENT is an e-learning platform for creating, distributing, and studying
 - **ALERT STUDENT platform for learning objects, spaced repetition and test-enhanced learning**: ALERT STUDENT is an e-learning platform that "allows the creation and distribution of LOs named flashcards", which are "self-contained information chunks with related OEQs". Educators assemble flashcards into notebooks, the units in which spaced-repetition study sessions and quiz tasks are performed. The study mode presents flashcards with note taking, highlighting, and a study priority cue based on personal recall accuracy; the quiz mode presents open-ended questions as cues and has students grade recall accuracy on a 4-point likert scale, with flashcards graded 0 shown again at session end. (Taveira-Gomes T et al. (2015))
 
 ### Claims
-- [Medical students using spaced study followed by quizzing achieved significantly higher recall accuracy than quiz-only students in sessions s1 and s2](../claims/study-quiz-group-higher-recall-accuracy.md) [+M]
+- [Medical students who studied the material before quizzing themselves rated their own recall higher than quiz-only students, with 20 more minutes per session](../claims/study-quiz-group-higher-recall-accuracy.md) [+M]
 - [Medical students rate the ALERT STUDENT tools as useful and easy to use in both of two classroom sessions](../claims/alert-student-usability-survey-positive.md) [+M]
 - [Medical students report willingness to adopt ALERT STUDENT as a reference study tool](../claims/alert-student-adoption-willingness.md) [+M]
 

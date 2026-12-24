@@ -45,11 +45,11 @@ Between-group comparison of OSCE results in the randomized three-group study (le
 
 
 ## Related Claims
-- [The advantage of cadaver training over anatomical models is region-specific: models matched or beat cadavers for carpal tunnel and knee infiltrations, while cadaver training produced more correct steps for the lateral epicondyle and knee anterior approach](training-method-advantage-region-specific-infiltrations.md) — reports the opposite
+- [The advantage of cadaver over anatomical-model training is region-specific: cadaver trainees performed more steps correctly for the lateral epicondyle and anterior knee, with no such difference reported for the shoulder, carpal tunnel or lateral knee](training-method-advantage-region-specific-infiltrations.md) — reports the opposite
 - [Trainees' infiltration skills on the OSCE rose significantly from pre-test to post-test within each training group, regardless of which of the three training strategies was used](skills-improved-regardless-of-strategy.md) — a broader claim this one bears on
 - [All three training strategies for infiltration techniques (lecture only, lecture plus anatomical models, lecture plus cadavers) significantly and lastingly increased trainees' self-efficacy regarding knowledge and skills](three-training-strategies-increase-self-efficacy-infiltration.md) — related
 - [Trainees' self-efficacy ratings showed discordance with their observed OSCE skills after the different infiltration trainings](self-efficacy-discordance-with-observed-skills.md) — related
-- [Randomized cadaveric study: mentored cadaver practice after lecture and video doubles accurate subacromial injection rate versus lecture and video alone](cadaver-practice-improves-sai-accuracy.md) — related
+- [Randomised cadaveric study: ten minutes of mentored cadaver practice after a lecture and video gave more accurate subacromial injections (8 of 12) than the lecture and video alone (3 of 12)](cadaver-practice-improves-sai-accuracy.md) — related
 - [Clinician training level shows no clear correlation with subacromial injection accuracy](training-level-no-accuracy-correlation.md) — related
 - [Simulation training raises primary care physicians' post-testing self-confidence in subacromial injection more than lecture and video alone](simulation-training-raises-injection-self-confidence.md) — related
 - [Simulated cadaver practice does not significantly improve observed injection technique scores over lecture and video alone](no-technique-score-difference-simulation.md) — related

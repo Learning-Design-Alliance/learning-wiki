@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11423-024-10409-2"
     title: "P. Spangenberger, N. Matthes, F. Kapp, L. Kruse, J. L. Plass. (2025). Orchestrating iVR technology in an authentic classroom setting and its effects on factual knowledge, comprehension and transfer. Education Tech Research Dev. https://doi.org/10.1007/s11423-024-10409-2"
     author: P. Spangenberger, N. Matthes, F. Kapp, L. Kruse, J. L. Plass
-    q: 2
+    q: 3
     i: 2
     kind: causal
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # The iVR-orchestrated lesson produced significantly stronger comprehension gains (troubleshooting procedure ordering) than the control group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` Comprehension of the structural troubleshooting procedure increased significantly more in the iVR group than in the control group (ηp² = .139). [→ P. Spangenberger 2025](#p-spangenberger-2025)
+`q3 i2` Comprehension of the structural troubleshooting procedure increased significantly more in the iVR group than in the control group (ηp² = .139). [→ P. Spangenberger 2025](#p-spangenberger-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 P. Spangenberger, N. Matthes, F. Kapp, L. Kruse, J. L. Plass. (2025). Orchestrating iVR technology in an authentic classroom setting and its effects on factual knowledge, comprehension and transfer. Education Tech Research Dev. https://doi.org/10.1007/s11423-024-10409-2
 
-`q2 · i2` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
-Repeated measures ANOVA on troubleshooting comprehension (image-ordering test) in the same between-subject classroom study. The time × condition interaction was significant, F(1, 27) = 4.36, p = .046, ηp2 = .139; post hoc analyses showed comprehension scores "were higher for the iVR group".
+Repeated measures ANOVA on troubleshooting comprehension (image-ordering test) in a vocational school study that randomly assigned 29 apprentices to the iVR lesson (n = 14) or a lesson built around making explanatory videos (n = 15). The time × condition interaction was significant, F(1, 27) = 4.36, p = .046, ηp2 = .139; post hoc analyses showed comprehension scores "were higher for the iVR group".
 
 > "The analysis revealed a statistically significant interaction effect for time and condi-tion (F(1, 27) = 4.36, p = .046, ηp2 = .139), indicating that increases in comprehension differed for the two groups."
 

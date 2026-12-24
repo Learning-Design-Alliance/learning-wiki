@@ -46,4 +46,4 @@ Pilot phase of the curriculum development involving the same level, type, and nu
 
 ## Related Claims
 - [Participant feedback in macro cycle one prompted renaming the Administrator standard to Coordinator and reordering the standards](administrator-renamed-coordinator-feedback.md) — related
-- [Pilot data drove iterative revisions: photograph-based lessons clarified word meanings and pre-story questions were replaced with embedded inferential questions](story-friends-iterative-revision-findings.md) — related
+- [Earlier trials of Story Friends led its developers to favour photographs in word lessons, move questions into the story, and replace literal questions with inferential ones](story-friends-iterative-revision-findings.md) — related

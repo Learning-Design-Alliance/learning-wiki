@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Change is a specialized instance of the general communication model
-description: Change is a specialized instance of the general communication model
+title: "Ellsworth's framework, building on Rogers, treats educational change as communication: a change agent conveys an innovation to an intended adopter through a change environment where resistance can disrupt it"
+description: "Ellsworth's framework, building on Rogers, treats educational change as communication: a change agent conveys an innovation to an intended adopter through a change environment where resistance can disrupt it"
 id: change-as-specialized-communication-instance
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Change is a specialized instance of the general communication model
+# Ellsworth's framework, building on Rogers, treats educational change as communication: a change agent conveys an innovation to an intended adopter through a change environment where resistance can disrupt it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q1`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` Rogers notes that change is a specialized instance of the general communication model, a notion Ellsworth expands into an organizing framework. [→ Ellsworth 2000](#ellsworth-2000)
+`q1 i?` Rogers notes that change is a specialized instance of the general communication model, a notion Ellsworth expands into an organizing framework in which a change agent communicates an innovation to an intended adopter, and resistance in the change environment can disrupt the process or distort how the innovation appears. [→ Ellsworth 2000](#ellsworth-2000)
 
 ## Evidence
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student satisfaction remained high in the blended format, with teaching evaluation scores above the program average in both groups
-description: Student satisfaction remained high in the blended format, with teaching evaluation scores above the program average in both groups
+title: "Students rated their instructor above the program average in both the face-to-face and the blended sections of a first-year composition course"
+description: "Students rated their instructor above the program average in both the face-to-face and the blended sections of a first-year composition course"
 id: blended-teq-above-program-average
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Student satisfaction remained high in the blended format, with teaching evaluation scores above the program average in both groups
+# Students rated their instructor above the program average in both the face-to-face and the blended sections of a first-year composition course
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` TEQ scores for overall instructor satisfaction were above the program average in both control (4.6/5 versus 4.4/5) and experimental sections, suggesting satisfaction remained high under blended delivery. [→ Stouck 2019](#stouck-2019)
+`q2 i?` Teaching evaluation (TEQ) scores for overall satisfaction with the instructor were above the program average in the face-to-face control sections (4.6/5 versus 4.4/5) and, with no figure printed, above the department norm in the blended sections; the two formats were not tested against each other. [→ Stouck 2019](#stouck-2019)
 
 ## Evidence
 

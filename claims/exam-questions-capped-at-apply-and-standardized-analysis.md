@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Collected exam questions required no cognitive processes above apply and no originality in analysis or high-level interdependence
-description: Collected exam questions required no cognitive processes above apply and no originality in analysis or high-level interdependence
+title: "Introductory physics exam questions collected from engineering and technology programs required no cognitive process above apply and no original analysis or high-level interdependence"
+description: "Introductory physics exam questions collected from engineering and technology programs required no cognitive process above apply and no original analysis or high-level interdependence"
 id: exam-questions-capped-at-apply-and-standardized-analysis
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Collected exam questions required no cognitive processes above apply and no originality in analysis or high-level interdependence
+# Introductory physics exam questions collected from engineering and technology programs required no cognitive process above apply and no original analysis or high-level interdependence
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` None of the collected physics and calculus exam questions required the analyze, evaluate, or create cognitive processes, nor the last levels of depth of analysis or interdependence. [→ Zakani 2019](#zakani-2019)
+`q2 i?` None of the collected introductory physics exam questions required the analyze, evaluate, or create cognitive processes, nor the last levels of depth of analysis or interdependence. [→ Zakani 2019](#zakani-2019)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Zakani, S., Kaupp, J., Turner, R. D., & Frank, B. (2019). Analyzing implicit sci
 
 `q2 · i?` · `associational · r1`
 
-Content-specialist coding of all 319 calculus and 205 physics exam questions on the first four framework dimensions found no questions at the highest levels. The article notes this is "consistent with the findings of a previous study on post-secondary calculus in the United States" (Tallman et al.).
+Content specialists coded 205 physics exam questions from Ontario engineering and engineering technology programs on the first four framework dimensions and found none at the highest levels. The study also coded 319 calculus questions, but reports this result in its account of the physics questions. The article notes this is "consistent with the findings of a previous study on post-secondary calculus in the United States" (Tallman et al.).
 
 > "Of the material collected we did not find any questions that would require the last three levels of cognitive process (analyze, evaluate, or create), or the last levels in depth of analysis or interdependence, which are consistent with the findings of a previous study on post-secondary calculus in the United States"
 

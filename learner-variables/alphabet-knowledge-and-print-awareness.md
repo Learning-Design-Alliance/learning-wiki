@@ -40,7 +40,7 @@ Both factors come from the LVN's PK-3 literacy area. They lead into [phonologica
 
 ## Claims
 <!-- Claims reporting findings about this variable, with evidence tags -->
-- [A year of West Virginia Pre-K produced substantial gains in print awareness at kindergarten entry, and the program meets all 10 NIEER quality standards](../claims/wv-prek-print-awareness-gains.md) [+W] — instruction changes it
+- [A 2016 report on state preschool systems cites earlier research finding substantial print-awareness gains after a year of West Virginia Pre-K, a program that meets all 10 NIEER quality standards](../claims/wv-prek-print-awareness-gains.md) [+W] — instruction changes it
 - [Alphabetics improvement-index findings for Waterford Early Reading Program™ were inconsistent across outcomes, ranging from –26 to +37 percentile points](../claims/werp-alphabetics-effects-vary-by-outcome.md) [~W] — instruction changes it
 - [An 11-week teacher-delivered phonological awareness intervention significantly improves kindergarten children's phoneme segmentation, letter knowledge, reading, and invented spelling](../claims/teacher-delivered-phoneme-awareness-kindergarten-improves-early-literacy.md) [+M] — instruction changes it
 - [Bright Beginnings shows a substantively important positive effect on the TERA-3 print knowledge measure (effect size 0.32) but no discernible effect on the print knowledge domain overall](../claims/bright-beginnings-print-knowledge-tera3-mixed.md) [~M] — instruction changes it
@@ -81,7 +81,7 @@ Both factors come from the LVN's PK-3 literacy area. They lead into [phonologica
 - [The first letter of the child's name was the only letter-level factor consistently associated with correct letter writing](../claims/first-letter-of-name-advantage-letter-writing.md) [+M] — learners who differ on it differ in outcomes
 - [Children use letter-name knowledge as a shortcut when inventing phonologically based spellings](../claims/letter-names-bootstrap-invented-spellings.md) [+M] — learners who differ on it differ in outcomes
 - [Combined letter name and sound instruction produced greater letter name production gains than letter sound only instruction in preschoolers](../claims/combined-lnls-beats-ls-letter-name-production-gains.md) [+M] — instruction changes it
-- [Combined letter name and sound instruction produced greater letter sound gains than number instruction, with a trend over letter sound only instruction](../claims/combined-lnls-letter-sound-gains-over-control.md) [~M] — instruction changes it
+- [Combined letter name and sound instruction produced greater letter sound gains than number instruction, with a non-significant trend over letter sound only instruction](../claims/combined-lnls-letter-sound-gains-over-control.md) [~M] — instruction changes it
 - [Letter sound only instruction may interfere with letter name learning relative to incidental exposure](../claims/ls-only-possible-letter-name-interference.md) [~M] — instruction changes it
 - [Family literacy programs produce a medium average effect (d = 0.50) on low-SES children's emergent literacy at immediate posttest but only a marginal effect (d = 0.16) at follow-up](../claims/flp-medium-immediate-marginal-followup-effect.md) [~M] — instruction changes it
 - [Programs offering only literacy-related activities yield larger effects than programs also targeting other cognitive or socioemotional skills](../claims/flp-literacy-only-programs-larger-effects.md) [+M] — instruction changes it

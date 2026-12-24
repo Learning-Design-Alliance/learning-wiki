@@ -39,7 +39,7 @@ sources:
 
 `q2 i?` The experimental group taught with the jigsaw technique scored significantly higher than the traditionally taught control group on the swtAT post-test. [→ Yapıcı 2016](#yapc-2016)
 
-`q2 i?` The experimental (jigsaw) group scored significantly higher than the control group on the final achievement test (t= 41.318, p(.000)<.05). [→ Er 2017](#er-2017)
+`q2 i?` The experimental (jigsaw) group scored significantly higher than the control group on the final achievement test (mean 83.04 versus 71.96). [→ Er 2017](#er-2017)
 
 ## Evidence
 
@@ -59,20 +59,22 @@ Harun Er. (2017). The Impact of Teaching the Subjects under "Science in Time" Un
 
 `q2 · i?` · `causal · r1`
 
-Pretest-posttest control group experiment with 23 students per group in a Bartın public secondary school; the jigsaw group's final-test mean exceeded the control group's and the independent t test showed "the difference was meaningful in favor of the experiment gro up". No effect size is printed.
+Pretest-posttest comparison of two existing classes, not randomised, with 23 students each in a Bartın public secondary school. Pre-test means were close (62.17 and 61.30). After four weeks the jigsaw class averaged 83.04 and the control class 71.96, and the independent t test showed "the difference was meaningful in favor of the experiment gro up". No effect size is printed.
 
 > "The result of the independent t test which was administered in order to determine whether or not the data regarding the final test of the experiment and control groups were meaningful showed that the difference was meaningful in favor of the experiment gro up (t= 41.318, p(.000)<.05)."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Table 8 prints t = 41.318 (df 22) for means 83.04 (SD 6.61) and 71.96 (SD 6.17), n = 23 each; those figures give t of about 5.9. Table 7 gives the same jigsaw final mean as 83.70. The direction and the means are usable, the t value is not.
+
 Problems in the article itself, found on checking this page against it: The article contradicts itself on assignment (the abstract says students were picked at random from both classes; the method says one of two classes was selected). Table 1 gives maximum scores of 15 and 25, yet the means run from 44 to 74.
 
 ## Related Claims
 
 - [Seventh graders taught with jigsaw scored higher on a retention test after 11 weeks than a traditionally taught class](jigsaw-better-retention-eleven-weeks.md) — related
-- [Self-regulated jigsaw IV produced significantly higher achievement gain scores than traditional teaching in a university EFL grammar unit](self-regulated-jigsaw-iv-achievement-gains.md) — related
+- [A university EFL class taught a grammar unit with self-regulated jigsaw IV gained more on the achievement test than a class taught traditionally](self-regulated-jigsaw-iv-achievement-gains.md) — related
 - [Jigsaw cooperative learning produces higher posttest achievement than traditional teaching for preschool sense-organs instruction](jigsaw-outperforms-traditional-preschool-sense-organs.md) — a narrower finding that bears on this claim
 - [Achievement declined significantly from post-test to one-month follow-up in both groups, with no significant between-group difference in the decline](jigsaw-followup-decline-no-between-group-difference.md) — related
 - [Both jigsaw and traditionally taught groups showed statistically significant pre-test to post-test gains, with a larger gain in the jigsaw group](jigsaw-and-control-both-gain-significantly-pre-to-post.md) — related
 - [Cooperative learning produced higher General Science posttest achievement than traditional teaching among 9th-grade students](cooperative-learning-higher-general-science-achievement.md) — related
-- [Inquiry-based learning yields greater achievement gains than traditional teaching in a 7th-grade science and technology course](inquiry-greater-achievement-gains-than-traditional.md) — related
+- [7th graders in inquiry-based science classes gained more on an achievement test than those in a traditionally taught class, though no test of the difference is printed](inquiry-greater-achievement-gains-than-traditional.md) — related
 - [Jigsaw cooperative learning produces higher post-test achievement than lecture-based teaching among Vietnamese university students](jigsaw-higher-achievement-vietnam-mae.md) — related

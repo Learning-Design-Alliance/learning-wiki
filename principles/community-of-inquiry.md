@@ -18,7 +18,7 @@ sources:
 # Community of Inquiry
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 23 claims (10 for, 12 mixed, 1 against) · 27 studies (6 causal, 5 review, 4 associational, 4 qualitative, 3 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 3 of 27 report an effect size · 20 claims rest on one study
+> **Evidence** · 22 claims (10 for, 11 mixed, 1 against) · 32 studies (8 associational, 7 causal, 4 quant-synthesis, 4 review, 4 qualitative, 3 design, 2 theoretical), `q1`–`q4` · 8 of 32 report an effect size · 16 claims rest on one study
 
 ## Conditional relationship
 
@@ -96,7 +96,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S] — not settled: the text available could not confirm the entries (abstract)
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M] — not settled: the text available could not confirm the entries (abstract)
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M] — not settled: the text available could not confirm the entries (abstract)
-- [Teaching, social, and cognitive presence each significantly positively predict learning performance in blended learning](../claims/three-presences-predict-performance-blended.md) [+W] — attached 2026-11-06 from Li Xingqiao; Ye Yinghua (2025), which proposed "In blended course design, instructors should foster online presence to raise positive-low arousal emotions and thereby improve learning performance".
+- [Students who report more teaching, social, and cognitive presence in blended learning also rate their own learning performance higher](../claims/three-presences-predict-performance-blended.md) [+W] — attached 2026-11-06 from Li Xingqiao; Ye Yinghua (2025), which proposed "In blended course design, instructors should foster online presence to raise positive-low arousal emotions and thereby improve learning performance".
 
 ## Objective and learner-valued goal
 
@@ -112,14 +112,13 @@ Perceived presence, the quality of the discourse, each learner's understanding a
 
 ## Claims
 
-- [Students' resolution of both direct and soft disagreements promoted collective knowledge advancement while maintaining a positive socio-emotional climate](../claims/resolution-promotes-collective-knowledge-advancement.md) [~W]
-- [A small-scale pilot study explored the impact of a variety of roles on discussion-forum interaction across participative, social, cognitive, and teaching dimensions](../claims/role-playing-forum-interaction-pilot.md) [~W]
-- [Social presence influences how social interaction unfolds in online group learning, which in turn affects learning outcomes](../claims/social-presence-shapes-online-group-interaction-and-outcomes.md) [+W]
+- [In an online science club, fifth graders who resolved direct and soft disagreements during peer critique went on to correct misunderstandings and improve their group models](../claims/resolution-promotes-collective-knowledge-advancement.md) [~W]
+- [Social presence is held to shape how social interaction unfolds in online group learning, and through it learning outcomes](../claims/social-presence-shapes-online-group-interaction-and-outcomes.md) [+W]
 - [Cognitive presence comprises four phases of critical thinking — triggering event, exploration, integration, and resolution — which are not always sequential](../claims/coi-cognitive-presence-four-phases.md) [+W]
-- [In the coded dataset, exploration was the most frequent phase (727 units, 48%), followed by integration (444, 29%), resolution (235, 15%), and non-cognitive presence (115, 8%)](../claims/phase-distribution-skew.md) [~W]
-- [A visible instructor increased social presence in an exploratory field study (d = 0.85)](../claims/visible-instructor-social-presence-study1.md) [~W]
+- [In an online course whose assignments pushed students to integrate and resolve ideas, 29% of coded discussion units reached integration and 15% resolution, shares the authors report as higher than in earlier studies](../claims/phase-distribution-skew.md) [~W]
+- [Students randomly given a lecture video with a visible instructor rated social presence higher in a small exploratory field experiment (n = 18, d = 0.85), but two follow-up experiments found no significant difference](../claims/visible-instructor-social-presence-study1.md) [~W]
 - [Teaching presence was positively related to cognitive presence but had no direct relationship with learning engagement; cognitive presence fully mediated the teaching presence–engagement relationship](../claims/teaching-presence-cognitive-mediation-engagement.md) [+W]
-- [Instructor questions on ideas increased across the three iterations in both treatments, deepening the level of student inquiry](../claims/instructor-questions-on-ideas-increased.md) [+W]
+- [Over three rounds of online discussion, a chemistry instructor asked more questions that pushed students to deepen ideas they had already posted, most of all where forums were combined with podcasts](../claims/instructor-questions-on-ideas-increased.md) [+W]
 
 ## Related Principles
 - [Collaborative Learning](collaborative-learning.md) — community of inquiry explains one strong form of collaborative meaning-making

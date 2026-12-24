@@ -47,5 +47,5 @@ Educator interview data from the second session, coded under the student-engagem
 ## Related Claims
 - [Educators provided feedback across all five ERA Framework principles and engaged positively with Roversa](educators-feedback-all-five-era-principles.md) — a broader claim this one bears on
 - [Teaching students in a language they understand benefits both language learning and broader learning](cl-teaching-in-language-students-understand-improves-learning.md) — a broader claim this one bears on
-- [Contrary to program guidelines, English acquisition was given priority over Spanish acquisition in practice](english-priority-over-spanish-in-practice.md) — related
+- [In one dual-language program, an observer found signs that English was favoured over Spanish, contrary to the program's guidelines](english-priority-over-spanish-in-practice.md) — related
 - [Children's language use in writing tasks differs by instructional program, with English immersion students often writing in English when prompted to write in Spanish](writing-language-use-by-instructional-program.md) — related

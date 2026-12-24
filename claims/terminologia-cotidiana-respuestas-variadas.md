@@ -47,8 +47,8 @@ Análisis de respuestas de la prueba piloto a las preguntas culturales y termino
 
 ## Related Claims
 - [En la prueba piloto, ninguna encuestada se animó a explicar los temas lunares y muchas sorprendidas de que la Luna muestre siempre la misma cara](piloto-16-alumnas-preguntas-luna-sin-respuesta.md) — related
-- [Para el ciclo día-noche el modelo más frecuente coincide con el científico aceptado, aunque algunas alumnas apelaron a un modelo geocéntrico](ciclo-dia-noche-modelo-cientifico-frecuente.md) — related
-- [Causalidad inversa y teoría del alejamiento en las explicaciones de las estaciones del año](estaciones-causalidad-inversa-teoria-alejamiento.md) — related
+- [En una prueba piloto con 16 futuras docentes, el modelo más frecuente para explicar el ciclo día-noche coincidió con el científico, aunque algunas apelaron a un modelo geocéntrico](ciclo-dia-noche-modelo-cientifico-frecuente.md) — related
+- [En una prueba piloto con 16 futuras docentes, muchas explicaron las estaciones del año por el clima (causalidad inversa) y otras por la distancia al Sol](estaciones-causalidad-inversa-teoria-alejamiento.md) — related
 - [Los estudiantes de secundaria tienen dificultades persistentes para reconocer los cambios observables en el movimiento aparente del Sol y los momentos singulares del año](students-difficulties-solar-movement-observable-changes.md) — related
 - [Los futuros docentes muestran serias dificultades con términos astronómicos del lenguaje cotidiano: menos del 20% identificó correctamente qué es una estrella fugaz y solo 3 de 51 identificaron el lucero con Venus](estrella-fugaz-lucero-dificultad-cultural.md) — possibly the same claim (merge candidate)
 - [Las ideas previas sobre fenómenos astronómicos persisten en la escuela secundaria y afectan también a estudiantes de magisterio y a profesores en actividad](prior-ideas-persist-secondary-teachers.md) — related

@@ -17,7 +17,7 @@ sources:
 # Three-stage storytelling lesson plan: preteaching, while-teaching, and postteaching stages
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's storytelling treatment was organized as a lesson plan "had three sections: preteaching, while-teaching, and postteaching stages". In the pre-storytelling stage learners received comprehensible input through talk, games, reading and listening and learned key vocabulary via pictures and gestures. In the while-storytelling stage the teacher told the story with PowerPoint visual support and interaction, and in the post-storytelling stage learners played vocabulary games and role-played the story by memorizing dialogues.
@@ -39,7 +39,7 @@ The article's storytelling treatment was organized as a lesson plan "had three s
 
 ### Claims
 - [Storytelling Approach Vocabulary Posttest Advantage Young Efl](../claims/storytelling-approach-vocabulary-posttest-advantage-young-efl.md) [+M]
-- [Storytelling Boosts Young Efl Learner Interest Rate](../claims/storytelling-boosts-young-efl-learner-interest-rate.md) [+M]
+- [Storytelling Boosts Young Efl Learner Interest Rate](../claims/storytelling-boosts-young-efl-learner-interest-rate.md) [+W]
 
 ## Patterns Used
 - [Story-Based Lesson Cycle](../patterns/story-based-lesson-cycle.md): organizing the EFL lesson around one story: pre-teaching key vocabulary with pictures and gestures, telling the story interactively with PowerPoint support, then consolidating through vocabulary games and role-play of the story

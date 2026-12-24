@@ -69,4 +69,4 @@ Independent t-test run in SPSS after Shapiro-Wilk normality and Levene homogenei
 - [N-Gain for understanding was higher in the experimental class than the control class on the scientific work indicators](n-gain-higher-scientific-work-indicators.md) — related
 - [Innovative learning is more effective than conventional learning for junior high school students' mathematical problem-solving ability (summary effect 0.95, 95% CI 0.71–1.19)](innovative-learning-more-effective-problem-solving-meta-analysis.md) — related
 - [Experimental-class students completed each scientific work stage, using simple tools from their surroundings within the open-ended experiment](students-completed-scientific-work-stages-simple-tools.md) — related
-- [Sharing task based on CPS produced better problem-solving ability than conventional lecture-based instruction](sharing-task-cps-better-than-conventional.md) — related
+- [A class taught with sharing tasks based on creative problem solving scored higher on problem solving than a class taught conventionally](sharing-task-cps-better-than-conventional.md) — related

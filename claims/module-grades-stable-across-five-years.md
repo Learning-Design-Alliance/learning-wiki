@@ -46,4 +46,4 @@ Kruskal-Wallis test with Dunn's post-test on overall module grades across five a
 
 ## Related Claims
 - [Female students outperformed males in non-linear PBL in one of five years, with no difference in the other four](gender-differences-non-linear-pbl-one-year-only.md) — related
-- [Non-linear PBL grades comparable to essays and oral presentations but lower than online quizzes](non-linear-pbl-grades-comparable-to-essays-and-oral-presentations.md) — related
+- [Grades on non-linear PBL assessments did not differ significantly from grades on essays or oral presentations, and were lower than grades on online quizzes](non-linear-pbl-grades-comparable-to-essays-and-oral-presentations.md) — related

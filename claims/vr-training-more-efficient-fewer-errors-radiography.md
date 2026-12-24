@@ -1,7 +1,7 @@
 ---
 type: claim
-title: VR training produced more efficient radiography students with fewer errors and faster diagnostic imaging than traditional simulation training
-description: VR training produced more efficient radiography students with fewer errors and faster diagnostic imaging than traditional simulation training
+title: "An editorial reports a comparison study in which radiography students trained with VR made fewer errors and produced a diagnostic image faster than students trained with traditional simulation"
+description: "An editorial reports a comparison study in which radiography students trained with VR made fewer errors and produced a diagnostic image faster than students trained with traditional simulation"
 id: vr-training-more-efficient-fewer-errors-radiography
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1002/jmrs.685"
     title: "Shiner N. (2023). Time for a simulation strategy? Journal of Medical Radiation Sciences. https://doi.org/10.1002/jmrs.685"
     author: Shiner N.
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
 ---
 
-# VR training produced more efficient radiography students with fewer errors and faster diagnostic imaging than traditional simulation training
+# An editorial reports a comparison study in which radiography students trained with VR made fewer errors and produced a diagnostic image faster than students trained with traditional simulation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students trained with VR software made fewer errors and produced a diagnostic image in less time than students trained using traditional simulation. [→ Shiner N 2023](#shiner-n-2023)
+`q1 i?` In a comparison study cited by the editorial (Rowe et al.), students trained with VR software made fewer errors and produced a diagnostic image in less time than students trained using traditional simulation. [→ Shiner N 2023](#shiner-n-2023)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Shiner N. (2023). Time for a simulation strategy? Journal of Medical Radiation Sciences. https://doi.org/10.1002/jmrs.685
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
 The editorial reports, citing Rowe et al.'s comparison study in the same issue, that VR training (Virtual medical coaching) produced "a more efficient student, undertaking fewer errors" and faster diagnostic imaging than traditional simulation. No effect sizes are printed in the editorial.
 

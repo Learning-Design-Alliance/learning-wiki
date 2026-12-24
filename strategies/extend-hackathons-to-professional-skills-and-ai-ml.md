@@ -17,7 +17,7 @@ sources:
 # Extend the hackathon design to professional-skill training and AI/ML-informed analysis
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 design), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 design), `q1`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The authors plan to incorporate "more modeling and simulations into the toolbox of approaches, and incorporating AI and ML methods to categorize and cluster data and inform the experimental design", and to expand the teaching approach to non-technical skills such as writing papers or proposals and preparing presentations, using "a common goal defined at the onset, pre-event preparation and post-event follow-up work."

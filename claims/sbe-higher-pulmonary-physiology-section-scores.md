@@ -47,7 +47,7 @@ Stratified analysis of the same end-of-block examination comparing the 89-studen
 ## Related Claims
 - [The difference on items directly taught in the simulation session was smaller and only marginally significant](hfs-taught-items-smaller-significant-difference.md) — related
 - [First-year medical students who participated in supplemental high-fidelity simulation scored higher on the global cardio-pulmonary curriculum test than lecture-only peers](sbe-higher-global-cardiopulmonary-test-scores.md) — related
-- [First-year medical students taught respiratory physiology with simulation-based education showed significantly greater knowledge gain than students receiving traditional small group teaching](sbe-greater-knowledge-gain-than-tsgt-first-year-physiology.md) — related
+- [First-year medical students gained about 3 points on a respiratory physiology test after simulation-based teaching and about 2 after small group teaching, but the reported test of the difference is unreliable](sbe-greater-knowledge-gain-than-tsgt-first-year-physiology.md) — related
 - [First-year medical students reported that the simulation session increased their knowledge of the pulmonary system](students-report-increased-pulmonary-knowledge-from-sbe.md) — related
 - [Mid-term exam scores favored the experimental group (79.8 ± 7.0 vs 71.5 ± 7.3, mean difference 8.3, P < 0.001) with baseline prerequisite scores equivalent between groups](ai-kg-midterm-and-baseline-equivalence.md) — related
-- [CBL-FC students achieve significantly higher post-intervention test scores than LBL students in pulmonary imaging education](cbl-fc-higher-post-test-scores-pulmonary-imaging.md) — related
+- [In a quasi-randomized study of 26 students, those taught pulmonary imaging with case-based flipped classes scored higher on the post-test than those taught by lecture, with no difference on the theoretical knowledge questions](cbl-fc-higher-post-test-scores-pulmonary-imaging.md) — related

@@ -66,7 +66,7 @@ RA-CUSUM proficiency gain curve analysis of the non-cancer cohort of 9973 patien
 ## Related Claims
 - [The proficiency gain curve for elective re-intervention after cancer EMR is substantially longer than for mortality, with a change point at 43 cases](emr-reintervention-longer-proficiency-gain-curve.md) — related
 - [Higher-volume and younger surgeons reached 30-day mortality proficiency change points earlier than their comparison groups](shortterm-mortality-change-points-volume-age.md) — related
-- [Low-volume and high-volume endoscopists learned at a similar rate, with low-volume endoscopists' early-case outcomes equivalent to high-volume endoscopists' over the first eight cases](similar-learning-rate-low-high-volume-endoscopists.md) — related
+- [Patient mortality followed similar curves over the first eight procedures of low- and high-volume endoscopists, though low-volume endoscopists had higher mortality overall in cancer cases](similar-learning-rate-low-high-volume-endoscopists.md) — related
 - [Higher-volume surgeons reached the proficiency change point for 1- to 5-year mortality at 14 cases versus 31 cases for lower-volume surgeons](higher-volume-surgeons-earlier-longterm-mortality-change-point.md) — related
 - [Younger surgeons reached the proficiency change point for 1- to 5-year mortality at 13 cases versus 48 cases for older surgeons](younger-surgeons-earlier-longterm-mortality-change-point.md) — related
 - [Volume and age tertile analyses consistently showed earlier change points for higher-volume and younger surgeons, with middle tertiles in between](tertile-consistency-volume-age-change-points.md) — related

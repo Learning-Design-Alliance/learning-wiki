@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Provision of teacher training on digital tool use significantly moderates the effect of digital tools on learning
-description: Provision of teacher training on digital tool use significantly moderates the effect of digital tools on learning
+title: "Digital tools show larger effects on secondary mathematics and science learning in studies where teachers were trained to use them (g = 0.84) than in studies without reported training (g = 0.56)"
+description: "Digital tools show larger effects on secondary mathematics and science learning in studies where teachers were trained to use them (g = 0.84) than in studies without reported training (g = 0.56)"
 id: teacher-training-moderates-digital-tool-effect
 aliases: [teacher-training-provision-moderates-pooled-digital-tool-effect]
 status: review
@@ -21,7 +21,7 @@ sources:
     rigour: "?"
 ---
 
-# Provision of teacher training on digital tool use significantly moderates the effect of digital tools on learning
+# Digital tools show larger effects on secondary mathematics and science learning in studies where teachers were trained to use them (g = 0.84) than in studies without reported training (g = 0.56)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q3`
@@ -29,9 +29,9 @@ sources:
 
 ## Subclaims
 
-`q3 i?` The overall effect of digital tool use was significantly moderated by whether teachers received training on digital tool use. [→ Hillmayr 2020](#hillmayr-2020)
+`q3 i?` The effect of digital tools on student learning was larger in studies that trained teachers to use the tool before the intervention (g = 0.84) than in studies that did not (g = 0.56). [→ Hillmayr 2020](#hillmayr-2020)
 
-`q3 i?` The provision of teacher trainings on digital tool use significantly moderated the overall effect of digital tools on student learning. [→ Hillmayr 2020](#hillmayr-2020)
+`q3 i?` Teacher training was the only coded variable that significantly moderated the overall effect (QB(1) = 5.53, p = .02); this compares studies with each other, not teachers randomly assigned to training. [→ Hillmayr 2020](#hillmayr-2020)
 
 ## Evidence
 
@@ -41,7 +41,7 @@ Hillmayr, Ziernwald, Reinhold, Hofer, & Reiss. (2020). The potential of digital 
 
 `q3 · i?` · `quant-synthesis · r?`
 
-Moderator analysis (QB test) across the 92 studies in the meta-analysis found that "The provision of teacher trainings on digital tool use significantly moderated the overall effect". No subgroup effect sizes are printed in the supplied text.
+Moderator analysis (QB test) across the 92 studies in the meta-analysis found that "The provision of teacher trainings on digital tool use significantly moderated the overall effect". The effect was g = 0.84 in the 27 studies with specific teacher training and g = 0.56 in the 65 studies with none or none reported (QB(1) = 5.53, p = .02).
 
 > "The provision of teacher trainings on digital tool use significantly moderated the overall effect."
 

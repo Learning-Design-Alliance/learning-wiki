@@ -65,5 +65,5 @@ The review reports, citing Goyer et al. (2017)'s seven-to-nine-year tracking fro
 
 ## Related Claims
 - [Self-affirmation interventions improve academic performance, with GPA gains of 0.24-0.34 points and achievement-gap reductions of 45-50% in positive studies](affirmation-gpa-gains-gap-reductions.md) — related
-- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](self-affirmation-improves-outcomes.md) — reports the opposite
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — reports the opposite
 - [Values affirmation effects on FG students' long-term GPAs are mediated by independent themes in their essays](values-affirmation-independence-mediation.md) — a narrower finding that bears on this claim

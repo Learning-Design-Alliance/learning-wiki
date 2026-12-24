@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Fifty minutes of adaptive n-back training produced small but significant accuracy gains and response-time decreases with large individual differences
-description: Fifty minutes of adaptive n-back training produced small but significant accuracy gains and response-time decreases with large individual differences
+title: "Adults were slightly more accurate and faster on an n-back task after fifty minutes of adaptive n-back training, with large individual differences and no control group"
+description: "Adults were slightly more accurate and faster on an n-back task after fifty minutes of adaptive n-back training, with large individual differences and no control group"
 id: fifty-minute-nback-training-improves-accuracy-and-response-time
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1038/s41539-022-00130-1"
     title: "Boroshok, A. L., Park, A. T., Fotiadis, P., Velasquez, G. H., Tooley, U. A., Simon, K. R., Forde, J. C. P., Delgado Reyes, L. M., Tisdall, M. D., Bassett, D. S., Cooper, E. A. & Mackey, A. P. (2022). Individual differences in frontoparietal plasticity in humans. npj Science of Learning 7:14. https://doi.org/10.1038/s41539-022-00130-1"
     author: "Boroshok, A. L., Park, A. T., Fotiadis, P., Velasquez, G. H., Tooley, U. A., Simon, K. R., Forde, J. C. P., Delgado Reyes, L. M., Tisdall, M. D., Bassett, D. S., Cooper, E. A. & Mackey, A. P."
-    q: 3
+    q: 1
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Fifty minutes of adaptive n-back training produced small but significant accuracy gains and response-time decreases with large individual differences
+# Adults were slightly more accurate and faster on an n-back task after fifty minutes of adaptive n-back training, with large individual differences and no control group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Fifty minutes of adaptive n-back training led to small but significant increases in accuracy and decreases in response times on an out-of-scanner n-back task, with considerable variability among individuals. [→ Boroshok 2022](#boroshok-2022)
+`q1 i?` After fifty minutes of adaptive n-back training, average accuracy on an out-of-scanner n-back task rose from 86.4% to 87.8% and response time fell from 0.57 to 0.41 seconds, with considerable variability among individuals. [→ Boroshok 2022](#boroshok-2022)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Boroshok, A. L., Park, A. T., Fotiadis, P., Velasquez, G. H., Tooley, U. A., Simon, K. R., Forde, J. C. P., Delgado Reyes, L. M., Tisdall, M. D., Bassett, D. S., Cooper, E. A. & Mackey, A. P. (2022). Individual differences in frontoparietal plasticity in humans. npj Science of Learning 7:14. https://doi.org/10.1038/s41539-022-00130-1
 
-`q3 · i?` · `associational · r2`
+`q1 · i?` · `associational · r2`
 
-Pre-post behavioral assessment of 46 adults (30 female, ages 18-25) on an out-of-scanner auditory n-back task before and after 50 minutes of adaptive training. The article reports "small but signiﬁcant increases in accuracy and decreases in response times" with "considerable variability in training gains among individuals".
+Pre-post behavioral assessment of 46 adults (30 female, ages 18-25) on an out-of-scanner auditory n-back task before and after 50 minutes of adaptive training. The article reports "small but signiﬁcant increases in accuracy and decreases in response times" with "considerable variability in training gains among individuals". The study had no control group, so practice on the test itself is not ruled out.
 
 > "Fifty minutes of training led to small but signiﬁcant increases in accuracy and decreases in response times (Table 1, Fig. 2b). However, there was considerable variability in training gains among individuals"
 

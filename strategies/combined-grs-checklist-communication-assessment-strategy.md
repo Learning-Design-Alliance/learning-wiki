@@ -38,7 +38,7 @@ Participants stressed "ensuring that items on the checklists and the global rati
 
 ## Claims
 
-- [GRS identifies station-level failures that checklist scores do not capture in a high-stakes OSCE](../claims/grs-discriminates-station-failures-checklists-miss.md) [+W]
+- [In one 15-station OSCE, examiners' global ratings recorded six station failures where checklist scores recorded none, although global ratings were higher overall](../claims/grs-discriminates-station-failures-checklists-miss.md) [+W]
 - [Checklists show reasonable validity and reliability but have an early ceiling effect and are most appropriate for novice learners in formative settings](../claims/checklists-valid-but-ceiling-effect-novice-formative.md) [+W]
 - [Global rating scales by expert practitioners are as reliable as item-specific checklists and less labour intensive to devise](../claims/global-rating-scales-as-reliable-as-checklists.md) [+W]
 - [Hybrid tools combining checklists with global rating scales (ASSET, OSATS) show promise but require further validation in the live operative theater](../claims/hybrid-tools-asset-osats-promise-live-theater-unvalidated.md) [+W]

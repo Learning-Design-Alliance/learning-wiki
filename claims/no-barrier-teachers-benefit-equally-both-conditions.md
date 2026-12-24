@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teachers without barriers (Latent Class 1, high baseline skills) benefited nearly equivalently from both consultation conditions
-description: Teachers without barriers (Latent Class 1, high baseline skills) benefited nearly equivalently from both consultation conditions
+title: "Teachers without knowledge, belief or skill barriers improved about equally under both consultation conditions"
+description: "Teachers without knowledge, belief or skill barriers improved about equally under both consultation conditions"
 id: no-barrier-teachers-benefit-equally-both-conditions
 status: review
 generated:
@@ -11,33 +11,33 @@ evidence_strength: weak
 newest_evidence: 2017
 sources:
   - id: owens-et-al-2017
-    resource: "https://doi.org/0.1007/s12310-017-9217-4"
-    title: "Julie Sarno Owens, Erika K. Coles, Steven W. Evans, Lina K. Himawan, Erin Girio-Herrera, Alex S. Holdaway, Allison K. Zoromski, Terah Schamberg, and Ann Schulte. (2017). Using Multi-Component Consultation to Increase the Integrity with which Teachers Implement Behavioral Classroom Interventions: A Pilot Study. School Mental Health, 9, 218-234. https://doi.org/0.1007/s12310-017-9217-4"
+    resource: "https://doi.org/10.1007/s12310-017-9217-4"
+    title: "Julie Sarno Owens, Erika K. Coles, Steven W. Evans, Lina K. Himawan, Erin Girio-Herrera, Alex S. Holdaway, Allison K. Zoromski, Terah Schamberg, and Ann Schulte. (2017). Using Multi-Component Consultation to Increase the Integrity with which Teachers Implement Behavioral Classroom Interventions: A Pilot Study. School Mental Health, 9, 218-234. https://doi.org/10.1007/s12310-017-9217-4"
     author: Julie Sarno Owens, Erika K. Coles, Steven W. Evans, Lina K. Himawan, Erin Girio-Herrera, Alex S. Holdaway, Allison K. Zoromski, Terah Schamberg, and Ann Schulte
     q: 2
-    i: "?"
+    i: 0
     kind: causal
     rigour: 2
 ---
 
-# Teachers without barriers (Latent Class 1, high baseline skills) benefited nearly equivalently from both consultation conditions
+# Teachers without knowledge, belief or skill barriers improved about equally under both consultation conditions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` High Baseline Latent Class 1 teachers benefited from both conditions nearly equivalently, with an average between-condition effect size of .06 across all variables. [→ Owens et al. 2017](#owens-et-al-2017)
+`q2 i0` High Baseline Latent Class 1 teachers improved nearly equivalently in both conditions, with an average between-condition effect size of about .06 across four measures of classroom practice. [→ Owens et al. 2017](#owens-et-al-2017)
 
 ## Evidence
 
 ### Owens et al. 2017
 
-Julie Sarno Owens, Erika K. Coles, Steven W. Evans, Lina K. Himawan, Erin Girio-Herrera, Alex S. Holdaway, Allison K. Zoromski, Terah Schamberg, and Ann Schulte. (2017). Using Multi-Component Consultation to Increase the Integrity with which Teachers Implement Behavioral Classroom Interventions: A Pilot Study. School Mental Health, 9, 218-234. https://doi.org/0.1007/s12310-017-9217-4
+Julie Sarno Owens, Erika K. Coles, Steven W. Evans, Lina K. Himawan, Erin Girio-Herrera, Alex S. Holdaway, Allison K. Zoromski, Terah Schamberg, and Ann Schulte. (2017). Using Multi-Component Consultation to Increase the Integrity with which Teachers Implement Behavioral Classroom Interventions: A Pilot Study. School Mental Health, 9, 218-234. https://doi.org/10.1007/s12310-017-9217-4
 
-`q2 · i?` · `causal · r2`
+`q2 · i0` · `causal · r2`
 
-Aim 2 subgroup analysis of teachers with no knowledge, belief, or skill barriers in the pilot sample. The article reports the average effect size of .06 across variables based on slopes, not statistical tests; the .06 difference ratio is not a standardised effect size for a single contrast, so impact is coded i? (no magnitude reported; not a null effect).
+Aim 2 subgroup analysis of teachers with no knowledge, belief, or skill barriers in the pilot sample. The effect size is the difference between the two conditions' slopes divided by the pooled standard deviation, and it was not tested statistically. The text gives the average as .06 and Table 6 as -0.06; it averages effects that differ by measure, from -0.35 for global classroom management to 0.53 for labeled praise. There was no group without consultation.
 
 > "teachers in High Baseline Latent Class 1 group benefited from both conditions nearly equivalently, with an average effect size (across all variables) between the conditions of .06"
 

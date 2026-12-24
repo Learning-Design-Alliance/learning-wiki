@@ -13,7 +13,7 @@ generated:
 # Wiki Design Platform
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 3 studies (2 causal, 1 qualitative), `q2` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (2 causal, 1 qualitative), `q1`–`q2` · 0 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 A collaborative-learning wiki platform developed by Gerry Stahl and colleagues that provides awareness, navigation, communication, and analysis components for online intersubjective work.

@@ -65,4 +65,4 @@ The same findings section reports this caveat about personalization alongside th
 
 ## Related Claims
 - [Working adult learners perceive content mastery and developing a lifelong habit of learning as the optimal learning goals for AI-powered learning](adult-learners-ai-learning-goals-mastery-lifelong.md) — related
-- [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — related
+- [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](personalized-learning-effects-vary-with-fidelity.md) — related

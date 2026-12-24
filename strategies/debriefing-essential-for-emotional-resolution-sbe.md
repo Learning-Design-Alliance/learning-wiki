@@ -17,7 +17,7 @@ sources:
 # Treat debriefing as an essential part of simulation-based education, providing time for reflection, clarification and resolution of confusion
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (1 quant-synthesis, 1 review, 1 qualitative), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 3 studies (1 quant-synthesis, 1 review, 1 qualitative), `q2`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 The review concludes that the emotional rollercoaster students experience during simulations highlights the importance of time for reflection and clarification during debriefing. "Not including adequate debriefing can mean that students leave the simulation with unresolved frustration and confusion. Therefore, debriefing should be considered as an essential part of SBE." Debriefing is also identified as the aspect in which most learning occurs, and where negative emotions can shift to positive through reflection and supportive feedback.
@@ -39,7 +39,7 @@ The review concludes that the emotional rollercoaster students experience during
 ## Claims
 
 - [Medical students valued debriefing sessions after VR training as key opportunities for reflection and consolidating learning](../claims/debriefing-valued-reflection-consolidation-vr.md) [+W]
-- [Feedback and debriefing are the most important educational components of simulation-based learning in cardiac arrest education](../claims/feedback-debriefing-most-important-simulation-components.md) [+W]
+- [Feedback from people or devices improves performance in cardiac arrest simulation training](../claims/feedback-debriefing-most-important-simulation-components.md) [+W]
 - [Students' emotions vary before, during and after simulation, unfolding in a rollercoaster from negatively to positively loaded across the session](../claims/emotional-rollercoaster-during-simulation.md) [+W]
 
 ## Related Patterns

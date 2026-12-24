@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-directed learning and instruction-based learning produce equal knowledge and performance outcomes at the end of year two in physical therapy education
-description: Self-directed learning and instruction-based learning produce equal knowledge and performance outcomes at the end of year two in physical therapy education
+title: "Self-directed and instruction-based learning showed no significant difference in knowledge or performance at the end of year two in physical therapy education"
+description: "Self-directed and instruction-based learning showed no significant difference in knowledge or performance at the end of year two in physical therapy education"
 id: sdl-ibl-equal-study-outcomes-pt
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-10
 sources:
   - id: van-lankveld-w-2019
     resource: "https://doi.org/10.1186/s12909-019-1484-3"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Self-directed learning and instruction-based learning produce equal knowledge and performance outcomes at the end of year two in physical therapy education
+# Self-directed and instruction-based learning showed no significant difference in knowledge or performance at the end of year two in physical therapy education
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · van Lankveld W 2019: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-09)
 
 ## Subclaims
@@ -39,7 +38,7 @@ van Lankveld W, Maas M, van Wijchen J, Visser V, Staal JB. (2019). Self-regulate
 
 `q2 · i?` · `causal · r2`
 
-Non-randomized experimental study comparing two pre-existing class groups of second-year physiotherapy students using pre-post-test assessments. The article reports knowledge test averages of "6.3 (SD 0.67) in the SDL compared to 6.2 (SD 0.71) in the IBL condition (T = 0.4, ns)" and performance averages of 6.75 versus 6.7 (T = 0.4, ns).
+Non-randomized study of second-year physiotherapy students in one Dutch programme: two of seven classes, chosen by the teachers who had developed the method, were self-directed with teacher coaching, and the other five were instruction-based. Students could switch out of the self-directed classes before the start. Equivalence was not tested. The article reports knowledge test averages of "6.3 (SD 0.67) in the SDL compared to 6.2 (SD 0.71) in the IBL condition (T = 0.4, ns)" and performance averages of 6.75 versus 6.7 (T = 0.4, ns).
 
 > "There was no statistical difference between average scores in both conditions on either knowledge or performance assessment at the end of year two. Average scores on the knowledge test was 6.3 (SD 0.67) in the SDL compared to 6.2 (SD 0.71) in the IBL condition (T = 0.4, ns)."
 

@@ -65,6 +65,6 @@ The same ANOVA study's gain scores yield "a Cohen’s d of 0.59", characterized 
 
 ## Related Claims
 - [Business-as-usual students who completed the phylogenetics laboratory gained only on some tree-thinking skills, with no increase on polytomy, inference, or subsets of the ToL](lab-only-gains-restricted-to-few-skills.md) — related
-- [Tree-thinking gains from the experimental curriculum were retained on an unannounced closed-book posttest given 5–6 weeks after primary instruction](tree-thinking-gains-retained-unannounced-delayed-posttest.md) — related
+- [Students in sections taught with an experimental tree-thinking curriculum gained more than business-as-usual sections on an unannounced closed-book posttest given 5–6 weeks after the main instruction](tree-thinking-gains-retained-unannounced-delayed-posttest.md) — related
 - [Evolutionary sequence instruction was ineffective: nearly half of students incorrectly included autapomorphies as evidence for a relationship](evolutionary-sequence-autapomorphy-error.md) — related
 - [Students reify visually depicted cladogram relationships, and understanding cladograms as subsets of the complete Tree of Life may be the fundamental difficulty in acquiring tree-thinking expertise](reifying-subsets-of-tree-of-life-fundamental-difficulty.md) — related

@@ -41,7 +41,7 @@ A strategy of delivering patient communication training online and building a sh
 
 - [Patient communication training significantly increases medical physics graduate students' self-reported confidence on four communication measures](../claims/confidence-gains-patient-communication-training-medphys.md) [+W]
 - [Participant self-evaluation scores rose from the preparation encounter to the application encounter in one single-group pre-post study, but the change was not statistically significant](../claims/self-evaluation-scores-nonsignificant-increase.md) [~W]
-- [Simulated-patient-rated communication performance increases significantly from pre- to postinstruction encounters](../claims/simulated-patient-competence-scores-increase-postlecture.md) [+W]
+- [Simulated patients rated eight medical physics trainees' communication higher after a short training than before it](../claims/simulated-patient-competence-scores-increase-postlecture.md) [+W]
 - [Simulated patients rate participants significantly higher than participants rate themselves in the postinstruction encounter](../claims/simulated-patients-rate-higher-than-self-evaluation.md) [+W]
 
 ## Related Strategies

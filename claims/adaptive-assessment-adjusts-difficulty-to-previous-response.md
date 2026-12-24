@@ -45,5 +45,5 @@ Descriptive account in the article's review of adaptive service types (type (d))
 
 
 ## Related Claims
-- [Case study shows tutor scaffolding lowers estimated task difficulty after errors while student ability rises steadily](case-study-scaffolding-lowers-difficulty-ability-rises.md) — related
+- [In one tutoring dialogue, a knowledge-tracing model estimated lower task difficulty after the tutor broke down a missed question, and gradually rising student ability](case-study-scaffolding-lowers-difficulty-ability-rises.md) — related
 - [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) — related

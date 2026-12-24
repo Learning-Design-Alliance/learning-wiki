@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Dyads requested nearly half as many total on-demand hints as individual self-explainers while solving Andes physics problems
-description: Dyads requested nearly half as many total on-demand hints as individual self-explainers while solving Andes physics problems
+title: "Dyads requested about half as many on-demand hints as individual self-explainers while solving Andes physics problems"
+description: "Dyads requested about half as many on-demand hints as individual self-explainers while solving Andes physics problems"
 id: joint-explanation-fewer-on-demand-hints
 status: review
 generated:
@@ -9,26 +9,25 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2008
-source_checked: 2026-12-06
 sources:
   - id: robert-gm-hausmann-2008
     resource: "https://doi.org/10.48550/arXiv.0806.0599"
     title: "Robert G.M. Hausmann, Brett van de Sande, Carla van de Sande, and Kurt VanLehn. (2008). Productive Dialog During Collaborative Problem Solving. [doi:10.48550/arXiv.0806.0599](https://doi.org/10.48550/arXiv.0806.0599)"
     author: Robert G.M. Hausmann, Brett van de Sande, Carla van de Sande, and Kurt VanLehn
-    q: 2
+    q: 3
     i: 3
     kind: causal
     rigour: 1
 ---
 
-# Dyads requested nearly half as many total on-demand hints as individual self-explainers while solving Andes physics problems
+# Dyads requested about half as many on-demand hints as individual self-explainers while solving Andes physics problems
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2008 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
+> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Individuals in the self-explanation condition requested nearly twice as many on-demand hints (M = 94.09, SD = 51.92) as dyads in the joint-explanation condition (M = 48.57, SD = 39.59), d = 1.05. [→ Robert G.M. Hausmann 2008](#robert-gm-hausmann-2008)
+`q3 i3` Individuals in the self-explanation condition requested nearly twice as many on-demand hints (M = 94.09, SD = 51.92) as dyads in the joint-explanation condition (M = 48.57, SD = 39.59), d = 1.05. [→ Robert G.M. Hausmann 2008](#robert-gm-hausmann-2008)
 
 ## Evidence
 
@@ -36,7 +35,7 @@ sources:
 
 Robert G.M. Hausmann, Brett van de Sande, Carla van de Sande, and Kurt VanLehn. (2008). Productive Dialog During Collaborative Problem Solving. [doi:10.48550/arXiv.0806.0599](https://doi.org/10.48550/arXiv.0806.0599)
 
-`q2 · i3` · `causal · r1`
+`q3 · i3` · `causal · r1`
 
 Same 39-participant experiment; total on-demand hints collapsed across all four problems and averaged over students per condition; one-way ANOVA gave "F(1, 23) = 6.20, p = .020, d = 1.05", described as statistically and practically significant.
 

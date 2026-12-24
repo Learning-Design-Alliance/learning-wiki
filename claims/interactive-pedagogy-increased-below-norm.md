@@ -45,7 +45,7 @@ Survey-based models of instructional climate for below-norm students. "almost a 
 
 
 ## Related Claims
-- [Double-dose algebra substantially increased interactive pedagogy for low-skill students (.55 SD, p<.001), unexplained by classroom compositional changes](double-dose-increased-interactive-pedagogy-low-skill.md) — possibly the same claim (merge candidate)
+- [After the double-dose algebra policy, low-skill students reported much more interactive teaching (0.55 SD), and class composition did not explain it](double-dose-increased-interactive-pedagogy-low-skill.md) — possibly the same claim (merge candidate)
 - [Double-dose algebra policy increased academic demand for both high- and low-skill students, with below-norm students' gains not attributable to peer ability changes](double-dose-algebra-increased-academic-demand-both-groups.md) — related
 - [The double-dose policy led schools to track algebra classes by entering math skills, making classrooms more homogeneous in ability](double-dose-induced-algebra-tracking.md) — related
 - [Chicago's double-dose algebra policy raised algebra test scores for both low-skill and high-skill students](double-dose-algebra-raised-test-scores-both-skill-groups.md) — related

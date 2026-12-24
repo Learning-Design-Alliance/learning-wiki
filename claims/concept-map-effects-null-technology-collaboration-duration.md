@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s10648-024-09877-y"
     title: "Dimitris Anastasiou · Clare Nangsin Wirngo · Pantelis Bagos. (2024). The Effectiveness of Concept Maps on Students' Achievement in Science: A Meta-Analysis. Educational Psychology Review. https://doi.org/10.1007/s10648-024-09877-y"
     author: Dimitris Anastasiou · Clare Nangsin Wirngo · Pantelis Bagos
-    q: 3
+    q: 4
     i: "?"
     kind: quant-synthesis
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Technology type, collaboration level, and intervention duration show no significant differences in concept-mapping effects
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3`
+> **Evidence** · 1 study · quant-synthesis `r2` · `q4`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Pencil-and-paper vs. digitalized maps, individual vs. collaborative construction, and intervention duration did not significantly moderate effects. [→ Dimitris Anastasiou · Clare Nangsin Wirngo · Pantelis Bagos 2024](#dimitris-anastasiou-clare-nangsin-wirngo-pantelis-bagos-2024)
+`q4 i?` Pencil-and-paper vs. digitalized maps, individual vs. collaborative construction, and intervention duration did not significantly moderate effects. [→ Dimitris Anastasiou · Clare Nangsin Wirngo · Pantelis Bagos 2024](#dimitris-anastasiou-clare-nangsin-wirngo-pantelis-bagos-2024)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Dimitris Anastasiou · Clare Nangsin Wirngo · Pantelis Bagos. (2024). The Effectiveness of Concept Maps on Students' Achievement in Science: A Meta-Analysis. Educational Psychology Review. https://doi.org/10.1007/s10648-024-09877-y
 
-`q3 · i?` · `quant-synthesis · r2`
+`q4 · i?` · `quant-synthesis · r2`
 
 Moderator analyses reported as non-significant with detailed data not shown in the article; no effect sizes or test statistics are printed for these moderators.
 

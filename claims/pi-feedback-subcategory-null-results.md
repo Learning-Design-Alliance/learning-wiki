@@ -46,5 +46,5 @@ Secondary analyses of the same RCT comparing PI and physician feedback on three 
 
 ## Related Claims
 - [Both feedback providers mentioned only a small share of possible checklist items](low-feedback-coverage-both-providers.md) — related
-- [PI and physician feedback show no statistically significant difference in overall matching with gold-standard ratings](pi-feedback-matches-gold-standard-equally.md) — possibly the same claim (merge candidate)
+- [Feedback from trained patient instructors and from physicians on a physical examination shows no statistically significant difference in how well it matches gold-standard video ratings](pi-feedback-matches-gold-standard-equally.md) — possibly the same claim (merge candidate)
 - [Students rate physician feedback quality significantly better than PI feedback](students-rate-physician-feedback-better.md) — related

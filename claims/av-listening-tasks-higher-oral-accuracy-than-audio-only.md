@@ -43,12 +43,12 @@ Independent samples t-test on post-test accuracy (percentage of error-free claus
 > "Mean scores of accuracy in group 1 is (M=85.88, SD=7.15), and in group 2 is (M=80.86, SD=3.66). Significance of the t-test is 0.008."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract says students were randomly assigned; the methods say they were assigned "on the basis of scores obtained from pre-test". The random assignment was taken as stated.
 
 ## Related Claims
 - [The audio-visual and audio-only groups were homogeneous in general L2 proficiency before treatment](pet-homogeneity-av-a-groups.md) — related
 - [EFL learners taught with dictogloss tasks significantly outperform learners taught with dicto-phrase tasks on listening comprehension posttests](dictogloss-outperforms-dicto-phrase-listening.md) — related
-- [Video-based listening instruction produced a larger score improvement than audio-based instruction in an Indonesian EFL high-school experiment](video-beats-audio-listening-gain.md) — related
+- [An Indonesian high-school class taught EFL listening with video gained more on a listening test (21 points) than a class taught with audio (8 points)](video-beats-audio-listening-gain.md) — related
 - [Iranian pre-intermediate EFL learners' listening comprehension scores rose significantly from pre-test to post-test after video-based tasks, in a within-group test with no between-group comparison reported](video-based-tasks-improve-listening-comprehension.md) — related
 - [PowerPoint-enhanced teaching (visual input) produced significantly better listening comprehension post-test scores than traditional teaching for Iranian intermediate EFL learners](powerpoint-visual-input-improves-efl-listening-comprehension.md) — related
 - [Experimental group showed greater accuracy in discourse analysis](sct-tblt-accuracy-advantage.md) — related

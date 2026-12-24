@@ -66,7 +66,7 @@ Borchers et al.'s quasi-experiment with 82 ninth-graders using Mathtutor found a
 ## Related Claims
 - [The classroom testing effect transfers to mismatched test formats, but consistent quiz–exam formats yield a significantly larger effect (g = 0.531 vs. g = 0.399).](format-consistency-moderates-classroom-testing-effect.md) — related
 - [Students with lower baseline performance (below the 50th percentile) showed significantly greater math achievement gains with ASSISTments than matched virtual peers](assistments-low-performers-significant-gains.md) — related
-- [Effects of ITSs are mitigated when compared to non-intelligent tutoring systems: three of four comparisons found no significant difference in learning gains](its-vs-non-intelligent-ts-mitigated.md) — related
+- [Intelligent tutoring systems show mixed results against non-intelligent tutoring systems: of five K-12 studies one review describes, two favoured the intelligent system and three found no significant difference](its-vs-non-intelligent-ts-mitigated.md) — related
 - [Most ITS-versus-teacher studies in K-12 report a positive effect of ITSs on student performance, with medium-to-large effect sizes](its-vs-teacher-k12-positive-effects.md) — related
 - [Students' self-assessments of their practical performance are higher than tutor assessments](student-self-assessment-higher-than-tutors.md) — related
 - [Effects are larger when practice and test modalities match; cross-modality transfer is limited](modality-matching-larger-effects.md) — related

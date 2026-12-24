@@ -46,6 +46,6 @@ Qualitative content analysis of ten focus group discussions with 42 nurse midwiv
 
 ## Related Claims
 - [Informants across professions reported enhanced self-efficacy and reduced stress after multi-professional PPH simulation training](enhanced-self-efficacy-reduced-stress-pph-simulation.md) — related
-- [Informants valued realistic scenarios and repetitive practice as learning features that changed clinical PPH behaviour](realism-repetition-valued-pph-simulation.md) — related
+- [Informants valued realistic scenarios and repetitive practice, which they said changed how they handled postpartum haemorrhage in the clinic](realism-repetition-valued-pph-simulation.md) — related
 - [Training was perceived to establish shared understanding, responsibility, and leadership during PPH emergencies, including mobilized response to calls for help](shared-understanding-leadership-pph-teamwork.md) — related
 - [Debriefing and reflective learning were perceived to change mindsets and transfer to clinical practice, including new ward morning reports](debriefing-reflection-transfer-pph-training.md) — related

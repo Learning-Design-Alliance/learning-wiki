@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulation-tool training yields higher injection skill scores at first injection, pre-discharge, and one month after discharge
-description: Simulation-tool training yields higher injection skill scores at first injection, pre-discharge, and one month after discharge
+title: "Diabetic patients trained with a simulation tool scored higher on insulin injection skills than traditionally trained patients at first injection, before discharge and one month after discharge"
+description: "Diabetic patients trained with a simulation tool scored higher on insulin injection skills than traditionally trained patients at first injection, before discharge and one month after discharge"
 id: simulation-training-higher-injection-skill-scores
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# Simulation-tool training yields higher injection skill scores at first injection, pre-discharge, and one month after discharge
+# Diabetic patients trained with a simulation tool scored higher on insulin injection skills than traditionally trained patients at first injection, before discharge and one month after discharge
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2`
@@ -55,7 +55,7 @@ Liang K, Xie Q, Nie J, Deng J. (2021). Study on the effect of education for insu
 
 `q2 · i?` · `causal · r2`
 
-Results of the 120-patient study using a 20-item self-designed insulin pen questionnaire scored 1 point per factor; medians "18.0 points,16/19 vs 12.0 points,11/14, P < .001".
+Results of the 120-patient quasi-experiment, in which patients were allocated alternately to the two groups, using a 20-item self-designed insulin pen questionnaire scored 1 point per factor; medians "18.0 points,16/19 vs 12.0 points,11/14, P < .001".
 
 > "the score of the first subcutaneous injection in the test group was significantly higher than that in the control group (median, 25/75-percentile 18.0 points,16/19 vs 12.0 points,11/14, P < .001)"
 
@@ -80,7 +80,7 @@ One-month follow-up (face-to-face, phone, or WeChat) in the same study; both gro
 > "One month later, the score for operation skill in the 2 groups was higher than that before discharge (P < .01), and the score in the trial group was higher than that in the control group (median, 25/75-percentile 18.0 points, 17/19 vs 13.0points, 12/15, P < .001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article says patients were "randomly assigned", but describes alternate allocation (first patient to intervention, second to control) and calls the design quasi-experimental.
 
 ## Related Claims
 - [Simulation-tool training shortens the detailed teaching and mastery stages of insulin injection learning compared with traditional training](simulation-tool-shortens-insulin-injection-learning-time.md) — related

@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i?` Children in the simultaneous condition produced the Equalizer strategy in spoken explanations significantly more than children in either sequential condition. [→ Congdon Eliza L. 2017](#congdon-eliza-l-2017)
-`q2 i?` A post-hoc bootstrapped mediation analysis found a significant indirect effect of condition on composite follow-up performance through Equalizer strategy use. [→ Congdon Eliza L. 2017 (2)](#congdon-eliza-l-2017-2)
+`q2 i?` A post-hoc bootstrapped mediation analysis found a significant indirect effect of condition, through Equalizer strategy use, on a composite score of all generalization problems and the follow-up basic problems. [→ Congdon Eliza L. 2017 (2)](#congdon-eliza-l-2017-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Congdon Eliza L., Novack Miriam A., Brooks Neon, Hemani-Lopez Naureen, O'Keefe L
 
 `q2 · i?` · `causal · r2`
 
-Post-hoc mediation analysis (Figure 5) on the same sample: condition predicted EQ use, EQ use predicted composite follow-up performance, and the direct effect of condition became non-significant (β = 1.02, p = .41) when EQ use was included.
+Post-hoc mediation analysis (Figure 5) on the same sample: condition predicted EQ use, EQ use predicted the composite score (all generalization problems plus the follow-up basic problems), and the direct effect of condition became non-significant (β = 1.02, p = .41) when EQ use was included.
 
 > "A bootstrapping estimation approach with 1000 samples (Preacher & Hayes, 2004) confirmed that there was a significant indirect effect of condition on the composite performance score through use of the EQ strategy produced prior to all of the problems included in creating the composite score (point estimate = 2.35, 95% confidence interval =.740 to 4.784)."
 

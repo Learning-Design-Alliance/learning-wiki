@@ -46,6 +46,6 @@ Comparison of individual writing-test scores between the first and second cycles
 
 ## Related Claims
 - [EFL students' research proposal writing scores rose from pre-test to post-test across two action-research cycles in one uncontrolled pre-post study, with cycle-two average score 85.8 above the success criterion](team-based-discovery-learning-improves-research-proposal-writing.md) — related
-- [First-cycle underperformance was attributed to low-quality student-generated questions that failed to represent journal article patterns](question-quality-limited-first-cycle-outcomes.md) — related
-- [Simplifying journal articles and providing glossaries of unfamiliar terms preceded the second-cycle improvement in proposal writing](simplification-and-glossary-supported-second-cycle-gains.md) — related
+- [First-cycle underperformance was attributed partly to student-generated questions that lacked detail and missed the patterns of the journal articles](question-quality-limited-first-cycle-outcomes.md) — related
+- [Second-cycle gains in proposal writing followed several changes, including simplified journal articles, glossaries, clearer worksheets and more practice](simplification-and-glossary-supported-second-cycle-gains.md) — related
 - [School cycle (age/grade level) significantly affects vocabulary test performance, with first-cycle pupils scoring lowest](school-cycle-affects-vocabulary-scores.md) — related

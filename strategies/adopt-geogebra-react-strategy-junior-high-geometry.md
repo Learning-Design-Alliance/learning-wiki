@@ -46,7 +46,7 @@ The article recommends that mathematics teachers consider using the GeoGebra-aid
 - [The mean percentage of student errors on mathematical representation was lower for REACT-strategy students (21.74%) than for traditionally taught students (47.92%)](../claims/react-lower-mean-error-percentage-than-traditional.md) [+W]
 - [Students with high spatial ability score higher on understanding of geometry concepts than students with low spatial ability in both teaching conditions](../claims/spatial-ability-main-effect-geometry-understanding.md) [~W]
 - [GeoGebra visualizations with slider controllers were perceived as useful and did not advantage mathematics students](../claims/geogebra-visualization-valued.md) [~W]
-- [Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment](../claims/structured-inquiry-higher-geometry-concept-understanding.md) [+W]
+- [A class taught geometry with structured inquiry scored significantly higher on a concept test than a conventionally taught class](../claims/structured-inquiry-higher-geometry-concept-understanding.md) [+W]
 
 ## Related Strategies
 

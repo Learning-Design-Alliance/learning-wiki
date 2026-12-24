@@ -65,6 +65,6 @@ One-way ANOVA of IPI across continents in the full-course analysis. Tukey HSD po
 
 ## Related Claims
 - [Nonresponsive students scored significantly lower than always responsive students on seven measures and higher on problem behavior](nonresponders-posthoc-pairwise-deficits.md) — related
-- [The read-note-and-discuss task type ranked highest, followed by read-and-discuss, with read-and-think and read-and-write equal](read-note-discuss-task-type-highest-reading-performance.md) — related
+- [Within one task-based reading class, students scored highest on read-note-and-discuss tasks and, by the printed mean differences, lowest on read-and-discuss tasks](read-note-discuss-task-type-highest-reading-performance.md) — related
 - [Introvert students achieved more under Roundtable while extrovert students achieved more under Clustering](trait-technique-match-tukey-pattern.md) — related
 - [Across the full course, IPI distinguishes non-dropouts from dropouts and viewers from active students, but does not cleanly separate statement achievers from non-achievers](ipi-full-course-partition-differences.md) — reports the opposite

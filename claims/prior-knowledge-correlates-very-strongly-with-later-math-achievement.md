@@ -44,10 +44,10 @@ The review compiles zero-order correlations from published meta-analyses (each w
 
 ## Discussion
 
-Read with [Prior knowledge determines new learning](prior-knowledge-determines-new-learning.md): a high correlation between earlier and later achievement is what a stable rank order would produce, whether or not prior knowledge speeds new learning.
+Read with [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md): a high correlation between earlier and later achievement is what a stable rank order would produce, whether or not prior knowledge speeds new learning.
 
 ## Related Claims
 
 - [Mathematics achievement correlates more strongly with learners' knowledge, skills and cognitive abilities than with their personality traits, goals or emotions](math-achievement-relates-more-to-knowledge-and-abilities-than-personality.md)
-- [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — a broader claim this one bears on
+- [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — a broader claim this one bears on
 - [General and fluid intelligence correlate strongly with mathematics achievement (r = .41 to .62), and the fluid-intelligence correlation is larger in older samples](intelligence-correlates-strongly-with-math-achievement.md) — related

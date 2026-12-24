@@ -39,7 +39,7 @@ The article's practical recommendation is that group mental tests give teachers,
 ## Claims
 
 - [Brighter pupils tend to work below capacity: the authors argue the greatest wastage exists among the brightest children, who may keep up to group averages while working under their ability](../claims/bright-children-below-capacity.md) [+W]
-- [The Binet-Simon scale accurately graded fairly minute individual differences in mental ability within same-age groups, as validated against teacher and principal judgments](../claims/binet-simon-grades-individual-differences.md) [+W]
+- [In 194 children under twelve, average Binet-Simon results fell in step with teachers' ratings from very bright to very dull](../claims/binet-simon-grades-individual-differences.md) [+W]
 
 ## Related Strategies
 

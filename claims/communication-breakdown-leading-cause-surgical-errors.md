@@ -47,5 +47,5 @@ The commentary narrates Gawande's study of errors reported by surgeons at three 
 
 ## Related Claims
 - [Most aviation errors stem from poor decision making rather than technical skill deficiency, and fewer than half of surgical errors are technical](decision-making-dominates-errors-aviation-surgery.md) — related
-- [In Critical Care simulation sessions, knowledge-based mistakes and lapses (Reason) and communication breakdown and poor team performance (Round) were the most commonly observed errors, while violations and sloths were least frequent](simulation-error-frequency-reason-round.md) — related
+- [After Critical Care simulation sessions, participants and tutors most often reported knowledge-based mistakes and lapses (Reason) and frequent communication breakdown and poor team performance (Round), and least often violations and sloths](simulation-error-frequency-reason-round.md) — related
 - [Non-technical skills have the same magnitude of impact on surgical outcome as surgical technique, yet have been historically underemphasized in surgical training](nontechnical-skills-equal-impact-surgical-outcome.md) — a broader claim this one bears on

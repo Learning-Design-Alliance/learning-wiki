@@ -65,6 +65,6 @@ The authors' interpretation of the between-group result in the Discussion: "stud
 
 ## Related Claims
 - [Peer-led and instructor-led groups showed no significant differences in knowledge, debriefing experience, satisfaction, or self-confidence after simulation](no-group-differences-debriefing-outcomes.md) — reports the opposite
-- [Peer-led debriefing improves undergraduate medical students' non-technical skills in simulated crises as effectively as instructor-led debriefing](peer-led-debriefing-as-effective-as-instructor-led.md) — reports the opposite
+- [Medical students' non-technical skills in simulated crises rose after both peer-led and instructor-led debriefing, with no significant difference between them](peer-led-debriefing-as-effective-as-instructor-led.md) — reports the opposite
 - [Both peer-led and instructor-led debriefing groups made significant knowledge gains from pre-test to post-test](knowledge-gains-both-debriefing-groups.md) — related
 - [Students in the peer-led group reported positive experiences with peer-led simulated teaching, citing a better atmosphere but a lack of professional authority](positive-student-experience-peer-led-debriefing.md) — related

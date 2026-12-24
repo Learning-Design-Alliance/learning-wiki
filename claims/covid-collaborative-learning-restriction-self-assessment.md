@@ -45,4 +45,4 @@ Authors' interpretive discussion (type e) linking COVID-19 conditions to self-as
 
 
 ## Related Claims
-- [The benefits of social interaction during online classes have limits: more is not always better, quality matters, and some students may find interactive courses burdensome](social-interaction-limits-not-panacea.md) — related
+- [More social interaction in online classes may not always be better: the authors of a survey study caution that quality matters and that some students may find interactive courses burdensome](social-interaction-limits-not-panacea.md) — related

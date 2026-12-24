@@ -89,7 +89,7 @@ Four experiments on how chunks help working memory. Chunking improved recall not
 | [Miller 1956](https://doi.org/10.1037/h0043158) | q2 · review · r? | i? | this claim |
 | [Cowan 2001](https://doi.org/10.1017/s0140525x01003922) | q2 · review · r? | i? | this claim |
 | [Thalmann et al. 2019](https://doi.org/10.1037/xlm0000578) | q3 · causal · r? | i? | this claim |
-| Furukawa 1978 | q2 · causal · r1 | i1; i? | [Short chunking study outlines produce higher test performance than long chunking study out](short-cso-improves-test-performance.md) (supports); [High CPC students outperform low CPC students only on the delayed posttest under the chunk](cpc-difference-delayed-posttest-only.md) (qualifies) |
+| Furukawa 1978 | q2 · causal · r1 | i1; i? | [Psychology students scored higher on chapter tests after studying with short chunking outlines than with long ones](short-cso-improves-test-performance.md) (supports); [After learning with the chunking method, students with high cognitive processing capacity scored slightly higher than those with low capacity on a three-month delayed test only](cpc-difference-delayed-posttest-only.md) (qualifies) |
 | Do 2024 | q1 · causal · r1 | i? | [A dissertation retells Ericsson's digit-recall experiment, in which deliberate practice let a subject recall far more than seven digits](deliberate-practice-expands-memory-capacity.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -113,8 +113,8 @@ This has a direct design consequence: chunking imposed from outside only helps w
 - [Collaborative learning distributes cognitive load across multiple working memories, aiding learning of high-load tasks](collaborative-learning-collective-working-memory-advantage.md) — related
 - [Two subsets of rational-number CCS items demand working memory capacities of 4 or 5 units respectively](rational-number-item-subsets-capacity-demands.md) — related
 - [Children's understanding of whole number advances by one developmental level per additional unit of working memory capacity](whole-number-ccs-one-level-per-wm-unit.md) — related
-- [Short chunking study outlines produce higher test performance than long chunking study outlines](short-cso-improves-test-performance.md) — a narrower finding that bears on this claim
-- [High CPC students outperform low CPC students only on the delayed posttest under the chunking method](cpc-difference-delayed-posttest-only.md) — a narrower finding that bears on this claim
+- [Psychology students scored higher on chapter tests after studying with short chunking outlines than with long ones](short-cso-improves-test-performance.md) — a narrower finding that bears on this claim
+- [After learning with the chunking method, students with high cognitive processing capacity scored slightly higher than those with low capacity on a three-month delayed test only](cpc-difference-delayed-posttest-only.md) — a narrower finding that bears on this claim
 - [Failure to obtain a testing effect with immediate tests may be partly due to working memory depletion](testing-effect-working-memory-depletion-immediate-tests.md) — related
 - [Cognitive Load Theory has traditionally used slot-based working memory capacity models](clt-traditionally-used-slot-models.md) — related
 - [Standard unconstrained neural networks do not naturally separate working memory from long-term memory or impose human-like capacity limits](unconstrained-neural-networks-lack-memory-capacity-limits.md) — related

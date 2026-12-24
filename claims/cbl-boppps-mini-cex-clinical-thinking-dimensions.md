@@ -43,11 +43,11 @@ Randomized controlled study; students receiving emergency patients were observed
 > "Except for the medical history writing level without statistically significant difference (P > 0.05), the other four items and total scores of the experimental group were better than those of the control group, with statistically significant difference (P < 0.05), as shown in Table 2."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 p values do not follow from its t values (t = 12.438 with p = 0.021; t = 2.3335 with p = 0.002, where about 0.02 is expected), and a paired t test is named for independent groups.
 
 ## Related Claims
 - [AI-assisted CBL+FC residents show superior overall clinical competence on Mini-CEX compared with lecture controls](ai-assisted-cbl-fc-minicex-overall-competence.md) — related
-- [AI simulated-patient practice improved Mini-CEX medical interviewing and organization/efficiency scores, with no significant difference detected in professionalism, clinical judgment, counseling, or overall competence](ai-simulated-patient-minicex-domains-gynecology.md) — related
+- [Students who practised with an AI simulated patient scored higher than those who practised with an instructor-played patient on Mini-CEX interviewing and organization, with no significant difference detected in the other domains](ai-simulated-patient-minicex-domains-gynecology.md) — related
 - [BOPPPS-CBL raises Mini-CEX clinical competence scores in six of seven dimensions but not physical examination skills](boppps-cbl-mini-cex-six-dimensions-higher.md) — related
 - [Integrated online-PBL-CBL teaching improves overall Mini-CEX clinical competence but not its individual sub-dimensions](online-pbl-cbl-minicex-overall-competence-gain.md) — related
 - [Interns taught with combined sandwich-case teaching scored higher than traditionally taught interns on all seven Mini-CEX dimensions, including clinical judgment and communication skills](sandwich-case-teaching-higher-mini-cex-scores.md) — related

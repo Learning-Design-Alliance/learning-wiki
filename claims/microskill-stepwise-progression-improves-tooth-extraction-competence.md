@@ -9,7 +9,6 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: wu-zongxi-2026
     resource: "https://doi.org/10.1016/j.identj.2026.111097"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` The intervention group achieved significantly higher modified DOPS scores than the control group (94.60 ± 3.97 vs 88.25 ± 6.41; mean difference 6.35; Cohen's d = 1.19). [→ Wu Zongxi 2026](#wu-zongxi-2026)
@@ -38,7 +37,7 @@ Wu Zongxi, Wang Mingyue, Luo Xueting, Liu Xiangqi, Yang Le, Gao Siyong, Zhang Si
 
 `q3 · i3` · `causal · r2`
 
-Randomized pilot study of 40 fifth-year dental students allocated 1:1 during an 8-week oral surgery rotation. End-of-rotation competence was assessed using a modified DOPS scale by two blinded examiners. The intervention group scored higher, with
+Randomized pilot study of 40 fifth-year dental students allocated 1:1 during an 8-week oral surgery rotation. End-of-rotation competence was assessed using a modified DOPS scale by two blinded examiners. The intervention group scored higher at the end of the rotation; no baseline skill test was reported, and the authors call the findings exploratory.
 
 > "The mean modified DOPS score was 94.60 ± 3.97 in the experimental group and 88.25 ± 6.41 in the control group. Welch's independent-samples t test showed a significant between-group difference, with a mean difference of 6.35 points (95% CI, 2.91-9.79; P < .001; Cohen's d = 1.19)"
 

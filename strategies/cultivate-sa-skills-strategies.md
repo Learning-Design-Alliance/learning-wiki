@@ -45,7 +45,7 @@ The review recommends deliberate instructional strategies for developing SA skil
 
 ## Claims
 
-- [Self-assessment alone may not significantly impact academic performance; effects depend on integration into a broader formative framework](../claims/sa-alone-insufficient-for-performance.md) [~W]
+- [A review of self-assessment in medical education found two studies with little association between self-assessment and academic performance, and advises combining it with feedback and reflection](../claims/sa-alone-insufficient-for-performance.md) [~W]
 - [Regular self-assessment enhances knowledge, clinical and surgical performance, and non-technical skills in medical learners](../claims/sa-enhances-learning-level-outcomes.md) [+W]
 - [Coupling self-assessment with external feedback and explicit benchmarks improves learners' self-assessment accuracy and dialogue quality](../claims/sa-feedback-benchmarks-improve-accuracy.md) [+W]
 - [Most of the 39 reviewed studies found positive effects of self-assessment on attitudes and skills, while a minority found no significant associations linked to contextual variables](../claims/sa-majority-positive-effects-review.md) [+W]

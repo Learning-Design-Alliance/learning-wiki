@@ -47,6 +47,6 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [Flipped learning directly predicts expository essay writing ability (R2 = .359)](flipped-learning-direct-effect-expository-essay.md) — related
-- [Self-directed learning ability and autonomous motivation each significantly and partially mediate the effect of flipped classroom on physical activity.](sdl-and-am-partially-mediate-fc-pa.md) — related
+- [Self-directed learning ability and autonomous motivation each statistically accounted for part of the flipped classroom's association with self-reported physical activity](sdl-and-am-partially-mediate-fc-pa.md) — related
 - [Being taught with flipped learning predicts higher self-rated writing autonomy among Grade 9 students (β = .533)](flipped-learning-direct-effect-writing-autonomy.md) — related
 - [Writing autonomy predicts expository essay writing ability (R2 = .516)](writing-autonomy-predicts-expository-writing-ability.md) — related

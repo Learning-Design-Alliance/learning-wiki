@@ -46,4 +46,4 @@ Secondary observational finding from the same cohort comparison, reported with a
 
 ## Related Claims
 - [No significant differences between blended and on-site groups in passing the final exam or knowledge test on first attempt](no-group-difference-first-attempt-passing.md) — related
-- [Blended learning students achieved higher final statistics scores than on-site students, with a medium effect size (d = 0.43)](blended-higher-final-statistics-score.md) — related
+- [Medical students who chose a blended statistics course had higher final scores than on-site students (d = 0.43), but not after adjusting for prior grades and knowledge test score](blended-higher-final-statistics-score.md) — related

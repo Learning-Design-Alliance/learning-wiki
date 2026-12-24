@@ -40,7 +40,7 @@ A Title VII Grant-funded dual language program at Leigh Elementary School in Pho
 
 ## Claims
 
-- [Contrary to program guidelines, English acquisition was given priority over Spanish acquisition in practice](../claims/english-priority-over-spanish-in-practice.md) [+W]
+- [In one dual-language program, an observer found signs that English was favoured over Spanish, contrary to the program's guidelines](../claims/english-priority-over-spanish-in-practice.md) [+W]
 - [Students segregated into language cliques whenever allowed to choose peer interactions, despite the 50-50 enrollment design](../claims/language-clique-segregation-peer-choice.md) [+W]
 
 ## Related Elements

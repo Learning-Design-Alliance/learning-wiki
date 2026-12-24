@@ -65,5 +65,5 @@ Second simulation comparing a single examiner's marks with a basket of marks fro
 
 
 ## Related Claims
-- [In MRCP(UK) PACES/nPACES, no examiners showed significant sex bias and only one examiner showed evidence consistent with ethnic bias](no-sex-bias-one-ethnic-bias-examiner.md) — related
+- [In MRCP(UK) PACES and nPACES, no examiner showed significant sex bias after correction for multiple tests, and only one showed apparent ethnic bias in both formats](no-sex-bias-one-ethnic-bias-examiner.md) — related
 - [BME candidates performed less well than White candidates on all five assessments (P < .001)](bme-candidates-underperform-all-five-assessments.md) — related

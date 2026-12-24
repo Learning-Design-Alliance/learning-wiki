@@ -45,6 +45,5 @@ Cross-cutting pattern identified in the review's thematic synthesis (Table 3) ac
 
 
 ## Related Claims
-- [Pharmacy students reported strong engagement and positive reactions to the campaign as an experiential learning activity.](pharmacy-students-strong-engagement-experiential-campaign.md) — a narrower finding that bears on this claim
 - [Pharmacy students in one Korean simulation-based IPE study did not increase self-efficacy, attributed to scenarios limiting pharmacists' active problem-solving roles](pharmacy-students-self-efficacy-null-scenario-role-limits.md) — related
 - [Prior discipline studies of IF-AT cards show mixed learning outcomes: significant advantages in nursing, physics and human resources, but equivalent scores in athletic training and pharmacy](ifat-prior-discipline-evidence-mixed.md) — related

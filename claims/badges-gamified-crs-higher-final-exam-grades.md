@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students using the badge-equipped gamified response system RB-G-SIDRA obtained higher final exam grades than students using the non-gamified SIDRA and the ranking-only R-G-SIDRA.
-description: Students using the badge-equipped gamified response system RB-G-SIDRA obtained higher final exam grades than students using the non-gamified SIDRA and the ranking-only R-G-SIDRA.
+title: "Across three academic-year cohorts, students using the gamified response system with badges (RB-G-SIDRA) obtained higher final exam grades than those using non-gamified SIDRA or the gamified R-G-SIDRA without badges"
+description: "Across three academic-year cohorts, students using the gamified response system with badges (RB-G-SIDRA) obtained higher final exam grades than those using non-gamified SIDRA or the gamified R-G-SIDRA without badges"
 id: badges-gamified-crs-higher-final-exam-grades
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Students using the badge-equipped gamified response system RB-G-SIDRA obtained higher final exam grades than students using the non-gamified SIDRA and the ranking-only R-G-SIDRA.
+# Across three academic-year cohorts, students using the gamified response system with badges (RB-G-SIDRA) obtained higher final exam grades than those using non-gamified SIDRA or the gamified R-G-SIDRA without badges
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

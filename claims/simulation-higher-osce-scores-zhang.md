@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups
-description: Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups
+title: "Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups"
+description: "Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups"
 id: simulation-higher-osce-scores-zhang
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups
+# Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -61,7 +61,7 @@ Narrative review attributing this to Zhang et al.'s study in which students were
 - [The DwGJ group outperformed the control group on OSCE-based practical skill assessment after the course](dwgj-cbl-higher-osce-skill-scores.md) — related
 - [VR-trained students outperformed control students in all three assessed competency modules in both assessment modes](vr-cataract-three-module-subscore-advantage.md) — related
 - [Students who participated in at least three simulation modules improved OSCE scores 15–20% above baseline at Fujian Medical University](simulation-modules-osce-score-improvement.md) — a narrower finding that bears on this claim
-- [Flipped classroom students outperform classic classroom students on nearly all OSCE item-group clusters, with non-significant differences in two clusters (BLS AED ABCDE and Stroke management)](flipped-classroom-osce-item-group-clusters.md) — a narrower finding that bears on this claim
+- [Flipped classroom students score higher than classic classroom students on 19 of 22 OSCE item-group clusters, with no significant difference on two and a lower score on one (stroke basic measures)](flipped-classroom-osce-item-group-clusters.md) — a narrower finding that bears on this claim
 - [Communication simulation training raises senior medical students' informed consent OSCE scores under the UCD rubric versus standard clinical learning (mean grade C to B+, effect size 0.79)](cst-improves-consent-osce-ucd-rubric.md) — a narrower finding that bears on this claim
 - [Communication between participants improved markedly in the simulation group](simulation-improved-team-communication.md) — a narrower finding that bears on this claim
 - [The intervention group receiving lecture plus clinical simulation showed greater cognitive-performance improvement (67.8%) than the control group receiving lecture plus routine training (57.4%), a statistically significant intergroup difference](pph-simulation-outperforms-lecture-intergroup.md) — related
@@ -74,7 +74,7 @@ Narrative review attributing this to Zhang et al.'s study in which students were
 - [A brief mentored simulation session added to didactic teaching improves coronary angiographic interpretation test scores more than didactic teaching alone](simulation-plus-didactic-improves-angiographic-interpretation.md) — related
 - [Simulation training is reported as the most effective way to train surgeons' non-technical skills](simulation-most-effective-nts-training-review.md) — related
 - [First-year medical students with enhanced medical improv training scored significantly higher on ECRS-rated OSCE communication than students with no medical improv](enhanced-medical-improv-higher-ecrs-osce-scores.md) — a narrower finding that bears on this claim
-- [Integrated training (simulation plus critical thinking strategies) yields higher OSCE performance than simulation-only training in nursing students](integrated-training-higher-osce-performance.md) — related
+- [Nursing students given integrated training (simulation plus critical thinking strategies) scored higher on an OSCE than students given simulation-only training](integrated-training-higher-osce-performance.md) — related
 - [Training on standardized patients yields a small but statistically significant improvement in OSCE scores compared with traditional seminars](standardized-patients-small-osce-improvement.md) — related
 - [Full hands-on participants rated the educational environment higher than lecture-only observers on the DREEM (P=0.038)](abcs3-full-participants-higher-dreem-than-observers.md) — related
 - [Didactic lectures produced greater knowledge gain than asynchronous computer-based modules for novice learners in an acute care course](didactic-beats-asynchronous-knowledge-gain-novices.md) — related

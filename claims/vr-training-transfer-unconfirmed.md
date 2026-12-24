@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Transfer of VR training gains to real clinical practice remains unconfirmed
-description: Transfer of VR training gains to real clinical practice remains unconfirmed
+title: "A trial of VR endoscopy training tested skills only in simulated settings, so transfer to clinical practice was not verified"
+description: "A trial of VR endoscopy training tested skills only in simulated settings, so transfer to clinical practice was not verified"
 id: vr-training-transfer-unconfirmed
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: zhang-yunyun-2026
     resource: "https://doi.org/10.1186/s12909-026-09576-y"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Transfer of VR training gains to real clinical practice remains unconfirmed
+# A trial of VR endoscopy training tested skills only in simulated settings, so transfer to clinical practice was not verified
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The study's skill evaluations occurred only in simulated settings, so whether training gains transfer to authentic clinical performance was not verified. [→ Zhang Yunyun 2026](#zhang-yunyun-2026)
@@ -51,7 +50,7 @@ The authors' own limitation statement: all outcome data came from standardized s
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — related
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](vr-enhances-practical-skill-acquisition-with-barriers.md) — related
 - [Only one included study assessed predictive validity, showing a curriculum including body donor lab sessions improved real-patient laparoscopic performance over conventional training](single-predictive-validity-study-palter.md) — reports the opposite
-- [Simulation-based training transferred to real clinical settings: the simulator group improved on assessments with pregnant volunteers from 53.5 ± 8.8 to 74.1 ± 12.0](sbme-transfers-to-real-clinical-obstetric-ultrasound-performance.md) — related
+- [Residents trained only on a simulator scored higher when scanning real pregnant volunteers (53.5 to 74.1), a larger gain than residents trained on volunteers (53.3 to 62.9)](sbme-transfers-to-real-clinical-obstetric-ultrasound-performance.md) — related
 - [Technology-enhanced simulation improves knowledge, procedural skills, teamwork behaviors, and transfer to practice](simulation-improves-knowledge-skills-teamwork-transfer.md) — reports the opposite
 - [Whether RCDP skill gains transfer to real clinical care and are retained over time remains untested](rcdp-transfer-and-retention-untested.md) — related
 - [Evaluation of the auscultation lab is limited to Kirkpatrick level one perception data, with insufficient data on knowledge retention in clinical practice](auscultation-lab-evaluation-limited-to-level-one.md) — related

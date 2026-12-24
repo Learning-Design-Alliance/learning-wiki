@@ -17,7 +17,7 @@ sources:
 # Use the EMF to inform explicit instruction and assessment of troubleshooting skills in laboratory courses
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (2 qualitative), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 2 studies (2 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 Beyond characterizing model-based reasoning, the authors position the EMF as a tool for curricular transformation of laboratory courses. They state that "our work will inform explicit instruction and assessment of troubleshooting skills in electronics courses," aligning with the AAPT Lab Guidelines that identify troubleshooting as an important learning outcome of the undergraduate laboratory curriculum.
@@ -42,10 +42,10 @@ Beyond characterizing model-based reasoning, the authors position the EMF as a t
 
 ## Claims
 
-- [Students engage in model-based reasoning throughout the troubleshooting process, with EMF phases interacting within a troubleshooting cycle](../claims/students-model-based-reasoning-throughout-troubleshooting.md) [+W]
+- [In an analysed excerpt, one pair of physics students used model-based reasoning throughout troubleshooting, moving between model construction, prediction, comparison and proposal](../claims/students-model-based-reasoning-throughout-troubleshooting.md) [+W]
 - [The framework reliably captures and differentiates students' model-based reasoning in think-aloud lab interviews](../claims/framework-captures-and-differentiates-student-reasoning.md) [+W]
 - [Troubleshooting in the lab can become rapid model-based reasoning cycles of qualitative prediction and test](../claims/model-based-troubleshooting-episodes.md) [+W]
-- [Model Construction enables Prediction, which in turn facilitates the Split-Half troubleshooting strategy](../claims/model-construction-enables-prediction-and-split-half.md) [+W]
+- [For one pair of physics students, constructing a model of the circuit enabled a prediction, which facilitated the Split-Half troubleshooting strategy](../claims/model-construction-enables-prediction-and-split-half.md) [+W]
 - [Comparison judgments of good-enough agreement support fault localization: students eliminated the functional Stage 1 and concluded the problem was in Stage 2](../claims/comparison-good-enough-agreement-localizes-faults.md) [+W]
 - [Students in an upper-division physics lab engage in meaningful modeling of measurement tools, not just knob-turning](../claims/students-meaningfully-model-measurement-tools.md) [+W]
 

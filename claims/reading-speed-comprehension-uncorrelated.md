@@ -53,6 +53,6 @@ Pearson's Correlation Analysis on the full sample of 68 students found no signif
 - [Students read marginally faster on iPad than paper, though not statistically significant overall](ipad-reading-speed-marginally-faster.md) — related
 - [Peer problems show a significant inverse correlation with reading comprehension (r = -.304)](peer-problems-inverse-correlation-reading-comprehension.md) — related
 - [Metacognitive strategy use correlates positively with EFL reading comprehension achievement (r = .54)](metacognitive-strategy-use-reading-achievement-correlation.md) — related
-- [ASL proficiency correlates positively with English reading comprehension among deaf adults](asl-proficiency-correlates-reading-comprehension-deaf.md) — related
+- [ASL proficiency correlates positively with English reading comprehension among deaf university students and graduates](asl-proficiency-correlates-reading-comprehension-deaf.md) — related
 - [SERDA oral reading metrics correlate with DMT and AVI classifications (0.32–0.88), with speed and WCPM metrics outperforming ability estimates](serda-metrics-correlate-dmt-avi.md) — related
 - [School B students read significantly faster on iPad than paper](school-b-ipad-significantly-faster.md) — related

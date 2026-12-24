@@ -46,7 +46,7 @@ A statement in Section III.B (Online Laboratory Experiences) reporting prior res
 
 ## Related Claims
 - [Virtual laboratories match physical laboratories on conceptual mastery, with domain-specific advantages and disadvantages](virtual-matches-physical-conceptual-mastery.md) — related
-- [Custom home experiment kits for remote introductory physics labs met critical learning goals, with students perceiving benefits beyond simulations or instructor-provided data](home-experiment-kits-met-critical-learning-goals.md) — related
+- [Students in a remote introductory physics lab reported learning from home experiment kits in ways simulations or supplied data would not allow, and the instructors judged that the kits met most course learning goals](home-experiment-kits-met-critical-learning-goals.md) — related
 - [About 79% of students judged traditional learning more effective than e-learning for developing practical, clinical and laboratory skills](traditional-learning-preferred-for-practical-skills-79-percent.md) — reports the opposite
 - [Simulations can supplement experiential learning where hands-on activities are absent](simulations-supplement-hands-on-physics.md) — related
 - [Conducting physics laboratory courses remained a problem online, with teacher workarounds including virtual labs, low-cost equipment sent to homes, and data provided for analysis](online-physics-lab-instruction-workarounds.md) — related

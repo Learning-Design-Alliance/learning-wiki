@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i?` In a nationally representative double-blind clinical trial with 8,775 9th-graders and 223 math teachers, the growth mindset intervention lowered fixed-mindset beliefs for all intervention students, but only students taught by growth-mindset teachers showed significant math-grade improvements. [→ Fitz 2025](#fitz-2025)
-`q2 i?` Meta-analyses find economically disadvantaged and academically high-risk students benefit from growth mindset interventions even though effects on the overall population are weaker and debated. [→ Fitz 2025 (2)](#fitz-2025-2)
+`q3 i?` Meta-analyses find economically disadvantaged and academically high-risk students benefit from growth mindset interventions even though effects on the overall population are weaker and debated. [→ Fitz 2025 (2)](#fitz-2025-2)
 
 ## Evidence
 
@@ -81,7 +81,7 @@ The review reports that meta-analyses find benefits concentrated among "economic
 - [In Study 1, the revised growth mindset intervention reduced choosing easy over hard math problems more than the original intervention (d=.19)](revised-mindset-intervention-greater-challenge-seeking-study1.md) — a narrower finding that bears on this claim
 - [The growth mindset intervention successfully fostered mindset beliefs but this did not transfer to learning outcomes](mindset-belief-fostered-without-outcome-change.md) — related
 - [When delivered by master's students, the intervention additionally improved growth mindsets and standardized math achievement](moma-masters-student-mindset-achievement-effects.md) — related
-- [Field experiment: strategic mindset intervention benefited academically prepared students' strategy use, with no significant benefit detected for average or lower-performing students](strategic-mindset-field-intervention-moderated-by-preparedness.md) — related
+- [Field experiment: strategic mindset intervention increased academically prepared students' reported use of effective learning strategies, with no significant benefit detected for average or lower-performing students](strategic-mindset-field-intervention-moderated-by-preparedness.md) — related
 - [In STEM courses taught by instructors with more fixed mindsets, underrepresented minority students' grade gaps are larger than in growth-mindset instructors' courses](fixed-mindset-instructors-larger-racial-grade-gaps.md) — related
 - [Growth mindset beliefs are positively associated with academic achievement in nearly all nations, with stronger associations among structurally disadvantaged students](growth-mindset-achievement-association-global.md) — related
 - [Growth mindsets associate with higher US mathematics scores but slightly lower Chinese mathematics scores (country × mindset interaction)](mindset-math-association-reversed-china-us.md) — related

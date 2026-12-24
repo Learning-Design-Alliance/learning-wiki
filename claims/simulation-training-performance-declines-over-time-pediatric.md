@@ -47,4 +47,4 @@ Cross-sectional observational comparison of 107 emergency physicians and residen
 ## Related Claims
 - [Clinical level of experience does not correlate with performance on rare pediatric emergency procedures after simulation training.](experience-does-not-predict-pediatric-skill-retention.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
-- [Technical and non-technical ACLS skills decline by 12 months post-training across all simulation groups](acls-skill-decline-at-twelve-months.md) — related
+- [ACLS skills appeared to decline by 12 months after simulation training in all three training groups, a descriptive trend based on the 11 of 62 trainees still assessed](acls-skill-decline-at-twelve-months.md) — related

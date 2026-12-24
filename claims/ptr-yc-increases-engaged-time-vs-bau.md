@@ -14,8 +14,8 @@ sources:
     resource: "https://doi.org/10.1177/0271121417724874"
     title: "Glen Dunlap, Phillip Strain, Janice K. Lee, Jaclyn Joseph, and Nancy Leech. (2018). A Randomized Controlled Evaluation of Prevent-Teach-Reinforce for Young Children. Topics in Early Childhood Special Education. https://doi.org/10.1177/0271121417724874"
     author: Glen Dunlap, Phillip Strain, Janice K. Lee, Jaclyn Joseph, and Nancy Leech
-    q: 4
-    i: 2
+    q: 3
+    i: 1
     kind: causal
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # PTR-YC increases preschool children's directly observed engaged time more than business-as-usual
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q4` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q4 i2` In an RCT, directly observed engaged time increased significantly more from pretest to posttest for the PTR-YC group than for the BAU group, with a small interaction effect. [→ Glen Dunlap 2018](#glen-dunlap-2018)
+`q3 i1` In an RCT, directly observed engaged time increased significantly more from pretest to posttest for the PTR-YC group than for the BAU group, with a small interaction effect. [→ Glen Dunlap 2018](#glen-dunlap-2018)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Glen Dunlap, Phillip Strain, Janice K. Lee, Jaclyn Joseph, and Nancy Leech. (2018). A Randomized Controlled Evaluation of Prevent-Teach-Reinforce for Young Children. Topics in Early Childhood Special Education. https://doi.org/10.1177/0271121417724874
 
-`q4 · i2` · `causal · r2`
+`q3 · i1` · `causal · r2`
 
 Momentary time sampling of three 10-min video samples per child at pre- and posttest in the classroom-level RCT; mixed ANOVA showed a significant time-by-group interaction, "F(1, 151) = 7.56, p = .007", ηp² = .048, with similar pretest engagement and much higher PTR-YC posttest engagement.
 
@@ -51,7 +51,7 @@ Momentary time sampling of three 10-min video samples per child at pre- and post
 - [PTR-YC reduces preschool children's problem behavior more than business-as-usual, as measured by the SSIS problem behavior subscale](ptr-yc-reduces-ssis-problem-behavior-vs-bau.md) — related
 - [Typical early childhood providers implemented PTR-YC with very high fidelity, while BAU classrooms completed almost none of the process steps](ptr-yc-high-fidelity-by-typical-providers.md) — related
 - [Teachers receiving BEST in CLASS showed higher observed adherence and competence in delivering the intervention practices at posttest than comparison teachers](best-in-class-higher-adherence-competence.md) — related
-- [SSIS-CIP produces small-to-medium positive effects on teacher-rated social skills in primary-grade classrooms](ssis-cip-teacher-rated-social-skills-effects.md) — related
+- [SSIS-CIP raised teacher-rated social skills by a small amount in primary classrooms, mainly in classes that started low, with no difference in independently observed social behavior](ssis-cip-teacher-rated-social-skills-effects.md) — related
 - [PFS reduces teacher-reported problem behavior (SSiS) in preschoolers](pfs-reduces-teacher-reported-problem-behavior.md) — related
 - [Behavioral functioning improves significantly across all intervention groups in similar magnitude](behavioral-improvement-equivalent-across-groups.md) — related
 - [JASPER gains in joint engagement generalize to the classroom, with children engaging their teachers significantly more than PEI children](jasper-classroom-generalization-joint-engagement.md) — related

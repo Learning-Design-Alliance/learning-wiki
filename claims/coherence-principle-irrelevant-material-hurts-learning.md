@@ -101,7 +101,7 @@ Program of controlled experiments in the author's lab comparing concise versus e
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should interesting but unneeded material be cut?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **11 distinct studies** (7 causal, 2 quant-synthesis, 1 theoretical, 1 design), `q1`–`q4`, 3 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should interesting but unneeded material be cut?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **12 distinct studies** (8 causal, 2 quant-synthesis, 1 theoretical, 1 design), `q1`–`q4`, 4 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -115,7 +115,8 @@ Program of controlled experiments in the author's lab comparing concise versus e
 | Garner et al. 1992 | q2 · causal · r? | i? | [Interesting but irrelevant details can impair comprehension and transfer, with effects tha](seductive-details-effect.md) (qualifies) |
 | [Sanchez and Wiley 2006](https://doi.org/10.3758/bf03193412) | q3 · causal · r? | i? | [Interesting but irrelevant details can impair comprehension and transfer, with effects tha](seductive-details-effect.md) (qualifies) |
 | Merging Cognitive Science and Curriculum to Strengthen Middle School Math 2014 | q1 · design · r1 | i? | [A WestEd research bulletin reports a curriculum revision that replaced a decorative photog](decorative-images-distract-from-math-problems.md) (supports) |
-| Nist 1985 | q3 · causal · r? | i3 · large effect, η² = .21; i2 · medium effect, η² = .12 | [Relevancy of emphasized text directs attention and influences test performance](relevancy-of-emphasis-directs-attention.md) (supports) |
+| Nist 1985 | q3 · causal · r? | i3 · large effect, η² = .21; i2 · medium effect, η² = .12 | [Test scores follow whether relevant or irrelevant text is underlined, though in one of two](relevancy-of-emphasis-directs-attention.md) (supports) |
+| Smart & Bruning 1973 | q3 · causal · r2 | i2 · medium effect, eta = .462 for relevance (a correlation-type measure) | [Test scores follow whether relevant or irrelevant text is underlined, though in one of two](relevancy-of-emphasis-directs-attention.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -144,17 +145,17 @@ Program of controlled experiments in the author's lab comparing concise versus e
 - [A separation prompt does not improve learning with seductive details, and higher integration avoidance predicts worse transfer, disfavouring the disruption explanation](separation-prompt-fails-disruption-disfavored.md) — a narrower finding that bears on this claim
 - [The voluntary/involuntary attention distinction in the embedded-processes model maps onto signaling, coherence, and split-attention principles](voluntary-involuntary-attention-distinction-explains-multimedia-principles.md) — related
 - [A WestEd research bulletin reports a curriculum revision that replaced a decorative photograph in a math problem with a problem-relevant sketch, on the developers' view that such photographs distract students](decorative-images-distract-from-math-problems.md) — related
-- [Relevancy of emphasized text directs attention and influences test performance](relevancy-of-emphasis-directs-attention.md) — related
+- [Test scores follow whether relevant or irrelevant text is underlined, though in one of two experiments irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md) — related
 - [No seductive details effect on transfer was observed, and no definitive conclusions about comprehension effects can be drawn from the multiple-choice transfer data](no-transfer-effect-seductive-details.md) — reports the opposite
 - [Adding seductive details to multimedia instruction significantly worsens recall of pertinent content compared with instruction without seductive details](seductive-details-worsen-recall-versus-control.md) — related
 - [The relevance and level of students' knowledge moderates activation effectiveness: mobilizing irrelevant information impaired comprehension, while open-ended mobilization benefited students with lower topic knowledge more](knowledge-relevance-and-level-moderate-activation-effects.md) — related
-- [Coherence principle: people learn better when extraneous material is excluded rather than included (d = 0.86 across 19 tests)](coherence-principle-extraneous-material-effect.md) — possibly the same claim (merge candidate)
+- [Coherence principle: people learn better when extraneous material is excluded rather than included (effect size 0.86 across 19 tests)](coherence-principle-extraneous-material-effect.md) — possibly the same claim (merge candidate)
 - [Redundant and decorative elements, including emotional design embellishments, can enhance learning despite constituting potential extraneous load](emotional-design-redundancy-enhance-learning.md) — reports the opposite
 - [Weeding seductive details fostered learning only in a mandatory (high-reward) learning situation, not a voluntary one](weeding-effective-only-mandatory-learning.md) — related
 - [Embodied action can harm learning when it adds motor demands, redundant cues, or irrelevant activity without improving understanding](action-hurts-when-adding-motor-demands.md) — a narrower finding that bears on this claim
 - [The authors propose a humor principle: humor may not improve learning of particular items but may drive learners to preferentially select a course](proposed-humor-principle-course-selection.md) — related
-- [In the lab study, adding irrelevant information impaired performance only among low-working-memory participants in the distal condition](irrelevant-info-impairs-low-kmax-distal.md) — a narrower finding that bears on this claim
-- [Age coherence between pedagogical agent and learning material fosters learning (study 2)](age-coherence-agent-material-fosters-learning.md) — a narrower finding that bears on this claim
+- [In the lab study, adding irrelevant information impaired performance only among low-working-memory participants in the distal condition, a pattern resting on a marginally significant interaction](irrelevant-info-impairs-low-kmax-distal.md) — a narrower finding that bears on this claim
+- [Matching a pedagogical agent's age to the age the learning text is aimed at raised transfer but not retention (study 2)](age-coherence-agent-material-fosters-learning.md) — a narrower finding that bears on this claim
 - [Background music with lyrics impaired reading comprehension and listening performance, especially under high linguistic load](lyrical-bgm-interference.md) — a narrower finding that bears on this claim
 - [Materials-only instruction with increasing irrelevant propositions improves experimental problem-solving accuracy for children with MD](materials-only-improves-md-experimental-problem-solving.md) — reports the opposite
 - [Visual elements of video may distract test takers and impose cognitive load during listening assessment](video-visuals-distract-test-takers.md) — a narrower finding that bears on this claim

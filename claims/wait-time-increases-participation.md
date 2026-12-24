@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Wait time increased student participation in classroom discussion
-description: Wait time increased student participation in classroom discussion
+title: "In one 4th-grade class, more students raised their hands when teacher candidates allowed wait time than when they did not"
+description: "In one 4th-grade class, more students raised their hands when teacher candidates allowed wait time than when they did not"
 id: wait-time-increases-participation
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.11114/jets.v4i11.1915"
     title: "Michele Hollingsworth Koomen. (2016). Practitioner Inquiry with Early Program Teacher Candidates. Journal of Education and Training Studies. https://doi.org/10.11114/jets.v4i11.1915"
     author: Michele Hollingsworth Koomen
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Wait time increased student participation in classroom discussion
+# In one 4th-grade class, more students raised their hands when teacher candidates allowed wait time than when they did not
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Allowing wait time before calling on students increased the average number of students raising their hands from 1.6 to 3.6. [→ Koomen 2016](#koomen-2016)
+`q1 i?` An average of 3.6 students raised their hands when teacher candidates followed wait-time recommendations, against 1.6 when they allowed no wait time. [→ Koomen 2016](#koomen-2016)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Michele Hollingsworth Koomen. (2016). Practitioner Inquiry with Early Program Teacher Candidates. Journal of Education and Training Studies. https://doi.org/10.11114/jets.v4i11.1915
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Emma, Carol and Ellie's 4th grade study across 5 lessons and 68 questions found that without wait time an average of 1.6 students raised their hands, compared with 3.6 when following Rowe's recommendations. Three students answered nearly 40% of questions.
 

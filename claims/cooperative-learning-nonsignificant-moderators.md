@@ -38,7 +38,7 @@ sources:
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Moderator analyses in Table 2 for these five variables showed non-significant Q-between tests (e.g., CLM Q=1.58, p=.21; outcome type Q=.16, p=.69; quality Q=.35, p=.55). No effect sizes are printed for these contrasts.
+Moderator analyses in Table 2 for these five variables showed non-significant Q-between tests (e.g., CLM Q=1.58, p=.21; outcome type Q=.16, p=.69; quality Q=.35, p=.55). Each subgroup has a pooled effect, for example .53 for computer-supported (k=3) and .78 for face-to-face (k=20), but no size is printed for the contrasts, and groups this small could hide a real difference.
 
 > "In addition, it was observed that the average effect sizes of meta-analysis studies did not differ statistically according to CLM, learning outcome type, quality level, publication bias status, and basic research type."
 
@@ -51,7 +51,7 @@ Moderator analyses in Table 2 for these five variables showed non-significant Q-
 |---|---|---|---|
 | [Öztürk 2023](https://doi.org/10.29329/epasr.2023.600.13) | q3 · quant-synthesis · r2 | i?; i2 | this claim; [The effect of cooperative learning differs by the location of the meta-analysis studies, w](cooperative-learning-location-moderator.md) (qualifies) |
 | Blosser 1993 | q2 · review · r3 | i? | [Cooperative learning shows benefits for gifted and high-ability students, though long-term](cooperative-learning-gifted-students.md) (qualifies) |
-| [Özgür Tutal 2026](https://doi.org/10.1038/s41598-026-50770-1) | q2 · causal · r1 | i2; i? | [CCCT participation improved prospective teachers' attitudes towards cooperativeness (g = 0](ccct-improved-cooperativeness-attitudes.md) (qualifies); [Prospective teachers' qualitative feedback credited CCCT with communication, teamwork and ](ccct-qualitative-strengths-challenges.md) (qualifies) |
+| [Özgür Tutal 2026](https://doi.org/10.1038/s41598-026-50770-1) | q2 · causal · r1 | i2; i? | [Prospective teachers' self-reported attitudes towards cooperativeness were more positive after two weeks of CCCT than before (one group, g = 0.751)](ccct-improved-cooperativeness-attitudes.md) (qualifies); [Prospective teachers' qualitative feedback credited CCCT with communication, teamwork and ](ccct-qualitative-strengths-challenges.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

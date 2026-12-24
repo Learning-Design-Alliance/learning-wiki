@@ -28,7 +28,7 @@ sources:
 # Activation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 30 claims (13 for, 15 mixed, 2 against) · 34 studies (16 causal, 8 review, 6 quant-synthesis, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q4` · 6 of 34 report an effect size · 22 claims rest on one study
+> **Evidence** · 29 claims (13 for, 14 mixed, 2 against) · 40 studies (21 causal, 8 review, 7 quant-synthesis, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q4` · 10 of 40 report an effect size · 16 claims rest on one study
 
 ## Conditional relationship
 
@@ -74,7 +74,7 @@ These observations can shift confidence between explanations; none identifies a 
 - [Advance organizers improve learning](../claims/advance-organizers-improve-learning.md) [+M]: two meta-analyses (135 and 112 studies) associate designer-authored organizers with better learning and retention; one reports a small mean effect (0.21 on learning, from a conference version of the analysis), larger for high-ability (0.23) than low-ability learners (0.13), and the other found no special benefit for low-ability or low-knowledge learners. Effect sizes were unweighted and mostly on immediate tests; the evidence predates modern designs. It does not predict that organizers help those who know least. Partly checked: 1 of 3 entries pass, the rest could not be confirmed (abstract).
 - [Pretesting enhances learning](../claims/pretesting-enhances-learning.md) [+M]: in laboratory experiments with undergraduates, attempting questions on not-yet-read material, then reading it, beat equivalent extra study time on a later test of the same material (Experiment 1: 75% against 56%, d = 1.1), even for items answered wrongly at pretest; reading the questions without attempting them helped less. The exact delay to the later test is not reported on the claim page, and the materials were expository text, trivia and word pairs. It supports a question-first form of activation, not open recall of what one knows. Not yet checked against its sources.
 - [Misconceptions interfere with new learning](../claims/misconceptions-interfere-with-new-learning.md) [~M]: a meta-analysis and a review of conceptual-change interventions in science and reading report that standard exposition rarely dislodges misconceptions, and that interventions producing conceptual conflict, or refutation text, were more effective. This is the limiting condition: surfacing an inaccurate idea is expected to help only if the instruction then confronts it. Both entries were read as abstracts; no pooled effect is recorded. Not settled: the abstract available could not confirm the entries.
-- [Prior knowledge determines new learning](../claims/prior-knowledge-determines-new-learning.md) [~M]: a meta-analysis of 8,776 effect sizes finds prior knowledge strongly correlated with later knowledge (r = .534) but almost unrelated to normalized learning gains (r = −.059), with a prediction interval from −.688 to .621. It is correlational and does not test activation; it qualifies the assumption that prior knowledge reliably helps new learning, which the activation rationale rests on. Not yet checked against its sources.
+- [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](../claims/prior-knowledge-determines-new-learning.md) [~M]: a meta-analysis of 8,776 effect sizes finds prior knowledge strongly correlated with later knowledge (r = .534) but almost unrelated to normalized learning gains (r = −.059), with a prediction interval from −.688 to .621. It is correlational and does not test activation; it qualifies the assumption that prior knowledge reliably helps new learning, which the activation rationale rests on. Not yet checked against its sources.
 
 Keep each study's learners, prompt, duration, comparator, outcome and delay when transporting these results. The six claims differ in design, comparator and outcome; do not rank them by effect label.
 
@@ -86,7 +86,7 @@ Each question below links a general claim that gathers the studies behind it int
 - Do designer-made organizers that relate new content to the known help, and for whom? [Advance organizers produce a small average learning benefit, larger for high-ability than for low-ability learners](../claims/advance-organizers-improve-learning.md) [+S]: 8 distinct studies.
 - Does asking questions on the material before it is taught improve later learning of it? [Pretesting enhances learning](../claims/pretesting-enhances-learning.md) [+S]: 4 distinct studies.
 - What should follow when the knowledge activated is a misconception? [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](../claims/misconceptions-interfere-with-new-learning.md) [~S]: 4 distinct studies.
-- Does knowing more beforehand mean learning more from the instruction? [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [~M]: 3 distinct studies.
+- Does knowing more beforehand mean learning more from the instruction? [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](../claims/prior-knowledge-determines-new-learning.md) [~M]: 3 distinct studies.
 
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02: claims this page cited before the 2026-10-02 rewrite and not used as core evidence above. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
@@ -95,12 +95,12 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [~S] — not settled: the text available could not confirm the entries (abstract)
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S] — not settled: the text available could not confirm the entries (abstract)
 - [High-confidence errors are more likely than low-confidence errors to be corrected on a later test after feedback.](../claims/high-confidence-errors-improve-retention.md) [~M] — not settled: the text available could not confirm the entries (abstract)
-- [Learning Is Initiative Construction Old New Knowledge](../claims/learning-is-initiative-construction-old-new-knowledge.md) [+W]
+- [Constructivist theory holds that learners actively build meaning by relating new knowledge to what they already know, so teaching should start from students' prior knowledge](../claims/learning-is-initiative-construction-old-new-knowledge.md) [+W]
 - [Students' appropriation of class interaction practices was mediated by prior sociohistorical educational experiences](../claims/prior-practices-mediate-class-interaction-appropriation.md) [~W]
 - [ELLs attempted academic terminology from prior lessons, with experience mediating their connection to the concept of vibration](../claims/experience-mediate-connection-academic-language-vibration.md) [+W]
 - [Problem-based tutorial discussion of a relevant problem before studying an expository text increases the number of accurate propositions recalled from that text](../claims/pbl-discussion-prior-to-text-increases-free-recall.md) [+W] — attached 2026-10-18 from W.S. de Grave et al. (2001), which proposed "Activate prior knowledge through small-group problem discussion before assigning a text to study"; tests this page's relationship.
-- [Teaching reading comprehension with prior knowledge questions improves primary pupils' reading comprehension performance](../claims/prior-knowledge-questions-improve-reading-comprehension.md) [+W] — attached 2026-11-01 from Hanna Onyi Yusuf et al. (2013), which proposed "Curriculum planners and textbook writers should embed prior knowledge questions in reading comprehension materials"; tests this page's relationship.
-- [Topic preparation produced the highest listening comprehension scores among the four treatment groups](../claims/topic-preparation-highest-listening-scores.md) [+W] — attached 2026-11-02 from Rouhi et al. (2014), which proposed "Activate learners' schematic background knowledge of the topic before a listening task"; tests this page's relationship.
+- [Primary pupils taught reading comprehension with prior knowledge questions scored higher on a comprehension post-test than pupils at another school given their usual lessons](../claims/prior-knowledge-questions-improve-reading-comprehension.md) [+W] — attached 2026-11-01 from Hanna Onyi Yusuf et al. (2013), which proposed "Curriculum planners and textbook writers should embed prior knowledge questions in reading comprehension materials"; tests this page's relationship.
+- [Topic preparation gave higher listening comprehension scores than previewing questions alone or no support, but not significantly higher than repeated input](../claims/topic-preparation-highest-listening-scores.md) [+W] — attached 2026-11-02 from Rouhi et al. (2014), which proposed "Activate learners' schematic background knowledge of the topic before a listening task"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 
@@ -122,8 +122,7 @@ The present evidence does not establish an optimal activation format or duration
 - [PS-I effectiveness did not depend on the breadth of prior knowledge activated, but on activation of relevant prior knowledge](../claims/relevant-not-breadth-prior-knowledge-activation.md) [~W]
 - [The recall benefit of prior problem-based discussion applies to both explanatory and descriptive propositions, with no interaction between treatment and proposition type](../claims/pbl-recall-benefit-general-not-explanation-specific.md) [+W]
 - [Activated prior knowledge must be relevant to the task; irrelevant knowledge can hamper learning](../claims/relevance-irrelevant-knowledge-hampers.md) [~W]
-- [Teachers in the study context commonly fail to activate students' prior knowledge despite stating it in lesson notes](../claims/teachers-fail-to-activate-prior-knowledge.md) [~W]
-- [Pre-reading annotations made with VPEN revealed students' prior knowledge and preparation, helping the instructor prepare the lecture in advance](../claims/prereading-annotations-inform-instructor.md) [+W]
+- [One instructor reported that students' pre-reading annotations in VPEN showed him their prior knowledge and preparation and helped him plan the lecture](../claims/prereading-annotations-inform-instructor.md) [+W]
 
 ## Related Principles
 
@@ -206,7 +205,7 @@ Activation is most useful when new content will make more sense if learners firs
 # Take students' previous knowledge and experience as the growth point of new knowledge
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (2 qualitative, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 3 studies (2 causal, 1 quant-synthesis), `q3` · 1 of 3 report an effect size
 
 ## Description
 The article recommends that teaching start from what learners already know: "teaching should take students’ previous knowledge and experience as the growth point of new knowledge". Teachers should prepare in two fields before class — analyzing curriculum standards and textbooks to confirm teaching targets, and analyzing students' previous knowledge and experiences — then guide students to produce new knowledge from original ones, connecting new and old knowledge. The article grounds this in Ausubel's meaning-study view that the only important factor affecting study is what learners have known.

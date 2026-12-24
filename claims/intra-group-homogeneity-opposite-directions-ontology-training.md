@@ -46,5 +46,5 @@ Secondary outcome analysis of the same randomized controlled trial, comparing in
 
 ## Related Claims
 - [Guideline-based ontology training did not significantly increase the similarity of students' ontology artefacts to expert gold-standard ontologies](no-significant-gold-standard-similarity-effect-ontology-training.md) — related
-- [Effects of cumulative assessment between subtests two and three were inconsistent across modules: significant in two modules (one in the expected direction, one opposite) and non-significant in two modules](cumulative-assessment-subtest-2-3-inconsistent.md) — related
+- [In a cumulative assessment program, initially low scorers' gains relative to high scorers between subtests two and three were inconsistent: as expected in one module, the opposite in another, and not significant in two](cumulative-assessment-subtest-2-3-inconsistent.md) — related
 - [Essays within each tool group showed consistent homogeneity across named entities, n-grams, and topic ontology](nlp-homogeneity-ner-ngrams-ontology-within-groups.md) — related

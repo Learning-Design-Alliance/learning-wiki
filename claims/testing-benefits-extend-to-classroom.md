@@ -51,9 +51,9 @@ sources:
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Daily exams produced higher end-of-semester retention than unit tests in an introductory psychology course. [→ Brame CJ 2015](#brame-cj-2015)
+`q2 i?` Introductory psychology students who took an exam every day scored higher on an end-of-semester retention test than students who took unit tests. [→ Brame CJ 2015](#brame-cj-2015)
 `q2 i?` Repeated testing with feedback yielded final scores averaging 13% higher than repeated study with medical residents at 6 months. [→ Brame CJ 2015 (2)](#brame-cj-2015-2)
-`q2 i?` End-of-class recall practice raised statistics exam scores by about 8%, a statistically significant difference. [→ Brame CJ 2015 (3)](#brame-cj-2015-3)
+`q2 i?` Students in a statistics section that ended each class with recall practice scored about 8% higher on exams than students in sections without it, a statistically significant difference. [→ Brame CJ 2015 (3)](#brame-cj-2015-3)
 `q2 i?` Students completing all pre-exam quizzes scored significantly higher than those completing none, across ability levels. [→ Brame CJ 2015 (4)](#brame-cj-2015-4)
 
 ## Evidence

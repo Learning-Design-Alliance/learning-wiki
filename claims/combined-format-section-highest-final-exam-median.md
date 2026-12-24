@@ -61,7 +61,7 @@ Final course grade distribution across the four sections plotted in Figure 3. Th
 > "Based on the results of Figure 2 and respective discussion above, we now turn to the final grade distribution of Figure 3 in which we find student performance of section 001 to be the worst."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on the final exam formats: the text says sections 001 and 004 had the same exam of multiple-choice, fill-in and numerical questions, while Table 1 and the results say section 001 had essay questions only. Each section also had its own questions and, in part, its own instructor.
 
 ## Related Claims
 - [The DL section performed best in the skill-based assessment, which the authors attribute to taking the exam at home](dl-section-best-in-skill-based-assessment.md) — related

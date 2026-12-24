@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Unstructured peer observation without guidance produces vague, negative feedback that is unhelpful to presenters
-description: Unstructured peer observation without guidance produces vague, negative feedback that is unhelpful to presenters
+title: "When ten engineering students gave feedback on peers' seminars without guidance on what to observe, the author judged it vague, mostly negative and unhelpful to presenters"
+description: "When ten engineering students gave feedback on peers' seminars without guidance on what to observe, the author judged it vague, mostly negative and unhelpful to presenters"
 id: unstructured-peer-feedback-vague-negative
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://www.teachingenglish.org.uk/article/peer-observation"
     title: "V. Vijaya Vani. (2015). The Impact of Peer Observation and Feedback on Technical Seminar Presentations: A Constructive Model. i-manager's Journal of English Language Teaching, Vol. 5, No. 3, July-September. https://www.teachingenglish.org.uk/article/peer-observation"
     author: V. Vijaya Vani
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Unstructured peer observation without guidance produces vague, negative feedback that is unhelpful to presenters
+# When ten engineering students gave feedback on peers' seminars without guidance on what to observe, the author judged it vague, mostly negative and unhelpful to presenters
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` When students observed peers' technical seminars without guidance on what to observe, their feedback was vague, highlighted negative aspects, and was judged neither useful to observers nor presenters. [→ Vani 2015](#vani-2015)
+`q1 i?` When students observed peers' technical seminars without guidance on what to observe, their feedback was vague, highlighted negative aspects, and was judged by the author to be neither useful to observers nor presenters. [→ Vani 2015](#vani-2015)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 V. Vijaya Vani. (2015). The Impact of Peer Observation and Feedback on Technical Seminar Presentations: A Constructive Model. i-manager's Journal of English Language Teaching, Vol. 5, No. 3, July-September. https://www.teachingenglish.org.uk/article/peer-observation
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Analysis of the first spell, in which a group of 10 students observed presentations by 10 students and gave feedback without guidance. The author reports the feedback was vague, highlighted negatives, and generated confusion; the outcome was judged not useful to either group.
+Analysis of the first spell, in which a group of 10 students observed presentations by 10 students and gave feedback without guidance. The author reports the feedback was vague, highlighted negatives, and generated confusion; the outcome was judged not useful to either group. Some comments were positive but general, such as "good effort".
 
 > "It is obvious from the above “feedback” that the observers focused on elements of personal interest. It can be considered as vague and it highlighted the negative aspects of the presenters."
 
@@ -48,4 +48,4 @@ Analysis of the first spell, in which a group of 10 students observed presentati
 - [Peer observation and feedback increased student participation, interest and sense of responsibility in technical seminar presentations](peer-observation-increases-participation.md) — reports the opposite
 - [Students reported feeling more comfortable giving technical seminars before peers than before teachers](students-more-comfortable-presenting-to-peers.md) — related
 - [A structured feedback format enabled peer observers to observe systematically and helped presenters identify areas to improve](structured-peer-feedback-format-improves-presentations.md) — related
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — related
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — related

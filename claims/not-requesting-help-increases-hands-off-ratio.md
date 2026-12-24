@@ -48,4 +48,4 @@ Observational analysis within the simulation study of the association between re
 - [Reviewing resuscitation guidelines before a simulated inter-hospital transfer delays junior physicians' requests for the driver's help almost eight-fold](guideline-review-delays-requesting-help.md) — related
 - [Neither guideline review nor structured team briefing improved time to resuscitation key elements or first meaningful action in simulated inter-hospital resuscitation](micro-interventions-no-effect-resuscitation-times.md) — related
 - [Hands-off ratio of 40% in simulated rural EMS resuscitation indicates minimization of interruptions in chest compressions was not performed well](rural-ems-hands-off-ratio-40-percent.md) — related
-- [App-guided laypersons significantly delayed the call for help and first chest compression compared with unassisted controls in a simulated cardiac arrest](app-use-delays-call-and-first-compression.md) — related
+- [In a simulated cardiac arrest, pupils allowed or required to use a CPR app called for help and began chest compressions later than pupils without the app](app-use-delays-call-and-first-compression.md) — related

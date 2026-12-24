@@ -47,6 +47,6 @@ HLM results across models showed consistent negative relationships between mothe
 ## Related Claims
 - [Students in schools with more academically demanding parents report lower levels of IT integration in mathematics lessons](parental-academic-pressure-lower-it-integration.md) — related
 - [Students in schools with more positive teacher-related school learning climate report lower levels of IT integration](positive-teacher-climate-lower-it-integration.md) — related
-- [On the final exam, interleaving reduced gaps for URM students, first-generation students, students with lower mother's education, and students with weaker high school mathematics preparation](interleaving-reduces-prior-knowledge-gaps-final-exam.md) — related
+- [On a calculus final exam, gaps by URM status, first-generation status, mother's education and high school mathematics preparation were smaller or reversed in the section with interleaved homework than in the section with blocked homework](interleaving-reduces-prior-knowledge-gaps-final-exam.md) — related
 - [Prior knowledge, working memory capacity and academic self-concept positively predicted, and socioeconomic status negatively predicted, Science and Technology performance](socio-cognitive-predictors-science-performance.md) — related
 - [Students in schools with more computers per student and more IT resources report higher levels of IT integration in mathematics lessons](it-resource-availability-predicts-higher-it-integration.md) — related

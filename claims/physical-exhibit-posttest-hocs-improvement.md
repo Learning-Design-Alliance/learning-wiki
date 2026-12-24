@@ -64,7 +64,7 @@ Within-group pre/post comparison of MCQ scores testing application and analysis 
 
 
 ## Related Claims
-- [First-year medical students score higher on immediate post-session MCQs after a self-directed learning session than after a didactic lecture on the same clinical anatomy topics](sdl-posttest-scores-exceed-didactic-lecture-clinical-anatomy.md) — related
+- [First-year medical students scored higher on an immediate MCQ after self-directed learning than after a lecture on radial nerve injury, with a much smaller difference on median nerve injury](sdl-posttest-scores-exceed-didactic-lecture-clinical-anatomy.md) — related
 - [Students who began the sequence with MCQ creation showed a higher preference for the MCQ method than those who began with note-taking](mcq-first-order-increases-mcq-preference.md) — related
 - [Peer instruction outperforms self-explanation in improving comprehension of physiological concepts in first-year medical students](pi-outperforms-se-physiology-comprehension.md) — related
 - [Structured note-taking and MCQ creation as post-seminar homework produced no statistically significant difference in first-year physiotherapy students' summative exam performance](nt-vs-mcq-no-exam-performance-difference.md) — related

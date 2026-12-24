@@ -12,7 +12,7 @@ generated:
 # Music and Emotions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 5 studies (4 causal, 1 quant-synthesis), `q3`–`q4` · 0 of 5 report an effect size
+> **Evidence** · 2 claims (2 for) · 5 studies (4 causal, 1 quant-synthesis), `q3`–`q4` · 1 of 5 report an effect size
 
 ## Description
 Learners listen to selected musical excerpts and identify, name, and discuss the emotions the music evokes, then connect those responses to their own experiences. Music is a reliable elicitor of emotion — listeners consistently report felt emotions matching the perceived emotional character of a piece Juslin & Västfjäll's BRECVEMA framework describes seven mechanisms through which music arouses emotion. — which makes it a low-stakes, concrete stimulus for practicing emotional identification and expression.

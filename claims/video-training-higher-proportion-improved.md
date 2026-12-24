@@ -48,5 +48,5 @@ Proportion analysis in the per-protocol set of the cluster-randomised trial; the
 - [Attending physicians in the video group showed greater invasive candidiasis score improvements than those in the PDF group](attending-physician-ic-video-advantage.md) — related
 - [Both video and PDF training formats achieve high engagement among physicians, with no significant difference between formats](high-engagement-both-formats.md) — related
 - [Physicians' pre-training knowledge of invasive fungal disease is suboptimal, with average pre-training scores of approximately 76 out of 100](physician-ifd-knowledge-gaps.md) — related
-- [Video training produces greater post-training total questionnaire score improvements than PDF training in physicians' invasive fungal disease knowledge](video-training-superior-ifd-knowledge-gains.md) — possibly the same claim (merge candidate)
+- [Video training with PDF links raises physicians' invasive fungal disease knowledge scores more than the same content as PDFs alone](video-training-superior-ifd-knowledge-gains.md) — possibly the same claim (merge candidate)
 - [Video training yields greater score improvements than PDF training for invasive candidiasis and invasive aspergillosis knowledge](video-training-ic-ia-score-gains.md) — related

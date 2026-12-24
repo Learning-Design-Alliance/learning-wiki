@@ -17,7 +17,7 @@ sources:
 # Use iterative prompt engineering mirroring human coders' labeling processes to refine LLM classification prompts
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 design), `q2`–`q3` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The article describes an iterative prompt engineering process that mirrors human coders' labeling processes, where coders review and discuss utterances causing the most disagreement and refine their coding guidelines. The process progresses through four stages: starting with label definitions, adding category examples, adding scenario context and Command label clarification, and finally adding inter-class clarification for the most conflated labels. This strategy is described as "intuitive and effective" and proved to be "a potent strategy for enhancing classier performance with constrained datasets".

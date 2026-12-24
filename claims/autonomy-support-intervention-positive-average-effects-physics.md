@@ -45,6 +45,6 @@ Randomized experiment with 345 9th-grade students in 17 physics classrooms assig
 
 
 ## Related Claims
-- [The autonomy-supportive physics unit fostered need satisfaction, positive achievement emotions, and learning behaviors, and reduced negative emotions](autonomy-support-fosters-need-satisfaction-emotions-behaviors.md) — a narrower finding that bears on this claim
+- [Ninth graders taught an autonomy-supportive physics unit reported more need satisfaction, joy, interest and effort, and less boredom and anger, than classes taught in the regular style](autonomy-support-fosters-need-satisfaction-emotions-behaviors.md) — a narrower finding that bears on this claim
 - [Students' prior physics grades moderated the intervention's effects on three outcomes, with higher-grade students reporting greater optional choices, joy, and effort](prior-grades-moderate-autonomy-support-effects.md) — a narrower finding that bears on this claim
 - [Teachers' expectations and perceived autonomy-supportive climate are uncorrelated, making climate an unlikely consequence of expectations](expectations-climate-null-correlation.md) — related

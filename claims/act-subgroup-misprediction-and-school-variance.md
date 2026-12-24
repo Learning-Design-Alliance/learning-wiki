@@ -1,7 +1,7 @@
 ---
 type: claim
-title: ACT scores show significant subgroup misprediction by race, ethnicity, and gender that HSGPA models do not, and school-level variance is smaller among students with the same ACT score than the same HSGPA
-description: ACT scores show significant subgroup misprediction by race, ethnicity, and gender that HSGPA models do not, and school-level variance is smaller among students with the same ACT score than the same HSGPA
+title: "Models using ACT scores leave significant differences in college graduation for Asian and male students that HSGPA models do not, and school-level variance is smaller among students with the same ACT score than the same HSGPA"
+description: "Models using ACT scores leave significant differences in college graduation for Asian and male students that HSGPA models do not, and school-level variance is smaller among students with the same ACT score than the same HSGPA"
 id: act-subgroup-misprediction-and-school-variance
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 3
 ---
 
-# ACT scores show significant subgroup misprediction by race, ethnicity, and gender that HSGPA models do not, and school-level variance is smaller among students with the same ACT score than the same HSGPA
+# Models using ACT scores leave significant differences in college graduation for Asian and male students that HSGPA models do not, and school-level variance is smaller among students with the same ACT score than the same HSGPA
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r3` · `q2`
@@ -47,7 +47,7 @@ Allensworth, Elaine M., & Clark, Kallie. (2019). Are GPAs an Inconsistent Measur
 
 `q2 · i?` · `associational · r3`
 
-Comparison of demographic coefficients across the ACT and HSGPA hierarchical models (n=17,753). The article states ACT scores provide less accurate predictions of college success by race, ethnicity, and gender than HSGPAs.
+Comparison of demographic coefficients across the ACT and HSGPA hierarchical models (n=17,753). The article states ACT scores provide less accurate predictions of college success by race, ethnicity, and gender than HSGPAs; in the ACT models the Asian and male coefficients were significant, and the Black and Latino coefficients were near zero.
 
 > "The subgroup differences in college graduation rates are significantly different from zero for Asian and male students in the models that control for ACT scores, but the demographic coefficients are not significantly different from zero in the models that control for HSGPAs."
 

@@ -46,7 +46,7 @@ One-group pretest-posttest QI study with 36 nurses at pretest, 29 at posttest an
 
 ## Related Claims
 - [CBT plus high-fidelity simulation improved and sustained nurses' confidence in early recognition of sepsis over 90 days](cbt-hfs-improved-sustained-sepsis-recognition-confidence.md) — related
-- [Knowledge gains from a one-day simulation curriculum persist at three months among pre-health students who completed follow-up.](simulation-knowledge-retention-three-months.md) — reports the opposite
+- [Pre-health students' knowledge test scores were still higher three months after a one-day lecture and simulation course than before it, in a study with no comparison group](simulation-knowledge-retention-three-months.md) — reports the opposite
 - [Nursing students' knowledge of bleeding control rose from pre-training to immediately post-training and remained above pre-training levels at three months after training with a low-cost haemorrhage-control task simulator in a high-fidelity scenario, in one uncontrolled pre-post study](task-simulator-improves-bleeding-control-knowledge.md) — reports the opposite
 - [High-fidelity simulation training produced knowledge and skill gains in nursing students that persisted at three months](high-fidelity-simulation-cpr-gains-retained-3-months.md) — reports the opposite
 - [Sepsis screening compliance on the ward rose from 87.52% preimplementation to 89.48% postimplementation in one single-group pre-post study, though roughly 10% of screens remained incomplete](cbt-hfs-improved-sepsis-screening-compliance.md) — related

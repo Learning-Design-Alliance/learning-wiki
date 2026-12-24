@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students used the online lectures far more than the assigned readings, citing lack of time as the main barrier
-description: Students used the online lectures far more than the assigned readings, citing lack of time as the main barrier
+title: "Medical students in one flipped epidemiology course reported using the online lectures far more than the assigned readings, citing lack of time as the main barrier"
+description: "Medical students in one flipped epidemiology course reported using the online lectures far more than the assigned readings, citing lack of time as the main barrier"
 id: lecture-use-high-reading-use-low
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.3946/kjme.2019.122"
     title: "Sohn Sangho, Lee Young-Mee, Jung Jaehun, Cha Eun Shil, Chun Byung Chul. (2019). The flipped classroom model for an undergraduate epidemiology course. Korean Journal of Medical Education. https://doi.org/10.3946/kjme.2019.122"
     author: Sohn Sangho, Lee Young-Mee, Jung Jaehun, Cha Eun Shil, Chun Byung Chul
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.3946/kjme.2019.122"
     title: "Sohn Sangho, Lee Young-Mee, Jung Jaehun, Cha Eun Shil, Chun Byung Chul. (2019). The flipped classroom model for an undergraduate epidemiology course. Korean Journal of Medical Education. https://doi.org/10.3946/kjme.2019.122"
     author: Sohn Sangho, Lee Young-Mee, Jung Jaehun, Cha Eun Shil, Chun Byung Chul
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Students used the online lectures far more than the assigned readings, citing lack of time as the main barrier
+# Medical students in one flipped epidemiology course reported using the online lectures far more than the assigned readings, citing lack of time as the main barrier
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` A majority watched each online lecture at least once, while a majority did not read the assigned readings. [→ Sohn Sangho 2019](#sohn-sangho-2019)
-`q3 i?` Under-prepared students overwhelmingly cited lack of time, and some did not know readings were assigned. [→ Sohn Sangho 2019 (2)](#sohn-sangho-2019-2)
+`q1 i?` A majority reported watching each online lecture at least once, while a majority reported not reading the assigned readings. [→ Sohn Sangho 2019](#sohn-sangho-2019)
+`q1 i?` Under-prepared students overwhelmingly cited lack of time, and some did not know readings were assigned. [→ Sohn Sangho 2019 (2)](#sohn-sangho-2019-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Sohn Sangho, Lee Young-Mee, Jung Jaehun, Cha Eun Shil, Chun Byung Chul. (2019). The flipped classroom model for an undergraduate epidemiology course. Korean Journal of Medical Education. https://doi.org/10.3946/kjme.2019.122
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Survey of utilization and perception of pre-class materials across five sessions (Table 2). Viewing rates also "increased from 22.5% to 101% for the first three lectures". Percentages are descriptive; no effect size printed.
 
@@ -54,7 +54,7 @@ Survey of utilization and perception of pre-class materials across five sessions
 
 Sohn Sangho, Lee Young-Mee, Jung Jaehun, Cha Eun Shil, Chun Byung Chul. (2019). The flipped classroom model for an undergraduate epidemiology course. Korean Journal of Medical Education. https://doi.org/10.3946/kjme.2019.122
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Supplement 1 reasons for incomplete preparedness; additionally, 85 (36%) unprepared students said they did not know the assigned readings were to be studied beforehand. Descriptive percentages only.
 

@@ -15,7 +15,7 @@ sources:
     resource: "https://eric.ed.gov/?id=ED608115"
     title: "Li, L., Maher, B., Weiser, G., Orenstein, A., Chow, E., & Atienza, S. (2019). Hero Elementary playlist pilot study in after-school programs. San Francisco, CA: WestEd. https://eric.ed.gov/?id=ED608115"
     author: "Li, L., Maher, B., Weiser, G., Orenstein, A., Chow, E., & Atienza, S."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -24,11 +24,11 @@ sources:
 # Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Technical issues frustrated students to the point of disengagement and impeded implementation, engagement, and playlist completion. [→ Li 2019](#li-2019)
+`q1 i?` Technical issues frustrated students to the point of disengagement and impeded implementation, engagement, and playlist completion. [→ Li 2019](#li-2019)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Li, L., Maher, B., Weiser, G., Orenstein, A., Chow, E., & Atienza, S. (2019). Hero Elementary playlist pilot study in after-school programs. San Francisco, CA: WestEd. https://eric.ed.gov/?id=ED608115
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Observational and interview study of four after-school sites; educators reported unreliable tablet internet connections, scanning login failures, projector setup difficulty, and app glitches (e.g., games freezing), with the authors expecting fixes through further development of the digital assets.
+Observations and interviews at the two after-school sites that used the playlists; educators reported unreliable tablet internet connections, scanning login failures, projector setup difficulty, and app glitches (e.g., games freezing), with the authors expecting fixes through further development of the digital assets.
 
 > "Technical issues created a significant barrier to implementation and student engagement. The biggest barriers were: (1) the log-in process; (2) the logistics of using devices such as the mi-fi and the projector; and (3) various glitches in digital activities."
 
@@ -55,7 +55,7 @@ Observational and interview study of four after-school sites; educators reported
 - [Digital notebooks presented technical difficulties with projection and loading during in-school implementation.](hero-elementary-notebook-technical-difficulties-projection-loading.md) — related
 - [Motivation, internet connectivity, and hardware/software problems were widespread challenges in remote STEM courses](widespread-remote-stem-challenges-motivation-connectivity.md) — related
 - [Educators rarely facilitated connections between playlist activities or to students' lives; introductions focused on instructions and logistics, and debriefings were often unstructured reviews of the activity](educators-rarely-facilitated-connections-between-playlists.md) — related
-- [Digital game loading time caused issues but students had no significant navigation problems once the game loaded.](hero-elementary-game-loading-time-navigation-issues.md) — a narrower finding that bears on this claim
+- [Teachers reported that a science game was slow to load but that second graders navigated it without significant problems once it had loaded](hero-elementary-game-loading-time-navigation-issues.md) — a narrower finding that bears on this claim
 - [Well-designed courseware enhances efficiency, supports independent student navigation, and lets faculty focus on teaching rather than technical challenges](courseware-efficiency-usability-gateway-math.md) — related
 - [Infrastructure and access constraints were reported in 18 of 54 studies (33%) as the second higher-order technical limitation category](infrastructure-access-constraints-ai-efl.md) — related
 - [Technical difficulties were the most frequently reported implementation limitation, mentioned in ten of the thirteen studies](pepper-technical-difficulties-most-reported-limitation.md) — related
@@ -78,7 +78,7 @@ Observational and interview study of four after-school sites; educators reported
 - [Insufficient technical support, infrastructure, and resources negatively impacted uptake and learning outcomes of educational technologies in PBL](insufficient-support-infrastructure-negative-uptake.md) — a broader claim this one bears on
 - [Legal and technical issues are described as the main challenges of developing and using virtual patients](vp-challenges-legal-technical.md) — related
 - [Perceived barriers to website use include internet connection difficulties, insufficiently interactive material, and preference for paper-based materials](website-use-barriers-connection-interactivity-paper-preference.md) — related
-- [School administration reported practical difficulties with tablet implementation, including teacher workload, battery life, and off-task device use](tablet-implementation-difficulties-administration.md) — related
+- [The principal and assistant principal of one school reported practical difficulties with tablets in first grade, including teacher workload, battery life and off-task use](tablet-implementation-difficulties-administration.md) — related
 - [Iraqi EFL learners reported infrastructure, technology, and social barriers to flipped classroom implementation](fci-implementation-barriers-iraq.md) — a narrower finding that bears on this claim
 - [Students reported technical difficulties with Edmodo more than financial ones, with the small mobile screen and slow internet the top challenges](edmodo-technical-and-financial-challenges.md) — related
 - [Students report technical, typing, time, topic, presentation, and grouping challenges when participating in synchronous online forum discussions](ofd-implementation-challenges.md) — related

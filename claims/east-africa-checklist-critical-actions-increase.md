@@ -46,6 +46,6 @@ Alexander and colleagues pilot tested a context-relevant safe anesthesia checkli
 
 ## Related Claims
 - [Student nurse-midwives' knowledge of postpartum hemorrhage prevention and management rose from pre-test to post-test after simulation-based education, in one uncontrolled pre-post study (Tanzania)](simulation-education-improves-pph-knowledge-tanzanian-nurse-midwives.md) — related
-- [Anesthesiologist-led active learning yields higher 12-month theoretical knowledge retention in medical history-taking, vital signs monitoring, and safe local anesthetic dosing than theory-based instruction](anesthesiologist-led-active-learning-12-month-knowledge-retention.md) — related
+- [Dental students taught with anesthesiologist-led active learning scored higher 12 months later on basic medical history-taking, vital signs and safe anesthetic dose knowledge than the previous year's lecture cohort](anesthesiologist-led-active-learning-12-month-knowledge-retention.md) — related
 - [In-person and emailed provider education interventions did not significantly change preeclampsia screening documentation](provider-education-no-change-preeclampsia-screening.md) — related
 - [A therapeutic checklist improved trainees' management of simulated local anesthetic systemic toxicity events compared to reliance on memory](checklist-improves-last-crisis-management.md) — related

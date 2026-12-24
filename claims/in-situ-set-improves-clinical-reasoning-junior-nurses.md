@@ -69,7 +69,7 @@ Within the intervention group, Wilcoxon signed-rank tests showed self-rated clin
 - [Clinical decision-making scores of new graduate paediatric surgery nurses rose significantly after Jeffries-framework simulation training, in one uncontrolled pre/post study](jeffries-simulation-improves-clinical-decision-making-new-graduate-nurses.md) — related
 - [The review reports that high-fidelity simulation outperformed case-based discussion for clinical reasoning and leadership in paediatric emergencies](hfs-superior-case-based-discussion-reasoning.md) — related
 - [In situ simulated emergency training added to routine training raises self-rated first aid ability in junior nurses](in-situ-set-improves-first-aid-junior-nurses.md) — related
-- [In situ simulated emergency training does not significantly improve critical thinking in junior nurses](in-situ-set-no-effect-critical-thinking.md) — related
-- [Self-assessed clinical reasoning competency rises significantly on all six measured items after team-based learning](self-assessed-clinical-reasoning-competency-improves-tbl.md) — related
+- [In situ simulated emergency training added to routine training does not significantly raise self-rated critical thinking disposition in junior nurses](in-situ-set-no-effect-critical-thinking.md) — related
+- [Self-assessed clinical reasoning competency was significantly higher on all six measured items after team-based learning, in one uncontrolled pre-post study](self-assessed-clinical-reasoning-competency-improves-tbl.md) — related
 - [Choice of physical simulation setting does not seem to influence individual and team learning in simulation-based medical education](simulation-setting-does-not-influence-individual-team-learning.md) — related
 - [HFS raises students' self-rated knowledge perception and makes more students revise their prior knowledge self-assessment](hfs-raises-knowledge-perception-and-recalibration.md) — related

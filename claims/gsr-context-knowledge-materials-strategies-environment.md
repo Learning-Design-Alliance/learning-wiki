@@ -67,6 +67,6 @@ Results-section interview finding: some participants found physical-environment 
 ## Related Claims
 - [Twelve semi-structured interviews with university students and lecturers identified twelve knowledge-based design requirements for tutoring GSRs across three knowledge types](twelve-kbd-requirements-gsr-higher-education.md) — a broader claim this one bears on
 - [Effective tutoring behavior emerges from the dynamic interaction of self-, user-, and context-knowledge rather than from isolated knowledge](gsr-knowledge-type-interdependencies.md) — related
-- [Participants required GSR user-knowledge of learning goals, progress, learning type, emotions, and background, with privacy safeguards and informed consent](gsr-user-knowledge-personalization-requirements.md) — related
+- [Participants wanted generative social robots (GSRs) to know students' learning goals, progress, learning type and grades, with privacy safeguards and informed consent, but were divided on emotion detection](gsr-user-knowledge-personalization-requirements.md) — related
 - [In three coded transcripts per condition, a robot tutor with knowledge-based design asked more Socratic questions and tied most claims to the slides, while the control robot made ten false statements and cited no sources](kbd-manipulation-check-behavioral-differences-transcripts.md) — related
 - [Participants required GSR self-knowledge of an assertive, conscientious, friendly personality with a customizable role](gsr-self-knowledge-personality-role-requirements.md) — related

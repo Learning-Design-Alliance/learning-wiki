@@ -47,5 +47,5 @@ The review reports this single-module evaluation in which 14 residents and 9 fel
 ## Related Claims
 - [In a large NSQIP adrenalectomy cohort, fellow participation was associated with significantly lower odds of serious morbidity compared with no trainee](fellow-participation-lower-serious-morbidity-adrenal.md) — related
 - [The review reports a learning curve of approximately 30 cases for laparoscopic adrenalectomy, which low-volume surgeons may never complete](la-learning-curve-30-cases.md) — related
-- [In thyroid surgery training, simulation and virtual-reality training improved technical performance and task completion time, and simulators were rated as realistic](simulation-vr-improves-thyroid-surgery-technical-performance.md) — related
+- [In thyroid surgery training, virtual-reality simulation gave faster task completion and higher technical-skill scores than textbook learning in one small randomised trial, and simulators were rated as realistic](simulation-vr-improves-thyroid-surgery-technical-performance.md) — related
 - [Residents strongly prefer VR as an adjunct to conventional training rather than a replacement (89% support adjunct use; only 3.4% prefer VR alone)](residents-prefer-vr-as-adjunct.md) — related

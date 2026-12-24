@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Articles focusing only on GenAI and LLM-based agents address educational impact and cognitive challenges less than other challenges (38.1% highest), indicating research prioritizes technical, ethical, and operational aspects over pedagogical outcomes. [→ Amrita Ganguly 2025](#amrita-ganguly-2025)
+`q2 i?` Reviews focusing only on GenAI and LLM-based agents made up 19.4% of the reviews raising educational impact and cognitive concerns, against 38.1% of those raising ethical and privacy concerns; the authors read this as research putting technical, ethical and operational aspects ahead of pedagogical outcomes. [→ Amrita Ganguly 2025](#amrita-ganguly-2025)
 
 ## Evidence
 

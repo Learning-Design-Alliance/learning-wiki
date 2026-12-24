@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: Table 5 
 
 ## Related Claims
 - [Subgroup analyses show the largest SJT ethnicity gap is White–Asian whereas the largest cognitive-test gap is White–Black](sjt-cognitive-ethnicity-subgroup-patterns-differ.md) — related
-- [National demographic data show significant differential attainment on prescribing-related assessments by age, sex and ethnicity](differential-attainment-national-prescribing-assessments.md) — related
+- [In one national pharmacist recruitment programme, White and Chinese candidates scored higher than Asian, Black, Mixed and Other candidates on numeracy and situational judgement tests, while differences by age and sex were small](differential-attainment-national-prescribing-assessments.md) — related
 - [Lower starting age, higher GAMSAT score, and BME ethnicity independently predict successful completion of medical school among graduate entrants](gamsat-age-bme-predict-completion.md) — related
 - [SJT reductions in subgroup differences depend on the subgroup of interest: Asians score lower than Whites on SJTs but higher on cognitive ability](sjt-differences-depend-on-subgroup.md) — related
 - [BME ethnicity is negatively related to EPM ranking while positively predicting completion, a disparity across success measures](bme-ethnicity-epm-completion-disparity.md) — related

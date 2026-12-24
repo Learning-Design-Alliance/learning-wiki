@@ -47,6 +47,6 @@ End-of-program questionnaire with 21 intervention-group residents, analyzed desc
 
 ## Related Claims
 - [Structured preceptorship improved SCT clinical reasoning scores in only one of 14 pediatric topics (hematology & oncology)](preceptorship-sct-hematology-oncology-only-topic-improved.md) — related
-- [Preceptorship implementation was suboptimal: most sessions were short and fewer than two meetings per week](preceptorship-suboptimal-implementation-short-infrequent-sessions.md) — related
+- [In a preceptorship trial, most residents met their preceptor less than the planned twice a week, and over a third reported sessions shorter than 30 minutes](preceptorship-suboptimal-implementation-short-infrequent-sessions.md) — related
 - [The main barrier to preceptorship was limited time and irregular preceptor schedules, reported by 71.4% of participants](preceptorship-barrier-limited-time-irregular-schedules.md) — related
 - [Students reported positive motivation and engagement during the CA-PT despite its perceived difficulty](ca-pt-motivation-engagement-positive.md) — related

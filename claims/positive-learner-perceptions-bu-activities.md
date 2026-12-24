@@ -65,7 +65,7 @@ On a 4-point Likert scale, average ratings for enjoyment and perceived improveme
 
 
 ## Related Claims
-- [EFL learners rated explicit strategy instruction favorably and reported increased confidence and efficiency in learning.](learners-perceive-strategy-instruction-as-useful.md) — related
+- [Adult EFL learners rated six weeks of explicit strategy instruction as useful, but their English self-efficacy did not differ from a control group’s afterward](learners-perceive-strategy-instruction-as-useful.md) — related
 - [Explicit bottom-up listening instruction improves overall listening proficiency as measured by the CASEC listening test](bu-instruction-improves-listening-proficiency.md) — related
 - [Explicit bottom-up listening instruction improves dictation test performance in lower-intermediate Japanese university EFL learners](bu-instruction-improves-dictation-scores.md) — related
 - [Iranian EFL teachers hold positive attitudes toward using authentic listening materials and report enhanced listening comprehension relative to simplified materials](iranian-efl-teachers-positive-attitudes-authentic-listening.md) — related

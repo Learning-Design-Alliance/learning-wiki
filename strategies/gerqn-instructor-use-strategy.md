@@ -41,9 +41,9 @@ The article recommends instructors use the GERQN to inform PQL instruction, sinc
 
 ## Claims
 
-- [Physics instructor experts uniformly endorse the GERQN items as representing valued course learning outcomes](../claims/gerqn-expert-validation-alignment.md) [+W]
+- [All five physics instructors interviewed to validate the GERQN, a test of quantitative reasoning in algebra-based physics, said its items represent learning outcomes they want](../claims/gerqn-expert-validation-alignment.md) [+W]
 - [Physics quantitative literacy does not significantly improve through traditional algebra-based physics instruction alone](../claims/pql-no-gain-traditional-instruction.md) [+W]
-- [GERQN v3.0 meets classical test theory benchmarks for reliability and test-retest stability](../claims/gerqn-single-factor-validation-statistics.md) [+W]
+- [The GERQN v3.0, a test of quantitative reasoning in algebra-based physics, has internal consistency near the recommended 0.7 (Cronbach's alpha 0.67 to 0.73)](../claims/gerqn-single-factor-validation-statistics.md) [+W]
 
 ## Related Strategies
 

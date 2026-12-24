@@ -47,5 +47,5 @@ Secondary analysis comparing practical assessment percentage scores with survey-
 ## Related Claims
 - [Credentialled participants were more likely than non-credentialled participants to pass both the eFAST and cardiac ultrasound assessments](credentialled-participants-more-likely-to-pass-pocus-assessments.md) — related
 - [In the practical assessment, 91.2% of participants passed eFAST and 76.5% passed basic cardiac ultrasound](pocus-practical-pass-rates-efast-cardiac.md) — related
-- [Emergency medicine residents assessed during real clinical practice achieved satisfactory image acquisition, satisfactory image interpretation, and good clinical integration after a mandatory POCUS course](pocus-real-practice-competence-satisfactory-overall.md) — related
+- [After a mandatory POCUS course, emergency medicine residents' scans on shift were rated satisfactory overall for image quality and interpretation, but poor for obstetric and gynecologic scans](pocus-real-practice-competence-satisfactory-overall.md) — related
 - [Residents' POCUS image acquisition quality was satisfactory overall (median 3.32 of 5), excellent for soft tissue (80% rated 5) and poor for OB-GYN (60% rated 1)](pocus-image-acquisition-quality-by-system.md) — related

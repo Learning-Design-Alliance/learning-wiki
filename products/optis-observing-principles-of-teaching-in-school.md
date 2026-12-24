@@ -13,7 +13,7 @@ generated:
 # OPTIS (Observing Principles of Teaching In School)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A subject-independent classroom observation protocol developed by Mühlberg Theres et al. for trained observers to identify and rate applied teaching principles during school lessons.
@@ -26,7 +26,6 @@ A subject-independent classroom observation protocol developed by Mühlberg Ther
 
 - [OPTIS achieves almost perfect intra-observer reliability with Gwet's AC2 coefficients of 0.898 (five-point) and 0.912 (six-point)](../claims/optis-intra-observer-reliability-almost-perfect.md) [+W]
 - [Content validity of OPTIS was established through five consecutive rounds of expert feedback involving 18 experts](../claims/optis-content-validity-expert-rounds.md) [+W]
-- [The six-point rating scale achieved slightly better inter-observer reliability than the five-point scale in real-time piloting](../claims/optis-six-point-scale-better-real-time-reliability.md) [+W]
 
 ## Related Products and Programmes
 

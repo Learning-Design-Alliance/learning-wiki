@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` It may remain unclear whether optimal effort-by-complexity and task design from laboratory studies generalize, because authentic-context studies scarcely investigate the moderating role of effort-by-allocation; e.g., the worked example effect might not fully evolve if learners are not motivated to study the examples. [→ Axel Grund 2024](#axel-grund-2024)
+`q2 i?` It may remain unclear whether the optimal effort-by-complexity and task design found in laboratory studies depend on learners' effort-by-allocation, because authentic-context studies scarcely investigate the moderating role of effort-by-allocation; e.g., the worked example effect might not fully evolve if learners are not motivated to study the examples. [→ Axel Grund 2024](#axel-grund-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Axel Grund, Stefan Fries, Matthias Nückles, Alexander Renkl, Julian Roelle. (20
 
 `q2 · i?` · `theoretical · r3`
 
-Conceptual analysis in the review's methodological-implications section: authentic-setting studies rarely test whether optimal task design depends on effort-by-allocation, and the authors hypothesize that "the worked example effect might not fully evolve if the learners are not motivated to carefully study the examples." Theoretical argument, no effect size.
+Conceptual analysis in the review's section on conceptual implications for Cognitive Load Theory: authentic-setting studies rarely test whether optimal task design depends on effort-by-allocation, and the authors hypothesize that "the worked example effect might not fully evolve if the learners are not motivated to carefully study the examples." Theoretical argument, no effect size.
 
 > "the worked example effect might not fully evolve if the learners are not motivated to carefully study the examples"
 

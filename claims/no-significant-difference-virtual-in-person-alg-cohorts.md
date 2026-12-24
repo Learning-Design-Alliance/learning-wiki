@@ -45,7 +45,7 @@ Chi-square comparison of survey responses between the Class of 2025 (in-person c
 
 
 ## Related Claims
-- [Students preferred a hybrid ALG model (50.4%) over fully in-person (40.4%) or fully virtual (9.2%), with no significant difference across groups](hybrid-alg-preference-plurality.md) — related
+- [Medical students who had experienced both virtual and in-person active learning groups (ALG) preferred a hybrid model (50.4%) over fully in-person (40.4%) or fully virtual (9.2%)](hybrid-alg-preference-plurality.md) — related
 - [Students who experienced both formats mostly rated in-person ALG better for education, participation, camaraderie, teamwork, confidence, and faculty relationships](in-person-alg-majority-ratings-better.md) — related
 - [Students who started ALG virtually (Class of 2024) were significantly more confident contributing in person than students who started in person (Class of 2023)](virtual-first-cohort-more-confident-in-person.md) — related
 - [Virtual ALG was rated better for work-life balance: 71.1% did not indicate better work-life balance during in-person ALG](virtual-alg-better-work-life-balance.md) — related

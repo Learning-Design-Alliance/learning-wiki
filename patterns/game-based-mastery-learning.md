@@ -16,7 +16,7 @@ grain_size: lesson
 # Game-Based Mastery Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 32 claims (18 for, 13 mixed, 1 against) · 37 studies (13 causal, 11 review, 7 quant-synthesis, 3 theoretical, 2 qualitative, 1 design), `q1`–`q4` · 8 of 37 report an effect size · 25 claims rest on one study
+> **Evidence** · 32 claims (18 for, 13 mixed, 1 against) · 44 studies (19 causal, 11 review, 8 quant-synthesis, 3 theoretical, 2 qualitative, 1 design), `q1`–`q4` · 10 of 44 report an effect size · 22 claims rest on one study
 
 ## Description and scope
 
@@ -24,7 +24,7 @@ A reusable policy for practice-heavy, cumulative skills in which **progress thro
 
 It sits inside two converted pages and does not repeat their models. The [Mastery Learning pattern](mastery-learning.md) owns the gate-correct-recheck loop: the unit check, the corrective step, the parallel recheck and the attempt limit. The [Gamification principle](../principles/gamification.md) owns what a game layer added to instruction should reward, how scores are shared and how theme and decoration are kept away from the moment of practice. This page owns their combination: **the gate as the game's level structure**, so that a level, a badge or a point means a criterion passed. Learning through a whole game, where the game is the activity, belongs to the [Game-based Learning principle](../principles/game-based-learning.md).
 
-**No claim in this wiki tests this combination as a whole**, against the same practice without a game layer or against conventional pacing. The claims that bear on it are of four kinds: a meta-analysis of mastery programmes without a game layer ([mastery learning improves outcomes](../claims/mastery-learning-improves-outcomes.md) [+M]); a meta-analysis of game layers without a mastery gate ([gamification has small positive effects](../claims/gamification-has-small-positive-effects-on-learning-outcomes.md) [+M]); one analysis of a commercial gamified language app's level system, reported as four claims from one study (the Duolingo case study, below); and the reward experiments that limit what points should be given for ([expected tangible rewards reduce later free-choice engagement](../claims/rewards-undermine-intrinsic-motivation.md) [~S]). Each is carried to this pattern by extrapolation, and the page says how far. The sequence below is the earlier page's (short attempt-feedback-retry cycles, visible progression, mastery thresholds, rewards kept aligned) made concrete; each step states its evidence status, and the response-dependent branches are **untested design proposals**.
+**No claim in this wiki tests this combination as a whole**, against the same practice without a game layer or against conventional pacing. The claims that bear on it are of four kinds: a meta-analysis of mastery programmes without a game layer ([Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]); a meta-analysis of game layers without a mastery gate ([gamification has small positive effects](../claims/gamification-has-small-positive-effects-on-learning-outcomes.md) [+M]); one analysis of a commercial gamified language app's level system, reported as four claims from one study (the Duolingo case study, below); and the reward experiments that limit what points should be given for ([expected tangible rewards reduce later free-choice engagement](../claims/rewards-undermine-intrinsic-motivation.md) [~S]). Each is carried to this pattern by extrapolation, and the page says how far. The sequence below is the earlier page's (short attempt-feedback-retry cycles, visible progression, mastery thresholds, rewards kept aligned) made concrete; each step states its evidence status, and the response-dependent branches are **untested design proposals**.
 
 ## Inputs: establish the design brief
 
@@ -83,7 +83,7 @@ The default sequence across a course. Quantities are labelled proposals where no
 | Learners are `novice` in the domain | Word banks and recognition items first, typed or spoken answers only after the first level is passed; feedback with the correct answer on every item; a criterion check on day 3 or later | Untested here; the feedback and gate steps rest on the claims in steps 3–4, none tested with novices separately |
 | Learners are `advanced`, or already accurate | Placement check and test-out by level; harder settings (typed answers, mixed review) from the start; no points for easy items | Untested proposal; the earlier page's "difficulty should rise in response to growing skill" |
 | Learners are `child`ren (under 12) | No tangible prizes for finishing lessons; points and badges for accuracy and effort, worded as information; no public individual ranking; a teacher sees the level map | [Rewards claim](../claims/rewards-undermine-intrinsic-motivation.md) [-S]: tangible rewards more detrimental for children than college students, laboratory tasks |
-| `adult`s in a `workplace-clinical` setting (onboarding, compliance) | Levels tied to job tasks passed at a criterion; no badges for completion or seat time; no ranking among colleagues; the manager sees criteria passed, not streaks | Untested proposal; mastery evidence is from school and college courses ([mastery learning improves outcomes](../claims/mastery-learning-improves-outcomes.md) [+M]) |
+| `adult`s in a `workplace-clinical` setting (onboarding, compliance) | Levels tied to job tasks passed at a criterion; no badges for completion or seat time; no ranking among colleagues; the manager sees criteria passed, not streaks | Untested proposal; mastery evidence is from school and college courses ([Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]) |
 | Goal is `verbal-association` (vocabulary, terms, notation) | The full loop fits; check recall on new sentences a week after the level, outside the app | [Duolingo level analysis](../claims/rdd-review-exercises-causal-leveling-up.md) [+M] (in-app items, one study); [gamified vocabulary, reported in a review](../claims/quizizz-gamification-better-memorization.md) [+W] |
 | Goal is a `complex-skill` or whole-task performance the brief wants kept whole (a conversation, a case, a project) | Use levels only for the itemisable parts (vocabulary, a calculation); the whole performance stays one task, judged on the brief's own rubric, outside the level map; do not split it into items to fit the gate | Untested; the earlier page's constraint "weak fit for complex open-ended performance" |
 | `online-self-paced`, no teacher | The software runs feedback, retries, checks and review; a weekly lesson target and a soft deadline per level; a streak that survives one missed day | [Self-paced mastery reduces completion](../claims/self-paced-mastery-programs-reduce-college-course-completion.md) [-M] (college PSI courses, carried to apps); [level prompts](../claims/ab-tests-level-interventions-increase-lessons.md) [+M] (practice volume only) |
@@ -119,7 +119,7 @@ Do not rank this pattern against an ungamified mastery course or a conventional 
 
 - *In a gamified mastery app, does working through a lesson's levels raise practice and later accuracy?* [Completing more skill levels is associated with higher Checkpoint Quiz post-test accuracy](../claims/leveling-up-associated-checkpoint-quiz-accuracy.md) [+W] gathers the narrower claims from the same app study (one study, in-app measures).
 - *Does adding a game layer to instruction raise outcomes, and which outcomes?* [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](../claims/gamification-has-small-positive-effects-on-learning-outcomes.md) [+M] gathers the narrower claims on gamified practice and engagement.
-- For the gate itself (whether it raises examination performance, which variant, at what cost), use the questions on the [Mastery Learning principle](../principles/mastery-learning.md), starting from [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [+M] (7 distinct studies in its table).
+- For the gate itself (whether it raises examination performance, which variant, at what cost), use the questions on the [Mastery Learning principle](../principles/mastery-learning.md), starting from [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M] (7 distinct studies in its table).
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -161,12 +161,12 @@ This pattern is scoped to cumulative skills that break into items scored on the 
 
 ## Claims
 
-- [Point values and point order altered item selection and recall: Easy First order produced higher recall, and points increased goal pursuit but appeared to hurt recall](../claims/point-values-order-alter-selection-recall.md) [~W]
+- [Learners who first saw point values favoring easy items chose easier items first and recalled more than learners who first saw points favoring difficult items](../claims/point-values-order-alter-selection-recall.md) [~W]
 - [Cognitive challenge, incrementally increased as children gain competence, was a feature of all the most efficacious interventions](../claims/cognitive-challenge-high-efficacy-interventions.md) [+W]
-- [More extreme potential reward values are associated with reduced memory strength across learning conditions and choices](../claims/extreme-trial-values-reduce-memory.md) [~W]
-- [Students' perceived usability of the game declined significantly across lessons while focused attention, aesthetics, and satisfaction remained stable](../claims/gbl-perceived-usability-declined-across-lessons.md) [~W]
-- [Gamification effectiveness varies by task type, population and cultural context, limiting generalization](../claims/gamification-effectiveness-context-dependent-limitation.md) [~W]
-- [All 30 students passed their assigned CIEP levels and 17 students moved out of the elementary level by passing level 103](../claims/ciep-level-progression-outcomes-thirty-students.md) [+W]
+- [More extreme potential reward values are associated with reduced memory strength when learning conditions and choices are pooled](../claims/extreme-trial-values-reduce-memory.md) [~W]
+- [Among 19 middle school students playing a computational thinking game, perceived usability ratings fell across the lessons, while focused attention, aesthetics, and satisfaction did not change significantly](../claims/gbl-perceived-usability-declined-across-lessons.md) [~W]
+- [Review authors caution that gamification's effectiveness can vary with the type of task, the population and the cultural context](../claims/gamification-effectiveness-context-dependent-limitation.md) [~W]
+- [Thirty low-scoring Malaysian secondary students all passed their level and scored higher on an English placement test after a four-week intensive programme, in one group with no comparison](../claims/ciep-level-progression-outcomes-thirty-students.md) [+W]
 - [In the voluntary follow-up, within-session gains were positive across all 5 attempts, with CR and aggregate formative scores rising from attempt 1 to 2 but statistically uncertain later trajectories](../claims/maple-cr-followup-repeated-use-patterns.md) [+W]
 
 ## Related Patterns
@@ -224,7 +224,7 @@ Game-Based Mastery Learning is the short-form canonical target for mastery desig
 
 - [Mastery Learning](../principles/mastery-learning.md)
 - [Game-Based Learning](../principles/game-based-learning.md)
-- [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [+M]
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]
 
 ## Claims
 - [Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not](../claims/rewards-undermine-intrinsic-motivation.md) [-S]
@@ -375,7 +375,7 @@ This page is the short-form canonical target for Duolingo-style game-based maste
 
 - [Mastery Learning](../principles/mastery-learning.md)
 - [Game-Based Learning](../principles/game-based-learning.md)
-- [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [+M]
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]
 
 ## Related Patterns
 

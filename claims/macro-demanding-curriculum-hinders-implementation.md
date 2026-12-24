@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Demanding curriculum characteristics including overload, mandated flexibility constraints, and lack of time hinder implementation
-description: Demanding curriculum characteristics including overload, mandated flexibility constraints, and lack of time hinder implementation
+title: "Foreign-language teachers report that an overloaded curriculum, a mandate that leaves little room to adapt, and lack of time get in the way of putting a new curriculum into practice"
+description: "Foreign-language teachers report that an overloaded curriculum, a mandate that leaves little room to adapt, and lack of time get in the way of putting a new curriculum into practice"
 id: macro-demanding-curriculum-hinders-implementation
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Demanding curriculum characteristics including overload, mandated flexibility constraints, and lack of time hinder implementation
+# Foreign-language teachers report that an overloaded curriculum, a mandate that leaves little room to adapt, and lack of time get in the way of putting a new curriculum into practice
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · recheck by 2027: baselines and conditions change
 
 ## Subclaims
-`q2 i?` An overloaded curriculum, a mandated curriculum lacking flexibility, and lack of time are hindering factors related to the curriculum itself. [→ Yedigöz-Kara 2022](#yedigoz-kara-2022)
+`q2 i?` Across studies of English teaching reforms in schools, teachers described an overloaded curriculum, a mandated curriculum that left little room to adapt, and lack of time as obstacles arising from the curriculum itself. [→ Yedigöz-Kara 2022](#yedigoz-kara-2022)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Yedigöz-Kara, Z., & Bümen, N. T. (2022). The search for an effective curricula
 
 `q2 · i?` · `qualitative · r2`
 
-The meta-synthesis found teachers complained about overloaded curricula regarding students' age and minority students, and needed space to adapt the curriculum according to their students' needs.
+A qualitative meta-synthesis of 10 studies of curricular change in school English teaching, from seven countries. In one study a teacher said the 40 units were too many and too abstract for young learners; in another a teacher wanted less content and more time so that minority students could learn the material; in a third, teachers wanted room to adapt a mandated approach to their students' needs. These are teachers' accounts, not measured effects on implementation.
 
 > "Since a demanding curriculum required more time, teachers had difficulty in allocating time for its implementation process, which was illustrated in the following: "…we don't have enough time to do so with so many teaching tasks to accomplish and a set of exercises to mark.""
 
