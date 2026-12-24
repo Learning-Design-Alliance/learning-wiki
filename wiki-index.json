@@ -1,6 +1,6 @@
 {
 "counts":{
-"claim":106168,
+"claim":106169,
 "design":7778,
 "element":1086,
 "learner-variable":75,
@@ -97842,6 +97842,7 @@
 "teaching-disparity-share-of-achievement-gap":"teaching-effectiveness-disparity-small-share-of-achievement-gap",
 "teaching-disparity-weeks-of-learning":"disadvantaged-students-receive-less-effective-teaching",
 "teaching-dsml-deepens-instructor-understanding":"teaching-dsml-deepens-instructor-understanding",
+"teaching-each-trajectory-level-beats-skipping-to-target":"teaching-each-trajectory-level-beats-skipping-to-target",
 "teaching-effect-exceeds-transfer-effect-cloze":"teaching-effect-exceeds-transfer-effect-cloze",
 "teaching-effectiveness-disparity-small-share-of-achievement-gap":"teaching-effectiveness-disparity-small-share-of-achievement-gap",
 "teaching-enhances-residents-own-learning":"teaching-enhances-residents-own-learning",

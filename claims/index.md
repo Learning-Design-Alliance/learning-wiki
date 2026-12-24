@@ -2,7 +2,7 @@
 
 Empirical claims with evidence ratings, sources, and competing views.
 
-**106168 entries** · 0 stable · 106168 in review · 0 drafts
+**106169 entries** · 0 stable · 106169 in review · 0 drafts
 
 ---
 
@@ -41329,6 +41329,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [In two of three lab activities the comparison step was the least documented component of the modeling process, and students used unsophisticated criteria that did not distinguish good from poor agreement](comparison-step-least-documented-unsophisticated-criteria.md) - In two of three lab activities the comparison step was the least documented component of the modeling process, and students used unsophisticated criteria that did not distinguish good from poor agreement
 * [In two online comparisons, a rubric changed what peer reviewers commented on (one study) and helped peer raters place writing in quality tiers, most for complex criteria (the other); the first study says the rubric restrained reflective thinking](rubrics-improve-peer-feedback-quality.md)
 * [In two randomised trials, coaching programs were followed by short-lived reductions in depression and anxiety in one and lower perceived study stress in the other, with no difference on most other well-being measures](coaching-improves-psychological-wellbeing.md) - In two randomised trials, coaching programs were followed by short-lived reductions in depression and anxiety in one and lower perceived study stress in the other, with no difference on most other well-being measures
+* [In two randomized trials, young children taught each level of a mathematics learning trajectory in turn outscored children taught at the target level from the start](teaching-each-trajectory-level-beats-skipping-to-target.md) - In two randomized trials, young children taught each level of a mathematics learning trajectory in turn outscored children taught at the target level from the start
 * [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](peer-feedback-accuracy-depends-on-expertise.md)
 * [In two small uncontrolled studies, learners repeated a deaf-patient simulation after feedback, and better performance was noted on later attempts](second-go-feedback-iteration-simulation.md) - In two small uncontrolled studies, learners repeated a deaf-patient simulation after feedback, and better performance was noted on later attempts
 * [In two studies in one review, any attention benefit of classroom-based physical activity depended on other variables, such as cognitive engagement or timing](cbpa-effects-moderated-cognitive-engagement-timing.md) - In two studies in one review, any attention benefit of classroom-based physical activity depended on other variables, such as cognitive engagement or timing

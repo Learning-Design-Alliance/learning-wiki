@@ -33,7 +33,7 @@ sources:
 # Developmental progressions as an organizing framework for early math instruction and assessment
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (1 causal, 1 review), `q3` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 5 studies (4 causal, 1 review), `q2`–`q3` · 2 of 5 report an effect size · 4 claims rest on one study
 
 ## Description
 Developmental progressions are "sequences of skills and concepts that children acquire as they build math knowledge." The guide uses them as a road map: Recommendations 1 and 2 outline how each early math content area should be taught in developmental order, and the panel developed a specific progression for number knowledge (subitizing, meaningful object counting, counting-based comparisons, number-after knowledge, mental comparisons, number-after equals one more). Understanding progressions is also described as necessary for progress monitoring, which tracks individual children along the progression's steps.
