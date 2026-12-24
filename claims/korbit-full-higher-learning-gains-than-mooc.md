@@ -64,7 +64,7 @@ Same study, normalized learning gains (Hake's measure): Korbit (full) gains were
 
 
 ## Related Claims
-- [Korbit (full) showed higher course completion rates than both Korbit (no feedback) and the MOOC platform](korbit-full-higher-completion-rates.md) — related
+- [Korbit (full) had a higher course completion rate than the MOOC platform (40.9% vs 18.5%); its advantage over Korbit without feedback (29.4%) did not reach the .05 level](korbit-full-higher-completion-rates.md) — related
 - [Korbit (full) learning gains were around 92% higher than Korbit (no feedback) on raw gains, while the normalized-gain difference was smaller and not statistically significant](korbit-full-vs-no-feedback-raw-gains.md) — related
 - [MOOC and Korbit (no feedback) showed very similar raw learning gains (11.25–11.35)](mooc-korbit-no-feedback-similar-raw-gains.md) — related
 - [Participants on the AI-tutored problem-solving platform (Platform B) achieved raw learning gains 70.43% higher than participants on the traditional video-and-quiz platform (Platform A) in a 3-hour linear regression course](platform-b-higher-raw-learning-gains.md) — related

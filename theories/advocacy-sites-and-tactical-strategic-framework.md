@@ -39,7 +39,7 @@ The study's conceptual framework combines Athanases and deOliveira's (2008) cate
 
 ### Claims
 
-- [Witnessing mentor teachers model advocacy actions shaped novice ESL teachers' advocacy beliefs and practices](../claims/mentor-modeling-shapes-novice-advocacy-beliefs.md) [+M] (coded with this framework)
+- [Two of six novice ESL teachers said that seeing experienced teachers advocate for emergent bilinguals influenced their own beliefs and practices](../claims/mentor-modeling-shapes-novice-advocacy-beliefs.md) [+M] (coded with this framework)
 
 ## Related Theories
 - 

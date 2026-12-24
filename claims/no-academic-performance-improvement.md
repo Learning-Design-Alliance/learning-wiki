@@ -57,7 +57,7 @@ Across the four-course comparison with pre–post measures, the article reports 
 - [In a randomised control study, university students in the combined condition (online SRL training with mobile-app diaries) improved more than participants in the other conditions](combined-srl-training-with-app-diaries-improved-more.md) — related
 - [Self-efficacy, but not self-reported strategy use, predicts subsequent exam grades in the university course](self-efficacy-predicts-exam-grades-strategy-use-does-not.md) — related
 - [Measuring the impact of math instruction and interventions is key to improving students' overall math performance](measuring-math-impact-key-to-improving-performance.md) — related
-- [Diary keeping has no significant effect on cognitive strategies such as rehearsal, elaboration, organization, and critical thinking](diaries-no-effect-cognitive-strategies.md) — related
+- [Pre-service science teachers who kept self-regulation diaries for a semester did not report significantly more use of rehearsal, elaboration, organization or critical thinking strategies than a control group](diaries-no-effect-cognitive-strategies.md) — related
 - [Daily automated feedback had no effect on trait-level self-reported SRL strategies measured pre to post](feedback-no-effect-trait-srl.md) — related
 - [Neither error-belief inductions nor post-error prompts affected knowledge post-test performance](no-knowledge-gains-from-error-manipulations.md) — related
 - [Neither interest variables nor the intervention predicted course performance in the introductory animal science course](no-interest-intervention-effect-on-course-performance.md) — related

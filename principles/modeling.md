@@ -156,7 +156,7 @@ Imitation right after the model, unaided immediate performance, delayed retentio
 
 ## Claims
 
-- [Witnessing mentor teachers model advocacy actions shaped novice ESL teachers' advocacy beliefs and practices](../claims/mentor-modeling-shapes-novice-advocacy-beliefs.md) [+W]
+- [Two of six novice ESL teachers said that seeing experienced teachers advocate for emergent bilinguals influenced their own beliefs and practices](../claims/mentor-modeling-shapes-novice-advocacy-beliefs.md) [+W]
 - [Novice secondary students show large pretest-to-posttest gains in learning and near transfer of probability calculation after studying a video modeling example, regardless of model or observer gender](../claims/video-modeling-examples-large-gains-probability-novices.md) [+W]
 - [Students in practice-based subjects reported that the online mode impeded their practical learning, though video demonstrations helped in some cases](../claims/online-mode-impeded-practical-learning.md) [+W]
 

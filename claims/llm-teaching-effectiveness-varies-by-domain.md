@@ -1,7 +1,7 @@
 ---
 type: claim
-title: LLM teaching effectiveness varies substantially across subject domains, strongest where knowledge points apply directly and weakest in physics and chemistry
-description: LLM teaching effectiveness varies substantially across subject domains, strongest where knowledge points apply directly and weakest in physics and chemistry
+title: "When LLMs taught a simulated student (another LLM), its exam accuracy rose in mathematics, history and politics but fell in physics, chemistry, biology and geography"
+description: "When LLMs taught a simulated student (another LLM), its exam accuracy rose in mathematics, history and politics but fell in physics, chemistry, biology and geography"
 id: llm-teaching-effectiveness-varies-by-domain
 status: review
 generated:
@@ -30,15 +30,15 @@ sources:
     rigour: 2
 ---
 
-# LLM teaching effectiveness varies substantially across subject domains, strongest where knowledge points apply directly and weakest in physics and chemistry
+# When LLMs taught a simulated student (another LLM), its exam accuracy rose in mathematics, history and politics but fell in physics, chemistry, biology and geography
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Across mathematics (evaluated separately) and six additional subjects, the authors rank teaching outcomes for Mathematics, History, and Politics strongest, Geography and Biology intermediate, and Physics and Chemistry weakest. [→ Zheng Li 2026](#zheng-li-2026)
-`q2 i?` In physics and chemistry, teaching often fails to help or even hurts: e.g., Qwen3-235B shows -6.30 accuracy change in Chemistry and -5.65 in Physics versus gains in Politics and History. [→ Zheng Li 2026 (2)](#zheng-li-2026-2)
+`q2 i?` Across mathematics (evaluated separately) and six additional subjects, the authors rank teaching outcomes for a simulated LLM student strongest in Mathematics, History, and Politics, intermediate in Geography and Biology, and weakest in Physics and Chemistry. [→ Zheng Li 2026](#zheng-li-2026)
+`q2 i?` In physics and chemistry the simulated student's accuracy fell after teaching by all three LLM teachers tested: with Qwen3-235B it changed by -6.30 points in Chemistry and -5.65 in Physics, against gains in Politics and History. [→ Zheng Li 2026 (2)](#zheng-li-2026-2)
 
 ## Evidence
 
@@ -48,7 +48,7 @@ Zheng Li, Siyao Song, Jingyuan Ma, Rui Li, Ying Zeng, Minghao Li, Zhifang Sui. (
 
 `q2 · i?` · `causal · r2`
 
-Cross-domain experiment (Table 4) evaluating teacher agents on Biology, Chemistry, Physics, Politics, History, and Geography subsets, read beside the separate mathematics experiment (Table 2), showing "substantial variation in teaching outcomes across domains" and domain dependence of LLM teaching capability.
+No human learners took part: the student was a language model, Qwen2.5-7B-Instruct, answering Chinese college entrance exam questions before and after a teaching dialogue. The cross-domain experiment (Table 4) evaluated three teacher models on Biology, Chemistry, Physics, Politics, History, and Geography subsets, read beside the separate mathematics experiment (Table 2), showing "substantial variation in teaching outcomes across domains". Accuracy also fell slightly in Biology (-0.62 to -1.22) and Geography (-2.09 to -2.59).
 
 > "Across domains, we observe a clear performance ranking. Mathematics, History, and Politics exhibit the strongest teaching outcomes, followed by Geography and Biology, while Physics and Chemistry show the weakest performance."
 
@@ -58,7 +58,7 @@ Zheng Li, Siyao Song, Jingyuan Ma, Rui Li, Ying Zeng, Minghao Li, Zhifang Sui. (
 
 `q2 · i?` · `design · r2`
 
-Table 4 row for Qwen3-235B: accuracy changes of -6.30 in Chemistry and -5.65 in Physics versus +2.95 in Politics and +4.65 in History, illustrating that teaching can reduce student accuracy in integration-heavy domains. Values are descriptive; no significance tests are reported.
+Table 4 row for Qwen3-235B: accuracy changes of -6.30 in Chemistry and -5.65 in Physics versus +2.95 in Politics and +4.65 in History, illustrating that teaching can reduce the simulated student's accuracy in some domains. Giving the student only the list of knowledge points, with no teaching, produced similar changes (-5.16 in Chemistry, +2.90 in History). Values are descriptive; no significance tests are reported.
 
 > "Qwen3-235B 77.12 -1.22 65.85 -6.30 66.28 -5.65 81.69 2.95 82.03 4.65 77.14 -2.59"
 

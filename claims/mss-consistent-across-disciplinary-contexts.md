@@ -12,7 +12,7 @@ newest_evidence: 2023
 recheck_by: 2026
 sources:
   - id: kaldaras-2025
-    resource: "https://doi.org/10.48550/arXiv.2307.02482"
+    resource: "https://doi.org/10.1186/s40594-025-00565-z"
     title: "Kaldaras, L., & Wieman, C. (2025). Investigating blended math-science sensemaking with historically marginalized STEM learners. International Journal of STEM Education, 12, 44. https://doi.org/10.1186/s40594-025-00565-z"
     author: "Kaldaras, L., & Wieman, C."
     q: 1

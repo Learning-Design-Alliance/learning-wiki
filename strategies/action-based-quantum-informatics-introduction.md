@@ -38,7 +38,7 @@ For younger or less advanced students, the article recommends enactive approache
 
 ## Claims
 
-- [A kinesthetic game in which students play qubits and scientists lets high-school students experience quantum features and discover underlying rules from experimental data first-hand](../claims/kinesthetic-qubit-game-first-hand-experience.md) [+W]
+- [A kinesthetic game in which students play qubits and scientists is designed to let undergraduates meet quantum features first-hand and explain simulated measurement results](../claims/kinesthetic-qubit-game-first-hand-experience.md) [+W]
 - [In informal classroom observations, students playing the quantum guessing game moved to more sophisticated measurement and guessing strategies after a couple of rounds](../claims/students-develop-strategies-quantum-guessing-game.md) [+W]
 
 ## Related Strategies

@@ -52,7 +52,7 @@ Post-hoc LSD comparisons among the cooperative-group styles (Styles 2-5 plus the
 - [Drop-in one-to-one tutorial attendees improved P1X-to-P1Y marks while the class average declined](drop-in-tutorials-improve-p1y-marks.md) — related
 - [Socratic dialogue by a skilled but inefficient teaching assistant underperformed: lengthy, unsummarized checkpoints may leave students without clear understanding](socratic-dialogue-needs-efficiency-and-summaries.md) — related
 - [For novel material (impulse-momentum theorem), no statistical difference emerges among group-based styles with verbal TA interaction; the tutorial material itself dominates](novel-material-instructor-support-less-important.md) — related
-- [GRPO alignment collapses Mathematical-Knowledge-for-Teaching utterances and surges Socratic-style Exploratory questions in tutor output](alignment-shifts-mkt-collapse-exploratory-surge.md) — related
+- [In one 8B tutor model, GRPO alignment cut Mathematical-Knowledge-for-Teaching sentences by about two thirds and raised Exploratory questions about fourfold](alignment-shifts-mkt-collapse-exploratory-surge.md) — related
 - [The computer-based implementation showed no significant difference from individual paper-based work with brief written answers](computer-based-no-better-than-individual-paper.md) — related
 - [CAI mode matters: tutorials show the largest effects while strictly online CAI shows negative effects](cai-mode-tutorial-best-online-negative.md) — related
 - [Many students wanted Lecture-Tutorial answers provided, and instructors reported less resistance after adding explicit post-tutorial debriefing](lecture-tutorial-answer-verification-resistance.md) — related

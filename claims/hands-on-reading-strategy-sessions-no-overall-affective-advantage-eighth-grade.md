@@ -51,5 +51,5 @@ Primary test in a quasi-experiment with one intact class per condition: the inte
 - [Reading Self Efficacy And Attitude Rise Similarly Hands On Strategies And Standard Lessons](reading-self-efficacy-and-attitude-rise-similarly-hands-on-strategies-and-standard-lessons.md)
 - [Multivariate analysis confirmed a significant overall group effect, and all outcome variables correlated positively in both groups](ai-ibi-multivariate-group-effect-positive-correlations.md) — related
 - [Vietnamese higher education students in a class taught with cooperative learning reported higher motivation after nine weeks than a class taught by lecture](cooperative-learning-higher-motivation-vietnamese-higher-ed.md) — related
-- [Case-based instruction significantly improves 10th-grade students' perceived motivation toward chemistry compared with traditional instruction (overall multivariate effect)](cbl-improves-chemistry-motivation-manova.md) — related
+- [A 10th-grade class taught with case-based instruction gained more in self-reported motivation toward chemistry than a class taught traditionally](cbl-improves-chemistry-motivation-manova.md) — related
 - [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](flca-linked-with-oral-performance-japanese-efl.md) — related

@@ -22,7 +22,6 @@ An online Qualtrics survey developed by Gayle Geschwind and colleagues to collec
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Interviews with 23 lab instructors from 22 countries provided evidence of face, construct, and content validity of the survey](../claims/lab-taxonomy-survey-interview-validation-22-countries.md) [+M]
 
 ## Related Products and Programmes
 -

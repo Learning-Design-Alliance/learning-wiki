@@ -48,7 +48,7 @@ System Usability Scale ratings from Stage 2 participants (n=33). The mean score 
 ## Related Claims
 - [Participants rated CBT Trainer moderately favorably against traditional peer role-play (mean 5.90/10)](cbt-trainer-moderate-favorability-vs-role-play.md) — related
 - [Students perceived KLM-FA as good to excellent in usability, with a mean SUS score of 82.0](klm-fa-perceived-usability-sus.md) — related
-- [The AR learning environment achieved excellent usability among secondary school students, with an average SUS score of 80.18 (SD: 12.06).](ar-lorentz-force-sus-80-excellent-usability.md) — related
+- [Secondary school students rated a hands-on Lorentz force experiment with augmented reality smartglasses as easy to use (mean System Usability Scale score 80.18, SD 12.06)](ar-lorentz-force-sus-80-excellent-usability.md) — related
 - [Students rated a study-behaviour dashboard good to excellent on usability but were neutral on average about wanting to use it frequently](thermos-lad-sus-good-excellent-usability.md) — related
 - [The VR system received a mean System Usability Scale score of 76.68, indicating good usability](vr-als-system-sus-76-good-usability.md) — related
 - [The Ethics Game received high perceived usability, with a mean SUS score of 83.14 rated Good to Excellent](ethics-game-high-sus-usability.md) — related

@@ -67,7 +67,7 @@ SUS questionnaire completed by the eight HL-group students after tutorials. The 
 - [The TV-based home telehealth technology was easy to learn and use, with a mean System Usability Scale score of 94.4](high-usability-tv-based-rehab-technology.md) — related
 - [The mobile game prototype received a high subjective usability rating on the System Usability Scale](mobile-game-high-sus-usability-score.md) — related
 - [Students perceived KLM-FA as good to excellent in usability, with a mean SUS score of 82.0](klm-fa-perceived-usability-sus.md) — related
-- [The AR learning environment achieved excellent usability among secondary school students, with an average SUS score of 80.18 (SD: 12.06).](ar-lorentz-force-sus-80-excellent-usability.md) — related
+- [Secondary school students rated a hands-on Lorentz force experiment with augmented reality smartglasses as easy to use (mean System Usability Scale score 80.18, SD 12.06)](ar-lorentz-force-sus-80-excellent-usability.md) — related
 - [The tangible Engineering Toolkit was rated significantly more usable than Mixed Reality on the System Usability Scale, d = 1.58](et-higher-usability-than-mr.md) — related
 - [Intervention-group participants rated the game positively on experience and usability (SUS total 71.5, SD=5.92; high positive affect, flow and immersion; PAESIS α=0.74)](reverie-user-experience-sus-geq-paesis.md) — related
 - [Stressjam receives a high usability rating on the System Usability Scale](stressjam-high-sus-usability.md) — related

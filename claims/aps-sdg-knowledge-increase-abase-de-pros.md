@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Participation in the A-BASE-DE-PROS service-learning project increased students' knowledge of the SDGs, which before participation was around 50%"
-description: "Participation in the A-BASE-DE-PROS service-learning project increased students' knowledge of the SDGs, which before participation was around 50%"
+title: "Students' knowledge of the SDGs, around 50% beforehand, was higher after taking part in the A-BASE-DE-PROS service-learning project"
+description: "Students' knowledge of the SDGs, around 50% beforehand, was higher after taking part in the A-BASE-DE-PROS service-learning project"
 id: aps-sdg-knowledge-increase-abase-de-pros
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2302.13740"
     title: "Patricia Almendros, Silvia Otegui, Alejandro Nares, Laura del Fresno, Javier Ablanque, Irene Blanco, Juan Ramón Ferrer, Sonia Benito, Carmen Lopez, Sonia García, León Fernández, Sergio Zubelzu, Raúl Sánchez, Paloma Esteve, Rosa María Benito, Juan Carlos Losada, Antonio Saa, Gabriel Gascó, Ana M Méndez, Mónica Montoya, Marina de Francisco, Jesús Ruiz, Samuel Seoanez, Sara Castilla, Dámaris Fuente, Raquel Santiuste, María Dolores Polo, Juan Carlos Viana, Alberto Serrano, Raimundo García, Sergio Burgas Fernández, Aurora Gutiérrez, Pablo Pascual, Beatriz Parra, Manuel Soto, María Felisa Domínguez, Cristina Martín, Cristina López, Juan Carlos Alarcón, Nuria Alfonso Lidón, Esther Garde, María José Maroto, Elena Esteban, Lucía Veguillas, Francisco Mora, María del Prado Montalvo, Olga Villanueva, Elena Villa, Fabio Revuelta. (2023). A-BASE-DE-PROS: una implementación práctica de los Objetivos de Desarrollo Sostenible en la Universidad Politécnica de Madrid. [doi:10.48550/arXiv.2302.13740](https://doi.org/10.48550/arXiv.2302.13740)"
     author: Patricia Almendros, Silvia Otegui, Alejandro Nares, Laura del Fresno, Javier Ablanque, Irene Blanco, Juan Ramón Ferrer, Sonia Benito, Carmen Lopez, Sonia García, León Fernández, Sergio Zubelzu, Raúl Sánchez, Paloma Esteve, Rosa María Benito, Juan Carlos Losada, Antonio Saa, Gabriel Gascó, Ana M Méndez, Mónica Montoya, Marina de Francisco, Jesús Ruiz, Samuel Seoanez, Sara Castilla, Dámaris Fuente, Raquel Santiuste, María Dolores Polo, Juan Carlos Viana, Alberto Serrano, Raimundo García, Sergio Burgas Fernández, Aurora Gutiérrez, Pablo Pascual, Beatriz Parra, Manuel Soto, María Felisa Domínguez, Cristina Martín, Cristina López, Juan Carlos Alarcón, Nuria Alfonso Lidón, Esther Garde, María José Maroto, Elena Esteban, Lucía Veguillas, Francisco Mora, María del Prado Montalvo, Olga Villanueva, Elena Villa, Fabio Revuelta
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: "?"
 ---
 
-# Participation in the A-BASE-DE-PROS service-learning project increased students' knowledge of the SDGs, which before participation was around 50%
+# Students' knowledge of the SDGs, around 50% beforehand, was higher after taking part in the A-BASE-DE-PROS service-learning project
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A pre/post questionnaire administered to university and secondary participants showed an increase in knowledge of the SDGs, which before the project was approximately 50%. [→ Patricia Almendros 2023](#patricia-almendros-2023)
+`q1 i?` A pre/post questionnaire administered to university and secondary participants showed an increase in knowledge of the SDGs, which before the project was approximately 50%; the level afterwards is not given and there was no comparison group. [→ Patricia Almendros 2023](#patricia-almendros-2023)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Patricia Almendros, Silvia Otegui, Alejandro Nares, Laura del Fresno, Javier Ablanque, Irene Blanco, Juan Ramón Ferrer, Sonia Benito, Carmen Lopez, Sonia García, León Fernández, Sergio Zubelzu, Raúl Sánchez, Paloma Esteve, Rosa María Benito, Juan Carlos Losada, Antonio Saa, Gabriel Gascó, Ana M Méndez, Mónica Montoya, Marina de Francisco, Jesús Ruiz, Samuel Seoanez, Sara Castilla, Dámaris Fuente, Raquel Santiuste, María Dolores Polo, Juan Carlos Viana, Alberto Serrano, Raimundo García, Sergio Burgas Fernández, Aurora Gutiérrez, Pablo Pascual, Beatriz Parra, Manuel Soto, María Felisa Domínguez, Cristina Martín, Cristina López, Juan Carlos Alarcón, Nuria Alfonso Lidón, Esther Garde, María José Maroto, Elena Esteban, Lucía Veguillas, Francisco Mora, María del Prado Montalvo, Olga Villanueva, Elena Villa, Fabio Revuelta. (2023). A-BASE-DE-PROS: una implementación práctica de los Objetivos de Desarrollo Sostenible en la Universidad Politécnica de Madrid. [doi:10.48550/arXiv.2302.13740](https://doi.org/10.48550/arXiv.2302.13740)
 
-`q2 · i?` · `causal · r?`
+`q1 · i?` · `causal · r?`
 
 Evaluation of the A-BASE-DE-PROS activities via a questionnaire completed before and after the activities by university students (executors) and secondary students (recipients). The article reports "un aumento en el conocimiento de los ODS", previously around 50%; no test statistic or effect size is printed.
 

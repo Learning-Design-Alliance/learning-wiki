@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In an upper-level QM course, student performance on clicker questions rose significantly from ICT to GCT in one single-group pre-post study
-description: In an upper-level QM course, student performance on clicker questions rose significantly from ICT to GCT in one single-group pre-post study
+title: "In one upper-level quantum mechanics class, students answered more clicker questions correctly after discussing them with peers (85%) than on their own beforehand (69%)"
+description: "In one upper-level quantum mechanics class, students answered more clicker questions correctly after discussing them with peers (85%) than on their own beforehand (69%)"
 id: qm-clicker-gct-improvement-over-ict
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1119/perc.2016.pr.071"
     title: "Ryan Sayer, Emily Marshman and Chandralekha Singh. (2016). The impact of peer interaction on the responses to clicker questions in an upper-level quantum mechanics course. [doi:10.1119/perc.2016.pr.071](https://doi.org/10.1119/perc.2016.pr.071)"
     author: Ryan Sayer, Emily Marshman and Chandralekha Singh
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# In an upper-level QM course, student performance on clicker questions rose significantly from ICT to GCT in one single-group pre-post study
+# In one upper-level quantum mechanics class, students answered more clicker questions correctly after discussing them with peers (85%) than on their own beforehand (69%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Average performance on clicker questions was significantly higher after peer interaction (GCT) than on individual responses (ICT), for both unadjusted and adjusted scores. [→ Ryan Sayer 2016](#ryan-sayer-2016)
+`q1 i?` Average performance on clicker questions was significantly higher after peer interaction (GCT) than on individual responses (ICT), for both unadjusted and adjusted scores. [→ Ryan Sayer 2016](#ryan-sayer-2016)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Ryan Sayer, Emily Marshman and Chandralekha Singh. (2016). The impact of peer interaction on the responses to clicker questions in an upper-level quantum mechanics course. [doi:10.1119/perc.2016.pr.071](https://doi.org/10.1119/perc.2016.pr.071)
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Case study in an upper-level QM elective with 20 students; Table I reports unadjusted percentages of 69 (ICT) vs 85 (GCT), p = 0.003, and adjusted percentages of 48 vs 73, p = 0.009, showing "an improvement in students’ performance from ICT to GCT". No effect size is printed.
+Case study in an upper-level QM elective with 20 students; Table I reports unadjusted percentages of 69 (ICT) vs 85 (GCT), p = 0.003, and adjusted percentages of 48 vs 73, p = 0.009, showing "an improvement in students’ performance from ICT to GCT". Students answered the same 14 questions twice, shortly apart, and no group answered twice without discussion, so the gain cannot be put down to discussion alone. No effect size is printed.
 
 > "Overall, there was an improvement in students’ performance from ICT to GCT, and the difference between the means of ICT and GCT was significant."
 

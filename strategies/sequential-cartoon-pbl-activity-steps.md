@@ -42,7 +42,7 @@ The article describes a specific sequence of steps for implementing cartoon-supp
 ## Claims
 
 - [Cartoon-supported problem-based learning improves fourth-grade students' perceptions of their problem-solving skills](../claims/cartoon-pbl-improves-problem-solving-perceptions.md) [+W]
-- [Cartoon-supported problem-based learning improves fourth-grade students' achievement on two Science, Technology and Society outcomes in Social Studies](../claims/cartoon-pbl-improves-social-studies-achievement.md) [+W]
+- [A fourth-grade class taught with cartoon-supported problem-based learning scored higher than a comparison class on a test of two Science, Technology and Society outcomes in Social Studies](../claims/cartoon-pbl-improves-social-studies-achievement.md) [+W]
 
 ## Related Patterns
 - [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern

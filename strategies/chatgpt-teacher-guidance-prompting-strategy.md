@@ -41,7 +41,7 @@ In this study, feedback prompts instructed ChatGPT to compare the student's answ
 
 - [GPT-4 generates targeted corrective feedback for 66% of student errors, but 35% of hints are too general, incorrect, or give away the answer](../claims/gpt4-feedback-66-percent-targeted-35-percent-flawed.md) [~W]
 - [ChatGPT feedback significantly improved university students' answer scores in an AR quantum cryptography lab experiment, with a large effect](../claims/chatgpt-feedback-improves-ar-quantum-crypto-lab-scores.md) [+W]
-- [Score improvements with ChatGPT feedback varied by question, reaching significance on Q2, Q3 and Q4 but not Q1](../claims/feedback-score-gains-vary-by-question.md) [+W]
+- [Lab groups scored higher after ChatGPT feedback on their first answers on three of four questions, with no significant change on the fourth](../claims/feedback-score-gains-vary-by-question.md) [+W]
 
 ## Related Strategies
 

@@ -64,6 +64,6 @@ Descriptive questionnaire results: "most participants enjoyed the simulation (64
 
 
 ## Related Claims
-- [Interactive photorealistic 3D visualization produces a significantly greater pre-to-post learning effect than flyover video across THA tasks](iv-greater-learning-effect-than-flyover-video.md) — related
+- [Interactive photorealistic 3D visualization led to larger pre-to-post gains than flyover video on simulated hip replacement tasks, though post-test scores alone did not differ significantly](iv-greater-learning-effect-than-flyover-video.md) — related
 - [Learner acceptance of AI simulations is generally high, with System Usability Scale scores of 61.6 to 78.56 and 72%-93% willingness to recommend](ai-simulation-high-learner-acceptance.md) — a broader claim this one bears on
 - [Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training](no-difference-operational-skills-usability.md) — related

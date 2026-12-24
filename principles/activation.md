@@ -122,7 +122,7 @@ The present evidence does not establish an optimal activation format or duration
 - [PS-I effectiveness did not depend on the breadth of prior knowledge activated, but on activation of relevant prior knowledge](../claims/relevant-not-breadth-prior-knowledge-activation.md) [~W]
 - [The recall benefit of prior problem-based discussion applies to both explanatory and descriptive propositions, with no interaction between treatment and proposition type](../claims/pbl-recall-benefit-general-not-explanation-specific.md) [+W]
 - [Activated prior knowledge must be relevant to the task; irrelevant knowledge can hamper learning](../claims/relevance-irrelevant-knowledge-hampers.md) [~W]
-- [Pre-reading annotations made with VPEN revealed students' prior knowledge and preparation, helping the instructor prepare the lecture in advance](../claims/prereading-annotations-inform-instructor.md) [+W]
+- [One instructor reported that students' pre-reading annotations in VPEN showed him their prior knowledge and preparation and helped him plan the lecture](../claims/prereading-annotations-inform-instructor.md) [+W]
 
 ## Related Principles
 

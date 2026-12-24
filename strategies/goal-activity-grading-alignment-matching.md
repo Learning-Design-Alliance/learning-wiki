@@ -40,7 +40,6 @@ The authors analyzed alignment by matching instructors' selected course goals ag
 
 - [A validated survey captured initial data from 217 undergraduate physics lab courses in 41 countries, revealing diversity in course goals and activities](../claims/217-lab-courses-41-countries-diversity.md) [+W]
 - [Surveyed lab courses show similarities, including common use of pre-constructed apparatuses and instructor hopes for students to learn technical skills](../claims/lab-courses-similarities-preconstructed-apparatus-technical-skills.md) [+W]
-- [Interviews with 23 lab instructors from 22 countries provided evidence of face, construct, and content validity of the survey](../claims/lab-taxonomy-survey-interview-validation-22-countries.md) [+W]
 
 ## Related Strategies
 

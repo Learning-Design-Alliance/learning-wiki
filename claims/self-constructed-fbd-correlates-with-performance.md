@@ -45,5 +45,5 @@ Correlational analysis within the 18-student control group: 13 of 18 students cr
 ## Related Claims
 - [First-year physics students given mechanics problems without free-body diagrams, most of whom drew their own, outscored students given ready-made diagrams](self-constructed-beats-provided-representations.md) — related
 - [A student who guessed on an exam problem she could solve used free-body diagrams successfully once prompted, then earned straight A's — her error was epistemological framing, not missing knowledge](case-student-reframing-straight-as.md) — related
-- [Students build new meaning onto durable representations using evanescent representations during problem solving](students-build-meaning-on-durable-representations-with-evanescent.md) — related
+- [In one case study, an upper-division physics student used gestures and words to build new meaning onto his diagram while solving a problem](students-build-meaning-on-durable-representations-with-evanescent.md) — related
 - [Participants showed near-ceiling representational competence with the provided external representations before the learning unit](representational-competence-ceiling.md) — related

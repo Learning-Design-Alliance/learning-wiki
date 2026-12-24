@@ -53,6 +53,5 @@ Descriptive analysis of a revalidated five-point Likert questionnaire (Cronbach'
 - [Teachers viewed the flipped classroom favourably overall but raised workload and student-preparation concerns, with experienced flipped teachers more receptive](fc-teacher-perception-workload-resistance.md) — related
 - [Students preferred the virtual flipped learning format over the virtual traditional format on all survey items except opportunity to ask questions](students-prefer-vfl-over-vtl-perception.md) — related
 - [Pre-service English language teachers report generally positive perceptions of a flipped statistics classroom](flipped-classroom-positive-perceptions-pre-service-english-teachers.md) — related
-- [Pre-service primary teachers rated the online oriented-globe lesson very positively and almost all planned to replicate the activities in school](pre-service-teachers-positive-evaluation-oriented-globe-lesson.md) — related
 - [Majorities of flipped-classroom students reported increased workload and fragmented knowledge delivery](flipped-workload-fragmented-concerns.md) — related
 - [Female English majors in both flipped courses reported positive attitudes and satisfaction toward the flipped learning model](positive-student-attitudes-toward-flipped-learning.md) — related

@@ -104,8 +104,7 @@ This pattern scopes a delivery structure for a fixed program. It does not design
 ## Further evidence, not yet read against this model
 
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Tiered training (diklat berjenjang) for PAUD teachers ran effectively, with independent assignments completed at very good and good ratings and improved teaching competence](../claims/diklat-berjenjang-effective-paud-teacher-competence.md) [+M]
-- [Evaluation of the tiered training indicated that PAUD teachers' understanding and competence increased over the course of the program](../claims/diklat-berjenjang-understanding-competence-increase.md) [+M]
+- [Early childhood (PAUD) teachers in a tiered training programme completed independent teaching assignments in their own institutions, with ratings of good to very good](../claims/diklat-berjenjang-effective-paud-teacher-competence.md) [+M]
 - [Twelve teachers scored higher on a teamwork-knowledge test after one month of online self-training modules than before, meeting the 90/90 criterion](../claims/teacher-self-training-modules-posttest-gains.md) [+M]
 - [Students rated their own teamwork skills higher after a two-month teacher-guided development project than before it](../claims/student-teamwork-posttest-gains-300.md) [+M]
 - [Students taught by phonics-trained EFL teachers scored significantly higher in overall English achievement than students taught by untrained teachers](../claims/phonics-trained-teachers-students-higher-overall-achievement.md) [+M]

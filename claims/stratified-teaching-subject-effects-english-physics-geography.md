@@ -44,7 +44,7 @@ Subject moderator analysis of the included studies (Table 3), covering seven sub
 
 ## Related Claims
 - [Stratified teaching's effect does not differ significantly between middle school and high school students](stratified-teaching-effect-similar-middle-high-school.md) — related
-- [LLM teaching effectiveness varies substantially across subject domains, strongest where knowledge points apply directly and weakest in physics and chemistry](llm-teaching-effectiveness-varies-by-domain.md) — related
+- [When LLMs taught a simulated student (another LLM), its exam accuracy rose in mathematics, history and politics but fell in physics, chemistry, biology and geography](llm-teaching-effectiveness-varies-by-domain.md) — related
 - [Concept-mapping effects on science achievement did not differ significantly between physics/earth science (g = 1.040), biology (g = 0.671) and chemistry (g = 0.590)](concept-map-effects-vary-by-science-subject.md) — related
 - [Positive subject-specific effects of Medly in Physics, Chemistry and Biology, with no evidence the effect differed across subjects](medly-positive-effects-all-three-science-subjects.md) — related
 - [The effect of the 7E learning cycle on achievement differs significantly by subject matter, with the largest average for chemistry and the smallest for science](7e-effect-varies-by-subject-matter.md) — related

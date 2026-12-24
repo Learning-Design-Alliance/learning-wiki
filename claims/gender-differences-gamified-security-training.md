@@ -70,8 +70,8 @@ Format-acceptance item in the same gender breakdown of the N=50 survey. Female p
 ## Related Claims
 
 - [GenAI function, intervention duration, publication year, and gender were not significant moderators of GenAI's motivational effect](genai-motivation-null-moderators-function-duration-year-gender.md) — the general claim this finding bears on, with the studies behind it
-- [In a prior comparative evaluation, gamified phishing-detection modules produced better learning effects than Mimecast training](gamified-modules-beat-mimecast-phishing.md) — related
-- [Playing the gamified security modules raised students' self-reported confidence and understanding of online security](gamified-security-games-confidence-understanding.md) — a broader claim this one bears on
+- [In a small comparison, college participants trained with gamified phishing modules averaged higher on a phishing quiz (93.33) than those trained with Mimecast (85.33), with no significance test reported](gamified-modules-beat-mimecast-phishing.md) — related
+- [After playing gamified security modules, most students said they felt more confident about avoiding security risks (90%) and better understood how to stay secure online (78%)](gamified-security-games-confidence-understanding.md) — a broader claim this one bears on
 - [In an undergraduate education course, being female was related to higher final test scores in traditionally taught sections but hardly at all in mastery learning sections](sex-advantage-diminishes-under-mastery-learning.md) — related
 - [WEC index effects on academic outcomes are more pronounced for male students, with the well-being effect on literacy absent for females](wec-effects-more-pronounced-males-literacy.md) — related
 - [Female student teachers score significantly higher on performance goal orientation than male students, with no gender differences on the other dimensions](gender-performance-goal-orientation-females-higher.md) — related

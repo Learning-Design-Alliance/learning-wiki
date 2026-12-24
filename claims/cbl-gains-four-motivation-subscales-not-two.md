@@ -71,7 +71,7 @@ Same quasi-experiment, non-significant follow-up ANOVAs on gain scores for intri
 
 ## Related Claims
 - [Experimental and control groups were equivalent at pre-test on all motivation dimensions except test anxiety](grid-model-pretest-equivalence-except-anxiety.md) — related
-- [Case-based instruction significantly improves 10th-grade students' perceived motivation toward chemistry compared with traditional instruction (overall multivariate effect)](cbl-improves-chemistry-motivation-manova.md) — a broader claim this one bears on
+- [A 10th-grade class taught with case-based instruction gained more in self-reported motivation toward chemistry than a class taught traditionally](cbl-improves-chemistry-motivation-manova.md) — a broader claim this one bears on
 - [After the Student Success Course, test anxiety significantly decreased while intrinsic goal orientation and self-efficacy significantly increased, but task value and control beliefs did not improve](ssc-motivation-changes-test-anxiety-self-efficacy.md) — related
 - [Self-directed learning subscale scores—self-monitoring, motivation, self-control, and self-confidence—rose significantly from pre-test to post-test in one group with no comparison group after collaborative learning, with all pre-post effect sizes classified as large](collaborative-learning-raises-all-four-sdl-subscales.md) — related
 - [Dashboard use raises self-efficacy and cognitive strategy use but not intrinsic motivation](srl-lad-raises-self-efficacy-strategies.md) — related

@@ -41,7 +41,7 @@ The show was divided into four parts aligned to Earth's seasons, each simultaneo
 ### Claims
 
 - [Roughly a third of school students in synchronous online sessions show misconceptions about seasons, polar day/night, and the zenith position of the Sun](../claims/school-students-astronomy-misconceptions-online-sessions.md) [+W]
-- [A non-negligible share of the general public holds misconceptions about the seasons, the poles, and the Sun's zenith position](../claims/general-public-astronomy-misconceptions-kahoot-2020.md) [+W]
+- [Among about 40 viewers who joined a live astronomy quiz, 23% thought summer comes from the Sun being closer and 25% put the polar day and night down to Earth's rotation](../claims/general-public-astronomy-misconceptions-kahoot-2020.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

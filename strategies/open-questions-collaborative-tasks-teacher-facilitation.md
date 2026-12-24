@@ -40,7 +40,7 @@ The article recommends that early childhood teachers scaffold peer learning duri
 
 ## Claims
 
-- [A proactive Proberbot (VoiceViz) that intervenes with open-ended questions when teams appear stuck engendered more collaborative interactions, deeper discussions and more hypotheses](../claims/proberbot-probing-engenders-deeper-discussion.md) [+W]
+- [In an early study, teams using VoiceViz, a proactive Proberbot that asks open-ended questions when they appear stuck, were reported to have deeper discussions and generate more hypotheses](../claims/proberbot-probing-engenders-deeper-discussion.md) [+W]
 - [Trainers stimulate collaborative learning and reflection by asking questions, promoting dialog, and encouraging thinking aloud](../claims/sbl-collaborative-learning-reflection-questioning.md) [+W]
 
 ## Related Strategies

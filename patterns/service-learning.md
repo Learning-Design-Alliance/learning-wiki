@@ -109,8 +109,7 @@ The pattern is scoped to a course-length design with community partners. It is n
 ## Further evidence, not yet read against this model
 
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Participation in the A-BASE-DE-PROS service-learning project increased students' knowledge of the SDGs, which before participation was around 50%](../claims/aps-sdg-knowledge-increase-abase-de-pros.md) [+M]
-- [Most secondary-school participants valued the service-learning collaboration positively: 60% liked collaborating with university students, 65% liked the activities, and 72% considered they had learned interesting things](../claims/secondary-students-positive-evaluation-abase-de-pros.md) [+M]
+- [Students' knowledge of the SDGs, around 50% beforehand, was higher after taking part in the A-BASE-DE-PROS service-learning project](../claims/aps-sdg-knowledge-increase-abase-de-pros.md) [+M]
 - [Service-Learning in higher education is reported to foster pro-social attitudes, civic engagement, well-being, and competences beyond mastery of a body of knowledge](../claims/sl-pathways-attitudes-competences-wellbeing.md) [+M]
 - [Service-Learning programs described in the reviewed literature align with most UNESCO ESD priority action areas and key notions, except Advancing Policy and The Technological future](../claims/sl-literature-addresses-most-esd-paas-kns.md) [~M]
 - [After a service-learning programme with no control group, pre-service teachers rated their ability to take risks and ability to learn and evolve higher than before](../claims/sl-improves-risk-taking-learn-evolve-features.md) [+M]

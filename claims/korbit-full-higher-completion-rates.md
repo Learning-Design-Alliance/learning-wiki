@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Korbit (full) showed higher course completion rates than both Korbit (no feedback) and the MOOC platform
-description: Korbit (full) showed higher course completion rates than both Korbit (no feedback) and the MOOC platform
+title: "Korbit (full) had a higher course completion rate than the MOOC platform (40.9% vs 18.5%); its advantage over Korbit without feedback (29.4%) did not reach the .05 level"
+description: "Korbit (full) had a higher course completion rate than the MOOC platform (40.9% vs 18.5%); its advantage over Korbit without feedback (29.4%) did not reach the .05 level"
 id: korbit-full-higher-completion-rates
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Korbit (full) showed higher course completion rates than both Korbit (no feedback) and the MOOC platform
+# Korbit (full) had a higher course completion rate than the MOOC platform (40.9% vs 18.5%); its advantage over Korbit without feedback (29.4%) did not reach the .05 level
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Course completion rates were 40.9% ± 11.9 for Korbit (full), 29.4% ± 10.8 for Korbit (no feedback), and 18.5% ± 9.4 for MOOC. [→ Francois St-Hilaire 2022](#francois-st-hilaire-2022)
-`q2 i?` The completion-rate differences were significant at p = 0.082 for Korbit (full) vs Korbit (no feedback) and p = 0.0025 for Korbit (full) vs MOOC. [→ Francois St-Hilaire 2022 (2)](#francois-st-hilaire-2022-2)
+`q2 i?` The completion-rate difference was significant for Korbit (full) vs MOOC (p = 0.0025) but did not reach the .05 level for Korbit (full) vs Korbit (no feedback) (p = 0.082). [→ Francois St-Hilaire 2022 (2)](#francois-st-hilaire-2022-2)
 
 ## Evidence
 

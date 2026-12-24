@@ -49,6 +49,6 @@ Problems in the article itself, found on checking this page against it: Table 4 
 - [Using a module containing critical thinking aspects produces significantly higher academic achievement than the commonly used school module in 8th-grade human circulatory system learning](cta-module-higher-academic-achievement-circulatory.md) — related
 - [Blended learning raises fifth graders' achievement in My Beautiful Language Textbook more than traditional instruction](blended-learning-improves-arabic-textbook-achievement-grade5.md) — related
 - [Nursing students in a blended problem-based learning class scored significantly higher on the course exam than those in problem-based or lecture classes](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
-- [Learning-style-based homogeneous grouping with tailored content raises academic success in an e-learning course (17.65 vs 12.60 out of 20)](learning-style-grouping-raises-academic-success.md) — related
+- [Learners grouped by learning style and given tailored content scored higher on the final test of an online Python course than a non-randomised control group (17.65 vs 12.60 out of 20)](learning-style-grouping-raises-academic-success.md) — related
 - [Blended learning yields higher postcourse knowledge than pure e-learning for the health-records-management module](blended-beats-elearning-knowledge-records-module.md) — related
 - [Blended learning yields higher postcourse knowledge than pure e-learning for the vaccination module](blended-beats-elearning-knowledge-vaccination-module.md) — related

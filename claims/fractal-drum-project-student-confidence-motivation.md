@@ -50,5 +50,4 @@ Authors' report of student feedback from the NTNU Computational Physics course: 
 ## Related Claims
 - [In gamers' interview reports, sustained gaming engagement appeared closely related to controlling an optimal level of challenge: games too hard were often abandoned and games too easy lost their interest](optimal-challenge-sustains-gaming-engagement.md) — a broader claim this one bears on
 - [In one extreme case, two sixth-graders with a choice-rich, ungraded STEAM infrastructure extended a game-design challenge into a year-long self-directed project well beyond its designed scope](choice-rich-infrastructure-supports-productive-deviation-and-learning.md) — related
-- [Project/problem-based learning in an introductory electromagnetism course has students take an active role in constructing their own knowledge while developing soft and social skills](pbl-active-role-electromagnetism-course.md) — related
 - [Students found anatomy teaching by ultrasound innovative, exciting and engaging, and autonomous exercise improved self-criticism](student-engagement-ultrasound-anatomy.md) — related

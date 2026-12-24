@@ -15,7 +15,7 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ659475"
     title: "Ping Wong, Patricia Duff, and Margaret Early. (2001). The Impact of Language and Skills Training on Immigrants' Lives. TESL Canada Journal, Vol. 18, No. 2, Spring 2001. https://eric.ed.gov/?id=EJ659475"
     author: Ping Wong, Patricia Duff, and Margaret Early
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -30,8 +30,8 @@ sources:
 <!-- title before 2026-11-05 (a retrospective interview study of nine graduates reports these benefits for some participants, not a general effect): Successful program completion increased participants' self-confidence, self-esteem, and autonomy, which aided their settlement and integration into Canadian society -->
 
 ## Subclaims
-`q2 i?` For two participants who had felt disadvantaged by age and lack of postsecondary training, completing the program "significantly increased their confidence and self-esteem"; several participants spoke of learning English and contact with English speakers at work as important to settlement and integration, though finding chances to use English at work was itself difficult. [→ Ping Wong 2001](#ping-wong-2001)
-`q2 i?` Employment was also vital to self-esteem: a participant unable to find work despite months of volunteering reported her education was better but her life unchanged pending a job. [→ Ping Wong 2001](#ping-wong-2001)
+`q1 i?` For two participants who had felt disadvantaged by age and lack of postsecondary training, completing the program "significantly increased their confidence and self-esteem"; several participants spoke of learning English and contact with English speakers at work as important to settlement and integration, though finding chances to use English at work was itself difficult. [→ Ping Wong 2001](#ping-wong-2001)
+`q1 i?` Employment was also vital to self-esteem: a participant unable to find work despite months of volunteering reported her education was better but her life unchanged pending a job. [→ Ping Wong 2001](#ping-wong-2001)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ sources:
 
 Ping Wong, Patricia Duff, and Margaret Early. (2001). The Impact of Language and Skills Training on Immigrants' Lives. TESL Canada Journal, Vol. 18, No. 2, Spring 2001. https://eric.ed.gov/?id=EJ659475
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 A qualitative study of nine immigrants (eight women) who had completed a healthcare-aide program combining occupational skills and ESL training, based on individual semistructured interviews about their experiences over several years, analysed for themes. For Anna and Rita, who had felt disadvantaged by age and lack of postsecondary training, the article states "successful completion of the program significantly increased their confidence and self-esteem." It adds that increased confidence "was in many cases connected to the ability to find and keep a job", with qualifications: Sofia gained much from the course without a job, while Fatima, unable to find work, said "My education is better, but my life is no change." The program "facilitated settlement and integration into Canadian society for some of the participants". These are participants' accounts, not a measured effect.
 

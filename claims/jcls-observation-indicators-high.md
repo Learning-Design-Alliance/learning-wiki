@@ -14,7 +14,7 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ932221"
     title: "Wei, C.-W., Hung, I.-C., Lee, L., & Chen, N.-S. (2011). A Joyful Classroom Learning System with Robot Learning Companion for Children to Learn Mathematics Multiplication. The Turkish Online Journal of Educational Technology, 10(2). https://eric.ed.gov/?id=EJ932221"
     author: "Wei, C.-W., Hung, I.-C., Lee, L., & Chen, N.-S."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the experimental group, 95.45% practiced hands-on actively, 95.45% made several tries, 90.91% felt happy when praised by the RLC, and 100% of rounds showed a hedonic atmosphere (N=22). [→ Wei 2011](#wei-2011)
+`q1 i?` In the experimental group, 95.45% practiced hands-on actively, 95.45% made several tries, 90.91% felt happy when praised by the RLC, and the learning atmosphere was rated hedonic for all 22 learners; no observation figures are given for the control class. [→ Wei 2011](#wei-2011)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Wei, C.-W., Hung, I.-C., Lee, L., & Chen, N.-S. (2011). A Joyful Classroom Learning System with Robot Learning Companion for Children to Learn Mathematics Multiplication. The Turkish Online Journal of Educational Technology, 10(2). https://eric.ed.gov/?id=EJ932221
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Observation of the 22 valid experimental-group learners using indicators for engagement, retry behaviour, facial expression and atmosphere. Table 6 prints 95.45% for active practice and retries, 90.91% for feeling happy, and 100% for a hedonic atmosphere; the text sentence prints 94.45% for the first two, an inconsistency in the article.
 

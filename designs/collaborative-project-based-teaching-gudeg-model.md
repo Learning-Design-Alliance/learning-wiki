@@ -43,8 +43,7 @@ A five-phase instructional model that uses the Gudeg-making process as the conte
 
 - Jackfruit Section Density Archimedes Experiment [+M]
 - Wet Dry Gudeg Heat Transfer Cold Point [+M]
-- [The Indonesian national curriculum's Phase E/F structure creates room for project-based cultural-context learning in physics](../claims/indonesian-curriculum-phase-e-f-project-room.md) [+W]
-- [The authors report that empirical effectiveness data for the Gudeg-based model are not yet available](../claims/gudeg-model-effectiveness-data-missing.md) [~W]
+- [Indonesia's Grades 11-12 physics curriculum (Phase F) covers fewer core topics to leave time for project-based activities, according to the authors of a culture-based physics unit](../claims/indonesian-curriculum-phase-e-f-project-room.md) [+W]
 
 ## Patterns Used
 - [Context-Based Learning](../patterns/context-based-learning.md): structures the physics sequence around the Gudeg-making cultural context: contextualizing concepts in the local practice, exploring them through hands-on experiments within it (density, heat transfer), and co-constructing and presenting explanations collaboratively before reflection

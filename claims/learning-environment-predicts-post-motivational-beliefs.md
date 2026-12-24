@@ -48,7 +48,7 @@ Structural equation modeling (CFA plus path analysis) of combined two-semester s
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [End-of-physics-2 self-efficacy is directly predicted by prior self-efficacy (b = 0.41), belonging (b = 0.35), peer interaction (b = 0.21) and perceived recognition (b = 0.16)](self-efficacy-predicted-belonging-peer-interaction-recognition.md) — possibly the same claim (merge candidate)
+- [Students' self-efficacy at the end of physics 2 was associated with their earlier self-efficacy (b = 0.41), sense of belonging (b = 0.35), peer interaction (b = 0.21) and perceived recognition (b = 0.16)](self-efficacy-predicted-belonging-peer-interaction-recognition.md) — possibly the same claim (merge candidate)
 - [Sense of belonging is the largest predictor of post-course physics self-efficacy, and belonging uniquely explains substantial variance in self-efficacy](belonging-largest-predictor-post-self-efficacy.md) — a narrower finding that bears on this claim
 - [Peer interaction covaries with belonging and perceived recognition and uniquely explains very little additional variance in student outcomes](peer-interaction-covaries-small-unique-variance.md) — related
 - [Perceived recognition is the largest predictor of physics identity among self-efficacy, interest, and the environmental factors](perceived-recognition-largest-predictor-physics-identity.md) — related

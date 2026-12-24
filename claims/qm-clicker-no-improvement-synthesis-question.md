@@ -45,7 +45,7 @@ Per-question comparison of average unadjusted and adjusted GCT vs ICT performanc
 
 
 ## Related Claims
-- [In an upper-level QM course, student performance on clicker questions rose significantly from ICT to GCT in one single-group pre-post study](qm-clicker-gct-improvement-over-ict.md) — related
+- [In one upper-level quantum mechanics class, students answered more clicker questions correctly after discussing them with peers (85%) than on their own beforehand (69%)](qm-clicker-gct-improvement-over-ict.md) — related
 - [Students who scored below average on the ICT showed greater increases in performance from ICT to GCT after peer interaction, though some students' performance did not increase, in one uncontrolled pre-post study](qm-clicker-low-ict-students-benefited-most.md) — related
 - [Most graduate students fail to compute the expectation value of energy, and many who answer the probability question correctly do not exploit it](expectation-value-calculation-difficulty.md) — related
 - [Clicker non-response rates started at or above 15% in the first two weeks, declined thereafter, and were cumulatively higher on the GCT than the ICT](qm-clicker-non-response-declined-after-two-weeks.md) — related

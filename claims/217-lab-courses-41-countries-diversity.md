@@ -46,4 +46,3 @@ Descriptive survey study of course instructors disseminated via author networks,
 
 
 ## Related Claims
-- [Interviews with 23 lab instructors from 22 countries provided evidence of face, construct, and content validity of the survey](lab-taxonomy-survey-interview-validation-22-countries.md) — related

@@ -38,7 +38,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Tutorial-group students significantly outperformed comparison-group students on the post-test after comparable pre-test performance. [→ Jing Li 2023](#jing-li-2023)
-`q2 i?` Tutorial-group students improved from an average of 27% on the pre-test to 81% on the post-test, while comparison students improved from 24% to 35%. [→ Jing Li 2023 (2)](#jing-li-2023-2)
+`q2 i?` In the one tutorial section that took both tests, the average was 27% on the pre-test and 81% on a three-question post-test, while the comparison section went from 24% to 35% on the full six-question post-test. [→ Jing Li 2023 (2)](#jing-li-2023-2)
 
 ## Evidence
 
@@ -58,7 +58,7 @@ Jing Li, Alexandru Maries and Chandralekha Singh. (2023). Helping students apply
 
 `q2 · i?` · `causal · r2`
 
-Pre/post-test percentage scores reported in the supplementary results section for tutorial and comparison groups. The article reports the tutorial group "improved from an average of 27% to 81%" versus 24% to 35% for the comparison group; these are descriptive percentages with no effect size printed.
+Pre/post-test percentage scores reported in the supplementary results section for tutorial and comparison groups. The article reports the tutorial group "improved from an average of 27% to 81%" versus 24% to 35% for the comparison group; these are descriptive percentages with no effect size printed. The tutorial figures come from one section (n=57) that answered only the first three post-test questions; the other two tutorial sections took no pre-test and averaged 70% and 90% on the full post-test.
 
 > "Students in the comparison group showed a slight improvement from 24% on the pre-test to 35% on the post-test on average, whereas for the tutorial group, students improved from an average of 27% to 81%."
 

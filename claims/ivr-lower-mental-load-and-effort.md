@@ -53,6 +53,6 @@ Subscale analysis of the cognitive-load questionnaire in the same quasi-experime
 - [IVR-based 3D modeling reduced students' cognitive load, including both mental load and mental effort, compared with CVR-based 3D modeling](ivr-3d-modeling-reduces-cognitive-load.md) — related
 - [VR game-based learning imposed lower perceived cognitive load than the Web platform on both mental effort and mental load](vr-dgbl-lower-cognitive-load-than-web.md) — related
 - [Students in IVR-based social studies lessons reported high multimodal presence across physical, social, and self-presence dimensions](ivr-high-multimodal-presence-social-studies.md) — related
-- [The teachable agent reduced mental effort but not mental load: the groups did not differ significantly on mental load](chat-melody-mental-effort-not-mental-load.md) — related
+- [Students who worked with the teachable agent reported lower mental effort than students who worked alone, while the difference in reported mental load was not significant](chat-melody-mental-effort-not-mental-load.md) — related
 - [Students using interactive 3D history content perceived lower mental load than students using text-based materials](interactive-3d-lower-perceived-mental-load.md) — related
 - [Pupils in IVR-supported lessons reported higher mental effort and lower ease of use than pupils in conventional lessons, in a non-randomised comparison](ivr-cognitive-load-usability-costs.md) — reports the opposite

@@ -39,7 +39,6 @@ The authors dedicated attention to guiding the audience in the autonomous reprod
 
 ## Claims
 
-- [Pre-service primary teachers rated the online oriented-globe lesson very positively and almost all planned to replicate the activities in school](../claims/pre-service-teachers-positive-evaluation-oriented-globe-lesson.md) [+W]
 
 ## Related Strategies
 

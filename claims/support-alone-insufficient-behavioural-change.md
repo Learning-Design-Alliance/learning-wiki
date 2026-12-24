@@ -47,5 +47,5 @@ Descriptive comparison of maximum reflective-comment-level distributions in week
 
 ## Related Claims
 - [Students taught with comparison cycles wrote more sophisticated reasoning about data than the previous year's cohort, with the gap most dramatic when the model was inadequate, though the sophomore-lab difference was not statistically significant](comparison-cycles-reflection-sophistication.md) — related
-- [Fewer than half of students reflected on modeling despite instructor emphasis, suggesting insufficient support for modeling skills](modeling-reflections-shallow.md) — related
+- [In a project-based physics lab, fewer than half of students wrote about modeling in their final reflections, although the instructor had stressed it and the prompt asked about it](modeling-reflections-shallow.md) — related
 - [Scaffolded written reflections in physics courses help students reflect at higher levels](scaffolded-reflections-raise-reflection-levels.md) — related

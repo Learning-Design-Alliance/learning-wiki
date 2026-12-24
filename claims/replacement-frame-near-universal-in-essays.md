@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2608.17451"
     title: "Lucile Favero, Juan Antonio Pérez-Ortiz, Tanja Käser, Nuria Oliver. (2026). From Substitution to Scaffolding: Breaking the Self-Reinforcing Harm Cycle of AI in Education (and Beyond). arXiv preprint. https://arxiv.org/abs/2608.17451 [doi:10.48550/arxiv.2608.17451](https://doi.org/10.48550/arxiv.2608.17451)"
     author: Lucile Favero, Juan Antonio Pérez-Ortiz, Tanja Käser, Nuria Oliver
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Replacement, not scaffolding, was students' near-universal frame for the AI they encounter (48 of 49 essays), even though many describe AI that would better support learning. [→ Lucile Favero 2026](#lucile-favero-2026)
+`q1 i?` Among International Baccalaureate students in Switzerland, replacement, not scaffolding, was the near-universal frame for the AI they encounter (48 of 49 essays), even though many describe AI that would better support learning. [→ Lucile Favero 2026](#lucile-favero-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Lucile Favero, Juan Antonio Pérez-Ortiz, Tanja Käser, Nuria Oliver. (2026). From Substitution to Scaffolding: Breaking the Self-Reinforcing Harm Cycle of AI in Education (and Beyond). arXiv preprint. https://arxiv.org/abs/2608.17451 [doi:10.48550/arxiv.2608.17451](https://doi.org/10.48550/arxiv.2608.17451)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Descriptive coding of the 49-essay corpus found the AI students recognize as better for learning is not the AI they typically encounter: "replacement,not scaffolding, was their near-universal frame (48 of 49)". A minority of 8 of 49 essays described AI that deepens thinking.
+Descriptive coding of 49 argumentative essays by students (median age 17) at three German-speaking Swiss schools found the AI students recognize as better for learning is not the AI they typically encounter: "replacement,not scaffolding, was their near-universal frame (48 of 49)". A minority of 8 of 49 essays described AI that deepens thinking.
 
 > "Yet this is what students want and need, not what they encounter:replacement,not scaffolding, was their near-universal frame (48 of 49)."
 

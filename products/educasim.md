@@ -22,7 +22,6 @@ EducaSim is a web-based LLM-agent simulation environment developed by Cameron Mo
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Teachers who engaged with EducaSim generally viewed it as a positive experience](../claims/educasim-positive-teacher-sentiment-254-sessions.md) [+M]
 - [EducaSim's LLM-based speaker oracle distinguishes it from prior simulation tools on multi-agent interaction](../claims/educasim-llm-oracle-multi-agent-speaker-selection.md) [+W]
 
 ## Related Products and Programmes

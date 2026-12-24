@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A mastery-based grading rubric produces consistent scores when used by untrained graders, with Cohen's kappa of 0.95"
-description: "A mastery-based grading rubric produces consistent scores when used by untrained graders, with Cohen's kappa of 0.95"
+title: "A mastery-based grading rubric for one open-ended mechanics question gave consistent scores with untrained graders, with Cohen's kappa of 0.95"
+description: "A mastery-based grading rubric for one open-ended mechanics question gave consistent scores with untrained graders, with Cohen's kappa of 0.95"
 id: ccmi-grading-rubric-untrained-grader-reliability
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# A mastery-based grading rubric produces consistent scores when used by untrained graders, with Cohen's kappa of 0.95
+# A mastery-based grading rubric for one open-ended mechanics question gave consistent scores with untrained graders, with Cohen's kappa of 0.95
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2017**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Three independent untrained graders scored a random sample of 25 student answers and agreed on 24 of 25, with Cohen's kappa of 0.95 indicating almost perfect agreement. [→ Leanne Doughty and Marcos D. Caballero 2014](#leanne-doughty-and-marcos-d-caballero-2014)
+`q2 i?` Three independent untrained graders scored a random sample of 25 student answers to one differential-equation question and agreed on 24 of 25, with Cohen's kappa of 0.95 indicating almost perfect agreement. [→ Leanne Doughty and Marcos D. Caballero 2014](#leanne-doughty-and-marcos-d-caballero-2014)
 
 ## Evidence
 

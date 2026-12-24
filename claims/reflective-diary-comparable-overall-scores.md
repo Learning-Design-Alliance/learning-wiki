@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Lower achieving students who wrote weekly reflective diaries during software design achieved overall course scores statistically comparable to higher achieving students who did not.
-description: Lower achieving students who wrote weekly reflective diaries during software design achieved overall course scores statistically comparable to higher achieving students who did not.
+title: "Seven lower-achieving students who wrote weekly reflective diaries during software design had overall course scores not significantly different from those of six higher-achieving students who wrote none"
+description: "Seven lower-achieving students who wrote weekly reflective diaries during software design had overall course scores not significantly different from those of six higher-achieving students who wrote none"
 id: reflective-diary-comparable-overall-scores
 status: review
 generated:
@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2012
 sources:
   - id: hsieh-2012
-    resource: "https://eric.ed.gov/?id=EJ989016`q2"
-    title: "Hsieh, P.-H., & Chen, N.-S. (2012). Effects of reflective thinking in the process of designing software on students' learning performances. *The Turkish Online Journal of Educational Technology, 11*(2), 88–99. https://eric.ed.gov/?id=EJ989016`q2 · i?` · `causal · r1`"
+    resource: "https://eric.ed.gov/?id=EJ989016"
+    title: "Hsieh, P.-H., & Chen, N.-S. (2012). Effects of reflective thinking in the process of designing software on students' learning performances. *The Turkish Online Journal of Educational Technology, 11*(2), 88–99. https://eric.ed.gov/?id=EJ989016"
     author: "Hsieh, P.-H., & Chen, N.-S."
     q: 2
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Lower achieving students who wrote weekly reflective diaries during software design achieved overall course scores statistically comparable to higher achieving students who did not.
+# Seven lower-achieving students who wrote weekly reflective diaries during software design had overall course scores not significantly different from those of six higher-achieving students who wrote none
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

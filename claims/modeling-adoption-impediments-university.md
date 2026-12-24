@@ -46,5 +46,5 @@ The author's interpretive assessment of barriers to adoption, offered without em
 
 ## Related Claims
 - [It is difficult to change what science teachers do in their classrooms; multiple barriers impede adoption of HPS in science teaching](barriers-to-teacher-adoption-of-hps.md) — related
-- [Demanding curriculum characteristics including overload, mandated flexibility constraints, and lack of time hinder implementation](macro-demanding-curriculum-hinders-implementation.md) — related
+- [Foreign-language teachers report that an overloaded curriculum, a mandate that leaves little room to adapt, and lack of time get in the way of putting a new curriculum into practice](macro-demanding-curriculum-hinders-implementation.md) — related
 - [Implementing collaborative argumentation is challenged by time constraints, curriculum fit, teacher training, and system-level support](argumentation-implementation-challenges.md) — related

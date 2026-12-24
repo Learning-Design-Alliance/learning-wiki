@@ -43,7 +43,7 @@ The study implemented diary keeping within regular classroom instruction over fo
 
 ## Claims
 
-- [Diary keeping has no significant effect on cognitive strategies such as rehearsal, elaboration, organization, and critical thinking](../claims/diaries-no-effect-cognitive-strategies.md) [~W]
+- [Pre-service science teachers who kept self-regulation diaries for a semester did not report significantly more use of rehearsal, elaboration, organization or critical thinking strategies than a control group](../claims/diaries-no-effect-cognitive-strategies.md) [~W]
 - [Neither diary-keeping nor diary-plus-instruction improved university students' academic performance](../claims/no-academic-performance-improvement.md) [-W]
 
 ## Related Strategies

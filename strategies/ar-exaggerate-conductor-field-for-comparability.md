@@ -40,7 +40,7 @@ Because the conductor's field is far weaker than the external field except very 
 
 ## Claims
 
-- [The AR learning environment achieved excellent usability among secondary school students, with an average SUS score of 80.18 (SD: 12.06).](../claims/ar-lorentz-force-sus-80-excellent-usability.md) [+W]
+- [Secondary school students rated a hands-on Lorentz force experiment with augmented reality smartglasses as easy to use (mean System Usability Scale score 80.18, SD 12.06)](../claims/ar-lorentz-force-sus-80-excellent-usability.md) [+W]
 
 ## Related Strategies
 

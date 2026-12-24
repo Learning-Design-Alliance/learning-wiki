@@ -74,7 +74,7 @@ Quasi-experimental comparison across four university courses with pre–post mea
 - [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — related
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — related
 - [Keeping a journal as a writing-to-learn activity showed no statistically significant achievement difference from conventional instruction](journal-keeping-no-achievement-effect.md) — related
-- [Lower achieving students who wrote weekly reflective diaries during software design achieved overall course scores statistically comparable to higher achieving students who did not.](reflective-diary-comparable-overall-scores.md) — related
+- [Seven lower-achieving students who wrote weekly reflective diaries during software design had overall course scores not significantly different from those of six higher-achieving students who wrote none](reflective-diary-comparable-overall-scores.md) — related
 - [Self-rated positive academic emotions (activity and outcome orientation) rose from pre-test to post-test after reflective diary writing, in one uncontrolled pre-post study among nursing students](reflective-diaries-increase-positive-academic-emotions.md) — related
 - [In nursing students, self-rated scores for negative academic emotions (activity and outcome orientation) fell from pre-test to post-test after reflective diary writing in one single-group pre-post study](reflective-diaries-reduce-negative-academic-emotions.md) — related
 - [Undergraduate students receiving an SRL strategies intervention achieve greater academic performance than control students](srl-intervention-greater-academic-performance.md) — related

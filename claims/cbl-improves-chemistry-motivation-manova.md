@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Case-based instruction significantly improves 10th-grade students' perceived motivation toward chemistry compared with traditional instruction (overall multivariate effect)"
-description: "Case-based instruction significantly improves 10th-grade students' perceived motivation toward chemistry compared with traditional instruction (overall multivariate effect)"
+title: "A 10th-grade class taught with case-based instruction gained more in self-reported motivation toward chemistry than a class taught traditionally"
+description: "A 10th-grade class taught with case-based instruction gained more in self-reported motivation toward chemistry than a class taught traditionally"
 id: cbl-improves-chemistry-motivation-manova
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Case-based instruction significantly improves 10th-grade students' perceived motivation toward chemistry compared with traditional instruction (overall multivariate effect)
+# A 10th-grade class taught with case-based instruction gained more in self-reported motivation toward chemistry than a class taught traditionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -37,7 +37,7 @@ Yalçınkaya, E., Boz, Y., & Erdur-Baker, Ö. (2012). Is case-based instruction 
 
 `q2 · i3` · `causal · r2`
 
-Quasi-experiment in one Anatolian high school: 45 10th-graders (25 CBL, 20 TDCI) taught the gas topic for 12 weeks; MSLQ motivation section given as pre- and post-test. MANOVA on gain scores: "Pillai's trace = 0.377, F (6, 38) = 3.839, p= 0.004", partial η² = 0.37, power 0.94.
+Quasi-experiment in one Anatolian high school: 45 10th-graders (25 CBL, 20 TDCI) taught the gas topic for 12 weeks; MSLQ motivation section given as pre- and post-test. MANOVA on gain scores: "Pillai's trace = 0.377, F (6, 38) = 3.839, p= 0.004", partial η² = 0.37, power 0.94. Follow-up tests favored CBL on four subscales; intrinsic goal orientation and test anxiety did not differ significantly.
 
 > "MANOVA analysis indicated the significant effect of treatment on students' perceived motivation (Pillai's trace = 0.377, F (6, 38) = 3.839, p= 0.004). The partial eta squared value of 0.37 showed a large effect of treatment on students' perceived motivation."
 

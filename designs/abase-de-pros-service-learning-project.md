@@ -41,7 +41,6 @@ A-BASE-DE-PROS (grant APS22.2003) is a service-learning (ApS) project run at the
 
 ### Claims
 - [Aps Sdg Knowledge Increase Abase De Pros](../claims/aps-sdg-knowledge-increase-abase-de-pros.md) [+M]
-- [Secondary Students Positive Evaluation Abase De Pros](../claims/secondary-students-positive-evaluation-abase-de-pros.md) [+M]
 
 ## Related Designs
 - 

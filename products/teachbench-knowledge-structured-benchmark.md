@@ -23,7 +23,7 @@ A benchmark dataset developed by Zheng Li et al. that organizes Gaokao knowledge
 
 ### Claims
 
-- [LLM teaching effectiveness varies substantially across subject domains, strongest where knowledge points apply directly and weakest in physics and chemistry](../claims/llm-teaching-effectiveness-varies-by-domain.md) [~W]
+- [When LLMs taught a simulated student (another LLM), its exam accuracy rose in mathematics, history and politics but fell in physics, chemistry, biology and geography](../claims/llm-teaching-effectiveness-varies-by-domain.md) [~W]
 
 ## Related Products and Programmes
 -

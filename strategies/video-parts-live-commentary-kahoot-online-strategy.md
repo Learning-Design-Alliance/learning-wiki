@@ -43,7 +43,7 @@ In synchronous online events the researchers showed the video in parts, commenti
 
 - [Kahoot! quizzes during synchronous online lessons engaged nearly the whole class, including shy students](../claims/kahoot-engagement-whole-class-online-lessons.md) [+W]
 - [Roughly a third of school students in synchronous online sessions show misconceptions about seasons, polar day/night, and the zenith position of the Sun](../claims/school-students-astronomy-misconceptions-online-sessions.md) [+W]
-- [A non-negligible share of the general public holds misconceptions about the seasons, the poles, and the Sun's zenith position](../claims/general-public-astronomy-misconceptions-kahoot-2020.md) [+W]
+- [Among about 40 viewers who joined a live astronomy quiz, 23% thought summer comes from the Sun being closer and 25% put the polar day and night down to Earth's rotation](../claims/general-public-astronomy-misconceptions-kahoot-2020.md) [+W]
 
 ## Related Strategies
 

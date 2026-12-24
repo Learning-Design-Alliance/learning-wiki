@@ -78,7 +78,7 @@ This is a single-case ethnography; every finding here describes one student's tr
 - [Experts' intuitive steps in derivations are cultural norms learned as one becomes a physicist](intuitive-recognitions-are-cultural-norms.md) — related
 - [Table-top VSRT interferometer labs give undergraduates hands-on, intuitive understanding of aperture synthesis without Fourier-transform mathematics](vsrt-labs-intuitive-aperture-synthesis-undergraduates.md) — related
 - [During the evaluation move the student could not make sense of her final numerical answer despite earlier sense-making](evaluation-move-sense-making-breakdown.md) — related
-- [Open play time with an interactive simulation supports the teacher in leading student-centered, inquiry-based classroom discourse](open-play-sim-time-supports-inquiry.md) — related
+- [In a comparison of two classes, a teacher had less difficulty leading a student-centered inquiry activity when students first had 5 minutes of open play with a simulation](open-play-sim-time-supports-inquiry.md) — related
 - [Students videotaped in a UNH cooling lab showed intense engagement and negotiation of meaning while connecting equation parameters to physical quantities](unh-cooling-lab-engagement.md) — related
 - [An inquiry-based dialogue lecture helps undergraduate students understand the rationale behind the use of differential equations in physics.](inquiry-dialogue-lecture-differential-equations-rationale.md) — related
 - [Instructors judged the open projects a good introduction to experimentation but noted students under-analyzed their data and mentoring difficulty](instructors-report-upsides-and-mentoring-difficulty.md) — related

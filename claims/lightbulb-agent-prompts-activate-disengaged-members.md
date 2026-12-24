@@ -45,7 +45,7 @@ Interview finding from the same six-group reflexive thematic analysis. Students 
 
 
 ## Related Claims
-- [A proactive Proberbot (VoiceViz) that intervenes with open-ended questions when teams appear stuck engendered more collaborative interactions, deeper discussions and more hypotheses](proberbot-probing-engenders-deeper-discussion.md) — related
+- [In an early study, teams using VoiceViz, a proactive Proberbot that asks open-ended questions when they appear stuck, were reported to have deeper discussions and generate more hypotheses](proberbot-probing-engenders-deeper-discussion.md) — related
 - [Adult learners expect AI to foster involvement by sparking questions, tapping interests, and providing continuous feedback and effort acknowledgment](ai-fosters-adult-learner-involvement.md) — a broader claim this one bears on
 - [Learning motivation and perceived social presence are both positively associated with learner engagement in agentic AI-supported online learning](motivation-social-presence-boost-engagement-agentic-ai.md) — a broader claim this one bears on
 - [In a 30-participant user study, proactive paradigms are preferred over user-initiated interaction, with lower workload, fewer window switches, shorter editing time, and higher acceptance](user-study-proactive-paradigms-preferred.md) — related

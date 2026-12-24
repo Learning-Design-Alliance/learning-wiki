@@ -69,5 +69,5 @@ Episode 3 analysis: as Larry moved to mathematical formulas to find the field ma
 - [Recording the loop's direction as an arrow, not merely gesturing or drawing the loop, enabled Larry to simplify the Ampere's law integral](arrow-as-vector-loop-direction-enables-integral.md) — related
 - [Different semiotic resources in the same mode carry different disciplinary affordances that access different aspects of physics knowledge](semiotic-resources-different-disciplinary-affordances.md) — a broader claim this one bears on
 - [A student can stand fast on a developed durable representation and later translate to a second durable representation (mathematics)](stand-fast-then-translate-to-mathematics.md) — related
-- [Students build new meaning onto durable representations using evanescent representations during problem solving](students-build-meaning-on-durable-representations-with-evanescent.md) — related
+- [In one case study, an upper-division physics student used gestures and words to build new meaning onto his diagram while solving a problem](students-build-meaning-on-durable-representations-with-evanescent.md) — related
 - [Post-tests of the Maths of Arrows module show nearly 100% of students understood vectors and vector addition, and nearly 90% correctly used the right-hand rule for spin vectors](meu-vectors-phasors-post-test.md) — related

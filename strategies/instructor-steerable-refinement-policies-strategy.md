@@ -39,7 +39,7 @@ The article's future-work recommendation is that systems move beyond fixed refin
 
 ## Claims
 
-- [Feedback quality rubric criteria showed significant pre-test-to-post-test gains across models after a single judge-guided regeneration step, with self-regulated next steps showing the largest gain, in one single-group pre-post study.](../claims/judge-guided-regeneration-improves-feedback-quality.md) [+W]
+- [After one judge-guided regeneration, LLM-written feedback was rated significantly better on self-regulated next steps in all three models tested, while most other rubric criteria changed little](../claims/judge-guided-regeneration-improves-feedback-quality.md) [+W]
 - [Feedback content steers student inquiry: highlighted rubric components are far more likely to be discussed in follow-up questions](../claims/highlighted-feedback-steers-student-inquiry.md) [+W]
 
 ## Related Strategies

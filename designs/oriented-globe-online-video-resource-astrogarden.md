@@ -42,7 +42,6 @@ The oriented globe, also called self-centered or day-night globe, simulates Eart
 - relating shadows to the position of the Sun
 
 ### Claims
-- [Pre Service Teachers Positive Evaluation Oriented Globe Lesson](../claims/pre-service-teachers-positive-evaluation-oriented-globe-lesson.md) [+M]
 - [General Public Astronomy Misconceptions Kahoot 2020](../claims/general-public-astronomy-misconceptions-kahoot-2020.md) [+M]
 
 ## Related Designs

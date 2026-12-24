@@ -38,7 +38,6 @@ The project reproduces the traditional 'High Striker' fair game as a design-and-
 - energy conservation and collisions
 
 ### Claims
-- [Pbl Active Role Electromagnetism Course](../claims/pbl-active-role-electromagnetism-course.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

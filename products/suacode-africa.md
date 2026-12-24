@@ -23,7 +23,7 @@ A two-month smartphone-based online programming curriculum developed for high sc
 - **SuaCode: a 2-month smartphone-based online programming course for African high school, university, and recent-graduate learners**: SuaCode Africa is described as "a 2-month online programming course targeted at high school, university, and recent graduates living in Africa and the diaspora." It is a smartphone-based coding curriculum covering basic programming concepts such as variables, conditionals, loops, functions, classes, objects, and arrays, taught in the Processing language (an open-source, Java-based language), with students writing and running programs in the APDE Android app. The course was the setting for the motivation survey analyzed in this poster. (Michael Addo et al. (2026))
 
 ### Claims
-- [Most African students enrolled in the SuaCode smartphone coding course for intrinsic rather than extrinsic reasons (68.7% vs 31.3% of coded motivations)](../claims/suacode-african-students-intrinsically-motivated.md) [+M]
+- [Intrinsic reasons made up 68.7% of the motivations African students gave for enrolling in the SuaCode smartphone coding course, and extrinsic reasons 31.3%](../claims/suacode-african-students-intrinsically-motivated.md) [+M]
 
 ## Related Products and Programmes
 -

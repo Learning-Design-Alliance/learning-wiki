@@ -15,7 +15,7 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ959527"
     title: "Sherman, J. (2011). Signing for Success: Using American Sign Language to Learn Sight Vocabulary. SRATE Journal, 20(2). https://eric.ed.gov/?id=EJ959527"
     author: Sherman, J.
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 1
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2011 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Group B students taught the ASL sign with each sight word read 96% of required words correctly on the posttest, compared with 76% for Group A students taught without ASL. [→ Sherman 2011](#sherman-2011)
+`q3 i?` Group B students taught the ASL sign with each sight word read 96% of required words correctly on the posttest, compared with 76% for Group A students taught without ASL. [→ Sherman 2011](#sherman-2011)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Sherman, J. (2011). Signing for Success: Using American Sign Language to Learn Sight Vocabulary. SRATE Journal, 20(2). https://eric.ed.gov/?id=EJ959527
 
-`q2 · i?` · `causal · r1`
+`q3 · i?` · `causal · r1`
 
 Small modified inquiry comparison in a Professional Development School: eleven struggling first graders randomly divided into Group A (five students, no ASL) and Group B (six students, with ASL), one word per week for five weeks. The article reports "76% accuracy rate" for Group A and 96% for Group B; no effect size or significance test is printed.
 

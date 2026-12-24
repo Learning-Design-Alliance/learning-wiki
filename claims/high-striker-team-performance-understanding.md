@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student teams building the High Striker prototype showed remarkable performance and good understanding of the physics in final oral presentations
-description: Student teams building the High Striker prototype showed remarkable performance and good understanding of the physics in final oral presentations
+title: "Instructors had the impression that most student teams who built a High Striker game understood the electromagnetism behind it, judging from their final presentations"
+description: "Instructors had the impression that most student teams who built a High Striker game understood the electromagnetism behind it, judging from their final presentations"
 id: high-striker-team-performance-understanding
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Student teams building the High Striker prototype showed remarkable performance and good understanding of the physics in final oral presentations
+# Instructors had the impression that most student teams who built a High Striker game understood the electromagnetism behind it, judging from their final presentations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Teams of six to seven students built prototypes and, during final oral presentations, seemed to have a very good understanding of the physics behind the project. [→ Arturo Pazmino 2022](#arturo-pazmino-2022)
+`q1 i?` Teams of six to seven students built prototypes, and the instructors wrote that most teams seemed, in their final oral presentations, to understand the physics behind the project very well; understanding was not tested. [→ Arturo Pazmino 2022](#arturo-pazmino-2022)
 
 ## Evidence
 

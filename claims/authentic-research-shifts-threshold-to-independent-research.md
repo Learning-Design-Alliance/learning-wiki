@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Experiencing authentic research shifts the perceived threshold from doing research to doing independent research
-description: Experiencing authentic research shifts the perceived threshold from doing research to doing independent research
+title: "Physics majors already doing undergraduate research tended to see independent research, not just research, as what makes someone a physicist"
+description: "Physics majors already doing undergraduate research tended to see independent research, not just research, as what makes someone a physicist"
 id: authentic-research-shifts-threshold-to-independent-research
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1103/physrevstper.11.020120"
     title: "Paul W. Irving and Eleanor C. Sayre. (2015). Becoming a Physicist: The Roles of Research, Mindsets, and Milestones in upper-division student perceptions. [doi:10.1103/physrevstper.11.020120](https://doi.org/10.1103/physrevstper.11.020120)"
     author: Paul W. Irving and Eleanor C. Sayre
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Experiencing authentic research shifts the perceived threshold from doing research to doing independent research
+# Physics majors already doing undergraduate research tended to see independent research, not just research, as what makes someone a physicist
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The authors interpret the High research/Doing Independent Research category as showing that once students authentically experience research, doing research alone no longer suffices to count as a physicist; independent research becomes the perceived threshold. [→ Paul W. Irving and Eleanor C. Sayre 2015](#paul-w-irving-and-eleanor-c-sayre-2015)
+`q1 i?` The authors interpret the High research/Doing Independent Research category as showing that once students authentically experience research, doing research alone no longer suffices to count as a physicist; independent research becomes the perceived threshold. [→ Paul W. Irving and Eleanor C. Sayre 2015](#paul-w-irving-and-eleanor-c-sayre-2015)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Paul W. Irving and Eleanor C. Sayre. (2015). Becoming a Physicist: The Roles of Research, Mindsets, and Milestones in upper-division student perceptions. [doi:10.1103/physrevstper.11.020120](https://doi.org/10.1103/physrevstper.11.020120)
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Authors' interpretive analysis (Section V) of the Doing Independent Research category, whose members had at least a semester of undergraduate research. The article states "doing research is no longer suﬃcient; one must do independent research to "count" as a physicist," and that perceptions of central practices shift as people participate in them. This is an interpretation, not a tested result.
+Authors' interpretive analysis (Section V) of the Doing Independent Research category, whose three members, at the first interviews, had all done at least a semester of undergraduate research. The article states "doing research is no longer suﬃcient; one must do independent research to "count" as a physicist," and that perceptions of central practices shift as people participate in them. This is an interpretation, not a tested result.
 
 > "By this we mean that doing research is no longer suﬃcient; one must do independent research to "count" as a physicist."
 

@@ -49,8 +49,8 @@ Posttest paired comparison of two game-situation questions versus two different-
 - [Domain Context](../learner-variables/domain-context.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [After the embedded-game lesson, students applied force and motion knowledge to transfer situations as successfully as to game-related situations](embedded-game-lesson-transfer-matches-game-related-performance.md) — reports the opposite
-- [Embedding the intrinsically integrated game Newton's Race in a lesson produced a large significant learning gain on game-related force and motion questions](embedded-newtons-race-lesson-large-learning-gain.md) — related
+- [After a lesson built around the game Newton's Race, students' scores on transfer questions did not differ significantly from their scores on matched game-related questions](embedded-game-lesson-transfer-matches-game-related-performance.md) — reports the opposite
+- [Ninth graders scored much higher on game-related force and motion questions after a lesson built around the game Newton's Race than before it](embedded-newtons-race-lesson-large-learning-gain.md) — related
 - [Fifteen minutes of playing Newton's Race produces a small but statistically significant improvement in children's conceptual understanding of Newtonian mechanics](newtons-race-small-significant-learning-effect.md) — related
 - [Transfer between isomorphic questions depends on contextual closeness: no significant gain for the far pair (7)-(8) but significant gain for the closer pair (9)-(10)](transfer-depends-on-context-closeness.md) — a broader claim this one bears on
 - [Tetris cognitive gains mostly appear on tests resembling the game itself, with training studies finding no gains on general cognitive tasks](tetris-gains-test-resemblance-only.md) — a broader claim this one bears on
