@@ -21,6 +21,7 @@ adds a Search page for Pagefind, and marks each page's article for Pagefind to i
 `longtail()` and `listing_groups()` are shared with build_longtail.py, so both
 tiers agree on which page lives where.
 """
+import hashlib
 import os
 from html import escape as html_escape
 import posixpath
@@ -301,6 +302,12 @@ HEADER_SEARCH = ('<form class="lt-header-search" action="{rel}search/" role="sea
 LAZULI = '<a href="https://lazuli.design">Lazuli</a>'  # in the footer bar
 MENU_ICON = ('<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">'
              '<path d="M3 6.5h18M3 12h18M3 17.5h18"/></svg>')
+# The site's own scripts and stylesheets keep one name and are cached for four hours, so a reader who had a page open earlier
+# went on getting the old header script against the new pages (2026-12-24). Every link to one carries this, which changes
+# whenever anything they are made from does.
+VERSION = hashlib.sha256(b"".join((ROOT / f).read_bytes() for f in (
+    "branding/lda-bar.js", "branding/lda-bar.css", "branding/lda-theme.css", "scripts/lda_bar.py", "scripts/build_longtail.py",
+    "docs_hooks/two_tier.py", "mkdocs.yml"))).hexdigest()[:8]
 _HEADER = re.compile(r'<header class="md-header.*?</header>', re.S)
 _PALETTE = re.compile(r'<form class="md-header__option" data-md-component="palette">.*?</form>\s*<script>.*?</script>', re.S)
 
@@ -316,7 +323,8 @@ def _header(output: str, rel: str) -> str:
     new = lda_bar.header("wiki", home, attrs=' data-md-component="header"', search=HEADER_SEARCH.format(rel=rel),
                          lead=f'<label class="lda-menu" for="__drawer" aria-label="Menu" title="Menu">{MENU_ICON}</label>')
     output = output[:old.start()] + new + f"<div hidden>{palette[0]}</div>" + output[old.end():]
-    output = output.replace("</head>", f'<script src="{home}branding/lda-bar.js" data-palette="{home}"></script></head>', 1)
+    output = re.sub(r'(branding/lda-(?:theme|bar)\.css)"', rf'\1?v={VERSION}"', output)
+    output = output.replace("</head>", f'<script src="{home}branding/lda-bar.js?v={VERSION}" data-palette="{home}"></script></head>', 1)
     return output.replace("</body>", lda_bar.footer("wiki", home, LAZULI) + "</body>")
 
 

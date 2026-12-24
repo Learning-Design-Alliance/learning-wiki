@@ -52,12 +52,12 @@ TEMPLATE = """<!doctype html>
 {css}
 </head>
 <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
-<script src="{rel}assets/javascripts/lt-palette.js" data-root="{rel}"></script>
+<script src="{rel}assets/javascripts/lt-palette.js?v=@V@" data-root="{rel}"></script>
 <main class="lt-main"><article class="md-typeset"{pagefind}>
 {body}
 </article></main>
 <footer class="lt-footer">{footer}</footer>
-<script src="{rel}assets/javascripts/lt-nav.js" data-root="{rel}" data-folder="{folder}"></script>
+<script src="{rel}assets/javascripts/lt-nav.js?v=@V@" data-root="{rel}" data-folder="{folder}"></script>
 </body>
 </html>
 """
@@ -85,7 +85,7 @@ def _write(url: str, title: str, folder: str, body_html: str, index: bool, kind:
     rel = "../" * url.rstrip("/").count("/") + "../" if url else ""
     out = _state["site"] / url / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(TEMPLATE.format(title=html.escape(title), rel=rel, css=_css(rel), folder=folder,
+    out.write_text(TEMPLATE.replace("@V@", two_tier.VERSION).format(title=html.escape(title), rel=rel, css=_css(rel), folder=folder,
                                    body=body_html,
                                    pagefind=two_tier.pagefind_attrs(kind) if index else "",
                                    footer=_state["footer"]), encoding="utf-8")
@@ -238,7 +238,7 @@ LT_PALETTE_JS = ('var here=document.currentScript,at=here.dataset.root||"./",p=n
                  'var c=p&&p.color||{},m=(/dark|light/.exec(c.media)||[c.scheme=="slate"?"dark":""])[0];'  # as in lda-bar.js
                  'if(m=="dark"||!m&&matchMedia("(prefers-color-scheme: dark)").matches)d.setAttribute("data-md-color-scheme","slate");'
                  'here.insertAdjacentHTML("afterend",%s.split("{home}").join(at));'
-                 'var t=document.createElement("script");t.src=at+"branding/lda-bar.js";t.dataset.palette=at;document.head.appendChild(t);')
+                 'var t=document.createElement("script");t.src=at+"branding/lda-bar.js?v=@V@";t.dataset.palette=at;document.head.appendChild(t);')
 
 
 def palette_js() -> str:
@@ -247,7 +247,7 @@ def palette_js() -> str:
     menu = (f'<button type="button" class="lda-menu" aria-controls="lt-nav" aria-expanded="false" aria-label="Menu" title="Menu">'
             f'{two_tier.MENU_ICON}</button>')
     bar = lda_bar.header("wiki", "{home}", lead=menu, search=two_tier.HEADER_SEARCH.format(rel="{home}"))
-    return LT_PALETTE_JS % json.dumps(bar, ensure_ascii=False)
+    return LT_PALETTE_JS.replace("@V@", two_tier.VERSION) % json.dumps(bar, ensure_ascii=False)
 
 
 def render_assets() -> None:
@@ -300,7 +300,7 @@ STUB = """<!doctype html>
 {css}
 </head>
 <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
-<script src="{rel}assets/javascripts/lt-page.js" data-root="{rel}" data-folder="{folder}" data-n="{n}"></script>
+<script src="{rel}assets/javascripts/lt-page.js?v=@V@" data-root="{rel}" data-folder="{folder}" data-n="{n}"></script>
 <main class="lt-main"><article class="md-typeset">
 <h1>{title}</h1>
 {desc_p}
@@ -337,7 +337,7 @@ var text = fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); 
   .then(inflate).then(JSON.parse);
 function ready() {
   var nav = document.createElement("script");
-  nav.src = root + "assets/javascripts/lt-nav.js";
+  nav.src = root + "assets/javascripts/lt-nav.js?v=@V@";
   nav.setAttribute("data-root", root); nav.setAttribute("data-folder", folder);
   document.body.appendChild(nav);
   var foot = document.createElement("footer");
@@ -405,7 +405,7 @@ def compress(site: Path, css: list) -> None:
     footer = yaml.safe_load((ROOT / "mkdocs.yml").read_text(encoding="utf-8")).get("copyright", "")
     palette = "(function(){" + palette_js() + "})();"
     (site / "assets" / "javascripts" / "lt-page.js").write_text(
-        LOADER_JS % (json.dumps(footer, ensure_ascii=False), palette, SHARD_DIR), encoding="utf-8")
+        LOADER_JS.replace("@V@", two_tier.VERSION) % (json.dumps(footer, ensure_ascii=False), palette, SHARD_DIR), encoding="utf-8")
     scan = two_tier._scan(ROOT)
     owned = sampled(two_tier.longtail(ROOT))
     total = 0
@@ -424,7 +424,7 @@ def compress(site: Path, css: list) -> None:
             if not m:
                 sys.exit(f"{page}: no long-tail article (was it rendered by this script?)")
             shards.setdefault(fnv1a(slug) % n, {})[slug] = m.group(1)
-            page.write_text(STUB.format(
+            page.write_text(STUB.replace("@V@", two_tier.VERSION).format(
                 title=html.escape(title), rel=rel,
                 desc_meta=f'<meta name="description" content="{html.escape(desc)}">\n' if desc else "",
                 # A claim's description is often its title again: say it once on the page.
@@ -454,7 +454,7 @@ def main() -> None:
     site = Path(args.site)
     css = sorted(str(p.relative_to(site)) for p in (site / "assets" / "stylesheets").glob("main.*.min.css"))
     css += sorted(str(p.relative_to(site)) for p in (site / "assets" / "stylesheets").glob("palette.*.min.css"))
-    css += ["branding/lda-theme.css", "branding/lda-bar.css", "assets/stylesheets/lt.css"]
+    css += [f"{c}?v={two_tier.VERSION}" for c in ("branding/lda-theme.css", "branding/lda-bar.css", "assets/stylesheets/lt.css")]
     if not css[0].startswith("assets/"):
         sys.exit(f"no Material stylesheet in {site}/assets: run mkdocs build first")
     if args.compress:

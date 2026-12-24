@@ -5,6 +5,11 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-24 · A change to a shared script or stylesheet reaches readers with the deploy
+
+- The section bar was live but missing for the maintainer on the wiki: browsers keep `lda-bar.js` and the other shared files for four hours, so a returning reader ran the old one. Every link to a shared file now ends in
+  `?v=` and a hash of those files (`two_tier.VERSION`), so a changed file is a new address. A new shared file must be linked the same way and added to that hash.
+
 ## 2026-12-24 · A bar that says where you are on a long page, on all three sites
 
 - **What it does** (maintainer: "use the sections as breadcrumbs in the header and when you select it it opens a drop down that's a table of contents"). Once a page's title has scrolled away, a slim bar under the header reads
