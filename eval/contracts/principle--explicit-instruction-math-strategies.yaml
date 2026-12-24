@@ -257,7 +257,7 @@ actions:
         - conceptual-understanding
         - delayed-transfer
     - claim: ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions
-      marker: +M
+      marker: ~M
       anchor: Default design, while the relationship is untested
       contrast: descriptive
       scope:

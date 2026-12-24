@@ -111,7 +111,7 @@ Learners, tasks, settings and outcomes differ across these claims (school studen
 
 ## The evidence by question
 
-- *When learners choose their own study strategies, do they choose the ones that work?* [Learners underuse effective learning strategies such as spacing and retrieval practice](../claims/learners-underuse-effective-learning-strategies.md) [~M] — its table gathers the studies behind it and the narrower claims on misjudging strategies and on teaching retrieval practice.
+- *When learners choose their own study strategies, do they choose the ones that work?* [Learners underuse effective learning strategies such as spacing and retrieval practice](../claims/learners-underuse-effective-learning-strategies.md) [~M]. Partly: in three student surveys self-testing was among the most reported strategies and about half or more in two of them reported spacing, but rereading and cramming were common too, and all three rest on self-report. Its table gathers the studies behind it and the narrower claims on misjudging strategies and on teaching retrieval practice.
 
 ## Further evidence, not yet read against this model
 

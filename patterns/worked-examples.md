@@ -14,7 +14,7 @@ grain_size: lesson
 # Worked Examples
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 44 claims (20 for, 22 mixed, 2 against) · 44 studies (27 causal, 6 review, 4 design, 4 theoretical, 3 quant-synthesis), `q1`–`q3` · 9 of 44 report an effect size · 32 claims rest on one study
+> **Evidence** · 44 claims (19 for, 23 mixed, 2 against) · 44 studies (27 causal, 6 review, 4 design, 4 theoretical, 3 quant-synthesis), `q1`–`q3` · 9 of 44 report an effect size · 32 claims rest on one study
 
 ## Description and scope
 
@@ -68,7 +68,7 @@ Ask for three facts when the brief omits them: **what a learner does on a first 
 | A unit of several lessons | Move from full examples to examples with the last step left out, then two steps, then bare problems | [Fading worked steps eases the move to problem solving](../claims/fading-worked-steps-facilitates-example-to-problem-transition.md) [+M] |
 | Learners will be tested on the principles, not only the procedure | Fade the steps that apply the principles to be learned, and prompt learners to name the principle at each step | [Learners learned most about the faded principles](../claims/learners-learn-most-about-faded-principles.md) [+M]; [Backward fading and principle prompts supported transfer](../claims/fading-and-principle-prompts-improve-probability-transfer.md) [+M] |
 | The first attempt shows learners can already solve and explain the problem | Skip to completion or independent problems for those learners, and check again on a changed problem | [Worked examples become less effective as expertise grows](../claims/worked-examples-less-effective-with-expertise.md) [~M] |
-| The first attempt shows little task knowledge | Give full, not completion, examples to these learners | [Lower-prior-knowledge learners did better with full than completion examples](../claims/lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples.md) [+M] |
+| The first attempt shows little task knowledge | Give full examples to these learners first; use completion examples only with a hint at each missing step | [Lower-prior-knowledge learners did better with full than completion examples](../claims/lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples.md) [~M] (difficult algebra tasks; in a logic tutor, learners with low prior knowledge did better after partly worked examples with step hints than after complete ones) |
 | Examples come as a diagram plus separate text, or as narrated slides | Integrate the text into the diagram; if narration is used, add cues that direct attention when the visual search is heavy | [Split-attention examples lose their advantage](../claims/split-attention-effect-in-worked-examples.md) [~M]; [Dual-mode presentation helps, except under high visual search without cues](../claims/dual-mode-worked-example-presentation.md) [~W] |
 | The practice set uses widely varied problems | Pair varied problems with worked examples rather than with conventional problem solving | [High variability aids learning from examples but harms learning from problems](../claims/variability-effect-format-interaction.md) [~W] |
 | An AI tutor or retrieval system is meant to supply worked examples | Check that examples are actually delivered; one system included them in about 42% of responses despite a large problem bank | [Worked examples appeared in only about 42% of responses](../claims/algorag-worked-example-retrieval-42-percent.md) [-W] |

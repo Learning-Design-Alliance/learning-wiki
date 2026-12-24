@@ -379,14 +379,6 @@ actions:
         slot: competition
         in:
         - competitive
-    - claim: quantum-hackathon-enjoyment-motivation-ratings
-      marker: ~M
-      anchor: Fitting the design to a situation
-      contrast: descriptive
-      scope:
-        slot: competition
-        in:
-        - competitive
     next_observation: Ask what would make the challenge worth finishing.
   narrow-short-challenge:
     status: untested

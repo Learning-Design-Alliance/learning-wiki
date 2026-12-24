@@ -132,7 +132,7 @@ actions:
         - novice
     source:
       anchor: Default design, while the dose is untested
-      quote: 'Narrated picture or animation: remove the verbatim on-screen text.'
+      quote: 'Narrated picture or animation: remove the verbatim on-screen text by default'
     evidence:
     - claim: redundancy-principle-mayer-2008
       marker: +M

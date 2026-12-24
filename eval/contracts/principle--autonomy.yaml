@@ -268,7 +268,7 @@ actions:
         - delayed-retention
     source:
       anchor: Fitting the design to a situation
-      quote: Let them ask after they have seen how an attempt went, not decide in advance; check whether this carries over
+      quote: Let them ask after they have seen how an attempt went, rather than only decide in advance; check whether this carries over
         from the motor task it was found on
     evidence:
     - claim: self-controlled-kr-decided-after-trial-improves-motor-retention

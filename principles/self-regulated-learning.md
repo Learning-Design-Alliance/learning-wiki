@@ -35,7 +35,7 @@ sources:
 # Self-Regulated Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 214 claims (99 for, 104 mixed, 11 against) · 169 studies (80 causal, 28 review, 24 associational, 19 quant-synthesis, 13 theoretical, 4 design, 1 qualitative), `q1`–`q4` · 51 of 169 report an effect size · 192 claims rest on one study
+> **Evidence** · 214 claims (99 for, 105 mixed, 10 against) · 169 studies (80 causal, 28 review, 24 associational, 19 quant-synthesis, 13 theoretical, 4 design, 1 qualitative), `q1`–`q4` · 51 of 169 report an effect size · 192 claims rest on one study
 
 ## Conditional relationship
 
@@ -103,13 +103,13 @@ Each question below links a general claim that gathers the studies behind it int
 
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-01 (maintainer's decision): claims this page cited before the 2026-10-01 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. Re-read 2026-10-15: the claims worked into the model were removed from this list. -->
-Claims read against the model above that do not bear on its relationship, steps or situation rows closely enough to be worked in.
+Claims read against the model above that do not bear on its relationship, steps or situation rows closely enough to be worked in. On letting learners decide about feedback before a motor trial, the evidence listed here is mixed: one study found no significant benefit over a yoked schedule, while another found better retention a week later when learners chose before each trial whether feedback came during it or after it.
 
 - [In association-rule mining of survey data from 530 college students in online courses, goal setting, environment structuring and time management were the strategies most often associated with lower digital distraction](../claims/srl-strategies-associated-lower-digital-distraction.md) [+W] — read 2026-10-15: an association-rule analysis of a one-time survey of 530 students' self-reported strategies; it does not test teaching or prompting regulation, so it bears on the model only as a correlate. Attached 2026-10-10 from Shi et al. (2025).
 - [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [+M]
 - [Self Controlled Kr Decided After Trial Improves Motor Retention](../claims/self-controlled-kr-decided-after-trial-improves-motor-retention.md) [+M]
 - [Self Controlled Kr Decided After Trial Improves Motor Transfer](../claims/self-controlled-kr-decided-after-trial-improves-motor-transfer.md) [+M]
-- [Self Controlled Kr Decided Before Trial Shows No Benefit Over Yoked](../claims/self-controlled-kr-decided-before-trial-shows-no-benefit-over-yoked.md) [-M]
+- [Self Controlled Kr Decided Before Trial Shows No Benefit Over Yoked](../claims/self-controlled-kr-decided-before-trial-shows-no-benefit-over-yoked.md) [~M]
 - [Self Controlled Kr Decided After Trial Improves Error Estimation Accuracy](../claims/self-controlled-kr-decided-after-trial-improves-error-estimation-accuracy.md) [+M]
 - [On a motor transfer test, self-controlled knowledge-of-results groups estimated their outcomes more accurately than yoked groups, and among self-controlled groups Self-After and Self-Both were more accurate than Self-Before.](../claims/self-controlled-kr-groups-estimate-transfer-outcomes-more-accurately-than-yoked.md) [+W]
 - [During motor practice with knowledge of results, all groups reduced absolute error across blocks, and groups whose KR decision fell after the trial were more accurate during practice than groups whose decision fell before it, independent of choice.](../claims/motor-practice-accuracy-improves-across-blocks-and-favors-after-decision-groups.md) [+W]
