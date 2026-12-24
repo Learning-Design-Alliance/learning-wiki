@@ -39,7 +39,7 @@ Matrix grading is applied to team-produced assignments (research briefings and p
 ## Claims
 
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](../claims/cooperative-learning-group-rewards-and-individual-accountability.md) [+M]
-- [Assigning students to research teams of four creates accountability and reduces the mentoring load in a physics CURE](../claims/teams-of-four-reduce-mentoring-load-cure.md) [+W]
+- [Instructors of a physics CURE report that research teams of four create accountability and reduce the mentoring load](../claims/teams-of-four-reduce-mentoring-load-cure.md) [+W]
 
 ## Related Strategies
 

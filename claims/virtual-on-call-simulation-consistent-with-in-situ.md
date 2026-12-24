@@ -10,10 +10,10 @@ generated:
 evidence_strength: weak
 newest_evidence: 2024
 sources:
-  - id: sebastian-p-2024
+  - id: priest-2024
     resource: "https://doi.org/10.1186/s12909-024-05495-y"
-    title: "Sebastian P, Wells L, Huszka H, Tovell N, Okorie M. (2024). Preparing clinicians for practice: effectiveness and design of on-call simulation. BMC Medical Education. https://doi.org/10.1186/s12909-024-05495-y"
-    author: Sebastian P, Wells L, Huszka H, Tovell N, Okorie M.
+    title: "Priest, S., Wells, L., Huszka, H., Tovell, N., & Okorie, M. (2024). Preparing clinicians for practice: effectiveness and design of on-call simulation. BMC Medical Education, 24, 623. https://doi.org/10.1186/s12909-024-05495-y"
+    author: "Priest, S., Wells, L., Huszka, H., Tovell, N., & Okorie, M."
     q: 2
     i: "?"
     kind: review

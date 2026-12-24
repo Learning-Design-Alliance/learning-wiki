@@ -38,15 +38,15 @@ Jaya Nur IMAN. (2017). A QUASI-EXPERIMENTAL STUDY ON USING SHORT STORIES: STATIS
 
 `q2 · i?` · `causal · r2`
 
-Paired sample t-test on the 20-student experimental group taught through short stories; speaking pretest mean 12.80 rose to 17.22. The article reports the Sig. value (2-tailed) was less than 0.05, so "the null hypotheses ( H01 and H02) were rejected"; no effect size is printed.
+Paired sample t-test on the 20-student experimental group taught through short stories; speaking pretest mean 12.80 rose to 17.77 and writing from 14.60 to 19.10. The control class, which had no treatment, also gained significantly but by less (2.300 in speaking, 2.550 in writing). The article reports the Sig. value (2-tailed) was less than 0.05, so "the null hypotheses ( H01 and H02) were rejected"; no effect size is printed.
 
 > "the mean difference of speaking achievement between pre-test and post -test in experimental group was 4.975 with the standard deviation was 1.3810"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives the experimental speaking post-test mean as 17.22; Table 3 and the overall table give 17.77, which fits the printed gain of 4.975.
 
 ## Related Claims
 - [The control group also made statistically significant pretest-to-posttest gains in speaking and writing, so improvement was not exclusive to the short-stories treatment](control-group-also-improved-significantly.md) — related
-- [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
+- [Students taught through short stories scored higher on speaking and writing posttests than an untreated class that had also started lower](short-stories-posttest-mean-difference.md) — related
 - [The experimental group's speaking scores improved significantly from pretest to posttest after metadiscourse instruction](experimental-group-speaking-prepost-gain.md) — related
 - [The experimental group gained substantially in speaking scores from pre-test to post-test](experimental-group-pre-post-speaking-gain.md) — related

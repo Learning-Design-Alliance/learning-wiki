@@ -45,9 +45,8 @@ In this study's interventionist DA, the mediator gave every learner the same hin
 ## Claims
 
 - [DA mediation using structured hints raises mean vocabulary scores from 16.94 to 19.26 out of 20.](../claims/da-hints-raise-mean-vocabulary-scores.md) [+W]
-- [The effect of dynamic assessment on EFL reading comprehension persisted over a five-week interval, with no significant decrease at delayed post-test](../claims/dynamic-assessment-delayed-effect-persists-five-weeks.md) [+M]
 - [Dynamic assessment had a statistically significant immediate effect on EFL reading comprehension, with a large eta squared of 0.215](../claims/dynamic-assessment-immediate-effect-large-eta-squared.md) [+M]
-- [Dynamic assessment produced significantly higher EFL reading comprehension scores than non-dynamic assessment on an immediate non-dynamic post-test](../claims/dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) [+M]
+- [University EFL students given five dynamic assessment sessions scored higher in reading comprehension than students in their usual classes on an immediate post-test, in a study without random assignment](../claims/dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) [+M]
 
 ## Related Strategies
 

@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1119/perc.2019.pr.odden"
     title: "Tor Ole B. Odden and Marcos D. Caballero. (2020). Computational Essays: An Avenue for Scientific Creativity in Physics. Originally published 2019. [doi:10.1119/perc.2019.pr.odden](https://doi.org/10.1119/perc.2019.pr.odden)"
     author: Tor Ole B. Odden and Marcos D. Caballero
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1119/perc.2019.pr.odden"
     title: "Tor Ole B. Odden and Marcos D. Caballero. (2020). Computational Essays: An Avenue for Scientific Creativity in Physics. Originally published 2019. [doi:10.1119/perc.2019.pr.odden](https://doi.org/10.1119/perc.2019.pr.odden)"
     author: Tor Ole B. Odden and Marcos D. Caballero
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -36,8 +36,8 @@ sources:
 > **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Interviewed students distinguished micro-level creative freedom (multiple ways to accomplish similar sub-tasks) from macro-level freedom (pursuing a wide variety of topics and projects). [→ Tor Ole B. Odden and Marcos D. Caballero 2020](#tor-ole-b-odden-and-marcos-d-caballero-2020)
-`q2 i?` Across all 11 completed projects, no two groups chose exactly the same topic and approach, supporting the claim that the design elicited original solutions. [→ Tor Ole B. Odden and Marcos D. Caballero 2020 (2)](#tor-ole-b-odden-and-marcos-d-caballero-2020-2)
+`q1 i?` Interviewed students distinguished micro-level creative freedom (multiple ways to accomplish similar sub-tasks) from macro-level freedom (pursuing a wide variety of topics and projects). [→ Tor Ole B. Odden and Marcos D. Caballero 2020](#tor-ole-b-odden-and-marcos-d-caballero-2020)
+`q1 i?` Across all 11 completed projects, no two groups chose exactly the same topic and approach, supporting the claim that the design elicited original solutions. [→ Tor Ole B. Odden and Marcos D. Caballero 2020 (2)](#tor-ole-b-odden-and-marcos-d-caballero-2020-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Tor Ole B. Odden and Marcos D. Caballero. (2020). Computational Essays: An Avenue for Scientific Creativity in Physics. Originally published 2019. [doi:10.1119/perc.2019.pr.odden](https://doi.org/10.1119/perc.2019.pr.odden)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Thematic analysis of about 10 hours of interviews with 15 of 17 pilot participants in an introductory E&M course. Students reported that "programming allows for multiple avenues to accomplish similar tasks" and enabled them to "make your own problem."
 
@@ -55,7 +55,7 @@ Thematic analysis of about 10 hours of interviews with 15 of 17 pilot participan
 
 Tor Ole B. Odden and Marcos D. Caballero. (2020). Computational Essays: An Avenue for Scientific Creativity in Physics. Originally published 2019. [doi:10.1119/perc.2019.pr.odden](https://doi.org/10.1119/perc.2019.pr.odden)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Essay analysis in the pilot: of two groups investigating cyclotrons, one added special relativity to the provided simulation while the other re-wrote it to study relativity effects on the LHC, showing divergence even on shared topics.
 

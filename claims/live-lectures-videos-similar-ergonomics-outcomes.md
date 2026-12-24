@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Live lectures and videos produce similar learning outcomes in dental ergonomics, with no statistically significant difference between formats
-description: Live lectures and videos produce similar learning outcomes in dental ergonomics, with no statistically significant difference between formats
+title: "Live lectures and videos produced similar knowledge test scores in dental ergonomics, with no statistically significant difference between formats"
+description: "Live lectures and videos produced similar knowledge test scores in dental ergonomics, with no statistically significant difference between formats"
 id: live-lectures-videos-similar-ergonomics-outcomes
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1002/cre2.300"
     title: "Leinonen J, Laitala M‐L, Pirttilahti J, Niskanen L, Pesonen P, Anttonen V. (2020). Live lectures and videos do not differ in relation to learning outcomes of dental ergonomics. Clin Exp Dent Res. 2020;6:489–494. https://doi.org/10.1002/cre2.300"
     author: Leinonen J, Laitala M‐L, Pirttilahti J, Niskanen L, Pesonen P, Anttonen V.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1002/cre2.300"
     title: "Leinonen J, Laitala M‐L, Pirttilahti J, Niskanen L, Pesonen P, Anttonen V. (2020). Live lectures and videos do not differ in relation to learning outcomes of dental ergonomics. Clin Exp Dent Res. 2020;6:489–494. https://doi.org/10.1002/cre2.300"
     author: Leinonen J, Laitala M‐L, Pirttilahti J, Niskanen L, Pesonen P, Anttonen V.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Live lectures and videos produce similar learning outcomes in dental ergonomics, with no statistically significant difference between formats
+# Live lectures and videos produced similar knowledge test scores in dental ergonomics, with no statistically significant difference between formats
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` After the first teaching session, the lecture-first group scored 88% and the video-first group 82%, a difference that was not statistically significant (p = .053). [→ Leinonen J 2020](#leinonen-j-2020)
-`q3 i?` After the second teaching session, scores were close to each other in both groups (84% and 83%), regardless of teaching order. [→ Leinonen J 2020 (2)](#leinonen-j-2020-2)
+`q2 i?` After the first teaching session, the lecture-first group scored 88% and the video-first group 82%, a difference that was not statistically significant (p = .053). [→ Leinonen J 2020](#leinonen-j-2020)
+`q2 i?` After the second teaching session, scores were close to each other in both groups (84% and 83%), regardless of teaching order. [→ Leinonen J 2020 (2)](#leinonen-j-2020-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Leinonen J, Laitala M‐L, Pirttilahti J, Niskanen L, Pesonen P, Anttonen V. (2020). Live lectures and videos do not differ in relation to learning outcomes of dental ergonomics. Clin Exp Dent Res. 2020;6:489–494. https://doi.org/10.1002/cre2.300
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Cross-over randomized controlled trial of 45 third-year dental students in Oulu, Finland, comparing a live lecture with video viewing. After the first session the lecture-first group had more correct answers (88%) than the video-first group (82%), but the difference was not statistically significant (p = .053).
+Cross-over study of 45 third-year dental students in Oulu, Finland, comparing a live lecture with video viewing on a true/false knowledge questionnaire. The article calls it a cross-over randomized controlled trial, but students were divided by their existing study groups and the authors say the population was not randomized. After the first session the lecture-first group had more correct answers (88%) than the video-first group (82%), but the difference was not statistically significant (p = .053).
 
 > "After the first teaching session in both groups, the improvement in knowledge was significant (p < .05). However, there was some difference in the scores between the groups: the lecture‐first‐group had more correct answers (88%) than the video‐first‐group (82%; p = .053)."
 
@@ -54,7 +54,7 @@ Cross-over randomized controlled trial of 45 third-year dental students in Oulu,
 
 Leinonen J, Laitala M‐L, Pirttilahti J, Niskanen L, Pesonen P, Anttonen V. (2020). Live lectures and videos do not differ in relation to learning outcomes of dental ergonomics. Clin Exp Dent Res. 2020;6:489–494. https://doi.org/10.1002/cre2.300
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
 In the same cross-over trial, after both groups had experienced both formats, the total increase was significant (p < .001) and scores were close to each other (84 and 83%), so the format order did not differentiate outcomes.
 

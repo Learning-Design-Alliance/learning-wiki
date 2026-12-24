@@ -46,4 +46,4 @@ Quasi-experiment with 78 Thai English majors at two universities; experimental g
 
 ## Related Claims
 - [Students taught with the integrated approach showed significantly more positive attitudes toward reading literature than control students](integrated-approach-attitudes-toward-reading-literature.md) — related
-- [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
+- [Students taught through short stories scored higher on speaking and writing posttests than an untreated class that had also started lower](short-stories-posttest-mean-difference.md) — related

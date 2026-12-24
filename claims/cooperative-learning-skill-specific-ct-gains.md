@@ -50,4 +50,4 @@ Between-group comparison of pre-to-post gains per CTTBE skill in the same quasi-
 - [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — related
 - [Argumentation quality is associated with denser co-occurrence of scientific reasoning and self-regulation processes](argumentation-quality-associated-with-reasoning-self-regulation-co-occurrence.md) — related
 - [Critical thinking scores became less spread out in a class taught with cooperative learning, where lower performers gained most, while the spread grew in a traditionally taught class](cooperative-learning-reduces-score-disparities.md) — related
-- [PBL teaching significantly improves the critical thinking skills of analysis and interpretation in English-major sophomores](pbl-improves-analysis-interpretation-skills.md) — related
+- [English-major sophomores taught with PBL for 12 weeks rated their own analysis and interpretation skills higher than a conventionally taught class did](pbl-improves-analysis-interpretation-skills.md) — related

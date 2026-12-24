@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In a randomized three-arm trial, medication but not physical exercise or neurofeedback was related to improved response inhibition and reduced theta power in children with ADHD
-description: In a randomized three-arm trial, medication but not physical exercise or neurofeedback was related to improved response inhibition and reduced theta power in children with ADHD
+title: "In a randomized three-arm trial with children with ADHD, medication but not physical exercise or neurofeedback increased a brain-activity marker of response inhibition"
+description: "In a randomized three-arm trial with children with ADHD, medication but not physical exercise or neurofeedback increased a brain-activity marker of response inhibition"
 id: medication-not-exercise-improved-response-inhibition-janssen
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# In a randomized three-arm trial, medication but not physical exercise or neurofeedback was related to improved response inhibition and reduced theta power in children with ADHD
+# In a randomized three-arm trial with children with ADHD, medication but not physical exercise or neurofeedback increased a brain-activity marker of response inhibition
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After roughly 10 weeks, the medication group showed a post-intervention P3 amplitude increase related to response inhibition, whereas the physical exercise and neurofeedback groups did not. [→ Den Heijer 2017](#den-heijer-2017)
+`q2 i?` After roughly 10 weeks, the medication group showed a post-intervention P3 amplitude increase related to response inhibition, whereas the physical exercise and neurofeedback groups did not. Resting theta power fell after both medication and neurofeedback, but not after physical exercise. [→ Den Heijer 2017](#den-heijer-2017)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Den Heijer, A. E., Groen, Y., Tucha, L., Fuermaier, A. B. M., Koerts, J., Lange,
 
 `q2 · i?` · `review · r3`
 
-Janssen et al. (2016b) as tabulated: 81 stimulant-medication-naive children with ADHD randomly assigned to physical exercise (n = 27), neurofeedback (n = 29), or medication (n = 25) groups, pre and post assessment. "Thus, medication but not neurofeedback or physical exercise, was related to improved response inhibition."
+Janssen et al. (2016b) as tabulated: 81 stimulant-medication-naive children with ADHD randomly assigned to physical exercise (n = 27), neurofeedback (n = 29), or medication (n = 25) groups, with event-related brain potentials recorded before and after about 10 weeks. The companion report on the same groups (Janssen et al., 2016a) found reduced theta power at rest after medication and neurofeedback, during an effortful task after medication only, and no reduction after physical exercise. "Thus, medication but not neurofeedback or physical exercise, was related to improved response inhibition."
 
 > "Thus, medication but not neurofeedback or physical exercise, was related to improved response inhibition"
 

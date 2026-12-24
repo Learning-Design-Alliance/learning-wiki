@@ -48,9 +48,9 @@ Quasi-experiment with 140 second-year engineering students in four groups (two c
 ## Related Claims
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
 - [Newton's Third Law in the electric-force context is not intuitive for students, and simulation-based discovery produced the largest gains on those items](newtons-third-law-nonintuitive-simulation-gains.md) — a narrower finding that bears on this claim
-- [WebQuest-based instruction improves 7th-grade science achievement more than classical curriculum-based teaching](webquest-improves-science-achievement-grade-7.md) — related
+- [Seventh graders in a class taught with WebQuests scored higher on a science achievement test than a class taught by the usual methods](webquest-improves-science-achievement-grade-7.md) — related
 - [Assisted active learning develops better comprehension than regular instruction, measured by score and concentration factor changes](active-learning-better-comprehension-concentration-factor.md) — related
 - [The effectiveness of the assisted active learning sequence did not depend on the lecturer](no-instructor-effect-assisted-active-learning.md) — related
 - [Journal writing as a writing-to-learn activity raises fourth-grade science achievement more than regular instruction alone](journal-writing-wtl-improves-fourth-grade-science-achievement.md) — related
-- [Inquiry-based learning yields greater achievement gains than traditional teaching in a 7th-grade science and technology course](inquiry-greater-achievement-gains-than-traditional.md) — related
+- [7th graders in inquiry-based science classes gained more on an achievement test than those in a traditionally taught class, though no test of the difference is printed](inquiry-greater-achievement-gains-than-traditional.md) — related
 - [Smart board-supported teaching of the 7th-grade unit 'electricity in our lives' produced higher post-test achievement than the 2005 Science and Technology curriculum](smart-board-higher-posttest-achievement-electricity-unit.md) — related

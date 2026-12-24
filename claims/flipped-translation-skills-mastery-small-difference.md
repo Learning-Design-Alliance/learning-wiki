@@ -54,6 +54,6 @@ Problems in the article itself, found on checking this page against it: Table 2 
 - [Students in both classes reported low satisfaction with the traditional summative assessment model](summative-assessment-dissatisfaction-translation.md) — related
 - [Flipped learning reduces but does not eradicate writer's block in ESP business students relative to traditional teaching](flipped-learning-reduces-writers-block-not-eradicated.md) — related
 - [No difference between 3DP and lecture-based groups in self-reported mastery of basic knowledge](3dp-pbl-no-difference-basic-knowledge-mastery.md) — related
-- [Participation in the flipped classroom model does not significantly improve university students' self-directed learning skills](fcm-loc-no-sls-improvement.md) — related
+- [University students in an online flipped class did not rate their self-directed learning skills significantly differently from a traditionally taught class](fcm-loc-no-sls-improvement.md) — related
 - [Students' self-perceived scientific literacy competency increases during the flipped classroom semester, but confidence in interpreting graphical results does not](self-perceived-sl-competency-increases.md) — related
 - [Using Quizizz did not significantly improve engagement in the translation classroom relative to traditional instruction between groups](quizizz-no-between-group-engagement-effect.md) — related

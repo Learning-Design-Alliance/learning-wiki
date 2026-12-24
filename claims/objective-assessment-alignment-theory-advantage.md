@@ -57,7 +57,7 @@ YoungHoon Jeon, Suwan Kim, Haein Son, Sookbun Lee, Yeil Jeong, Unggi Lee. (2026)
 
 `q2 · i0` · `causal · r1`
 
-Same DC comparison; Content-Activity alignment favored non-theory agents with d = -0.19, p < 0.001, which the article parallels with the MPI-Demonstration finding.
+Same DC comparison, with outputs scored 0-3 by GPT-4o-mini and not by people; Content-Activity alignment favored non-theory agents with d = -0.19, p < 0.001, which the article parallels with the MPI-Demonstration finding.
 
 > "However, Content-Activity alignment (CA) favors non-theory agents (𝑑=− 0.19,𝑝< 0.001), paralleling the MPI-D finding: simpler agents may produce more tightly coupled content-activity pairs."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Producing a public information resource evoked a sense of responsibility toward readers that motivated care about information quality
-description: Producing a public information resource evoked a sense of responsibility toward readers that motivated care about information quality
+title: "Students who produced a public information resource said they felt responsible toward its readers, which motivated care about information quality"
+description: "Students who produced a public information resource said they felt responsible toward its readers, which motivated care about information quality"
 id: public-production-evokes-responsibility
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11412-015-9210-6"
     title: "Andrea Forte. (2015). The new information literate: Open collaboration and information production in schools. Intern. J. Comput.-Support. Collab. Learn. 10:35–51. https://doi.org/10.1007/s11412-015-9210-6"
     author: Andrea Forte
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Producing a public information resource evoked a sense of responsibility toward readers that motivated care about information quality
+# Students who produced a public information resource said they felt responsible toward its readers, which motivated care about information quality
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Most students reported feeling responsibility toward their readership and felt differently about publicly readable assignments than other writing, which motivated concern for accuracy and credible sourcing. [→ Andrea Forte 2015](#andrea-forte-2015)
+`q1 i?` Most students reported feeling responsibility toward their readership and felt differently about publicly readable assignments than other writing, which motivated concern for accuracy and credible sourcing. [→ Andrea Forte 2015](#andrea-forte-2015)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Andrea Forte. (2015). The new information literate: Open collaboration and information production in schools. Intern. J. Comput.-Support. Collab. Learn. 10:35–51. https://doi.org/10.1007/s11412-015-9210-6
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Interview reflections across both studies on the Science Online wiki projects; students said public accessibility "puts more pressure on you" to ensure information is true and accurate. The author ties this to motivating information assessment.
+Interview reflections from high-school students in two science classes who wrote for a public wiki (57 interviews, no comparison group); students said public accessibility "puts more pressure on you" to ensure information is true and accurate. The author ties this to motivating information assessment.
 
 > "Most of the students reflected in interviews that they felt a sense of responsibility toward their readership and that they felt differently about a homework assign- ment that could be read by others than about other writing assignments."
 

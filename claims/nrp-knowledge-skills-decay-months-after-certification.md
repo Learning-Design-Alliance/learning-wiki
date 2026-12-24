@@ -68,7 +68,7 @@ In the randomized controlled trial of booster modalities (N = 44 family medicine
 - [There is not enough evidence that e-learning interventions prevent neonatal resuscitation knowledge and performance decay in already-certified providers](insufficient-evidence-elearning-prevents-nrp-decay.md) — related
 - [Just-in-time e-learning boosters immediately before procedures improved neonatal intubation knowledge and some performance measures](jit-elearning-booster-improves-intubation-knowledge-performance.md) — related
 - [Self-reported confidence increased after e-learning boosters but did not relate to knowledge or performance](confidence-increases-unrelated-to-nrp-performance.md) — related
-- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skills decayed within 4–6 months without maintenance](hbb-simulation-reduced-mortality-skill-decay.md) — related
+- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skill decay was found 4–6 months after training](hbb-simulation-reduced-mortality-skill-decay.md) — related
 - [Frequent brief on-site Helping Babies Breathe simulation training was associated with a significant decrease in 24-hour neonatal mortality in a Tanzanian before–after study](hbb-simulation-training-reduced-24h-neonatal-mortality.md) — related
 - [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
 - [Airway management skills decay significantly after training in both simulation-based and non-simulation based groups, with between-group differences no longer evident at follow-up](airway-skill-decay-both-training-groups.md) — related
@@ -84,7 +84,7 @@ In the randomized controlled trial of booster modalities (N = 44 family medicine
 - [Providers' hands-on resuscitation skills (OSCE B) scores declined significantly from immediately post-training to 4 and 9 months after training in one uncontrolled pre-post study](osce-b-skills-decline-after-training.md) — a narrower finding that bears on this claim
 - [Quarterly follow-up training does not sustain providers' HBB knowledge at 9 months](quarterly-followup-insufficient-knowledge-retention.md) — a narrower finding that bears on this claim
 - [Having an HBB trained provider at birth is not significantly associated with lower in-facility neonatal mortality](trained-provider-no-significant-mortality-reduction.md) — related
-- [No significant performance differences between students trained every 3 months and every 6 months](no-difference-3-versus-6-month-cpr-training.md) — related
+- [CPR performance did not differ significantly between students trained every 3 months and every 6 months](no-difference-3-versus-6-month-cpr-training.md) — related
 - [Performance deteriorated over time in both teaching approaches, with two-month scores significantly lower than two-week post-intervention results](performance-deterioration-both-approaches.md) — a narrower finding that bears on this claim
 - [Checklist-assessed clinical performance was significantly higher at the six-month POST assessment than at the initial PRE assessment across all six simulation scenarios](simulation-checklist-gains-six-months.md) — related
 - [Guess rates fell after training and rose again at 3 months, while self-reported confidence improved across groups](guess-rates-confidence-shift-after-elearning.md) — related

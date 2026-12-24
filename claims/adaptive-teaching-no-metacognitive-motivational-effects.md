@@ -49,8 +49,8 @@ Same quasi-experimental study, same models as the learning outcome. Delayed post
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Degree of adaptivity moderates the adaptive teaching effect: only highly adaptive units outperform control, and boost self-efficacy](degree-of-adaptivity-moderates-adaptive-teaching-effect.md) — reports the opposite
-- [Subject domain moderates the adaptive teaching effect: benefits in languages, none in STEM or humanities](domain-moderates-adaptive-teaching-effect.md) — related
+- [Technology-supported adaptive units outperformed parallel classes only when they held more than 18 adaptive elements; self-efficacy in using technology was also higher right after those units](degree-of-adaptivity-moderates-adaptive-teaching-effect.md) — reports the opposite
+- [Classes taught with technology-supported adaptive units outperformed parallel classes in languages, but not in STEM or humanities](domain-moderates-adaptive-teaching-effect.md) — related
 - [Neither rereading nor self-explanation changed comprehension test performance itself; effects were specific to monitoring accuracy](monitoring-effects-without-test-performance-gains.md) — related
 - [Technology-enhanced adaptive teaching improves delayed but not immediate learning outcomes compared with business-as-usual teaching](adaptive-teaching-delayed-learning-benefit.md) — related
 - [Neither monitoring feedback nor performance feedback improved kindergarteners' monitoring accuracy relative to an active control](feedback-training-no-improvement-kindergarten-monitoring-accuracy.md) — related

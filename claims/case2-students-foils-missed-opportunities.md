@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In Case 2, persistent strong negative self-critique led teachers to assign deficit narratives to students as having missed opportunities, serving as foils for teachers
-description: In Case 2, persistent strong negative self-critique led teachers to assign deficit narratives to students as having missed opportunities, serving as foils for teachers
+title: "In one video debrief, colleagues met a teacher's persistent harsh self-criticism by saying students had missed the opportunities they were given, which cast the teachers in a better light"
+description: "In one video debrief, colleagues met a teacher's persistent harsh self-criticism by saying students had missed the opportunities they were given, which cast the teachers in a better light"
 id: case2-students-foils-missed-opportunities
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s11251-025-09740-9"
     title: "Samantha A. Marshall, Grace A. Chen. (2025). Deficit narratives as teacher foils: how vulnerability and emotional regimes shape teacher discourse. Instructional Science. https://doi.org/10.1007/s11251-025-09740-9"
     author: Samantha A. Marshall, Grace A. Chen
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# In Case 2, persistent strong negative self-critique led teachers to assign deficit narratives to students as having missed opportunities, serving as foils for teachers
+# In one video debrief, colleagues met a teacher's persistent harsh self-criticism by saying students had missed the opportunities they were given, which cast the teachers in a better light
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2025 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` When intense negative affect persisted and challenged emotional regimes discouraging such expression, teachers introduced deficit narratives casting students as having missed the opportunities teachers provided. [→ Samantha A. Marshall 2025](#samantha-a-marshall-2025)
+`q1 i?` In one teacher team's debrief, when intense negative affect persisted and challenged emotional regimes discouraging such expression, teachers introduced deficit narratives casting students as having missed the opportunities teachers provided. [→ Samantha A. Marshall 2025](#samantha-a-marshall-2025)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Samantha A. Marshall, Grace A. Chen. (2025). Deficit narratives as teacher foils: how vulnerability and emotional regimes shape teacher discourse. Instructional Science. https://doi.org/10.1007/s11251-025-09740-9
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Case 2 discourse analysis at Easley High School: after Joanna called her move "the worst possible thing," colleagues' mitigation failed to quell her negative affect, and Marc and Will assigned students a deficit narrative about missing the "opportunity to figure it out," reasserting a dispassionate-but-gentle tone.
 

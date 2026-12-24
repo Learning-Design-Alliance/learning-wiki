@@ -47,6 +47,6 @@ Problems in the article itself, found on checking this page against it: The abst
 ## Related Claims
 - [Collaborative problem-solving significantly improves students' critical thinking overall (ES = 0.82)](collaborative-problem-solving-improves-critical-thinking-overall.md) — related
 - [VR's score advantage over traditional methods (SMD = 0.81) does not hold against other 2D digital methods (SMD = 0.35, non-significant)](vr-anatomy-advantage-depends-on-comparator.md) — related
-- [Less-immersive VR is more effective than fully immersive VR for knowledge outcomes (g = 0.87 vs −0.13)](less-immersive-vr-better-for-knowledge.md) — related
+- [In subgroups of randomised trials with health personnel, less-immersive VR raised knowledge scores (g = 0.87) while fully immersive VR did not (g = −0.13)](less-immersive-vr-better-for-knowledge.md) — related
 - [VR medical education significantly improves skills of current and prospective health personnel (g = 0.72)](vr-education-improves-health-personnel-skills.md) — related
 - [VR medical education does not significantly improve knowledge overall (g = 0.29, ns)](vr-education-knowledge-not-significant.md) — related

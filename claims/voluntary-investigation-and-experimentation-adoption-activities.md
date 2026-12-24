@@ -14,7 +14,7 @@ sources:
     resource: "https://eric.ed.gov/?id=ED402907"
     title: "Wesley, Marion T., Jr. and Franks, Melvin Eugene. (1996). Advanced Adoption of Computer Technology in the Classroom and Teachers' Participation in Voluntary Innovation Adoption Activities. https://eric.ed.gov/?id=ED402907"
     author: Wesley, Marion T., Jr. and Franks, Melvin Eugene
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Qualitative content analysis of interviews identified two categories of voluntary individual adoption activities: investigation of new computer resources for students, and experimentation with altered teaching methods, student work, and classroom arrangements. [→ Wesley 1996](#wesley-1996)
+`q1 i?` Qualitative content analysis of interviews identified two categories of voluntary individual adoption activities: investigation of new computer resources for students, and experimentation with altered teaching methods, student work, and classroom arrangements. [→ Wesley 1996](#wesley-1996)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Wesley, Marion T., Jr. and Franks, Melvin Eugene. (1996). Advanced Adoption of Computer Technology in the Classroom and Teachers' Participation in Voluntary Innovation Adoption Activities. https://eric.ed.gov/?id=ED402907
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Content analysis of informant interviews with four teachers with the most advanced concerns profiles of the total teacher group (n=19) identified the categories; the article reports "two general categories of individual voluntary adoption activities" tied to several stages of concern. No effect size is reported.
 

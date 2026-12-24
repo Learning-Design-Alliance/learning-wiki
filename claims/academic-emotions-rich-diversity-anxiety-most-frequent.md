@@ -48,4 +48,4 @@ Five exploratory qualitative interview and questionnaire studies with school and
 ## Related Claims
 - [CVT's control–anxiety relation breaks down across latent emotional profiles, with unstandardized coefficients ranging from −0.292 to +0.024 including non-significant positive effects](control-anxiety-relation-fails-across-profiles.md) — related
 - [Mathematics achievement correlates more strongly with learners' knowledge, skills and cognitive abilities than with their personality traits, goals or emotions](math-achievement-relates-more-to-knowledge-and-abilities-than-personality.md) — related
-- [Students report peer support and distraction as effective coping, rarely self-regulation or professional help-seeking](students-prefer-peer-support-diversion-over-professional-help.md) — related
+- [Asked what helps in distress, vocational students most often named emotional support and distraction; 12.7% of answers named professional help and 5.3% self-regulation](students-prefer-peer-support-diversion-over-professional-help.md) — related

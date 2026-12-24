@@ -176,7 +176,7 @@ This pattern is scoped to open courses at a scale where teacher time per learner
 - [In a case study of N = 3550 learners, network graph analysis of navigational sequences showed only 608 sequences were evidenced despite open-ended choice](../claims/network-analysis-3550-learners-608-sequences.md) [-W]
 - [In a large psychiatry MOOC on CBT, average weekly test scores rose slightly from the first to the final week, and 26% of enrolled participants completed the course](../claims/psychiatry-mooc-cbt-score-gains-low-completion.md) [~W]
 - [Test-takers rated an embedded question about feelings, shown at the end of the video, less helpful than two questions synchronized with the relevant scene](../claims/non-focalised-feelings-questions-ranked-lower.md) [-W]
-- [Technical learning support and learners' familiarity with MOOC platforms are linkage variables requiring careful consideration](../claims/technical-support-linkage-variables-bmooc.md) [~W]
+- [In a 15-member panel's model of blended MOOCs for English, technical learning support and learners' familiarity with MOOC platforms both influence and depend on many other factors](../claims/technical-support-linkage-variables-bmooc.md) [~W]
 
 ## Related Patterns
 - [Online Course Design (Community of Inquiry)](online-course-design.md) — shares concern for interaction design, but MOOC scale makes deep learner-instructor interaction impractical in a way a smaller online course does not face

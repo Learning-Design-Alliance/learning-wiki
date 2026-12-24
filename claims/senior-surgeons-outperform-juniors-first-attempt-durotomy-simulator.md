@@ -52,5 +52,5 @@ Validation study of the simulator with 21 participants across training levels; s
 - [Construct validity evidence shows statistically significant proficiency differences favouring junior over senior groups across modalities, though junior and senior residents did not differ on some metrics](simulation-construct-validity-junior-senior-differences.md) — reports the opposite
 - [Senior trainees scored approximately 30–40% higher than juniors on technical performance measures in simulation studies](senior-junior-technical-performance-gap-simulation.md) — a broader claim this one bears on
 - [All training groups improved repair times with repeated exposure to the simulator](repeated-exposure-improves-durotomy-repair-times.md) — related
-- [Optimal number of procedures for a reproducible assessment is 10, 17, 15, and 17 for PGY 2, 3, 4, and 5 respectively, with senior years requiring more procedures](optimal-procedures-increase-by-pgy.md) — related
+- [Reliable smartphone (SIMPL) ratings of surgical residents in the operating room need about 10 rated procedures in postgraduate year 2 and 15 to 17 in years 3 to 5](optimal-procedures-increase-by-pgy.md) — related
 - [Median assessment scores decreased from PGY 3 to PGY 1, which the authors cite as construct validity evidence for the simulation assessment](pgy-subgroup-scores-support-construct-validity.md) — related

@@ -15,7 +15,7 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1469668"
     title: "Ismayilli, T. M., Mammadova, K. M., & Asadova, A. A. (2025). The impact of educational games on speaking skills in the foreign language teaching process. Novitas-ROYAL (Research on Youth and Language), 19(1), 229–240. https://eric.ed.gov/?id=EJ1469668"
     author: "Ismayilli, T. M., Mammadova, K. M., & Asadova, A. A."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` All interviewed students stated that games reduce stress and thereby improve speaking skills. [→ Ismayilli 2025](#ismayilli-2025)
+`q1 i?` All interviewed students stated that games reduce stress and thereby improve speaking skills. [→ Ismayilli 2025](#ismayilli-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Ismayilli, T. M., Mammadova, K. M., & Asadova, A. A. (2025). The impact of educational games on speaking skills in the foreign language teaching process. Novitas-ROYAL (Research on Youth and Language), 19(1), 229–240. https://eric.ed.gov/?id=EJ1469668
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Content analysis of semi-structured focus-group interviews with 30 undergraduate EFL students (Table 4) found the stress-reduction/speaking-skills code was endorsed by all participants; 15 reported increased self-confidence and 10 reported speaking more comfortably in public. No effect sizes were reported.
 
@@ -55,7 +55,7 @@ Content analysis of semi-structured focus-group interviews with 30 undergraduate
 - [Students report games make the classroom atmosphere fun and increase participation](games-fun-atmosphere-participation.md) — related
 - [Students view games as relaxing and fun, building confidence for speaking](games-relaxing-fun-confidence.md) — related
 - [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](flca-linked-with-oral-performance-japanese-efl.md) — related
-- [Fear of making mistakes is the most significant cause of foreign language speaking anxiety among Iranian EFL learners (81%)](fear-of-mistakes-top-speaking-anxiety-iranian-efl.md) — related
+- [Iranian EFL learners report fear of making mistakes more often than any other source of speaking anxiety (81%)](fear-of-mistakes-top-speaking-anxiety-iranian-efl.md) — related
 - [AI reduces foreign language anxiety and strengthens self-efficacy and self-confidence, supporting the Affective Foundation Pathway](ai-reduces-fl-anxiety-private-practice.md) — related
 - [Lack of practice ranks fourth among speaking anxiety sources, which the authors suggest may be due to teacher-centered Iranian classrooms](lack-of-practice-teacher-centered-anxiety.md) — related
 - [Interviewed students reported reduced anxiety, more active participation, and improved listening and oral skills under CL](cl-interviews-anxiety-participation.md) — related

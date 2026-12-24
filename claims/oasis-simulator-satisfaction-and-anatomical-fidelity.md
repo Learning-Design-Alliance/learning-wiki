@@ -67,7 +67,6 @@ Descriptive questionnaire result on perceived anatomical fidelity of the low-cos
 ## Related Claims
 - [At least seven participants later attended severe lacerations in practice and reported the simulation improved their confidence and surgical performance](oasis-simulator-transfer-to-clinical-cases.md) — related
 - [Simulation is limited in replicating crisis adaptation, anatomical variability, and the psychological pressures of real patient care](simulation-limits-crisis-stress-risk-replication.md) — related
-- [Participants rated RCDP training positively: 95.7% responded, 97% agreed the theme was important for daily practice, and 78% judged repetition more effective than traditional simulation](positive-learner-reaction-to-rcdp-pediatric-cpr-training.md) — related
 - [Students reported high educational satisfaction and motivation after the workshop, with 78.6% reporting increased interest in nephrology](high-satisfaction-and-nephrology-interest-after-workshop.md) — related
 - [All learner groups rate simulator-based training highly for improving practical skills and transferring theory into practice, with practical-year students rating practical-skill gains highest](sbt-rated-improving-practical-skills.md) — related
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — related

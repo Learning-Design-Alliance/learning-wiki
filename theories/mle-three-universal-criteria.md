@@ -41,8 +41,7 @@ Within MLE theory, Feuerstein offers twelve criteria of mediated interaction, of
 ### Claims
 
 - [Feuerstein argues learning through direct, unmediated experience cannot yield meaningful learning or full modifiability](../claims/direct-experience-insufficient-for-meaningful-learning.md) [+W]
-- [MLE mediation is reported as applicable and beneficial even when learners receive it late or face environmental, socio-economic or mental barriers](../claims/mle-beneficial-despite-barriers-or-late-mediation.md) [+W]
-- [Students reported greater engagement, motivation and language use after MLE-mediated English lessons](../claims/students-report-engagement-after-mle-lessons.md) [+M]
+- [Four seventh-graders quoted after a mediated (MLE) English lesson described it as enjoyable and purposeful](../claims/students-report-engagement-after-mle-lessons.md) [+M]
 
 ## Related Theories
 

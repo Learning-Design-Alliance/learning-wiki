@@ -46,7 +46,7 @@ A practical implication the authors draw from the supported process model: inter
 - [Avoidant coping fully mediates the relationship between resilience resources and somatic health symptoms](../claims/avoidant-coping-fully-mediates-somatic-symptoms.md) [+W]
 - [Support-seeking partially mediates the relationship between resilience resources and university adjustment](../claims/support-seeking-partially-mediates-adjustment.md) [+W]
 - [Avoidance-oriented coping (distraction and social diversion) shows no cross-lagged relations to subsequent well-being changes](../claims/avoidance-coping-null-wellbeing-effects.md) [-W]
-- [Students report peer support and distraction as effective coping, rarely self-regulation or professional help-seeking](../claims/students-prefer-peer-support-diversion-over-professional-help.md) [+W]
+- [Asked what helps in distress, vocational students most often named emotional support and distraction; 12.7% of answers named professional help and 5.3% self-regulation](../claims/students-prefer-peer-support-diversion-over-professional-help.md) [+W]
 - [The resilience resources factor directly predicts greater mental well-being and higher university adjustment after controlling for personality, intelligence, and financial and living factors](../claims/resilience-resources-predict-wellbeing-adjustment.md) [+W]
 
 ## Related Strategies

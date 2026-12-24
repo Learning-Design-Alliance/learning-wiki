@@ -45,7 +45,7 @@ Comparison of pre- and post-experiment test results across four groups (Table 3)
 
 
 ## Related Claims
-- [Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
+- [In one non-randomised comparison, a university class using ChatGPT averaged 81.81 on the final test and a conventionally taught class averaged 70.45](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
 - [Using ChatGPT during technology learning produces significantly higher post-test learning outcomes than conventional learning in a quasi-experiment of two classes of 31 students](chatgpt-technology-learning-higher-outcomes.md) — related
 - [Input flood treatment improves EFL learners' collocation knowledge relative to regular instruction in both immediate and delayed post-tests](input-flood-improves-collocation-knowledge-short-and-long-term.md) — related
 - [Senior secondary Geography students taught with PowerPoint presentation scored significantly higher on post-test achievement than students taught with the lecture method](powerpoint-outperforms-lecture-geography-achievement.md) — related

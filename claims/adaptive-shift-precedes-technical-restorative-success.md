@@ -46,9 +46,9 @@ Practitioner-guide assertion (expert interpretation, no empirical study reported
 ## Related Claims
 
 - [An innovation foreign to the rest of its system may be rejected; lasting change needs a coordinated bundle of innovations.](isolated-innovations-are-rejected-by-the-system-they-enter.md) — the general claim this finding bears on, with the studies behind it
-- [Relational elements — trust, voice and agency, and equity — are preconditions for restorative practices to work](relational-elements-precede-technical-restorative-results.md) — related
+- [A practitioner guide argues that relational elements (trust, voice and agency, and equity) need to be in place for restorative practices to work well](relational-elements-precede-technical-restorative-results.md) — related
 - [Key officials describe a shift from a punitive top-down accountability approach to a collaborative, improvement-focused model that fostered trust and communication](ri-charter-shift-punitive-to-collaborative-culture.md) — related
-- [Restorative practices outcomes follow a slow trajectory: quick low-level successes after training, high-level success in three to five years or more](restorative-practices-three-to-five-year-timeline.md) — related
+- [A practitioner guide advises expecting quick low-level successes after restorative practices training, but three to five years or more for improved behavior, academic growth and cultural shifts](restorative-practices-three-to-five-year-timeline.md) — related
 - [Education leaders say continuous improvement for equity depends on trust and courageous conversations, and that it will not help a team without trusting relationships](ci-equity-requires-trust-and-courageous-conversations.md) — related
 - [Education leaders warn that continuous improvement falls short on equity when it becomes a compliance checklist detached from its purpose](ci-compliance-activity-undermines-equity.md) — related
 - [Qualitative studies report district-provided professional development and adequate preparation time as necessary factors for effective restorative justice implementation](rj-pd-and-time-necessary-for-implementation.md) — related

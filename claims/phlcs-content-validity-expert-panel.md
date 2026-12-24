@@ -53,7 +53,7 @@ Content validity index assessment by six experts in healthcare decision-making, 
 - [Content validity evaluation of the preliminary 30-item CRCDCS indicated CVR values from 0.40 to 1.00 with nine items below the 0.62 threshold removed, and I-CVI values from 0.80 to 1.00 for retained items.](crcdc-content-validity-cvr-icvi.md) — related
 - [Expert consultation yields high content validity for the scale: item CVI 0.78–1.00 and overall scale CVI 0.91](palliative-communication-scale-cvi-091-content-validity.md) — related
 - [Expert panel evaluation found the LBCS met requirements for relevance and clarity (S-CVI 0.90)](lbcs-content-validity-s-cvi-090.md) — related
-- [Expert-constructed competence frameworks for nurse airway training achieved a Content Validation Index of at least 0.85 on all items after Delphi revision](competence-frameworks-cvi-085-all-items.md) — related
+- [Expert nurses agreed on competence frameworks for training nurses in emergency airway care, with every item reaching a Content Validation Index of at least 0.85 after one revision](competence-frameworks-cvi-085-all-items.md) — related
 - [AS-NTS dimensions achieve excellent content validity indexes (0.9, 0.95, 0.8)](as-nts-content-validity-indexes-excellent.md) — related
 - [Expert panels rated the questionnaire's content validity as good, with S-CVI of 0.98 (knowledge) and 0.93 (attitude)](content-validity-s-cvi-knowledge-attitude.md) — related
 - [Expert review panels for judging alignment need at least five members with content expertise, and substantial training to produce valid findings](expert-review-panel-minimum-five-members.md) — a broader claim this one bears on

@@ -15,7 +15,7 @@ sources:
     title: "Avvisati, F., & Borgonovi, F. (2020). Learning Mathematics Problem Solving through Test Practice: a Randomized Field Experiment on a Global Scale. Educational Psychology Review, 32, 791–814. https://doi.org/10.1007/s10648-020-09520-6"
     author: "Avvisati, F., & Borgonovi, F."
     q: 3
-    i: "?"
+    i: 0
     kind: causal
     rigour: 2
 ---
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The amount of mathematics content in the practice test was not associated with performance on a subsequent non-curricular problem-solving test (b = 0.36, SE = 1.81, p = 0.844). [→ Avvisati 2020](#avvisati-2020)
+`q3 i0` The amount of mathematics content in the practice test was not associated with performance on a subsequent non-curricular problem-solving test (b = 0.36, SE = 1.81, p = 0.844). [→ Avvisati 2020](#avvisati-2020)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Avvisati, F., & Borgonovi, F. (2020). Learning Mathematics Problem Solving through Test Practice: a Randomized Field Experiment on a Global Scale. Educational Psychology Review, 32, 791–814. https://doi.org/10.1007/s10648-020-09520-6
 
-`q3 · i?` · `causal · r2`
+`q3 · i0` · `causal · r2`
 
 Study 2 (N = 19,481), a separate random assignment within PISA 2012 to forms with varying mathematics content, with a criterial test of non-curricular problem-solving tasks. The coefficient for math practice on the problem-solving score was 0.36 (SE = 1.81), not statistically significant (p = 0.844 from Table 3).
 

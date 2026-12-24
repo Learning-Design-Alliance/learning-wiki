@@ -71,7 +71,7 @@ In the same CB-SEM structural model of 498 medical undergraduates, the path from
 - [Retention programs interpreted as meeting all three SDT needs show higher persistence and standing](retention-programs-meeting-all-three-needs-higher-persistence.md) — a narrower finding that bears on this claim
 - [Teacher autonomy support and structure are each positively correlated with students' motivation, engagement, and need satisfaction, with moderate to large correlations](autonomy-structure-student-outcomes.md) — related
 - [A key divergence: SDT theorizes need thwarting as an active, independent dimension predicting unique negative outcomes, while HET focuses on positive teaching dimensions](need-thwarting-divergence-het-sdt.md) — related
-- [Perceived individual and class-directed autonomy support positively predict students' intrinsic motivation, effort, and persistence](autonomy-support-predicts-intrinsic-motivation-effort-persistence.md) — related
+- [Students who perceive more choice, and more acceptance of their own frustration, from their teacher report higher intrinsic motivation, effort and persistence](autonomy-support-predicts-intrinsic-motivation-effort-persistence.md) — related
 - [Perceived school support strongly predicts cognitive engagement strategies](pss-strongly-predicts-ces.md) — related
 - [In bilingual Tai Chi instruction, teacher support has significant positive direct effects on basic psychological needs, learning motivation, and psychological well-being](teacher-support-direct-effects-embodied-bilingual.md) — related
 - [Basic psychological needs positively predict college students' mindfulness](bpn-predict-mindfulness-chinese-college.md) — related

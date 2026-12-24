@@ -42,7 +42,6 @@ The CRUSH (Competition-based Rapid Ultrasound in Shock and Hypotension) design i
 
 ### Claims
 - [Gamified Conventional No Interaction Pocus](../claims/gamified-conventional-no-interaction-pocus.md) [+M]
-- [Crush Participants Positive Gamification Perceptions](../claims/crush-participants-positive-gamification-perceptions.md) [+M]
 
 ## Patterns Used
 - [Gamified Team Competition](../patterns/gamified-team-competition.md): structures the 2-day POCUS workshop as an inter-team tournament: lecture modules brief content, persistent teams earn XP through sequenced quiz and hands-on game challenges, and a live leaderboard keeps standings publicly visible

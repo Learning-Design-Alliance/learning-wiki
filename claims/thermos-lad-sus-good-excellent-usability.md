@@ -65,7 +65,6 @@ A survey of 42 participants from various study programs completed the ten-item S
 - [Despite high overall usability, only 46% of surveyed students reported they would frequently use the Learning Moment website](sus-frequent-use-only-46-percent.md) — related
 - [Students perceived KLM-FA as good to excellent in usability, with a mean SUS score of 82.0](klm-fa-perceived-usability-sus.md) — related
 - [First-version MR application scores 83.60% on the system usability scale and all participants report its visualizations helpful](mr-application-sus-83-6-visualizations-helpful.md) — related
-- [Reading experts, English practitioners, and students rated the local-content sensitizing reading textbook in the 'good' category](local-sensitizing-textbook-good-validation-ratings.md) — related
 - [Usability testing with the System Usability Scale rated Termbot at an average score of 83.25, which the authors interpret as user satisfaction](termbot-sus-usability-83-25.md) — related
 - [CBT Trainer achieved excellent usability with a mean System Usability Scale score of 82.2](cbt-trainer-sus-excellent-usability.md) — related
 - [The VR education system scores statistically significantly higher on the System Usability Scale than traditional paper-based education, though the total is only average](vr-system-usability-scale-superior-but-average.md) — related

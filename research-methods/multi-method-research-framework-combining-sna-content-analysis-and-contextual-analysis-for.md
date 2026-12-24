@@ -23,7 +23,7 @@ The article develops a framework in which three methods answer complementary que
 
 ### Claims
 - [The NLC with the experienced teacher showed higher and more stable network density than the beginner's NLC, whose density dropped from 36% to 26% in the end phase](../claims/nlc1-higher-stable-density-than-nlc2.md) [+M]
-- [Both teachers remained peripherally active and concentrated their contributions on tutoring, with the experienced teacher also acting as a learner on an equal basis](../claims/peripheral-teacher-tutoring-contributions.md) [+M]
+- [In two online groups, both teachers mainly tutored and took part less over time; the experienced teacher stayed present while the novice stopped contributing by the end](../claims/peripheral-teacher-tutoring-contributions.md) [+M]
 
 ## Related Research Methods
 

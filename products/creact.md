@@ -28,7 +28,7 @@ CREACT is a five-step discussion-based teaching framework for creative thinking,
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Twenty-three 5th graders' creativity scores rise after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (effect size .71)](../claims/creact-improves-creative-thinking-drawing-arts.md) [+M]
+- [Twenty-three 5th graders' creativity scores rose after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (eta squared .71)](../claims/creact-improves-creative-thinking-drawing-arts.md) [+M]
 - [CREACT groups outperformed control groups on all four TTCT subcomponents (fluency, flexibility, originality, elaboration)](../claims/creact-between-group-subcomponents-significant.md) [+M]
 
 ## Related Products and Programmes

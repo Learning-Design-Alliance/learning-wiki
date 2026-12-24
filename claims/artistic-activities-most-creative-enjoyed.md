@@ -48,4 +48,4 @@ Qualitative dimension of the study: two-dimensioned artistic activities and aest
 - [Students found Myartspace easy to use and reported the visit was more engaging than traditional museum visits](myartspace-easy-to-use-and-engaging.md) — related
 - [Museum education activities at a natural history museum significantly increased fourth-grade students' knowledge about the Maraş elephant and its existence in Turkey](museum-education-increased-maras-elephant-knowledge.md) — related
 - [Before the museum visit, students did not know that elephants lived in Anatolia, and the activities increased their awareness of their country's natural heritage](students-unaware-anatolian-elephants-awareness-increased.md) — related
-- [Students most enjoyed conducting experiments during the inquiry-based process and generally gave no negative feedback](students-enjoyed-conducting-experiments-most.md) — related
+- [In interviews after inquiry-based science lessons, 7th graders said they enjoyed conducting experiments most and gave little negative feedback](students-enjoyed-conducting-experiments-most.md) — related

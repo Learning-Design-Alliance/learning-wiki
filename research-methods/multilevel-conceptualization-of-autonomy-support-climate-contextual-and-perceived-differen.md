@@ -24,7 +24,7 @@ The article conceptualizes teachers' autonomy support as a multilevel construct 
 ### Claims
 
 - [Students' perceived relative lack of autonomy support positively predicts extrinsic regulation](../claims/relative-lack-of-autonomy-support-predicts-extrinsic-regulation.md) [+W]
-- [Perceived individual and class-directed autonomy support positively predict students' intrinsic motivation, effort, and persistence](../claims/autonomy-support-predicts-intrinsic-motivation-effort-persistence.md) [+W]
+- [Students who perceive more choice, and more acceptance of their own frustration, from their teacher report higher intrinsic motivation, effort and persistence](../claims/autonomy-support-predicts-intrinsic-motivation-effort-persistence.md) [+W]
 
 ## Related Research Methods
 

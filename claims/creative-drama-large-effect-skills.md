@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The creative drama method has a large positive effect on students' skill development"
-description: "The creative drama method has a large positive effect on students' skill development"
+title: "Across 63 experimental studies, students taught with creative drama scored much higher on skill measures than students taught by other methods, with very uneven results between studies"
+description: "Across 63 experimental studies, students taught with creative drama scored much higher on skill measures than students taught by other methods, with very uneven results between studies"
 id: creative-drama-large-effect-skills
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.11114/jets.v6i4.2968"
     title: "Özgür Ulubey. (2018). The Effect of Creative Drama as a Method on Skills: A Meta-analysis Study. Journal of Education and Training Studies, 6(4). https://eric.ed.gov/?id=EJ1172791 [doi:10.11114/jets.v6i4.2968](https://doi.org/10.11114/jets.v6i4.2968)"
     author: Özgür Ulubey
-    q: 3
-    i: "?"
+    q: 4
+    i: 3
     kind: quant-synthesis
     rigour: 3
 ---
 
-# The creative drama method has a large positive effect on students' skill development
+# Across 63 experimental studies, students taught with creative drama scored much higher on skill measures than students taught by other methods, with very uneven results between studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Across 63 experimental studies analyzed with a random effects model, the mean effect size of the creative drama method on students' skills was 1.177, a large effect favoring the experimental groups. [→ Özgür Ulubey 2018](#ozgur-ulubey-2018)
+`q4 i3` Across 63 experimental studies analyzed with a random effects model, the mean effect size of the creative drama method on students' skills was 1.177, a large effect favoring the experimental groups, but the studies differed widely (I² = 92.55%) and the high school studies averaged only 0.122, which was not significant. [→ Özgür Ulubey 2018](#ozgur-ulubey-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Özgür Ulubey. (2018). The Effect of Creative Drama as a Method on Skills: A Meta-analysis Study. Journal of Education and Training Studies, 6(4). https://eric.ed.gov/?id=EJ1172791 [doi:10.11114/jets.v6i4.2968](https://doi.org/10.11114/jets.v6i4.2968)
 
-`q3 · i?` · `quant-synthesis · r3`
+`q4 · i3` · `quant-synthesis · r3`
 
-Random-effects meta-analysis of 63 experimental studies comparing creative drama instruction with other methods, with posttest means and standard deviations for both groups. The article reports "a significant effect size was found (ES=1.177)", large by Cohen's classification, favoring experimental groups.
+Random-effects meta-analysis of 63 experimental studies comparing creative drama instruction with other methods, with posttest means and standard deviations for both groups. The article reports "a significant effect size was found (ES=1.177)", large by Cohen's classification, favoring experimental groups. The article also reports publication bias and high heterogeneity (I² = 92.55%).
 
 > "Due to this heterogeneity, the effect size was calculated by means of the random effects model and a significant effect size was found (ES=1.177). This effect size is in favor of the experimental groups and according to Cohen’s (1998) classification, it is large."
 

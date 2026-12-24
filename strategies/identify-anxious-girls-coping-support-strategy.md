@@ -42,7 +42,7 @@ Based on their findings that girls were more anxious and had lower quality of li
 - [Girls had significantly higher anxiety and lower quality of life than boys across all SF-36 domains at both time points](../claims/girls-higher-anxiety-lower-qol.md) [+W]
 - [Level of anxiety was not associated with academic achievement in fully adjusted regression models at either time point](../claims/anxiety-not-predicting-achievement-latvia.md) [+W]
 - [Mean anxiety decreased slightly before state exams without a statistically significant change in overall anxiety level between time points](../claims/anxiety-unchanged-before-state-exams.md) [+W]
-- [Students report peer support and distraction as effective coping, rarely self-regulation or professional help-seeking](../claims/students-prefer-peer-support-diversion-over-professional-help.md) [+W]
+- [Asked what helps in distress, vocational students most often named emotional support and distraction; 12.7% of answers named professional help and 5.3% self-regulation](../claims/students-prefer-peer-support-diversion-over-professional-help.md) [+W]
 - [Sex-stratified results show subject-specific patterns: physical education predicts HRQoL in girls but not boys, while sciences and numeric ability predict HRQoL in boys but not girls](../claims/sex-stratified-subject-specific-hrqol-prediction.md) [+W]
 - [Energy/fatigue and emotional well-being declined significantly between the beginning and end of the school year, with no school-type differences in QOL](../claims/qol-decline-energy-emotional-wellbeing.md) [+W]
 

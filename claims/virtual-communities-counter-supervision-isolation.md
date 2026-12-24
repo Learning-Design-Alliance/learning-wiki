@@ -59,7 +59,7 @@ Conclusion drawn from the study's consultations and implementation case study; t
 - [Online students' learning needs centre on course support and communication with tutors and other students](online-students-learning-needs-support-communication.md) — related
 - [SPICE learners report that the virtual Center reduced their rural isolation and made learning enjoyable](spice-learners-report-reduced-isolation.md) — a narrower finding that bears on this claim
 - [A 2024 vendor white paper cites research that avatars provide social presence and that realistic avatars in intelligent tutoring systems can increase student-tutor engagement](avatar-social-presence-increases-tutor-engagement.md) — related
-- [A facilitated Community of Practice helped isolated state American Indian Education Directors build relationships that broke down silos and combated professional isolation](cop-relationships-combat-aie-director-isolation.md) — related
+- [State American Indian Education Directors described a facilitated Community of Practice as a space to build relationships, break down silos and combat the isolation of their roles](cop-relationships-combat-aie-director-isolation.md) — related
 - [Online environments function as virtual youth centres and hubs for bonding and bridging social capital](online-relatedness-virtual-youth-centres-social-capital.md) — related
 - [External feedback from supervisors, tutors, and peers supports students' completion and accuracy of self-assessment, with high achievers more likely to use tutor feedback](external-feedback-supports-self-assessment-implementation.md) — related
 - [Community-only peer review carries stated risks of echo chambers, bullying, and uneven resources](community-peer-review-risks.md) — related

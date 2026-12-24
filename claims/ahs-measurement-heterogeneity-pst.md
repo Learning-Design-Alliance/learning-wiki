@@ -47,4 +47,4 @@ Descriptive synthesis of instruments across the 32 included studies. The review 
 
 ## Related Claims
 - [No existing online SRL questionnaire covers the breadth of motivational beliefs and learning strategies the SRL-O covers](no-online-srl-measure-covers-breadth.md) — related
-- [Existing online SRL questionnaires show reliability problems, with most having at least one scale outside the acceptable Cronbach's alpha range](existing-online-srl-scales-reliability-issues.md) — related
+- [Most existing online SRL questionnaires have at least one scale outside the ideal Cronbach's alpha range of 0.70 to 0.90](existing-online-srl-scales-reliability-issues.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Junior high math teachers were more controlling and less supportive than elementary teachers, and classrooms with the strongest such changes showed the largest declines in math motivation
-description: Junior high math teachers were more controlling and less supportive than elementary teachers, and classrooms with the strongest such changes showed the largest declines in math motivation
+title: "Junior high math teachers were more controlling and less supportive than elementary teachers, and students were more likely to lose math motivation in classrooms where these changes were strongest"
+description: "Junior high math teachers were more controlling and less supportive than elementary teachers, and students were more likely to lose math motivation in classrooms where these changes were strongest"
 id: junior-high-teachers-more-controlling-motivation-declines
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s10648-024-09888-9"
     title: "Jacquelynne S. Eccles · Allan Wigfield. (2024). The Development, Testing, and Refinement of Eccles, Wigfield, and Colleagues' Situated Expectancy-Value Model of Achievement Performance and Choice. Educational Psychology Review. https://doi.org/10.1007/s10648-024-09888-9"
     author: Jacquelynne S. Eccles · Allan Wigfield
-    q: 3
+    q: 2
     i: "?"
     kind: review
     rigour: 2
 ---
 
-# Junior high math teachers were more controlling and less supportive than elementary teachers, and classrooms with the strongest such changes showed the largest declines in math motivation
+# Junior high math teachers were more controlling and less supportive than elementary teachers, and students were more likely to lose math motivation in classrooms where these changes were strongest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Junior high math teachers were more controlling, less trusting, and used more social-comparative grading than elementary teachers; where these changes were strongest, students showed larger declines in math expectancies, ability self-concepts, and task values. [→ Jacquelynne S. Eccles · Allan Wigfield 2024](#jacquelynne-s-eccles-allan-wigfield-2024)
+`q2 i?` Junior high math teachers were more controlling, less trusting, and used more social-comparative grading than elementary teachers; where these changes were strongest, students were more likely to show declines in math expectancies, ability self-concepts, and task values. [→ Jacquelynne S. Eccles · Allan Wigfield 2024](#jacquelynne-s-eccles-allan-wigfield-2024)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Jacquelynne S. Eccles · Allan Wigfield. (2024). The Development, Testing, and Refinement of Eccles, Wigfield, and Colleagues' Situated Expectancy-Value Model of Achievement Performance and Choice. Educational Psychology Review. https://doi.org/10.1007/s10648-024-09888-9
 
-`q3 · i?` · `review · r2`
+`q2 · i?` · `review · r2`
 
-Classroom-level analyses from the transition longitudinal study reported via Midgley et al. (1988, 1989a, b): junior high teachers were "more controlling, less trusting of their students" than elementary teachers, and were seen as less supportive and caring.
+Classroom-level analyses from the transition longitudinal study reported via Midgley et al. (1988, 1989a, b): junior high teachers were "more controlling, less trusting of their students" than elementary teachers, and were seen by students as less supportive and caring. The link between these changes and declines in math motivation is credited to Wigfield et al. (1991).
 
 > "Some key findings were that junior high math teachers were more controlling, less trusting of their students, and used more social comparative grading strategies than did elementary school teachers."
 

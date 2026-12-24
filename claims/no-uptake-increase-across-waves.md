@@ -47,4 +47,4 @@ Quantitative uptake assessment across three sequential waves of two trusts each,
 ## Related Claims
 - [Lasting pedagogical change is more likely when teachers try out strategies, receive feedback, and iteratively improve across multiple workshops](iterative-follow-up-supports-lasting-change.md) — related
 - [Review-revise iterations improve synthesized problem quality, with gains largely stabilizing by the third iteration](review-revise-iterations-quality-stabilizes.md) — related
-- [Claremont residents develop lesson planning skill through 5 weeks of iterative revision with instructor feedback before clinical placements](iterative-lesson-planning-before-clinical-placement.md) — related
+- [Claremont's teacher residency has residents spend 5 weeks revising one lesson plan with instructor feedback before clinical placements](iterative-lesson-planning-before-clinical-placement.md) — related

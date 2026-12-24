@@ -39,7 +39,7 @@ This strategy recommends delivering midterm peer process feedback to first-year 
 ## Claims
 
 - [The midterm peer feedback intervention produced no overall main effect of time on the quality of individual contributions](../claims/no-main-effect-time-contribution-quality.md) [-W]
-- [Quality of individual contributions in PBL tutorial groups rose from pre-test to post-test only for students with a below-average initial score after midterm peer process feedback combined with goal setting, in one pre-post study with no comparison group](../claims/peer-process-feedback-improves-low-pretest-contributors.md) [+W]
+- [Peer-rated quality of contributions in PBL tutorial groups rose only for students with a low initial rating after midterm peer process feedback combined with goal setting, in one pre-post study with no comparison group](../claims/peer-process-feedback-improves-low-pretest-contributors.md) [+W]
 - [Students perceived the peer feedback as raising awareness of appropriate tutorial behavior, but reported insufficient goal formulation, tutor-stimulated reflection, and a need for face-to-face clarification](../claims/student-perceptions-peer-feedback-awareness-limits.md) [~W]
 
 ## Related Strategies

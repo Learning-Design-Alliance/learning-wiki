@@ -48,7 +48,7 @@ Qualitative finding from the second DBR cycle, based on trainee interviews, ment
 ## Related Claims
 - [Effective telementoring requires trainees and mentors to actively cultivate situational and socio-cultural awareness beyond the POCUS probe](telementoring-situational-sociocultural-awareness.md) — related
 - [Effective telementored psychomotor feedback requires a shared psychomotor vocabulary and a dual feedback role combining real-time instruction with supportive mentorship](telementoring-dual-feedback-mentorship.md) — related
-- [Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom](distance-simulation-superior-outcomes-three-studies.md) — related
+- [Distance simulation matched on-site training in 29 of 32 studies of technical skills, and three studies using augmented reality telementoring, remote robotic teaching, or a virtual classroom reported superior outcomes](distance-simulation-superior-outcomes-three-studies.md) — related
 - [Remote teaching achieves competency outcomes equivalent to traditional learning for basic surgical skills in most studies](rt-equivalent-to-tl-basic-surgical-skills.md) — related
 - [Telesimulation and remote-facilitated paediatric simulation achieved outcomes comparable to in-person training](telesimulation-comparable-in-person-outcomes.md) — related
 - [Novices' instrument velocity in bimanual carrying nearly doubled after training with real-time augmented reality speed overlays, and the gain was still present at two weeks](ar-speed-overlay-instrument-velocity-retention.md) — related

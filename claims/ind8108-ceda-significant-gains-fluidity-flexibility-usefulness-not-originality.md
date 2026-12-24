@@ -50,7 +50,7 @@ Pre-post experiment using the CEDA test administered on the 2nd and 14th class, 
 
 ## Related Claims
 - [CREATE benefits transfer to a new task on all three creativity components: fluency, flexibility, and originality](create-transfer-effects-all-components.md) — related
-- [Within the CREACT group, flexibility and originality improved significantly while fluency and elaboration did not](creact-experimental-subcomponent-mixed-gains.md) — related
+- [Seventh graders taught ecosystem topics with the creative reversal act scored higher on flexibility and originality after the unit than before, while fluency and elaboration did not change significantly](creact-experimental-subcomponent-mixed-gains.md) — related
 - [CREATE does not produce a significant immediate interaction effect on flexibility, though the experimental group improved pre-to-post](create-immediate-flexibility-null-interaction.md) — related
 - [Control group showed no significant total creativity gain, improving significantly only on fluency](control-group-no-total-creativity-gain.md) — related
 - [CREATE improves students' originality immediately after the intervention across all three originality scoring methods](create-immediate-originality-gain.md) — related

@@ -12,8 +12,8 @@ newest_evidence: 2009
 recheck_by: 2014
 sources:
   - id: gangui-2009
-    resource: "https://cms.iafe.uba.ar/gangui"
-    title: "Gangui, Alejandro; Iglesias, María C.; Quinteros, Cynthia P. (2009). El movimiento de las sombras: Una propuesta de trabajo para la escuela secundaria. Ciencia Hoy. https://cms.iafe.uba.ar/gangui"
+    resource: "https://doi.org/10.48550/arXiv.0910.5892"
+    title: "Gangui, Alejandro; Iglesias, María C.; Quinteros, Cynthia P. (2009). El movimiento de las sombras: Una propuesta de trabajo para la escuela secundaria. Ciencia Hoy. https://doi.org/10.48550/arXiv.0910.5892"
     author: Gangui, Alejandro; Iglesias, María C.; Quinteros, Cynthia P.
     q: 2
     i: "?"

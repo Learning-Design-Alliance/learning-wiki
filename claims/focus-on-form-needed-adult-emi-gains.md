@@ -45,7 +45,7 @@ Authors' interpretation offered in the abstract and discussion, not a tested com
 
 
 ## Related Claims
-- [Successes of form-focused manipulation of input in adult L2 are illusory with respect to linguistic competence, affecting only performance](form-focused-input-manipulation-illusory-for-competence.md) — reports the opposite
+- [A 1999 conference paper argues that gains from form-focused manipulation of input in adult L2 learning change performance but not underlying linguistic competence](form-focused-input-manipulation-illusory-for-competence.md) — reports the opposite
 - [A 1982 bilingual-education teacher-training packet asserts, citing Krashen, that repetitive drill and grammar-focused instruction are ineffective for second language acquisition](drill-and-grammar-focus-ineffective-for-l2-acquisition.md) — reports the opposite
-- [Statistically significant linguistic gains after one year of EMI were detected in the semi-immersion group only, despite the immersion group's larger mean gains](emi-gains-semi-immersion-only.md) — related
+- [After one year of English-medium instruction, only the semi-immersion group showed a statistically significant gain, on the grammar task alone, although the full-immersion group's mean gains were similar or larger](emi-gains-semi-immersion-only.md) — related
 - [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](comprehensible-input-insufficient-grammar-acquisition.md) — a broader claim this one bears on

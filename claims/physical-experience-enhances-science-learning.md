@@ -96,7 +96,7 @@ Undergraduates studying heat and temperature were assigned to physical manipulat
 
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — the general claim this finding bears on, with the studies behind it
 
-- [Reviewed studies report experiential learning benefits for engagement, skills, confidence and outcomes in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Block play predicts math achievement](../claims/block-play-predicts-math-achievement.md) — physical manipulation of structured materials supports spatial and quantitative development.
 - [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) — bodily engagement can boost attention, a precondition for learning, though not conceptual change itself.

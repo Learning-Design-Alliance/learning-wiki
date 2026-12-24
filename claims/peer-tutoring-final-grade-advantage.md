@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The tutored group also obtained significantly higher final (indicative exam) grades than the non-tutored group after the 11-week intervention
-description: The tutored group also obtained significantly higher final (indicative exam) grades than the non-tutored group after the 11-week intervention
+title: "Low-scoring high school English students who accepted in-class peer tutoring had higher final exam grades after 11 weeks than low-scoring students who declined it"
+description: "Low-scoring high school English students who accepted in-class peer tutoring had higher final exam grades after 11 weeks than low-scoring students who declined it"
 id: peer-tutoring-final-grade-advantage
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# The tutored group also obtained significantly higher final (indicative exam) grades than the non-tutored group after the 11-week intervention
+# Low-scoring high school English students who accepted in-class peer tutoring had higher final exam grades after 11 weeks than low-scoring students who declined it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After 11 weeks of peer tutoring, the experimental group's final grade average range (140.21) exceeded the control group's (77.05), a statistically significant difference (z = -7.491, p < .05). [→ Guerrero Flores 2018](#guerrero-flores-2018)
+`q2 i?` After 11 weeks of peer tutoring, the tutored group's mean rank on final grade (140.21) exceeded that of students who had declined tutoring (77.05), a statistically significant difference (z = -7.491, p < .05). [→ Guerrero Flores 2018](#guerrero-flores-2018)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Guerrero Flores, D. I., Urdiales Ibarra, M. E., Villarreal Treviño, M. G., Cast
 
 `q2 · i?` · `causal · r2`
 
-Second measurement taken after the 11-week peer tutoring intervention, comparing the same 101 tutees and 112 non-tutees on the indicative exam via Mann-Whitney U. The article reports average ranges of 140.21 versus 77.05 and a significant z = -7.491, p <0.05; no effect size was printed.
+Second measurement taken after the 11-week peer tutoring intervention, comparing the same 101 tutees and 112 non-tutees on the indicative exam via Mann-Whitney U. Groups were not randomised: the non-tutees were low-scoring students who did not accept tutoring, though initial grades did not differ (p = .564). The article reports mean ranks ("average range") of 140.21 versus 77.05 and a significant z = -7.491, p <0.05; no effect size was printed.
 
 > "In the case of the experimental group, the average range obtained was 140.21, while in the control group was 77.05 (See Table 6), finding a statistically significant difference between the two measurements (z = -7.491, p <0.05) according to the analysis with the Mann -Whitney U test"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printing slips in the article: initial-grade z is given as -5.76 with p = .564 (it must be about -0.58), and the final-grade z is -7.491 in the text but -7.481 in Table 7. The conclusions do not change.
 
 ## Related Claims
 - [Low-performing high school students who received peer tutoring obtained significantly higher first partial exam grades in English than low-performing students who did not](peer-tutoring-first-partial-grade-advantage.md) — related

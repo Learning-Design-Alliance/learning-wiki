@@ -23,7 +23,7 @@ SARI is a study-developed virtual-patient interface combining an LLM with a Furh
 - **Social AI-Enhanced Robotic Interface (SARI) for virtual patient encounters**: The SARI is a virtual patient modality that "combines AI using LLMs with a social robot", pairing GPT-4o-mini with a Furhat Robotics back-projected robot head capable of humanlike facial expressions, natural head movements, and lip-synchronized speech. Students engage through natural speech dialogue; interactions are audio-recorded and transcribed automatically to enable AI-powered feedback. In this study students completed 9 VP cases with the SARI within a rheumatology virtual outpatient clinic. (Alexander Borg et al. (2026))
 
 ### Claims
-- [AI-generated feedback following social robotic VP interactions improves medical students' total OSCE performance (Cohen d=0.74)](../claims/ai-feedback-sari-improves-total-osce.md) [+M]
+- [Medical students given AI-generated feedback after social robotic virtual patient interactions scored higher on an OSCE than students without it, in one nonrandomized study (Cohen d=0.74)](../claims/ai-feedback-sari-improves-total-osce.md) [+M]
 - [AI feedback improved the generic medical history OSCE domain (r=0.27) while other domains showed no significant differences](../claims/ai-feedback-generic-medical-history-domain-only.md) [+M]
 
 ## Related Products and Programmes

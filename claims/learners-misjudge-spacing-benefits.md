@@ -73,8 +73,8 @@ Participants used a web-based programme to learn GRE-type vocabulary word pairs,
 | [Kornell 2009](https://doi.org/10.1002/acp.1537) | q3 · causal · r? | i? | this claim |
 | [Karpicke Butler Roediger 2009](https://doi.org/10.1080/09658210802647009) | q2 · associational · r1 | i? | [Learners misjudge which learning strategies are effective](learners-misjudge-effective-learning-strategies.md) (supports) |
 | [Bjork Dunlosky Kornell 2013](https://doi.org/10.1146/annurev-psych-113011-143823) | q2 · review · r? | i? | [Learners misjudge which learning strategies are effective](learners-misjudge-effective-learning-strategies.md) (supports) |
-| [transfer-funnel](https://doi.org/10.48550/arxiv.2607.01692) | q2 · design · r2 | i? | [Students rarely open transfer-practice cards immediately after solving; they want such pro](transfer-practice-timing-mismatch-delayed-review.md) (qualifies) |
-| transfer-funnel (2) | q2 · design · r3 | i? | [Students rarely open transfer-practice cards immediately after solving; they want such pro](transfer-practice-timing-mismatch-delayed-review.md) (qualifies) |
+| [transfer-funnel](https://doi.org/10.48550/arxiv.2607.01692) | q2 · design · r2 | i? | [Students rarely open transfer-practice cards immediately after solving; some want such problems organized into delayed, spaced wrong-book review instead](transfer-practice-timing-mismatch-delayed-review.md) (qualifies) |
+| transfer-funnel (2) | q2 · design · r3 | i? | [Students rarely open transfer-practice cards immediately after solving; some want such problems organized into delayed, spaced wrong-book review instead](transfer-practice-timing-mismatch-delayed-review.md) (qualifies) |
 | [Carpenter 2022](https://doi.org/10.1038/s44159-022-00089-1) | q2 · review · r2 | i? | [Learners underuse effective learning strategies such as spacing and retrieval practice](learners-underuse-effective-learning-strategies.md) (supports) |
 <!-- synthesis:end -->
 
@@ -126,7 +126,7 @@ Participants used a web-based programme to learn GRE-type vocabulary word pairs,
 - [About two thirds of learners judged blocking more effective than interleaving, although blocking gave worse or no better test performance](metacognitive-illusion-blocking-interleaving.md) — a narrower finding that bears on this claim
 - [Performance on final tests of learning is improved when multiple study sessions are spaced apart in time rather than massed in immediate succession](spacing-improves-final-test-performance.md) — related
 - [Learners tend to feel restudying confers more learning than being tested even though the opposite is true, per the review](metacognitive-disconnect-restudy-vs-testing.md) — related
-- [Students rarely open transfer-practice cards immediately after solving; they want such problems organized into delayed, spaced wrong-book review instead](transfer-practice-timing-mismatch-delayed-review.md) — related
+- [Students rarely open transfer-practice cards immediately after solving; some want such problems organized into delayed, spaced wrong-book review instead](transfer-practice-timing-mismatch-delayed-review.md) — related
 - [Good learners do not always adhere to established practice principles; low contextual interference can still produce good learning](good-learners-violate-practice-principles.md) — related
 - [Spaced retrieval practice outperformed both massed retrieval practice and no-practice control on delayed financial knowledge, while massed and control did not differ](spaced-beats-massed-and-control-financial-knowledge.md) — related
 - [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-outperforms-restudy.md) — related

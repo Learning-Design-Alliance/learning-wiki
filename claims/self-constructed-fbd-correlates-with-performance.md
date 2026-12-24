@@ -11,7 +11,7 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: vanes-mešić-2017
-    resource: "https://portal.issn.org/resource/ISSN/1309-7202"
+    resource: "https://eric.ed.gov/?id=EJ1174568"
     title: "Vanes Mešić, Sabaheta Mahmutović, Elvedin Hasović, Nataša Erceg. (2017). Free-Body Diagrams and Problem Solving in Mechanics: An Example of The Effectiveness of Self-Constructed Representations. European J of Physics Education, Volume 7 Issue 3. https://eric.ed.gov/?id=EJ1174568"
     author: Vanes Mešić, Sabaheta Mahmutović, Elvedin Hasović, Nataša Erceg
     q: 2

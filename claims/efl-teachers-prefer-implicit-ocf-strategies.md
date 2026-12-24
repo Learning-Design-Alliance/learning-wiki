@@ -48,7 +48,7 @@ Qualitative case study of six college EFL instructors at a Mexican university in
 - [EFL instructors were unaware of most OCF strategy types and did not consider students' cognition when deciding on corrective feedback](teachers-unaware-ocf-strategies-cognition-absent.md) — related
 - [Teachers' attitudes towards oral corrective feedback are guided mainly by considerations of students' feelings, which override cognitive and other components](student-feelings-guide-ocf-attitudes.md) — related
 - [The teacher was the principal provider of oral corrective feedback, with peer and self-correction rarely proactively promoted](teacher-is-principal-ocf-provider.md) — related
-- [Instructors favored delayed over immediate oral corrective feedback, believing immediate correction intimidates students](teachers-favor-delayed-ocf-over-immediate.md) — related
+- [In a case study of six university EFL teachers, five said they delay oral corrective feedback rather than interrupt students, believing interruption could intimidate them](teachers-favor-delayed-ocf-over-immediate.md) — related
 - [The literature is supportive of recasts, but recast effectiveness varies with the language area and learner knowledge, focus, and aptitudes](recasts-supported-but-effectiveness-varies.md) — related
 - [The frequency of oral corrective feedback differs across instructional contexts](cf-frequency-varies-across-instructional-contexts.md) — related
 - [Learners prefer receiving corrective feedback more than teachers feel they should provide it](learners-prefer-cf-more-than-teachers-provide.md) — related

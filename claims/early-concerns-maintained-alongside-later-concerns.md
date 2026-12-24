@@ -15,7 +15,7 @@ sources:
     resource: "https://eric.ed.gov/?id=ED402907"
     title: "Wesley, Marion T., Jr. and Franks, Melvin Eugene. (1996). Advanced Adoption of Computer Technology in the Classroom and Teachers' Participation in Voluntary Innovation Adoption Activities. https://eric.ed.gov/?id=ED402907"
     author: Wesley, Marion T., Jr. and Franks, Melvin Eugene
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 5 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Even while enacting impact-related adoption activities, teachers continued to respond to self- and task-related concerns, which the authors relate to evolving experiences and interpretations of increasingly complex technologies. [→ Wesley 1996](#wesley-1996)
+`q1 i?` Even while enacting impact-related adoption activities, teachers continued to respond to self- and task-related concerns, which the authors relate to evolving experiences and interpretations of increasingly complex technologies. [→ Wesley 1996](#wesley-1996)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Wesley, Marion T., Jr. and Franks, Melvin Eugene. (1996). Advanced Adoption of Computer Technology in the Classroom and Teachers' Participation in Voluntary Innovation Adoption Activities. https://eric.ed.gov/?id=ED402907
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Discussion of the case study's interview and SoCQ findings: teachers developed Consequence and Collaboration concerns as expected under CBAM theory, but early concerns persisted. The article reports this as an interpretation of qualitative data, with no effect size.
+Discussion of the case study's findings from interviews with four teachers at one school and a concerns questionnaire: teachers developed Consequence and Collaboration concerns as expected under CBAM theory, but early concerns persisted. The article reports this as an interpretation of qualitative data, with no effect size.
 
 > "This maintenance of early concerns appears to be related to theteachers' evolving experiences and changing interpretations of the increasingly complex computertechnologies available."
 

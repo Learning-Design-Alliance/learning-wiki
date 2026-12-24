@@ -73,7 +73,7 @@ Narrative report of Study 18 (Montafej et al.), a quasi-experiment comparing HPB
 - [AI-supported PBL students reported higher computational thinking on a self-report scale than traditional-lecture students, controlling for pretest scores](ai-pbl-higher-posttest-computational-thinking.md) — related
 - [Meta-reviews reach contradictory conclusions on whether AI reliance harms or helps critical thinking, with substantial design limitations limiting generalizability](contradictory-meta-reviews-ai-critical-thinking.md) — related
 - [A three-month WISE Agent intervention did not significantly increase sixth-graders' aggregate critical thinking disposition scores](wise-agent-no-aggregate-ct-gain.md) — related
-- [Prior research found CREACT significantly improved creative performance on poem and story tasks but had a low effect on a paradox task](creact-previous-language-arts-evidence.md) — related
+- [High school students' creative performance rose significantly on poem and story tasks after six CREACT lessons, with a low effect on a paradox task, in an earlier one-group study reported second-hand](creact-previous-language-arts-evidence.md) — related
 - [GenAI-assisted education produces significantly higher higher-order thinking abilities than non-GenAI approaches (g = 0.72)](genai-higher-order-thinking-g072.md) — related
 - [The article reports that PBL raised average creative thinking ability above a class taught with the ATI model, which it calls the control class](pbl-above-control-creative-thinking.md) — related
 - [PBL activities improve EFL learners' critical thinking skills compared with traditional teaching methods, according to studies the review narrates](pbl-enhances-cts-versus-traditional-teaching-song-2024.md) — related

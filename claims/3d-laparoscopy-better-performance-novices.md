@@ -63,7 +63,7 @@ The same crossover study reports median technical errors significantly lower und
 
 
 ## Related Claims
-- [Novices trained first on 3D performed significantly worse after switching to 2D, especially on technical errors in complicated tasks](3d-start-worsens-after-switch-to-2d.md) — related
+- [Novices trained first on a 3D laparoscopic display did worse on the harder tasks after switching to 2D, most consistently in technical errors](3d-start-worsens-after-switch-to-2d.md) — related
 - [Repetition improved performance for the 2D start group across tasks, but the 3D start group did not improve and its technical errors worsened](repetition-improves-2d-start-not-3d-start.md) — related
 - [During the early phase of training, novices starting on 3D performed significantly better than 2D-start novices, especially on technical errors](early-phase-3d-start-advantage-technical-errors.md) — a narrower finding that bears on this claim
 - [Laparoscopy novices training under 3D vision were faster and had lower fitted time plateaus than those under 2D, while error counts did not differ significantly](3d-lower-learning-plateaus-than-2d-laparoscopic-box-trainer.md) — a broader claim this one bears on

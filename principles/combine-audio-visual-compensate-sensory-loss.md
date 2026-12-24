@@ -142,7 +142,7 @@ Speech comprehension in the room, use of new material, listening without print, 
 ## Claims
 
 - [K-DTVP-2 visual perception scores decline significantly with age in Korean adults, dropping significantly from the 50s compared to the 20s](../claims/k-dtvp2-score-declines-with-aging-from-50s.md) [+W]
-- [When light is well distributed and diffuse with no extremes of surface brightness, the eye is practically independent of illumination intensity within ordinary lighting ranges](../claims/good-distribution-eye-independent-of-intensity.md) [~W]
+- [In laboratory tests published in 1917, when light was well distributed and diffuse with no extremes of surface brightness, the power to sustain clear seeing was practically independent of illumination intensity within ordinary lighting ranges](../claims/good-distribution-eye-independent-of-intensity.md) [~W]
 - [Indirect systems and semi-indirect systems with high-density reflectors produced the best results for sustaining clear seeing among the artificial lighting systems tested](../claims/indirect-and-high-density-best-results.md) [~W]
 - [Greater hearing loss predicts lower speech-in-noise comprehension accuracy, with the decline more pronounced at higher noise levels](../claims/pta-predicts-sin-accuracy-noise-dependent.md) [~W]
 

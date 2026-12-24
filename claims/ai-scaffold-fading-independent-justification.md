@@ -55,7 +55,7 @@ Interviews with eight Grade 5 and 6 teachers who completed all ten modules; inde
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — related
 - [Assessment shifts from the quality of AI-generated text to articulating tasks, justifying prompt choices, and reflexively evaluating AI behaviour](assessment-shift-task-articulation-over-text-quality.md) — related
 - [As high-school novices moved through a scaffolded task progression, their observed reasoning shifted from local completion toward diagnosis and systematic debugging](scaffolded-task-progression-diagnostic-shift.md) — related
-- [Sequenced explicit instruction then guided independent learning: students benefit from explicit instruction early and guided independence as fluency develops](sequenced-explicit-then-independent-learning.md) — related
+- [Load reduction instruction recommends explicit instruction in the early stages of learning, then guided independent learning as fluency develops](sequenced-explicit-then-independent-learning.md) — related
 - [Motivational apprenticeship progresses through three phases from expert-directed to learner-directed control](motivational-apprenticeship-three-phases.md) — related
 - [Fading of instructional support in collaborative argumentation has produced mixed results, with effectiveness depending on the fading criterion used](fading-collaborative-argumentation-mixed-results.md) — related
 - [A review names as the main advantage of 4C/ID the possibility of moving from fragmented teaching toward integrated, holistic learning of complex professional skills](4cid-integrated-holistic-complex-skill-teaching.md) — related

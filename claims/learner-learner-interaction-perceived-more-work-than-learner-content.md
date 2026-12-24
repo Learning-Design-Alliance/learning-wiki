@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11423-025-10563-1"
     title: "Hauert, S., Luo, T., & Yen, C.-J. (2026). Assessing the impact of substituting interaction types: an empirical study of the interaction equivalency theory. Education Tech Research Dev, 74, 1–27. https://doi.org/10.1007/s11423-025-10563-1"
     author: "Hauert, S., Luo, T., & Yen, C.-J."
-    q: 4
+    q: 3
     i: 2
     kind: causal
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q4 i2` Students assigned to learner–learner interaction rated their perception of workload significantly higher than students assigned to learner–content interaction, with a large effect size. [→ Hauert 2026](#hauert-2026)
+`q3 i2` Students assigned to learner–learner interaction rated their perception of workload significantly higher than students assigned to learner–content interaction, with a large effect size. [→ Hauert 2026](#hauert-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Hauert, S., Luo, T., & Yen, C.-J. (2026). Assessing the impact of substituting interaction types: an empirical study of the interaction equivalency theory. Education Tech Research Dev, 74, 1–27. https://doi.org/10.1007/s11423-025-10563-1
 
-`q4 · i2` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
 Randomized controlled trial with 66 community-college students randomly assigned to learner–content (n = 33) or learner–learner (n = 33) groups with no attrition; two-tailed independent samples t test on 5-point Likert workload surveys. The learner–content group mean (M = 2.02, SD = .63) was lower than the learner–learner group mean (M = 2.65, SD = 0.99), with "Cohen's d as .78".
 

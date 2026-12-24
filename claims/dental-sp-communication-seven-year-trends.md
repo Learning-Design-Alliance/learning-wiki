@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Dental students' communication skills with standardized patients remained consistent in several domains and improved over time in others across 2016–2022"
-description: "Dental students' communication skills with standardized patients remained consistent in several domains and improved over time in others across 2016–2022"
+title: "At one dental school, standardized patients' ratings of session closing rose across the 2016–2022 student cohorts, while the authors judged some other communication domains consistent"
+description: "At one dental school, standardized patients' ratings of session closing rose across the 2016–2022 student cohorts, while the authors judged some other communication domains consistent"
 id: dental-sp-communication-seven-year-trends
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# Dental students' communication skills with standardized patients remained consistent in several domains and improved over time in others across 2016–2022
+# At one dental school, standardized patients' ratings of session closing rose across the 2016–2022 student cohorts, while the authors judged some other communication domains consistent
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across 7 years, some I-ACT domains showed consistent performance while others showed statistically significant variability reflecting positive growth. [→ Tiwari Tamanna 2025](#tiwari-tamanna-2025)
-`q2 i?` The closing session domain showed significant positive change over time across all three patient scenarios. [→ Tiwari Tamanna 2025 (2)](#tiwari-tamanna-2025-2)
+`q2 i?` Across seven yearly cohorts, the authors describe some I-ACT communication domains as consistent and others as varying significantly in a positive direction. [→ Tiwari Tamanna 2025](#tiwari-tamanna-2025)
+`q2 i?` Average closing-session ratings changed significantly over the years, in a positive direction, in all three patient scenarios. [→ Tiwari Tamanna 2025 (2)](#tiwari-tamanna-2025-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Tiwari Tamanna, Nowak Holly, Russell Tanya, Albino Austin, Rivera William, Tobey
 
 `q2 · i?` · `associational · r1`
 
-Longitudinal analysis of SP-scored I-ACT evaluations of 827 third-year dental and first-year advanced-standing students from 2016 to 2022, analyzed with "Descriptive statistics" and "Linear regression was run over time to test the differences in student performance in all three cases."
+Analysis across yearly cohorts (not the same students followed over time) of SP-scored I-ACT evaluations of 827 third-year dental and first-year advanced-standing students from 2016 to 2022, analyzed with "Descriptive statistics" and "Linear regression was run over time to test the differences in student performance in all three cases."
 
 > "Linear regression was run over time to test the differences in student performance in all three cases. Each of the six performance categories was used as an independent variable, and time (2016–2022) was the dependent variable."
 
@@ -56,12 +56,12 @@ Tiwari Tamanna, Nowak Holly, Russell Tanya, Albino Austin, Rivera William, Tobey
 
 `q2 · i?` · `associational · r1`
 
-Discussion of the regression findings across the three SP cases reports the closing session domain "consistently showed significant changes over time across all three patient scenarios," interpreted as a positive trajectory in advanced communication skills.
+Discussion of the regression findings across the three SP cases reports the closing session domain "consistently showed significant changes over time across all three patient scenarios," interpreted as a positive trajectory in advanced communication skills. For the patient used in all seven years, the average closing-session rating went from 0.77 in 2017 to 0.94 in 2022 on a 0–1 scale.
 
 > "the closing session, which consistently showed significant changes over time across all three patient scenarios. Importantly, this variability does not indicate regression or lack of competency. Instead, it reflects a positive trajectory in students' development of more advanced communication skills"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article reads significant regressions on year as "consistency" in several domains (e.g. Patient 2 introduction, F = 28.5), and Table 2 prints identical 2016 values for Patients 1 and 2 in every domain, which looks like a copying error.
 
 ## Related Claims
 - [A total of 827 students were evaluated across three standardized patient cases between 2016 and 2022](827-students-three-sp-cases-evaluation.md) — related

@@ -160,7 +160,7 @@ Speed of the test cycle, number of cycles, guidance, immediate understanding, de
 
 ## Claims
 
-- [Task design relates to emphases within the cognitive elements: the technology-enhanced task elicited more task exploration, while the physical-objects task elicited more coordination](../claims/task-design-shifts-task-exploration-versus-coordination.md) [+W]
+- [In three teacher-education groups, talk during a GeoGebra tessellation task held more task exploration than coordination, and talk during a later task with physical tiles held more coordination than task exploration](../claims/task-design-shifts-task-exploration-versus-coordination.md) [+W]
 - [Exploration behavior is associated with the most complex and most varied conceptual models, with statistically significant differences across behavior types](../claims/exploration-associated-with-model-complexity-variety.md) [~W]
 - [A biology cloud lab integrated into a MOOC enabled over 300 remote students to run over 2,300 real experiments with minimal wait time](../claims/biology-cloud-lab-mooc-scale-deployment.md) [+W]
 - [Percentage of uninformative explorations decreased from pre-test to post-test in the intervention group but not controls](../claims/inquiry-preschool-science-uninformative-decrease.md) [~W]

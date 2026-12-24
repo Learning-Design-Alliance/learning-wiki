@@ -40,7 +40,7 @@ The article's pedagogical implication is that "language teachers should take thi
 
 - [Control-group exposure to dialogs without pragmatic instruction produces no significant change in refusal performance](../claims/control-group-no-significant-refusal-change.md) [+W]
 - [Explicit instruction of refusals significantly improves Iranian EFL learners' pragmatic performance of refusals](../claims/explicit-refusal-instruction-improves-pragmatic-performance.md) [+W]
-- [Explicit instruction outperforms implicit instruction in boosting Iranian EFL learners' pragmatic performance of refusals](../claims/explicit-outperforms-implicit-refusal-instruction.md) [+W]
+- [Iranian EFL learners taught refusals explicitly had higher ratings after instruction than those taught implicitly, though the two groups were not tested against each other](../claims/explicit-outperforms-implicit-refusal-instruction.md) [+W]
 - [Implicit instruction of refusals also significantly improves pragmatic performance, but less than explicit instruction](../claims/implicit-refusal-instruction-significant-smaller-gain.md) [+W]
 
 ## Related Strategies

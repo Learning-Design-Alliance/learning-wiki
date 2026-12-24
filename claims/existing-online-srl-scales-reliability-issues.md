@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Existing online SRL questionnaires show reliability problems, with most having at least one scale outside the acceptable Cronbach's alpha range"
-description: "Existing online SRL questionnaires show reliability problems, with most having at least one scale outside the acceptable Cronbach's alpha range"
+title: "Most existing online SRL questionnaires have at least one scale outside the ideal Cronbach's alpha range of 0.70 to 0.90"
+description: "Most existing online SRL questionnaires have at least one scale outside the ideal Cronbach's alpha range of 0.70 to 0.90"
 id: existing-online-srl-scales-reliability-issues
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Existing online SRL questionnaires show reliability problems, with most having at least one scale outside the acceptable Cronbach's alpha range
+# Most existing online SRL questionnaires have at least one scale outside the ideal Cronbach's alpha range of 0.70 to 0.90
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2026: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Across reviewed online SRL measures, Cronbach's alpha of relevant scales ranged from 0.52 to 0.95, and every questionnaire except two had at least one scale outside the 0.70–0.90 range. [→ Broadbent 2023](#broadbent-2023)
+`q2 i?` Across reviewed online SRL measures, Cronbach's alpha of relevant scales ranged from 0.52 to 0.95, and every questionnaire except two had at least one scale outside the ideal 0.70–0.90 range, some below it and some above it. [→ Broadbent 2023](#broadbent-2023)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Broadbent, J., Panadero, E., Lodge, J. M., & Fuller-Tyszkiewicz, M. (2023). The 
 
 `q2 · i?` · `design · r2`
 
-The authors' review of Cronbach's alpha for relevant scales of existing online SRL questionnaires, retrieved from the original articles, found a range of 0.52 to 0.95; for example the MSLQ had help-seeking as low as 0.52 and the OSLQ had two of six subscales below 0.70.
+The authors' review of Cronbach's alpha for relevant scales of existing online SRL questionnaires, retrieved from the original articles, found a range of 0.52 to 0.95. The authors treat 0.70 to 0.95 as acceptable and 0.70 to 0.90 as ideal; for example the MSLQ had help-seeking as low as 0.52 and the OSLQ had two of six subscales below 0.70.
 
 > "Every questionnaire below has at least one scale that falls outside the 0.70-0.90 range, with the exception of the Online Test Anxiety Inventory (OTAI; Alibak et al., 2019) and a measure of SRL used in MOOCs (Kizilcec et al., 2017)."
 

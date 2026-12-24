@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.24059/olj.v19i5.694"
     title: "Chappell, S., Arnold, P., Nunnery, J., & Grant, M. (2015). An Examination of an Online Tutoring Program's Impact on Low-Achieving Middle School Students' Mathematics Achievement. Online Learning, 19(5). https://jolt.merlot.org/2015/vol11no2.htm. [doi:10.24059/olj.v19i5.694](https://doi.org/10.24059/olj.v19i5.694)"
     author: "Chappell, S., Arnold, P., Nunnery, J., & Grant, M."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,8 +27,8 @@ sources:
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Almost all tutors discussed implementing pre- and postassessments during each session and analyzed these data to guide instruction. [→ Chappell 2015](#chappell-2015)
-`q2 i?` Almost all tutors described delivering guided practice, and many discussed using multiple explanations and representations of target concepts. [→ Chappell 2015](#chappell-2015)
+`q1 i?` Almost all tutors discussed implementing pre- and postassessments during each session and analyzed these data to guide instruction. [→ Chappell 2015](#chappell-2015)
+`q1 i?` Almost all tutors described delivering guided practice, and many discussed using multiple explanations and representations of target concepts. [→ Chappell 2015](#chappell-2015)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Chappell, S., Arnold, P., Nunnery, J., & Grant, M. (2015). An Examination of an Online Tutoring Program's Impact on Low-Achieving Middle School Students' Mathematics Achievement. Online Learning, 19(5). https://jolt.merlot.org/2015/vol11no2.htm. [doi:10.24059/olj.v19i5.694](https://doi.org/10.24059/olj.v19i5.694)
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Qualitative analysis of 84 tutor-generated session summaries across both schools using NVivo with model-guided and inductive coding. The article reports that "almost all tutors discussed implementing pre- and postassessments" and that "almost all tutors described the delivery of guided practice to students."
 

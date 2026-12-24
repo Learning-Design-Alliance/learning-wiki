@@ -119,7 +119,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Eight of nineteen interviewed upper-division optics lab instructors identified the iterative nature of modeling as important for students to learn](../claims/instructors-identify-iteration-important-optics-labs.md) [+M]
 - [A qualitative study of 30 university teachers reported three design practices that are incremental and iterative](../claims/three-incremental-iterative-design-practices-university-teachers.md) [+M]
 - [Novice designers produced acceptable training program designs with the MASTER-TPD method and accompanying support](../claims/novices-produce-acceptable-designs-with-tpd-support.md) [+M]
-- [The general-purpose platform scored higher in early EDBL stages while the education-focused platform scored higher in feedback-intensive iterative stages](../claims/ai-platforms-diverge-early-versus-iterative-edbl-stages.md) [~M]
+- [Experts rated an education-focused AI platform's lesson plan above a general-purpose platform's at every engineering design stage, with the widest gap at evaluating and retesting](../claims/ai-platforms-diverge-early-versus-iterative-edbl-stages.md) [~M]
 - [After a boundary crossing intervention, most interprofessional design team members reported that a set of HLC design principles helped them structure their knowledge and get an overview of HLC design](../claims/boundary-crossing-intervention-enhances-perceived-usefulness-design-principles.md) [~M]
 - [Usability testing of a flipped-learning design model with its design team led to separate course-level and lesson-level design and a central formative evaluation step](../claims/usability-testing-improved-model-structure.md) [~M]
 

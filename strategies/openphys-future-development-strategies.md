@@ -44,8 +44,7 @@ Based on student feedback and best practices in simulation-based learning, the a
 - [Students rated the platform highly usable and realistic, though only a minority gave realism the highest rating](../claims/openphys-ease-realism-ratings.md) [+W]
 - [All students reported that pre-lab simulations helped them set up and execute physical experiments more efficiently](../claims/openphys-lab-efficiency-ratings.md) [+W]
 - [Students most valued the realistic experimental interface, interactive parameter adjustment, and self-paced learning flexibility](../claims/openphys-most-valued-features.md) [+W]
-- [Undergraduate physics students unanimously rated online pre-lab simulations as beneficial and would recommend them as a regular pre-lab practice tool](../claims/openphys-unanimous-benefit-recommendation.md) [+W]
-- [Students reported that pre-lab simulations improved conceptual understanding and confidence before physical experiments](../claims/openphys-understanding-confidence-gains.md) [+W]
+- [Physics students at one college reported that pre-lab simulations helped them understand concepts and feel more confident before physical experiments, with no test of learning reported](../claims/openphys-understanding-confidence-gains.md) [+W]
 
 ## Related Strategies
 

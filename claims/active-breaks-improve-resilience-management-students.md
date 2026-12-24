@@ -51,7 +51,7 @@ A 12-week randomized controlled pilot with 60 management students (30 per group)
 - [A 10-minute run break midway through a lecture improves objectively measured visual attention in university students](cmb-run-improves-visual-attention.md) — related
 - [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](cmb-vigour-concentration-fatigue.md) — related
 - [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
-- [MITCA prevented the growth of self-regulatory deficits seen under traditional homework over twelve weeks](mitca-limits-self-regulatory-deficits.md) — related
+- [Primary students whose teachers used MITCA homework reported no rise in self-regulatory deficits over twelve weeks, while students given traditional homework reported a rise](mitca-limits-self-regulatory-deficits.md) — related
 - [A 12-week classroom-based physical activity break program significantly increases scholastic self-efficacy in adolescents compared with regular lessons](active-breaks-increase-scholastic-self-efficacy.md) — related
 - [The active-break program improved motivation and confidence and knowledge and understanding domains, but not daily activity behaviour](active-breaks-improve-motivation-knowledge-not-daily-activity.md) — related
 - [Significant time-by-group interactions indicate the two conditions produced different development in vocabulary knowledge and self-regulatory capacity](time-group-interaction-vocabulary-and-self-regulation.md) — related

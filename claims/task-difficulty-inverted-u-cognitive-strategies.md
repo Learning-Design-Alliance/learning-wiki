@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Perceived task difficulty relates to cognitive strategy use with both a linear and a negative quadratic (inverted U) component, and the quadratic relationship is fully mediated by cognitive load
-description: Perceived task difficulty relates to cognitive strategy use with both a linear and a negative quadratic (inverted U) component, and the quadratic relationship is fully mediated by cognitive load
+title: "Students' self-reported use of cognitive strategies has both a linear and a negative quadratic (inverted U) relation to perceived task difficulty, and the quadratic relation is statistically mediated by reported cognitive load"
+description: "Students' self-reported use of cognitive strategies has both a linear and a negative quadratic (inverted U) relation to perceived task difficulty, and the quadratic relation is statistically mediated by reported cognitive load"
 id: task-difficulty-inverted-u-cognitive-strategies
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s10648-024-09890-1"
     title: "Seufert, T., Hamm, V., Vogt, A., & Riemer, V. (2024). The Interplay of Cognitive Load, Learners' Resources and Self-Regulation. Educational Psychology Review. https://doi.org/10.1007/s10648-024-09890-1"
     author: "Seufert, T., Hamm, V., Vogt, A., & Riemer, V."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Perceived task difficulty relates to cognitive strategy use with both a linear and a negative quadratic (inverted U) component, and the quadratic relationship is fully mediated by cognitive load
+# Students' self-reported use of cognitive strategies has both a linear and a negative quadratic (inverted U) relation to perceived task difficulty, and the quadratic relation is statistically mediated by reported cognitive load
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The quadratic relationship between task difficulty and cognitive strategy use was fully mediated by cognitive load. [→ Seufert 2024](#seufert-2024)
+`q2 i?` The quadratic relationship between perceived task difficulty and self-reported cognitive strategy use was fully mediated by reported cognitive load. [→ Seufert 2024](#seufert-2024)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Seufert, T., Hamm, V., Vogt, A., & Riemer, V. (2024). The Interplay of Cognitive Load, Learners' Resources and Self-Regulation. Educational Psychology Review. https://doi.org/10.1007/s10648-024-09890-1
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Sobel-tested mediation in the same hierarchical models: the article reports the quadratic relationship "was fully mediated by cognitive load", supporting the model's assumption that load carries the inverted-U pattern.
+Sobel-tested mediation in multilevel models of 67 students' reports on their preparation for four exams. All variables are self-reported and nothing was assigned, so the result is correlational: the article reports the quadratic relationship "was fully mediated by cognitive load", supporting the model's assumption that load carries the inverted-U pattern.
 
 > "consistent with our hypothesis (H1c), the quadratic relationship was fully mediated by cognitive load (a × b = -0.02, z =—2.28, SE = 0.01, p = 0.023)."
 

@@ -50,4 +50,4 @@ ANCOVA comparing control against individual intervention groups (C vs LG, LG&TG,
 - [GraphoGame exposure showed no significant effect on arithmetic (ZAT-M) scores, consistent with the expectation of no Hawthorne effect](graphogame-no-effect-arithmetic.md) — related
 - [GraphoGame exposure showed no significant effect on orthographic awareness, which the authors attribute to limited exposure under 100 minutes](graphogame-no-effect-orthographic-awareness.md) — related
 - [Letter-sound knowledge recorded by GraphoGame correlated significantly with paper-and-pencil spelling (decoding) test scores](graphogame-letter-sound-correlates-spelling-test.md) — related
-- [Higher adult-observed cognitive engagement during GL play was related to larger gains in word reading and reading fluency](observed-cognitive-engagement-predicts-gains.md) — related
+- [Among 16 struggling second-grade readers playing GraphoLearn, higher adult-observed cognitive engagement was related to larger gains in word reading and reading fluency](observed-cognitive-engagement-predicts-gains.md) — related

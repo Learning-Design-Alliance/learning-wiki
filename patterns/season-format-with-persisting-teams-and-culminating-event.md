@@ -107,7 +107,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Most schools engaged in inquiry cycles, but teams completed only about half of the cycles they initiated, averaging 3.2 cycles per year](../claims/inquiry-cycles-partial-completion-3-2-per-year.md) [~M]
 - [A QUEST classification tree predicted team strategic conduct with 64.1% correctly classified, with outcome and role as explanatory variables and decision risk not explanatory](../claims/marro-quest-tree-predicts-strategic-conduct.md) [~M]
 - [Game jam activity unfolds in five phases (brainstorming, conceptualization, prototype creation, testing, pitch), each linked to different 4C skills](../claims/game-jam-five-phases-4c-links.md) [~M]
-- [Trained teams specify intended goal changes and timelines far more often than untrained teams (95.8% and 96.8% vs 4.2% and 3.2%)](../claims/trained-teams-goals-timelines-specification.md) [~M]
+- [When school problem-solving teams set a goal or a timeline for a problem, it was nearly always a trained team that did so (95.8% and 96.8% of cases)](../claims/trained-teams-goals-timelines-specification.md) [~M]
 - [Trained teams more often include timelines and implementation-integrity details (what, when, who) in solution action plans than untrained teams](../claims/trained-teams-timeline-integrity-plan-features.md) [~M]
 
 ## Related Patterns

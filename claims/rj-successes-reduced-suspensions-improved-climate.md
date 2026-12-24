@@ -85,7 +85,7 @@ Interview findings on school climate: experts "frequently stated that the ways R
 - [Exclusionary discipline is ineffective at improving school safety and harms both suspended students and their non-suspended peers](suspension-ineffective-harms-peers.md) — related
 - [RJ serves a preventative purpose by building students' social and emotional skills, not only responding to offenses](rj-preventative-social-emotional-skill-building.md) — related
 - [Academic benefits of restorative practice exposure are stronger for Black and Latino/a students than for White students, suggesting practices can reduce racial gaps](restorative-practice-benefits-stronger-black-latino-students.md) — related
-- [Restorative practices outcomes follow a slow trajectory: quick low-level successes after training, high-level success in three to five years or more](restorative-practices-three-to-five-year-timeline.md) — related
+- [A practitioner guide advises expecting quick low-level successes after restorative practices training, but three to five years or more for improved behavior, academic growth and cultural shifts](restorative-practices-three-to-five-year-timeline.md) — related
 - [Experts report there is neither a clear definition nor a widely accepted model of restorative justice in schools](no-clear-definition-or-accepted-model-of-school-rj.md) — related
 - [School exclusionary policies paradoxically worsen dropout, delinquency, and achievement](school-exclusion-paradox-worse-outcomes.md) — related
 - [WSRA based on the International Institute of Restorative Practices model improve teacher-student relationships and reduce exclusionary discipline, but one RCT found no student benefits over control](iirp-wsra-relationships-discipline-mixed-rct.md) — related

@@ -49,6 +49,5 @@ Thematic coding of open-ended written responses collected after each of three ex
 
 ## Related Claims
 - [Student positivity about Public Exams directing to core concepts was significantly lower than the control sample (p=0.009)](core-concepts-positivity-significantly-lower-physics.md) — related
-- [Experimental-group students report predominantly positive attitudes toward assessment for learning, including immediate feedback and reduced exam anxiety](afl-positive-student-attitudes-esp.md) — related
 - [The positivity rate of student comments about Public Exams was lower than for a control sample of unrelated comments (p=0.09)](public-exam-positivity-lower-than-control-physics.md) — related
 - [Re-analysis of Wiggins et al.'s public biology data confirms significantly higher positivity for Public Exams than control (p=0.00012)](wiggins-data-reanalysis-higher-positivity-biology.md) — related

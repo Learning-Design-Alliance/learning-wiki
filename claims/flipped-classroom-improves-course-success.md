@@ -46,11 +46,11 @@ ANCOVA of post-test scores on a 28-item course success test in the same 44-stude
 
 ## Related Claims
 - [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](flipped-classroom-moderate-positive-effect-college.md) — a broader claim this one bears on
-- [Students in a MOOC-based flipped classroom achieved significantly higher post-test scores than students in a traditional classroom in an undergraduate inorganic chemistry course](mbfl-higher-posttest-than-traditional-classroom.md) — a narrower finding that bears on this claim
+- [In a non-randomised comparison of two undergraduate inorganic chemistry classes, the MOOC-based flipped class scored significantly higher on the post-test than the traditional class](mbfl-higher-posttest-than-traditional-classroom.md) — a narrower finding that bears on this claim
 - [Flipped classroom and lecture-based teaching showed no significant difference in learning scores](fc-vs-lbt-no-learning-difference.md) — reports the opposite
 - [Flipped classroom instruction reduces undergraduate students' assignment stress more than traditional instruction](flipped-classroom-reduces-assignment-stress.md) — related
 - [An eight-week flipped classroom procedure increased ninth graders' self-directed learning readiness relative to traditional instruction](flipped-classroom-increased-self-directed-learning-readiness.md) — related
-- [Experimental-group students' achievement scores rose significantly from pre-test to post-test under the flipped classroom strategy](fcrs-pre-post-achievement-gain.md) — related
+- [Students in a flipped classroom section scored higher on an achievement test after the course than before it, and higher than a traditionally taught section](fcrs-pre-post-achievement-gain.md) — related
 - [Flipped classroom teaching produces significantly higher immediate post-course EBN knowledge scores than traditional lecture-based instruction](flipped-classroom-immediate-ebn-knowledge-gains.md) — related
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [In a 16-week college basketball course, MOOC+flipped classroom teaching improved students' cooperation ability more than traditional classroom teaching.](mooc-flipped-cooperation-ability.md) — related

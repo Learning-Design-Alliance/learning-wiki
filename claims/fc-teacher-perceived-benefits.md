@@ -46,5 +46,5 @@ Qualitative thematic analysis of an open questionnaire administered to the 16 pa
 
 ## Related Claims
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related
-- [Students perceived the flipped classroom as more interactive and thought-provoking but rated teachers as less helpful and called preparation time-consuming](fc-student-perception-interactive-time-consuming.md) — related
+- [Students rated flipped pharmacology seminars as more interactive and thought-provoking than conventional ones, but found them time-consuming](fc-student-perception-interactive-time-consuming.md) — related
 - [Saudi nursing students perceived pre-class assignments in flipped learning as deepening their understanding of course content](fl-preclass-assignments-deepened-understanding-nursing.md) — related

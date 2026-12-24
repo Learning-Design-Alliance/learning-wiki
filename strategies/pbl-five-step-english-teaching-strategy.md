@@ -43,8 +43,8 @@ The article reports that the PBL teaching model "can be divided into five major 
 
 ## Claims
 
-- [PBL teaching significantly improves the critical thinking skills of analysis and interpretation in English-major sophomores](../claims/pbl-improves-analysis-interpretation-skills.md) [+W]
-- [PBL teaching significantly improves the critical thinking temperament dimensions of analysis, openness and justice in English-major sophomores](../claims/pbl-improves-analysis-openness-justice-temperament.md) [+W]
+- [English-major sophomores taught with PBL for 12 weeks rated their own analysis and interpretation skills higher than a conventionally taught class did](../claims/pbl-improves-analysis-interpretation-skills.md) [+W]
+- [English-major sophomores taught with PBL for 12 weeks rated themselves higher on the critical thinking dispositions of analysis, openness and justice than a conventionally taught class did](../claims/pbl-improves-analysis-openness-justice-temperament.md) [+W]
 - [Post-test comparison shows the PBL group significantly outperformed the control group on analysis, openness and justice temperaments and analysis and interpretation skills](../claims/pbl-posttest-group-differences.md) [+W]
 - [Traditional classroom teaching showed no significant improvement in students' critical thinking ability over the same period](../claims/traditional-teaching-no-critical-thinking-gain.md) [+W]
 - [PBL teaching did not significantly improve students' CET4 English scores compared with traditional teaching](../claims/pbl-no-effect-english-scores.md) [-W]

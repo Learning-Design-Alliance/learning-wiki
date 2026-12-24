@@ -49,6 +49,6 @@ Meta-analytic sub-group analyses across publication type (article, master thesis
 - [The effect of the 7E learning cycle on achievement differs significantly by subject matter, with the largest average for chemistry and the smallest for science](7e-effect-varies-by-subject-matter.md) — related
 - [Effect of learning stations does not differ significantly by application duration](learning-stations-duration-null-moderator.md) — related
 - [Publication type, course type, educational level, and experimental duration did not significantly moderate the effect of context-based learning on academic achievement](cbl-achievement-non-significant-moderators.md) — related
-- [Gains from the 7E model were significant for low- and average-intelligence students but not for high-intelligence students, with gain magnitude decreasing across intelligence levels](7e-gains-vary-by-intelligence-level.md) — related
+- [The 7E class's lead over the traditional class in science gains was significant among low- and average-intelligence students but not among high-intelligence students](7e-gains-vary-by-intelligence-level.md) — related
 - [Educational level and study location do not significantly moderate the effectiveness of informal PjBL](level-and-location-no-moderating-effect.md) — related
 - [The online-in-person exam score correlation did not vary significantly by question type, field of study, course level, exam duration, or enrollment, and score inflation did not reduce it](online-exam-correlation-moderators-null.md) — related

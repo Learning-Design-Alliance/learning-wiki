@@ -46,5 +46,5 @@ Extra-credit Qualtrics activity in a large-enrollment introductory physics cours
 
 ## Related Claims
 - [Feedback generated from students' self-crafted prompts is the least preferred choice](self-crafted-prompt-feedback-least-preferred.md) — possibly the same claim (merge candidate)
-- [Students overwhelmingly prefer AI feedback generated from structured prompts, ranking feedback from the prompt combining prompt engineering with effective-feedback principles first and self-crafted-prompt feedback last](students-prefer-structured-prompt-feedback.md) — possibly the same claim (merge candidate)
+- [Physics students ranked AI feedback from a prompt combining prompt engineering with effective-feedback principles as most useful, and feedback from their own prompts as least useful](students-prefer-structured-prompt-feedback.md) — possibly the same claim (merge candidate)
 - [The most popular feedback (C) also elicited stronger, polarized preferences, being either liked or disliked](popular-feedback-elicits-polarized-preferences.md) — related

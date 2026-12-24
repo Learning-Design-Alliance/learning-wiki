@@ -47,7 +47,7 @@ Evaluation of 100 application-generated questions by both the Gemini-2.0-Pro-Exp
 
 ## Related Claims
 - [GenAI-generated question-specific and overall test feedback is rated 98-99% positive, helpful, and accurate by both model and expert evaluators](genai-feedback-high-quality-ratings.md) — related
-- [AI-generated OPTION-12 ratings agree strongly with human expert ratings of shared decision-making performance in AI-simulated consultations](ai-human-option12-agreement-feasibility.md) — related
+- [AI-generated OPTION-12 ratings of shared decision-making in AI-simulated consultations agree strongly with one human expert's ratings but run slightly higher](ai-human-option12-agreement-feasibility.md) — related
 - [An LLM-based AI Evaluator agrees with expert human raters on collaboration transcripts at a level similar to inter-expert agreement](llm-evaluator-agreement-matches-expert-raters.md) — related
 - [Human-LLM agreement remains low across constructs (κ = 0.000 to 0.419), with self-efficacy showing the best alignment and Prior KSAs none](human-llm-agreement-low-construct-varying.md) — related
 - [Model-expert agreement on question diversity is very weak, with the model systematically overestimating diversity relative to experts](genai-question-diversity-weak-agreement.md) — related

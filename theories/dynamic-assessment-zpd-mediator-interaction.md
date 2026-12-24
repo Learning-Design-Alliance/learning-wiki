@@ -38,7 +38,7 @@ The forum presents Poehner's (2014) account of dynamic assessment (DA) within Vy
 
 ### Claims
 
-- [Teacher repetition and translation as unplanned scaffolding can hinder rather than facilitate learning](../claims/repetition-translation-scaffolding-hinders-learning.md) [~W]
+- [One researcher observed that teachers' unplanned use of repetition and translation as scaffolding in Cypriot after-school language classes hindered rather than facilitated learning](../claims/repetition-translation-scaffolding-hinders-learning.md) [~W]
 
 ## Related Theories
 

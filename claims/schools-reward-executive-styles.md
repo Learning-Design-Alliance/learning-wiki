@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Schools overwhelmingly reward executive styles and confuse style with level of intellect
-description: Schools overwhelmingly reward executive styles and confuse style with level of intellect
+title: "Sternberg argues that schools mostly reward executive styles and confuse style with level of intellect"
+description: "Sternberg argues that schools mostly reward executive styles and confuse style with level of intellect"
 id: schools-reward-executive-styles
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: "?"
 ---
 
-# Schools overwhelmingly reward executive styles and confuse style with level of intellect
+# Sternberg argues that schools mostly reward executive styles and confuse style with level of intellect
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r?` · `q1`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` Schools favor certain intellectual styles over others and often mistake style for ability level, rewarding children who work within existing rule systems. [→ Presseisen 1990](#presseisen-1990)
+`q1 i?` Sternberg argues that schools favor certain intellectual styles over others and often mistake style for ability level, rewarding children who work within existing rule systems. [→ Presseisen 1990](#presseisen-1990)
 
 ## Evidence
 
@@ -48,5 +48,5 @@ The author's interpretive analysis in the classroom implications section of Ster
 
 ## Related Claims
 - [Intellectual style is a way of directing intelligence, not a level of it](style-distinct-from-intelligence-level.md) — a broader claim this one bears on
-- [Intellectual styles are partly socialized and therefore modifiable to some degree](styles-socialized-and-modifiable.md) — related
+- [Sternberg argues that intellectual styles are probably partly socialized and, if so, modifiable to some degree](styles-socialized-and-modifiable.md) — related
 - [School-identified intelligent children spontaneously use the whole method in memorizing, suggesting memorizing manner as an index of intellectual level](whole-method-index-of-intelligence.md) — related

@@ -50,4 +50,4 @@ Within the same multiple-baseline observation study of 62 students, the subgroup
 - [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — the general claim this finding bears on, with the studies behind it
 - [Systematic implementation of Energizers improves on-task behavior during academic instruction in third- and fourth-grade students](energizers-improved-on-task-behavior.md) — a broader claim this one bears on
 - [A classroom-based physical activity program (Energizers) increases children's daily in-school physical activity compared with no program](energizers-increased-in-school-steps.md) — related
-- [Classroom energizers improved on-task behaviour, but PA during a classroom task showed no improvement](energizers-on-task-behaviour-effect.md) — related
+- [On-task behaviour rose after classroom energizers in one observational study; activity built into a classroom task did not raise it but kept it from falling in another](energizers-on-task-behaviour-effect.md) — related

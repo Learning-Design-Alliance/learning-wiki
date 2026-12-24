@@ -53,7 +53,6 @@ Agree/Disagree/Undecided items completed by all 109 satisfaction-sample particip
 - [Trainees report high satisfaction with simulation-based training and willingness to continue using simulators](trainees-satisfied-sbt-lapsim.md) — possibly the same claim (merge candidate)
 - [Course satisfaction reached 96.1%, with over 80% agreeing the course stimulated interest and initiative](oamas-teaching-satisfaction-96.md) — related
 - [Participants report high satisfaction with the e-learning program, with most willing to recommend it to colleagues](elearning-abuse-program-high-satisfaction.md) — related
-- [All 51 students agreed the simulator trained motor coordination and 2D perception, improved understanding, consolidated learning, and should be used before real surgery](unanimous-student-endorsement-of-simulator-skills-training.md) — related
 - [Students propose varied timing for VR-based simulation—before, after, or both before and after clinical practice—with no consensus on a single best point](vr-simulation-timing-before-after-clinical-practice.md) — reports the opposite
 - [Surgeons judged registrars and fellows the trainee level that would benefit most from the VR hip arthroscopy simulator](registrars-fellows-benefit-most-vr-simulator.md) — related
 - [NOViSE shows content validity as a NOTES training tool, with most participants endorsing and recommending it](novise-content-validity-training-tool.md) — related

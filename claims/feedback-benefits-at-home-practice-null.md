@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Feedback during distance simulation improved performance, while one at-home robotic surgery practice program showed no improvement
-description: Feedback during distance simulation improved performance, while one at-home robotic surgery practice program showed no improvement
+title: "In a review of distance simulation, five trials found feedback more effective than no feedback, while trials of at-home practice gave mixed results"
+description: "In a review of distance simulation, five trials found feedback more effective than no feedback, while trials of at-home practice gave mixed results"
 id: feedback-benefits-at-home-practice-null
 status: review
 generated:
@@ -23,12 +23,12 @@ sources:
     title: "Wei W, Nielsen MS, Nielsen AB, Han Y, Russell L, Konge L, Cold KM. (2026). Hands-on Distance Simulation of Technical Skills: A Systematic Review. Simulation in Healthcare. https://doi.org/10.1097/SIH.0000000000000881"
     author: Wei W, Nielsen MS, Nielsen AB, Han Y, Russell L, Konge L, Cold KM
     q: 2
-    i: 0
+    i: "?"
     kind: review
     rigour: 3
 ---
 
-# Feedback during distance simulation improved performance, while one at-home robotic surgery practice program showed no improvement
+# In a review of distance simulation, five trials found feedback more effective than no feedback, while trials of at-home practice gave mixed results
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q2` · `i0` negligible
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Among 13 RCTs exploring other aspects of distance simulation, 5 showed that feedback was more effective than no feedback. [→ Wei W 2026](#wei-w-2026)
-`q2 i0` Practicing at home 15 minutes per day for 2 weeks with a tweezers-and-Velcro kit did not improve da Vinci Skills Simulator task performance. [→ Wei W 2026 (2)](#wei-w-2026-2)
+`q2 i?` Practicing at home 15 minutes per day for 2 weeks with a tweezers-and-Velcro kit did not improve da Vinci Skills Simulator task performance in one trial, while another trial found at-home practice superior to no practice. [→ Wei W 2026 (2)](#wei-w-2026-2)
 
 ## Evidence
 
@@ -54,7 +54,7 @@ Review synthesis of 13 RCTs examining other aspects of distance simulation; the 
 
 Wei W, Nielsen MS, Nielsen AB, Han Y, Russell L, Konge L, Cold KM. (2026). Hands-on Distance Simulation of Technical Skills: A Systematic Review. Simulation in Healthcare. https://doi.org/10.1097/SIH.0000000000000881
 
-`q2 · i0` · `review · r3`
+`q2 · i?` · `review · r3`
 
 One RCT of home practice for robotic surgery skills; participants practiced 15 minutes per day over 2 weeks with a homemade kit and "did not improve their task performance on the da Vinci Skills Simulator."
 

@@ -15,15 +15,15 @@ sources:
     resource: "https://doi.org/10.2196/100179"
     title: "Sze Kai Ping, Lim Jia Qing, Loke Yng Miin, Ding Teck Yong Gabriel, Wee Wei Chieh, Chen Tongyuan, Wu Jingkai Lawrence, Bansal Vivek, Fong Qi Wei, Chow Minyang. (2026). Human-Edited Generative AI-Assisted Multiple-Choice Questions in Postgraduate Family Medicine: Blinded Cross-Sectional Comparative Psychometric Study. JMIR Medical Education. https://doi.org/10.2196/100179"
     author: Sze Kai Ping, Lim Jia Qing, Loke Yng Miin, Ding Teck Yong Gabriel, Wee Wei Chieh, Chen Tongyuan, Wu Jingkai Lawrence, Bansal Vivek, Fong Qi Wei, Chow Minyang
-    q: 3
-    i: 3
+    q: 2
+    i: "?"
     kind: associational
     rigour: 1
   - id: sze-kai-ping-2026-2
     resource: "https://doi.org/10.2196/100179"
     title: "Sze Kai Ping, Lim Jia Qing, Loke Yng Miin, Ding Teck Yong Gabriel, Wee Wei Chieh, Chen Tongyuan, Wu Jingkai Lawrence, Bansal Vivek, Fong Qi Wei, Chow Minyang. (2026). Human-Edited Generative AI-Assisted Multiple-Choice Questions in Postgraduate Family Medicine: Blinded Cross-Sectional Comparative Psychometric Study. JMIR Medical Education. https://doi.org/10.2196/100179"
     author: Sze Kai Ping, Lim Jia Qing, Loke Yng Miin, Ding Teck Yong Gabriel, Wee Wei Chieh, Chen Tongyuan, Wu Jingkai Lawrence, Bansal Vivek, Fong Qi Wei, Chow Minyang
-    q: 3
+    q: 2
     i: "?"
     kind: design
     rigour: 2
@@ -36,8 +36,8 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i3` Total scores on the two item sets correlated positively (r=0.49), but Bland-Altman limits of agreement (−8.22 to 4.28) indicated the two forms were not interchangeable for individuals. [→ Sze Kai Ping 2026](#sze-kai-ping-2026)
-`q3 i?` Bland-Altman limits of agreement of −8.22 to 4.28 indicated that individual GenAI-assisted scores could range from approximately 4 points higher to 8 points lower than educator-crafted scores. [→ Sze Kai Ping 2026 (2)](#sze-kai-ping-2026-2)
+`q2 i?` Total scores on the two item sets correlated positively (r=0.49), but Bland-Altman limits of agreement (−8.22 to 4.28) indicated the two forms were not interchangeable for individuals. [→ Sze Kai Ping 2026](#sze-kai-ping-2026)
+`q2 i?` Bland-Altman limits of agreement of −8.22 to 4.28 indicated that individual GenAI-assisted scores could range from approximately 4 points higher to 8 points lower than educator-crafted scores. [→ Sze Kai Ping 2026 (2)](#sze-kai-ping-2026-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Sze Kai Ping, Lim Jia Qing, Loke Yng Miin, Ding Teck Yong Gabriel, Wee Wei Chieh, Chen Tongyuan, Wu Jingkai Lawrence, Bansal Vivek, Fong Qi Wei, Chow Minyang. (2026). Human-Edited Generative AI-Assisted Multiple-Choice Questions in Postgraduate Family Medicine: Blinded Cross-Sectional Comparative Psychometric Study. JMIR Medical Education. https://doi.org/10.2196/100179
 
-`q3 · i3` · `associational · r1`
+`q2 · i?` · `associational · r1`
 
 Participant-level correlation analysis in the same blinded within-participant evaluation of 73 postgraduate FM doctors. The scores were "positively correlated" (r=0.49, 95% CI 0.30-0.65; P<.001), but the wide CI spans a weak to moderate association, indicating limited precision.
 
@@ -55,7 +55,7 @@ Participant-level correlation analysis in the same blinded within-participant ev
 
 Sze Kai Ping, Lim Jia Qing, Loke Yng Miin, Ding Teck Yong Gabriel, Wee Wei Chieh, Chen Tongyuan, Wu Jingkai Lawrence, Bansal Vivek, Fong Qi Wei, Chow Minyang. (2026). Human-Edited Generative AI-Assisted Multiple-Choice Questions in Postgraduate Family Medicine: Blinded Cross-Sectional Comparative Psychometric Study. JMIR Medical Education. https://doi.org/10.2196/100179
 
-`q3 · i?` · `design · r2`
+`q2 · i?` · `design · r2`
 
 Bland-Altman agreement analysis of paired total scores from the same evaluation. Limits of agreement mean an individual's GenAI-assisted score could be "approximately 4 points higher to 8 points lower" than their educator-crafted score, so the forms are not interchangeable.
 

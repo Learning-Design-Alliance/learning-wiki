@@ -49,5 +49,5 @@ Meta-regression on intervention outcome as moderator, based on 49 effect sizes (
 
 ## Related Claims
 - [Reading interventions significantly improve literacy skills of Chinese children overall (g = 0.68)](reading-interventions-overall-effect-chinese-children.md) — related
-- [Transfer to untrained words occurs for spelling but not for reading outcomes](morphology-transfer-untrained-words-spelling-not-reading.md) — related
+- [Morphology instruction shows a significant effect on spelling untrained words, but the effect on reading untrained words is not statistically reliable](morphology-transfer-untrained-words-spelling-not-reading.md) — related
 - [Instruction that includes systematic phonics leads to better spelling and reading outcomes than instruction that does not](systematic-phonics-benefits-spelling-and-reading.md) — a broader claim this one bears on

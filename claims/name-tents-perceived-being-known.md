@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Perceived being-known matters more than actual recall: name tents led 78 per cent of a 185-student class to believe the instructor knew their name when only 53 per cent could be recalled"
-description: "Perceived being-known matters more than actual recall: name tents led 78 per cent of a 185-student class to believe the instructor knew their name when only 53 per cent could be recalled"
+title: "In a class of 185 that used name tents, 78 per cent of students believed the instructor knew their name, though the instructor could recall only 53 per cent"
+description: "In a class of 185 that used name tents, 78 per cent of students believed the instructor knew their name, though the instructor could recall only 53 per cent"
 id: name-tents-perceived-being-known
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1371/journal.pcbi.1014961"
     title: "Nordmann E. (2026). Ten simple rules for inclusively supporting attendance and engagement in higher education. PLOS Computational Biology. https://doi.org/10.1371/journal.pcbi.1014961"
     author: Nordmann E.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Perceived being-known matters more than actual recall: name tents led 78 per cent of a 185-student class to believe the instructor knew their name when only 53 per cent could be recalled
+# In a class of 185 that used name tents, 78 per cent of students believed the instructor knew their name, though the instructor could recall only 53 per cent
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The article reports, citing Cooper and colleagues, that name tents led 78 per cent of students in a class of 185 to believe their instructor knew their name although the instructor could recall only 53 per cent, and improved peer relations. [→ Nordmann E 2026](#nordmann-e-2026)
+`q1 i?` The article reports, citing Cooper and colleagues, that in a class of 185 using name tents 78 per cent of students believed their instructor knew their name, although the instructor could recall only 53 per cent, and that the tents helped improve peer relations. [→ Nordmann E 2026](#nordmann-e-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Nordmann E. (2026). Ten simple rules for inclusively supporting attendance and engagement in higher education. PLOS Computational Biology. https://doi.org/10.1371/journal.pcbi.1014961
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 The article reports this classroom study, citing Cooper and colleagues, under Rule 5 on reducing anonymity, noting name tents also "helped improve peer relations" and that student scepticism at term start turned overwhelmingly positive by course end.
 

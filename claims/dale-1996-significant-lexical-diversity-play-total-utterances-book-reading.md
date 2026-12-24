@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Dialogic reading favored significant gains on lexical diversity during play and total utterances during book reading, but not on four other measures (Dale et al., 1996)
-description: Dialogic reading favored significant gains on lexical diversity during play and total utterances during book reading, but not on four other measures (Dale et al., 1996)
+title: "Among children with language delays, mothers' dialogic reading led to greater lexical diversity in play and more utterances in book reading than conversational language training, with no difference on four other measures (Dale et al., 1996)"
+description: "Among children with language delays, mothers' dialogic reading led to greater lexical diversity in play and more utterances in book reading than conversational language training, with no difference on four other measures (Dale et al., 1996)"
 id: dale-1996-significant-lexical-diversity-play-total-utterances-book-reading
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Dialogic Reading. (2010). WWC Intervention Report, What Works Clearinghouse, U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/136"
     author: Dialogic Reading
     q: 3
-    i: 2
+    i: 3
     kind: causal
     rigour: 2
 ---
 
-# Dialogic reading favored significant gains on lexical diversity during play and total utterances during book reading, but not on four other measures (Dale et al., 1996)
+# Among children with language delays, mothers' dialogic reading led to greater lexical diversity in play and more utterances in book reading than conversational language training, with no difference on four other measures (Dale et al., 1996)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` According to WWC calculations, dialogic reading significantly outperformed the Conversational Language Training Program comparison on two of six outcomes: lexical diversity during play (effect size 0.92) and total utterances during book reading (effect size 1.67). [→ Dialogic Reading 2010](#dialogic-reading-2010)
+`q3 i3` According to WWC calculations, dialogic reading significantly outperformed the Conversational Language Training Program comparison on two of six outcomes: lexical diversity during play (effect size 0.92) and total utterances during book reading (effect size 1.67). [→ Dialogic Reading 2010](#dialogic-reading-2010)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Dialogic Reading. (2010). WWC Intervention Report, What Works Clearinghouse, U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/136
 
-`q3 · i2` · `causal · r2`
+`q3 · i3` · `causal · r2`
 
 Randomized controlled trial with 33 mother-child dyads of children ages three to six with mild to moderate language delays; dialogic reading versus Conversational Language Training Program. Appendix A3 prints effect sizes of 0.92 (lexical diversity—play) and 1.67 (total utterances—book reading), both statistically significant; the other four measures were not significant.
 

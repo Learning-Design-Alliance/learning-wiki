@@ -48,4 +48,4 @@ Independent samples t-test on the 30-item multiple-choice post-test (same questi
 - [Novices who watched EMME videos guided by cumulative expert eye movements earned higher design performance scores than novices who watched unguided videos](emme-guided-videos-improve-design-performance.md) — related
 - [Interacting with Clair had no significant effect on secondary-school students' post-test knowledge acquisition](clair-no-effect-knowledge-acquisition.md) — related
 - [Neither group showed a significant decline from post-test to retention test on NOS or SK measures](no-significant-posttest-retention-decline-either-group.md) — related
-- [All three learning groups' knowledge scores rose significantly from pre-test to post-test after watching the online video, with change measured within each group](significant-within-group-knowledge-gain-all-three-video-groups.md) — related
+- [Residents' knowledge scores rose from pre-test to post-test after an online video, and the gain was similar whether the video was uninterrupted or broken up by logic puzzles or short answer questions](significant-within-group-knowledge-gain-all-three-video-groups.md) — related

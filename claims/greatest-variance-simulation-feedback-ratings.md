@@ -45,5 +45,4 @@ Descriptive statistics in Table 1 identify "the greatest variance was seen in th
 
 
 ## Related Claims
-- [Undergraduate learners rated CyberAGENTS positively, with scenario authenticity highest and challenge difficulty alignment lowest](cyberagents-positive-learner-perceptions.md) — related
 - [Participants rated the complex three-population scenario as more difficult than the simple one-population scenario](visigarp-scenario2-difficulty.md) — related

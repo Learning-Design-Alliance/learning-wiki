@@ -38,7 +38,7 @@ The learning material was an adapted version of a simulation used by Petersen et
 
 ### Claims
 
-- [Performance during the virtual pipetting lesson predicts real-life transfer test performance](../claims/in-lesson-performance-predicts-real-life-transfer.md) [+W]
+- [Students who made fewer errors in a virtual pipetting lesson scored somewhat higher on a real-life transfer test](../claims/in-lesson-performance-predicts-real-life-transfer.md) [+W]
 - [No significant difference between virtual simulation and authentic video on the basic observation dimension of assignments](../claims/vs-av-no-difference-observation-dimension.md) [~W]
 
 ## Patterns Used

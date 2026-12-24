@@ -51,7 +51,7 @@ Mixed ANOVA on Experiment 1 study-phase accuracy found a significant schedule ef
 - [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) — related
 - [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](interleaving-improves-inductive-learning.md) — related
 - [In an experimenter-controlled task, interleaved practice yields better classification performance than blocked practice (d = 1.05)](experimenter-controlled-interleaving-beats-blocked.md) — related
-- [Interleaved practice yields better category learning than blocked practice, and students who choose interleaved practice outperform those who choose blocked practice on novel materials](interleaving-effect-category-learning-paintings.md) — related
+- [Interleaved practice yields better category learning than blocked practice, and students who chose to interleave new material also scored higher than those who chose to block it](interleaving-effect-category-learning-paintings.md) — related
 - [Interleaving multiple graphical representations of fractions gave a qualified advantage over blocked practice, mainly on delayed conceptual transfer and for low-prior-knowledge students](interleaved-representations-better-learning.md) — related
-- [Interleaved practice yields better auscultation performance than blocked practice in nursing students' diagnostic training](interleaved-practice-better-auscultation-than-blocked.md) — related
+- [Nursing students taught with interleaved lung sounds identified new sounds more accurately than students taught with blocked sounds](interleaved-practice-better-auscultation-than-blocked.md) — related
 - [Blocked practice yields better performance than interleaved and increasing practice during training itself](blocking-better-during-training.md) — possibly the same claim (merge candidate)

@@ -47,5 +47,5 @@ Quasi-experimental pretest-posttest control group study over 13 weeks with 83 st
 ## Related Claims
 - [Both groups followed the 2013 Science Course Curriculum with the same teacher, isolating the technology-enriched applications as the experimental difference](same-teacher-curriculum-technology-enrichment-design.md) — related
 - [Smart board-supported teaching of the 7th-grade unit 'electricity in our lives' produced higher post-test achievement than the 2005 Science and Technology curriculum](smart-board-higher-posttest-achievement-electricity-unit.md) — related
-- [Inquiry-based learning yields greater achievement gains than traditional teaching in a 7th-grade science and technology course](inquiry-greater-achievement-gains-than-traditional.md) — related
+- [7th graders in inquiry-based science classes gained more on an achievement test than those in a traditionally taught class, though no test of the difference is printed](inquiry-greater-achievement-gains-than-traditional.md) — related
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Volunteer simulated patient communication skills training produced higher total OSCE scores than student roleplay training among second-year medical students
-description: Volunteer simulated patient communication skills training produced higher total OSCE scores than student roleplay training among second-year medical students
+title: "A cohort of second-year medical students trained in communication with volunteer simulated patients had higher total OSCE scores than an earlier cohort trained with student roleplay"
+description: "A cohort of second-year medical students trained in communication with volunteer simulated patients had higher total OSCE scores than an earlier cohort trained with student roleplay"
 id: volunteer-sp-cst-higher-osce-total-than-roleplay
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Volunteer simulated patient communication skills training produced higher total OSCE scores than student roleplay training among second-year medical students
+# A cohort of second-year medical students trained in communication with volunteer simulated patients had higher total OSCE scores than an earlier cohort trained with student roleplay
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
@@ -38,7 +38,7 @@ Taylor Silas, Haywood Matthew, Shulruf Boaz. (2019). Comparison of the effects o
 
 `q2 · i1` · `causal · r2`
 
-Retrospective quasi-experimental comparison of two cohorts' OSCE data (2014 RP-only, N=182; 2016 SP-only, N=148), with estimated marginal means adjusted for age and admission scores. The "low-moderate effect size range (0.26–0.34)" held with statistical significance (P<0.01); Table 4 shows OSCE total EMM of 74.52 (SP) versus 72.75 (RP), d=0.32.
+Retrospective quasi-experimental comparison of two cohorts' OSCE data (2014 RP-only, N=182; 2016 SP-only, N=148), with estimated marginal means adjusted for age and admission scores. Students were not randomised, so other changes between the two years could contribute. The "low-moderate effect size range (0.26–0.34)" held with statistical significance (P<0.01); Table 4 shows OSCE total EMM of 74.52 (SP) versus 72.75 (RP), d=0.32.
 
 > "Further, univariate analysis of variance was performed to identify EMMs by cohort, while controlling for the impact of scores on the admission tools. The results show that the impact (Cohen’s d) was slightly decreased but remained within the low-moderate effect size range (0.26–0.34)"
 

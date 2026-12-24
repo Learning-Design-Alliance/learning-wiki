@@ -74,6 +74,6 @@ The review reports this null/unfavorable pilot; it also reports that ChatGPT and
 - [GenAI communication benefits depend on integration: embedded agents enhance communication more than external tools, but efficiency can reduce the need for human communication](genai-communication-benefits-depend-on-integration.md) — related
 - [Guided reflection embedded in self-assessment supports commencing students to engage responsibly and confidently with GenAI while maintaining academic integrity](guided-reflection-self-assessment-responsible-genai-engagement.md) — related
 - [LLMs, particularly GPT-4, can match or exceed medical students' examination performance](llms-match-or-exceed-medical-students-exam-performance.md) — related
-- [The process evaluation found PBL developed pupils' oracy, communication, teamwork and research skills](pbl-process-evaluation-skills-benefits.md) — related
+- [Teachers, school leaders and pupils reported that project-based learning developed oracy, communication, teamwork and research skills, though the trial found no impact on literacy or engagement](pbl-process-evaluation-skills-benefits.md) — related
 - [In a supervised 40-minute pilot, students mostly consulted an AI feedback module after forming their own fault hypothesis](ai-module-reflective-scaffold-use.md) — related
 - [The article asserts ChatGPT can act as an intelligent tutor within problem-based learning while patient-based learning remains the cornerstone](chatgpt-intelligent-tutor-pbl-assertion.md) — related

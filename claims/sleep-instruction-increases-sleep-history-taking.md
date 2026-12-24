@@ -47,4 +47,4 @@ The review reports, citing Haponik et al., a study of 20 experienced primary car
 ## Related Claims
 - [eCREST did not significantly change relevance of history taking or flexibility in diagnoses](ecrest-no-effect-relevance-flexibility.md) — related
 - [PA and medical students ask similar proportions of essential questions and select similar essential physical exams and bedside tests in eCREST cases](pa-medical-students-similar-data-gathering-ecrest.md) — related
-- [Four months after the simulation, interns reported applying lessons about communication content — setting expectations on process and timing and providing frequent updates — to clinical practice](simulation-lessons-communication-content.md) — related
+- [Four months after playing patients or family members in a simulation, emergency medicine interns named setting expectations on process and timing and giving frequent updates as lessons to apply in practice](simulation-lessons-communication-content.md) — related

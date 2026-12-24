@@ -65,7 +65,7 @@ Daily stress negatively predicted self-reported academic motivation as a trend, 
 
 ## Related Claims
 - [Adolescents with greater average perceived autonomy show higher motivation to invest effort in learning and higher self-reported academic motivation](average-autonomy-predicts-motivation-between-person.md) — related
-- [On days when adolescents feel more competent, both their motivation to invest effort in learning (Cog-ED) and self-reported academic motivation are higher](daily-competence-predicts-motivation-within-person.md) — related
-- [Exploratory analyses: daily teacher and classmate support raise self-reported motivation, average parent and teacher support raise it, but average classmate support lowers it](support-source-specific-effects-exploratory.md) — related
+- [On days when adolescents feel more competent, they are more willing to invest effort in learning on a choice task (Cog-ED), with a weaker trend toward higher self-reported academic motivation](daily-competence-predicts-motivation-within-person.md) — related
+- [Exploratory analyses: adolescents report more academic motivation on days with more teacher or classmate support; those with more parent and teacher support overall report more motivation, and those with more classmate support overall report less](support-source-specific-effects-exploratory.md) — related
 - [Cog-ED indifference points were unaffected by most social support, stress and homework measures, responding only to daily competence, average parental support and time](coged-selective-sensitivity-motivation-predictors.md) — related
 - [Students who physically (versus online) attend school report higher academic motivation, and average homework hours and stress show trending positive between-person effects](physical-attendance-and-average-effort-stress-between-person.md) — related

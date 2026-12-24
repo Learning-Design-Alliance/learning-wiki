@@ -47,6 +47,6 @@ Within-group questionnaire comparisons in the same trial. The article reports be
 ## Related Claims
 - [Knowledge gains from RR-OHE in dentist-led and peer-led groups declined significantly at 12-month evaluation while teacher-led group knowledge was sustained](knowledge-decline-differential-by-strategy.md) — related
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
-- [Repeated and reinforced OHE produced sustained improvements in oral health behavior and oral hygiene status across all educator strategies](rr-ohe-behavior-hygiene-gains.md) — reports the opposite
+- [After monthly reinforced oral health education, the same pupils reported better oral health behavior and had better oral hygiene than after a single session, whether dentists, teachers or peers led it](rr-ohe-behavior-hygiene-gains.md) — reports the opposite
 - [Both experiential learning and traditional lecturing programs significantly improved children's oral health knowledge at 6 and 18 months](both-el-and-tl-improved-knowledge.md) — related
 - [Children whose teachers ran a three-month experiential oral health program after a dentist's lecture had better oral hygiene at 6 months than children given only the lecture, but not at 18 months](el-better-hygiene-than-tl-at-6-months.md) — related

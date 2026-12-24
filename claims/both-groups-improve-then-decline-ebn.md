@@ -45,7 +45,7 @@ Overall trajectory across the three time points (pre-course, post-course, one-mo
 
 
 ## Related Claims
-- [The flipped classroom advantage in EBN knowledge disappears by one month after the course](flipped-classroom-knowledge-advantage-fades-one-month.md) — a narrower finding that bears on this claim
+- [Nurses taught evidence-based nursing in a flipped classroom scored higher on knowledge than a lecture group right after the course, but not one month later](flipped-classroom-knowledge-advantage-fades-one-month.md) — a narrower finding that bears on this claim
 - [Flipped classroom teaching produces significantly higher immediate post-course self-efficacy in EBN practice than traditional instruction](flipped-classroom-immediate-self-efficacy-gains.md) — related
 - [Flipped classroom teaching produces significantly higher immediate post-course EBN knowledge scores than traditional lecture-based instruction](flipped-classroom-immediate-ebn-knowledge-gains.md) — related
 - [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — related

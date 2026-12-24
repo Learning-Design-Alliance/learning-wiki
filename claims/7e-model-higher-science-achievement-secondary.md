@@ -66,7 +66,7 @@ Gain-score comparison in the same quasi-experiment: experimental group mean gain
 
 ## Related Claims
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](analogy-strategy-improves-organic-chemistry-achievement.md) — related
-- [Gains from the 7E model were significant for low- and average-intelligence students but not for high-intelligence students, with gain magnitude decreasing across intelligence levels](7e-gains-vary-by-intelligence-level.md) — related
+- [The 7E class's lead over the traditional class in science gains was significant among low- and average-intelligence students but not among high-intelligence students](7e-gains-vary-by-intelligence-level.md) — related
 - [Within the 7E experimental group, post-test achievement scores did not differ significantly among high, average, and low intelligence students](7e-posttest-no-difference-across-iq-groups.md) — related
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
 - [Students taught with the animation model significantly outperformed traditionally taught control students on the ATP generation post-test](animation-outperformed-traditional-instruction-atp-achievement.md) — related
@@ -81,7 +81,7 @@ Gain-score comparison in the same quasi-experiment: experimental group mean gain
 - [The experimental group's descriptive pre- and post-test means were higher than the control group's, but the unadjusted difference was not tested](mi-descriptive-pre-post-means.md) — related
 - [Multiple-intelligences-based science instruction produced significantly higher post-test achievement than traditional instruction in a quasi-experiment with fifth graders](mi-instruction-higher-science-achievement-quasi-experiment.md) — related
 - [Descriptive post-test means show the demonstration group (M = 58.57) scored higher than the control group (M = 48.13)](descriptive-posttest-means-demonstration-versus-control.md) — related
-- [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
+- [EFL student teachers taught a course with YouTube videos, discussion and slides scored higher on a content test than a group taught by lecture](youtube-integration-higher-efl-posttest-scores.md) — related
 - [5E-based guidance materials produced significantly better post-test conceptual understanding of \"What is the Earth's Crust Composed of?\" than the existing textbook, with no pre-test difference between groups](5e-guidance-materials-improve-earth-crust-conceptual-understanding.md) — related
 - [Eighth-standard students taught mathematics through cooperative learning achieved higher gain scores than control-group students taught by lecture method](cooperative-learning-higher-math-gain-scores-eighth-standard.md) — related
 - [Physicians learning via the model-based e-learning program scored significantly higher on the posttest than physicians receiving lecture-based teaching](ecme-posttest-higher-than-lecture.md) — a narrower finding that bears on this claim
@@ -89,7 +89,7 @@ Gain-score comparison in the same quasi-experiment: experimental group mean gain
 - [The control group instructed through the traditional method showed no statistically significant improvement in writing from pre-test to post-test](traditional-method-no-significant-writing-gain.md) — related
 - [Form two physics students taught through intensive practical activities significantly outperformed students taught by conventional lecture-based methods on a post-test of chosen topics](intensive-practical-work-beats-conventional-physics-teaching.md) — related
 - [In a static group comparison, classes taught with the media achieved higher geometry scores than control classes](media-experiment-beat-control-geometry-achievement.md) — related
-- [Cooperative learning produced significantly higher posttest listening scores than traditional teaching in this study](cl-posttest-higher-than-traditional-listening.md) — related
+- [A class taught listening through cooperative learning scored higher on the posttest than a traditionally taught class](cl-posttest-higher-than-traditional-listening.md) — related
 - [Discussion method produced higher chemistry achievement than lecture method in a quasi-experiment with SSII students](discussion-method-beats-lecture-chemistry-achievement.md) — related
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Fifth-grade students taught mathematics with fine art integration achieved significantly higher scores on all four mathematics tests than students taught traditionally](fine-art-integration-improves-math-test-scores.md) — related
@@ -105,7 +105,7 @@ Gain-score comparison in the same quasi-experiment: experimental group mean gain
 - [Concept attainment model instruction yields higher adjusted physics concept understanding scores than traditional method](cam-superior-physics-concept-understanding.md) — related
 - [Interviews show constructivist-taught students explained path difference and fringe formation, while control students retained path-difference misconceptions](interview-path-difference-understanding-difference.md) — related
 - [Direct instruction strategy improves basic mathematics achievement of 4th- and 5th-grade students with learning difficulties compared with traditional teaching](direct-instruction-improves-math-achievement-learning-difficulties.md) — related
-- [The process writing approach significantly improved academic writing success among first-year preschool teaching students relative to traditional instruction](process-writing-improves-academic-writing-success.md) — a narrower finding that bears on this claim
+- [First-year preschool teaching students taught with the process writing approach wrote better academic essays than those taught with the traditional method](process-writing-improves-academic-writing-success.md) — a narrower finding that bears on this claim
 - [Students taught basic science in a constructivist learning environment achieved significantly more at posttest than students taught in a transmissive learning environment](constructivist-environment-higher-basic-science-achievement-nigeria.md) — related
 - [The Constructivist Learning Model improved eighth-grade science achievement more than traditional teaching](clm-improves-8th-grade-science-achievement.md) — related
 - [The Constructivist Learning Model improved eighth-grade students' scientific thinking more than traditional teaching](clm-improves-scientific-thinking.md) — related

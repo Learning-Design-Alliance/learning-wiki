@@ -12,8 +12,8 @@ newest_evidence: 2010
 source_checked: 2026-11-05
 sources:
   - id: aldalalah-and-fong-2010
-    resource: "https://www.ccsenet.org/ies"
-    title: "Osamah (Mohammad Ameen) Ahmad Aldalalah & Soon Fook Fong. (2010). Effects of Modality and Redundancy Principles on the Learning and Attitude of a Computer-Based Music Theory Lesson among Jordanian Primary Pupils. International Education Studies, 3(3). https://www.ccsenet.org/ies"
+    resource: "https://eric.ed.gov/?id=EJ1065895"
+    title: "Osamah (Mohammad Ameen) Ahmad Aldalalah & Soon Fook Fong. (2010). Effects of Modality and Redundancy Principles on the Learning and Attitude of a Computer-Based Music Theory Lesson among Jordanian Primary Pupils. International Education Studies, 3(3). https://eric.ed.gov/?id=EJ1065895"
     author: "Osamah (Mohammad Ameen) Ahmad Aldalalah & Soon Fook Fong"
     q: 3
     i: "?"

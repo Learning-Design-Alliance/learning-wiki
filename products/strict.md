@@ -22,7 +22,7 @@ STRICT is a 78-item student-rating scale developed by Huang Pin-Hsiang et al. fo
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Confirmatory factor analysis supports STRICT's construct validity with acceptable fit indices](../claims/strict-cfa-acceptable-fit.md) [+M]
+- [STRICT, an 18-item student questionnaire on how often clinical teachers use four kinds of teaching practice, showed acceptable model fit at one Australian medical school](../claims/strict-cfa-acceptable-fit.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -51,5 +51,5 @@ The review's conceptual argument, citing prior work, that literacy functions as 
 - [Affective reactivity can override adolescents' regulatory intentions for digital engagement](affective-reactivity-overrides-digital-regulation-intentions.md) — related
 - [Digital literacy develops unevenly rather than robustly for many adolescents](uneven-digital-literacy-development-unicef.md) — related
 - [Holding a strong goal intention alone does not guarantee goal achievement](goal-intention-alone-insufficient-for-achievement.md) — a broader claim this one bears on
-- [Students report peer support and distraction as effective coping, rarely self-regulation or professional help-seeking](students-prefer-peer-support-diversion-over-professional-help.md) — related
+- [Asked what helps in distress, vocational students most often named emotional support and distraction; 12.7% of answers named professional help and 5.3% self-regulation](students-prefer-peer-support-diversion-over-professional-help.md) — related
 - [Adolescent digital self-regulation is enacted through a typology of four strategy types differing in executive effort versus external scaffolding](adolescent-digital-self-regulation-strategy-typology.md) — related

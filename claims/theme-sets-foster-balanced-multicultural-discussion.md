@@ -45,9 +45,9 @@ Instructor observations of semistructured small-group and whole-class discussion
 
 
 ## Related Claims
-- [Multimodal theme-sets improve L2 students' comprehension of core concepts in unit surveys](multimodal-theme-sets-improve-l2-comprehension.md) — related
+- [L2 students in a composition class using multimodal theme-sets answered more unit survey questions correctly than L2 students in a class using only the course texts](multimodal-theme-sets-improve-l2-comprehension.md) — related
 - [Multimodal theme-sets increase L2 student engagement with assigned readings in mainstream composition courses](multimodal-theme-sets-increase-l2-reading-engagement.md) — related
 - [Native speakers in theme-set courses tend to ignore the primary text while engaging supplemental multimodal materials](native-speakers-skip-primary-text-with-theme-sets.md) — related
 - [In theme-set courses, L2 students outperform native-speaking peers on unit surveys, reversing the control-group gap](theme-sets-reverse-l2-native-comprehension-gap.md) — related
-- [Multimodal theme-sets increase the proportion of students earning exceptional final portfolio ratings](theme-sets-increase-exceptional-portfolio-ratings.md) — related
+- [More students earned exceptional final portfolio ratings in a composition class using multimodal theme-sets than in a class using only the course texts](theme-sets-increase-exceptional-portfolio-ratings.md) — related
 - [Cisgender men speak more during small-group or whole-class discussions, reinforcing perceptions of greater competence in STEM.](men-speak-more-discussions-competence-perceptions.md) — related

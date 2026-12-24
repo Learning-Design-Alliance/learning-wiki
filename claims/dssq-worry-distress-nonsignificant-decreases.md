@@ -10,10 +10,10 @@ generated:
 evidence_strength: weak
 newest_evidence: 2025
 sources:
-  - id: lesselroth-blake-2025
+  - id: srikasem-2025
     resource: "https://doi.org/10.2196/70726"
-    title: "Lesselroth Blake, Nooripour Roghieh, Srikasem Sirikanyawan MSc, Seephom Sunisa PhD, Viriyopase Atthaphon PhD, Phutrakool Phanupong PhD, Khowinthaseth Sirhavich MD, Narajeenron Khuansiri MD, MSc, CHSE, MHPE, ER-VIPE Study Group. (2025). Comparing the Effectiveness of Multimodal Learning Using Computer-Based and Immersive Virtual Reality Simulation–Based Interprofessional Education With Co-Debriefing, Medical Movies, and Massive Online Open Courses for Mitigating Stress and Long-Term Burnout in Medical Training: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/70726"
-    author: Lesselroth Blake, Nooripour Roghieh, Srikasem Sirikanyawan MSc, Seephom Sunisa PhD, Viriyopase Atthaphon PhD, Phutrakool Phanupong PhD, Khowinthaseth Sirhavich MD, Narajeenron Khuansiri MD, MSc, CHSE, MHPE, ER-VIPE Study Group
+    title: "Srikasem, S., Seephom, S., Viriyopase, A., Phutrakool, P., Khowinthaseth, S., Narajeenron, K., & ER-VIPE Study Group. (2025). Comparing the Effectiveness of Multimodal Learning Using Computer-Based and Immersive Virtual Reality Simulation–Based Interprofessional Education With Co-Debriefing, Medical Movies, and Massive Online Open Courses for Mitigating Stress and Long-Term Burnout in Medical Training: Quasi-Experimental Study. JMIR Medical Education, 11, e70726. https://doi.org/10.2196/70726"
+    author: "Srikasem, S., Seephom, S., Viriyopase, A., Phutrakool, P., Khowinthaseth, S., Narajeenron, K., & ER-VIPE Study Group"
     q: 3
     i: "?"
     kind: causal
@@ -46,7 +46,7 @@ In the same 3-group quasi-experimental study, adjusted analyses of the Dundee St
 
 ## Related Claims
 - [ER-VIPE with co-debriefing significantly increased DSSQ-engagement relative to computer-based SIMBIE without debriefing at 1-month follow-up](ervipe-engagement-increase-versus-control.md) — related
-- [ER-VIPE with co-debriefing significantly lowered burnout relative to computer-based SIMBIE without debriefing, while the VR-based ER-VIPE arm showed no significant burnout differences](ervipe-burnout-reduction-versus-control.md) — related
+- [Health professions students who had a film, an online course and computer simulation with co-debriefing reported lower burnout at follow-up than those who had the simulation alone, while the virtual reality version did not differ from the simulation alone](ervipe-burnout-reduction-versus-control.md) — related
 - [Simulation-based interprofessional education combining medical movies, MOOCs, 3D simulation, and co-debriefing significantly improves TeamSTEPPS team performance versus 3D simulation without preparation or debriefing](multimodal-simbie-codebriefing-improves-teamstepps-performance.md) — related
 - [Distress decreased significantly from pre- to post-sessions across all conditions combined, with no significant difference between mediation-type groups](distress-decrease-pre-post-all-conditions.md) — reports the opposite
 - [Near-miss prescription error reports in one emergency department rose from 0.8% to 1.1% of visits after ER-VIPE training, with no significant change in harmful medication errors](er-vipe-near-miss-reporting-increase.md) — related

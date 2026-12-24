@@ -68,7 +68,7 @@ LSD post-hoc analysis of SPS across the four treatment groups (GIReSiMCo, guided
 ## Related Claims
 - [Conventional teacher-explanation learning produced the lowest gains in both science process skills and cognitive learning outcomes compared with the three inquiry-based models](conventional-learning-lowest-sps-and-cognitive-gains.md) — related
 - [The GIReSiMCo learning model had a significant effect on students' cognitive learning outcomes, outperforming guided inquiry, RMS, and conventional models](giresimco-significant-effect-cognitive-learning-outcomes.md) — related
-- [Grade 10 biology students taught with the GIBLEI guided-inquiry laboratory approach scored significantly higher on science process skills post-tests than students taught with traditional laboratory instruction](giblei-higher-sps-posttest-than-traditional-labs.md) — related
+- [A Grade 10 biology class taught with guided-inquiry laboratory activities scored higher on a science process skills post-test than a class at another school taught with traditional laboratory instruction](giblei-higher-sps-posttest-than-traditional-labs.md) — related
 - [ANCOVA controlling for pretest scores confirmed a significant intervention effect of GIBLEI on science process skills post-test scores](ancova-confirms-giblei-effect-on-sps.md) — related
 - [Science process skills scores rose significantly from pre-test to post-test among students taught with GIBLEI, in one uncontrolled pre-post study](giblei-within-group-sps-gain-wilcoxon.md) — related
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related

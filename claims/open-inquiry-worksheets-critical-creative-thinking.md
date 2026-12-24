@@ -49,8 +49,8 @@ Quasi-experiment comparing open inquiry and conventional classes; post-test Mann
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Guided inquiry-based worksheets in plant ecology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](guided-inquiry-worksheets-critical-creative-thinking.md) — related
-- [Structured inquiry-based worksheets in plant morphology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](structured-inquiry-worksheets-critical-creative-thinking.md) — related
+- [Biology education students who used guided inquiry worksheets in plant ecology scored higher on critical and creative thinking post-tests than a class using conventional worksheets](guided-inquiry-worksheets-critical-creative-thinking.md) — related
+- [Biology education students who used structured inquiry worksheets in plant morphology scored higher on critical and creative thinking post-tests than a class using conventional worksheets](structured-inquiry-worksheets-critical-creative-thinking.md) — related
 - [Across all three inquiry levels, the experimental group's critical and creative thinking gains exceeded the control group's gains](three-level-inquiry-worksheets-overall-effectiveness.md) — a broader claim this one bears on
 - [The integrated approach produced significantly greater critical thinking skill improvement than the conventional method at both universities](integrated-approach-critical-thinking-improvement.md) — related
 - [MSSITP produced significantly greater gains in elementary teachers' inquiry skills than conventional SITP](mssitp-outperformed-conventional-sitp-inquiry-skills.md) — related

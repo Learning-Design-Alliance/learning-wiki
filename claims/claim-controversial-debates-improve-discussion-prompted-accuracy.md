@@ -1,7 +1,7 @@
 ---
 type: claim
-title: More controversial, unresolved AI-coder debates produce higher discussion-prompted coding accuracy, while compromising and collaborating modes reduce it
-description: More controversial, unresolved AI-coder debates produce higher discussion-prompted coding accuracy, while compromising and collaborating modes reduce it
+title: "AI-coder debates that were longer and less often resolved went with higher discussion-prompted coding accuracy, while compromising and collaborating discussions went with lower accuracy"
+description: "AI-coder debates that were longer and less often resolved went with higher discussion-prompted coding accuracy, while compromising and collaborating discussions went with lower accuracy"
 id: claim-controversial-debates-improve-discussion-prompted-accuracy
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     title: "Jeongyeon Kim and John Mitchell. (2026). How AI Coders Discuss, Disagree, and Reach Consensus: Challenges and Opportunities for LLM-Based Qualitative Coding. arXiv. https://arxiv.org/abs/2609.11109 [doi:10.48550/arxiv.2609.11109](https://doi.org/10.48550/arxiv.2609.11109)"
     author: Jeongyeon Kim and John Mitchell
     q: 2
-    i: 1
+    i: 0
     kind: design
     rigour: 2
   - id: jeongyeon-kim-and-john-mitchell-2026-2
@@ -23,7 +23,7 @@ sources:
     title: "Jeongyeon Kim and John Mitchell. (2026). How AI Coders Discuss, Disagree, and Reach Consensus: Challenges and Opportunities for LLM-Based Qualitative Coding. arXiv. https://arxiv.org/abs/2609.11109"
     author: Jeongyeon Kim and John Mitchell
     q: 2
-    i: 1
+    i: 0
     kind: design
     rigour: 2
   - id: jeongyeon-kim-and-john-mitchell-2026-3
@@ -44,16 +44,16 @@ sources:
     rigour: 2
 ---
 
-# More controversial, unresolved AI-coder debates produce higher discussion-prompted coding accuracy, while compromising and collaborating modes reduce it
+# AI-coder debates that were longer and less often resolved went with higher discussion-prompted coding accuracy, while compromising and collaborating discussions went with lower accuracy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · design `r2` · `q2` · `i0`–`i1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i1` More discussion turns predict higher discussion-prompted coding accuracy (effect size 0.168, p<0.0001). [→ Jeongyeon Kim and John Mitchell 2026](#jeongyeon-kim-and-john-mitchell-2026)
-`q2 i1` Lower ratios of resolved conflicts (effect size -0.139) and correctly resolved conflicts (effect size -0.169) each predict higher discussion-prompted accuracy. [→ Jeongyeon Kim and John Mitchell 2026 (2)](#jeongyeon-kim-and-john-mitchell-2026-2)
-`q2 i0` Lower ratios of compromising (effect size -0.066) and competing (effect size 0.054) modes show respectively a positive accuracy association and no relationship. [→ Jeongyeon Kim and John Mitchell 2026 (3)](#jeongyeon-kim-and-john-mitchell-2026-3)
+`q2 i0` More discussion turns predict higher discussion-prompted coding accuracy (effect size 0.168, p<0.0001). [→ Jeongyeon Kim and John Mitchell 2026](#jeongyeon-kim-and-john-mitchell-2026)
+`q2 i0` Lower ratios of resolved conflicts (effect size -0.139) and correctly resolved conflicts (effect size -0.169) each predict higher discussion-prompted accuracy. [→ Jeongyeon Kim and John Mitchell 2026 (2)](#jeongyeon-kim-and-john-mitchell-2026-2)
+`q2 i0` A lower ratio of compromising discussion is associated with slightly higher accuracy (effect size -0.066); the authors report no relationship for the ratio of competing discussion (effect size 0.054). [→ Jeongyeon Kim and John Mitchell 2026 (3)](#jeongyeon-kim-and-john-mitchell-2026-3)
 `q2 i1` Less collaborating discussion predicts higher discussion-prompted accuracy (effect size -0.255, p<0.0001). [→ Jeongyeon Kim and John Mitchell 2026 (4)](#jeongyeon-kim-and-john-mitchell-2026-4)
 
 ## Evidence
@@ -62,7 +62,7 @@ sources:
 
 Jeongyeon Kim and John Mitchell. (2026). How AI Coders Discuss, Disagree, and Reach Consensus: Challenges and Opportunities for LLM-Based Qualitative Coding. arXiv. https://arxiv.org/abs/2609.11109 [doi:10.48550/arxiv.2609.11109](https://doi.org/10.48550/arxiv.2609.11109)
 
-`q2 · i1` · `design · r2`
+`q2 · i0` · `design · r2`
 
 Mixed-effects analysis of discussion controversy (Table 5) across the four datasets. The turns row reports "(7.997, 0.168)", p<0.0001 with effect size 0.168; contentious disagreements extended debates and increased turns.
 
@@ -72,7 +72,7 @@ Mixed-effects analysis of discussion controversy (Table 5) across the four datas
 
 Jeongyeon Kim and John Mitchell. (2026). How AI Coders Discuss, Disagree, and Reach Consensus: Challenges and Opportunities for LLM-Based Qualitative Coding. arXiv. https://arxiv.org/abs/2609.11109
 
-`q2 · i1` · `design · r2`
+`q2 · i0` · `design · r2`
 
 Same mixed-effects analysis. The resolved-conflicts row reports "(-6.300, -0.139)", p<0.0001 with effect size -0.139; the correctly-resolved row separately reports -9.720, -0.169, p<0.0001.
 
@@ -84,7 +84,7 @@ Jeongyeon Kim and John Mitchell. (2026). How AI Coders Discuss, Disagree, and Re
 
 `q2 · i0` · `design · r2`
 
-Same mixed-effects analysis. The competing-modes row reports "(2.789, 0.054)" with no relationship; the compromising-modes row reports "(-4.251, -0.066)", p<0.0001, effect size -0.066, less compromising predicting higher accuracy.
+Same mixed-effects analysis. The competing-modes row reports "(2.789, 0.054)", which the authors read as no relationship although the same row prints p < 0.01; the compromising-modes row reports "(-4.251, -0.066)", p<0.0001, effect size -0.066, less compromising predicting higher accuracy.
 
 > "Ratio of Competing Modes in Discussions < 0.01 ** (2.789, 0.054) No relationship between the ratio of competing modes of AI agents in discussions and the accuracy of discussion-prompted coding."
 
@@ -99,7 +99,9 @@ Same mixed-effects analysis. The collaborating-modes row reports "(-8.420, -0.25
 > "Ratio of Collaborating Modes in Discussions < 0.0001 **** (-8.420, -0.255) The less collaborating the discussions, the higher the accuracy of discussion-prompted coding."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Table 5 prints p<0.01 for the competing-modes row but the table and text call it 'no relationship' / not significant; the type of effect size in the tables is not stated.
 
+Problems in the article itself, found on checking this page against it: Table 5 prints p < 0.01 (t = 2.789) for the ratio of competing modes but labels it "no relationship", and the text calls it not significant.
 
 ## Related Claims
 - [The number of conflicting labels before discussion shows no relationship with accuracy gains from AI agent discussions, while post-discussion conflict frequency negatively predicts gains](claim-conflicting-labels-before-discussion-no-gain.md) — related

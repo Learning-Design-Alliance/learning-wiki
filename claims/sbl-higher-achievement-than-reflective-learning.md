@@ -64,6 +64,6 @@ Repeated measures ANOVA on achievement change across the 12-week application, re
 
 
 ## Related Claims
-- [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
+- [EFL student teachers taught a course with YouTube videos, discussion and slides scored higher on a content test than a group taught by lecture](youtube-integration-higher-efl-posttest-scores.md) — related
 - [Descriptive post-test means favoured the 5E inquiry group (7.30 vs 6.35) over the traditional group](5e-study-descriptive-posttest-means.md) — related
 - [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — related

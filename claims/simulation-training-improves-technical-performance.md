@@ -47,7 +47,7 @@ Narrative review citing simulation-based studies including a randomized controll
 ## Related Claims
 - [Pre-training educational video review improved simulator scores and shortened the learning curve but temporarily increased completion time](video-review-improves-scores-plateau-earlier.md) — related
 - [Adjunctive VR classroom training produces higher validated robotic skills scores than self-directed simulator learning alone in novice trainees](vr-classroom-training-higher-rosats-novices.md) — related
-- [Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom](distance-simulation-superior-outcomes-three-studies.md) — related
+- [Distance simulation matched on-site training in 29 of 32 studies of technical skills, and three studies using augmented reality telementoring, remote robotic teaching, or a virtual classroom reported superior outcomes](distance-simulation-superior-outcomes-three-studies.md) — related
 - [The few studies that measured performance report better times, fewer errors and higher skill and knowledge scores among trainees after heart valve surgery simulation training](sbt-improves-valve-surgery-trainee-outcomes.md) — a broader claim this one bears on
 - [Three of four studies demonstrated transfer of surgical skills from robotic VR simulators to the operating room measured by time and technical surgical performance](vr-simulator-skill-transfer-three-of-four-studies.md) — related
 - [Simulation-based training translates laparoscopic surgical skills to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — a broader claim this one bears on

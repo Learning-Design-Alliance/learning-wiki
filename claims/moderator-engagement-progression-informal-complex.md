@@ -10,10 +10,10 @@ generated:
 evidence_strength: weak
 newest_evidence: 2026
 sources:
-  - id: stone-alicia-2026
+  - id: fathalla-2026
     resource: "https://doi.org/10.2196/83764"
-    title: "Stone Alicia, Enaworu Oghenetanure, Wilson Iseult, Fathalla Ahmed M, Chang Shanton, Audehm Ralph, Chiang Cherie, Gorelik Alexandra, Yates Christopher J, Snow Steve, Barmanray Rahul D, Price Sarah, Collins Lucy, Wark John D. (2026). Moderators' Role in Fostering Health Practitioner Engagement Within an Online Active Learning Program (The Community Fracture Capture Learning Hub): Qualitative Relational Content Thematic Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/83764"
-    author: Stone Alicia, Enaworu Oghenetanure, Wilson Iseult, Fathalla Ahmed M, Chang Shanton, Audehm Ralph, Chiang Cherie, Gorelik Alexandra, Yates Christopher J, Snow Steve, Barmanray Rahul D, Price Sarah, Collins Lucy, Wark John D.
+    title: "Fathalla Ahmed M, Chang Shanton, Audehm Ralph, Chiang Cherie, Gorelik Alexandra, Yates Christopher J, Snow Steve, Barmanray Rahul D, Price Sarah, Collins Lucy, Wark John D. (2026). Moderators' Role in Fostering Health Practitioner Engagement Within an Online Active Learning Program (The Community Fracture Capture Learning Hub): Qualitative Relational Content Thematic Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/83764"
+    author: Fathalla Ahmed M, Chang Shanton, Audehm Ralph, Chiang Cherie, Gorelik Alexandra, Yates Christopher J, Snow Steve, Barmanray Rahul D, Price Sarah, Collins Lucy, Wark John D.
     q: 2
     i: "?"
     kind: qualitative
@@ -46,6 +46,6 @@ Qualitative theme observed consistently across the cycles of the CFC Learning Hu
 
 ## Related Claims
 - [Iterative prompt refinement shifted a generative-AI tutor from tutorial-style explanation delivery toward dialogic Socratic support for K-12 beginners](prompt-refinement-shifts-genai-toward-socratic-support.md) — related
-- [Teacher support with real-time labs requires adaptive expert input that closes cognitive, social, and design gaps](adaptive-expert-teacher-closes-gaps-real-time-labs.md) — related
-- [Moderators fostered participation through personalized prompts, affirming language, welcoming tone, and balanced encouragement frequency](moderator-participation-encouragement-techniques.md) — related
+- [In one study of real-time labs, students who struggled with the graphs needed procedural and conceptual support, which the teacher gave through prompts, elicitation and contextual guidance](adaptive-expert-teacher-closes-gaps-real-time-labs.md) — related
+- [Moderators of an online health practitioner community sought to encourage participation through personalized prompts, affirming language, a welcoming tone and a balanced frequency of encouragement](moderator-participation-encouragement-techniques.md) — related
 - [A conversational, first-person script style increases engagement and attention compared with a formal presentation style](conversational-script-style-engagement.md) — related

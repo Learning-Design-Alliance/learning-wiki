@@ -12,8 +12,8 @@ newest_evidence: 2013
 source_checked: 2026-11-05
 sources:
   - id: coşkun-2013
-    resource: "https://dergipark.org.tr/en/pub/ejer"
-    title: "Coşkun, H. (2013). The importance of educational marble games in teaching German. Egitim Arastirmalari – Eurasian Journal of Educational Research, 53, 151-174. https://dergipark.org.tr/en/pub/ejer"
+    resource: "https://eric.ed.gov/?id=EJ1060389"
+    title: "Coşkun, H. (2013). The importance of educational marble games in teaching German. Egitim Arastirmalari – Eurasian Journal of Educational Research, 53, 151-174. https://eric.ed.gov/?id=EJ1060389"
     author: Coşkun, H.
     q: 2
     i: "?"

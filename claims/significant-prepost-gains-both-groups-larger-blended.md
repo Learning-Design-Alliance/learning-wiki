@@ -64,6 +64,6 @@ Paired sample t-test within the traditional face-to-face control group; its pre-
 
 
 ## Related Claims
-- [Within-group pre-to-post gains were larger in the blended learning group (MD = 14.327, d = 1.016) than in the comparison group (MD = 8.231, d = .408)](blended-learning-within-group-gain-math-conceptual-understanding.md) — related
+- [Pre-to-post gains in mathematics conceptual understanding were larger in a blended learning class (14.3 points) than in a conventionally taught class (8.2 points)](blended-learning-within-group-gain-math-conceptual-understanding.md) — related
 - [Both groups improved from pre-test to post-test, but the experimental group's gain was much larger](blended-learning-larger-prepost-gain.md) — related
 - [University students in a blended learning German course showed significantly greater achievement gains than students in a traditional face-to-face course over 10 weeks](blended-learning-greater-german-achievement-gains.md) — related

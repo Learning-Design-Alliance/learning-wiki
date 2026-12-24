@@ -45,7 +45,7 @@ Descriptive comparison within the review's narrative synthesis of 97 included st
 
 
 ## Related Claims
-- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skills decayed within 4–6 months without maintenance](hbb-simulation-reduced-mortality-skill-decay.md) — a narrower finding that bears on this claim
+- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skill decay was found 4–6 months after training](hbb-simulation-reduced-mortality-skill-decay.md) — a narrower finding that bears on this claim
 - [Reporting of LMIC SBE initiatives is typically insufficient to judge against reporting standards, with minimal detail on design, prebriefing, debriefing, and educational factors](sbe-lmic-insufficient-reporting-essential-features.md) — related
 - [Most LMIC simulation-based education studies testing significance demonstrate at least partial improvement in patient-level (Kirkpatrick Level 4) outcomes](sbe-lmic-most-studies-partial-improvement-level4.md) — a broader claim this one bears on
 - [LMIC SBE most commonly uses low-technology modalities, chiefly mannequins, scenario-based simulation, and synthetic part-task trainers](lmic-sbe-low-technology-modalities-prevalent.md) — related

@@ -56,7 +56,7 @@ Experiment with 53 UCLA undergraduates studying 16 butterfly species, all interl
 - [About two thirds of learners judged blocking more effective than interleaving, although blocking gave worse or no better test performance](metacognitive-illusion-blocking-interleaving.md) — related
 - [The interleaving benefit is not caused by spacing, and the benefit extends to delayed tests](interleaving-not-spacing-persists-over-delay.md) — related
 - [Interleaving is more effective for materials with a low degree of discriminability](interleaving-effectiveness-low-discriminability.md) — related
-- [Interleaved practice yields better category learning than blocked practice, and students who choose interleaved practice outperform those who choose blocked practice on novel materials](interleaving-effect-category-learning-paintings.md) — related
+- [Interleaved practice yields better category learning than blocked practice, and students who chose to interleave new material also scored higher than those who chose to block it](interleaving-effect-category-learning-paintings.md) — related
 - [A larger expected temporal distance between learning and application increases learners' expected variability of the application context](temporal-distance-increases-expected-variability.md) — related
 - [Undergraduate physics students given interleaved homework scored higher on surprise criterial tests than those given blocked homework, with a larger difference in Stage 2](interleaving-criterial-test-benefit-physics.md) — related
 - [Interleaving multiple graphical representations of fractions gave a qualified advantage over blocked practice, mainly on delayed conceptual transfer and for low-prior-knowledge students](interleaved-representations-better-learning.md) — related

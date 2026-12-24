@@ -47,4 +47,4 @@ Qualitative analysis of teachers' reflective essays in the mixed-methods action 
 ## Related Claims
 - [Teachers in the online robotics course recognized both the constraints of learning educational robotics online and the benefits of collaboration](online-robotics-learning-constraints-collaboration-benefits.md) — related
 - [In Year 1, an open-ended biomimetic robot design task led to a wide range of implementation outcomes, with some groups not completing the task or not integrating biology](y1-open-ended-design-task-wide-range-outcomes.md) — related
-- [Playful and creative engagement with robots supported students' learning of robotics and AI, including recognizing that robot behavior is driven by sensor data rather than human-like perception](playful-exploration-supports-robotics-ai-learning.md) — related
+- [In a qualitative study of 15 high school students, playful changes to robot code were occasions for learning about robotics and AI, as when one student realised the robot acted on sensor data rather than sight](playful-exploration-supports-robotics-ai-learning.md) — related

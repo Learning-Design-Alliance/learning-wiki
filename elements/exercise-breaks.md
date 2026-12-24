@@ -68,7 +68,6 @@ Short aerobic activity reliably improves subsequent attention and on-task behavi
 - [The effect of a single exercise bout on children's short-term memory depends on an interaction of time, age, and exercise type.](../claims/time-age-exercise-interaction-stm.md) [~W]
 - [Classroom active breaks produce a small but statistically significant positive effect on working memory in schoolchildren aged 6–16](../claims/active-breaks-small-positive-effect-working-memory.md) [+W]
 - [Effects of active breaks on mathematical achievement are small and lose significance under Robust Variance Estimation](../claims/active-breaks-math-achievement-mixed-significance.md) [-W]
-- [Pooled active-break effect estimates are robust to sensitivity analyses varying within-study correlation and excluding individual studies](../claims/active-breaks-pooled-estimates-robust-sensitivity.md) [+W]
 - [Classroom active breaks show no reliable effect on mathematical fluency](../claims/active-breaks-null-effect-mathematical-fluency.md) [-W]
 - [Trial time during acquisition was unaffected by exercise group but slowed over blocks for older participants](../claims/trial-time-no-group-effect-age-slowing.md) [~W]
 - [Across-session focus gains extend to students with ADHD, though within-session gains do not](../claims/focus-coach-gains-extend-adhd-students.md) [~W]

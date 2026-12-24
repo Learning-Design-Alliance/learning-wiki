@@ -65,7 +65,7 @@ The discussion attributes this null result to Kirsch & Spreckelsen (2023), citin
 
 ## Related Claims
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
-- [The games' knowledge gains are attributed to the single game element of rules and goals, with competition intentionally omitted over anxiety concerns](rules-and-goals-element-attributed-gains-competition-omitted.md) — a narrower finding that bears on this claim
+- [The authors of a pharmacology games study attribute its knowledge gains to rules and goals alone, having left out competition over anxiety concerns, but tested no other game element](rules-and-goals-element-attributed-gains-competition-omitted.md) — a narrower finding that bears on this claim
 - [Evidence on gamification's effect on engagement in adaptive learning platforms is mixed, with claims of greatest impact alongside reports of minimal effect](gamification-engagement-mixed-evidence.md) — a narrower finding that bears on this claim
 - [Mid-stake end-of-block assessment scores were significantly higher in the Kahoot!-gamified cardiovascular module than in the non-gamified respiratory module (median paired difference 4.89%, r = 0.31)](kahoot-gamified-module-higher-assessment-scores.md) — related
 - [At the behavior level, most enrolled students engaged with the gamification platform, and more extensive platform use with higher game scores was associated with better final exam scores](platform-usage-associated-with-final-exam-scores.md) — related

@@ -46,4 +46,4 @@ Year-end two-question Reading Behavior Survey checklist in which sixth and seven
 
 ## Related Claims
 - [Animated e-books mediated preschool children's interactions with text similarly to adult facilitation, supporting group reading, collective anticipation, and peer social exchanges](ebooks-mediate-childrens-text-interactions.md) — related
-- [Dialogic reading favored significant gains on lexical diversity during play and total utterances during book reading, but not on four other measures (Dale et al., 1996)](dale-1996-significant-lexical-diversity-play-total-utterances-book-reading.md) — related
+- [Among children with language delays, mothers' dialogic reading led to greater lexical diversity in play and more utterances in book reading than conversational language training, with no difference on four other measures (Dale et al., 1996)](dale-1996-significant-lexical-diversity-play-total-utterances-book-reading.md) — related

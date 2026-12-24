@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2010 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In Mechanics, response rises from near chance before instruction to a maximum in week 6 (the last week of force instruction and the exam), then rapidly drops to near chance by quarter's end. [→ Clark 2010](#clark-2010)
+`q2 i?` In Mechanics, response rises from near chance before instruction to a maximum in week 6 (the last week of force instruction and the exam), then drops rapidly, with two of the three plotted questions ending just above chance at quarter's end. [→ Clark 2010](#clark-2010)
 
 ## Evidence
 

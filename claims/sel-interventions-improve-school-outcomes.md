@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SEL interventions improve attitudes, self-regulation, behaviour, and academic performance across reported effect-size ranges
-description: SEL interventions improve attitudes, self-regulation, behaviour, and academic performance across reported effect-size ranges
+title: "A review of meta-analyses links socio-emotional learning interventions with better attitudes, behaviour and academic performance, with effects from near zero to large"
+description: "A review of meta-analyses links socio-emotional learning interventions with better attitudes, behaviour and academic performance, with effects from near zero to large"
 id: sel-interventions-improve-school-outcomes
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Lucciarini, E., Carr, A., Bressoud, N., Boniwell, I., Audrin, C., Gay, P., & Burel, N. (2025). Evermore Wellbeing for Teens: A Scoping Review of Stand-alone and Brief Positive Psychology Interventions for Potential Use in Educational Settings. Educational Psychology Review. https://doi.org/10.1007/s10648-025-10033-3"
     author: "Lucciarini, E., Carr, A., Bressoud, N., Boniwell, I., Audrin, C., Gay, P., & Burel, N."
     q: 2
-    i: 0
+    i: "?"
     kind: review
     rigour: 2
 ---
 
-# SEL interventions improve attitudes, self-regulation, behaviour, and academic performance across reported effect-size ranges
+# A review of meta-analyses links socio-emotional learning interventions with better attitudes, behaviour and academic performance, with effects from near zero to large
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i0` A review of meta-analyses reports socio-emotional skills can be taught, with improvements ranging up to d = 0.93 in attitudes and d = 0.46 in academic performance. [→ Lucciarini 2025](#lucciarini-2025)
+`q2 i?` A review of meta-analyses, as summarised in this article, reports that socio-emotional skills can be taught, with effects of d = 0.07 to 0.93 on attitudes, d = 0.00 to 0.46 on self-regulation and d = 0.18 to 0.46 on academic performance. [→ Lucciarini 2025](#lucciarini-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Lucciarini, E., Carr, A., Bressoud, N., Boniwell, I., Audrin, C., Gay, P., & Burel, N. (2025). Evermore Wellbeing for Teens: A Scoping Review of Stand-alone and Brief Positive Psychology Interventions for Potential Use in Educational Settings. Educational Psychology Review. https://doi.org/10.1007/s10648-025-10033-3
 
-`q2 · i0` · `review · r2`
+`q2 · i?` · `review · r2`
 
-The review reports, citing Durlak et al. (2022)'s review of meta-analyses of educational interventions, "notable improvements in attitudes (d = 0.07 to d = 0.93), self-regulation (d = 0.00 to d = 0.46), prosocial behaviour (d = 0.11 to d = 0.39)"; academic performance effects ranged d = 0.18 to 0.46.
+The review reports, citing Durlak et al. (2022)'s review of meta-analyses of educational interventions, "notable improvements in attitudes (d = 0.07 to d = 0.93), self-regulation (d = 0.00 to d = 0.46), prosocial behaviour (d = 0.11 to d = 0.39)"; academic performance effects ranged d = 0.18 to 0.46. These figures are cited in the introduction and are not results of this scoping review, which adds that the authors note considerable heterogeneity.
 
 > "Their research demonstrates notable improvements in attitudes (d = 0.07 to d = 0.93), self-regulation (d = 0.00 to d = 0.46), prosocial behaviour (d = 0.11 to d = 0.39)"
 

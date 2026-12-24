@@ -46,4 +46,4 @@ Two multilevel meta-regression moderation analyses tested the a priori moderator
 
 ## Related Claims
 - [Teachers' antibullying attitudes are positively associated with intervention likelihood in hypothetical bullying scenarios (r = 0.48)](antibullying-attitudes-intervention-likelihood-positive.md) — related
-- [Teachers' perceived severity of bullying predicts their likelihood of reacting to incidents of aggression](perceived-severity-predicts-teacher-reaction.md) — related
+- [The more serious teachers judged bullying vignettes to be, the more likely they said they would respond](perceived-severity-predicts-teacher-reaction.md) — related

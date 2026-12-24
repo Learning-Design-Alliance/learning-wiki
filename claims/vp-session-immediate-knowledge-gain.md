@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.2196/jmir.3497"
     title: "Pantziaras I, Fors U, Ekblad S. (2015). Training With Virtual Patients in Transcultural Psychiatry: Do the Learners Actually Learn? Journal of Medical Internet Research. https://doi.org/10.2196/jmir.3497"
     author: Pantziaras I, Fors U, Ekblad S.
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2015 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Resident psychiatrists' mean knowledge test score rose significantly from pre-interaction to post-interaction after one virtual patient session on a traumatized refugee case. [→ Pantziaras I 2015](#pantziaras-i-2015)
+`q1 i?` Resident psychiatrists' mean knowledge test score rose significantly from pre-interaction to post-interaction after one virtual patient session on a traumatized refugee case. [→ Pantziaras I 2015](#pantziaras-i-2015)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Pantziaras I, Fors U, Ekblad S. (2015). Training With Virtual Patients in Transcultural Psychiatry: Do the Learners Actually Learn? Journal of Medical Internet Research. https://doi.org/10.2196/jmir.3497
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Prospective single-subject-design study in which 32 resident psychiatrists completed identical 11-item pre- and post-interaction knowledge tests around one virtual patient session, analyzed with the matched-pair t test. The post-interaction mean of 8.47 showed an "improvement of 1.03 points", significant overall (P<.001) and by gender (male P=.03, female P=.002).
+Prospective single-subject-design study in which 32 resident psychiatrists completed identical 11-item pre- and post-interaction knowledge tests around one virtual patient session, analyzed with the matched-pair t test. The post-interaction mean of 8.47 showed an "improvement of 1.03 points", significant overall (P<.001) and by gender (male P=.03, female P=.002). About 79 days later the 26 residents who took the follow-up test averaged 8.38, no longer significantly above their pre-interaction score.
 
 > "The mean post-interaction score was 8.47, demonstrating an improvement of 1.03 points, which was highly statistically significant overall (P<.001) and by gender (male: P=.03, female: P=.002)."
 

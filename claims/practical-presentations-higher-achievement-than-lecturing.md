@@ -54,5 +54,5 @@ Quasi-experiment with 92 ninth graders in four Shobak district schools (46 exper
 - [Prospective teachers in a department taught with CCCT scored higher on a curriculum-development test than those in another department taught by lecture (g = 0.839)](ccct-outperformed-lecture-achievement.md) — related
 - [Discussion strategy produces significantly better academic performance in Electrical Installation than lecture strategy](discussion-beats-lecture-electrical-installation.md) — related
 - [Class X students taught geography principles with the make a match model scored higher on the post-test than students taught with the conventional model](make-a-match-higher-posttest-geography-principles.md) — related
-- [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
+- [EFL student teachers taught a course with YouTube videos, discussion and slides scored higher on a content test than a group taught by lecture](youtube-integration-higher-efl-posttest-scores.md) — related
 - [Experiential learning produces higher problem-solving ability than direct instruction in accounting vocational college students](experiential-learning-beats-direct-instruction-problem-solving.md) — related

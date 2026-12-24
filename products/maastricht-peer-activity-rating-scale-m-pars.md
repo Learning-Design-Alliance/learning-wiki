@@ -22,7 +22,7 @@ The M-PARS is a 14-item, three-subscale peer-rating assessment developed and val
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Quality of individual contributions in PBL tutorial groups rose from pre-test to post-test only for students with a below-average initial score after midterm peer process feedback combined with goal setting, in one pre-post study with no comparison group](../claims/peer-process-feedback-improves-low-pretest-contributors.md) [+M]
+- [Peer-rated quality of contributions in PBL tutorial groups rose only for students with a low initial rating after midterm peer process feedback combined with goal setting, in one pre-post study with no comparison group](../claims/peer-process-feedback-improves-low-pretest-contributors.md) [+M]
 
 ## Related Products and Programmes
 -

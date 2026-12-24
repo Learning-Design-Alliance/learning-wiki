@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11251-025-09767-y"
     title: "Lena Asp, Alli Klapp, & Victoria Rolfe. (2026). Associations between student-perceived teaching quality and students’ mathematics confidence and mathematics achievement: A study of Swedish grade 4 TIMSS 2019. Instructional Science. https://doi.org/10.1007/s11251-025-09767-y"
     author: "Lena Asp, Alli Klapp, & Victoria Rolfe"
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In the final model C5 with background controls, classroom management remains significantly associated with mathematics achievement (0.07**w; 0.18*b), with the classroom-level estimate reduced from Model C1. [→ Lena Asp 2026](#lena-asp-2026)
+`q2 i?` With controls for books at home, language and gender, classroom management stays significantly associated with mathematics achievement (standardised coefficients 0.07 at student level and 0.18 at classroom level); the classroom-level estimate was 0.42 without the controls. [→ Lena Asp 2026](#lena-asp-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Lena Asp, Alli Klapp, & Victoria Rolfe. (2026). Associations between student-perceived teaching quality and students’ mathematics confidence and mathematics achievement: A study of Swedish grade 4 TIMSS 2019. Instructional Science. https://doi.org/10.1007/s11251-025-09767-y
 
-`q3 · i?` · `associational · r3`
+`q2 · i?` · `associational · r3`
 
-Final MSEM Model C5 added BOOKS, LANG and GENDER controls. The study reports classroom management "substantially and significantly associated with mathematics achievement", with the aggregated estimate decreasing from 0.42***b to 0.18*b after controls; no effect size is printed.
+Final MSEM Model C5 added BOOKS, LANG and GENDER controls. The study reports classroom management "substantially and significantly associated with mathematics achievement", with the aggregated estimate decreasing from 0.42***b to 0.18*b after controls; these are standardised coefficients from cross-sectional survey data.
 
 > "Considering the significant estimates, in model C5, classroom management is substantially and significantly associated with mathematics achievement. The aggregated classroom management (0.18*b) decreased from model C1 (0.42***b)."
 

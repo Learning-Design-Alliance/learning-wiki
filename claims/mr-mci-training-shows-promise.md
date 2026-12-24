@@ -45,7 +45,7 @@ Overall conclusion drawn from the exploratory multi-method study comparing MR tr
 
 
 ## Related Claims
-- [MR training produces considerably lower social presence than real-life exercises, with slightly lower physical presence](mr-lower-social-presence-than-rle.md) — related
+- [Medical first responders in mixed reality training reported considerably lower social presence, and slightly lower physical presence, than those in real-life exercises](mr-lower-social-presence-than-rle.md) — related
 - [MR and RLE groups report similar stress, exhaustion, and self-efficacy levels after mass casualty incident training](mr-rle-similar-stress-exhaustion-self-efficacy.md) — related
 - [Perceived learning gains are moderate for MR participants and high for RLE participants](mr-moderate-rle-high-learning-gains.md) — related
 - [Qualitative data indicate a need to improve interaction opportunities with virtual patients in MR training](mr-needs-improved-virtual-patient-interaction.md) — related

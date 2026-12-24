@@ -47,4 +47,4 @@ Post-test comparison in a pre-test/post-test control group design with 179 unive
 ## Related Claims
 - [Blended instruction produced more positive attitudes toward music learning than face-to-face instruction](blended-music-course-more-positive-attitudes-than-ftf.md) — related
 - [University students in a blended learning German course showed significantly greater achievement gains than students in a traditional face-to-face course over 10 weeks](blended-learning-greater-german-achievement-gains.md) — related
-- [The performance gap between blended-teaching and control groups widens significantly over the course of the intervention](rg-uclass-performance-gap-widens-over-time.md) — related
+- [The test-score gap between a class taught with a blended platform and a conventionally taught class was larger at the end of the course than at the first test](rg-uclass-performance-gap-widens-over-time.md) — related

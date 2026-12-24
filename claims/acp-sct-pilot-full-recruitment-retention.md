@@ -47,7 +47,7 @@ Feasibility evaluation of the ACP-SCT pilot with twelve hemodialysis nurses recr
 ## Related Claims
 - [Participants rated the ACP-SCT program beneficial for ACP discussions, scoring it 5 to 9 on a 0-10 scale with a mean of 7.8](acp-sct-benefit-rating-mean-7-8.md) — related
 - [Expert validation rated the ACP-SCT program content with an average Content Validity Index of 0.89](acp-sct-cvi-0-89-expert-validity.md) — related
-- [Participants reported improved communication skills after ACP-SCT, including patient listening, inferring message meanings, and responding to emotions](acp-sct-self-reported-communication-gains.md) — related
+- [Nurses reported improved communication skills after an advance care planning simulation course (ACP-SCT), including patient listening, inferring message meanings, and responding to emotions](acp-sct-self-reported-communication-gains.md) — related
 - [Care home providers' ACP competency scores rose significantly from pre-test to post-test after completing the ACP workshop, in one uncontrolled pre-post assessment](acp-workshop-increases-competency-care-home-staff.md) — related
 - [A three-hour standardised patient scenario workshop is feasible to deliver to a full second-year physiotherapy cohort, with high recruitment, retention and survey response rates](sp-workshop-feasible-recruitment-retention.md) — related
 - [The revised inter-professional dementia care course is feasible, with all components carried out as planned and near-full attendance in a pilot with 10 medical and 8 nursing students](komppidem-course-feasibility-pilot.md) — a narrower finding that bears on this claim

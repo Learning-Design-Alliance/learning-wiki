@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2016
 sources:
-  - id: relations-between-the-worked-example-and-generation-effects-on-immediate-and-delayed-tests-2016
+  - id: chen-2016
     resource: "https://doi.org/10.1016/j.learninstruc.2016.06.007"
-    title: "Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests. (2016). Submitted 29/01/2016. https://doi.org/10.1016/j.learninstruc.2016.06.007"
-    author: Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests
+    title: "Chen, O., Kalyuga, S., & Sweller, J. (2016). Relations between the worked example and generation effects on immediate and delayed tests. Learning and Instruction, 45, 20-30. https://doi.org/10.1016/j.learninstruc.2016.06.007"
+    author: "Chen, O., Kalyuga, S., & Sweller, J."
     q: 2
     i: "?"
     kind: causal

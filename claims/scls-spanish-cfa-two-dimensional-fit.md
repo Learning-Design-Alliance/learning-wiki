@@ -46,7 +46,7 @@ Confirmatory factor analysis using generalised least squares in EQS 6.2 on the 4
 
 ## Related Claims
 - [Confirmatory factor analysis supports a three-factor structure for the Turkish-adapted Simulation Self-Report Cognitive Load Measurement Tool 2.0 with acceptable-to-good fit](turkish-clt-tool-cfa-three-factor-fit.md) — related
-- [Confirmatory factor analysis supports STRICT's construct validity with acceptable fit indices](strict-cfa-acceptable-fit.md) — related
+- [STRICT, an 18-item student questionnaire on how often clinical teachers use four kinds of teaching practice, showed acceptable model fit at one Australian medical school](strict-cfa-acceptable-fit.md) — related
 - [The Turkish-adapted Mindfulness in Teaching scale confirms its two-dimensional structure with adequate fit in the study sample](mindfulness-in-teaching-scale-turkish-cfa.md) — related
 - [Confirmatory factor analysis supports a three-factor structure of the six-item PtBL rubric with good fit](cfa-three-factor-rubric-good-fit.md) — related
 - [Confirmatory factor analysis supports retaining the ANTSdk four-category, 16-element structure in the Turkish version](antstr-cfa-four-category-structure-confirmed.md) — related

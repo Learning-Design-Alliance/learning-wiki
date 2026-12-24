@@ -39,7 +39,7 @@ Because mastery learning requires unlimited deliberate practice until the minimu
 ## Claims
 
 - [Two pre-clinical students with very limited clinical exposure did not reach mastery after more than four post-testing attempts within a two-hour session, in one single-group pre-post study.](../claims/sbml-requires-time-unlimited-deliberate-practice.md) [+W]
-- [Fellows required an average of 4.5 training sessions (about 90 minutes of individualized bedside instruction) to reach the mastery learning standard, and 7 of 11 recruited fellows met it](../claims/mastery-learning-sessions-to-mps-echocardiography.md) [+W]
+- [Seven of 11 critical care fellows met a mastery standard for bedside echocardiographic measurement, after an average of 4.5 individual training sessions (about 90 minutes)](../claims/mastery-learning-sessions-to-mps-echocardiography.md) [+W]
 - [Novices reach the minimum passing LISA-AT score of 39/40 in a median of 6 attempts (range 4–9) within one 90-minute simulation session with per-attempt feedback](../claims/lisa-at-mastery-six-attempts.md) [~W]
 
 ## Related Strategies

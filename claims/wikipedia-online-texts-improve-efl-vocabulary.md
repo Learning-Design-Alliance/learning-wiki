@@ -51,7 +51,7 @@ Randomised experiment: 36 intermediate female EFL learners aged 16 to 22 at a la
 
 ## Related Claims
 - [Teaching vocabulary through TMM software produced significantly higher post-test vocabulary scores than conventional instruction in Iranian intermediate EFL learners](tmm-call-outperforms-conventional-vocabulary-instruction.md) — related
-- [A storytelling approach produced significantly higher vocabulary posttest scores than traditional instruction for young Iranian EFL learners](storytelling-approach-vocabulary-posttest-advantage-young-efl.md) — related
+- [Young Iranian EFL learners taught with a storytelling approach scored higher on a vocabulary posttest than a control group](storytelling-approach-vocabulary-posttest-advantage-young-efl.md) — related
 - [Authentic-video instruction produced significantly higher post-test prosodic ability than traditional instruction for Iranian intermediate EFL learners](authentic-videos-improve-prosodic-ability.md) — related
 - [Iranian intermediate EFL learners who learned adjectives through authentic tasks outperformed learners who studied dictionary extracts on a vocabulary post-test](authentic-task-outperformed-dictionary-extract-adjectives.md) — related
 - [Authentic video materials significantly improve vocabulary learning of Iranian EFL learners compared with no video treatment](authentic-video-improves-efl-vocabulary.md) — related

@@ -39,7 +39,6 @@ The article argues that the transition from student to researcher often meets di
 - understanding the helium-3 spin-echo spectrometer
 
 ### Claims
-- [Pilot Summer Programme Prototype Assignments 10 Weeks](../claims/pilot-summer-programme-prototype-assignments-10-weeks.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

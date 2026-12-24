@@ -22,7 +22,7 @@ A 19-item, 6-point Likert self-report assessment developed by Chenghui Chen for 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Metacognitive regulation of interactive metadiscourse strategies significantly predicts L2 argumentative writing performance, explaining about 11.3% of variance](../claims/mrim-predicts-l2-argumentative-writing-performance.md) [+M]
+- [Chinese university students' self-reported metacognitive regulation of interactive metadiscourse strategies predicts L2 argumentative writing scores, explaining about 11.3% of variance](../claims/mrim-predicts-l2-argumentative-writing-performance.md) [+M]
 
 ## Related Products and Programmes
 

@@ -49,7 +49,7 @@ A quasi-experimental comparison with non-gifted 6th graders in a public school (
 
 ## Related Claims
 - [The differentiation approach significantly increased mathematics achievement of gifted students compared with the Ministry of National Education curriculum.](differentiation-approach-beats-national-curriculum-gifted.md) — related
-- [The newly developed differentiation approach significantly increased mathematics achievement of gifted students compared with the Program for Noticing Individual Skills.](differentiation-approach-beats-pnis-gifted-achievement.md) — related
-- [The differentiation approach significantly increased mathematics achievement of gifted students compared with the Purdue model.](differentiation-approach-beats-purdue-model-gifted.md) — related
+- [Gifted 6th graders taught with a new differentiation approach outscored a small comparison group taught with the Program for Noticing Individual Skills in mathematics](differentiation-approach-beats-pnis-gifted-achievement.md) — related
+- [Gifted 5th graders taught with a new differentiation approach outscored a comparison group taught with the Purdue model on a ratio and proportion test](differentiation-approach-beats-purdue-model-gifted.md) — related
 - [A differentiated mathematics program significantly increased the mathematics attitudes of fifth-grade gifted students from pre-test to post-test](differentiated-math-program-increases-gifted-attitude.md) — related
 - [Deferring formal arithmetic to grade 6: experimental students caught up to regularly taught students in algorithmic ability within 4 months](benezet-deferred-arithmetic-4-month-catchup.md) — related

@@ -39,7 +39,7 @@ The article concludes that because live lectures and videos produced similar lea
 ## Claims
 
 - [Teaching dental ergonomics significantly improves students' theoretical knowledge regardless of whether live lectures or videos come first](../claims/ergonomics-teaching-significant-knowledge-gain.md) [+W]
-- [Live lectures and videos produce similar learning outcomes in dental ergonomics, with no statistically significant difference between formats](../claims/live-lectures-videos-similar-ergonomics-outcomes.md) [+W]
+- [Live lectures and videos produced similar knowledge test scores in dental ergonomics, with no statistically significant difference between formats](../claims/live-lectures-videos-similar-ergonomics-outcomes.md) [+W]
 - [No statistically significant difference in knowledge gains between live, flipped video, and interactive flipped methods (η² = 0.009)](../claims/no-between-group-difference-three-teaching-methods.md) [+W]
 - [All three teaching methods (live, flipped video, interactive flipped) produced statistically significant pre-to-post knowledge gains in a single dental lecture](../claims/three-methods-significant-pre-post-gains-dental-lecture.md) [+W]
 - [Virtual flipped learning produced no significant difference in short-term recall learning performance compared with virtual traditional live-video lectures in a dental orthodontics pilot crossover trial](../claims/vfl-vtl-no-learning-performance-difference-dental-pilot.md) [+W]

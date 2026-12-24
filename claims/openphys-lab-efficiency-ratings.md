@@ -45,5 +45,4 @@ Efficiency-in-experiment-execution Likert item (1 = Not Beneficial, 5 = Very Ben
 
 
 ## Related Claims
-- [Undergraduate physics students unanimously rated online pre-lab simulations as beneficial and would recommend them as a regular pre-lab practice tool](openphys-unanimous-benefit-recommendation.md) — related
-- [Students reported that pre-lab simulations improved conceptual understanding and confidence before physical experiments](openphys-understanding-confidence-gains.md) — related
+- [Physics students at one college reported that pre-lab simulations helped them understand concepts and feel more confident before physical experiments, with no test of learning reported](openphys-understanding-confidence-gains.md) — related

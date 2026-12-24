@@ -39,7 +39,7 @@ The paper recommends adding deception so the observation is even more unexpected
 ## Claims
 
 - [Cognitive conflict — a situation that cannot be accounted for within existing preconceptions — is a process that triggers conceptual change](../claims/cognitive-conflict-triggers-conceptual-change.md) [+W]
-- [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations require active prediction to be effective](../claims/passive-observation-demonstrations-no-learning-gain.md) [~W]
+- [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations need to engage students actively, for instance by having them predict the outcome](../claims/passive-observation-demonstrations-no-learning-gain.md) [~W]
 
 ## Related Strategies
 

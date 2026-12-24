@@ -39,7 +39,7 @@ The authors offer the MRIM scale as "a new tool for teaching and researching L2 
 ## Claims
 
 - [Monitoring of interactive metadiscourse has the strongest predictive power among the three MRIM strategies for L2 argumentative writing](../claims/mim-strongest-predictor-of-l2-writing.md) [+W]
-- [Metacognitive regulation of interactive metadiscourse strategies significantly predicts L2 argumentative writing performance, explaining about 11.3% of variance](../claims/mrim-predicts-l2-argumentative-writing-performance.md) [+W]
+- [Chinese university students' self-reported metacognitive regulation of interactive metadiscourse strategies predicts L2 argumentative writing scores, explaining about 11.3% of variance](../claims/mrim-predicts-l2-argumentative-writing-performance.md) [+W]
 
 ## Related Strategies
 

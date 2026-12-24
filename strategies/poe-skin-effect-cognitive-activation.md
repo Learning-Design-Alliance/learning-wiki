@@ -41,7 +41,7 @@ The article recommends integrating the demonstration into lecture via a Predict�
 ## Claims
 
 - [Making predictions in predict-observe-explain demonstrations is associated with more accurate outcome reporting and better retention, but causality is unisolated](../claims/poe-prediction-associated-better-reporting-retention.md) [+W]
-- [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations require active prediction to be effective](../claims/passive-observation-demonstrations-no-learning-gain.md) [+W]
+- [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations need to engage students actively, for instance by having them predict the outcome](../claims/passive-observation-demonstrations-no-learning-gain.md) [+W]
 
 ## Related Patterns
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern

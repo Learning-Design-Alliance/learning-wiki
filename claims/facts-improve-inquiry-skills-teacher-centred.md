@@ -66,6 +66,6 @@ Paired-sample t-test comparing pre-test and post-test within each group; experim
 ## Related Claims
 - [Only the designing-experiments inquiry skill improved significantly, and its gain correlates with the highest frequency of FACT use](designing-experiments-skill-significant-gain.md) — a narrower finding that bears on this claim
 - [Upper-secondary students show a low initial level of inquiry skills under prevalent teacher-centred teaching](low-initial-inquiry-skills-slovak-students.md) — related
-- [A teacher-led sourcing intervention increased upper secondary students' use of source features in search queries during online inquiry](sourcing-intervention-improves-search-queries.md) — related
+- [Upper secondary students taught a teacher-led sourcing unit used source features in search queries more often at post-test than a non-randomised comparison group](sourcing-intervention-improves-search-queries.md) — related
 - [The inquiry-based instruction group scored significantly higher than the traditional-approach group on the post-test of scientific process skills](inquiry-group-higher-post-test-spst.md) — related
 - [Pre-service science teachers' scientific process skills rose significantly from pretest to post-test within the experimental group during inquiry-based instruction in a university biology laboratory](inquiry-instruction-improved-preservice-spst-pre-post.md) — related

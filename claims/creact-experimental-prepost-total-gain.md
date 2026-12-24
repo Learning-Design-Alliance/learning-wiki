@@ -46,9 +46,9 @@ Dependent samples t-test within the 19-student CREACT group after four weeks of 
 
 ## Related Claims
 - [Control group showed no significant total creativity gain, improving significantly only on fluency](control-group-no-total-creativity-gain.md) — related
-- [Within the CREACT group, flexibility and originality improved significantly while fluency and elaboration did not](creact-experimental-subcomponent-mixed-gains.md) — a narrower finding that bears on this claim
-- [Twenty-three 5th graders' creativity scores rise after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (effect size .71)](creact-improves-creative-thinking-drawing-arts.md) — related
-- [Experimental-group students' learning achievement and creative thinking posttest scores were significantly higher than their pretest scores after learning with the model](model-pretest-posttest-gains-creative-thinking-achievement.md) — related
+- [Seventh graders taught ecosystem topics with the creative reversal act scored higher on flexibility and originality after the unit than before, while fluency and elaboration did not change significantly](creact-experimental-subcomponent-mixed-gains.md) — a narrower finding that bears on this claim
+- [Twenty-three 5th graders' creativity scores rose after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (eta squared .71)](creact-improves-creative-thinking-drawing-arts.md) — related
+- [Ninth-graders' mathematics achievement and creative thinking scores were higher after 30 hours with a creative-thinking teaching model than before, in one group without a comparison for the gain](model-pretest-posttest-gains-creative-thinking-achievement.md) — related
 - [Creative action increased in both experimental groups, with learners working creatively only fragmentally rising sharply](creative-action-increased-experimental-groups.md) — related
 - [Total pre-post scores rise significantly and consistently across two annual cohorts](vps-total-score-increase-two-cohorts.md) — related
 - [A 13-week creativity course produced significant pre-post CEDA gains in fluidity, flexibility and usefulness but not originality among engineering students](ind8108-ceda-significant-gains-fluidity-flexibility-usefulness-not-originality.md) — related

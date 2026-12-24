@@ -47,6 +47,6 @@ RVE analyses of trained-item effect sizes (reading: 9 effect sizes from 5 studie
 ## Related Claims
 - [Morphology instruction produces small-to-moderate improvements in children's reading outcomes at immediate post-test](morphology-instruction-improves-reading-posttest.md) — related
 - [Morphology instruction produces small-to-moderate improvements in children's spelling outcomes at immediate post-test](morphology-instruction-improves-spelling-posttest.md) — a broader claim this one bears on
-- [Transfer to untrained words occurs for spelling but not for reading outcomes](morphology-transfer-untrained-words-spelling-not-reading.md) — related
+- [Morphology instruction shows a significant effect on spelling untrained words, but the effect on reading untrained words is not statistically reliable](morphology-transfer-untrained-words-spelling-not-reading.md) — related
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — a broader claim this one bears on
 - [Instructional moderators: effects significant against passive controls and for researcher-delivered, high-dose, and experimenter-designed trained-item tasks, but moderator contrasts not significant](morphology-moderators-control-type-dose-instructor-task.md) — related

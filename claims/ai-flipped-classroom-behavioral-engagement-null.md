@@ -53,7 +53,7 @@ The review reports, citing Hava (2021), that "behavioral engagement showed no si
 - [The AI-enhanced flipped classroom improves comprehensive assessment and pre-class preparation/PPT quality over the flipped classroom, but not in-class presentation performance or professional knowledge mastery](ai-flipped-boundary-deep-mastery.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — related
 - [No significant main effect of learning approach on behavioral, emotional, or cognitive engagement](no-main-effect-learning-approach-engagement.md) — related
-- [Flipped classroom shows significant positive effects across class sizes, with the largest reported effect for medium-sized classes](flipped-classroom-class-size-moderation.md) — related
+- [Flipped classrooms improved college students' performance in small, medium and large classes, with no significant difference between class sizes](flipped-classroom-class-size-moderation.md) — related
 - [PBL and flipped classrooms frequently show better post-test performance and knowledge retention than traditional methods](pbl-flipped-better-post-test-performance.md) — related
 - [A little-and-often assessment approach enhances learner engagement and achievement in flipped classrooms](little-and-often-assessment-enhances-engagement-achievement.md) — related
 - [Students given AI-assisted microlearning reported higher cognitive, behavioral, emotional and social engagement than students given traditional online materials](ai-microlearning-engagement-components.md) — related

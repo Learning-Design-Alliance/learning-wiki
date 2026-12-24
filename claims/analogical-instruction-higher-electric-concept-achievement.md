@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Analogical instruction produced significantly higher electric concept achievement than traditional instruction in 11th-grade physics
-description: Analogical instruction produced significantly higher electric concept achievement than traditional instruction in 11th-grade physics
+title: "An 11th-grade physics class taught with analogies scored higher on an electric concept test than a class taught traditionally"
+description: "An 11th-grade physics class taught with analogies scored higher on an electric concept test than a class taught traditionally"
 id: analogical-instruction-higher-electric-concept-achievement
 status: review
 generated:
@@ -12,7 +12,7 @@ newest_evidence: 2012
 source_checked: 2026-11-05
 sources:
   - id: ugur-et-al-2012
-    resource: "http://www.akademikplus.com/eujer/index.html"
+    resource: "https://eric.ed.gov/?id=EJ1086344"
     title: "Gokhan Ugur, Refik Dilber, Yasemin Senpolat, Bahattin Duzgun. (2012). The Effects of Analogy on Students' Understanding of Direct Current Circuits and Attitudes towards Physics Lessons. European Journal of Educational Research, 1(3), 211-223. https://eric.ed.gov/?id=EJ1086344"
     author: Gokhan Ugur, Refik Dilber, Yasemin Senpolat, Bahattin Duzgun
     q: 2
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Analogical instruction produced significantly higher electric concept achievement than traditional instruction in 11th-grade physics
+# An 11th-grade physics class taught with analogies scored higher on an electric concept test than a class taught traditionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -38,7 +38,7 @@ Gokhan Ugur, Refik Dilber, Yasemin Senpolat, Bahattin Duzgun. (2012). The Effect
 
 `q2 · i?` · `causal · r1`
 
-Independent group t-test comparing post Electric Concept Test scores in a non-equivalent control group design with 51 students; the analogy group "showed better performance than control group’s students", a significant difference favoring the experimental group, while pre-test scores showed no statistical difference between groups.
+Independent group t-test comparing post Electric Concept Test scores in a non-equivalent control group design with 51 students in two classes of the same teacher, one class per condition; the analogy group "showed better performance than control group’s students", a significant difference favoring the experimental group, while pre-test scores showed no statistical difference between groups.
 
 > "After treatment, experimental group’s students showed better performance than control group’s students. This su ccess ratio caused significant statist i- cal difference favor of experimental group (P<0.05)."
 

@@ -39,7 +39,6 @@ The article lays out a stepwise preparation program for moving simulated-person 
 ## Claims
 
 - [Students report the digital SP cases were realistic and would recommend the course to others](../claims/digital-sp-cases-realistic-recommendable.md) [+W]
-- [Students rate digital simulated-person communication seminars highly, with 63% giving a very good and 37% a good overall grade](../claims/digital-sp-seminars-high-student-acceptance.md) [+W]
 - [A critical point of digital SP seminars is “dummy presence”: students dial in but are not present at the device, which lecturers cannot see when cameras are off](../claims/dummy-presence-problem-digital-sp-seminars.md) [-W]
 - [Simulated persons show a descriptively positive attitude towards digital teaching](../claims/sp-positive-attitude-digital-teaching.md) [+W]
 

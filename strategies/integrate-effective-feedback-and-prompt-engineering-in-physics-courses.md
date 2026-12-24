@@ -42,7 +42,7 @@ Based on the finding that students overwhelmingly preferred feedback from struct
 
 ## Claims
 
-- [Students overwhelmingly prefer AI feedback generated from structured prompts, ranking feedback from the prompt combining prompt engineering with effective-feedback principles first and self-crafted-prompt feedback last](../claims/students-prefer-structured-prompt-feedback.md) [+W]
+- [Physics students ranked AI feedback from a prompt combining prompt engineering with effective-feedback principles as most useful, and feedback from their own prompts as least useful](../claims/students-prefer-structured-prompt-feedback.md) [+W]
 - [Introductory physics students most often rank AI feedback generated from a prompt combining prompt-engineering techniques with effective-feedback principles as most useful](../claims/students-prefer-ai-feedback-from-engineered-effective-prompts.md) [+W]
 - [Feedback generated from students' self-crafted prompts is the least preferred choice](../claims/self-crafted-prompt-feedback-least-preferred.md) [+W]
 - [Student-crafted AI prompts typically evidence only a subset of foundational prompt-engineering techniques, with role-based prompting and delimiters almost entirely absent](../claims/student-prompts-subset-foundational-techniques.md) [+W]

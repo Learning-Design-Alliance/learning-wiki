@@ -45,7 +45,7 @@ Inductive qualitative content analysis (Mayring) of open-ended responses from MR
 
 
 ## Related Claims
-- [MR training produces considerably lower social presence than real-life exercises, with slightly lower physical presence](mr-lower-social-presence-than-rle.md) — related
+- [Medical first responders in mixed reality training reported considerably lower social presence, and slightly lower physical presence, than those in real-life exercises](mr-lower-social-presence-than-rle.md) — related
 - [MR-MCI training shows promise in preparing medical first responders for mass casualty incidents and may increase training frequency](mr-mci-training-shows-promise.md) — related
 - [Perceived learning gains are moderate for MR participants and high for RLE participants](mr-moderate-rle-high-learning-gains.md) — related
 - [Expert evaluation found the virtual patient realistic and immediate ACT feedback increased therapists' awareness of intervention choices](expert-evaluation-realism-and-feedback-awareness.md) — related

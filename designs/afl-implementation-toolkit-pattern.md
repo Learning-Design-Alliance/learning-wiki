@@ -40,7 +40,6 @@ In the experimental condition the article implemented assessment for learning th
 
 ### Claims
 - [Afl Improves Esp Achievement Premedical](../claims/afl-improves-esp-achievement-premedical.md) [+M]
-- [Afl Positive Student Attitudes Esp](../claims/afl-positive-student-attitudes-esp.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

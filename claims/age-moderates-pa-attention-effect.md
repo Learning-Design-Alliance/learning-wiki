@@ -50,7 +50,7 @@ Review's discussion of Caterino & Polak (1999), a school experiment with 177 chi
 
 ## Related Claims
 - [Evidence for effects of acute bouts of physical activity on children's attention is weak and inconclusive](acute-physical-activity-children-attention-weak-evidence.md) — related
-- [School-setting studies show no overall significant difference between active and classroom lessons, but subgroup effects emerge](school-setting-acute-pa-attention-subgroups.md) — related
+- [School studies show no overall difference in attention between active and classroom lessons, though single studies found gains for ages 9–10 and for coordinative exercise](school-setting-acute-pa-attention-subgroups.md) — related
 - [Age moderates exercise effects in opposite directions: adolescents benefit more for inhibitory control, younger children more for working memory](age-moderates-exercise-effects-opposite-directions.md) — related
 - [Type of PA may moderate acute effects: coordinative exercises outperformed a normal PE lesson of the same intensity](coordinative-exercises-attention-advantage.md) — related
 - [Five of six laboratory studies found significant effects of acute PA on cognitive control of attention, mainly on accuracy not reaction time](laboratory-studies-acute-pa-attention-accuracy.md) — related

@@ -65,6 +65,6 @@ The same systematic review of RCTs in poor readers, as reported in the article. 
 
 ## Related Claims
 - [Phonics instruction has a small but statistically confirmed effect for children with reading disabilities, while Orton-Gillingham structured-literacy programs show positive but non-significant effects](structured-literacy-interventions-help-struggling-readers.md) — possibly the same claim (merge candidate)
-- [The Torgerson et al. (2006) meta-analysis of randomized controlled trials found almost no strong evidence for systematic phonics](torgerson-rct-meta-analysis-weak-evidence-phonics.md) — reports the opposite
+- [The Torgerson et al. (2006) meta-analysis of randomized trials of systematic phonics concluded that none of its findings rested on strong evidence, because there were too few trials](torgerson-rct-meta-analysis-weak-evidence-phonics.md) — reports the opposite
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — related
 - [Among treatments for children and adolescents with reading disabilities, systematic phonics instruction is the only one with statistically confirmed efficacy on reading and spelling](phonics-only-statistically-confirmed-reading-approach.md) — possibly the same claim (merge candidate)

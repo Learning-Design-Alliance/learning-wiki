@@ -14,9 +14,9 @@ sources:
     resource: "https://doi.org/10.1007/s11145-018-9922-x"
     title: "Maria Päivinen, Kenneth Eklund, Riikka Hirvonen, Timo Ahonen, & Noona Kiuru. (2019). The role of reading difficulties in the associations between task values, efficacy beliefs, and achievement emotions. Reading and Writing 32, 1723–1746. https://doi.org/10.1007/s11145-018-9922-x"
     author: "Maria Päivinen, Kenneth Eklund, Riikka Hirvonen, Timo Ahonen, & Noona Kiuru"
-    q: 3
+    q: 2
     i: 3
-    kind: causal
+    kind: associational
     rigour: 2
 ---
 
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` For students with Severe RD, higher attainment value predicted more positive emotions during the reading task (β = .61, p = .016), with no relation for No RD or Mild RD students. [→ Maria Päivinen 2019](#maria-paivinen-2019)
+`q2 i3` For students with Severe RD, higher attainment value predicted more positive emotions during the reading task (β = .61, p = .016), with no relation for No RD or Mild RD students. [→ Maria Päivinen 2019](#maria-paivinen-2019)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Maria Päivinen, Kenneth Eklund, Riikka Hirvonen, Timo Ahonen, & Noona Kiuru. (2019). The role of reading difficulties in the associations between task values, efficacy beliefs, and achievement emotions. Reading and Writing 32, 1723–1746. https://doi.org/10.1007/s11145-018-9922-x
 
-`q3 · i3` · `causal · r2`
+`q2 · i3` · `associational · r2`
 
-General linear model follow-up analyses in the Results section of the randomized reading-task experiment (N = 128) show the RD-moderated attainment value effect: "a higher attainment value was related to more positive emotions during the reading task (β = .61" for Severe RD only; the attainment value × RD group interaction was significant, F(1, 117) = 4.23, p = .04, partial η2 = .04.
+Sixth-graders (N = 128; 31 with Severe RD) rated their attainment value before a reading task and their emotions before and after it. They were randomized to an easier or harder task, but attainment value was measured, not assigned. General linear model follow-up analyses show the RD-moderated attainment value effect: "a higher attainment value was related to more positive emotions during the reading task (β = .61" for Severe RD only; the attainment value × RD group interaction was significant, F(1, 117) = 4.23, p = .04, partial η2 = .04.
 
 > "The follow-up analyses indicated that, for students with Severe RD, a higher attainment value was related to more positive emotions during the reading task (β = .61, SE = 0.24; t = 2.58, p = .016), whereas attainment value was not related to positive emotions among students with No RD (β = .02, SE = 0.16; t = 0.11, p = .91) or Mild RD (β = .17, SE = 0.19; t = 0.88, p = .39)."
 

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: jabbour-2014
-    resource: "https://informatica.vu.lt/journal/informatics-in-education"
-    title: "Khayrazad Kari Jabbour. (2014). An Analysis of the Effect of Mobile Learning on Lebanese Higher Education. Informatics in Education, 13(1), 1–15. https://informatica.vu.lt/journal/informatics-in-education"
+    resource: "https://eric.ed.gov/?id=EJ1064345"
+    title: "Khayrazad Kari Jabbour. (2014). An Analysis of the Effect of Mobile Learning on Lebanese Higher Education. Informatics in Education, 13(1), 1–15. https://eric.ed.gov/?id=EJ1064345"
     author: Khayrazad Kari Jabbour
     q: 2
     i: "?"
@@ -51,6 +51,6 @@ Problems in the article itself, found on checking this page against it: Table 5 
 - [In a course section using 3G mobile devices, the instructor's role was observed to shift from presenter of knowledge towards facilitator, with altered planning and class structure, though lecturing remained the main approach](mobile-use-shifts-lecturer-to-facilitator.md) — related
 - [Mobile-3G classroom use produced off-task use, network difficulties and classroom-design problems, and network troubles were linked to reduced student liking](mobile-classroom-issues-off-task-network-design.md) — related
 - [Students in flipped college algebra sections scored significantly higher on the final exam than students in lecture-based control sections (p = .0143)](flipped-college-algebra-higher-final-exam-scores.md) — a broader claim this one bears on
-- [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — a broader claim this one bears on
+- [EFL student teachers taught a course with YouTube videos, discussion and slides scored higher on a content test than a group taught by lecture](youtube-integration-higher-efl-posttest-scores.md) — a broader claim this one bears on
 - [Pre-service teachers taught with flipped learning scored significantly higher than lecture-taught peers on the first, second and final exams, but not on final grade](flipped-learning-higher-exam-scores-preservice-teachers.md) — a broader claim this one bears on
 - [Undergraduate students in online sections using asynchronous peer text discussion scored significantly higher on course exams than students in a classroom section using synchronous lecture-discussion (d = 0.66)](asynchronous-discussion-online-sections-higher-exam-scores.md) — related

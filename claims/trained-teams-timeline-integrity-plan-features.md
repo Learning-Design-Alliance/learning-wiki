@@ -42,10 +42,10 @@ Descriptive analysis of solution implementation plans for 57 new problems discus
 > "Although both trained and untrained teams identified a person responsible for solution implementation plans, trained teams identified a timeline and discussed implementation integrity (i.e., what, when, and who) more than untrained teams (see Table 2)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article defines untrained/trained as before/after training in its table notes, and its sentence on 95.8%/96.8% presents column shares as if they were rates.
 
 ## Related Claims
 - [TIPS-trained school teams define problems with greater precision (who, what, where, when, why) than untrained teams](tips-trained-teams-greater-problem-precision.md) — related
-- [Trained teams specify intended goal changes and timelines far more often than untrained teams (95.8% and 96.8% vs 4.2% and 3.2%)](trained-teams-goals-timelines-specification.md) — related
+- [When school problem-solving teams set a goal or a timeline for a problem, it was nearly always a trained team that did so (95.8% and 96.8% of cases)](trained-teams-goals-timelines-specification.md) — related
 - [Trained teams use more reward elements and fewer system-change elements, and fewer solution steps overall, than untrained teams](trained-teams-solution-element-patterns.md) — related
 - [After TIPS professional development, teams were more likely to define problems with precision, set implementation goals, and document implementation integrity and summative evaluation decisions](tips-pd-problem-processing-steps.md) — related

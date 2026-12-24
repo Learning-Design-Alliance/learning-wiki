@@ -39,7 +39,7 @@ sources:
 
 `q2 i?` The chapter reports, citing Agarwal et al. (2014), that of 1408 surveyed students 92% viewed classroom retrieval practice positively and 72% said it helped them feel less nervous about exams. [→ Karpicke 2017](#karpicke-2017)
 
-`q2 i?` Survey data cited from Agarwal et al. (2014) show frequent retrieval practice reduced test anxiety for nearly 75% of students, which the practice guide used to emphasize retrieval practice is not high-stakes assessment. [→ Pooja K. Agarwal 2024](#pooja-k-agarwal-2024)
+`q2 i?` In survey data cited from Agarwal et al. (2014), nearly 75% of students reported less test anxiety with frequent retrieval practice, a result the author's practice guide used to stress that retrieval practice is not a high-stakes assessment. [→ Pooja K. Agarwal 2024](#pooja-k-agarwal-2024)
 
 ## Evidence
 
@@ -59,7 +59,7 @@ Pooja K. Agarwal. (2024). Personal reflections on science communication and shar
 
 `q2 · i?` · `theoretical · r2`
 
-The commentary reports survey data attributed to Agarwal et al. (2014), presented in the practice guide as a pie chart showing reduced test anxiety for nearly 75% of students. The percentage is descriptive; no effect size is printed.
+The commentary reports survey data attributed to Agarwal et al. (2014), presented in the practice guide as a pie chart showing reduced test anxiety for nearly 75% of students, as the students themselves reported. The percentage is descriptive; no effect size is printed.
 
 > "a pie chart of survey data demonstrating that frequent retrieval practice reduced test anxiety for nearly 75% of students, in order to emphasize that retrieval practice is not a high-stakes assessment (Agarwal et al., 2014)"
 
@@ -81,7 +81,6 @@ Problems in the article itself, found on checking this page against it: src_001.
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — related
 - [Test-enhanced learning generalizes across education levels, from elementary school (g = 0.328) through university/college (g = 0.486).](testing-effect-generalizes-education-levels.md) — related
 - [Retrieval practice benefits learners regardless of trait anxiety level, but higher trait or induced anxiety is associated with smaller testing effects](higher-anxiety-is-associated-with-smaller-testing-effects.md) — related
-- [Experimental-group students report predominantly positive attitudes toward assessment for learning, including immediate feedback and reduced exam anxiety](afl-positive-student-attitudes-esp.md) — related
 - [Culture-based activities reduce student anxiety and stress](culture-activities-reduce-anxiety.md) — related
 - [Students reported positive experience with the tutor-web: 92% said they learned from it, but 82% preferred a mixture of tutor-web and written homework](tutor-web-student-survey-positive-mixed-preference.md) — related
 - [Most surveyed EoL-assignment students reported the frequent assignments helped them keep up, learn, and prepare, with reported gains in confidence and reduced anxiety](eol-assignments-student-feedback-confidence-anxiety.md) — related

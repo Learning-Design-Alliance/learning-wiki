@@ -48,4 +48,4 @@ Mann–Whitney analyses by gender (Table 6, 8 females, 14 males): girls' importa
 - [The board game significantly increased awareness of healthy diet and self-efficacy but not willingness to adjust dietary behaviors](board-game-attitude-gains-partial.md) — related
 - [The board game significantly increased food intake frequency and reading food labels but not balanced intake of nutrients](board-game-behavior-gains-easy-to-adjust.md) — related
 - [Students with abnormal BMI showed significant gains in self-efficacy, food intake frequency, and reading food labels, while the normal BMI group showed little change](board-game-effects-abnormal-bmi-group.md) — related
-- [Game-based instruction significantly improved students' food and drink habits relative to PowerPoint instruction](game-based-instruction-improves-food-drink-habits.md) — related
+- [Third graders taught nutrition with computer games rated their food and drink habits slightly higher than a class taught with PowerPoint](game-based-instruction-improves-food-drink-habits.md) — related

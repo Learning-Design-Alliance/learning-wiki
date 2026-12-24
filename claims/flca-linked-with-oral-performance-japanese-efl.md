@@ -54,7 +54,7 @@ Qualitative case study of two Japanese adult EFL learners using reflective journ
 - [L2 anxiety is negatively correlated with L2 achievement, with a mean correlation of r = −.36 across 216 effect sizes](l2-anxiety-negative-correlation-achievement-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 
 - [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](math-anxiety-degrades-performance.md) — the general claim this finding bears on, with the studies behind it
-- [Fear of making mistakes is the most significant cause of foreign language speaking anxiety among Iranian EFL learners (81%)](fear-of-mistakes-top-speaking-anxiety-iranian-efl.md) — related
+- [Iranian EFL learners report fear of making mistakes more often than any other source of speaking anxiety (81%)](fear-of-mistakes-top-speaking-anxiety-iranian-efl.md) — related
 - [In a case study of two Japanese learners, accounts of classroom anxiety pointed to sociocultural factors, motivation, self-efficacy and perceptions of the classroom as influences on oral performance](flca-influences-outcomes-four-factors.md) — a broader claim this one bears on
 - [One Japanese learner's account linked years in an English speaking club and a teacher's encouragement to less classroom anxiety and more confidence](speaking-practice-reduced-flca-increased-self-efficacy.md) — related
 - [Lack of practice ranks fourth among speaking anxiety sources, which the authors suggest may be due to teacher-centered Iranian classrooms](lack-of-practice-teacher-centered-anxiety.md) — related

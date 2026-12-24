@@ -47,7 +47,7 @@ Thematic analysis of open-ended survey responses (46 respondents) categorised fa
 ## Related Claims
 - [Students most frequently reported active participation, student-teacher interaction, flexibility, repetitive watching, and peer interaction as advantages of the flipped classroom](flipped-classroom-perceived-advantages.md) — related
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related
-- [Students perceived the flipped classroom as more interactive and thought-provoking but rated teachers as less helpful and called preparation time-consuming](fc-student-perception-interactive-time-consuming.md) — related
+- [Students rated flipped pharmacology seminars as more interactive and thought-provoking than conventional ones, but found them time-consuming](fc-student-perception-interactive-time-consuming.md) — related
 - [Students valued flexibility and self-directed learning but desired more in-person interaction and better lecture recordings in the hybrid flipped course](student-themes-flexibility-interaction-recordings.md) — related
 - [Participants' qualitative perceptions of blended learning airway management training were mostly positive, with flexibility and re-playability cited as advantages](qualitative-perceptions-of-bl-mostly-positive.md) — related
 - [Students and teachers hold positive views on flipped learning](flipped-learning-positive-views.md) — related

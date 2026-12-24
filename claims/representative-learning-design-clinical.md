@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Representative learning design preserves perception-action coupling needed for real-world clinical skill
-description: Representative learning design preserves perception-action coupling needed for real-world clinical skill
+title: "From an ecological perspective, clinical skill is best learned in settings that represent real practice, because practising isolated parts out of context breaks the link between perception and action"
+description: "From an ecological perspective, clinical skill is best learned in settings that represent real practice, because practising isolated parts out of context breaks the link between perception and action"
 id: representative-learning-design-clinical
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Representative learning design preserves perception-action coupling needed for real-world clinical skill
+# From an ecological perspective, clinical skill is best learned in settings that represent real practice, because practising isolated parts out of context breaks the link between perception and action
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r2`–`r3` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Learning must occur in contexts representative of the real-world performance environment so learners perceive and act on real-world-relevant information; representative design means essential elements of the real-world context are accurately mirrored in the learning environment. [→ Brymer 2022](#brymer-2022)
-`q1 i?` Practising decomposed parts of an activity out of context breaks perception-action coupling and produces less functional behaviours that may not fit the performance context. [→ Brymer 2022 (2)](#brymer-2022-2)
+`q1 i?` The authors argue that learning must occur in contexts representative of the real-world performance environment so learners perceive and act on real-world-relevant information; representative design means essential elements of the real-world context are accurately mirrored in the learning environment. [→ Brymer 2022](#brymer-2022)
+`q1 i?` The authors argue that practising decomposed parts of an activity out of context breaks perception-action coupling and produces less functional behaviours that may not fit the performance context. [→ Brymer 2022 (2)](#brymer-2022-2)
 
 ## Evidence
 

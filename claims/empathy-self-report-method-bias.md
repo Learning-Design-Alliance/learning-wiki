@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s10648-021-09649-y"
     title: "Karen Aldrup · Bastian Carstensen · Uta Klusmann. (2022). Is Empathy the Key to Effective Teaching? A Systematic Review of Its Association with Teacher-Student Interactions and Student Outcomes. Educational Psychology Review. https://doi.org/10.1007/s10648-021-09649-y"
     author: Karen Aldrup · Bastian Carstensen · Uta Klusmann
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Most reviewed samples (n = 29) used self-report questionnaires, and associations were found especially when both predictor and outcome were teacher self-reported, as the common-method-bias hypothesis predicted. [→ Karen Aldrup · Bastian Carstensen · Uta Klusmann 2022](#karen-aldrup-bastian-carstensen-uta-klusmann-2022)
+`q3 i?` Most reviewed samples (n = 29) used self-report questionnaires, and associations were found especially when both predictor and outcome were teacher self-reported, as the common-method-bias hypothesis predicted. [→ Karen Aldrup · Bastian Carstensen · Uta Klusmann 2022](#karen-aldrup-bastian-carstensen-uta-klusmann-2022)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Karen Aldrup · Bastian Carstensen · Uta Klusmann. (2022). Is Empathy the Key to Effective Teaching? A Systematic Review of Its Association with Teacher-Student Interactions and Student Outcomes. Educational Psychology Review. https://doi.org/10.1007/s10648-021-09649-y
 
-`q2 · i?` · `review · r3`
+`q3 · i?` · `review · r3`
 
-The review's methodological synthesis: 29 of 42 samples used self-report; only nine used objective criteria. Citing Brackett et al. (2006), it notes performance-based measures of empathic accuracy predict social performance whereas self-reports do not, and that teachers may exaggerate empathy because caring is central to their professional identities.
+The review's methodological synthesis: 29 of 42 samples used self-report; only nine used objective criteria. Citing Ickes (2001), it notes performance-based measures of empathic accuracy predict social performance whereas self-reports do not, and that teachers may exaggerate empathy because caring is central to their professional identities.
 
 > "we hypothesized that the reliance on self-report measures to assess empathy and its consequences leads to larger correlations because of common method bias (Podsakoff et al., 2003)"
 

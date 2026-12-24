@@ -45,7 +45,7 @@ The article recommends that school teams use formal problem-solving protocols, w
 
 - [School teams frequently fail to measure whether solutions were implemented or effective before TIPS training, and 15.9% of developed solutions were never implemented](../claims/teams-rarely-measure-solution-implementation-effectiveness.md) [+W]
 - [TIPS-trained school teams define problems with greater precision (who, what, where, when, why) than untrained teams](../claims/tips-trained-teams-greater-problem-precision.md) [+W]
-- [Trained teams specify intended goal changes and timelines far more often than untrained teams (95.8% and 96.8% vs 4.2% and 3.2%)](../claims/trained-teams-goals-timelines-specification.md) [+W]
+- [When school problem-solving teams set a goal or a timeline for a problem, it was nearly always a trained team that did so (95.8% and 96.8% of cases)](../claims/trained-teams-goals-timelines-specification.md) [+W]
 - [Trained teams are more likely to report that solutions improved student behavior to goal, while untrained teams more often report worse or unclear status](../claims/trained-teams-report-goal-met-status.md) [+W]
 - [Trained teams are more likely than untrained teams to discuss summative evaluation decisions about solutions](../claims/trained-teams-summative-evaluation-decisions.md) [+W]
 

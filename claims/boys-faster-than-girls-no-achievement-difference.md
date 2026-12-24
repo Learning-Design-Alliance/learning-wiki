@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2008
 sources:
   - id: srdjan-verbić-boris-tomić-2008
-    resource: "http://sepp.ceo.edu.rs/moodle/mod/resource/view.php?id=25"
-    title: "Srdjan Verbić & Boris Tomić. (2008). Test item response time and the response likelihood. Institute for Education Quality and Evaluation. http://sepp.ceo.edu.rs/moodle/mod/resource/view.php?id=25"
+    resource: "https://doi.org/10.48550/arXiv.0901.4356"
+    title: "Srdjan Verbić & Boris Tomić. (2008). Test item response time and the response likelihood. Institute for Education Quality and Evaluation. https://doi.org/10.48550/arXiv.0901.4356"
     author: "Srdjan Verbić & Boris Tomić"
     q: 2
     i: "?"
     kind: associational
     rigour: 1
   - id: srdjan-verbić-boris-tomić-2008-2
-    resource: "http://sepp.ceo.edu.rs/moodle/mod/resource/view.php?id=25"
-    title: "Srdjan Verbić & Boris Tomić. (2008). Test item response time and the response likelihood. Institute for Education Quality and Evaluation. http://sepp.ceo.edu.rs/moodle/mod/resource/view.php?id=25"
+    resource: "https://doi.org/10.48550/arXiv.0901.4356"
+    title: "Srdjan Verbić & Boris Tomić. (2008). Test item response time and the response likelihood. Institute for Education Quality and Evaluation. https://doi.org/10.48550/arXiv.0901.4356"
     author: "Srdjan Verbić & Boris Tomić"
     q: 2
     i: "?"

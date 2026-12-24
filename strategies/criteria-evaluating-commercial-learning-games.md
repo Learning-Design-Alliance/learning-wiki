@@ -38,7 +38,6 @@ Lee's response proposes extending academic learning-game design knowledge to com
 
 ## Claims
 
-- [Ke's (2016) systematic review synthesized five major themes as guideposts for designing research-based learning games](../claims/ke-2016-five-themes-learning-game-design.md) [+W]
 - [Commercial games are attractive and accessible to game-based learning advocates but their pedagogical value is often not documented](../claims/commercial-games-pedagogical-value-undocumented.md) [+W]
 
 ## Related Strategies

@@ -51,9 +51,9 @@ Descriptive and regression analysis of Δ pass rate over valid submission transi
 - [Students teaching the ChatGPT agent passed the online judge with fewer code submission attempts than control students](chatgpt-teachable-agent-fewer-submission-attempts.md) — related
 - [Submissions receiving valid LLM-generated test-case feedback had higher pass rates, but valid test cases were not associated with fewer subsequent submissions](valid-test-cases-not-fewer-submissions.md) — related
 - [Initial prompting method did not explain immediate success on the third problem (P3)](p3-modality-no-effect.md) — related
-- [GPT-generated feedback passes simulated-student helpfulness evaluations only about 35% of the time on real student data](gpt-feedback-passes-automated-helpfulness-35-percent.md) — related
+- [Only about 35% of GPT-4's feedback passes a simulated-student helpfulness test, which also rejects much feedback that human coders approved](gpt-feedback-passes-automated-helpfulness-35-percent.md) — related
 - [Providing corrective feedback on practice tests does not significantly change the testing effect (g = 0.63 with feedback vs. g = 0.60 without)](feedback-no-significant-moderation.md) — related
-- [Feedback type shifts engagement by question type: educator feedback yields more MCQ submissions while AI feedback trends toward more open-ended revisions, with no overall difference](feedback-type-shifts-engagement-by-question-type.md) — related
+- [Learners given educator feedback submit more attempts on multiple-choice items than learners given AI feedback, with no significant difference on open-ended items or overall](feedback-type-shifts-engagement-by-question-type.md) — related
 - [Effects of AI-generated test case feedback depend critically on feedback validity](test-case-feedback-effects-depend-on-validity.md) — related
 - [Positive Feedback for APT engagement does not positively impact learning in collaborative discussions](apt-positive-feedback-no-learning-impact.md) — related
 - [On tasks with GPT hints enabled, the experimental group scored higher on successful submissions averaged across attempts, with statistically parallel improvement slopes](gpt-hints-higher-successful-submissions.md) — related

@@ -150,7 +150,7 @@ This pattern is scoped to a school-wide, tiered system of taught and acknowledge
 
 - [Studies of gamified virtual reality report positive changes in student attitude and behavior and in cognitive development, but few examined social-emotional or physical development](../claims/gamified-vr-positive-changes-attitude-behavior-development.md) [+W]
 - [TIPS-trained teams more often documented reductions in out-of-school suspensions at follow-up](../claims/tips-pd-oss-reduction.md) [+W]
-- [TIPS-trained teams more often documented reductions in office discipline referrals at follow-up, with no group difference in the final year](../claims/tips-pd-odr-reduction.md) [+W]
+- [TIPS-trained teams more often documented reductions in office discipline referrals at follow-up than waitlist teams, a difference no longer present once the waitlist teams were also trained](../claims/tips-pd-odr-reduction.md) [+W]
 - [No additional benefit identified for the 49 schools that self-funded a second year](../claims/ctg-no-additional-benefit-second-year.md) [~W]
 - [No significant pre–post changes in office discipline referrals occurred in the full sample following school-wide professional development](../claims/no-prepost-odr-change-full-sample.md) [-W]
 - [SW-PBIS showed no significant effect on school-level suspension rates in Minnesota](../claims/swpbis-no-significant-suspension-rate-effects.md) [-W]

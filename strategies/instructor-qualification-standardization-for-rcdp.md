@@ -42,7 +42,6 @@ Before learner sessions, the program trained instructors in the RCDP methodology
 ## Claims
 
 - [In one uncontrolled pre-post study, adequate pediatric CPR chest-compression technique rose from 26% to 91% among multidisciplinary hospital professionals after RCDP simulation training](../claims/rcdp-raises-adequate-pediatric-cpr-technique-26-to-91-percent.md) [+W]
-- [Participants rated RCDP training positively: 95.7% responded, 97% agreed the theme was important for daily practice, and 78% judged repetition more effective than traditional simulation](../claims/positive-learner-reaction-to-rcdp-pediatric-cpr-training.md) [+W]
 
 ## Related Strategies
 

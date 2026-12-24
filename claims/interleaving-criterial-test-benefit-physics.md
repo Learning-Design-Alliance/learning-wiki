@@ -49,7 +49,7 @@ Preregistered counterbalanced classroom experiment in two lecture sections of an
 - [Students given interleaved and blocked physics homework reported similar study time, so more studying is an unlikely explanation for the interleaving advantage on surprise tests](interleaving-benefit-not-study-time.md) — related
 - [Interleaving benefits were not detected on high-stakes midterm exams taken after cramming](interleaving-no-midterm-benefit-cramming.md) — related
 - [Interleaving improves both long-term memory for formulas and exact answer correctness on criterial tests, with a smaller benefit for correctness](interleaving-memory-and-correctness-submeasures.md) — related
-- [Interleaved practice yields better category learning than blocked practice, and students who choose interleaved practice outperform those who choose blocked practice on novel materials](interleaving-effect-category-learning-paintings.md) — related
+- [Interleaved practice yields better category learning than blocked practice, and students who chose to interleave new material also scored higher than those who chose to block it](interleaving-effect-category-learning-paintings.md) — related
 - [At a 1-day test delay, interleaved practice yields a moderate benefit over blocked practice (d = 0.42)](interleaved-benefit-one-day-delay-d042.md) — related
 - [When exemplars are already interleaved, larger temporal spacing between same-category exemplars yields better inductive learning than smaller spacing](larger-spacing-better-interleaved-induction.md) — related
 - [Interleaved practice produces higher mathematics test scores than blocked practice in a classroom experiment](interleaved-practice-higher-math-test-scores.md) — related

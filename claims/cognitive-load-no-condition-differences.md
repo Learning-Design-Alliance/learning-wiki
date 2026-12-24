@@ -46,7 +46,7 @@ Pooled t-tests and a pooled regression (Model 5) on the randomized homework stud
 
 ## Related Claims
 - [Working memory did not significantly moderate the effect of fading on posttest math performance](wm-does-not-moderate-fading.md) — related
-- [Reliability estimates of cognitive load questionnaires did not differ between educational settings, instructional domains, presentation modes, or number of scale points](cognitive-load-reliability-invariant-across-moderators.md) — related
+- [The reliability of cognitive load questionnaires did not differ between school and adult education, but it did vary with the number of scale points](cognitive-load-reliability-invariant-across-moderators.md) — related
 - [Prior knowledge and intervention condition predict repeated cognitive load and interest measures: prior knowledge lowers effort and difficulty and raises interest and understanding, and prompting groups perceive tasks as more difficult](prior-knowledge-and-prompting-moderate-load-and-interest.md) — related
 - [Cognitive load ratings rise and interest and self-assessed understanding fall in sections introducing new content knowledge compared with introductory sections of worked examples](load-higher-interest-lower-in-content-knowledge-sections.md) — related
 - [Self-reported mental effort increased less across tasks in the ChatGPT condition while perceived difficulty rose equally in both groups](chatgpt-flatter-mental-effort-trajectory.md) — related

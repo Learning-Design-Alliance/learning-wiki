@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1177/1098300714565244"
     title: "Debra Kamps, Howard Wills, Harriett Dawson-Bannister, Linda Heitzman-Powell, Esther Kottwitz, Blake Hansen, and Kandace Fleming (2015). Class-Wide Function-Related Intervention Teams \"CW-FIT\" Efficacy Trial Outcomes. Journal of Positive Behavior Interventions. https://doi.org/10.1177/1098300714565244"
     author: Debra Kamps, Howard Wills, Harriett Dawson-Bannister, Linda Heitzman-Powell, Esther Kottwitz, Blake Hansen, and Kandace Fleming
-    q: 4
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q4 i?` Treatment classroom teachers decreased reprimands from 7.48 in baseline to 4.45 during CW-FIT, while comparison teachers' reprimands significantly increased from 8.42 to 9.49. [→ Debra Kamps 2015](#debra-kamps-2015)
+`q3 i?` Treatment classroom teachers decreased reprimands from 7.48 in baseline to 4.45 during CW-FIT, while comparison teachers' reprimands significantly increased from 8.42 to 9.49. [→ Debra Kamps 2015](#debra-kamps-2015)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Debra Kamps, Howard Wills, Harriett Dawson-Bannister, Linda Heitzman-Powell, Esther Kottwitz, Blake Hansen, and Kandace Fleming (2015). Class-Wide Function-Related Intervention Teams "CW-FIT" Efficacy Trial Outcomes. Journal of Positive Behavior Interventions. https://doi.org/10.1177/1098300714565244
 
-`q4 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
 GLMM analysis of reprimand frequencies in the randomized trial. Treatment teachers "decreased reprimands from 7.48 in baseline to 4.45" while comparison teachers increased from 8.42 to 9.49 (p = .01).
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Reviewed studies report experiential learning benefits for engagement, skills, confidence and outcomes in human services education
-description: Reviewed studies report experiential learning benefits for engagement, skills, confidence and outcomes in human services education
+title: "Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education"
+description: "Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education"
 id: experiential-learning-engagement-skills-ethical-reasoning
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 1
 ---
 
-# Reviewed studies report experiential learning benefits for engagement, skills, confidence and outcomes in human services education
+# Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r1` · `q2`
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q2 i?` The literature review reports, citing Clem, Mennicke and Beasley (2014), that experiential learning increases student engagement, practical skill development and ethical reasoning and judgement in human services education. [→ Patil 2020](#patil-2020)
-`q2 i?` The article reports, citing Gates and Dauenhauer (2016), a comparative study that suggested no comparable difference in learning outcomes between face-to-face and blended learning. [→ Patil 2020 (2)](#patil-2020-2)
+`q2 i?` The article reports, citing Gates and Dauenhauer (2016), a comparative study of student perceptions of their practice skills that suggested no comparable difference in learning outcomes between face-to-face and blended learning. [→ Patil 2020 (2)](#patil-2020-2)
 
 ## Evidence
 
@@ -47,7 +47,7 @@ Patil, T., Hunt, M., Cooper, K., & Townsend, R. (2020). Developing a case-based 
 
 `q2 · i?` · `design · r1`
 
-Narrative review attribution: the review reports, citing Clem, Mennicke and Beasley (2014), that experiential learning yields "student learner engagement, practical skill development and improvements in student ethical reasoning and judgement". No effect sizes are reported; the review narrates the cited study without reproducing its design.
+The article, a reflection on developing a programme-level teaching model, reports, citing Clem, Mennicke and Beasley (2014), that experiential learning yields "student learner engagement, practical skill development and improvements in student ethical reasoning and judgement". No effect sizes are reported; the review narrates the cited study without reproducing its design.
 
 > "Clem, Mennicke, and Beasley (2014) suggest that experiential learning increases student learner engagement, practical skill development and improvements in student ethical reasoning and judgement"
 
@@ -57,7 +57,7 @@ Patil, T., Hunt, M., Cooper, K., & Townsend, R. (2020). Developing a case-based 
 
 `q2 · i?` · `design · r1`
 
-Narrative review attribution: the article reports, citing Gates and Dauenhauer (2016), a comparison of face-to-face and blended learning suggesting "no comparable difference in the learning outcomes". The cited study's design and statistics are not reproduced; equivalence was not formally tested in this article.
+Narrative review attribution: the article reports, citing Gates and Dauenhauer (2016), a comparison of face-to-face and blended learning suggesting "no comparable difference in the learning outcomes". The cited study's title describes it as a study of student perceptions of social work practice skills; its design and statistics are not reproduced, and equivalence was not formally tested in this article.
 
 > "A study by Gates and Dauenhauer (2016) reported that a comparative study between face-to-face and blended learning suggested no comparable difference in the learning outcomes for students"
 

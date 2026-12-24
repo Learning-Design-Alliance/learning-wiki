@@ -46,4 +46,4 @@ Comparative analysis within the same randomized study of worksheet users versus 
 
 ## Related Claims
 - [Access to a dedicated Google Sites ECG-learning platform added to conventional teaching improves post-rotation ECG interpretation test scores among pre-graduate medical students.](google-sites-ecg-platform-improves-interpretation-scores.md) — related
-- [Access to a structured Google Sites learning pathway increases consistent use of the faculty-recommended nine-step ECG interpretation worksheet.](google-sites-increases-worksheet-use.md) — related
+- [Students given a Google Sites ECG learning pathway more often reported using the nine-step interpretation worksheet than students taught as usual](google-sites-increases-worksheet-use.md) — related

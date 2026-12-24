@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Conversational-agent prompts improve student dialogue outcomes at both individual and dyad levels
-description: Conversational-agent prompts improve student dialogue outcomes at both individual and dyad levels
+title: "Conversational-agent prompts during peer dialogue improved computer science students' outcomes at both the individual and the dyad level, according to an editorial summary of one experiment"
+description: "Conversational-agent prompts during peer dialogue improved computer science students' outcomes at both the individual and the dyad level, according to an editorial summary of one experiment"
 id: conversational-agent-prompts-improve-individual-and-dyad-outcomes
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: "?"
 ---
 
-# Conversational-agent prompts improve student dialogue outcomes at both individual and dyad levels
+# Conversational-agent prompts during peer dialogue improved computer science students' outcomes at both the individual and the dyad level, according to an editorial summary of one experiment
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
@@ -38,12 +38,12 @@ Sten Ludvigsen, Ulrike Cress, Nancy Law, Carolyn P. Rosé, & Gerry Stahl. (2016)
 
 `q2 · i?` · `causal · r?`
 
-The editors report the experimental study by Tegos, Demetriadis, Papadopoulos, and Weinberger with second-year computer science students in a human-computer interaction course, using pre- and post-test treatment and control groups. They state the prompts "lead to improved outcomes for the students"; no effect sizes are printed.
+The editors report the experimental study by Tegos, Demetriadis, Papadopoulos, and Weinberger with second-year computer science students in a human-computer interaction course, using pre- and post-test treatment and control groups. They state the prompts "lead to improved outcomes for the students"; the editorial does not say how students were assigned or what the outcomes were, and no effect sizes are printed.
 
 > "The results show that the prompt by the conversational agents lead to improved outcomes for the students, not only at the individual level but also at the level of the dyad as a whole."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The study is Tegos, Demetriadis, Papadopoulos and Weinberger (2016), in the same issue; it should be read and cited instead.
 
 ## Related Claims
 - [In a 2x2 experiment on jigsaw dyads, the implicit gaze awareness tool affected dialogue processes much more than the explicit pedagogical conversational agent, which compensated when gaze awareness was absent](gaze-awareness-tool-more-effective-than-explicit-agent-jigsaw-dyads.md) — related

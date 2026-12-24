@@ -45,7 +45,7 @@ The intervention combined several instructional methods: an online inquiry task 
 
 - [Individual sourcing gains during the intervention were uneven, with 4–25% of students improving depending on the skill](../claims/individual-sourcing-change-rci-percentages.md) [+W]
 - [The intervention improved students' sourcing in credibility judgments and in written products relative to controls](../claims/sourcing-intervention-improves-credibility-judgments-written-products.md) [+W]
-- [A teacher-led sourcing intervention increased upper secondary students' use of source features in search queries during online inquiry](../claims/sourcing-intervention-improves-search-queries.md) [+W]
+- [Upper secondary students taught a teacher-led sourcing unit used source features in search queries more often at post-test than a non-randomised comparison group](../claims/sourcing-intervention-improves-search-queries.md) [+W]
 - [The intervention did not enhance students' sourcing in specifying the information need](../claims/sourcing-intervention-no-effect-specifying-information-need.md) [-W]
 - [Task topic order was associated with sourcing performance and with individual change during the intervention](../claims/topic-order-associated-with-sourcing-performance.md) [~W]
 - [Students with the weakest pre-intervention sourcing skills showed the clearest positive change during the intervention](../claims/weakest-sourcing-skills-benefited-most.md) [+W]

@@ -214,7 +214,7 @@ This pattern is scoped to structured targets with a definable correct performanc
 - [Explicitly instructed learners deployed almost all compliment and compliment-response strategies, with 79.93% using at least 9 of 11 strategies](../claims/explicit-group-nine-of-eleven-strategies.md) [+W]
 - [The study could not determine which instruction type was better; per Figure 2 the implicit group slightly outperformed the explicit group by a small margin](../claims/instruction-type-comparison-inconclusive-implicit-slight-edge.md) [~W]
 - [A second year of ELM experience showed moderate but non-significant advantages for teacher demonstrations, group responses, and academic feedback, with no advantage for individual responses](../claims/second-year-elm-moderate-nonsignificant-effects.md) [~W]
-- [The reviewed literature indicates mathematically disabled learners' problems can be addressed through appropriate, explicit and early instruction and intervention](../claims/early-explicit-intervention-math-disabilities-review.md) [+W]
+- [Studies cited in one paper report that targeted teaching, such as calculation interventions, step-by-step instruction and multimedia lessons, helps learners with mathematics disabilities](../claims/early-explicit-intervention-math-disabilities-review.md) [+W]
 
 ## Examples
 

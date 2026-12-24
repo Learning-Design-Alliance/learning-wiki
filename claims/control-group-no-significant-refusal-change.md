@@ -47,5 +47,5 @@ Control group (n = 20) in the quasi-experiment received the same Spectrum dialog
 ## Related Claims
 - [Explicit instruction of refusals significantly improves Iranian EFL learners' pragmatic performance of refusals](explicit-refusal-instruction-improves-pragmatic-performance.md) — related
 - [Implicit instruction of refusals also significantly improves pragmatic performance, but less than explicit instruction](implicit-refusal-instruction-significant-smaller-gain.md) — related
-- [Explicit instruction outperforms implicit instruction in boosting Iranian EFL learners' pragmatic performance of refusals](explicit-outperforms-implicit-refusal-instruction.md) — related
+- [Iranian EFL learners taught refusals explicitly had higher ratings after instruction than those taught implicitly, though the two groups were not tested against each other](explicit-outperforms-implicit-refusal-instruction.md) — related
 - [Prompts raised learners' pragmatic awareness of refusals more than explicit feedback or control after a 10-week treatment](prompts-beat-explicit-feedback-refusal-awareness.md) — related

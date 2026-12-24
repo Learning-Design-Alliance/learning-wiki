@@ -45,12 +45,12 @@ Scoping review synthesis comparing supervised surgery studies with VRS studies. 
 
 
 ## Related Claims
-- [An intensive 5-day cataract surgery simulation program lowered posterior capsule rupture rates versus standard training, with competency gains normalizing by 15 months](cataract-simulation-lower-rupture-competency-normalizes.md) — a narrower finding that bears on this claim
+- [Adding an intensive 5-day cataract surgery simulation program to standard training lowered posterior capsule rupture rates versus standard training alone, with the difference in competency scores gone by 15 months](cataract-simulation-lower-rupture-competency-normalizes.md) — a narrower finding that bears on this claim
 - [Concentrated high-duration virtual reality training (>30 h over several weeks) was associated with reduced complication rates, while spaced-out simulator sessions were not](concentrated-vrs-training-reduces-complications.md) — related
 - [Supervised surgery studies on actual patients were all observational, reported high surgical volumes, and showed higher complication rates than VRS studies](supervised-surgery-studies-observational-high-complications.md) — related
 - [Significant patient-safety improvements were found in 80% of comparative virtual reality simulation studies for cataract surgery training](vrs-comparative-studies-safety-improvements.md) — a narrower finding that bears on this claim
 - [Surgical performance improvement after virtual reality simulator training is limited to novice and intermediate trainees, not experienced or expert surgeons](vrs-performance-gains-novice-intermediate-only.md) — related
-- [Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom](distance-simulation-superior-outcomes-three-studies.md) — related
+- [Distance simulation matched on-site training in 29 of 32 studies of technical skills, and three studies using augmented reality telementoring, remote robotic teaching, or a virtual classroom reported superior outcomes](distance-simulation-superior-outcomes-three-studies.md) — related
 - [Trainee satisfaction was rarely assessed in cataract surgery training studies and did not correlate with training outcomes](trainee-satisfaction-rarely-assessed-cataract-training.md) — related
 - [Adjunctive VR classroom training produces higher validated robotic skills scores than self-directed simulator learning alone in novice trainees](vr-classroom-training-higher-rosats-novices.md) — related
 - [VR simulation studies with control groups showed decreased surgical time when training with a VR simulator](vr-training-decreased-surgical-time.md) — related

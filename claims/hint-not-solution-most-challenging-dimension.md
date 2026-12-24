@@ -12,8 +12,8 @@ newest_evidence: 2026
 recheck_by: 2029
 sources:
   - id: h-chad-lane-2026
-    resource: "https://github.com/InviteInstitute/CSTutorBench"
-    title: "H. Chad Lane, Bryson Kageler. (2026). CSTutorBench: Benchmarking Small Language Models as Tutors for Block-Based Programming. SLM4ED'26: The 1st Workshop of Small Language Models for Education. https://github.com/InviteInstitute/CSTutorBench"
+    resource: "https://doi.org/10.48550/arXiv.2607.05571"
+    title: "H. Chad Lane, Bryson Kageler. (2026). CSTutorBench: Benchmarking Small Language Models as Tutors for Block-Based Programming. SLM4ED'26: The 1st Workshop of Small Language Models for Education. https://doi.org/10.48550/arXiv.2607.05571"
     author: H. Chad Lane, Bryson Kageler
     q: 2
     i: "?"

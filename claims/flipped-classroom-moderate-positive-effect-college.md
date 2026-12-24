@@ -42,11 +42,11 @@ Meta-analysis of 20 experimental/quasi-experimental studies (28 datasets) of fli
 > "According to Table 1, the combined effect size SMD of the included study was 0.66. According to Cohen’s statistical theory of effect size, the study produced a moderate effect."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Appendix Table 1 prints implausible standardised effects for classroom studies (9.22, 5.92 and 5.50). The text gives small classes 0.52 and medium classes 0.81, while Table 4 gives small 0.81 and medium 0.52. Heterogeneity is high (I2 = 75%).
 
 ## Related Claims
 - [Flipped classroom effects differ by subject type, favoring science (SMD = 0.75) and liberal arts (SMD = 0.72) over engineering (SMD = 0.34)](flipped-classroom-effect-varies-by-subject-type.md) — a narrower finding that bears on this claim
-- [Flipped classroom shows significant positive effects across class sizes, with the largest reported effect for medium-sized classes](flipped-classroom-class-size-moderation.md) — related
+- [Flipped classrooms improved college students' performance in small, medium and large classes, with no significant difference between class sizes](flipped-classroom-class-size-moderation.md) — related
 - [Flipped classroom effects do not differ significantly between theoretical and practical knowledge, though practical knowledge shows a slightly larger effect](flipped-classroom-knowledge-type-no-significant-difference.md) — related
 - [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — related
 - [The academic performance advantage of flipped classrooms persists when studies with imputed data are excluded (SMD = 0.54), at low certainty](flipped-classroom-performance-sensitivity-imputed-data.md) — related
@@ -62,7 +62,7 @@ Meta-analysis of 20 experimental/quasi-experimental studies (28 datasets) of fli
 - [Flipped classroom combined with gamification improves academic performance and autonomy](flipped-classroom-gamification-improves-performance-autonomy.md) — related
 - [Flipped classroom significantly improves pharmacy students' performance compared with traditional lecture-based approaches](flipped-classroom-improves-pharmacy-performance.md) — a narrower finding that bears on this claim
 - [Flipped classrooms produce a small significant improvement in student learning over traditional classrooms in health professions education (SMD = 0.33)](flipped-classroom-small-significant-advantage-health-professions.md) — related
-- [The flipped classroom strategy showed a very large effect size on achievement (d = 3) and a large effect size on self-regulated learning skills (d = 0.8)](fcrs-effect-sizes-achievement-srls.md) — reports the opposite
+- [From before to after a flipped classroom course, achievement scores rose by d = 3 and self-rated self-regulated learning skills by d = 0.8](fcrs-effect-sizes-achievement-srls.md) — reports the opposite
 - [Flipped classroom residents score higher on case analysis questions than traditional classroom residents (33.61 ± 2.61 vs. 31.43 ± 3.17, p = 0.010)](fc-higher-case-analysis-scores-gastroenterology.md) — a narrower finding that bears on this claim
 - [Knowledge quiz scores rose from pre-course to post-course in residents rotating through a nuclear medicine department after a flipped classroom combined with case-based learning, in one uncontrolled pre-post study](flipped-classroom-cbl-improves-nuclear-medicine-resident-quiz-scores.md) — a narrower finding that bears on this claim
 - [Flipped classroom students achieve significantly higher post-test knowledge scores than lecture-based students in practical gastrointestinal anatomy (Cohen's d = 0.87)](flipped-classroom-higher-posttest-gi-anatomy.md) — a narrower finding that bears on this claim

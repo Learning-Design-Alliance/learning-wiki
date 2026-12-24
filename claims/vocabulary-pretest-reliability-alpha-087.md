@@ -46,4 +46,4 @@ Psychometric check of the KET-based vocabulary pretest used to homogenize the 40
 
 ## Related Claims
 - [Meta-analytic average Cronbach's Alpha of domain-specific knowledge tests is 0.85 with expected item intercorrelation of 0.22](meta-analytic-alpha-knowledge-tests-085.md) — a broader claim this one bears on
-- [Alpha of knowledge tests is higher for language and mathematics than for science and social sciences/humanities](knowledge-test-alpha-domain-differences.md) — related
+- [Alpha of knowledge tests is higher for language than for science, and higher for language and mathematics than for social sciences and humanities](knowledge-test-alpha-domain-differences.md) — related

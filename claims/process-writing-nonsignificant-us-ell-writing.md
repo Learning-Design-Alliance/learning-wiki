@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Process writing yielded g = 0.51, described as meaningful but not statistically significant. [→ Aitken 2026](#aitken-2026)
+`q3 i?` Process writing yielded g = 0.51 (p = .107) across 23 effect sizes from five studies, described as meaningful but not statistically significant. [→ Aitken 2026](#aitken-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Aitken, A. A., Graham, S., Cao, Y., & Nusrat, A. (2026). The Impact of Writing I
 
 `q3 · i?` · `quant-synthesis · r?`
 
-Weighted mean effect size for the process writing approach, one of the two most frequently implemented instructional methods. The article reports process writing "yielded a meaningful but not statistically significant result" with g = 0.51; no significance test statistic is printed for this estimate.
+Weighted mean effect size for the process writing approach, one of the two most frequently implemented instructional methods. The article reports process writing "yielded a meaningful but not statistically significant result" with g = 0.51 (SE = 0.24, 95% CI -0.18 to 1.19, p = .107), from 23 effect sizes in five studies. The authors advise caution because so few studies contribute to the estimate.
 
 > "strategy instruction ( g = 0.36) was statistically significant, while process writ - ing (g = 0.51) yielded a meaningful but not statistically significant result."
 

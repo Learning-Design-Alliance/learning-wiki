@@ -22,7 +22,6 @@ A serverless web-based physics laboratory platform developed by Ashadul Halder a
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Undergraduate physics students unanimously rated online pre-lab simulations as beneficial and would recommend them as a regular pre-lab practice tool](../claims/openphys-unanimous-benefit-recommendation.md) [+M]
 - [Students most valued the realistic experimental interface, interactive parameter adjustment, and self-paced learning flexibility](../claims/openphys-most-valued-features.md) [+M]
 
 ## Related Products and Programmes

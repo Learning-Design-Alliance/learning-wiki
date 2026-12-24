@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.46827/ejes.v10i12.5088"
     title: "Maria Fermani, Martha Georgiou. (2023). TEACHING PHOTOSYNTHESIS USING AN INQUIRY-BASED APPROACH VIA A DIGITAL EDUCATIONAL PLATFORM TO PROMOTE STUDENTS’ UNDERSTANDING. European Journal of Education Studies, Vol. 10, Issue 12. https://doi.org/10.46827/ejes.v10i12.5088"
     author: Maria Fermani, Martha Georgiou
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In one uncontrolled pre-post study, fewer students held the alternative idea that soil comprises the food of plants at post-test than at pre-test. [→ Fermani 2023](#fermani-2023)
+`q1 i?` In one uncontrolled pre-post study, fewer students held the alternative idea that soil comprises the food of plants at post-test than at pre-test. [→ Fermani 2023](#fermani-2023)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Maria Fermani, Martha Georgiou. (2023). TEACHING PHOTOSYNTHESIS USING AN INQUIRY-BASED APPROACH VIA A DIGITAL EDUCATIONAL PLATFORM TO PROMOTE STUDENTS’ UNDERSTANDING. European Journal of Education Studies, Vol. 10, Issue 12. https://doi.org/10.46827/ejes.v10i12.5088
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Authors' interpretation of the pre-post results: students gave more correct answers across the intervention's topics and "Several alternative ideas seemed to be overturned"; the discussion adds that only a small number of students kept believing that soil comprises the food of plants. No effect size is printed.
+Authors' interpretation of the pre-post results: students gave more correct answers across the intervention's topics and "Several alternative ideas seemed to be overturned"; the discussion adds that only a small number of students kept believing that soil comprises the food of plants. The article prints no counts for this idea and no effect size.
 
 > "In more detail, students gave more correct answers about photosynthesis process, the role of chlorophyll and all the factors that affect the phenomenon, and the importance of photosynthesis for ecosystems. Several alternative ideas seemed to be overturned."
 

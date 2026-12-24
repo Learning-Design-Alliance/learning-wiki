@@ -112,7 +112,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Teachers made connections between AI and core subjects in three main ways: relating AI to the subject, relating subject content to AI, and noticing overlapping concepts](../claims/three-ways-connecting-ai-core-subjects.md) [+M]
 - [Teachers rated ChatGPT as effective for interdisciplinary integration, with 61% giving ratings of 4 or above](../claims/chatgpt-supports-interdisciplinary-integration-ratings.md) [~M]
 - [Learning with a textbook thematic based character education produces higher thematic-learning outcomes than a conventional textbook for fourth-grade primary students](../claims/character-education-textbook-higher-thematic-learning-outcomes.md) [+M]
-- [After the experimental system of specialized courses, engineering students' research competency levels were high versus their levels at the initial stage](../claims/research-competency-higher-after-single-problem-course-system.md) [~M]
+- [Engineering students were rated higher on research competency after a system of specialized courses built around a single problem than at the start, in one group with no scores reported](../claims/research-competency-higher-after-single-problem-course-system.md) [~M]
 - [Mixed-disciplinary teacher making supports transdisciplinary epistemic liberation](../claims/mixed-disciplinary-teacher-making-supports-transdisciplinary-epistemic-liberation.md) [+M]
 
 ## Related Patterns

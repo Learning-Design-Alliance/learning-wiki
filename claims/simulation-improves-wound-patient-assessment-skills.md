@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1590/0034-7167-2024-0171"
     title: "Borges Francisca Edinária de Sousa; Pereira Francisco Gilberto Fernandes; de Aguiar Maria Isis Freire; Fernandes Bruna Karen Cavalcante; Machado Ana Larissa Gomes; Beserra Eveline Pinheiro; Caetano Joselany Áfio. (2025). Nursing students' skills in surgical wound care improve after clinical simulation: a quasi-experiment. Revista Brasileira de Enfermagem. https://doi.org/10.1590/0034-7167-2024-0171"
     author: Borges Francisca Edinária de Sousa; Pereira Francisco Gilberto Fernandes; de Aguiar Maria Isis Freire; Fernandes Bruna Karen Cavalcante; Machado Ana Larissa Gomes; Beserra Eveline Pinheiro; Caetano Joselany Áfio
-    q: 2
+    q: 1
     i: 2
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` Assessment of emotional status rose from 52.0% to 88.0% (p<0.001, D = 0.72) and use of forms guiding anamnesis from 40.0% to 74.0% (p=0.000, D = 0.92) after simulation. [→ Borges Francisca Edinária de Sousa; Pereira Francisco Gilberto Fernandes; de Aguiar Maria Isis Freire; Fernandes Bruna Karen Cavalcante; Machado Ana Larissa Gomes; Beserra Eveline Pinheiro; Caetano Joselany Áfio 2025](#borges-francisca-edinaria-de-sousa-pereira-francisco-gilberto-fernandes-de-aguiar-maria-isis-freire-fernandes-bruna-karen-cavalcante-machado-ana-larissa-gomes-beserra-eveline-pinheiro-caetano-joselany-afio-2025)
+`q1 i2` Assessment of emotional status rose from 52.0% to 88.0% (p<0.001, D = 0.72) and use of forms guiding anamnesis from 40.0% to 74.0% (p=0.000, D = 0.92) after simulation. [→ Borges Francisca Edinária de Sousa; Pereira Francisco Gilberto Fernandes; de Aguiar Maria Isis Freire; Fernandes Bruna Karen Cavalcante; Machado Ana Larissa Gomes; Beserra Eveline Pinheiro; Caetano Joselany Áfio 2025](#borges-francisca-edinaria-de-sousa-pereira-francisco-gilberto-fernandes-de-aguiar-maria-isis-freire-fernandes-bruna-karen-cavalcante-machado-ana-larissa-gomes-beserra-eveline-pinheiro-caetano-joselany-afio-2025)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Borges Francisca Edinária de Sousa; Pereira Francisco Gilberto Fernandes; de Aguiar Maria Isis Freire; Fernandes Bruna Karen Cavalcante; Machado Ana Larissa Gomes; Beserra Eveline Pinheiro; Caetano Joselany Áfio. (2025). Nursing students' skills in surgical wound care improve after clinical simulation: a quasi-experiment. Revista Brasileira de Enfermagem. https://doi.org/10.1590/0034-7167-2024-0171
 
-`q2 · i2` · `causal · r1`
+`q1 · i2` · `causal · r1`
 
 Before-and-after quasi-experiment with 50 students comparing checklist performance pre/post simulated scenario; Table 1 shows emotional status 26(52.0) to 44(88.0), D = 0.72, and use of anamnesis forms 20(40.0) to 37(74.0), D = 0.92, both significant.
 
 > "Significant differences were obtained in all items assessed, from hand hygiene (<0.001), procedure guidance (0.016), all domains of clinical anamnesis, such as patient identification (0.016), assessment of emotional status (<0.001), nutritional assessment (<0.001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Some printed figures do not fit together: Cohen D values bear no relation to the size of the changes (heat 40% to 100% has D 0.10, vital signs 32% to 86% has D 0.25), "proceeds with cleaning" is 100% both times with p=0.250, the semester counts (21+29+14) sum to 64 for a sample of 50, and 40 women is given as 75.5%. The D values cited (0.72, 0.92) are as printed.
 
 ## Related Claims
 - [Some post-simulation referral-and-guidance skills showed no significant improvement, mixed with significant gains on other guidance items](guidance-skills-mixed-improvement-after-simulation.md) — related

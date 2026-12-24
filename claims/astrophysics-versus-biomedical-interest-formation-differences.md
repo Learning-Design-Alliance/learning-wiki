@@ -70,7 +70,7 @@ Comparison of outcome expectations between the two subfields found astrophysics 
 
 ## Related Claims
 - [Proximal environmental influences — expert, institutional, field, and global factors — affect physics students' subfield interest and choices](proximal-environmental-influences-physics-subfield-interest.md) — a broader claim this one bears on
-- [College students' attributions of motivation problems to lack of value and interest strongly predict lower intention to take additional classes in the field](value-interest-attributions-predict-attrition-intention.md) — related
+- [College students who put a motivation problem down to lack of value and interest report lower intention to take more classes in the field](value-interest-attributions-predict-attrition-intention.md) — related
 - [Positive class experiences and experimental opportunities significantly impacted undergraduate physics students' interest in different subfields of physics](class-and-research-experiences-shape-physics-subfield-interest.md) — related
 - [Outcome expectations — career-path exploration, skill development, and work-life integration — shape students' subfield choices in physics](outcome-expectations-shape-physics-subfield-choice.md) — related
 - [Popular culture figures and media influenced participants' early astronomy interest and career aspirations](popular-culture-astronomy-interest.md) — related

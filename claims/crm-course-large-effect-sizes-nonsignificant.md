@@ -46,6 +46,6 @@ Pilot pretest–posttest study of 14 EM interns in four teams during a two-week 
 
 ## Related Claims
 - [Overall teamwork and team communication ratings on the Clinical Teamwork Scale rose from pre-test to post-test in pediatric interprofessional teams after a simulation-based CRM workshop, in one uncontrolled pre-post study](simulation-crm-workshop-improves-cts-teamwork-communication.md) — related
-- [Observational learning during simulation scenarios was associated with gradual improvement in CRM skills across successive teams in the course](observational-learning-crm-gradual-improvement.md) — related
+- [In a small crisis resource management course, teams that had watched earlier teams tended to score higher in successive simulation scenarios, though this trend was not tested statistically](observational-learning-crm-gradual-improvement.md) — related
 - [Crisis resource management training improved NTS at follow-up in some studies, but other studies do not show retention](crm-training-nts-retention-mixed.md) — related
 - [Two independent faculty raters using the Ottawa CRM Global Rating Scale showed good interrater agreement (kappa = 0.74, 95% CI 0.66–0.82)](ottawa-crm-grs-interrater-kappa-074.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Use of quizzes is associated with a large increase in the odds of passing a class (odds ratio = 2.566)
-description: Use of quizzes is associated with a large increase in the odds of passing a class (odds ratio = 2.566)
+title: "Use of quizzes is associated with higher odds of passing a class (odds ratio = 2.566)"
+description: "Use of quizzes is associated with higher odds of passing a class (odds ratio = 2.566)"
 id: quizzes-associated-with-increased-odds-of-passing
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Sotola, L. K., & Crede, M. (2021). Regarding Class Quizzes: a Meta-analytic Synthesis of Studies on the Relationship Between Frequent Low-Stakes Testing and Class Performance. Educational Psychology Review. https://doi.org/10.1007/s10648-020-09563-9"
     author: "Sotola, L. K., & Crede, M."
     q: 3
-    i: 3
+    i: 2
     kind: quant-synthesis
     rigour: "?"
 ---
 
-# Use of quizzes is associated with a large increase in the odds of passing a class (odds ratio = 2.566)
+# Use of quizzes is associated with higher odds of passing a class (odds ratio = 2.566)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q3` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Across k = 5 samples (N = 1004), quiz use is associated with a large increase in the odds of passing a class (odds ratio = 2.566). [→ Sotola 2021](#sotola-2021)
+`q3 i2` Across k = 5 samples (N = 1004), quiz use is associated with higher odds of passing a class (odds ratio = 2.566). [→ Sotola 2021](#sotola-2021)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Sotola, L. K., & Crede, M. (2021). Regarding Class Quizzes: a Meta-analytic Synthesis of Studies on the Relationship Between Frequent Low-Stakes Testing and Class Performance. Educational Psychology Review. https://doi.org/10.1007/s10648-020-09563-9
 
-`q3 · i3` · `quant-synthesis · r?`
+`q3 · i2` · `quant-synthesis · r?`
 
 Pass/fail synthesis within the same meta-analysis, based on k = 5 samples with N = 1004. The review reports "a large increase in the odds of passing a class ( k = 5, N = 1004, odds ratio = 2.566)".
 

@@ -47,4 +47,4 @@ Moderation analysis (PROCESS Macro model 1) of feedback data from 575 medical st
 ## Related Claims
 - [Perceived systematic TBL management predicts active participation more strongly for first-time participants than for repeat participants](stronger-management-participation-link-first-time-tbl.md) — possibly the same claim (merge candidate)
 - [Both perceived systematic TBL management and TBL participation frequency positively predict active class participation](tbl-management-and-frequency-main-effects.md) — related
-- [Medical students' perception of systematic TBL class management is positively correlated with active class participation](tbl-systematic-management-correlates-active-participation.md) — related
+- [Medical students who see team-based learning sessions as systematically managed also rate their own participation as more active](tbl-systematic-management-correlates-active-participation.md) — related

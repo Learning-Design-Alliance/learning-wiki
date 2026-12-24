@@ -49,4 +49,4 @@ The editorial reports, citing Goslen et al. (2024), a comparison of T5- and GPT-
 ## Related Claims
 - [Frontier LLMs achieve the best balance between detecting misconceptions in correct-answer cases and not over-flagging correct students, while fine-tuned local models achieve under 58% TM recall](frontier-llms-best-balance-tm-detection.md) — related
 - [In offline evaluation on NSMQ Riddles, closed LLMs generally outperform open models and higher reasoning settings improve performance](closed-models-and-high-reasoning-outperform-offline-nsmq.md) — related
-- [Teacher support with real-time labs requires adaptive expert input that closes cognitive, social, and design gaps](adaptive-expert-teacher-closes-gaps-real-time-labs.md) — related
+- [In one study of real-time labs, students who struggled with the graphs needed procedural and conceptual support, which the teacher gave through prompts, elicitation and contextual guidance](adaptive-expert-teacher-closes-gaps-real-time-labs.md) — related

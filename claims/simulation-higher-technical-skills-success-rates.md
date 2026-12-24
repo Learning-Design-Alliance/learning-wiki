@@ -45,7 +45,7 @@ A quasi-experimental comparison of 404 first-semester medical students found tha
 
 
 ## Related Claims
-- [Simulation-based teaching reduces the time required to complete venipuncture and arterial blood gas sampling compared with traditional teaching](simulation-reduces-procedure-completion-time.md) — related
+- [First-semester medical students taught with simulation completed venipuncture and arterial blood gas sampling faster at post-test than students taught with traditional practicals](simulation-reduces-procedure-completion-time.md) — related
 - [Each simulation approach has distinct limitations: ex vivo methods have limited availability, VR simulators lack haptics and tactility, 3D static models lack microanatomical components and blood flow, and 3D dynamic models miss microanatomical components](simulation-approach-specific-limitations.md) — related
 - [Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training](no-difference-operational-skills-usability.md) — reports the opposite
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](vr-enhances-practical-skill-acquisition-with-barriers.md) — a broader claim this one bears on

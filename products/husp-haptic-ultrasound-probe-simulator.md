@@ -24,7 +24,7 @@ A medical-training simulator developed by Sánchez-Poveda and colleagues that co
 ### Claims
 
 - [Simulation-based and traditional training produce no statistically significant differences in ultrasound-guided nerve identification success rates across most anatomical approaches](../claims/husp-simulation-no-success-rate-difference.md) [+M]
-- [The HUSP simulator enabled students to reach Kirkpatrick level 2 (acquisition of knowledge and skills)](../claims/husp-kirkpatrick-level-2.md) [+W]
+- [Medical students trained on the HUSP ultrasound simulator did not differ significantly from traditionally taught students in success at locating nerves](../claims/husp-kirkpatrick-level-2.md) [+W]
 - [Novice ultrasound learners experienced substantial cognitive load combining psychomotor probe manipulation with matching 2D images to 3D anatomy, requiring instructor scaffolding](../claims/novice-ultrasound-cognitive-load-scaffolding.md) [+W]
 - [Ultrasound skill acquisition enhanced equipment operation, probe proficiency, anatomical recognition, and diagnostic competency, leading students to reappraise ultrasound as a real-time anatomical visualization and safe acupuncture guidance tool](../claims/ultrasound-skill-acquisition-enhanced-four-areas.md) [+W]
 

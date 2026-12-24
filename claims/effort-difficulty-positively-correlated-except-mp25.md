@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Invested mental effort and perceived task difficulty are significantly positively correlated at all measurement points except MP2.5, with correlations increasing as material complexity rises
-description: Invested mental effort and perceived task difficulty are significantly positively correlated at all measurement points except MP2.5, with correlations increasing as material complexity rises
+title: "Pupils' ratings of mental effort and task difficulty correlated positively at 20 of 21 points in three worked examples, more strongly as the material became more complex"
+description: "Pupils' ratings of mental effort and task difficulty correlated positively at 20 of 21 points in three worked examples, more strongly as the material became more complex"
 id: effort-difficulty-positively-correlated-except-mp25
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s10648-025-10105-4"
     title: "Katrin Schuessler, Jenna Koenen, Elke Sumfleth, Marvin Rost. (2026). Variations in Repeated Measures of Cognitive Load and Interest During Complex Learning Tasks. Educational Psychology Review. https://doi.org/10.1007/s10648-025-10105-4"
     author: Katrin Schuessler, Jenna Koenen, Elke Sumfleth, Marvin Rost
-    q: 3
+    q: 2
     i: 1
     kind: associational
     rigour: 2
 ---
 
-# Invested mental effort and perceived task difficulty are significantly positively correlated at all measurement points except MP2.5, with correlations increasing as material complexity rises
+# Pupils' ratings of mental effort and task difficulty correlated positively at 20 of 21 points in three worked examples, more strongly as the material became more complex
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Invested mental effort and perceived task difficulty correlate positively at all measuring points (r = .10 to .38) except measuring point 5 in the second worked example. [→ Katrin Schuessler 2026](#katrin-schuessler-2026)
+`q2 i1` Invested mental effort and perceived task difficulty correlate positively at all measuring points (r = .10 to .38) except measuring point 5 in the second worked example. [→ Katrin Schuessler 2026](#katrin-schuessler-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Katrin Schuessler, Jenna Koenen, Elke Sumfleth, Marvin Rost. (2026). Variations in Repeated Measures of Cognitive Load and Interest During Complex Learning Tasks. Educational Psychology Review. https://doi.org/10.1007/s10648-025-10105-4
 
-`q3 · i1` · `associational · r2`
+`q2 · i1` · `associational · r2`
 
 Pairwise raw-data correlations at 21 measurement points in the N = 360 sample. Printed coefficients range r = .10 to .38 (small), with the single exception MP2.5 non-significant at p = .071; the article attributes the exception to possible overload.
 

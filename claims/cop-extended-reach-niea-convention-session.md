@@ -49,4 +49,4 @@ Descriptive reporting in the resource-development section of the impact story: t
 - [Social Supports](../learner-variables/social-supports.md) — outcome: instruction changes it
 
 ## Related Claims
-- [A facilitated Community of Practice helped isolated state American Indian Education Directors build relationships that broke down silos and combated professional isolation](cop-relationships-combat-aie-director-isolation.md) — related
+- [State American Indian Education Directors described a facilitated Community of Practice as a space to build relationships, break down silos and combat the isolation of their roles](cop-relationships-combat-aie-director-isolation.md) — related

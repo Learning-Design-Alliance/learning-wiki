@@ -154,7 +154,7 @@ Claims this page cited before it was rewritten, and neighbouring claims found wh
 - [Students with visible notifications check their phones more frequently in class than students with hidden notifications](../claims/notification-revealed-higher-phone-use-frequency.md) [+W]
 - [Children are more susceptible than adults to the effects of environmental noise on cognitive performance](../claims/children-more-susceptible-to-noise-than-adults.md) [+W]
 - [Chronic aircraft noise exposure is associated with lower reading comprehension in children, with a linear exposure–effect relationship](../claims/chronic-aircraft-noise-lower-reading-comprehension.md) [+M]
-- [Notification-hidden students showed longer average phone-use duration and no performance difference versus notification-revealed students](../claims/no-performance-difference-notification-settings.md) [-W]
+- [Hiding phone notifications made no significant difference to quiz performance or to how long each phone use lasted](../claims/no-performance-difference-notification-settings.md) [-W]
 
 ## Related Principles
 - [Instructor Accessibility](instructor-accessibility.md) — accessible learning conditions include environmental supports, not just interpersonal support.

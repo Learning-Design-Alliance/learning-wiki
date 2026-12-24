@@ -152,7 +152,7 @@ Words recognised at the end of a session, words recalled at a delay, words used 
 - [Extensive reading has a very large positive effect on English vocabulary learning in between-group comparisons (d = 1.32)](../claims/extensive-reading-large-effect-vocabulary-group-contrasts.md) [~W]
 - [Learning context (ESL vs EFL) does not significantly moderate the gloss effect, though EFL contexts showed a nominally larger effect](../claims/learning-context-not-significant-gloss-moderator.md) [~W]
 - [Observed classroom vocabulary teaching in the studied Tamil Nadu government school was a partial embedded method with minimal importance given to vocabulary and no intentional learning environment](../claims/partial-embedded-vocabulary-teaching-observed.md) [-W]
-- [The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group](../claims/intentional-group-greater-loss-delayed-retention.md) [~W]
+- [The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group, so the two groups scored about the same at the delayed test](../claims/intentional-group-greater-loss-delayed-retention.md) [~W]
 - [The gloss-giver group made the most favorable vocabulary-learning progress over time compared with the receiver and control groups](../claims/giver-group-most-favorable-progress-over-time.md) [~W]
 - [Both giving and receiving marginal L1 glosses improve L2 vocabulary learning on a fill-in-the-blank test relative to no glosses](../claims/marginal-l1-glosses-improve-fill-in-blank-vocabulary.md) [+W]
 - [Gloss conditions produce significant time, treatment, and interaction effects on the translation test](../claims/marginal-l1-glosses-translation-test-effects.md) [~W]

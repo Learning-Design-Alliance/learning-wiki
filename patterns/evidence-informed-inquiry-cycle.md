@@ -112,7 +112,7 @@ Limits. The cited courses are health-professions settings, and most results come
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [eCREST was highly acceptable to students, with acceptability higher in the integrated cohort](../claims/ecrest-high-student-acceptability.md) [~M]
-- [The MOOC's structured modules and clinical cases supported students' learning about structured, prioritized data collection and cue catching](../claims/mooc-structured-data-collection.md) [+M]
+- [Nursing students in co-design workshops said an online course's cases helped them learn to collect patient data in a structured way and to catch important cues](../claims/mooc-structured-data-collection.md) [+M]
 
 ## Related Patterns
 - [Problem-Based Learning](problem-based-learning.md): starts from a problem and leaves learners to decide what to study. This cycle fixes the moves as question, search, appraise, apply, and ends in a justified decision.

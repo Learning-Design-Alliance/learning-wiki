@@ -12,8 +12,8 @@ newest_evidence: 2013
 source_checked: 2026-11-05
 sources:
   - id: oshea-2013
-    resource: "https://www.lifescied.org"
-    title: "O'Shea, B., Terry, L., & Benenson, W. (2013). From F=ma to Flying Squirrels: Curricular Change in an Introductory Physics Course. CBE-Life Science Education (accepted). https://www.lifescied.org"
+    resource: "https://doi.org/10.48550/arXiv.1305.1398"
+    title: "O'Shea, B., Terry, L., & Benenson, W. (2013). From F=ma to Flying Squirrels: Curricular Change in an Introductory Physics Course. CBE-Life Science Education (accepted). https://doi.org/10.48550/arXiv.1305.1398"
     author: "O'Shea, B., Terry, L., & Benenson, W."
     q: 2
     i: "?"

@@ -43,7 +43,7 @@ Study 1 ANCOVAs (N=160, three between-subject conditions: object movement n=53, 
 > "There was no significant main effect of interaction format on easy recognition, medium recognition, difficult recognition (all Fs < 1), and factual knowledge (F(2, 153) = 1.128, MSE = 139.033, p = .326, ns, η2p = .002)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: For factual knowledge the article prints F(2, 153) = 1.128 with partial eta squared = .002; that F gives about .015. Either value is small and non-significant.
 
 ## Related Claims
 - [Camera movement yielded higher spatial presence ratings than no interaction in Desktop-VR](camera-movement-spatial-presence-desktop-vr.md) — related

@@ -68,7 +68,7 @@ A quasi-experiment in a courseware project compared two intact classes: one (42 
 - [Flipped learning improves higher-order thinking skills (analyzing, evaluating, creating) of college business ESP students more than traditional teaching](flipped-learning-improves-hots-business-esp-students.md) — related
 - [A class taught with a project-based flipped model averaged higher on a Business English translation test than a traditionally taught class after one 16-week semester (84.4 vs 79.8)](flipped-translation-competence-posttest-gain.md) — related
 - [ChatGPT-assisted learners report higher posttest learning motivation and self-efficacy than video-only learners](chatgpt-assisted-learning-raises-motivation-self-efficacy.md) — related
-- [The flipped classroom significantly increased autonomous learning motivation, the largest motivation-factor gain](flipped-classroom-raises-autonomous-learning-motivation.md) — related
+- [College students in a flipped English class reported higher autonomous learning motivation after four months than a traditionally taught class, the largest gap of four motivation factors](flipped-classroom-raises-autonomous-learning-motivation.md) — related
 - [The flipped classroom significantly increased instrumental, integrative and intrinsic motivation factors](flipped-classroom-raises-other-motivation-factors.md) — related
 - [Flipped learning improved knowledge and skill subscale gains but not attitude gains relative to traditional instruction](flipped-learning-knowledge-skill-not-attitude-gains.md) — reports the opposite
 - [Students taught via CAS-based computer modeling showed increased motivation and higher self-estimated knowledge](cas-modeling-motivation-self-attestation.md) — related

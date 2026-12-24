@@ -15,7 +15,7 @@ sources:
     title: "John Jerrim, Helen Austerberry, Cosette Crisan, Anne Ingold, Candia Morgan, Dave Pratt, Cathy Smith, Meg Wiggins. (2015). Mathematics Mastery: Secondary Evaluation Report. Education Endowment Foundation. https://doi.org/10.1186/ISRCTN70922140"
     author: John Jerrim, Helen Austerberry, Cosette Crisan, Anne Ingold, Candia Morgan, Dave Pratt, Cathy Smith, Meg Wiggins
     q: 3
-    i: "?"
+    i: 0
     kind: causal
     rigour: 2
 ---
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Pupils eligible for free school meals in intervention schools showed a similar small positive but non-significant effect compared with FSM pupils in control schools. [→ Jerrim et al. 2015](#jerrim-et-al-2015)
+`q3 i0` Pupils eligible for free school meals in intervention schools showed a similar small positive but non-significant effect compared with FSM pupils in control schools. [→ Jerrim et al. 2015](#jerrim-et-al-2015)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 John Jerrim, Helen Austerberry, Cosette Crisan, Anne Ingold, Candia Morgan, Dave Pratt, Cathy Smith, Meg Wiggins. (2015). Mathematics Mastery: Secondary Evaluation Report. Education Endowment Foundation. https://doi.org/10.1186/ISRCTN70922140
 
-`q3 · i?` · `causal · r2`
+`q3 · i0` · `causal · r2`
 
 Subgroup analysis of the clustered RCT restricted to FSM-eligible pupils (1,610 pupils across 44 schools). The printed effect size is "+0.07" with confidence interval −0.04 to +0.17, again about one month's progress and not statistically significant.
 

@@ -12,8 +12,8 @@ newest_evidence: 2009
 source_checked: 2026-11-05
 sources:
   - id: black-2009
-    resource: "https://perlnet.umaine.edu/imt/"
-    title: "Black, K.E. and Wittmann, M.C. (2009). Understanding the use of two integration methods on separable first order differential equations. https://perlnet.umaine.edu/imt/"
+    resource: "https://doi.org/10.48550/arXiv.0902.0748"
+    title: "Black, K.E. and Wittmann, M.C. (2009). Understanding the use of two integration methods on separable first order differential equations. https://doi.org/10.48550/arXiv.0902.0748"
     author: Black, K.E. and Wittmann, M.C.
     q: 2
     i: "?"

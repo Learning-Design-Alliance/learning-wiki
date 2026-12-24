@@ -158,7 +158,7 @@ The expectation should weaken if comparisons of a design with several routes aga
 
 - [Educators' adaptations of the modified Hero Elementary resources, including accommodations and modifications, provided students with greater access to the virtual learning content](../claims/educator-adaptations-greater-access-virtual-content.md) [+W]
 - [Teachers found the animated videos the easiest Hero Elementary component to implement virtually and fun and engaging for students, and described them as an equal, shared platform for students with IEPs and English learners](../claims/animated-videos-easiest-engaging-virtual-component.md) [+W]
-- [Educators' understanding of UDL shifted from a static framework to a dynamic way of thinking emphasizing moment-to-moment responsiveness to students' access needs](../claims/udl-reconceived-moment-to-moment-responsiveness.md) [~W]
+- [After a professional development course, educators described UDL less as a static framework and more as a way of thinking built on moment-to-moment responsiveness to students' access needs](../claims/udl-reconceived-moment-to-moment-responsiveness.md) [~W]
 - [Support for learners who reason with external representations must be flexible enough to accommodate wide individual differences in representational knowledge](../claims/flexible-support-individual-differences-er.md) [+W]
 - [All UDL-guided elements were used voluntarily, supporting the inference that offering several UDL-guided elements in a web-based platform diversifies learning opportunities and supports self-regulated learning](../claims/udl-elements-used-voluntarily.md) [+W]
 

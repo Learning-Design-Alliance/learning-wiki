@@ -55,14 +55,14 @@ This is a single-school qualitative discourse study without a comparison school 
 
 ## Related Claims
 - (none yet linked)
-- [Material arrangement of artifacts (strips centered and ordered by length, worksheets held close) affords and stabilizes the initial pattern of activity; later decentralization enables new patterns](material-arrangement-affords-stability.md) — related
+- [In one group of four physics students, keeping paper strips ordered at the table center helped sustain their first way of reasoning, and separating the strips later opened new ways of working together](material-arrangement-affords-stability.md) — related
 - [The physical stability of material artifacts such as stacked tickertape strips and worksheets stabilizes students' attention, action, and knowledge use](material-artifact-stability-stabilizes-thinking.md) — related
 - [The teacher's agency system reached dynamic stability at the edge of chaos in the final period](agency-reaches-edge-of-chaos-stability.md) — related
 - [A teacher's appropriation of the engineering design process reframed restrictive STEM narratives in her teaching and personal life](teacher-appropriation-of-edp-reframes-restrictive-stem-narratives.md) — related
 - [Reflective methods carry inherent dangers of overanalysis and of becoming ends rather than means, and can go wrong](reflective-methods-overanalysis-limits.md) — related
 - [Students' surprise at measurement values was overwhelmingly expressed by identifying an outlier or extreme/unusual value](surprise-responses-identify-outliers.md) — related
 - [Linguistic-level discourse analysis of students restating animation descriptions in their own words documents collaborative behavior and informs task redesign](karlsson-linguistic-discourse-analysis-restating.md) — related
-- [A network of three mutually overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) stabilizes students' initial thinking](network-of-intuitive-ideas-stabilizes-thinking.md) — related
+- [In one group of four physics students, three overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) helped sustain a mistaken first interpretation of motion](network-of-intuitive-ideas-stabilizes-thinking.md) — related
 - [Students' differing values about a campus predator-prey problem produced no agreed definition of the issue and no agreed action](differing-values-no-agreed-environmental-decision.md) — related
 - [Epistemic reflexivity requires internal dialogue that references both teaching practices and epistemic cognition as a calibration process](epistemic-reflexivity-calibration-teaching-practices.md) — related
 - [Consciousness is most prominent during change and has little role in fixed reflexes and well-established habits](consciousness-prominent-in-change-not-habits.md) — related

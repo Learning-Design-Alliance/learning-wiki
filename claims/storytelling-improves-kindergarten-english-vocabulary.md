@@ -46,7 +46,7 @@ One-group pre-test post-test quasi-experiment with 20 five-year-old children (9 
 
 ## Related Claims
 - [Experimental-group learners' vocabulary knowledge rose significantly from pretest to posttest after storytelling instruction, measured within the experimental group](storytelling-experimental-group-prepost-vocabulary-gain.md) — related
-- [A storytelling approach produced significantly higher vocabulary posttest scores than traditional instruction for young Iranian EFL learners](storytelling-approach-vocabulary-posttest-advantage-young-efl.md) — related
+- [Young Iranian EFL learners taught with a storytelling approach scored higher on a vocabulary posttest than a control group](storytelling-approach-vocabulary-posttest-advantage-young-efl.md) — related
 - [Game-based vocabulary tasks improve young elementary-level EFL learners' vocabulary achievement compared with traditional instruction](game-based-tasks-improve-young-learner-vocabulary-achievement.md) — related
 - [Ten weekly extra classes of massage or storytelling improve academic performance in 6–8-year-old elementary school children compared with extra classes of random subjects](massage-storytelling-improve-grades-elementary.md) — related
 - [Correct responses rose from pre-test to post-test in Study 1 after Behavioral Skills Training, a statistically significant change in one group with no comparison group](bst-increases-correct-responses-school-failure-pre-post.md) — related

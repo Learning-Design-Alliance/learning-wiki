@@ -55,7 +55,7 @@ Treatment fidelity check on peer tutoring sessions: the first and fourth authors
 - [Most ERWC teachers completed required professional learning (82-99 percent), but only 0-3 percent taught the curriculum with fidelity across the three study years](erwc-high-pd-fidelity-low-curriculum-fidelity.md) — related
 - [Minimally trained, non-education-major college tutors implemented the structured program with high fidelity (average 96.3%)](minimally-trained-tutors-high-fidelity.md) — related
 - [Teachers implemented some PACT components at medium-high fidelity but struggled with knowledge acquisition and team-based application components](pact-fidelity-component-variation.md) — related
-- [Teachers in a 16-week cross-age peer tutoring RCT reported high implementation fidelity and support, with 94% reporting pairs worked well together](teacher-reported-high-fidelity-peer-tutoring-implementation.md) — related
+- [Teachers in a 16-week cross-age peer tutoring RCT reported high implementation fidelity and support, with 94% reporting that pairs worked well together always or most of the time](teacher-reported-high-fidelity-peer-tutoring-implementation.md) — related
 - [Students across repeatedly taught groups reported no significant differences in clarity of explanations and tutor preparedness](pre-session-planning-consistent-clarity-preparedness.md) — related
 - [CICO was implemented with 100% fidelity by coordinators and teachers, with parent DRC use averaging 80% of sessions](cico-implementation-fidelity-100-percent.md) — related
 - [Audiotaped fidelity checks showed near-complete implementation of essential lesson points at the distal Houston site](fuchs-2008-high-fidelity-distal-site.md) — related

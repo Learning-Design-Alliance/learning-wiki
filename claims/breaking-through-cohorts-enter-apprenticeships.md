@@ -12,8 +12,8 @@ newest_evidence: 2008
 recheck_by: 2011
 sources:
   - id: hyslop-2008
-    resource: "https://www.acteonline.org"
-    title: "Hyslop, A. (2008). Develop, Link, Foster, and Encourage. Techniques. https://www.acteonline.org"
+    resource: "https://eric.ed.gov/?id=EJ782564"
+    title: "Hyslop, A. (2008). Develop, Link, Foster, and Encourage. Techniques. https://eric.ed.gov/?id=EJ782564"
     author: Hyslop, A.
     q: 2
     i: 1

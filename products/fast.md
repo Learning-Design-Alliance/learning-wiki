@@ -33,7 +33,7 @@ Families and Schools Together (FAST), developed and implemented by Families and 
 
 ### Claims
 - [Fidelity of FAST program-component delivery was high (97–98 percent overall), but reach to families fell far below design expectations](../claims/fast-fidelity-high-reach-low.md) [~W]
-- [Small isolated effects on family conflict (negative) and parent-teacher joining (positive) appeared but were not enduring and may be spurious](../claims/fast-isolated-small-effects-possibly-spurious.md) [~W]
+- [Being offered FAST was followed by slightly more reported family conflict in one cohort and slightly better parent-teacher joining in the other, but neither effect lasted or recurred and both may be spurious](../claims/fast-isolated-small-effects-possibly-spurious.md) [~W]
 - [The impact of FAST did not differ significantly by student subgroups or school characteristics in the RCT](../claims/fast-no-subgroup-differential-impact.md) [~W]
 - [Students who attended FAST three or more times showed strong positive effects on Grade 1 reading and more modest effects on mathematics, but a strong negative effect on kindergarten attendance](../claims/fast-qed-dose-effects-reading-math-attendance.md) [~W]
 - [Offering FAST produced no meaningful, enduring effects on family functioning, family-school relationships, academic learning, or social-behavioral outcomes in a 60-school cluster RCT](../claims/fast-rct-no-meaningful-enduring-effects.md) [-W]
@@ -81,7 +81,7 @@ FAST is a multifamily group program aiming to "empower parents to improve their 
 ## Claims
 
 - [Fidelity of FAST program-component delivery was high (97–98 percent overall), but reach to families fell far below design expectations](../claims/fast-fidelity-high-reach-low.md) [~W]
-- [Small isolated effects on family conflict (negative) and parent-teacher joining (positive) appeared but were not enduring and may be spurious](../claims/fast-isolated-small-effects-possibly-spurious.md) [~W]
+- [Being offered FAST was followed by slightly more reported family conflict in one cohort and slightly better parent-teacher joining in the other, but neither effect lasted or recurred and both may be spurious](../claims/fast-isolated-small-effects-possibly-spurious.md) [~W]
 - [The impact of FAST did not differ significantly by student subgroups or school characteristics in the RCT](../claims/fast-no-subgroup-differential-impact.md) [~W]
 - [Students who attended FAST three or more times showed strong positive effects on Grade 1 reading and more modest effects on mathematics, but a strong negative effect on kindergarten attendance](../claims/fast-qed-dose-effects-reading-math-attendance.md) [~W]
 - [Offering FAST produced no meaningful, enduring effects on family functioning, family-school relationships, academic learning, or social-behavioral outcomes in a 60-school cluster RCT](../claims/fast-rct-no-meaningful-enduring-effects.md) [-W]

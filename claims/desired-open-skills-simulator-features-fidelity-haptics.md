@@ -67,7 +67,7 @@ In Theme 3, trainees requested multiple scenarios per simulator, consequences fo
 
 ## Related Claims
 - [Medical students experienced strong immersion in VR simulation due to realistic environments, but reduced interactivity constrained authenticity](vr-immersion-strong-but-interactivity-limited.md) — related
-- [VR neurosurgical simulators show favourable visual realism but low haptic fidelity, with only 12% of participants in one study agreeing haptics were realistic](vr-neurosurgical-simulators-low-haptic-fidelity.md) — related
+- [Users rate VR neurosurgical simulators favourably for visual realism but often low for haptic realism, with only 12% in one study agreeing the haptics matched real surgery](vr-neurosurgical-simulators-low-haptic-fidelity.md) — related
 - [IVR application shows face validity for realism of anatomy and equipment, but tissue-interaction realism is rated low due to suboptimal haptic feedback](ivr-face-validity-haptic-limitation.md) — related
 - [Dental students strongly prefer manikins for realistic clinical scenarios and report more confidence after manikin training](manikins-preferred-realism-confidence.md) — related
 - [Non-clinicians at high risk of opioid overdose experienced the overdose simulation as realistic due to physical fidelity, emotional activation, and memory reactivation](overdose-simulation-realism-lived-experience.md) — related

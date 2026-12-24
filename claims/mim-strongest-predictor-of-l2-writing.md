@@ -45,4 +45,4 @@ From the multiple regression analysis with Sample Two (N = 1078), comparing stan
 
 
 ## Related Claims
-- [Metacognitive regulation of interactive metadiscourse strategies significantly predicts L2 argumentative writing performance, explaining about 11.3% of variance](mrim-predicts-l2-argumentative-writing-performance.md) — a broader claim this one bears on
+- [Chinese university students' self-reported metacognitive regulation of interactive metadiscourse strategies predicts L2 argumentative writing scores, explaining about 11.3% of variance](mrim-predicts-l2-argumentative-writing-performance.md) — a broader claim this one bears on

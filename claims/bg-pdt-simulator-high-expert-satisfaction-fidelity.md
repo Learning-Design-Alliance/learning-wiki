@@ -50,4 +50,4 @@ Anonymous e-mail-based satisfaction survey answered by all 8 experts after the s
 - [Blind OSATS global rating scoring of simulator sessions showed high interrater agreement between two expert observers](osats-high-interrater-agreement-bg-pdt-simulator.md) — related
 - [Hand motion tracking (ICSAD) parameters discriminated expertise in BG-PDT for the first time, with experts showing higher movement economy](icsad-motion-tracking-bg-pdt-expertise.md) — related
 - [A home-built simulator for bronchoscopy-guided percutaneous tracheostomy cost US $30 to build plus US $4 per use, and each assembly could be used several times](bg-pdt-simulator-cost-us30-fixed-us4-per-use.md) — related
-- [VR neurosurgical simulators show favourable visual realism but low haptic fidelity, with only 12% of participants in one study agreeing haptics were realistic](vr-neurosurgical-simulators-low-haptic-fidelity.md) — related
+- [Users rate VR neurosurgical simulators favourably for visual realism but often low for haptic realism, with only 12% in one study agreeing the haptics matched real surgery](vr-neurosurgical-simulators-low-haptic-fidelity.md) — related

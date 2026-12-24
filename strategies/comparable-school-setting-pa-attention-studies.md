@@ -41,7 +41,7 @@ The review's central recommendation is that future research should strengthen th
 - [Evidence for effects of acute bouts of physical activity on children's attention is weak and inconclusive](../claims/acute-physical-activity-children-attention-weak-evidence.md) [+W]
 - [Age may moderate acute PA effects on attention: effects appeared for 9–10 year olds but not 7–8 year olds](../claims/age-moderates-pa-attention-effect.md) [+W]
 - [Type of PA may moderate acute effects: coordinative exercises outperformed a normal PE lesson of the same intensity](../claims/coordinative-exercises-attention-advantage.md) [+W]
-- [Classroom energizers improved on-task behaviour, but PA during a classroom task showed no improvement](../claims/energizers-on-task-behaviour-effect.md) [+W]
+- [On-task behaviour rose after classroom energizers in one observational study; activity built into a classroom task did not raise it but kept it from falling in another](../claims/energizers-on-task-behaviour-effect.md) [+W]
 - [Five of six laboratory studies found significant effects of acute PA on cognitive control of attention, mainly on accuracy not reaction time](../claims/laboratory-studies-acute-pa-attention-accuracy.md) [+W]
 - [Duration and intensity of PA bouts may moderate attention effects, consistent with an inverted-U hypothesis](../claims/pa-duration-intensity-inverted-u-attention.md) [+W]
 

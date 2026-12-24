@@ -47,7 +47,7 @@ The brief reports, citing Hammer et al. (2020), aggregate results from three stu
 
 - [Reviews and clinical guidance recommend supporting a bilingual student's heritage language alongside English; no study cited here tests whether doing so aids English acquisition](heritage-language-preservation-supports-english-acquisition.md) — the general claim this finding bears on, with the studies behind it
 - [Spanish–English bilinguals performed better on kindergarten mathematics assessments when tested in Spanish](bilinguals-better-math-tested-in-spanish.md) — related
-- [Promoting minority children's L1 raises L1 achievement at no cost to L2 achievement](l1-maintenance-supports-l2-without-cost.md) — a broader claim this one bears on
+- [In two studies Cummins cites, more use of minority children's first language at school or at home went with stronger first-language skills at no cost to English](l1-maintenance-supports-l2-without-cost.md) — a broader claim this one bears on
 - [Simultaneous and sequential DLL learners show opposite vocabulary patterns in English versus the home language](simultaneous-sequential-vocabulary-differences.md) — related
 - [DLL children can catch up to monolingual norms in English vocabulary, but need substantial time and exposure to do so](dll-catch-up-over-time.md) — related
 - [Timing of English exposure moderates how vocabulary growth predicts reading: English vocabulary growth predicted HEC children's English passage comprehension while Spanish vocabulary growth predicted SEC children's English reading](timing-english-exposure-moderates-vocabulary-reading-effects.md) — related

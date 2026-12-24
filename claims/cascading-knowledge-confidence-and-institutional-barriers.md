@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1371/journal.pone.0274771"
     title: "Lim Hooi Min, Ng Chirk Jenn, Wharrad Heather, Lee Yew Kong, Teo Chin Hai, Lee Ping Yein, Krishnan Kuhan, Abu Hassan Zahiruddin Fitri, Yong Phelim Voon Chen, Yap Wei Hsum, Sellappans Renukha, Ayub Enna, Hassan Nurhanim, Shariff Ghazali Sazlina, Jahn Kassim Puteri Shanaz, Nasharuddin Nurul Amelina, Idris Faridah, Taylor Michael, Poussa Cherry, Karlgren Klas, Stathakarou Natalia, Mordt Petter, Konstantinidis Stathis. (2022). Knowledge transfer of eLearning objects: Lessons learned from an intercontinental capacity building project. PLoS ONE. https://doi.org/10.1371/journal.pone.0274771"
     author: Lim Hooi Min, Ng Chirk Jenn, Wharrad Heather, Lee Yew Kong, Teo Chin Hai, Lee Ping Yein, Krishnan Kuhan, Abu Hassan Zahiruddin Fitri, Yong Phelim Voon Chen, Yap Wei Hsum, Sellappans Renukha, Ayub Enna, Hassan Nurhanim, Shariff Ghazali Sazlina, Jahn Kassim Puteri Shanaz, Nasharuddin Nurul Amelina, Idris Faridah, Taylor Michael, Poussa Cherry, Karlgren Klas, Stathakarou Natalia, Mordt Petter, Konstantinidis Stathis
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -27,8 +27,8 @@ sources:
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Receivers initially lacked confidence to cascade knowledge in a train-the-trainer approach, with confidence increasing after completing the whole RLO development process. [→ Lim Hooi Min 2022](#lim-hooi-min-2022)
-`q2 i?` Engaging higher management and securing institutional financial and technical support were the main barriers to applying RLO concepts at scale. [→ Lim Hooi Min 2022](#lim-hooi-min-2022)
+`q1 i?` Receivers said they initially lacked confidence to cascade knowledge in a train-the-trainer approach, and that it increased after they had completed the whole reusable learning object (RLO) development process and run several internal workshops. [→ Lim Hooi Min 2022](#lim-hooi-min-2022)
+`q1 i?` Engaging higher management and securing institutional financial and technical support were the main barriers to applying RLO concepts at scale. [→ Lim Hooi Min 2022](#lim-hooi-min-2022)
 
 ## Evidence
 
@@ -36,14 +36,14 @@ sources:
 
 Lim Hooi Min, Ng Chirk Jenn, Wharrad Heather, Lee Yew Kong, Teo Chin Hai, Lee Ping Yein, Krishnan Kuhan, Abu Hassan Zahiruddin Fitri, Yong Phelim Voon Chen, Yap Wei Hsum, Sellappans Renukha, Ayub Enna, Hassan Nurhanim, Shariff Ghazali Sazlina, Jahn Kassim Puteri Shanaz, Nasharuddin Nurul Amelina, Idris Faridah, Taylor Michael, Poussa Cherry, Karlgren Klas, Stathakarou Natalia, Mordt Petter, Konstantinidis Stathis. (2022). Knowledge transfer of eLearning objects: Lessons learned from an intercontinental capacity building project. PLoS ONE. https://doi.org/10.1371/journal.pone.0274771
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Thematic analysis of focus group discussions (n = 25) with Malaysian receiver participants; one receiver stated "I'm not so confident until we have completed the entire process". Barriers named include management prioritisation, finances and technical support. No effect sizes reported.
+Thematic analysis of four focus group discussions (n = 25) with Malaysian receivers and UK and other European providers in one project; one receiver stated "I'm not so confident until we have completed the entire process". Barriers named include management prioritisation, finances and technical support. No effect sizes reported.
 
 > "However, the confidence level in cascading the knowledge increased after receivers had gone through the whole developmental process of RLOs and organised several internal workshops within their own institutions."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article gives 25 participants but counts 17 receivers and 9 providers, which sum to 26.
 
 ## Related Claims
 - [A didactic pedagogical approach to MECC TtT and MECC training limits accessibility, particularly for participants outside health care settings](didactic-pedagogy-limits-ttt-accessibility.md) — related

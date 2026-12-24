@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A literature-based curriculum-sampling admission test shows high, cohort-consistent operational predictive validity for first-year GPA (rc = .56) in undergraduate psychology applicants
-description: A literature-based curriculum-sampling admission test shows high, cohort-consistent operational predictive validity for first-year GPA (rc = .56) in undergraduate psychology applicants
+title: "A literature-based curriculum-sampling admission test shows high, cohort-consistent operational predictive validity for first-year GPA (rc = .56) in an undergraduate psychology program"
+description: "A literature-based curriculum-sampling admission test shows high, cohort-consistent operational predictive validity for first-year GPA (rc = .56) in an undergraduate psychology program"
 id: curriculum-sampling-test-high-predictive-validity-fygpa
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1371/journal.pone.0198746"
     title: "Niessen A. Susan M., Meijer Rob R., Tendeiro Jorge N. (2018). Admission testing for higher education: A multi-cohort study on the validity of high-fidelity curriculum-sampling tests. PLoS ONE. https://doi.org/10.1371/journal.pone.0198746"
     author: Niessen A. Susan M., Meijer Rob R., Tendeiro Jorge N.
-    q: 3
+    q: 2
     i: 3
     kind: associational
     rigour: 2
 ---
 
-# A literature-based curriculum-sampling admission test shows high, cohort-consistent operational predictive validity for first-year GPA (rc = .56) in undergraduate psychology applicants
+# A literature-based curriculum-sampling admission test shows high, cohort-consistent operational predictive validity for first-year GPA (rc = .56) in an undergraduate psychology program
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3` · `i3` large
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i3` The literature-based curriculum-sampling test predicted first-year GPA with an aggregated operational validity of rc = .56 across three cohorts, with moderate validity for credits (rc = .42) and dropout (rc = -.32). [→ Niessen A. Susan M. 2018](#niessen-a-susan-m-2018)
+`q2 i3` The literature-based curriculum-sampling test predicted first-year GPA with an aggregated operational validity of rc = .56 across three cohorts, with moderate validity for credits (rc = .42) and dropout (rc = -.32). [→ Niessen A. Susan M. 2018](#niessen-a-susan-m-2018)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Niessen A. Susan M., Meijer Rob R., Tendeiro Jorge N. (2018). Admission testing for higher education: A multi-cohort study on the validity of high-fidelity curriculum-sampling tests. PLoS ONE. https://doi.org/10.1371/journal.pone.0198746
 
-`q3 · i3` · `associational · r2`
+`q2 · i3` · `associational · r2`
 
-Observational multi-cohort study of applicants to a Dutch undergraduate psychology program (851, 823, and 654 applicants in 2013-2015) required to take admission tests. Aggregated correlations corrected for indirect range restriction show the reported "high for first year academic performance in terms of GPA (r¯c=.56)", a printed correlation effect size of rc = .56, with moderate validity for credits (r¯c=.42) and dropout (r¯c=−.32).
+Observational multi-cohort study of applicants to a Dutch undergraduate psychology program (851, 823, and 654 applicants in 2013-2015) required to take admission tests; first-year results come from those who enrolled and took at least one course (638, 635, and 531). Aggregated correlations corrected for indirect range restriction and, for GPA, for unreliable grades (observed r = .46) show the reported "high for first year academic performance in terms of GPA (r¯c=.56)", a printed correlation effect size of rc = .56, with moderate validity for credits (r¯c=.42) and dropout (r¯c=−.32).
 
 > "The validity of the literature-based curriculum-sampling test was consistent across cohorts and the aggregated operational validity was high for first year academic performance in terms of GPA (r¯c=.56) and moderate for obtained credits (r¯c=.42) and for dropout in the first year (r¯c=−.32)."
 

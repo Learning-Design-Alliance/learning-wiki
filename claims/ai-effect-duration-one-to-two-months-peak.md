@@ -71,13 +71,13 @@ In the same duration moderator analysis, the 1–7 day group showed a small, non
 - [Effects of SRL scaffolds did not differ significantly by treatment duration, though 2–4 week studies had the largest mean effect](treatment-duration-moderates-scaffold-effects.md) — related
 - [Longer simulation duration is associated with higher effects, but evidence for simulations over one month is inconclusive](longer-simulation-duration-higher-effects.md) — related
 - [Educational level, instructor support, instructional strategy, interactive type, intervention duration, robotic type, and control group condition were not significant moderators of robotics effects](non-significant-moderators-robotics-stem.md) — related
-- [Programme characteristics — longer duration, higher frequency, teacher delivery and older students — were tentatively associated with more significant well-being effects](meditation-programme-characteristics-moderators.md) — related
+- [In a review of school meditation, well-being effects were more often significant in programmes that were longer, practised more than once a day, teacher-led or for senior students](meditation-programme-characteristics-moderators.md) — related
 - [Teacher-supported learning scaffolds show the largest effect (ES = 0.92), and longer intervention durations yield larger effects](teacher-scaffolds-and-longer-duration-stronger-cps-effects.md) — reports the opposite
 - [Educational robotics has a moderate positive overall effect on K-16 students' STEM learning compared to non-robotics instruction](educational-robotics-moderate-overall-effect-stem-learning.md) — related
 - [mCSCL effects vary significantly by intervention duration, peaking at 1–4 weeks](mcscl-intervention-duration-moderator.md) — related
 - [Intervention duration in weeks and study-quality characteristics did not significantly moderate extensive reading effects](er-duration-study-characteristics-null-moderators.md) — related
 - [Intervention duration of 3–9 weeks yields the greatest AWE gains, with diminishing returns beyond 10 weeks](awe-duration-3-9-weeks-optimal.md) — related
-- [Effect sizes are larger when the same instructor teaches both gamified and control groups, and when interventions run one to three months](gamification-moderators-instructor-and-duration.md) — related
+- [Gamification's effect on intrinsic motivation was larger in studies where the same instructor taught gamified and control groups, and in studies lasting one to three months](gamification-moderators-instructor-and-duration.md) — related
 - [The effect of drama on social studies achievement does not differ significantly by duration of application (1–4 vs 5–10 weeks)](drama-effect-no-duration-difference.md) — related
 - [RME effects are greater when treatment lasts 3-4 meetings and are reduced when treatment continues beyond four meetings](rme-effect-reduced-beyond-four-meetings.md) — related
 - [Short-duration (<24 weeks) interventions positively impact reading comprehension (SMD = 0.24)](short-duration-interventions-improve-reading-comprehension.md) — related

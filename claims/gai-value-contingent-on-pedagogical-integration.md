@@ -62,7 +62,7 @@ Narrative synthesis of prior GAI-in-education literature in the introduction. Th
 
 
 ## Related Claims
-- [Collaborative knowledge construction among graduate students working with generative AI online was of higher quality after a symbiosis theory-based role design than before it, in a pretest-posttest study with no comparison group reported](role-design-enhances-collaborative-knowledge-construction-quality.md) — a narrower finding that bears on this claim
+- [Groups of graduate students working online with generative AI scored higher on mind-map content after roles were assigned to students and AI than before, in a pretest-posttest study with no comparison group](role-design-enhances-collaborative-knowledge-construction-quality.md) — a narrower finding that bears on this claim
 - [AI-supported adaptive systems are reported to enhance adult learner engagement, motivation, and outcomes when aligned with learner goals and prior knowledge](ai-adaptive-systems-enhance-adult-engagement.md) — a narrower finding that bears on this claim
 - [AI integration is associated with improvements in teaching, learning, and administrative efficiency in higher education when supported by adequate infrastructure](ai-integration-improves-teaching-learning-admin-efficiency.md) — related
 - [Nursing students and faculty report concerns that AI use may weaken critical thinking, enable plagiarism and misinformation, and create unequal access](ai-concerns-critical-thinking-plagiarism-nursing.md) — related
@@ -74,7 +74,7 @@ Narrative synthesis of prior GAI-in-education literature in the introduction. Th
 - [The review argues that the dominance of adaptive learning within AI integration undermines educational goals and limits student agency and creativity](adaptive-learning-dominance-limits-student-agency.md) — related
 - [Substituting tasks with generative AI may promote inclusion and free time for more demanding activities, but risks foundational-skill loss and presupposes prior knowledge](ai-substitution-inclusion-and-time-tradeoffs.md) — a narrower finding that bears on this claim
 - [AI-augmented instructional design creates tensions between generative affordances and student agency, identity, and academic integrity](genai-instructional-design-tensions-agency-authorship.md) — a narrower finding that bears on this claim
-- [GAI in K-12 education offers opportunities to personalize learning, motivate students, improve assessment, and introduce innovative teaching practices](gai-k12-personalization-assessment-opportunities.md) — related
+- [A review of 197 publications reports that AI and generative AI could help K-12 schools personalize learning, improve assessment and introduce new teaching practices, but it pools no evidence of learning gains](gai-k12-personalization-assessment-opportunities.md) — related
 - [Fully offloading schoolwork to generative AI without personal input forgoes meaningful engagement and skill development](full-ai-offloading-forgoes-engagement-and-skills.md) — a narrower finding that bears on this claim
 - [ChatGPT's intuitive interface and instant feedback can either support learning or enable superficial task completion depending on integration](chatgpt-support-or-superficial-completion.md) — possibly the same claim (merge candidate)
 - [The authors of one physics-course study attribute its technology-supported gains to the student-centred, active-engagement pedagogy the technology was used within](lab-technology-gains-depend-on-active-engagement-pedagogy.md) — a narrower finding that bears on this claim

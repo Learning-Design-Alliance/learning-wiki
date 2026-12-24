@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Just-in-time teaching improves cognitive gains and decreases failure and attrition rates compared with traditional teaching
-description: Just-in-time teaching improves cognitive gains and decreases failure and attrition rates compared with traditional teaching
+title: "Studies cited in a medical physics teaching report link just-in-time teaching to larger cognitive gains than traditional teaching, and to lower failure and attrition rates"
+description: "Studies cited in a medical physics teaching report link just-in-time teaching to larger cognitive gains than traditional teaching, and to lower failure and attrition rates"
 id: jitt-improves-gains-decreases-failure-attrition
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Just-in-time teaching improves cognitive gains and decreases failure and attrition rates compared with traditional teaching
+# Studies cited in a medical physics teaching report link just-in-time teaching to larger cognitive gains than traditional teaching, and to lower failure and attrition rates
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Classrooms employing JiTT pedagogy showed significant improvement in cognitive gains in undergraduate biology, chemistry, and physics courses compared to traditional teaching methods. [→ Montemayor VJ 2025](#montemayor-vj-2025)
-`q2 i?` JiTT has been shown to decrease failure rates, decrease attrition rates, and improve student perceptions of learning. [→ Montemayor VJ 2025 (2)](#montemayor-vj-2025-2)
+`q2 i?` The report cites studies in which JiTT was linked to lower failure rates, lower attrition rates, and better student perceptions of learning. [→ Montemayor VJ 2025 (2)](#montemayor-vj-2025-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Montemayor VJ, Bossart EL, Burmeister JW, Cetnar A, Deeley MA, Fagerstrom JM, Ha
 
 `q2 · i?` · `review · r2`
 
-Education research summarized in the report's JiTT section, using Hake's normalized-gain metric over introductory undergraduate physics students; the report states JiTT classrooms "showed significant improvement in cognitive gains" across three disciplines. No effect size is printed.
+Education research summarized in the report's JiTT section, using the normalized-gain metric that Hake described in a study of over 6000 introductory physics students. The designs of the cited JiTT studies are not described; the report states JiTT classrooms "showed significant improvement in cognitive gains" across three disciplines. No effect size is printed.
 
 > "Using this metric, compared to traditional teaching methods, classrooms employing JiTT pedagogy showed significant improvement in cognitive gains in undergraduate biology, 48 chemistry, 49 and physics 50 courses."
 

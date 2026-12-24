@@ -45,7 +45,7 @@ Randomized controlled trial of diagnostics teaching in which 111 third-year medi
 
 
 ## Related Claims
-- [TBL students report significantly higher classroom engagement than LBL students across all three class sessions](tbl-higher-classroom-engagement-than-lbl.md) — related
+- [In a trial with one school per arm, team-based learning students reported significantly higher classroom engagement than lecture students in all three class sessions](tbl-higher-classroom-engagement-than-lbl.md) — related
 - [Midwifery students taught postpartum hemorrhage via team-based learning show significantly higher clinical reasoning scores than lecture-based learning students at post-test and 2 weeks post-test](tbl-higher-clinical-reasoning-than-lbl-midwifery.md) — related
 - [Active learning and team-based learning interventions have not consistently improved shelf exam scores](active-learning-no-consistent-shelf-improvement.md) — related
 - [TBL and lecture-based learning showed no significant difference in immediate post-class test scores (ITT1)](tbl-itt1-no-immediate-advantage.md) — related

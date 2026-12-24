@@ -49,4 +49,4 @@ Confirmatory factor analysis (Mplus 7.4, maximum likelihood) of the 44-item Chin
 ## Related Claims
 - [Adaptive motivation and engagement correlate positively, and maladaptive motivation and engagement negatively, with mathematics scores among Chinese primary students](adaptive-factors-correlate-math-scores.md) — related
 - [The MID competency scale showed acceptable model fit except for a mediocre RMSEA](mid-competency-instrument-model-fit.md) — related
-- [Confirmatory factor analysis supports STRICT's construct validity with acceptable fit indices](strict-cfa-acceptable-fit.md) — related
+- [STRICT, an 18-item student questionnaire on how often clinical teachers use four kinds of teaching practice, showed acceptable model fit at one Australian medical school](strict-cfa-acceptable-fit.md) — related

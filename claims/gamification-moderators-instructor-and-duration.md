@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Effect sizes are larger when the same instructor teaches both gamified and control groups, and when interventions run one to three months
-description: Effect sizes are larger when the same instructor teaches both gamified and control groups, and when interventions run one to three months
+title: "Gamification's effect on intrinsic motivation was larger in studies where the same instructor taught gamified and control groups, and in studies lasting one to three months"
+description: "Gamification's effect on intrinsic motivation was larger in studies where the same instructor taught gamified and control groups, and in studies lasting one to three months"
 id: gamification-moderators-instructor-and-duration
 status: review
 generated:
@@ -29,15 +29,15 @@ sources:
     rigour: 3
 ---
 
-# Effect sizes are larger when the same instructor teaches both gamified and control groups, and when interventions run one to three months
+# Gamification's effect on intrinsic motivation was larger in studies where the same instructor taught gamified and control groups, and in studies lasting one to three months
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2`–`r3` · `q3`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Instructor equivalence significantly moderated effect sizes (Q = 12.596, p = 0.002): identical-instructor studies averaged g = 0.613 versus g = −0.143 for different instructors. [→ Liuyufeng Li 2024](#liuyufeng-li-2024)
-`q3 i?` Intervention duration significantly moderated effect sizes (Q = 9.509, p = 0.050), with interventions of 1 to 3 months showing the highest effect sizes (g = 0.610). [→ Liuyufeng Li 2024 (2)](#liuyufeng-li-2024-2)
+`q3 i?` Instructor equivalence significantly moderated effect sizes for intrinsic motivation (Q = 12.596, p = 0.002): identical-instructor studies averaged g = 0.613 versus g = −0.143 for different instructors. [→ Liuyufeng Li 2024](#liuyufeng-li-2024)
+`q3 i?` Intervention duration significantly moderated effect sizes for intrinsic motivation (Q = 9.509, p = 0.050), with interventions of 1 to 3 months showing the highest effect sizes (g = 0.610). [→ Liuyufeng Li 2024 (2)](#liuyufeng-li-2024-2)
 
 ## Evidence
 
@@ -47,7 +47,7 @@ Liuyufeng Li, Khe Foon Hew, Jiahui Du. (2024). Gamification enhances student int
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Moderator analysis (Q-test) across the 35 interventions comparing instructor-equivalence categories. Identical-instructor studies (n = 9) showed g = 0.613; different-instructor studies (n = 8) showed g = −0.143; no-data studies g = 0.264.
+Moderator analysis (Q-test) across the 35 interventions comparing instructor-equivalence categories. Identical-instructor studies (n = 9) showed g = 0.613; different-instructor studies (n = 8) showed g = −0.143; the 18 studies that did not report this showed g = 0.264. The authors advise caution because so many studies did not report it.
 
 > "Effect sizes were larger in studies in which both the control and experimental groups were taught by the same instructor (Hedges' g = 0.613) than in those in which the groups were taught by different instructors (Hedges' g = − 0.143)"
 

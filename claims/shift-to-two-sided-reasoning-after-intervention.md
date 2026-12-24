@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "After the intervention, some students shifted from one-sided to two-sided reasoning: comments against their own side doubled and own-side support halved when reading the other-side text"
-description: "After the intervention, some students shifted from one-sided to two-sided reasoning: comments against their own side doubled and own-side support halved when reading the other-side text"
+title: "After an argumentation programme, some pupils moved from one-sided to two-sided comments on a contested history, but the changes in comment counts were small and not significant"
+description: "After an argumentation programme, some pupils moved from one-sided to two-sided comments on a contested history, but the changes in comment counts were small and not significant"
 id: shift-to-two-sided-reasoning-after-intervention
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1016/j.learninstruc.2025.102209"
     title: "Iordanou, K., Fotiou, C., Manoli, A., & Zembylas, M. (2025). Examining myside bias on a controversial historical event after engagement in dialogic argumentation: Insights from a think aloud study. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2025.102209"
     author: "Iordanou, K., Fotiou, C., Manoli, A., & Zembylas, M."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -23,13 +23,13 @@ sources:
     resource: "https://doi.org/10.1016/j.learninstruc.2025.102209"
     title: "Iordanou, K., Fotiou, C., Manoli, A., & Zembylas, M. (2025). Examining myside bias on a controversial historical event after engagement in dialogic argumentation: Insights from a think aloud study. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2025.102209"
     author: "Iordanou, K., Fotiou, C., Manoli, A., & Zembylas, M."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# After the intervention, some students shifted from one-sided to two-sided reasoning: comments against their own side doubled and own-side support halved when reading the other-side text
+# After an argumentation programme, some pupils moved from one-sided to two-sided comments on a contested history, but the changes in comment counts were small and not significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -37,8 +37,8 @@ sources:
 > **Design limits** · Iordanou 2025 (2): the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` Think-aloud comments against the own-side doubled and statements supporting the own-side decreased by half at post-test when reading the other-side text. [→ Iordanou 2025](#iordanou-2025)
-`q2 i?` Eight pupils showed evidence of shifting from one-sided to two-sided reasoning after the intervention. [→ Iordanou 2025 (2)](#iordanou-2025-2)
+`q1 i?` When pupils read the other-side text, think-aloud comments against their own side rose from 3 to 7 and comments supporting it fell from 6 to 3 at post-test; the change over time was not significant in the models. [→ Iordanou 2025](#iordanou-2025)
+`q1 i?` Eight pupils showed evidence of shifting from one-sided to two-sided reasoning after the intervention. [→ Iordanou 2025 (2)](#iordanou-2025-2)
 
 ## Evidence
 
@@ -46,9 +46,9 @@ sources:
 
 Iordanou, K., Fotiou, C., Manoli, A., & Zembylas, M. (2025). Examining myside bias on a controversial historical event after engagement in dialogic argumentation: Insights from a think aloud study. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2025.102209
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Qualitative analysis of opinion-based comments in the think-aloud protocols, discussed in the article's interpretation of students' reflection on their own position when reading the other-side account. Counts are descriptive; no statistical test is reported for this shift.
+Qualitative analysis of opinion-based comments in the think-aloud protocols, discussed in the article's interpretation of students' reflection on their own position when reading the other-side account. Comments against the own side rose from 3 to 7 and comments supporting it fell from 6 to 3, from 30 pupils before to 24 after. Mixed-effects models found no significant effect of time on either count (p = .181 and p = .191), and there was no control group.
 
 > "the think-aloud comments against the “own-side” doubled, while statements supporting their “own-side” decreased by half in the final assessment compared to the initial assessment."
 
@@ -56,7 +56,7 @@ Qualitative analysis of opinion-based comments in the think-aloud protocols, dis
 
 Iordanou, K., Fotiou, C., Manoli, A., & Zembylas, M. (2025). Examining myside bias on a controversial historical event after engagement in dialogic argumentation: Insights from a think aloud study. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2025.102209
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Case-study and count-based qualitative analysis: five pupils expressed other-side-supporting opinions at posttest (only one had at pretest) and six expressed opinions against the Greek side at posttest (one at pretest), yielding "a total of 8 pupils" with evidence of a shift.
 

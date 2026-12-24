@@ -55,5 +55,5 @@ Frequency analysis of coded think-aloud data (8349 coded activities) from the 33
 - [Metacognitive prompting did not significantly support young learners’ recall learning performance](prompting-no-recall-performance-effect.md) — related
 - [No significant overall difference in Learner+AI task performance across guidance types or LLM prompting, though examples and metacognitive questioning paired with an unprompted LLM showed exploratory gains](no-overall-performance-difference-guidance-llm-type.md) — related
 - [Process mining shows differences in the process models of prompted and unprompted learners, demonstrating the added value of activity order](process-models-differ-eg-cg-regulatory-patterns.md) — related
-- [Regulatory activities correspond positively with learning outcomes](regulatory-activities-correspond-positively-learning-outcomes.md) — related
+- [Learners who show more metacognitive activity, especially monitoring, during computer-based learning score higher on transfer](regulatory-activities-correspond-positively-learning-outcomes.md) — related
 - [The SRL training produced no significant between-group differences in frequencies of metacognitive processes during the essay task](srl-training-no-frequency-differences-metacognitive-processes.md) — related

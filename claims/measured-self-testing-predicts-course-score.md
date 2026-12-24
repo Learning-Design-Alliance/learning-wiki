@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1187/cbe.24-04-0128"
     title: "Hazlett, Z. S., Jimenez, P. C., & Knight, J. K. (2025). Self-Testing and Follow-Through of Learning Strategies Supports Student Success. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.24-04-0128"
     author: "Hazlett, Z. S., Jimenez, P. C., & Knight, J. K."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In generalized linear models with backward selection for each semester, Pre-GCA score and amount of self-testing significantly predicted final course score; in S22 every 10% increase in practice completion predicted a 1.1% increase in final course score. [→ Hazlett 2025](#hazlett-2025)
+`q2 i?` In generalized linear models with backward selection for each semester, Pre-GCA score and amount of self-testing significantly predicted final course score; in S22 every 10% increase in practice completion predicted a 1.1% increase in final course score, but only 0.4% in S23. [→ Hazlett 2025](#hazlett-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Hazlett, Z. S., Jimenez, P. C., & Knight, J. K. (2025). Self-Testing and Follow-Through of Learning Strategies Supports Student Success. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.24-04-0128
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Separate stepwise generalized linear regressions for each of three semesters (S22 n = 155, F22 n = 94, S23 n = 187) predict course score from self-testing, Pre-GCA, gender, class standing, and race. Table 4 prints unstandardized coefficients (e.g., self-testing β = 0.11 in S22); every 10% increase in practice completion predicted a 1.1% course-score increase in S22. No standardized effect size is printed.
+Separate stepwise generalized linear regressions for each of three semesters (S22 n = 155, F22 n = 94, S23 n = 187) predict course score from self-testing, Pre-GCA, gender, class standing, and race. Table 4 prints unstandardized coefficients (self-testing β = 0.11 in S22, 0.10 in F22 and 0.04 in S23); every 10% increase in practice completion predicted a 1.1% course-score increase in S22. No standardized effect size is printed.
 
 > "For all three semesters, Pre-GCA score and amount of self-testing significantly predicted course score, but to different degrees each semester."
 

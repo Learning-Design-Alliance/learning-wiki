@@ -40,7 +40,7 @@ The article describes a concrete training recipe: instruction on "basic anatomic
 ## Claims
 
 - [Both feedback providers mentioned only a small share of possible checklist items](../claims/low-feedback-coverage-both-providers.md) [+W]
-- [PI and physician feedback show no statistically significant difference in overall matching with gold-standard ratings](../claims/pi-feedback-matches-gold-standard-equally.md) [+W]
+- [Feedback from trained patient instructors and from physicians on a physical examination shows no statistically significant difference in how well it matches gold-standard video ratings](../claims/pi-feedback-matches-gold-standard-equally.md) [+W]
 - [No significant PI–physician difference on key steps, omissions, or communication items](../claims/pi-feedback-subcategory-null-results.md) [+W]
 - [Students rate physician feedback quality significantly better than PI feedback](../claims/students-rate-physician-feedback-better.md) [-W]
 - [Video assessors rate physician feedback quality significantly better than PI feedback](../claims/video-raters-rate-physician-feedback-better.md) [-W]

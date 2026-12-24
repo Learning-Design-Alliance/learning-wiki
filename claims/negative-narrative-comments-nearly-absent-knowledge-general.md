@@ -49,7 +49,7 @@ Valence-by-category analysis reported in the Results: negative units were "almos
 - [Preclerkship narrative comments on clinical skills were overwhelmingly positive, with 90.6% of analysis units positive](preclerkship-narrative-comments-overwhelmingly-positive.md) — related
 - [Students training with AI-VSPs give more positive and fewer negative feedback comments than traditional SP students](ai-vsp-more-positive-feedback-comments.md) — related
 - [The authors report that preclerkship narrative comments resemble those written by clinical teachers at later training stages](preclerkship-comments-resemble-later-stage-narrative-assessments.md) — related
-- [Only 6.4% of preclerkship narrative comments offered guidance on how to improve](preclerkship-narrative-comments-rarely-suggest-improvement.md) — related
+- [Only about 6% of the coded units in preclerkship narrative comments offered guidance on how to improve](preclerkship-narrative-comments-rarely-suggest-improvement.md) — related
 - [Narrative MSF comments are predominantly positive and rarely constructive, and respondents use very polite language that can mask criticism](narrative-msf-comment-quality.md) — related
 - [Experienced supervisors can discriminate between trainees based on narrative MSF reports, with reports of concerning trainees containing significantly more negative and constructive comments](narrative-msf-discriminating-capacity.md) — related
 - [Narrative comment themes shift over training: medical knowledge emphasized in year 1, autonomy, leadership, and teaching in later years](comment-themes-shift-over-training-years.md) — related

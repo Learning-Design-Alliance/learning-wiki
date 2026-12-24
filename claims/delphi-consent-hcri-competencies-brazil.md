@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A four-round Delphi panel of infection-control experts in Brazil reached consensus on 4 core, 14 generic and 17 specific competencies for HCRI prevention and control
-description: A four-round Delphi panel of infection-control experts in Brazil reached consensus on 4 core, 14 generic and 17 specific competencies for HCRI prevention and control
+title: "A four-round Delphi panel in Brazil agreed on infection prevention and control competencies for nurses: 4 core, 14 generic ones for every generalist nurse at graduation and 17 specific ones for infection-control specialists"
+description: "A four-round Delphi panel in Brazil agreed on infection prevention and control competencies for nurses: 4 core, 14 generic ones for every generalist nurse at graduation and 17 specific ones for infection-control specialists"
 id: delphi-consent-hcri-competencies-brazil
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1590/1518-8345.2620.3134"
     title: "Massaroli Aline, Martini Jussara Gue, Moya José Luis Medina, Pereira Milca Severino, Tipple Anaclara Ferreira Veiga, Maestri Eleine. (2019). Skills for generalist and specialist nurses working in the prevention and control of infections in Brazil. Revista Latino-Americana de Enfermagem. https://doi.org/10.1590/1518-8345.2620.3134"
     author: Massaroli Aline, Martini Jussara Gue, Moya José Luis Medina, Pereira Milca Severino, Tipple Anaclara Ferreira Veiga, Maestri Eleine
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# A four-round Delphi panel of infection-control experts in Brazil reached consensus on 4 core, 14 generic and 17 specific competencies for HCRI prevention and control
+# A four-round Delphi panel in Brazil agreed on infection prevention and control competencies for nurses: 4 core, 14 generic ones for every generalist nurse at graduation and 17 specific ones for infection-control specialists
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Brazilian experts via a four-round Delphi process defined and reached consensus on competencies for HCRI prevention and control, organized into 4 core, 14 generic and 17 specific competencies with a name and description of each. [→ Massaroli Aline 2019](#massaroli-aline-2019)
+`q1 i?` Brazilian experts via a four-round Delphi process defined and reached consensus on competencies for HCRI prevention and control, organized into 4 core competencies (education and professional development, communication, decision making, ethics), 14 generic ones for the generalist nurse and 17 specific ones for the specialist nurse, with a name and description of each. [→ Massaroli Aline 2019](#massaroli-aline-2019)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Massaroli Aline, Martini Jussara Gue, Moya José Luis Medina, Pereira Milca Severino, Tipple Anaclara Ferreira Veiga, Maestri Eleine. (2019). Skills for generalist and specialist nurses working in the prevention and control of infections in Brazil. Revista Latino-Americana de Enfermagem. https://doi.org/10.1590/1518-8345.2620.3134
 
-`q2 · i?` · `associational · r2`
+`q1 · i?` · `associational · r2`
 
-Delphi consensus study reported in the Results section: an expert panel of nurses and physicians with infection prevention and control expertise produced a consensual list. The article states the competences "were organized in 4 core, 14 generic and 17 specific, with name and description of each competency".
+Delphi consensus study reported in the Results section: an expert panel of 31 nurses and 8 physicians with infection prevention and control expertise, falling to 30 participants by the third round, produced a consensual list. Consensus meant a median importance rating of 5 and a coefficient of variation below 20%. The article states the competences "were organized in 4 core, 14 generic and 17 specific, with name and description of each competency".
 
 > "the competences were organized in 4 core, 14 generic and 17 specific, with name and description of each competency."
 

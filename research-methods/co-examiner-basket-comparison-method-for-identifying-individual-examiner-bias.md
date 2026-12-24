@@ -23,7 +23,7 @@ A statistical method in which each examiner's marks are compared with the aggreg
 
 ### Claims
 - [A co-examiner 'basket' comparison method validly detects anomalous examiner behaviour, with an odd-even control condition performing at chance expectation](../claims/basket-coexaminer-method-validated-by-control.md) [+M]
-- [In MRCP(UK) PACES/nPACES, no examiners showed significant sex bias and only one examiner showed evidence consistent with ethnic bias](../claims/no-sex-bias-one-ethnic-bias-examiner.md) [+M]
+- [In MRCP(UK) PACES and nPACES, no examiner showed significant sex bias after correction for multiple tests, and only one showed apparent ethnic bias in both formats](../claims/no-sex-bias-one-ethnic-bias-examiner.md) [+M]
 
 ## Related Research Methods
 -

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: High-resolution clinical cases with feedback helped residents link theory to practice and recognize conditions in daily practice
-description: High-resolution clinical cases with feedback helped residents link theory to practice and recognize conditions in daily practice
+title: "GP residents said that clinical cases with feedback in a dermatology e-learning programme helped them link theory to practice and that they recognized the cases in daily practice"
+description: "GP residents said that clinical cases with feedback in a dermatology e-learning programme helped them link theory to practice and that they recognized the cases in daily practice"
 id: elearning-cases-link-theory-practice
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.5116/ijme.612f.3d6c"
     title: "Verheijden Michelle J. H., Martens Herm, Heeneman Sylvia. (2021). A dermatology E-learning programme is perceived as a valuable learning tool in postgraduate general practice training. International Journal of Medical Education. https://doi.org/10.5116/ijme.612f.3d6c"
     author: Verheijden Michelle J. H., Martens Herm, Heeneman Sylvia
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# High-resolution clinical cases with feedback helped residents link theory to practice and recognize conditions in daily practice
+# GP residents said that clinical cases with feedback in a dermatology e-learning programme helped them link theory to practice and that they recognized the cases in daily practice
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Residents valued learning through authentic clinical cases; recognizing E-learning cases in practice offered repetition, confirmed knowledge, and programme feedback deepened understanding. [→ Verheijden Michelle J. H. 2021](#verheijden-michelle-j-h-2021)
+`q1 i?` Residents valued learning through authentic clinical cases; recognizing E-learning cases in practice offered repetition, confirmed knowledge, and programme feedback deepened understanding. [→ Verheijden Michelle J. H. 2021](#verheijden-michelle-j-h-2021)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Verheijden Michelle J. H., Martens Herm, Heeneman Sylvia. (2021). A dermatology E-learning programme is perceived as a valuable learning tool in postgraduate general practice training. International Journal of Medical Education. https://doi.org/10.5116/ijme.612f.3d6c
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Qualitative themes 'exposure to cases' and 'link with practice' from template analysis of interviews. Residents reported that recognizing cases in practice "offered repetition, and confirmed their dermatological knowledge", and that programme feedback led to deeper understanding.
+Qualitative themes 'exposure to cases' and 'link with practice' from template analysis of interviews. Residents reported that recognizing cases in practice "offered repetition, and confirmed their dermatological knowledge", and that programme feedback led to deeper understanding. Clinical teachers thought links between theory and practice would be easier to make through dialogue and discussion.
 
 > "The recognition of clinical cases from the E-learning programme in practice was perceived as helpful, offered repetition, and confirmed their dermatological knowledge."
 

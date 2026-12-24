@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1016/j.compedu.2018.03.013"
     title: "Wakefield, J., Frawley, J. K., Tyler, J., & Dyson, L. E. (2018). The impact of an iPad-supported annotation and sharing technology on university students’ learning. Computers & Education. https://doi.org/10.1016/j.compedu.2018.03.013"
     author: "Wakefield, J., Frawley, J. K., Tyler, J., & Dyson, L. E."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Tablet use has a positive and significant effect on performance in procedural equation-based questions (coefficient 0.187; p-value 0.000). [→ Wakefield 2018](#wakefield-2018)
+`q2 i?` Tablet use was positively and significantly associated with performance on a procedural, equation-based exam question (coefficient 0.187; p-value 0.000). [→ Wakefield 2018](#wakefield-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Wakefield, J., Frawley, J. K., Tyler, J., & Dyson, L. E. (2018). The impact of an iPad-supported annotation and sharing technology on university students’ learning. Computers & Education. https://doi.org/10.1016/j.compedu.2018.03.013
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-OLS regression on exam and student record data from 741 first-year accounting students, of whom 197 used the tablet. The tablet dummy was positive and significant for the financial statement analysis question, with "coefficient 0.187; p-value 0.000".
+OLS regression on exam and student record data from 741 first-year accounting students of one instructor: 197 in tutorials that used the tablet and 544 in tutorials before it was introduced. Students were not randomly assigned; the model controlled for grade point average, major, age, gender, campus and year of study. The tablet dummy was positive and significant for the financial statement analysis question, with "coefficient 0.187; p-value 0.000".
 
 > "They indicate the tablet has a positive and significant effect (coefficient 0.187; p-value 0.000) on performance in procedural equation-based questions."
 

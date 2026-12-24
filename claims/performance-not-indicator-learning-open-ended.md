@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s11412-021-09358-2"
     title: "Jauwairia Nasir, Aditi Kothiyal, Barbara Bruno, Pierre Dillenbourg. (2021). Many are the ways to learn identifying multi-modal behavioral profiles of collaborative learning in constructivist activities. Intern. J. Comput.-Support. Collab. Learn (2021) 16:485–523. https://doi.org/10.1007/s11412-021-09358-2"
     author: Jauwairia Nasir, Aditi Kothiyal, Barbara Bruno, Pierre Dillenbourg
-    q: 3
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
@@ -36,8 +36,8 @@ sources:
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Among this study's learners, some teams that failed the task achieved higher learning gains and some teams that succeeded did not learn. [→ Jauwairia Nasir 2021](#jauwairia-nasir-2021)
-`q2 i?` The productive failure literature implies performance in problem solving is not necessarily an indicator of learning, motivating behavior-based rather than performance-based learner modeling. [→ Jauwairia Nasir 2021 (2)](#jauwairia-nasir-2021-2)
+`q1 i?` Among this study's learners, some teams that failed the task achieved higher learning gains and some teams that succeeded did not learn. [→ Jauwairia Nasir 2021](#jauwairia-nasir-2021)
+`q1 i?` The productive failure literature implies performance in problem solving is not necessarily an indicator of learning, motivating behavior-based rather than performance-based learner modeling. [→ Jauwairia Nasir 2021 (2)](#jauwairia-nasir-2021-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Jauwairia Nasir, Aditi Kothiyal, Barbara Bruno, Pierre Dillenbourg. (2021). Many are the ways to learn identifying multi-modal behavioral profiles of collaborative learning in constructivist activities. Intern. J. Comput.-Support. Collab. Learn (2021) 16:485–523. https://doi.org/10.1007/s11412-021-09358-2
 
-`q3 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
 Observation from the authors' prior JUSThink study (Nasir, Norman, Bruno, & Dillenbourg, 2020c) reused here: learning gains measured by pre/post-test diverged from task success/failure, supporting behavioral profiles over performance-only learner models.
 
@@ -67,7 +67,7 @@ Theoretical framing: the article adopts impasse-driven theories of learning (pro
 ## Related Claims
 - [The article argues spatial perspective-taking performance relates to academic problem solving and can indicate academic potential](perspective-taking-indicator-academic-success.md) — related
 - [Among 32 dyads in an open-ended collaborative tabletop task, three behavioral clusters split into two learning (gainer) profiles and one non-learning profile despite similar task performance](three-multimodal-collaborative-learning-profiles.md) — possibly the same claim (merge candidate)
-- [Current best learner performance models are severely biased outside the interval containing most of the data, hindering downstream adaptive policies and open learner models](learner-models-miscalibrated-outside-data-interval.md) — related
+- [On some tutoring datasets, the most accurate learner performance models are severely biased outside the interval containing most of the data, which limits their use in adaptive policies and open learner models](learner-models-miscalibrated-outside-data-interval.md) — related
 - [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) — related
 - [Students predominantly evaluated team success as fast gameplay, equating efficiency and victory with good teamwork despite prior instructions](students-equate-team-success-with-speed.md) — related
 - [Although the three learning approaches form a hierarchy of abstraction, there is no clear hierarchy in learning outcome as measured by success](abstraction-hierarchy-no-outcome-hierarchy.md) — related

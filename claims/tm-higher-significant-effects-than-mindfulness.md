@@ -46,7 +46,7 @@ The review's comparison of percentages of significant effects across meditation 
 
 ## Related Claims
 - [Evidence on meditation and academic achievement is scant: only three published studies, with the strongest from TM programmes on standardised test scores](meditation-academic-achievement-insufficient-evidence.md) — related
-- [Programme characteristics — longer duration, higher frequency, teacher delivery and older students — were tentatively associated with more significant well-being effects](meditation-programme-characteristics-moderators.md) — related
+- [In a review of school meditation, well-being effects were more often significant in programmes that were longer, practised more than once a day, teacher-led or for senior students](meditation-programme-characteristics-moderators.md) — related
 - [School meditation programmes foster small improvements in well-being, more consistently reducing negative outcomes than promoting positive ones](meditation-small-wellbeing-gains-negative-outcomes.md) — related
 - [Mindfulness interventions consisting of combinations of various mindfulness activities show the largest effects on youth mental health and well-being](mindfulness-activity-combinations-largest-effects.md) — related
 - [The Quiet Time Transcendental Meditation program reduced teacher-rated emotional and behavioral difficulties in primary school children compared to a waiting list condition](qt-meditation-reduces-sdq-difficulties.md) — a narrower finding that bears on this claim

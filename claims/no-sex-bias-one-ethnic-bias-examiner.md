@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In MRCP(UK) PACES/nPACES, no examiners showed significant sex bias and only one examiner showed evidence consistent with ethnic bias
-description: In MRCP(UK) PACES/nPACES, no examiners showed significant sex bias and only one examiner showed evidence consistent with ethnic bias
+title: "In MRCP(UK) PACES and nPACES, no examiner showed significant sex bias after correction for multiple tests, and only one showed apparent ethnic bias in both formats"
+description: "In MRCP(UK) PACES and nPACES, no examiner showed significant sex bias after correction for multiple tests, and only one showed apparent ethnic bias in both formats"
 id: no-sex-bias-one-ethnic-bias-examiner
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/1472-6920-13-103"
     title: "McManus I C, Elder Andrew T, Dacre Jane. (2013). Investigating possible ethnicity and sex bias in clinical examiners: an analysis of data from the MRCP(UK) PACES and nPACES examinations. BMC Medical Education. https://doi.org/10.1186/1472-6920-13-103"
     author: McManus I C, Elder Andrew T, Dacre Jane
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 3
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1186/1472-6920-13-103"
     title: "McManus I C, Elder Andrew T, Dacre Jane. (2013). Investigating possible ethnicity and sex bias in clinical examiners: an analysis of data from the MRCP(UK) PACES and nPACES examinations. BMC Medical Education. https://doi.org/10.1186/1472-6920-13-103"
     author: McManus I C, Elder Andrew T, Dacre Jane
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# In MRCP(UK) PACES/nPACES, no examiners showed significant sex bias and only one examiner showed evidence consistent with ethnic bias
+# In MRCP(UK) PACES and nPACES, no examiner showed significant sex bias after correction for multiple tests, and only one showed apparent ethnic bias in both formats
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2`–`r3` · `q3`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` None of the individual examiners reached significance on the Bonferroni corrected criterion for sex bias. [→ McManus I C 2013](#mcmanus-i-c-2013)
-`q3 i?` Only one examiner (v), who was non-White, reached the Bonferroni-corrected p < .05 level in both PACES and nPACES, appearing to award relatively higher marks to non-White candidates. [→ McManus I C 2013 (2)](#mcmanus-i-c-2013-2)
+`q2 i?` None of the individual examiners reached significance on the Bonferroni corrected criterion for sex bias. [→ McManus I C 2013](#mcmanus-i-c-2013)
+`q2 i?` Only one examiner (v), who was non-White, reached the Bonferroni-corrected p < .05 level in both PACES and nPACES, appearing to award relatively higher marks to non-White candidates. [→ McManus I C 2013 (2)](#mcmanus-i-c-2013-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 McManus I C, Elder Andrew T, Dacre Jane. (2013). Investigating possible ethnicity and sex bias in clinical examiners: an analysis of data from the MRCP(UK) PACES and nPACES examinations. BMC Medical Education. https://doi.org/10.1186/1472-6920-13-103
 
-`q3 · i?` · `associational · r3`
+`q2 · i?` · `associational · r3`
 
 Analysis of 1790 PACES and 1498 nPACES examiners comparing each against co-examiner baskets. The article reports a slight uncorrected excess (PACES 8.5%; nPACES 7.9%) but "none of the individual examiners reach significance on the Bonferroni corrected criterion".
 
@@ -54,9 +54,9 @@ Analysis of 1790 PACES and 1498 nPACES examiners comparing each against co-exami
 
 McManus I C, Elder Andrew T, Dacre Jane. (2013). Investigating possible ethnicity and sex bias in clinical examiners: an analysis of data from the MRCP(UK) PACES and nPACES examinations. BMC Medical Education. https://doi.org/10.1186/1472-6920-13-103
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Ethnic bias analysis across both examination formats identified examiner v as significant at Bonferroni-corrected p < .05 in both PACES and nPACES, favouring non-White candidates; two other PACES examiners did not replicate in nPACES.
+Ethnic bias analysis across both examination formats identified examiner v as significant at Bonferroni-corrected p < .05 in both PACES and nPACES, favouring non-White candidates; two other examiners, one favouring White and one favouring non-White candidates, reached this level in PACES but not in nPACES.
 
 > "Only one examiner (v) reached the Bonferroni-corrected p < .05 significance level in both PACES and nPACES. This examiner was non-White and appeared to be systematically awarding relatively higher marks to non-White candidates."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "TBL shows mixed results against other active learning methods: no difference versus standardized patients, better short-term gains than seminars, but task-based learning outperformed TBL on clinical evaluation"
-description: "TBL shows mixed results against other active learning methods: no difference versus standardized patients, better short-term gains than seminars, but task-based learning outperformed TBL on clinical evaluation"
+title: "In Iranian medical universities, team-based learning showed no consistent advantage over other active methods: no significant difference from standardized patients, and lower clinical evaluation scores than task-based learning"
+description: "In Iranian medical universities, team-based learning showed no consistent advantage over other active methods: no significant difference from standardized patients, and lower clinical evaluation scores than task-based learning"
 id: tbl-iran-mixed-vs-other-active-methods
 status: review
 generated:
@@ -36,14 +36,14 @@ sources:
     rigour: 2
 ---
 
-# TBL shows mixed results against other active learning methods: no difference versus standardized patients, better short-term gains than seminars, but task-based learning outperformed TBL on clinical evaluation
+# In Iranian medical universities, team-based learning showed no consistent advantage over other active methods: no significant difference from standardized patients, and lower clinical evaluation scores than task-based learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r2`–`r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` TBL showed no significant difference against standardized patient-based methods (P = .09) but significantly higher short-term knowledge gains than seminar-based learning (P = .04). [→ Firouzabadi Maryam 2026](#firouzabadi-maryam-2026)
+`q2 i?` TBL showed no significant difference against standardized patient-based methods (P = .09) and its comparison with seminar-based learning (P = .04) is unclear, because the review's text favours TBL while its table shows the higher post-test mean for seminars. [→ Firouzabadi Maryam 2026](#firouzabadi-maryam-2026)
 `q2 i?` Against WebQuest, TBL achieved a higher self-directed learning score while the WebQuest group obtained a significantly higher final exam score. [→ Firouzabadi Maryam 2026 (2)](#firouzabadi-maryam-2026-2)
 `q2 i?` Task-based learning outperformed TBL on clinical evaluation scores in operating room technique training. [→ Firouzabadi Maryam 2026 (3)](#firouzabadi-maryam-2026-3)
 
@@ -55,7 +55,7 @@ Firouzabadi Maryam, Imani-Goghary Zahra, NosratAbadi Iman, Nasab Mahsa Ehsani, A
 
 `q2 · i?` · `review · r3`
 
-Review-reported quasi-experimental comparisons against other active learning strategies: no significant difference between TBL and standardized patient-based methods (P = .09), but significantly higher short-term knowledge gains for TBL over seminar-based learning (P = .04).
+Review-reported quasi-experimental comparisons against other active learning strategies: no significant difference between TBL and standardized patient-based methods (P = .09), and a significant difference between TBL and seminar-based learning (P = .04) whose direction is reported inconsistently. The text says TBL gave higher short-term knowledge gains, but Table 1 shows post-test means of 13.075 for TBL and 16.60 for the seminar group, from similar starting scores.
 
 > "Norouzi et al. [27] reported no significant difference between TBL and standardized patient-based methods (P = .09), whereas Faramarzi et al. [6] found that TBL led to significantly higher short-term knowledge gains compared to seminar-based learning (P = .04)."
 
@@ -80,7 +80,7 @@ Table 1 row for Ghasemi (2024), a comparison in the operating room technique int
 > "Clinical evaluation scores (TBL vs. task-based learning, Mean ± SD): 205.84 ± 8.77 vs. 221.44 ± 12.07, P < .0001"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: For Faramarzi 2025 the review's text says TBL beat seminar-based learning (P = .04), but its Table 1 shows post-test means of 13.075 (TBL) and 16.60 (seminar).
 
 ## Related Claims
 - [A supplementary TBL class produced no significant difference in multiple-choice examination scores of factual and conceptual knowledge](supplementary-tbl-no-mcq-knowledge-difference.md) — related

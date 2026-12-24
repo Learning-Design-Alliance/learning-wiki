@@ -47,5 +47,5 @@ Final block of the cluster-adjusted hierarchical regression in 309 students. Ach
 ## Related Claims
 - [Regulatory difficulty in digital engagement is positively associated with total aggression in adolescents (β = 0.380)](regulatory-difficulty-positive-total-aggression.md) — related
 - [Regulatory difficulty in digital engagement is negatively associated with achievement motivation in adolescents (β = −0.330)](regulatory-difficulty-negative-achievement-motivation.md) — related
-- [Frequency and intensity dimensions show no significant adjusted association with GPA, unlike regulatory difficulty](frequency-intensity-no-significant-gpa-association.md) — related
+- [Among Chinese secondary students, self-rated frequency and intensity of digital engagement show no significant adjusted association with GPA, whereas difficulty regulating that engagement does](frequency-intensity-no-significant-gpa-association.md) — related
 - [Regulatory difficulty shows a modest incremental negative association with school-recorded GPA after covariates, aggression, and achievement motivation (β = −0.214)](regulatory-difficulty-incremental-negative-gpa.md) — related

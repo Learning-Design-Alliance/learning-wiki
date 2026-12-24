@@ -54,7 +54,7 @@ Qualitative theme from interviews and focus groups with 28 male nursing students
 - [Scenario realism and interaction with standardized patients, rather than mannequins, generate immersion and emotional involvement in novice nursing students](sp-realism-drives-immersion-and-involvement.md) — related
 - [Male nursing students report developing proficiency in essential obstetric procedures through high-fidelity simulation](hfs-develops-essential-obstetric-skills.md) — related
 - [86%–94% of students reported that experiential learning helped them apply theoretical knowledge to practical applications](el-application-theory-practice-gains-86-94-percent.md) — related
-- [High-resolution clinical cases with feedback helped residents link theory to practice and recognize conditions in daily practice](elearning-cases-link-theory-practice.md) — related
+- [GP residents said that clinical cases with feedback in a dermatology e-learning programme helped them link theory to practice and that they recognized the cases in daily practice](elearning-cases-link-theory-practice.md) — related
 - [The suite of mLearning tools appeared to support knowledge transfer between academic and clinical learning contexts, bridging the theory-practice gap](mlearning-suite-supports-knowledge-transfer.md) — related
 - [Blended learning has the potential to improve healthcare learners' clinical competencies and bridge the gap between theory and practice](blended-learning-bridges-theory-practice-clinical-competencies.md) — related
 - [Simulation training helps nursing students integrate theory with practice, gain clinical confidence, and discover undeveloped skills through debriefing feedback](simulation-training-benefits-integration-confidence-debriefing.md) — related

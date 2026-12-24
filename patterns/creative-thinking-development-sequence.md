@@ -104,7 +104,7 @@ This pattern is scoped to open problems with many valid solutions. It is not a w
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [No think-aloud student showed 'appraising tasks' utterances, though all showed 'designing process' utterances within planning your approach](../claims/appraising-tasks-absent-designing-process-present.md) [~M]
-- [Six ID and design experts' ways of experiencing creativity in instructional design resolve into four distinct categories of description](../claims/four-categories-creativity-in-id.md) [~M]
+- [Six instructional design experts experienced creativity in four ways: as a skill needing intention, as fundamental but unacknowledged in the field, as part of the designer's character, and as a challenge to teach](../claims/four-categories-creativity-in-id.md) [~M]
 - [Students exposed to CREATE perceive their implementation of meta-creative processes to a greater extent than control students](../claims/create-higher-perceived-meta-creative-implementation.md) [+M]
 - [CREATE improves students' originality immediately after the intervention across all three originality scoring methods](../claims/create-immediate-originality-gain.md) [+M]
 - [CREATE meta-creative pedagogy raised sixth-graders' fluency and originality on the immediate post-test, but not their flexibility](../claims/create-omnibus-immediate-effect-creative-thinking.md) [+M]

@@ -155,8 +155,8 @@ Assisted sorting, unaided rebuilding, integrative-task performance, detail recal
 - [Technology type, collaboration level, and intervention duration show no significant differences in concept-mapping effects](../claims/concept-map-effects-null-technology-collaboration-duration.md) [~W]
 - [Concept-mapping effects on science achievement did not differ significantly between physics/earth science (g = 1.040), biology (g = 0.671) and chemistry (g = 0.590)](../claims/concept-map-effects-vary-by-science-subject.md) [+W]
 - [Better diagrammatic reasoners sort external representations into fewer, more cohesive and more accurately named categories than poorer diagrammatic reasoners](../claims/card-sort-diagrammatic-reasoning-differences.md) [~W]
-- [In classroom-learned history content, sorting-task network overlap with an expert network correlates significantly with both lesson test and unit test scores one month later](../claims/sorting-overlap-correlates-classroom-test-scores.md) [+W]
-- [Sorting tasks elicited networks with more expert overlap than essay writing, suggesting sorting better captures nascent conceptual structures](../claims/sorting-elicits-more-overlap-than-essays.md) [~W]
+- [Grade 7 students' sorting of history terms, done one month after the unit exam, overlapped more with an expert's network when their earlier lesson and unit test scores were higher](../claims/sorting-overlap-correlates-classroom-test-scores.md) [+W]
+- [Sorting supplied key terms right after reading gave networks closer to an expert's than essays written from memory a month later](../claims/sorting-elicits-more-overlap-than-essays.md) [~W]
 
 ## Related Principles
 - [Cognitive Load Management](cognitive-load-management.md) — knowledge organization is often one concrete route to load reduction

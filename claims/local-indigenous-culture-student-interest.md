@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.53761/1.6.2.4"
     title: "McGloin, C., Marshall, A. & Adams, M. (2009). Leading the Way: Indigenous knowledge and collaboration at the Woolyungah Indigenous Centre. Journal of University Teaching and Learning Practice, 6(2), 38–53. https://ro.uow.edu.au/jutlp/ [doi:10.53761/1.6.2.4](https://doi.org/10.53761/1.6.2.4)"
     author: "McGloin, C., Marshall, A. & Adams, M."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 1
@@ -30,7 +30,7 @@ sources:
 <!-- title before 2026-10-15: The authors' research indicates strong student interest in local Indigenous culture, which supports locally-based teaching of cultural knowledge -->
 
 ## Subclaims
-`q2 i?` Students, both Indigenous and non-Indigenous, express keen interest in local Indigenous culture and participate avidly in learning about it when it is introduced. [→ McGloin 2009](#mcgloin-2009)
+`q1 i?` Students, both Indigenous and non-Indigenous, express keen interest in local Indigenous culture and participate avidly in learning about it when it is introduced. [→ McGloin 2009](#mcgloin-2009)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ sources:
 
 McGloin, C., Marshall, A. & Adams, M. (2009). Leading the Way: Indigenous knowledge and collaboration at the Woolyungah Indigenous Centre. Journal of University Teaching and Learning Practice, 6(2), 38–53. https://ro.uow.edu.au/jutlp/ [doi:10.53761/1.6.2.4](https://doi.org/10.53761/1.6.2.4)
 
-`q2 · i?` · `qualitative · r1`
+`q1 · i?` · `qualitative · r1`
 
 Observational finding reported from the Leading the Way research into teaching and learning at the Woolyungah Indigenous Centre. The authors report that students "express a keen interest in local Indigenous culture" and participate avidly when it is introduced; no numbers or tests are printed.
 

@@ -46,7 +46,7 @@ Observation from the SBML sessions: two subjects, pre-clinical students early in
 
 ## Related Claims
 - [In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing performance scores rose from pre-test to post-test after simulation-based mastery learning, reaching mastery in a simulated clinical environment.](sbml-improves-medical-student-ppe-donning-doffing.md) — related
-- [Fellows required an average of 4.5 training sessions (about 90 minutes of individualized bedside instruction) to reach the mastery learning standard, and 7 of 11 recruited fellows met it](mastery-learning-sessions-to-mps-echocardiography.md) — a broader claim this one bears on
+- [Seven of 11 critical care fellows met a mastery standard for bedside echocardiographic measurement, after an average of 4.5 individual training sessions (about 90 minutes)](mastery-learning-sessions-to-mps-echocardiography.md) — a broader claim this one bears on
 - [In eSpark quests requiring three post-quiz attempts, students reached the 80 percent mastery criterion only 14 percent of the time](espark-post-quiz-mastery-failure-rate.md) — related
 - [Novices reach the minimum passing LISA-AT score of 39/40 in a median of 6 attempts (range 4–9) within one 90-minute simulation session with per-attempt feedback](lisa-at-mastery-six-attempts.md) — reports the opposite
 - [Repeated attempts within a two-hour basic laparoscopy training significantly decrease novices' completion times on both tasks, and failure rates decrease significantly on task 1 but not task 2](novice-laparoscopy-learning-curve-two-hour-training.md) — related

@@ -42,7 +42,7 @@ CyberAGENTS is a layered, ontology-guided multi-agent framework for gamified cyb
 
 ### Claims
 
-- [Ablating expert-informed structural components lowered LLM-judge scores on all dimensions, with largest drops in challenge quality, intent alignment, and domain grounding](../claims/ablation-structural-components-lower-judge-scores.md) [+W]
+- [Transcripts from a tutoring-agent system without its competency map and ontology constraints scored lower with an LLM judge than transcripts from the full system, most of all on challenge quality, intent alignment and domain grounding](../claims/ablation-structural-components-lower-judge-scores.md) [+W]
 - [LLM-as-judge evaluation scored CyberAGENTS highest on domain grounding (4.46) and agent role fidelity (4.35)](../claims/cyberagents-llm-judge-high-domain-grounding.md) [+W]
 
 ## Related Designs

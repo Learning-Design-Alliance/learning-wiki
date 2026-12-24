@@ -140,15 +140,15 @@ This pattern is scoped to structured adversarial argument on a question that adm
 
 ## Claims
 
-- [More controversial, unresolved AI-coder debates produce higher discussion-prompted coding accuracy, while compromising and collaborating modes reduce it](../claims/claim-controversial-debates-improve-discussion-prompted-accuracy.md) [~W]
+- [AI-coder debates that were longer and less often resolved went with higher discussion-prompted coding accuracy, while compromising and collaborating discussions went with lower accuracy](../claims/claim-controversial-debates-improve-discussion-prompted-accuracy.md) [~W]
 - Defending Consistent Positions Improves Advocacy [+W]
 - [A class that added reflective activities to dialogic argumentation showed greater content-knowledge gains on the intervention topic than a class that only practised argumentation](../claims/reflection-boosts-topic-knowledge-gains.md) [~W]
 - [Effects of pedagogical debate on students' viewpoints differ between scientific and socio-scientific domains](../claims/debate-viewpoint-change-domain-differentiated.md) [~W]
 - [Debating freely before re-analysing the debate as a diagram was more beneficial than concurrent discussion and diagram co-creation](../claims/debate-then-diagram-sequencing-beneficial.md) [~W]
 - [Suspension of belief was the only SHOM dimension enhanced by the argumentation process](../claims/suspension-of-belief-enhanced.md) [~W]
 - [In debate situations subjects move toward their pre-existing bias](../claims/debate-moves-toward-preexisting-bias.md) [-W]
-- [Behaviorally, the asynchronous and quasi-synchronous debates were more alike each other than either was to the synchronous debate](../claims/async-quasi-sync-behaviorally-alike.md) [~W]
-- [The quasi-synchronous debate had a unique dialectical structure, with declarative statements skewed toward the beginning unlike the more even distribution in the other modalities](../claims/quasi-sync-unique-dialectical-structure.md) [~W]
+- [In one course's three online debates, the interaction networks of the asynchronous and quasi-synchronous debates were more alike than either was to the synchronous debate](../claims/async-quasi-sync-behaviorally-alike.md) [~W]
+- [In one course's three online debates, statements answering the prompt clustered at the start of the quasi-synchronous (Discord) debate but were spread more evenly in the forum and Zoom debates](../claims/quasi-sync-unique-dialectical-structure.md) [~W]
 - [The difference in argumentative representation competence between the experimental and control classes was not significant](../claims/argumentative-difference-not-significant.md) [-W]
 - [The vast majority of EFL learners perceive debate instruction as effective for developing critical thinking skills](../claims/students-perceive-debate-effective-for-ct.md) [+W]
 

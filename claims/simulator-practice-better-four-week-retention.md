@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: The meth
 ## Related Claims
 - [Medical students who practised on a simulator scored higher on urinary catheterisation straight after teaching than those who only observed or only had a lecture](hands-on-simulator-practice-higher-index-catheter-scores.md) — related
 - [Most final-year medical students fail to retain minimum passing standards on multiple simulation-taught clinical skills 12–24 months after initial training](skills-decay-unannounced-retest-12-24-months.md) — reports the opposite
-- [Knowledge retention measured 4 weeks after instruction is higher for topics learned through self-directed learning than for topics learned through didactic lecture](sdl-four-week-retention-exceeds-didactic-lecture.md) — related
+- [Four weeks after instruction, medical students taught by self-directed learning scored higher on retention MCQs than students taught by didactic lecture](sdl-four-week-retention-exceeds-didactic-lecture.md) — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [Knowledge measured by MCQ decays significantly between immediate post-lecture testing and delayed testing 8–12 weeks later, regardless of lecture format](mcq-decay-8-12-weeks-after-lectures.md) — related
 - [Test scores decline between one and four weeks regardless of practice amount in Experiment 2](retention-interval-decline-exp2.md) — related

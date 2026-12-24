@@ -50,4 +50,4 @@ Quasi-experimental pretest-posttest control group study of 90 Iranian EFL senior
 ## Related Claims
 - [Students' attitudes toward listening shifted from negative before the treatment to positive after cooperative materials adaptation](attitude-shift-toward-listening-after-adaptation.md) — related
 - [Both the movie-adaptation and news-adaptation groups significantly outperformed the control group on listening posttest, and did not differ from each other](tukey-both-adaptation-groups-beat-control.md) — a narrower finding that bears on this claim
-- [Cooperative learning produced significantly higher posttest listening scores than traditional teaching in this study](cl-posttest-higher-than-traditional-listening.md) — related
+- [A class taught listening through cooperative learning scored higher on the posttest than a traditionally taught class](cl-posttest-higher-than-traditional-listening.md) — related

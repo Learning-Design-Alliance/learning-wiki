@@ -49,7 +49,7 @@ Descriptive comparison of mean gain scores by group and gender in the same 62-st
 - [Gender](../learner-variables/gender.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
-- [Collaborative joint reading through a teacher's blog produces significantly larger reading comprehension gains than individual reading of the same stories on paper](blog-joint-reading-improves-reading-comprehension-gains.md) — related
+- [EFL students who discussed stories with peers on a teacher's blog had larger reading comprehension gains than students who read the same stories alone on paper](blog-joint-reading-improves-reading-comprehension-gains.md) — related
 - [Post-treatment gain-score differences were concentrated between male control students and blog-group students, while within-condition gender contrasts were not significant](scheffe-gain-pairwise-blog-reading.md) — related
 - [No significant gender difference in mastering thanking under explicit instruction: the second null hypothesis was retained](no-gender-difference-explicit-thanking-instruction.md) — reports the opposite
 - [Gender moderates quasi-experimental effects, with male-only samples showing larger effects than female-only and mixed samples](gender-moderates-video-game-effects.md) — reports the opposite

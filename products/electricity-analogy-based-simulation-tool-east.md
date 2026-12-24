@@ -23,7 +23,6 @@ EAST is an online interactive electricity-circuit simulation developed by Zeynep
 
 ### Claims
 
-- [The authors observed higher course motivation among students using the analogy-based simulations](../claims/observed-motivation-analogy-simulation-students.md) [+W]
 
 ## Related Products and Programmes
 -

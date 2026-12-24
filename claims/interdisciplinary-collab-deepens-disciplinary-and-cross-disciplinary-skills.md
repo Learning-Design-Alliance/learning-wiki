@@ -54,7 +54,7 @@ Interview and survey findings across studio courses: students reported that "stu
 - [Youth motivation to persist in everyday problem-solving is minimal, costing them collaboration and new knowledge](minimal-persistence-everyday-problem-solving-youth.md) — related
 - [Employers value social and emotional development alongside content knowledge for workforce preparation](employers-value-social-emotional-skills.md) — related
 - [Evolved disciplinary modules produced more motivating and more efficient learning outcomes closer to employer expectations](evolved-modules-more-motivating-efficient-employer-aligned.md) — related
-- [Students in the group-work class reported that group work deepened their understanding of integration and developed their critical and analytical thinking skills](group-work-positive-student-perceptions-mathematics.md) — related
+- [Most students in a group-work mathematics class believed that working in groups helped the way they learn mathematics and developed their critical thinking and analytical skills](group-work-positive-student-perceptions-mathematics.md) — related
 - [Before the experiment, most students lacked sufficient knowledge for cross-disciplinary integration and were unfamiliar with the target equipment](baseline-low-technological-preparation.md) — related
 - [Involving apprentices in handmaking the simulators deepened knowledge and taught extracurricular skills, an innovation the authors report finding in no similar literature](apprentice-involvement-in-simulator-making.md) — related
 - [Gamified and puzzle-based approaches to teaching quantum mechanics show motivation and learning benefits in prior studies](gamified-quantum-teaching-benefits.md) — related

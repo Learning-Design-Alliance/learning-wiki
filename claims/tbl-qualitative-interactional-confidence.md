@@ -45,7 +45,7 @@ Thematic analysis (Braun and Clarke's six-step procedure) of student reflections
 Problems in the article itself, found on checking this page against it: The four competency means do not add up to the printed overall means (pre 8.20 + 3.05 + 3.25 + 2.90 = 17.40 against 16.85; post 17.60 + 7.15 + 7.25 + 6.90 = 38.90 against 39.10), though the test is described as made up of these four competencies.
 
 ## Related Claims
-- [Students' emotions evolve positively across simulation-based experience, from initial nervousness toward calm, control, and self-confidence](positive-emotional-evolution-across-simulation.md) — related
+- [Many first-year nursing students describe moving from initial nervousness toward calm, control and self-confidence over a simulation-based experience](positive-emotional-evolution-across-simulation.md) — related
 - [Students initially experienced hesitance and performance anxiety in role-play, which diminished over time as they gained skills](role-play-initial-hesitance-anxiety.md) — related
 - [EFL students report that games reduce speaking stress and improve speaking skills](games-reduce-speaking-stress-improve-skills.md) — related
 - [Fear of embarrassment and lack of psychological safety reduce nursing students' participation and retention in active learning activities](psychological-safety-barrier-active-learning-nursing.md) — related

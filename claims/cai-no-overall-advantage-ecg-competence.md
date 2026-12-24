@@ -53,6 +53,6 @@ Random-effects meta-analysis of eight comparative studies pooling standardised m
 - [Distributed CAI instruction beats face-to-face teaching, but only when CAI is part of blended learning](distributed-cai-benefit-only-blended.md) — related
 - [Subanalyses by training level tend to favour CAI for both medical students and residents, though confidence intervals are imprecise](cai-students-residents-subanalysis.md) — related
 - [Access to a dedicated Google Sites ECG-learning platform added to conventional teaching improves post-rotation ECG interpretation test scores among pre-graduate medical students.](google-sites-ecg-platform-improves-interpretation-scores.md) — a narrower finding that bears on this claim
-- [Access to a structured Google Sites learning pathway increases consistent use of the faculty-recommended nine-step ECG interpretation worksheet.](google-sites-increases-worksheet-use.md) — related
+- [Students given a Google Sites ECG learning pathway more often reported using the nine-step interpretation worksheet than students taught as usual](google-sites-increases-worksheet-use.md) — related
 - [Residents who teach acquire the material they teach more effectively than through self-study or lectures](teaching-enhances-residents-own-learning.md) — related
 - [Blended learning and face-to-face groups show no significant difference in foundational ECG knowledge scores](bl-ecg-no-foundational-knowledge-difference.md) — a narrower finding that bears on this claim

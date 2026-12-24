@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.5539/elt.v10n2p94"
     title: "Ji Meng. (2017). An Empirical Study on the Application of Cooperative Learning to Comprehensive English Classes in a Chinese Independent College. English Language Teaching, 10(2). https://doi.org/10.5539/elt.v10n2p94"
     author: Ji Meng
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Questionnaire agreement was lowest for English competency improvement (40%) and learning efficiency (44%). [→ Meng 2017](#meng-2017)
+`q1 i?` Questionnaire agreement was lowest for English competency improvement (40%) and learning efficiency (44%). [→ Meng 2017](#meng-2017)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Ji Meng. (2017). An Empirical Study on the Application of Cooperative Learning to Comprehensive English Classes in a Chinese Independent College. English Language Teaching, 10(2). https://doi.org/10.5539/elt.v10n2p94
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Only 40% of students agreed that group activities improve English competency (mean 3.20) and 44% agreed they improve learning efficiency (mean 3.24), the two lowest-rated items on the questionnaire.
 

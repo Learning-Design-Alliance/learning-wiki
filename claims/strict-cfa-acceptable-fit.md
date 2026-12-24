@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Confirmatory factor analysis supports STRICT's construct validity with acceptable fit indices"
-description: "Confirmatory factor analysis supports STRICT's construct validity with acceptable fit indices"
+title: "STRICT, an 18-item student questionnaire on how often clinical teachers use four kinds of teaching practice, showed acceptable model fit at one Australian medical school"
+description: "STRICT, an 18-item student questionnaire on how often clinical teachers use four kinds of teaching practice, showed acceptable model fit at one Australian medical school"
 id: strict-cfa-acceptable-fit
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.3352/jeehp.2023.20.26"
     title: "Huang Pin-Hsiang, O'Sullivan Anthony John, Shulruf Boaz. (2023). Development and validation of the student ratings in clinical teaching scale in Australia: a methodological study. Journal of Educational Evaluation for Health Professions. https://doi.org/10.3352/jeehp.2023.20.26"
     author: "Huang Pin-Hsiang, O'Sullivan Anthony John, Shulruf Boaz"
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Confirmatory factor analysis supports STRICT's construct validity with acceptable fit indices
+# STRICT, an 18-item student questionnaire on how often clinical teachers use four kinds of teaching practice, showed acceptable model fit at one Australian medical school
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` A first-order CFA model of the four STRICT factors showed acceptable goodness of fit (CFI=0.930, TLI=0.917, RMSEA=0.069, SRMR=0.060). [→ Huang Pin-Hsiang 2023](#huang-pin-hsiang-2023)
+`q2 i?` A first-order CFA model of the four STRICT factors showed acceptable goodness of fit (CFI=0.930, TLI=0.917, RMSEA=0.069, SRMR=0.060). [→ Huang Pin-Hsiang 2023](#huang-pin-hsiang-2023)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Huang Pin-Hsiang, O'Sullivan Anthony John, Shulruf Boaz. (2023). Development and validation of the student ratings in clinical teaching scale in Australia: a methodological study. Journal of Educational Evaluation for Health Professions. https://doi.org/10.3352/jeehp.2023.20.26
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-CFA with structural equation modelling (AMOS 24.0) on the same 352-respondent validation sample. The article reports "The RMSEA was 0.069, and the SRMR was 0.060" and also chi-square χ2=345.71 (df=129, P<0.01), CFI=0.930, and TLI=0.917, with composite reliability above 0.7 for all four factors.
+CFA with structural equation modelling (AMOS 24.0) on the 352 respondents. The article describes no separate sample for it, so the four factors were checked on the same students they were derived from. The article reports "The RMSEA was 0.069, and the SRMR was 0.060" and also chi-square χ2=345.71 (df=129, P<0.01), CFI=0.930, and TLI=0.917, with composite reliability above 0.7 for all four factors.
 
 > "The RMSEA was 0.069, and the SRMR was 0.060; both were within the acceptable range."
 

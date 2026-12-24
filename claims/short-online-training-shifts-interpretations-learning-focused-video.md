@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Short online pedagogy courses shifted university teachers’ interpretations of a learning-focused teaching video from knowledge transmission toward learning facilitation
-description: Short online pedagogy courses shifted university teachers’ interpretations of a learning-focused teaching video from knowledge transmission toward learning facilitation
+title: "After short online pedagogy courses, more university teachers interpreted a learning-focused teaching video as learning facilitation rather than knowledge transmission"
+description: "After short online pedagogy courses, more university teachers interpreted a learning-focused teaching video as learning facilitation rather than knowledge transmission"
 id: short-online-training-shifts-interpretations-learning-focused-video
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11251-019-09496-z"
     title: "Henna Vilppu, Ilona Södervik, Liisa Postareff, Mari Murtonen. (2019). The effect of short online pedagogical training on university teachers’ interpretations of teaching–learning situations. Instructional Science. https://doi.org/10.1007/s11251-019-09496-z"
     author: Henna Vilppu, Ilona Södervik, Liisa Postareff, Mari Murtonen
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Short online pedagogy courses shifted university teachers’ interpretations of a learning-focused teaching video from knowledge transmission toward learning facilitation
+# After short online pedagogy courses, more university teachers interpreted a learning-focused teaching video as learning facilitation rather than knowledge transmission
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After participating in the online courses, eight participants changed their interpretation of the learning-focused video from a knowledge-transmission to a learning-facilitation view. [→ Henna Vilppu 2019](#henna-vilppu-2019)
+`q1 i?` After participating in the online courses, eight of 48 participants changed their interpretation of the learning-focused video from a knowledge-transmission to a learning-facilitation view. [→ Henna Vilppu 2019](#henna-vilppu-2019)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Henna Vilppu, Ilona Södervik, Liisa Postareff, Mari Murtonen. (2019). The effect of short online pedagogical training on university teachers’ interpretations of teaching–learning situations. Instructional Science. https://doi.org/10.1007/s11251-019-09496-z
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Pre–post analysis of written interpretations of a 41-s video in which a teacher activates the class to discuss a student question. Responses were theory-driven coded; the article reports the count of changed interpretations, and illustrates it with participant P13’s shift toward “activate the class by referring the question to the students”.
+Single-group pre–post analysis, with no control group, of written interpretations of a 41-s video in which a teacher activates the class to discuss a student question. Responses were theory-driven coded; eight of 48 participants moved from knowledge transmission to learning facilitation and none moved the other way (McNemar p = .008); the article illustrates this with participant P13’s shift toward “activate the class by referring the question to the students”.
 
 > "Eight participants changed their interpretation from knowledge transmission to a learning facilitation view of teaching after participating in university pedagogy course(s)."
 

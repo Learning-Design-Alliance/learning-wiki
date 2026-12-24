@@ -45,7 +45,7 @@ Propensity-matched comparison (40 pairs) of end-of-term OSCE scores with real st
 
 
 ## Related Claims
-- [LLM-VSP advantages appear in both content and communication skills subscores](llm-vsp-content-and-skills-subscores.md) — related
+- [Medical students who volunteered to practise with an LLM virtual standardized patient scored higher than matched non-users on both the content and the skills parts of a history-taking exam](llm-vsp-content-and-skills-subscores.md) — related
 - [ITT sensitivity analysis shows effect persists and enlarges (d=0.70)](llm-vsp-itt-sensitivity-effect.md) — a narrower finding that bears on this claim
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — a narrower finding that bears on this claim
 - [LLM-generated total scores showed moderate agreement with faculty ratings of VSP history-taking performance (ICC(2,1)=0.51)](llm-vsp-scoring-moderate-agreement-faculty.md) — related
@@ -54,7 +54,7 @@ Propensity-matched comparison (40 pairs) of end-of-term OSCE scores with real st
 - [The largest checklist-item gain from multi-agent scaffolding was in observable empathic expression, with additional gains in selected history-taking items](empathy-checklist-item-largest-gain.md) — related
 - [In an RCT reviewed by this study, an LLM-based digital patient improved ophthalmology medical history-taking skills relative to control](llm-digital-patient-improves-history-taking-rct.md) — related
 - [GP residents showed statistically significant pre-post improvements in history-taking (Cohen's d = 1.11) and clinical reasoning (Cohen's d = 1.32) after a 12-week VP training program](vp-training-improves-history-taking-clinical-reasoning.md) — related
-- [AI-generated feedback following social robotic VP interactions improves medical students' total OSCE performance (Cohen d=0.74)](ai-feedback-sari-improves-total-osce.md) — related
+- [Medical students given AI-generated feedback after social robotic virtual patient interactions scored higher on an OSCE than students without it, in one nonrandomized study (Cohen d=0.74)](ai-feedback-sari-improves-total-osce.md) — related
 - [Clinical interview skills improved significantly from baseline to post-intervention only in the VSP group, not in the control group](vsp-group-within-group-interview-skill-gain.md) — related
 - [Average practical session grades were significantly lower in the VSP-based course than in the paper-based course](vsp-session-grades-lower.md) — related
 - [Previous voluntary history-taking group participation is associated with better self-rated conversational structure](history-taking-groups-better-self-rated-structure.md) — related

@@ -38,7 +38,7 @@ Trampal Ramos Á, Charneco Salguero G, González-Tejerina B, Moreno-Palacios E, 
 
 `q3 · i?` · `causal · r2`
 
-Pilot randomized educational trial of 52 nursing students randomized 2:1 to SimZone 0 interactive video plus SimZone 1 seminar or SimZone 1 alone; Fisher exact test at 6 months showed "the experimental group showing markedly higher competence retention" (96% vs 62%).
+Pilot randomized educational trial of 52 nursing students randomized 2:1 to SimZone 0 interactive video plus SimZone 1 seminar or SimZone 1 alone; Fisher exact test at 6 months showed "the experimental group showing markedly higher competence retention" (96% vs 62%). Only 36 of the 52 students were assessed at 6 months, the difference was not significant right after training (P=.06) or at 3 months (P=.05), and the experimental group had about 30 minutes more instruction, so the effect of the video cannot be separated from extra time.
 
 > "At 6 months, the difference was statistically significant (P=.02; OR 13.75, 95% CI 1.39-136.39), with the experimental group showing markedly higher competence retention."
 

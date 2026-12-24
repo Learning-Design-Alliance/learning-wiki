@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s11412-019-09297-z"
     title: "Carolyn P. Rosé, Nancy Law, Ulrike Cress, Sten Ludvigsen. (2019). Highlighting tools and technologies for collaborative learning. Intern. J. Comput.-Support. Collab. Learn. (2019) 14:1–6. https://doi.org/10.1007/s11412-019-09297-z"
     author: Carolyn P. Rosé, Nancy Law, Ulrike Cress, Sten Ludvigsen
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In collaborative reasoning tasks, student-generated multi-modal representations create an intersubjective space for joint reasoning and shape the direction of interaction. [→ Carolyn P. Rosé 2019](#carolyn-p-rose-2019)
+`q1 i?` In collaborative reasoning tasks, student-generated multi-modal representations create an intersubjective space for joint reasoning and shape the direction of interaction. [→ Carolyn P. Rosé 2019](#carolyn-p-rose-2019)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Carolyn P. Rosé, Nancy Law, Ulrike Cress, Sten Ludvigsen. (2019). Highlighting tools and technologies for collaborative learning. Intern. J. Comput.-Support. Collab. Learn. (2019) 14:1–6. https://doi.org/10.1007/s11412-019-09297-z
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 The editorial reports the Steier, Kersting, and Silseth qualitative study of a web-based map task with two- and three-dimensional spatial representations, where students creatively fashioned improvised multi-modal representations during collaboration. The editorial, drawing on Conceptual Metaphor Theory, states that these representations "serve as metaphors that create an intersubjective space to house joint reasoning."
 

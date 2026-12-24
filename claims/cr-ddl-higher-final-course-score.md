@@ -45,4 +45,4 @@ Secondary supportive academic outcome from routine course-specific assessments o
 ## Related Claims
 - [Self-reported total engagement rose more in CR-DDL courses than in standard LMS-based courses over the semester, in a non-randomised comparison](cr-ddl-larger-total-engagement-gain.md) — related
 - [Greater LMS-based participation was observed in CR-DDL courses than in comparison courses](cr-ddl-greater-lms-participation.md) — related
-- [In a graduate public health course, shifting to a blended learning format significantly raised the overall course point total (d = 0.57) relative to a traditional format, controlling for prior GPA](blended-learning-raises-course-point-total-d-0-57.md) — related
+- [In a graduate public health course, course point totals were higher in a blended semester than in the earlier traditional semester (d = 0.57)](blended-learning-raises-course-point-total-d-0-57.md) — related

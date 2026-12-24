@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Structured briefing and debriefing were largely absent from studies showing stress-impaired performance, and may contribute to impaired outcomes
-description: Structured briefing and debriefing were largely absent from studies showing stress-impaired performance, and may contribute to impaired outcomes
+title: "Only two of 11 studies finding impaired performance under stressful simulation reported both a structured briefing and a debriefing, which the reviewers suggest may have contributed"
+description: "Only two of 11 studies finding impaired performance under stressful simulation reported both a structured briefing and a debriefing, which the reviewers suggest may have contributed"
 id: briefing-debriefing-absent-impaired-studies
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Structured briefing and debriefing were largely absent from studies showing stress-impaired performance, and may contribute to impaired outcomes
+# Only two of 11 studies finding impaired performance under stressful simulation reported both a structured briefing and a debriefing, which the reviewers suggest may have contributed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Of the eleven studies reporting impaired performance, only two (18.1%) mentioned structured briefing and debriefing processes. [→ Vage A 2024](#vage-a-2024)
+`q2 i?` Of the eleven studies reporting impaired performance, only two (18.1%) mentioned both structured briefing and debriefing; three had only a debrief, three only a brief, and three neither. [→ Vage A 2024](#vage-a-2024)
 
 ## Evidence
 

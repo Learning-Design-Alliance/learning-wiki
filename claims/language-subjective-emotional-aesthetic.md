@@ -46,7 +46,7 @@ Theoretical argument in the 'Language Is More Than a Science' section: the autho
 
 
 ## Related Claims
-- [Critical science education requires explicit attention to philosophy of science and rival theories](critical-science-education-philosophy-of-science.md) — related
+- [Siegel argues that critical science education should teach philosophy of science and have students compare rival theories](critical-science-education-philosophy-of-science.md) — related
 - [Imagining preferable futures, especially via backcasting, was seen by students as creating possibilities for agency](preferable-futures-backcasting-agency.md) — related
 - [The objections stage is perhaps the most difficult stage of CRITO, its author suggests, because it demands fallibilism about one's own argument](objections-stage-most-difficult-crito.md) — related
 - [Lacquer-painting imagery characteristics are positively associated with aesthetic responses: sensible scene with emotional resonance, imaginable atmosphere with cognitive evaluation, and virtual-real imagination with behavioral intention](imagery-characteristics-associated-with-aesthetic-responses.md) — related

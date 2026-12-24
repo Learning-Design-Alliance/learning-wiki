@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s10459-020-10000-3"
     title: "A. E. J. van Gaalen, J. Brouwer, J. Schönrock-Adema, T. Bouwkamp-Timmer, A. D. C. Jaarsma, J. R. Georgiadis. (2021). Gamification of health professions education: a systematic review. Advances in Health Sciences Education. https://doi.org/10.1007/s10459-020-10000-3"
     author: A. E. J. van Gaalen, J. Brouwer, J. Schönrock-Adema, T. Bouwkamp-Timmer, A. D. C. Jaarsma, J. R. Georgiadis
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In most of the 44 studies, assessment attributes (n = 40) and/or conflict/challenge attributes (n = 27) were embedded in the learning environment, most commonly scoring (n = 26) and competition (n = 21). [→ van Gaalen et al. 2021](#van-gaalen-et-al-2021)
+`q3 i?` In most of the 44 studies, assessment attributes (n = 40) and/or conflict/challenge attributes (n = 27) were embedded in the learning environment, most commonly scoring (n = 26) and competition (n = 21). [→ van Gaalen et al. 2021](#van-gaalen-et-al-2021)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 A. E. J. van Gaalen, J. Brouwer, J. Schönrock-Adema, T. Bouwkamp-Timmer, A. D. C. Jaarsma, J. R. Georgiadis. (2021). Gamification of health professions education: a systematic review. Advances in Health Sciences Education. https://doi.org/10.1007/s10459-020-10000-3
 
-`q2 · i?` · `review · r3`
+`q3 · i?` · `review · r3`
 
 Review categorization of game elements across the 44 included studies using Landers' framework. Assessment attributes were most frequent, with "scoring (n = 26) and rewards (n = 10)" typical; conflict/challenge interventions particularly used competition. Combinations of attributes were most common (n = 36).
 

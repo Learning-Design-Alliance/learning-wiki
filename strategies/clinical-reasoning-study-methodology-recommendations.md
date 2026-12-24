@@ -43,7 +43,7 @@ The review recommends that future researchers "include confidence intervals for 
 - [Immediate feedback combined with reflection improved diagnostic accuracy on training cases versus outpatient clinic attendance or lecture](../claims/immediate-feedback-reflection-diagnostic-accuracy-training-cases.md) [+W]
 - [Live case-based discussion outperformed paper cases on clinical reasoning performance at posttest and follow-up](../claims/live-ccd-outperforms-paper-cases-clinical-reasoning.md) [+W]
 - [Evidence on clinical reasoning teaching strategies is inconclusive, so no specific teaching strategy can currently be recommended](../claims/no-clinical-reasoning-strategy-recommendable-inconclusive-evidence.md) [+W]
-- [Resident self-explanation with prompts produced a large improvement in diagnostic performance compared with solving word puzzles](../claims/self-explanation-prompts-beats-word-puzzles-diagnostic-performance.md) [+W]
+- [In one study of medical students, residents' self-explanations with prompts led to much better diagnostic performance than solving word puzzles](../claims/self-explanation-prompts-beats-word-puzzles-diagnostic-performance.md) [+W]
 - [SNAPPS outperformed the one-minute preceptor and both outperformed traditional clinical teaching for clinical reasoning skill](../claims/snapps-superior-one-minute-preceptor-traditional-teaching.md) [+W]
 
 ## Related Strategies

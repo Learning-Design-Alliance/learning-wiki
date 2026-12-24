@@ -49,4 +49,3 @@ Cross-sectional analysis of consortium SP examination scores from five medical s
 - [Few medical students check the perpetrator's psychosocial status or the victim's physical and psychological condition in DV encounters](students-ignore-perpetrator-and-victim-status-in-dv.md) — a narrower finding that bears on this claim
 - [Most students do not discuss legal duties or negotiate further plans with DV victims during SP interviews](students-omit-legal-duty-and-negotiation-in-dv.md) — a narrower finding that bears on this claim
 - [Students perform moderately in DV disclosure, history taking, and information domains but poorly in checking victim condition, negotiation, and perpetrator status](dv-interview-domain-performance-pattern.md) — a narrower finding that bears on this claim
-- [SP ratings and blinded third-party rater consensus show moderate-to-strong agreement](sp-tp-rater-agreement-moderate-strong.md) — related

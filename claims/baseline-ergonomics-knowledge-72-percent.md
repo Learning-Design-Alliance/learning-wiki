@@ -48,6 +48,6 @@ Baseline questionnaire (13 scored true/false questions) administered to the whol
 ## Related Claims
 - [Teaching dental ergonomics significantly improves students' theoretical knowledge regardless of whether live lectures or videos come first](ergonomics-teaching-significant-knowledge-gain.md) — related
 - [Third-year dental students' implementation of ergonomic knowledge into practice is poor despite good theoretical learning outcomes](poor-implementation-ergonomics-practice.md) — related
-- [Live lectures and videos produce similar learning outcomes in dental ergonomics, with no statistically significant difference between formats](live-lectures-videos-similar-ergonomics-outcomes.md) — related
+- [Live lectures and videos produced similar knowledge test scores in dental ergonomics, with no statistically significant difference between formats](live-lectures-videos-similar-ergonomics-outcomes.md) — related
 - [Dental undergraduates' ergonomic knowledge scores rose from pre-test to post-test after a microscope-based experiential ergonomics course, in one single-group pre-post study (p < 0.001 for all three knowledge items)](dom-experiential-course-improved-ergonomic-knowledge.md) — related
 - [Fourth-year dental undergraduates taught with the REPs-VS platform scored significantly higher on the post-intervention theory examination than peers taught traditionally, from a comparable baseline](reps-vs-higher-theory-exam-scores.md) — related

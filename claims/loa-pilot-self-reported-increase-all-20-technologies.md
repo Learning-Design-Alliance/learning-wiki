@@ -12,8 +12,8 @@ newest_evidence: 2009
 source_checked: 2026-11-05
 sources:
   - id: orr-2009
-    resource: "https://www.cjlt.ca"
-    title: "Orr, D., & Mrazek, R. (2009). Developing the level of adoption survey to inform collaborative discussion regarding educational innovation. Canadian Journal of Learning and Technology, V35(2). https://www.cjlt.ca"
+    resource: "https://eric.ed.gov/?id=EJ896568"
+    title: "Orr, D., & Mrazek, R. (2009). Developing the level of adoption survey to inform collaborative discussion regarding educational innovation. Canadian Journal of Learning and Technology, V35(2). https://eric.ed.gov/?id=EJ896568"
     author: "Orr, D., & Mrazek, R."
     q: 1
     i: "?"

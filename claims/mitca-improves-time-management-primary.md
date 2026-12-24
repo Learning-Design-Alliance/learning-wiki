@@ -46,7 +46,7 @@ Post-test independent-samples t-tests comparing the MITCA experimental group wit
 
 ## Related Claims
 - [The homework management–homework behavior link is stronger for grades 7–8 than for grades 5–6](homework-management-behavior-link-stronger-older-grades.md) — related
-- [MITCA prevented the growth of self-regulatory deficits seen under traditional homework over twelve weeks](mitca-limits-self-regulatory-deficits.md) — related
-- [MITCA homework prescription improved environmental management relative to traditional homework in primary students](mitca-improves-environmental-management.md) — related
+- [Primary students whose teachers used MITCA homework reported no rise in self-regulatory deficits over twelve weeks, while students given traditional homework reported a rise](mitca-limits-self-regulatory-deficits.md) — related
+- [Primary students whose teachers used MITCA homework reported better management of their study environment after twelve weeks than students given traditional homework](mitca-improves-environmental-management.md) — related
 - [MITCA did not improve information-seeking and help management skills relative to traditional homework](mitca-no-gain-information-seeking.md) — related
 - [With ASSISTments, 6th graders scored slightly higher than matched comparison students (effect size 0.07), while 7th and 8th graders showed no significant difference](assistments-grade-6-differential-impact.md) — related

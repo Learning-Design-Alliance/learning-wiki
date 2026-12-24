@@ -77,7 +77,7 @@ Assessor-blinded RCT of 50 clinical medical students interning at the First Affi
 - [A blended learning block course significantly improves orthopedics and traumatology knowledge for both e-learning users and non-users](blended-pbl-course-improves-knowledge-both-groups.md) — related
 - [PBL graduates achieved better average grades in the final written national board examination than conventional graduates](pbl-graduates-better-board-exam-grades.md) — related
 - [Final examination performance did not differ between conditions, placing a boundary at the pathway from prompting skill to achievement](final-exam-null-difference.md) — reports the opposite
-- [Across the three unit exams, exam performance was significantly higher in the blended learning semester than in the traditional baseline semester (partial η2 = 0.14)](blended-semester-higher-exam-performance.md) — related
+- [Exam performance was higher in a blended semester than in the earlier traditional semester (partial η2 = 0.14), on the first two unit exams but not the third](blended-semester-higher-exam-performance.md) — related
 - [The MF + CBL group outperformed the LBL group on both final-examination components, fundamental knowledge and case study](mf-cbl-exam-subcomponent-scores.md) — related
 - [In an online Geography Education Research Methods course, a class taught with PjBFC scored higher on a critical thinking post-test than a class taught with PjBL](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related
 - [Integrating the emotional intelligence training into the existing course did not come at the cost of academic course performance, with close exam averages between groups](eq-training-integrated-curriculum-academic-unchanged.md) — related

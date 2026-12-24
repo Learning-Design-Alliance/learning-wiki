@@ -139,7 +139,7 @@ Evidence the page cites or touches that is not part of the model above.
 - [Les LLMs utilisés comme juges d'évaluation scientifique présentent douze types de biais qui désavantagent les productions s'écartant des canons dominants](../claims/llm-as-a-judge-twelve-bias-types.md) [+W]
 - [Duplicating readers' experiences helps young writers revise descriptive writing to meet readers' informational needs](../claims/duplicating-reader-experiences-meets-informational-needs.md) [+W] — attached 2026-10-15 from Holliway et al. (2004), which proposed "Give young writers tasks that duplicate their readers' experiences to improve audience-aware revision".
 - [Reading-as-the-reader perspective-taking improves young writers' revision and new drafting of descriptive essays in both 5th and 9th grade](../claims/reading-as-the-reader-improves-revision-and-drafting.md) [+W] — attached 2026-10-15 from Holliway et al. (2004), which proposed "Give young writers tasks that duplicate their readers' experiences to improve audience-aware revision".
-- [Basic speech textbooks have not incorporated contemporary rhetorical theory, remaining nearly unchanged across decades](../claims/basic-speech-texts-unchanged.md) [+W]
+- [A 1996 essay argues that basic speech textbooks do not reflect contemporary rhetorical theory, based on the author's comparison of an old and a new textbook](../claims/basic-speech-texts-unchanged.md) [+W]
 - [Students given argument diagramming support are significantly more likely to include opposing evidence in their research paper introductions than unsupported students](../claims/diagramming-increases-opposing-evidence.md) [+M] — attached 2026-10-28 from Barstow et al. (2017), which proposed "Integrate argument diagramming into college-level science course curricula to improve students' research writing".
 
 ## Objective and learner-valued goal
@@ -546,7 +546,7 @@ The fourth operationalization treats rhetorical competence as communal and ethic
 ### Claims
 
 - [Critical Pedagogy As Rhetorical Education](../theories/critical-pedagogy-as-rhetorical-education.md) [+M]
-- [Basic speech textbooks have not incorporated contemporary rhetorical theory, remaining nearly unchanged across decades](../claims/basic-speech-texts-unchanged.md) [+W]
+- [A 1996 essay argues that basic speech textbooks do not reflect contemporary rhetorical theory, based on the author's comparison of an old and a new textbook](../claims/basic-speech-texts-unchanged.md) [+W]
 
 ## Related Principles
 

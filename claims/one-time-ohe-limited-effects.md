@@ -65,8 +65,8 @@ Oral hygiene status measured by clinical examination showed no statistically sig
 
 ## Related Claims
 - [Knowledge gains from RR-OHE in dentist-led and peer-led groups declined significantly at 12-month evaluation while teacher-led group knowledge was sustained](knowledge-decline-differential-by-strategy.md) — related
-- [Repeated and reinforced OHE produced sustained improvements in oral health behavior and oral hygiene status across all educator strategies](rr-ohe-behavior-hygiene-gains.md) — related
+- [After monthly reinforced oral health education, the same pupils reported better oral health behavior and had better oral hygiene than after a single session, whether dentists, teachers or peers led it](rr-ohe-behavior-hygiene-gains.md) — related
 - [One-time teacher-led OHE was ineffective in improving adolescents' oral health knowledge and behavior](one-time-teacher-led-ohe-ineffective.md) — reports the opposite
-- [Repeated and reinforced oral health education produced significantly larger and more sustained gains in oral health knowledge than one-time OHE](rr-ohe-sustained-knowledge-gains.md) — related
+- [After monthly reinforced oral health education, the same pupils scored much higher on oral health knowledge than after a single session, though part of the gain had faded a year later](rr-ohe-sustained-knowledge-gains.md) — related
 - [Both educational methods significantly improved oral health knowledge and reduced plaque and gingival scores within clusters over 12 weeks.](both-methods-improved-knowledge-and-oral-hygiene.md) — related
 - [Plaque index improved in trained groups while gingival index showed no statistically significant change](plaque-improved-gingival-unchanged-after-oral-health-education.md) — related

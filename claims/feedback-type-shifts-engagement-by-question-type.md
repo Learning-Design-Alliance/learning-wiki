@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Feedback type shifts engagement by question type: educator feedback yields more MCQ submissions while AI feedback trends toward more open-ended revisions, with no overall difference"
-description: "Feedback type shifts engagement by question type: educator feedback yields more MCQ submissions while AI feedback trends toward more open-ended revisions, with no overall difference"
+title: "Learners given educator feedback submit more attempts on multiple-choice items than learners given AI feedback, with no significant difference on open-ended items or overall"
+description: "Learners given educator feedback submit more attempts on multiple-choice items than learners given AI feedback, with no significant difference on open-ended items or overall"
 id: feedback-type-shifts-engagement-by-question-type
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# Feedback type shifts engagement by question type: educator feedback yields more MCQ submissions while AI feedback trends toward more open-ended revisions, with no overall difference
+# Learners given educator feedback submit more attempts on multiple-choice items than learners given AI feedback, with no significant difference on open-ended items or overall
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i0` negligible
@@ -44,7 +44,7 @@ sources:
 
 ## Subclaims
 `q3 i?` Overall active-learning actions did not differ significantly between conditions (U = 4075.5, p = 0.0738). [→ Chloe Qianhui Zhao 2026](#chloe-qianhui-zhao-2026)
-`q3 i?` For multiple-choice items, baseline participants submitted more attempts than AI-condition participants (U = 5660.5, p = 0.02); for open-ended items the AI condition showed a trend toward more submissions (U = 4060.5, p = 0.066). [→ Chloe Qianhui Zhao 2026 (2)](#chloe-qianhui-zhao-2026-2)
+`q3 i?` For multiple-choice items, baseline participants submitted more attempts than AI-condition participants (U = 5660.5, p = 0.02); for open-ended items the AI condition's higher number of submissions was not a significant difference (U = 4060.5, p = 0.066). [→ Chloe Qianhui Zhao 2026 (2)](#chloe-qianhui-zhao-2026-2)
 `q3 i0` Total learning time did not differ significantly between groups (Cohen's d = −0.062). [→ Chloe Qianhui Zhao 2026 (3)](#chloe-qianhui-zhao-2026-3)
 
 ## Evidence

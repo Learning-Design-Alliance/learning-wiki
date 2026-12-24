@@ -47,4 +47,4 @@ Problems in the article itself, found on checking this page against it: Several 
 ## Related Claims
 - [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [Acute exercise produces an overall small positive effect on cognition, with executive functions benefiting most and effects lasting up to two hours post-exercise](acute-exercise-small-positive-executive-cognition-effect.md) — related
-- [Classroom energizers improved on-task behaviour, but PA during a classroom task showed no improvement](energizers-on-task-behaviour-effect.md) — related
+- [On-task behaviour rose after classroom energizers in one observational study; activity built into a classroom task did not raise it but kept it from falling in another](energizers-on-task-behaviour-effect.md) — related

@@ -12,7 +12,7 @@ newest_evidence: 2014
 source_checked: 2026-11-05
 sources:
   - id: lepore-2014
-    resource: "http://www.voicethread.com"
+    resource: "https://eric.ed.gov/?id=EJ1080228"
     title: "Lepore, C. E. (2014). Influencing Students' Pronunciation and Willingness to Communicate through Interpersonal Audio Discussions. Dimension 2014. https://eric.ed.gov/?id=EJ1080228"
     author: Lepore, C. E.
     q: 1

@@ -45,7 +45,7 @@ Qualitative arm: semi-structured interviews with six registrars and five supervi
 
 
 ## Related Claims
-- [Students reacted positively to the Modellus activities, found Modellus easy to learn and user-friendly, and preferred working in teams, though they felt content load was too heavy and time insufficient](positive-student-receptivity-modellus-activities.md) — related
+- [Physics students liked the Modellus modelling activities and teamwork but found the content too heavy and time too short, and concept gains matched traditional teaching](positive-student-receptivity-modellus-activities.md) — related
 - [Trainees found text-to-speech websites user-friendly and useful and expressed intent to use them again](tts-reflections-user-friendly-useful.md) — related
 - [Interviews reveal ESL learners valued ASR for bypassing orthography and grammar concerns, pronunciation practice, self-efficacy, and user-friendly voice commands](interviews-asr-ease-and-speaking-benefits.md) — related
 - [Polytechnic lecturers found the CIDOS e-learning system not user friendly, too complex and difficult to use](cidos-elearning-not-user-friendly-lecturers.md) — reports the opposite

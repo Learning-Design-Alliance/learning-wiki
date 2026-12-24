@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.70730/UFRC4620"
     title: "Tangkiengsirisin, S., Taylor, P., & Thansirichaisree, P. (2026). The effects of role-playing gamification on business vocabulary learning and motivation: A study of CEFR-based language learning mobile application for Thai undergraduate students. LEARN Journal: Language Education and Acquisition Research Network, 19(1), 464-486. https://doi.org/10.70730/UFRC4620"
     author: "Tangkiengsirisin, S., Taylor, P., & Thansirichaisree, P."
-    q: 2
+    q: 1
     i: 3
     kind: causal
     rigour: 1
@@ -31,7 +31,7 @@ sources:
 <!-- deprecated title (2026-10-05, overstated its evidence): Four weeks of out-of-class role-playing gamification with Mangomon significantly improved Thai undergraduates' business vocabulary test scores -->
 
 ## Subclaims
-`q2 i3` After four weeks of autonomous out-of-class play, participants' business vocabulary post-test scores were significantly higher than pre-test scores, with a large effect size (Cohen's d = 1.80). [→ Tangkiengsirisin 2025](#tangkiengsirisin-2025)
+`q1 i3` After four weeks of autonomous out-of-class play, participants' business vocabulary post-test scores were significantly higher than pre-test scores, with a large effect size (Cohen's d = 1.80). [→ Tangkiengsirisin 2025](#tangkiengsirisin-2025)
 
 ## Evidence
 
@@ -39,13 +39,14 @@ sources:
 
 Tangkiengsirisin, S., Taylor, P., & Thansirichaisree, P. (2026). The effects of role-playing gamification on business vocabulary learning and motivation: A study of CEFR-based language learning mobile application for Thai undergraduate students. LEARN Journal: Language Education and Acquisition Research Network, 19(1), 464-486. https://doi.org/10.70730/UFRC4620
 
-`q2 · i3` · `causal · r1`
+`q1 · i3` · `causal · r1`
 
 Quasi-experimental pre-post study of 21 Thai undergraduates practising business English who played Mangomon outside class for four weeks. Paired t-test on 30-item gap-filling vocabulary test showed the post-test mean exceeded the pre-test mean, "statistically significant, t(20) = 6.99, p < .0001"; the article reports Cohen's d = 1.80 as large. The prose gives the post-test mean as 26.18, but Tables 8 and 9 report 26.81 (26.8095), the figure consistent with the reported d; the quotation below keeps the prose as printed.
 
 > "The pre -test mean score (M = 17.14, SD = 7.17) was lower than the post-test mean score (M = 26.18, SD = 2.50), and this difference was statistically significant, t(20) = 6.99, p < .0001"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The prose gives a post-test mean of 26.18 and a pre-test maximum of 21; Tables 6, 8 and 9 give 26.81 and 28.
 
 The design is a single group of 21 students tested before and after, with no comparison group, so the gain (d = 1.80, computed on pre- and post-test scores) cannot be separated from test practice, ordinary course learning or other exposure over the four weeks; a pre–post d is also not comparable with a between-group effect size.
 
@@ -53,10 +54,9 @@ The design is a single group of 21 students tested before and after, with no com
 
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Vocabulary performance shifted from B1–B2 CEFR levels at pre-test to B2–C1 at post-test after four weeks of Mangomon play](cefr-band-shift-business-vocabulary-mangomon.md) — related
-- [IMI motivation ratings after four weeks of Mangomon play were moderate (all sub-scale means below 4.00), highest for effort/importance and lowest for perceived choice](moderate-motivation-imi-mangomon.md) — related
 - [Perceived choice and enjoying catching Mangomon were the lowest-rated motivation items, which the authors read as its RPG mechanics not yet fully serving learner autonomy](rpg-mechanics-not-yet-serve-autonomy.md) — related
 - [ITS are effective across instructional roles, whether used as principal means of instruction, integrated class instruction, separate in-class activities, supplementary after-class instruction, or homework](its-effective-in-all-instructional-roles.md) — related
-- [Diagram-comprehension scores were already high before the treatment and showed no significant pre-to-post increase](visigarp-diagram-prepost-null.md) — related
+- [Students' diagram-comprehension scores were already fairly high before they used VisiGarp and did not rise significantly afterwards](visigarp-diagram-prepost-null.md) — related
 - [Students' explanation (argument, presentation) levels improved after the intervention, though gains were smaller than in vocabulary](explanation-levels-improve-post-test.md) — related
 - [Students' Domain interest increased largely across a short introductory teaching course (Cohen's d = 2.07).](domain-interest-large-increase-short-course.md) — related
 - [Tablet use is positively associated with student satisfaction and engagement](tablet-use-satisfaction-engagement.md) — related

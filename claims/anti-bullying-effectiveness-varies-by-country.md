@@ -74,5 +74,5 @@ Country-level moderator analysis for victimization across 21 countries (Table 2)
 - [The bullying-achievement and mediation associations are moderated by design, assessment method, country, age and bullying type](moderators-of-bullying-achievement-association.md)
 - [School-based anti-bullying programs decrease victimization by 17-20% on average](anti-bullying-programs-reduce-victimization-17-20-percent.md) — related
 - [School-based anti-bullying programs are effective overall, decreasing bullying by 20-23% on average](anti-bullying-programs-reduce-bullying-20-23-percent.md) — related
-- [Anti-bullying intervention effects are weak, and RCT designs show even smaller effects than earlier meta-analyses suggested](anti-bullying-intervention-effects-weak.md) — related
+- [Anti-bullying interventions have weak effects on average, and randomized trials show even smaller effects than the intervention studies as a whole](anti-bullying-intervention-effects-weak.md) — related
 - [The bullying–achievement relationship is moderated by study design, assessment method, country, age and bullying type](moderators-bullying-achievement-design-country-type.md) — related

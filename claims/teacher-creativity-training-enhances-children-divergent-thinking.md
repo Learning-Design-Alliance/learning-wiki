@@ -68,7 +68,7 @@ The review reports that teacher training "has a marked impact on teachers' defin
 
 ## Related Claims
 - [Ideation-based interventions are a robustly implemented explicit approach that improves creative performance](ideation-interventions-improve-creative-performance.md) — a broader claim this one bears on
-- [Classroom activities and targeted interventions—peer collaboration, mind mapping, storytelling, and perspective-taking—improve children's divergent thinking](classroom-activities-interventions-improve-divergent-thinking.md) — a narrower finding that bears on this claim
+- [In single studies cited by a review, children taught with peer collaboration, mind mapping or perspective-taking activities outperformed comparison children on divergent thinking](classroom-activities-interventions-improve-divergent-thinking.md) — a narrower finding that bears on this claim
 - [Children exhibited creative and communicative ways of thinking and working in collaborative tasks](preschoolers-creative-communicative-collaborative-tasks.md) — related
 - [Reviewed studies report higher metacognitive skills under open inquiry than under conventional models, and progress in inquiry performance and creative thinking](open-inquiry-scientific-thinking-skills.md) — related
 - [A trained classroom teacher delivering the mindfulness program achieved outcomes comparable to researcher-led implementation, with no significant difference between the two conditions](teacher-led-comparable-to-researcher-led.md) — related

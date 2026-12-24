@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2609.18505"
     title: "Hong Qu, Zichao Ling, Yadie Yang. (2026). Integrating Flipped Learning and Generative AI for Practice-Based Design Education: Evidence from a Knit Yarn Design Course. https://arxiv.org/abs/2609.18505 [doi:10.48550/arxiv.2609.18505](https://doi.org/10.48550/arxiv.2609.18505)"
     author: Hong Qu, Zichao Ling, Yadie Yang
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -23,7 +23,7 @@ sources:
     resource: "https://arxiv.org/abs/2609.18505"
     title: "Hong Qu, Zichao Ling, Yadie Yang. (2026). Integrating Flipped Learning and Generative AI for Practice-Based Design Education: Evidence from a Knit Yarn Design Course. https://arxiv.org/abs/2609.18505"
     author: Hong Qu, Zichao Ling, Yadie Yang
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -37,7 +37,7 @@ sources:
 > **Design limits** · Hong Qu 2026: no comparison group · Hong Qu 2026 (2): no comparison group (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` Post-course ratings were highest for the flipped-learning component (mean = 4.17), lower for the GenAI module (mean = 3.63), and GenAI items scored higher for expanding creative boundaries (4.06) than for saving time (3.00) or direct incorporation into final outcomes (2.94). [→ Hong Qu 2026](#hong-qu-2026)
+`q1 i?` Post-course ratings were highest for the flipped-learning component (mean = 4.17), lower for the GenAI module (mean = 3.63), and GenAI items scored higher for expanding creative boundaries (4.06) than for saving time (3.00) or direct incorporation into final outcomes (2.94). [→ Hong Qu 2026](#hong-qu-2026)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Hong Qu, Zichao Ling, Yadie Yang. (2026). Integrating Flipped Learning and Generative AI for Practice-Based Design Education: Evidence from a Knit Yarn Design Course. https://arxiv.org/abs/2609.18505 [doi:10.48550/arxiv.2609.18505](https://doi.org/10.48550/arxiv.2609.18505)
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Descriptive analysis of post-course questionnaire items in the intervention cohort. GenAI items rated 4.06 for expanding creative boundaries and 4.00 for alignment with creative intentions, but 3.00 for saving time and 2.94 for direct incorporation of AI-generated references.
 
@@ -55,7 +55,7 @@ Descriptive analysis of post-course questionnaire items in the intervention coho
 
 Hong Qu, Zichao Ling, Yadie Yang. (2026). Integrating Flipped Learning and Generative AI for Practice-Based Design Education: Evidence from a Knit Yarn Design Course. https://arxiv.org/abs/2609.18505
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Section-level post-course ratings in the intervention cohort: flipped-learning component mean = 4.17, overall class evaluation mean = 4.00, GenAI module mean = 3.63, all above the scale midpoint on the 5-point Likert scale.
 

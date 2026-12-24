@@ -44,7 +44,7 @@ The report's literature review distilled six recommendations for facilitating PB
 
 - [PBL was generally delivered with fidelity but required substantial management support and organisational change](../claims/pbl-fidelity-requires-management-support.md) [~M]
 - [The trial found a statistically significant negative literacy impact for FSM-eligible pupils, treated with caution](../claims/pbl-negative-fsm-literacy-impact.md) [-W]
-- [The process evaluation found PBL developed pupils' oracy, communication, teamwork and research skills](../claims/pbl-process-evaluation-skills-benefits.md) [+W]
+- [Teachers, school leaders and pupils reported that project-based learning developed oracy, communication, teamwork and research skills, though the trial found no impact on literacy or engagement](../claims/pbl-process-evaluation-skills-benefits.md) [+W]
 - [A year of Learning through REAL Projects had no clear impact on Year 7 pupils' literacy attainment](../claims/pbl-real-projects-no-literacy-impact.md) [-W]
 
 ## Related Strategies

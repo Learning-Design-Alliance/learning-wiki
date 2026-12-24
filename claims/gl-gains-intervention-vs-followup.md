@@ -47,5 +47,5 @@ Paired samples t tests comparing pre–post and post–follow-up gain scores wit
 
 ## Related Claims
 - [A 6-week GraphoLearn intervention produced faster word-reading development in second-grade struggling readers than school-provided support alone](gl-faster-word-reading-development.md) — related
-- [Transfer to untrained words occurs for spelling but not for reading outcomes](morphology-transfer-untrained-words-spelling-not-reading.md) — related
-- [Higher adult-observed cognitive engagement during GL play was related to larger gains in word reading and reading fluency](observed-cognitive-engagement-predicts-gains.md) — related
+- [Morphology instruction shows a significant effect on spelling untrained words, but the effect on reading untrained words is not statistically reliable](morphology-transfer-untrained-words-spelling-not-reading.md) — related
+- [Among 16 struggling second-grade readers playing GraphoLearn, higher adult-observed cognitive engagement was related to larger gains in word reading and reading fluency](observed-cognitive-engagement-predicts-gains.md) — related

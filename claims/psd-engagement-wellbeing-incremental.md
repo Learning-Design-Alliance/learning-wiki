@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s10648-025-10022-6"
     title: "Costantini, A., Bakker, A. B., & Scharp, Y. S. (2025). Playful Study Design: A Novel Approach to Enhancing Student Well-Being and Academic Performance. Educational Psychology Review. https://doi.org/10.1007/s10648-025-10022-6"
     author: "Costantini, A., Bakker, A. B., & Scharp, Y. S."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Designing fun and designing competition each predicted study engagement and subjective well-being over and above personal resources. [→ Costantini 2025](#costantini-2025)
+`q2 i?` Designing fun and designing competition each predicted study engagement and subjective well-being over and above personal resources. [→ Costantini 2025](#costantini-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Costantini, A., Bakker, A. B., & Scharp, Y. S. (2025). Playful Study Design: A Novel Approach to Enhancing Student Well-Being and Academic Performance. Educational Psychology Review. https://doi.org/10.1007/s10648-025-10022-6
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Hierarchical regressions on the full Study 1 sample (N = 753) tested incremental validity for well-being outcomes. The article reports "both PSD dimensions explained significant variance in study engagement and subjective well-being beyond CSE and PsyCap," with competition the strongest engagement predictor.
+Hierarchical regressions on the full Study 1 sample (N = 753), all self-reported in one survey, tested incremental validity for well-being outcomes. The article reports "both PSD dimensions explained significant variance in study engagement and subjective well-being beyond CSE and PsyCap," with competition the strongest engagement predictor.
 
 > "both PSD dimensions explained significant variance in study engagement and subjective well-being beyond CSE and PsyCap, with designing competition contributing the most to study engagement, supporting Hypotheses 5a and 5b."
 

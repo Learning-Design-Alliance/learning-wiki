@@ -128,7 +128,7 @@ Do not rank this pattern against direct instruction, case-based learning or simu
 ## The evidence by question
 
 - *Does reflection after the task improve learning, and does the way it is prompted and structured matter?* [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](../claims/reflective-practice-evidence-mixed-in-professional-education.md) [~M]
-- *Does learning from an experience the learner acts in (a simulation, a hands-on task, a practical activity) improve outcomes over being told the same content?* [Reviewed studies report experiential learning benefits for engagement, skills, confidence and outcomes in human services education](../claims/experiential-learning-engagement-skills-ethical-reasoning.md) [+W]
+- *Does learning from an experience the learner acts in (a simulation, a hands-on task, a practical activity) improve outcomes over being told the same content?* [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](../claims/experiential-learning-engagement-skills-ethical-reasoning.md) [+W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->

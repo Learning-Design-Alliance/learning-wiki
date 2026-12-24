@@ -23,7 +23,7 @@ jRate (Schuelke, 2012) is the computer sorting task software used in both studie
 
 ### Claims
 
-- [In classroom-learned history content, sorting-task network overlap with an expert network correlates significantly with both lesson test and unit test scores one month later](../claims/sorting-overlap-correlates-classroom-test-scores.md) [+M]
+- [Grade 7 students' sorting of history terms, done one month after the unit exam, overlapped more with an expert's network when their earlier lesson and unit test scores were higher](../claims/sorting-overlap-correlates-classroom-test-scores.md) [+M]
 - [Graph centrality of students' sorting-task networks showed no relationship to expert-network overlap or to posttest scores in either study](../claims/gcent-unrelated-to-overlap-and-scores.md) [+M]
 
 ## Related Research Methods

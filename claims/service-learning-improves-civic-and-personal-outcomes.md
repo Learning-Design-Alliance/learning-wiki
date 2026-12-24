@@ -81,7 +81,7 @@ A second reviewed finding reports greater social responsibility, community aware
 
 - [Project-based learning improves achievement](project-based-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Cooperation compared with individualistic efforts typically results in higher achievement, greater retention, and greater social competence and self-esteem](cooperation-versus-individualistic-effort-outcomes.md) — related
-- [Reviewed studies report experiential learning benefits for engagement, skills, confidence and outcomes in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — related
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — related
 - [Conflict and antagonism with community partners negatively correlate with social justice and diversity attitudes](community-partner-conflict-negatively-correlates-social-justice.md) — related
 - [Service-learning students who rate their relationships with professors, community partners and peer mentors more positively report greater intention to be civically engaged](positive-relationships-increase-civic-engagement-intention.md) — related
 - [Professor-student relationship quality correlates with civic attitudes: guidance, satisfaction and reassurance of competence positively with civic action and political awareness, conflict and antagonism negatively with social justice and diversity attitudes](professor-relationship-quality-civic-engagement-bidirectional.md) — related

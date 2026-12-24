@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.2196/82723"
     title: "Davis Eric, Caraet Brianna, Pedowitz Robert, Nicandri Gregg. (2026). Benchmark Development for Fundamental Arthroscopic Skills Using a Simulation-Based Training Program: Observational Study. JMIR Perioperative Medicine. https://doi.org/10.2196/82723"
     author: Davis Eric, Caraet Brianna, Pedowitz Robert, Nicandri Gregg
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -28,8 +28,8 @@ sources:
 > **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Time and error benchmarks were derived for Probing (<95 s, no errors), Ring Transfer (<134 s, ≤1 dropped ring), Maze (<99 s, no balls off platform), Meniscectomy (<68 s, ≤1 area of over- or underresection), and Suture Passing (<195 s, <1 mm from target, no anchor unloads). [→ Davis Eric 2026](#davis-eric-2026)
-`q2 i?` Benchmark times were defined as the mean performance across dominant and nondominant hands to reflect bilateral task demands. [→ Davis Eric 2026](#davis-eric-2026)
+`q1 i?` Time and error benchmarks were derived for Probing (<95 s, no errors), Ring Transfer (<134 s, ≤1 dropped ring), Maze (<99 s, no balls off platform), Meniscectomy (<68 s, ≤1 area of over- or underresection), and Suture Passing (<195 s, <1 mm from target, no anchor unloads). [→ Davis Eric 2026](#davis-eric-2026)
+`q1 i?` Benchmark times were defined as the mean performance across dominant and nondominant hands to reflect bilateral task demands. [→ Davis Eric 2026](#davis-eric-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Davis Eric, Caraet Brianna, Pedowitz Robert, Nicandri Gregg. (2026). Benchmark Development for Fundamental Arthroscopic Skills Using a Simulation-Based Training Program: Observational Study. JMIR Perioperative Medicine. https://doi.org/10.2196/82723
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Observational benchmarking study of 40 sports medicine fellowship–trained faculty in two cohorts of 20: cohort 1 performed the Probing, Ring Transfer and Maze modules and cohort 2 the Meniscectomy and Suture Passing modules, so each module's benchmark rests on 20 surgeons. Each participant performed each of their modules 3 times per hand after 2 minutes of practice; trimmed means set benchmarks. The article states "The Probing module should be completed in less than 95 seconds with no errors" and analogous thresholds for the other modules (Table 2).
 

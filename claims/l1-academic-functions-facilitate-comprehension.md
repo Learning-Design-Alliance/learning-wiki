@@ -45,7 +45,7 @@ Synthesis finding across studies including Sali (2014), Al Masaeed (2016), Bilgi
 
 
 ## Related Claims
-- [One advanced English learner's diary traced most errors to the first language, and the author argues that relying on paraphrase or circumlocution risks fossilization](l1-interference-errors-fossilization-risk.md) — related
+- [In a diary self-study, an advanced Chinese-speaking learner of English traced most errors to first-language interference and argued that relying on compensatory strategies risks fossilization](l1-interference-errors-fossilization-risk.md) — related
 - [BICS and CALP intersect developmentally but are not identical or reducible one to the other](bics-calp-intersect-not-identical.md) — related
 - [The article reports that L1 proficiency level is posited to predict L2 proficiency (developmental interdependence)](l1-proficiency-predicts-l2-proficiency-interdependence.md) — related
 - [L1 serves managerial functions including giving instructions, maintaining discipline, and reducing learner failure on tasks](l1-managerial-functions-instructions-discipline.md) — related

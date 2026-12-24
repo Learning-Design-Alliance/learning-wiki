@@ -46,6 +46,6 @@ Behavioral trace data and social network analysis over eight role-playing game i
 
 ## Related Claims
 - [Teacher guidance plays a significant mediating role in collaborative-learning classroom outcomes](teacher-guidance-mediation-cscl.md) — a broader claim this one bears on
-- [Collaborative knowledge construction among graduate students working with generative AI online was of higher quality after a symbiosis theory-based role design than before it, in a pretest-posttest study with no comparison group reported](role-design-enhances-collaborative-knowledge-construction-quality.md) — related
+- [Groups of graduate students working online with generative AI scored higher on mind-map content after roles were assigned to students and AI than before, in a pretest-posttest study with no comparison group](role-design-enhances-collaborative-knowledge-construction-quality.md) — related
 - [The editorial reports that CSCL scripts show positive effects on domain learning and collaboration process skills, and that scaffolding single versus combinations of collaborative activities affects script impact](cscl-scripts-positive-learning-collaboration-skills.md) — a broader claim this one bears on
 - [None of the hypothesized social cognitive theory mediators was associated with treatment exposure](sct-constructs-not-associated-with-treatment.md) — related

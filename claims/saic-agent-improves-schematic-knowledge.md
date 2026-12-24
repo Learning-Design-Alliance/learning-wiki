@@ -45,5 +45,5 @@ Controlled user study in an after-school reading club comparing two versions of 
 
 
 ## Related Claims
-- [Conversational-agent prompts improve student dialogue outcomes at both individual and dyad levels](conversational-agent-prompts-improve-individual-and-dyad-outcomes.md) — related
+- [Conversational-agent prompts during peer dialogue improved computer science students' outcomes at both the individual and the dyad level, according to an editorial summary of one experiment](conversational-agent-prompts-improve-individual-and-dyad-outcomes.md) — related
 - [Hierarchical top-down schema-based instruction improved transfer performance compared with single-level and control instruction](hierarchical-schema-instruction-transfer.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Inquiry-based teaching interventions produce a statistically significant, medium-sized increase in secondary students' interest in school science and technology compared with control classes"
-description: "Inquiry-based teaching interventions produce a statistically significant, medium-sized increase in secondary students' interest in school science and technology compared with control classes"
+title: "Secondary students' self-reported interest in school science held steady in classes with inquiry-based units while it fell in their teachers' other classes, a medium-sized difference"
+description: "Secondary students' self-reported interest in school science held steady in classes with inquiry-based units while it fell in their teachers' other classes, a medium-sized difference"
 id: inquiry-interventions-increase-school-science-interest
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Inquiry-based teaching interventions produce a statistically significant, medium-sized increase in secondary students' interest in school science and technology compared with control classes
+# Secondary students' self-reported interest in school science held steady in classes with inquiry-based units while it fell in their teachers' other classes, a medium-sized difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` Students in experimental inquiry-based classes showed greater increases in interest in science and technology at school than students in control classes, with a medium effect size by Cohen's standards. [→ Potvin et al. 2017](#potvin-et-al-2017)
+`q2 i2` Self-reported interest in school science and technology barely changed in inquiry-based classes (mean change -0.005) and fell in control classes (-0.091), a medium-sized difference by Cohen's standards. [→ Potvin et al. 2017](#potvin-et-al-2017)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Patrice Potvin, Abdelkrim Hasni, and Ousmane Sy. (2017). Using inquiry-based int
 
 `q2 · i2` · `causal · r2`
 
-Quasi-experimental pre/post comparison of gains on the six-item interest subconstruct (Cronbach's α = 0.89) between experimental (N = 78) and control (N = 60) groups; the article reports a "positive and statistically significant effect" with a "medium" effect size (Table 2 prints θ = 0.506, p ≤ 0.005).
+Quasi-experimental pre/post comparison of gains on the six-item interest subconstruct (Cronbach's α = 0.89) between experimental (N = 78) and control (N = 60) groups; the article reports a "positive and statistically significant effect" with a "medium" effect size (Table 2 prints θ = 0.506, p ≤ 0.005). Interest did not rise in either group: the mean change was -0.005 in the experimental group and -0.091 in the control group. Teachers chose which of their own classes received the inquiry units, so the classes may have differed at the start.
 
 > "The results presented in Table 2 suggest that the intervention had a positive and statistically significant effect compared with equivalent contexts where the interventions were not implemented. The effect size between the two treatments can be considered as medium, according to Cohen's standards (Cohen, 1988)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The authors write of 'increases' and 'gains', but Tables 2 and 3 and the discussion show decreases in both groups; three-decimal means used.
 
 ## Related Claims
 - [Inquiry-based interventions show no detectable difference from control teaching on students' school science and technology self-concept](inquiry-interventions-no-self-concept-difference.md) — related

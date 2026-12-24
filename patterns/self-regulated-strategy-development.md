@@ -108,7 +108,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Secondary students' essay-writing trace data reveal three SRL strategies, with Read first, write next the most common](../claims/secondary-essay-three-srl-strategies.md) [~M]
 - [Self-regulation based reading education significantly increases 5th graders' self-reported awareness and use of reading strategies relative to the current program](../claims/srl-reading-education-improves-reading-strategies.md) [+M]
 - [Self-regulation based strategic reading education produces significantly higher reading comprehension post-test scores than the current program in 5th grade students](../claims/srl-reading-education-improves-comprehension.md) [+M]
-- [The strategy intervention improved third graders' adaptive use of strategies relative to untreated classmates](../claims/intervention-improved-adaptive-use-versus-classmates.md) [+M]
+- [Third graders who took a one-week strategy course gained more in adaptive use of strategies over three months than classmates who did not take it](../claims/intervention-improved-adaptive-use-versus-classmates.md) [+M]
 - [Strategy training produced significantly greater gains in elaborating the main ideas of the text](../claims/bielaczyc-1995-main-idea-elaboration-gains.md) [+M]
 - [Strategy training produced greater increases in evaluating example code on specific inputs](../claims/bielaczyc-1995-example-evaluation-strategy-increase.md) [+M]
 

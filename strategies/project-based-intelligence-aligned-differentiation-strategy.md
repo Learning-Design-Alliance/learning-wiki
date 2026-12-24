@@ -48,8 +48,8 @@ The article's differentiation approach implements a specific instructional strat
 ## Claims
 
 - [The differentiation approach significantly increased mathematics achievement of gifted students compared with the Ministry of National Education curriculum.](../claims/differentiation-approach-beats-national-curriculum-gifted.md) [+W]
-- [The newly developed differentiation approach significantly increased mathematics achievement of gifted students compared with the Program for Noticing Individual Skills.](../claims/differentiation-approach-beats-pnis-gifted-achievement.md) [+W]
-- [The differentiation approach significantly increased mathematics achievement of gifted students compared with the Purdue model.](../claims/differentiation-approach-beats-purdue-model-gifted.md) [+W]
+- [Gifted 6th graders taught with a new differentiation approach outscored a small comparison group taught with the Program for Noticing Individual Skills in mathematics](../claims/differentiation-approach-beats-pnis-gifted-achievement.md) [+W]
+- [Gifted 5th graders taught with a new differentiation approach outscored a comparison group taught with the Purdue model on a ratio and proportion test](../claims/differentiation-approach-beats-purdue-model-gifted.md) [+W]
 - [The differentiation approach, designed for gifted students, also significantly increased mathematics achievement of non-gifted students.](../claims/differentiation-approach-benefits-non-gifted-students.md) [+W]
 - [Teachers reported gaining knowledge of project coordination, finding project topics suitable, and benefiting from opportunities to know their students better.](../claims/teacher-professional-benefits-project-coordination.md) [+W]
 - [Teachers perceived the differentiation-approach activities as creative, useful, and suitable to students' levels and intelligence domains.](../claims/teachers-perceive-differentiation-activities-creative-useful.md) [+W]

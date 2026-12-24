@@ -80,7 +80,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [+M] — not yet checked against its sources
 - [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+M] — not settled: the text available could not confirm the entries (abstract)
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M] — not settled: the text available could not confirm the entries (abstract)
-- [Writing to younger students produced better mixture understanding than writing to the teacher, while younger-student and peer audiences did not differ](../claims/younger-audience-beats-teacher-audience-posttest.md) [~W] — attached 2026-10-17 from Kingir (2013), which proposed "Use authentic, non-expert audiences in science writing tasks to promote conceptual understanding"; tests this page's relationship.
+- [Students who wrote to younger students scored higher on a mixture test than students who wrote to the teacher, while younger-student and peer audiences did not differ](../claims/younger-audience-beats-teacher-audience-posttest.md) [~W] — attached 2026-10-17 from Kingir (2013), which proposed "Use authentic, non-expert audiences in science writing tasks to promote conceptual understanding"; tests this page's relationship.
 - [Writing scores differed significantly by audience, with younger-student letters rated highest and teacher-directed letters lowest](../claims/writing-scores-differ-by-audience.md) [+M] — attached 2026-10-17 from Kingir (2013), which proposed "Use authentic, non-expert audiences in science writing tasks to promote conceptual understanding"; tests this page's relationship.
 - [Writing teaching materials for secondary students produced larger conceptual-mastery gains than writing a paper for the lecturer in modern physics](../claims/teaching-material-writing-larger-conceptual-gains.md) [+M] — attached 2026-12-02 from Sinaga et al. (2017), which proposed "Assign writing for authentic student audiences with multiple representations to promote deeper learning than writing for the instructor"; tests this page's relationship.
 
@@ -97,7 +97,7 @@ The expectation should weaken if comparisons that hold topic, time and order con
 ## Claims
 
 - [Successful writing requires that the writer first become a sufficiently skillful reader to estimate the effect of the text on a prospective audience](../claims/skilled-reader-estimate-audience-effect.md) [+W]
-- [Producing a public information resource evoked a sense of responsibility toward readers that motivated care about information quality](../claims/public-production-evokes-responsibility.md) [+W]
+- [Students who produced a public information resource said they felt responsible toward its readers, which motivated care about information quality](../claims/public-production-evokes-responsibility.md) [+W]
 - [Design has not caught up with technology; creating for diverse audiences must be deliberate](../claims/design-has-not-caught-up-with-technology.md) [~W]
 - [One teacher concluded from action research that writing attitudes are best changed by building a community with a genuine purpose for writing, not by fixing individuals](../claims/community-context-writing-attitudes.md) [+W]
 

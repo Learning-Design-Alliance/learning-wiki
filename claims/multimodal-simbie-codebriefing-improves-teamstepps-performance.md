@@ -85,7 +85,7 @@ Domain-level results from the same study: all five TeamSTEPPS domain scores impr
 
 ## Related Claims
 - [VR-based and 3D computer-based SimBIE formats produce statistically equivalent TeamSTEPPS performance gains](vr-versus-computer-simbie-equivalent-team-performance.md) — related
-- [ER-VIPE with co-debriefing significantly lowered burnout relative to computer-based SIMBIE without debriefing, while the VR-based ER-VIPE arm showed no significant burnout differences](ervipe-burnout-reduction-versus-control.md) — related
+- [Health professions students who had a film, an online course and computer simulation with co-debriefing reported lower burnout at follow-up than those who had the simulation alone, while the virtual reality version did not differ from the simulation alone](ervipe-burnout-reduction-versus-control.md) — related
 - [ER-VIPE with co-debriefing significantly increased DSSQ-engagement relative to computer-based SIMBIE without debriefing at 1-month follow-up](ervipe-engagement-increase-versus-control.md) — related
 - [VR-based simulation significantly increases simulator sickness whereas computer-based simulation does not](vr-simbie-increases-simulator-sickness.md) — related
 - [Learners perceive the multimodal SimBIE curriculum as positively affecting satisfaction, engagement, knowledge, skills, attitudes, and confidence across Kirkpatrick levels 1-3](simbie-focus-group-kirkpatrick-positive-perceptions.md) — related

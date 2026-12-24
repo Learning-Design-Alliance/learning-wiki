@@ -41,7 +41,7 @@ The course combined three 1h30 theory-based classes on HFNO, NIV and MV during A
 
 - [Theory And Simulation Groups Both Improve Ventilation Scores](../claims/theory-and-simulation-groups-both-improve-ventilation-scores.md) [+M]
 - [High Resident Satisfaction Ventilation Simulation Course](../claims/high-resident-satisfaction-ventilation-simulation-course.md) [+M]
-- [Simulation was associated with significant score gains in all three respiratory modalities, whereas theory-only training left mechanical ventilation gains limited](../claims/simulation-benefits-mechanical-ventilation-skills-most.md) [+W]
+- [In a 17-resident pilot, knowledge scores for mechanical ventilation rose significantly after theory plus simulation but not after theory alone, though overall gains did not differ between groups](../claims/simulation-benefits-mechanical-ventilation-skills-most.md) [+W]
 - [Nursing students' and professionals' NIV knowledge rose from 82.2% correct preintervention to 90.2% postsimulation after a combined theoretical-practical and simulation-based intervention, in one uncontrolled pre-post study](../claims/niv-training-knowledge-gain-82-to-90-percent.md) [+W]
 
 ## Patterns Used

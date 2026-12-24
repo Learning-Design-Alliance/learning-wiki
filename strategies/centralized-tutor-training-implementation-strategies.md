@@ -43,7 +43,6 @@ The article distills design and implementation experiences into recommendations 
 - [A total of 495 tutors have been trained in the basic course in medical teaching, which is rated with a mean overall grade of 1.7 (SD 0.6)](../claims/495-tutors-basic-course-rated-1-7.md) [+W]
 - [Graduates report the training certificate and its creditability toward the Baden-Württemberg Certificate in Academic Teaching as major incentives](../claims/certificate-creditability-major-incentive.md) [+W]
 - [Program graduates perceive themselves as more competent both as teachers and as learners compared with non-participants](../claims/graduates-perceive-competence-gains-teacher-learner.md) [+W]
-- [Enrollment in the tutor training program increased steadily across cohorts, with 27 graduates completing and 56 trainees enrolled](../claims/tutor-program-enrollment-increasing-cohorts.md) [+W]
 
 ## Related Strategies
 

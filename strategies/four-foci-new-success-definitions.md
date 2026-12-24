@@ -46,7 +46,7 @@ Drawing on feminist literature, the commentary recommends supplementing existing
 
 ## Claims
 
-- [Mentors from marginalised groups are asked to perform disproportionally more mentoring than scholars from privileged backgrounds](../claims/minority-mentors-disproportionate-mentoring-load.md) [+W]
+- [Scholars from marginalised groups may be asked to do more mentoring than colleagues from privileged backgrounds, a commentary argues from individual accounts](../claims/minority-mentors-disproportionate-mentoring-load.md) [+W]
 - [Interviewed academic women defined success in terms of collegiality, institutions pursuing public good, and mentoring growth rather than productivity indicators](../claims/womens-own-success-definitions-collegiality-mentoring.md) [+W]
 
 ## Related Strategies

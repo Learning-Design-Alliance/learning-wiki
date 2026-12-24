@@ -57,7 +57,6 @@ Review synthesis of preference data across the 22 included studies; the preferen
 - [Most reviewed studies found active learning improved satisfaction and knowledge acquisition and was superior to traditional lectures](active-learning-superior-lectures-dental-classroom.md) — related
 - [Flipped learning, PBL, group discussion, and TBL were the most frequently evaluated active learning strategies, each showing superiority to lectures in direct-measure studies](flipped-pbl-discussion-tbl-most-evaluated-dental.md) — related
 - [About 70% of surveyed students prefer flipped to traditional classrooms](students-prefer-flipped-classroom-survey.md) — related
-- [Many pre-service teachers were averse to flipped learning, preferring traditional lectures](pre-service-teacher-aversion-to-flipped-learning.md) — related
 - [Students reported high-to-highest satisfaction with the clinical PBL model, with the facilitator role of the teacher rated highest](high-satisfaction-clinical-pbl-pharmacy-facilitator-role.md) — related
 - [After a fully virtual flipped course, pharmacy students in both the CBL and GBL groups said they would prefer face-to-face contact](face-to-face-preferred-over-virtual.md) — related
 - [Over 80% of orthodontic postgraduates rated the SCL model superior to traditional teaching methods](scl-rated-superior-to-traditional-teaching-orthodontic-postgraduates.md) — related

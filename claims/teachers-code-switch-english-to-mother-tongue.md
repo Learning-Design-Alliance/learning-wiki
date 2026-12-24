@@ -45,7 +45,7 @@ The review reports, citing Van Staden et al. (2016) on prePIRLS 2011, that teach
 - [Mead argued that treating the mother tongue as inferior impedes movement between home and school language structures](mead-mother-tongue-status-affects-bilingual-learning.md) — related
 - [Bilingual language policy facilitates multilingual and multicultural pedagogical interaction in Indonesian university classrooms](bilingual-policy-fosters-multicultural-pedagogical-interaction.md) — related
 - [A learner's mother language affects second language acquisition, particularly in production of absent sounds](mother-tongue-affects-sla-production.md) — related
-- [Failure to use mother tongue as the medium of instruction during at least the fundamental years has lasting detrimental impacts on students](mother-tongue-fundamental-years-detrimental-impact.md) — related
+- [A literature review states, citing Dutcher (2004), that not teaching in the mother tongue in the fundamental years does lasting harm to students' cognitive competence and emotional stability](mother-tongue-fundamental-years-detrimental-impact.md) — related
 - [Student participants report that one-on-one immersion in South African daily life deepened learning beyond their home courses](immersion-deeper-than-home-courses.md) — related
 - [Language of instruction is a barrier in Nepal, with basic-education textbooks published in only 24 of 123 identified languages](language-barrier-textbooks-24-languages-nepal.md) — related
 - [AI-powered translation tools can mitigate English-language barriers to the production and consumption of academic knowledge for LMIC teachers and researchers](ai-translation-mitigates-english-barrier-lmics.md) — related

@@ -39,8 +39,8 @@ The article's treatment routine embeds EBMA into reading lessons as a paired, tu
 
 ## Claims
 
-- [Eighth-grade EFL students taught reading with an Englishgame-based mobile application achieved higher reading post-test scores than students taught conventionally](../claims/ebma-improves-reading-achievement-jhs.md) [+M]
-- [Learning motivation increased significantly more for students taught reading with EBMA than for control students](../claims/ebma-increases-learning-motivation.md) [+M]
+- [Eighth graders who used an English-game mobile app scored higher on a reading post-test than a conventionally taught group, but they had started 11 points ahead and gained less](../claims/ebma-improves-reading-achievement-jhs.md) [+M]
+- [Self-reported learning motivation rose more among eighth graders taught reading with an English-game mobile app than in a conventionally taught group](../claims/ebma-increases-learning-motivation.md) [+M]
 - [The multivariate group effect of EBMA on the combined reading achievement and motivation outcomes was statistically significant](../claims/ebma-omnibus-manova-significant.md) [+M]
 
 ## Related Strategies

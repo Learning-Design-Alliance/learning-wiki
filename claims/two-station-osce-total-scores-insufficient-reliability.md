@@ -15,8 +15,8 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-10782-x"
     title: "Pfeil Severin, Iasevoli Mario, Recker Florian. (2026). A brief peer-assessed OSCE for evaluating undergraduate abdominal ultrasound training: a three-cohort psychometric study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10782-x"
     author: Pfeil Severin, Iasevoli Mario, Recker Florian
-    q: 3
-    i: 1
+    q: 2
+    i: "?"
     kind: design
     rigour: 2
   - id: pfeil-severin-2026-2
@@ -36,8 +36,8 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i1` Scores at the two stations correlated weakly (r = 0.17; 95% CI 0.00–0.33; n = 136), giving a Spearman–Brown reliability of 0.29 for the sum of both stations. [→ Pfeil Severin 2026](#pfeil-severin-2026)
-`q3 i?` After organ adjustment the between-station ICC was 0.35, and a reliability of 0.70 would require 5 organ-standardised stations (range 2 to 10). [→ Pfeil Severin 2026 (2)](#pfeil-severin-2026-2)
+`q2 i?` Scores at the two stations correlated weakly (r = 0.17; 95% CI 0.00–0.33; n = 136), giving a Spearman–Brown reliability of 0.29 for the sum of both stations. [→ Pfeil Severin 2026](#pfeil-severin-2026)
+`q2 i?` After organ adjustment the between-station ICC was 0.35, and a reliability of 0.70 would require 5 organ-standardised stations (range 2 to 10). [→ Pfeil Severin 2026 (2)](#pfeil-severin-2026-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Pfeil Severin, Iasevoli Mario, Recker Florian. (2026). A brief peer-assessed OSCE for evaluating undergraduate abdominal ultrasound training: a three-cohort psychometric study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10782-x
 
-`q3 · i1` · `design · r2`
+`q2 · i?` · `design · r2`
 
 Psychometric observational study of 136 students completing both stations of a two-station peer-assessed OSCE; the printed between-station correlation was r = 0.17. The article attributes the remainder beyond organ adjustment to case specificity, with reliability gained mainly by sampling more tasks.
 

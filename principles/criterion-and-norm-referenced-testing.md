@@ -149,7 +149,6 @@ The earlier page cited no claim pages. These bear on neighbouring questions:
 - [Testimony at a 1987 congressional hearing reported that the Johns Hopkins talent search, which used SAT scores to decide summer-program invitations, was inviting over 2,500 boys but only 1,081 girls](../claims/test-scores-gate-gifted-program-entry.md) [~W] and [Culturally and linguistically diverse students, except Asian students, are underrepresented in gifted identification nationwide](../claims/gifted-underrepresentation-diverse-students.md) [~W]: selection-gate outcomes, read against a fairness model on [Standardized Test Fairness and Bias](standardized-test-fairness-and-bias.md).
 - [Transcript grades are a blurred currency of performance information](../claims/transcript-grades-blurred-currency.md) [~W]: Ericksen (1976), an argument (`q1`, theoretical `r2`) that grade inflation and Pass/Fail grading blur what a transcript reports; bears on step 12's reporting, not tested.
 - [Updated norms are heavily weighted toward 2021/22 pandemic-era performance, with lower norm-group performance than the prior norms](../claims/pandemic-weighted-norms-lower-performance.md) [~W] — attached 2026-10-09 from Wei He (2022), which proposed "Update achievement norms periodically with recent data and combine normative information with other evidence for high-stakes decisions".
-- [Cognitive Model Captures 71 Percent Verbalizations](../claims/cognitive-model-captures-71-percent-verbalizations.md) [+M]
 - [Rule Space successfully classified most examinees in architecture, with solve attributes the most powerful and check attributes the least powerful](../claims/rule-space-classifies-architecture-examinees-solve-strongest.md) [+W]
 - [Solve attributes differ in discrimination: the environment attribute strongly separated proficiency groups while the learned-procedure attribute did not](../claims/solve-attributes-vary-in-discrimination.md) [+W]
 
@@ -322,7 +321,6 @@ When applying cognitive diagnosis in a complex domain, item attributes should be
 
 ### Claims
 
-- [Cognitive Model Captures 71 Percent Verbalizations](../claims/cognitive-model-captures-71-percent-verbalizations.md) [+M]
 - [Rule Space successfully classified most examinees in architecture, with solve attributes the most powerful and check attributes the least powerful](../claims/rule-space-classifies-architecture-examinees-solve-strongest.md) [+W]
 - [Solve attributes differ in discrimination: the environment attribute strongly separated proficiency groups while the learned-procedure attribute did not](../claims/solve-attributes-vary-in-discrimination.md) [+W]
 

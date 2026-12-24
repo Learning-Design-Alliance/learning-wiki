@@ -45,7 +45,7 @@ Multivariate linear regression on the matched sample (n=80) adjusting for baseli
 
 
 ## Related Claims
-- [LLM-VSP advantages appear in both content and communication skills subscores](llm-vsp-content-and-skills-subscores.md) — related
+- [Medical students who volunteered to practise with an LLM virtual standardized patient scored higher than matched non-users on both the content and the skills parts of a history-taking exam](llm-vsp-content-and-skills-subscores.md) — related
 - [LLM-VSP self-practice improves medical history-taking performance in matched comparison (Cohen d=0.52)](llm-vsp-improves-history-taking-matched.md) — a broader claim this one bears on
 - [The teaching quality advantage remained significant after covariate adjustment, intention-to-treat, and mixed-effects sensitivity analyses](patient-in-classroom-sensitivity-analyses.md) — related
 - [Intervention students had significantly greater improvement in all skills after adjusting for demographic and school characteristics (regression coefficients β = 0.17–0.44)](steps-for-life-adjusted-regression-gains.md) — related

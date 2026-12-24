@@ -46,5 +46,5 @@ Thematic content analysis of the three group interviews. Students acknowledged t
 
 ## Related Claims
 - [Students judged the simulation scenarios well-crafted, recognizable, and flexible enough to empathize fully](euthanasia-scenarios-recognizable-flexible.md) — related
-- [Nursing students valued the reflective DML debriefing over CRM-principles debriefing for euthanasia simulation](dml-debriefing-preferred-euthanasia-simulation.md) — related
+- [Nursing students in a euthanasia simulation preferred its reflective DML debriefing to the CRM-based debriefing they were used to](dml-debriefing-preferred-euthanasia-simulation.md) — related
 - [Students perceived the euthanasia simulation module as a substantial added value to their nursing education and future practice](simulation-module-added-value-nursing-education.md) — related

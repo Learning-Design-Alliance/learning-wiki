@@ -12,8 +12,8 @@ newest_evidence: 2017
 source_checked: 2026-11-05
 sources:
   - id: alturki-2017
-    resource: "https://www.academicjournals.org/ERR"
-    title: "Nada Alturki. (2017). The effectiveness of using group story-mapping strategy to improve reading comprehension of students with learning disabilities. Educational Research and Reviews. https://www.academicjournals.org/ERR"
+    resource: "https://eric.ed.gov/?id=EJ1156276"
+    title: "Nada Alturki. (2017). The effectiveness of using group story-mapping strategy to improve reading comprehension of students with learning disabilities. Educational Research and Reviews. https://eric.ed.gov/?id=EJ1156276"
     author: Nada Alturki
     q: 1
     i: "?"

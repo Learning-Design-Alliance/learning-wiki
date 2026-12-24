@@ -39,7 +39,7 @@ The article recommends that educators treat production as a core aspect of infor
 
 ## Claims
 
-- [Producing a public information resource evoked a sense of responsibility toward readers that motivated care about information quality](../claims/public-production-evokes-responsibility.md) [+W]
+- [Students who produced a public information resource said they felt responsible toward its readers, which motivated care about information quality](../claims/public-production-evokes-responsibility.md) [+W]
 
 ## Related Strategies
 - 

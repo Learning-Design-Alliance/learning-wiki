@@ -45,7 +45,7 @@ Follow-up interviews with SSR-group participants in this quasi-experiment reveal
 
 
 ## Related Claims
-- [Weekly word-targets increased reading amount during treatment more than SSR or verbal encouragement in Japanese EFL learners](word-targets-increase-treatment-reading-amount.md) — related
+- [Only the class required to meet weekly word-targets read significantly more than at baseline; the silent-reading and verbal-encouragement classes did not](word-targets-increase-treatment-reading-amount.md) — related
 - [Treatment-group learners sustained high on-task reading in class (94%) and reported reading outside class 4.41 days per week](er-time-on-task-in-and-out-of-class.md) — reports the opposite
 - [Free choice of book motivated students to read more and gain more enjoyment](rsa-free-book-choice-motivates.md) — related
 - [Word-target participants were the only group to increase free reading after targets were removed](word-targets-increase-post-treatment-free-reading.md) — related

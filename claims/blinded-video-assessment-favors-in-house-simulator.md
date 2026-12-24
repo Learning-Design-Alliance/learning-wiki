@@ -47,6 +47,6 @@ Blinded video evaluation by two independent senior experts in gynecology and col
 ## Related Claims
 - [R0 resection rates were higher with the in-house simulator in the third and fourth attempts, but the difference did not reach statistical significance](r0-resection-rates-higher-in-house-not-significant.md) — related
 - [Medical students training on the in-house 3D-printed LLETZ simulator achieved significantly better LEEP scores than those on the commercial simulator by the fifth attempt](in-house-lletz-simulator-better-leep-score-attempt-5.md) — related
-- [LEEP scores improved over five attempts on both simulators, but only the in-house simulator retained statistically significant pairwise gains after correction](leep-learning-progression-in-house-only-significant-pairwise.md) — related
+- [Novices' excision scores improved steadily over five attempts on an in-house 3D-printed simulator, while early gains on a commercial simulator were not sustained](leep-learning-progression-in-house-only-significant-pairwise.md) — related
 - [Residents rated the in-house simulator more favorably than the commercial model, with a statistically significant difference only in confidence handling electrosurgery](residents-favor-in-house-simulator-subjective-feedback.md) — related
 - [Filmed simulation validation showed briefing actions matched the checklist and the debriefing domain received 100% favorable expert responses](filmed-simulation-validation-briefing-debriefing.md) — related

@@ -40,7 +40,7 @@ Because pupils' skills to accomplish different tasks vary, "The one-to-one guida
 ## Claims
 
 - [Poor cognitive skills of the lowest-performing first-grade school entrants can be remediated through a two-year training intervention](../claims/poor-cognitive-skills-remediated-primary-intervention.md) [+W]
-- [Making rounds minimizes off-task behaviour because pupils monitor for the teacher's approach and adjust their behaviour](../claims/rounds-surveillance-minimizes-off-task.md) [+W]
+- [Analysis of one teacher's computer lessons suggests that making rounds helps limit off-task behaviour, because pupils watch for the teacher's approach and adjust](../claims/rounds-surveillance-minimizes-off-task.md) [+W]
 
 ## Related Strategies
 

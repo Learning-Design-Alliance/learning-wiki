@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Novices trained first on 3D performed significantly worse after switching to 2D, especially on technical errors in complicated tasks
-description: Novices trained first on 3D performed significantly worse after switching to 2D, especially on technical errors in complicated tasks
+title: "Novices trained first on a 3D laparoscopic display did worse on the harder tasks after switching to 2D, most consistently in technical errors"
+description: "Novices trained first on a 3D laparoscopic display did worse on the harder tasks after switching to 2D, most consistently in technical errors"
 id: 3d-start-worsens-after-switch-to-2d
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Novices trained first on 3D performed significantly worse after switching to 2D, especially on technical errors in complicated tasks
+# Novices trained first on a 3D laparoscopic display did worse on the harder tasks after switching to 2D, most consistently in technical errors
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` After switching to the 2D system, the 3D start group's scores worsened significantly, while the 2D start group's scores improved after switching to 3D. [→ Harada Hitoshi 2017](#harada-hitoshi-2017)
+`q3 i?` After switching to 2D, the 3D start group got significantly worse on all scores in task 2 and on technical errors in task 3, with no significant change in the simple task 1; the 2D start group improved on the same scores, and on task 1 errors, after switching to 3D. [→ Harada Hitoshi 2017](#harada-hitoshi-2017)
 
 ## Evidence
 

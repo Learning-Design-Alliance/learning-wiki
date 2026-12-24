@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2606.18617"
     title: "Thomas, D. R., Kamikazi, M. C. A., Brandt, C., Borchers, C., & Koedinger, K. R. (2026). AI-Driven Assessment of Human Tutors: Linking Training Performance to Real-Life Practice. https://arxiv.org/abs/2606.18617 [doi:10.48550/arxiv.2606.18617](https://doi.org/10.48550/arxiv.2606.18617)"
     author: "Thomas, D. R., Kamikazi, M. C. A., Brandt, C., Borchers, C., & Koedinger, K. R."
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2606.18617"
     title: "Thomas, D. R., Kamikazi, M. C. A., Brandt, C., Borchers, C., & Koedinger, K. R. (2026). AI-Driven Assessment of Human Tutors: Linking Training Performance to Real-Life Practice. https://arxiv.org/abs/2606.18617. [doi:10.48550/arxiv.2606.18617](https://doi.org/10.48550/arxiv.2606.18617)"
     author: "Thomas, D. R., Kamikazi, M. C. A., Brandt, C., Borchers, C., & Koedinger, K. R."
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Pooled across all lessons, tutors showed a statistically significant 7.4% pretest-to-posttest learning gain (F=27.50, p<.001). [→ Thomas 2026](#thomas-2026)
-`q3 i?` REACT_ERRORS gained 25.2% (F=30.10, p<.001), DETERMINE_KNOW 14.2% (p=.006), and GIVE_PRAISE 8.1% (p=.009), while AFFIRM_CORRECT, GUIDE_THINKING, and PROMPT_EXPLAIN showed non-significant gains of 1.4% to 2.1% (all p>.05), attributed to a ceiling effect. [→ Thomas 2026 (2)](#thomas-2026-2)
+`q1 i?` Pooled across all lessons, tutors showed a statistically significant 7.4% pretest-to-posttest learning gain (F=27.50, p<.001). [→ Thomas 2026](#thomas-2026)
+`q1 i?` REACT_ERRORS gained 25.2% (F=30.10, p<.001), DETERMINE_KNOW 14.2% (p=.006), and GIVE_PRAISE 8.1% (p=.009), while AFFIRM_CORRECT, GUIDE_THINKING, and PROMPT_EXPLAIN showed non-significant gains of 1.4% to 2.1% (all p>.05), attributed to a ceiling effect. [→ Thomas 2026 (2)](#thomas-2026-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Thomas, D. R., Kamikazi, M. C. A., Brandt, C., Borchers, C., & Koedinger, K. R. (2026). AI-Driven Assessment of Human Tutors: Linking Training Performance to Real-Life Practice. https://arxiv.org/abs/2606.18617 [doi:10.48550/arxiv.2606.18617](https://doi.org/10.48550/arxiv.2606.18617)
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Univariate ANOVAs on pretest-posttest lesson scores across 433 pooled lesson completions by 86 tutors. The article reports "a statistically significant learning gain of 7.4% (F=27.50,p<.001)"; no effect size is printed.
 
@@ -54,7 +54,7 @@ Univariate ANOVAs on pretest-posttest lesson scores across 433 pooled lesson com
 
 Thomas, D. R., Kamikazi, M. C. A., Brandt, C., Borchers, C., & Koedinger, K. R. (2026). AI-Driven Assessment of Human Tutors: Linking Training Performance to Real-Life Practice. https://arxiv.org/abs/2606.18617. [doi:10.48550/arxiv.2606.18617](https://doi.org/10.48550/arxiv.2606.18617)
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Per-lesson ANOVAs with time as factor (post vs. pre) on tutors' pretest-posttest scores; Table 4 prints per-lesson means and F-statistics. The three newer lessons had pretest scores already ranging from 0.92 to 0.98 out of 1.0, which the authors attribute to a ceiling effect.
 

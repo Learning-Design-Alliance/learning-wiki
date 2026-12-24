@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Laymen who received web-based education on cardiovascular disease before BLS training achieved a significantly higher total score for practical skills six months after training than those receiving BLS training alone
-description: Laymen who received web-based education on cardiovascular disease before BLS training achieved a significantly higher total score for practical skills six months after training than those receiving BLS training alone
+title: "Laymen who received web-based education on cardiovascular disease before BLS training scored slightly but significantly higher on practical skills six months later than those receiving BLS training alone"
+description: "Laymen who received web-based education on cardiovascular disease before BLS training scored slightly but significantly higher on practical skills six months later than those receiving BLS training alone"
 id: web-cvd-education-higher-bls-retention-score
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Laymen who received web-based education on cardiovascular disease before BLS training achieved a significantly higher total score for practical skills six months after training than those receiving BLS training alone
+# Laymen who received web-based education on cardiovascular disease before BLS training scored slightly but significantly higher on practical skills six months later than those receiving BLS training alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Six months after training, the BLS+WEB group obtained a statistically significant higher total score for adherence to the BLS algorithm than the BLS group (mean 58.8 vs 58.0). [→ Bylow Helene 2019](#bylow-helene-2019)
+`q3 i?` Six months after training, the BLS+WEB group obtained a statistically significant higher total score for adherence to the BLS algorithm than the BLS group (mean 58.8 vs 58.0 on a 19–70 scale), a difference the authors call minor. [→ Bylow Helene 2019](#bylow-helene-2019)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Bylow Helene, Karlsson Thomas, Lepp Margret, Claesson Andreas, Lindqvist Jonny, 
 
 `q3 · i?` · `causal · r3`
 
-Primary outcome of a parallel cluster randomised controlled trial in which 2,623 laymen from 84 Swedish workplaces were randomised to BLS or BLS+WEB; the retention test six months after training was assessed with the modified Cardiff Test (19–70 points), analysed with mixed linear regression in 2,480 participants. The Results section reports a "significantly higher total score" for BLS+WEB; Table 2 prints mean 58.8 (SD 5.0) vs 58.0 (SD 5.0), p = 0.03.
+Primary outcome of a parallel cluster randomised controlled trial in which 2,623 laymen from 84 Swedish workplaces were randomised to BLS or BLS+WEB; the retention test six months after training was assessed with the modified Cardiff Test (19–70 points), analysed with mixed linear regression in 2,480 participants. The Results section reports a "significantly higher total score" for BLS+WEB; Table 2 prints mean 58.8 (SD 5.0) vs 58.0 (SD 5.0), p = 0.03. The median was the same in both groups, and the authors conclude that the difference has limited practical impact.
 
 > "The BLS+WEB education was more effective and the participants obtained a significantly higher total score for adherence to practical skills in the BLS algorithm six months after training compared with the BLS without the web-based education (Table 2)."
 

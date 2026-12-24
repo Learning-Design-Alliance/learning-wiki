@@ -125,7 +125,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Worked examples reduce unnecessary search for novices.](../claims/worked-examples-reduce-novice-search.md) [+M] — not settled: the text available could not confirm the entries (abstract)
 - [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [+S] — not settled: the text available could not confirm the entries (abstract)
 - [Mentored inquiry with staged mechanistic sensemaking supports the transition from intuitive to formal equation reasoning](../claims/mentored-inquiry-supports-transition-from-intuitive-to-formal-equation-reasoning.md) [+W]
-- [A network of three mutually overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) stabilizes students' initial thinking](../claims/network-of-intuitive-ideas-stabilizes-thinking.md) [~W]
+- [In one group of four physics students, three overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) helped sustain a mistaken first interpretation of motion](../claims/network-of-intuitive-ideas-stabilizes-thinking.md) [~W]
 - [Experts' intuitive steps in derivations are cultural norms learned as one becomes a physicist](../claims/intuitive-recognitions-are-cultural-norms.md) [+W] — attached 2026-11-16 from Edward F. Redish (2010), which proposed "Teach the hidden curriculum explicitly by attending to students' intuition and its cognitive and socio-cultural development".
 
 ## Illustrative design instance and observation record
@@ -405,7 +405,7 @@ Unit (the source study analyzed an equation-focused sequence unfolding across mu
 #### Contradicting
 
 - (none yet linked)
-- [A network of three mutually overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) stabilizes students' initial thinking](../claims/network-of-intuitive-ideas-stabilizes-thinking.md) [~W]
+- [In one group of four physics students, three overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) helped sustain a mistaken first interpretation of motion](../claims/network-of-intuitive-ideas-stabilizes-thinking.md) [~W]
 
 ## Design
 

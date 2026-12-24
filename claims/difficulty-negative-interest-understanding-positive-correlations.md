@@ -89,7 +89,7 @@ Same pairwise correlation analysis; printed coefficients r = .18 to .65, with th
 
 ## Related Claims
 - [Pairwise relationships between invested mental effort, perceived task difficulty, interest, and self-assessed understanding fluctuate across measurement points, with most correlations stronger when more content knowledge is presented](pairwise-relationships-fluctuate-during-complex-tasks.md) — related
-- [Invested mental effort and perceived task difficulty are significantly positively correlated at all measurement points except MP2.5, with correlations increasing as material complexity rises](effort-difficulty-positively-correlated-except-mp25.md) — related
+- [Pupils' ratings of mental effort and task difficulty correlated positively at 20 of 21 points in three worked examples, more strongly as the material became more complex](effort-difficulty-positively-correlated-except-mp25.md) — related
 - [The relationship between invested mental effort and self-assessed understanding is weak and inconsistent, with most correlations non-significant and mixed directions](effort-understanding-weak-inconsistent-relationship.md) — related
 - [Model-based posterior-prediction correlations between the four variables show distinct dynamic patterns across the 21 time points and four intervention groups](posterior-prediction-correlations-dynamic-across-groups.md) — related
 - [Prior knowledge and intervention condition predict repeated cognitive load and interest measures: prior knowledge lowers effort and difficulty and raises interest and understanding, and prompting groups perceive tasks as more difficult](prior-knowledge-and-prompting-moderate-load-and-interest.md) — related

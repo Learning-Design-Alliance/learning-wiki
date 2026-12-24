@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The flipped classroom significantly increased autonomous learning motivation, the largest motivation-factor gain
-description: The flipped classroom significantly increased autonomous learning motivation, the largest motivation-factor gain
+title: "College students in a flipped English class reported higher autonomous learning motivation after four months than a traditionally taught class, the largest gap of four motivation factors"
+description: "College students in a flipped English class reported higher autonomous learning motivation after four months than a traditionally taught class, the largest gap of four motivation factors"
 id: flipped-classroom-raises-autonomous-learning-motivation
 status: review
 generated:
@@ -15,13 +15,13 @@ sources:
     resource: "https://doi.org/10.1371/journal.pone.0322094"
     title: "Wang Zhonger, Lu Jin, Yu Shenchen. (2025). The impact of the flipped classroom on the motivation and academic performance of Chinese college English learners. PLOS One. https://doi.org/10.1371/journal.pone.0322094"
     author: Wang Zhonger, Lu Jin, Yu Shenchen
-    q: 3
+    q: 2
     i: 3
     kind: causal
     rigour: 1
 ---
 
-# The flipped classroom significantly increased autonomous learning motivation, the largest motivation-factor gain
+# College students in a flipped English class reported higher autonomous learning motivation after four months than a traditionally taught class, the largest gap of four motivation factors
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
@@ -29,7 +29,7 @@ sources:
 > **Design limits** · Wang Zhonger 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-06)
 
 ## Subclaims
-`q3 i3` Autonomous learning motivation showed a significant post-test improvement in the experimental class with a large effect size. [→ Wang Zhonger 2025](#wang-zhonger-2025)
+`q2 i3` After four months, the flipped class rated its autonomous learning motivation higher than the traditionally taught class did (3.84 vs. 2.80, d = 1.33); the gaps on the other three motivation factors were smaller (d = 0.63 to 0.69). [→ Wang Zhonger 2025](#wang-zhonger-2025)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Wang Zhonger, Lu Jin, Yu Shenchen. (2025). The impact of the flipped classroom on the motivation and academic performance of Chinese college English learners. PLOS One. https://doi.org/10.1371/journal.pone.0322094
 
-`q3 · i3` · `causal · r1`
+`q2 · i3` · `causal · r1`
 
-Independent t test comparing the flipped classroom group with the traditional control group on the autonomous learning motivation factor. "a Cohen's d of 1.331", t = 5.569, P = 0.000, post-test mean 3.84 (SD 0.78).
+Quasi-experiment with two intact sophomore classes of 35 students at one Shanghai university, one class per teaching method. An independent t test compared the flipped class with the traditional class on the questionnaire's autonomous learning motivation factor. "a Cohen's d of 1.331", t = 5.569, P = 0.000, post-test mean 3.84 (SD 0.78) against 2.80 (SD 0.79) in the control class.
 
 > "in terms of autonomous learning motivation, the mean value of the post-test was 3.84, with a SD of 0.78, a t-value of 5.569, a P-value of 0.000**and a Cohen's d of 1.331;"
 

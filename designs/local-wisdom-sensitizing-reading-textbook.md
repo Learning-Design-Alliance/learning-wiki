@@ -38,7 +38,6 @@ A one-semester EFL reading textbook of 'fifteen chapters containing fifteen loca
 - literal, interpretive, and critical reading comprehension
 
 ### Claims
-- [Local Sensitizing Textbook Good Validation Ratings](../claims/local-sensitizing-textbook-good-validation-ratings.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

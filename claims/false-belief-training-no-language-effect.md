@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "False-belief training improves preschoolers' theory of mind scores but the review reports it has no effect on language skills"
-description: "False-belief training improves preschoolers' theory of mind scores but the review reports it has no effect on language skills"
+title: "False-belief training improved preschoolers' theory of mind scores but not their language skills, according to one study cited in the article"
+description: "False-belief training improved preschoolers' theory of mind scores but not their language skills, according to one study cited in the article"
 id: false-belief-training-no-language-effect
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# False-belief training improves preschoolers' theory of mind scores but the review reports it has no effect on language skills
+# False-belief training improved preschoolers' theory of mind scores but not their language skills, according to one study cited in the article
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q1`

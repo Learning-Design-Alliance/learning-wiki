@@ -14,8 +14,8 @@ sources:
     resource: "https://doi.org/10.11114/jets.v6i4.2968"
     title: "Özgür Ulubey. (2018). The Effect of Creative Drama as a Method on Skills: A Meta-analysis Study. Journal of Education and Training Studies, 6(4). https://eric.ed.gov/?id=EJ1172791 [doi:10.11114/jets.v6i4.2968](https://doi.org/10.11114/jets.v6i4.2968)"
     author: Özgür Ulubey
-    q: 3
-    i: "?"
+    q: 4
+    i: 3
     kind: quant-synthesis
     rigour: 2
 ---
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The effect size does not vary significantly across skill types (QB=3.597, p>.05); social skills (ES=.900), basic language skills (ES=1.481) and higher thinking skills (ES=1.002) all show large and similar effects. [→ Özgür Ulubey 2018](#ozgur-ulubey-2018)
+`q4 i3` The effect size does not vary significantly across skill types (QB=3.597, p>.05); social skills (ES=.900), basic language skills (ES=1.481) and higher thinking skills (ES=1.002) all show large and similar effects. [→ Özgür Ulubey 2018](#ozgur-ulubey-2018)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Özgür Ulubey. (2018). The Effect of Creative Drama as a Method on Skills: A Meta-analysis Study. Journal of Education and Training Studies, 6(4). https://eric.ed.gov/?id=EJ1172791 [doi:10.11114/jets.v6i4.2968](https://doi.org/10.11114/jets.v6i4.2968)
 
-`q3 · i?` · `quant-synthesis · r2`
+`q4 · i3` · `quant-synthesis · r2`
 
 Moderator analysis across the three skill categories (social f=22, basic language f=27, higher thinking f=14) in the meta-analysis. The article reports a non-significant Qbetween value and large, similar effect sizes for all three categories.
 
@@ -45,7 +45,7 @@ Moderator analysis across the three skill categories (social f=22, basic languag
 
 
 ## Related Claims
-- [The creative drama method has a large positive effect on students' skill development](creative-drama-large-effect-skills.md) — related
+- [Across 63 experimental studies, students taught with creative drama scored much higher on skill measures than students taught by other methods, with very uneven results between studies](creative-drama-large-effect-skills.md) — related
 - [Effect size of creative drama on skills does not vary significantly by practitioner (researcher vs teacher)](creative-drama-practitioner-null-moderator.md) — related
 - [Effect size of creative drama on skills varies significantly with duration of experimental application, with longer applications showing larger effects](creative-drama-duration-moderator.md) — related
 - [Effect of creative drama on skills varies significantly by level of schooling, highest at pre-school and lowest at high school](creative-drama-schooling-level-moderator.md) — related

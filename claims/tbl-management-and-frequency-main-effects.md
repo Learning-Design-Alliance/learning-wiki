@@ -47,4 +47,4 @@ Regression main effects from the moderation model (Table 4) on 575 medical stude
 ## Related Claims
 - [Perceived systematic TBL management predicts active participation more strongly for first-time participants than for repeat participants](stronger-management-participation-link-first-time-tbl.md) — related
 - [TBL participation frequency moderates the relationship between perceived systematic TBL management and active class participation](tbl-participation-frequency-moderates-management-participation-link.md) — related
-- [Medical students' perception of systematic TBL class management is positively correlated with active class participation](tbl-systematic-management-correlates-active-participation.md) — a broader claim this one bears on
+- [Medical students who see team-based learning sessions as systematically managed also rate their own participation as more active](tbl-systematic-management-correlates-active-participation.md) — a broader claim this one bears on

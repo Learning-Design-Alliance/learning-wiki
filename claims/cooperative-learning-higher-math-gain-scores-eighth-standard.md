@@ -57,7 +57,7 @@ Two equivalent-group quasi-experiment with 20 students per group matched on pre-
 - [Cooperative learning produced higher General Science posttest achievement than traditional teaching among 9th-grade students](cooperative-learning-higher-general-science-achievement.md) — related
 - [Cooperative learning improves course exam achievement more than lecture teaching in college Comprehensive English classes](cooperative-learning-improves-course-exam-achievement-college.md) — related
 - [Students engage more and retain greater knowledge through active participation than lecture-based teaching, per trials the article cites](active-participation-beats-didactic-bedside.md) — related
-- [Knowledge retention measured 4 weeks after instruction is higher for topics learned through self-directed learning than for topics learned through didactic lecture](sdl-four-week-retention-exceeds-didactic-lecture.md) — related
+- [Four weeks after instruction, medical students taught by self-directed learning scored higher on retention MCQs than students taught by didactic lecture](sdl-four-week-retention-exceeds-didactic-lecture.md) — related
 - [Eighth graders perceived the realistic-context material as lifelike and easier to comprehend and valued the cooperative group work](8th-graders-perceived-realistic-context-material-lifelike-easier.md) — related
 - [Jigsaw cooperative learning produces higher post-test achievement than lecture-based teaching among Vietnamese university students](jigsaw-higher-achievement-vietnam-mae.md) — related
 - [Fourth-grade students taught with cooperative learning strategies scored significantly higher on a vocabulary post-test than control-group students](cooperative-learning-higher-vocabulary-posttest-fourth-grade.md) — related

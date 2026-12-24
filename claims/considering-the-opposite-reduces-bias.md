@@ -64,7 +64,7 @@ This PRISMA-based systematic review screened 86 articles down to 12 studies (17 
 - [Cognitive flexibility theory: multiple cases.](cognitive-flexibility-theory-multiple-cases.md) — multiple representations and cases reduce premature fixation on a single interpretation
 - [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) — related
 - [Fluent Illusions Mislead Self Assessment](fluent-illusions-mislead-self-assessment.md) — related
-- [Critical science education requires explicit attention to philosophy of science and rival theories](critical-science-education-philosophy-of-science.md) — related
+- [Siegel argues that critical science education should teach philosophy of science and have students compare rival theories](critical-science-education-philosophy-of-science.md) — related
 - [Critical disposition is least spontaneous when confronting one's most basic prejudices or deeply held convictions](critical-temper-weakest-on-basic-prejudices.md) — related
 - [Ammons's influential 1956 review concluded that feedback improves learning and motivation without considering the contradictory evidence available to him](ammons-review-ignored-contradictory-evidence.md) — related
 - [Learners design poor experiments: confirmation bias, inconclusive designs, and ineffective variable manipulation are common](poor-experiment-design-in-discovery.md) — related

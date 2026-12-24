@@ -112,7 +112,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Learning-oriented prompting gains scaled monotonically with the designed ICAP engagement level of the instruction](../claims/prompting-gains-scale-icap-engagement.md) [+M]
 - [In an immediate post-test design, participants with an unrestricted chatbot achieved significantly higher learning deltas than participants with a Socratic chatbot (d = 0.80) or an EEG-adaptive exercise system (d = 0.85)](../claims/unrestricted-chatbot-higher-learning-delta-than-socratic-and-adaptive.md) [-M]
 - [Live feedback tags provided only modest adaptability gains under a five-tag turn-end schema](../claims/live-feedback-tags-modest-gains.md) [-M]
-- [Feedback type shifts engagement by question type: educator feedback yields more MCQ submissions while AI feedback trends toward more open-ended revisions, with no overall difference](../claims/feedback-type-shifts-engagement-by-question-type.md) [~M]
+- [Learners given educator feedback submit more attempts on multiple-choice items than learners given AI feedback, with no significant difference on open-ended items or overall](../claims/feedback-type-shifts-engagement-by-question-type.md) [~M]
 - [Self-regulated learners who discussed lecture material with the Feynman Bot achieved higher mean learning gains than passive learners studying the same material for the same time](../claims/feynman-bot-higher-learning-gain.md) [~M]
 - [The example-based one-step model produced about half acceptable MCQs in series, with minor correction raising example-based acceptance by 15%](../claims/mcq-series-example-based-acceptance.md) [~M]
 

@@ -43,7 +43,7 @@ The intervention has three components: refutation texts that explicitly name and
 ## Claims
 
 - [A refutation-plus-metacognitive-prompt intervention significantly increases students' use of interleaved practice in self-organized study tasks, including after a delay](../claims/refutation-prompt-intervention-increases-self-organized-interleaving.md) [+W]
-- [The intervention corrects erroneous strategy beliefs: perceived effectiveness of blocked practice falls and interleaved practice rises in the intervention condition](../claims/intervention-corrects-interleaving-beliefs.md) [+W]
+- [The intervention shifts strategy beliefs: students rate blocked practice as less effective and interleaved practice as more effective, though the between-group difference for interleaving is not significant after a delay](../claims/intervention-corrects-interleaving-beliefs.md) [+W]
 - [The intervention lengthens students' interleaved sequences, and longer interleaved runs correlate with better classification accuracy](../claims/longer-interleaved-runs-after-intervention.md) [+W]
 - [In an experimenter-controlled task, interleaved practice yields better classification performance than blocked practice (d = 1.05)](../claims/experimenter-controlled-interleaving-beats-blocked.md) [+W]
 - [In self-organized tasks, more interleaved practice is associated with higher classification accuracy](../claims/self-organized-interleaving-predicts-accuracy.md) [+W]

@@ -49,7 +49,7 @@ Posttest-only comparison of two existing 11th-grade design classes at SMK IPIEMS
 ## Related Claims
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related
 - [An educational programme based on independent activities produced significantly higher post-test grades in pedagogical subjects than classic methods for 11th-grade pedagogical-profile students](independent-activities-programme-higher-post-test-grades.md) — related
-- [Analogical instruction produced significantly higher electric concept achievement than traditional instruction in 11th-grade physics](analogical-instruction-higher-electric-concept-achievement.md) — related
+- [An 11th-grade physics class taught with analogies scored higher on an electric concept test than a class taught traditionally](analogical-instruction-higher-electric-concept-achievement.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [A vocational high school class taught by guided inquiry had a higher normalized gain in physics concept understanding than a conventionally taught class](guided-inquiry-higher-concept-understanding-gain-smk.md) — related
 - [PBL produced no statistically significant post-test achievement difference compared with traditional instruction on the structure and properties of matter in seventh grade](pbl-no-significant-achievement-effect-structure-properties-matter.md) — related

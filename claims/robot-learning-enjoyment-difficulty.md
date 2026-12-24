@@ -68,7 +68,7 @@ Same post-test questionnaire measure of perceived difficulty in the two sub-samp
 - [Neither experimental nor control groups' programming knowledge developed significantly during the robot-based semester](robot-programming-no-knowledge-gain.md) — related
 - [TAIA students perceived more teacher support for hypothesis generation and argumentation and enjoyed inquiry more; perceived experiment-related support did not differ](taia-perceived-support-hypothesis-argumentation.md) — related
 - [Children aged 3-6 in a seven-session educational robotics program showed significantly greater computational-thinking gains than a non-equivalent, non-randomised control group](robotics-program-greater-ct-gains-early-childhood.md) — related
-- [Students most enjoyed conducting experiments during the inquiry-based process and generally gave no negative feedback](students-enjoyed-conducting-experiments-most.md) — related
+- [In interviews after inquiry-based science lessons, 7th graders said they enjoyed conducting experiments most and gave little negative feedback](students-enjoyed-conducting-experiments-most.md) — related
 - [The juggling-math program significantly increased children's enjoyment of math lessons compared with the sedentary math program](juggling-math-increased-enjoyment.md) — related
 - [Key feature arm students experienced more time pressure and perceived the material as more difficult than systematic arm students](kf-arm-time-pressure-difficulty-evaluation.md) — related
 - [Students in the game group reported significantly more positive attitudes toward the learning experience than the script group on all three questionnaire items](gbel-more-positive-attitudes-fun-confidence.md) — related

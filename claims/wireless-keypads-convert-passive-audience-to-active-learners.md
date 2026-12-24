@@ -12,8 +12,8 @@ newest_evidence: 2007
 source_checked: 2026-11-08
 sources:
   - id: burnstein-2007
-    resource: "https://iopscience.iop.org/journal/0031-9120"
-    title: "Burnstein, R. A. and Lederman, L. M. (2007). Wireless Keypads −− A New Classroom Technology Using Enhanced Multiple-Choice Questions. Physics Education. https://iopscience.iop.org/journal/0031-9120"
+    resource: "https://doi.org/10.48550/arXiv.0812.4492"
+    title: "Burnstein, R. A. and Lederman, L. M. (2007). Wireless Keypads −− A New Classroom Technology Using Enhanced Multiple-Choice Questions. Physics Education. https://doi.org/10.48550/arXiv.0812.4492"
     author: Burnstein, R. A. and Lederman, L. M.
     q: 1
     i: "?"

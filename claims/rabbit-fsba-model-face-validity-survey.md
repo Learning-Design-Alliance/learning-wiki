@@ -52,7 +52,6 @@ Anonymous online survey of fetal surgeons worldwide (response rate 53%, 26/49) a
 - [Experts rated the DNH model strongly on training efficacy (skills, confidence, risk reduction) but only moderately on operability](dnh-model-content-validity-ratings.md) — related
 - [Twelve expert urologists rate an Aquablation training simulator as realistic, with face-validity item means of 3.25 to 3.75 on a 4-point scale and Cronbach's alpha of 0.92](aquablation-simulator-high-face-validity.md) — related
 - [IVR application shows face validity for realism of anatomy and equipment, but tissue-interaction realism is rated low due to suboptimal haptic feedback](ivr-face-validity-haptic-limitation.md) — related
-- [Surgeons rated the 3D hernia model as easy to use, realistic, and anatomically representative](surgeons-rate-hernia-3d-model-realistic-easy-to-use.md) — related
 - [Skilled endoscopists rated the cadaver model's realism favorably on 19 of 22 survey items, with technical difficulty comparable to living-patient colonoscopy](rhccs-face-validity-realism.md) — related
 - [The seven fetoscopic experts who personally used the model confirmed its realism and usefulness even more strongly than survey non-users](rabbit-fsba-model-user-subanalysis.md) — related
 - [Surgeons and residents rate the LABOT simulator highly for realism and training usefulness](labot-high-face-and-content-validity-ratings.md) — related

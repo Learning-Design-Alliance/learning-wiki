@@ -39,7 +39,7 @@ The intervention strategy sequences argumentation practice on topics with minima
 ## Claims
 
 - [Students made more evaluative comments after the dialogic argumentation intervention, but their evaluations still favored their own position](../claims/more-evaluative-comments-post-intervention-still-biased.md) [+W]
-- [After the intervention, some students shifted from one-sided to two-sided reasoning: comments against their own side doubled and own-side support halved when reading the other-side text](../claims/shift-to-two-sided-reasoning-after-intervention.md) [+M]
+- [After an argumentation programme, some pupils moved from one-sided to two-sided comments on a contested history, but the changes in comment counts were small and not significant](../claims/shift-to-two-sided-reasoning-after-intervention.md) [+M]
 
 ## Related Strategies
 

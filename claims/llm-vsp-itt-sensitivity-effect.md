@@ -45,7 +45,7 @@ Intention-to-treat sensitivity analysis with 33 matched pairs after reperforming
 
 
 ## Related Claims
-- [LLM-VSP advantages appear in both content and communication skills subscores](llm-vsp-content-and-skills-subscores.md) — related
+- [Medical students who volunteered to practise with an LLM virtual standardized patient scored higher than matched non-users on both the content and the skills parts of a history-taking exam](llm-vsp-content-and-skills-subscores.md) — related
 - [LLM-VSP self-practice improves medical history-taking performance in matched comparison (Cohen d=0.52)](llm-vsp-improves-history-taking-matched.md) — a broader claim this one bears on
 - [Excluding two participants in acute crisis reduced the negative effect estimates to very small or small](story-mine-sensitivity-crisis-exclusion.md) — related
 - [CACE estimation using a combined dosage-and-fidelity compliance marker increased estimated effects to medium–large for TSI domains and small–medium for emotional and behavioral engagement](cace-compliance-amplifies-interact-effects.md) — related

@@ -66,7 +66,6 @@ Qualitative case studies of 28 STEM courses at nine institutions; interviews and
 - [Students in practice-based subjects reported that the online mode impeded their practical learning, though video demonstrations helped in some cases](online-mode-impeded-practical-learning.md) — related
 - [User testing showed free-form note-taking frustrated users, prompting a redesign to drag-and-drop scaffolding that reduced frustration and improved engagement](drag-and-drop-notebook-scaffolding-redesign.md) — a narrower finding that bears on this claim
 - [Guided notes benefit achievement more relative to student-generated notes than relative to professor-provided full lecture notes](guided-notes-vs-note-type-moderator.md) — related
-- [The authors observed higher course motivation among students using the analogy-based simulations](observed-motivation-analogy-simulation-students.md) — related
 - [Active-learning sequence improved student engagement](active-learning-improved-student-engagement.md) — related
 - [Facilitator notes described higher engagement in a problem-based, scaffolded mind-mapping session than in lectures, but engagement was not measured or compared](facilitator-observed-higher-engagement-than-lectures.md) — related
 - [Students in remote biology discussion sections report substantially less group work and more lecture than students in in-person sections](remote-sections-less-group-work-more-lecture.md) — related

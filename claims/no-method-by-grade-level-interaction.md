@@ -50,6 +50,6 @@ Two-way ANOVA (grade subgroup by method) on laboratory grades of students segmen
 
 ## Related Claims
 - [Individual normalized gains of analogous students show significant low-vs-high subgroup differences, with higher gain for low-grade Physics and high-grade Electricity groups.](analogous-students-gain-subgroup-differences.md) — reports the opposite
-- [Flip teaching in laboratory sessions produces significantly higher laboratory grades than traditional methodology in Physics and Electricity courses.](flipped-lab-teaching-higher-lab-grades.md) — related
-- [Flip teaching's effect size on laboratory performance varies by course and grade level, being medium for low-grade Physics and high-grade Electricity students and lesser for the other groups.](ft-effect-size-varies-by-subgroup.md) — reports the opposite
+- [Engineering cohorts taught laboratory sessions with flip teaching earned higher laboratory grades than earlier cohorts taught traditionally, in both Physics and Electricity](flipped-lab-teaching-higher-lab-grades.md) — related
+- [Flipped lab cohorts scored higher than earlier traditional cohorts by a small margin among low-grade Physics and high-grade Electricity students, and by less than d = 0.2 in the other two groups](ft-effect-size-varies-by-subgroup.md) — reports the opposite
 - [Laboratory grades showed no significant differences between consecutive academic years using the same teaching method.](consecutive-years-same-method-no-difference.md) — related

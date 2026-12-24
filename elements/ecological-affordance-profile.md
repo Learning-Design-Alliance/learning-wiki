@@ -40,7 +40,7 @@ The Ecological Affordance Profile is the paper's proposed reporting artifact, in
 
 - [Affordance resonance can be documented at scale through AI-generated logs identifying seed contributions and cascading uptake](../claims/ai-resonance-logs-catalytic-contributions.md) [+W]
 - [Analysis of 52 higher-education assessment plans found outcome-based orientation dominant, with dynamic elements subsumed under summative scoring](../claims/assessment-plans-outcome-based-dominant.md) [+W]
-- [Material arrangement of artifacts (strips centered and ordered by length, worksheets held close) affords and stabilizes the initial pattern of activity; later decentralization enables new patterns](../claims/material-arrangement-affords-stability.md) [+W]
+- [In one group of four physics students, keeping paper strips ordered at the table center helped sustain their first way of reasoning, and separating the strips later opened new ways of working together](../claims/material-arrangement-affords-stability.md) [+W]
 
 ## Related Elements
 - 

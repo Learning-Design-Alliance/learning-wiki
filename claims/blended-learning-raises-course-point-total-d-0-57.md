@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In a graduate public health course, shifting to a blended learning format significantly raised the overall course point total (d = 0.57) relative to a traditional format, controlling for prior GPA
-description: In a graduate public health course, shifting to a blended learning format significantly raised the overall course point total (d = 0.57) relative to a traditional format, controlling for prior GPA
+title: "In a graduate public health course, course point totals were higher in a blended semester than in the earlier traditional semester (d = 0.57)"
+description: "In a graduate public health course, course point totals were higher in a blended semester than in the earlier traditional semester (d = 0.57)"
 id: blended-learning-raises-course-point-total-d-0-57
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# In a graduate public health course, shifting to a blended learning format significantly raised the overall course point total (d = 0.57) relative to a traditional format, controlling for prior GPA
+# In a graduate public health course, course point totals were higher in a blended semester than in the earlier traditional semester (d = 0.57)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` Overall course point totals were significantly higher in the blended learning semester than in the baseline traditional semester, a medium effect of d = 0.57, even after accounting for undergraduate GPA. [→ Kiviniemi Marc T 2014](#kiviniemi-marc-t-2014)
+`q2 i2` Overall course point totals were significantly higher in the blended learning semester than in the baseline traditional semester, a medium difference of d = 0.57 (93.92 vs. 91.76 out of 100); the difference stayed significant when undergraduate GPA was controlled. [→ Kiviniemi Marc T 2014](#kiviniemi-marc-t-2014)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Kiviniemi Marc T. (2014). Effects of a blended learning approach on student outc
 
 `q2 · i2` · `causal · r2`
 
-Quasi-experimental, non-equivalent control group comparison of a traditional baseline semester (n = 28) with a blended semester (n = 38) in a masters-level public health course; ANCOVA controlling undergraduate GPA showed the total was "significantly higher during the blended learning semester", Cohen's d = 0.57.
+Quasi-experimental, non-equivalent control group comparison of a traditional baseline semester (n = 28) with a blended semester (n = 38) in a masters-level public health course; ANCOVA controlling undergraduate GPA showed the total was "significantly higher during the blended learning semester", Cohen's d = 0.57. The d comes from means not adjusted for GPA; the GPA-controlled test gave partial η2 = 0.24. The total includes writing assignments, a project and participation as well as exams.
 
 > "The overall course total was significantly higher during the blended learning semester relative to during the baseline semester, Cohen's d = 0.57, a medium effect [11]."
 
@@ -45,7 +45,7 @@ Quasi-experimental, non-equivalent control group comparison of a traditional bas
 
 
 ## Related Claims
-- [Across the three unit exams, exam performance was significantly higher in the blended learning semester than in the traditional baseline semester (partial η2 = 0.14)](blended-semester-higher-exam-performance.md) — related
+- [Exam performance was higher in a blended semester than in the earlier traditional semester (partial η2 = 0.14), on the first two unit exams but not the third](blended-semester-higher-exam-performance.md) — related
 - [Students in the PBL-online group had significantly higher grade point averages in their internship semester than the traditional group, but the two groups were not equivalent at baseline](pbl-online-group-gpa-difference.md) — related
 - [Students with access to problem-based learning modules in the blended course had a significantly higher total medical statistics score than blended-learning-only students](pbl-modules-higher-total-medical-statistics-score.md) — related
 - [Hybrid-section students earned significantly fewer extra-credit points, and attendance correlated with total points across the cohort](engagement-measures-extra-credit-attendance.md) — related

@@ -64,5 +64,4 @@ Same questionnaire section on topic importance; the central venous pressure sess
 
 
 ## Related Claims
-- [General satisfaction differed significantly across the ten simulation scenarios, with the catheterization station lowest and the orthopedics scenario highest](abcs3-satisfaction-varied-across-scenarios.md) — related
 - [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — related

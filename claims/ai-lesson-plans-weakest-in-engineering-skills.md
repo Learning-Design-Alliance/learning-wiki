@@ -46,7 +46,7 @@ Comparative skill-domain analysis (Fig. 5) of expert ratings across five skill d
 
 
 ## Related Claims
-- [The general-purpose platform scored higher in early EDBL stages while the education-focused platform scored higher in feedback-intensive iterative stages](ai-platforms-diverge-early-versus-iterative-edbl-stages.md) — related
+- [Experts rated an education-focused AI platform's lesson plan above a general-purpose platform's at every engineering design stage, with the widest gap at evaluating and retesting](ai-platforms-diverge-early-versus-iterative-edbl-stages.md) — related
 - [The education-focused AI platform (C2) received numerically higher expert ratings than the general-purpose platform (C1) across all eight overall quality criteria](education-focused-ai-platform-higher-overall-lesson-plan-ratings.md) — related
 - [Turkish-language prompts produced poorer EDBL alignment than English prompts, revealing a linguistic equity limitation of AI lesson-planning tools](turkish-prompts-yield-poorer-edbl-alignment-than-english.md) — related
 - [Undergraduate engineering students taught with the TISE-VALORIZE framework significantly outperformed one conventional-instruction cohort (C2) on Structured Academic Activities scores, though the difference versus the other control cohort (C1) did not reach significance](tise-valorize-higher-performance-versus-conventional-instruction.md) — related

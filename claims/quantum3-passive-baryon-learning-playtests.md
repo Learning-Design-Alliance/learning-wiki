@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Playtesting showed Quantum 3 players learned baryon composition passively, predicting how to form baryons they had not previously seen
-description: Playtesting showed Quantum 3 players learned baryon composition passively, predicting how to form baryons they had not previously seen
+title: "The makers of the physics game Quantum 3 reported that festival playtesters memorized baryon formulas and predicted how to form baryons they had not seen"
+description: "The makers of the physics game Quantum 3 reported that festival playtesters memorized baryon formulas and predicted how to form baryons they had not seen"
 id: quantum3-passive-baryon-learning-playtests
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Playtesting showed Quantum 3 players learned baryon composition passively, predicting how to form baryons they had not previously seen
+# The makers of the physics game Quantum 3 reported that festival playtesters memorized baryon formulas and predicted how to form baryons they had not seen
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` During playtesting, players memorized baryon formulae and could predict how to form baryons they had not previously seen, even though the game never requires memorization. [→ Özkan 2019](#ozkan-2019)
+`q1 i?` In informal playtesting, the developers saw players memorize baryon formulae and predict how to form baryons they had not previously seen, even though the game never requires memorization. [→ Özkan 2019](#ozkan-2019)
 
 ## Evidence
 

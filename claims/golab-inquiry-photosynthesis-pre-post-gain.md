@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.46827/ejes.v10i12.5088"
     title: "Maria Fermani, Martha Georgiou. (2023). TEACHING PHOTOSYNTHESIS USING AN INQUIRY-BASED APPROACH VIA A DIGITAL EDUCATIONAL PLATFORM TO PROMOTE STUDENTS’ UNDERSTANDING. European Journal of Education Studies, Vol. 10, Issue 12. https://doi.org/10.46827/ejes.v10i12.5088"
     author: Maria Fermani, Martha Georgiou
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Fermani 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-01)
 
 ## Subclaims
-`q2 i?` Students' knowledge about photosynthesis was statistically significantly better after the Go-LAB inquiry intervention than before it. [→ Fermani 2023](#fermani-2023)
+`q1 i?` Students' knowledge about photosynthesis was statistically significantly better after the Go-LAB inquiry intervention than before it. [→ Fermani 2023](#fermani-2023)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Maria Fermani, Martha Georgiou. (2023). TEACHING PHOTOSYNTHESIS USING AN INQUIRY-BASED APPROACH VIA A DIGITAL EDUCATIONAL PLATFORM TO PROMOTE STUDENTS’ UNDERSTANDING. European Journal of Education Studies, Vol. 10, Issue 12. https://doi.org/10.46827/ejes.v10i12.5088
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Pre- and post-test comparison of 92 9th-grade students taught via a three-hour Go-LAB inquiry intervention, analyzed with non-parametric tests in SPSS 24 because the sample was not normally distributed. The article reports "Mdn=93.0" after versus "Mdn=80.91" before, with U=1782,5, p<.001; no effect size is printed.
 

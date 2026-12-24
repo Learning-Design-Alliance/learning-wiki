@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Daily assessments improved final exam performance on five of eight topics
-description: Daily assessments improved final exam performance on five of eight topics
+title: "Accounting students given daily assessments scored higher than the previous year's students on five of eight final exam topics and lower on two"
+description: "Accounting students given daily assessments scored higher than the previous year's students on five of eight final exam topics and lower on two"
 id: daily-assessments-improved-final-exam-topics
 status: review
 generated:
@@ -12,8 +12,8 @@ newest_evidence: 2011
 source_checked: 2026-11-05
 sources:
   - id: bush-2011
-    resource: "https://clutejournals.com/index.php/AJBE"
-    title: "Bush, H. F., & Walsh, V. K. (2011). Today‟s Program Is Brought To You By The Letters – Debit And Credit And By The Number Income. American Journal of Business Education, 4(5). https://clutejournals.com/index.php/AJBE"
+    resource: "https://eric.ed.gov/?id=EJ1056590"
+    title: "Bush, H. F., & Walsh, V. K. (2011). Today‟s Program Is Brought To You By The Letters – Debit And Credit And By The Number Income. American Journal of Business Education, 4(5). https://eric.ed.gov/?id=EJ1056590"
     author: "Bush, H. F., & Walsh, V. K."
     q: 2
     i: "?"
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Daily assessments improved final exam performance on five of eight topics
+# Accounting students given daily assessments scored higher than the previous year's students on five of eight final exam topics and lower on two
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2011 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students who received daily assessments performed better on five of eight final exam topics, including adjusting entries, time value of money and bonds, stockholders' equity, bank reconciliation, and inventory methods. [→ Bush 2011](#bush-2011)
+`q2 i?` Students who received daily assessments performed better on five of eight final exam topics, including adjusting entries, time value of money and bonds, stockholders' equity, bank reconciliation, and inventory methods; they scored about the same on cash flow and lower on depreciation and ratios. [→ Bush 2011](#bush-2011)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Bush, H. F., & Walsh, V. K. (2011). Today‟s Program Is Brought To You By The L
 
 `q2 · i?` · `causal · r1`
 
-A comparison of average percent correct on each section of the final exam between fall 2008 (n=45, without daily assessments) and fall 2009 (with daily assessments). The article reports better performance in five of eight areas.
+A comparison of average percent correct on each section of the final exam between fall 2008 (n=45, without daily assessments) and fall 2009 (with daily assessments). The five higher topics differed by 13 to 30 percentage points. Cash flow was about the same (71.4% vs 72.3%), and the daily-assessment class scored lower on depreciation (76.1% vs 80.2%) and ratios (61.5% vs 70.2%). No significance test is reported.
 
 > "students who received daily assessments performed better in five of the eight areas on the final – Adjusting entries, time value of money and bonds, stockholders‟ equity, bank reconciliation, and inventory methods."
 

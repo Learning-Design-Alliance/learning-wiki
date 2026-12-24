@@ -46,5 +46,5 @@ Observational analysis of the VLN dataset shown in Figure 1 scatter plots of mea
 
 
 ## Related Claims
-- [Intervention engagement (narratives consumed) showed no clear association with outcome changes](story-mine-engagement-outcome-null-association.md) — related
+- [In a pilot of a digital recovery-narrative programme, the number of narratives viewed showed no clear association with changes in self-reported recovery outcomes among 14 users](story-mine-engagement-outcome-null-association.md) — related
 - [Raw LMNET is the most predictable engagement encoding, and Random Forest with kernelised models performs best, indicating non-linearity](raw-lmnet-rf-best-engagement-prediction.md) — related

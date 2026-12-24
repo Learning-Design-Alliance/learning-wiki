@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Across the three unit exams, exam performance was significantly higher in the blended learning semester than in the traditional baseline semester (partial η2 = 0.14)
-description: Across the three unit exams, exam performance was significantly higher in the blended learning semester than in the traditional baseline semester (partial η2 = 0.14)
+title: "Exam performance was higher in a blended semester than in the earlier traditional semester (partial η2 = 0.14), on the first two unit exams but not the third"
+description: "Exam performance was higher in a blended semester than in the earlier traditional semester (partial η2 = 0.14), on the first two unit exams but not the third"
 id: blended-semester-higher-exam-performance
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Across the three unit exams, exam performance was significantly higher in the blended learning semester than in the traditional baseline semester (partial η2 = 0.14)
+# Exam performance was higher in a blended semester than in the earlier traditional semester (partial η2 = 0.14), on the first two unit exams but not the third
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` The repeated measures semester effect on the three unit exam scores was statistically significant, favoring the blended learning semester, partial η2 = 0.14, controlling for undergraduate GPA. [→ Kiviniemi Marc T 2014](#kiviniemi-marc-t-2014)
+`q2 i3` The repeated measures semester effect on the three unit exam scores was statistically significant, favoring the blended learning semester, partial η2 = 0.14, controlling for undergraduate GPA; Exams 1 and 2 were significantly higher, but Exam 3 did not differ (p = 0.35). [→ Kiviniemi Marc T 2014](#kiviniemi-marc-t-2014)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Kiviniemi Marc T. (2014). Effects of a blended learning approach on student outc
 
 `q2 · i3` · `causal · r2`
 
-Repeated measures ANCOVA of the three non-cumulative unit exam scores, with semester as categorical predictor and undergraduate GPA as covariate, in the quasi-experimental two-semester comparison; the semester effect was "F(1,39) = 6.12, p < .05, partial η2 = 0.14".
+Repeated measures ANCOVA of the three non-cumulative unit exam scores, with semester as categorical predictor and undergraduate GPA as covariate, in the quasi-experimental two-semester comparison; the semester effect was "F(1,39) = 6.12, p < .05, partial η2 = 0.14". The test used only students whose GPA was available (42 of 66). Unadjusted differences were d = 0.35, 0.51 and -0.29 on Exams 1, 2 and 3; the third was not significant.
 
 > "Overall, exam performance was higher in the blended learning semester relative to the baseline semester, repeated measures semester effect F(1,39) = 6.12, p < .05, partial η2 = 0.14."
 
@@ -45,7 +45,7 @@ Repeated measures ANCOVA of the three non-cumulative unit exam scores, with seme
 
 
 ## Related Claims
-- [In a graduate public health course, shifting to a blended learning format significantly raised the overall course point total (d = 0.57) relative to a traditional format, controlling for prior GPA](blended-learning-raises-course-point-total-d-0-57.md) — related
+- [In a graduate public health course, course point totals were higher in a blended semester than in the earlier traditional semester (d = 0.57)](blended-learning-raises-course-point-total-d-0-57.md) — related
 - [The blended-semester exam advantage held for Exams 1 and 2 but not for Exam 3, where the difference across semesters was not significant](exam-level-blended-differences-mixed.md) — a narrower finding that bears on this claim
 - [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — related
 - [Students in the PBL-online group had significantly higher grade point averages in their internship semester than the traditional group, but the two groups were not equivalent at baseline](pbl-online-group-gpa-difference.md) — related

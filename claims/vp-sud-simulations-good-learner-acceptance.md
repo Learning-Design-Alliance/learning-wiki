@@ -45,5 +45,5 @@ The review's discussion reports that virtual simulations "received good acceptan
 
 
 ## Related Claims
-- [Virtual patient simulations for SUD training report positive learning outcomes across the 12 included studies](vp-sud-simulations-positive-learning-outcomes.md) — related
+- [Most of 12 studies of virtual patient simulations for substance use training report learning gains, largely self-reported and often without a control group](vp-sud-simulations-positive-learning-outcomes.md) — related
 - [Learner acceptance of AI simulations is generally high, with System Usability Scale scores of 61.6 to 78.56 and 72%-93% willingness to recommend](ai-simulation-high-learner-acceptance.md) — related

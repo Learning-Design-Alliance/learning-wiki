@@ -93,7 +93,7 @@ Nothing here says where retention falls off.
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
 - [Scores on practiced and transfer reasoning items were higher 9 months after critical-thinking instruction than 3 weeks after, though courses taken in between may explain the rise](ct-performance-improves-further-after-delay.md) — related
 - [Spaced retrieval practice (successive relearning) produced multi-year retention of foreign language vocabulary in adults, as reported by the review](spaced-retrieval-multiyear-vocabulary-retention.md) — related
-- [Short-term creativity interventions can be effective in changing creativity positively](short-term-interventions-change-creativity.md) — a narrower finding that bears on this claim
+- [Fifth graders' creativity scores were higher after a three-week programme than before it, which the authors take as support for short-term creativity interventions, though there was no control group](short-term-interventions-change-creativity.md) — a narrower finding that bears on this claim
 - [Grade 2 intervention effects persist in the medium term while grade 8 effects fade out and become non-significant](grade2-effects-persist-grade8-fade-out.md) — related
 - [High-presence dual-context learners showed 92% one-week retention versus 76% for single-context learners, with no group difference among low-presence participants](high-presence-dual-context-one-week-retention.md) — related
 - [The number of new words learned during the evaluation month was roughly equivalent to a typical prior month](new-vocabulary-learning-equivalent-to-prior-month.md) — related

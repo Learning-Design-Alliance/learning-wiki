@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Fellows required an average of 4.5 training sessions (about 90 minutes of individualized bedside instruction) to reach the mastery learning standard, and 7 of 11 recruited fellows met it
-description: Fellows required an average of 4.5 training sessions (about 90 minutes of individualized bedside instruction) to reach the mastery learning standard, and 7 of 11 recruited fellows met it
+title: "Seven of 11 critical care fellows met a mastery standard for bedside echocardiographic measurement, after an average of 4.5 individual training sessions (about 90 minutes)"
+description: "Seven of 11 critical care fellows met a mastery standard for bedside echocardiographic measurement, after an average of 4.5 individual training sessions (about 90 minutes)"
 id: mastery-learning-sessions-to-mps-echocardiography
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.34197/ats-scholar.2024-0030OC"
     title: "Talan Jordan, Mangalick Keshav, Pradhan Deepak, Sauthoff Harald. (2024). Accuracy of Echocardiographic Cardiac Output Assessment by Critical Care Fellows. ATS Scholar. https://doi.org/10.34197/ats-scholar.2024-0030OC"
     author: Talan Jordan, Mangalick Keshav, Pradhan Deepak, Sauthoff Harald
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Fellows required an average of 4.5 training sessions (about 90 minutes of individualized bedside instruction) to reach the mastery learning standard, and 7 of 11 recruited fellows met it
+# Seven of 11 critical care fellows met a mastery standard for bedside echocardiographic measurement, after an average of 4.5 individual training sessions (about 90 minutes)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Seven of 11 recruited fellows (64%) met the minimum passing standard, requiring an average of 4.5 ± 1.4 training sessions; fellows obtained an LVOT VTI measurement in over 90% of patients afterward. [→ Talan Jordan 2024](#talan-jordan-2024)
+`q1 i?` Seven of 11 recruited fellows (64%) met the minimum passing standard; those who did required an average of 4.5 ± 1.4 training sessions and obtained an LVOT VTI measurement in over 90% of patients afterward. [→ Talan Jordan 2024](#talan-jordan-2024)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Talan Jordan, Mangalick Keshav, Pradhan Deepak, Sauthoff Harald. (2024). Accuracy of Echocardiographic Cardiac Output Assessment by Critical Care Fellows. ATS Scholar. https://doi.org/10.34197/ats-scholar.2024-0030OC
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Training-outcome data from the mastery learning intervention, in which fellows progressed from full instructor support to independent measurement and were assessed against a minimum passing standard of within 20% difference from an expert. 36% of fellows never reached the MPS.
 

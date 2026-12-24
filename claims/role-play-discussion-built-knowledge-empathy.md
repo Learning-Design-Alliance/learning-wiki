@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.33178/scenario.9.1.6"
     title: "Peadar Donohoe and Carmel O’Sullivan. (2015). The Bullying Prevention Pack: Fostering Vocabulary and Knowledge on the Topic of Bullying and Prevention using Role-Play and Discussion to Reduce Primary School Bullying. Scenario, Volume 2015 · Issue 1. https://doi.org/10.33178/scenario.9.1.6"
     author: Peadar Donohoe and Carmel O’Sullivan
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.33178/scenario.9.1.6"
     title: "Peadar Donohoe and Carmel O’Sullivan. (2015). The Bullying Prevention Pack: Fostering Vocabulary and Knowledge on the Topic of Bullying and Prevention using Role-Play and Discussion to Reduce Primary School Bullying. Scenario, Volume 2015 · Issue 1. https://doi.org/10.33178/scenario.9.1.6"
     author: Peadar Donohoe and Carmel O’Sullivan
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teachers in both strands reported that discussions following the role-plays were a positive strategy for talking about feelings and fostering empathy. [→ Peadar Donohoe and Carmel O’Sullivan 2015](#peadar-donohoe-and-carmel-osullivan-2015)
-`q2 i?` Senior-strand teachers reported that acting out roles was significant for empathy generation and creating knowledge about bullying. [→ Peadar Donohoe and Carmel O’Sullivan 2015 (2)](#peadar-donohoe-and-carmel-osullivan-2015-2)
+`q1 i?` Teachers in both strands reported that discussions following the role-plays were a positive strategy for talking about feelings and fostering empathy. [→ Peadar Donohoe and Carmel O’Sullivan 2015](#peadar-donohoe-and-carmel-osullivan-2015)
+`q1 i?` Senior-strand teachers reported that acting out roles was significant for empathy generation and creating knowledge about bullying. [→ Peadar Donohoe and Carmel O’Sullivan 2015 (2)](#peadar-donohoe-and-carmel-osullivan-2015-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Peadar Donohoe and Carmel O’Sullivan. (2015). The Bullying Prevention Pack: Fostering Vocabulary and Knowledge on the Topic of Bullying and Prevention using Role-Play and Discussion to Reduce Primary School Bullying. Scenario, Volume 2015 · Issue 1. https://doi.org/10.33178/scenario.9.1.6
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Qualitative analysis of weekly written teacher feedback and interviews in year two, analysed by emergent themes across junior and senior strands. Teachers reported the post-role-play discussions fostered empathy; this is reported perception, not a measured effect.
 
@@ -54,7 +54,7 @@ Qualitative analysis of weekly written teacher feedback and interviews in year t
 
 Peadar Donohoe and Carmel O’Sullivan. (2015). The Bullying Prevention Pack: Fostering Vocabulary and Knowledge on the Topic of Bullying and Prevention using Role-Play and Discussion to Reduce Primary School Bullying. Scenario, Volume 2015 · Issue 1. https://doi.org/10.33178/scenario.9.1.6
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Teacher-feedback theme from the senior strand (second to sixth class) in the year-two qualitative data; empathy and knowledge are teachers' reports, not measured outcomes, and the role-plays came within the wider Bullying Prevention Pack. One teacher stated "Getting to act it out and empathise with their character that was very important for their understanding of bullying".
 

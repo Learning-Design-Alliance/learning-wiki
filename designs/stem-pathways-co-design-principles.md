@@ -38,7 +38,7 @@ During the Inquire & Investigate phase, the CAC developed five principles to sha
 
 ### Claims
 
-- [Intentionally designed career pathways with multiple entry and exit points and stackable credentials receive moderate evidence of improving student outcomes](../claims/career-pathways-design-moderate-evidence.md) [+W]
+- [Career pathways at community colleges have moderate evidence of raising credential attainment, short-term employment and earnings, but students in them completed fewer postsecondary degrees](../claims/career-pathways-design-moderate-evidence.md) [+W]
 - [The blueprint asserts that K-12 systems are well positioned to advance students into entry-level career credentials and employment](../claims/k12-systems-positioned-for-entry-level-career-credentials.md) [+W]
 
 ## Related Designs

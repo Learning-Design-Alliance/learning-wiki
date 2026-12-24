@@ -47,7 +47,7 @@ Internal-consistency analysis of the pooled CCMI post-test data at CU. The artic
 
 ## Related Claims
 - [Psychometric studies of the AEQ report most constructs falling below the conventional Cronbach's alpha cutoff of 0.80](aeq-psychometric-validity-questionable.md) — related
-- [Existing online SRL questionnaires show reliability problems, with most having at least one scale outside the acceptable Cronbach's alpha range](existing-online-srl-scales-reliability-issues.md) — related
+- [Most existing online SRL questionnaires have at least one scale outside the ideal Cronbach's alpha range of 0.70 to 0.90](existing-online-srl-scales-reliability-issues.md) — related
 - [Cronbach's alpha is below 0.7 for every competency scale, which the authors attribute to the heterogeneity of SJT domains](sjt-cronbach-alpha-below-07-per-competency.md) — related
 - [In one 50-item test, reliability calculated from two matched halves of a single sitting was higher than the split-half correlation but lower than Cronbach's alpha](single-administration-theoretical-reliability-vectors.md) — related
 - [Mean CCMI post-test score across three pooled semesters was 52.9%, with a wide score range and some students outperforming first-year graduate students](ccmi-pooled-mean-score-distribution.md) — related

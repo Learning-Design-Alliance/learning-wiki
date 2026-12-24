@@ -101,9 +101,9 @@ This pattern is scoped to delivering a body of new content in recorded segments 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Preservice teachers who took the video lectures gained more knowledge on all three topics than a non-randomised control group that only took the tests](../claims/video-lecture-overall-effectiveness.md) [+M]
-- [All three learning groups' knowledge scores rose significantly from pre-test to post-test after watching the online video, with change measured within each group](../claims/significant-within-group-knowledge-gain-all-three-video-groups.md) [~M]
+- [Residents' knowledge scores rose from pre-test to post-test after an online video, and the gain was similar whether the video was uninterrupted or broken up by logic puzzles or short answer questions](../claims/significant-within-group-knowledge-gain-all-three-video-groups.md) [~M]
 - [Live and video lectures produce statistically indistinguishable exam performance across the complete clinical medical-exam content](../claims/video-live-lectures-equal-exam-performance.md) [~M]
-- [Live lectures and videos produce similar learning outcomes in dental ergonomics, with no statistically significant difference between formats](../claims/live-lectures-videos-similar-ergonomics-outcomes.md) [~M]
+- [Live lectures and videos produced similar knowledge test scores in dental ergonomics, with no statistically significant difference between formats](../claims/live-lectures-videos-similar-ergonomics-outcomes.md) [~M]
 - [In a within-subject study, Tutorly improved post-test performance from 61.9% to 76.6% for learners studying exploratory data analysis from a streamcast](../claims/tutorly-within-subject-post-test-gain.md) [+M]
 - [Time-on-task rose from 31.8 minutes under traditional video to 54.5 minutes with the AI tutor (71.1%), measured sequentially within the same group](../claims/ai-tutor-increased-engagement-duration-71-percent.md) [+M]
 - [Approximately 93% of surveyed students reported that LPQs helped them better understand the lecture](../claims/lpq-aided-lecture-comprehension.md) [+M]

@@ -38,9 +38,8 @@ The article recommends the game as a learning and outreach resource, stating "Qu
 
 ## Claims
 
-- [High school students widely found Qubit Touchdown enjoyable, easy to learn, and worth recommending as a quantum computing learning tool](../claims/qubit-touchdown-enjoyable-easy-to-learn.md) [+W]
 - [Students' self-reported interest in exploring quantum computing increased slightly after playing Qubit Touchdown (favorable shift 10.4%, p<0.05), in one uncontrolled pre-post study](../claims/qubit-touchdown-interest-increase.md) [+W]
-- [Playing Qubit Touchdown and learning its quantum-computing connections significantly increased high school students' self-confidence in their ability to learn quantum computing](../claims/qubit-touchdown-self-confidence-gains.md) [+W]
+- [High school students reported more confidence in their ability to learn quantum computing after playing Qubit Touchdown, and more again after learning how the game connects to the subject](../claims/qubit-touchdown-self-confidence-gains.md) [+W]
 
 ## Related Strategies
 

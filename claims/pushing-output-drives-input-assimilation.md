@@ -67,7 +67,7 @@ Diary self-study: although "take somebody's call" had been heard and seen on a d
 - [Producing modified output involving developmentally advanced question forms in response to negative feedback is the only significant predictor of ESL question development](modified-output-advanced-forms-predicts-question-development.md) — the general claim this finding bears on, with the studies behind it
 - [Native speakers rarely supply negative input, so learners must infer or actively seek it by pushing for comprehensible output](pushing-output-elicits-negative-input.md) — related
 - [Syntactic rather than semantic processing of input is essential for correcting incomprehensible output](syntactic-processing-corrects-incomprehensible-output.md) — related
-- [Dialogue journals inherently meet conditions deemed necessary for second language acquisition](dialogue-journals-meet-sla-conditions.md) — related
+- [Dialogue journals are argued to meet many of the conditions considered necessary for second language acquisition](dialogue-journals-meet-sla-conditions.md) — related
 - [Mere exposure to the target language does not automatically lead to native-like communicative competence in adult learners](mere-exposure-insufficient-advanced-l2-communicative-competence.md) — related
 - [The authors attribute the dictogloss advantage to depth of processing, discovery learning, pushed output, noticing, awareness raising, negotiation, and collaboration](dictogloss-advantage-processing-noticing-negotiation-account.md) — related
 - [A review reports that Thai learners of English got better at forming questions when they could modify their output after negative feedback](feedback-plus-modified-output-question-development.md) — a narrower finding that bears on this claim

@@ -184,7 +184,7 @@ This pattern is scoped to changing one observable teaching practice through enac
 - High Hours Professional Development Linked Reform Practice [+M]
 - [Prior meta-analyses report moderate positive pooled effect sizes of teacher PD on instructional practice and teacher knowledge outcomes](../claims/prior-pd-teacher-practice-meta-analyses-moderate-effects.md) [+M]
 - [Fewer than half of teachers and principals opened online growth reports despite well-attended webinars; printed reports the next year reached nearly all of them](../claims/feedback-measures-implemented-as-planned.md) [~W]
-- [CSC coaching produced no statistically significant improvement in standardized instructional strategy counts](../claims/csc-coaching-no-significant-instructional-count-gains.md) [~W]
+- [Teachers' use of instructional strategies, counted by observers, did not change significantly after brief CSC coaching](../claims/csc-coaching-no-significant-instructional-count-gains.md) [~W]
 - [The 93-hour PD was implemented with high fidelity, and treatment teachers received 95 more hours of math-related PD than controls](../claims/pd-implemented-with-high-fidelity-95-hour-contrast.md) [~W]
 - [Three preschool teachers kept using Pyramid Model practices after coaching on them ended, two of them with brief reminders](../claims/pyramid-practice-maintenance-after-coaching-ends.md) [~W]
 - [Coaching produced no additional experimental gains on teacher self-reported efficacy or stress, and no significant pre-post ODR changes appeared in the full sample](../claims/no-coaching-effect-on-teacher-self-reports.md) [-W]

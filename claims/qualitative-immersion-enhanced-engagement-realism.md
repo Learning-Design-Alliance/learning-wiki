@@ -67,7 +67,7 @@ Semistructured interviews with all 54 experimental-group participants, analyzed 
 - [Structured debriefing is reported to enhance clinical skills and affect patient care outcomes](structured-debriefing-enhances-clinical-skills.md) — related
 - [An immersive anatomy education EMS placement fostered self-directed, active, experiential learning and enhanced motivation and clinical relevance of anatomy](anatomy-ems-quality-learning-theme.md) — related
 - [Student interviews attributed distinct perceived strengths to each modality: CI for diagnostic precision, VR for immersive realism, and CI + VR for combining both](interviews-distinct-modality-strengths.md) — related
-- [Students who completed only VR simulation prior to assessment were more likely to recognize the need for critical care than IP-only students](vr-only-critical-care-recognition-advantage.md) — related
+- [A small pilot found no difference in sepsis simulation scores between students taught by virtual reality and by in-person simulation; more of the virtual reality group recognized the need for critical care, but on very few students](vr-only-critical-care-recognition-advantage.md) — related
 - [First-year residents interviewed described realism and transferability to clinical practice as important to their motivation to use VR simulation](realism-transferability-shape-vr-motivation.md) — related
 - [A majority of students (81.4%) preferred the standardized patient unit, most often citing insufficient speech recognition](students-prefer-standardized-patient-unit.md) — related
 - [VR simulation training fostered active engagement and a greater sense of preparedness for clinical practice among medical students](vr-training-fostered-engagement-preparedness.md) — related

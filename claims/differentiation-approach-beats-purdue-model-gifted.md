@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The differentiation approach significantly increased mathematics achievement of gifted students compared with the Purdue model.
-description: The differentiation approach significantly increased mathematics achievement of gifted students compared with the Purdue model.
+title: "Gifted 5th graders taught with a new differentiation approach outscored a comparison group taught with the Purdue model on a ratio and proportion test"
+description: "Gifted 5th graders taught with a new differentiation approach outscored a comparison group taught with the Purdue model on a ratio and proportion test"
 id: differentiation-approach-beats-purdue-model-gifted
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The differentiation approach significantly increased mathematics achievement of gifted students compared with the Purdue model.
+# Gifted 5th graders taught with a new differentiation approach outscored a comparison group taught with the Purdue model on a ratio and proportion test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Altintas, E., & Ozdemir, A. S. (2015). Evaluating a Newly Developed Differentiat
 
 `q2 · i?` · `causal · r1`
 
-A quasi-experimental comparison with gifted 5th graders in a private school (n = 27) on Ratio and Proportion content. The differentiation-approach group scored significantly higher than the Purdue-model group on the post-test, with "significant differences in post-achievement scores (U = 0.50, p = .00 < .05) in favor of the experimental group". No effect size was reported.
+A quasi-experimental comparison with gifted 5th graders in a private school (n = 27: 13 experimental, 14 control; the group with the lower pretest rank was made the experimental group) on Ratio and Proportion content. The differentiation-approach group scored significantly higher than the Purdue-model group on the post-test, with "significant differences in post-achievement scores (U = 0.50, p = .00 < .05) in favor of the experimental group". No effect size was reported.
 
 > "However, after implementation, there were significant differences in post-achievement scores (U = 0.50, p = .00 < .05) in favor of the experimental group. In specific the achievement test scores in the experimental group increased after the implementation."
 
@@ -49,6 +49,6 @@ A quasi-experimental comparison with gifted 5th graders in a private school (n =
 
 ## Related Claims
 - [The differentiation approach significantly increased mathematics achievement of gifted students compared with the Ministry of National Education curriculum.](differentiation-approach-beats-national-curriculum-gifted.md) — related
-- [The newly developed differentiation approach significantly increased mathematics achievement of gifted students compared with the Program for Noticing Individual Skills.](differentiation-approach-beats-pnis-gifted-achievement.md) — related
+- [Gifted 6th graders taught with a new differentiation approach outscored a small comparison group taught with the Program for Noticing Individual Skills in mathematics](differentiation-approach-beats-pnis-gifted-achievement.md) — related
 - [A differentiated mathematics program significantly increased the mathematics attitudes of fifth-grade gifted students from pre-test to post-test](differentiated-math-program-increases-gifted-attitude.md) — related
 - [The differentiation approach, designed for gifted students, also significantly increased mathematics achievement of non-gifted students.](differentiation-approach-benefits-non-gifted-students.md) — related

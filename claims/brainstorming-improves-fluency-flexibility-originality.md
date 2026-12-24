@@ -50,7 +50,7 @@ Independent-samples T tests on the three creative-thinking subskills in the same
 
 ## Related Claims
 - [Brainstorming instruction raised 10th-grade students' total creative-thinking posttest scores in English relative to conventional teaching](brainstorming-improves-creative-thinking-posttest-english.md) — a broader claim this one bears on
-- [A 50-minute metacognitive strategy instruction produced positive effects on secondary students' fluency, flexibility and originality of ideas in both cohorts](strategy-instruction-improves-divergent-thinking.md) — related
+- [A 50-minute metacognitive strategy lesson raised secondary students' fluency, flexibility and originality of ideas more than a regular brainstorm lesson in both cohorts](strategy-instruction-improves-divergent-thinking.md) — related
 - [Cognitive group awareness support during the group phase carries over to improve originality, fluency, and flexibility in the subsequent individual phase](group-awareness-carries-over-to-second-individual-phase.md) — related
 - [CREATE benefits transfer to a new task on all three creativity components: fluency, flexibility, and originality](create-transfer-effects-all-components.md) — related
 - [Sharing individually generated ideas during the group phase (cognitive group awareness) increases the originality of collaboratively generated ideas](cognitive-group-awareness-raises-group-phase-originality.md) — related

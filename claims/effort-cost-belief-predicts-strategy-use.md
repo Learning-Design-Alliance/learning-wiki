@@ -45,4 +45,3 @@ The review reports this correlational finding from research by Hui and colleague
 
 
 ## Related Claims
-- [IMI motivation ratings after four weeks of Mangomon play were moderate (all sub-scale means below 4.00), highest for effort/importance and lowest for perceived choice](moderate-motivation-imi-mangomon.md) — related

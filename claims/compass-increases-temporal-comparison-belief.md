@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The COMPASS intervention significantly increases students' belief in the changeability of abilities immediately and at follow-ups in both groups"
-description: "The COMPASS intervention significantly increases students' belief in the changeability of abilities immediately and at follow-ups in both groups"
+title: "After the COMPASS intervention, students' self-reported belief that they can improve in math rose, and the gain shrank over the following months"
+description: "After the COMPASS intervention, students' self-reported belief that they can improve in math rose, and the gain shrank over the following months"
 id: compass-increases-temporal-comparison-belief
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s10648-026-10137-4"
     title: "Hörsch, H., Schumacher, J., & Wolff, F. (2026). Long-Term Effects of an Intervention Targeting Dimensional and Temporal Comparisons on Students' Math and English Academic Self-Concepts: A Waiting-List Replication and Extension Study. Educational Psychology Review. https://doi.org/10.1007/s10648-026-10137-4"
     author: "Hörsch, H., Schumacher, J., & Wolff, F."
-    q: 3
+    q: 2
     i: 2
     kind: causal
     rigour: 2
 ---
 
-# The COMPASS intervention significantly increases students' belief in the changeability of abilities immediately and at follow-ups in both groups
+# After the COMPASS intervention, students' self-reported belief that they can improve in math rose, and the gain shrank over the following months
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` The temporal comparison-related belief in math increased significantly directly after the intervention in both groups (Group A d = 0.58; Group B d = 0.74) and at follow-ups. [→ Hörsch 2026](#horsch-2026)
+`q2 i2` Students' self-reported belief that their math ability can change over time was higher directly after the intervention than before it in both groups (Group A d = 0.58; Group B d = 0.74), and was still higher than before, by a small amount, at three months (d = 0.28 and 0.27) and, in Group A, at six months (d = 0.19). [→ Hörsch 2026](#horsch-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Hörsch, H., Schumacher, J., & Wolff, F. (2026). Long-Term Effects of an Intervention Targeting Dimensional and Temporal Comparisons on Students' Math and English Academic Self-Concepts: A Waiting-List Replication and Extension Study. Educational Psychology Review. https://doi.org/10.1007/s10648-026-10137-4
 
-`q3 · i2` · `causal · r2`
+`q2 · i2` · `causal · r2`
 
-Baseline change models in the math intervention (N = 336) showed "a significant increase in students' temporal comparison-related belief in math directly" after the intervention, with d = 0.58 (Group A) and d = 0.74 (Group B); three- and six-month increases were also significant.
+Baseline change models in the math intervention (N = 336) showed "a significant increase in students' temporal comparison-related belief in math directly" after the intervention, with d = 0.58 (Group A) and d = 0.74 (Group B); three-month increases (d = 0.28 and 0.27) and the six-month increase, measured in Group A only (d = 0.19), were also significant. Classes were randomly assigned to take the intervention first or three months later, but these figures compare each group with its own earlier ratings, not with the other group.
 
 > "there was a significant increase in students' temporal comparison-related belief in math directly (Group A: MDiff2_1= 0.53, p <.001, d = 0.58, 95% CI [0.39, 0.77]; Group B: MDiff3_2 = 0.63, p <.001, d = 0.74, 95% CI [0.48, 1.01])"
 

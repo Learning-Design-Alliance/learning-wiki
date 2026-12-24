@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The process writing approach significantly decreased writing anxiety relative to traditional instruction
-description: The process writing approach significantly decreased writing anxiety relative to traditional instruction
+title: "Students taught with the process writing approach reported lower writing anxiety afterwards than students taught with the traditional method"
+description: "Students taught with the process writing approach reported lower writing anxiety afterwards than students taught with the traditional method"
 id: process-writing-decreases-writing-anxiety
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# The process writing approach significantly decreased writing anxiety relative to traditional instruction
+# Students taught with the process writing approach reported lower writing anxiety afterwards than students taught with the traditional method
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students taught with the process writing approach showed significantly lower posttest writing anxiety than control-group students, after controlling for pretest anxiety. [→ Bayat 2014](#bayat-2014)
+`q2 i?` Students taught with the process writing approach reported significantly lower posttest writing anxiety than control-group students, after controlling for pretest anxiety. [→ Bayat 2014](#bayat-2014)
 
 ## Evidence
 
@@ -49,7 +49,7 @@ ANCOVA on Writing Apprehension Test scores in the same 74-student quasi-experime
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — outcome: instruction changes it
 
 ## Related Claims
-- [The process writing approach significantly improved academic writing success among first-year preschool teaching students relative to traditional instruction](process-writing-improves-academic-writing-success.md) — related
+- [First-year preschool teaching students taught with the process writing approach wrote better academic essays than those taught with the traditional method](process-writing-improves-academic-writing-success.md) — related
 - [The control group's writing skills also improved significantly over the 8 weeks under traditional instruction](control-group-also-improved-writing.md) — related
 - [Wiki-based instruction reduces writing anxiety of EFL business students relative to traditional instruction](wikis-reduce-writing-anxiety-efl.md) — related
 - [Chatbot use significantly reduces anxiety in language learning compared with traditional instruction](ai-chatbot-reduces-language-anxiety.md) — related

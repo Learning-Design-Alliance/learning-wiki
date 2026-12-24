@@ -14,7 +14,7 @@ sources:
     resource: "https://digitalpromise.dspacedirect.org/items/bcbf5887-7cf2-48be-b776-c19cb5ef979f"
     title: "Carol Lopez, Odelia Younge. (2021). Creating Conditions for Powerful Technology Use: Teachers' Technology Journey in Puerto Rico. Digital Promise. https://digitalpromise.dspacedirect.org/items/bcbf5887-7cf2-48be-b776-c19cb5ef979f"
     author: Carol Lopez, Odelia Younge
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Case study teachers reported prior coaches were unprepared and used outdated methods, creating reluctance to engage in coaching, and described an ideal coach with specific characteristics including patience, preparation, class observation, step-by-step guidance, and current research-based methods. [→ Carol Lopez 2021](#carol-lopez-2021)
+`q1 i?` Teachers in a 14-person case study in Puerto Rico reported prior coaches were unprepared and used outdated methods, creating reluctance to engage in coaching, and described an ideal coach with specific characteristics including patience, preparation, class observation, step-by-step guidance, and current research-based methods. [→ Carol Lopez 2021](#carol-lopez-2021)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Carol Lopez, Odelia Younge. (2021). Creating Conditions for Powerful Technology Use: Teachers' Technology Journey in Puerto Rico. Digital Promise. https://digitalpromise.dspacedirect.org/items/bcbf5887-7cf2-48be-b776-c19cb5ef979f
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Focus group discussions found consensus that coaching could be improved: prior "coaches were not prepared for the role and lacked the knowledge and teaching experiences necessary to understand classroom dynamics and technology challenges," and teachers described the ideal coaching experience quoted here.
 

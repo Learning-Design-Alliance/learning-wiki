@@ -68,7 +68,7 @@ For the questioning and justifying RCI analyses (RCI groups 1 and 2 combined due
 - [Students with the weakest pre-intervention sourcing skills showed the clearest positive change during the intervention](weakest-sourcing-skills-benefited-most.md) — related
 - [At the individual level, most students showed no reliable change in credibility evaluation skills, while 9–18% showed reliable positive change depending on the skill](individual-level-rci-credibility-change.md) — related
 - [Individual sourcing gains during the intervention were uneven, with 4–25% of students improving depending on the skill](individual-sourcing-change-rci-percentages.md) — related
-- [A teacher-led sourcing intervention increased upper secondary students' use of source features in search queries during online inquiry](sourcing-intervention-improves-search-queries.md) — related
+- [Upper secondary students taught a teacher-led sourcing unit used source features in search queries more often at post-test than a non-randomised comparison group](sourcing-intervention-improves-search-queries.md) — related
 - [The intervention improved students' sourcing in credibility judgments and in written products relative to controls](sourcing-intervention-improves-credibility-judgments-written-products.md) — related
 - [Storified and non-storified explicit video-based instruction improved online credibility evaluation skills similarly, with no added benefit from storification](storified-non-storified-equally-effective.md) — related
 - [Explicit video-based instruction did not improve sixth graders' skills to confirm the credibility of more credible online texts, nor increase skepticism toward them](video-explicit-instruction-confirming-null.md) — related

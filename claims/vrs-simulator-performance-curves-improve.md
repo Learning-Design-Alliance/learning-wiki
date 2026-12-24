@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Repeated simulator attempts improve VRS performance, with expert groups showing no further improvement
-description: Repeated simulator attempts improve VRS performance, with expert groups showing no further improvement
+title: "Novices' and residents' scores on vitreoretinal surgery simulators rose over repeated attempts, while experienced surgeons' scores did not improve in two small studies"
+description: "Novices' and residents' scores on vitreoretinal surgery simulators rose over repeated attempts, while experienced surgeons' scores did not improve in two small studies"
 id: vrs-simulator-performance-curves-improve
 status: review
 generated:
@@ -29,14 +29,14 @@ sources:
     rigour: 3
 ---
 
-# Repeated simulator attempts improve VRS performance, with expert groups showing no further improvement
+# Novices' and residents' scores on vitreoretinal surgery simulators rose over repeated attempts, while experienced surgeons' scores did not improve in two small studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q2`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Multiple attempts on the simulator improved performance, reported as statistically significant by four of the included studies. [→ Rasmussen Rasmus Christian 2019](#rasmussen-rasmus-christian-2019)
+`q2 i?` Performance on the simulator rose over multiple attempts, a change reported as statistically significant by four of the included studies; the authors note that repeated attempts on any device should yield better scores. [→ Rasmussen Rasmus Christian 2019](#rasmussen-rasmus-christian-2019)
 `q2 i?` Expert groups showed no improvement across attempts in two studies, which the authors interpret as the simulator closely resembling real surgery. [→ Rasmussen Rasmus Christian 2019 (2)](#rasmussen-rasmus-christian-2019-2)
 
 ## Evidence
@@ -47,7 +47,7 @@ Rasmussen Rasmus Christian, Grauslund Jakob, Vergmann Anna Stage. (2019). Simula
 
 `q2 · i?` · `quant-synthesis · r2`
 
-Qualitative synthesis across the included studies; the review reports statistically significant improvement with repeated attempts in four studies, with no effect size printed.
+Qualitative synthesis across the included studies; the review reports statistically significant improvement with repeated attempts in four studies, with no effect size printed. The scores are from repeated sessions on the same simulator, not a comparison with untrained people, and the authors say it is difficult to conclude much from them.
 
 > "Results were that multiple attempts did improve performance and was reported statistical significant by four of the included studies [22–25]."
 

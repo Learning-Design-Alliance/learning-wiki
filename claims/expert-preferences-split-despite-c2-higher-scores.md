@@ -46,7 +46,7 @@ Analysis of individual expert total scores and stated preferences (Table 4) amon
 
 ## Related Claims
 
-- [The general-purpose platform scored higher in early EDBL stages while the education-focused platform scored higher in feedback-intensive iterative stages](ai-platforms-diverge-early-versus-iterative-edbl-stages.md) — related
+- [Experts rated an education-focused AI platform's lesson plan above a general-purpose platform's at every engineering design stage, with the widest gap at evaluating and retesting](ai-platforms-diverge-early-versus-iterative-edbl-stages.md) — related
 - [The education-focused AI platform (C2) received numerically higher expert ratings than the general-purpose platform (C1) across all eight overall quality criteria](education-focused-ai-platform-higher-overall-lesson-plan-ratings.md) — related
 - [Most experts judged the AI-generated plans conditionally applicable, endorsing use only after correction rather than direct classroom use](experts-judge-ai-plans-applicable-after-correction.md)
 - [Automated metrics and LLM judges can misalign with expert human preferences in non-verifiable educational evaluation](non-verifiability-crisis-llm-judges-misalign.md) — a broader claim this one bears on

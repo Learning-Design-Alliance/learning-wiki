@@ -118,7 +118,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 
 - [Fading support promotes the transfer of responsibility from instructor to learner.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M] — not settled: the text available could not confirm the entries (abstract)
 - [Example–problem sequences reduce cognitive load and improve learning outcomes](../claims/worked-example-problem-sequences.md) [+M] — not yet checked against its sources
-- [Practical training with observation of practice and problem solving enables CHWs to perform and correctly read rapid diagnostic tests](../claims/practical-training-improves-chw-rdt-performance.md) [+W] — attached 2026-11-23 from Paintain Lucy Smith et al. (2014), which proposed "Support community case management with interactive practical training, clear guidelines, and regular supportive supervision"; tests this page's relationship.
+- [Community health workers used malaria rapid diagnostic tests and treated according to the result in studies that gave practical training with observed practice and problem solving](../claims/practical-training-improves-chw-rdt-performance.md) [+W] — attached 2026-11-23 from Paintain Lucy Smith et al. (2014), which proposed "Support community case management with interactive practical training, clear guidelines, and regular supportive supervision"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

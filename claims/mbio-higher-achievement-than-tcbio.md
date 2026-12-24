@@ -65,4 +65,4 @@ Independent-samples t-test on pre-test scores confirmed baseline equivalence bet
 
 ## Related Claims
 - [The multimedia group's adjusted post-test mean (21.01) exceeded the teacher-centred group's (15.07)](mbio-post-mean-21-vs-15.md) — possibly the same claim (merge candidate)
-- [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
+- [EFL student teachers taught a course with YouTube videos, discussion and slides scored higher on a content test than a group taught by lecture](youtube-integration-higher-efl-posttest-scores.md) — related

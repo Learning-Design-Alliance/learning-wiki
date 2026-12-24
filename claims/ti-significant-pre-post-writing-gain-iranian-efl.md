@@ -76,5 +76,5 @@ The article's abstract-level summary of the paired analyses for both the 10-stud
 - [The traditional lecture-only method's pre-to-post gain was small and its significance is inconsistently reported](control-group-small-pre-post-gain.md) — related
 - [Instruction in Theme Theory improves EFL students' writing coherence more than traditional form-focused writing instruction](theme-theory-instruction-improves-writing-coherence.md) — related
 - [Virtual language learning produced higher posttest writing scores than regular classroom instruction in a small Iranian EFL quasi-experiment](virtual-learning-outperformed-regular-writing-instruction-iranian-efl.md) — related
-- [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
+- [Students taught through short stories scored higher on speaking and writing posttests than an untreated class that had also started lower](short-stories-posttest-mean-difference.md) — related
 - [The virtual-learning group’s writing ability scores rose significantly from pretest to posttest](virtual-group-significant-writing-gain-pretest-posttest.md) — related

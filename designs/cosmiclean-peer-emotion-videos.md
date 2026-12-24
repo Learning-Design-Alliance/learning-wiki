@@ -40,7 +40,7 @@ CosmiClean is a game "designed ... to teach secondary school and university stud
 
 - [Peer Enjoyment Raises Student Positive Activity Emotions](../claims/peer-enjoyment-raises-student-positive-activity-emotions.md) [+M]
 - [Peer Enjoyment Game Performance](../claims/peer-enjoyment-game-performance.md) [+M]
-- [Students learned chemistry content from the game-based learning session, with significant pretest-to-posttest gains](../claims/learning-occurred-cosmiclean-session.md) [+W]
+- [Secondary students' chemistry knowledge scores rose from pretest to posttest around a single game-based session, with no group that did not play for comparison](../claims/learning-occurred-cosmiclean-session.md) [+W]
 
 ## Related Designs
 - 

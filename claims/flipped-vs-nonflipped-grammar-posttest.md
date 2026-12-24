@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped instruction produces significantly higher grammatical competence posttest scores than non-flipped instruction among basic EFL users (very large effect).
-description: Flipped instruction produces significantly higher grammatical competence posttest scores than non-flipped instruction among basic EFL users (very large effect).
+title: "Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult beginners in English"
+description: "Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult beginners in English"
 id: flipped-vs-nonflipped-grammar-posttest
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Valizadeh, M., & Soltanpour, F. (2020). The Flipped Pedagogy: Effects on the Grammatical Competence and Writing Skill of Basic Users of English. International Journal of Instruction, 13(3), 761-776. https://doi.org/10.29333/iji.2020.13351a"
     author: "Valizadeh, M., & Soltanpour, F."
     q: 3
-    i: 3
+    i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Flipped instruction produces significantly higher grammatical competence posttest scores than non-flipped instruction among basic EFL users (very large effect).
+# Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult beginners in English
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` After ten sessions, the flipped group scored significantly higher on the grammatical competence posttest than the non-flipped group (M = 94.07 vs 84.19), with eta squared = 1.21 described as very large. [→ Valizadeh 2020](#valizadeh-2020)
+`q3 i?` After ten sessions, the flipped group scored significantly higher on the grammatical competence posttest than the non-flipped group (M = 94.07 vs 84.19, p < .001). [→ Valizadeh 2020](#valizadeh-2020)
 
 ## Evidence
 
@@ -35,20 +35,20 @@ sources:
 
 Valizadeh, M., & Soltanpour, F. (2020). The Flipped Pedagogy: Effects on the Grammatical Competence and Writing Skill of Basic Users of English. International Journal of Instruction, 13(3), 761-776. https://doi.org/10.29333/iji.2020.13351a
 
-`q3 · i3` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Independent t-test comparing grammatical competence posttest scores of the flipped and non-flipped groups after the ten-session intervention. The flipped group mean exceeded the non-flipped mean by 9.88 points; the printed effect size is eta squared = 1.21, described as very large.
+Independent t-test comparing grammatical competence posttest scores of the flipped and non-flipped groups after the ten-session intervention. The 53 adult learners were assigned alternately from an alphabetical list. The flipped group mean exceeded the non-flipped mean by 9.88 points. The article prints eta squared = 1.21, which is not a possible value because eta squared cannot exceed 1, so no effect size is coded.
 
 > "There is a significant difference in scores for flipped (M = 94.07, SD = 1.94) and non-flipped (M = 84.19, SD = 2.22); (t (51) = 17.24, p = .000). The magnitude of the differences in the means (mean differences = 9.88, 95% CI: 8.73 to 11.03) is very large (eta squared = 1.21)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Prints statistics that cannot be right: eta squared = 1.21 for the grammar posttest; a pre-post grammar test said to cover the 26 non-flipped learners uses all 53 (t (52), M = 89.23); the non-flipped writing gain has t (25) = -186.87, which needs almost identical gains from every learner. Allocation called random was odd/even on an alphabetical list.
 
 ## Learner Variables
 - [Syntax](../learner-variables/syntax.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Flipped instruction produces significantly higher paragraph writing posttest scores than non-flipped instruction among basic EFL users (small effect).](flipped-vs-nonflipped-writing-posttest.md) — related
+- [Flipped instruction produced higher paragraph writing posttest scores than lecture-based instruction among low-achieving adult beginners in English](flipped-vs-nonflipped-writing-posttest.md) — related
 - [Before treatment, the flipped and non-flipped groups showed no significant difference in grammatical competence or paragraph writing pretest scores.](pretest-group-equivalence-grammar-writing.md) — related
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Flipped classroom instruction produced higher oral proficiency posttest scores than both unplugged and conventional instruction among upper-intermediate EFL learners](fcm-outperforms-ucm-control-oral-proficiency.md) — related

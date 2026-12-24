@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Improvisation led student-actors to engage intellectually, physically and intuitively with the play's theme and was essential for performing the scenes correctly."
-description: "Improvisation led student-actors to engage intellectually, physically and intuitively with the play's theme and was essential for performing the scenes correctly."
+title: "In a school physics play, the teacher observed that improvisation engaged student-actors intellectually, physically and intuitively with the theme"
+description: "In a school physics play, the teacher observed that improvisation engaged student-actors intellectually, physically and intuitively with the theme"
 id: improvisation-intellectual-physical-engagement
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1590/1806-9126-rbef-2024-0419"
     title: "Ederaldo Bueno de Macedo Junior, Edemar Benedetti Filho e James Alves de Souza. (2025). Valorização da ciência e do ensino de Física através da comunicação teatral. *Revista Brasileira de Ensino de Física, 47*, e20240419. [doi:10.1590/1806-9126-rbef-2024-0419](https://doi.org/10.1590/1806-9126-rbef-2024-0419)"
     author: Ederaldo Bueno de Macedo Junior, Edemar Benedetti Filho e James Alves de Souza
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
 ---
 
-# Improvisation led student-actors to engage intellectually, physically and intuitively with the play's theme and was essential for performing the scenes correctly.
+# In a school physics play, the teacher observed that improvisation engaged student-actors intellectually, physically and intuitively with the theme
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Improvisation made students engage intellectually, physically and intuitively with the theme, which was essential for the correct movements in the scenes because the characters must understand the concepts. [→ Ederaldo Bueno de Macedo Junior 2025](#ederaldo-bueno-de-macedo-junior-2025)
+`q1 i?` The teacher-authors report that improvising engaged students intellectually, physically and intuitively with the theme, and they judged this essential for correct movements in the scenes because the characters must understand the concepts. [→ Ederaldo Bueno de Macedo Junior 2025](#ederaldo-bueno-de-macedo-junior-2025)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Ederaldo Bueno de Macedo Junior, Edemar Benedetti Filho e James Alves de Souza. (2025). Valorização da ciência e do ensino de Física através da comunicação teatral. *Revista Brasileira de Ensino de Física, 47*, e20240419. [doi:10.1590/1806-9126-rbef-2024-0419](https://doi.org/10.1590/1806-9126-rbef-2024-0419)
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
-Qualitative observation from the rehearsals and performances described in Section 2; the teacher valued students exposing concepts in their own words and analyzed the consistency of improvised lines. The article reports that "A improvisação fez com que os estudantes se envolvessem intelectualmente".
+The teacher's own qualitative observation of rehearsals and performances at one school, with no comparison group and no test of learning; the teacher valued students exposing concepts in their own words and analyzed the consistency of improvised lines. The article reports that "A improvisação fez com que os estudantes se envolvessem intelectualmente".
 
 > "A improvisação fez com que os estudantes se envolvessem intelectualmente, fisicamente e intuitivamente com o tema da peça e isso foi essencial para a realização dos movimentos corretos nas cenas"
 

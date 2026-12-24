@@ -157,7 +157,7 @@ This pattern is scoped to cumulative units with a definable check. Performances 
 - [Adult ESL students reported more interest, confidence and willingness to study after a semester of formative evaluation, with no comparison group for these ratings](../claims/formative-evaluation-increases-adult-interest-confidence.md) [~W]
 - [Quantile regression estimates show little evidence of heterogeneous Mathematics Mastery treatment effects across the post-test score distribution](../claims/mathematics-mastery-quantile-regression-little-heterogeneity.md) [~W]
 - [Gender did not significantly influence the achievement of Nigerian SS1 students taught the mole concept with mastery learning instructional strategy.](../claims/mastery-learning-gender-no-significant-effect-mole-concept.md) [~W]
-- [Mastery learning shows an effect size of ES = 0.58, with effects of .94 in elementary, .72 in high school, and .65 in college](../claims/mastery-learning-effect-size-levels.md) [+W]
+- [Mastery learning has an effect of ES = 0.58 across nine meta-analyses in Hattie (2009); an earlier synthesis reported .94 in elementary school, .72 in high school, and .65 in college](../claims/mastery-learning-effect-size-levels.md) [+W]
 
 ## Related Patterns
 - [Game-Based Mastery Learning (e.g., Duolingo Pattern)](game-based-mastery-learning.md)

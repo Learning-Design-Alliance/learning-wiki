@@ -38,7 +38,7 @@ The article recommends that clinical teachers and educators use STRICT feedback 
 
 ## Claims
 
-- [Confirmatory factor analysis supports STRICT's construct validity with acceptable fit indices](../claims/strict-cfa-acceptable-fit.md) [+W]
+- [STRICT, an 18-item student questionnaire on how often clinical teachers use four kinds of teaching practice, showed acceptable model fit at one Australian medical school](../claims/strict-cfa-acceptable-fit.md) [+W]
 
 ## Related Strategies
 - 

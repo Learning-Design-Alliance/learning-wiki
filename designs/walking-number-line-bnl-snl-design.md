@@ -40,8 +40,8 @@ The design consists of a body-scale number line (a 20' × 4' paper roll displayi
 ### Claims
 
 - Bnl Success Snl Coordination Breakdown [+M]
-- [Students who got stuck on the desk-scale number line proactively returned to the body-scale number line to validate their answers, achieving perspectival mutuality](../claims/returning-to-bnl-perspectival-mutuality.md) [+W]
-- [Walking the body-scale number line disrupted students' prior misconceptions and erroneous rules, which resurfaced when they returned to the desk-scale number line](../claims/walking-disrupts-misconceptions-which-resurface.md) [+W]
+- [Some students who got stuck on a desk-scale number line used the walking number line, or their memory of it, to work out or check their answers](../claims/returning-to-bnl-perspectival-mutuality.md) [+W]
+- [Some students who solved integer problems correctly on a walking number line fell back on earlier rules and misconceptions when they moved to a desk-scale number line](../claims/walking-disrupts-misconceptions-which-resurface.md) [+W]
 - [Students' errors on the desk-scale number line cluster on subtracting a negative number, with fewer errors on subtracting a positive from a negative or adding a negative to a positive](../claims/snl-errors-subtracting-negative.md) [+W]
 
 ## Patterns Used

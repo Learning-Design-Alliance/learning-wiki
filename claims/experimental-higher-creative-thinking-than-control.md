@@ -38,7 +38,7 @@ Sriwongchai, A., Jantharajit, N., & Chookhampaeng, S. (2015). Developing the Mat
 
 `q2 · i?` · `causal · r1`
 
-Independent-samples t-test comparing creative thinking of the experimental group (n = 30, mean 24.67, SD 4.29) with the control group taught by traditional approach (n = 32, mean 15.91, SD 4.38), t = 7.951, significant at .01 (Table 2). Levene's test for equality of variances is reported as F = 0.48, Sig = .827. No effect size is printed.
+Independent-samples t-test comparing creative thinking of the experimental group (n = 30, mean 24.67, SD 4.29) with the control group taught by traditional approach (n = 32, mean 15.91, SD 4.38), t = 7.951, significant at .01 (Table 2). Levene's test for equality of variances is reported as F = 0.48, Sig = .827. The article does not say how students were assigned to the groups and reports no pretest scores for the control group. No effect size is printed.
 
 > "Additionally the group of experimental students showed higher creative thinking than the control group at the .01 level of statistical significance."
 

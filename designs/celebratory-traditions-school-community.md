@@ -38,7 +38,7 @@ This pattern uses recurring celebratory events to build school community and rei
 - recognition of growth and achievement
 
 ### Claims
-- [Out-of-school suspensions decreased 41% at a middle school implementing PBIS under the TEAM Student framework](../claims/pbis-suspensions-decreased-41-percent.md) [~W] — reported for the same school; the celebrations are one of several practices, so the change is not attributable to them
+- [Out-of-school suspensions fell 41%, from 976 to 580, at one middle school using PBIS alongside mentoring and family engagement programs, with no comparison school](../claims/pbis-suspensions-decreased-41-percent.md) [~W] — reported for the same school; the celebrations are one of several practices, so the change is not attributable to them
 
 ## Patterns Used
 - [Positive Behavioral Interventions and Supports](../patterns/positive-behavioral-interventions-and-supports.md): quarterly awards for exemplary citizenship and the MVP Button recognition sit within the school's PBIS-based culture work

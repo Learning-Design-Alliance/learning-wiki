@@ -157,7 +157,7 @@ Small randomized experimental studies (Mueller and Dweck 1998) cited under Recom
 - [Labeling children as visual versus hands-on learners biases adults' and children's judgments of intelligence and subject expectations](learning-style-labeling-bias-judgments.md) — related
 - [Specific observable mindset-signaling behaviors have been identified that convey peers' implicit beliefs about ability](mindset-signaling-behaviors-identified.md) — related
 - [Negative emotions are not uniformly detrimental; differentiation by valence, arousal, and object focus is needed](negative-emotions-not-uniformly-detrimental.md) — related
-- [Feedback targeting reading self-efficacy had a positive effect on motivation, while error-focused feedback and rewards had mixed effects on long-term interest and engagement](feedback-motivation-self-efficacy-positive-rewards-mixed.md) — related
+- [In a review that found only four studies of oral reading feedback and motivation, feedback on reading self-efficacy had a positive effect in one study, while error-focused feedback and rewards had mixed effects on long-term interest and engagement](feedback-motivation-self-efficacy-positive-rewards-mixed.md) — related
 - [Adult ability attributions of young children's success increase test cheating, per the article's title](adult-ability-attributions-increase-child-test-cheating.md) — related
 - [Teachers deliver more inflated praise to low-SES children after success, and observers perceive praised children as less smart](teacher-inflated-praise-low-ses-less-smart.md) — related
 - [Preschoolers invoke inherent more than extrinsic factors when explaining their own math success relative to a peer](inherent-explanations-own-math-success.md) — related

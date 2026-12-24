@@ -39,7 +39,7 @@ The experimental treatment applied Glynn's Teaching-With-Analogy model step by s
 
 ## Claims
 
-- [Analogical instruction produced significantly higher electric concept achievement than traditional instruction in 11th-grade physics](../claims/analogical-instruction-higher-electric-concept-achievement.md) [+W]
+- [An 11th-grade physics class taught with analogies scored higher on an electric concept test than a class taught traditionally](../claims/analogical-instruction-higher-electric-concept-achievement.md) [+W]
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](../claims/analogy-strategy-improves-organic-chemistry-achievement.md) [+W]
 
 ## Related Patterns

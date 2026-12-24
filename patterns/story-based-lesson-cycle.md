@@ -98,7 +98,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [LLM-generated stories improve comprehension accuracy for non-native English speakers on prediction and limitation questions compared to definitions alone](../claims/llm-stories-improve-non-native-comprehension.md) [~M]
 - [Interviewed ODST students attributed improved comprehension and persistence to multimodal scaffolds and narrative features, while control students described audio-only tasks as fast, monotonous, and discouraging](../claims/odst-interview-perception-themes.md) [~M]
 - [Reading the story produced greater transportation into the discourse than reading the textbook excerpt](../claims/story-greater-transportation-than-textbook.md) [~M]
-- [Reading experts, English practitioners, and students rated the local-content sensitizing reading textbook in the 'good' category](../claims/local-sensitizing-textbook-good-validation-ratings.md) [+M]
 - [Preschoolers receiving picture-book read-alouds with visual design and story grammar instruction scored significantly higher on the Story Grammar Composite than BAU peers](../claims/visual-narrative-intervention-sgc-gains.md) [+W] — attached 2026-12-23 from FitzPatrick et al. (2026), which proposed "Three-part before/during/after-reading lesson structure with illustration-focused discussion and student illustration creation"; tests this page's relationship.
 
 ## Related Patterns

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Assessment methods unintentionally impose differing working-memory demands that confound measurement of the target construct (test impurity), biasing results along a gradient of students' WM capacity"
-description: "Assessment methods unintentionally impose differing working-memory demands that confound measurement of the target construct (test impurity), biasing results along a gradient of students' WM capacity"
+title: "Assessment methods may unintentionally impose different working-memory demands, so that tests of the same skill also partly measure students' working-memory capacity"
+description: "Assessment methods may unintentionally impose different working-memory demands, so that tests of the same skill also partly measure students' working-memory capacity"
 id: assessment-test-impurity-working-memory-confound
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Assessment methods unintentionally impose differing working-memory demands that confound measurement of the target construct (test impurity), biasing results along a gradient of students' WM capacity
+# Assessment methods may unintentionally impose different working-memory demands, so that tests of the same skill also partly measure students' working-memory capacity
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
@@ -43,7 +43,7 @@ Theoretical argument in the Introduction, reasoned from the WM engagement litera
 > "This introduces a test impurity issue that could inﬂuence test-taker performance in a non-uniform manner along a gradient of students ' WM capacities."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Sample figures disagree: 14 children recruited and one removed for motion, but "72.7% male (n = 8)" implies 11, and F(2, 26) implies 14.
 
 ## Related Claims
 - [A shared attentional resource for storage and processing is the best supported resource theory of WM capacity but faces empirical challenges](shared-resource-storage-processing-wm.md) — related

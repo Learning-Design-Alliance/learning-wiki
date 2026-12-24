@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Fear of making mistakes is the most significant cause of foreign language speaking anxiety among Iranian EFL learners (81%)"
-description: "Fear of making mistakes is the most significant cause of foreign language speaking anxiety among Iranian EFL learners (81%)"
+title: "Iranian EFL learners report fear of making mistakes more often than any other source of speaking anxiety (81%)"
+description: "Iranian EFL learners report fear of making mistakes more often than any other source of speaking anxiety (81%)"
 id: fear-of-mistakes-top-speaking-anxiety-iranian-efl
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Fear of making mistakes is the most significant cause of foreign language speaking anxiety among Iranian EFL learners (81%)
+# Iranian EFL learners report fear of making mistakes more often than any other source of speaking anxiety (81%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
@@ -38,7 +38,7 @@ Sadighi, F., & Dastpak, M. (2017). The Sources of Foreign Language Speaking Anxi
 
 `q2 · i?` · `associational · r1`
 
-Questionnaire survey of 154 EFL learners in English language institutes in Shiraz, using a 23-item revised FLCAS scored on a Likert scale; response frequencies were counted to rank causes. Fear of making mistakes was the most significant cause of anxiety (81%).
+Questionnaire survey of 154 EFL learners in English language institutes in Shiraz, using a 23-item revised FLCAS scored on a Likert scale; response frequencies were counted to rank causes. Fear of making mistakes had the highest percentage (81%), followed by fear of being negatively evaluated (78%) and limited vocabulary knowledge (72%).
 
 > "Table 1 indicates that among the possible sources of foreign language speaking anxiety, "fear of making mistakes" was the most significant cause of anxiety (81%)."
 

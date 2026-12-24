@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: llorente-2015
-    resource: "https://sree.org/conferences/2015-conference/"
-    title: "Llorente, C., Pasnik, S., Moorthy, S., Hupert, N., Rosenfeld, D., & Gerard, S. (2015). Preschool Teachers Can Use a PBS KIDS Transmedia Curriculum Supplement to Support Young Children's Mathematics Learning: Results of a Randomized Controlled Trial. SREE Spring 2015 Conference Abstract. https://sree.org/conferences/2015-conference/"
+    resource: "https://eric.ed.gov/?id=ED562360"
+    title: "Llorente, C., Pasnik, S., Moorthy, S., Hupert, N., Rosenfeld, D., & Gerard, S. (2015). Preschool Teachers Can Use a PBS KIDS Transmedia Curriculum Supplement to Support Young Children's Mathematics Learning: Results of a Randomized Controlled Trial. SREE Spring 2015 Conference Abstract. https://eric.ed.gov/?id=ED562360"
     author: "Llorente, C., Pasnik, S., Moorthy, S., Hupert, N., Rosenfeld, D., & Gerard, S."
     q: 3
     i: 0

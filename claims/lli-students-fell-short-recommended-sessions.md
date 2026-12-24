@@ -53,5 +53,5 @@ Implementation finding from the Oakland evaluation: students received varying LL
 - [Second-order technology barriers may be most influential on technology-based intervention implementation, and the quantity of barriers reported was associated with the percentage of students meeting target durations of use](second-order-technology-barriers-influence-implementation.md) — related
 - [Intervention dosage (duration, frequency, intensity) shows no consistent association with app effect sizes](app-dosage-no-consistent-association.md) — related
 - [Most reviewed SEM interventions fell short of recommended large-unit teaching hours and used low weekly frequency](sem-interventions-insufficient-frequency.md) — related
-- [Intervention implemented below the intended intensity showed no effects on any outcome](together-at-school-below-intended-intensity-null.md) — related
+- [Classes that delivered Together at School below the intended intensity did not differ significantly from control classes in teacher-rated socio-emotional skills or psychological problems](together-at-school-below-intended-intensity-null.md) — related
 - [Monitoring frequency in reviewed RtI studies deviates from the theoretical model's recommendations](rti-monitoring-frequency-deviates.md) — related

@@ -49,6 +49,6 @@ Rahmat, I., & Chanunan, S. (2018). Open Inquiry in Facilitating Metacognitive Sk
 
 ## Related Claims
 - [Open inquiry instruction produces significantly higher metacognitive skills than conventional teaching in high school biology](open-inquiry-higher-metacognitive-skills.md) — related
-- [Effective self-regulators score significantly higher than less effective self-regulators on achievement goals, metacognition, all four study strategies and exam scores, with equal intellectual ability](effective-regulators-higher-goals-metacognition-strategies-exam.md) — related
+- [Students who reported high effort ('effective self-regulators') scored higher than those who reported low effort on achievement goals, self-reported metacognition and study strategies, and exam scores, with no significant difference in intellectual ability](effective-regulators-higher-goals-metacognition-strategies-exam.md) — related
 - [Among the four model-by-ability groups, open inquiry with high academic ability scored highest and conventional with low ability lowest](open-inquiry-high-group-highest-metacognitive.md) — related
 - [The interaction between learning model and academic ability has no significant effect on metacognitive skills](no-interaction-model-ability-metacognition.md) — related

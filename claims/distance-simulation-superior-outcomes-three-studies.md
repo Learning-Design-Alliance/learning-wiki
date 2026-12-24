@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom
-description: Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom
+title: "Distance simulation matched on-site training in 29 of 32 studies of technical skills, and three studies using augmented reality telementoring, remote robotic teaching, or a virtual classroom reported superior outcomes"
+description: "Distance simulation matched on-site training in 29 of 32 studies of technical skills, and three studies using augmented reality telementoring, remote robotic teaching, or a virtual classroom reported superior outcomes"
 id: distance-simulation-superior-outcomes-three-studies
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 3
 ---
 
-# Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom
+# Distance simulation matched on-site training in 29 of 32 studies of technical skills, and three studies using augmented reality telementoring, remote robotic teaching, or a virtual classroom reported superior outcomes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r3` · `q2`
@@ -55,7 +55,7 @@ Wei W, Nielsen MS, Nielsen AB, Han Y, Russell L, Konge L, Cold KM. (2026). Hands
 
 `q2 · i?` · `review · r3`
 
-Randomized study of 19 novice medical and premedical students comparing augmented reality telementoring with traditional laparoscopic mentoring; the review reports faster completion times (167 vs. 242 seconds, P = 0.014) favoring ART.
+Of 32 studies comparing distance simulation with traditional on-site training on assessed skills, 29 (91%) found comparable effectiveness and three found distance simulation superior. This is one of the three: a randomized study of 19 novice medical and premedical students comparing augmented reality telementoring with traditional laparoscopic mentoring; the review reports faster completion times (167 vs. 242 seconds, P = 0.014) favoring ART.
 
 > "Participants in the ART group demonstrated a steeper learning curve, faster task completion times (167 vs. 242 seconds, P = 0.014), and fewer failed attempts (8 vs. 13) than those receiving traditional guidance."
 
@@ -75,7 +75,7 @@ Wei W, Nielsen MS, Nielsen AB, Han Y, Russell L, Konge L, Cold KM. (2026). Hands
 
 `q2 · i?` · `review · r3`
 
-Study of 11 novice surgical trainees evaluating a virtual classroom training platform with the Fundamentals of Robotic Surgery curriculum; the review reports significantly higher R-OSAT scores (44.8 vs. 35.3, P = 0.006) with VCT added.
+Study of 11 novice surgical trainees evaluating a virtual classroom training platform with the Fundamentals of Robotic Surgery curriculum; the review reports significantly higher R-OSAT scores (44.8 vs. 35.3, P = 0.006) with VCT added. The comparison was self-directed learning, not in-person teaching.
 
 > "Compared to self-directed FRS learning alone, the addition of VCT led to significantly higher R-OSAT scores (44.8 vs. 35.3, P = 0.006), with further improvement observed when the control group later received VCT."
 

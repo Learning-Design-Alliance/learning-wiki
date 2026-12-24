@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.33178/scenario.9.1.6"
     title: "Peadar Donohoe and Carmel O’Sullivan. (2015). The Bullying Prevention Pack: Fostering Vocabulary and Knowledge on the Topic of Bullying and Prevention using Role-Play and Discussion to Reduce Primary School Bullying. Scenario, Volume 2015 · Issue 1. https://doi.org/10.33178/scenario.9.1.6"
     author: Peadar Donohoe and Carmel O’Sullivan
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.33178/scenario.9.1.6"
     title: "Peadar Donohoe and Carmel O’Sullivan. (2015). The Bullying Prevention Pack: Fostering Vocabulary and Knowledge on the Topic of Bullying and Prevention using Role-Play and Discussion to Reduce Primary School Bullying. Scenario, Volume 2015 · Issue 1. https://doi.org/10.33178/scenario.9.1.6"
     author: Peadar Donohoe and Carmel O’Sullivan
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In end-of-study focus groups, all groups said they understood bullying as repeated aggression; the authors read this as the definition having been communicated, but understanding was self-reported, with no earlier focus group or comparison to show a change. [→ Peadar Donohoe and Carmel O’Sullivan 2015](#peadar-donohoe-and-carmel-osullivan-2015)
-`q2 i?` In the same focus groups, learners reported overall confidence as defenders (self-reported, with no pre-intervention or comparison measure), whether by direct peer-to-peer intervention or reporting incidents to a trusted adult. [→ Peadar Donohoe and Carmel O’Sullivan 2015 (2)](#peadar-donohoe-and-carmel-osullivan-2015-2)
+`q1 i?` In end-of-study focus groups, all groups said they understood bullying as repeated aggression; the authors read this as the definition having been communicated, but understanding was self-reported, with no earlier focus group or comparison to show a change. [→ Peadar Donohoe and Carmel O’Sullivan 2015](#peadar-donohoe-and-carmel-osullivan-2015)
+`q1 i?` In the same focus groups, learners reported overall confidence as defenders (self-reported, with no pre-intervention or comparison measure), whether by direct peer-to-peer intervention or reporting incidents to a trusted adult. [→ Peadar Donohoe and Carmel O’Sullivan 2015 (2)](#peadar-donohoe-and-carmel-osullivan-2015-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Peadar Donohoe and Carmel O’Sullivan. (2015). The Bullying Prevention Pack: Fostering Vocabulary and Knowledge on the Topic of Bullying and Prevention using Role-Play and Discussion to Reduce Primary School Bullying. Scenario, Volume 2015 · Issue 1. https://doi.org/10.33178/scenario.9.1.6
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Learner focus groups with six learners from each participating third, fourth, fifth and sixth class, transcribed and analysed against three objectives including topic knowledge. The article states this supports that the repetitive-aggression definition "had been successfully communicated to them".
 
@@ -54,7 +54,7 @@ Learner focus groups with six learners from each participating third, fourth, fi
 
 Peadar Donohoe and Carmel O’Sullivan. (2015). The Bullying Prevention Pack: Fostering Vocabulary and Knowledge on the Topic of Bullying and Prevention using Role-Play and Discussion to Reduce Primary School Bullying. Scenario, Volume 2015 · Issue 1. https://doi.org/10.33178/scenario.9.1.6
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Focus-group finding on the second objective, ability to defend, from learners' own end-of-study reports; no earlier focus group, comparison group or observed defending is reported. Learners commonly cited reporting to a teacher, with strengthened belief in teacher efficacy, e.g. "I know I can talk to the teacher who will do something about it".
 

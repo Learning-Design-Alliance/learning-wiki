@@ -48,8 +48,8 @@ Within the same 48-student correlational study, Table II reports Juniors' IQ-gra
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Stanford Adult test results correlate .44 with college grades when Juniors and Sophomores are re-ranked as one group](caldwell-1919-iq-grades-correlation-44.md) — related
-- [Three Sophomores' discrepant records trace to character factors, including over-rating due to verbal fluency](caldwell-1919-verbal-fluency-overrating.md) — related
+- [Stanford Adult test results correlated .44 with college grades across 48 students in a 1919 study, but .69 among Juniors and only .17 among Sophomores](caldwell-1919-iq-grades-correlation-44.md) — related
+- [Grades may over-rate students who talk readily: in a 1919 account, a Sophomore who always recited ranked fourth in grades but twenty-fourth on intelligence tests](caldwell-1919-verbal-fluency-overrating.md) — related
 - [Prior studies show low and variable correlations between mental tests and college grades, averaging from .09 to .44](caldwell-1919-prior-test-grade-correlations-low.md) — a broader claim this one bears on
 - [Correlations between Alpha and grades vary by class standing, lowest for graduates (r = .15) and highest for seniors (r = .38)](alpha-grades-correlation-class-standing.md) — related
 - [Learning-guide generation is meaningful only for performance clusters 0, 1 and 3, because drop-out clusters 2 and 4 omit most responses](learning-guides-limited-to-performance-clusters.md) — related

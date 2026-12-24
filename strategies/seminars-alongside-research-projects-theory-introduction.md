@@ -39,7 +39,6 @@ In the pilot summer programme, while students completed research-style tasks, "r
 
 ## Claims
 
-- [A pilot summer research programme had students complete research-style tasks from prototype assignments over a 10-week programme](../claims/pilot-summer-programme-prototype-assignments-10-weeks.md) [+M]
 
 ## Related Strategies
 - 

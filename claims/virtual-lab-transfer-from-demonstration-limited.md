@@ -48,4 +48,4 @@ Two eighth-grade classes (50 students) did virtual-lab inquiry after a teacher d
 - [Middle school students who critiqued flawed inquiry cases before virtual-lab inquiry scored higher on scientific literacy afterwards than a class that watched a teacher demonstration](critique-before-virtual-lab-inquiry-augments-scientific-literacy.md) — related
 - [In feedback on a guided-inquiry simulation lesson, one student comment called the worksheet insufficiently thought-provoking and another called the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — related
 - [Scientific literacy post-test scores, critiquing performance, and inquiry performance were closely related](posttest-critique-inquiry-performance-relation.md) — related
-- [Performance during the virtual pipetting lesson predicts real-life transfer test performance](in-lesson-performance-predicts-real-life-transfer.md) — related
+- [Students who made fewer errors in a virtual pipetting lesson scored somewhat higher on a real-life transfer test](in-lesson-performance-predicts-real-life-transfer.md) — related

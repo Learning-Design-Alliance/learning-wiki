@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Relational elements — trust, voice and agency, and equity — are preconditions for restorative practices to work
-description: Relational elements — trust, voice and agency, and equity — are preconditions for restorative practices to work
+title: "A practitioner guide argues that relational elements (trust, voice and agency, and equity) need to be in place for restorative practices to work well"
+description: "A practitioner guide argues that relational elements (trust, voice and agency, and equity) need to be in place for restorative practices to work well"
 id: relational-elements-precede-technical-restorative-results
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Relational elements — trust, voice and agency, and equity — are preconditions for restorative practices to work
+# A practitioner guide argues that relational elements (trust, voice and agency, and equity) need to be in place for restorative practices to work well
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Engaging in technical restorative practices without relational elements in place leads to lackluster results, as illustrated by an anecdote in which a trusted former teacher, not the technically expert district leader, succeeded with a dysregulated student. [→ Trout 2021](#trout-2021)
+`q1 i?` Engaging in technical restorative practices without relational elements in place can lead to lackluster results, as illustrated by an anecdote in which a trusted former teacher, not the technically expert district leader, succeeded with a dysregulated student. [→ Trout 2021](#trout-2021)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Trout, L. (2021). The toolkit before the toolkit: Centering adaptive and relatio
 
 `q1 · i?` · `theoretical · r2`
 
-Practitioner-guide interpretation illustrated by an opening anecdote: the district leader knew the restorative questions but lacked a relationship, while the student's former teacher used 'social capital to bolster the restorative questions' and resolved the incident in under five minutes. No empirical study is reported.
+Practitioner-guide interpretation illustrated by an anecdote: the district leader knew the restorative questions but lacked a relationship, while the student's former teacher used 'social capital to bolster the restorative questions' and resolved the incident in under five minutes. No empirical study is reported.
 
 > "Similarly, engaging in technical elements of restorative practices without relational elements in place can lead to lackluster results."
 

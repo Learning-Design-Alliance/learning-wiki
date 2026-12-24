@@ -12,8 +12,8 @@ newest_evidence: 2000
 recheck_by: 2005
 sources:
   - id: walker-2000
-    resource: "http://www.educationpartnerships.org/"
-    title: "Walker, K. (2000). Classroom Management for New Teachers. Education Partnerships, Inc. http://www.educationpartnerships.org/"
+    resource: "https://eric.ed.gov/?id=ED538323"
+    title: "Walker, K. (2000). Classroom Management for New Teachers. Education Partnerships, Inc. https://eric.ed.gov/?id=ED538323"
     author: Walker, K.
     q: 2
     i: "?"

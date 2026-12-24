@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.52598/jpll/5/1/4"
     title: "Yusuke Sato. (2023). Interactions Among Declarative and Procedural Memory Systems, Different Linguistic Structures, and the Efficacy of Different Corrective Feedback Types. Journal for the Psychology of Language Learning, 5(1). https://doi.org/10.52598/jpll/5/1/4"
     author: Yusuke Sato
-    q: 2
+    q: 1
     i: 3
     kind: causal
     rigour: 2
@@ -29,7 +29,7 @@ sources:
 <!-- title before 2026-10-15: CF treatment improved irregular past tense performance on both GJT and EIT with large effects -->
 
 ## Subclaims
-`q2 i3` All three feedback groups improved GJT scores for irregular past tense (partial η² = .26) and EIT scores (partial η² = .21) after treatment. [→ Yusuke Sato 2023](#yusuke-sato-2023)
+`q1 i3` All three feedback groups improved GJT scores for irregular past tense (partial η² = .26) and EIT scores (partial η² = .21) after treatment. [→ Yusuke Sato 2023](#yusuke-sato-2023)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Yusuke Sato. (2023). Interactions Among Declarative and Procedural Memory Systems, Different Linguistic Structures, and the Efficacy of Different Corrective Feedback Types. Journal for the Psychology of Language Learning, 5(1). https://doi.org/10.52598/jpll/5/1/4
 
-`q2 · i3` · `causal · r2`
+`q1 · i3` · `causal · r2`
 
-Repeated measures ANOVA over pretest, immediate and delayed posttests for the same 92 learners on irregular past tense. The article states "The large effect sizes showed that the three types of CF were beneficial for learning irregular past tense forms."
+Repeated measures ANOVA over pretest, immediate and delayed posttests for the same 92 learners, in three intact classes, on irregular past tense. There was no group without feedback, so the gain cannot be separated from task practice or repeated testing. The article states "The large effect sizes showed that the three types of CF were beneficial for learning irregular past tense forms."
 
 > "A repeated measures ANOVA confirmed that all the groups improved their GJT and EIT scores after they received the treatment, F (2, 182) = 32.0, p = .00, partial η² = .26; and F (2, 182) = 24.2, p = .00, partial η² = .21, respectively."
 
@@ -48,7 +48,7 @@ Repeated measures ANOVA over pretest, immediate and delayed posttests for the sa
 ## Related Claims
 
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — the general claim this finding bears on, with the studies behind it
-- [CF treatment improved regular past tense performance on both GJT and EIT with large effects](cf-treatment-improves-regular-past-tense-gjt-eit.md) — related
+- [Learners in three corrective-feedback groups gained on regular past tense in both GJT and EIT from pretest to posttests, with no untreated group for comparison](cf-treatment-improves-regular-past-tense-gjt-eit.md) — related
 - [Pretest scores significantly predict posttest scores across CF types and outcome measures](pretest-scores-predict-posttest-scores.md) — related
 - [No group differences on immediate posttests for either feedback type on either measure](no-immediate-posttest-feedback-group-differences.md) — related
 - [Procedural memory was not a significant predictor of irregular past tense learning under any CF type](procedural-memory-null-irregular-past-tense.md) — related

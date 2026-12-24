@@ -42,7 +42,7 @@ A forward-looking recommendation set for nursing educators applying the STEM edu
 ## Claims
 
 - [Critical thinking subscales open-mindedness, analyticity, self-confidence, maturity and truth-seeking improved with CBL combined with the STEM education concept versus control, while systematicity and inquisitiveness did not develop significantly](../claims/cbl-stem-critical-thinking-subscale-gains-mixed.md) [+W]
-- [CBL combined with the STEM education concept improved undergraduate nursing students' overall critical thinking disposition, self-directed learning and self-efficacy compared with traditional education over one semester](../claims/cbl-stem-improved-ctdi-cv-overall.md) [+W]
+- [Undergraduate nursing students in a class taught by CBL combined with the STEM education concept scored higher on self-reported critical thinking disposition, self-directed learning and self-efficacy after one semester than a traditionally taught class](../claims/cbl-stem-improved-ctdi-cv-overall.md) [+W]
 - [More students in the CBL combined with STEM education concept group were willing to engage in nursing work after graduation compared with the control group](../claims/cbl-stem-increased-nursing-career-choice.md) [+W]
 - [Within the STEM group, critical thinking, self-directed learning and self-efficacy improved significantly from baseline to posttest after the CBL combined with STEM education concept intervention](../claims/cbl-stem-within-group-gains-three-outcomes.md) [+W]
 

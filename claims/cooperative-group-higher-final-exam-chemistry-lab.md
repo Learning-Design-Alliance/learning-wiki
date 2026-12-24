@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: tawfik-a-saleh-2011
-    resource: "https://www.uncw.edu/jet/"
-    title: "Tawfik A. Saleh. (2011). Statistical Analysis of Cooperative Strategy Compared with Individualistic Strategy: An Application Study. The Journal of Effective Teaching, 11(1), 19-27. https://www.uncw.edu/jet/"
+    resource: "https://eric.ed.gov/?id=EJ1092161"
+    title: "Tawfik A. Saleh. (2011). Statistical Analysis of Cooperative Strategy Compared with Individualistic Strategy: An Application Study. The Journal of Effective Teaching, 11(1), 19-27. https://eric.ed.gov/?id=EJ1092161"
     author: Tawfik A. Saleh
     q: 2
     i: "?"

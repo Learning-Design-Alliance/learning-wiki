@@ -52,4 +52,4 @@ Comparison across the four surgeons in the 151-patient prospective cohort. The a
 - [Lymph node dissection rates increased with surgical experience, while positive surgical margins and PSA recurrence did not differ significantly across learning phases](lnd-increases-psm-recurrence-stable-across-lrp-phases.md) — related
 - [Experts and novices did not differ in mean margin distance, but novices took longer deep margins and experts kept more consistent margins around the 10 mm target](deep-margin-difficulty-novice-over-resection.md) — related
 - [Senior participants' length and distance rose from pre-test to post-test, particularly among senior midwives, in one single-group pre-post study](senior-midwives-greatest-gains.md) — related
-- [Optimal number of procedures for a reproducible assessment is 10, 17, 15, and 17 for PGY 2, 3, 4, and 5 respectively, with senior years requiring more procedures](optimal-procedures-increase-by-pgy.md) — related
+- [Reliable smartphone (SIMPL) ratings of surgical residents in the operating room need about 10 rated procedures in postgraduate year 2 and 15 to 17 in years 3 to 5](optimal-procedures-increase-by-pgy.md) — related

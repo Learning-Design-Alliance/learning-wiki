@@ -53,7 +53,7 @@ Revision converts feedback into measurable learning gains only when learners act
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Claremont residents develop lesson planning skill through 5 weeks of iterative revision with instructor feedback before clinical placements](../claims/iterative-lesson-planning-before-clinical-placement.md) [+W]
+- [Claremont's teacher residency has residents spend 5 weeks revising one lesson plan with instructor feedback before clinical placements](../claims/iterative-lesson-planning-before-clinical-placement.md) [+W]
 - [In an exploratory pilot, a soft barrier shifted participants from direct copying toward editing, understanding, and iterative resubmission without preventing task completion](../claims/soft-barrier-shifts-users-toward-editing.md) [~W]
 - [Both constructive-conflict conditions produced substantially more idea editing between design iterations than unsupported self-reflection](../claims/constructive-conflict-increases-idea-editing.md) [+W]
 - [Students rarely rewrite specification comments: within the first 10 attempts, Unchanged (48.4%) and New (41.3%) dominate while substantial revisions total only 4.4%](../claims/low-comment-rewriting-across-attempts.md) [-W]

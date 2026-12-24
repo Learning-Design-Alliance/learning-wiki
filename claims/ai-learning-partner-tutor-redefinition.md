@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Educators redefined AI's educational role from answer provider to learning partner and tutor supporting conceptual understanding"
-description: "Educators redefined AI's educational role from answer provider to learning partner and tutor supporting conceptual understanding"
+title: "In dialogue, two programming educators came to see AI as a learning partner and tutor rather than an answer provider"
+description: "In dialogue, two programming educators came to see AI as a learning partner and tutor rather than an answer provider"
 id: ai-learning-partner-tutor-redefinition
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2607.22463"
     title: "Jennie Ren, Jordan H. McDowell, and Kyrie Zhixuan Zhou. (2026). Beyond Perspectives: A Trio-Ethnography of Interpretation Evolution in LLM-Supported Programming Education. https://arxiv.org/abs/2607.22463 [doi:10.48550/arxiv.2607.22463](https://doi.org/10.48550/arxiv.2607.22463)"
     author: Jennie Ren, Jordan H. McDowell, and Kyrie Zhixuan Zhou
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Educators redefined AI's educational role from answer provider to learning partner and tutor supporting conceptual understanding
+# In dialogue, two programming educators came to see AI as a learning partner and tutor rather than an answer provider
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Educator dialogue and student narratives repositioned AI from an answer provider that replaces independent thinking to a tutor scaffolding conceptual understanding while leaving learning in students' hands. [→ Jennie Ren 2026](#jennie-ren-2026)
+`q1 i?` Dialogue between two computing educators, supported by one student's account, repositioned AI from an answer provider that replaces independent thinking to a tutor scaffolding conceptual understanding while leaving learning in students' hands. [→ Jennie Ren 2026](#jennie-ren-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Jennie Ren, Jordan H. McDowell, and Kyrie Zhixuan Zhou. (2026). Beyond Perspectives: A Trio-Ethnography of Interpretation Evolution in LLM-Supported Programming Education. https://arxiv.org/abs/2607.22463 [doi:10.48550/arxiv.2607.22463](https://doi.org/10.48550/arxiv.2607.22463)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Qualitative trio-ethnography: the student consistently portrayed AI as a learning resource for understanding Java syntax and concepts rather than requesting complete answers, which the article says "strongly confirmed this refined interpretation". No effect sizes reported.
+Qualitative trio-ethnography of two computing educators and one undergraduate, who are the authors: the student consistently portrayed AI as a learning resource for understanding Java syntax and concepts rather than requesting complete answers, which the article says "strongly confirmed this refined interpretation". No effect sizes reported.
 
 > "More specifically, AI was increasingly conceptualized as a tutor that helps students understand programming concepts, explain unfamiliar syntax, and support problem solving while leaving learning in students' hands."
 

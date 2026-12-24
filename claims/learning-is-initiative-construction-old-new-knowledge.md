@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Learning is an initiative construction of meanings completed by the interaction of learners' old and new knowledge"
-description: "Learning is an initiative construction of meanings completed by the interaction of learners' old and new knowledge"
+title: "Constructivist theory holds that learners actively build meaning by relating new knowledge to what they already know, so teaching should start from students' prior knowledge"
+description: "Constructivist theory holds that learners actively build meaning by relating new knowledge to what they already know, so teaching should start from students' prior knowledge"
 id: learning-is-initiative-construction-old-new-knowledge
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Learning is an initiative construction of meanings completed by the interaction of learners' old and new knowledge
+# Constructivist theory holds that learners actively build meaning by relating new knowledge to what they already know, so teaching should start from students' prior knowledge
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Learning is an initiative construction in which learners code, process, and construct unique understandings based on previous experiences; pure external stimulation is meaningless. [→ Qiong Jia 2010](#qiong-jia-2010)
+`q1 i?` On the constructivist view the article sets out, learners code, process and construct their own understandings from previous experiences, so teachers should find out what students already know and build new knowledge from it. [→ Qiong Jia 2010](#qiong-jia-2010)
 
 ## Evidence
 

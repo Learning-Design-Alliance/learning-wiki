@@ -48,7 +48,7 @@ Problems in the article itself, found on checking this page against it: Table 6'
 ## Related Claims
 - [Inquiry-based biology laboratory courses produce significantly higher learning gains than non-inquiry laboratory courses, with a mean effect size of 0.73 in controlled studies](inquiry-labs-significantly-higher-learning-gains.md) — a broader claim this one bears on
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
-- [Grade 10 biology students taught with the GIBLEI guided-inquiry laboratory approach scored significantly higher on science process skills post-tests than students taught with traditional laboratory instruction](giblei-higher-sps-posttest-than-traditional-labs.md) — related
+- [A Grade 10 biology class taught with guided-inquiry laboratory activities scored higher on a science process skills post-test than a class at another school taught with traditional laboratory instruction](giblei-higher-sps-posttest-than-traditional-labs.md) — related
 - [The inquiry-based instruction group scored significantly higher than the traditional-approach group on the post-test of scientific process skills](inquiry-group-higher-post-test-spst.md) — related
 - [Students using the inquiry laboratory manual showed a significantly more positive attitude toward biology after the intervention than the control group](inquiry-manual-improves-biology-attitude.md) — related
 - [Students using the inquiry laboratory manual showed significantly higher interest in biology after the intervention than the control group](inquiry-manual-improves-biology-interest.md) — related

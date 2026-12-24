@@ -1,7 +1,7 @@
 ---
 type: claim
-title: ANCOVA on final test scores showed a significant difference favoring the simulation-based group, with a printed effect size of 0.90
-description: ANCOVA on final test scores showed a significant difference favoring the simulation-based group, with a printed effect size of 0.90
+title: "Prospective mathematics teachers taught probability with computer simulations scored higher on a final probability test than a group taught with paper and pen"
+description: "Prospective mathematics teachers taught probability with computer simulations scored higher on a final probability test than a group taught with paper and pen"
 id: ancova-final-test-simulation-advantage
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# ANCOVA on final test scores showed a significant difference favoring the simulation-based group, with a printed effect size of 0.90
+# Prospective mathematics teachers taught probability with computer simulations scored higher on a final probability test than a group taught with paper and pen
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Controlling for pre-test scores, final test scores differed significantly between the experimental and control groups (F(1,52) = 445.90, p < 0.05, effect size 0.90). [→ Timur Koparan 2015](#timur-koparan-2015)
+`q2 i3` Controlling for pre-test scores, final test scores differed significantly between the experimental and control groups (F(1,52) = 445.90, p < 0.05, effect size 0.90 as a share of variance); the simulation group averaged 13.71 and the paper-and-pen group 6.37. [→ Timur Koparan 2015](#timur-koparan-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Timur Koparan, Gül Kaleli Yılmaz. (2015). The Effect of Simulation-based Learn
 
 `q2 · i3` · `causal · r2`
 
-ANCOVA on final test scores of 55 prospective teachers with pre-test as covariate, reported in Table 5 with F = 445.90, Sig. 0.00 and printed effect size 0.90 for the Method factor. The article links the experimental group's achievement development to simulation-based learning.
+ANCOVA on final test scores of 55 prospective teachers with pre-test as covariate, reported in Table 5 with F = 445.90, Sig. 0.00 and printed effect size 0.90 for the Method factor, which matches a partial eta squared computed from the table, not a standardised mean difference. The two groups were chosen, not randomly assigned. The article links the experimental group's achievement development to simulation-based learning.
 
 > "a statistically significant difference was found between final test scores when the pre- test scores of the prospective teachers in the experimental group in which the simulation based learning was used and the control group in which the traditional teaching was used, were taken under control 05,0,907,445)521( <=− pF ."
 

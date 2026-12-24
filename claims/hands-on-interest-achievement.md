@@ -45,5 +45,5 @@ A narrative review section reports, citing Häussler et al. (1998), Swarat et al
 
 
 ## Related Claims
-- [Video review raises learning interest under virtual simulation but not under hands-on activity](video-review-raises-interest-only-in-virtual-simulation.md) — related
+- [Video review raised students' self-reported interest overall; the gain was significant within virtual simulation but not within hands-on activity, and the interaction was not significant](video-review-raises-interest-only-in-virtual-simulation.md) — related
 - [64.41% of students reported heightened curiosity for scientific research after Nobel laureate case studies, and 71.19% reported improved literature-reading skills](nobel-cases-research-motivation-literature-skills.md) — related

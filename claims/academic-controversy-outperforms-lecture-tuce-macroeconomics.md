@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: craig-f-santicola-2015
-    resource: "https://www.clutejournals.com/index.php/AJBE"
-    title: "Craig F. Santicola. (2015). Academic Controversy In Macroeconomics: An Active And Collaborative Method To Increase Student Learning. American Journal Of Business Education – Third Quarter 2015 Volume 8, Number 3. https://www.clutejournals.com/index.php/AJBE"
+    resource: "https://eric.ed.gov/?id=EJ1069013"
+    title: "Craig F. Santicola. (2015). Academic Controversy In Macroeconomics: An Active And Collaborative Method To Increase Student Learning. American Journal Of Business Education – Third Quarter 2015 Volume 8, Number 3. https://eric.ed.gov/?id=EJ1069013"
     author: Craig F. Santicola
     q: 2
     i: "?"

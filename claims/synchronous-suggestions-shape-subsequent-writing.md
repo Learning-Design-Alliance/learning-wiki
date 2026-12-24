@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Synchronous AI suggestions shape subsequent writing, offering new ideas but risking influence over the writer's voice and argument"
-description: "Synchronous AI suggestions shape subsequent writing, offering new ideas but risking influence over the writer's voice and argument"
+title: "Writers reported that suggestions from a synchronous AI agent shaped what they wrote next, giving new ideas but risking their own voice and argument"
+description: "Writers reported that suggestions from a synchronous AI agent shaped what they wrote next, giving new ideas but risking their own voice and argument"
 id: synchronous-suggestions-shape-subsequent-writing
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Synchronous AI suggestions shape subsequent writing, offering new ideas but risking influence over the writer's voice and argument
+# Writers reported that suggestions from a synchronous AI agent shaped what they wrote next, giving new ideas but risking their own voice and argument
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

@@ -64,8 +64,8 @@ Repeated measures ANOVA on the experimental group's (n=34) BSTE scores across th
 
 
 ## Related Claims
-- [POESPBEE produced significantly higher environmental attitudes than teacher-centered environmental education, with large effect sizes at post-test and follow-up](poespbee-large-effect-environmental-attitudes.md) — related
-- [POESPBEE produced significantly higher environmental behaviors than teacher-centered environmental education, with large effect sizes at post-test and follow-up](poespbee-large-effect-environmental-behavior.md) — related
+- [Eighth graders given prediction-observation-explanation supported project-based environmental education reported more positive environmental attitudes than a teacher-centered comparison group, at the end and at follow-up](poespbee-large-effect-environmental-attitudes.md) — related
+- [Eighth graders given prediction-observation-explanation supported project-based environmental education reported more pro-environmental behavior than a teacher-centered comparison group, at the end and at follow-up](poespbee-large-effect-environmental-behavior.md) — related
 - [Teacher-centered environmental education produced no significant change in students' environmental attitudes or behaviors across pre-test, post-test and follow-up](teacher-centered-environmental-education-no-significant-change.md) — related
 - [Within the experimental group, self-efficacy rose significantly from pretest to posttest and follow-up, with no significant drop from posttest to follow-up](experimental-group-within-group-self-efficacy-gain.md) — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2026
 sources:
   - id: neitzel-2026
-    resource: "https://education.jhu.edu/crre"
-    title: "Neitzel, A.J., Storey, N., & Wang, X. (2026). Air Reading: A randomized evaluation of a virtual tutoring model in Louisiana and Texas schools. Center for Research and Reform in Education, Johns Hopkins University. https://education.jhu.edu/crre"
+    resource: "https://eric.ed.gov/?id=ED679064"
+    title: "Neitzel, A.J., Storey, N., & Wang, X. (2026). Air Reading: A randomized evaluation of a virtual tutoring model in Louisiana and Texas schools. Center for Research and Reform in Education, Johns Hopkins University. https://eric.ed.gov/?id=ED679064"
     author: "Neitzel, A.J., Storey, N., & Wang, X."
     q: 2
     i: "?"

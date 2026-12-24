@@ -51,7 +51,7 @@ Thematic analysis of student perceptions, triangulated with usage trace data, fr
 - [Students showed only modest engagement with GenAI functionalities during in-semester use of the feedback tool](modest-in-semester-engagement-genai-feedback-tool.md) — related
 - [In a five-teacher pilot in a 160-student introductory programming course, teachers valued rapid process-level insight and the pilot drove iterative usability improvements](teacher-pilot-thonny-log-visualizer-160-students.md) — related
 - [Middle school students engaged directly and positively with AI-generated rubric feedback, including conversing with the AI](students-engage-positively-with-ai-feedback.md) — reports the opposite
-- [Students value GenAI corrective feedback with rationales and report increased motivation and confidence](genai-corrective-feedback-motivation-benefits.md) — related
+- [Most surveyed translation students say they can use GenAI for corrective feedback on drafts, and about half say it raised their motivation](genai-corrective-feedback-motivation-benefits.md) — related
 - [Business Writing students valued AI feedback for higher-order and sentence-level comments but found it sometimes too general, while appreciating peers' contextual knowledge](business-writing-students-value-ai-feedback-but-find-it-general.md) — related
 - [Students generally hold positive perceptions of the usefulness of self-assessment, but findings across studies are inconclusive](students-generally-positive-but-inconclusive-perceived-usefulness-self-assessment.md) — related
 - [Teachers often believe their feedback is clear and constructive, but students frequently perceive it as insufficiently tailored, actionable, or too grade-focused](teacher-student-feedback-perception-mismatch.md) — related

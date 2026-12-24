@@ -49,5 +49,5 @@ Authors' interpretation of pre-test and control-group cloze performance, citing 
 - [Explicit discourse-markers instruction improved EFL learners' scores on discourse cloze tests requiring them to choose discourse markers](dm-instruction-improves-cohesive-writing.md) — a broader claim this one bears on
 - [Post-test cloze means were 15.01 (control) versus 18.75 (experimental) after DM instruction](dm-posttest-means-15-01-vs-18-75.md) — related
 - [Thai students overuse the causal connective because, a pattern the article attributes to L1 influence](thai-overuse-because-l1-influence.md) — a narrower finding that bears on this claim
-- [L2 writers tend to overuse more discourse connectives than they underuse, and both L1 and L2 students have a limited range of DCs at their disposal](l2-overuse-tendency-limited-dc-range.md) — a broader claim this one bears on
+- [L2 writers overuse more kinds of discourse connectives than they underuse, though Hong Kong and Singaporean students use fewer in total, and all groups draw on a limited range](l2-overuse-tendency-limited-dc-range.md) — a broader claim this one bears on
 - [Schema-based instruction significantly outperformed translation-based instruction on the schema-based cloze posttest while groups were homogeneous at pretest](sbi-outperforms-tbi-sbcmcit-posttest.md) — related

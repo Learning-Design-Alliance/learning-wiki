@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Combined letter name and sound instruction produced greater letter sound gains than number instruction, with a trend over letter sound only instruction
-description: Combined letter name and sound instruction produced greater letter sound gains than number instruction, with a trend over letter sound only instruction
+title: "Combined letter name and sound instruction produced greater letter sound gains than number instruction, with a non-significant trend over letter sound only instruction"
+description: "Combined letter name and sound instruction produced greater letter sound gains than number instruction, with a non-significant trend over letter sound only instruction"
 id: combined-lnls-letter-sound-gains-over-control
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Combined letter name and sound instruction produced greater letter sound gains than number instruction, with a trend over letter sound only instruction
+# Combined letter name and sound instruction produced greater letter sound gains than number instruction, with a non-significant trend over letter sound only instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium

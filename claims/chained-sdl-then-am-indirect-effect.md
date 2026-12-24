@@ -48,5 +48,5 @@ SEM with bias-corrected bootstrap (5,000 resamples) in the two-arm quasi-experim
 ## Related Claims
 - [Self-directed learning ability and autonomous motivation each statistically accounted for part of the flipped classroom's association with self-reported physical activity](sdl-and-am-partially-mediate-fc-pa.md) — related
 - [Correlations among T2 variables support the hypothesized ability-motivation-behavior sequence, with SDL ability positively correlated with autonomous motivation and motivation with physical activity.](t2-correlations-support-ability-motivation-behavior-sequence.md) — related
-- [The flipped classroom significantly increased autonomous learning motivation, the largest motivation-factor gain](flipped-classroom-raises-autonomous-learning-motivation.md) — related
+- [College students in a flipped English class reported higher autonomous learning motivation after four months than a traditionally taught class, the largest gap of four motivation factors](flipped-classroom-raises-autonomous-learning-motivation.md) — related
 - [Condition had a significant direct effect on learning performance, with no significant indirect effect through autonomous motivation or self-efficacy](no-mediation-autonomous-motivation-self-efficacy-learning-gain.md) — related

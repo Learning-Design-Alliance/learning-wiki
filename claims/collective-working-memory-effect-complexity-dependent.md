@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1007/s10648-011-9179-2"
     title: "Fred Paas & John Sweller. (2011). An Evolutionary Upgrade of Cognitive Load Theory: Using the Human Motor System and Collaboration to Support the Learning of Complex Cognitive Tasks. Educ Psychol Rev (2012) 24:27–45. https://doi.org/10.1007/s10648-011-9179-2"
     author: "Fred Paas & John Sweller"
-    q: 3
+    q: 2
     i: "?"
     kind: theoretical
     rigour: 3
@@ -39,7 +39,7 @@ sources:
 
 `q2 i?` For high-complexity tasks, group members learn more efficiently than individual learners, while for low-complexity tasks individual learning is more efficient. [→ Kirschner 2018](#kirschner-2018)
 
-`q3 i?` The collective working memory effect: collaborating learners gain from each other's working memory capacity, and the efficiency advantage of collaboration over individual learning depends on task cognitive load, with an interaction such that collaboration helps under high load and individual learning helps under low load. [→ Fred Paas & John Sweller 2011](#fred-paas-john-sweller-2011)
+`q2 i?` The collective working memory effect: collaborating learners gain from each other's working memory capacity, and the efficiency advantage of collaboration over individual learning depends on task cognitive load, with an interaction such that collaboration helps under high load and individual learning helps under low load. [→ Fred Paas & John Sweller 2011](#fred-paas-john-sweller-2011)
 
 ## Evidence
 
@@ -57,9 +57,9 @@ A theoretically derived hypothesis that the article reports was experimentally c
 
 Fred Paas & John Sweller. (2011). An Evolutionary Upgrade of Cognitive Load Theory: Using the Human Motor System and Collaboration to Support the Learning of Complex Cognitive Tasks. Educ Psychol Rev (2012) 24:27–45. https://doi.org/10.1007/s10648-011-9179-2
 
-`q3 · i?` · `theoretical · r3`
+`q2 · i?` · `theoretical · r3`
 
-Cognitive load experiments comparing group versus individual learning on high- and low-load tasks confirmed the hypothesized interaction: for high-load tasks the benefits of distributing load exceeded coordination costs, while for low-load tasks "inter-individual communication and coordination of information were unnecessary" and individual learners showed higher learning efficiency.
+This narrative review reports, without printing statistics, that experiments by Kirschner et al. comparing group versus individual learning on high- and low-load tasks generally confirmed the hypothesized interaction: for high-load tasks the benefits of distributing load exceeded coordination costs, while for low-load tasks "inter-individual communication and coordination of information were unnecessary" and individual learners showed higher learning efficiency.
 
 > "In general, the results of Kirschner et al. experiments confirmed this interaction hypothesis. For learning tasks imposing a high load, individual learners did not have sufficient processing capacity to successfully process the information."
 

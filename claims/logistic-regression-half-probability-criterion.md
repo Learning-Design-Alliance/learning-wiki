@@ -13,8 +13,8 @@ source_checked: 2026-11-05
 recheck_by: 2015
 sources:
   - id: cook-2012
-    resource: "http://www.ed.gov/about/offices/list/opepd/ppss/index.html"
-    title: "Cook, G., Linquanti, R., Chinen, M., & Jung, H. (2012). National Evaluation of Title III Implementation Supplemental Report—Exploring Approaches to Setting English Language Proficiency Performance Criteria and Monitoring English Learner Progress. American Institutes for Research, Washington, DC. http://www.ed.gov/about/offices/list/opepd/ppss/index.html"
+    resource: "https://eric.ed.gov/?id=ED531979"
+    title: "Cook, G., Linquanti, R., Chinen, M., & Jung, H. (2012). National Evaluation of Title III Implementation Supplemental Report—Exploring Approaches to Setting English Language Proficiency Performance Criteria and Monitoring English Learner Progress. American Institutes for Research, Washington, DC. https://eric.ed.gov/?id=ED531979"
     author: "Cook, G., Linquanti, R., Chinen, M., & Jung, H."
     q: 2
     i: "?"
@@ -39,7 +39,7 @@ Cook, G., Linquanti, R., Chinen, M., & Jung, H. (2012). National Evaluation of T
 
 `q2 · i?` · `associational · r2`
 
-Chapter II's Key Approaches section defines the logistic regression method, noting it "could identify ELP scores for which students have a probability of equal to or greater than 50-50 (0.5) of being proficient on the content assessment." The 0.5 criterion is chosen because ELP assessments are not designed to strongly predict content proficiency.
+Chapter II's Key Approaches section defines the logistic regression method, noting it "could identify ELP scores for which students have a probability of equal to or greater than 50-50 (0.5) of being proficient on the content assessment." The 0.5 criterion is chosen because students at that score are equally likely to reach or miss content proficiency; the authors warn against setting it higher, since ELP assessments are not designed to strongly predict content proficiency.
 
 > "Logistic regression analysis, which estimates the probability of being proficient on academic-content assessments for each ELP score."
 

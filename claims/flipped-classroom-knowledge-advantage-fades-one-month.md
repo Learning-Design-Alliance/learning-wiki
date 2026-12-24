@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The flipped classroom advantage in EBN knowledge disappears by one month after the course
-description: The flipped classroom advantage in EBN knowledge disappears by one month after the course
+title: "Nurses taught evidence-based nursing in a flipped classroom scored higher on knowledge than a lecture group right after the course, but not one month later"
+description: "Nurses taught evidence-based nursing in a flipped classroom scored higher on knowledge than a lecture group right after the course, but not one month later"
 id: flipped-classroom-knowledge-advantage-fades-one-month
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1371/journal.pone.0210606"
     title: "Chu Tsung-Lan, Wang Jeng, Monrouxe Lynn, Sung Yu-Chih, Kuo Chen-li, Ho Lun-Hui, Lin Yueh-E. (2019). The effects of the flipped classroom in teaching evidence based nursing: A quasi-experimental study. PLoS One. https://doi.org/10.1371/journal.pone.0210606"
     author: Chu Tsung-Lan, Wang Jeng, Monrouxe Lynn, Sung Yu-Chih, Kuo Chen-li, Ho Lun-Hui, Lin Yueh-E.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# The flipped classroom advantage in EBN knowledge disappears by one month after the course
+# Nurses taught evidence-based nursing in a flipped classroom scored higher on knowledge than a lecture group right after the course, but not one month later
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` At one-month follow-up, EBN knowledge scores showed no significant difference between the flipped classroom and traditional instruction groups (p = 0.893), with both groups' scores declining from posttest. [→ Chu Tsung-Lan 2019](#chu-tsung-lan-2019)
+`q2 i?` At one-month follow-up, EBN knowledge scores showed no significant difference between the flipped classroom and traditional instruction groups (p = 0.893), with both groups' scores declining from posttest. [→ Chu Tsung-Lan 2019](#chu-tsung-lan-2019)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Chu Tsung-Lan, Wang Jeng, Monrouxe Lynn, Sung Yu-Chih, Kuo Chen-li, Ho Lun-Hui, Lin Yueh-E. (2019). The effects of the flipped classroom in teaching evidence based nursing: A quasi-experimental study. PLoS One. https://doi.org/10.1371/journal.pone.0210606
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-One-month follow-up comparison in the same 151-nurse quasi-experiment. The experimental group's knowledge score dropped from 80.92 to 74.46 while the control group's dropped from 75.07 to 74.89, yielding "no significant differences in both groups."
+One-month follow-up comparison in the same 151-nurse quasi-experiment, where the first 75 nurses to enrol formed the control group and the next 76 the flipped group. The experimental group's knowledge score dropped from 80.92 to 74.46 while the control group's dropped from 75.07 to 74.89, yielding "no significant differences in both groups."
 
 > "However, T2 scores showed no significant differences in both groups (knowledge p = 0.893; self-efficacy p = 0.097) (Table 2)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 has misprints: the pretest knowledge comparison is given as t = 1.96, p = .520 (that t gives about .052, and the GEE baseline group difference is p = .049), and the flipped group's one-month SD of 4.76 is out of line with the others (about 15 to 19). The one-month result itself is supported by the GEE (p = .157).
 
 ## Related Claims
 - [Both flipped classroom and traditional instruction groups improve EBN knowledge and self-efficacy after training, with scores declining by one month](both-groups-improve-then-decline-ebn.md) — a broader claim this one bears on

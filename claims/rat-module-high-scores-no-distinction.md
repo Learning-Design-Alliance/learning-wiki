@@ -46,5 +46,5 @@ Correlational analysis of RAT scores against module highest attained scores. The
 
 ## Related Claims
 - [IRAT scores correlate low-to-moderately and significantly with pharmacy calculations lecture assessment scores](irat-low-moderate-correlation-lecture-assessments.md) — related
-- [TRAT scores correlate only very low-to-low with lecture assessment scores, with significance limited to a few topics](trat-weak-correlation-lecture-assessments.md) — related
+- [TRAT scores mostly correlate weakly with lecture assessment scores, with significant correlations for only two of the eight topics](trat-weak-correlation-lecture-assessments.md) — related
 - [IRAT performance shows a stronger association with final exam performance than TRAT performance does](irat-stronger-final-exam-association-than-trat.md) — related

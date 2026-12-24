@@ -50,5 +50,5 @@ Within the same models, "the math self-concept change scores correlated positive
 ## Related Claims
 - [The COMPASS intervention significantly increases students' belief in the positive interdependence of mathematical and verbal abilities immediately and at follow-ups in both groups](compass-increases-dimensional-comparison-belief.md) — related
 - [The COMPASS intervention significantly increases students' math self-concept immediately after participation in both an intervention group and a waiting-list control group](compass-increases-math-self-concept-immediately.md) — related
-- [The COMPASS intervention significantly increases students' belief in the changeability of abilities immediately and at follow-ups in both groups](compass-increases-temporal-comparison-belief.md) — related
+- [After the COMPASS intervention, students' self-reported belief that they can improve in math rose, and the gain shrank over the following months](compass-increases-temporal-comparison-belief.md) — related
 - [Math self-concept gains from the COMPASS intervention are sustained at three- and six-month follow-ups in Group A, but the three-month gain in waiting-list Group B was not statistically significant](compass-math-self-concept-sustained-follow-ups.md) — related

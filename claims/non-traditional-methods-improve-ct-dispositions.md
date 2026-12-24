@@ -48,7 +48,7 @@ Meta-analysis using random effects model (RevMan 5.2) of eight CCTDI datasets fr
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Commercialized critical thinking measures have limited validity for nursing-specific contextual performance](commercialized-ct-measures-limited-validity.md) — related
+- [Authors of a nursing education meta-analysis argue that the CCTDI and CCTST capture only part of critical thinking and cannot show how students reason in specific patient situations](commercialized-ct-measures-limited-validity.md) — related
 - [Concept mapping is effective in improving critical thinking, while problem-based learning is not significantly effective](concept-mapping-effective-pbl-not-significant.md) — reports the opposite
 - [CCTDI subscale improvements favour non-traditional methods on six of seven dispositions, with maturity not reaching significance](cctdi-subscales-favour-non-traditional-methods.md) — a narrower finding that bears on this claim
 - [Non-traditional teaching methods significantly improve critical thinking skills in nursing students compared to control groups](non-traditional-methods-improve-ct-skills.md) — related

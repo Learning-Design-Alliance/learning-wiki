@@ -24,7 +24,7 @@ A 17-item multiple-choice chemistry achievement test developed by Kingir (2013) 
 ### Claims
 
 - [Non-traditional letter writing improved 9th graders' conceptual understanding of a chemistry mixture unit more than traditional writing, with a small effect](../claims/non-traditional-writing-beats-traditional-writing-mixture-understanding.md) [+M] (understanding measured with the MAT)
-- [Writing to younger students produced better mixture understanding than writing to the teacher, while younger-student and peer audiences did not differ](../claims/younger-audience-beats-teacher-audience-posttest.md) [+M]
+- [Students who wrote to younger students scored higher on a mixture test than students who wrote to the teacher, while younger-student and peer audiences did not differ](../claims/younger-audience-beats-teacher-audience-posttest.md) [+M]
 
 ## Related Products and Programmes
 

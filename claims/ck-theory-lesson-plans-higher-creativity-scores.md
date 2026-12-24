@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.29333/iji.2019.12446a"
     title: "Suacamram, M. (2019). Using the C-K theory to develop student's creativity: A Case Study of Creative University. International Journal of Instruction, 12(4), 719-732. https://doi.org/10.29333/iji.2019.12446a"
     author: Suacamram, M.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Student group 1, taught with C-K theory, obtained higher mean scores of creativity in assignments 1-5 than student group 2, who were not taught C-K theory. [→ Suacamram 2019](#suacamram-2019)
+`q2 i?` Student group 1, taught with C-K theory, obtained higher mean scores of creativity in assignments 1-5 than student group 2, who were not taught C-K theory. [→ Suacamram 2019](#suacamram-2019)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Suacamram, M. (2019). Using the C-K theory to develop student's creativity: A Case Study of Creative University. International Journal of Instruction, 12(4), 719-732. https://doi.org/10.29333/iji.2019.12446a
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-A pretest-posttest control group design compared 14 students taught with C-K theory lesson plans against 11 students taught with regular lesson plans. Repeated measures analysis showed "significant difference in their creativity development (F = 15.462 P = 0.001)".
+A pretest-posttest control group design compared 14 students taught with C-K theory lesson plans against 11 students taught with regular lesson plans; the article does not say how students came to be in each group. Experts rated the creativity of five course assignments with a rubric. Repeated measures analysis showed "significant difference in their creativity development (F = 15.462 P = 0.001)".
 
 > "The student groups demonstrated significant difference in their creativity development (F = 15.462 P = 0.001) To conclude, the students who were taught the C-K theory were able to achieve higher scores in all of the five assignments than those whose weren't taught the C-K theory."
 

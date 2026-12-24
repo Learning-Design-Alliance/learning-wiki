@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Digital-poster production improved EFL college students' engagement more than regular instruction over 12 weeks"
-description: "Digital-poster production improved EFL college students' engagement more than regular instruction over 12 weeks"
+title: "Digital-poster production raised EFL college students' self-reported engagement more than regular instruction over 12 weeks"
+description: "Digital-poster production raised EFL college students' self-reported engagement more than regular instruction over 12 weeks"
 id: digital-posters-improve-efl-engagement
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Digital-poster production improved EFL college students' engagement more than regular instruction over 12 weeks
+# Digital-poster production raised EFL college students' self-reported engagement more than regular instruction over 12 weeks
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Third-year EFL students who created digital posters scored significantly higher on a student engagement posttest than controls (U = 57.00, p < 0.05). [→ Samah Zakareya Ahmad 2019](#samah-zakareya-ahmad-2019)
+`q3 i?` Third-year EFL students who created digital posters scored significantly higher on a self-report engagement questionnaire at posttest than controls (U = 57.00, p < 0.05). [→ Samah Zakareya Ahmad 2019](#samah-zakareya-ahmad-2019)
 
 ## Evidence
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Colleagues, not coaches, were teachers' main source of technology support, and over a third of post-survey respondents reported no support"
-description: "Colleagues, not coaches, were teachers' main source of technology support, and over a third of post-survey respondents reported no support"
+title: "Colleagues, not coaches, were Puerto Rico teachers' main source of technology support, and over a third of post-survey respondents reported no support"
+description: "Colleagues, not coaches, were Puerto Rico teachers' main source of technology support, and over a third of post-survey respondents reported no support"
 id: pr-colleagues-main-support-coaches-rare
 status: review
 generated:
@@ -14,13 +14,13 @@ sources:
     resource: "https://digitalpromise.dspacedirect.org/items/bcbf5887-7cf2-48be-b776-c19cb5ef979f"
     title: "Carol Lopez, Odelia Younge. (2021). Creating Conditions for Powerful Technology Use: Teachers' Technology Journey in Puerto Rico. Digital Promise. https://digitalpromise.dspacedirect.org/items/bcbf5887-7cf2-48be-b776-c19cb5ef979f"
     author: Carol Lopez, Odelia Younge
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Colleagues, not coaches, were teachers' main source of technology support, and over a third of post-survey respondents reported no support
+# Colleagues, not coaches, were Puerto Rico teachers' main source of technology support, and over a third of post-survey respondents reported no support
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Across pre-, mid-, and post-surveys, the large majority of educators reported colleague support for technology use while a very small percentage reported coach support, and more than a third of post-survey teachers reported receiving no support at all. [→ Carol Lopez 2021](#carol-lopez-2021)
+`q1 i?` Across pre-, mid-, and post-surveys, the large majority of educators reported colleague support for technology use while a very small percentage reported coach support, and more than a third of post-survey teachers reported receiving no support at all. [→ Carol Lopez 2021](#carol-lopez-2021)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Carol Lopez, Odelia Younge. (2021). Creating Conditions for Powerful Technology Use: Teachers' Technology Journey in Puerto Rico. Digital Promise. https://digitalpromise.dspacedirect.org/items/bcbf5887-7cf2-48be-b776-c19cb5ef979f
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Aggregated survey data from the larger educator group found "more than a third of teachers in the post-survey still indicated that they do not receive any support in technology use in the classroom"; more than half of pre-survey educators indicated support from fellow teachers, while a very small percentage reported coaches.
 

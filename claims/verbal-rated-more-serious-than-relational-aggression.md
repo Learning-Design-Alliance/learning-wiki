@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "More teachers rate verbal aggression as serious (38.6%) than rate relational aggression as very serious (23.8%)"
-description: "More teachers rate verbal aggression as serious (38.6%) than rate relational aggression as very serious (23.8%)"
+title: "Teachers rated relational aggression as less serious than physical and verbal aggression in bullying vignettes"
+description: "Teachers rated relational aggression as less serious than physical and verbal aggression in bullying vignettes"
 id: verbal-rated-more-serious-than-relational-aggression
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# More teachers rate verbal aggression as serious (38.6%) than rate relational aggression as very serious (23.8%)
+# Teachers rated relational aggression as less serious than physical and verbal aggression in bullying vignettes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · recheck by 2026: baselines and conditions change
 
 ## Subclaims
-`q2 i?` In the preliminary analysis, a larger share of teachers perceived verbal aggression as serious than perceived relational aggression as very serious. [→ Grădinariu 2021](#gradinariu-2021)
+`q2 i?` In the preliminary analysis, teachers perceived relational aggression as less serious than physical and verbal aggression; no test of the difference is reported. [→ Grădinariu 2021](#gradinariu-2021)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Grădinariu, T., & Assante, G. M. (2021). An Exploratory Factor Analysis and Rel
 
 `q2 · i?` · `associational · r1`
 
-Descriptive preliminary analysis of the 322-teacher sample reported in the Results section. The article also states that high school teachers perceive relational aggression as less serious than physical and verbal aggression; the two percentages use different severity anchors, so the contrast is descriptive only.
+Descriptive preliminary analysis of the 322-teacher sample reported in the Results section. The article states that teachers (called high school teachers in this passage, middle school teachers in the methods) perceive relational aggression as less serious than physical and verbal aggression. The two percentages it prints use different severity levels, so they cannot be compared with each other.
 
 > "38.6% (N = 126) of teachers perceive verbal aggression as serious, while 23.8% of them perceive relational aggression as very serious."
 
@@ -46,5 +46,5 @@ Descriptive preliminary analysis of the 322-teacher sample reported in the Resul
 
 
 ## Related Claims
-- [Teachers' perceived severity of bullying predicts their likelihood of reacting to incidents of aggression](perceived-severity-predicts-teacher-reaction.md) — related
+- [The more serious teachers judged bullying vignettes to be, the more likely they said they would respond](perceived-severity-predicts-teacher-reaction.md) — related
 - [Well-being is more strongly related to verbal and particularly relational victimization than to physical victimization](well-being-more-tied-to-relational-verbal-victimization.md) — related

@@ -103,7 +103,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Pre-service teachers' mean grade rose from 6.93 to 7.54 of 10 in a flipped STEM course using an online formative assessment interface, with no comparison-group result reported](../claims/formative-assessment-interface-increased-pst-performance.md) [+M]
 - [Instructional changes from automated feedback emerge with delay, peaking in week 3 of the five-week course](../claims/feedback-effects-emerge-by-week-three.md) [~M]
 - [In 23 interviews, students generally said the digital tutor supported their learning](../claims/qualitative-interviews-support-learning-support.md) [+M]
-- [Students predominantly used iterative formative feedback (Evaluate My Work) over more solution-revealing tools, with participation declining across assignment problems](../claims/evaluate-my-work-dominant-formative-usage.md) [~M]
+- [In one optional extra-credit physics assignment, students used iterative feedback (Evaluate My Work) far more than solution-revealing tools, and participation fell across the problems](../claims/evaluate-my-work-dominant-formative-usage.md) [~M]
 - [Students rated QuILTs highly effective and 10 of 12 preferred completing them in class rather than as homework](../claims/quilt-student-survey-effectiveness.md) [~M]
 
 ## Related Patterns

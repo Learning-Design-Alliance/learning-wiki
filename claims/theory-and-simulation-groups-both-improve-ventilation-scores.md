@@ -65,5 +65,5 @@ Mann-Whitney comparison of score progression between the two intervention groups
 
 ## Related Claims
 - [Senior pulmonology residents score higher than junior residents on ventilatory management knowledge at baseline](senior-residents-higher-baseline-ventilation-scores.md) — related
-- [Simulation was associated with significant score gains in all three respiratory modalities, whereas theory-only training left mechanical ventilation gains limited](simulation-benefits-mechanical-ventilation-skills-most.md) — reports the opposite
-- [Simulation-based training appears to reduce the junior-senior performance gap, which persisted after theory-only training but was no longer significant after simulation](simulation-reduces-junior-senior-performance-gap.md) — related
+- [In a 17-resident pilot, knowledge scores for mechanical ventilation rose significantly after theory plus simulation but not after theory alone, though overall gains did not differ between groups](simulation-benefits-mechanical-ventilation-skills-most.md) — reports the opposite
+- [In a 17-resident pilot, seniors still outscored juniors significantly after theory-only training but not after added simulation, though juniors’ gains did not differ between the two groups](simulation-reduces-junior-senior-performance-gap.md) — related

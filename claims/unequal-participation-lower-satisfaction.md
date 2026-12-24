@@ -50,7 +50,7 @@ Spearman correlations between group-level gini coefficient and group-mean satisf
 
 - [Neither a group awareness tool alone nor combined with adaptive prompts significantly changed the equality of participation in university online collaboration](gat-prompt-no-significant-equal-participation-effect.md)
 - [Engineering groups' talk was spread across four problem-solving processes closer to a predetermined ideal on a scaffolded ill-structured task than on a later non-scaffolded one](scaffolds-lower-gini-cps-process-distribution.md) — related
-- [Tentative evidence that groups receiving the collaboration support more often achieved near-equal participation, since most groups failing the gini criterion were controls](tentative-support-equal-participation.md) — related
+- [A group awareness tool, with or without adaptive prompts, did not significantly change how evenly online groups participated](tentative-support-equal-participation.md) — related
 - [Participation within teams was fairly equal in all conditions, with Gini coefficients close to zero and no significant between-condition differences](equal-participation-across-collaboration-conditions.md) — related
 - [Perceived satisfaction correlates strongly and negatively with work imbalance (Gini index), and willingness to collaborate again correlates with group productivity](satisfaction-gini-correlation.md) — possibly the same claim (merge candidate)
 - [Courses with higher posting participation show more subgroups and more unequal communication than expected by chance, while high-interactivity courses show more equal participation](participation-unequal-communication-interactivity-equal.md) — related

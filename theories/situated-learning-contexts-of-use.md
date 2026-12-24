@@ -38,7 +38,7 @@ Situated learning is defined as "the notion of learning knowledge and skills in 
 
 ### Claims
 
-- [Learning in multiple contexts and generalizing across them makes knowledge both specific and general, addressing why transfer is difficult](../claims/multiple-contexts-generalization-transfer.md) [~W]
+- [Collins argues that teaching in multiple contexts and generalizing across them makes knowledge both specific and general, and so easier to transfer](../claims/multiple-contexts-generalization-transfer.md) [~W]
 
 ## Related Theories
 

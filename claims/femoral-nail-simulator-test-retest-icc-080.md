@@ -48,7 +48,6 @@ Reliability analysis of participants' last 2 simulator trials using the 2-way mi
 ## Related Claims
 - [Experts outperform novices on the TraumaVision short antegrade femoral nail simulator plateau test, supporting validity evidence for relations to other variables](experts-outperform-novices-femoral-nail-simulator-plateau-score.md) — related
 - [The simulator's composite score shows good test–retest reliability (ICC = 0.82) and stable performance across two sessions](ivr-fluoroscopy-test-retest-reliability-icc-082.md) — related
-- [The CRCDCS demonstrated satisfactory internal consistency (α = 0.876; ω = 0.861) and test–retest reliability (ICC = 0.85, 95% CI: 0.82–0.91).](crcdc-reliability-alpha-omega-icc.md) — related
 - [The DKSCQ-N demonstrates high internal consistency (Cronbach's α = 0.906) and excellent test-retest stability (ICC = 0.829) over two weeks.](dkscqn-reliability-alpha-icc.md) — related
 - [The Clinical Simulation Learning Leadership and Teamwork Scale, a self-administered questionnaire for nursing students, gave highly stable scores over a 15-day test–retest interval (ICC 0.991)](csl-lts-temporal-stability-icc.md) — related
 - [The Brazilian Portuguese PEACE-Q (PEACE-Q Br) shows acceptable internal consistency (KR-20 = 0.60) and moderate test-retest reliability (ICC = 0.71) among medical residents](peace-q-br-acceptable-consistency-moderate-reliability.md) — related

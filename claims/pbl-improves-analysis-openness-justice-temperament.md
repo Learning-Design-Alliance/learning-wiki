@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PBL teaching significantly improves the critical thinking temperament dimensions of analysis, openness and justice in English-major sophomores
-description: PBL teaching significantly improves the critical thinking temperament dimensions of analysis, openness and justice in English-major sophomores
+title: "English-major sophomores taught with PBL for 12 weeks rated themselves higher on the critical thinking dispositions of analysis, openness and justice than a conventionally taught class did"
+description: "English-major sophomores taught with PBL for 12 weeks rated themselves higher on the critical thinking dispositions of analysis, openness and justice than a conventionally taught class did"
 id: pbl-improves-analysis-openness-justice-temperament
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# PBL teaching significantly improves the critical thinking temperament dimensions of analysis, openness and justice in English-major sophomores
+# English-major sophomores taught with PBL for 12 weeks rated themselves higher on the critical thinking dispositions of analysis, openness and justice than a conventionally taught class did
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After 12 weeks of PBL teaching, the experimental group showed significant pre-post differences in analysis, openness and justice temperament dimensions, while the control group showed no significant differences. [→ Zhou 2018](#zhou-2018)
+`q2 i?` After 12 weeks of PBL teaching, the PBL class rated itself significantly higher than the conventionally taught class on analysis, openness and justice, but not on curiosity, tenacity, confidence, truth-seeking or maturity. [→ Zhou 2018](#zhou-2018)
 
 ## Evidence
 
@@ -38,18 +38,18 @@ Zhen Zhou. (2018). An Empirical Study on the Influence of PBL Teaching Model on 
 
 `q2 · i?` · `causal · r1`
 
-Paired samples T test of the experimental group before and after the 12-week PBL experiment, reported in Table 3. The article reports that for analysis, openness and justice the significance values are "less than .05, which means that there are significant differences"; no effect size is printed.
+Two sophomore classes, one taught with PBL (35 students) and one conventionally (39 students), filled in a Likert questionnaire about their own dispositions before and after 12 weeks. The paired samples T test of the PBL class is reported in Table 3 and the comparison of the two classes in Table 4. The article reports that for analysis, openness and justice the significance values are "less than .05, which means that there are significant differences"; no effect size is printed. The t values printed in Table 3 for these three dimensions (.721 to 1.023) do not agree with their p values.
 
 > "In the analysis, the values of openness and justice are less than .05, which means that there are significant differences. The experimental group was taught by the PBL teaching model, and the three critical thinking temperaments are significantly promoted."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 prints statistics that cannot be right: t = .721 with p = .013, t = 1.023 with p = .025, and t = -8.132 with p = .053 for 35 students. "Interpretation" also appears twice with different results. The between-class t values in Table 4 are possible but their p values are also inexact.
 
 ## Learner Variables
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
-- [PBL teaching significantly improves the critical thinking skills of analysis and interpretation in English-major sophomores](pbl-improves-analysis-interpretation-skills.md) — related
+- [English-major sophomores taught with PBL for 12 weeks rated their own analysis and interpretation skills higher than a conventionally taught class did](pbl-improves-analysis-interpretation-skills.md) — related
 - [Post-test comparison shows the PBL group significantly outperformed the control group on analysis, openness and justice temperaments and analysis and interpretation skills](pbl-posttest-group-differences.md) — related
 - [Traditional classroom teaching showed no significant improvement in students' critical thinking ability over the same period](traditional-teaching-no-critical-thinking-gain.md) — related
 - [PBL teaching did not significantly improve students' CET4 English scores compared with traditional teaching](pbl-no-effect-english-scores.md) — related

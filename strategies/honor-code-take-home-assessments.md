@@ -39,9 +39,9 @@ The article describes making daily assessments available on the faculty member's
 
 ## Claims
 
-- [Replacing daily homework with daily assessments improved course grade distributions in principles of financial accounting](../claims/daily-assessments-improved-course-grades.md) [+W]
-- [Daily assessments improved final exam performance on five of eight topics](../claims/daily-assessments-improved-final-exam-topics.md) [+W]
-- [Daily assessments increased satisfactory completion rates compared to daily homework](../claims/daily-assessments-increased-satisfactory-completion.md) [+W]
+- [Accounting students who took daily assessments had a higher share of A, B and C grades than students of the previous three years who had daily homework](../claims/daily-assessments-improved-course-grades.md) [+W]
+- [Accounting students given daily assessments scored higher than the previous year's students on five of eight final exam topics and lower on two](../claims/daily-assessments-improved-final-exam-topics.md) [+W]
+- [A higher share of accounting students passed with a C or better in the year with daily assessments (82.7%) than in the previous three years with daily homework (70.2%)](../claims/daily-assessments-increased-satisfactory-completion.md) [+W]
 
 ## Related Strategies
 

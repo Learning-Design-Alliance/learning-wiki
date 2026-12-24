@@ -45,5 +45,5 @@ Finding reported from the Lund et al. (2007) study of semiotically structured ar
 
 
 ## Related Claims
-- [More controversial, unresolved AI-coder debates produce higher discussion-prompted coding accuracy, while compromising and collaborating modes reduce it](claim-controversial-debates-improve-discussion-prompted-accuracy.md) — related
+- [AI-coder debates that were longer and less often resolved went with higher discussion-prompted coding accuracy, while compromising and collaborating discussions went with lower accuracy](claim-controversial-debates-improve-discussion-prompted-accuracy.md) — related
 - [Effects of pedagogical debate on students' viewpoints differ between scientific and socio-scientific domains](debate-viewpoint-change-domain-differentiated.md) — related

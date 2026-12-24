@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Notification-hidden students showed longer average phone-use duration and no performance difference versus notification-revealed students
-description: Notification-hidden students showed longer average phone-use duration and no performance difference versus notification-revealed students
+title: "Hiding phone notifications made no significant difference to quiz performance or to how long each phone use lasted"
+description: "Hiding phone notifications made no significant difference to quiz performance or to how long each phone use lasted"
 id: no-performance-difference-notification-settings
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Notification-hidden students showed longer average phone-use duration and no performance difference versus notification-revealed students
+# Hiding phone notifications made no significant difference to quiz performance or to how long each phone use lasted
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The NH group showed longer APUD than the NR group, but the difference was not significant (d = −0.290, p = .095). [→ Liao 2026](#liao-2026)
+`q3 i?` Average time per phone use did not differ significantly between the notification-hidden (NH) and notification-revealed (NR) groups (d = −0.290, p = .095). [→ Liao 2026](#liao-2026)
 `q3 i?` Learning performance did not differ significantly between the NR and NH groups (d = −0.185, p = .399). [→ Liao 2026 (2)](#liao-2026-2)
 
 ## Evidence

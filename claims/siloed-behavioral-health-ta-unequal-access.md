@@ -63,7 +63,7 @@ A COE leader interviewed for the project stated that "There should be equitable 
 
 
 ## Related Claims
-- [A facilitated Community of Practice helped isolated state American Indian Education Directors build relationships that broke down silos and combated professional isolation](cop-relationships-combat-aie-director-isolation.md) — related
+- [State American Indian Education Directors described a facilitated Community of Practice as a space to build relationships, break down silos and combat the isolation of their roles](cop-relationships-combat-aie-director-isolation.md) — related
 - [LEAs' technical assistance needs for school-based behavioral health span care coordination, sustainability, infrastructure, and services for students](lea-ta-needs-four-categories-school-behavioral-health.md) — related
 - [No readily accessible sources of rigorous evidence exist for most ed-tech products](no-rigorous-evidence-ed-tech-products.md) — related
 - [Leveraging pre-existing networks or hubs may support greater potential for long-term sustainability of cross-sector reform](preexisting-networks-support-sustainability.md) — related

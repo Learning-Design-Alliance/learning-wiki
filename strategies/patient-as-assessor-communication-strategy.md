@@ -39,7 +39,6 @@ The article recommends using the patient as the assessor of communication skills
 ## Claims
 
 - [SP assessors detect communication details that examiners neglect, such as interruptions and lack of empathy](../claims/sps-detect-communication-details-examiners-neglect.md) [+W]
-- [SP ratings and blinded third-party rater consensus show moderate-to-strong agreement](../claims/sp-tp-rater-agreement-moderate-strong.md) [+M]
 - [Simulated patients failed more students than physician examiners in three stations, and inter-rater kappa was mostly non-significant](../claims/virtual-osce-sp-failures-kappa.md) [-W]
 - [Examiner and standardized-patient evaluations in an OSCE were blinded and internally consistent, supporting the validity of the attitude assessment](../claims/blinded-osce-examiner-sp-assessment-validity.md) [+W]
 

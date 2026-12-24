@@ -47,4 +47,4 @@ ANCOVA on the 12-item knowledge test about showroom 1 (M = 7.36, SD = 1.70 of 12
 ## Related Claims
 - [Haptic exploration of real objects improves long-term recall of those objects three weeks later, with vision-and-haptics outperforming only-vision](haptic-object-recall-advantage-followup.md) — related
 - [Touching or seeing real objects improves immediate free recall of those objects compared with no objects](haptic-object-recall-advantage-immediate.md) — related
-- [The immediate knowledge advantage for vision over touch-only does not persist at three-week follow-up](knowledge-showroom1-no-followup-effect.md) — related
+- [Visitors who could see exhibition objects scored higher on a knowledge test right after the visit than visitors who could only touch them; whether the advantage lasted three weeks is unclear](knowledge-showroom1-no-followup-effect.md) — related

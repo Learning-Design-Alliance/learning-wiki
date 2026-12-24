@@ -45,5 +45,5 @@ The review reports that "the inclusion of students in the design of online simul
 
 
 ## Related Claims
-- [Participatory design yields teacher ownership but carries tradeoffs and omits the learner](participatory-design-ownership-tradeoffs.md) — related
+- [Participatory design may give teachers more ownership, but a commentary warns that it costs time and energy, may blind teacher-designers to users' problems, and needs direct student participation](participatory-design-ownership-tradeoffs.md) — related
 - [User-centered and participatory AIEd approaches engage users mainly in early design, limiting recognition of FATE issues arising in use](participatory-design-limits-fate-in-use.md) — related

@@ -46,7 +46,7 @@ Pairwise comparison in the same quasi-experimental study between the computer-ba
 
 ## Related Claims
 - [Simulation-based interprofessional education combining medical movies, MOOCs, 3D simulation, and co-debriefing significantly improves TeamSTEPPS team performance versus 3D simulation without preparation or debriefing](multimodal-simbie-codebriefing-improves-teamstepps-performance.md) — related
-- [ER-VIPE with co-debriefing significantly lowered burnout relative to computer-based SIMBIE without debriefing, while the VR-based ER-VIPE arm showed no significant burnout differences](ervipe-burnout-reduction-versus-control.md) — related
+- [Health professions students who had a film, an online course and computer simulation with co-debriefing reported lower burnout at follow-up than those who had the simulation alone, while the virtual reality version did not differ from the simulation alone](ervipe-burnout-reduction-versus-control.md) — related
 - [A mixed-methods study of orthodontic residents found no significant difference in overall performance across 2D, 3D, and VR surgical simulations, with residents ready to adopt VR](residents-performance-2d-3d-vr-no-difference.md) — related
 - [Immersive and non-immersive VR video formats showed no significant difference in learning success for clinical procedures, though immersive VR was rated more positively](immersive-vs-non-immersive-vr-no-learning-difference.md) — related
 - [Surgeons who completed immersive VR TeamSTEPPS training showed statistically significant improvements in 90% (18/20) of observed TENTS safety behaviors compared with untrained surgeons](vr-teamstepps-training-improves-tents-safety-behaviors.md) — related

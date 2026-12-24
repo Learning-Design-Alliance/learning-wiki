@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The deterministic reflection gate reliably distinguished low-effort defenses from substantive ones during validation, coaching filler answers rather than unlocking
-description: The deterministic reflection gate reliably distinguished low-effort defenses from substantive ones during validation, coaching filler answers rather than unlocking
+title: "In the developers' own testing with sample essays, a rule-based reflection gate coached filler answers and unlocked guidance only for reasoned defenses"
+description: "In the developers' own testing with sample essays, a rule-based reflection gate coached filler answers and unlocked guidance only for reasoned defenses"
 id: reflection-gate-distinguishes-low-effort-defenses
 status: review
 generated:
@@ -16,20 +16,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2605.05598"
     title: "Ran Bi, Shiyao Wei, Yuanyiyi Zhou. (2026). Prober.ai: Gated Inquiry-Based Feedback via LLM-Constrained Personas for Argumentative Writing Development. https://arxiv.org/abs/2605.05598 [doi:10.48550/arxiv.2605.05598](https://doi.org/10.48550/arxiv.2605.05598)"
     author: Ran Bi, Shiyao Wei, Yuanyiyi Zhou
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# The deterministic reflection gate reliably distinguished low-effort defenses from substantive ones during validation, coaching filler answers rather than unlocking
+# In the developers' own testing with sample essays, a rule-based reflection gate coached filler answers and unlocked guidance only for reasoned defenses
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Filler and one-word answers were coached rather than answered, while defenses containing genuine reasoning engaging the specific question unlocked guidance. [→ Ran Bi 2026](#ran-bi-2026)
+`q1 i?` In developer testing, filler and one-word answers were coached rather than answered, while defenses containing genuine reasoning engaging the specific question unlocked guidance. [→ Ran Bi 2026](#ran-bi-2026)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Ran Bi, Shiyao Wei, Yuanyiyi Zhou. (2026). Prober.ai: Gated Inquiry-Based Feedback via LLM-Constrained Personas for Argumentative Writing Development. https://arxiv.org/abs/2605.05598 [doi:10.48550/arxiv.2605.05598](https://doi.org/10.48550/arxiv.2605.05598)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Functional validation observation of the two-layer gate. Because the first assessment layer is deterministic, the authors note this behavior "is reproducible and testable without a model call." No student-participant data was collected.
+The developers' observation of the two-layer gate during iterative testing with sample essays; no counts or error rates are reported. The first layer checks for filler, a minimum of 18 words, reasoning markers and overlap with the question. Because the first assessment layer is deterministic, the authors note this behavior "is reproducible and testable without a model call." No student-participant data was collected.
 
 > "The reflection gate reliably distinguished low-effort defenses from substantive ones: filler and one-word answers were coached rather than answered, while defenses that contained genuine reasoning engaging the specific question unlocked guidance."
 

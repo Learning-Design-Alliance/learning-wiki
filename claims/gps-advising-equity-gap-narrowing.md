@@ -45,7 +45,7 @@ The paper's review of the GPS Advising deployment, which tracks more than 40,000
 
 
 ## Related Claims
-- [A fixed-threshold sequential risk policy concentrated persistent-failure alerts within restricted alert budgets](sequential-risk-policy-concentrates-failures.md) — related
+- [Risk-ranked alerts picked out persistent programming failures more precisely than alerting on every failure, but at a 20% alert budget a simple count of consecutive failures caught more](sequential-risk-policy-concentrates-failures.md) — related
 - [Graduation rates improved for all racial, ethnic, and economic groups, but racial and ethnic gaps increased while gender, poverty, and disability gaps declined](graduation-gaps-racial-widened-others-narrowed.md) — related
 - [Gains in sophomore performance were unequal: about one in five Latino and Black young men were off-track at the end of sophomore year](sophomore-gains-unequal-by-race-gender.md) — related
 - [College completion among immediate enrollees in the CPS class of 2015 shows large race/ethnicity and gender gaps, with fewer than a third of Black and Latino young men completing a bachelor's degree](cps-college-completion-race-gender-gaps.md) — related

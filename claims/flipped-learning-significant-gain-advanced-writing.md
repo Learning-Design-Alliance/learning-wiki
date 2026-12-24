@@ -47,7 +47,7 @@ One-group pre-post test design for the second experimental group (n=33) in the A
 ## Related Claims
 - [Female English majors showed a statistically significant pre-to-post achievement gain in the Teaching English Language course under flipped learning](flipped-learning-significant-gain-teaching-english-course.md) — related
 - [Post-test achievement did not differ significantly between the two flipped course groups](no-posttest-difference-between-flipped-course-groups.md) — related
-- [Experimental-group students' achievement scores rose significantly from pre-test to post-test under the flipped classroom strategy](fcrs-pre-post-achievement-gain.md) — a broader claim this one bears on
+- [Students in a flipped classroom section scored higher on an achievement test after the course than before it, and higher than a traditionally taught section](fcrs-pre-post-achievement-gain.md) — a broader claim this one bears on
 - [Students taught by a teacher with no flipped-learning experience showed statistically significant improvements in EFL composition writing proficiency over a 15-week flipped course](flipped-learning-significant-writing-gains-nfe-group.md) — related
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Flipped classroom grammar students scored higher on the post-test than traditional-class students, but the difference was not statistically significant](flipped-classroom-grammar-posttest-not-significant-saudi-secondary.md) — related

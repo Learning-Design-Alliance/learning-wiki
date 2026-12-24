@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI-generated OPTION-12 ratings agree strongly with human expert ratings of shared decision-making performance in AI-simulated consultations
-description: AI-generated OPTION-12 ratings agree strongly with human expert ratings of shared decision-making performance in AI-simulated consultations
+title: "AI-generated OPTION-12 ratings of shared decision-making in AI-simulated consultations agree strongly with one human expert's ratings but run slightly higher"
+description: "AI-generated OPTION-12 ratings of shared decision-making in AI-simulated consultations agree strongly with one human expert's ratings but run slightly higher"
 id: ai-human-option12-agreement-feasibility
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.2196/100467"
     title: "Herschbach L, Festl-Wietek T, Sonanini A, Holderried F, Albrecht T, Herrmann B, Herrmann-Werner A. (2026). AI-Simulated Patients for Training Shared Decision-Making: Feasibility Study in Medical Education. JMIR Medical Education. https://doi.org/10.2196/100467"
     author: Herschbach L, Festl-Wietek T, Sonanini A, Holderried F, Albrecht T, Herrmann B, Herrmann-Werner A.
-    q: 3
+    q: 2
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# AI-generated OPTION-12 ratings agree strongly with human expert ratings of shared decision-making performance in AI-simulated consultations
+# AI-generated OPTION-12 ratings of shared decision-making in AI-simulated consultations agree strongly with one human expert's ratings but run slightly higher
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Agreement between AI-generated and human OPTION-12 total scores was strong (ICC=0.86), with a strong positive correlation (r=0.88), though AI ratings were systematically higher. [→ Herschbach L 2026](#herschbach-l-2026)
+`q2 i?` Agreement between AI-generated and human OPTION-12 total scores was strong (ICC=0.86), with a strong positive correlation (r=0.88), though AI ratings were systematically higher (mean 25.21 vs 23.21) and the two totals matched exactly in only 6 of 61 cases. [→ Herschbach L 2026](#herschbach-l-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Herschbach L, Festl-Wietek T, Sonanini A, Holderried F, Albrecht T, Herrmann B, Herrmann-Werner A. (2026). AI-Simulated Patients for Training Shared Decision-Making: Feasibility Study in Medical Education. JMIR Medical Education. https://doi.org/10.2196/100467
 
-`q3 · i?` · `design · r2`
+`q2 · i?` · `design · r2`
 
 Validation analysis of 61 chats from the preregistered feasibility study, comparing AI (GPT-5) OPTION-12 ratings with one blinded human expert rater. The article reports "strong agreement between the AI and the human rater for the total score (ICC=0.86" and a correlation of r=0.88, with exact agreement in only 9.84% (6/61) of cases.
 

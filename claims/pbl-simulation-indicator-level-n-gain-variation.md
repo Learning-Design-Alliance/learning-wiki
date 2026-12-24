@@ -47,5 +47,5 @@ Descriptive indicator-level N-gain analysis (Table 5) for the PBL-with-simulatio
 ## Related Claims
 - [Normalized gains were highest in the PBL-with-simulation group (56% problem-solving, 68% creative thinking) and lowest in the conventional group](pbl-simulation-highest-n-gain-improvement.md) — related
 - [In the same RCT, PBL combined with virtual simulation produced significantly higher practical operation scores than lecture-based teaching (86.28 ± 3.18 vs. 76.52 ± 3.39, p < 0.01)](pbl-virtual-simulation-higher-practical-operation-trauma-orthopedics.md) — related
-- [Within the CREACT group, flexibility and originality improved significantly while fluency and elaboration did not](creact-experimental-subcomponent-mixed-gains.md) — related
+- [Seventh graders taught ecosystem topics with the creative reversal act scored higher on flexibility and originality after the unit than before, while fluency and elaboration did not change significantly](creact-experimental-subcomponent-mixed-gains.md) — related
 - [CREACT groups outperformed control groups on all four TTCT subcomponents (fluency, flexibility, originality, elaboration)](creact-between-group-subcomponents-significant.md) — related

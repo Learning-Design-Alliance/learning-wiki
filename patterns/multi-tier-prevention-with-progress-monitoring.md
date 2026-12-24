@@ -101,7 +101,7 @@ This pattern is scoped to academic skill development across a course or year. Mo
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Within their jurisdiction, teachers describe a four-step escalation ladder: teach the whole class, watch and take note, talk one-on-one, and refer](../claims/teacher-intervention-escalation-ladder.md) [~M]
-- [Universal screening data from full-implementation schools show average fall-to-spring gains in reading and math, largest in kindergarten](../claims/kansas-mtss-screening-gains-full-implementation.md) [~M]
+- [In a sample of Kansas schools fully implementing MTSS, the share of students at benchmark on reading and math screening rose from fall to spring in 2013/2014, most in kindergarten, with no comparison schools](../claims/kansas-mtss-screening-gains-full-implementation.md) [~M]
 
 ## Related Patterns
 - [Positive Behavioral Interventions And Supports](positive-behavioral-interventions-and-supports.md): the tiered framework for behaviour; this pattern tiers academic skill support by screening and progress data.

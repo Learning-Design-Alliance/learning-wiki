@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Providers identified learning materials, mentorship, practice, staff rotation, ongoing training, and equipment availability as factors influencing retention
-description: Providers identified learning materials, mentorship, practice, staff rotation, ongoing training, and equipment availability as factors influencing retention
+title: "Health providers in Tanzania named learning materials, mentorship, regular practice, repeated training, equipment and staying in the same unit as what helped them retain emergency birth-care skills"
+description: "Health providers in Tanzania named learning materials, mentorship, regular practice, repeated training, equipment and staying in the same unit as what helped them retain emergency birth-care skills"
 id: qualitative-factors-influencing-retention
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.3389/fpubh.2026.1824835"
     title: "Mwilike Beatrice Erastus, Philbert Ruchius, Rimoy Martha, Mabada Lucy, Komba Nicodem, Okade Tom, Mwanga Feddy, Gosse Rashid, Ambikile Joel. (2026). Long-term knowledge and skills retention following Helping Mothers Survive and Helping Babies Survive training in Tanzania: a mixed-methods follow-up study. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2026.1824835"
     author: Mwilike Beatrice Erastus, Philbert Ruchius, Rimoy Martha, Mabada Lucy, Komba Nicodem, Okade Tom, Mwanga Feddy, Gosse Rashid, Ambikile Joel
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Providers identified learning materials, mentorship, practice, staff rotation, ongoing training, and equipment availability as factors influencing retention
+# Health providers in Tanzania named learning materials, mentorship, regular practice, repeated training, equipment and staying in the same unit as what helped them retain emergency birth-care skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Thematic analysis of focus groups and in-depth interviews identified six main themes: learning materials, mentorship and supportive supervision, practice, staff rotation/shifting, training, and availability of equipment. [→ Mwilike Beatrice Erastus 2026](#mwilike-beatrice-erastus-2026)
+`q1 i?` Thematic analysis of focus groups and in-depth interviews identified six main themes: learning materials, mentorship and supportive supervision, practice, staff rotation/shifting, training, and availability of equipment. [→ Mwilike Beatrice Erastus 2026](#mwilike-beatrice-erastus-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Mwilike Beatrice Erastus, Philbert Ruchius, Rimoy Martha, Mabada Lucy, Komba Nicodem, Okade Tom, Mwanga Feddy, Gosse Rashid, Ambikile Joel. (2026). Long-term knowledge and skills retention following Helping Mothers Survive and Helping Babies Survive training in Tanzania: a mixed-methods follow-up study. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2026.1824835
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Deductive–inductive thematic analysis of three focus groups (12 participants each) and 16 in-depth interviews across three regions, reaching theoretical saturation. Participants described both facilitators and barriers to retention.
+Deductive–inductive thematic analysis of three focus groups (12 participants each) and 16 in-depth interviews across three regions, reaching theoretical saturation. Participants described both facilitators and barriers to retention; in the quoted accounts, being rotated to another unit led to skill loss because the skills were no longer practised.
 
 > "Our qualitative findings highlighted several key facilitators of knowledge and skills retention among healthcare providers, including availability of learning materials, frequent practice, mentorship and supportive supervision, on-the-job training, and staff rotation/shifting"
 

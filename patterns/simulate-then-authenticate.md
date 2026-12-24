@@ -105,7 +105,6 @@ This pattern fits experiments where a simulation of the same system exists and a
 ## Further evidence, not yet read against this model
 
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Undergraduate physics students unanimously rated online pre-lab simulations as beneficial and would recommend them as a regular pre-lab practice tool](../claims/openphys-unanimous-benefit-recommendation.md) [+M]
 - [Seventh-graders' conceptual understanding scores in physics rose from pre-test to post-test across a guided remote lesson with virtual and video experiments](../claims/remote-inquiry-virtual-video-experiments-improve-conceptual-understanding.md) [+M]
 - [Live classroom simulation developed class-teaching knowledge better than VR simulation among university teaching assistants, while the VR advantage in lab-teaching knowledge was not statistically significant](../claims/vr-vs-live-simulation-domain-specific-teaching-knowledge.md) [~M]
 - [In an electric-potentials laboratory, students who used either a prebuilt simulation or an AI-generated simulation scored significantly higher on immediate conceptual questions than students using physical equipment (η² = 0.359).](../claims/ai-and-prebuilt-sims-outperform-physical-lab-on-conceptual-questions.md) [~M]

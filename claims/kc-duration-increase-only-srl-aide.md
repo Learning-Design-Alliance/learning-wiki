@@ -45,6 +45,6 @@ Follow-up paired t-tests on video-coded KC duration (% of lesson time) after a n
 
 
 ## Related Claims
-- [The three-way group × time × practice interaction was significant for explicitness but not duration: MCS explicitness rose more in the SRL-AIDE group while KC explicitness rose more in the comparison group](three-way-interaction-explicitness-not-duration.md) — related
+- [Teachers in SRL-AIDE training gained more in how explicitly they taught metacognitive strategies than knowledge construction, while a comparison programme showed the reverse with smaller gains](three-way-interaction-explicitness-not-duration.md) — related
 - [Teachers in the SRL-AIDE program showed greater pre-to-post gains than a comparison group in both the explicitness and duration of their in-class SRL practices](srl-aide-greater-gains-explicitness-duration.md) — related
 - [In the SRL-AIDE group, MCS explicitness showed a larger pre-post gain (d = 2.08) than KC explicitness (d = 1.03), and SRL-AIDE's KC gain exceeded the comparison group's (d = 1.03 vs d = 0.31)](mcs-explicitness-effect-size-d208.md) — related

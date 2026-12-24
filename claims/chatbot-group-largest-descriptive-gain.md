@@ -47,6 +47,6 @@ Descriptive statistics from Table 2 of the quasi-experiment: chatbot group mean 
 
 ## Related Claims
 - [Chatbot use produces large gains in Ukrainian language competence, largest in grammar, versus traditional instruction](ai-chatbot-large-language-competence-gains.md) — possibly the same claim (merge candidate)
-- [Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
+- [In one non-randomised comparison, a university class using ChatGPT averaged 81.81 on the final test and a conventionally taught class averaged 70.45](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
 - [Chatbot-assisted groups showed larger descriptive score gains and more consistent posttest performance than conventional-instruction groups](chatbot-group-descriptive-gains-consistency.md) — related
 - [Students learning Ukrainian with an AI chatbot scored higher on grammatical and lexical competence than students taught by traditional methods](chatbot-ukrainian-competence-gains.md) — related

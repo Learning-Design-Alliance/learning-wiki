@@ -135,7 +135,7 @@ Surprise or confusion during the lesson, a correct answer immediately after it, 
 
 ## Claims
 
-- [Higher internal disequilibrium is associated with more regressive (minus) changes as well as more progressive changes](../claims/high-mixture-increases-regressive-changes.md) [~W]
+- [Learners who mixed developmental levels more (higher internal disequilibrium) moved up a level more often but also made more backward changes](../claims/high-mixture-increases-regressive-changes.md) [~W]
 - [Perturbation type determines the interaction types needed: conflicting evidence elicits argumentation](../claims/conflicting-evidence-increases-argumentation.md) [+W]
 - [Refutation texts produce greater conceptual change about multimedia-learning misconceptions than standard texts in student teachers](../claims/refutation-texts-greater-conceptual-change-than-standard.md) [+W]
 - [A model of learning with wikis proposes that only medium-level incongruity between a person's knowledge and the wiki's information causes the cognitive conflict that motivates equilibration](../claims/medium-incongruity-inverted-u-cognitive-conflict.md) [~W]

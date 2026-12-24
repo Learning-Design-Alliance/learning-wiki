@@ -47,4 +47,4 @@ Part of the same New York State survey of students who had not yet studied physi
 ## Related Claims
 - [Undergraduates who have not taken physics overwhelmingly perceive physics as a very difficult mathematical subject](physics-perceived-difficult-math-subject.md) — related
 - [Students oriented toward STEM careers show more positive science attitudes, with non-STEM-intending students least positively impacted and astronomy/physics-career students most](astro-attitude-correlates-stem-career-orientation.md) — related
-- [Students perceived the flipped classroom as more interactive and thought-provoking but rated teachers as less helpful and called preparation time-consuming](fc-student-perception-interactive-time-consuming.md) — related
+- [Students rated flipped pharmacology seminars as more interactive and thought-provoking than conventional ones, but found them time-consuming](fc-student-perception-interactive-time-consuming.md) — related

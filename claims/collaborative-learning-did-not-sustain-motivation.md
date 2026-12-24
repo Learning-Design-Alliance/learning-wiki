@@ -48,5 +48,4 @@ Mixed survey and interview findings: the learning online with others category sc
 - [Autonomy, course status, and course materials carried the highest motivation impact among survey categories](autonomy-status-materials-highest-motivation-impact.md) — related
 - [Accessibility in time and place, and for half of those interviewed a teaching degree, motivated trainees to enrol in an online language teacher education programme](degree-and-accessibility-drive-enrolment-online-teacher-education.md) — related
 - [Leaderboards prompt upward comparison with group members, continued effort, and forum-based opinion comparison in fully online courses](leaderboard-upward-comparison-and-effort-perceptions.md) — related
-- [The authors observed higher course motivation among students using the analogy-based simulations](observed-motivation-analogy-simulation-students.md) — related
 - [Social support features of DBCIs positively influence engagement, with baseline social support moderating use of social elements](social-support-features-increase-engagement.md) — reports the opposite

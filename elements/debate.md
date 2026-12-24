@@ -37,7 +37,7 @@ Debate is the element in which learners take positions, justify them with eviden
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Argumentation Improves Reasoning](../claims/argumentation-improves-reasoning.md) [+M]
-- [Behaviorally, the asynchronous and quasi-synchronous debates were more alike each other than either was to the synchronous debate](../claims/async-quasi-sync-behaviorally-alike.md) [~W]
+- [In one course's three online debates, the interaction networks of the asynchronous and quasi-synchronous debates were more alike than either was to the synchronous debate](../claims/async-quasi-sync-behaviorally-alike.md) [~W]
 
 ## Related Elements
 - [Structured Debate](structured-debate.md)

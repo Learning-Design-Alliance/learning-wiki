@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Participants reported improved communication skills after ACP-SCT, including patient listening, inferring message meanings, and responding to emotions
-description: Participants reported improved communication skills after ACP-SCT, including patient listening, inferring message meanings, and responding to emotions
+title: "Nurses reported improved communication skills after an advance care planning simulation course (ACP-SCT), including patient listening, inferring message meanings, and responding to emotions"
+description: "Nurses reported improved communication skills after an advance care planning simulation course (ACP-SCT), including patient listening, inferring message meanings, and responding to emotions"
 id: acp-sct-self-reported-communication-gains
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1371/journal.pone.0254982"
     title: "Chen Jui-O; Chang Shu-Chen; Lin Chiu-Chu. (2021). The development and pilot testing of an ACP simulation-based communication-training program: Feasibility and acceptability. PLoS ONE. https://doi.org/10.1371/journal.pone.0254982"
     author: Chen Jui-O; Chang Shu-Chen; Lin Chiu-Chu
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Participants reported improved communication skills after ACP-SCT, including patient listening, inferring message meanings, and responding to emotions
+# Nurses reported improved communication skills after an advance care planning simulation course (ACP-SCT), including patient listening, inferring message meanings, and responding to emotions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Qualitative analysis of open-ended responses indicated participants perceived significant improvement in their communication skills, moving from avoidance toward welcoming end-of-life topics. [→ Chen Jui-O; Chang Shu-Chen; Lin Chiu-Chu 2021](#chen-jui-o-chang-shu-chen-lin-chiu-chu-2021)
+`q1 i?` In open-ended responses, the twelve participating nurses described better communication skills, moving from avoidance toward welcoming end-of-life topics. [→ Chen Jui-O; Chang Shu-Chen; Lin Chiu-Chu 2021](#chen-jui-o-chang-shu-chen-lin-chiu-chu-2021)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Chen Jui-O; Chang Shu-Chen; Lin Chiu-Chu. (2021). The development and pilot testing of an ACP simulation-based communication-training program: Feasibility and acceptability. PLoS ONE. https://doi.org/10.1371/journal.pone.0254982
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Qualitative thematic analysis of three open-ended acceptability questions answered by all twelve participants after the workshop. Reported changes include learning to "patiently listen to patients' ideas", infer message connotations, and discern and respond to patients' emotions.
+Qualitative thematic analysis of three open-ended acceptability questions answered by all twelve participants, hemodialysis nurses at one Taiwanese medical center, after the three-week workshop. Skills were not tested and there was no comparison group. Reported changes include learning to "patiently listen to patients' ideas", infer message connotations, and discern and respond to patients' emotions.
 
 > "According to the responses of the study participants, the ACP-SCT program did significantly improve their communication skills. They can now use these skills when needed and are able to make a breakthrough from avoidance to a welcoming attitude"
 

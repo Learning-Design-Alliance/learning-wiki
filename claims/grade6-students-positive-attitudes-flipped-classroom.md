@@ -66,7 +66,7 @@ Same nine-item survey, on the perceived benefit of flipped learning making the p
 
 ## Related Claims
 - [Flipped instruction produced significantly higher sixth-grade science post-test scores than traditional instruction in a UAE quasi-experimental pilot](flipped-instruction-higher-grade6-science-posttest.md) — related
-- [Experimental-group students held positive attitudes toward the flipped classroom and agreed it enhanced communication with teacher and classmates](positive-attitudes-flipped-classroom-efl-communication.md) — related
+- [In one Saudi secondary EFL class, students taught with a flipped classroom agreed that it increased communication with their teacher and classmates, but were neutral on whether it increased their autonomy](positive-attitudes-flipped-classroom-efl-communication.md) — related
 - [Iranian EFL learners in the flipped group held mostly positive attitudes toward flipped instruction](positive-efl-attitudes-toward-flipped-instruction.md) — related
 - [Experimental-group students unanimously reported that flipped classroom learning triggered their motivation, and large majorities reported it made cake-making learning easier and more creative.](flipped-classroom-club-motivation-and-satisfaction.md) — related
 - [Kuwaiti pre-service teachers held favourable perceptions of flipped learning, with over 90% agreement on six questionnaire items](positive-student-perceptions-flipped-learning.md) — related

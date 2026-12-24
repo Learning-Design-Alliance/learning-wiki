@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Criterion validity testing related QCGE-SAS subscale correlations and a regression on objectively graded group products for a laboratory subsample
-description: Criterion validity testing related QCGE-SAS subscale correlations and a regression on objectively graded group products for a laboratory subsample
+title: "Of four self-rated group engagement dimensions, only conceptual-to-consequential engagement predicted graded group products, and social engagement was unrelated to self-reported learning"
+description: "Of four self-rated group engagement dimensions, only conceptual-to-consequential engagement predicted graded group products, and social engagement was unrelated to self-reported learning"
 id: qcge-sas-criterion-validity-learning-outcomes
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s11412-025-09445-8"
     title: "Loris T. Jeitziner, Lisa Paneth, Oliver Rack, Susanne Bleisch, Carmen Zahn. (2025). Measuring the quality of collaborative group engagement: Development and validation of the QCGE self-assessment scale (QCGE-SAS). Intern. J. Comput.-Support. Collab. Learn. https://doi.org/10.1007/s11412-025-09445-8"
     author: Loris T. Jeitziner, Lisa Paneth, Oliver Rack, Susanne Bleisch, Carmen Zahn
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -29,15 +29,15 @@ sources:
     rigour: 2
 ---
 
-# Criterion validity testing related QCGE-SAS subscale correlations and a regression on objectively graded group products for a laboratory subsample
+# Of four self-rated group engagement dimensions, only conceptual-to-consequential engagement predicted graded group products, and social engagement was unrelated to self-reported learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`–`q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Criterion validity was examined by correlating the four QCGE-SAS subscales with self-reported learning outcomes, supported by significant correlations. [→ Loris T. Jeitziner 2025](#loris-t-jeitziner-2025)
-`q2 i?` For the subsample graded on collaborative group products, a linear regression model assessed the unique contribution of each engagement dimension to the group task grade. [→ Loris T. Jeitziner 2025 (2)](#loris-t-jeitziner-2025-2)
+`q2 i?` Behavioural, cognitive and conceptual-to-consequential engagement correlated significantly with self-reported learning (N = 116); social engagement did not. [→ Loris T. Jeitziner 2025](#loris-t-jeitziner-2025)
+`q2 i?` For the subsample graded on collaborative group products, the four engagement dimensions together explained 12% of the variance in the group task grade (N = 81), and only conceptual-to-consequential engagement was a significant predictor (B = 0.32, p = 0.022). [→ Loris T. Jeitziner 2025 (2)](#loris-t-jeitziner-2025-2)
 
 ## Evidence
 
@@ -45,9 +45,9 @@ sources:
 
 Loris T. Jeitziner, Lisa Paneth, Oliver Rack, Susanne Bleisch, Carmen Zahn. (2025). Measuring the quality of collaborative group engagement: Development and validation of the QCGE self-assessment scale (QCGE-SAS). Intern. J. Comput.-Support. Collab. Learn. https://doi.org/10.1007/s11412-025-09445-8
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Criterion validity analysis correlating the four QCGE-SAS subscales with the single-item self-reported learning outcome ('I learned a lot from our group work', seven-point scale). The abstract reports "significant correlations with... self-reported... learning outcomes"; coefficient values were not available in the supplied text.
+Criterion validity analysis correlating the four QCGE-SAS subscales with the single-item self-reported learning outcome ('I learned a lot from our group work', seven-point scale). On a subsample of 116, Kendall's tau was significant for behavioural, cognitive and conceptual-to-consequential engagement and not significant for social engagement; the coefficients appear only in a figure.
 
 > "Construct and criterion validity were supported by significant correlations with related scales and with self-reported and objective learning outcomes."
 
@@ -57,7 +57,7 @@ Loris T. Jeitziner, Lisa Paneth, Oliver Rack, Susanne Bleisch, Carmen Zahn. (202
 
 `q2 · i?` · `associational · r2`
 
-Subsample analysis using the students graded on their collaborative group work (drawn from the laboratory subsample; grading used a weighted scoring grid with two independent expert raters reaching "good interrater reliability (ICC = 0.825)" over 19 models).
+Subsample analysis using the students graded on their collaborative group work (drawn from the laboratory subsample; grading used a weighted scoring grid with two independent expert raters reaching "good interrater reliability (ICC = 0.825)" over 19 models). The regression on 81 students was significant (R2 = 0.12, F(4, 76) = 2.71, p = 0.036); conceptual-to-consequential engagement predicted the grade (B = 0.32, p = 0.022), while behavioural, social and cognitive engagement did not.
 
 > "The model included the four dimensions of engagement measured in the questionnaire as independent variables and the group task grade as the dependent variable."
 

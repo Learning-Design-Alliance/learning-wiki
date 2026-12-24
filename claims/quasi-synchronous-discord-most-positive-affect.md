@@ -46,7 +46,7 @@ Sentiment analysis (AFINN, BING, NRC lexicons) of debate chatlogs from one cours
 
 
 ## Related Claims
-- [Behaviorally, the asynchronous and quasi-synchronous debates were more alike each other than either was to the synchronous debate](async-quasi-sync-behaviorally-alike.md) — related
+- [In one course's three online debates, the interaction networks of the asynchronous and quasi-synchronous debates were more alike than either was to the synchronous debate](async-quasi-sync-behaviorally-alike.md) — related
 - [Content analysis found comparable evidence of cognitive engagement across all three modalities, with forums having the most instances](comparable-cognitive-engagement-across-modalities.md) — related
 - [Logistical flexibility of the asynchronous and quasi-synchronous modalities supported behavioral engagement, while the synchronous modality's scheduling demands disrupted participation](logistical-flexibility-behavioral-engagement.md) — related
 - [The time students had to prepare responses before interacting was connected with all three dimensions of online learner engagement across asynchronous, synchronous, and quasi-synchronous debates](time-to-prepare-connected-all-ole-dimensions.md) — related

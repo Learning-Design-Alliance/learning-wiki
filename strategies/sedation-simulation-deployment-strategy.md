@@ -43,7 +43,6 @@ The authors recommend deploying these cases for new trainees at the beginning of
 
 ## Claims
 
-- [Pediatric sedation simulation participants rated the scenarios as clinically relevant, comfort-improving, and the debrief as valuable and safe, with means above 4 on a 5-point Likert scale](../claims/sedation-simulation-likert-ratings-favorable.md) [+W]
 
 ## Related Strategies
 

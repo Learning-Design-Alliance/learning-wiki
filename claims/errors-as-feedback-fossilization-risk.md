@@ -50,7 +50,7 @@ Authors' interpretive argument in §5 on the significance of error analysis. The
 - [Errors should be distinguished from mistakes, and analysis proceeds through recognition, description, and explanation stages](error-versus-mistake-analysis-procedure.md) — related
 - [Feedback Improves Learning When It Addresses Task Goals](feedback-most-effective-at-task-and-process-levels.md) — a broader claim this one bears on
 - [Self-discovery through errorful exploration is basically incompatible with error minimization in instruction](self-discovery-incompatible-with-error-minimization.md) — related
-- [One advanced English learner's diary traced most errors to the first language, and the author argues that relying on paraphrase or circumlocution risks fossilization](l1-interference-errors-fossilization-risk.md) — a narrower finding that bears on this claim
+- [In a diary self-study, an advanced Chinese-speaking learner of English traced most errors to first-language interference and argued that relying on compensatory strategies risks fossilization](l1-interference-errors-fossilization-risk.md) — a narrower finding that bears on this claim
 - [Preselection of grammar points in proactive FOF reduced learners' repetition and fossilization of erroneous forms](proactive-fof-reduces-error-fossilization.md) — related
 - [Two main causes of incorrect analysis were unhandled constructs and string-literal quote inconsistencies](php-its-error-causes-constructs-quotes.md) — related
 - [Mother-tongue interference errors resist full correction even under constructive feedback](interlingual-errors-resist-cfb-correction.md) — related

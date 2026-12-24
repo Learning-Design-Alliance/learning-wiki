@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Failure to use mother tongue as the medium of instruction during at least the fundamental years has lasting detrimental impacts on students
-description: Failure to use mother tongue as the medium of instruction during at least the fundamental years has lasting detrimental impacts on students
+title: "A literature review states, citing Dutcher (2004), that not teaching in the mother tongue in the fundamental years does lasting harm to students' cognitive competence and emotional stability"
+description: "A literature review states, citing Dutcher (2004), that not teaching in the mother tongue in the fundamental years does lasting harm to students' cognitive competence and emotional stability"
 id: mother-tongue-fundamental-years-detrimental-impact
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://eric.ed.gov/?id=ED603513"
     title: "Behrmann, T. (2018). Evaluating the effects of mother tongue on math and science instruction. Monument, CO, USA: ISTES Organization. https://eric.ed.gov/?id=ED603513"
     author: Behrmann, T.
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Failure to use mother tongue as the medium of instruction during at least the fundamental years has lasting detrimental impacts on students
+# A literature review states, citing Dutcher (2004), that not teaching in the mother tongue in the fundamental years does lasting harm to students' cognitive competence and emotional stability
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The review reports, citing Dutcher (2004), that failing to use mother tongue as medium of instruction at least in the fundamental years has a lasting and detrimental impact on students' cognitive competence and emotional stability. [→ Behrmann 2018](#behrmann-2018)
+`q1 i?` The review reports, citing Dutcher (2004), that failing to use mother tongue as medium of instruction at least in the fundamental years has a lasting and detrimental impact on students' cognitive competence and emotional stability. [→ Behrmann 2018](#behrmann-2018)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Behrmann, T. (2018). Evaluating the effects of mother tongue on math and science instruction. Monument, CO, USA: ISTES Organization. https://eric.ed.gov/?id=ED603513
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 A narrative-review assertion attributed to Dutcher (2004), quoted in the theoretical framing of the literature review chapter. The review offers no effect size or study details for this claim in the available text.
 
@@ -46,7 +46,7 @@ A narrative-review assertion attributed to Dutcher (2004), quoted in the theoret
 
 
 ## Related Claims
-- [Children who begin their education in their mother tongue make a better start and continue to perform better than those who start school in a new language](mother-tongue-better-start-better-performance.md) — a narrower finding that bears on this claim
+- [A monograph on Haitian schooling quotes Daniel (2003) that children who begin their education in their mother tongue make a better start and continue to perform better than those who start in a new language](mother-tongue-better-start-better-performance.md) — a narrower finding that bears on this claim
 - [Mead argued that treating the mother tongue as inferior impedes movement between home and school language structures](mead-mother-tongue-status-affects-bilingual-learning.md) — related
 - [Semilingualism — less than native-like skill in both languages — is associated with detrimental cognitive and academic consequences](semilingualism-associated-with-negative-cognitive-effects.md) — related
 - [Preservation of the mother tongue predicts second-language achievement among migrant children](mother-tongue-preservation-predicts-l2-achievement.md) — related

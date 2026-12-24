@@ -24,7 +24,7 @@ A competency-classification framework developed by Massaroli and colleagues for 
 - **Consensual list of 35 named and described HCRI competencies for generalist and specialist nurses (Tables 1-3)**: The study's central artifact is a list of competencies with name and description, organized in three tables: 4 core competencies (Table 1), 14 generic competencies for the generalist nurse (Table 2) and 17 specific competencies for the specialist nurse (Table 3), each with its coefficient of variation. The article reports that "the competences were organized in 4 core, 14 generic and 17 specific, with name and description of each competency". Descriptions detail what each competency involves, e.g. hand hygiene "involves the knowledge about microorganisms of the hands, contaminating microorganisms, understanding the importance of HH, mastering the techniques". (Massaroli Aline et al. (2019))
 
 ### Claims
-- [A four-round Delphi panel of infection-control experts in Brazil reached consensus on 4 core, 14 generic and 17 specific competencies for HCRI prevention and control](../claims/delphi-consent-hcri-competencies-brazil.md) [+M]
+- [A four-round Delphi panel in Brazil agreed on infection prevention and control competencies for nurses: 4 core, 14 generic ones for every generalist nurse at graduation and 17 specific ones for infection-control specialists](../claims/delphi-consent-hcri-competencies-brazil.md) [+M]
 
 ## Related Products and Programmes
 

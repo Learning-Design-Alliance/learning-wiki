@@ -57,7 +57,7 @@ YoungHoon Jeon, Suwan Kim, Haein Son, Sookbun Lee, Yeil Jeong, Unggi Lee. (2026)
 
 `q2 · i1` · `design · r2`
 
-Same MPI dimension comparison; on Demonstration the non-theory group scored higher with d = -0.23, p < 0.001, which the article reads as a tradeoff between systematic coverage and depth in concrete examples.
+Same MPI dimension comparison, with outputs scored 0-3 by GPT-4o-mini and not by people; on Demonstration the non-theory group scored higher with d = -0.23, p < 0.001, which the article reads as a tradeoff between systematic coverage and depth in concrete examples.
 
 > "non-theory agents score higher on Demonstration (D:𝑑=− 0.23,𝑝< 0.001), suggesting a tradeoff between systematic coverage and depth in concrete examples."
 

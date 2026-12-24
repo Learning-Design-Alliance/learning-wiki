@@ -61,4 +61,4 @@ Operative scores and times in the 10th training session were compared across the
 - [Beginner endoscopists take longer than experts on simulator hemostasis procedures](beginners-slower-than-experts-simulator-hemostasis.md) — a narrower finding that bears on this claim
 - [Beginner operators achieved higher first-pass success and fewer passes than intermediate-level operators, despite lower cumulative experience](mt-beginners-outperform-intermediate-on-first-pass-and-passes.md) — related
 - [Senior pulmonology residents score higher than junior residents on ventilatory management knowledge at baseline](senior-residents-higher-baseline-ventilation-scores.md) — related
-- [Simulation-based training appears to reduce the junior-senior performance gap, which persisted after theory-only training but was no longer significant after simulation](simulation-reduces-junior-senior-performance-gap.md) — related
+- [In a 17-resident pilot, seniors still outscored juniors significantly after theory-only training but not after added simulation, though juniors’ gains did not differ between the two groups](simulation-reduces-junior-senior-performance-gap.md) — related

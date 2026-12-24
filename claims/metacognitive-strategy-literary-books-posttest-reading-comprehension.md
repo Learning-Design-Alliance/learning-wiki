@@ -14,7 +14,7 @@ sources:
     resource: "http://dx.doi.org/10.11114/jets.v4i9.1566"
     title: "Erkan Çer, Ertuğrul Şahin. (2016). Improving Reading Comprehension Skills with Children's Books through Metacognitive Strategy: The Turkish Context. Journal of Education and Training Studies. http://dx.doi.org/10.11114/jets.v4i9.1566"
     author: Erkan Çer, Ertuğrul Şahin
-    q: 3
+    q: 2
     i: 3
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` The experimental group's post-test reading comprehension scores were significantly higher than the control group's, with a very large effect (Cohen's d = 3.10, p < .001). [→ Erkan Çer 2016](#erkan-cer-2016)
+`q2 i3` The experimental group's post-test reading comprehension scores were significantly higher than the control group's, with a very large effect (Cohen's d = 3.10, p < .001). [→ Erkan Çer 2016](#erkan-cer-2016)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Erkan Çer, Ertuğrul Şahin. (2016). Improving Reading Comprehension Skills with Children's Books through Metacognitive Strategy: The Turkish Context. Journal of Education and Training Studies. http://dx.doi.org/10.11114/jets.v4i9.1566
 
-`q3 · i3` · `causal · r1`
+`q2 · i3` · `causal · r1`
 
-Independent-sample t-tests on pre- and post-test reading comprehension scores in a quasi-experimental pre-test/post-test control group study of 65 fifth-graders (35 experimental, 30 control). The post-test contrast favored the experimental group: "t(63): 13.89, Cohen's d: 3.10, p<.001".
+Independent-sample t-tests on pre- and post-test reading comprehension scores in a quasi-experimental pre-test/post-test control group study of 65 fifth-graders (35 experimental, 30 control), with one intact class in each condition and a test written by the researcher. The strategy and the books both differed between the classes, so their effects cannot be separated. The post-test contrast favored the experimental group: "t(63): 13.89, Cohen's d: 3.10, p<.001".
 
 > "there was a significant difference between the experimental and the control group in post -test re ading comprehesion scores ( t(63): 13.89, Cohen's d: 3.10, p<.001)"
 

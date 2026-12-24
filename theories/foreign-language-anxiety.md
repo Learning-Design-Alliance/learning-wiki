@@ -41,7 +41,7 @@ Most researchers, as Zhao et al. (2016) put it, agree that FLA "negatively influ
 
 ## Claims
 
-- [Fear of making mistakes is the most significant cause of foreign language speaking anxiety among Iranian EFL learners (81%)](../claims/fear-of-mistakes-top-speaking-anxiety-iranian-efl.md) [+M]
+- [Iranian EFL learners report fear of making mistakes more often than any other source of speaking anxiety (81%)](../claims/fear-of-mistakes-top-speaking-anxiety-iranian-efl.md) [+M]
 - [Fear of negative evaluation and limited vocabulary knowledge rank second and third as sources of speaking anxiety (78% and 72%)](../claims/negative-evaluation-vocabulary-anxiety-ranks.md) [+M]
 - [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](../claims/flca-linked-with-oral-performance-japanese-efl.md) [+W]
 - [In a case study of two Japanese learners, accounts of classroom anxiety pointed to sociocultural factors, motivation, self-efficacy and perceptions of the classroom as influences on oral performance](../claims/flca-influences-outcomes-four-factors.md) [+W]

@@ -38,7 +38,7 @@ Betty Turnip, Ida Wahyuni, Yul Ifda Tanjung. (2016). The Effect of Inquiry Train
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experiment with two-group pretest-posttest design; experimental class used IT-JITT, control class used cooperative learning, sampled by cluster random sampling. One-way ANOVA on posttest problem-solving scores gave "F = 55.725 and sig. = 0.000"; no effect size is printed.
+Quasi-experiment with two-group pretest-posttest design; experimental class used IT-JITT, control class used cooperative learning, sampled by cluster random sampling. One-way ANOVA on posttest problem-solving scores gave "F = 55.725 and sig. = 0.000"; the article states that the IT-JITT average was higher but prints no class means, class sizes, pre-test results or effect size.
 
 > "From the results of hypothesis testing data in Tabl e 2 is shown posttes obtained F = 55.725 and sig. = 0.000, it means H a received and H 0 is rejected"
 

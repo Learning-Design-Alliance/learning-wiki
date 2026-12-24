@@ -15,8 +15,8 @@ sources:
     resource: "https://doi.org/10.1007/s10578-020-01042-0"
     title: "Sebastian Skalski, Grzegorz Pochwatko, Robert Balas. (2021). Impact of Motivation on Selected Aspects of Attention in Children with ADHD. Child Psychiatry & Human Development. https://doi.org/10.1007/s10578-020-01042-0"
     author: Sebastian Skalski, Grzegorz Pochwatko, Robert Balas
-    q: 3
-    i: 3
+    q: 2
+    i: 2
     kind: causal
     rigour: 1
 ---
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2021 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Children with ADHD were more active under external pressure and showed higher amotivation, while TD children were more self-determined. [→ Sebastian Skalski 2021](#sebastian-skalski-2021)
+`q2 i2` On a questionnaire, children with ADHD reported more external and introjected regulation and more amotivation, while typically developing (TD) children reported more intrinsic motivation and identified regulation (r = 0.29 to 0.59). [→ Sebastian Skalski 2021](#sebastian-skalski-2021)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Sebastian Skalski, Grzegorz Pochwatko, Robert Balas. (2021). Impact of Motivation on Selected Aspects of Attention in Children with ADHD. Child Psychiatry & Human Development. https://doi.org/10.1007/s10578-020-01042-0
 
-`q3 · i3` · `causal · r1`
+`q2 · i2` · `causal · r1`
 
 SMS-15 questionnaire comparison of the 30 ADHD and 30 TD children; the article reports the biggest effect in external regulation (r = 0.59) and the lowest in amotivation (r = 0.29).
 

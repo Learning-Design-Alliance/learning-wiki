@@ -53,7 +53,7 @@ Review reports on one included study (Thomsen): significant improvement of OSACS
 - [Adjunctive VR classroom training produces higher validated robotic skills scores than self-directed simulator learning alone in novice trainees](vr-classroom-training-higher-rosats-novices.md) — related
 - [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](vrs-safer-than-supervised-cataract-training.md) — related
 - [The EyeSi Surgical Simulator can differentiate VRS novices from experts, providing construct validity evidence](eyesi-differentiates-novices-from-experts-vrs.md)
-- [Repeated simulator attempts improve VRS performance, with expert groups showing no further improvement](vrs-simulator-performance-curves-improve.md) — possibly the same claim (merge candidate)
+- [Novices' and residents' scores on vitreoretinal surgery simulators rose over repeated attempts, while experienced surgeons' scores did not improve in two small studies](vrs-simulator-performance-curves-improve.md) — possibly the same claim (merge candidate)
 - [No significant difference in rubric scores between intermediate and expert providers in simulated WFWB procedures](no-difference-intermediate-expert-wfwb-scores.md) — related
 - [Experienced physicians with extensive multi-port experience report limited perceived learning gains from single-port transition training](prior-expertise-limits-sp-training-gains.md) — a narrower finding that bears on this claim
 - [Approximately 92% of novices reported improved surgical performance after training on the MaiSurge model, while few experts did](maisurge-novices-perceived-improvement.md) — a narrower finding that bears on this claim

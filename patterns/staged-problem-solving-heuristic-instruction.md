@@ -106,7 +106,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [In the working-with-real-problems stage of a Treffinger-RME unit, students solved problems correctly in more than one way, which the authors read as flexibility](../claims/working-problems-stage-flexibility-finding.md) [~M]
 - [In the Bayesian-reasoning problem-solving phase, most students generated only one solution attempt, far fewer than in the original variance study](../claims/few-solution-attempts-bayesian-problem-solving.md) [~M]
 - [Instruction before problem solving leads students to generate fewer but higher-quality solution attempts than problem solving before instruction](../claims/instruction-first-fewer-better-solution-attempts.md) [~M]
-- [In Experiment 1, I-PS students solved the initial problem better but PS-I students learned more from the subsequent instructional video](../claims/exp1-process-measures-problem-solving-and-quiz.md) [~M]
+- [In Experiment 1, I-PS students solved the initial problem better, but PS-I students scored higher on the quizzes embedded in the instructional video](../claims/exp1-process-measures-problem-solving-and-quiz.md) [~M]
 - [Exploration before instruction increased variety of incorrect strategies and improved encoding of problem structure at midtest](../claims/exploration-strategy-variability-encoding.md) [~M]
 - [Children who explored before instruction solved intervention problems less accurately and used poorer strategies than instructed-first children](../claims/exploration-lower-intervention-accuracy.md) [~M]
 

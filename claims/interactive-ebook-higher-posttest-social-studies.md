@@ -48,5 +48,5 @@ Quasi-experimental Non-equivalent Control-Group study with 59 students per group
 - [Experimental-group students' mean knowledge scores rose from 54.78 to 81.69 after using the interactive e-book](ebook-within-group-gain-26-91.md) — a narrower finding that bears on this claim
 - [Seventh-grade students taught social studies with the ABSL approach scored significantly higher on post-test academic achievement than students in two traditionally taught control groups, with a large effect size](absl-social-studies-posttest-achievement-higher.md) — related
 - [Active learning-based education shows a more permanent effect on achievement than traditional methods four weeks after instruction](active-learning-permanence-effect-my-town-unit.md) — related
-- [Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
+- [In one non-randomised comparison, a university class using ChatGPT averaged 81.81 on the final test and a conventionally taught class averaged 70.45](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
 - [Students using digital learning material scored significantly higher on social skills than students using printed-out textbooks in social studies learning](digital-learning-material-higher-social-skills-sig-028.md) — related

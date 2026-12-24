@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Classroom energizers improved on-task behaviour, but PA during a classroom task showed no improvement
-description: Classroom energizers improved on-task behaviour, but PA during a classroom task showed no improvement
+title: "On-task behaviour rose after classroom energizers in one observational study; activity built into a classroom task did not raise it but kept it from falling in another"
+description: "On-task behaviour rose after classroom energizers in one observational study; activity built into a classroom task did not raise it but kept it from falling in another"
 id: energizers-on-task-behaviour-effect
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# Classroom energizers improved on-task behaviour, but PA during a classroom task showed no improvement
+# On-task behaviour rose after classroom energizers in one observational study; activity built into a classroom task did not raise it but kept it from falling in another
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2014 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Performing energizers led to significant improvement of time on task (Mahar et al. 2006), but energizers performed during a classroom task showed no improvement (Grieco et al. 2009). [→ Janssen M 2014](#janssen-m-2014)
+`q2 i?` Time on task rose significantly after energizers (Mahar et al. 2006); when activity was part of a classroom task it did not improve, but it did not decrease either, a significant difference from an inactive lesson (Grieco et al. 2009). [→ Janssen M 2014](#janssen-m-2014)
 
 ## Evidence
 

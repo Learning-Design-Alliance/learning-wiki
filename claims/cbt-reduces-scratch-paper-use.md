@@ -46,4 +46,4 @@ The review describes a counterbalanced study in which undergraduate chemistry st
 
 ## Related Claims
 - [Students use scratch paper more in paper-based tests, and scratch paper use during computer-based tests decreases as question difficulty increases](scratch-paper-use-testing-mode.md) — a broader claim this one bears on
-- [Students invest more mental effort in paper-based questions than in equivalent computer-based questions](greater-mental-effort-paper-questions.md) — reports the opposite
+- [Students report investing more mental effort in paper-based questions than in equivalent computer-based questions](greater-mental-effort-paper-questions.md) — reports the opposite

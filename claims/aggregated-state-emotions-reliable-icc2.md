@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Most variance in students' momentary classroom emotions lies at the within-person level, yet person-aggregated state measures are fairly reliable (ICC(2) from 0.735 to 0.901)"
-description: "Most variance in students' momentary classroom emotions lies at the within-person level, yet person-aggregated state measures are fairly reliable (ICC(2) from 0.735 to 0.901)"
+title: "Most variance in students' momentary classroom emotions lies within students, yet averaging about 22 reports per student gives a fairly reliable person-level measure (ICC(2) 0.735 to 0.901)"
+description: "Most variance in students' momentary classroom emotions lies within students, yet averaging about 22 reports per student gives a fairly reliable person-level measure (ICC(2) 0.735 to 0.901)"
 id: aggregated-state-emotions-reliable-icc2
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s10648-025-09995-1"
     title: "Keller, M. M., Yanagida, T., Lüdtke, O., & Goetz, T. (2025). How Similar Are Students' Aggregated State Emotions to Their Self-Reported Trait Emotions? Results from a Measurement Burst Design Across Three School Years. Educational Psychology Review. https://doi.org/10.1007/s10648-025-09995-1"
     author: "Keller, M. M., Yanagida, T., Lüdtke, O., & Goetz, T."
-    q: 3
+    q: 1
     i: "?"
     kind: associational
     rigour: 2
@@ -23,21 +23,21 @@ sources:
     resource: "https://doi.org/10.1007/s10648-025-09995-1"
     title: "Keller, M. M., Yanagida, T., Lüdtke, O., & Goetz, T. (2025). How Similar Are Students' Aggregated State Emotions to Their Self-Reported Trait Emotions? Results from a Measurement Burst Design Across Three School Years. Educational Psychology Review. https://doi.org/10.1007/s10648-025-09995-1"
     author: "Keller, M. M., Yanagida, T., Lüdtke, O., & Goetz, T."
-    q: 3
+    q: 1
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Most variance in students' momentary classroom emotions lies at the within-person level, yet person-aggregated state measures are fairly reliable (ICC(2) from 0.735 to 0.901)
+# Most variance in students' momentary classroom emotions lies within students, yet averaging about 22 reports per student gives a fairly reliable person-level measure (ICC(2) 0.735 to 0.901)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` ICC(1)s showed the majority of variance in momentary emotional experience was within-person, with ICC(1) ranging from 0.195 to 0.443 (Md = 0.255). [→ Keller 2025](#keller-2025)
-`q3 i?` Person-aggregated emotional states were fairly reliable, with ICC(2)s ranging from 0.735 to 0.901 (Md = 0.82). [→ Keller 2025 (2)](#keller-2025-2)
+`q1 i?` ICC(1)s showed the majority of variance in momentary emotional experience was within-person, with ICC(1) ranging from 0.195 to 0.443 (Md = 0.255). [→ Keller 2025](#keller-2025)
+`q1 i?` Averages of a student's momentary emotion reports (about 22 reports per student) were fairly reliable, with ICC(2)s ranging from 0.735 to 0.901 (Md = 0.82). [→ Keller 2025 (2)](#keller-2025-2)
 
 ## Evidence
 
@@ -45,9 +45,9 @@ sources:
 
 Keller, M. M., Yanagida, T., Lüdtke, O., & Goetz, T. (2025). How Similar Are Students' Aggregated State Emotions to Their Self-Reported Trait Emotions? Results from a Measurement Burst Design Across Three School Years. Educational Psychology Review. https://doi.org/10.1007/s10648-025-09995-1
 
-`q3 · i?` · `associational · r2`
+`q1 · i?` · `associational · r2`
 
-Descriptive multilevel analysis of the experience-sampling data (2668/1543/1258 state datapoints across waves). The article reports ICC(1)s "ranging between 0.195 (anger at T3) and 0.443 (pride at T3)", comparable to prior classroom-emotion studies.
+Descriptive multilevel analysis of experience-sampling self-reports (2668/1543/1258 state datapoints across three yearly waves) from 161 high-track students in Switzerland, followed from grade 9 to grade 11. The article reports ICC(1)s "ranging between 0.195 (anger at T3) and 0.443 (pride at T3)", comparable to prior classroom-emotion studies.
 
 > "the majority of variance in students' momentary emotional experience was on the within-person level as indicated by ICC(1)s ranging between 0.195 (anger at T3) and 0.443 (pride at T3) (Md ICC1 = 0.255)."
 
@@ -55,7 +55,7 @@ Descriptive multilevel analysis of the experience-sampling data (2668/1543/1258 
 
 Keller, M. M., Yanagida, T., Lüdtke, O., & Goetz, T. (2025). How Similar Are Students' Aggregated State Emotions to Their Self-Reported Trait Emotions? Results from a Measurement Burst Design Across Three School Years. Educational Psychology Review. https://doi.org/10.1007/s10648-025-09995-1
 
-`q3 · i?` · `associational · r2`
+`q1 · i?` · `associational · r2`
 
 Same study's reliability analysis of aggregated state emotions via ICC(2) (Spearman-Brown applied to ICC(1) with number of measurements). The article concludes aggregated states were "fairly reliable, i.e., larger than 0.70".
 

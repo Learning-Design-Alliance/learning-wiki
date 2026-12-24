@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Intuition ratings are unaffected by RAPM item difficulty, indicating stable strategy across items
-description: Intuition ratings are unaffected by RAPM item difficulty, indicating stable strategy across items
+title: "Adults' ratings of how intuitively they solved Raven's matrices did not vary with item difficulty and were generally low"
+description: "Adults' ratings of how intuitively they solved Raven's matrices did not vary with item difficulty and were generally low"
 id: intuition-unaffected-rapm-difficulty
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11409-020-09236-6"
     title: "Adam Chuderski, Jan Jastrzębski, Bartłomiej Kroczek, Hanna Kucwaj, Michał Ociepka. (2021). Metacognitive experience on Raven’s matrices versus insight problems. Metacognition and Learning 16:15–35. https://doi.org/10.1007/s11409-020-09236-6"
     author: Adam Chuderski, Jan Jastrzębski, Bartłomiej Kroczek, Hanna Kucwaj, Michał Ociepka
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Intuition ratings are unaffected by RAPM item difficulty, indicating stable strategy across items
+# Adults' ratings of how intuitively they solved Raven's matrices did not vary with item difficulty and were generally low
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Intuition did not vary reliably across the 20 RAPM items, supporting the null effect. [→ Adam Chuderski 2021](#adam-chuderski-2021)
+`q2 i?` After correct solutions, Intuition ratings did not vary reliably across the 20 RAPM items, and the Bayes factor supported no effect of item. [→ Adam Chuderski 2021](#adam-chuderski-2021)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Adam Chuderski, Jan Jastrzębski, Bartłomiej Kroczek, Hanna Kucwaj, Michał Ociepka. (2021). Metacognitive experience on Raven’s matrices versus insight problems. Metacognition and Learning 16:15–35. https://doi.org/10.1007/s11409-020-09236-6
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-BANOVA on 1017 correct-solution Intuition ratings across the 20 RAPM items. The null was supported (BF10 = 0.060); the article also notes a small effect size, ηp2 = .03, and that ratings generally fell below the criterion value 10, suggesting analytic rather than intuitive processing.
+BANOVA on 1017 correct-solution Intuition ratings across the 20 RAPM items. The null was supported (BF10 = 0.060); the article also notes a small effect size, ηp2 = .03, and that ratings generally fell below the criterion value 10, suggesting analytic rather than intuitive processing. The authors caution that showing the response options late may have pushed participants to use one strategy on all items.
 
 > "Intuition did not vary reliably across the 20 RAPM items, with BF 10 = 0.060, supporting the null effect."
 

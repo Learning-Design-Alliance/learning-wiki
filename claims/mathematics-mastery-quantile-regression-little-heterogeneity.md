@@ -14,7 +14,7 @@ sources:
     resource: "http://educationendowmentfoundation.org.uk/library/maths-mastery-primary"
     title: "Anna Vignoles, John Jerrim, Richard Cowan. (2015). Mathematics Mastery: Primary Evaluation Report. Education Endowment Foundation. http://educationendowmentfoundation.org.uk/library/maths-mastery-primary"
     author: Anna Vignoles, John Jerrim, Richard Cowan
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Exploratory quantile regression at every 5th percentile between p15 and p85 found estimates close to the OLS estimate, with coefficients below p40 or above p65 not statistically different from zero at the 10% level. [→ Vignoles et al. 2015](#vignoles-et-al-2015)
+`q3 i?` Exploratory quantile regression at every 5th percentile between p15 and p85 found estimates close to the OLS estimate, with coefficients below p40 or above p65 not statistically different from zero at the 10% level. [→ Vignoles et al. 2015](#vignoles-et-al-2015)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Anna Vignoles, John Jerrim, Richard Cowan. (2015). Mathematics Mastery: Primary Evaluation Report. Education Endowment Foundation. http://educationendowmentfoundation.org.uk/library/maths-mastery-primary
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Exploratory analysis reported in Figure 4: a series of quantile regression models estimated at every 5th percentile between p15 and p85, with standard errors bootstrapped by cluster using 100 replications. The report states there is little evidence of heterogeneous treatment effects across the post-test distribution.
+Exploratory analysis, not in the study protocol, of a trial that randomised schools; the average effect was small and not significant at the 5% level (+0.10, 95% CI -0.01 to +0.21). Figure 4 reports a series of quantile regression models estimated at every 5th percentile between p15 and p85, with standard errors bootstrapped by cluster using 100 replications. The report states there is little evidence of heterogeneous treatment effects across the post-test distribution.
 
 > "There is some, but relatively little, evidence that the intervention was less effective for the bottom half of the test distribution. The quantile regression estimates all sit relatively closely to the dashed horizontal line (OLS estimate), with all those below p40 or above p65 not statistically different from zero at even the 10% level."
 

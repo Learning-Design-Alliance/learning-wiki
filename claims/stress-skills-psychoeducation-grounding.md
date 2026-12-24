@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students describe acquiring evidence-based stress management skills whose adoption was grounded in psychoeducation about stress physiology and the autonomic nervous system
-description: Students describe acquiring evidence-based stress management skills whose adoption was grounded in psychoeducation about stress physiology and the autonomic nervous system
+title: "Undergraduates in wellness courses reported learning stress management techniques, and several said that understanding how stress works in the brain and nervous system changed how they saw anxiety"
+description: "Undergraduates in wellness courses reported learning stress management techniques, and several said that understanding how stress works in the brain and nervous system changed how they saw anxiety"
 id: stress-skills-psychoeducation-grounding
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.2196/88642"
     title: "Watson AL, Peterson NE, Thatcher B, Thomas M, Hunsaker S, Hooley C, Erekson D, Simpson A, Snow G, Detrick R. (2026). Experiential Course Learning, Wellness, and Higher Education: Qualitative Descriptive Study. JMIR Medical Education. https://doi.org/10.2196/88642"
     author: Watson AL, Peterson NE, Thatcher B, Thomas M, Hunsaker S, Hooley C, Erekson D, Simpson A, Snow G, Detrick R.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Students describe acquiring evidence-based stress management skills whose adoption was grounded in psychoeducation about stress physiology and the autonomic nervous system
+# Undergraduates in wellness courses reported learning stress management techniques, and several said that understanding how stress works in the brain and nervous system changed how they saw anxiety
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students reported learning coping techniques (cognitive restructuring, relaxation, time management) that they framed as grounded in biological and cognitive insight into how stress works. [→ Watson AL 2026](#watson-al-2026)
+`q1 i?` Students reported learning coping techniques (cognitive restructuring, relaxation, time management), and several said that learning how the brain and autonomic nervous system work changed how they appraised anxiety and pressure. [→ Watson AL 2026](#watson-al-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Watson AL, Peterson NE, Thatcher B, Thomas M, Hunsaker S, Hooley C, Erekson D, Simpson A, Snow G, Detrick R. (2026). Experiential Course Learning, Wellness, and Higher Education: Qualitative Descriptive Study. JMIR Medical Education. https://doi.org/10.2196/88642
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Theme 2 of the thematic analysis of 110 usable postcourse narratives; students described a progression from conceptual clarity about stress, to rehearsing concrete strategies in low-stakes settings, to generalizing skills to real-world contexts. Qualitative; no effect sizes reported.
 

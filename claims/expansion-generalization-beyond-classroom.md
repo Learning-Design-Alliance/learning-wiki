@@ -47,8 +47,8 @@ Participant-observer case analysis of two students. Lucas wrote in an observatio
 ## Related Claims
 
 - [Community projects need conceptual framing to avoid narrowing the learning object](community-projects-need-conceptual-framing-to-avoid-narrowing-the-learning-object.md) — the general claim this finding bears on, with the studies behind it
-- [SCMD activity systems exhibit three categories of rules and four types of participant roles](scmd-rules-and-division-of-labor.md) — related
+- [In one graduate class's text chats, tool, institutional and conversational rules shaped discussion, and members took distinct roles such as technology leader and topic initiator](scmd-rules-and-division-of-labor.md) — related
 - [Successful writing requires that the writer first become a sufficiently skillful reader to estimate the effect of the text on a prospective audience](skilled-reader-estimate-audience-effect.md) — related
 - [Students' appropriation of class interaction practices was mediated by prior sociohistorical educational experiences](prior-practices-mediate-class-interaction-appropriation.md) — related
-- [SCMD discourse activity is best understood as an ecology of nested activity systems within and beyond the classroom](ecology-of-activity-systems-scmd.md) — a broader claim this one bears on
+- [A graduate class's text chat discussions were shaped from outside the chat by the instructor's course design, university rules and the tool's features](ecology-of-activity-systems-scmd.md) — a broader claim this one bears on
 - [Medical students' reflective writing in an e-learning course showed metacognitive engagement and insights beyond the formal learning objectives](reflective-writing-elearning-metacognitive-transformative.md) — a broader claim this one bears on

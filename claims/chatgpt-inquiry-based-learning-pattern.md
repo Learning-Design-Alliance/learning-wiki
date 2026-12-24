@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Some participants' ChatGPT interactions followed a pattern of inquiry-based learning with iterative prompt refinement"
-description: "Some participants' ChatGPT interactions followed a pattern of inquiry-based learning with iterative prompt refinement"
+title: "Four of eleven pre-service EFL teachers described refining their ChatGPT prompts over time, but most logged questions were single prompts with no follow-up"
+description: "Four of eleven pre-service EFL teachers described refining their ChatGPT prompts over time, but most logged questions were single prompts with no follow-up"
 id: chatgpt-inquiry-based-learning-pattern
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11251-026-09783-6"
     title: "Saadet Korucu-Kış, Arif Bakla. (2026). Exploring pre-service EFL teachers’ perceptions, use cases and questioning practices of ChatGPT during practicum: a critical digital pedagogy perspective. Instructional Science. https://doi.org/10.1007/s11251-026-09783-6"
     author: Saadet Korucu-Kış, Arif Bakla
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Some participants' ChatGPT interactions followed a pattern of inquiry-based learning with iterative prompt refinement
+# Four of eleven pre-service EFL teachers described refining their ChatGPT prompts over time, but most logged questions were single prompts with no follow-up
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Several participants posed follow-up questions, refined prompts over time, and used ChatGPT's suggestions to shape instructional practices; this iterative engagement was mentioned by four participants. [→ Saadet Korucu-Kış 2026](#saadet-korucu-ks-2026)
+`q1 i?` Several participants said they posed follow-up questions, refined prompts over time, and used ChatGPT's suggestions to shape instructional practices; four of the eleven mentioned this iterative engagement, but 262 of the 304 logged questions were single-turn prompts. [→ Saadet Korucu-Kış 2026](#saadet-korucu-ks-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Saadet Korucu-Kış, Arif Bakla. (2026). Exploring pre-service EFL teachers’ perceptions, use cases and questioning practices of ChatGPT during practicum: a critical digital pedagogy perspective. Instructional Science. https://doi.org/10.1007/s11251-026-09783-6
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Thematic finding from reflective essays and focus group interviews in the case study. Participants documented classroom events and turned to ChatGPT for clarification; the article reports the ability to return and adjust prompts enabled exploring perspectives before decisions, mentioned by four participants.
+Thematic finding from reflective essays and focus group interviews in the case study. Participants documented classroom events and turned to ChatGPT for clarification; the article reports the ability to return and adjust prompts enabled exploring perspectives before decisions, mentioned by four participants. The screenshots of their 304 questions showed mostly single-turn prompts (262), and the authors call iterative engagement rare.
 
 > "Several participants reported that their interactions with ChatGPT followed a pattern of inquiry-based learning."
 

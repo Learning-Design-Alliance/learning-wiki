@@ -48,4 +48,4 @@ Reported coefficients from Dr. Starch (unpublished) correlating Stanford Adult t
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Stanford Adult test results correlate .44 with college grades when Juniors and Sophomores are re-ranked as one group](caldwell-1919-iq-grades-correlation-44.md) — related
+- [Stanford Adult test results correlated .44 with college grades across 48 students in a 1919 study, but .69 among Juniors and only .17 among Sophomores](caldwell-1919-iq-grades-correlation-44.md) — related

@@ -184,7 +184,7 @@ Observed practice, student achievement, teacher satisfaction and maintenance aft
 - [The most common rationale treats the teacher network as a source of professional development (32 of 51 studies)](../claims/network-as-source-of-tpd-rationale.md) [~W]
 - [RAISE's impacts on reported teacher practices grew between year 1 and year 2, which the authors attribute to additional summer professional development and on-site support](../claims/raise-teacher-impacts-increased-year1-to-year2.md) [+W]
 - [The MathsFlip process evaluation identified ongoing technical and professional support for teachers and ample mathematics resources as the two elements that signalled likely successful implementation](../claims/mathsflip-implementation-support-resources.md) [+W]
-- [CSC coaching produced no statistically significant improvement in standardized instructional strategy counts](../claims/csc-coaching-no-significant-instructional-count-gains.md) [-W]
+- [Teachers' use of instructional strategies, counted by observers, did not change significantly after brief CSC coaching](../claims/csc-coaching-no-significant-instructional-count-gains.md) [-W]
 - [Both experimental and control teachers reduced fractions errors, with greater reduction in the lesson study with resource kit group](../claims/fraction-errors-reduced-both-groups-greater-in-experimental.md) [+W]
 - [Treatment teachers showed higher engagement in specific learning activities such as working with study groups and observing other teachers](../claims/cti-higher-engagement-learning-activities.md) [+W]
 

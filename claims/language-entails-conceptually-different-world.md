@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Each language entails a conceptually different world, so exact translation of conceptual structure between languages is impossible
-description: Each language entails a conceptually different world, so exact translation of conceptual structure between languages is impossible
+title: "Von Glasersfeld argues that each language entails a conceptually different world, so a translation cannot keep an identical conceptual structure"
+description: "Von Glasersfeld argues that each language entails a conceptually different world, so a translation cannot keep an identical conceptual structure"
 id: language-entails-conceptually-different-world
 status: review
 generated:
@@ -14,13 +14,13 @@ sources:
     resource: "https://eric.ed.gov/?id=ED381352"
     title: "von Glasersfeld, E. (1995). Radical Constructivism: A Way of Knowing and Learning. Falmer Press. https://eric.ed.gov/?id=ED381352"
     author: von Glasersfeld, E.
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: "?"
 ---
 
-# Each language entails a conceptually different world, so exact translation of conceptual structure between languages is impossible
+# Von Glasersfeld argues that each language entails a conceptually different world, so a translation cannot keep an identical conceptual structure
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r?` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Conceptual analysis of prepositions and equivalent words across languages shows that different languages determine different conceptualizations, making identical-structure translation impossible. [→ von Glasersfeld 1995](#von-glasersfeld-1995)
+`q1 i?` From his analysis of prepositions and supposedly equivalent words, von Glasersfeld concludes that different languages determine different conceptualizations, so a translation with an identical conceptual structure is impossible, although practical overlap is large enough for ordinary communication. [→ von Glasersfeld 1995](#von-glasersfeld-1995)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 von Glasersfeld, E. (1995). Radical Constructivism: A Way of Knowing and Learning. Falmer Press. https://eric.ed.gov/?id=ED381352
 
-`q2 · i? · no source text available to check; the entry prints no effect size` · `theoretical · r?`
+`q1 · i? · theoretical argument; no effect size` · `theoretical · r?`
 
-Conceptual-analysis research on prepositions and equivalent vocabulary across English, Italian, German and Russian, conducted in the Milan machine-translation projects. The analyses showed "each language entails a conceptually different world"; practical overlap exists but speakers' worlds are conceptualized differently.
+The author recalls his conceptual analyses of what English and other languages, including Russian, express by prepositions, begun in a machine-translation project in Milan, with an example comparing English and Italian. He writes that the work confirmed his "deep feeling that each language entails a conceptually different world"; practical overlap exists, but speakers' worlds are conceptualized differently. No participants were studied.
 
 > "each language entails a conceptually different world. Translation, in thesense of rendering in the second language the identical conceptual structure thatwas expressed in the first, was impossible, and our conceptual analyses demonstrated why."
 

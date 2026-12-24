@@ -50,7 +50,7 @@ A concrete implementable activity: after completing a science unit, students sum
 - [Students perceived non-traditional letter writing as helpful for learning, enjoyable, and superior to traditional writing](../claims/students-perceive-letter-writing-helpful-enjoyable.md) [+W]
 - [Writing to the teacher led students to treat writing as evaluation and reproduce transmitted content rather than construct their own knowledge](../claims/teacher-audience-promotes-evaluation-not-construction.md) [~W]
 - [Writing scores differed significantly by audience, with younger-student letters rated highest and teacher-directed letters lowest](../claims/writing-scores-differ-by-audience.md) [+W]
-- [Writing to younger students produced better mixture understanding than writing to the teacher, while younger-student and peer audiences did not differ](../claims/younger-audience-beats-teacher-audience-posttest.md) [+W]
+- [Students who wrote to younger students scored higher on a mixture test than students who wrote to the teacher, while younger-student and peer audiences did not differ](../claims/younger-audience-beats-teacher-audience-posttest.md) [+W]
 
 ## Related Strategies
 

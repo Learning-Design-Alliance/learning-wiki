@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Making rounds minimizes off-task behaviour because pupils monitor for the teacher's approach and adjust their behaviour"
-description: "Making rounds minimizes off-task behaviour because pupils monitor for the teacher's approach and adjust their behaviour"
+title: "Analysis of one teacher's computer lessons suggests that making rounds helps limit off-task behaviour, because pupils watch for the teacher's approach and adjust"
+description: "Analysis of one teacher's computer lessons suggests that making rounds helps limit off-task behaviour, because pupils watch for the teacher's approach and adjust"
 id: rounds-surveillance-minimizes-off-task
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s11412-011-9134-8"
     title: "Christian Greiffenhagen. (2011). Making Rounds: the routine work of the teacher during collaborative learning with computers. International Journal of Computer-Supported Collaborative Learning (forthcoming). https://doi.org/10.1007/s11412-011-9134-8"
     author: Christian Greiffenhagen
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -23,21 +23,21 @@ sources:
     resource: "https://doi.org/10.1007/s11412-011-9134-8"
     title: "Christian Greiffenhagen. (2011). Making Rounds: the routine work of the teacher during collaborative learning with computers. International Journal of Computer-Supported Collaborative Learning (forthcoming). https://doi.org/10.1007/s11412-011-9134-8"
     author: Christian Greiffenhagen
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Making rounds minimizes off-task behaviour because pupils monitor for the teacher's approach and adjust their behaviour
+# Analysis of one teacher's computer lessons suggests that making rounds helps limit off-task behaviour, because pupils watch for the teacher's approach and adjust
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
 > **Currency** · newest study 2011 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` By making rounds the teacher can minimize off-task behaviour, relying on shared classroom norms rather than explicit reproach. [→ Christian Greiffenhagen 2011](#christian-greiffenhagen-2011)
-`q2 i?` Monitoring is reciprocal: pupils watch for the teacher's approach before engaging in off-task activities. [→ Christian Greiffenhagen 2011 (2)](#christian-greiffenhagen-2011-2)
+`q1 i?` By making rounds the teacher can minimize off-task behaviour, relying on shared classroom norms rather than explicit reproach. [→ Christian Greiffenhagen 2011](#christian-greiffenhagen-2011)
+`q1 i?` Monitoring is reciprocal: pupils watch for the teacher's approach before engaging in off-task activities. [→ Christian Greiffenhagen 2011 (2)](#christian-greiffenhagen-2011-2)
 
 ## Evidence
 
@@ -45,9 +45,9 @@ sources:
 
 Christian Greiffenhagen. (2011). Making Rounds: the routine work of the teacher during collaborative learning with computers. International Journal of Computer-Supported Collaborative Learning (forthcoming). https://doi.org/10.1007/s11412-011-9134-8
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Analysis of Fragment 10, in which the teacher quietly appeared behind an off-task pupil and uttered 'BOO', a reproach "hearable as a reproach without the teacher having to say" anything explicit; other pupils' laughter displayed they heard it as such.
+Video analysis of one teacher's lessons with pupils aged 13 to 14; off-task behaviour was not counted or compared. In Fragment 10 the teacher quietly appeared behind an off-task pupil and uttered 'BOO', a reproach "hearable as a reproach without the teacher having to say" anything explicit; other pupils' laughter displayed they heard it as such.
 
 > "but by making rounds the teacher can minimize 'off task' behaviour"
 
@@ -55,7 +55,7 @@ Analysis of Fragment 10, in which the teacher quietly appeared behind an off-tas
 
 Christian Greiffenhagen. (2011). Making Rounds: the routine work of the teacher during collaborative learning with computers. International Journal of Computer-Supported Collaborative Learning (forthcoming). https://doi.org/10.1007/s11412-011-9134-8
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 The paper observes that pupils "often quickly check whether the teacher is looking at them before engaging in 'off-task' activities", and that this potentiality of being observed helps keep behaviour acceptable.
 

@@ -106,7 +106,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Mixed-disciplinary teacher making supports transdisciplinary epistemic liberation](../claims/mixed-disciplinary-teacher-making-supports-transdisciplinary-epistemic-liberation.md) [+M]
 - [Staff and students both value authentic instructional approaches in interdisciplinary creative-design education](../claims/authentic-approaches-valued-interdisciplinary-design-education.md) [+M]
 - [Students mostly agree the methodology resembles job-market challenges and could extend to other disciplines, with reservations](../claims/survey-job-market-and-transferability-perceptions.md) [+M]
-- [Despite curricular intentions for cross-curricular teaching in Greece, everyday school practice implements very little interdisciplinary connection between mathematics and other sciences](../claims/greek-school-interdisciplinarity-gap.md) [~W]
+- [The author of a Greek teaching experiment observes that, despite curricular intentions, schools rarely connect mathematics with other sciences](../claims/greek-school-interdisciplinarity-gap.md) [~W]
 - [Students show consistent sub-level MSS assignments across Physics and Chemistry disciplinary scenarios, supporting MSS as a discipline-independent construct](../claims/mss-consistent-across-disciplinary-contexts.md) [~M]
 - [The universality of a single computational thinking framework is problematic when applying it to a different context](../claims/ct-framework-universality-problematic-across-contexts.md) [~W]
 

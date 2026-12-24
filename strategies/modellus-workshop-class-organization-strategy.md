@@ -41,7 +41,7 @@ In the implementation described, students in the computational modelling classes
 
 - [The general physics course with the computational modelling component achieved an average FCI gain of 22%, performing like a traditional instruction course](../claims/fci-gain-22-percent-traditional-instruction.md) [~W]
 - [Computational modelling activities with Modellus identified and resolved student difficulties with key physical and mathematical concepts during class](../claims/modellus-activities-identify-resolve-student-difficulties.md) [+W]
-- [Students reacted positively to the Modellus activities, found Modellus easy to learn and user-friendly, and preferred working in teams, though they felt content load was too heavy and time insufficient](../claims/positive-student-receptivity-modellus-activities.md) [+W]
+- [Physics students liked the Modellus modelling activities and teamwork but found the content too heavy and time too short, and concept gains matched traditional teaching](../claims/positive-student-receptivity-modellus-activities.md) [+W]
 - [Students showed difficulties distinguishing vectors from their magnitudes and with radian-degree conversion during the circular motion modelling activities](../claims/student-difficulties-vector-magnitude-radian-conversion.md) [~W]
 
 ## Related Patterns

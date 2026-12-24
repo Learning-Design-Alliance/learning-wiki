@@ -112,8 +112,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Birth attendants' resuscitation knowledge test pass rates rose from 74% before to 99% after initial HBB training in a single-group pre-post study](../claims/hbb-initial-training-improves-knowledge.md) [+M]
 - [Cultural safety training programs used a wide variety of delivery modalities, with teaching/lectures most common (30%), and only 12% provided follow-up support beyond the primary training period](../claims/cst-modality-variety-lectures-most-common.md) [~M]
 - [Trainers structure sessions by setting clear goals, forming small groups with clear roles, and using a whiteboard to summarize procedure logic](../claims/sbl-session-structuring-practices.md) [+M]
-- [Enrollment in the tutor training program increased steadily across cohorts, with 27 graduates completing and 56 trainees enrolled](../claims/tutor-program-enrollment-increasing-cohorts.md) [+M]
-- [Method-specific training differs across named active learning methods: no SCALE-UP users had formal professional development, while all ISLE users trained through direct engagement with multiple training forms](../claims/method-specific-training-varies-scale-up-isle.md) [~M]
+- [In interviews with physics instructors, none of the four SCALE-UP users had formal professional development in the method, while all five ISLE users had learned it by direct engagement and at least one other form of training](../claims/method-specific-training-varies-scale-up-isle.md) [~M]
 - [Caregivers' use of taught techniques dropped when student coaches carried out techniques themselves and rose again after a short fidelity check-in](../claims/coaches-demonstrating-too-much-reduces-caregiver-practice-fidelity-check-in.md) [+M] — attached 2026-12-23 from Richelle McGuire et al. (2025), which proposed "Cascading Coaching with Bilingual Student Clinicians".
 
 ## Related Patterns

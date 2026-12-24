@@ -118,7 +118,7 @@ How far each may be carried: the reflection evidence is school writing and one e
 
 ## The evidence by question
 
-- *Does learning from an experience the learner acts in (a simulation, a hands-on task, a practical activity) improve outcomes over being told the same content?* [Reviewed studies report experiential learning benefits for engagement, skills, confidence and outcomes in human services education](../claims/experiential-learning-engagement-skills-ethical-reasoning.md) [+W]
+- *Does learning from an experience the learner acts in (a simulation, a hands-on task, a practical activity) improve outcomes over being told the same content?* [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](../claims/experiential-learning-engagement-skills-ethical-reasoning.md) [+W]
 - *Does reflection after the task improve learning, and does the way it is prompted and structured matter?* [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](../claims/reflective-practice-evidence-mixed-in-professional-education.md) [~M]
 
 ## Further evidence, not yet read against this model
@@ -174,12 +174,12 @@ An engaging experience, an immediate skill gain, an explanation, near transfer, 
 ## Claims
 
 - [Adult learners expect AI to support transformative and experiential learning through assumption-challenging simulations, role play, and authentic virtual contexts](../claims/ai-supports-transformative-experiential-learning.md) [+W]
-- [Claremont residents develop lesson planning skill through 5 weeks of iterative revision with instructor feedback before clinical placements](../claims/iterative-lesson-planning-before-clinical-placement.md) [~W]
+- [Claremont's teacher residency has residents spend 5 weeks revising one lesson plan with instructor feedback before clinical placements](../claims/iterative-lesson-planning-before-clinical-placement.md) [~W]
 - [Conscientization, grounded in Freire's consciousness-raising, is argued to fit adventure therapy's experiential learning methodology as the first empowerment level](../claims/conscientization-fits-adventure-therapy.md) [~W]
 - [Microgenetic analysis showed the reflection condition diverged from the control condition in Weakening-Other usage only after reflective activities were introduced](../claims/microgenetic-divergence-weakening-other-after-reflection.md) [~W]
 - [Sufficient clinical feedback predicts TPA passing for preservice candidates but not for internship candidates](../claims/clinical-feedback-predicts-tpa-passing-preservice-only.md) [~W]
 - [High school students in a project-based robotics + AI curriculum developed robotics understanding by troubleshooting hardware and operational factors of physical robots](../claims/hardware-troubleshooting-builds-robotics-understanding.md) [+W]
-- [Playful and creative engagement with robots supported students' learning of robotics and AI, including recognizing that robot behavior is driven by sensor data rather than human-like perception](../claims/playful-exploration-supports-robotics-ai-learning.md) [+W]
+- [In a qualitative study of 15 high school students, playful changes to robot code were occasions for learning about robotics and AI, as when one student realised the robot acted on sensor data rather than sight](../claims/playful-exploration-supports-robotics-ai-learning.md) [+W]
 - [Included research studies suggest TES with land-based and experiential pedagogies deepens student engagement in post-secondary education](../claims/tes-land-based-experiential-engagement.md) [+W]
 - [Two-way interpersonal feedback raised flexibility on new divergent-thinking tasks more than one-way feedback, unrelated talk or no feedback, but fluency and uniqueness only more than no feedback](../claims/if-improves-creativity-transfer.md) [+W]
 - [Subjective memory strength is higher for images from experiential than observational learning trials](../claims/memory-strength-higher-experiential.md) [+W]
@@ -191,7 +191,7 @@ An engaging experience, an immediate skill gain, an explanation, near transfer, 
 - [Effects of experiential learning interventions on children's physical activity behaviour vary widely between studies (I2 = 79.9%), while effects on attitudes vary little](../claims/heterogeneity-publication-bias-experiential-pa.md) [~W]
 - [In a review of 68 research education programs for nurses and allied health staff, 37 included mentoring, and several evaluations found it was needed throughout the program and beyond](../claims/research-education-programs-mentoring-experiential.md) [+W]
 - [Pre-training practical evaluation with instructor feedback improved CPR skill performance except hand placement](../claims/pre-training-evaluation-feedback-improves-skills.md) [+W]
-- [Taste-testing showed large effects on behavioral outcomes but was usually combined with other experiential strategies](../claims/taste-testing-large-behavioral-effects-usually-combined.md) [~W]
+- [Most programmes that included taste-testing had small effects on children's eating behaviour, and the one with a large effect also involved gardening](../claims/taste-testing-large-behavioral-effects-usually-combined.md) [~W]
 - [School healthy-eating programmes using experiential learning, such as gardening and cooking, had a mean effect of d = 0.68 on fruit and vegetable consumption or preference, though over half of the effect sizes were minimal](../claims/experiential-learning-fv-consumption-md-0-68.md) [+W]
 - [Students taught with the Experiential Learning Approach scored significantly higher on the Mathematical Creativity Test than students taught with Conventional Teaching Methods](../claims/ela-higher-mathematical-creativity-than-ctm.md) [+W]
 - [A model routing maternal interaction through Experiential Learning Care fits independence outcomes better than direct interaction alone](../claims/elc-path-model-better-fit-than-direct-interaction.md) [+W]
@@ -372,7 +372,7 @@ The article enumerates four guidelines, based on Kolb (1984) and Lee and Caffare
 
 ### Claims
 
-- [Reviewed studies report experiential learning benefits for engagement, skills, confidence and outcomes in human services education](../claims/experiential-learning-engagement-skills-ethical-reasoning.md) [+M]
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](../claims/experiential-learning-engagement-skills-ethical-reasoning.md) [+M]
 - [An internal program review found absence of a consistent pedagogical framework and need for active case-based materials](../claims/program-review-five-design-findings.md) [+W]
 - [Students perceive that applying knowledge gained through new meaningful experiences creates lasting personal growth (gain)](../claims/students-lasting-personal-growth-experiences.md) [+W]
 

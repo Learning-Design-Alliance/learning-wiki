@@ -46,5 +46,5 @@ Wilcoxon signed-rank tests comparing initial and final knowledge measurements in
 
 ## Related Claims
 - [Students’ environmental knowledge scores rose significantly from pre-test to post-test after eight weeks of blog activities, in one uncontrolled pre-post study](blog-activities-improve-environmental-knowledge.md) — related
-- [Scenario simulation game-based instruction produced significantly greater improvement in carbon footprint knowledge than e-textbook instruction in fifth graders](game-based-instruction-beats-etextbook-science-outcomes.md) — related
+- [A fifth-grade class taught with a scenario simulation game gained more carbon footprint knowledge than a similar class using an e-textbook](game-based-instruction-beats-etextbook-science-outcomes.md) — related
 - [Environmental knowledge scores did not change significantly from post-test to the four-month retention measurement in either group](outdoor-pe-knowledge-retention-four-months.md) — related

@@ -49,6 +49,6 @@ Experimental hidden-profile study described by the editorial, including 54 triad
 - [Emergent leadership did not differ between multi-touch table and paper conditions in study one](no-leadership-difference-multi-touch-paper.md)
 - [Much bodily-material coordination in touchscreen collaboration occurs in the space off the screen](bodily-material-interaction-off-screen.md) — related
 - [Leadership in collaborative learning is an interactional group phenomenon requiring bids to be taken up](leadership-interactional-group-phenomenon.md) — related
-- [Leadership moves are distributed among members of children's collaborative learning groups rather than concentrated in a single leader](leadership-moves-distributed-among-group-members.md) — related
+- [Leadership moves are spread across members in most of children's collaborative learning groups, though many groups have one main leader](leadership-moves-distributed-among-group-members.md) — related
 - [Metacognitive prompts during collaboration were reported to improve how well people communicate their knowledge and its assumptions (Wiltshire et al., 2014)](metacognitive-prompts-improve-collaborative-communication.md) — related
 - [A joint workspace scaffold on a multi-touch table improved discussion intensity, mutual understanding, and decision performance in hidden profile tasks](joint-workspace-multitouch-hidden-profile.md) — related

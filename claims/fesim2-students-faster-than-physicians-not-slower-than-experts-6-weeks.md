@@ -1,7 +1,7 @@
 ---
 type: claim
-title: After 6 weeks of simulation-based training, ultrasound novices complete the fetal echocardiography standard-plane protocol faster than Ob/Gyn physicians and are no longer significantly slower than experts
-description: After 6 weeks of simulation-based training, ultrasound novices complete the fetal echocardiography standard-plane protocol faster than Ob/Gyn physicians and are no longer significantly slower than experts
+title: "After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than untrained Ob/Gyn physicians and were no longer significantly slower than experts"
+description: "After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than untrained Ob/Gyn physicians and were no longer significantly slower than experts"
 id: fesim2-students-faster-than-physicians-not-slower-than-experts-6-weeks
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s00404-023-07133-2"
     title: "Janzing Paul, Nourkami-Tutdibi Nasenien, Tutdibi Erol, Freundt Paula, von Ostrowski Thomas, Langer Martin, Zemlin Michael, Steinhard Johannes. (2023). Controlled prospective study on ultrasound simulation training in fetal echocardiography: FESIM II. Archives of Gynecology and Obstetrics. https://doi.org/10.1007/s00404-023-07133-2"
     author: Janzing Paul, Nourkami-Tutdibi Nasenien, Tutdibi Erol, Freundt Paula, von Ostrowski Thomas, Langer Martin, Zemlin Michael, Steinhard Johannes
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -23,21 +23,21 @@ sources:
     resource: "https://doi.org/10.1007/s00404-023-07133-2"
     title: "Janzing Paul, Nourkami-Tutdibi Nasenien, Tutdibi Erol, Freundt Paula, von Ostrowski Thomas, Langer Martin, Zemlin Michael, Steinhard Johannes. (2023). Controlled prospective study on ultrasound simulation training in fetal echocardiography: FESIM II. Archives of Gynecology and Obstetrics. https://doi.org/10.1007/s00404-023-07133-2"
     author: Janzing Paul, Nourkami-Tutdibi Nasenien, Tutdibi Erol, Freundt Paula, von Ostrowski Thomas, Langer Martin, Zemlin Michael, Steinhard Johannes
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# After 6 weeks of simulation-based training, ultrasound novices complete the fetal echocardiography standard-plane protocol faster than Ob/Gyn physicians and are no longer significantly slower than experts
+# After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than untrained Ob/Gyn physicians and were no longer significantly slower than experts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students' total time to completion showed a significant stepwise decrease across the 2-, 4-, and 6-week tests (p < 0.05). [→ Janzing Paul 2023](#janzing-paul-2023)
-`q3 i?` After 6 weeks, students were significantly faster than the physician group (p < 0.001) and no longer significantly slower than the expert group (p = 0.944). [→ Janzing Paul 2023 (2)](#janzing-paul-2023-2)
+`q2 i?` Students' total time to completion showed a significant stepwise decrease across the 2-, 4-, and 6-week tests (p < 0.05). [→ Janzing Paul 2023](#janzing-paul-2023)
+`q2 i?` After 6 weeks, students were significantly faster than the physician group (p < 0.001) and no longer significantly slower than the expert group (p = 0.944). [→ Janzing Paul 2023 (2)](#janzing-paul-2023-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Janzing Paul, Nourkami-Tutdibi Nasenien, Tutdibi Erol, Freundt Paula, von Ostrowski Thomas, Langer Martin, Zemlin Michael, Steinhard Johannes. (2023). Controlled prospective study on ultrasound simulation training in fetal echocardiography: FESIM II. Archives of Gynecology and Obstetrics. https://doi.org/10.1007/s00404-023-07133-2
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
 Within-student longitudinal comparison across the three biweekly standardized tests in the FESIM II study. Table 3 reports mean TTC falling from 847.09 s (2 weeks) to 565.91 s (4 weeks) to 289.27 s (6 weeks); only the p-value is printed, so no effect size is available.
 
@@ -55,9 +55,9 @@ Within-student longitudinal comparison across the three biweekly standardized te
 
 Janzing Paul, Nourkami-Tutdibi Nasenien, Tutdibi Erol, Freundt Paula, von Ostrowski Thomas, Langer Martin, Zemlin Michael, Steinhard Johannes. (2023). Controlled prospective study on ultrasound simulation training in fetal echocardiography: FESIM II. Archives of Gynecology and Obstetrics. https://doi.org/10.1007/s00404-023-07133-2
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Between-group comparison (Mann–Whitney U) after 6 weeks among students (n = 11), 10 Ob/Gyn physicians (median 750 prior scans; mean TTC 951.3 s), and 10 fetal echocardiography experts (median 15,000 prior scans; mean TTC 269.2 s). Only p-values are printed, so no effect size is available.
+Between-group comparison (Mann–Whitney U), on the simulator the students had trained on, after 6 weeks among students (n = 11), 10 Ob/Gyn physicians (median 750 prior scans; mean TTC 951.3 s), and 10 fetal echocardiography experts (median 15,000 prior scans; mean TTC 269.2 s). Only p-values are printed, so no effect size is available.
 
 > "The Mann–Whitney-U-test showed that students became significantly faster than the physician group after 6 weeks (p < 0.001) and were no longer significantly slower than the expert group (p = 0.944)."
 

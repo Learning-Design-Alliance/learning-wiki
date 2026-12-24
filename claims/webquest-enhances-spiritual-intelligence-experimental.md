@@ -51,6 +51,6 @@ Quasi-experimental two-groups pretest-posttest design with an untreated control 
 - [Gender and group interact significantly in the WebQuest effect on spiritual intelligence](gender-group-interaction-webquest-spiritual-intelligence.md) — related
 - [Ninth graders taught data, counting and probability with WebQuests scored higher than a control class on a delayed test three months later](webquests-improve-math-retention-delayed-posttest.md) — related
 - [WebQuest instruction does not significantly change 7th-graders' attitudes towards science compared with classical teaching](webquest-no-gain-attitude-towards-science.md) — related
-- [WebQuest-based instruction improves 7th-grade science achievement more than classical curriculum-based teaching](webquest-improves-science-achievement-grade-7.md) — related
+- [Seventh graders in a class taught with WebQuests scored higher on a science achievement test than a class taught by the usual methods](webquest-improves-science-achievement-grade-7.md) — related
 - [WebQuest instruction shows no significant immediate effect on ninth-grade mathematics achievement at posttest](webquests-no-immediate-achievement-effect.md) — related
 - [Psilocybin occasioned experiences evaluated as having substantial and sustained personal meaning and spiritual significance](psilocybin-occasioned-mystical-experiences-hopkins.md) — related

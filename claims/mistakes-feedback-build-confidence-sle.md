@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.4102/sajcd.v71i1.1060"
     title: "Adams, S.N., Kater, K-A., & Seedat, J. (2024). Student perspectives of simulated learning to improve their dysphagia management. South African Journal of Communication Disorders, 71(1), a1060. https://doi.org/10.4102/sajcd.v71i1.1060"
     author: "Adams, S.N., Kater, K-A., & Seedat, J."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Focus groups identified increased confidence as the most prevalent theme, linked to making mistakes and immediate feedback not often afforded in traditional placements. [→ Adams 2024](#adams-2024)
+`q1 i?` Focus groups identified increased confidence as the most prevalent theme; students linked it to more exposure to dysphagia, to being able to make mistakes, which traditional placements do not often allow, and to immediate feedback. [→ Adams 2024](#adams-2024)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Adams, S.N., Kater, K-A., & Seedat, J. (2024). Student perspectives of simulated learning to improve their dysphagia management. South African Journal of Communication Disorders, 71(1), a1060. https://doi.org/10.4102/sajcd.v71i1.1060
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Thematic analysis of two focus group discussions (n = 8 each) held two weeks after the workshop; increased confidence was the most prevalent of three themes. Students valued the safe environment, immediate feedback and ability to try again.
+Thematic analysis of two focus group discussions (n = 8 each) held two weeks after the workshop; increased confidence was the most prevalent of three themes. Students valued the safe environment, immediate feedback and ability to try again. Their actual competence was not assessed.
 
 > "Students reported an increase in confidence because of the increased exposure to dysphagia and the ability to make mistakes, which are not often afforded in traditional clinic placements, as described by Participant 7:"
 

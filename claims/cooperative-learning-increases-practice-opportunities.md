@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.5539/elt.v10n2p94"
     title: "Ji Meng. (2017). An Empirical Study on the Application of Cooperative Learning to Comprehensive English Classes in a Chinese Independent College. English Language Teaching, 10(2). https://doi.org/10.5539/elt.v10n2p94"
     author: Ji Meng
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The most strongly endorsed questionnaire item was that group activities provide more opportunities to practise English (mean 4.20). [→ Meng 2017](#meng-2017)
+`q1 i?` The most strongly endorsed questionnaire item was that group activities provide more opportunities to practise English (mean 4.20). [→ Meng 2017](#meng-2017)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Ji Meng. (2017). An Empirical Study on the Application of Cooperative Learning to Comprehensive English Classes in a Chinese Independent College. English Language Teaching, 10(2). https://doi.org/10.5539/elt.v10n2p94
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 A 5-item Likert questionnaire completed by 25 experimental-class students showed the practice-opportunities item had the highest agreement (80% agree or strongly agree, mean 4.20), followed by interest (56%, mean 3.60).
 

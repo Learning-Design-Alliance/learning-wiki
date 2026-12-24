@@ -64,7 +64,7 @@ From the analysis of Extract 2: the authors claim "the 3D model comes with certa
 
 
 ## Related Claims
-- [Teacher support with real-time labs requires adaptive expert input that closes cognitive, social, and design gaps](adaptive-expert-teacher-closes-gaps-real-time-labs.md) — related
+- [In one study of real-time labs, students who struggled with the graphs needed procedural and conceptual support, which the teacher gave through prompts, elicitation and contextual guidance](adaptive-expert-teacher-closes-gaps-real-time-labs.md) — related
 - [In computer-mediated problem solving, students may attribute their problems to the technology rather than to their own work, complicating how they frame the problem context](students-attribute-problems-to-technology-not-own-work.md) — related
 - [In a CSCL biology problem-solving session, procedural problem solving tended to dominate students' interactions, with conceptual knowledge construction present only where strictly necessary](procedural-dominance-cscl-biology.md) — possibly the same claim (merge candidate)
 - [One student asked for a disciplinary explanation twelve times during a 53-minute problem-solving process without anyone clarifying it sufficiently](twelve-unanswered-conceptual-questions.md) — a narrower finding that bears on this claim

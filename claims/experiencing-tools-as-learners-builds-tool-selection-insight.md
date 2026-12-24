@@ -45,5 +45,5 @@ Authors' interpretation of participant reactions and narrative comments from the
 
 
 ## Related Claims
-- [Students who experienced annotation subjectivity firsthand most frequently requested ways to reduce disagreement, indicating they had not internalised disagreement as meaningful signal](students-request-eliminating-disagreement.md) — related
+- [After an annotation task, students most often asked for ways to reduce disagreement, which the authors read as a sign that many had not yet internalised disagreement as a meaningful signal](students-request-eliminating-disagreement.md) — related
 - [Medical students experienced strong immersion in VR simulation due to realistic environments, but reduced interactivity constrained authenticity](vr-immersion-strong-but-interactivity-limited.md) — related

@@ -48,7 +48,7 @@ Narrative review section on factors influencing pronunciation mastery. The diges
 ## Related Claims
 - [Learner errors arise from interlingual transfer, intralingual overgeneralization, cultural interference, and communicative strategies](error-sources-interlingual-intralingual-cultural.md) — a broader claim this one bears on
 - [Adult learners generally find pronunciation more difficult than children and are unlikely to achieve native-like pronunciation, though experience and self-monitoring offset this somewhat](adults-find-pronunciation-harder-than-children.md) — related
-- [One advanced English learner's diary traced most errors to the first language, and the author argues that relying on paraphrase or circumlocution risks fossilization](l1-interference-errors-fossilization-risk.md) — a narrower finding that bears on this claim
+- [In a diary self-study, an advanced Chinese-speaking learner of English traced most errors to first-language interference and argued that relying on compensatory strategies risks fossilization](l1-interference-errors-fossilization-risk.md) — a narrower finding that bears on this claim
 - [AI-GFCA students show better pronunciation, fluency and IELTS speaking predictor scores than AI-C students, but no significant difference in intonation was detected](ai-gfca-english-speaking-skills.md) — related
 - [Pronunciation of words by a narrator or by the learner inhibits foreign vocabulary learning](pronunciation-inhibits-vocabulary-learning.md) — related
 - [Researchers concluded from a small pilot that native speakers rating Saudi learners' English attend mainly to stress, rhythm, intonation, and speech rate](ns-raters-focus-on-prosodic-elements.md) — related

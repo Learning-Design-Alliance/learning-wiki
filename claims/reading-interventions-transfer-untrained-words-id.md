@@ -50,4 +50,4 @@ Random-effects meta-analysis of 14 transfer-reading effect sizes in five studies
 ## Related Claims
 - [Reading interventions produce a large effect on trained reading for students with disorders of intellectual development (g = 0.95)](reading-interventions-large-trained-reading-effect-id.md) — related
 - [Reading interventions show no effect on transfer writing for students with disorders of ID (g = 0.04)](reading-interventions-no-transfer-writing-effect-id.md) — related
-- [Transfer to untrained words occurs for spelling but not for reading outcomes](morphology-transfer-untrained-words-spelling-not-reading.md) — reports the opposite
+- [Morphology instruction shows a significant effect on spelling untrained words, but the effect on reading untrained words is not statistically reliable](morphology-transfer-untrained-words-spelling-not-reading.md) — reports the opposite

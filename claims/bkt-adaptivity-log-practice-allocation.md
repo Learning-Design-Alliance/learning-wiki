@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s40593-023-00388-5"
     title: "Yannier, N., Hudson, S. E., Chang, H., & Koedinger, K. R. (2024). AI Adaptivity in a Mixed-Reality System Improves Learning. International Journal of Artificial Intelligence in Education, 34, 1541–1558. https://doi.org/10.1007/s40593-023-00388-5"
     author: "Yannier, N., Hudson, S. E., Chang, H., & Koedinger, K. R."
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 1
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the adaptive condition over 80% of group-by-task sequences ended in mastery versus 16.7% in the random condition. [→ Yannier 2024](#yannier-2024)
+`q3 i?` In the adaptive condition over 80% of group-by-task sequences ended in mastery, as estimated by the system's own knowledge-tracing model, versus 16.7% in the random condition. [→ Yannier 2024](#yannier-2024)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Yannier, N., Hudson, S. E., Chang, H., & Koedinger, K. R. (2024). AI Adaptivity in a Mixed-Reality System Improves Learning. International Journal of Artificial Intelligence in Education, 34, 1541–1558. https://doi.org/10.1007/s40593-023-00388-5
 
-`q2 · i?` · `causal · r1`
+`q3 · i?` · `causal · r1`
 
 Log-file analysis of the same 18 pairs; Table 2 reports adaptive 80.5% mastered, 0.0% over-practiced, 19.5% unmastered versus random 16.7%, 27.8%, 55.5%.
 

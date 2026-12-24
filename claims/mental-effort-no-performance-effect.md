@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: The equi
 
 ## Related Claims
 - [Repeated measures of invested mental effort, perceived task difficulty, interest, and self-assessed understanding differ significantly across measurement points within complex learning tasks and are not adequately represented by their mean](repeated-load-interest-measures-vary-within-complex-tasks.md) — related
-- [Feedback valence had no significant direct effect on willingness to invest effort in four experiments, but had significant indirect effects via threat (all four) and via challenge (Experiments 1 and 2) pointing in opposite directions](feedback-willingness-indirect-challenge-threat.md) — related
+- [Feedback valence had no significant effect on willingness to invest effort in four experiments, but had indirect effects pointing in opposite directions, via threat and via challenge (Experiments 1 and 2) or self-efficacy (Experiment 4)](feedback-willingness-indirect-challenge-threat.md) — related
 - [Negative performance feedback raises expected future mental effort and affects perceived effort and willingness to invest effort via challenge and threat (van Gog et al., 2024)](feedback-valence-affects-effort-via-challenge-threat.md) — related
 - [Self-efficacy does not reliably predict engagement in effortful tasks](self-efficacy-does-not-predict-effortful-engagement.md) — related
 - [Performance did not differ reliably between the COLL-PS and COLL-I variants of the 4F model, but equivalence tests gave mixed results](coll-ps-coll-i-performance-equivalence.md) — related

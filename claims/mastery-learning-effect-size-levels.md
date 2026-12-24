@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mastery learning shows an effect size of ES = 0.58, with effects of .94 in elementary, .72 in high school, and .65 in college
-description: Mastery learning shows an effect size of ES = 0.58, with effects of .94 in elementary, .72 in high school, and .65 in college
+title: "Mastery learning has an effect of ES = 0.58 across nine meta-analyses in Hattie (2009); an earlier synthesis reported .94 in elementary school, .72 in high school, and .65 in college"
+description: "Mastery learning has an effect of ES = 0.58 across nine meta-analyses in Hattie (2009); an earlier synthesis reported .94 in elementary school, .72 in high school, and .65 in college"
 id: mastery-learning-effect-size-levels
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Mastery learning shows an effect size of ES = 0.58, with effects of .94 in elementary, .72 in high school, and .65 in college
+# Mastery learning has an effect of ES = 0.58 across nine meta-analyses in Hattie (2009); an earlier synthesis reported .94 in elementary school, .72 in high school, and .65 in college
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` Mastery learning had an overall effect size of ES = 0.58 across nine meta-analyses, with reported effects of ES = .94 in elementary school, ES = .72 in high school, and ES = .65 in college. [→ Guirguis 2017](#guirguis-2017)
+`q2 i2` Mastery learning had an overall effect size of ES = 0.58 across the nine meta-analyses in Hattie (2009); separately, the article credits Guskey and Gates (1986) with ES = .94 in elementary school, ES = .72 in high school, and ES = .65 in college. [→ Guirguis 2017](#guirguis-2017)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Guirguis, R., & Pankowski, J. (2017). Potential Effects of Teaching Strategies o
 
 `q2 · i2` · `quant-synthesis · r1`
 
-Re-analysis of Hattie's (2009) synthesis on mastery learning, which Willett, Yamashita, & Anderson (1983) identified as having the highest effects among teaching strategies. Nine meta-analyses yielded "ES = .58 and a CLE = 41%".
+Re-analysis of effect sizes taken from Hattie's (2009) synthesis. The values by school level come from Guskey and Gates (1986), as cited in the article. Nine meta-analyses yielded "ES = .58 and a CLE = 41%".
 
 > "Specifically, stating that in elementary school it had an effect of ES = .94, in high school ES = .72 and in college ES = .65, all having a high to very high effect (Guskey & Gates, 1986). Overall there have been nine meta-analyses with ES = .58 and a CLE = 41%"
 

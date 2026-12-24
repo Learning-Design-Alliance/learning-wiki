@@ -47,4 +47,4 @@ Problems in the article itself, found on checking this page against it: Citation
 ## Related Claims
 - [After peer productivity scores were recalibrated closer to participants' own performance, simulation testers reported stronger motivation to compete](calibrated-peer-scores-required-for-motivating-comparison.md) — related
 - [In a workplace simulation, testers could tell high from low peer safety conditions only after peer safety scores were predefined rather than tied to their own behavior](predefined-peer-safety-scores-needed-for-contrast.md) — related
-- [Representative learning design preserves perception-action coupling needed for real-world clinical skill](representative-learning-design-clinical.md) — a broader claim this one bears on
+- [From an ecological perspective, clinical skill is best learned in settings that represent real practice, because practising isolated parts out of context breaks the link between perception and action](representative-learning-design-clinical.md) — a broader claim this one bears on

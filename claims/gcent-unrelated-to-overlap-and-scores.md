@@ -46,6 +46,6 @@ Study 1 Pearson correlation analysis among network overlap, gcent, Qin and Unit 
 
 ## Related Claims
 - [Under self-directed learning, sorting-task network overlap correlates significantly with immediate and one-month-delayed posttest scores](sorting-overlap-correlates-self-directed-posttests.md) — related
-- [In classroom-learned history content, sorting-task network overlap with an expert network correlates significantly with both lesson test and unit test scores one month later](sorting-overlap-correlates-classroom-test-scores.md) — related
+- [Grade 7 students' sorting of history terms, done one month after the unit exam, overlapped more with an expert's network when their earlier lesson and unit test scores were higher](sorting-overlap-correlates-classroom-test-scores.md) — related
 - [High prior knowledge students produced substantially more expert-like essay networks than low prior knowledge peers after self-directed study](high-prior-knowledge-more-expert-essay-networks.md) — related
-- [Sorting tasks elicited networks with more expert overlap than essay writing, suggesting sorting better captures nascent conceptual structures](sorting-elicits-more-overlap-than-essays.md) — related
+- [Sorting supplied key terms right after reading gave networks closer to an expert's than essays written from memory a month later](sorting-elicits-more-overlap-than-essays.md) — related

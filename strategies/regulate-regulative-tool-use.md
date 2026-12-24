@@ -41,8 +41,8 @@ Based on the finding that different supports served different outcomes, the arti
 ## Claims
 
 - [Pop-up cues contributed only modestly to note taking, triggering note taking in under 4% of instances](../claims/cues-low-note-taking-response.md) [+W]
-- [Empty-PC dyads built significantly better domain models than full-PC dyads, an effect concentrated among lower-achieving dyads](../claims/empty-pc-better-domain-models.md) [+W]
-- [Full-PC dyads wrote lab reports with significantly better structure and more complete content than empty-PC dyads](../claims/full-pc-better-lab-reports.md) [+W]
+- [Dyads given an empty planning and monitoring tool built better domain models than dyads given a full version with preset goals, hints and prompts, mainly among lower-achieving dyads](../claims/empty-pc-better-domain-models.md) [+W]
+- [Dyads given a regulation tool with preset goals, hints, prompts and a report template wrote better structured and more complete lab reports than dyads given an empty version of the tool](../claims/full-pc-better-lab-reports.md) [+W]
 - [Dyads given the full Process Coordinator used the regulative tool about three times as long and twice as often as dyads with the empty version](../claims/full-pc-more-frequent-prolonged-regulative-tool-use.md) [+W]
 - [Higher model quality was associated with less goal viewing and note taking, while lab report scores correlated positively with regulative tool use and negatively with helpfile viewing](../claims/tool-use-outcome-correlations-diverge.md) [+W]
 

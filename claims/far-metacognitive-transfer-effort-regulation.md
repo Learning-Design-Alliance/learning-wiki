@@ -46,7 +46,7 @@ Experimental field study with 10-year-old students by Wirth et al. (2025), compa
 
 
 ## Related Claims
-- [Training in metacognitive regulation combined with a cognitive learning strategy transfers to better metacognitive regulation of mental effort (far transfer), with small effect sizes](far-transfer-metacognitive-regulation-mental-effort.md) — possibly the same claim (merge candidate)
+- [Students trained in metacognitive regulation together with a cognitive learning strategy gained more in regulating their mental effort than untrained students in non-randomised control classes, a small difference](far-transfer-metacognitive-regulation-mental-effort.md) — possibly the same claim (merge candidate)
 - [Hybrid training fosters far transfer of metacognitive skills to a new cognitive strategy, though one hybrid condition did not beat control](hybrid-training-fosters-far-transfer-metacognitive-skills.md) — related
 - [Metacognitive regulation of learning imposes additional cognitive load (metacognitive load) on top of the load of actual learning](metacognitive-load-additional-load.md) — related
 - [Theoretical expectation: hybrid metacognitive skill training benefits content knowledge acquisition more in near than in far transfer because far transfer is more cognitively demanding](near-transfer-working-memory-advantage-hypothesis.md) — related

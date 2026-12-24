@@ -46,4 +46,4 @@ The review attributes to ten Hove and van der Meij (2015) an analysis of the pop
 
 ## Related Claims
 - [The animation advantage is largest when instruction includes no accompanying text](animation-advantage-largest-without-accompanying-text.md) — related
-- [Animations often do not produce more effective learning than static visualizations, partly because their transience creates high working memory load](animations-transience-working-memory-load.md) — related
+- [Animations often teach no better than static pictures, partly because they are transient and load working memory, though they can help with human movements](animations-transience-working-memory-load.md) — related

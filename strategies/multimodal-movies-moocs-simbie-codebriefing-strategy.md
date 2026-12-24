@@ -40,7 +40,7 @@ The article recommends integrating cinemeducation (grounded in vicarious learnin
 
 ## Claims
 
-- [ER-VIPE with co-debriefing significantly lowered burnout relative to computer-based SIMBIE without debriefing, while the VR-based ER-VIPE arm showed no significant burnout differences](../claims/ervipe-burnout-reduction-versus-control.md) [+W]
+- [Health professions students who had a film, an online course and computer simulation with co-debriefing reported lower burnout at follow-up than those who had the simulation alone, while the virtual reality version did not differ from the simulation alone](../claims/ervipe-burnout-reduction-versus-control.md) [+W]
 - [ER-VIPE with co-debriefing significantly increased DSSQ-engagement relative to computer-based SIMBIE without debriefing at 1-month follow-up](../claims/ervipe-engagement-increase-versus-control.md) [+W]
 - [DSSQ-worry and DSSQ-distress decreased nonsignificantly across all three study groups](../claims/dssq-worry-distress-nonsignificant-decreases.md) [~W]
 

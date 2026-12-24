@@ -1,7 +1,7 @@
 ---
 type: claim
-title: TBL students report significantly higher classroom engagement than LBL students across all three class sessions
-description: TBL students report significantly higher classroom engagement than LBL students across all three class sessions
+title: "In a trial with one school per arm, team-based learning students reported significantly higher classroom engagement than lecture students in all three class sessions"
+description: "In a trial with one school per arm, team-based learning students reported significantly higher classroom engagement than lecture students in all three class sessions"
 id: tbl-higher-classroom-engagement-than-lbl
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# TBL students report significantly higher classroom engagement than LBL students across all three class sessions
+# In a trial with one school per arm, team-based learning students reported significantly higher classroom engagement than lecture students in all three class sessions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
@@ -46,7 +46,7 @@ Ulfa Yunefit, Igarashi Yukari, Takahata Kaori, Shishido Eri, Horiuchi Shigeko. (
 
 `q3 · i?` · `causal · r1`
 
-Secondary outcome in the cluster RCT: the eight-item Classroom Engagement Survey (range 5–40, neutral 24) was administered after each of three sessions. Total CES means were 33.53 vs 22.34, 33.61 vs 21.68, and 34.03 vs 20.94, all p < .001.
+Secondary outcome in a cluster trial with one school per arm (62 TBL and 53 lecture students), so school and teaching method cannot be separated: the eight-item Classroom Engagement Survey (range 5–40, neutral 24) was administered after each of three sessions. Total CES means were 33.53 vs 22.34, 33.61 vs 21.68, and 34.03 vs 20.94, all p < .001.
 
 > "There was a significant difference in the Total CES scores among the CES 1, CES 2, and CES 3 between the intervention group and the control group"
 
@@ -61,7 +61,7 @@ In the same trial, the intervention group showed no significant CES changes acro
 > "There was a significant decrease in the mean CES scores from sessions 1 to 2 (p = .038), and from sessions 2 to 3 (p = .001) in the control group"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article prints p = .65 for the pre-test comparison with t = 1.86 (n = 115), which gives p of about .065. Each arm was a single school, so the trial has one cluster per arm.
 
 ## Related Claims
 - [TBL students show significantly higher classroom engagement than LBL students](tbl-higher-engagement-than-lbl.md) — possibly the same claim (merge candidate)

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2010
 sources:
   - id: wang-2010
-    resource: "http://www.ccsenet.org/elt"
-    title: "Yushan Wang. (2010). To Give Control to Learners or Not? A Comparative Study of Two Ways of Teaching Listening. English Language Teaching, Vol. 3, No. 2. http://www.ccsenet.org/elt"
+    resource: "https://eric.ed.gov/?id=EJ1081596"
+    title: "Yushan Wang. (2010). To Give Control to Learners or Not? A Comparative Study of Two Ways of Teaching Listening. English Language Teaching, Vol. 3, No. 2. https://eric.ed.gov/?id=EJ1081596"
     author: Yushan Wang
     q: 1
     i: "?"

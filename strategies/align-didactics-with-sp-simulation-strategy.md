@@ -42,7 +42,7 @@ Based on observed trends, the authors recommend curricular adjustments: "A few s
 ## Claims
 
 - [Students performed better at the beginning of the interview than at the end, consistent with prior communication-skills evaluations](../claims/better-performance-early-interview.md) [+W]
-- [Dental students' communication skills with standardized patients remained consistent in several domains and improved over time in others across 2016–2022](../claims/dental-sp-communication-seven-year-trends.md) [+W]
+- [At one dental school, standardized patients' ratings of session closing rose across the 2016–2022 student cohorts, while the authors judged some other communication domains consistent](../claims/dental-sp-communication-seven-year-trends.md) [+W]
 - [Undergraduate psychiatry students report that traditional methods are insufficient for mastering non-verbal cues](../claims/psychiatry-students-report-traditional-methods-insufficient-for-nonverbal-cues.md) [+W]
 
 ## Related Strategies

@@ -45,5 +45,5 @@ Subgroup analyses of the nonblended comparison found no significant interaction 
 
 
 ## Related Claims
-- [The presence of exercises in blended courses is associated with larger knowledge gains than courses without exercises](exercises-yield-larger-effects.md) — related
+- [Blended health professions courses with exercises did not show significantly larger knowledge gains than those without exercises](exercises-yield-larger-effects.md) — related
 - [Objective outcome assessment is associated with larger blended learning effect sizes than subjective assessment](objective-assessment-larger-effects.md) — related

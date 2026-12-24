@@ -64,5 +64,5 @@ Same questionnaire analysis of the course cohort: “19/21 students declared tha
 
 
 ## Related Claims
-- [Students reacted positively to the Modellus activities, found Modellus easy to learn and user-friendly, and preferred working in teams, though they felt content load was too heavy and time insufficient](positive-student-receptivity-modellus-activities.md) — related
+- [Physics students liked the Modellus modelling activities and teamwork but found the content too heavy and time too short, and concept gains matched traditional teaching](positive-student-receptivity-modellus-activities.md) — related
 - [Students taught classical physics with the state-and-operator approach report perceiving deeper understanding of physics](state-operator-approach-deeper-understanding-perception.md) — related

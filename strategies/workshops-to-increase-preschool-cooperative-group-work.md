@@ -38,7 +38,7 @@ Because teachers' negative attitudes changed positively after experiencing the i
 
 ## Claims
 
-- [Teachers' initially negative attitudes toward pre-school cooperative group work changed positively after implementation](../claims/teacher-attitudes-toward-cooperative-learning-improve-after-implementation.md) [+W]
+- [Two pre-school teachers who had doubted group work for young children spoke positively of it after an eight-week cooperative learning programme](../claims/teacher-attitudes-toward-cooperative-learning-improve-after-implementation.md) [+W]
 - [Professional learning experiences shift teachers' beliefs away from traditional views toward practice-based science and increase implementation confidence, with gains leveling off after initial workshops](../claims/openscied-pd-shifts-teacher-beliefs-confidence.md) [+M]
 
 ## Related Strategies

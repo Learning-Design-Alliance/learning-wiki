@@ -45,7 +45,7 @@ First Delphi round of the national consensus-development study evaluating specia
 
 
 ## Related Claims
-- [Most catalog competencies were classified as perform independently (n=274), followed by perform under supervision (n=55) and master the technique (n=34)](competence-level-distribution-perform-independently-dominant.md) — related
+- [Brazilian specialists agreed that graduating medical students should be able to perform most of 363 listed surgical and anesthesiology skills independently](competence-level-distribution-perform-independently-dominant.md) — related
 - [Participants proposed 103 additional competencies in round one, of which 90 (87.4%) achieved consensus in round two](delphi-90-of-103-participant-suggested-competencies-achieved-consensus.md) — related
 - [The final national consensus catalog comprised 363 specialty-specific psychomotor competencies, corresponding to 244 unique competencies after harmonization](final-catalog-363-specialty-specific-244-unique-competencies.md) — related
 - [A modified Delphi needs assessment with 26 stakeholders identified areas of convergence and divergence that informed the core competencies](delphi-needs-assessment-long-covid-competencies.md) — related
@@ -69,7 +69,7 @@ First Delphi round of the national consensus-development study evaluating specia
 - [A checklist-based BPMN model of ultrasound-guided CVC placement reached expert consensus in two Delphi rounds, producing a final model of 32 activities](bpmn-cvc-delphi-consensus-32-activities.md) — related
 - [Experts proposed new activities and modifications that were incorporated into the model, while several checklist-derived activities failed to reach consensus](delphi-expert-proposals-and-exclusions.md) — related
 - [Panel consensus on the required level was reached for 32 of 46 competencies, all categorized as practical rather than theoretical](consensus-level-32-of-46-competencies-practical.md) — related
-- [A four-round Delphi panel of infection-control experts in Brazil reached consensus on 4 core, 14 generic and 17 specific competencies for HCRI prevention and control](delphi-consent-hcri-competencies-brazil.md) — related
+- [A four-round Delphi panel in Brazil agreed on infection prevention and control competencies for nurses: 4 core, 14 generic ones for every generalist nurse at graduation and 17 specific ones for infection-control specialists](delphi-consent-hcri-competencies-brazil.md) — related
 - [The validation sample was 320 primary care physicians with a 93.2% response rate, limiting generalizability](ebmq-validation-sample-320-physicians.md) — related
 - [In a two-round explorative Delphi survey, 231 of the 288 Consensus Statement practical-skills learning goals were assessed as relevant and 57 as irrelevant for the short-term future of undergraduate medical education](delphi-231-of-288-practical-skills-goals-relevant.md) — related
 - [A modified Delphi panel of 23 health professions education experts reached consensus on 62 of 64 health literacy educational competencies and 32 of 33 health literacy practices after four rating rounds](delphi-consensus-62-competencies-32-practices.md) — related

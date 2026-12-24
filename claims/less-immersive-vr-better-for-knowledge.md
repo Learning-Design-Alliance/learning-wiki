@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Less-immersive VR is more effective than fully immersive VR for knowledge outcomes (g = 0.87 vs −0.13)
-description: Less-immersive VR is more effective than fully immersive VR for knowledge outcomes (g = 0.87 vs −0.13)
+title: "In subgroups of randomised trials with health personnel, less-immersive VR raised knowledge scores (g = 0.87) while fully immersive VR did not (g = −0.13)"
+description: "In subgroups of randomised trials with health personnel, less-immersive VR raised knowledge scores (g = 0.87) while fully immersive VR did not (g = −0.13)"
 id: less-immersive-vr-better-for-knowledge
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Kim Hyeon-Young, Kim Eun-Young. (2023). Effects of Medical Education Program Using Virtual Reality: A Systematic Review and Meta-Analysis. International Journal of Environmental Research and Public Health. https://doi.org/10.3390/ijerph20053895"
     author: Kim Hyeon-Young, Kim Eun-Young
     q: 3
-    i: 2
+    i: 3
     kind: quant-synthesis
     rigour: 3
 ---
 
-# Less-immersive VR is more effective than fully immersive VR for knowledge outcomes (g = 0.87 vs −0.13)
+# In subgroups of randomised trials with health personnel, less-immersive VR raised knowledge scores (g = 0.87) while fully immersive VR did not (g = −0.13)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i2` medium
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Subgroup analysis found knowledge effect size was statistically significant for less-immersive VR (0.87, p < 0.001) but not for fully immersive VR (−0.13, ns). [→ Kim Hyeon-Young 2023](#kim-hyeon-young-2023)
+`q3 i3` Subgroup analysis found a statistically significant knowledge effect for less-immersive VR (0.87, p < 0.001, three groups) but not for fully immersive VR (−0.13, ns, four groups). [→ Kim Hyeon-Young 2023](#kim-hyeon-young-2023)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Kim Hyeon-Young, Kim Eun-Young. (2023). Effects of Medical Education Program Using Virtual Reality: A Systematic Review and Meta-Analysis. International Journal of Environmental Research and Public Health. https://doi.org/10.3390/ijerph20053895
 
-`q3 · i2` · `quant-synthesis · r3`
+`q3 · i3` · `quant-synthesis · r3`
 
-Subgroup analysis of the knowledge outcome by degree of immersion: three less-immersive groups were homogeneous (I2 = 0%) with a significant knowledge effect size of "0.87(95% CI: 0.43, 1.30)", i.e., a printed effect size of 0.87 (large, SMD); four fully immersive groups were homogeneous with non-significant effect −0.13 (95% CI: −0.46, 0.20).
+Subgroup analysis of the knowledge outcome by degree of immersion: three less-immersive groups were homogeneous (I2 = 0%) with a significant knowledge effect size of "0.87(95% CI: 0.43, 1.30)", i.e., a printed effect size of 0.87 (large, SMD); four fully immersive groups were homogeneous with non-significant effect −0.13 (95% CI: −0.46, 0.20). The two kinds of VR were compared across different trials, and the text prints no test of the difference between them.
 
 > "The three less immersive groups were found to be homogeneous (X2 = 0.20, p = 0.90, I2 = 0%), and the effect size of knowledge was statistically significant at 0.87(95% CI: 0.43, 1.30) (p < 0.001)."
 

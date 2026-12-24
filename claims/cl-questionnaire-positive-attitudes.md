@@ -48,9 +48,9 @@ End-of-semester questionnaire given to the 52 experiment-class students, ten ite
 - [Collaboration](../learner-variables/collaboration.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Cooperative learning produced significantly higher posttest listening scores than traditional teaching in this study](cl-posttest-higher-than-traditional-listening.md) — related
+- [A class taught listening through cooperative learning scored higher on the posttest than a traditionally taught class](cl-posttest-higher-than-traditional-listening.md) — related
 - [Interviewed students reported reduced anxiety, more active participation, and improved listening and oral skills under CL](cl-interviews-anxiety-participation.md) — related
 - [Before the treatment, students held an overall negative attitude toward listening](pretest-negative-attitude-toward-listening.md) — reports the opposite
-- [Teachers' initially negative attitudes toward pre-school cooperative group work changed positively after implementation](teacher-attitudes-toward-cooperative-learning-improve-after-implementation.md) — related
+- [Two pre-school teachers who had doubted group work for young children spoke positively of it after an eight-week cooperative learning programme](teacher-attitudes-toward-cooperative-learning-improve-after-implementation.md) — related
 - [Students perceive cooperative learning as increasing opportunities to practise English](cooperative-learning-increases-practice-opportunities.md) — related
 - [Participants report that the training changes their practice with adolescents, including listening more, checking assumptions about confidentiality and Medicare knowledge, and adjusting language](gp-adolescent-health-training-practice-transfer.md) — related

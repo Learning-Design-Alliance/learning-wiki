@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.5539/ies.v11n5p25"
     title: "Okulu, H. Z., & Oğuz Ünver, A. (2018). The Process of Facilitating Knowledge Acquisition and Retention: An Inquiry into Magnetic Poles with Challenging Questions. International Education Studies, 11(5), 25-37. https://doi.org/10.5539/ies.v11n5p25"
     author: "Okulu, H. Z., & Oğuz Ünver, A."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the one-group pre-test/post-test study, the frequency of use of misconceptions associated with the magnetic pole fell from pre-test to post-test, and the concepts used were oriented towards the basic concepts of magnetism. [→ Okulu 2018](#okulu-2018)
+`q1 i?` In the one-group pre-test/post-test study, the frequency of use of misconceptions associated with the magnetic pole fell from pre-test to post-test, and the concepts used were oriented towards the basic concepts of magnetism. [→ Okulu 2018](#okulu-2018)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Okulu, H. Z., & Oğuz Ünver, A. (2018). The Process of Facilitating Knowledge Acquisition and Retention: An Inquiry into Magnetic Poles with Challenging Questions. International Education Studies, 11(5), 25-37. https://doi.org/10.5539/ies.v11n5p25
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Concept-frequency analysis of pretest, posttest, and retention test responses of 65 third-year pre-service teachers, comparing concepts used to define magnetic pole before and after the sequential inquiry implementation. The study reports that the misconception of positive (+) and negative (-) was used much less after implementation, and concepts such as end, charge, and polarization were no longer included in participant expressions.
 
@@ -48,7 +48,7 @@ Concept-frequency analysis of pretest, posttest, and retention test responses of
 - [Sequential activities that include more than one variable support transfer of the pole concept to new magnet shapes without focusing on the end variable.](multivariable-activities-support-pole-concept-transfer.md) — a narrower finding that bears on this claim
 - [Participants commonly view a magnetic pole as located at the ends, a view associated with upper-lower or internal-external surfaces for a ring magnet.](poles-viewed-as-located-at-ends.md) — related
 - [Correct answers for determining the numbers of poles and their locations were fewer in the other types of magnets compared to bar and horseshoe magnets in the pretest.](pretest-correct-answers-fewer-other-magnet-types.md) — related
-- [With a sphere magnet, both upper-lower and internal-external surfaces have lost their functions, and the inquiry begins with the question of how to find the poles of a magnet.](sphere-magnet-creates-cognitive-engagement.md) — related
+- [After inquiry activities on magnetic poles, more pre-service teachers correctly said a sphere magnet has two poles (58 of 65 three months later, against 28 of 65 before)](sphere-magnet-creates-cognitive-engagement.md) — related
 - [An asymmetry misconception in time dilation was present pre-instruction and reduced after instruction](time-dilation-asymmetry-misconception.md) — related
 - [Counter-intuitive observations are often more effective for honing students' research skills than experiments with predictable outcomes](counterintuitive-observations-foster-research-skills.md) — related
 - [Students conflate magnetic poles with electric charges, failing to distinguish a bar magnet from an electric dipole](electric-magnetic-dipole-confusion.md) — related

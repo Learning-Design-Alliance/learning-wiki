@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Interleaved practice yields better category learning than blocked practice, and students who choose interleaved practice outperform those who choose blocked practice on novel materials
-description: Interleaved practice yields better category learning than blocked practice, and students who choose interleaved practice outperform those who choose blocked practice on novel materials
+title: "Interleaved practice yields better category learning than blocked practice, and students who chose to interleave new material also scored higher than those who chose to block it"
+description: "Interleaved practice yields better category learning than blocked practice, and students who chose to interleave new material also scored higher than those who chose to block it"
 id: interleaving-effect-category-learning-paintings
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Interleaved practice yields better category learning than blocked practice, and students who choose interleaved practice outperform those who choose blocked practice on novel materials
+# Interleaved practice yields better category learning than blocked practice, and students who chose to interleave new material also scored higher than those who chose to block it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r3` · `q3` · `i2` medium
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i2` Interleaved practice produced better classification performance than blocked practice in Test I (d = 0.76). [→ Onan 2022](#onan-2022)
-`q3 i2` Participants who chose interleaved practice for novel materials outperformed those who chose blocked practice in Test II (d = 0.61). [→ Onan 2022 (2)](#onan-2022-2)
+`q2 i2` Participants who chose interleaved practice for novel materials scored higher than those who chose blocked practice in Test II (d = 0.61); the groups were self-selected. [→ Onan 2022 (2)](#onan-2022-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Onan, E., Wiradhany, W., Biwer, F., Janssen, E. M., & de Bruin, A. B. H. (2022).
 
 `q3 · i2` · `causal · r3`
 
-Test II followed study phase II, in which participants studied six new artists with the strategy they chose. The independent-samples t-test showed choosers of interleaved practice "outperformed those who chose blocked practice" with d = 0.61.
+Test II followed study phase II, in which participants studied six new artists with the strategy they chose. The independent-samples t-test showed choosers of interleaved practice "outperformed those who chose blocked practice" with d = 0.61. Participants were not assigned to a strategy here, so the difference may partly reflect who chose each one.
 
 > "an independent sample t-test further revealed that participants who chose interleaved practice to study novel materials (M = 12.85; SD = 4.36) outperformed those who chose blocked practice (M = 10.04, SD = 4.61) in Test-II, t(148) = -3.73, p < 0.001, d = 0.61."
 
@@ -79,7 +79,7 @@ Test II followed study phase II, in which participants studied six new artists w
 - [Interleaving multiple graphical representations of fractions gave a qualified advantage over blocked practice, mainly on delayed conceptual transfer and for low-prior-knowledge students](interleaved-representations-better-learning.md) — a narrower finding that bears on this claim
 - [Learning when to apply a skill benefits more from interleaved problem orders, while learning how to apply a skill benefits more from blocked problem orders](when-learning-interleaved-how-learning-blocked.md) — related
 - [Blocking yields better study-phase categorization performance than interleaving regardless of category structure](blocking-better-study-phase-performance.md) — related
-- [Interleaved practice yields better auscultation performance than blocked practice in nursing students' diagnostic training](interleaved-practice-better-auscultation-than-blocked.md) — related
+- [Nursing students taught with interleaved lung sounds identified new sounds more accurately than students taught with blocked sounds](interleaved-practice-better-auscultation-than-blocked.md) — related
 - [Interleaved practice produced lower practice-phase performance than blocked practice, replicating prior findings](interleaved-practice-lower-practice-performance.md) — related
 - [Interleaving, not temporal spacing, drove the spacing effect in inductive category learning under high memory load](interleaving-not-temporal-spacing-critical-induction.md) — related
 - [Classification performance is better for studied than for novel exemplars across the experiments](classification-better-studied-than-novel-exemplars.md) — related

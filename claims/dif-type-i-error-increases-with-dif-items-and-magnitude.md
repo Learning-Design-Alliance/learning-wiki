@@ -48,6 +48,6 @@ Simulation results across conditions varying two versus four DIF items and .10 v
 ## Related Claims
 
 - [The ICC and LDF methods identify substantially different sets of items as exhibiting DIF on a state science performance assessment](icc-and-ldf-methods-identify-different-dif-items.md) — the general claim this finding bears on, with the studies behind it
-- [Test length, focal group distribution, number of DIF items, and direction of DIF had little effect on detection rates](polytomous-dfit-factors-little-effect.md) — related
+- [In a simulation of the polytomous DFIT method, test length, focal group distribution, number of DIF items and direction of DIF had little effect on detection rates, while the type of DIF did](polytomous-dfit-factors-little-effect.md) — related
 - [Item discrimination moderates detection differently by index: NCDIF benefits from high a-parameters only at large DIF magnitude](a-parameter-moderates-dif-detection-by-index.md) — related
 - [Some items positioned close together across booklets were also flagged as DIF, possibly due to Type I error from sampling](close-positioned-items-also-flagged-dif-possible-type-i-error.md) — related

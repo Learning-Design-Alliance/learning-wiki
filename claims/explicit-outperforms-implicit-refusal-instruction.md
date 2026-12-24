@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Explicit instruction outperforms implicit instruction in boosting Iranian EFL learners' pragmatic performance of refusals"
-description: "Explicit instruction outperforms implicit instruction in boosting Iranian EFL learners' pragmatic performance of refusals"
+title: "Iranian EFL learners taught refusals explicitly had higher ratings after instruction than those taught implicitly, though the two groups were not tested against each other"
+description: "Iranian EFL learners taught refusals explicitly had higher ratings after instruction than those taught implicitly, though the two groups were not tested against each other"
 id: explicit-outperforms-implicit-refusal-instruction
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Explicit instruction outperforms implicit instruction in boosting Iranian EFL learners' pragmatic performance of refusals
+# Iranian EFL learners taught refusals explicitly had higher ratings after instruction than those taught implicitly, though the two groups were not tested against each other
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Subjects in the explicit group surpassed those in the implicit group in pragmatic performance of refusals after treatment. [→ Farrokhi and Atashian 2012](#farrokhi-and-atashian-2012)
+`q3 i?` After treatment, 16 of 20 learners in the explicit group were rated 4 or 5 out of 5 on refusals, against 8 of 20 in the implicit group; the difference was not tested. [→ Farrokhi and Atashian 2012](#farrokhi-and-atashian-2012)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Farahman Farrokhi, Soheil Atashian. (2012). The Role of Refusal Instruction in P
 
 `q3 · i?` · `causal · r1`
 
-Between-group comparison drawn from the Wilcoxon results in Table 4 of the 60-learner quasi-experiment: the explicit group's Exact Sig. of .000 versus the implicit group's .013. The article reports no direct statistical test between the two treatment groups and no effect size.
+Between-group comparison drawn from the Wilcoxon results in Table 4 of the 60-learner study, which formed its groups by stratified randomisation: the explicit group's Exact Sig. of .000 versus the implicit group's .013. The article reports no direct statistical test between the two treatment groups and no effect size.
 
 > "Further, it is evident from ta ble 4 that subjects in the exp licit group surpassed those in implicit group in pragmatic performance."
 

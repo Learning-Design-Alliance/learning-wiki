@@ -86,4 +86,4 @@ Low frustration tolerance attitudes showed only a trend toward significance (p =
 - [Face-to-face RE-SB group consultation reduces elementary school teachers' irrational beliefs compared to a control group](face-to-face-re-sb-consultation-reduces-teacher-irrational-beliefs.md) — a broader claim this one bears on
 - [Online RE-SB group consultation does not significantly reduce teachers' irrational beliefs compared to control](online-re-sb-consultation-ineffective-irrational-beliefs.md) — related
 - [Neither face-to-face nor online RE-SB consultation significantly increases overall teacher efficacy beliefs](re-sb-consultation-no-effect-teacher-efficacy.md) — related
-- [The expanded intervention improved practice-specific beliefs and deliberate practice behavior, persisting to one-month follow-up](intervention-improves-beliefs-and-practice-behavior-one-month.md) — related
+- [In one trial with sixth graders, the expanded intervention improved self-reported practice beliefs and deliberate practice behavior up to one month later, but a second trial did not reproduce the lasting effects](intervention-improves-beliefs-and-practice-behavior-one-month.md) — related

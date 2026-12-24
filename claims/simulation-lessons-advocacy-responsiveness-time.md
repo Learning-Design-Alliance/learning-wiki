@@ -46,6 +46,6 @@ Theme from the application-to-current-clinical-practice category, pertaining to 
 
 
 ## Related Claims
-- [Four months after the simulation, interns reported applying lessons about communication content — setting expectations on process and timing and providing frequent updates — to clinical practice](simulation-lessons-communication-content.md) — related
+- [Four months after playing patients or family members in a simulation, emergency medicine interns named setting expectations on process and timing and giving frequent updates as lessons to apply in practice](simulation-lessons-communication-content.md) — related
 - [Health advocate competency items had the highest proportion of Not Assessable responses](claim-health-advocate-items-highest-not-assessable-proportion.md) — related
 - [Interns identified communication delivery skills, especially making eye contact with immobilized patients, as lessons from the patient experience simulation](simulation-lessons-eye-contact-immobilized-patients.md) — related

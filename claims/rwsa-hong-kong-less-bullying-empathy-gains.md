@@ -66,7 +66,7 @@ The review attributes this secondary outcome to the same Hong Kong quasi-experim
 - [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — the general claim this finding bears on, with the studies behind it
 - [After school-wide positive and restorative discipline training, Black-White and LGBTQ-straight differences in perceived bullying converged at one majority-minority school](swprd-converged-bullying-perceptions.md) — related
 - [School shooters are rarely the bullied loners of popular stereotype, and bullying prevention alone will not eliminate shootings](shooters-not-bullied-loners.md) — related
-- [Students with disabilities in SS-SSTP schools report greater willingness to intervene in bullying situations than control students after 2 years](sel-ssstp-willingness-intervene-disabilities.md) — related
+- [Students with disabilities in SS-SSTP schools reported greater willingness to intervene in bullying than control students after 2 years, but not significantly so after 3](sel-ssstp-willingness-intervene-disabilities.md) — related
 - [Self-esteem, measured by the BASE scale, improved significantly more in the intervention group than controls](steps-for-life-self-esteem-improvement.md) — related
 - [Students trained in the responsibility program improved significantly more in self-discipline and commitment than controls](responsibility-program-improves-self-discipline-commitment.md) — related
 - [School-based PSC programs improve students' self-esteem, relationships, school performance and reduce stress, anxiety, depression, bullying and violence compared to controls](psc-programs-improve-mental-health-and-school-outcomes.md) — a broader claim this one bears on

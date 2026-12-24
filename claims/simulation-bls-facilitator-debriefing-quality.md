@@ -65,7 +65,7 @@ Qualitative thematic finding from focus group discussions with 40 nursing studen
 - [Facilitator role management — psychological safety awareness, structure, and managing dominant voices — conditions whether CBL supports active learning](facilitator-role-management-cbl-active-learning.md) — related
 - [All responding students agreed that reflecting on and discussing the simulation in the debrief enhanced their learning](debrief-enhanced-learning-unanimous.md) — a narrower finding that bears on this claim
 - [A narrative review states that debriefing after simulation sessions improves learning and clinical performance, but the reference it gives there is a study of virtual reality training](structured-debriefing-enhances-sbt-outcomes.md) — related
-- [Nursing students valued the reflective DML debriefing over CRM-principles debriefing for euthanasia simulation](dml-debriefing-preferred-euthanasia-simulation.md) — related
+- [Nursing students in a euthanasia simulation preferred its reflective DML debriefing to the CRM-based debriefing they were used to](dml-debriefing-preferred-euthanasia-simulation.md) — related
 - [Trainers structure sessions by setting clear goals, forming small groups with clear roles, and using a whiteboard to summarize procedure logic](sbl-session-structuring-practices.md) — related
 - [Students perceive debriefing as meaningful when it is linked to simulation learning objectives and allows comparison of performance with outcomes](debriefing-linked-to-learning-outcomes-meaningful.md) — related
 - [Students report mixed perceptions of whether debriefers focus on errors rather than successes, with about a third perceiving an error focus](error-focus-in-debriefing-mixed-perceptions.md) — related

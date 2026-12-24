@@ -70,6 +70,6 @@ Minute-by-minute engagement coding across the full 898 minutes of observed lesso
 - [A secondary ENA adding ICAP engagement codes showed proactive interactions linked constructive engagement with adequate reasoning, while reactive dialogues emphasised procedural pairings](proactive-engagement-constructive-adequate-reasoning-link.md) — related
 - [Teachers had minimal success designing Constructive and Interactive activities after ICAP professional development](teachers-struggle-designing-interactive-activities.md) — related
 - [In four observed lessons of a trial grouping students by learning strategies, differentiation was mostly in students' independence and working pace, not in lesson goals](implementation-differentiation-independence-pace.md) — related
-- [Learning is an initiative construction of meanings completed by the interaction of learners' old and new knowledge](learning-is-initiative-construction-old-new-knowledge.md) — related
+- [Constructivist theory holds that learners actively build meaning by relating new knowledge to what they already know, so teaching should start from students' prior knowledge](learning-is-initiative-construction-old-new-knowledge.md) — related
 - [Engagement mode is orthogonal to instructional task: any task can be engaged at any of the four modes](engagement-mode-orthogonal-to-instructional-task.md) — related
 - [Students engaging with elearning behave as passive recipients, with completion of sections not equating to active learning](elearning-passivity-theme-medical-students.md) — related

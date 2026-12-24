@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2024
 sources:
   - id: comprehensive-early-literacy-policy-fundamental-principles-2024
-    resource: "https://www.excelined.org"
-    title: "Comprehensive Early Literacy Policy: Fundamental Principles. (2024). ExcelinEd Policy Toolkit. https://www.excelined.org"
+    resource: "https://eric.ed.gov/?id=ED672777"
+    title: "Comprehensive Early Literacy Policy: Fundamental Principles. (2024). ExcelinEd Policy Toolkit. https://eric.ed.gov/?id=ED672777"
     author: "Comprehensive Early Literacy Policy: Fundamental Principles"
     q: 2
     i: "?"

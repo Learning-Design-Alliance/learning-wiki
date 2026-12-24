@@ -36,7 +36,7 @@ sources:
 > **Currency** · newest study 2024 · checked against its sources 2026-10-21 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Twelve studies examined metacognition; comprehension monitoring, strategy knowledge, and multiple-text strategy use correlated between r = 0.05 and r = 0.36 with intertextual integration. [→ Daniel R. Espinas 2024](#daniel-r-espinas-2024)
+`q3 i?` In the six studies that measured comprehension monitoring, metacognitive awareness, or knowledge or use of comprehension strategies, these correlated between r = 0.05 and r = 0.36 with intertextual integration; the weakest correlations (0.05 to 0.11, in two small studies) were not significant. [→ Daniel R. Espinas 2024](#daniel-r-espinas-2024)
 
 ## Evidence
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: With a sphere magnet, both upper-lower and internal-external surfaces have lost their functions, and the inquiry begins with the question of how to find the poles of a magnet.
-description: With a sphere magnet, both upper-lower and internal-external surfaces have lost their functions, and the inquiry begins with the question of how to find the poles of a magnet.
+title: "After inquiry activities on magnetic poles, more pre-service teachers correctly said a sphere magnet has two poles (58 of 65 three months later, against 28 of 65 before)"
+description: "After inquiry activities on magnetic poles, more pre-service teachers correctly said a sphere magnet has two poles (58 of 65 three months later, against 28 of 65 before)"
 id: sphere-magnet-creates-cognitive-engagement
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.5539/ies.v11n5p25"
     title: "Okulu, H. Z., & Oğuz Ünver, A. (2018). The Process of Facilitating Knowledge Acquisition and Retention: An Inquiry into Magnetic Poles with Challenging Questions. International Education Studies, 11(5), 25-37. https://doi.org/10.5539/ies.v11n5p25"
     author: "Okulu, H. Z., & Oğuz Ünver, A."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# With a sphere magnet, both upper-lower and internal-external surfaces have lost their functions, and the inquiry begins with the question of how to find the poles of a magnet.
+# After inquiry activities on magnetic poles, more pre-service teachers correctly said a sphere magnet has two poles (58 of 65 three months later, against 28 of 65 before)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` With a sphere magnet, both upper-lower and internal-external surfaces have lost their functions and the inquiry begins with the question 'How to find the poles of a magnet?', in which students get to engage and feel that they do not know something that they should know. [→ Okulu 2018](#okulu-2018)
+`q1 i?` In one group with no comparison group, 28 of 65 participants said a sphere magnet has two poles before the activities and 58 of 65 said so in the retention test. The authors suggest that a sphere, which has no ends or separate surfaces to go by, makes students ask how to find the poles. [→ Okulu 2018](#okulu-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Okulu, H. Z., & Oğuz Ünver, A. (2018). The Process of Facilitating Knowledge Acquisition and Retention: An Inquiry into Magnetic Poles with Challenging Questions. International Education Studies, 11(5), 25-37. https://doi.org/10.5539/ies.v11n5p25
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Conclusion drawn from the study's research data on the frequency values of correct answers related to different magnets in pretest and retention test, in which the sphere magnet had no correct-answer variable available. The study reports that 58 participants correctly identified two poles on the sphere magnet in the retention test.
+One-group study of 65 third-year pre-service teachers, asked how many poles different magnets have before the activities and again three months after the post-test. For the sphere magnet, 28 gave the correct number (two) in the pretest and 58 in the retention test. In the activities, participants designed their own way to find the poles of a sphere magnet. Engagement was not measured.
 
 > "Finally, with a sphere magnet, both upper-lower or internal-external surfaces have lost their functions and the inquiry begins with the question “How to find the poles of a magnet?” In that process, students get to engage and feel that they do not know something that they should know."
 

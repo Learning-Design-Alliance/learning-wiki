@@ -47,4 +47,4 @@ In the follow-up survey (n = 115 of 163), ANCOVA on delayed free recall (M = 3.1
 ## Related Claims
 - [Touching or seeing real objects improves immediate free recall of those objects compared with no objects](haptic-object-recall-advantage-immediate.md) — related
 - [Seeing objects (with or without touch) improves immediate knowledge acquisition about the objects compared with touch alone](vision-beats-touch-only-knowledge-showroom1.md) — related
-- [The immediate knowledge advantage for vision over touch-only does not persist at three-week follow-up](knowledge-showroom1-no-followup-effect.md) — related
+- [Visitors who could see exhibition objects scored higher on a knowledge test right after the visit than visitors who could only touch them; whether the advantage lasted three weeks is unclear](knowledge-showroom1-no-followup-effect.md) — related

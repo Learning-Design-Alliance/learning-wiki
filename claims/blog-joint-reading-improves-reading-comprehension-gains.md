@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Collaborative joint reading through a teacher's blog produces significantly larger reading comprehension gains than individual reading of the same stories on paper"
-description: "Collaborative joint reading through a teacher's blog produces significantly larger reading comprehension gains than individual reading of the same stories on paper"
+title: "EFL students who discussed stories with peers on a teacher's blog had larger reading comprehension gains than students who read the same stories alone on paper"
+description: "EFL students who discussed stories with peers on a teacher's blog had larger reading comprehension gains than students who read the same stories alone on paper"
 id: blog-joint-reading-improves-reading-comprehension-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Collaborative joint reading through a teacher's blog produces significantly larger reading comprehension gains than individual reading of the same stories on paper
+# EFL students who discussed stories with peers on a teacher's blog had larger reading comprehension gains than students who read the same stories alone on paper
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

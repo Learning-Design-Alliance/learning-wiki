@@ -47,7 +47,7 @@ Community assessment results: 155 of 240 participants completed both theoretical
 
 ## Related Claims
 - [The participant pool spans many health care professions, led by nurses (31.3%) and including nonclinical personnel](professionally-diverse-completer-sample.md) — related
-- [Laymen who received web-based education on cardiovascular disease before BLS training achieved a significantly higher total score for practical skills six months after training than those receiving BLS training alone](web-cvd-education-higher-bls-retention-score.md) — related
+- [Laymen who received web-based education on cardiovascular disease before BLS training scored slightly but significantly higher on practical skills six months later than those receiving BLS training alone](web-cvd-education-higher-bls-retention-score.md) — related
 - [BLS+WEB participants had higher theoretical knowledge of stroke and AMI symptoms and healthy lifestyle factors than BLS-only participants, both directly and six months after training](web-education-higher-cvd-theoretical-knowledge.md) — related
 - [Self-assessed theoretical knowledge, confidence and willingness to act in an OHCA situation did not differ between the BLS+WEB and BLS groups](web-education-no-difference-self-assessed-confidence.md) — related
 - [The advantage of BLS+WEB over BLS alone in total practical skills score was present both directly after training and at the six-month retention test](web-cvd-education-higher-bls-post-test-score.md) — related

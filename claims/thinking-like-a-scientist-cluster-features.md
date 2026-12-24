@@ -10,17 +10,17 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2018
 sources:
-  - id: amin-bayat-barooni-2018
-    resource: "https://doi.org/10.1119/perc.2017.pr.098"
-    title: "Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini. (2018). Three research-based approaches to the design of physics activities. [doi:10.1119/perc.2017.pr.098](https://doi.org/10.1119/perc.2017.pr.098)"
+  - id: amin-bayat-barooni-2020
+    resource: "https://doi.org/10.48550/arXiv.2009.04020"
+    title: "Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini. (2020). Three research-based approaches to the design of physics activities. arXiv. https://doi.org/10.48550/arXiv.2009.04020"
     author: Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini
     q: 2
     i: "?"
     kind: design
     rigour: 2
-  - id: amin-bayat-barooni-2018-2
-    resource: "https://doi.org/10.1119/perc.2017.pr.098"
-    title: "Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini. (2018). Three research-based approaches to the design of physics activities. [doi:10.1119/perc.2017.pr.098](https://doi.org/10.1119/perc.2017.pr.098)"
+  - id: amin-bayat-barooni-2020-2
+    resource: "https://doi.org/10.48550/arXiv.2009.04020"
+    title: "Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini. (2020). Three research-based approaches to the design of physics activities. arXiv. https://doi.org/10.48550/arXiv.2009.04020"
     author: Amin Bayat Barooni, Joshua Von Korff, Brian D. Thoms, Zeynep Topdemir, Jacquelyn J. Chini
     q: 2
     i: "?"

@@ -46,8 +46,8 @@ Item analysis of MLTA post-test (Table 9): mathematical proof ranked 7th in both
 
 ## Related Claims
 - [Metacognitive teaching-learning produced higher MLTA post-test scores and N-gain than conventional teaching among medium-MPK students, but not among low-MPK students or the total sample](mtl-better-mlta-medium-mpk-only.md) — related
-- [Overall, there was no significant difference in MLTA post-test achievement between the metacognitive and conventional classes](no-overall-mlta-difference-mtl-conventional.md) — related
+- [Metacognitive and conventional teaching did not differ on mathematical logical thinking overall, though students with high or medium prior knowledge scored higher in the metacognitive class](no-overall-mlta-difference-mtl-conventional.md) — related
 - [Students' mathematical prior knowledge strongly influences MLTA: the higher the MPK, the higher the MLTA and its N-gain in both teaching approaches](mpk-influences-mlta.md) — related
-- [There is an interaction between learning approach and MPK on SRL but no interaction on MLTA](interaction-approach-mpk-srl-not-mlta.md) — related
+- [The effect of metacognitive versus conventional teaching depended on mathematical prior knowledge for self-regulated learning, but not for mathematical logical thinking](interaction-approach-mpk-srl-not-mlta.md) — related
 - [Metacognitive teaching-learning improved students' self-regulated learning more than conventional teaching, overall and at high and medium MPK levels](mtl-improves-srl-overall.md) — related
 - [Proof construction was more difficult than mathematical understanding tasks, with students showing seven recurring proof difficulties](proof-construction-harder-than-understanding.md) — related

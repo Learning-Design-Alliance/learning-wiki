@@ -16,7 +16,7 @@ sources:
     title: "Manu Kapur, John Hattie, Irina Grossman and Tanmay Sinha (2022). Fail, flip, fix, and feed – Rethinking flipped learning: A review of meta-analyses and a subsequent meta-analysis. Front. Educ. 7:956416. https://doi.org/10.3389/feduc.2022.956416"
     author: Manu Kapur, John Hattie, Irina Grossman and Tanmay Sinha
     q: 4
-    i: "?"
+    i: 1
     kind: quant-synthesis
     rigour: 2
   - id: kapur-et-al-2022-2
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 
-`q4 i?` The overall mean effect of flipped over traditional instruction was g = 0.37 (SE = 0.025), 95% CI 0.32–0.41. [→ Kapur et al. 2022](#kapur-et-al-2022)
+`q4 i1` The overall mean effect of flipped over traditional instruction was g = 0.37 (SE = 0.025), 95% CI 0.32–0.41. [→ Kapur et al. 2022](#kapur-et-al-2022)
 `q4 i?` Heterogeneity was very large (I2 = 91.27%), indicating flipped interventions did not share one true effect size. [→ Kapur et al. 2022 (2)](#kapur-et-al-2022-2)
 
 `q3 i1` The overall mean effect size of flipped learning over traditional instruction was g = 0.37 (SE = 0.025, 95% CI 0.32–0.41). [→ Kapur M 2022](#kapur-et-al-2022-2)
@@ -50,7 +50,7 @@ sources:
 
 Manu Kapur, John Hattie, Irina Grossman and Tanmay Sinha (2022). Fail, flip, fix, and feed – Rethinking flipped learning: A review of meta-analyses and a subsequent meta-analysis. Front. Educ. 7:956416. https://doi.org/10.3389/feduc.2022.956416
 
-`q4 · i?` · `quant-synthesis · r2`
+`q4 · i1` · `quant-synthesis · r2`
 
 Random-effects meta-analysis of 532 effect sizes from 192 independent samples (43,278 participants) comparing flipped with traditional instruction, published 2006–2019. The overall mean effect was "g = 0.37 ( SE = 0.025)" with a 95% confidence interval of 0.32 to 0.41.
 
@@ -91,8 +91,7 @@ Meta-analysis of 173 studies (192 independent samples, 532 effect sizes, 43,278 
 -->
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: The active-learning contrast is printed as "no differences" with t = 4.11, df = 690, p < 0.001; the printed means and SEs (0.42, 0.036; 0.33, 0.044) give t of about 1.6. Text and statistic cannot both be right.
 
 ## Related Claims
 

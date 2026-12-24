@@ -65,5 +65,5 @@ Subgroup regression analyses exploring each interaction group separately. In the
 
 ## Related Claims
 - [Interaction type did not significantly moderate the relationship between perception of workload and measured performance](interaction-type-no-moderator-workload-performance.md) — related
-- [Learner–content interaction was perceived as significantly more helpful for learning than learner–learner interaction despite equivalent measured performance](learner-content-interaction-perceived-more-helpful-for-learning.md) — related
+- [Learner–content interaction was perceived as significantly more helpful for learning than learner–learner interaction, although measured performance did not differ significantly](learner-content-interaction-perceived-more-helpful-for-learning.md) — related
 - [Substituting learner–content interaction for learner–learner interaction produced no significant difference in measured performance](substituting-learner-content-for-learner-learner-no-performance-difference.md) — related

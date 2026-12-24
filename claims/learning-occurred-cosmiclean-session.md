@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students learned chemistry content from the game-based learning session, with significant pretest-to-posttest gains
-description: Students learned chemistry content from the game-based learning session, with significant pretest-to-posttest gains
+title: "Secondary students' chemistry knowledge scores rose from pretest to posttest around a single game-based session, with no group that did not play for comparison"
+description: "Secondary students' chemistry knowledge scores rose from pretest to posttest around a single game-based session, with no group that did not play for comparison"
 id: learning-occurred-cosmiclean-session
 status: review
 generated:
@@ -14,13 +14,13 @@ sources:
     resource: "https://doi.org/10.1016/j.learninstruc.2024.101943"
     title: "Hu, Y., Wouters, P., van der Schaaf, M., & Kester, L. (2024). The effects of achievement goal instructions in game-based learning on students' achievement goals, performance, and achievement emotions. Learning and Instruction, 93, 101943. https://doi.org/10.1016/j.learninstruc.2024.101943"
     author: "Hu, Y., Wouters, P., van der Schaaf, M., & Kester, L."
-    q: 3
+    q: 1
     i: 2
     kind: causal
     rigour: 2
 ---
 
-# Students learned chemistry content from the game-based learning session, with significant pretest-to-posttest gains
+# Secondary students' chemistry knowledge scores rose from pretest to posttest around a single game-based session, with no group that did not play for comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Hu 2024: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i2` Posttest performance was significantly higher than pretest performance (d = 0.42), indicating learning happened. [→ Hu 2024](#hu-2024)
+`q1 i2` Posttest performance was significantly higher than pretest performance (d = 0.42) across all 450 students, all of whom played the game. [→ Hu 2024](#hu-2024)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Hu, Y., Wouters, P., van der Schaaf, M., & Kester, L. (2024). The effects of achievement goal instructions in game-based learning on students' achievement goals, performance, and achievement emotions. Learning and Instruction, 93, 101943. https://doi.org/10.1016/j.learninstruc.2024.101943
 
-`q3 · i2` · `causal · r2`
+`q1 · i2` · `causal · r2`
 
-Paired t-test across all 450 participants comparing pretest and posttest knowledge scores in the CosmiClean chemistry game session showed a significant gain, "t = 8.19, df = 449, p < 0.001, d = 0.42".
+Paired t-test across all 450 participants comparing pretest and posttest knowledge scores in the CosmiClean chemistry game session showed a significant gain, "t = 8.19, df = 449, p < 0.001, d = 0.42". The four randomised groups differed only in goal instructions, so there was no comparison with students who did not play.
 
 > "A paired t-test shows that there was a statistically significant difference between pretest performance and posttest performance (t = 8.19, df = 449, p < 0.001, d = 0.42), so, learning happened."
 

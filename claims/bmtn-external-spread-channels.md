@@ -12,8 +12,8 @@ newest_evidence: 2021
 recheck_by: 2024
 sources:
   - id: smith-2021
-    resource: "https://www.bettermathteachingnetwork.org/"
-    title: "Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z. (2021). The Better Math Teaching Network: Lessons Learned From a 5-Year Instructionally Focused NIC. American Institutes for Research & WestEd. https://www.bettermathteachingnetwork.org/"
+    resource: "https://eric.ed.gov/?id=ED627156"
+    title: "Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z. (2021). The Better Math Teaching Network: Lessons Learned From a 5-Year Instructionally Focused NIC. American Institutes for Research & WestEd. https://eric.ed.gov/?id=ED627156"
     author: "Smith, T. M., Walters, K., Griffin, M., Jones, W., Lennon, V., & Sanders, Z."
     q: 2
     i: "?"

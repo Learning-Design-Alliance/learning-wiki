@@ -46,4 +46,4 @@ Final math test analysis in the randomized experiment: post hoc Gabriel test com
 
 ## Related Claims
 - [Full-body movement training during number building exercises significantly increases first-graders' final math test performance compared to non-movement control training](full-body-movement-improves-number-building-test.md) — related
-- [Movement conditions outperform non-movement controls during the practice phase on both position and instruction scores](movement-training-better-practice-phase.md) — related
+- [First-graders who practised building two-digit numbers with body movements outperformed non-moving controls during the practice phase on both position and instruction scores](movement-training-better-practice-phase.md) — related

@@ -26,7 +26,6 @@ A four-module, approximately 40-hour qualification programme run by Heidelberg M
 ### Claims
 - [Tutors and training coordinators mapped a structured didactic tutor qualification programme's modules to all seven CanMEDS roles between them, with only the tutors assigning the health-advocate role](../claims/tutor-qualification-promotes-all-seven-canmeds-roles.md) [+M]
 - [A total of 495 tutors have been trained in the basic course in medical teaching, which is rated with a mean overall grade of 1.7 (SD 0.6)](../claims/495-tutors-basic-course-rated-1-7.md) [+M]
-- [Enrollment in the tutor training program increased steadily across cohorts, with 27 graduates completing and 56 trainees enrolled](../claims/tutor-program-enrollment-increasing-cohorts.md) [+M]
 
 ## Related Products and Programmes
 -

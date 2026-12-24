@@ -45,7 +45,7 @@ In the perceived-difficulty hierarchical linear model, "Students rated paper que
 
 
 ## Related Claims
-- [Students invest more mental effort in paper-based questions than in equivalent computer-based questions](greater-mental-effort-paper-questions.md) — related
+- [Students report investing more mental effort in paper-based questions than in equivalent computer-based questions](greater-mental-effort-paper-questions.md) — related
 - [Testing mode and question difficulty interact on test scores, with paper advantaged as difficulty increases](mode-difficulty-interaction-test-score.md) — related
 - [Secondary students score higher on difficult paper-based questions than on equivalent difficult computer-based questions](pbt-outperforms-cbt-difficult-questions.md) — related
 - [Students use scratch paper more in paper-based tests, and scratch paper use during computer-based tests decreases as question difficulty increases](scratch-paper-use-testing-mode.md) — related

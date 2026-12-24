@@ -53,6 +53,6 @@ Logistic regression (snack delay, Model 3, N = 52, χ2(2) = 18.27***) showed han
 - [Self-distraction and avoidance behaviours occur in nearly all successful toddlers but in a minority of unsuccessful ones](delay-behaviours-occur-in-successful-but-not-unsuccessful-toddlers.md) — related
 - [Teacher-rated, but not parent-rated, self-control relates to the occurrence and timing of delay behaviours in toddlers](teacher-rated-self-control-relates-toddler-delay-behaviours.md) — related
 - [Early ability to delay gratification predicts later academic and social outcomes, but the association is weaker and more context-dependent than originally reported.](early-delay-of-gratification-predicts-later-outcomes.md) — related
-- [Executive function performance significantly predicts semantic fluency in preschool children](ef-significant-effect-semantic-fluency-preschool.md) — related
+- [Preschool children who pass an executive function card-sorting test score higher on semantic fluency than children who fail it](ef-significant-effect-semantic-fluency-preschool.md) — related
 - [Intervention-group children's likelihood of delaying gratification within Gem Heroes game play increased across sessions in both studies](gem-heroes-in-game-dg-increase.md) — a narrower finding that bears on this claim
 - [Toddler self-restraint trajectories predict EFs 14 years later: the better self-restraint group showed .60 SD better Common EF but .42 SD worse shifting-specific ability at age 17](toddler-self-restraint-predicts-ef-age-17.md) — related

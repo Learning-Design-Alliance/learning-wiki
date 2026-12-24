@@ -45,7 +45,7 @@ Moderator results in section 4.5, citing Borokhovski et al. (2016): the printed 
 
 
 ## Related Claims
-- [Teacher support with real-time labs requires adaptive expert input that closes cognitive, social, and design gaps](adaptive-expert-teacher-closes-gaps-real-time-labs.md) — related
+- [In one study of real-time labs, students who struggled with the graphs needed procedural and conceptual support, which the teacher gave through prompts, elicitation and contextual guidance](adaptive-expert-teacher-closes-gaps-real-time-labs.md) — related
 - [The educational value of GAI is contingent on pedagogical integration, not on the technology itself](gai-value-contingent-on-pedagogical-integration.md) — related
 - [Students' knowledge scores rose from pretest to posttest across technology-supported adaptive teaching units, more so with low prior knowledge and high implementation fidelity](adaptive-teaching-units-learning-gains-moderated.md) — related
 - [Lecturer technology use is positively related to student online cognitive, emotional, and behavioral engagement](lecturer-technology-use-positive-online-engagement.md) — related

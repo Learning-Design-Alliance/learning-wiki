@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The chi-square significance test for NC-DIF is overly sensitive at large sample sizes, requiring an empirical cutoff value
-description: The chi-square significance test for NC-DIF is overly sensitive at large sample sizes, requiring an empirical cutoff value
+title: "Earlier work found the chi-square test for NC-DIF overly sensitive at large sample sizes, so an empirically set cutoff is suggested instead"
+description: "Earlier work found the chi-square test for NC-DIF overly sensitive at large sample sizes, so an empirically set cutoff is suggested instead"
 id: nc-dif-chi-square-overly-sensitive-large-samples
 status: review
 generated:
@@ -22,7 +22,7 @@ sources:
     rigour: 2
 ---
 
-# The chi-square significance test for NC-DIF is overly sensitive at large sample sizes, requiring an empirical cutoff value
+# Earlier work found the chi-square test for NC-DIF overly sensitive at large sample sizes, so an empirically set cutoff is suggested instead
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -30,7 +30,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` The chi-square test for NC-DIF was shown to be overly sensitive for large sample sizes, so an empirically established critical value (.016, the 99th percentile of 2,000 DIF-free items) was used instead. [→ Flowers 1996](#flowers-1996)
+`q2 i?` Earlier work (Fleer, 1993) showed the chi-square test for NC-DIF to be overly sensitive for large sample sizes, so in this study an empirically established critical value (.016, the 99th percentile of 2,000 DIF-free items) was used instead of it. [→ Flowers 1996](#flowers-1996)
 
 ## Evidence
 
@@ -53,6 +53,6 @@ The article attributes the sensitivity finding to Fleer (1993). In this study, 2
 - [Item discrimination moderates detection differently by index: NCDIF benefits from high a-parameters only at large DIF magnitude](a-parameter-moderates-dif-detection-by-index.md) — related
 - [Lord's chi-square identified more DIF items than Raju's unsigned area in the without-purification condition](lords-chi-square-flags-more-dif-items-than-raju-ua.md) — related
 - [Raters differed significantly in severity/leniency in the MFRM analysis](raters-differed-severity-mfrm.md) — related
-- [Test length, focal group distribution, number of DIF items, and direction of DIF had little effect on detection rates](polytomous-dfit-factors-little-effect.md) — related
+- [In a simulation of the polytomous DFIT method, test length, focal group distribution, number of DIF items and direction of DIF had little effect on detection rates, while the type of DIF did](polytomous-dfit-factors-little-effect.md) — related
 - [Item purification tended to flag more items as DIF with both methods, though not in every booklet comparison](item-purification-increases-dif-detection-sensitivity.md) — related
 - [The sensitivity of the simulator's performance metrics to some of its parameters is analyzed using Design of Experiments](sensitivity-analysis-design-of-experiments.md) — related

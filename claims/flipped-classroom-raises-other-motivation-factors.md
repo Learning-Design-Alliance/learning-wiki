@@ -83,7 +83,7 @@ Independent t test on the intrinsic motivation factor between the flipped experi
 
 
 ## Related Claims
-- [The flipped classroom significantly increased autonomous learning motivation, the largest motivation-factor gain](flipped-classroom-raises-autonomous-learning-motivation.md) — related
+- [College students in a flipped English class reported higher autonomous learning motivation after four months than a traditionally taught class, the largest gap of four motivation factors](flipped-classroom-raises-autonomous-learning-motivation.md) — related
 - [Autonomous learning motivation and intrinsic motivation significantly predict English scores](autonomous-intrinsic-motivation-predict-english-scores.md) — related
 - [The flipped classroom significantly increased English test scores versus traditional teaching](flipped-classroom-raises-english-test-scores.md) — related
 - [A four-month flipped classroom significantly improved Chinese college students' total English learning motivation versus traditional teaching](flipped-classroom-raises-total-english-motivation.md) — a broader claim this one bears on

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The article reports observational patterns that AI assistance can improve short-term performance while reducing cognitive engagement and independent capability
-description: The article reports observational patterns that AI assistance can improve short-term performance while reducing cognitive engagement and independent capability
+title: "A conceptual paper argues that AI assistance can improve short-term performance while reducing cognitive engagement, without matching gains in independent capability"
+description: "A conceptual paper argues that AI assistance can improve short-term performance while reducing cognitive engagement, without matching gains in independent capability"
 id: ai-assistance-performance-without-internalization
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# The article reports observational patterns that AI assistance can improve short-term performance while reducing cognitive engagement and independent capability
+# A conceptual paper argues that AI assistance can improve short-term performance while reducing cognitive engagement, without matching gains in independent capability
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`

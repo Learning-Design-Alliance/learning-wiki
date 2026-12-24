@@ -46,4 +46,4 @@ Results of the retrospective record review: clinical integration was rated relev
 
 
 ## Related Claims
-- [Emergency medicine residents assessed during real clinical practice achieved satisfactory image acquisition, satisfactory image interpretation, and good clinical integration after a mandatory POCUS course](pocus-real-practice-competence-satisfactory-overall.md) — a broader claim this one bears on
+- [After a mandatory POCUS course, emergency medicine residents' scans on shift were rated satisfactory overall for image quality and interpretation, but poor for obstetric and gynecologic scans](pocus-real-practice-competence-satisfactory-overall.md) — a broader claim this one bears on

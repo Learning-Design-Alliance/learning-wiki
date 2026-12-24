@@ -24,7 +24,7 @@ A universal whole-school social-emotional learning and psychological-problem-pre
 
 ### Claims
 - [The Together at School intervention showed no significant main effects on children's socio-emotional skills or psychological problems at 6-month follow-up](../claims/together-at-school-no-main-effects-6-months.md) [~M]
-- [When delivered with the intended intensity, the intervention improved cooperation skills, significantly among girls](../claims/together-at-school-dosage-cooperation-girls.md) [+M]
+- [In classes where teachers delivered Together at School at the intended intensity, teacher-rated cooperation rose more than in control classes, significantly among girls but not boys](../claims/together-at-school-dosage-cooperation-girls.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -47,7 +47,7 @@ Systematic review pooling effect sizes for attitude outcomes across three school
 ## Related Claims
 - [Experiential learning interventions improve children's physical activity knowledge with medium to large effects](experiential-learning-child-pa-knowledge.md) — related
 - [Effects of experiential learning interventions on children's physical activity behaviour vary widely between studies (I2 = 79.9%), while effects on attitudes vary little](heterogeneity-publication-bias-experiential-pa.md) — related
-- [SEL interventions improve attitudes, self-regulation, behaviour, and academic performance across reported effect-size ranges](sel-interventions-improve-school-outcomes.md) — related
+- [A review of meta-analyses links socio-emotional learning interventions with better attitudes, behaviour and academic performance, with effects from near zero to large](sel-interventions-improve-school-outcomes.md) — related
 - [Attitude effect sizes of other applications ranged from negligible (Project Based Learning, d=-0,3678) to very large (Guess-Observe-Explain Method, d=1,0249)](attitude-effect-size-range-other-applications.md) — related
 - [Six of eight trials of experiential learning interventions showed medium to large effects on school-aged children's physical activity behaviour or fitness](experiential-learning-improves-child-pa-behaviour.md) — related
 - [Two parent-facilitated experiential learning interventions showed small to medium effects on infants' tummy time](experiential-learning-under-five-pa-behaviour.md) — related

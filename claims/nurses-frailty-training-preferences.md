@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Of 610 respondents, 558 (91.48%) were willing to participate in frailty-management training; 66.85% preferred a blended online-offline format, and the most favored content included prevention, intervention, health education, and nutritional and exercise intervention. [→ Lyu Jie 2026](#lyu-jie-2026)
+`q2 i?` Of 610 respondents, 558 (91.48%) were willing to participate in frailty-management training; of those 558, 66.85% preferred a blended online-offline format, and the most favored content included prevention, intervention, health education, and nutritional and exercise intervention. [→ Lyu Jie 2026](#lyu-jie-2026)
 
 ## Evidence
 

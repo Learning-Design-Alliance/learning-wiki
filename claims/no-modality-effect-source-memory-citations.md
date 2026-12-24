@@ -45,4 +45,4 @@ ANCOVA and Kruskal-Wallis analyses of sourcing measures in the primary school ex
 
 
 ## Related Claims
-- [Video review produces more structured reflective behavior patterns, with modality-specific video interaction sequences](video-review-structured-reflective-behavior-patterns.md) — related
+- [Students who could review a video while practising circuit fault detection showed more recurring action sequences than students who could not, and the sequences differed between virtual and hands-on practice](video-review-structured-reflective-behavior-patterns.md) — related

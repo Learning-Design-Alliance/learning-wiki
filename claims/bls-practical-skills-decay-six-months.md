@@ -46,7 +46,7 @@ Result from the Results section of the cluster randomised controlled trial: the 
 
 ## Related Claims
 - [The advantage of BLS+WEB over BLS alone in total practical skills score was present both directly after training and at the six-month retention test](web-cvd-education-higher-bls-post-test-score.md) — related
-- [Laymen who received web-based education on cardiovascular disease before BLS training achieved a significantly higher total score for practical skills six months after training than those receiving BLS training alone](web-cvd-education-higher-bls-retention-score.md) — related
+- [Laymen who received web-based education on cardiovascular disease before BLS training scored slightly but significantly higher on practical skills six months later than those receiving BLS training alone](web-cvd-education-higher-bls-retention-score.md) — related
 - [Total BLS skill retention scores remain stable across two weeks, two months and one year after training](total-bls-scores-stable-across-retention-intervals.md) — reports the opposite
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [Among first-year MBBS students, mean DOPS skill scores were comparable at one month but worse at six months and one year than immediately after BLS training, in a single-group pre-post study](bls-skill-retention-one-month-decay-six-months-one-year.md) — related

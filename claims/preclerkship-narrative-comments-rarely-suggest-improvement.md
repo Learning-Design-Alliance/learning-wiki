@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Only 6.4% of preclerkship narrative comments offered guidance on how to improve"
-description: "Only 6.4% of preclerkship narrative comments offered guidance on how to improve"
+title: "Only about 6% of the coded units in preclerkship narrative comments offered guidance on how to improve"
+description: "Only about 6% of the coded units in preclerkship narrative comments offered guidance on how to improve"
 id: preclerkship-narrative-comments-rarely-suggest-improvement
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.36834/cmej.78569"
     title: "Bergeron Linda, Blanchette Patricia, Chakroun Molk, Boileau Élisabeth, Boulais Isabelle, Chamberland Martine, St-Onge Christina. (2025). Are we optimizing medical students' preparation for clerkship? A content analysis of narrative comments on clinical skills during preclinical training. Canadian Medical Education Journal. https://doi.org/10.36834/cmej.78569"
     author: Bergeron Linda, Blanchette Patricia, Chakroun Molk, Boileau Élisabeth, Boulais Isabelle, Chamberland Martine, St-Onge Christina
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Only 6.4% of preclerkship narrative comments offered guidance on how to improve
+# Only about 6% of the coded units in preclerkship narrative comments offered guidance on how to improve
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
-`q2 i?` A remarkably low share of narrative comments (6.4%) offered guidance on how to improve, which the authors note is even less than in a two-decade-old study. [→ Bergeron Linda 2025](#bergeron-linda-2025)
+`q1 i?` A remarkably low share of the units coded in teachers' narrative comments (6.4%; 85 of 1,314 units) offered guidance on how to improve, which the authors note is even less than in a two-decade-old study. [→ Bergeron Linda 2025](#bergeron-linda-2025)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Bergeron Linda, Blanchette Patricia, Chakroun Molk, Boileau Élisabeth, Boulais Isabelle, Chamberland Martine, St-Onge Christina. (2025). Are we optimizing medical students' preparation for clerkship? A content analysis of narrative comments on clinical skills during preclinical training. Canadian Medical Education Journal. https://doi.org/10.36834/cmej.78569
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-In the Discussion of the content analysis of 272 comments, the authors report that "a remarkably low number of comments (only 6.4%) offered guidance on how to improve." Suggestions for improvement were most frequently associated with knowledge and cognitive processes.
+In the Discussion of the content analysis of comments on 272 students, divided into 1,314 units, the authors report that "a remarkably low number of comments (only 6.4%) offered guidance on how to improve." Suggestions for improvement were most frequently associated with knowledge and cognitive processes.
 
 > "However, in our study, a remarkably low number of comments (only 6.4%) offered guidance on how to improve, which is even less than what was found in a two-decade-old study."
 

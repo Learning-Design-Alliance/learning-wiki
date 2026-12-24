@@ -41,7 +41,7 @@ To reduce test–retest effects and capture deeper outcomes, the authors recomme
 - [Evidence on transfer to clinical behavior and patient outcomes is scarce: only 2 studies reached Kirkpatrick level 3 and 1 reached level 4](../claims/transfer-and-patient-outcomes-scarce.md) [+W]
 - [No included SDL studies measured Kirkpatrick Level 4 (patient/system) outcomes](../claims/sdl-no-kirkpatrick-level-4-outcomes.md) [+W]
 - [Included orthodontic simulation studies evaluated outcomes only at Kirkpatrick reaction and learning levels, never at behaviour or results levels](../claims/orthodontic-simulation-outcomes-only-reaction-learning-levels.md) [+W]
-- [The HUSP simulator enabled students to reach Kirkpatrick level 2 (acquisition of knowledge and skills)](../claims/husp-kirkpatrick-level-2.md) [~W]
+- [Medical students trained on the HUSP ultrasound simulator did not differ significantly from traditionally taught students in success at locating nerves](../claims/husp-kirkpatrick-level-2.md) [~W]
 - [Reviewed peer-tutoring simulation studies mostly reached only Kirkpatrick Level 2, with no assessment of behavior change or clinical-practice results](../claims/kirkpatrick-level2-ceiling-peer-tutoring-sbe.md) [+W]
 
 ## Related Strategies

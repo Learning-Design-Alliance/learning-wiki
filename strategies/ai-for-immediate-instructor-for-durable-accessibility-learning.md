@@ -44,7 +44,7 @@ The article's own recommendation is a division of labour grounded in its finding
 - [AI assistance that substitutes for learning activities may improve immediate performance while impeding long-term skill development](../claims/ai-substitution-impedes-long-term-skill-development.md) [+W]
 - [No gender differences within feedback modalities at baseline or post-feedback, but the instructor advantage on the exam holds within each gender](../claims/no-gender-differences-baseline-post-feedback-exam-holds.md) [+M]
 - [Accessibility-audit assignment scores rose from first draft to revision after either AI or instructor feedback, for both male and female students](../claims/significant-pre-post-improvements-both-feedback-groups.md) [+M]
-- [The article reports observational patterns that AI assistance can improve short-term performance while reducing cognitive engagement and independent capability](../claims/ai-assistance-performance-without-internalization.md) [+W]
+- [A conceptual paper argues that AI assistance can improve short-term performance while reducing cognitive engagement, without matching gains in independent capability](../claims/ai-assistance-performance-without-internalization.md) [+W]
 
 ## Related Strategies
 

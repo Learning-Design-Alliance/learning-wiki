@@ -46,7 +46,7 @@ Descriptive analysis of end-of-year exam performance ratios for both classes, re
 
 ## Related Claims
 - [The benefit of group work on integration exam marks appeared across student performance categories, including mid-range students](group-work-benefit-across-ability-bands.md) — related
-- [First-year engineering students taught integration through group work achieved higher average exam performance ratios than a comparable class taught traditionally](group-work-higher-integration-performance-ratio.md) — possibly the same claim (merge candidate)
+- [First-year engineering students taught integration through group work did better on integration relative to the rest of the exam than a traditionally taught class, but the difference was not statistically reliable](group-work-higher-integration-performance-ratio.md) — possibly the same claim (merge candidate)
 - [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a broader claim this one bears on
 - [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](tps-roundtable-cooperative-learning-critical-thinking-gains.md) — related
 - [Cooperative learning benefits higher-achieving students more on competency tests](cooperative-learning-benefits-higher-achievers.md) — related

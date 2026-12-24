@@ -47,7 +47,7 @@ The review's synthesis of advantages across reviewed articles (Tables 3 and 4), 
 ## Related Claims
 - [Students taught with POGIL score slightly but significantly higher on achievement measures than students in standard lecture (g = 0.29)](pogil-small-achievement-effect.md) — related
 - [Teachers in the chemistry learning study concluded that what counts is not active participation but experiencing a pattern of variation and invariance that allows discernment](teachers-learned-pattern-of-variation-counts.md) — reports the opposite
-- [In chemistry cycle 1, students actively engaged in experimentation still did worse on the volume-rate item, with correct answers falling 6% from pre-test to post-test](active-engagement-insufficient-cycle1-volume-item.md) — reports the opposite
+- [In one chemistry class, students who were active in an experiment still did worse on the volume-and-rate item after the lesson (48% to 42% correct)](active-engagement-insufficient-cycle1-volume-item.md) — reports the opposite
 - [Generative instructional conditions (inquiry and explanation) outperformed receptive conditions on far transfer, with inquiry best on far transfer problems](eysink-four-methods-inquiry-far-transfer-advantage.md) — related
 - [Guided inquiry can be applied in chemistry learning in both theoretical and practical (practicum) aspects](guided-inquiry-theoretical-practical-application.md) — related
 - [Teachers commonly attribute increased student engagement—active involvement, multiple solution approaches, perseverance, and confidence—to ILC-influenced instruction](ilc-attributed-increases-student-engagement.md) — related

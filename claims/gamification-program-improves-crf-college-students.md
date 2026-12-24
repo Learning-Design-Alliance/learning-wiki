@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A 15-week gamification-based physical activity program improves college students' cardiorespiratory fitness more than traditional lectures"
-description: "A 15-week gamification-based physical activity program improves college students' cardiorespiratory fitness more than traditional lectures"
+title: "Sport-science students in a 15-week gamified course that set weekly physical activity goals had higher cardiorespiratory fitness afterwards than classmates in traditional lectures (d = 0.94)"
+description: "Sport-science students in a 15-week gamified course that set weekly physical activity goals had higher cardiorespiratory fitness afterwards than classmates in traditional lectures (d = 0.94)"
 id: gamification-program-improves-crf-college-students
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# A 15-week gamification-based physical activity program improves college students' cardiorespiratory fitness more than traditional lectures
+# Sport-science students in a 15-week gamified course that set weekly physical activity goals had higher cardiorespiratory fitness afterwards than classmates in traditional lectures (d = 0.94)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -29,7 +29,7 @@ sources:
 > **Design limits** · Mora-Gonzalez Jose 2020: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-08)
 
 ## Subclaims
-`q2 i3` College students in the gamification intervention group improved CRF significantly more than control-group peers following traditional lectures (d = 0.94 for stages, d = 0.93 for estimated VO2max, p < 0.001). [→ Mora-Gonzalez Jose 2020](#mora-gonzalez-jose-2020)
+`q2 i3` After the course, students in the gamified group had higher cardiorespiratory fitness than control-group peers following traditional lectures (d = 0.94 for shuttle-run stages, d = 0.93 for estimated VO2max, p < 0.001); the groups had been similar at baseline. [→ Mora-Gonzalez Jose 2020](#mora-gonzalez-jose-2020)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Mora-Gonzalez Jose, Pérez-López Isaac J., Esteban-Cornejo Irene, Delgado-Fern�
 
 `q2 · i3` · `causal · r2`
 
-Quasi-experimental non-randomized controlled trial with 112 college students (56 per group); CRF assessed by the 20-meter shuttle-run test, ANCOVA adjusted by age and sex. The intervention group showed "improvements of 1.7 ± 2.3 stages, d = 0.94" versus controls.
+Quasi-experimental non-randomized controlled trial with 112 sport-science students (56 per group), who had chosen their class by schedule; CRF assessed by the 20-meter shuttle-run test, ANCOVA adjusted by age and sex. At post-test the intervention group was 1.7 stages ahead of controls (8.2 vs. 6.5, d = 0.94); it had gained 1.6 stages and the control group 0.1.
 
 > "CRF levels significantly improved after the program in college students from the IG, compared with those from the CG (improvements of 1.7 ± 2.3 stages, d = 0.94; and 5.0 ± 7.3 ml/kg/min, d = 0.93, respectively; all p < 0.001)."
 

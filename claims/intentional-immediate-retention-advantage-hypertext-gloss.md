@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.5539/elt.v5n6p60"
     title: "Zandieh, Z., & Jafarigohar, M. (2012). The Effects of Hypertext Gloss on Comprehension and Vocabulary Retention under Incidental and Intentional Learning Conditions. English Language Teaching, 5(6). https://doi.org/10.5539/elt.v5n6p60"
     author: "Zandieh, Z., & Jafarigohar, M."
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Zandieh 2012: the intervention came bundled with another change (read from the study by two models, 2026-11-04)
 
 ## Subclaims
-`q2 i?` The intentional group scored significantly higher than the incidental group on the immediate vocabulary retention test. [→ Zandieh 2012](#zandieh-2012)
+`q3 i?` The intentional group scored significantly higher than the incidental group on the immediate vocabulary retention test. [→ Zandieh 2012](#zandieh-2012)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Zandieh, Z., & Jafarigohar, M. (2012). The Effects of Hypertext Gloss on Comprehension and Vocabulary Retention under Incidental and Intentional Learning Conditions. English Language Teaching, 5(6). https://doi.org/10.5539/elt.v5n6p60
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Comparison-group posttest-only study of 184 intermediate EFL students; immediate retention test results reported in Results. The intentional group mean was 25.89 vs 22.87 for the incidental group, a difference the article reports as statistically significant at p < .05.
+Randomised posttest-only experiment with 184 intermediate EFL students; immediate retention test results reported in Results. The intentional group mean was 25.89 vs 22.87 for the incidental group, a difference the article reports as statistically significant at p < .05.
 
 > "On the immediate vocabulary retention test, the intentional group scored better than the incidental group with a mean of 25.89 points comparing to the incidental group’s mean of 22.87."
 
@@ -49,6 +49,6 @@ Comparison-group posttest-only study of 184 intermediate EFL students; immediate
 - [Delayed vocabulary retention did not differ significantly between incidental and intentional groups, with the incidental group slightly ahead](delayed-retention-no-significant-difference-incidental-ahead.md) — related
 - [The intentional group accessed 20.6% more glosses than the incidental group without corresponding test gains](gloss-access-advantage-no-test-advantage.md) — reports the opposite
 - [One narrative review argues that vocabulary picked up from comprehensible input is learned more efficiently and lasts better than words studied intentionally, although studies it cites found larger gains from intentional study](incidental-vocabulary-acquisition-more-powerful-than-intentional.md) — reports the opposite
-- [The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group](intentional-group-greater-loss-delayed-retention.md) — related
+- [The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group, so the two groups scored about the same at the delayed test](intentional-group-greater-loss-delayed-retention.md) — related
 - [Explicit instruction combined with an intentional learning environment produced higher self-reported receptive knowledge of target vocabulary in fifth-grade ESL learners than the same lesson taught by another teacher](explicit-instruction-intentional-learning-improve-vocabulary-reception.md) — related
 - [Reading comprehension did not differ significantly between incidental and intentional groups](comprehension-no-significant-difference-hypertext-gloss.md) — related

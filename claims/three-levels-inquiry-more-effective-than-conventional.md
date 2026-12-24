@@ -47,8 +47,8 @@ Authors' synthesis of the three independent-samples t-tests in the quasi-experim
 ## Related Claims
 - [Free inquiry improves students' creating competence more than conventional teaching](free-inquiry-improves-creating-competence.md) — a narrower finding that bears on this claim
 - [Structured inquiry improves students' analyzing competence more than conventional teaching](structured-inquiry-improves-analyzing-competence.md) — a narrower finding that bears on this claim
-- [Guided inquiry-based worksheets in plant ecology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](guided-inquiry-worksheets-critical-creative-thinking.md) — related
+- [Biology education students who used guided inquiry worksheets in plant ecology scored higher on critical and creative thinking post-tests than a class using conventional worksheets](guided-inquiry-worksheets-critical-creative-thinking.md) — related
 - [Open inquiry improves students' conceptual understanding of science, supported by seven reviewed studies](open-inquiry-improves-conceptual-understanding.md) — related
-- [Structured inquiry-based worksheets in plant morphology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](structured-inquiry-worksheets-critical-creative-thinking.md) — related
+- [Biology education students who used structured inquiry worksheets in plant morphology scored higher on critical and creative thinking post-tests than a class using conventional worksheets](structured-inquiry-worksheets-critical-creative-thinking.md) — related
 - [Open inquiry-based worksheets in plant physiology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](open-inquiry-worksheets-critical-creative-thinking.md) — a narrower finding that bears on this claim
 - [Guided inquiry produces higher cognitive learning outcomes than conventional learning in chemistry](guided-inquiry-higher-cognitive-outcomes.md) — related

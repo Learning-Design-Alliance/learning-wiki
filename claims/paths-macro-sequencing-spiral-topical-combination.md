@@ -14,7 +14,7 @@ sources:
     resource: "https://eric.ed.gov/?id=ED455810"
     title: "Wu, Yann-Shya. (2000). Guidelines for Instructional Sequencing in Emotional Literacy Learning Using PATHS Curriculum as an Example. https://eric.ed.gov/?id=ED455810"
     author: Wu, Yann-Shya
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` The lesson ordering in the PATHS Feelings and Relationships Unit tends to combine spiral and topical sequencing. [→ Wu 2000](#wu-2000)
+`q1 i?` The lesson ordering in the PATHS Feelings and Relationships Unit tends to combine spiral and topical sequencing. [→ Wu 2000](#wu-2000)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Wu, Yann-Shya. (2000). Guidelines for Instructional Sequencing in Emotional Literacy Learning Using PATHS Curriculum as an Example. https://eric.ed.gov/?id=ED455810
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
 The author's flowchart analysis of lesson ordering across the fifty-six lessons of the Feelings and Relationships Unit found the sequencing "tend[s] to be a combination of" spiral and topical patterns rather than either alone.
 

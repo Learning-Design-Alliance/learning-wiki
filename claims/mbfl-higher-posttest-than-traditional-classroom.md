@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students in a MOOC-based flipped classroom achieved significantly higher post-test scores than students in a traditional classroom in an undergraduate inorganic chemistry course
-description: Students in a MOOC-based flipped classroom achieved significantly higher post-test scores than students in a traditional classroom in an undergraduate inorganic chemistry course
+title: "In a non-randomised comparison of two undergraduate inorganic chemistry classes, the MOOC-based flipped class scored significantly higher on the post-test than the traditional class"
+description: "In a non-randomised comparison of two undergraduate inorganic chemistry classes, the MOOC-based flipped class scored significantly higher on the post-test than the traditional class"
 id: mbfl-higher-posttest-than-traditional-classroom
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1186/s41239-019-0163-0"
     title: "Wang, K., & Zhu, C. (2019). MOOC-based flipped learning in higher education: students' participation, experience and learning performance. International Journal of Educational Technology in Higher Education (2019) 16:33. https://doi.org/10.1186/s41239-019-0163-0"
     author: "Wang, K., & Zhu, C."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Students in a MOOC-based flipped classroom achieved significantly higher post-test scores than students in a traditional classroom in an undergraduate inorganic chemistry course
+# In a non-randomised comparison of two undergraduate inorganic chemistry classes, the MOOC-based flipped class scored significantly higher on the post-test than the traditional class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` After controlling for pre-test scores, the MOOC-based flipped learning group (M = 73.43) scored significantly higher on the post-test than the traditional control group (M = 67.11). [→ Wang 2019](#wang-2019)
+`q2 i?` After controlling for pre-test scores, the MOOC-based flipped learning group (M = 73.43) scored significantly higher on the post-test than the traditional control group (M = 67.11). [→ Wang 2019](#wang-2019)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Wang, K., & Zhu, C. (2019). MOOC-based flipped learning in higher education: students' participation, experience and learning performance. International Journal of Educational Technology in Higher Education (2019) 16:33. https://doi.org/10.1186/s41239-019-0163-0
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Quasi-experiment in an inorganic chemistry course: 37 students in the MOOC-based flipped group and 36 in the traditional control group, taught by the same teacher over six weeks. ANCOVA with pretest as covariate showed the flipped group "differed significantly in their post-test scores" (t = 4.90, p < .001). No effect size was printed.
+Quasi-experiment in an inorganic chemistry course: 37 students in the MOOC-based flipped group and 36 in the traditional control group, taught by the same teacher over six weeks. ANCOVA with pretest as covariate showed the flipped group "differed significantly in their post-test scores" (t = 4.90, p < .001). Students were not randomly assigned, which the authors name as a limitation. No effect size was printed.
 
 > "The results of ANCOVA indicated that the experimental group ( M = 73.43) and the control group ( M = 67.11) differed significantly in their post-test scores ( t =4 . 9 0 ,p < .001) when controlling for the pre-test scores."
 

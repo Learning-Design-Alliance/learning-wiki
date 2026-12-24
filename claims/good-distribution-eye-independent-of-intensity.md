@@ -1,7 +1,7 @@
 ---
 type: claim
-title: When light is well distributed and diffuse with no extremes of surface brightness, the eye is practically independent of illumination intensity within ordinary lighting ranges
-description: When light is well distributed and diffuse with no extremes of surface brightness, the eye is practically independent of illumination intensity within ordinary lighting ranges
+title: "In laboratory tests published in 1917, when light was well distributed and diffuse with no extremes of surface brightness, the power to sustain clear seeing was practically independent of illumination intensity within ordinary lighting ranges"
+description: "In laboratory tests published in 1917, when light was well distributed and diffuse with no extremes of surface brightness, the power to sustain clear seeing was practically independent of illumination intensity within ordinary lighting ranges"
 id: good-distribution-eye-independent-of-intensity
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1037/h0072369"
     title: "C. E. Ferree and Gertrude Rand. (1917). The Power of the Eye to Sustain Clear Seeing Under Different Conditions of Lighting. The Journal of Educational Psychology. https://doi.org/10.1037/h0072369"
     author: C. E. Ferree and Gertrude Rand
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# When light is well distributed and diffuse with no extremes of surface brightness, the eye is practically independent of illumination intensity within ordinary lighting ranges
+# In laboratory tests published in 1917, when light was well distributed and diffuse with no extremes of surface brightness, the power to sustain clear seeing was practically independent of illumination intensity within ordinary lighting ranges
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 1917 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1922**: baselines and conditions change
 
 ## Subclaims
-`q3 i?` With proper control of distribution factors, intensities high enough for maximum discrimination of detail can be used without appreciable damage or discomfort to the eye. [→ C. E. Ferree and Gertrude Rand 1917](#c-e-ferree-and-gertrude-rand-1917)
+`q2 i?` With proper control of distribution factors, intensities high enough for maximum discrimination of detail can be used without appreciable damage or discomfort to the eye. [→ C. E. Ferree and Gertrude Rand 1917](#c-e-ferree-and-gertrude-rand-1917)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 C. E. Ferree and Gertrude Rand. (1917). The Power of the Eye to Sustain Clear Seeing Under Different Conditions of Lighting. The Journal of Educational Psychology. https://doi.org/10.1037/h0072369
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Laboratory testing program comparing actual lighting installations in common use, with acuity-sustain records taken before and after reading tasks. The authors report that when distribution factors are controlled, the eye is "practically independent of intensity" across the ranges encountered in lighting work.
+Laboratory testing program comparing actual lighting installations in common use, with acuity-sustain records taken before and after reading tasks by trained observers under 30; the number of observers is not given. The authors report that when distribution factors are controlled, the eye is "practically independent of intensity" across the ranges encountered in lighting work.
 
 > "our tests indicate that the eye, so far as the ranges that are apt to be encountered in the work of lighting are concerned, is practically independent of intensity"
 

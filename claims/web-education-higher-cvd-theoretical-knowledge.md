@@ -46,7 +46,7 @@ Questionnaire assessment in the cluster randomised controlled trial of laymen, a
 
 ## Related Claims
 - [BLS+WEB participants more often knew to call 112 in the event of out-of-hospital cardiac arrest, both directly and six months after training, although awareness was low in both groups](web-education-higher-call-112-knowledge-ohca.md) — related
-- [Laymen who received web-based education on cardiovascular disease before BLS training achieved a significantly higher total score for practical skills six months after training than those receiving BLS training alone](web-cvd-education-higher-bls-retention-score.md) — related
+- [Laymen who received web-based education on cardiovascular disease before BLS training scored slightly but significantly higher on practical skills six months later than those receiving BLS training alone](web-cvd-education-higher-bls-retention-score.md) — related
 - [Self-assessed theoretical knowledge, confidence and willingness to act in an OHCA situation did not differ between the BLS+WEB and BLS groups](web-education-no-difference-self-assessed-confidence.md) — reports the opposite
 - [Community health professionals and laymen learned BLS effectively from student-led courses](community-learns-bls-from-student-teachers.md) — related
 - [A preparatory web course before CPR training significantly improves students' theoretical knowledge of stroke, AMI and lifestyle factors, persisting at 6 months](web-course-improves-theoretical-knowledge.md) — possibly the same claim (merge candidate)

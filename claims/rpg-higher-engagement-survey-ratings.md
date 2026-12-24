@@ -47,5 +47,4 @@ Post-activity self-report survey on a five-point Likert scale in the same experi
 ## Related Claims
 - [Experimental-group students rated satisfaction, learning enthusiasm, comprehension, interaction, and interest in nephrology more favorably than control students](boppps-rain-classroom-favorable-student-evaluations.md) — related
 - [Qualitative feedback attributed the game's perceived effectiveness to narrative autonomy and active language production over passive reception](rpg-narrative-autonomy-active-production-themes.md) — a narrower finding that bears on this claim
-- [Students expressed highly positive feedback toward the game-based learning approach across knowledge, attitude, habit, and viewpoint aspects](positive-student-feedback-game-based-nutrition.md) — related
 - [Only the most highly engaged RPG participants spontaneously transferred game-fiction elements into post-test sentences, while most learners used daily-routine contexts](story-transfer-only-highly-engaged-learners.md) — related

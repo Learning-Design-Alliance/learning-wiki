@@ -46,7 +46,7 @@ Independent-samples t-test on posttest scores of the 39-student experimental and
 
 ## Related Claims
 - [Ninth graders taught data, counting and probability with WebQuests scored higher than a control class on a delayed test three months later](webquests-improve-math-retention-delayed-posttest.md) — related
-- [WebQuest-based instruction improves 7th-grade science achievement more than classical curriculum-based teaching](webquest-improves-science-achievement-grade-7.md) — reports the opposite
+- [Seventh graders in a class taught with WebQuests scored higher on a science achievement test than a class taught by the usual methods](webquest-improves-science-achievement-grade-7.md) — reports the opposite
 - [WebQuest instruction does not significantly change 7th-graders' attitudes towards science compared with classical teaching](webquest-no-gain-attitude-towards-science.md) — related
 - [On a control-aligned portal test taken immediately after instruction, GPA-based groups showed no significant difference from the control group](epa-posttest-no-difference.md) — related
 - [Using a WebQuest significantly enhances 4th graders' spiritual intelligence in favor of the experimental group](webquest-enhances-spiritual-intelligence-experimental.md) — related

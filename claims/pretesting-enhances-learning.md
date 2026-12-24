@@ -123,7 +123,7 @@ Narrative review of research on testing before instruction. This finding comes f
 | Maass 2016 | q3 · causal · r2 | i? | [In a model of retrieval practice, earlier unsuccessful attempts predicted later success less strongly than earlier successful ones, and the gap was wider for short-answer and applied questions](unsuccessful-retrieval-smaller-benefit-than-successful.md) (qualifies) |
 | [Metcalfe 2017](https://doi.org/10.1146/annurev-psych-010416-044022) | q2 · review · r? | i? | [High-confidence errors are more likely than low-confidence errors to be corrected on a lat](high-confidence-errors-improve-retention.md) (qualifies) |
 | [Fazio & Marsh 2009](https://doi.org/10.3758/pbr.16.1.88) | q3 · causal · r? | i? | [High-confidence errors are more likely than low-confidence errors to be corrected on a lat](high-confidence-errors-improve-retention.md) (qualifies) |
-| [Mahir Akgun and Sacip Toker 2026](https://doi.org/10.48550/arxiv.2606.22328) | q3 · causal · r2 | i3 | [Post-baseline practice condition has a significant multivariate effect on combined posttes](condition-multivariate-effect-posttest-effort.md) (supports) |
+| [Mahir Akgun and Sacip Toker 2026](https://doi.org/10.48550/arxiv.2606.22328) | q3 · causal · r2 | i3 | [After adaptive AI-assisted pretesting, adaptive and fixed spaced retrieval both drew more observed practice effort than learner-directed AI study, but only adaptive retrieval gave significantly higher posttest scores](condition-multivariate-effect-posttest-effort.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

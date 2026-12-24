@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1002/pits.22513"
     title: "Rosenbach, S. B., Sherwood, S. H., Poteat, V. P., Yoshikawa, H., & Calzo, J. P. (2022). Benefits for Immigrant-Origin and Non-Immigrant-Origin Youth of Discussing Immigration in Gender and Sexuality Alliances. Psychology in the Schools. https://doi.org/10.1002/pits.22513"
     author: "Rosenbach, S. B., Sherwood, S. H., Poteat, V. P., Yoshikawa, H., & Calzo, J. P."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: "?"
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` At the group level, collective frequency of immigration discussion was not associated with collectively greater perceived peer validation, hope, critical reflection, or sociopolitical efficacy after accounting for other factors. [→ Rosenbach 2022](#rosenbach-2022)
+`q2 i?` At the group level, collective frequency of immigration discussion was not associated with collectively greater perceived peer validation, hope, critical reflection, or sociopolitical efficacy after accounting for other factors. [→ Rosenbach 2022](#rosenbach-2022)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Rosenbach, S. B., Sherwood, S. H., Poteat, V. P., Yoshikawa, H., & Calzo, J. P. (2022). Benefits for Immigrant-Origin and Non-Immigrant-Origin Youth of Discussing Immigration in Gender and Sexuality Alliances. Psychology in the Schools. https://doi.org/10.1002/pits.22513
 
-`q3 · i?` · `associational · r?`
+`q2 · i?` · `associational · r?`
 
 Level 2 estimates from Model 1 of the multilevel SEM across 38 GSAs, testing collective discussion frequency as a predictor of residualized change in the four group-mean outcomes. All four group-level coefficients were nonsignificant as printed: 0.096 (SE 0.185, 95% CI −0.267 to 0.459) for peer validation, 0.338 (SE 0.212, −0.078 to 0.754) for hope, −0.209 (SE 0.188, −0.577 to 0.159) for critical reflection and 0.075 (SE 0.223, −0.362 to 0.512) for sociopolitical efficacy. These coefficient estimates are the study's effect estimates; the article does not label any of them a standardized effect size, so impact stays i?. Non-significance here is a failure to detect an association across 38 groups, not evidence of none.
 

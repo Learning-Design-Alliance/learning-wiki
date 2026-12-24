@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Experimental-group students held positive attitudes toward the flipped classroom and agreed it enhanced communication with teacher and classmates
-description: Experimental-group students held positive attitudes toward the flipped classroom and agreed it enhanced communication with teacher and classmates
+title: "In one Saudi secondary EFL class, students taught with a flipped classroom agreed that it increased communication with their teacher and classmates, but were neutral on whether it increased their autonomy"
+description: "In one Saudi secondary EFL class, students taught with a flipped classroom agreed that it increased communication with their teacher and classmates, but were neutral on whether it increased their autonomy"
 id: positive-attitudes-flipped-classroom-efl-communication
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.5539/elt.v9n10p60"
     title: "Sarah S. Al-Harbi & Yousif A. Alshumaimeri. (2016). The Flipped Classroom Impact in Grammar Class on EFL Saudi Secondary School Students’ Performances and Attitudes. English Language Teaching, 9(10). https://doi.org/10.5539/elt.v9n10p60"
     author: "Sarah S. Al-Harbi & Yousif A. Alshumaimeri"
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.5539/elt.v9n10p60"
     title: "Sarah S. Al-Harbi & Yousif A. Alshumaimeri. (2016). The Flipped Classroom Impact in Grammar Class on EFL Saudi Secondary School Students’ Performances and Attitudes. English Language Teaching, 9(10). https://doi.org/10.5539/elt.v9n10p60"
     author: "Sarah S. Al-Harbi & Yousif A. Alshumaimeri"
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Experimental-group students held positive attitudes toward the flipped classroom and agreed it enhanced communication with teacher and classmates
+# In one Saudi secondary EFL class, students taught with a flipped classroom agreed that it increased communication with their teacher and classmates, but were neutral on whether it increased their autonomy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Experimental-group students' opinions and attitudes toward the flipped classroom were positive, and they agreed it enhanced their communication, benefited their learning, and encouraged their autonomy. [→ Sarah S. Al-Harbi & Yousif A. Alshumaimeri 2016](#sarah-s-al-harbi-yousif-a-alshumaimeri-2016)
-`q2 i?` Students strongly agreed that the flipped classroom enhanced their communication with the teacher (mode = 5) and generally agreed it increased communication with classmates (mode = 4). [→ Sarah S. Al-Harbi & Yousif A. Alshumaimeri 2016 (2)](#sarah-s-al-harbi-yousif-a-alshumaimeri-2016-2)
+`q1 i?` Most students liked the routine of the flipped classroom (mode = 4), but they were neutral on whether it increased their autonomy (mode = 3) and on repeating self-learning in the future (mode = 3). [→ Sarah S. Al-Harbi & Yousif A. Alshumaimeri 2016](#sarah-s-al-harbi-yousif-a-alshumaimeri-2016)
+`q1 i?` Students strongly agreed that the flipped classroom enhanced their communication with the teacher (mode = 5) and generally agreed it increased communication with classmates (mode = 4). [→ Sarah S. Al-Harbi & Yousif A. Alshumaimeri 2016 (2)](#sarah-s-al-harbi-yousif-a-alshumaimeri-2016-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Sarah S. Al-Harbi & Yousif A. Alshumaimeri. (2016). The Flipped Classroom Impact in Grammar Class on EFL Saudi Secondary School Students’ Performances and Attitudes. English Language Teaching, 9(10). https://doi.org/10.5539/elt.v9n10p60
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-A mixed questionnaire (11 Likert items plus open questions, administered to all 20 experimental students) and five semi-structured interviews assessed perceptions. Responses indicated "students’ opinions and attitudes toward the flipped classroom were positive".
+A mixed questionnaire (11 Likert items plus open questions, administered to all 20 experimental students) and five semi-structured interviews assessed perceptions. The authors summarise the responses as positive and as showing encouraged autonomy, but on the questionnaire students were neutral on whether the approach increased their autonomy (mode = 3) and did not feel they had explored suitable self-learning strategies (mode = 2). The control class was not asked.
 
 > "The collected data from the satisfaction exploratory questionnaire and the semi-structured interview showed that experimental group students’ opinions and attitudes toward the flipped classroom were positive, and that they agreed the strategy enhanced their communication, benefited their learning, and encouraged their autonomy."
 
@@ -54,7 +54,7 @@ A mixed questionnaire (11 Likert items plus open questions, administered to all 
 
 Sarah S. Al-Harbi & Yousif A. Alshumaimeri. (2016). The Flipped Classroom Impact in Grammar Class on EFL Saudi Secondary School Students’ Performances and Attitudes. English Language Teaching, 9(10). https://doi.org/10.5539/elt.v9n10p60
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Descriptive Likert-scale analysis of the 20 experimental students' questionnaire responses found the mode of agreement for enhanced teacher communication was 5 (strongly agree) and for increased peer communication was 4 (agree); only descriptive frequencies are reported.
 

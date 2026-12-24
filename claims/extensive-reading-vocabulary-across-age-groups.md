@@ -42,7 +42,7 @@ Moderator analysis of participant age in group contrasts. The children estimate 
 > "The effect size for children indicates a huge effect (d = 5.18), followed by adults (d = 1.96), university students (d = 1.10), high school students (d = 0.82) and junior high school students (d = 0.58)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article reads I2 = 96.1% as high homogeneity; it is very high heterogeneity, and single-study effects run from d = -1.77 to 5.18, so the pooled d = 1.32 is an average over very different results.
 
 ## Related Claims
 - [Comprehension questions are the most effective extensive reading treatment for vocabulary learning, followed by dictionary usage and vocabulary exercise](comprehension-questions-most-effective-er-treatment.md) — related

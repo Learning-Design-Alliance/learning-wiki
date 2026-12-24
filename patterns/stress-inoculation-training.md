@@ -93,7 +93,7 @@ This pattern is scoped to coping with stress through teaching, practice and grad
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Trauma care training on the job is suboptimal for 3 stated reasons: variable trainee experience, unmanaged stress exposure, and inadequate leadership training](../claims/on-the-job-trauma-training-suboptimal.md) [~W]
+- [Developers of a virtual reality trauma course argue that on-the-job trauma training falls short in three ways: uneven experience, unmanaged stress and too little leadership training](../claims/on-the-job-trauma-training-suboptimal.md) [~W]
 - [A biofeedback-based stress monitoring tool significantly reduced surgeons' mean stress scores in a randomized controlled trial](../claims/stress-feedback-tool-reduced-stress-rct.md) [~M]
 - [A 14-week teacher training program reduces primary school teachers' perceived stress relative to a no-training control group](../claims/teacher-training-reduces-teacher-perceived-stress.md) [+M]
 - [A critical thinking intervention reduces perceived stress more than a waitlist control at post-test among adult education and extramural studies undergraduates](../claims/cti-reduces-stress-posttest-adult-education-undergraduates.md) [~M]

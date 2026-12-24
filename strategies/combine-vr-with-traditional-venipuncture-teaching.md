@@ -38,7 +38,7 @@ The article recommends introducing immersive VR simulation as a complement to, n
 
 ## Claims
 
-- [Simulation-based teaching reduces the time required to complete venipuncture and arterial blood gas sampling compared with traditional teaching](../claims/simulation-reduces-procedure-completion-time.md) [+W]
+- [First-semester medical students taught with simulation completed venipuncture and arterial blood gas sampling faster at post-test than students taught with traditional practicals](../claims/simulation-reduces-procedure-completion-time.md) [+W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice

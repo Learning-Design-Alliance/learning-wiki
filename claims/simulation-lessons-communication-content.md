@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Four months after the simulation, interns reported applying lessons about communication content — setting expectations on process and timing and providing frequent updates — to clinical practice
-description: Four months after the simulation, interns reported applying lessons about communication content — setting expectations on process and timing and providing frequent updates — to clinical practice
+title: "Four months after playing patients or family members in a simulation, emergency medicine interns named setting expectations on process and timing and giving frequent updates as lessons to apply in practice"
+description: "Four months after playing patients or family members in a simulation, emergency medicine interns named setting expectations on process and timing and giving frequent updates as lessons to apply in practice"
 id: simulation-lessons-communication-content
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.5811/westjem.2017.11.35198"
     title: "Nelson SW, Germann CA, MacVane CZ, Bloch RB, Fallon TS, Strout TD. (2018). Intern as Patient: A Patient Experience Simulation to Cultivate Empathy in Emergency Medicine Residents. Western Journal of Emergency Medicine. https://doi.org/10.5811/westjem.2017.11.35198"
     author: Nelson SW, Germann CA, MacVane CZ, Bloch RB, Fallon TS, Strout TD
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Four months after the simulation, interns reported applying lessons about communication content — setting expectations on process and timing and providing frequent updates — to clinical practice
+# Four months after playing patients or family members in a simulation, emergency medicine interns named setting expectations on process and timing and giving frequent updates as lessons to apply in practice
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Residents described the importance of setting expectations about the ED process and timing and of providing frequent updates on care as lessons from the exercise. [→ Nelson SW 2018](#nelson-sw-2018)
+`q1 i?` Residents described the importance of setting expectations about the ED process and timing and of providing frequent updates on care as lessons from the exercise. [→ Nelson SW 2018](#nelson-sw-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Nelson SW, Germann CA, MacVane CZ, Bloch RB, Fallon TS, Strout TD. (2018). Intern as Patient: A Patient Experience Simulation to Cultivate Empathy in Emergency Medicine Residents. Western Journal of Emergency Medicine. https://doi.org/10.5811/westjem.2017.11.35198
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Focus-group themes formulated four months into intern year about what residents learned and will apply to practice. Participants discussed "setting expectations on ED process for patients and family members" and overestimating time waits; one resident reported now apologizing for long waits. Qualitative, no effect sizes.
+Focus-group themes from eight of the ten interns, four months into intern year, about what they learned and will try to apply to practice. Participants discussed "setting expectations on ED process for patients and family members" and overestimating time waits; one resident reported now apologizing for long waits. Qualitative, no effect sizes.
 
 > "Mentioned often was the importance of good communication content. Participants discussed setting expectations on ED process for patients and family members."
 

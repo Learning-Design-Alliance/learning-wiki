@@ -65,6 +65,6 @@ Postcourse survey of the two flipped-course instances asking students to select 
 
 ## Related Claims
 - [Students in a blended/hybrid flipped calculus course with a flipped-classroom orientation module performed better and had more favourable perceptions than in the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — reports the opposite
-- [Students perceived the flipped classroom as more interactive and thought-provoking but rated teachers as less helpful and called preparation time-consuming](fc-student-perception-interactive-time-consuming.md) — related
+- [Students rated flipped pharmacology seminars as more interactive and thought-provoking than conventional ones, but found them time-consuming](fc-student-perception-interactive-time-consuming.md) — related
 - [High school courses flipped with a First Principles of Instruction approach showed greater student achievement in three of four subject areas](lo-2018-fpi-fc-greater-achievement.md) — reports the opposite
 - [Students rated student-student interaction, learning materials and effort positively, but only a minority wanted to continue studying in the MOOC-based flipped format](mbfl-experience-survey-mixed.md) — related

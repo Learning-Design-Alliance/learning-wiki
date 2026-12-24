@@ -16,7 +16,7 @@ sources:
     resource: "https://doi.org/10.1007/s10459-024-10348-w"
     title: "Fleck, L., Amelung, D., Fuchs, A., Mayer, B., Escher, M., Listunova, L., Schultz, J.-H., Möltner, A., Schütte, C., Wittenberg, T., Schneider, I., & Herpertz, S. C. (2024). Interactional competencies in medical student admission– what makes a “good medical doctor”?. Advances in Health Sciences Education. https://doi.org/10.1007/s10459-024-10348-w"
     author: "Fleck, L., Amelung, D., Fuchs, A., Mayer, B., Escher, M., Listunova, L., Schultz, J.-H., Möltner, A., Schütte, C., Wittenberg, T., Schneider, I., & Herpertz, S. C."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 1
@@ -38,7 +38,7 @@ sources:
 
 ## Subclaims
 
-`q3 i?` IC-MD total scores were not significantly associated with the medical aptitude test TMS (r = .01, p = .967) or high school GPA (r = .14, p = .316). [→ Fleck 2024](#fleck-2024)
+`q2 i?` IC-MD total scores were not significantly associated with the medical aptitude test TMS (r = .01, p = .967) or high school GPA (r = .14, p = .316). [→ Fleck 2024](#fleck-2024)
 
 `q2 i?` IC-MD results are uncorrelated with TMS and GPA, so the procedure selects on a dimension not captured by the other quotas. [→ Schütte C 2025](#schutte-c-2025)
 
@@ -48,9 +48,9 @@ sources:
 
 Fleck, L., Amelung, D., Fuchs, A., Mayer, B., Escher, M., Listunova, L., Schultz, J.-H., Möltner, A., Schütte, C., Wittenberg, T., Schneider, I., & Herpertz, S. C. (2024). Interactional competencies in medical student admission– what makes a “good medical doctor”?. Advances in Health Sciences Education. https://doi.org/10.1007/s10459-024-10348-w
 
-`q3 · i?` · `associational · r1`
+`q2 · i?` · `associational · r1`
 
-In the N = 70 validation study, correlations between IC-MD total score and the two major cognitive selection criteria were non-significant (TMS/GPA correlations range-restriction-corrected using Thorndike's Case II formula). Equivalence was not tested.
+In the N = 70 validation study, correlations between IC-MD total score and the two major cognitive selection criteria were non-significant (TMS/GPA correlations range-restriction-corrected using Thorndike's Case II formula). TMS scores were available for 48 of the 70 students, and the authors call the sample slightly underpowered. Equivalence was not tested.
 
 > "IC-MD total scores were not significantly associated with cognitive ability as assessed by the TMS (r = .01, p =.967) or with high school GPA (r = .14, p =.316)."
 

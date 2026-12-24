@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students' emotions evolve positively across simulation-based experience, from initial nervousness toward calm, control, and self-confidence"
-description: "Students' emotions evolve positively across simulation-based experience, from initial nervousness toward calm, control, and self-confidence"
+title: "Many first-year nursing students describe moving from initial nervousness toward calm, control and self-confidence over a simulation-based experience"
+description: "Many first-year nursing students describe moving from initial nervousness toward calm, control and self-confidence over a simulation-based experience"
 id: positive-emotional-evolution-across-simulation
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Students' emotions evolve positively across simulation-based experience, from initial nervousness toward calm, control, and self-confidence
+# Many first-year nursing students describe moving from initial nervousness toward calm, control and self-confidence over a simulation-based experience
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` As the simulation-based experience progresses, participants transition from initial nervousness to greater calm, control, and security, supported by familiarization, debriefing, and self-regulation strategies. [→ García Carpintero-Blas E 2025](#garcia-carpintero-blas-e-2025)
+`q2 i?` As the simulation-based experience progressed, many participants described moving from initial nervousness to greater calm, control, and security, which the authors link to familiarization, debriefing, and self-regulation strategies. [→ García Carpintero-Blas E 2025](#garcia-carpintero-blas-e-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ García Carpintero-Blas E, Del Pozo-Herce P, Hernández-Cediel MDC, Rodríguez-G
 
 `q2 · i?` · `qualitative · r3`
 
-Focus-group and reflective-narrative data from the same qualitative study of 59 first-year nursing students. The thematic analysis reports "a transition from initial nervousness to a greater sense of calm, control, and security," attributing it to progressive familiarization, debriefing, and emotional self-regulation strategies such as conscious breathing.
+Focus-group and reflective-narrative data from a qualitative study of 59 first-year nursing students. The thematic analysis reports "a transition from initial nervousness to a greater sense of calm, control, and security," attributing it to progressive familiarization, debriefing, and emotional self-regulation strategies such as conscious breathing.
 
 > "As the SBE progressed, a process of positive emotional evolution was evident in many participants, characterized by a transition from initial nervousness to a greater sense of calm, control, and security."
 

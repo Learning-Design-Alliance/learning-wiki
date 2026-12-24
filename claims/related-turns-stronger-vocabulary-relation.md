@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1177/0271121418812675"
     title: "Ragan H. McLeod, Ann P. Kaiser, and Jessica K. Hardy. (2019). The Relation Between Teacher Vocabulary Use in Play and Child Vocabulary Outcomes. Topics in Early Childhood Special Education. https://doi.org/10.1177/0271121418812675"
     author: Ragan H. McLeod, Ann P. Kaiser, and Jessica K. Hardy
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` For every additional sophisticated word token used in a related turn, child sophisticated vocabulary tokens increased by 0.17 (SE = .05, p < .01) during EMT sessions. [→ McLeod et al. 2019](#mcleod-et-al-2019)
+`q2 i?` For every additional sophisticated word token used in a related turn, child sophisticated vocabulary tokens increased by 0.17 (SE = .05, p < .01) during EMT sessions. [→ McLeod et al. 2019](#mcleod-et-al-2019)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Ragan H. McLeod, Ann P. Kaiser, and Jessica K. Hardy. (2019). The Relation Between Teacher Vocabulary Use in Play and Child Vocabulary Outcomes. Topics in Early Childhood Special Education. https://doi.org/10.1177/0271121418812675
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Same mixed model analysis; the article reports child sophisticated tokens "increased by 0.17 (SE = .05, p  < .01)" per related-turn sophisticated token, a within-session relation not found for sophisticated tokens overall.
+Same mixed model analysis; the article reports child sophisticated tokens "increased by 0.17 (SE = .05, p  < .01)" per related-turn sophisticated token, a within-session relation not found for sophisticated tokens overall. For target words the coefficient was 0.39 in related turns against 0.16 in any utterance. Words used in related turns were not significantly related to children's scores on the vocabulary tests given afterwards.
 
 > "For every additional sophisticated word token used by teachers in a related turn, child sophisticated vocabulary tokens increased by 0.17 (SE = .05, p  < .01) during EMT sessions."
 

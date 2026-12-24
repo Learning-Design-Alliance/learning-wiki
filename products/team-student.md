@@ -30,7 +30,7 @@ A branded whole-school framework that centers students and families in school de
 
 ### Claims
 - [Parent involvement increased for three consecutive years under family-centered engagement approaches](../claims/parent-involvement-increased-three-years.md) [+W]
-- [Out-of-school suspensions decreased 41% at a middle school implementing PBIS under the TEAM Student framework](../claims/pbis-suspensions-decreased-41-percent.md) [+W]
+- [Out-of-school suspensions fell 41%, from 976 to 580, at one middle school using PBIS alongside mentoring and family engagement programs, with no comparison school](../claims/pbis-suspensions-decreased-41-percent.md) [+W]
 - [Student mastery increased modestly from 17.5% to 19.2% during TEAM Student implementation](../claims/student-mastery-increase-team-student.md) [+W]
 
 ## Related Products and Programmes
@@ -71,7 +71,7 @@ TEAM Student is a whole-school philosophy in which staff put students and famili
 ### Claims
 
 - [Parent involvement increased for three consecutive years under family-centered engagement approaches](../claims/parent-involvement-increased-three-years.md) [+W]
-- [Out-of-school suspensions decreased 41% at a middle school implementing PBIS under the TEAM Student framework](../claims/pbis-suspensions-decreased-41-percent.md) [+W]
+- [Out-of-school suspensions fell 41%, from 976 to 580, at one middle school using PBIS alongside mentoring and family engagement programs, with no comparison school](../claims/pbis-suspensions-decreased-41-percent.md) [+W]
 - [Student mastery increased modestly from 17.5% to 19.2% during TEAM Student implementation](../claims/student-mastery-increase-team-student.md) [+W]
 
 ## Related Theories

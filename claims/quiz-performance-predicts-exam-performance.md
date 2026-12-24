@@ -53,4 +53,4 @@ Correlational synthesis within the same meta-analysis, pooling k = 19 samples wi
 - [Specific active strategies — completing problem sets, self-quizzing, and explaining concepts — were uniquely predictive of biology exam performance, while passive strategies were nonsignificant or negative](specific-active-strategies-uniquely-predictive-biology.md) — related
 - [Students who were more successful in General Chemistry I were more likely to participate in delayed re-quizzing](prior-chem-success-predicts-requizzing.md) — related
 - [Implementation intentions did not affect final exam performance, whereas prior performance strongly predicted exam grade](implementation-intentions-no-exam-performance-effect.md) — related
-- [Use of quizzes is associated with a large increase in the odds of passing a class (odds ratio = 2.566)](quizzes-associated-with-increased-odds-of-passing.md) — related
+- [Use of quizzes is associated with higher odds of passing a class (odds ratio = 2.566)](quizzes-associated-with-increased-odds-of-passing.md) — related

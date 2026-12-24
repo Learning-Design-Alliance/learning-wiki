@@ -104,7 +104,7 @@ This pattern is scoped to a unit in which a subject is taught through a target l
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Statistically significant linguistic gains after one year of EMI were detected in the semi-immersion group only, despite the immersion group's larger mean gains](../claims/emi-gains-semi-immersion-only.md) [~M]
+- [After one year of English-medium instruction, only the semi-immersion group showed a statistically significant gain, on the grammar task alone, although the full-immersion group's mean gains were similar or larger](../claims/emi-gains-semi-immersion-only.md) [~M]
 
 ## Related Patterns
 - [Experience with Languaging Activities](experience-with-languaging-activities.md): organizes language work around a sequence of experience-based questions, where CLIL starts from subject content outcomes and adds language objectives to them.

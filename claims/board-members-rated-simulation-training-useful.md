@@ -47,5 +47,5 @@ Secondary-outcome survey of the intervention arm only, analysed with thematic an
 ## Related Claims
 - [Simulation-based training improved health service board members' perceptions of board meeting processes at 3 months (d=0.54)](simulation-training-improved-board-meeting-processes.md) — related
 - [After simulation-based training, board members rated their own communication skills and confidence slightly higher than a wait-list group, but the confidence interval included no effect (d=0.40)](simulation-training-communication-skills-confidence.md) — related
-- [Representative learning design preserves perception-action coupling needed for real-world clinical skill](representative-learning-design-clinical.md) — related
+- [From an ecological perspective, clinical skill is best learned in settings that represent real practice, because practising isolated parts out of context breaks the link between perception and action](representative-learning-design-clinical.md) — related
 - [Clinical behaviour change after the pilot training was limited and inconsistent, reported by some individuals but not others](responds-training-clinical-behaviour-change-limited.md) — related

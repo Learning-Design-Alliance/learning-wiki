@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2019
 sources:
   - id: warren-gordon-2019
-    resource: "https://portal.issn.org/resource/ISSN/1934-5283"
-    title: "Warren-Gordon, K., Hudson, K., & Scott, F. (2019). Voices of Partnerships Within the Critical Service-Learning Framework. Journal of Community Engagement and Higher Education, 12(2). https://portal.issn.org/resource/ISSN/1934-5283"
+    resource: "https://eric.ed.gov/?id=EJ1264725"
+    title: "Warren-Gordon, K., Hudson, K., & Scott, F. (2019). Voices of Partnerships Within the Critical Service-Learning Framework. Journal of Community Engagement and Higher Education, 12(2). https://eric.ed.gov/?id=EJ1264725"
     author: "Warren-Gordon, K., Hudson, K., & Scott, F."
     q: 1
     i: "?"

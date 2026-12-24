@@ -51,7 +51,7 @@ Omnibus ANOVA on posttest scores after 8 treatment sessions; Table 8 prints Betw
 - [Analogy-based corrective feedback produced higher grammar posttest scores than metalinguistic feedback among young elementary EFL learners](analogy-based-cf-outperforms-metalinguistic-feedback-grammar.md) — related
 - [Both feedback conditions outperformed the no-feedback control group on grammar posttest scores](feedback-groups-outperform-control-grammar-young-efl.md) — related
 - [On the immediate posttest of explicit L2 knowledge, direct CF and metalinguistic CF with rule explanations outperformed the control group while metalinguistic code CF did not.](cf-type-explicit-short-term-differences.md) — related
-- [CF treatment improved regular past tense performance on both GJT and EIT with large effects](cf-treatment-improves-regular-past-tense-gjt-eit.md) — related
+- [Learners in three corrective-feedback groups gained on regular past tense in both GJT and EIT from pretest to posttests, with no untreated group for comparison](cf-treatment-improves-regular-past-tense-gjt-eit.md) — related
 - [Learners in all three corrective-feedback groups improve irregular past tense performance on both GJT and EIT from pretest to posttests, a within-group gain that does not separate the feedback types](cf-treatment-improves-irregular-past-tense-gjt-eit.md) — related
 - [Within the output-producing group, high-feedback receivers significantly outperformed both low-feedback receivers and the input-only control group](high-feedback-receivers-outperform-low-feedback-and-control.md) — related
 - [Post-test ANOVA showed a significant difference among the three instruction groups after ten sessions](anova-posttest-significant-group-differences.md) — related

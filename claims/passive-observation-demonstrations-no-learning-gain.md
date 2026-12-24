@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations require active prediction to be effective
-description: Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations require active prediction to be effective
+title: "Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations need to engage students actively, for instance by having them predict the outcome"
+description: "Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations need to engage students actively, for instance by having them predict the outcome"
 id: passive-observation-demonstrations-no-learning-gain
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.physics/0606151"
     title: "Nathaniel Lasry and Pierre-Osias Christin. (2006). Physics Magic. [doi:10.48550/arXiv.physics/0606151](https://doi.org/10.48550/arXiv.physics/0606151)"
     author: Nathaniel Lasry and Pierre-Osias Christin
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
 ---
 
-# Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations require active prediction to be effective
+# Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations need to engage students actively, for instance by having them predict the outcome
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
 > **Currency** · newest study 2006 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Passively observing a demonstration produces no more learning than not seeing it, per findings the article attributes to Crouch, Fagen, Callan and Mazur. [→ Nathaniel Lasry and Pierre-Osias Christin 2006](#nathaniel-lasry-and-pierre-osias-christin-2006)
+`q1 i?` Passively observing a demonstration produces no more learning than not seeing it, per findings the article attributes to Crouch, Fagen, Callan and Mazur. [→ Nathaniel Lasry and Pierre-Osias Christin 2006](#nathaniel-lasry-and-pierre-osias-christin-2006)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Nathaniel Lasry and Pierre-Osias Christin. (2006). Physics Magic. [doi:10.48550/arXiv.physics/0606151](https://doi.org/10.48550/arXiv.physics/0606151)
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
 The article reports this second-hand, citing Crouch, Fagen, Callan and Mazur on classroom demonstrations; the reviewed study's design is not described in the present text. No effect size is printed, so the finding is recorded as attributed and unquantified.
 

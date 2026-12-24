@@ -54,7 +54,7 @@ Synthesis of outcome descriptions across the reviewed studies. Teachers were des
 | [Prytula 2012](https://doi.org/10.5539/ies.v5n4p112) | q2 · qualitative · r3 | i? | [The professional learning community is an environment in which teacher metacognition can b](plc-nurtures-teacher-metacognition.md) (supports) |
 | Spain 2018 | q2 · design · r2 | i? | [Consistent participation in a cross-grade, cross-school professional learning community su](pktp-plc-supported-implementation.md) (supports) |
 | Sutcher 2017 | q2 · review · r2 | i? | [Networks and professional learning communities of practicing principals support sharing be](principal-networks-professional-learning-communities.md) (supports) |
-| Listening Deeply and Responding Accordingly: R15CC Facilitates a Community of Practice Rooted in the Perspectives of American Indian Education Directors 2024 | q2 · qualitative · r? | i? | [A facilitated Community of Practice helped isolated state American Indian Education Direct](cop-relationships-combat-aie-director-isolation.md) (supports) |
+| Listening Deeply and Responding Accordingly: R15CC Facilitates a Community of Practice Rooted in the Perspectives of American Indian Education Directors 2024 | q2 · qualitative · r? | i? | [State American Indian Education Directors described a facilitated Community of Practice as a space to build relationships, break down silos and combat the isolation of their roles](cop-relationships-combat-aie-director-isolation.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

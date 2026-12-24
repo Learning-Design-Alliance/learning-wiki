@@ -39,7 +39,6 @@ The seminar's core structural pattern is a timed rotation: the 60 full participa
 - hands-on procedural skills practice
 
 ### Claims
-- [Abcs3 Satisfaction Varied Across Scenarios](../claims/abcs3-satisfaction-varied-across-scenarios.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Creativity comprises six elements: originality, building on existing ideas, usefulness, positive thinking, man-made imagination, and uniqueness"
-description: "Creativity comprises six elements: originality, building on existing ideas, usefulness, positive thinking, man-made imagination, and uniqueness"
+title: "Experts and students consulted for a university creativity course described creativity as six elements: originality, building on existing ideas, usefulness, positive thinking, man-made imagination, and uniqueness"
+description: "Experts and students consulted for a university creativity course described creativity as six elements: originality, building on existing ideas, usefulness, positive thinking, man-made imagination, and uniqueness"
 id: six-elements-of-creativity-expert-consensus
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.29333/iji.2019.12446a"
     title: "Suacamram, M. (2019). Using the C-K theory to develop student's creativity: A Case Study of Creative University. International Journal of Instruction, 12(4), 719-732. https://doi.org/10.29333/iji.2019.12446a"
     author: Suacamram, M.
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Creativity comprises six elements: originality, building on existing ideas, usefulness, positive thinking, man-made imagination, and uniqueness
+# Experts and students consulted for a university creativity course described creativity as six elements: originality, building on existing ideas, usefulness, positive thinking, man-made imagination, and uniqueness
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Expert consultation and student surveys identified six elements of creativity that informed the lesson plan development. [→ Suacamram 2019](#suacamram-2019)
+`q1 i?` Expert consultation and student surveys identified six elements of creativity that informed the lesson plan development. [→ Suacamram 2019](#suacamram-2019)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Suacamram, M. (2019). Using the C-K theory to develop student's creativity: A Case Study of Creative University. International Journal of Instruction, 12(4), 719-732. https://doi.org/10.29333/iji.2019.12446a
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Preliminary data gathered from 62 creativity experts and 6,755 undergraduate students through interviews and surveys identified six creativity elements. The findings were triangulated, coded and analyzed by content analysis.
 

@@ -46,7 +46,7 @@ The study's intervention taught the same math and science concepts to two studen
 
 ### Claims
 
-- [Failure to use mother tongue as the medium of instruction during at least the fundamental years has lasting detrimental impacts on students](../claims/mother-tongue-fundamental-years-detrimental-impact.md) [+W]
+- [A literature review states, citing Dutcher (2004), that not teaching in the mother tongue in the fundamental years does lasting harm to students' cognitive competence and emotional stability](../claims/mother-tongue-fundamental-years-detrimental-impact.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

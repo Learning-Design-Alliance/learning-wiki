@@ -64,7 +64,7 @@ Bonferroni-corrected paired comparison within the experimental group across time
 
 
 ## Related Claims
-- [A 12-hour role-playing empathy training program raises total empathy scores of operating room nursing students immediately after the intervention compared with a no-intervention control group](role-playing-empathy-training-raises-or-nursing-student-empathy.md) — related
+- [A 12-hour empathy training program with role-playing raises the self-reported empathy of operating room nursing students immediately afterwards compared with a no-intervention control group](role-playing-empathy-training-raises-or-nursing-student-empathy.md) — related
 - [Training duration may moderate durability of role-playing empathy gains: a 40-minute workshop's gains were not persistent, unlike 12- and 20-hour programs](training-duration-moderates-empathy-gain-durability.md) — related
 - [Role-playing empathy training significantly raises all three Jefferson Scale dimensions — perspective-taking, compassionate care, and standing in patient's shoes — versus control](empathy-training-raises-all-jse-dimensions.md) — related
 - [Overall PFA competence (total score) is significantly higher in the trained group only immediately after training, not at the 2-month follow-up](pfa-total-competence-t1-only.md) — related

@@ -47,4 +47,3 @@ Thematic analysis of the focus group (opportunity-to-repeat factor): students su
 ## Related Claims
 - [Students unanimously reported that changing answers is much easier in electronic tests than paper tests](changing-answers-easier-electronic.md) — related
 - [Teachers perceive digital simulations as easier to implement than real experiments, valuing repeatability and visualization of abstract phenomena](simulations-perceived-easier-repeatable.md) — related
-- [Most residents (80.40%) agreed that holding the boot camp prior to each NICU rotation would be useful](residents-support-repeat-boot-camp-each-rotation.md) — related

@@ -38,7 +38,7 @@ The instructor stages an occult-levitation performance around lying on a bed of 
 
 ## Claims
 
-- [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations require active prediction to be effective](../claims/passive-observation-demonstrations-no-learning-gain.md) [+W]
+- [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations need to engage students actively, for instance by having them predict the outcome](../claims/passive-observation-demonstrations-no-learning-gain.md) [+W]
 
 ## Related Strategies
 

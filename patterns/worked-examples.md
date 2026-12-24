@@ -133,7 +133,7 @@ This pattern is scoped to selecting solution support for structured tasks. Open-
 - [Combining tracing with imagining (tracing with closed eyes) reduced problem-solving times compared to no tracing and imagining in worked-example mathematics learning](../claims/tracing-imagining-combination-reduces-solving-times.md) [~W]
 - [Restudy of worked examples invested much less mental effort than testing after four examples, but this difference was not replicated with vocational students](../claims/restudy-effort-lower-after-four-examples.md) [~W]
 - [Worked examples benefit learning even compared to tutored problem solving with on-demand guidance, indicating the effect is not an artefact of weak control conditions](../claims/worked-examples-beat-tutored-problem-solving.md) [+W]
-- [Type of mathematics assessed (Numerical Operations vs Mathematical Reasoning) does not significantly influence effect sizes](../claims/math-type-no-significant-influence.md) [~W]
+- [The link between visuospatial working memory and maths performance did not differ significantly between calculation and mathematical reasoning tasks, though only two studies tested reasoning alone](../claims/math-type-no-significant-influence.md) [~W]
 - [Problem solving after acquisition outperformed example study at a one-week delayed posttest but not immediately](../claims/problem-solving-beats-example-study-at-delay.md) [~W]
 - [Worked examples result in better performance than conventional problem solving with no guidance, per prior work cited in the thesis](../claims/worked-examples-better-than-problem-solving-cited.md) [+W]
 - [Students rated the tutor 3.4 out of 5 overall and particularly liked the worked-out solution feedback](../claims/ask-elle-student-satisfaction-3-4-of-5.md) [~W]

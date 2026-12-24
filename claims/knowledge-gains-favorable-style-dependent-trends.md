@@ -47,5 +47,5 @@ Problems in the article itself, found on checking this page against it: Table 5 
 ## Related Claims
 - [All three conversational-agent styles outperformed the no-agent control on overall user experience in an immersive heritage serious game](agent-conditions-outperform-no-agent-ueq-heritage-game.md) — related
 - [Differences in user experience among Companion, Instructional, and Friendly Mentor agent styles were not consistently significant](agent-style-differences-not-consistently-significant.md) — related
-- [Agent-condition learning gains trended higher (marginal), with Agent LPK students gaining significantly more than Non-Agent HPK students](agent-condition-learning-gains-trend-lpk.md) — related
+- [Motivational pedagogical agents did not significantly raise learning gains in an adaptive algebra system (p = .064), and students with low prior knowledge gained more than those with high prior knowledge](agent-condition-learning-gains-trend-lpk.md) — related
 - [Players with Companion or Friendly Mentor agents rated their cognitive load higher than players with no agent, while the Instructional agent's rating was level with no agent](agents-increased-cognitive-load-not-reduced.md) — related

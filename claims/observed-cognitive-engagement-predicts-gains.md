@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Higher adult-observed cognitive engagement during GL play was related to larger gains in word reading and reading fluency
-description: Higher adult-observed cognitive engagement during GL play was related to larger gains in word reading and reading fluency
+title: "Among 16 struggling second-grade readers playing GraphoLearn, higher adult-observed cognitive engagement was related to larger gains in word reading and reading fluency"
+description: "Among 16 struggling second-grade readers playing GraphoLearn, higher adult-observed cognitive engagement was related to larger gains in word reading and reading fluency"
 id: observed-cognitive-engagement-predicts-gains
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11423-019-09658-3"
     title: "Ronimus, M., Eklund, K., Pesu, L., & Lyytinen, H. (2019). Supporting struggling readers with digital game-based learning. Education Tech Research Dev, 67, 639–663. https://doi.org/10.1007/s11423-019-09658-3"
     author: "Ronimus, M., Eklund, K., Pesu, L., & Lyytinen, H."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -22,13 +22,13 @@ sources:
     resource: "https://doi.org/10.1007/s11423-019-09658-3"
     title: "Ronimus, M., Eklund, K., Pesu, L., & Lyytinen, H. (2019). Supporting struggling readers with digital game-based learning. Education Tech Research Dev, 67, 639–663. https://doi.org/10.1007/s11423-019-09658-3"
     author: "Ronimus, M., Eklund, K., Pesu, L., & Lyytinen, H."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Higher adult-observed cognitive engagement during GL play was related to larger gains in word reading and reading fluency
+# Among 16 struggling second-grade readers playing GraphoLearn, higher adult-observed cognitive engagement was related to larger gains in word reading and reading fluency
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
@@ -36,8 +36,8 @@ sources:
 > **Design limits** · Ronimus 2019: no comparison group · Ronimus 2019 (2): no comparison group; groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-28)
 
 ## Subclaims
-`q2 i?` Adult-observed cognitive engagement correlated with word reading gain (r = .55) and reading fluency gain (r = .60). [→ Ronimus 2019](#ronimus-2019)
-`q2 i?` Observed cognitive engagement explained 37.4% of word-decoding gain and 30.6% of reading-fluency gain in hierarchical regressions. [→ Ronimus 2019 (2)](#ronimus-2019-2)
+`q1 i?` Adult-observed cognitive engagement correlated with word reading gain (r = .55) and reading fluency gain (r = .60) in 16 children. [→ Ronimus 2019](#ronimus-2019)
+`q1 i?` Observed cognitive engagement accounted for 37.4% of the variance in word-decoding gain and 30.6% in reading-fluency gain in hierarchical regressions. [→ Ronimus 2019 (2)](#ronimus-2019-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Ronimus, M., Eklund, K., Pesu, L., & Lyytinen, H. (2019). Supporting struggling readers with digital game-based learning. Education Tech Research Dev, 67, 639–663. https://doi.org/10.1007/s11423-019-09658-3
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 Pearson correlation analysis (Table 3, n = 16 for observed engagement) in the intervention group. Observed cognitive engagement correlated .55 with word reading gain and .60 with reading fluency gain, and .70 with GL success rate. Other engagement aspects were not significantly related to gains.
 
@@ -55,14 +55,14 @@ Pearson correlation analysis (Table 3, n = 16 for observed engagement) in the in
 
 Ronimus, M., Eklund, K., Pesu, L., & Lyytinen, H. (2019). Supporting struggling readers with digital game-based learning. Education Tech Research Dev, 67, 639–663. https://doi.org/10.1007/s11423-019-09658-3
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Hierarchical linear regressions in the intervention group. Observed cognitive engagement explained 37.4% of word-decoding gain (F(1, 14) = 8.35, p < .05) and 30.6% of reading-fluency gain; GL success rate fully mediated the effect on reading-fluency gain (β = 0.68, p < .05 for success rate).
+Hierarchical linear regressions in the intervention group. Observed cognitive engagement explained 37.4% of word-decoding gain (F(1, 14) = 8.35, p < .05) and 30.6% of reading-fluency gain; once the GL success rate was added, it predicted reading-fluency gain (β = 0.68, p < .05) and engagement no longer did (β = 0.08, p = .78).
 
 > "the cognitive engagement observed by adults explained 30.6% of the gain in reading fluency, F(1, 14) = 6.16, p < .05"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The correlations in Table 3 (.55 word reading, .60 fluency) and the regression percentages in the text (37.4% word decoding, 30.6% fluency) appear swapped: .55 squared is 30%, .60 squared is 36%.
 
 ## Related Claims
 - [A 6-week GraphoLearn intervention produced faster word-reading development in second-grade struggling readers than school-provided support alone](gl-faster-word-reading-development.md) — related

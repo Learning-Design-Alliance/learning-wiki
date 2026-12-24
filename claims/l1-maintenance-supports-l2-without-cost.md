@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Promoting minority children's L1 raises L1 achievement at no cost to L2 achievement"
-description: "Promoting minority children's L1 raises L1 achievement at no cost to L2 achievement"
+title: "In two studies Cummins cites, more use of minority children's first language at school or at home went with stronger first-language skills at no cost to English"
+description: "In two studies Cummins cites, more use of minority children's first language at school or at home went with stronger first-language skills at no cost to English"
 id: l1-maintenance-supports-l2-without-cost
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Promoting minority children's L1 raises L1 achievement at no cost to L2 achievement
+# In two studies Cummins cites, more use of minority children's first language at school or at home went with stronger first-language skills at no cost to English
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r2`–`r3` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` In Hébert's Manitoba study, percentage of instruction in French (L1) was unrelated to English achievement but strongly related to French achievement. [→ Cummins 1979](#cummins-1979)
-`q2 i?` Ramírez and Politzer found Spanish use at home raised Spanish skills with no English cost, while English use at home deteriorated Spanish without improving English. [→ Cummins 1979 (2)](#cummins-1979-2)
+`q2 i?` Ramírez and Politzer found that Spanish use at home went with higher Spanish skills at no cost to English, while English use at home went with weaker Spanish and no gain in English. [→ Cummins 1979 (2)](#cummins-1979-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Cummins, James. (1979). Linguistic interdependence and the educational developme
 
 `q2 · i?` · `theoretical · r3`
 
-The review reports Hébert's (1976) study of academic achievement of minority francophone children in Manitoba. It found promoting children's L1 "resulted in higher levels of Ll achievement at no cost to achievement in L2."
+The review reports Hébert's (1976) study of academic achievement of minority francophone children in Manitoba. Cummins reads the finding as showing that promoting children's L1 "resulted in higher levels of Ll achievement at no cost to achievement in L2."
 
 > "the percentage of instruction received in French (L1) hadno influence on English achievement but was strongly related to French achievement."
 

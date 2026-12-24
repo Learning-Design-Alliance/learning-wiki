@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.4293/JSLS.2014.00142"
     title: "Mohtashami Fariba MD, Thiele Allison MD, PhD, Karreman Erwin PhD, Thiel John MD. (2014). Comparing Technical Dexterity of Sleep-Deprived Versus Intoxicated Surgeons. JSLS : Journal of the Society of Laparoendoscopic Surgeons. https://doi.org/10.4293/JSLS.2014.00142"
     author: Mohtashami Fariba MD, Thiele Allison MD, PhD, Karreman Erwin PhD, Thiel John MD
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2014 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Evaluators rated intoxicated performance competent for tasks 1 and 2 more often than rested and postcall combined (83% and 72% vs 59% and 50%), and correct prediction of incompetence was significant only for the difficult task (77%). [→ Mohtashami Fariba MD 2014](#mohtashami-fariba-md-2014)
+`q2 i?` Evaluators rated intoxicated performance competent for tasks 1 and 2 more often than rested and postcall combined (83% and 72% vs 59% and 50%), and correct prediction of incompetence was significant only for the difficult task (77%). [→ Mohtashami Fariba MD 2014](#mohtashami-fariba-md-2014)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Mohtashami Fariba MD, Thiele Allison MD, PhD, Karreman Erwin PhD, Thiel John MD. (2014). Comparing Technical Dexterity of Sleep-Deprived Versus Intoxicated Surgeons. JSLS : Journal of the Society of Laparoendoscopic Surgeons. https://doi.org/10.4293/JSLS.2014.00142
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Competency ratings by three blinded reviewers of anonymous video clips (Tables 2 and 3): intoxicated clips were rated competent 83% (task 1) and 72% (task 2) versus 59% and 50% for rested and postcall combined; correct incompetence prediction reached 77% only for task 3.
+Competency ratings by three blinded reviewers of anonymous video clips (Tables 2 and 3): intoxicated clips were rated competent 83% (task 1) and 72% (task 2) versus 59% and 50% for rested and postcall combined; intoxicated clips were correctly judged incompetent 16%, 27% and 77% of the time on tasks 1, 2 and 3. The nine surgeons all did the tasks in the same order of states, with the intoxicated session last, so practice may have helped their performance on the easy tasks.
 
 > "Thus, evaluators were unable to recognize the lack of competence for the simple tasks, and the correct recognition of incompetence was significant only for the difficult task (Table 3)."
 

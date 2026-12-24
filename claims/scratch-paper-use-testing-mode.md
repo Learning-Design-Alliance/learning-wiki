@@ -47,6 +47,6 @@ The scratch-paper hierarchical linear model found "Students used scratch paper m
 ## Related Claims
 - [Testing mode and question difficulty interact on test scores, with paper advantaged as difficulty increases](mode-difficulty-interaction-test-score.md) — related
 - [Students rate paper-based questions as more difficult than equivalent computer-based questions](paper-questions-rated-more-difficult.md) — related
-- [Students invest more mental effort in paper-based questions than in equivalent computer-based questions](greater-mental-effort-paper-questions.md) — related
+- [Students report investing more mental effort in paper-based questions than in equivalent computer-based questions](greater-mental-effort-paper-questions.md) — related
 - [Secondary students score higher on difficult paper-based questions than on equivalent difficult computer-based questions](pbt-outperforms-cbt-difficult-questions.md) — related
 - [Computer-based testing changes test-taking behaviour, reducing scratch paper use, particularly for questions high in intrinsic load](cbt-reduces-scratch-paper-use.md) — a narrower finding that bears on this claim

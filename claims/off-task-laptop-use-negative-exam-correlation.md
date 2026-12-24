@@ -65,7 +65,7 @@ Hierarchical regression entering standardized test scores in step one and off-ta
 
 ## Related Claims
 - [Class-related and off-task laptop use are negatively correlated: students using laptops more for class purposes spend less time off-task](class-related-use-negatively-correlated-off-task.md) — related
-- [The effect sizes of off-task use and slide viewing on exam scores are similarly small, so the cost-benefit ratio depends on how each student uses the laptop](laptop-cost-benefit-ratio-depends-on-student.md) — a broader claim this one bears on
+- [Off-task laptop time and slide-viewing time are related to exam scores to a similarly small degree, in opposite directions, so whether a laptop goes with better or worse scores depends on how the student uses it](laptop-cost-benefit-ratio-depends-on-student.md) — a broader claim this one bears on
 - [Laptop note-taking duration shows no reliable correlation with exam scores in a lecture course](laptop-note-taking-null-exam-correlation.md) — related
 - [Viewing lecture slides during class is positively correlated with exam scores, predicting 6.0% of variance beyond standardized test scores](slide-viewing-positive-exam-correlation.md) — related
 - [Off-task laptop use decreased by about 7 minutes after monitoring surveys, but its negative relationship with exam scores was unchanged](offtask-use-drops-after-monitoring-surveys.md) — related

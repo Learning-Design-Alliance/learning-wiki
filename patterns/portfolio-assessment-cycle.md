@@ -109,13 +109,12 @@ This pattern is scoped to a course-length or unit-length span with a final score
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Vocational college English students who used ChatGPT with an e-portfolio rated their feedback literacy higher at post-test than students using a conventional e-portfolio, though they also started higher](../claims/cea-improved-feedback-literacy.md) [+M]
 - [Computer assisted project-based instruction produced significantly higher portfolio assessment scores than traditional project-based instruction](../claims/ca-pbi-higher-portfolio-scores.md) [~M]
-- [In the practice portfolio, only \"Discussion on basic care and literature\" was statistically below the 0.7 quality threshold](../claims/portfolio-items-below-threshold.md) [~M]
+- [In second-year nursing students' practice portfolios, only "Discussion on basic care and literature" scored statistically below the 0.7 quality threshold](../claims/portfolio-items-below-threshold.md) [~M]
 - [E-portfolio content analysis shows groups addressed conceptualisation, practicality, and knowledge application in CBR](../claims/eportfolios-show-conceptualisation-practicality-application.md) [+M]
 - [Students with portfolios and knowledge-building principles asked more questions and higher-level questions than both comparison classes](../claims/portfolio-principles-more-high-level-questions.md) [+M]
 - [The portfolio-principles class scored higher on weighted depth of inquiry than both other Knowledge Forum classes](../claims/portfolio-principles-higher-depth-of-inquiry.md) [+M]
 - [Knowledge-building portfolio scores correlated with database participation, explanation quality, and conceptual understanding](../claims/portfolio-scores-correlate-participation-understanding.md) [+M]
 - [Collective portfolio scores explained additional variance in conceptual understanding beyond achievement, participation, and individual inquiry](../claims/collective-portfolio-scores-predict-understanding.md) [+M]
-- [Experimental-group students report predominantly positive attitudes toward assessment for learning, including immediate feedback and reduced exam anxiety](../claims/afl-positive-student-attitudes-esp.md) [+M]
 
 ## Related Patterns
 - [Constructive Alignment](../patterns/constructive-alignment.md): aligns outcomes, activities and assessment but does not require an accumulating, curated portfolio or a reflective justification.

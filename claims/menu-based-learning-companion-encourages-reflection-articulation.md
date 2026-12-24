@@ -48,5 +48,5 @@ The commentary reports no learning data for this point. It is the authors' retro
 - [Adult learners expect AI to foster involvement by sparking questions, tapping interests, and providing continuous feedback and effort acknowledgment](ai-fosters-adult-learner-involvement.md) — related
 - [Deliberative discussion, marked by social cooperation and openness to persuasion, is expected to lead to better learning outcomes, and dialogue acts are proposed as indicators of it](deliberative-discussion-dialogue-acts.md) — a broader claim this one bears on
 - [Dialogue acts can distinguish balanced, supportive collaborative learning groups from unbalanced, unsupportive ones](dialogue-acts-distinguish-group-types.md) — related
-- [Educators redefined AI's educational role from answer provider to learning partner and tutor supporting conceptual understanding](ai-learning-partner-tutor-redefinition.md) — related
+- [In dialogue, two programming educators came to see AI as a learning partner and tutor rather than an answer provider](ai-learning-partner-tutor-redefinition.md) — related
 - [Most students can perform reflective checks when prompted, with 72% correctly articulating the 1/r fall-off of the potential in the large-r limit](prompted-reflection-mostly-successful.md) — related

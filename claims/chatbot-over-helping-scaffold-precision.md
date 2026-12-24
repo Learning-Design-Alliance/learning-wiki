@@ -47,7 +47,7 @@ Hyoungwook Jin, Weirui Peng, Jieun Han, Q. Vera Liao, and Xu Wang. (2026). HelpC
 
 `q2 · i?` · `causal · r2`
 
-Technical evaluation of help-response alignment (coverage and precision) of the GPT-5.4-mini chatbot used in Study 1, using a human-annotated benchmark of 201, 142, and 165 chatbot responses across tasks. Total scaffold precision was .310 versus coverage .733.
+Technical evaluation of help-response alignment (coverage and precision) of the GPT-5.4-mini chatbot used in Study 1, using an LLM classifier of chatbot responses that was checked against 201, 142 and 165 human-annotated responses. Total scaffold precision was .310 versus coverage .733.
 
 > "In particular, scaffold pre- cision was low: in approximately two-thirds of cases, the chatbot provided more scaffold types than were asked."
 

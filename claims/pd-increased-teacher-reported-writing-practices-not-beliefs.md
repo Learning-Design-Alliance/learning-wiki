@@ -65,6 +65,6 @@ Three-item teacher belief scale showed "no significant effects for teacher belie
 
 ## Related Claims
 - [Professional learning experiences shift teachers' beliefs away from traditional views toward practice-based science and increase implementation confidence, with gains leveling off after initial workshops](openscied-pd-shifts-teacher-beliefs-confidence.md) — related
-- [The intervention corrects erroneous strategy beliefs: perceived effectiveness of blocked practice falls and interleaved practice rises in the intervention condition](intervention-corrects-interleaving-beliefs.md) — related
+- [The intervention shifts strategy beliefs: students rate blocked practice as less effective and interleaved practice as more effective, though the between-group difference for interleaving is not significant after a delay](intervention-corrects-interleaving-beliefs.md) — related
 - [Teacher confidence in teaching literacy and English learner students increased over the pilot year, especially with a local coach](wts-teacher-confidence-increased-over-year.md) — related
 - [SIWI PD strengthened deaf education teachers' belief that writing develops through effort and process, with a significant group difference and large effect size](siwi-pd-effort-process-belief-growth.md) — related

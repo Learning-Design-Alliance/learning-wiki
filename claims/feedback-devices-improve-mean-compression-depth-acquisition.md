@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1016/j.resplu.2025.100939"
     title: "Lin Yiqun, Lockey Andrew, Donoghue Aaron, Greif Robert, Cortegiani Andrea, Farquharson Barbara, Siddiqui Fahad Javaid, Banerjee Arna, Matsuyama Tasuku, Cheng Adam. (2025). Use of CPR feedback devices in resuscitation training: A systematic review and meta-analysis of randomized controlled trials. Resuscitation Plus. https://doi.org/10.1016/j.resplu.2025.100939"
     author: Lin Yiqun, Lockey Andrew, Donoghue Aaron, Greif Robert, Cortegiani Andrea, Farquharson Barbara, Siddiqui Fahad Javaid, Banerjee Arna, Matsuyama Tasuku, Cheng Adam
-    q: 3
+    q: 4
     i: 2
     kind: quant-synthesis
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Participants trained with CPR feedback devices achieved significantly greater mean compression depth immediately after training than those trained without them (SMD = 0.76). [→ Lin Yiqun 2025](#lin-yiqun-2025)
+`q4 i2` Participants trained with CPR feedback devices achieved significantly greater mean compression depth immediately after training than those trained without them (SMD = 0.76). [→ Lin Yiqun 2025](#lin-yiqun-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Lin Yiqun, Lockey Andrew, Donoghue Aaron, Greif Robert, Cortegiani Andrea, Farquharson Barbara, Siddiqui Fahad Javaid, Banerjee Arna, Matsuyama Tasuku, Cheng Adam. (2025). Use of CPR feedback devices in resuscitation training: A systematic review and meta-analysis of randomized controlled trials. Resuscitation Plus. https://doi.org/10.1016/j.resplu.2025.100939
 
-`q3 · i2` · `quant-synthesis · r3`
+`q4 · i2` · `quant-synthesis · r3`
 
 Random-effects meta-analysis of 15 RCTs (4185 participants) comparing CPR training with versus without feedback devices, measuring objectively assessed mean compression depth at course conclusion. The pooled estimate favored feedback devices: "SMD = 0.76, 95% CI: 0.02–1.50, p = 0.04, I2 = 94%".
 

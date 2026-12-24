@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1119/perc.2019.pr.odden"
     title: "Tor Ole B. Odden and Marcos D. Caballero. (2020). Computational Essays: An Avenue for Scientific Creativity in Physics. Originally published 2019. [doi:10.1119/perc.2019.pr.odden](https://doi.org/10.1119/perc.2019.pr.odden)"
     author: Tor Ole B. Odden and Marcos D. Caballero
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1119/perc.2019.pr.odden"
     title: "Tor Ole B. Odden and Marcos D. Caballero. (2020). Computational Essays: An Avenue for Scientific Creativity in Physics. Originally published 2019. [doi:10.1119/perc.2019.pr.odden](https://doi.org/10.1119/perc.2019.pr.odden)"
     author: Tor Ole B. Odden and Marcos D. Caballero
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -36,8 +36,8 @@ sources:
 > **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students reported that the open-ended task design made it hard to choose a topic and that the project felt almost too open at the start. [→ Tor Ole B. Odden and Marcos D. Caballero 2020](#tor-ole-b-odden-and-marcos-d-caballero-2020)
-`q2 i?` Students expressed appreciation for the provided guidelines and scaffolds, and the authors read their comments as valuing the provided simulations as starting points that tempered this difficulty. [→ Tor Ole B. Odden and Marcos D. Caballero 2020 (2)](#tor-ole-b-odden-and-marcos-d-caballero-2020-2)
+`q1 i?` Students reported that the open-ended task design made it hard to choose a topic and that the project felt almost too open at the start. [→ Tor Ole B. Odden and Marcos D. Caballero 2020](#tor-ole-b-odden-and-marcos-d-caballero-2020)
+`q1 i?` Students expressed appreciation for the provided guidelines and scaffolds, and the authors read their comments as valuing the provided simulations as starting points that tempered this difficulty. [→ Tor Ole B. Odden and Marcos D. Caballero 2020 (2)](#tor-ole-b-odden-and-marcos-d-caballero-2020-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Tor Ole B. Odden and Marcos D. Caballero. (2020). Computational Essays: An Avenue for Scientific Creativity in Physics. Originally published 2019. [doi:10.1119/perc.2019.pr.odden](https://doi.org/10.1119/perc.2019.pr.odden)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Interview theme from the pilot's thematic analysis: students Jeffry and Gerald both reported difficulty identifying an interesting project topic, with Gerald saying it "was almost a bit too open."
 
@@ -55,7 +55,7 @@ Interview theme from the pilot's thematic analysis: students Jeffry and Gerald b
 
 Tor Ole B. Odden and Marcos D. Caballero. (2020). Computational Essays: An Avenue for Scientific Creativity in Physics. Originally published 2019. [doi:10.1119/perc.2019.pr.odden](https://doi.org/10.1119/perc.2019.pr.odden)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Interview quote from student Kurtis in the pilot study, which the authors read as students appreciating "being able to use the provided simulations as a starting point for their investigation"; the paper does not report students' views of the example essay.
 

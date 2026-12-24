@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learner–content interaction was perceived as significantly more helpful for learning than learner–learner interaction despite equivalent measured performance
-description: Learner–content interaction was perceived as significantly more helpful for learning than learner–learner interaction despite equivalent measured performance
+title: "Learner–content interaction was perceived as significantly more helpful for learning than learner–learner interaction, although measured performance did not differ significantly"
+description: "Learner–content interaction was perceived as significantly more helpful for learning than learner–learner interaction, although measured performance did not differ significantly"
 id: learner-content-interaction-perceived-more-helpful-for-learning
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11423-025-10563-1"
     title: "Hauert, S., Luo, T., & Yen, C.-J. (2026). Assessing the impact of substituting interaction types: an empirical study of the interaction equivalency theory. Education Tech Research Dev, 74, 1–27. https://doi.org/10.1007/s11423-025-10563-1"
     author: "Hauert, S., Luo, T., & Yen, C.-J."
-    q: 4
+    q: 3
     i: 2
     kind: causal
     rigour: 2
 ---
 
-# Learner–content interaction was perceived as significantly more helpful for learning than learner–learner interaction despite equivalent measured performance
+# Learner–content interaction was perceived as significantly more helpful for learning than learner–learner interaction, although measured performance did not differ significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q4` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q4 i2` Students in the learner–content group reported a significantly greater perception of learning than students in the learner–learner group, with a medium–large effect size. [→ Hauert 2026](#hauert-2026)
+`q3 i2` Students in the learner–content group reported a significantly greater perception of learning than students in the learner–learner group, with a medium–large effect size. [→ Hauert 2026](#hauert-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Hauert, S., Luo, T., & Yen, C.-J. (2026). Assessing the impact of substituting interaction types: an empirical study of the interaction equivalency theory. Education Tech Research Dev, 74, 1–27. https://doi.org/10.1007/s11423-025-10563-1
 
-`q4 · i2` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
-Two-tailed independent samples t test in the same randomized trial (n = 66, 33 per group) on adapted Kuo et al. perception-of-learning surveys. The learner–content group mean (M = 4.30, SD = .59) was greater than the learner–learner group mean (M = 3.86, SD = .81), with "Cohen's d was .63".
+Two-tailed independent samples t test in the same randomized trial (n = 66, 33 per group) on adapted Kuo et al. perception-of-learning surveys. The learner–content group mean (M = 4.30, SD = .59) was greater than the learner–learner group mean (M = 3.86, SD = .81), with "Cohen's d was .63". Scores on the 10-item assessment did not differ significantly (t(64) = -0.92, p = .363).
 
 > "The results supported a statistically significant difference in perception of learning between the two interaction groups, t(64) = 2.57, p = .013. Cohen's d was .63, suggesting a medium–large effect size"
 

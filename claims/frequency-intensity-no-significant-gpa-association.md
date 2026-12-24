@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Frequency and intensity dimensions show no significant adjusted association with GPA, unlike regulatory difficulty
-description: Frequency and intensity dimensions show no significant adjusted association with GPA, unlike regulatory difficulty
+title: "Among Chinese secondary students, self-rated frequency and intensity of digital engagement show no significant adjusted association with GPA, whereas difficulty regulating that engagement does"
+description: "Among Chinese secondary students, self-rated frequency and intensity of digital engagement show no significant adjusted association with GPA, whereas difficulty regulating that engagement does"
 id: frequency-intensity-no-significant-gpa-association
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Frequency and intensity dimensions show no significant adjusted association with GPA, unlike regulatory difficulty
+# Among Chinese secondary students, self-rated frequency and intensity of digital engagement show no significant adjusted association with GPA, whereas difficulty regulating that engagement does
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Frequency (p = 0.238) and intensity (p = 0.081) were not significantly associated with GPA in adjusted models, suggesting specificity to regulatory difficulty. [→ Dong Minghua 2026](#dong-minghua-2026)
+`q2 i?` Frequency (p = 0.238) and intensity (p = 0.081) were not significantly associated with GPA in adjusted models, whereas regulatory difficulty was (β = −0.214, p = 0.021); the differences between the three associations were not themselves tested. [→ Dong Minghua 2026](#dong-minghua-2026)
 
 ## Evidence
 

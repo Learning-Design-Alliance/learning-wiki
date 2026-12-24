@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Training in metacognitive regulation combined with a cognitive learning strategy transfers to better metacognitive regulation of mental effort (far transfer), with small effect sizes
-description: Training in metacognitive regulation combined with a cognitive learning strategy transfers to better metacognitive regulation of mental effort (far transfer), with small effect sizes
+title: "Students trained in metacognitive regulation together with a cognitive learning strategy gained more in regulating their mental effort than untrained students in non-randomised control classes, a small difference"
+description: "Students trained in metacognitive regulation together with a cognitive learning strategy gained more in regulating their mental effort than untrained students in non-randomised control classes, a small difference"
 id: far-transfer-metacognitive-regulation-mental-effort
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Training in metacognitive regulation combined with a cognitive learning strategy transfers to better metacognitive regulation of mental effort (far transfer), with small effect sizes
+# Students trained in metacognitive regulation together with a cognitive learning strategy gained more in regulating their mental effort than untrained students in non-randomised control classes, a small difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Design limits** · Wirth 2025: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` After training, students in the two training groups were better able to metacognitively regulate their mental effort than students in the control group, indicating far transfer from a cognitive learning strategy to a resource management strategy. [→ Wirth 2025](#wirth-2025)
+`q2 i?` From pretest to posttest, students in the two training groups improved more in metacognitively regulating their mental effort than students in the control group, which the authors read as far transfer from a cognitive learning strategy to a resource management strategy. [→ Wirth 2025](#wirth-2025)
 
 ## Evidence
 

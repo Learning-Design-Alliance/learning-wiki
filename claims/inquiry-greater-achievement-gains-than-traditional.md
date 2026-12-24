@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Inquiry-based learning yields greater achievement gains than traditional teaching in a 7th-grade science and technology course
-description: Inquiry-based learning yields greater achievement gains than traditional teaching in a 7th-grade science and technology course
+title: "7th graders in inquiry-based science classes gained more on an achievement test than those in a traditionally taught class, though no test of the difference is printed"
+description: "7th graders in inquiry-based science classes gained more on an achievement test than those in a traditionally taught class, though no test of the difference is printed"
 id: inquiry-greater-achievement-gains-than-traditional
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Inquiry-based learning yields greater achievement gains than traditional teaching in a 7th-grade science and technology course
+# 7th graders in inquiry-based science classes gained more on an achievement test than those in a traditionally taught class, though no test of the difference is printed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Both groups improved significantly, but experimental groups' mean scores increased more than the control group's. [→ Sever and Güven 2014](#sever-and-guven-2014)
+`q2 i?` Both groups improved significantly, and the experimental groups' mean scores increased more than the control group's; the article prints no scores or test for that difference. [→ Sever and Güven 2014](#sever-and-guven-2014)
 
 ## Evidence
 
@@ -48,7 +48,7 @@ Quasi-experimental nonequivalent control group study of 95 7th-grade students; a
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
 - [Smart board-supported teaching of the 7th-grade unit 'electricity in our lives' produced higher post-test achievement than the 2005 Science and Technology curriculum](smart-board-higher-posttest-achievement-electricity-unit.md) — related
 - [Seventh graders taught the unit "Science within Time" with jigsaw scored higher on achievement tests than traditionally taught students](jigsaw-higher-achievement-science-within-time.md) — related
-- [WebQuest-based instruction improves 7th-grade science achievement more than classical curriculum-based teaching](webquest-improves-science-achievement-grade-7.md) — related
+- [Seventh graders in a class taught with WebQuests scored higher on a science achievement test than a class taught by the usual methods](webquest-improves-science-achievement-grade-7.md) — related
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
 - [Computer assisted project-based instruction produced significantly higher science achievement than traditional project-based instruction in seventh-grade science](ca-pbi-higher-science-achievement.md) — related
 - [Technology-enriched science teaching raised 7th-grade achievement significantly above student-centered teaching without experimental procedures over 13 weeks](technology-enriched-science-teaching-higher-achievement-grade7.md) — related

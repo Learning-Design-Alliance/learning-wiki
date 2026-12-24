@@ -49,7 +49,6 @@ Post-experience survey ratings from the SP intervention groups in the pilot tria
 - [Overall assessment of the SPs is very good, with a median of 1 and mean of 1.47](sp-overall-assessment-very-good.md) — possibly the same claim (merge candidate)
 - [CHW trainees value realistic standardized patient scenarios as a key benefit of simulation-based MI training](chws-value-realistic-sp-scenarios-in-mi-simulation-training.md) — related
 - [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
-- [Students rate digital simulated-person communication seminars highly, with 63% giving a very good and 37% a good overall grade](digital-sp-seminars-high-student-acceptance.md) — related
 - [Students valued VSP convenience but rated realism and feedback value below human standardized patients](vsp-student-feedback-convenience-high-realism-low.md) — related
 - [Second-year physiotherapy students in standardised patient scenario groups rated all ten self-efficacy and preparedness survey statements significantly higher after the workshop than before](sp-workshop-pre-post-self-efficacy-gains.md) — related
 - [Nursing students' communication self-efficacy rose significantly from pre-test to post-test after a standardised patient simulation programme for chronicity and end-of-life scenarios, in one uncontrolled pre-post study](sp-simulation-improves-communication-self-efficacy-nursing.md) — related

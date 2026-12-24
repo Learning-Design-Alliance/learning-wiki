@@ -1,7 +1,7 @@
 ---
 type: claim
-title: At low WMC, the visual-only condition was a significant disadvantage for children with math difficulties
-description: At low WMC, the visual-only condition was a significant disadvantage for children with math difficulties
+title: "At low WMC, children with math difficulties scored lower with visual-only strategies than in other conditions after the first year, but not after the second"
+description: "At low WMC, children with math difficulties scored lower with visual-only strategies than in other conditions after the first year, but not after the second"
 id: visual-only-disadvantage-low-wmc-md
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# At low WMC, the visual-only condition was a significant disadvantage for children with math difficulties
+# At low WMC, children with math difficulties scored lower with visual-only strategies than in other conditions after the first year, but not after the second
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` At the low WMC level, children with MD showed a significant disadvantage for the visual-only condition (visual-only < verbal-only = verbal + visual = control). [→ Swanson 2013](#swanson-2013)
+`q3 i?` After the first year of sessions, at the low WMC level, children with MD showed a significant disadvantage for the visual-only condition (visual-only < verbal-only = verbal + visual = control). [→ Swanson 2013](#swanson-2013)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Swanson, H. L., Lussier, C. M., & Orosco, M. J. (2013). Cognitive Strategies, Wo
 
 `q3 · i?` · `causal · r2`
 
-Year 1 Wave 2 follow-up simple-effects analysis with WMC set to ±1 SD; the article reports "a significant disadvantage (p < .05) was found for the visual-only condition at the low WMC level".
+Year 1 Wave 2 follow-up simple-effects analysis with WMC set to ±1 SD; the article reports "a significant disadvantage (p < .05) was found for the visual-only condition at the low WMC level". At Wave 4, after the second year, the visual-only condition no longer differed from control at low WMC, and the verbal + visual condition scored highest.
 
 > "a significant disadvantage (p < .05) was found for the visual-only condition at the low WMC level (visual-only < verbal-only = verbal + visual = control), but a performance advantage was for the visual-only condition when WMC was set to a high level"
 

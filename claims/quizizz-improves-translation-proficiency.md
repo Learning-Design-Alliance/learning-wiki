@@ -45,5 +45,5 @@ Pretest–posttest quasi-experiment with two intact classes (Quizizz n = 53, con
 
 ## Related Claims
 - [Using Quizizz did not significantly improve engagement in the translation classroom relative to traditional instruction between groups](quizizz-no-between-group-engagement-effect.md) — related
-- [Explicit teaching of formulaic sequences added to a traditional coursebook course produces significantly better receptive form-meaning learning than traditional coursebook instruction alone, with large effect sizes.](explicit-fs-teaching-beats-coursebook-only.md) — related
+- [Low-proficiency EFL students explicitly taught formulaic sequences on top of a coursebook course scored higher on receptive form-meaning tests than students taught with the coursebook alone, with large effect sizes](explicit-fs-teaching-beats-coursebook-only.md) — related
 - [In one mixed-methods study of university students, reported in a review, gamified vocabulary learning gave better test results, motivation and satisfaction than traditional instruction](gamification-raises-motivation-satisfaction.md) — a broader claim this one bears on

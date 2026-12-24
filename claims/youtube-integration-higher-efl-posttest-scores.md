@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction
-description: Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction
+title: "EFL student teachers taught a course with YouTube videos, discussion and slides scored higher on a content test than a group taught by lecture"
+description: "EFL student teachers taught a course with YouTube videos, discussion and slides scored higher on a content test than a group taught by lecture"
 id: youtube-integration-higher-efl-posttest-scores
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction
+# EFL student teachers taught a course with YouTube videos, discussion and slides scored higher on a content test than a group taught by lecture
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` EFL college students taught course content with YouTube videos, discussion and PowerPoint scored significantly higher on the post-test than students taught the same content by lecture. [→ Alwehaibi 2015](#alwehaibi-2015)
+`q2 i?` EFL college students taught a classroom-observation course with YouTube videos, discussion and PowerPoint scored significantly higher on the post-test than an intact group taught the same content by lecture. [→ Alwehaibi 2015](#alwehaibi-2015)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Alwehaibi, H. O. (2015). The Impact Of Using YouTube In EFL Classroom On Enhanci
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental "Non-randomized Control Group Pretest-Posttest Design" with 45 control and 51 experimental second-year EFL students; a t-test for independent samples compared mean gain scores on a 42-item achievement test. The experimental group mean was 28.9412 versus 20.6444 for the control group, "in favour of the experimental group".
+Quasi-experimental "Non-randomized Control Group Pretest-Posttest Design" with 45 control and 51 experimental second-year EFL students; a t-test for independent samples compared mean gain scores on a 42-item achievement test. The experimental group mean was 28.9412 versus 20.6444 for the control group, "in favour of the experimental group". The pre-test means were 4.82 (control) and 2.88 (experimental); the table prints p = 0.002 for that difference but labels it not significant. The video group also previewed videos before class and found their own as homework.
 
 > "t-value is significant at the 0.05 level for the total test score, a result that indicates the existence of statistically significant difference between the two groups on the post -measurements, in favour of the experimental group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1 prints t = 3.27, p = 0.002 for the pre-test and calls it "Not Significant"; the control group in fact started higher. Table 2 is headed "mean gain scores" but appears to show post-test scores.
 
 ## Related Claims
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
@@ -55,7 +55,7 @@ Quasi-experimental "Non-randomized Control Group Pretest-Posttest Design" with 4
 - [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Peer tutoring produced significantly higher overall biology posttest achievement than lecture demonstration at secondary level](peer-tutoring-biology-posttest-achievement.md) — related
-- [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
+- [Students taught through short stories scored higher on speaking and writing posttests than an untreated class that had also started lower](short-stories-posttest-mean-difference.md) — related
 - [Scenario based learning produced higher academic achievement than reflective learning in a 12-week Teaching Practice course](sbl-higher-achievement-than-reflective-learning.md) — related
 - [A science learning video integrated with a local MHP plant improves junior high students' concept mastery more than PowerPoint images-narration](mhp-video-improves-concept-mastery-gain.md) — related
 - [Multimedia-based biology instruction produces higher biology achievement than teacher-centred instruction](mbio-higher-achievement-than-tcbio.md) — related

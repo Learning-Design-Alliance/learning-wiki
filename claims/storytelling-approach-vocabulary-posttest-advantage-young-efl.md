@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A storytelling approach produced significantly higher vocabulary posttest scores than traditional instruction for young Iranian EFL learners
-description: A storytelling approach produced significantly higher vocabulary posttest scores than traditional instruction for young Iranian EFL learners
+title: "Young Iranian EFL learners taught with a storytelling approach scored higher on a vocabulary posttest than a control group"
+description: "Young Iranian EFL learners taught with a storytelling approach scored higher on a vocabulary posttest than a control group"
 id: storytelling-approach-vocabulary-posttest-advantage-young-efl
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# A storytelling approach produced significantly higher vocabulary posttest scores than traditional instruction for young Iranian EFL learners
+# Young Iranian EFL learners taught with a storytelling approach scored higher on a vocabulary posttest than a control group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -38,12 +38,12 @@ Farzaneh Kalantari & Mahmood Hashemian. (2016). A Story-Telling Approach to Teac
 
 `q2 · i?` · `causal · r1`
 
-Independent samples t test comparing posttest vocabulary scores of an experimental storytelling group and a control group, each with 15 upper-beginner learners selected via the OPT. The article reports "a significant difference between the mean scores" in favor of the experimental group; no effect size is printed.
+Independent samples t test comparing posttest vocabulary scores of an experimental storytelling group and a control group, each with 15 upper-beginner learners selected via the OPT. The article reports "a significant difference between the mean scores" in favor of the experimental group (27.86 vs 22.80, after near-equal pretests of 11.00 and 11.06); no effect size is printed. The storytelling lessons also included teaching key words with pictures and gestures, vocabulary games and role play, and the article does not describe the control group's lessons or clearly say how the groups were assigned.
 
 > "the results from the posttest  vocabulary scores indicates that there is a significant difference between the mean scores of the partic ipants in their performances on the posttest ( t = 5.56, df = 28, α = 0.05, p = 0.00)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on its sample: the methods give 60 learners aged 10-14 in groups of 30, the results analyse 30 learners in groups of 15, and the conclusion gives ages 8-14; Table 1 and its text also swap the two groups' means.
 
 ## Related Claims
 - [Control-group learners also improved significantly from pretest to posttest, but less than the storytelling group](control-group-significant-prepost-improvement-outperformed.md) — related

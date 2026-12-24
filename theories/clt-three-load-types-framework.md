@@ -41,7 +41,6 @@ The article presents Cognitive Load Theory as a psychological theory from cognit
 - [Algerian university teachers of English lack sufficient knowledge of cognitive load theory](../claims/algerian-efl-teachers-lack-clt-knowledge.md) [+W]
 - [Only a minority of self-reported CLT-familiar teachers could identify the three types of cognitive load](../claims/minority-identify-three-load-types.md) [+W]
 - [Most surveyed teachers report accounting for learner prior knowledge and material complexity in instructional design](../claims/teachers-account-for-prior-knowledge-and-complexity.md) [+W]
-- [Most surveyed Algerian university teachers of English (61.9%) report presenting words and corresponding graphics simultaneously](../claims/teachers-report-simultaneous-words-graphics-presentation.md) [+W]
 - [Despite ignorance of CLT, surveyed teachers report using some of its principles when designing instructions](../claims/teachers-use-clt-principles-despite-ignorance.md) [+W]
 - [Decorative Illustrations Do Not Improve Learning](../claims/seductive-details-effect.md) [+M]
 

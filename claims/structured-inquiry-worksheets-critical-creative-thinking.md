@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Structured inquiry-based worksheets in plant morphology produce significantly higher post-test critical and creative thinking scores than conventional worksheets
-description: Structured inquiry-based worksheets in plant morphology produce significantly higher post-test critical and creative thinking scores than conventional worksheets
+title: "Biology education students who used structured inquiry worksheets in plant morphology scored higher on critical and creative thinking post-tests than a class using conventional worksheets"
+description: "Biology education students who used structured inquiry worksheets in plant morphology scored higher on critical and creative thinking post-tests than a class using conventional worksheets"
 id: structured-inquiry-worksheets-critical-creative-thinking
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Structured inquiry-based worksheets in plant morphology produce significantly higher post-test critical and creative thinking scores than conventional worksheets
+# Biology education students who used structured inquiry worksheets in plant morphology scored higher on critical and creative thinking post-tests than a class using conventional worksheets
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -37,7 +37,7 @@ Muskita, M., Subali, B., & Djukri. (2020). Effects of Worksheets Base the Levels
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experiment with 40 experimental and 40 control students; Mann-Whitney U post-test Asymp. Sig. (2-tailed) was .000 for both critical and creative aspects, versus .510 at pre-test. Experimental post-test means were 76 (critical) and 77 (creative) versus 53 and 54 in the "control class".
+Quasi-experiment with non-equivalent groups of 40 experimental and 40 control students; Mann-Whitney U post-test Asymp. Sig. (2-tailed) was .000 for both critical and creative aspects, versus .510 at pre-test. Experimental post-test means were 76 (critical) and 77 (creative) versus 53 and 54 in the "control class".
 
 > "Thus it shows that the average critical and creative thinking abilities of students from the post-test results using structured inquiry and conventional learning worksheets are different and higher than those using conventional learning."
 
@@ -49,7 +49,7 @@ Quasi-experiment with 40 experimental and 40 control students; Mann-Whitney U po
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Guided inquiry-based worksheets in plant ecology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](guided-inquiry-worksheets-critical-creative-thinking.md) — related
+- [Biology education students who used guided inquiry worksheets in plant ecology scored higher on critical and creative thinking post-tests than a class using conventional worksheets](guided-inquiry-worksheets-critical-creative-thinking.md) — related
 - [Open inquiry-based worksheets in plant physiology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](open-inquiry-worksheets-critical-creative-thinking.md) — related
 - [Across all three inquiry levels, the experimental group's critical and creative thinking gains exceeded the control group's gains](three-level-inquiry-worksheets-overall-effectiveness.md) — a broader claim this one bears on
 - [The integrated approach produced significantly greater critical thinking skill improvement than the conventional method at both universities](integrated-approach-critical-thinking-improvement.md) — related

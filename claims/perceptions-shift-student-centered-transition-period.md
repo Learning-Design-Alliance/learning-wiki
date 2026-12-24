@@ -66,4 +66,4 @@ Case description of the Chinelatto et al. (ref 7) medical program adaptation rep
 ## Related Claims
 - [Surveyed charter schools transitioned to remote education delivery in less than a week after physical closure in March 2020, averaging 3.5 days](charter-schools-remote-transition-35-days.md) — related
 - [Faculty dispositions and use of technological affordances for online teaching changed over time during the pandemic](faculty-dispositions-change-over-time-pandemic.md) — related
-- [Short online pedagogy courses shifted university teachers’ interpretations of a learning-focused teaching video from knowledge transmission toward learning facilitation](short-online-training-shifts-interpretations-learning-focused-video.md) — related
+- [After short online pedagogy courses, more university teachers interpreted a learning-focused teaching video as learning facilitation rather than knowledge transmission](short-online-training-shifts-interpretations-learning-focused-video.md) — related

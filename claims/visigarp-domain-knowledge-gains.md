@@ -49,7 +49,7 @@ Evaluation study in which thirty first-year psychology students worked with VISI
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Diagram-comprehension scores were already high before the treatment and showed no significant pre-to-post increase](visigarp-diagram-prepost-null.md) — related
+- [Students' diagram-comprehension scores were already fairly high before they used VisiGarp and did not rise significantly afterwards](visigarp-diagram-prepost-null.md) — related
 - [Participants answered the VISIGARP inspection exercises with high accuracy (M = 94.3%)](visigarp-treatment-accuracy.md) — related
 - [Participants rated the complex three-population scenario as more difficult than the simple one-population scenario](visigarp-scenario2-difficulty.md) — related
 - [Grade 5 students in a KBM environment significantly increased their Earth Science domain knowledge from pretest to post-test](kbm-domain-knowledge-gains-earth-science.md) — related

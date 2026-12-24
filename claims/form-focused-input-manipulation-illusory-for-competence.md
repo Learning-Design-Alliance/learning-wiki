@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Successes of form-focused manipulation of input in adult L2 are illusory with respect to linguistic competence, affecting only performance
-description: Successes of form-focused manipulation of input in adult L2 are illusory with respect to linguistic competence, affecting only performance
+title: "A 1999 conference paper argues that gains from form-focused manipulation of input in adult L2 learning change performance but not underlying linguistic competence"
+description: "A 1999 conference paper argues that gains from form-focused manipulation of input in adult L2 learning change performance but not underlying linguistic competence"
 id: form-focused-input-manipulation-illusory-for-competence
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Successes of form-focused manipulation of input in adult L2 are illusory with respect to linguistic competence, affecting only performance
+# A 1999 conference paper argues that gains from form-focused manipulation of input in adult L2 learning change performance but not underlying linguistic competence
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Form-focused manipulation of input in adult second language acquisition produces temporary, superficial performance changes rather than reorganization of the learner's grammar. [→ Young-Scholten 1999](#young-scholten-1999)
+`q2 i?` The author argues that form-focused manipulation of input in adult second language acquisition produces temporary, superficial performance changes rather than reorganization of the learner's grammar. [→ Young-Scholten 1999](#young-scholten-1999)
 
 ## Evidence
 

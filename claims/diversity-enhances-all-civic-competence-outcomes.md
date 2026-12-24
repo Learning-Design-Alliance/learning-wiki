@@ -12,7 +12,7 @@ newest_evidence: 2013
 source_checked: 2026-11-05
 sources:
   - id: stokamer-2013
-    resource: "https://www.proquest.com/docview/3468983"
+    resource: "https://eric.ed.gov/?id=EJ1005302"
     title: "Stokamer, S. (2013). Pedagogical Catalysts of Civic Competence: The Development of a Critical Epistemological Model for Community-Based Learning. Journal of Higher Education Outreach and Engagement, 17(1). https://eric.ed.gov/?id=EJ1005302"
     author: Stokamer, S.
     q: 2

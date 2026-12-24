@@ -12,8 +12,8 @@ newest_evidence: 2014
 source_checked: 2026-11-05
 sources:
   - id: sankaranarayanan-paleeri-2014
-    resource: "https://www.imanagerpublications.com"
-    title: "Sankaranarayanan Paleeri. (2014). Setting Objectives of Value Education in Constructivist Approach in the Light of Revised Blooms Taxonomy (RBT). i-manager's Journal of School Educational Technology. https://www.imanagerpublications.com"
+    resource: "https://eric.ed.gov/?id=EJ1097398"
+    title: "Sankaranarayanan Paleeri. (2014). Setting Objectives of Value Education in Constructivist Approach in the Light of Revised Blooms Taxonomy (RBT). i-manager's Journal of School Educational Technology. https://eric.ed.gov/?id=EJ1097398"
     author: Sankaranarayanan Paleeri
     q: 1
     i: "?"

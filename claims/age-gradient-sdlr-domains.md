@@ -51,7 +51,7 @@ Cross-sectional one-way ANOVA of total SDL-R across age groups (means from 80.72
 - [SDL-R in preclinical medical students declines modestly in M1 Spring and then recovers through year two, with gains concentrated at curricular transition points](sdlr-transient-m1-spring-decline-recovery.md) — related
 - [Male students report slightly higher SDL-R than female students, with small effect sizes and no difference in interpersonal communication](sex-differences-sdlr-small-effect-sizes.md) — related
 - [Younger nursing students more frequently report motivational challenges in self-directed learning than mature students](younger-students-motivation-challenges-sdl.md) — related
-- [Study-related stress peaks at year 4 while satisfaction and intrinsic motivation decline across training](stress-peaks-year4-motivation-declines.md) — related
+- [In a cross-sectional survey of Polish medical students, study-related stress was highest in year 4, and satisfaction and intrinsic motivation were lower in year 6 than in year 1](stress-peaks-year4-motivation-declines.md) — related
 - [Age significantly influences overall and service-awareness needs, but not skills or interpersonal-interaction needs after post hoc comparison](age-influences-older-volunteer-needs-mixed.md) — related
 - [In the MIND model group, younger learners (18–24) achieved significantly higher learning outcomes than older age groups](mind-younger-learners-higher-outcomes-age.md) — reports the opposite
 - [Students' perceived effectiveness of e-learning was not associated with their e-learning readiness scores overall or in any domain](e-learning-readiness-not-associated-perceived-effectiveness.md) — related

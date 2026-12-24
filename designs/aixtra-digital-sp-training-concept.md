@@ -37,7 +37,6 @@ A concept developed by the AIXTRA Competence Center for Training and Patient Saf
 - communication skills, history taking, psychiatric conversations, clinical competence
 
 ### Claims
-- [Digital Sp Seminars High Student Acceptance](../claims/digital-sp-seminars-high-student-acceptance.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

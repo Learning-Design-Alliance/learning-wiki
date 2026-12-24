@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The LLM observation function's per-answer mastery evidence correlates with true mastery at r = 0.68 pooled, but only r ≈ 0.15 within the weak tier, making it least reliable for low-ability learners"
-description: "The LLM observation function's per-answer mastery evidence correlates with true mastery at r = 0.68 pooled, but only r ≈ 0.15 within the weak tier, making it least reliable for low-ability learners"
+title: "In a simulation with six synthetic learners, an LLM tutor's per-answer mastery evidence correlated with set mastery at r = 0.68 pooled, but only r ≈ 0.15 within the weak tier, making it least reliable for low-ability learners"
+description: "In a simulation with six synthetic learners, an LLM tutor's per-answer mastery evidence correlated with set mastery at r = 0.68 pooled, but only r ≈ 0.15 within the weak tier, making it least reliable for low-ability learners"
 id: collearn-observation-function-within-tier-reliability
 status: review
 generated:
@@ -29,14 +29,14 @@ sources:
     rigour: 2
 ---
 
-# The LLM observation function's per-answer mastery evidence correlates with true mastery at r = 0.68 pooled, but only r ≈ 0.15 within the weak tier, making it least reliable for low-ability learners
+# In a simulation with six synthetic learners, an LLM tutor's per-answer mastery evidence correlated with set mastery at r = 0.68 pooled, but only r ≈ 0.15 within the weak tier, making it least reliable for low-ability learners
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2` · `i1`–`i3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i3` Per-answer mastery_evidence correlates with true mastery at Pearson r = 0.68 pooled across tiers in the 6-persona live-graded run. [→ Kailai He 2026](#kailai-he-2026)
+`q2 i3` Per-answer mastery_evidence correlates with true mastery at Pearson r = 0.68 pooled across tiers in a run with six simulated learner personas. [→ Kailai He 2026](#kailai-he-2026)
 `q2 i1` Within-tier correlations are much weaker (r ≈ 0.15 / 0.48 / 0.41 for weak/mixed/strong), weakest for low-ability personas. [→ Kailai He 2026 (2)](#kailai-he-2026-2)
 
 ## Evidence

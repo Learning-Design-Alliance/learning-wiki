@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An intensive 5-day cataract surgery simulation program lowered posterior capsule rupture rates versus standard training, with competency gains normalizing by 15 months
-description: An intensive 5-day cataract surgery simulation program lowered posterior capsule rupture rates versus standard training, with competency gains normalizing by 15 months
+title: "Adding an intensive 5-day cataract surgery simulation program to standard training lowered posterior capsule rupture rates versus standard training alone, with the difference in competency scores gone by 15 months"
+description: "Adding an intensive 5-day cataract surgery simulation program to standard training lowered posterior capsule rupture rates versus standard training alone, with the difference in competency scores gone by 15 months"
 id: cataract-simulation-lower-rupture-competency-normalizes
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# An intensive 5-day cataract surgery simulation program lowered posterior capsule rupture rates versus standard training, with competency gains normalizing by 15 months
+# Adding an intensive 5-day cataract surgery simulation program to standard training lowered posterior capsule rupture rates versus standard training alone, with the difference in competency scores gone by 15 months
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q3`
@@ -47,7 +47,7 @@ Robinson SJA, Ritchie AMA, Pacilli M, Nestel D, McLeod E, Nataraja RM. (2024). S
 
 `q3 · i?` · `review · r3`
 
-The review reports, citing Dean et al., a study across 5 sub-Saharan African countries in which 50 trainee ophthalmologists received a 5-day simulation program (synthetic eyes, feedback, deliberate practice, reflective learning) or standard training exclusively. The review prints "7.8% vs. 26.6%, P<.001"; no effect size is given.
+The review reports, citing Dean et al., a study across 5 sub-Saharan African countries in which 50 trainee ophthalmologists received either a 5-day simulation program (synthetic eyes, feedback, deliberate practice, reflective learning) in addition to standard training, or standard training exclusively. The review prints "7.8% vs. 26.6%, P<.001"; no effect size is given.
 
 > "Following completion, clinical outcomes and a validated competency assessment were compared between groups, and posterior capsule rupture rates were significantly lower among the simulation group (7.8% vs. 26.6%, P<.001)."
 
@@ -57,7 +57,7 @@ Robinson SJA, Ritchie AMA, Pacilli M, Nestel D, McLeod E, Nataraja RM. (2024). S
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Same review-narrated trial: competency scores significantly higher at 3 and 12 months (P<.001), with the difference normalizing only at the 15-month assessment, indicating decay of the competency advantage over time.
+Same review-narrated trial: competency scores significantly higher at 3 and 12 months (P<.001), with the difference between the groups normalizing only at the 15-month assessment. The review does not say why the difference closed.
 
 > "Competency assessment scores were significantly higher after 3 months and 12 months (P<.001). It was not until the 15-month assessment that the difference in scores normalized."
 

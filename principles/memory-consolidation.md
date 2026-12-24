@@ -165,7 +165,7 @@ End-of-session performance, delayed recall, use in later tasks and use in the se
 - [Taking part in a relevant simulated group discussion raised immediate recall of a related text relative to an irrelevant discussion, but the difference was no longer significant one month later](../claims/relevant-discussion-immediate-recall-advantage-fades.md) [~W]
 - [Scores on practiced and transfer reasoning items were higher 9 months after critical-thinking instruction than 3 weeks after, though courses taken in between may explain the rise](../claims/ct-performance-improves-further-after-delay.md) [+W]
 - [Quiz accuracy declines from immediate to 1-week delayed testing regardless of text medium](../claims/quiz-accuracy-declines-after-one-week-delay.md) [+W]
-- [The immediate knowledge advantage for vision over touch-only does not persist at three-week follow-up](../claims/knowledge-showroom1-no-followup-effect.md) [~W]
+- [Visitors who could see exhibition objects scored higher on a knowledge test right after the visit than visitors who could only touch them; whether the advantage lasted three weeks is unclear](../claims/knowledge-showroom1-no-followup-effect.md) [~W]
 - [Closed-book generative tasks can outperform open-book ones when learners can later reinspect the material](../claims/closed-book-advantage-with-reinspection.md) [~W]
 - [Eighth graders show significant vocabulary decline from 3 days to 2 months post-learning, which sixth graders do not](../claims/grade-by-time-decay-eighth-graders-only.md) [+W]
 - [Micro-offline gains are inconsistent with a dominant contribution of latent motor slowing, supporting consolidation as their driver](../claims/micro-offline-gains-support-consolidation-not-fatigue-recovery.md) [+W]

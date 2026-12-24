@@ -47,6 +47,6 @@ Exploratory sensitivity analysis in the pilot RCT excluding 2 intervention parti
 ## Related Claims
 - [STORY MINE is rated feasible and acceptable as a supplement to specialized mental health care, with positive user-friendliness ratings](story-mine-feasible-acceptable-pilot.md) — related
 - [Exploratory ITT analyses showed small to medium negative effect estimates favoring control on confidence, hope, self-stigma, and personal recovery](story-mine-negative-exploratory-effects.md) — related
-- [Intervention engagement (narratives consumed) showed no clear association with outcome changes](story-mine-engagement-outcome-null-association.md) — related
+- [In a pilot of a digital recovery-narrative programme, the number of narratives viewed showed no clear association with changes in self-reported recovery outcomes among 14 users](story-mine-engagement-outcome-null-association.md) — related
 - [Engagement with the unguided STORY MINE module was low, averaging fewer than 3 active login days over 12 weeks](story-mine-low-engagement-unguided.md) — related
 - [ITT sensitivity analysis shows effect persists and enlarges (d=0.70)](llm-vsp-itt-sensitivity-effect.md) — related

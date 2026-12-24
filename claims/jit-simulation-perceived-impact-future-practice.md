@@ -46,7 +46,6 @@ Same postsimulation survey (110 respondents). Figure 6 reports mean perceived-im
 
 ## Related Claims
 - [JIT in situ simulation produced statistically significant improvements in perioperative staff's perceived knowledge of and comfort with new COVID-19 workflows](jit-in-situ-simulation-improves-knowledge-comfort-covid-workflows.md) — related
-- [Pediatric sedation simulation participants rated the scenarios as clinically relevant, comfort-improving, and the debrief as valuable and safe, with means above 4 on a 5-point Likert scale](sedation-simulation-likert-ratings-favorable.md) — related
 - [Students reported high satisfaction with Simroid robot training across multiple dimensions](simroid-robot-high-student-satisfaction.md) — related
 - [Participants in the culmination phases of the PDSA trauma simulation ramp rated it highly effective, with 100% agreeing it was an effective clinical teaching tool and more than 95% agreeing it would impact future practice, teamwork, and communication.](pdsa-ramp-simulations-high-participant-ratings.md) — related
 - [Junior anesthesiology residents completing an RCDP-based ACLS simulation curriculum report high satisfaction and expect improved clinical performance](rcdp-acls-residents-high-satisfaction.md) — related

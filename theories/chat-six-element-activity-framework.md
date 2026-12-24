@@ -38,8 +38,8 @@ The article presents activity theory as a socio-cultural and historical lens for
 
 ### Claims
 
-- [SCMD activity systems exhibit three categories of rules and four types of participant roles](../claims/scmd-rules-and-division-of-labor.md) [+W]
-- [SCMD discourse activity is best understood as an ecology of nested activity systems within and beyond the classroom](../claims/ecology-of-activity-systems-scmd.md) [+W]
+- [In one graduate class's text chats, tool, institutional and conversational rules shaped discussion, and members took distinct roles such as technology leader and topic initiator](../claims/scmd-rules-and-division-of-labor.md) [+W]
+- [A graduate class's text chat discussions were shaped from outside the chat by the instructor's course design, university rules and the tool's features](../claims/ecology-of-activity-systems-scmd.md) [+W]
 
 ## Related Theories
 

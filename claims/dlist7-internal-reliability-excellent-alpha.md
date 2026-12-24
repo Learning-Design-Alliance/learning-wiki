@@ -49,4 +49,4 @@ Reliability analysis of the DLISt7 instrument in the main study (n = 283). The a
 ## Related Claims
 - [Assessment of summated gain scores regarding perceived effectiveness of DLISt7 was inconclusive](dlist7-gain-scores-inconclusive.md) — related
 - [TAILS dimensions show high internal consistency, with Cronbach's alpha values above 0.90](tails-high-internal-consistency.md) — related
-- [Cronbach's alpha equals the reliability of the scale score under classical test theory, domain sampling, and generalizability theory, and should be interpreted as a reliability coefficient](alpha-is-reliability-coefficient-knowledge-tests.md) — a broader claim this one bears on
+- [When test items are parallel, Cronbach's alpha equals the reliability of the scale score, so it should be interpreted as a reliability coefficient](alpha-is-reliability-coefficient-knowledge-tests.md) — a broader claim this one bears on

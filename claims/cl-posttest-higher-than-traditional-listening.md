@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Cooperative learning produced significantly higher posttest listening scores than traditional teaching in this study
-description: Cooperative learning produced significantly higher posttest listening scores than traditional teaching in this study
+title: "A class taught listening through cooperative learning scored higher on the posttest than a traditionally taught class"
+description: "A class taught listening through cooperative learning scored higher on the posttest than a traditionally taught class"
 id: cl-posttest-higher-than-traditional-listening
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Cooperative learning produced significantly higher posttest listening scores than traditional teaching in this study
+# A class taught listening through cooperative learning scored higher on the posttest than a traditionally taught class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Min Han. (2015). An Empirical Study on the Application of Cooperative Learning t
 
 `q2 · i?` · `causal · r1`
 
-Independent-samples t-test on posttest scores of two intact classes (CG N=53, mean 59.09; EG N=52, mean 64.54) after a semester in which the experiment class received CL for two hours weekly. The article reports "the significant level is 0.000". No effect size is printed.
+Independent-samples t-test on posttest scores of two intact classes from different departments, whose pretest means did not differ significantly (CG N=53, mean 59.09; EG N=52, mean 64.54) after a semester in which the experiment class received CL for two hours weekly. The article reports "the significant level is 0.000". No effect size is printed.
 
 > "In the posttest, the mean score in the experiment class is much higher than that of control class. As the significant level is 0.000, that is p<0.01, we can say in this research, CL is very effective and brings significant results to students’ listening competence"
 

@@ -39,7 +39,7 @@ For settings where POCUS education faces limitations, the article's future-work 
 ## Claims
 
 - [Formal ultrasound training is less integrated during internship: 44.2% received formal training while 68.5% had to pursue it independently](../claims/internship-ultrasound-training-less-integrated-44-2-percent.md) [+W]
-- [Emergency medicine residents assessed during real clinical practice achieved satisfactory image acquisition, satisfactory image interpretation, and good clinical integration after a mandatory POCUS course](../claims/pocus-real-practice-competence-satisfactory-overall.md) [+W]
+- [After a mandatory POCUS course, emergency medicine residents' scans on shift were rated satisfactory overall for image quality and interpretation, but poor for obstetric and gynecologic scans](../claims/pocus-real-practice-competence-satisfactory-overall.md) [+W]
 
 ## Related Strategies
 

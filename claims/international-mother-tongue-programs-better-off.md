@@ -1,7 +1,7 @@
 ---
 type: claim
-title: First-language and bilingual programs in Peru, Bolivia, and the United States show students are better off acquiring knowledge in their mother tongues
-description: First-language and bilingual programs in Peru, Bolivia, and the United States show students are better off acquiring knowledge in their mother tongues
+title: "A literature review states that first-language and bilingual programs in Peru, Bolivia, and the United States leave students better off for acquiring knowledge in their mother tongues"
+description: "A literature review states that first-language and bilingual programs in Peru, Bolivia, and the United States leave students better off for acquiring knowledge in their mother tongues"
 id: international-mother-tongue-programs-better-off
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://eric.ed.gov/?id=ED603513"
     title: "Behrmann, T. (2018). Evaluating the effects of mother tongue on math and science instruction. Monument, CO, USA: ISTES Organization. https://eric.ed.gov/?id=ED603513"
     author: Behrmann, T.
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# First-language and bilingual programs in Peru, Bolivia, and the United States show students are better off acquiring knowledge in their mother tongues
+# A literature review states that first-language and bilingual programs in Peru, Bolivia, and the United States leave students better off for acquiring knowledge in their mother tongues
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The review reports that research from first-language and bilingual programs in Peru, Bolivia, and the United States shows students are better off when they acquire knowledge in their mother tongues and continue using that language. [→ Behrmann 2018](#behrmann-2018)
+`q1 i?` The review reports that research from first-language and bilingual programs in Peru, Bolivia, and the United States shows students are better off when they acquire knowledge in their mother tongues and continue using that language. [→ Behrmann 2018](#behrmann-2018)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Behrmann, T. (2018). Evaluating the effects of mother tongue on math and science instruction. Monument, CO, USA: ISTES Organization. https://eric.ed.gov/?id=ED603513
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 A narrative-review statement in the literature review chapter, describing cross-country program evidence the author cites (including Bühmann & Trudell, 2008, on Peru) without printing effect sizes or study designs.
 

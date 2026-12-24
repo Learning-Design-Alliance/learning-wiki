@@ -47,4 +47,4 @@ Descriptive statement from the authors' account of their own course design; no o
 ## Related Claims
 - [In a course that had removed examinations, most student groups designing a fair grading policy reinvented proctored or handwritten assessment](students-reinvented-exams-in-ai-course-grading-design.md) — related
 - [The oral test dominates the a priori uncertainty of the course grade while each category still contributes to the grade by its weight](oral-test-dominates-grade-uncertainty.md) — related
-- [Replacing daily homework with daily assessments improved course grade distributions in principles of financial accounting](daily-assessments-improved-course-grades.md) — related
+- [Accounting students who took daily assessments had a higher share of A, B and C grades than students of the previous three years who had daily homework](daily-assessments-improved-course-grades.md) — related

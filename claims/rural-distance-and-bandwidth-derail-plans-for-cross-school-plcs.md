@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Geographic distance and insufficient internet bandwidth can derail rural schools' plans for cross-school professional learning communities"
-description: "Geographic distance and insufficient internet bandwidth can derail rural schools' plans for cross-school professional learning communities"
+title: "At one remote rural school, too little internet bandwidth delayed an online professional learning community planned to overcome the distance to other schools"
+description: "At one remote rural school, too little internet bandwidth delayed an online professional learning community planned to overcome the distance to other schools"
 id: rural-distance-and-bandwidth-derail-plans-for-cross-school-plcs
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://centeronschoolturnaround.org/journeys"
     title: "Rural Turnaround: Challenges and Opportunities. (2014). WestEd R&D Alert, Vol. 15, No. 1. https://centeronschoolturnaround.org/journeys"
     author: "Rural Turnaround: Challenges and Opportunities"
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 1
 ---
 
-# Geographic distance and insufficient internet bandwidth can derail rural schools' plans for cross-school professional learning communities
+# At one remote rural school, too little internet bandwidth delayed an online professional learning community planned to overcome the distance to other schools
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r1` · `q2`
 > **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Amargosa's plan to run an online PLC with a school over 50 miles away failed initially because the school lacked sufficient internet bandwidth, temporarily delaying effective group conversations. [→ Rural Turnaround: Challenges and Opportunities 2014](#rural-turnaround-challenges-and-opportunities-2014)
+`q1 i?` Amargosa's plan to run an online PLC with a school over 50 miles away failed initially because the school lacked sufficient internet bandwidth, temporarily delaying effective group conversations. [→ Rural Turnaround: Challenges and Opportunities 2014](#rural-turnaround-challenges-and-opportunities-2014)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Rural Turnaround: Challenges and Opportunities. (2014). WestEd R&D Alert, Vol. 15, No. 1. https://centeronschoolturnaround.org/journeys
 
-`q2 · i?` · `qualitative · r1`
+`q1 · i?` · `qualitative · r1`
 
 Case documentation from the Journeys Project: distance between Amargosa and other schools created large challenges for networking and connecting with support sources such as grade-level PLCs; the bandwidth problem was later solved by the school and district.
 

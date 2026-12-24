@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Contrasting-groups pass/fail standards were established for both simulator tests with overlapping-score consequences of one misclassified participant each
-description: Contrasting-groups pass/fail standards were established for both simulator tests with overlapping-score consequences of one misclassified participant each
+title: "Pass/fail standards set by the contrasting-groups method separated novice from experienced colonoscopists on two simulator tests, with few participants misclassified"
+description: "Pass/fail standards set by the contrasting-groups method separated novice from experienced colonoscopists on two simulator tests, with few participants misclassified"
 id: contrasting-groups-pass-fail-standards-colonoscopy
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Contrasting-groups pass/fail standards were established for both simulator tests with overlapping-score consequences of one misclassified participant each
+# Pass/fail standards set by the contrasting-groups method separated novice from experienced colonoscopists on two simulator tests, with few participants misclassified
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The virtual-reality pass/fail standard, set at 15.5 points/min at the intersection of the two groups' score distributions, failed one of the consultants. [→ Preisler Louise MD 2015](#preisler-louise-md-2015)
-`q2 i?` The phantom-model pass/fail standard, set at 0.79 points/min, allowed one novice to pass the test. [→ Preisler Louise MD 2015 (2)](#preisler-louise-md-2015-2)
+`q2 i?` The virtual-reality pass/fail standard, set at 15.5 points/min at the intersection of the two groups' score distributions, failed one of the 10 consultants; a figure caption adds that one of the 15 novices passed. [→ Preisler Louise MD 2015](#preisler-louise-md-2015)
+`q2 i?` The phantom-model pass/fail standard, set at 0.79 points/min, allowed one of the 15 novices to pass the test and failed none of the consultants. [→ Preisler Louise MD 2015 (2)](#preisler-louise-md-2015-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Preisler Louise MD, Svendsen Morten Bo Søndergaard MScEng, Nerup Nikolaj MD, Sv
 
 `q2 · i?` · `associational · r1`
 
-Standard setting for the virtual-reality simulator test using the contrasting-groups method with novices as the noncompetent group and consultants as the competent group. The pass score of 15.5 points/min was set at the intersection of the two score distributions.
+Standard setting for the virtual-reality simulator test using the contrasting-groups method with novices as the noncompetent group and consultants as the competent group. The pass score of 15.5 points/min was set at the intersection of the two score distributions. The results text reports one consultant failing; the caption to Figure 1 reports one consultant failing and one novice passing.
 
 > "The pass/fail score was set at the intersection of distributions = 15.5 points/minutes (Figure 1A), and the consequences of this standard were explored showing that 1 of the consultants did not pass the test"
 

@@ -47,7 +47,7 @@ Interview study of 20 first-year doctors 6 months after SBT; NTS was a main them
 ## Related Claims
 - [First-year doctors report transferring the ABCDE, ACCEPT and SBAR algorithms from simulation training to clinical practice, with SBAR followed less rigorously by staff](algorithms-transferred-to-clinical-praxis.md) — related
 - [NTS training improves observable team behavioural performance in EDs, including more frequent closed-loop communication, clearer role allocation and prioritisation, improved situational awareness, and higher teamwork ratings (moderate certainty).](nts-training-improves-ed-team-behaviours.md) — related
-- [SBTT increases awareness of teamwork through role clarification and precise communication, including a defined team leader](sbtt-awareness-teamwork-roles-communication.md) — related
+- [Anaesthesia personnel report that in situ simulation-based team training made them more aware of teamwork through role clarification and precise communication, including a defined team leader](sbtt-awareness-teamwork-roles-communication.md) — related
 - [NTS training programs in ICUs are associated with improved teamwork, situational awareness, leadership and communication behaviors, with varying evidence certainty](nts-training-icu-improves-teamwork-behaviors.md) — related
 - [First-year doctors report that simulation-based training in handling critically ill patients increased their preparedness for clinical practice six months after the course](sbt-increases-preparedness-first-year-doctors.md) — related
 - [Application of algorithms and non-technical skills in clinical practice is more difficult when the surrounding clinical staff are unfamiliar with these tools](staff-unfamiliarity-impedes-transfer.md) — related

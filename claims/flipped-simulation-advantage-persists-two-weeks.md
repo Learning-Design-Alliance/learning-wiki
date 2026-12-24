@@ -42,7 +42,7 @@ Two-week follow-up measurement in the same quasi-experimental three-group study 
 > "Two weeks after the intervention, there were statistically significant differences in nursing competency, core basic nursing skill (subcutaneous injection) performance, self-efficacy, and learning satisfaction between the groups."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Some printed statistics look doubtful: in Table 4 the group F values (22,757 to 73,173) do not fit the group means and are probably the intercept, and the post-hoc order a > b > c for injection skill contradicts the means, where simulation only (82.82; 71.41) is below control (83.58; 73.03). The means behind both claims are consistent across tables. The researchers who ran the teaching also scored competency and skill.
 
 ## Related Claims
 - [Simulation practicum using flipped learning produced higher nursing competency, subcutaneous injection skill performance, self-efficacy, and learning satisfaction than simulation alone or lecture-based practicum immediately after intervention](flipped-simulation-highest-immediate-outcomes-nursing.md) — related

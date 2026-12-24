@@ -46,7 +46,7 @@ Self-reported perceived learning gain measured with a 7-item scale (possible val
 
 
 ## Related Claims
-- [MR training produces considerably lower social presence than real-life exercises, with slightly lower physical presence](mr-lower-social-presence-than-rle.md) — related
+- [Medical first responders in mixed reality training reported considerably lower social presence, and slightly lower physical presence, than those in real-life exercises](mr-lower-social-presence-than-rle.md) — related
 - [MR-MCI training shows promise in preparing medical first responders for mass casualty incidents and may increase training frequency](mr-mci-training-shows-promise.md) — related
 - [MR and RLE groups report similar stress, exhaustion, and self-efficacy levels after mass casualty incident training](mr-rle-similar-stress-exhaustion-self-efficacy.md) — related
 - [Qualitative data indicate a need to improve interaction opportunities with virtual patients in MR training](mr-needs-improved-virtual-patient-interaction.md) — related

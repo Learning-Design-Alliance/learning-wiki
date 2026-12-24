@@ -40,7 +40,6 @@ Rather than adapting every reading, the authors deliberately left the on-screen 
 
 - [A blind student measured standing-wave velocities with fractional errors of 14% and 10% using the audio-based apparatus](../claims/blind-student-wave-velocity-measurements-within-expected-error.md) [+W]
 - [Material adaptations are a recognized challenge for including blind students in conventional academic activities](../claims/material-adaptations-challenge-blind-student-inclusion.md) [+W]
-- [The article concludes that reading comprehension in general is enhanced through collaboration and interaction](../claims/comprehension-enhanced-through-collaboration-interpretation.md) [+W]
 
 ## Related Strategies
 

@@ -46,4 +46,4 @@ Supplemental meta-analysis of three experimental studies (one field, two laborat
 
 ## Related Claims
 - [Specific hard goals produce higher task performance than general goals, with a corrected effect size of d = 0.4441 across 49 studies](goal-specificity-difficulty-performance-d-0-4441.md) — related
-- [Formative testing with feedback alone yields higher mathematics achievement than testing without feedback](feedback-only-outperforms-test-only-control-math-jss.md) — related
+- [Junior secondary students given feedback on formative tests scored higher in mathematics than students at a school given the tests without feedback](feedback-only-outperforms-test-only-control-math-jss.md) — related

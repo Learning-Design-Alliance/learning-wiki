@@ -30,8 +30,8 @@ The PSRBVBQ is a situational-judgment questionnaire developed by Bush and Harris
 ### Claims
 - [The three PSRBVBQ scales show good internal consistency, with Cronbach's alphas of .732 (perceived severity), .841 (response to bully) and .897 (response to victim)](../claims/psrbvbq-scales-internal-consistency.md) [+W]
 - [The 18-item PSRBVBQ yields a balanced three-factor structure (perceived severity, likelihood of responding to the bully, likelihood of responding to the victim) in Romanian middle school teachers](../claims/psrbvbq-three-factor-structure-romanian-teachers.md) [+W]
-- [Teachers' perceived severity of bullying predicts their likelihood of reacting to incidents of aggression](../claims/perceived-severity-predicts-teacher-reaction.md) [+W]
-- [More teachers rate verbal aggression as serious (38.6%) than rate relational aggression as very serious (23.8%)](../claims/verbal-rated-more-serious-than-relational-aggression.md) [+W]
+- [The more serious teachers judged bullying vignettes to be, the more likely they said they would respond](../claims/perceived-severity-predicts-teacher-reaction.md) [+W]
+- [Teachers rated relational aggression as less serious than physical and verbal aggression in bullying vignettes](../claims/verbal-rated-more-serious-than-relational-aggression.md) [+W]
 
 ## Related Products and Programmes
 
@@ -68,8 +68,8 @@ The PSRBVBQ is a scenario-based measure built by Bush (2009) and developed by Ha
 <!- - Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] - ->
 - [The three PSRBVBQ scales show good internal consistency, with Cronbach's alphas of .732 (perceived severity), .841 (response to bully) and .897 (response to victim)](../claims/psrbvbq-scales-internal-consistency.md) [+W]
 - [The 18-item PSRBVBQ yields a balanced three-factor structure (perceived severity, likelihood of responding to the bully, likelihood of responding to the victim) in Romanian middle school teachers](../claims/psrbvbq-three-factor-structure-romanian-teachers.md) [+W]
-- [Teachers' perceived severity of bullying predicts their likelihood of reacting to incidents of aggression](../claims/perceived-severity-predicts-teacher-reaction.md) [+W]
-- [More teachers rate verbal aggression as serious (38.6%) than rate relational aggression as very serious (23.8%)](../claims/verbal-rated-more-serious-than-relational-aggression.md) [+W]
+- [The more serious teachers judged bullying vignettes to be, the more likely they said they would respond](../claims/perceived-severity-predicts-teacher-reaction.md) [+W]
+- [Teachers rated relational aggression as less serious than physical and verbal aggression in bullying vignettes](../claims/verbal-rated-more-serious-than-relational-aggression.md) [+W]
 
 ## Related Elements
 - 

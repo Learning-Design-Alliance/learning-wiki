@@ -23,8 +23,8 @@ EBMA is a mobile digital game application developed for English-as-a-foreign-lan
 - **Englishgame-based mobile application (EBMA) for EFL reading practice**: EBMA is a digital game-based mobile application used as a learning medium for English reading in Indonesian junior high school. The article describes it as "a kind of digital game which consists of texts, voice from native speaker, and sound", grounded in mobile assisted language learning (MALL) with features such as voice recording, audio and video files, and authentic content. It can be played online in pairs or offline single-player, accessed anywhere and anytime via students' smartphones. (Sofiana et al. (2020))
 
 ### Claims
-- [Eighth-grade EFL students taught reading with an Englishgame-based mobile application achieved higher reading post-test scores than students taught conventionally](../claims/ebma-improves-reading-achievement-jhs.md) [+M]
-- [Learning motivation increased significantly more for students taught reading with EBMA than for control students](../claims/ebma-increases-learning-motivation.md) [+M]
+- [Eighth graders who used an English-game mobile app scored higher on a reading post-test than a conventionally taught group, but they had started 11 points ahead and gained less](../claims/ebma-improves-reading-achievement-jhs.md) [+M]
+- [Self-reported learning motivation rose more among eighth graders taught reading with an English-game mobile app than in a conventionally taught group](../claims/ebma-increases-learning-motivation.md) [+M]
 
 ## Related Products and Programmes
 -

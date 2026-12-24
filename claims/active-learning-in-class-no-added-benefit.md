@@ -43,7 +43,7 @@ Moderator analysis of the nature (active vs. passive) of in-class activities acr
 
 
 ## Related Claims
-- [Active learning in flipped in-class sessions was of low prevalence and did not add to flipped learning effects](active-learning-in-class-no-added-flipped-effect.md) — possibly the same claim (merge candidate)
+- [In a meta-analysis, flipped classes with active learning in class had an average effect only slightly larger than those without it (g = 0.42 versus g = 0.33)](active-learning-in-class-no-added-flipped-effect.md) — possibly the same claim (merge candidate)
 - [Flipped classroom effects are larger when instructors use quizzes at the start of in-class sessions](in-class-quiz-moderator-flipped-classroom-effect.md) — reports the opposite
 - [Flipping was most effective when the in-class session included a lecture, whereas with labs, practicals, case studies, or regular quizzes the effects were greater in the control (traditional) group](flipped-lecture-advantage-traditional-active-reversal.md) — related
 - [Extra instructional time raised flipped learning effects, while formative assessment and feedback and instructor consistency showed no effects](flipped-confounds-time-feedback-instructor.md) — related

@@ -37,7 +37,6 @@ A general cognitive model of performance on figural response items, adapted from
 - diagnosing component processes of architectural problem solving
 
 ### Claims
-- [Cognitive Model Captures 71 Percent Verbalizations](../claims/cognitive-model-captures-71-percent-verbalizations.md) [+M]
 
 ## Related Theories
 

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s10648-025-10022-6"
     title: "Costantini, A., Bakker, A. B., & Scharp, Y. S. (2025). Playful Study Design: A Novel Approach to Enhancing Student Well-Being and Academic Performance. Educational Psychology Review. https://doi.org/10.1007/s10648-025-10022-6"
     author: "Costantini, A., Bakker, A. B., & Scharp, Y. S."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1007/s10648-025-10022-6"
     title: "Costantini, A., Bakker, A. B., & Scharp, Y. S. (2025). Playful Study Design: A Novel Approach to Enhancing Student Well-Being and Academic Performance. Educational Psychology Review. https://doi.org/10.1007/s10648-025-10022-6"
     author: "Costantini, A., Bakker, A. B., & Scharp, Y. S."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Exploratory factor analysis retained a two-factor solution with all loadings above 0.35 and no substantive cross-loadings. [→ Costantini 2025](#costantini-2025)
-`q3 i?` Confirmatory factor analysis on the second half of the sample showed the two-factor model outperformed a single-factor alternative. [→ Costantini 2025 (2)](#costantini-2025-2)
+`q2 i?` Exploratory factor analysis retained a two-factor solution with all loadings above 0.35 and no substantive cross-loadings. [→ Costantini 2025](#costantini-2025)
+`q2 i?` Confirmatory factor analysis on the second half of the sample showed the two-factor model outperformed a single-factor alternative. [→ Costantini 2025 (2)](#costantini-2025-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Costantini, A., Bakker, A. B., & Scharp, Y. S. (2025). Playful Study Design: A Novel Approach to Enhancing Student Well-Being and Academic Performance. Educational Psychology Review. https://doi.org/10.1007/s10648-025-10022-6
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Exploratory factor analysis in the CFA framework on the first half of the Study 1 sample (N = 378 Italian psychology students) tested one- to four-factor solutions. The two-factor solution was retained, with loadings "ranged from 0.40 to 0.82" for designing fun and 0.47 to 0.77 for designing competition.
 
@@ -54,7 +54,7 @@ Exploratory factor analysis in the CFA framework on the first half of the Study 
 
 Costantini, A., Bakker, A. B., & Scharp, Y. S. (2025). Playful Study Design: A Novel Approach to Enhancing Student Well-Being and Academic Performance. Educational Psychology Review. https://doi.org/10.1007/s10648-025-10022-6
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Confirmatory factor analysis on the second half of the Study 1 sample (N = 375) tested the two-factor structure after adding three residual covariances. The fitted model showed CFI = 0.94 and "outperformed an alternative single-factor model"; reliabilities were ω = 0.89 (fun) and ω = 0.81 (competition).
 

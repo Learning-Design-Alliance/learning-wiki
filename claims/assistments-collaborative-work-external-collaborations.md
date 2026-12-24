@@ -65,5 +65,5 @@ Case report of course-based use: 16 graduate students in teams of 4 designed exp
 
 ## Related Claims
 - [Bennett et al.'s study engaged a diverse cross-section of university teachers across disciplines and modalities, yet reported common shared design practices](diverse-cohort-common-shared-design-practices.md) — related
-- [Hackathon teams face 16 general challenges across seven types that hamper teamwork](hackathon-teamwork-challenges-sixteen-general-seven-types.md) — related
+- [Teams in one two-day hackathon faced cognitive, motivational, emotional, behavioral and external challenges that hampered teamwork](hackathon-teamwork-challenges-sixteen-general-seven-types.md) — related
 - [Teachers without programming experience used a browser-based WYSIWYG editor to create new hints for 50 ASSISTments exercises now being tested in an ongoing experiment](teachers-created-hints-50-exercises-browser-only.md) — related

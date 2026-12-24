@@ -64,7 +64,7 @@ Lag sequential analysis comparing transition matrices for HPK and LPK students. 
 
 
 ## Related Claims
-- [Agent-condition learning gains trended higher (marginal), with Agent LPK students gaining significantly more than Non-Agent HPK students](agent-condition-learning-gains-trend-lpk.md) — related
+- [Motivational pedagogical agents did not significantly raise learning gains in an adaptive algebra system (p = .064), and students with low prior knowledge gained more than those with high prior knowledge](agent-condition-learning-gains-trend-lpk.md) — related
 - [Process mining showed LPK students began with preparatory tasks and achieved a higher proportion of correct decisions, while HPK students skipped preparation and increasingly took advanced tasks](process-mining-correct-decision-lpk.md) — related
 - [Lag-sequential Analysis reveals temporal ordering patterns in CSCL interaction that traditional coding-and-counting approaches hide](lag-sequential-analysis-reveals-interaction-ordering.md) — a broader claim this one bears on
 - [Trace data can capture the temporal progress of regulation as learners engage in learning tasks over time](trace-data-capture-temporal-regulation.md) — a broader claim this one bears on

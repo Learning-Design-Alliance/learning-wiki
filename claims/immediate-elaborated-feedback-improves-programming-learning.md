@@ -55,4 +55,4 @@ Narrative review attribution: the review reports, citing Hooshyar et al. [125], 
 - [Elaborative Encoding Improves Retention](generative-processing-improves-learning.md) — related
 - [Findings on how well incidental vocabulary gains last are mixed, with delayed feedback and interesting topics linked to better retention](incidental-vocabulary-retention-problems.md) — related
 - [ManyClasses study found no effect of delayed versus immediate feedback or study incentives across 38 classrooms](manyclasses-no-feedback-timing-incentive-effect.md) — reports the opposite
-- [The games' knowledge gains are attributed to the single game element of rules and goals, with competition intentionally omitted over anxiety concerns](rules-and-goals-element-attributed-gains-competition-omitted.md) — related
+- [The authors of a pharmacology games study attribute its knowledge gains to rules and goals alone, having left out competition over anxiety concerns, but tested no other game element](rules-and-goals-element-attributed-gains-competition-omitted.md) — related

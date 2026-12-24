@@ -25,7 +25,7 @@ A laboratory visual-acuity assessment developed by C. E. Ferree and colleagues t
 
 - [Indirect systems and semi-indirect systems with high-density reflectors produced the best results for sustaining clear seeing among the artificial lighting systems tested](../claims/indirect-and-high-density-best-results.md) [+W]
 - [Across all conditions tested, a lighting condition's tendency to cause loss of visual efficiency correlates closely with its tendency to produce ocular discomfort](../claims/efficiency-loss-discomfort-correlate.md) [+W]
-- [When light is well distributed and diffuse with no extremes of surface brightness, the eye is practically independent of illumination intensity within ordinary lighting ranges](../claims/good-distribution-eye-independent-of-intensity.md) [+W]
+- [In laboratory tests published in 1917, when light was well distributed and diffuse with no extremes of surface brightness, the power to sustain clear seeing was practically independent of illumination intensity within ordinary lighting ranges](../claims/good-distribution-eye-independent-of-intensity.md) [+W]
 
 ## Related Products and Programmes
 -

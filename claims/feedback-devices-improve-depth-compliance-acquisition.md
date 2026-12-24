@@ -14,8 +14,8 @@ sources:
     resource: "https://doi.org/10.1016/j.resplu.2025.100939"
     title: "Lin Yiqun, Lockey Andrew, Donoghue Aaron, Greif Robert, Cortegiani Andrea, Farquharson Barbara, Siddiqui Fahad Javaid, Banerjee Arna, Matsuyama Tasuku, Cheng Adam. (2025). Use of CPR feedback devices in resuscitation training: A systematic review and meta-analysis of randomized controlled trials. Resuscitation Plus. https://doi.org/10.1016/j.resplu.2025.100939"
     author: Lin Yiqun, Lockey Andrew, Donoghue Aaron, Greif Robert, Cortegiani Andrea, Farquharson Barbara, Siddiqui Fahad Javaid, Banerjee Arna, Matsuyama Tasuku, Cheng Adam
-    q: 3
-    i: 2
+    q: 4
+    i: 3
     kind: quant-synthesis
     rigour: 3
 ---
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Training with CPR feedback devices had a large impact on the percentage of compressions meeting guideline depth (SMD = 0.98) immediately after training. [→ Lin Yiqun 2025](#lin-yiqun-2025)
+`q4 i3` Training with CPR feedback devices had a large impact on the percentage of compressions meeting guideline depth (SMD = 0.98) immediately after training. [→ Lin Yiqun 2025](#lin-yiqun-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Lin Yiqun, Lockey Andrew, Donoghue Aaron, Greif Robert, Cortegiani Andrea, Farquharson Barbara, Siddiqui Fahad Javaid, Banerjee Arna, Matsuyama Tasuku, Cheng Adam. (2025). Use of CPR feedback devices in resuscitation training: A systematic review and meta-analysis of randomized controlled trials. Resuscitation Plus. https://doi.org/10.1016/j.resplu.2025.100939
 
-`q3 · i2` · `quant-synthesis · r3`
+`q4 · i3` · `quant-synthesis · r3`
 
 Random-effects meta-analysis of 16 RCTs (4304 participants) measuring depth compliance, quantitatively measured as the percentage of compressions meeting resuscitation guidelines during assessment. The pooled estimate favored feedback devices: "SMD = 0.98, 95% CI: 0.10–1.87, p = 0.03, I2 = 94%".
 

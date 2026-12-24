@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Cronbach's alpha equals the reliability of the scale score under classical test theory, domain sampling, and generalizability theory, and should be interpreted as a reliability coefficient"
-description: "Cronbach's alpha equals the reliability of the scale score under classical test theory, domain sampling, and generalizability theory, and should be interpreted as a reliability coefficient"
+title: "When test items are parallel, Cronbach's alpha equals the reliability of the scale score, so it should be interpreted as a reliability coefficient"
+description: "When test items are parallel, Cronbach's alpha equals the reliability of the scale score, so it should be interpreted as a reliability coefficient"
 id: alpha-is-reliability-coefficient-knowledge-tests
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# Cronbach's alpha equals the reliability of the scale score under classical test theory, domain sampling, and generalizability theory, and should be interpreted as a reliability coefficient
+# When test items are parallel, Cronbach's alpha equals the reliability of the scale score, so it should be interpreted as a reliability coefficient
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q1 i?` A derivation under the assumption of standardized parallel items shows alpha equals the ratio of true score variance to scale score variance, i.e., the reliability of the scale score. [→ Steffen Zitzmann 2025](#steffen-zitzmann-2025)
+`q1 i?` A derivation under the assumption of standardized parallel items shows alpha equals the ratio of true score variance to scale score variance, i.e., the reliability of the scale score; when items are considerably nonparallel, alpha underestimates reliability. [→ Steffen Zitzmann 2025](#steffen-zitzmann-2025)
 
 ## Evidence
 

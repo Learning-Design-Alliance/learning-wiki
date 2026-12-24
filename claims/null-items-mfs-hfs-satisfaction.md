@@ -47,5 +47,5 @@ Item-level mean-difference tests (Table A1) of the 393-student quasi-experiment;
 ## Related Claims
 - [Communication is the highest-scoring satisfaction domain for both MFS and HFS groups](communication-highest-satisfaction-domain-both-groups.md) — related
 - [Beginner nursing students report significantly higher satisfaction with medium-fidelity simulation than with high-fidelity simulation across most SSHF domains](mfs-higher-satisfaction-than-hfs-beginners.md) — related
-- [The relationship-between-theory-and-practice domain is the sole SSHF domain in which the HFS group outscored the MFS group](hfs-higher-theory-practice-domain.md) — related
+- [Nursing students using high-fidelity simulation rated the link between theory and practice higher than students using medium-fidelity simulation at another university, who rated every other satisfaction domain higher](hfs-higher-theory-practice-domain.md) — related
 - [Simulation type correlates negatively with several SSHF items, most strongly with finding out about the cases' theoretical side (r = −0.401)](simulation-type-item-correlations-sshf.md) — related

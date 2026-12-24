@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Experts rated the humanized childbirth simulation scenario adequate on all evaluated aspects, with agreement above 80%"
-description: "Experts rated the humanized childbirth simulation scenario adequate on all evaluated aspects, with agreement above 80%"
+title: "Thirty-one nursing specialists rated a humanized childbirth simulation scenario adequate, with agreement above 80% on every criterion; it was not tested with undergraduate students"
+description: "Thirty-one nursing specialists rated a humanized childbirth simulation scenario adequate, with agreement above 80% on every criterion; it was not tested with undergraduate students"
 id: expert-validation-above-80-percent-all-aspects
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1590/1518-8345.3681.3286"
     title: "Fonseca LMM, Monteiro JCS, Aredes ND, Bueno JV, Domingues AN, Coutinho VRD, Baptista RCN. (2020). Interdisciplinary simulation scenario in nursing education: Humanized childbirth and birth. Revista Latino-Americana de Enfermagem. https://doi.org/10.1590/1518-8345.3681.3286"
     author: Fonseca LMM, Monteiro JCS, Aredes ND, Bueno JV, Domingues AN, Coutinho VRD, Baptista RCN
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Experts rated the humanized childbirth simulation scenario adequate on all evaluated aspects, with agreement above 80%
+# Thirty-one nursing specialists rated a humanized childbirth simulation scenario adequate, with agreement above 80% on every criterion; it was not tested with undergraduate students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Validation by 31 nursing specialists obtained an agreement level above 80% in all evaluated aspects, with unanimous adequacy on realism, support offered to participants, learning objectives and simulator type. [→ Fonseca LMM 2020](#fonseca-lmm-2020)
+`q1 i?` Validation by 31 nursing specialists obtained an agreement level above 80% in all evaluated aspects, with unanimous adequacy on realism, support offered to participants, learning objectives and simulator type. [→ Fonseca LMM 2020](#fonseca-lmm-2020)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Fonseca LMM, Monteiro JCS, Aredes ND, Bueno JV, Domingues AN, Coutinho VRD, Baptista RCN. (2020). Interdisciplinary simulation scenario in nursing education: Humanized childbirth and birth. Revista Latino-Americana de Enfermagem. https://doi.org/10.1590/1518-8345.3681.3286
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Methodological validation study with 31 nursing specialists in women's and children's health. The article reports "an agreement level above 80% in all aspects evaluated by 31 experts", and the Results state the experts considered the simulation adequate unanimously on realism, support, objectives and simulator type.
+Methodological validation study with 31 nursing specialists in women's and children's health. The article reports "an agreement level above 80% in all aspects evaluated by 31 experts", and the Results state the experts considered the simulation adequate unanimously on realism, support, objectives and simulator type. The lowest-rated of the 20 criteria was the case summary (80.6% fully adequate). The authors note that the scenario still needed to be used with undergraduate students, its target audience.
 
 > "The validation obtained an agreement level above 80% in all aspects evaluated by 31 experts, highlighting realism of the environment and setting, vital sign parameters, alignment with scientific literature and encouragement of critical thinking and problem solving."
 

@@ -40,7 +40,7 @@ A concrete classroom implementation format: students work in pairs to measure an
 
 ## Claims
 
-- [Fellows required an average of 4.5 training sessions (about 90 minutes of individualized bedside instruction) to reach the mastery learning standard, and 7 of 11 recruited fellows met it](../claims/mastery-learning-sessions-to-mps-echocardiography.md) [+W]
+- [Seven of 11 critical care fellows met a mastery standard for bedside echocardiographic measurement, after an average of 4.5 individual training sessions (about 90 minutes)](../claims/mastery-learning-sessions-to-mps-echocardiography.md) [+W]
 
 ## Related Strategies
 

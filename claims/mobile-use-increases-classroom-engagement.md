@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: jabbour-2014
-    resource: "https://informatica.vu.lt/journal/informatics-in-education"
-    title: "Khayrazad Kari Jabbour. (2014). An Analysis of the Effect of Mobile Learning on Lebanese Higher Education. Informatics in Education, 13(1), 1–15. https://informatica.vu.lt/journal/informatics-in-education"
+    resource: "https://eric.ed.gov/?id=EJ1064345"
+    title: "Khayrazad Kari Jabbour. (2014). An Analysis of the Effect of Mobile Learning on Lebanese Higher Education. Informatics in Education, 13(1), 1–15. https://eric.ed.gov/?id=EJ1064345"
     author: Khayrazad Kari Jabbour
     q: 1
     i: "?"

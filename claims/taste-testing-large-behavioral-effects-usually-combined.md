@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Taste-testing showed large effects on behavioral outcomes but was usually combined with other experiential strategies
-description: Taste-testing showed large effects on behavioral outcomes but was usually combined with other experiential strategies
+title: "Most programmes that included taste-testing had small effects on children's eating behaviour, and the one with a large effect also involved gardening"
+description: "Most programmes that included taste-testing had small effects on children's eating behaviour, and the one with a large effect also involved gardening"
 id: taste-testing-large-behavioral-effects-usually-combined
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Taste-testing showed large effects on behavioral outcomes but was usually combined with other experiential strategies
+# Most programmes that included taste-testing had small effects on children's eating behaviour, and the one with a large effect also involved gardening
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Taste-testing demonstrated a large effect on behavioral outcomes across both age groups, but was often applied together with sensory evaluation, food preparation, cooking and/or gardening. [→ Varman Sumantla D. 2021](#varman-sumantla-d-2021)
+`q3 i?` The review's text credits taste-testing with a large effect on behavioral outcomes, but in its table only one of 11 taste-testing programmes with a calculated behavior effect reached a large one, and taste-testing was often applied together with sensory evaluation, food preparation, cooking and/or gardening. [→ Varman Sumantla D. 2021](#varman-sumantla-d-2021)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Varman Sumantla D., Cliff Dylan P., Jones Rachel A., Hammersley Megan L., Zhang 
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Review synthesis: taste-testing (used in 19 of 25 studies) "demonstrated a large effect on behavioral outcomes" but was typically combined with other strategies. Two studies that included taste-testing reported small effects; the review notes they had lower intensity, low adherence, combined nutrition education with the experiential activities, and had smaller samples. Because taste-testing was rarely used on its own, the review could not establish its individual effect.
+Review synthesis: taste-testing (used in 19 of 25 studies) "demonstrated a large effect on behavioral outcomes" but was typically combined with other strategies. Two studies that included taste-testing reported small effects; the review notes they had lower intensity, low adherence, combined nutrition education with the experiential activities, and had smaller samples. In the review's Table 3, the one large effect was d = 0.9 on healthy foods in a programme that combined gardening with taste-testing, while eight of the 11 taste-testing programmes with a calculated behavior effect were below 0.2. Because taste-testing was rarely used on its own, the review could not establish its individual effect.
 
 > "Taste-testing was also commonly used in studies across both age groups and demonstrated a large effect on behavioral outcomes [42,61] however, it was often applied together with sensory evaluation, food preparation, cooking and/or gardening."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself: the discussion says taste-testing had a large behavioural effect citing [42,61], but its Table 3 gives 0.13 for [42], and the results call [42] a small effect.
 
 ## Related Claims
 

@@ -45,7 +45,6 @@ The article recommends that nursing educators use post-simulation satisfaction a
 - [Among nonzero questionnaire-score differences, increases outnumbered decreases from pre-test to post-test in one group with no comparison group](../claims/sign-test-sensitivity-confidence-increases.md) [+W]
 - [Trainees report high satisfaction with simulation-based training and willingness to continue using simulators](../claims/trainees-satisfied-sbt-lapsim.md) [+W]
 - [Nurses report very high satisfaction with the BOPPPS-plus-simulation training course, with objectives and assessment criteria rated lowest](../claims/high-satisfaction-boppps-simulation-training.md) [+W]
-- [Participants rated RCDP training positively: 95.7% responded, 97% agreed the theme was important for daily practice, and 78% judged repetition more effective than traditional simulation](../claims/positive-learner-reaction-to-rcdp-pediatric-cpr-training.md) [+W]
 
 ## Related Strategies
 - 

@@ -42,8 +42,8 @@ The article operationalizes JiTT through web technologies as a ten-phase lesson 
 
 ### Claims
 
-- [Vocational students taught with JiTT through web technologies showed significantly more positive attitudes toward English learning than control students](../claims/jitt-web-attitudes-significant.md) [+W]
-- [Vocational students taught with JiTT through web technologies showed significantly higher writing ability than conventionally taught students at the .01 level](../claims/jitt-web-writing-ability-significant.md) [+W]
+- [Vocational students taught with JiTT through web technologies reported more positive attitudes toward learning English than a conventionally taught class](../claims/jitt-web-attitudes-significant.md) [+W]
+- [Vocational students taught with JiTT through web technologies scored higher in writing than a conventionally taught class, but they had also scored higher at the start](../claims/jitt-web-writing-ability-significant.md) [+W]
 - [Students rated class discussions of Warm Up responses as very useful (87%, n = 485)](../claims/students-rate-warmup-discussions-useful.md) [+W]
 
 ## Patterns Used

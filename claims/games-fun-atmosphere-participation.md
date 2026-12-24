@@ -15,7 +15,7 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1469668"
     title: "Ismayilli, T. M., Mammadova, K. M., & Asadova, A. A. (2025). The impact of educational games on speaking skills in the foreign language teaching process. Novitas-ROYAL (Research on Youth and Language), 19(1), 229–240. https://eric.ed.gov/?id=EJ1469668"
     author: "Ismayilli, T. M., Mammadova, K. M., & Asadova, A. A."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` The most frequent codes for games' effect on engagement and atmosphere were fun and increased participation. [→ Ismayilli 2025](#ismayilli-2025)
+`q1 i?` The most frequent codes for games' effect on engagement and atmosphere were fun and increased participation. [→ Ismayilli 2025](#ismayilli-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Ismayilli, T. M., Mammadova, K. M., & Asadova, A. A. (2025). The impact of educational games on speaking skills in the foreign language teaching process. Novitas-ROYAL (Research on Youth and Language), 19(1), 229–240. https://eric.ed.gov/?id=EJ1469668
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Content analysis of interview responses on class atmosphere (Table 2) found 13 students said games made the atmosphere fun, 9 said participation increased, and 5 said desire to learn increased; one student reported the classroom changed positively as excitement and desire to learn increased.
 

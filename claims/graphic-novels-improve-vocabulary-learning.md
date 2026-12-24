@@ -47,5 +47,5 @@ In the same quasi-experimental study, the experimental group scored significantl
 
 ## Related Claims
 - [Graphic novel instruction significantly improved EFL students' understanding of literary devices in Macbeth compared to plain text instruction](graphic-novels-improve-literary-device-comprehension.md) — related
-- [Graphic organizer strategy instruction improved vocabulary building scores of Jordanian university EFL students compared with traditional instruction](go-strategy-improved-efl-vocabulary-building.md) — related
+- [A class of Jordanian university EFL students taught vocabulary with graphic organizers scored higher on a vocabulary test than a class taught traditionally](go-strategy-improved-efl-vocabulary-building.md) — related
 - [The authors interpret the graphic-novel advantage as arising from presenting idioms through both verbal and visual modalities within a storyline](graphic-novel-advantage-attributed-dual-modality-storyline.md) — related

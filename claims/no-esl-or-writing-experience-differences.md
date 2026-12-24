@@ -1,7 +1,7 @@
 ---
 type: claim
-title: No differences between ESL and non-ESL students, or between more and less experienced writers, in grades, WSE, anxiety, or grammar/APA knowledge
-description: No differences between ESL and non-ESL students, or between more and less experienced writers, in grades, WSE, anxiety, or grammar/APA knowledge
+title: "In one cohort of nursing students, ESL and non-ESL students, and more and less experienced writers, did not differ significantly in grades, writing self-efficacy, anxiety, or grammar/APA knowledge"
+description: "In one cohort of nursing students, ESL and non-ESL students, and more and less experienced writers, did not differ significantly in grades, writing self-efficacy, anxiety, or grammar/APA knowledge"
 id: no-esl-or-writing-experience-differences
 status: review
 generated:
@@ -14,21 +14,21 @@ sources:
     resource: "https://doi.org/10.1002/nop2.90"
     title: "Mitchell KM, Harrigan T, McMillan DE. (2017). Writing self‐efficacy in nursing students: The influence of a discipline‐specific writing environment. Nursing Open. https://doi.org/10.1002/nop2.90"
     author: Mitchell KM, Harrigan T, McMillan DE
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# No differences between ESL and non-ESL students, or between more and less experienced writers, in grades, WSE, anxiety, or grammar/APA knowledge
+# In one cohort of nursing students, ESL and non-ESL students, and more and less experienced writers, did not differ significantly in grades, writing self-efficacy, anxiety, or grammar/APA knowledge
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Independent t tests showed no differences between self-declared ESL and non-ESL students on paper and final percent grades, SESAW, STAI, and APA and grammar knowledge. [→ Mitchell KM 2017](#mitchell-km-2017)
-`q3 i?` A similar lack of significant difference was observed between students reporting less versus more writing experience. [→ Mitchell KM 2017](#mitchell-km-2017)
+`q2 i?` Independent t tests showed no significant differences between self-declared ESL and non-ESL students on paper and final percent grades, SESAW, STAI, and APA and grammar knowledge. [→ Mitchell KM 2017](#mitchell-km-2017)
+`q2 i?` A similar lack of significant difference was observed between students reporting less versus more writing experience. [→ Mitchell KM 2017](#mitchell-km-2017)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Mitchell KM, Harrigan T, McMillan DE. (2017). Writing self‐efficacy in nursing students: The influence of a discipline‐specific writing environment. Nursing Open. https://doi.org/10.1002/nop2.90
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Independent t tests in the same quasi-experimental nursing cohort comparing ESL status and past writing experience groups; no statistically significant differences were detected on any measure. Equivalence was not tested.
+Independent t tests within a one-group study of 134 first-year nursing students, 32 of them self-declared ESL, comparing ESL status and past writing experience groups; no statistically significant differences were detected on any measure. Equivalence was not tested.
 
 > "As hypothesized, independent t tests showed no differences between students who self‐declared English as their second language and those who did not with respect to paper and final percent grades, SESAW, STAI and APA and grammar knowledge. A similar lack of significant difference was observed when the assessment compared those reporting less writing experience to those reporting more writing experience."
 

@@ -50,7 +50,7 @@ Deductive coding of Dataset 1, five pair-produced reports from a home assignment
 - [Chain-of-thought prompting yields higher-quality GenAI feedback on argumentative essays than Zero-shot prompting and teacher feedback](cot-prompting-higher-feedback-quality-than-zero-shot-and-teacher.md) — related
 - [Zero-shot GenAI feedback quality is statistically comparable to teacher feedback quality](zero-shot-feedback-quality-comparable-to-teacher.md) — related
 - [Participants' prompting was often limited, with poorly formulated prompts leading to vague or unhelpful outputs](poorly-formulated-prompts-vague-outputs.md) — related
-- [Some participants' ChatGPT interactions followed a pattern of inquiry-based learning with iterative prompt refinement](chatgpt-inquiry-based-learning-pattern.md) — a narrower finding that bears on this claim
+- [Four of eleven pre-service EFL teachers described refining their ChatGPT prompts over time, but most logged questions were single prompts with no follow-up](chatgpt-inquiry-based-learning-pattern.md) — a narrower finding that bears on this claim
 - [Working with imperfect AI outputs under mentor supervision was followed by students developing skepticism and independent debugging skills](ai-error-debugging-builds-student-skepticism.md) — related
 - [First-cycle underperformance was attributed partly to student-generated questions that lacked detail and missed the patterns of the journal articles](question-quality-limited-first-cycle-outcomes.md) — related
 - [Iterative prompt refinement and expert pilot-testing may partly explain favorable LLM virtual patient output quality](iterative-prompt-refinement-expert-testing-improves-output.md) — related

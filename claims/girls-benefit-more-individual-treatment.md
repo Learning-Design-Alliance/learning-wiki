@@ -45,7 +45,7 @@ Gender interaction analysis in the RCT. For metacognition, the printed standardi
 
 
 ## Related Claims
-- [A cooperative feedback treatment combining peer discussions with teacher feedback during Socrative polling significantly improves secondary students' metacognitive skills](cooperative-polling-feedback-improves-metacognition.md) — related
+- [Peer discussion combined with teacher feedback during Socrative polling raises secondary students' self-reported metacognitive skills](cooperative-polling-feedback-improves-metacognition.md) — related
 - [Gender differences in response to improvement-based relative performance feedback: girls show stronger motivation and math gains, boys report higher self-efficacy and liking of competition](rpf-gender-differences-low-achievers.md) — related
 - [Students with low metacognitive skills benefit significantly more from the cooperative polling feedback treatment than students with high metacognitive skills](low-metacognition-students-benefit-more-cooperative-treatment.md) — related
 - [The intervention affected girls' intrinsic motivation but not boys'; girls reported significantly lower interest with computer-aided consolidation (CALC) than with teacher-assisted consolidation (CALT).](girls-intrinsic-motivation-affected-by-treatment.md) — related
