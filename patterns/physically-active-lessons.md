@@ -14,7 +14,7 @@ grain_size: lesson
 # Physically Active Lessons
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (15 for, 9 mixed, 3 against) · 20 studies (10 causal, 4 quant-synthesis, 3 review, 2 qualitative, 1 design), `q1`–`q3` · 5 of 20 report an effect size · 26 claims rest on one study
+> **Evidence** · 28 claims (15 for, 9 mixed, 4 against) · 21 studies (11 causal, 4 quant-synthesis, 3 review, 2 qualitative, 1 design), `q1`–`q3` · 6 of 21 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -106,6 +106,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Adolescents randomly assigned to 12 weeks of classroom physical activity breaks rated their own motivation, organization, study flexibility and concentration higher and their anxiety lower than classmates in regular science lessons](../claims/active-breaks-improve-study-approach-qas.md) [~W]
 - [Physically active lessons produce large, significant increases in lesson-time physical activity compared to control lessons](../claims/active-lessons-large-increase-lesson-time-pa.md) [+M]
 - [Student and teacher physical activity levels during lessons were higher in A+PAAC schools, and lesson intensity averaged 4.2 METs versus 1.9 in controls](../claims/apaac-sofit-and-intensity-higher-intervention.md) [+M]
+
+## Claims
+
+- [Physically Active Lessons: a small pilot detected no reliable difference in numeracy (-0.04) or literacy (-0.01)](../claims/pal-pilot-no-attainment-differences.md) [-W]
 
 ## Related Patterns
 - [Traditional Lecture-Based Instruction](../patterns/traditional-lecture-based-instruction.md): the seated baseline that this pattern interrupts. It has no scheduled movement and no cap on seated stretches.

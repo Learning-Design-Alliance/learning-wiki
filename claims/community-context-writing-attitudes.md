@@ -49,3 +49,4 @@ Interpretive conclusion from Patricia's case study of her own class; the two app
 - [Dispositions such as openness and shared responsibility are shaped by conditions, not fixed individual traits](dispositions-shaped-by-conditions.md) — a broader claim this one bears on
 - [Human-GAI paradigms are enacted patterns of engagement rather than fixed individual traits](gai-paradigms-enacted-patterns-not-fixed-traits.md) — related
 - [Evaluator staff capacities centered on creating conditions for participation rather than technical control](staff-capacities-creating-conditions.md) — related
+- [Teachers in Research Learning Communities schools reported a more positive disposition towards research than control teachers, but the difference was not reliable once teacher background was controlled](rlc-teacher-disposition-impact.md) — related

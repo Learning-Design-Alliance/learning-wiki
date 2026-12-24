@@ -47,3 +47,4 @@ Subgroup IPD meta-analysis by primary/secondary outcome status (Table 8; 42 prim
 ## Related Claims
 - [Tutored pupils eligible for free school meals did not differ significantly from comparison pupils in GCSE mathematics (+0.09) or English (−0.03) in a non-randomised evaluation](tutor-trust-fsm-subgroup-effects.md) — related
 - [In a re-analysis of 48 EEF-funded RCTs covering 84 outcomes, only 6 outcomes are statistically significant for FSM students](only-6-of-84-eef-outcomes-significant-fsm.md) — a broader claim this one bears on
+- [No reliable overall effect on the maths of pupils on free school meals was detected across 48 school trials](eef-interventions-fsm-maths-null-pooled.md) — related

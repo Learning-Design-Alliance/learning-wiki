@@ -31,7 +31,7 @@ sources:
 # Memory Consolidation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 56 claims (26 for, 26 mixed, 4 against) · 78 studies (49 causal, 13 quant-synthesis, 12 review, 3 associational, 1 theoretical), `q1`–`q4` · 21 of 78 report an effect size · 45 claims rest on one study
+> **Evidence** · 57 claims (27 for, 26 mixed, 4 against) · 78 studies (49 causal, 13 quant-synthesis, 12 review, 3 associational, 1 theoretical), `q1`–`q4` · 21 of 78 report an effect size · 46 claims rest on one study
 
 ## Conditional relationship
 
@@ -197,6 +197,7 @@ End-of-session performance, delayed recall, use in later tasks and use in the se
 - [Direct correction with grammar explanation improved article accuracy in timed writing more than direct correction alone right after treatment, but the advantage was gone four weeks later](../claims/dmc-superior-doc-short-term-implicit-knowledge.md) [~W]
 - [ACLS skills appeared to decline by 12 months after simulation training in all three training groups, a descriptive trend based on the 11 of 62 trainees still assessed](../claims/acls-skill-decline-at-twelve-months.md) [-W]
 - [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](../claims/pr-knowledge-decline-at-3-months-above-baseline.md) [~W]
+- [SMART Spaces lessons combining ten-minute and 24-hour spaces gave slightly higher science gains than usual teaching in a small pilot trial (g = 0.19)](../claims/smart-spaces-significant-benefit-over-no-spaces-control-g019.md) [+W]
 
 ## Related Principles
 - [Spaced Learning](spaced-learning.md) — consolidation often depends on how review is distributed over time

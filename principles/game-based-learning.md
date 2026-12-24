@@ -47,7 +47,7 @@ sources:
 # Game-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 162 claims (98 for, 60 mixed, 4 against) · 130 studies (72 causal, 21 quant-synthesis, 19 review, 9 design, 5 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 43 of 130 report an effect size · 152 claims rest on one study
+> **Evidence** · 163 claims (98 for, 61 mixed, 4 against) · 131 studies (72 causal, 21 quant-synthesis, 19 review, 9 design, 5 theoretical, 4 associational, 1 qualitative), `q1`–`q4` · 44 of 131 report an effect size · 153 claims rest on one study
 
 ## Conditional relationship
 
@@ -283,6 +283,7 @@ A gain in the game, a gain on an aligned outside test, delayed retention, transf
 - [Teacher satisfaction with the clinical encounter was significantly higher in the serious game group than in the control group](../claims/serious-game-burn-teacher-satisfaction.md) [~W]
 - [Medical students given a serious burn-management game on top of standard training were rated higher than controls in all seven Mini-CEX skill domains (partial η² 0.71–0.90)](../claims/serious-game-all-seven-mini-cex-domains.md) [+W]
 - [In a quasi-experimental study reported in a review, nursing students given game-based training with precision teaching scored higher on disaster knowledge and behavioral fluency than students given case-based training, with no significant fluency decline at one month](../claims/game-based-precision-teaching-improved-fluency.md) [+W]
+- [Pupils who played more of the Mathematics and Reasoning computer games scored higher in numeracy, but no reliable link was found for the Literacy and Morphemes games or for teaching hours in either programme](../claims/computer-games-associated-numeracy-impact.md) [~W]
 
 ## Related Principles
 - [Simulations & Immersive Virtual Environments](simulations-immersive-virtual-environments.md) — simulations overlap with game-based learning when the experience models a system learners must navigate.

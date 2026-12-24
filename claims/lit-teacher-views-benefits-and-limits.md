@@ -45,3 +45,4 @@ Process evaluation findings from a web-based survey of all participating schools
 
 
 ## Related Claims
+- [Teachers using the LIT reciprocal teaching programme felt that groups of five or six led by experienced staff worked best](lit-small-groups-experienced-staff-best.md) — related

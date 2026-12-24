@@ -51,7 +51,7 @@ sources:
 # Peer Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 70 claims (40 for, 29 mixed, 1 against) · 80 studies (31 causal, 15 quant-synthesis, 10 review, 9 qualitative, 6 design, 5 associational, 4 theoretical), `q1`–`q4` · 22 of 80 report an effect size · 55 claims rest on one study
+> **Evidence** · 71 claims (40 for, 29 mixed, 2 against) · 81 studies (32 causal, 15 quant-synthesis, 10 review, 9 qualitative, 6 design, 5 associational, 4 theoretical), `q1`–`q4` · 23 of 81 report an effect size · 56 claims rest on one study
 
 ## Conditional relationship
 
@@ -213,6 +213,7 @@ Pair performance, each learner's immediate unaided performance, delayed retentio
 - [Tutees attribute their learning during peer tutoring to significant materials, direct and adjusted help from tutors, and dialogue between partners](../claims/focus-group-tutee-learning-causes.md) [+W]
 - [A peer-assisted mediation class scored higher than a tutor-intervention class on a writing posttest, but it had also started higher](../claims/peer-mediation-beats-tutor-intervention-writing.md) [+W]
 - [Free-text comments raised fairness concerns about pairing with a weaker partner and technical and organizational issues with the digital format](../claims/whisper-exam-fairness-and-digital-format-criticisms.md) [~W]
+- [Paired Reading: no reliable difference in overall reading was detected for Year 7 tutees (-0.02) or Year 9 tutors (-0.06)](../claims/paired-reading-no-impact-overall-reading-ability.md) [-W]
 
 ## Related Principles
 - [Peer Discussion](peer-discussion.md) — one of the clearest vehicles for peer learning

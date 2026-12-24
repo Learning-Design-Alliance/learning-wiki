@@ -52,3 +52,4 @@ Latent literacy factor model (letter-sound knowledge, word reading) comparable t
 - [After 9 weeks, the intervention produced small-to-moderate effects on letter knowledge, phoneme awareness and taught vocabulary, but no effect on most language and literacy measures](rali-nine-week-small-effects-foundational-skills.md) — related
 - [Medium value-added effect sizes favor ABRA intervention over control teaching on three of five early literacy outcome measures](abra-value-added-effect-sizes-three-of-five.md) — related
 - [Eight weeks of embodied letter-sound teaching produced no transfer effect on word reading in 5–6-year-olds](embodied-phonics-no-word-reading-transfer.md) — related
+- [Neither version of the Nuffield Early Language Intervention gave a reliable difference in word-level literacy at the end of the programme](neli-no-word-level-literacy-impact.md) — related

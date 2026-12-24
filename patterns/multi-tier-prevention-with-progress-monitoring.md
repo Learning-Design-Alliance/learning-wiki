@@ -14,7 +14,7 @@ grain_size: course
 # Multi-Tier Prevention with Progress Monitoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (15 for, 9 mixed, 5 against) · 22 studies (8 causal, 4 quant-synthesis, 4 review, 2 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q3` · 6 of 22 report an effect size · 29 claims rest on one study
+> **Evidence** · 32 claims (16 for, 9 mixed, 7 against) · 24 studies (10 causal, 4 quant-synthesis, 4 review, 2 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 8 of 24 report an effect size · 32 claims rest on one study
 
 ## Description and scope
 
@@ -102,6 +102,12 @@ This pattern is scoped to academic skill development across a course or year. Mo
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Within their jurisdiction, teachers describe a four-step escalation ladder: teach the whole class, watch and take note, talk one-on-one, and refer](../claims/teacher-intervention-escalation-ladder.md) [~M]
 - [In a sample of Kansas schools fully implementing MTSS, the share of students at benchmark on reading and math screening rose from fall to spring in 2013/2014, most in kindergarten, with no comparison schools](../claims/kansas-mtss-screening-gains-full-implementation.md) [~W]
+
+## Claims
+
+- [When Response to Intervention was run in the last weeks of Year 6, some schools fitted in too few sessions to monitor pupils and adjust the support](../claims/rti-few-sessions-fidelity-problem.md) [-W]
+- [A trial of Response to Intervention for struggling Year 6 pupils gave no secure evidence of an effect: one reading test slightly favoured it and an English test did not](../claims/rti-ngrt-headline-effect-019-insecure.md) [-W]
+- [The REACH one-to-one reading programme raised weak readers' scores on a general reading test compared with usual provision (effect size 0.33)](../claims/reach-ri-four-months-reading-gain.md) [+W]
 
 ## Related Patterns
 - [Positive Behavioral Interventions And Supports](positive-behavioral-interventions-and-supports.md): the tiered framework for behaviour; this pattern tiers academic skill support by screening and progress data.

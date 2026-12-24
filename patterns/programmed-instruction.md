@@ -15,7 +15,7 @@ grain_size: lesson
 # Programmed Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 26 claims (6 for, 18 mixed, 2 against) · 35 studies (17 causal, 9 quant-synthesis, 4 associational, 2 review, 2 theoretical, 1 qualitative), `q1`–`q4` · 11 of 35 report an effect size · 16 claims rest on one study
+> **Evidence** · 27 claims (6 for, 18 mixed, 3 against) · 35 studies (17 causal, 9 quant-synthesis, 4 associational, 2 review, 2 theoretical, 1 qualitative), `q1`–`q4` · 11 of 35 report an effect size · 17 claims rest on one study
 
 ## Description and scope
 
@@ -158,6 +158,7 @@ This pattern is scoped to well-defined content whose steps have checkable answer
 - [No significant differences emerged among the four instructional groups on the oral production task, despite PI learners never producing the target form during instruction](../claims/pi-pbi-equal-oral-production.md) [~W]
 - [Teachers and pupils were generally positive about the LRS, valuing instant feedback and self-paced work, although the trial found no gain in maths or reading](../claims/lrs-positive-teacher-pupil-perceptions.md) [~W]
 - [Nursing students' professional identity (PI), perception of educator competence, and willingness to engage in geriatric nursing are pairwise positively correlated](../claims/pairwise-correlations-pi-competence-willingness.md) [+W]
+- [Teachers and pupils said wrongly programmed answers, no way to show working and small handsets weakened the Learner Response System](../claims/lrs-implementation-weaknesses.md) [-W]
 
 ## Related Patterns
 

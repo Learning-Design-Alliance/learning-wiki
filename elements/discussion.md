@@ -13,7 +13,7 @@ generated:
 # Discussion
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 17 claims (9 for, 8 mixed) · 32 studies (12 causal, 9 quant-synthesis, 4 review, 3 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 10 of 32 report an effect size · 9 claims rest on one study
+> **Evidence** · 18 claims (10 for, 8 mixed) · 33 studies (13 causal, 9 quant-synthesis, 4 review, 3 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 10 of 33 report an effect size · 10 claims rest on one study
 
 ## Description
 Discussion is a structured verbal exchange — whole-class, small-group, or online — in which learners articulate their thinking, respond to peers, and negotiate meaning under facilitation. It functions as both an assessment surface (making reasoning visible to the instructor) and a learning mechanism (eliciting explanation, elaboration, and cognitive conflict).
@@ -64,6 +64,7 @@ Discussion improves achievement when it is structured around a clear goal and re
 - [Scripted students tended to answer either all or none of a discussion's input questions, more so with the structured interface than with written instructions alone](../claims/script-all-or-none-input-answering.md) [~W]
 - [In the main study, the DDR script induced far more talk-page discussion contributions and fewer article edits than the BRD script](../claims/ddr-script-more-discussions-fewer-edits.md) [+W]
 - [Contribution styles differ: TDE students send more instant messages while CFDE students make more insistent contributions](../claims/contribution-styles-differ-cfde-tde.md) [~W]
+- [Pupils in Thinking, Doing, Talking Science schools tended to report more discussion and less writing in science lessons than pupils in control schools](../claims/tdts-more-discussion-less-writing.md) [+W]
 
 ## The evidence by question
 - *Does class time spent with learners talking, explaining and discussing, rather than listening, change what they think about and understand, and does more talk alone do it?* [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](../claims/discussion-promotes-more-active-thought-than-lecture.md) [+M]

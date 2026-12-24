@@ -52,3 +52,4 @@ Finding from the SRI National Diffusion Network evaluation (Emrick et al., 1977a
 - [Students in ePortfolio-based Personal Development Plan sections had significantly higher first-year GPAs and retention than non-ePDP peers, but gains were not sustained without intensive professional development](epdp-pilot-gpa-retention-gains-not-sustained.md) — related
 - [Desimone's elements alone do not guarantee implementation; school-extended monitoring, support, and teacher involvement are needed](school-extended-elements-implementation.md) — related
 - [Pre-implementation training plus continued support contributed to successful adoption of innovations by community nurses](training-and-continued-support-facilitate-adoption.md) — related
+- [The ABRA evaluators credited successful delivery to training that stressed fidelity and to continuing support from the project team](abra-implementation-training-fidelity-support.md) — a narrower finding that bears on this claim

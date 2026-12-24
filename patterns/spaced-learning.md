@@ -14,7 +14,7 @@ grain_size: course
 # Spaced Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 101 claims (44 for, 52 mixed, 5 against) · 87 studies (50 causal, 13 review, 8 quant-synthesis, 8 associational, 4 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 22 of 87 report an effect size · 89 claims rest on one study
+> **Evidence** · 103 claims (45 for, 52 mixed, 6 against) · 87 studies (51 causal, 13 review, 8 quant-synthesis, 8 associational, 4 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 23 of 87 report an effect size · 91 claims rest on one study
 
 ## Description
 
@@ -191,6 +191,8 @@ The examples are local design instances, not additional observations from those 
 - [ARTS yields higher post-test accuracy than the Atkinson algorithm apart from trials invested](../claims/arts-higher-posttest-accuracy-than-atkinson.md) [+W]
 - [Achievement declined significantly from post-test to one-month follow-up in both groups, with no significant between-group difference in the decline](../claims/jigsaw-followup-decline-no-between-group-difference.md) [~W]
 - [Blocked versus interleaved GPC practice showed no clear difference in first-grade test performance](../claims/blocked-interleaved-gpc-null.md) [~W]
+- [Adding spaces to SMART Spaces science slides gave no reliable gain in total test scores over the same slides without spaces in a small pilot trial](../claims/smart-spaces-spacing-no-reliable-gain-over-same-slides.md) [-W]
+- [SMART Spaces lessons combining ten-minute and 24-hour spaces gave slightly higher science gains than usual teaching in a small pilot trial (g = 0.19)](../claims/smart-spaces-significant-benefit-over-no-spaces-control-g019.md) [+W]
 
 ## Examples
 - [Memdora collaborative deck layer](../designs/memdora-collaborative-deck-layer.md) — a teacher's shared deck updates for all followers while each learner's spacing stays individual

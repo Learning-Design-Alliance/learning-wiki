@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 553 claims (271 for, 252 mixed, 30 against) · 304 studies (154 causal, 64 associational, 34 review, 16 theoretical, 14 quant-synthesis, 14 qualitative, 8 design), `q1`–`q4` · 101 of 304 report an effect size · 543 claims rest on one study
+> **Evidence** · 554 claims (271 for, 253 mixed, 30 against) · 305 studies (155 causal, 64 associational, 34 review, 16 theoretical, 14 quant-synthesis, 14 qualitative, 8 design), `q1`–`q4` · 102 of 305 report an effect size · 544 claims rest on one study
 
 ## Description
 Metacognition is knowledge about, and the ability to regulate, one's own cognitive processes — realistically judging how difficult a task will be, monitoring whether a strategy is working, and adjusting accordingly. It is closely related to, but distinct from, [Executive Function Development](executive-function-development.md): executive function is the underlying capacity to control and coordinate cognition, while metacognition is specifically the learner's own knowledge *about* that cognition and the strategies available to direct it.
@@ -596,6 +596,7 @@ A rough age-8 inflection point has been observed in some longitudinal work: stra
 - [In one group of children, monitoring accuracy was unaffected by WM load at Time 1 and was lower under high than low WM load at Time 2 (17 months later) in the Odd One Out task, in a single-group pre-post study with no comparison group](../claims/wm-monitoring-dependency-emerges-repeated-exposure.md) [+W] — attached 2026-12-23 from Donna Bryce · Janina Eberhart (2026), which proposed "Competition for resources account of the relationship between executive functions and metacognitive monitoring".
 - [AI-supported and non-AI-supported conditions did not differ significantly in calibration bias or absolute calibration error, despite the performance difference](../claims/no-condition-difference-cognitive-calibration.md) [~M] — attached 2026-12-23 from Zhang W et al. (2026), which proposed "Metacognitive monitoring framework: performance predictions, confidence judgements, and cognitive calibration as distinct indicators".
 - [AI-supported and non-AI-supported conditions did not differ significantly in predicted performance, confidence in performance, or confidence in understanding](../claims/no-condition-difference-predictions-confidence.md) [~M] — attached 2026-12-23 from Zhang W et al. (2026), which proposed "Metacognitive monitoring framework: performance predictions, confidence judgements, and cognitive calibration as distinct indicators".
+- [No reliable effect on Year 5 maths was detected for the ReflectED metacognition programme (g = 0.30, with an interval that includes zero)](../claims/reflected-four-months-maths-progress-not-significant.md) [~W]
 
 ## The evidence by question
 

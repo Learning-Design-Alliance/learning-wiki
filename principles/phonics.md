@@ -31,7 +31,7 @@ sources:
 # Phonics
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 39 claims (24 for, 9 mixed, 6 against) · 57 studies (17 causal, 15 quant-synthesis, 13 review, 6 theoretical, 5 associational, 1 qualitative), `q1`–`q4` · 17 of 57 report an effect size · 27 claims rest on one study
+> **Evidence** · 40 claims (24 for, 10 mixed, 6 against) · 58 studies (18 causal, 15 quant-synthesis, 13 review, 6 theoretical, 5 associational, 1 qualitative), `q1`–`q4` · 18 of 58 report an effect size · 28 claims rest on one study
 
 ## Conditional relationship
 
@@ -171,6 +171,7 @@ Decoding taught words, decoding new words, spelling, fluency, comprehension and 
 - [After correcting for publication bias, the effect of phonics instruction on reading performance remains small but statistically significant](../claims/phonics-reading-effect-robust-to-publication-bias.md) [+W]
 - [Units of Sound showed no statistically significant effect on spelling (SWST), with a negative non-significant effect size of -0.07](../claims/units-of-sound-no-significant-spelling-effect.md) [-W]
 - [Explicit GPC instruction boosts reading acquisition, but spelling-sound regularities can also be learned implicitly from text exposure](../claims/explicit-plus-implicit-gpc-learning.md) [~W]
+- [Fresh Start pupils gained more in reading than control pupils over 22 weeks (effect size 0.24), but the groups were unequal at the start and the result is tentative](../claims/fresh-start-22-week-effect-024.md) [~W]
 
 ## Related Principles
 - [Chunking](chunking.md) — phonics scope-and-sequence works by introducing grapheme–phoneme correspondences in small, cumulative sets

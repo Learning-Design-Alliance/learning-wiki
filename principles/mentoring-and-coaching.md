@@ -31,7 +31,7 @@ sources:
 # Mentoring and Coaching
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 101 claims (59 for, 36 mixed, 6 against) · 83 studies (28 causal, 17 review, 12 associational, 11 qualitative, 8 quant-synthesis, 5 design, 2 theoretical), `q1`–`q4` · 12 of 83 report an effect size · 90 claims rest on one study
+> **Evidence** · 102 claims (59 for, 37 mixed, 6 against) · 84 studies (28 causal, 17 review, 12 associational, 12 qualitative, 8 quant-synthesis, 5 design, 2 theoretical), `q1`–`q4` · 12 of 84 report an effect size · 91 claims rest on one study
 
 ## Conditional relationship
 
@@ -208,6 +208,7 @@ Observed practice, the coached person's students' achievement, persistence, comp
 - [Treatment teachers received significantly more intensive mentoring activities than control teachers](../claims/cti-treatment-more-intensive-mentoring.md) [+W]
 - [Past trials of MTP web-mediated coaching yielded moderate to large improvements in teacher implementation and teaching practices](../claims/mtp-past-trial-improvements.md) [+W]
 - [Health providers in Tanzania named learning materials, mentorship, regular practice, repeated training, equipment and staying in the same unit as what helped them retain emergency birth-care skills](../claims/qualitative-factors-influencing-retention.md) [+W]
+- [In the TextNow trial, evaluators judged delivery better where coaches were trained, enthusiastic and committed and secondary schools worked closely with feeder primaries](../claims/textnow-implementation-facilitators.md) [~W]
 
 ## Related Principles
 - [Scaffolding and Fading](scaffolding-and-fading.md) — coaching often operates through contingent support and gradual release.

@@ -47,3 +47,4 @@ Fidelity assessment via training attendance (16 teachers from 11 treatment schoo
 
 ## Related Claims
 - [The MathsFlip process evaluation identified ongoing technical and professional support for teachers and ample mathematics resources as the two elements that signalled likely successful implementation](mathsflip-implementation-support-resources.md) — related
+- [MathsFlip schools ran lunch-time or after-school clubs so that pupils without home internet could cover the pre-lesson maths work](mathsflip-access-challenges-homework-clubs.md) — related

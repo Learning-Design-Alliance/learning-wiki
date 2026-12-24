@@ -54,3 +54,4 @@ The review reports, citing the Danish SPELL/LEAP trials, that "structured and re
 - [Children with immigrant status benefited more than ethnic Danish children from SPELL+PD on second-grade language comprehension](spell-immigrant-status-spell-pd-moderation.md) — related
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — a broader claim this one bears on
 - [Explicit and systematic instruction in phonological awareness, letter knowledge, and phonics improves children's word-decoding skills](explicit-systematic-phonics-improves-decoding.md) — a broader claim this one bears on
+- [Settings delivered most of Concept Cat as designed but did not consistently give the extra activities meant for children with weaker language, which the evaluators think may have limited gains for children learning English as an additional language](concept-cat-fidelity-low-for-focus-children.md) — a narrower finding that bears on this claim

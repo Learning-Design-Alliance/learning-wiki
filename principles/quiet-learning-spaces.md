@@ -30,7 +30,7 @@ sources:
 # Quiet Learning Spaces
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 21 claims (13 for, 7 mixed, 1 against) · 32 studies (11 causal, 8 review, 5 quant-synthesis, 5 associational, 3 theoretical), `q1`–`q4` · 7 of 32 report an effect size · 13 claims rest on one study
+> **Evidence** · 22 claims (14 for, 7 mixed, 1 against) · 33 studies (11 causal, 8 review, 5 quant-synthesis, 5 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 7 of 33 report an effect size · 14 claims rest on one study
 
 ## Conditional relationship
 
@@ -155,6 +155,7 @@ Claims this page cited before it was rewritten, and neighbouring claims found wh
 - [Children are more susceptible than adults to the effects of environmental noise on cognitive performance](../claims/children-more-susceptible-to-noise-than-adults.md) [+W]
 - [Chronic aircraft noise exposure is associated with lower reading comprehension in children, with a linear exposure–effect relationship](../claims/chronic-aircraft-noise-lower-reading-comprehension.md) [+M]
 - [Hiding phone notifications made no significant difference to quiz performance or to how long each phone use lasted](../claims/no-performance-difference-notification-settings.md) [-W]
+- [Third Space Learning's spoken online tuition was judged to work better when pupils sat apart in larger rooms, away from the noise of other sessions](../claims/tsl-room-spacing-condition.md) [+W]
 
 ## Related Principles
 - [Instructor Accessibility](instructor-accessibility.md) — accessible learning conditions include environmental supports, not just interpersonal support.

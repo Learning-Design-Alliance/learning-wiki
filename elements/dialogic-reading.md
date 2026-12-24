@@ -13,7 +13,7 @@ generated:
 # Dialogic Reading
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 7 claims (5 for, 2 mixed) · 14 studies (6 quant-synthesis, 3 causal, 2 review, 2 associational, 1 qualitative), `q2`–`q4` · 5 of 14 report an effect size · 3 claims rest on one study
+> **Evidence** · 8 claims (5 for, 3 mixed) · 15 studies (6 quant-synthesis, 4 causal, 2 review, 2 associational, 1 qualitative), `q2`–`q4` · 6 of 15 report an effect size · 4 claims rest on one study
 
 ## Description
 Dialogic reading is a shared-reading technique in which the adult shifts from reading *to* the child to reading *with* the child, using structured prompts (completion, recall, open-ended, wh-, and distancing questions), expansions of the child's utterances, and corrective feedback. The child progressively takes on more of the storytelling role, making the reading session a scaffolded conversation about the text rather than a passive read-aloud.
@@ -57,6 +57,7 @@ Dialogic reading reliably improves expressive vocabulary and oral language in yo
 - [Training in a single setting (home only or center/school only) yields larger comprehension-related effects than training in both contexts or no training](../claims/flp-single-setting-training-larger-comprehension-effects.md) [~W]
 - [The Adapted Dialogic Reading Program promoted language and early literacy skills of Turkish kindergarteners from low socio-economic backgrounds in treatment conditions including home-based intervention](../claims/adr-effective-language-early-literacy-low-ses-kindergarteners.md) [+W] — attached 2026-12-02 from Cevriye Ergül et al. (2016), which proposed "Adapted Dialogic Reading Program (ADR) for Turkish kindergarteners from low socio-economic backgrounds"; tests this page's relationship.
 - [Adapted dialogic reading in one setting (home only or whole class only) went with higher expressive language scores, while reading in both settings went with higher print awareness but not higher phonological awareness](../claims/adr-treatment-intensity-moderates-language-literacy-outcomes.md) [~W] — attached 2026-12-02 from Cevriye Ergül et al. (2016), which proposed "Adapted Dialogic Reading Program (ADR) for Turkish kindergarteners from low socio-economic backgrounds".
+- [No reliable difference in reading ability was detected between Chatterbooks Plus, which adds 15 minutes of dialogic reading, and usual lessons](../claims/chatterbooks-plus-no-impact-reading-ability.md) [~W]
 
 ## The evidence by question
 

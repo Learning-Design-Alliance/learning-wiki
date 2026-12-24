@@ -69,3 +69,4 @@ Feedback from 45 pupils on their perceptions of P4C sessions, largely informal i
 - [Students in philosophy for children sessions showed few signs of reluctance or fatigue and were eager to continue discussion](p4c-sessions-showed-high-engagement-low-fatigue.md) — related
 - [P4C pupils chose the empathy/generosity vignette response more often than comparator pupils after 18 months (odds ratio 1.56)](p4c-improves-empathy-vignette-or-1-56.md) — related
 - [Preservice teachers reported that close reading improved respect for differences, critical thinking, self-awareness, and leading new ideas](close-reading-qualitative-life-skills-innovativeness-gains.md) — related
+- [Philosophy for Children showed no clear overall gain on the Cognitive Abilities Test (0.07), with a small gain only for pupils who started in Year 5](p4c-cat-scores-mixed-by-year-group.md) — related

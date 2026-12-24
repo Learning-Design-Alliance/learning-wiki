@@ -14,7 +14,7 @@ grain_size: lesson
 # Peer Teaching
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 62 claims (34 for, 25 mixed, 3 against) · 45 studies (22 causal, 11 quant-synthesis, 4 qualitative, 3 review, 3 design, 1 associational, 1 theoretical), `q1`–`q4` · 18 of 45 report an effect size · 55 claims rest on one study
+> **Evidence** · 64 claims (34 for, 26 mixed, 4 against) · 46 studies (23 causal, 11 quant-synthesis, 4 qualitative, 3 review, 3 design, 1 associational, 1 theoretical), `q1`–`q4` · 19 of 46 report an effect size · 57 claims rest on one study
 
 ## Description and scope
 
@@ -171,6 +171,8 @@ This pattern is scoped to learners teaching one another material they have met, 
 - [Peer tutoring interventions are effective for students with EBD, and those with EBD benefit most among students with disabilities](../claims/peer-tutoring-effective-ebd.md) [~W]
 - [Tutees attribute their learning during peer tutoring to significant materials, direct and adjusted help from tutors, and dialogue between partners](../claims/focus-group-tutee-learning-causes.md) [+W]
 - [NM-PAL students reported significantly higher scores across all three KSA dimensions, but critical thinking and empathy-driven awareness items showed no significant differences](../claims/nm-pal-ksa-dimension-and-item-patterns.md) [~W]
+- [Paired Reading: no reliable difference in reading was detected for pupils eligible for free school meals](../claims/paired-reading-no-effect-fsm-pupils.md) [~W]
+- [Paired Reading: no reliable difference in overall reading was detected for Year 7 tutees (-0.02) or Year 9 tutors (-0.06)](../claims/paired-reading-no-impact-overall-reading-ability.md) [-W]
 
 ## Related Patterns
 - [Jigsaw](fostering-communities-of-learning-fcl.md)

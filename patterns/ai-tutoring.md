@@ -14,7 +14,7 @@ grain_size: course
 # AI Tutoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 459 claims (209 for, 195 mixed, 55 against) · 346 studies (158 causal, 59 review, 42 design, 27 theoretical, 23 quant-synthesis, 20 associational, 17 qualitative), `q1`–`q4` · 86 of 346 report an effect size · 432 claims rest on one study
+> **Evidence** · 460 claims (209 for, 195 mixed, 56 against) · 347 studies (159 causal, 59 review, 42 design, 27 theoretical, 23 quant-synthesis, 20 associational, 17 qualitative), `q1`–`q4` · 87 of 347 report an effect size · 433 claims rest on one study
 
 ## Description and scope
 
@@ -448,6 +448,7 @@ This pattern is scoped to the tutor's moves within tasks and the handoff to peop
 - [GenAI-assisted progressive-disclosure CBL is associated with modestly higher delayed final exam performance in a nonrandomized class-level comparison](../claims/genai-progressive-disclosure-cbl-final-exam.md) [~W]
 - [One hour of AI-assisted training did not change dental students' error in judging caries depth differently from conventional training](../claims/conventional-group-error-increase-ai-group-stable.md) [~W]
 - [Students rated faculty-reviewed AI-generated pharmacology feedback 4 out of 5, but 8 of 20 AI feedback files needed faculty amendment before release](../claims/students-rate-moderated-ai-feedback-median-4-of-5.md) [~W]
+- [No reliable difference in reading comprehension was detected between Year 6 pupils given Tutoring with Alphie and pupils in normal classes, in a trial that lost over 70% of its pupils](../claims/tutoring-with-alphie-small-nonsignificant-reading-effect.md) [-W]
 
 ## Examples
 - [ChatGPT as a virtual laboratory assistant in a sociotechnical system](../designs/sts-theory-chatgpt-virtual-laboratory-assistant.md) — ChatGPT answers lab questions beside human TAs, not in their place

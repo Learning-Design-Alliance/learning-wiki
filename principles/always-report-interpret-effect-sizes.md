@@ -23,7 +23,7 @@ sources:
 # Always report and interpret effect sizes alongside p values for primary outcomes
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 35 claims (21 for, 14 mixed) · 37 studies (15 quant-synthesis, 11 causal, 5 review, 5 theoretical, 1 associational), `q1`–`q4` · 12 of 37 report an effect size · 33 claims rest on one study
+> **Evidence** · 37 claims (22 for, 15 mixed) · 39 studies (16 quant-synthesis, 12 causal, 5 review, 5 theoretical, 1 associational), `q1`–`q4` · 14 of 39 report an effect size · 35 claims rest on one study
 
 ## Conditional relationship
 
@@ -160,6 +160,8 @@ Reporting an effect size, interpreting it against a reference class, and the dec
 - [In What Works Clearinghouse studies, researcher and developer measures show larger average effect sizes than broad and narrow measures, while narrow measures exceed broad ones significantly (+0.07) only when differences across studies are included](../claims/researcher-developer-measures-larger-effect-sizes-full-sample.md) [~W]
 - [Sub-group effect sizes for FSM-eligible pupils (+0.48) and boys only (+0.26) were larger but based on very small numbers and deemed not secure](../claims/rti-subgroup-effects-fsm-boys-not-secure.md) [~W]
 - [Cavity classification distribution favored the HVRS group but was not statistically significant](../claims/hvrs-cavity-classification-not-significant.md) [+W]
+- [Across 82 randomised school trials funded by the Education Endowment Foundation, average effects on attainment were very small: +0.04 SD on main outcomes and +0.03 SD for pupils on free school meals](../claims/eef-trials-small-weighted-mean-effect-sizes.md) [~W]
+- [For pupils eligible for free school meals no reliable effect of Switch-on Reading was detected, and the estimate ran from 0.05 to 0.36 depending on the score used](../claims/switch-on-fsm-smaller-gain-effect.md) [+W]
 
 ## Related Principles
 

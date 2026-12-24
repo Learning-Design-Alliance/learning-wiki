@@ -8,15 +8,15 @@ This wiki is written by language models, from published research, and checked by
 
 | | |
 |---|---|
-| Claims | 105,898, from 27,015 sources |
+| Claims | 106,165, from 27,015 sources |
 | Reviewed by a person | 0 |
-| Every evidence entry compared with its source by the faithfulness judge | 8,682 claims (8%) |
-| Claims citing at least one DOI | 97,959 claims (93%) |
+| Every evidence entry compared with its source by the faithfulness judge | 8,681 claims (8%) |
+| Claims citing at least one DOI | 97,959 claims (92%) |
 | Sources whose citations went through the Crossref identity gate | 26,165 of 27,015 |
 | Sources read for impossible statistics and invented references | 6,251 of 7,135 (2026-10-25) |
 | Cited DOIs checked for retraction | 6,793 of 6,793 (2026-10-25) |
 | Retracted sources found and acted on | 13 |
-| Claims past their recheck year (fast-ageing kinds only) | 7,771 of 17,434 with one |
+| Claims past their recheck year (fast-ageing kinds only) | 7,775 of 17,438 with one |
 | Claims removed by a check, all time | 23,517 |
 
 ## The checks, in the order a claim meets them
@@ -51,7 +51,7 @@ A claim whose evidence has no DOI after a Crossref and DataCite search is remove
 
 **Cannot catch.** Whether the DOI'd source is any good.
 
-**Coverage.** 97,959 of 105,898 claims (93%) cite a DOI; 7,434 claims removed for having none.
+**Coverage.** 97,959 of 106,165 claims (92%) cite a DOI; 7,434 claims removed for having none.
 
 ### 5. Faithfulness to the source
 
@@ -59,7 +59,7 @@ A second model, from a different provider, reads each evidence entry beside the 
 
 **Cannot catch.** A claim checked only against an abstract, for detail an abstract does not carry. The judge is a model and has been wrong; its failures are read before they are acted on.
 
-**Coverage.** 8,682 claims (8%) have had every evidence entry compared with its source and passed; 524 judge failures were read and recorded with a reason. Each claim states this on its page, in its *Currency* line.
+**Coverage.** 8,681 claims (8%) have had every evidence entry compared with its source and passed; 524 judge failures were read and recorded with a reason. Each claim states this on its page, in its *Currency* line.
 
 ### 6. Can the source be believed?
 
@@ -83,7 +83,7 @@ Each evidence entry carries a design tier (`q1`–`q4`), an impact code (`i0`–
 
 **Cannot catch.** Whether a study's conclusion is true. The codes describe how a study was done, not whether it was right.
 
-**Coverage.** 129,448 evidence entries; 19,437 rest on a printed effect size and 110,043 report none (`i?`); 122,174 carry a rigour rating.
+**Coverage.** 129,740 evidence entries; 19,657 rest on a printed effect size and 110,115 report none (`i?`); 122,418 carry a rigour rating.
 
 ### 9. Duplicates and merges
 
@@ -91,7 +91,7 @@ Two claims stating the same finding are merged, and two pages on the same thing 
 
 **Cannot catch.** Near-duplicates phrased far apart.
 
-**Coverage.** 9,621 pair decisions recorded.
+**Coverage.** 9,634 pair decisions recorded.
 
 ### 10. Currency
 
@@ -99,7 +99,7 @@ Each claim states the year of its newest study and when its sources were last ch
 
 **Cannot catch.** A finding superseded by newer research the wiki has not ingested.
 
-**Coverage.** 17,434 claims carry a recheck year; 7,771 are past it.
+**Coverage.** 17,438 claims carry a recheck year; 7,775 are past it.
 
 ### 11. Structure
 

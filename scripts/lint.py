@@ -374,7 +374,8 @@ EVAL_ORG = re.compile(
     r"\bAIR\b|air\.org|\bRAND\b|rand\.org|Abt Associates|abtassociates|\bSRI\b|sri\.com|WestEd|wested\.org|"
     r"Westat|Child Trends|childtrends|consortium\.uchicago|consortium-chicago|ccsr\.uchicago|"
     r"toandthrough\.uchicago|Consortium on School Research|\bNWEA\b|nwea\.org|Learning Policy Institute|"
-    r"learningpolicyinstitute|Urban Institute|urban\.org|\bCRESST\b|cresst|\bCREDO\b|credo\.stanford", re.I)
+    r"learningpolicyinstitute|Urban Institute|urban\.org|\bCRESST\b|cresst|\bCREDO\b|credo\.stanford|"
+    r"Education Endowment Foundation|educationendowmentfoundation|\bEEF\b", re.I)
 
 
 def check_principles_missing_claims(pages: dict[str, Path]) -> list[dict]:

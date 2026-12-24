@@ -49,3 +49,4 @@ Indicative process-evaluation survey evidence from six teacher trials. Two teach
 - [Teacher time imposes no incremental cost for ASSISTments above business-as-usual instruction](assistments-no-incremental-teacher-time-cost.md) — related
 - [A possible mediating effect of teacher homework review practices was observed in the ASSISTments trial, but the planned mediation analysis failed to show an effect](assistments-teacher-review-mediation-null.md) — related
 - [Allocation to Medly improved post-test GCSE science attainment relative to business-as-usual self-directed revision (Hedges' g = 0.33)](medly-micro-rct-improves-gcse-science-attainment.md) — related
+- [Many control schools in the Lesson Study trial already used peer observation or similar practices, so the trial may understate its value where nothing similar exists](lesson-study-control-contamination.md) — related

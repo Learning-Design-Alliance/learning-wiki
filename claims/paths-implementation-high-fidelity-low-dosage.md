@@ -51,3 +51,4 @@ Structured observations of PATHS lessons in treatment schools, rated on 0–10 i
 - [Teachers reported insufficient time to deliver PATHS at the recommended frequency, with on average only half of lessons delivered](paths-dosage-shortfall-time.md) — possibly the same claim (merge candidate)
 - [Teachers implemented Preschool PATHS with high fidelity and positive engagement in the trial](paths-preschool-high-implementation-fidelity.md) — related
 - [Teachers implemented the REDI program components with high fidelity and quality throughout the year](redi-high-implementation-fidelity.md) — related
+- [In PATHS schools, moderate rather than low teaching quality went with higher Year 6 English and maths scores, while fidelity to the script and number of lessons did not](paths-implementation-quality-outcomes.md) — related

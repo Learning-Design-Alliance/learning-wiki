@@ -14,7 +14,7 @@ grain_size: unit
 # Belief-Reframing Intervention (Wise Psychological Intervention)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (22 for, 10 mixed, 1 against) · 21 studies (13 causal, 3 review, 3 design, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 9 of 21 report an effect size · 32 claims rest on one study
+> **Evidence** · 36 claims (22 for, 11 mixed, 3 against) · 22 studies (14 causal, 3 review, 3 design, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 10 of 22 report an effect size · 35 claims rest on one study
 
 ## Description and scope
 
@@ -123,6 +123,12 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [A single-session growth mindset intervention reduced the occurrence of cheating on a subsequent test among Chinese university students](../claims/growth-mindset-intervention-reduces-cheating-occurrence-rct.md) [+W] — attached 2026-12-23 from Chang S et al. (2026), which proposed "Use brief, scalable growth mindset interventions as an internal-motivation strategy to reduce academic cheating in higher education"; tests this page's relationship.
 - [The growth mindset intervention reduced the magnitude of cheating on the subsequent test](../claims/growth-mindset-intervention-reduces-cheating-magnitude.md) [+M] — attached 2026-12-23 from Chang S et al. (2026), which proposed "Use brief, scalable growth mindset interventions as an internal-motivation strategy to reduce academic cheating in higher education"; tests this page's relationship.
 - [The single-session intervention significantly increased growth mindset levels compared with the active control](../claims/brief-online-intervention-increases-growth-mindset-chinese-students.md) [+M] — attached 2026-12-23 from Chang S et al. (2026), which proposed "Use brief, scalable growth mindset interventions as an internal-motivation strategy to reduce academic cheating in higher education"; tests this page's relationship.
+
+## Claims
+
+- [No reliable difference in English or maths was detected between Year 5 pupils given Changing Mindsets growth mindset workshops and pupils given study skills workshops of the same length](../claims/pupil-mindset-workshops-two-months-progress-not-significant.md) [-W]
+- [No reliable difference in Year 5 pupils' beliefs about intelligence was detected ten months after Changing Mindsets workshops for pupils or training for teachers](../claims/mindset-scores-higher-low-security.md) [-W]
+- [Pupils eligible for free school meals agreed less that intelligence is fixed when their teachers had Changing Mindsets training (effect size 0.78), but no reliable difference in their attainment was detected](../claims/fsm-pupils-teacher-training-malleability-understanding.md) [~W]
 
 ## Related Patterns
 - [Self-Regulated Learning](../patterns/self-regulated-learning.md): builds planning, monitoring and strategy skills over time, whereas this pattern targets the beliefs that shape whether students use those skills.
