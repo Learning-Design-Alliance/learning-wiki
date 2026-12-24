@@ -28,4 +28,4 @@ Not reliably enough to decide a grade on its own. In a review of studies compari
 - [Fair and dependable marking](../principles/validity-reliability-and-bias-in-classroom-assessment.md): how to check that marks mean what you think they mean.
 - [AI marks against human marks](../claims/llm-grading-mixed-against-human-raters.md): a review of 42 studies, in many subjects, not only essays.
 - [Chatbots marking school essays](../claims/llm-essay-scoring-weak-human-agreement.md): one study of six AI models on two sets of essays.
-- [How writing style changes AI marks](../claims/informal-language-heaviest-grading-penalty.md): one small experiment with 180 answers, not yet repeated.
+- [How writing style changes AI marks](../claims/llm-essay-grading-style-bias.md): one small experiment with 180 answers, only some of them essays.

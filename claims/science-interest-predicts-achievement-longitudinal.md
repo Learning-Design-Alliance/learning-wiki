@@ -45,7 +45,7 @@ SEM path analysis of the KEEP II panel (n = 2,348), with science interest measur
 
 ## Related Claims
 
-- [Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect](self-belief-constructs-stronger-reciprocity.md) — the general claim this finding bears on, with the studies behind it
+- [Reciprocal motivation–achievement effects are stronger for self-belief constructs; no reliable motivation-to-achievement effect was detected for non-self-belief motivation taken together](self-belief-constructs-stronger-reciprocity.md) — the general claim this finding bears on, with the studies behind it
 - [High school science achievement, but not science interest, directly predicted AI use at age 24 (β = .18, p < .001)](science-achievement-predicts-adult-ai-use.md) — related
 - [Higher earlier interest is associated with later decreases in boredom across grades 5–8, at every wave in mathematics and all but the last in German](earlier-interest-predicts-lower-later-boredom.md) — related
 - [Parent–child newspaper interaction significantly predicts children's reading motivation, which significantly predicts academic achievement](sem-interaction-motivation-achievement-paths.md) — related

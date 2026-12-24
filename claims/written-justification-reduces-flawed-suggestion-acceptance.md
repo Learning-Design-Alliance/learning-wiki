@@ -47,7 +47,7 @@ Randomized experiment embedded in an in-class writing activity in an upper-divis
 
 ## Related Claims
 
-- [Cognitive forcing functions significantly reduced overreliance on AI compared to simple explainable AI approaches when AI predictions were incorrect](cognitive-forcing-reduces-overreliance-on-ai.md) — the general claim this finding bears on, with the studies behind it
+- [When AI suggestions were wrong, cognitive forcing functions significantly reduced overreliance compared with simple explainable AI in identifying the main carbohydrate source, but not reliably in the overall decision](cognitive-forcing-reduces-overreliance-on-ai.md) — the general claim this finding bears on, with the studies behind it
 - [Non-selective acceptance of all eight AI suggestions was less frequent in the justification condition (15.6%) than in the selection-only (30.8%) and batch (32.3%) conditions](justification-reduces-wholesale-acceptance.md) — related
 - [Justifications for accepting flawed suggestions were dominated by vague endorsement and heuristic reasoning, and most students who rejected the fabricated suggestion as contradicting their hypothesis did not notice the fabrication](justifications-reveal-superficial-evaluation-gaps.md) — related
 - [Disaggregating decisions in the interface alone did not reduce wholesale acceptance; requiring an articulation of reasoning was the effective ingredient](disaggregation-alone-does-not-improve-critical-uptake.md) — related

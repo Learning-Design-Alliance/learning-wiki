@@ -23,7 +23,7 @@ A 15-item, five-point Likert self-report questionnaire developed by Mendo-Lázar
 
 ### Claims
 
-- [Cooperative learning techniques in university classrooms improve teamwork social skills overall, while students in traditionally organised group work significantly decline in total score, self-assertion and imparting information](../claims/cooperative-learning-improves-teamwork-social-skills-university.md) [+W]
+- [University students taught with cooperative learning techniques improved in self-reported teamwork social skills, while students in traditionally organised group work declined slightly in total score and self-assertion](../claims/cooperative-learning-improves-teamwork-social-skills-university.md) [+W]
 - [Academic level moderates social-skill outcomes: high-performing students improve most in imparting information under cooperative learning and decline least in unstructured group work](../claims/academic-level-moderates-information-imparting.md) [+W]
 - [Team size affects social-skill development: students working in groups of four improved self-assertion skills the most](../claims/team-size-four-favors-self-assertion.md) [+W]
 - [Students who worked cooperatively for a full academic year reported greater gains in teamwork social skills than students who did so for one semester, in a comparison confounded with degree programme](../claims/cooperative-learning-duration-continuity-effect.md) [+W]

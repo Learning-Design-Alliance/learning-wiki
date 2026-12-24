@@ -46,6 +46,6 @@ Rank correlations between the seven scores within each video, "indicating mostly
 
 ## Related Claims
 
-- [Factor, correlation, and ANOVA analyses of six-trait writing ratings supported a unifactor interpretation with strong rater halo error](writing-traits-unifactor-halo-interpretation.md) — the general claim this finding bears on, with the studies behind it
+- [Factor and correlation analyses of six-trait writing ratings supported a unifactor interpretation with strong rater halo error, while an ANOVA gave weak evidence for separate voice and conventions traits](writing-traits-unifactor-halo-interpretation.md) — the general claim this finding bears on, with the studies behind it
 - [Mini Cex Dietitians Distinguish Student Competence Levels Videos](mini-cex-dietitians-distinguish-student-competence-levels-videos.md)
 - [Dietitians scoring student consultations with the Mini-CEX diverge most on a mid-level performance, giving scores from unsatisfactory to superior](mini-cex-assessors-diverge-on-mid-level-student-performance.md) — related

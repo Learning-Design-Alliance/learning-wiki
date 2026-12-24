@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Inquiry-based biology laboratory courses produce significantly higher learning gains than non-inquiry laboratory courses, with a mean effect size of 0.73 in controlled studies
-description: Inquiry-based biology laboratory courses produce significantly higher learning gains than non-inquiry laboratory courses, with a mean effect size of 0.73 in controlled studies
+title: "In controlled studies, inquiry-based biology laboratory courses show higher learning gains than non-inquiry courses, with a mean effect size of 0.73 across 40 assessments from the 10 studies with sufficient data"
+description: "In controlled studies, inquiry-based biology laboratory courses show higher learning gains than non-inquiry courses, with a mean effect size of 0.73 across 40 assessments from the 10 studies with sufficient data"
 id: inquiry-labs-significantly-higher-learning-gains
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-24
 sources:
   - id: beck-christopher-2014
     resource: "https://doi.org/10.1187/cbe.13-12-0245"
@@ -28,15 +29,15 @@ sources:
     rigour: 1
 ---
 
-# Inquiry-based biology laboratory courses produce significantly higher learning gains than non-inquiry laboratory courses, with a mean effect size of 0.73 in controlled studies
+# In controlled studies, inquiry-based biology laboratory courses show higher learning gains than non-inquiry courses, with a mean effect size of 0.73 across 40 assessments from the 10 studies with sufficient data
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r1` · `q3` · `i2` medium
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In all controlled studies measuring learning gains, students in inquiry-based laboratory courses had significantly higher learning gains than students in non-inquiry courses. [→ Beck Christopher 2014](#beck-christopher-2014)
-`q3 i2` Across the 10 controlled studies with sufficient data, the mean effect size was 0.73 (0.62 when averaged by study to avoid pseudoreplication). [→ Beck Christopher 2014 (2)](#beck-christopher-2014-2)
+`q3 i2` In the 10 controlled studies with sufficient data, the mean effect size was 0.73 across 40 assessments, and 0.62 when each study's assessments were averaged first. [→ Beck Christopher 2014 (2)](#beck-christopher-2014-2)
 
 ## Evidence
 
@@ -46,7 +47,7 @@ Beck Christopher, Butler Amy, Burke da Silva Karen. (2014). Promoting Inquiry-Ba
 
 `q3 · i?` · `quant-synthesis · r1`
 
-Synthesis of the 16 controlled studies in the review's sample. The review reports "students in inquiry-based laboratory courses had significantly higher learning gains than students in non-inquiry courses", and students enjoyed them more with more positive attitude shifts; no effect size is printed for this statement.
+Synthesis of those controlled studies in the review's sample (16 in all) that measured learning gains. The review reports "students in inquiry-based laboratory courses had significantly higher learning gains than students in non-inquiry courses", and students enjoyed them more with more positive attitude shifts; no effect size is printed for this statement.
 
 > "In all controlled studies that measured learning gains, students in inquiry-based laboratory courses had significantly higher learning gains than students in non-inquiry courses."
 
@@ -56,7 +57,7 @@ Beck Christopher, Butler Amy, Burke da Silva Karen. (2014). Promoting Inquiry-Ba
 
 `q3 · i2` · `quant-synthesis · r1`
 
-Effect-size estimation from the 10 controlled studies with sufficient data (n = 10), standardizing mean differences against control-group SD. The review reports "the mean effect size was 0.73" overall and 0.62 when averaged by study.
+Effect-size estimation from the 10 controlled studies with sufficient data (n = 10), standardizing mean differences against control-group SD. The review reports "the mean effect size was 0.73" across the 40 assessments in those studies, and 0.62 when each study's assessments were averaged first.
 
 > "For all assessment in those studies, the mean effect size was 0.73 (median = 0.61, SD = 0.71). When we took the average effect size for each study first, in order to avoid pseudoreplication, the mean effect size decreased to 0.62 (median = 0.40, SD = 0.76)"
 

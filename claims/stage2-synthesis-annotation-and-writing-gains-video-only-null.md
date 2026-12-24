@@ -83,7 +83,7 @@ Same Stage II analysis: the video-only cohort showed a "statistically non-signif
 
 ## Related Claims
 
-- [Adding modeling videos and prompts during video analysis does not improve posttest or follow-up professional vision outcomes beyond the basic VLE](modeling-videos-prompts-no-additional-vision-gains.md) — the general claim this finding bears on, with the studies behind it
+- [Adding modeling videos and prompts during video analysis brought no reliable gain in posttest or follow-up professional vision beyond the basic VLE](modeling-videos-prompts-no-additional-vision-gains.md) — the general claim this finding bears on, with the studies behind it
 
 - [Preservice teachers who used a video-based virtual learning environment gained more in multiperspective professional vision of classroom management and instructional support than a non-randomised, untreated control group](vle-improves-multiperspective-professional-vision.md) — the general claim this finding bears on, with the studies behind it
 - [Process competence grew significantly in both video conditions but not in the control group, with a trend-level interaction](stage3-process-video-gains-control-null-trend-interaction.md) — related

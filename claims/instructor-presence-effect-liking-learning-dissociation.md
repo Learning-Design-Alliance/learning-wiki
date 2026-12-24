@@ -47,7 +47,7 @@ Experiment 4 (N=109) used a within-subject design comparing audio, text, audio+t
 
 - [Students in reviewed studies report positive feelings towards videos that show the instructor, though less positive than towards face-to-face instruction](instructor-presence-positive-affective-outcomes.md) — the general claim this finding bears on, with the studies behind it
 
-- [The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but engagement did not translate into more study time or better skills](game-engagement-higher-without-learning-gain.md) — the general claim this finding bears on, with the studies behind it
+- [The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but its students did not study longer than those given text-based cases, and no gain in skills was detected](game-engagement-higher-without-learning-gain.md) — the general claim this finding bears on, with the studies behind it
 
 - [On-screen instructor presence does not reliably improve learning performance, retention, or transfer](instructor-presence-cognitive-outcomes-inconclusive.md) — the general claim this finding bears on, with the studies behind it
 - [In one randomised experiment, adding a video of the instructor to a 24-minute audio lecture lowered comprehension relative to audio alone and to audio with captions](instructor-visuals-impair-lecture-comprehension.md) — a narrower finding that bears on this claim

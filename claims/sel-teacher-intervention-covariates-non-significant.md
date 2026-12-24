@@ -47,7 +47,7 @@ Meta-regression models fitted for the SEC, psychological distress, and well-bein
 - [Dosage significantly predicts intervention effects in a linear model (β = 0.03 per hour), but the dosage main effect is no longer significant after controlling for moderators](dosage-slope-nonsignificant-with-moderators.md) — related
 - [Intervention dosage (duration, frequency, intensity) shows no consistent association with app effect sizes](app-dosage-no-consistent-association.md) — related
 - [Number of treatment sessions received was not associated with end-of-treatment performance](dosage-not-associated-with-outcomes.md) — related
-- [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](tier2-moderators-not-significant.md) — related
+- [No reliable difference in Tier 2 reading intervention effects was detected by intervention type, group size, grade level, implementer or hours, where there were enough studies to test them](tier2-moderators-not-significant.md) — related
 - [Variation in instructional dosage did not explain variation in writing instruction effect sizes](instructional-dosage-no-moderation-writing-instruction.md) — related
 - [SEL interventions for teachers show a statistically significant pooled reduction in teachers' psychological distress (g = −0.34)](sel-teachers-psychological-distress-g034.md) — related
 - [Publication year and instructional duration do not significantly predict variation in small-group learning effect sizes in metaregression](metaregression-year-duration-nonsignificant-predictors.md) — related

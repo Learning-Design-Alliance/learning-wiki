@@ -7,7 +7,7 @@ group: Motivation and behaviour
 
 ## The short answer
 
-Decide on a few clear rules and routines, teach them the way you teach your subject, and respond the same calm way every time. Planned whole-class approaches usually do better than improvising, but how much better is disputed. An early review found large gains. Later trials in primary schools found [small ones, and one large trial found none](../claims/universal-classroom-management-reduces-problem-behavior.md). No study we found tells you which part of a plan matters most.
+Decide on a few clear rules and routines, teach them the way you teach your subject, and respond the same calm way every time. Planned whole-class approaches usually do better than teachers' usual practice, but how much better is disputed. An early review found large gains. Later trials in primary schools found [small ones, and one large trial found none](../claims/universal-classroom-management-reduces-problem-behavior.md). No study we found tells you which part of a plan matters most.
 
 ## What to do
 

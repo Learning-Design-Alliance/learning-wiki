@@ -45,7 +45,7 @@ Farah T, Besbes H, Ajmi H, Zayani S, Chemli J, Chouchane S. (2026). Comparing vi
 
 ## Related Claims
 
-- [Procedural skill performance declines in nearly all students within 3 to 6 months regardless of teaching method](skill-decline-nearly-all-students.md) — the general claim this finding bears on, with the studies behind it
+- [In one randomised trial, nearly all first-year medical students performed nasogastric tube insertion and intravenous cannulation on manikins less well 3 to 6 months after training, under both teaching methods tested](skill-decline-nearly-all-students.md) — the general claim this finding bears on, with the studies behind it
 
 - [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [Robotic simulation technical performance (OSATS) was significantly lower after training gaps of at least one month (median about three months)](robotic-simulation-osats-decay-after-training-gap.md) — related

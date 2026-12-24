@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Among eligible students, Chicago Connected participation increased remote learning engagement for high pre-pandemic GPA students but decreased it for low pre-pandemic GPA students
-description: Among eligible students, Chicago Connected participation increased remote learning engagement for high pre-pandemic GPA students but decreased it for low pre-pandemic GPA students
+title: "Among eligible students, Chicago Connected participation was associated with higher remote learning engagement for high pre-pandemic GPA students but lower engagement for low pre-pandemic GPA students"
+description: "Among eligible students, Chicago Connected participation was associated with higher remote learning engagement for high pre-pandemic GPA students but lower engagement for low pre-pandemic GPA students"
 id: chicago-connected-participation-heterogeneous-engagement-effects
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: schachner-2025
     resource: "https://edworkingpapers.com/ai25-1153"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Among eligible students, Chicago Connected participation increased remote learning engagement for high pre-pandemic GPA students but decreased it for low pre-pandemic GPA students
+# Among eligible students, Chicago Connected participation was associated with higher remote learning engagement for high pre-pandemic GPA students but lower engagement for low pre-pandemic GPA students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participation was associated with an increase in remote learning engagement for students with high pre-pandemic GPAs (by 0.06 SD) and a decrease for students with low pre-pandemic GPAs (by 0.11 SD). [→ Schachner 2025](#schachner-2025)
@@ -37,7 +38,7 @@ Schachner, J.N., Marwell, N.P., de la Torre, M., Gwynne, J.A., & Allensworth, E.
 
 `q2 · i?` · `associational · r2`
 
-OLS multivariate models on 77,056 CPS students in grades 5-8 predicted a three-component Google Classroom engagement index as a function of program participation, adjusting for student and pandemic-era controls. Participation showed "an increase in remote learning engagement for students with high pre-pandemic GPAs (by 0.06 SD)" and a decrease of 0.11 SD for low-GPA students; no standardized effect size beyond these SD-scaled coefficients is printed.
+OLS multivariate models on 77,056 CPS students in grades 5-8 predicted a three-component Google Classroom engagement index as a function of program participation, adjusting for student and pandemic-era controls. Participation showed "an increase in remote learning engagement for students with high pre-pandemic GPAs (by 0.06 SD)" and a decrease of 0.11 SD for low-GPA students; no standardized effect size beyond these SD-scaled coefficients is printed. Participation was not randomized, and the authors note that the differences may reflect unobserved differences between student groups.
 
 > "Among eligible students, participation was associated with an increase in remote learning engagement for students with high pre-pandemic GPAs (by 0.06 SD) and a decrease in remote learning engagement for students with low pre-pandemic GPAs (by 0.11 SD)."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mental practice improves surgical technical and non-technical performance in the majority of primary studies synthesised in systematic reviews
-description: Mental practice improves surgical technical and non-technical performance in the majority of primary studies synthesised in systematic reviews
+title: "Most of the experimental reports covered by six systematic reviews (51 of 73) report positive impacts of mental practice on surgical performance"
+description: "Most of the experimental reports covered by six systematic reviews (51 of 73) report positive impacts of mental practice on surgical performance"
 id: mp-improves-surgical-performance-majority
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: snelgrove-huon-gabbott-ben-2020
     resource: "https://doi.org/10.1186/s12909-020-02131-3"
@@ -28,11 +29,11 @@ sources:
     rigour: 3
 ---
 
-# Mental practice improves surgical technical and non-technical performance in the majority of primary studies synthesised in systematic reviews
+# Most of the experimental reports covered by six systematic reviews (51 of 73) report positive impacts of mental practice on surgical performance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q2`
-> **Currency** · newest study 2020 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Of 73 experimental reports contained in the six included reviews, 51 reported positive impacts of mental practice while 16 reported no effect or negative effects on performance. [→ Snelgrove Huon; Gabbott Ben 2020](#snelgrove-huon-gabbott-ben-2020)
@@ -46,7 +47,7 @@ Snelgrove Huon; Gabbott Ben. (2020). Critical analysis of evidence about the imp
 
 `q2 · i?` · `review · r3`
 
-A systematic rapid evidence assessment of six systematic reviews of mental practice in surgery (searches July–December 2018). The review of reviews reports that of 73 experimental reports, "fifty-one reported positive impacts of MP while 16 described no effect, or negative effects on performance".
+A systematic rapid evidence assessment of six systematic reviews of mental practice in surgery (searches July–December 2018). The review of reviews reports that of 73 experimental reports, "fifty-one reported positive impacts of MP while 16 described no effect, or negative effects on performance". It concludes that most studies show benefits for technical performance; positive effects on stress and confidence were also reported, without a count of how many studies found them.
 
 > "Of 73 experimental reports contained in the reviews, fifty-one reported positive impacts of MP while 16 described no effect, or negative effects on performance."
 

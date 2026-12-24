@@ -40,7 +40,7 @@ The review consolidates the practice-oriented implications reported by included 
 ## Claims
 
 - [Structured peer-mediated interventions substantially enhance social participation of students with disabilities and improve typically developing peers' attitudes, whereas unstructured contact does not guarantee acceptance](../claims/peer-mediated-interventions-improve-social-participation.md) [+W]
-- [Reviews of inclusion disagree about its outcomes compared with segregated settings: some find no significant difference and one reports a large positive effect](../claims/inclusion-peers-not-harmed-sen-outcomes-inconsistent.md) [+W]
+- [Reviews of inclusion disagree about its outcomes: two find no significant difference from segregated settings, and one reports a large positive effect of inclusive practices on learning outcomes](../claims/inclusion-peers-not-harmed-sen-outcomes-inconsistent.md) [+W]
 
 ## Related Strategies
 

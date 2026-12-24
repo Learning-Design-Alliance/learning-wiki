@@ -46,7 +46,7 @@ MI Group	1.21 (0.45–2.88)	0.153"
 
 ## Related Claims
 
-- [Mental practice improves surgical technical and non-technical performance in the majority of primary studies synthesised in systematic reviews](mp-improves-surgical-performance-majority.md) — the general claim this finding bears on, with the studies behind it
+- [Most of the experimental reports covered by six systematic reviews (51 of 73) report positive impacts of mental practice on surgical performance](mp-improves-surgical-performance-majority.md) — the general claim this finding bears on, with the studies behind it
 
 - [Preoperative mental practice and mental imagery enhance MIS surgical performance](mental-practice-enhances-mis-performance.md) — the general claim this finding bears on, with the studies behind it
 - [In a randomized controlled trial, novice surgeons who received a 15-minute guided mental imagery session before VRST scored significantly better on the OSATS subscales Respect for Tissue and Use of the Assistant in a porcine cholecystectomy box-trainer exercise](mental-imagery-improves-osats-tissue-respect-and-assistant-use.md) — related

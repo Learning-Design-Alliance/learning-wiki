@@ -68,7 +68,7 @@ Figures 8a and 8b separate the ten users and ten nonusers with complete data who
 ## Related Claims
 - [Individual teachers' concern profiles vary widely and can diverge from group trends during implementation](individual-concern-profiles-vary-widely.md) — related
 - [Anticipating a workshop versus having prior workshop experience differentiates teachers' concern profiles](prior-workshop-experience-differentiates-concerns.md) — related
-- [In one year-long study of thirty elementary teachers using a new science curriculum, concerns showed a general developmental trend](stages-of-concern-developmental-trend.md) — related
+- [In one year-long study of thirty elementary teachers trained in a new science curriculum, not all of whom were using it, concerns showed a general developmental trend](stages-of-concern-developmental-trend.md) — related
 - [Professional learning experiences shift teachers' beliefs away from traditional views toward practice-based science and increase implementation confidence, with gains leveling off after initial workshops](openscied-pd-shifts-teacher-beliefs-confidence.md) — related
 - [After brief 1–2 day training, participants showed behaviors consistent with movement from Stage 0–1 toward Stage 1–2, and sustained courses were associated with Stage 3–4 behaviors (observational; no pre/post measure or comparison group)](ncstate-brief-training-stage-movement.md) — related
 - [Faculty workshop participants agreed the educational focus should shift toward higher-level skills, naming abstraction, verification, and taking responsibility for systems](faculty-shift-to-abstraction-verification-responsibility.md) — related

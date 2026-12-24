@@ -85,7 +85,7 @@ Each question links a general claim whose page gathers the studies behind it in 
 - *Does training in coping skills beforehand make people feel less stressed when they perform a pressured task?* [Mental training methods for surgical stress management show positive effects on stress experience and technical performance](../claims/mental-training-positive-effects-surgical-stress.md) [~M]
 - *Do learners feel less stressed or anxious as they repeat a simulation?* [Perceived stress decreases from the first to the second simulation in both groups, while presence remains stable and group-equal](../claims/perceived-stress-decreases-across-simulations.md) [~M]
 - *Does stress during a simulation hurt performance?* [In a systematic review of 20 healthcare simulation studies, 11 found poorer performance under stress, eight found no significant difference and one found better performance](../claims/high-stress-simulation-impairs-performance.md) [~M]
-- *Does rehearsing a procedure in the mind improve how well people then perform it?* [Mental practice improves surgical technical and non-technical performance in the majority of primary studies synthesised in systematic reviews](../claims/mp-improves-surgical-performance-majority.md) [+M]
+- *Does rehearsing a procedure in the mind improve how well people then perform it?* [Most of the experimental reports covered by six systematic reviews (51 of 73) report positive impacts of mental practice on surgical performance](../claims/mp-improves-surgical-performance-majority.md) [+M]
 
 ## Elements and limits
 

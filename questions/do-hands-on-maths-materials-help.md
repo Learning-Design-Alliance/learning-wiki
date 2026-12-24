@@ -7,7 +7,7 @@ group: Reading, writing and maths
 
 ## The short answer
 
-Yes, a little, on average. Two reviews that pooled many studies found that pupils taught with hands-on materials [did somewhat better in maths](../claims/manipulatives-improve-math-learning.md) than pupils taught without them. In one of them, an average pupil would move up [about nine places in a line of 100](../claims/manipulatives-use-small-significant-advantage-over-nonuse.md). The blocks do not do the teaching: pupils still need help to see what they stand for.
+Yes, a little, on average. Two reviews that pooled many studies found that pupils taught with hands-on materials [did somewhat better in maths](../claims/manipulatives-improve-math-learning.md) than pupils taught without them. In one of them, which counted on-screen materials too, an average pupil would move up [about nine places in a line of 100](../claims/manipulatives-use-small-significant-advantage-over-nonuse.md). Researchers argue that the blocks do not do the teaching: pupils still [need help to see what they stand for](../claims/manipulatives-require-connection-to-concept.md).
 
 ## What to do
 

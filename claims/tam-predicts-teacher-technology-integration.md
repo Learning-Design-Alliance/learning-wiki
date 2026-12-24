@@ -9,6 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: olivia-wohlfart-2022
     resource: "https://doi.org/10.1007/s11423-022-10166-0"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Scherer and Teo's (2019) meta-analysis concludes all relations within the TAM exhibit statistical significance, validating PU, PEOU, and ATT in predicting technology integration. [→ Olivia Wohlfart 2022](#olivia-wohlfart-2022)
@@ -37,7 +38,7 @@ Olivia Wohlfart, Ingo Wagner. (2022). Teachers' role in digitalizing education: 
 
 `q3 · i?` · `review · r2`
 
-The umbrella review reports this meta-analysis of 46 correlation matrices on in-service and preservice teachers; attitude towards technology was the most prominent factor across reviews (n = 8), with PU (n = 3) and PEOU (n = 2). No effect size is printed.
+The umbrella review reports this meta-analysis of 46 studies (51 correlation matrices) on in-service and preservice teachers; attitude towards technology was the most prominent factor across reviews (n = 8), with PU (n = 3) and PEOU (n = 2). No effect size is printed.
 
 > "In their meta-analysis, Scherer and Teo (2019) conclude that all relations within the TAM exhibit statistical significance, and they note the validity of PU, PEOU, and ATT in predicting technology integration."
 

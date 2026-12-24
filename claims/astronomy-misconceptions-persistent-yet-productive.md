@@ -40,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The number of categorized astronomy-related misconceptions has grown to more than 1700. [→ Stephen M. Pompea and Pedro Russo 2020](#stephen-m-pompea-and-pedro-russo-2020)

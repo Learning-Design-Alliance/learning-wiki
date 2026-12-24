@@ -7,7 +7,7 @@ group: Motivation and behaviour
 
 ## The short answer
 
-Sleep, very probably. Exercise, a little, and mostly by helping children settle to work. In small experiments, teenagers [remembered more after a night's sleep](../claims/sleep-improves-declarative-memory-adolescents.md) than after the same hours awake and [did worse on quizzes after five short nights](../claims/sleep-restriction-lowers-simulated-classroom-quiz-scores.md). A burst of movement helps children [stay on task soon afterwards](../claims/classroom-physical-activity-improves-attention.md), but studies disagree on whether it lifts marks.
+Sleep, very probably. Exercise, a little: the clearest gain is that children settle to work better. In small experiments, teenagers [remembered more after a night's sleep](../claims/sleep-improves-declarative-memory-adolescents.md) than after the same hours awake and [did worse on quizzes after five short nights](../claims/sleep-restriction-lowers-simulated-classroom-quiz-scores.md). A burst of movement helps children [stay on task soon afterwards](../claims/classroom-physical-activity-improves-attention.md), but studies disagree on whether it lifts marks.
 
 ## What to do
 

@@ -41,7 +41,7 @@ The article proposes that instructional trials compare a source-grounded AI tuto
 ## Claims
 
 - [In high-school mathematics, standard and guarded GPT access raised assisted practice scores by 13.7 and 36.1 percentage points over control, but neither arm showed an adjusted unaided exam advantage](../claims/gpt-practice-gains-not-unaided-exam-advantage.md) [+M]
-- [Reviews citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal](../claims/gpt4-access-harms-learning-after-withdrawal.md) [+M]
+- [Papers citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal](../claims/gpt4-access-harms-learning-after-withdrawal.md) [+M]
 - [Review reports a randomized trial in which unrestricted ChatGPT study produced lower delayed retention than traditional methods](../claims/chatgpt-unrestricted-lower-delayed-retention-rct.md) [+W]
 - [AI access raises immediate unaided test scores by 7.2 percentage points (0.28 SD) after a timed learning phase](../claims/genai-access-raises-immediate-test-scores.md) [~W]
 

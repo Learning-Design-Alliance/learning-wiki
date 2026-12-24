@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no baseline difference between groups
-description: Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no baseline difference between groups
+title: "Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no statistically significant difference between the groups at baseline"
+description: "Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no statistically significant difference between the groups at baseline"
 id: jigsaw-tutorial-academic-motivation-postintervention
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: haider-ambreen-khurshid-2025
     resource: "https://doi.org/10.1186/s12909-025-07244-1"
@@ -36,11 +37,11 @@ sources:
     rigour: 2
 ---
 
-# Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no baseline difference between groups
+# Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no statistically significant difference between the groups at baseline
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2025 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Post-intervention academic motivation means were 57.66 ± 11.87 and 72.17 ± 12.42 for the tutorial and jigsaw groups respectively. [→ Haider Ambreen Khurshid 2025](#haider-ambreen-khurshid-2025)

@@ -70,7 +70,7 @@ The review reports, citing García-Gámez and Macizo (2023), that "congruent ges
 
 - [Embodied learning significantly improves vocabulary learning outcomes compared with non-embodied conditions in between-subject designs (Hedges' g = 0.65)](embodied-learning-between-subject-vocabulary-g-0-65.md) — the general claim this finding bears on, with the studies behind it
 
-- [Movements that match the meaning of the words bring larger embodied vocabulary learning effects than movements that do not, in both between- and within-subject studies](movement-meaning-congruency-moderates-vocabulary-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Embodied vocabulary learning effects are larger for movements that match the meaning of the words than for movements that do not, in both between- and within-subject studies](movement-meaning-congruency-moderates-vocabulary-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Culturally familiar emblematic gestures improve L2 speech perception and social evaluations, whereas unfamiliar emblems reduce them](culturally-familiar-emblems-aid-l2-perception.md) — related
 - [Gesture–speech incongruency disrupts multimodal processing, increasing response times and error rates](gesture-speech-incongruency-disrupts-processing.md) — related
 - [Emotionally expressive gestures are associated with better retention than neutral gestures, and gesture and facial expression effects are complementary](expressive-gestures-better-retention-than-neutral.md) — related

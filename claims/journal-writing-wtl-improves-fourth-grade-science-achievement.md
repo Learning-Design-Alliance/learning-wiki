@@ -45,7 +45,7 @@ Quasi-experimental comparison of 24 experimental and 20 control fourth-graders u
 
 ## Related Claims
 
-- [Writing about content during instruction gives a small gain in achievement over conventional teaching](writing-to-learn-improves-understanding.md) — the general claim this finding bears on, with the studies behind it
+- [Writing about content during instruction gives a small average gain in achievement over conventional teaching, with a medium-sized difference in one two-class study](writing-to-learn-improves-understanding.md) — the general claim this finding bears on, with the studies behind it
 
 - [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](reflective-practice-evidence-mixed-in-professional-education.md) — the general claim this finding bears on, with the studies behind it
 - [Journal writing showed no statistically significant effect on learning retention three weeks after the unit](journal-writing-wtl-no-retention-effect.md) — related

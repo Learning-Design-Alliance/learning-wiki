@@ -45,7 +45,7 @@ Discussion of the batch (n=62) versus selection-only (n=65) descriptive comparis
 
 ## Related Claims
 
-- [Cognitive forcing functions significantly reduced overreliance on AI compared to simple explainable AI approaches when AI predictions were incorrect](cognitive-forcing-reduces-overreliance-on-ai.md) — the general claim this finding bears on, with the studies behind it
+- [When AI suggestions were wrong, cognitive forcing functions significantly reduced overreliance compared with simple explainable AI in identifying the main carbohydrate source, but not reliably in the overall decision](cognitive-forcing-reduces-overreliance-on-ai.md) — the general claim this finding bears on, with the studies behind it
 - [Non-selective acceptance of all eight AI suggestions was less frequent in the justification condition (15.6%) than in the selection-only (30.8%) and batch (32.3%) conditions](justification-reduces-wholesale-acceptance.md) — possibly the same claim (merge candidate)
 - [Students who accepted all suggestions wholesale spent significantly less decision time than other students in their condition](non-selective-adopters-spend-less-decision-time.md) — related
 - [In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect AI advice compared with open ChatGPT support alone](reflection-reduces-incorrect-ai-advice-acceptance.md) — related

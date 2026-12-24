@@ -64,7 +64,7 @@ In the randomized controlled trial of booster modalities (N = 44 family medicine
 
 ## Related Claims
 
-- [Procedural skill performance declines in nearly all students within 3 to 6 months regardless of teaching method](skill-decline-nearly-all-students.md) — the general claim this finding bears on, with the studies behind it
+- [In one randomised trial, nearly all first-year medical students performed nasogastric tube insertion and intravenous cannulation on manikins less well 3 to 6 months after training, under both teaching methods tested](skill-decline-nearly-all-students.md) — the general claim this finding bears on, with the studies behind it
 
 - [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [Family medicine residents given a supervised hands-on booster made fewer life-supporting skill errors at follow-up than the video-booster and control groups combined](hands-on-booster-fewer-life-supporting-errors.md) — related

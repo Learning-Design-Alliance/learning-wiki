@@ -54,4 +54,4 @@ A conceptual synthesis in the framework overview, citing prior literature (Smith
 - [Two of six novice ESL teachers said that seeing experienced teachers advocate for emergent bilinguals influenced their own beliefs and practices](mentor-modeling-shapes-novice-advocacy-beliefs.md) — related
 - [Mentoring and coaching programs are associated with stronger principal practices, higher teacher ratings, and better student outcomes](principal-mentoring-coaching-improves-practice.md) — related
 - [Leader Teachers’ practice changed dramatically over three years of intensive professional development, but spread of the reform to colleagues was uneven](leader-teacher-diffusion-uneven.md) — related
-- [In one year-long study of thirty elementary teachers using a new science curriculum, concerns showed a general developmental trend](stages-of-concern-developmental-trend.md) — related
+- [In one year-long study of thirty elementary teachers trained in a new science curriculum, not all of whom were using it, concerns showed a general developmental trend](stages-of-concern-developmental-trend.md) — related

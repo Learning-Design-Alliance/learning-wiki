@@ -56,7 +56,7 @@ Open questions include how much structure (sentence starters, rubrics) is optima
 
 ## Related Claims
 
-- [Writing about content during instruction gives a small gain in achievement over conventional teaching](writing-to-learn-improves-understanding.md) — the general claim this finding bears on, with the studies behind it
+- [Writing about content during instruction gives a small average gain in achievement over conventional teaching, with a medium-sized difference in one two-class study](writing-to-learn-improves-understanding.md) — the general claim this finding bears on, with the studies behind it
 
 - [Chunking reduces working memory load](chunking-reduces-working-memory-load.md) — writing tasks must manage load to avoid crowding out reasoning
 - [Learner highlighting of text gives a small memory benefit but no reliable comprehension benefit, and evidence on other forms of annotation is not yet recorded here](annotating-improves-learning.md) — a lighter-weight form of generative written processing

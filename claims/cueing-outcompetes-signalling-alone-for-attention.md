@@ -54,5 +54,5 @@ Eye-tracking finding from the speaker scene, where two parts carried signalling 
 - [The change on the object being verbally described was the most detected change, seen by 10 of 12 participants (83.33%)](signalled-and-cued-object-change-most-detected.md) — related
 - [In a multimedia animation, participants focused more on signalled objects and detected fewer changes in other screen areas](signalling-focuses-attention-reduces-change-detection-elsewhere.md) — a broader claim this one bears on
 - [Changes were detected more easily on screens presenting fewer objects (66.66%)](fewer-objects-easier-change-detection.md) — related
-- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — a broader claim this one bears on
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered learners with high prior knowledge](signaling-improves-learning.md) — a broader claim this one bears on
 - [Producers signal their own argumentative position with arrows pointing toward their own arguments and more boxes around own arguments](arrows-and-boxes-signal-own-position.md) — related

@@ -61,4 +61,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [High school students show widespread over-reliance on ChatGPT recommendations, adopting incorrect advice in 52.1% of trials](widespread-over-reliance-chatgpt-math-puzzles.md) — related
 - [Students who accepted all suggestions wholesale spent significantly less decision time than other students in their condition](non-selective-adopters-spend-less-decision-time.md) — related
 - [Non-clinical adults, like children, are generally open to communicated knowledge and use cues to decide whom to trust](adults-open-communicated-knowledge-cues.md) — related
-- [Cognitive forcing functions significantly reduced overreliance on AI compared to simple explainable AI approaches when AI predictions were incorrect](cognitive-forcing-reduces-overreliance-on-ai.md) — related
+- [When AI suggestions were wrong, cognitive forcing functions significantly reduced overreliance compared with simple explainable AI in identifying the main carbohydrate source, but not reliably in the overall decision](cognitive-forcing-reduces-overreliance-on-ai.md) — related

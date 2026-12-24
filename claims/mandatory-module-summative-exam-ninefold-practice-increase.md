@@ -45,7 +45,7 @@ Authors' discussion-level comparison against their own previously unpublished lo
 
 ## Related Claims
 
-- [Only a minority of adult learners voluntarily adopt optional tutors, with 14.81% using them at least once](low-voluntary-tutor-adult-adoption-rate.md) — the general claim this finding bears on, with the studies behind it
+- [At one two-year technical college, 14.81% of College Algebra students voluntarily used optional intelligent tutors at least once](low-voluntary-tutor-adult-adoption-rate.md) — the general claim this finding bears on, with the studies behind it
 - [First-year medical students voluntarily completed a mean of 59 ECG rhythm strip practice cases when a mandatory module and summative exam were in place, yielding 18,466 feedback instances across 314 students](mean-59-ecg-rhythm-strips-practiced-18466-feedback-instances.md) — related
 - [Mathematical models (Gompertz for accuracy, Michaelis-Menten for time) significantly correlated both cases practiced and practice time with exam diagnostic accuracy (p<0.001), estimating 34 cases and about 112 minutes for 75% accuracy](gompertz-michaelis-menten-learning-curve-ecg-exam-accuracy.md) — related
 - [More students used the online cases, including purely optional ones, in the year when graded mini-tests were added than in the year before](summative-component-increases-optional-case-usage.md) — related

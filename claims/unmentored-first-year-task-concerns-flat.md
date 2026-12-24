@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: printed 
 
 ## Related Claims
 
-- [In one year-long study of thirty elementary teachers using a new science curriculum, concerns showed a general developmental trend](stages-of-concern-developmental-trend.md) — the general claim this finding bears on, with the studies behind it
+- [In one year-long study of thirty elementary teachers trained in a new science curriculum, not all of whom were using it, concerns showed a general developmental trend](stages-of-concern-developmental-trend.md) — the general claim this finding bears on, with the studies behind it
 - [Not all educators develop impact concerns even when colleagues do; concern change cannot be forced by an outside agent](not-all-educators-develop-impact-concerns.md) — related
 - [Teacher concern development is better characterized as progression and retreat than linear stage movement](teacher-concern-progression-and-retreat.md) — related
 - [In a small volunteer study, unmentored teachers voiced impact concerns by the end of the year more often than mentored ones, but only among teachers returning to the job, not first-year teachers](mentors-may-inhibit-concern-development.md) — related

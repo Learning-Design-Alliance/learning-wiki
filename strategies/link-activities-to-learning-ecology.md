@@ -42,7 +42,7 @@ For providers unable to run deeper programmes, the article urges organisations w
 
 ## Claims
 
-- [Deeper engagement programmes over months to years measurably impact young people's STEM aspirations and related outcomes](../claims/deeper-programmes-measurable-aspiration-impacts.md) [+W]
+- [One review cites evaluations in which engagement programmes lasting months to years were followed by gains in young people's STEM aspirations and related outcomes](../claims/deeper-programmes-measurable-aspiration-impacts.md) [+W]
 - [One-off STEM engagement experiences are unlikely to have a lasting measurable effect on young people's aspirations](../claims/one-off-stem-engagement-limited-aspiration-impact.md) [+W]
 - [Short series of STEM interventions show some impacts but limited evidence of lasting aspiration change](../claims/short-series-interventions-limited-aspiration-evidence.md) [+W]
 

@@ -48,7 +48,7 @@ The article closes by highlighting "a range of evidence-based strategies that co
 - [Multimedia design interventions yield small average improvements in cognitive load management (g = 0.22), with personalisation and modality showing the largest effects](../claims/design-principles-improve-cognitive-load-management.md) [+W]
 - [Modality effect: hearing text alongside visuals improves learning more than reading text alongside visuals](../claims/modality-effect-narration-over-text.md) [+W]
 - [Multimedia design principles improve learning by g = 0.38 on average across the 11 largest reviews, an effect the authors call moderate, with large differences between principles](../claims/multimedia-design-principles-improve-learning-overall.md) [+W]
-- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](../claims/signaling-improves-learning.md) [+M]
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered learners with high prior knowledge](../claims/signaling-improves-learning.md) [+M]
 - [Signaling principle: highlighting essential words improves transfer from multimedia lessons](../claims/signaling-principle-mayer-2008.md) [+W]
 - [Segmenting Improves Multimedia Learning](../claims/segmenting-improves-multimedia-learning.md) [+M]
 

@@ -42,6 +42,6 @@ Mixed-effects ANOVA across all task instances found both SXAI and CFF improved p
 
 
 ## Related Claims
-- [Cognitive forcing functions significantly reduced overreliance on AI compared to simple explainable AI approaches when AI predictions were incorrect](cognitive-forcing-reduces-overreliance-on-ai.md) — related
+- [When AI suggestions were wrong, cognitive forcing functions significantly reduced overreliance compared with simple explainable AI in identifying the main carbohydrate source, but not reliably in the overall decision](cognitive-forcing-reduces-overreliance-on-ai.md) — related
 - [Cognitive forcing interventions benefited participants high in Need for Cognition more than those low in Need for Cognition, creating intervention-generated inequalities](nfc-moderates-cognitive-forcing-effectiveness.md) — related
 - [Participants who trusted and preferred the AI interface more made fewer correct decisions when the AI was wrong, which the authors read as a trade-off between acceptability and effectiveness](acceptability-effectiveness-tradeoff-cognitive-forcing.md) — related

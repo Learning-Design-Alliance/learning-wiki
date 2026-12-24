@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In longitudinal studies, activity in gamified settings is high at first and drops once the novelty wears off"
-description: "In longitudinal studies, activity in gamified settings is high at first and drops once the novelty wears off"
+title: "A review suggests that gamification can motivate students in the short term and lose its pull once the novelty wears off, though most of its studies reported higher motivation"
+description: "A review suggests that gamification can motivate students in the short term and lose its pull once the novelty wears off, though most of its studies reported higher motivation"
 id: gamification-novelty-effect-short-term-gains
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: ratinho-2023
     resource: "https://doi.org/10.1016/j.heliyon.2023.e19033"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# In longitudinal studies, activity in gamified settings is high at first and drops once the novelty wears off
+# A review suggests that gamification can motivate students in the short term and lose its pull once the novelty wears off, though most of its studies reported higher motivation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Gamification can be powerful in the short term, but once the novelty effect disappears its extrinsic reward system may fail to stimulate intrinsic motivation and may even undermine grades. [→ Ratinho 2023](#ratinho-2023)
@@ -37,7 +38,7 @@ Ratinho, Elias; Martins, Cátia. (2023). The role of gamified learning strategie
 
 `q2 · i?` · `quant-synthesis · r2`
 
-Review synthesis in Results §3.3, drawing on longitudinal studies it defines as showing "a pattern of high activity during the initiation of a gamified process, followed by a drop of activity after the novelty" disappeared.
+Systematic review of 40 studies in high school and higher education. It defines the novelty effect as "a pattern of high activity during the initiation of a gamified process, followed by a drop of activity after the novelty" disappears. Six studies, most of them longitudinal, reported a decrease in motivation, for which the novelty effect and individual differences were proposed as explanations; most of the reviewed studies reported an increase, and some complex gamified designs kept motivation up over longer exposure.
 
 > "Therefore, gamification can prove powerful in the short term, but once the novelty effect has disappeared, its extrinsic reward system may be unable to stimulate students' intrinsic motivation and even undermine their grade [74,63,86,109,111]."
 

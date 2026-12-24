@@ -45,7 +45,7 @@ Volunteer Indiana schools were assigned at random; 57 were analysed (35 with int
 
 ## Related Claims
 
-- [No reliable difference in state math or reading scores was detected after two years of a programme of interim assessments and data coaching (ANet), compared with schools using their districts' own assessments](anet-no-overall-achievement-impact-two-years.md) — the general claim this finding bears on, with the studies behind it
+- [No reliable difference in state math or reading scores was detected after two years of a programme of interim assessments and data coaching (ANet), compared with schools that gave other interim assessments under ordinary district practice](anet-no-overall-achievement-impact-two-years.md) — the general claim this finding bears on, with the studies behind it
 
 - [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [A randomised trial of interim assessments in Indiana schools did not establish that they help low achievers more than other pupils](interim-assessments-low-achievers-partial-support.md) — related

@@ -50,7 +50,7 @@ Narrative review describing a teacher-researcher study (Min 2006) in which a sam
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [David Carless & David Boud 2018](https://doi.org/10.1080/02602938.2018.1463354) | q2 · review · r2 | i? | this claim |
-| [George Gyamfi 2024](https://doi.org/10.1007/s11423-024-10346-0) | q3 · causal · r2 | i? | [Students trained to give feedback wrote a higher percentage of comments with traits of hig](feedback-guide-increases-spark-trait-presence.md) (supports) |
+| [George Gyamfi 2024](https://doi.org/10.1007/s11423-024-10346-0) | q3 · causal · r2 | i? | [Students given a guide and examples for writing feedback wrote a higher percentage of comm](feedback-guide-increases-spark-trait-presence.md) (supports) |
 | Vani 2015 | q1 · design · r2 | i? | [When ten engineering students gave feedback on peers' seminars without guidance on what to](unstructured-peer-feedback-vague-negative.md) (qualifies) |
 | [Li et al. 2022](https://doi.org/10.1145/3543321.3543344) | q2 · causal · r1 | i? | [In two online comparisons, a rubric changed what peer reviewers commented on (one study) a](rubrics-improve-peer-feedback-quality.md) (qualifies) |
 | [Ashton And Davies 2015](https://doi.org/10.1080/01587919.2015.1081733) | q2 · causal · r? | i? | [In two online comparisons, a rubric changed what peer reviewers commented on (one study) a](rubrics-improve-peer-feedback-quality.md) (qualifies) |

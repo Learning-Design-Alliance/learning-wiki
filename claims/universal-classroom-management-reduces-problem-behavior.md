@@ -10,6 +10,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: oliver-2011
     resource: "https://doi.org/10.4073/csr.2011.4"
@@ -52,7 +53,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r3`, 2 quant-synthesis `r2`–`r3` · `q3`–`q4` · `i0`–`i3`
-> **Currency** · newest study 2022 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 
@@ -111,7 +112,7 @@ In England, 77 primary schools with 3,084 children aged 7 to 8 were randomly ass
 
 Ford, T., Hayes, R., Byford, S., Edwards, V., Fletcher, M., Logan, S., Norwich, B., Pritchard, W., Allen, K., Allwood, M., Ganguli, P., Grimes, K., Hansford, L., Longdon, B., Norman, S., Price, A., & Ukoumunne, O. C. (2018). The effectiveness and cost-effectiveness of the Incredible Years® Teacher Classroom Management programme in primary school children: results of the STARS cluster randomised controlled trial. *Psychological Medicine, 49*(5), 828-842. [https://doi.org/10.1017/s0033291718001484](https://doi.org/10.1017/s0033291718001484)
 
-`q4 · cluster randomised trial with a set analysis plan` · `i? · no effect size reported` · `n=2,075 children in 80 schools` · `causal · r3`
+`q4 · cluster randomised trial with a set analysis plan` · `i? · no standardised effect size reported; adjusted mean difference −0.3 points on a 0–12 scale, 95% CI −0.5 to −0.01` · `n=2,075 children in 80 schools` · `causal · r3`
 
 In England, 80 primary schools with 2,075 children were randomly assigned to have a teacher take the Incredible Years classroom management course or to carry on as usual, and children were followed for 30 months. Teacher-rated disruptive behaviour was slightly lower in trained teachers' classes across the follow-ups (0.3 points on a 12-point scale, p = 0.04). A separate rating of more serious behaviour problems did not differ reliably at any time. Scores for overall difficulties were lower at 9 months but not at 18 or 30 months.
 

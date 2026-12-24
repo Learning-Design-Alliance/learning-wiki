@@ -47,7 +47,7 @@ Within-cohort comparison of vocabulary learning gain (15-item pre/post quizzes) 
 
 ## Related Claims
 
-- [A recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups.](no-difference-heterogeneous-vs-random-biology-lab.md) — the general claim this finding bears on, with the studies behind it
+- [In an undergraduate biology lab study, no reliable difference in performance was detected between maximally heterogeneous groups and randomly assigned groups](no-difference-heterogeneous-vs-random-biology-lab.md) — the general claim this finding bears on, with the studies behind it
 
 - [The mixed algorithm produced groups differing significantly in marker-feature distributions, with shared (overlapping) yellow markers significantly lower than unique yellow markers](marker-feature-distributions-differ-across-groups.md)
 - [Process mining of two fitness-typical groups suggests the group with more heterogeneous yellow markers and shared red markers worked more efficiently while both achieved the same summary outcome](process-mining-heterogeneous-yellow-group-more-efficient.md)

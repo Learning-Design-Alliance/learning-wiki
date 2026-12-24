@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: chen-min-2025
     resource: "https://doi.org/10.1186/s12909-025-07927-9"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students in the CBL group report significantly higher class satisfaction than students in the LBL group (RR = 1.63, 95% CI [1.22–2.18]). [→ Chen Min 2025](#chen-min-2025)
@@ -37,7 +38,7 @@ Chen Min, Li Xinyao, Liu Qingming, Zhou Jing, Fan Xiaofang, Liu Yantao, Lin Yunz
 
 `q2 · i?` · `quant-synthesis · r2`
 
-Meta-analysis of three of nine questionnaire-survey studies (1,181 students evaluated overall) with quantitative satisfaction data. High heterogeneity (I2 = 70%); no standardized effect size printed, so impact is coded i? (no magnitude reported; not a null effect).
+Meta-analysis of three of nine questionnaire-survey studies (1,181 students evaluated overall) with quantitative satisfaction data. High heterogeneity (I2 = 70%); the size of the effect is printed as a risk ratio (1.63) and not as a standardized mean difference, so impact is coded i?.
 
 > "Meta-analysis of the three studies [21, 23, 29] with quantitative data on class satisfaction revealed that students in the CBL group reported significantly higher class satisfaction than those in the LBL group (RR = 1.63, 95% CI [1.22–2.18], I2 = 70%, P < 0.05)"
 

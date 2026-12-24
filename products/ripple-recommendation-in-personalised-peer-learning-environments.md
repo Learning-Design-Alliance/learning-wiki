@@ -32,7 +32,7 @@ RiPPLE is an adaptive higher-education peer-learning platform for creating, eval
 - [In the Enacted Feedback workflow most resources moved from AI feedback to suggestion selection, while optional AI assistance was rarely entered](../claims/event-flow-selection-versus-optional-assistance-use.md) [+W]
 - [Enacted Feedback produces more post-workflow revisions per resource than the comparison workflows](../claims/enacted-feedback-more-revisions-per-resource.md) [+W]
 - [An instructional guide and examples led peer reviewers to write longer feedback comments, with a small effect size](../claims/feedback-guide-increases-comment-length.md) [+M]
-- [Students trained to give feedback wrote a higher percentage of comments with traits of high-quality feedback than untrained students, though no test of the difference is reported](../claims/feedback-guide-increases-spark-trait-presence.md) [+M]
+- [Students given a guide and examples for writing feedback wrote a higher percentage of comments with traits of high-quality feedback than students without them](../claims/feedback-guide-increases-spark-trait-presence.md) [+M]
 - [The guide increased co-occurrence of multiple S.P.A.R.K. traits within a single feedback comment](../claims/feedback-guide-increases-trait-co-occurrence.md) [+M]
 - [Most surveyed students reported that RiPPLE's creation, evaluation, open learner model, and recommendation features benefited their learning](../claims/ripple-student-perceptions-survey.md) [+M]
 - [Students who engaged with RiPPLE scored significantly higher on the midterm exam than non-users, with a medium effect size after propensity score matching](../claims/ripple-midterm-learning-gains-psm.md) [+M]

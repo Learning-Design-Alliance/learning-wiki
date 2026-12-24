@@ -55,7 +55,7 @@ The review's authors' conclusion drawn from three non-significant random effects
 | [Strain 2017](https://doi.org/10.1177/0271121417711531) | q2 · associational · r1 | i2 | [Among CARS-matched pairs, children placed in inclusive kindergartens significantly outperf](cars-matched-pairs-inclusive-outperform-segregated.md) (counts against) |
 | [Punch 2011](https://doi.org/10.1155/2011/573280) | q2 · associational · r2 | i? | [Parents of children with cochlear implants rated outcomes higher with oral communication, ](ci-regression-predictors-of-outcomes.md) (qualifies) |
 | [Kozibroda et al. 2020](https://doi.org/10.5430/ijhe.v9n7p176) | q2 · review · r2 | i? | [Italy's complete inclusion model does not increase the social abilities of students with s](italy-complete-inclusion-social-abilities.md) (supports) |
-| [Stephen Hay and Wendi Beamish 2026](https://doi.org/10.3390/educsci16050794) | q3 · review · r3 | i? | [Reviews of inclusion disagree about its outcomes compared with segregated settings: some f](inclusion-peers-not-harmed-sen-outcomes-inconsistent.md) (qualifies) |
+| [Stephen Hay and Wendi Beamish 2026](https://doi.org/10.3390/educsci16050794) | q3 · review · r3 | i? | [Reviews of inclusion disagree about its outcomes: two find no significant difference from ](inclusion-peers-not-harmed-sen-outcomes-inconsistent.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

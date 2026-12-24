@@ -71,4 +71,4 @@ Authors' caution, drawing on cited gamification literature rather than this stud
 - [The effectiveness of gamification in medical education is context-dependent, with design choices such as competition versus collaboration and personalization moderating outcomes](gamification-effectiveness-context-dependent.md) — related
 - [Personalized gamification can enhance student cognition in programming courses by improving motivation, engagement, and learning outcomes](personalized-gamification-enhances-cognition-programming-courses.md) — related
 - [Gamification may backfire when competition or rewards shift attention and motivation away from the learning task](gamification-attention-shift-overjustification-caution.md) — related
-- [In longitudinal studies, activity in gamified settings is high at first and drops once the novelty wears off](gamification-novelty-effect-short-term-gains.md) — related
+- [A review suggests that gamification can motivate students in the short term and lose its pull once the novelty wears off, though most of its studies reported higher motivation](gamification-novelty-effect-short-term-gains.md) — related

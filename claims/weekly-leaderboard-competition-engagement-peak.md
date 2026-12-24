@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: The prin
 
 ## Related Claims
 
-- [In longitudinal studies, activity in gamified settings is high at first and drops once the novelty wears off](gamification-novelty-effect-short-term-gains.md) — the general claim this finding bears on, with the studies behind it
+- [A review suggests that gamification can motivate students in the short term and lose its pull once the novelty wears off, though most of its studies reported higher motivation](gamification-novelty-effect-short-term-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Gamification shows mixed results for learning performance, especially when based on scores and leaderboards](gamification-mixed-learning-results-leaderboards.md) — a broader claim this one bears on
 - [Internal medicine residents identified the leaderboard as the single most important motivator of participation in a gamified knowledge competition.](leaderboard-top-motivator-residents-kaizen-im.md) — related
 - [Students across competitive-preference levels reported enjoying the Kahoot activities consistently throughout the semester, with no detectable wear-out effect](kahoot-enjoyment-stable-across-groups-and-time.md) — related

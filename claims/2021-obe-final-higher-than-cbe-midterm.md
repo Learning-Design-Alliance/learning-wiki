@@ -47,4 +47,4 @@ Paired t-test within the 2021 blended cohort: "The mean score of the in-person m
 ## Related Claims
 - [Test anxiety did not differ significantly between in-person closed-book exams and online open-book exams in the 2021 dental cohort](cbe-obe-no-anxiety-difference-dental.md) — related
 - [Both cohorts showed lower midterm than final scores, with 2021 midterm scores less dispersed and 2021 final scores less skewed than 2019](blended-traditional-score-distribution-trend.md) — related
-- [Meta-analysis shows open-book exams yield higher STEM exam scores than closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity](obe-higher-scores-than-cbe-meta-analysis.md) — a broader claim this one bears on
+- [Meta-analysis shows STEM students scored higher in open-book than in closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity](obe-higher-scores-than-cbe-meta-analysis.md) — a broader claim this one bears on

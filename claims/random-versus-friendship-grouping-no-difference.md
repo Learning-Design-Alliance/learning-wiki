@@ -45,6 +45,6 @@ Comparison of the two grouping conditions in the 2021 quasi-experiment (Nexp = 4
 
 
 ## Related Claims
-- [A recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups.](no-difference-heterogeneous-vs-random-biology-lab.md) — related
+- [In an undergraduate biology lab study, no reliable difference in performance was detected between maximally heterogeneous groups and randomly assigned groups](no-difference-heterogeneous-vs-random-biology-lab.md) — related
 - [No significant performance differences between randomly assigned Groups A and B on any assessment component](group-a-b-no-significant-differences.md) — related
 - [During remote teaching, strong friendship-based working ties positively predict physics grades while weak ties show no effect](strong-ties-favor-remote-physics-grades.md) — related

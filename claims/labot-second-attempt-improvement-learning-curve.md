@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Repeating laparoscopic simulator tasks half an hour later cut time more for students than for residents, and cut errors reliably only for students"
-description: "Repeating laparoscopic simulator tasks half an hour later cut time more for students than for residents, and cut errors reliably only for students"
+title: "On a second attempt at one simple laparoscopic simulator task half an hour later, students had lower times and fewer errors, while residents reliably improved only in time"
+description: "On a second attempt at one simple laparoscopic simulator task half an hour later, students had lower times and fewer errors, while residents reliably improved only in time"
 id: labot-second-attempt-improvement-learning-curve
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: soriero-domenico-2020
     resource: "https://doi.org/10.3390/ijerph17010323"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Repeating laparoscopic simulator tasks half an hour later cut time more for students than for residents, and cut errors reliably only for students
+# On a second attempt at one simple laparoscopic simulator task half an hour later, students had lower times and fewer errors, while residents reliably improved only in time
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` On a repeated attempt half an hour later, all participants tended to improve execution time and error counts across the three tasks, and subgroup analysis of T1 showed the student group had a significantly greater reduction in time (−99.5 ± 70.4 s, p < 0.001) and errors (−5.7 ± 5.1, p = 0.001) than the resident group (−31.3 ± 43.1 s, p = 0.014; −0.5 ± 1.6, p = 0.229). [→ Soriero Domenico 2020](#soriero-domenico-2020)
+`q2 i?` On a repeated attempt half an hour later, participants tended to improve execution time and error counts across the three tasks, but reliable changes were detected only in T1, where the student group had larger mean reductions in time (−99.5 ± 70.4 s, p < 0.001) and errors (−5.7 ± 5.1, p = 0.001) than the resident group (−31.3 ± 43.1 s, p = 0.014; −0.5 ± 1.6, p = 0.229); the difference between the groups' reductions was not tested. [→ Soriero Domenico 2020](#soriero-domenico-2020)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Soriero Domenico, Atzori Giulia, Barra Fabio, Pertile Davide, Massobrio Andrea, 
 
 `q2 · i?` · `design · r2`
 
-Tasks were repeated half an hour after the first set, with differences analyzed using a paired t-test. The study reports the mean time reduction "for the S group (p < 0.001)" was greater than for the R group, and the error reduction was significant for students (p = 0.001) but not residents (p = 0.229), suggesting LABOT may be particularly useful in the initial phase of laparoscopic learning.
+Tasks were repeated half an hour after the first set, with differences analyzed within each group using a paired t-test. For T1, the study reports the mean time reduction "for the S group (p < 0.001)" was larger than for the R group, and the error reduction was significant for students (p = 0.001) but not residents (p = 0.229). No test compared the groups' reductions, and no change in T2 or T3 reached p < 0.05 in either group. The authors suggest LABOT may be particularly useful in the initial phase of laparoscopic learning.
 
 > "The mean difference for time taken (±SD) between the first and the second attempt was −99.5 (±70.4) s for the S group (p < 0.001) and −31.3 (±43.1) s for the R group (p = 0.014). The mean differential number of errors was −5.7 (±5.1) for the S group (p = 0.001) and −0.5 (±1.6) for the R group (p = 0.229)."
 

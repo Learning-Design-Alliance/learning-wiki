@@ -86,7 +86,7 @@ Model 3 of the same meta-regression added instructional focus, outcome proximity
 - [Locomotor skill gains plateau after about 4 weeks of the high-dosage intervention, while object control gains continue between weeks 4 and 8](motor-intervention-dosage-plateau-pattern.md) — related
 - [Duration of the TPR intervention in weeks significantly predicts effect size, explaining 35% of the variance](tpr-intervention-duration-predicts-effect.md) — related
 - [FCI pre-test score is a significant predictor of rubric score, and treatment membership is no longer significant once FCI pre-score is controlled](fci-pre-predicts-rubric-score.md) — a narrower finding that bears on this claim
-- [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](tier2-moderators-not-significant.md) — reports the opposite
+- [No reliable difference in Tier 2 reading intervention effects was detected by intervention type, group size, grade level, implementer or hours, where there were enough studies to test them](tier2-moderators-not-significant.md) — reports the opposite
 - [Higher intervention dosage is associated with larger effects: each additional intervention hour corresponds to a 0.002 increase in effect size](dosage-moderator-reading-intervention.md) — related
 - [Tested covariates do not significantly predict the effects of SEL interventions for teachers](sel-teacher-intervention-covariates-non-significant.md) — related
 - [The number of training sessions did not predict or moderate reading gains](training-sessions-not-predicting-reading-gains.md) — reports the opposite

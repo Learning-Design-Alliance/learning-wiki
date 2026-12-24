@@ -83,7 +83,7 @@ Subgroup analysis of group size (Table 3): two-student groups (6 effect sizes, d
 
 ## Related Claims
 
-- [A recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups.](no-difference-heterogeneous-vs-random-biology-lab.md) — the general claim this finding bears on, with the studies behind it
+- [In an undergraduate biology lab study, no reliable difference in performance was detected between maximally heterogeneous groups and randomly assigned groups](no-difference-heterogeneous-vs-random-biology-lab.md) — the general claim this finding bears on, with the studies behind it
 
 - [Mixed courses show the largest effect among teaching types (ES = 1.34), and effects decline as group size increases beyond 2–3 members](mixed-courses-and-small-groups-strongest-cps-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Cooperative and collaborative learning show larger achievement effects than problem-based and peer-led team learning in engineering and technology classrooms](cooperative-collaborative-larger-effects-than-pbl-peer-led.md) — related

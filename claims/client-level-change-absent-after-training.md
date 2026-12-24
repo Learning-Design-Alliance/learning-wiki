@@ -45,7 +45,7 @@ A randomized QPR training study (Wyman et al., 2008; n = 249 secondary school st
 
 
 ## Related Claims
-- [In a review of therapist training studies, training that addressed only the therapist improved rated skill in some studies but left trainees below proficiency](behavior-change-requires-all-sc-levels-active-learning.md) — related
+- [In a review of therapist training studies, training that addressed only therapist variables improved rated skill in some studies, but trainees often scored below proficiency](behavior-change-requires-all-sc-levels-active-learning.md) — related
 - [The review literature indicates didactic methods and supervision alone are insufficient to change trainee behavior or improve client outcomes, motivating experiential supplements](didactic-training-insufficient-for-procedural-skill.md) — a broader claim this one bears on
 - [Training school staff with simulation reduced student suicide attempts and severe suicidal ideation at 12 months, among the few RCTs measuring patient outcomes](simulation-patient-outcomes-suicide-attempts.md) — reports the opposite
 - [In this case, DP supervision of a therapist delivering Behavioral Activation coincided with improved client outcomes, with BDI falling from 31 at intake to 15 at final assessment](dp-supervision-case-bdi-improvement.md) — reports the opposite

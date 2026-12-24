@@ -64,6 +64,6 @@ Follow-up interviews with the same 16 students asked which isomorphic problem th
 
 ## Related Claims
 
-- [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
+- [Students solved logic problems better when the content was food or animals than invented maths or grammar, and in two of three experiments they also reported more motivation and confidence and less cognitive load](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Introductory physics students often treat centripetal force as a new physical force of nature rather than a component of the net force, leading them to incorrectly conclude apparent weight increases at the top of a curved path](centripetal-force-misconception-new-force.md) — related
 - [After learning from the solved isomorphic problem, students could invoke the relevant principles but were often unable to apply them correctly when application details changed](invoke-but-not-apply-principles-isomorphic-transfer.md) — related

@@ -46,7 +46,7 @@ Multicenter randomized controlled trial of 68 gynecology residents novice to cys
 
 ## Related Claims
 
-- [Mental practice improves surgical technical and non-technical performance in the majority of primary studies synthesised in systematic reviews](mp-improves-surgical-performance-majority.md) — the general claim this finding bears on, with the studies behind it
+- [Most of the experimental reports covered by six systematic reviews (51 of 73) report positive impacts of mental practice on surgical performance](mp-improves-surgical-performance-majority.md) — the general claim this finding bears on, with the studies behind it
 - [The mental imagery performance advantage does not persist to the second cystoscopy, though preparedness and helpfulness ratings do](imagery-advantage-fades-second-cystoscopy.md) — related
 - [Residents randomized to mental imagery comply with preoperative preparation far more often than residents assigned textbook reading](imagery-group-higher-preparation-compliance.md) — related
 - [Mental imagery's first-cystoscopy advantage is concentrated in cognitive subscales (knowledge of procedure, knowledge of instruments, flow of operation), not motor subscales](mental-imagery-advantage-cognitive-gsop-subscales.md) — a narrower finding that bears on this claim

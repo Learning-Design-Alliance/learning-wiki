@@ -65,7 +65,7 @@ Writing prompts leverage the "generation effect": producing explanations and arg
 
 ## The evidence by question
 
-- *Does writing about content during instruction improve learning of that content, compared with instruction without the writing?* [Writing about content during instruction gives a small gain in achievement over conventional teaching](../claims/writing-to-learn-improves-understanding.md) [+S]
+- *Does writing about content during instruction improve learning of that content, compared with instruction without the writing?* [Writing about content during instruction gives a small average gain in achievement over conventional teaching, with a medium-sized difference in one two-class study](../claims/writing-to-learn-improves-understanding.md) [+S]
 - *Does the design of a writing prompt (cognitive and metacognitive prompts, a model entry, a stated purpose) change what learners write and learn, compared with an open invitation to write?* [Instructionally supported (prompted) journal writing outperforms unsupported journal writing on learning outcomes (Hedges's g = 0.78)](../claims/prompted-journal-writing-medium-large-effect.md) [+M]
 
 ## Related Elements

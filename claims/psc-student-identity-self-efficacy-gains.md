@@ -45,7 +45,7 @@ Evaluation of the PSC program comparing student participants to a control group 
 
 ## Related Claims
 
-- [Deeper engagement programmes over months to years measurably impact young people's STEM aspirations and related outcomes](deeper-programmes-measurable-aspiration-impacts.md) — the general claim this finding bears on, with the studies behind it
+- [One review cites evaluations in which engagement programmes lasting months to years were followed by gains in young people's STEM aspirations and related outcomes](deeper-programmes-measurable-aspiration-impacts.md) — the general claim this finding bears on, with the studies behind it
 - [Student researchers in ARiC projects produced recognised scientific discoveries, including 25 pulsars, hundreds of asteroids and a Trans-Neptunian object](aric-student-scientific-discoveries.md) — related
 - [The effects on math self-efficacy, math utility value and STEM vocational interest do not persist at the 6-month follow-up](srl-intervention-followup-nonpersistence-utility-interest.md) — reports the opposite
 - [STARS undergraduate research experiences produced statistically significant growth in astrophysics understanding and confidence, with effects amplified for URM and female students](stars-undergrad-research-gains.md) — related

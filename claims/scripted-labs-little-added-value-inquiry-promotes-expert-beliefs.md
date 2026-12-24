@@ -49,7 +49,7 @@ Background literature cited in the introduction, attributed to prior work (Wilco
 
 ## Related Claims
 - [Traditional introductory laboratory courses showed small decreases in expert-like attitudes about experimental physics from pre to post instruction](traditional-labs-e-class-decreases.md) — related
-- [Inquiry-based biology laboratory courses produce significantly higher learning gains than non-inquiry laboratory courses, with a mean effect size of 0.73 in controlled studies](inquiry-labs-significantly-higher-learning-gains.md) — related
+- [In controlled studies, inquiry-based biology laboratory courses show higher learning gains than non-inquiry courses, with a mean effect size of 0.73 across 40 assessments from the 10 studies with sufficient data](inquiry-labs-significantly-higher-learning-gains.md) — related
 - [Effect sizes for inquiry-based biology labs appear greatest in introductory courses and course-based research experiences, with the largest gains in disciplinary content knowledge](inquiry-lab-effect-sizes-greatest-introductory-research.md) — related
 - [Student preference for inquiry-based versus scripted laboratory exercises varies by exercise, with one exercise showing greater preference for scripted versions](scripted-lab-preference-exception-one-exercise.md) — related
 - [Leaving unexplained discrepancies in lab experiments for students to find ("secret objectives") is proposed as a bridge between inquiry labs and problem-based learning, because students then create the problem themselves](secret-objectives-bridge-pbl-inquiry.md) — related

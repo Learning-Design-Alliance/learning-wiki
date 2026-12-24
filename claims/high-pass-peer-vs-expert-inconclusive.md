@@ -46,7 +46,7 @@ Secondary outcome of the same single-blind RCT (74 peer-led, 58 expert-led). Exa
 
 ## Related Claims
 
-- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — the general claim this finding bears on, with the studies behind it
+- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, though one study favoured expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — the general claim this finding bears on, with the studies behind it
 - [Peer-led advanced resuscitation training achieves first-time OSCE Pass rates non-inferior to expert-led training among medical students](peer-led-resuscitation-osce-pass-non-inferior.md) — related
 - [Summative OSCE scores were numerically higher in the peer-led mock OSCE group but did not reach statistical significance](mock-osce-osce-performance-non-significant-trend.md) — related
 - [Medical students trained in a complex head and skull examination by teaching associates outperform instructor-led peer-trained controls immediately after training](ta-training-superior-immediate-clinical-skills.md) — related

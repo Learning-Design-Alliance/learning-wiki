@@ -45,7 +45,7 @@ The article attributes this to prior studies of PAR in introductory calculus (it
 
 ## Related Claims
 
-- [Students trained to give feedback wrote a higher percentage of comments with traits of high-quality feedback than untrained students, though no test of the difference is reported](feedback-guide-increases-spark-trait-presence.md) — the general claim this finding bears on, with the studies behind it
+- [Students given a guide and examples for writing feedback wrote a higher percentage of comments with traits of high-quality feedback than students without them](feedback-guide-increases-spark-trait-presence.md) — the general claim this finding bears on, with the studies behind it
 
 - [Students who accessed exemplar examination answers on the LMS achieved higher grades than those who did not](lms-exemplar-access-associated-with-higher-grades.md) — the general claim this finding bears on, with the studies behind it
 - [Instructor response to student input is the linchpin of the formative assessment cycle, yet is often not documented or consistently performed](instructor-response-linchpin-formative-assessment.md) — related

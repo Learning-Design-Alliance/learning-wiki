@@ -54,5 +54,5 @@ A randomized comparison of three training conditions for CBT for substance abuse
 - [Prior evidence indicates active training strategies are more effective than passive ones for therapist training](active-training-more-effective-than-passive-therapist-training.md) — a broader claim this one bears on
 - [The review literature indicates didactic methods and supervision alone are insufficient to change trainee behavior or improve client outcomes, motivating experiential supplements](didactic-training-insufficient-for-procedural-skill.md) — reports the opposite
 - [Therapist knowledge improves after training in an evidence-based practice](knowledge-improves-after-ebp-training.md) — related
-- [In a review of therapist training studies, training that addressed only the therapist improved rated skill in some studies but left trainees below proficiency](behavior-change-requires-all-sc-levels-active-learning.md) — related
+- [In a review of therapist training studies, training that addressed only therapist variables improved rated skill in some studies, but trainees often scored below proficiency](behavior-change-requires-all-sc-levels-active-learning.md) — related
 - [Web-centered training in CBT-E significantly increases therapist competence scores in both supported and independent forms](web-centered-training-increases-competence-scores.md) — related

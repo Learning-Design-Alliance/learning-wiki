@@ -49,7 +49,7 @@ Theoretical argument in a commentary: the authors argue that action helps when i
 
 ## Related Claims
 
-- [Movements that match the meaning of the words bring larger embodied vocabulary learning effects than movements that do not, in both between- and within-subject studies](movement-meaning-congruency-moderates-vocabulary-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Embodied vocabulary learning effects are larger for movements that match the meaning of the words than for movements that do not, in both between- and within-subject studies](movement-meaning-congruency-moderates-vocabulary-learning.md) — the general claim this finding bears on, with the studies behind it
 - [The Perform First Hypothesis proposes direct sensorimotor action early in expertise and observing, imagining, or abstract representations later](perform-first-hypothesis-zhang-2026.md) — related
 - [Successful seventh-grade co-invention teams spent a much larger share of their embodied making actions on model making and experimenting than the unsuccessful team](model-making-experimenting-share-successful-co-invention-teams.md) — related
 - [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — a narrower finding that bears on this claim

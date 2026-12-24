@@ -50,6 +50,6 @@ Comparative finding from the OLS analyses comparing participants to otherwise si
 ## Related Claims
 - [Chicago Connected eligibility was associated with higher fall 2020 engagement for high pre-pandemic GPA students but lower engagement for low pre-pandemic GPA students](chicago-connected-eligibility-heterogeneous-engagement-effects.md) — related
 - [Chicago Connected eligibility was associated with a slightly lower fall 2020 GPA in the full analytic sample, with no variation by pre-pandemic academic performance](chicago-connected-eligibility-lower-gpa-full-sample.md) — related
-- [Among eligible students, Chicago Connected participation increased remote learning engagement for high pre-pandemic GPA students but decreased it for low pre-pandemic GPA students](chicago-connected-participation-heterogeneous-engagement-effects.md) — related
+- [Among eligible students, Chicago Connected participation was associated with higher remote learning engagement for high pre-pandemic GPA students but lower engagement for low pre-pandemic GPA students](chicago-connected-participation-heterogeneous-engagement-effects.md) — related
 - [Chicago Connected participation was associated with higher fall 2020 and spring 2021 GPAs for high pre-pandemic GPA students and lower GPAs for low pre-pandemic GPA students](chicago-connected-participation-heterogeneous-gpa-effects.md) — related
 - [Achievement gaps between low-poverty and high-poverty elementary schools grew by .10–.20 SD, primarily during 2020–2021](covid-poverty-gap-grew-010-020-sd-elementary.md) — related

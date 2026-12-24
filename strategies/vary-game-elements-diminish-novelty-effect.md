@@ -40,7 +40,7 @@ The review's forward-looking design recommendation: because motivation declines 
 
 ## Claims
 
-- [In longitudinal studies, activity in gamified settings is high at first and drops once the novelty wears off](../claims/gamification-novelty-effect-short-term-gains.md) [+W]
+- [A review suggests that gamification can motivate students in the short term and lose its pull once the novelty wears off, though most of its studies reported higher motivation](../claims/gamification-novelty-effect-short-term-gains.md) [+W]
 - [Gamification strategies generally show a positive influence on students' motivation, but motivation can decline with long-term exposure](../claims/gamification-positive-motivation-declines-long-term.md) [+W]
 - [Complex gamified designs can reduce the novelty effect, sustaining motivation even with longer exposure](../claims/complex-gamified-designs-reduce-novelty-effect.md) [+W]
 

@@ -68,7 +68,7 @@ Survey items on the peer learning environment among 62 respondents, including th
 - [The MCQ-writing task engaged students in synthesising information from multiple sources](mcq-writing-multiple-source-synthesis.md) — related
 - [Students found PeerWise easy to use but did not perceive it as useful for enhancing learning](peerwise-easy-but-not-useful.md) — related
 - [Quality of written MSF feedback comments varies widely, with a substantial portion lacking actionable information and global judgements predominating](msf-written-comments-quality-varies-actionability-limited.md) — a broader claim this one bears on
-- [Students trained to give feedback wrote a higher percentage of comments with traits of high-quality feedback than untrained students, though no test of the difference is reported](feedback-guide-increases-spark-trait-presence.md) — related
+- [Students given a guide and examples for writing feedback wrote a higher percentage of comments with traits of high-quality feedback than students without them](feedback-guide-increases-spark-trait-presence.md) — related
 - [Coached peer review improves the specificity of reviewer comments and receivers' uptake of feedback](coached-peer-review-improves-comment-quality-and-uptake.md) — related
 - [In two online comparisons, a rubric changed what peer reviewers commented on (one study) and helped peer raters place writing in quality tiers, most for complex criteria (the other); the first study says the rubric restrained reflective thinking](rubrics-improve-peer-feedback-quality.md) — related
 - [The Trainer is expected to make peer comments more specific, criterion-referenced, and evidence-based](trainer-expected-improve-comment-quality.md) — related

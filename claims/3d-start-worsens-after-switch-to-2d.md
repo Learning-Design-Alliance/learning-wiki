@@ -63,7 +63,7 @@ For task 3 in the same study, technical errors improved for the 2D start group a
 
 
 ## Related Claims
-- [3D stereoscopic vision yields better laparoscopic task performance than 2D for novices on operative time, path length, and technical errors](3d-laparoscopy-better-performance-novices.md) — related
+- [Novices performed laparoscopic tasks faster and with fewer technical errors under 3D stereoscopic vision than under 2D, with shorter path lengths in two of three tasks](3d-laparoscopy-better-performance-novices.md) — related
 - [The performance decline after switching from 3D to 2D depends on task difficulty: the simple task showed no significant decline, complicated tasks did](switch-decline-depends-on-task-difficulty.md) — possibly the same claim (merge candidate)
 - [Repetition improved performance for the 2D start group across tasks, but the 3D start group did not improve and its technical errors worsened](repetition-improves-2d-start-not-3d-start.md) — related
 - [During the early phase of training, novices starting on 3D performed significantly better than 2D-start novices, especially on technical errors](early-phase-3d-start-advantage-technical-errors.md) — related

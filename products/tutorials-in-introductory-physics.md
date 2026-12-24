@@ -25,7 +25,7 @@ A University of Washington research-based introductory-physics curriculum of gui
 - **Computer-based interactive problem-solving tutorials for introductory physics**: Self-paced computer-based tutorials that "combine quantitative and conceptual problem solving" and provide "guidance and support for knowledge and skill acquisition". Each tutorial starts with an overarching quantitative problem divided into research-guided conceptual multiple-choice sub-problems whose distractors elicit common difficulties; incorrect responses direct students to video, audio or written help sessions, and reflection sub-problems follow the implementation phase. Tutorials were developed for introductory mechanics (kinematics, Newton's laws, work and energy, momentum) and electricity and magnetism (Coulomb's law, Gauss's law, potential, Faraday's law, Lenz's law), and can be used as a self-paced study tool. (Chandralekha Singh (2016))
 
 ### Claims
-- [All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations](../claims/tutorials-beat-traditional-recitations.md) [+M]
+- [All semesters using research-based Tutorials in recitation had higher learning gains than any semester with traditional recitations](../claims/tutorials-beat-traditional-recitations.md) [+M]
 - [In a small interview case study, introductory physics students who used interactive problem-solving tutorials scored approximately 85% on a paired transfer problem, outperforming students given a textbook-style solution (about 60%) or the relevant textbook section (less than 30%).](../claims/tutorial-group-outperforms-solution-and-textbook-aids-transfer.md) [+M]
 
 ## Related Products and Programmes

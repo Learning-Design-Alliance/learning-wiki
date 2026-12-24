@@ -26,7 +26,7 @@ Explain a few useful words, let students meet them in real reading, get them usi
 ## What this rests on
 
 - [Teaching vocabulary directly](../principles/explicit-instruction-vocabulary.md): a step-by-step plan, with changes for different learners.
-- [Mixing word study with reading](../principles/combine-intentional-and-incidental-vocabulary-learning.md): how to balance the two.
+- [Mixing word study with reading](../principles/combine-intentional-and-incidental-vocabulary-learning.md): how to balance the two in a second language.
 - [Word teaching and understanding](../claims/vocabulary-instruction-improves-comprehension.md): two reviews, of 37 and 36 studies.
 - [Words picked up from reading](../claims/incidental-vocabulary-exposure-limited.md): 20 experiments pooled, plus reviews of second-language learners.
 - [Spreading practice out](../claims/spaced-practice-improves-retention.md): several large reviews of memory studies.

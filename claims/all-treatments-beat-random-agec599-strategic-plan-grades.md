@@ -45,7 +45,7 @@ Linear regression of AGEC599 Strategic Plan (Project Part 2) group grades found 
 
 ## Related Claims
 
-- [A recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups.](no-difference-heterogeneous-vs-random-biology-lab.md) — the general claim this finding bears on, with the studies behind it
+- [In an undergraduate biology lab study, no reliable difference in performance was detected between maximally heterogeneous groups and randomly assigned groups](no-difference-heterogeneous-vs-random-biology-lab.md) — the general claim this finding bears on, with the studies behind it
 - [For the first AGEC599 strategic analysis project, only GPA-based group formation significantly outperformed random assignment](gpa-based-only-significant-agec599-strategic-analysis.md) — related
 - [In engineering and technology courses, small-group learning showed larger average gains over lecture in studies with self-selected or random groups than in those with ability groups, and with groups of three to five than with pairs](group-formation-and-size-moderate-small-group-effects.md) — a broader claim this one bears on
 - [On the AGEC501 regression project, math-ability-based and self-selected groups outperformed GPA-based groups, and self-selection outperformed math-ability-based formation](math-ability-self-selection-beat-gpa-groups-regression-project.md) — related

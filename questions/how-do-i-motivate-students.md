@@ -29,4 +29,4 @@ Find out what is holding each student back, then fix that: they think they can't
 - [Autonomy](../principles/autonomy.md): when choice helps and when it does not.
 - [Attempts to raise motivation](../claims/motivation-interventions-average-d-0-49.md): 74 reports pooled, about 38,000 people.
 - [Teachers and students getting on](../claims/teacher-student-relationships-improve-engagement.md): two reviews, of 99 and 119 studies.
-- [Praise](../claims/feedback-praise-reduces-learning.md): six experiments with children in fifth grade, and two reviews.
+- [Praise](../claims/feedback-praise-reduces-learning.md): six experiments with fifth graders, a review and a guide.

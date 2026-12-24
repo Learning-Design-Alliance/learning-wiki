@@ -50,4 +50,4 @@ Three-level meta-analysis of 162 effect sizes from 34 samples (N = 73,018) of lo
 - [Huang's meta-analysis of 39 independent samples reported average cross-lagged correlations between self-concept and achievement of roughly .19 to .27](huang-2011-meta-analysis-self-concept-achievement-correlations.md) — related
 - [Prior performance is a significantly stronger antecedent of subsequent self-efficacy than self-efficacy is of subsequent performance](performance-stronger-antecedent-than-self-efficacy.md) — related
 - [Prior academic self-concept significantly predicts later achievement after controlling for initial achievement (β = 0.08)](asc-predicts-later-achievement-meta-analysis.md) — related
-- [Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect](self-belief-constructs-stronger-reciprocity.md) — related
+- [Reciprocal motivation–achievement effects are stronger for self-belief constructs; no reliable motivation-to-achievement effect was detected for non-self-belief motivation taken together](self-belief-constructs-stronger-reciprocity.md) — related

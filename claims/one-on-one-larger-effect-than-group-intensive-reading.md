@@ -45,6 +45,6 @@ Exploratory intercept-only meta-regression by group size (Table 3: one-on-one co
 
 ## Related Claims
 
-- [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](tier2-moderators-not-significant.md) — the general claim this finding bears on, with the studies behind it
+- [No reliable difference in Tier 2 reading intervention effects was detected by intervention type, group size, grade level, implementer or hours, where there were enough studies to test them](tier2-moderators-not-significant.md) — the general claim this finding bears on, with the studies behind it
 - [Tier 2 type reading interventions produce a moderate positive effect (mean ES = 0.62) on not-standardized foundational reading skill measures in grades K-3](tier2-nonstandardized-foundational-skills-effect.md) — related
 - [Study-wise effect sizes of intensive early reading interventions show no statistically significant or meaningful heterogeneity](no-heterogeneity-intensive-early-reading-effects.md) — related

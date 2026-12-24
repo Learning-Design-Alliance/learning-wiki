@@ -64,6 +64,6 @@ Chi-square and pairwise tests on decision distributions for incorrect prediction
 
 - [In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect AI advice compared with open ChatGPT support alone](reflection-reduces-incorrect-ai-advice-acceptance.md) — the general claim this finding bears on, with the studies behind it
 - [Cognitive forcing functions did not improve overall human+AI team performance compared to simple explainable AI across all task instances](cognitive-forcing-no-overall-performance-gain.md) — related
-- [Cognitive forcing functions significantly reduced overreliance on AI compared to simple explainable AI approaches when AI predictions were incorrect](cognitive-forcing-reduces-overreliance-on-ai.md) — related
+- [When AI suggestions were wrong, cognitive forcing functions significantly reduced overreliance compared with simple explainable AI in identifying the main carbohydrate source, but not reliably in the overall decision](cognitive-forcing-reduces-overreliance-on-ai.md) — related
 - [The effectiveness of reflective AI-engagement mechanisms varies across users, depending on Need for Cognition, expertise, domain familiarity, and task difficulty](reflective-support-effects-vary-by-user.md) — a broader claim this one bears on
 - [Access to a generative-AI assistant raises task performance for both lower- and higher-education adults, with significantly larger gains for lower-education participants](ai-assistance-raises-task-performance-larger-gains-lower-education.md) — related

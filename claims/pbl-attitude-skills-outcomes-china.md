@@ -9,6 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: weak
 newest_evidence: 2014
+source_checked: 2026-12-24
 sources:
   - id: ding-xiaojie-2014
     resource: "https://doi.org/10.1038/srep05126"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Pooled odds ratios favouring PBL were significant for learning attitude (OR = 3.62), problem solved skill (OR = 4.80), self-directed learning skill (OR = 5.81) and collaborative skill (OR = 4.21). [→ Ding Xiaojie 2014](#ding-xiaojie-2014)
+`q3 i2` Pooled odds ratios favouring PBL were significant for learning attitude (OR = 3.62), problem solved skill (OR = 4.80) and self-directed learning skill (OR = 5.81); for collaborative skill no reliable difference was detected (OR = 4.21, 95% CI 0.96 to 18.45). [→ Ding Xiaojie 2014](#ding-xiaojie-2014)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Ding Xiaojie, Zhao Liping, Chu Haiyan, Tong Na, Ni Chunhui, Hu Zhibin, Zhang Zhe
 
 `q3 · i2` · `quant-synthesis · r2`
 
-Meta-analysis of questionnaire-survey outcomes from 3–6 studies per outcome (426–851 subjects). All four pooled odds ratios favoured PBL; the collaborative-skill interval (0.96–18.45) crosses 1 and heterogeneity was high for problem solved (I² = 82.6%) and collaborative skill (I² = 87.5%).
+Meta-analysis of questionnaire-survey outcomes from 3–6 studies per outcome (426–851 subjects: students at several levels, and rural doctors). All four pooled odds ratios favoured PBL; the collaborative-skill interval (0.96–18.45) crosses 1 and heterogeneity was high for problem solved (I² = 82.6%) and collaborative skill (I² = 87.5%).
 
 > "the pooled PBL effects were also significant (OR = 3.62, 95% CI = 2.40–5.16, Pheterogeneity = 0.444 for learning attitude; OR = 4.80, 95% CI = 2.01–11.46, Pheterogeneity < 0.001 for problem solved skill; OR = 5.81, 95% CI = 3.11–10.85, Pheterogeneity = 0.048 for self-directed learning skill; and OR = 4.21, 95% CI = 0.96–18.45, Pheterogeneity < 0.001 for collaborative skill)"
 

@@ -71,7 +71,7 @@ sources:
 # Cultural & Life Experiences Connections
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 74 claims (62 for, 12 mixed) · 70 studies (25 causal, 16 qualitative, 11 design, 6 review, 5 quant-synthesis, 5 theoretical, 2 associational), `q1`–`q4` · 5 of 70 report an effect size · 66 claims rest on one study
+> **Evidence** · 74 claims (62 for, 12 mixed) · 70 studies (25 causal, 16 qualitative, 11 design, 6 review, 5 quant-synthesis, 5 theoretical, 2 associational), `q1`–`q4` · 6 of 70 report an effect size · 66 claims rest on one study
 
 ## Conditional relationship
 
@@ -178,7 +178,7 @@ Learners, settings, goals and outcomes differ across these claims (K-2 children,
 
 - *Can learners connect a concept to their own field or practice when the course draws its examples from it?* [After a physics course built around life science examples, 9 of 15 interviewed students could give specific, physically correct examples linking physics to their interests](../claims/life-science-examples-increase-interest-and-relevance.md) [+W]
 - *What does it take for teachers to learn about learners' household practices?* [Teacher Researcher Difficulties Eased By Reflective Labs](../claims/teacher-researcher-difficulties-eased-by-reflective-labs.md) [+W]
-- *Do learners reason better, or with less effort, when a problem is set in a familiar context than in an unfamiliar or abstract one?* [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](../claims/primary-knowledge-framing-efficiency-motivation.md) [+W]
+- *Do learners reason better, or with less effort, when a problem is set in a familiar context than in an unfamiliar or abstract one?* [Students solved logic problems better when the content was food or animals than invented maths or grammar, and in two of three experiments they also reported more motivation and confidence and less cognitive load](../claims/primary-knowledge-framing-efficiency-motivation.md) [+W]
 - *Does treating learners' everyday words and experiences as a resource in class talk widen or deepen the discussion?* [In one lower-secondary genetics class, most of the everyday resources that students brought into talk came up in exchanges among several participants](../claims/positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) [+W]
 
 ## Further evidence, not yet read against this model
@@ -199,7 +199,7 @@ Read 2026-10-19 and moved into the model above: the gateway-mathematics, story-p
 - [Mathematically oriented PSMTs exhibit equiprobability and insensitivity-to-prior-probability biases](../claims/m-thinkers-equiprobability-insensitivity-biases.md) [+W]
 - [A bias-free experimental-probability subcategory (o**) emerged only in the die-rolling task](../claims/o-star-star-law-of-large-numbers.md) [+W]
 - [Some outcome-oriented PSMTs (types o and o*) predict single-trial outcomes, and type o* thinkers conflate causality with conditionality](../claims/outcome-oriented-causal-conception.md) [+W]
-- [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](../claims/primary-knowledge-framing-efficiency-motivation.md) [+W] — attached 2026-10-21 from Florence Lespiau (2019), which proposed "Frame practice of formal reasoning in evolutionary-salient primary knowledge contexts to motivate learners"; tests this page's relationship.
+- [Students solved logic problems better when the content was food or animals than invented maths or grammar, and in two of three experiments they also reported more motivation and confidence and less cognitive load](../claims/primary-knowledge-framing-efficiency-motivation.md) [+W] — attached 2026-10-21 from Florence Lespiau (2019), which proposed "Frame practice of formal reasoning in evolutionary-salient primary knowledge contexts to motivate learners"; tests this page's relationship.
 - [Experienced educators ranked experience-drawing and imagination questions highest and factual and technique questions lowest among eighteen literature study questions](../claims/expert-rankings-literature-study-questions.md) [+W] — attached 2026-10-24 from L. Z (1921), which proposed "Design literature study around sympathetic approach and imaginative picturing of the selection's experiences rather than technique and factual detail".
 - [In a kindergarten robot activity, replacing an imaginary school with photos of the children's own school immediately engaged every child](../claims/familiar-contexts-boost-engagement.md) [+W] — attached 2026-10-28 from Yanghee Kim et al. (2021), which proposed "Design robot-mediated collaboration with flexibility, friend-like communication, familiar tasks, and home languages".
 - [Students using an Android physics app with local cultural content gained more in diagrammatic and argumentative representation, taken together, than a control class](../claims/android-local-culture-media-improves-representation-competence.md) [+W] — attached 2026-11-01 from Liliarti et al. (2018), which proposed "Use local cultural artifacts familiar to students as the context for physics learning media"; tests this page's relationship.

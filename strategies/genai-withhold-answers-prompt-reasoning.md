@@ -41,7 +41,7 @@ In this RCT, all GPTs across conditions were given a common design feature: "All
 - [Neither GenAI intervention outperformed standard ChatGPT control on effort, domain-specific knowledge, or elaboration-based strategy use](../claims/genai-srl-interventions-no-advantage-over-control.md) [+W]
 - [GenAI-supported utility value reflection produced more favorable development of perceived utility value than GenAI-supported cognitive learning strategy prompting in secondary students](../claims/genai-utility-value-prompts-preserve-utility-value.md) [+W]
 - [Students who engaged more meaningfully with the GenAI tended to have more sustained interest than control students (exploratory)](../claims/meaningful-genai-engagement-sustained-interest.md) [+W]
-- [Reviews citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal](../claims/gpt4-access-harms-learning-after-withdrawal.md) [+W]
+- [Papers citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal](../claims/gpt4-access-harms-learning-after-withdrawal.md) [+W]
 - [Greater answer offloading during learning is associated with lower subsequent unaided performance (exploratory)](../claims/answer-offloading-associated-lower-unaided-performance-exploratory.md) [+W]
 
 ## Related Strategies

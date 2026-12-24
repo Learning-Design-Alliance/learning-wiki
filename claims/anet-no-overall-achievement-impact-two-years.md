@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "No reliable difference in state math or reading scores was detected after two years of a programme of interim assessments and data coaching (ANet), compared with schools using their districts' own assessments"
-description: "No reliable difference in state math or reading scores was detected after two years of a programme of interim assessments and data coaching (ANet), compared with schools using their districts' own assessments"
+title: "No reliable difference in state math or reading scores was detected after two years of a programme of interim assessments and data coaching (ANet), compared with schools that gave other interim assessments under ordinary district practice"
+description: "No reliable difference in state math or reading scores was detected after two years of a programme of interim assessments and data coaching (ANet), compared with schools that gave other interim assessments under ordinary district practice"
 id: anet-no-overall-achievement-impact-two-years
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: strong
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: west-et-al-2016
     resource: "https://eric.ed.gov/?id=ED565458"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# No reliable difference in state math or reading scores was detected after two years of a programme of interim assessments and data coaching (ANet), compared with schools using their districts' own assessments
+# No reliable difference in state math or reading scores was detected after two years of a programme of interim assessments and data coaching (ANet), compared with schools that gave other interim assessments under ordinary district practice
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i0` After two years, no reliable overall difference was detected in grades 3-8 state test scores in math (-0.04 SD, p = .300) or reading (-0.05 SD, p = .099), nor among schools that kept the programme for both years (0.00 SD and -0.01 SD). In grades 3-5 the effects were negative in both math (-0.09 SD) and reading (-0.07 SD), p < .05. [→ West et al. 2016](#west-et-al-2016)

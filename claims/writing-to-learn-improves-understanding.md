@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "Writing about content during instruction gives a small gain in achievement over conventional teaching"
+title: "Writing about content during instruction gives a small average gain in achievement over conventional teaching, with a medium-sized difference in one two-class study"
 status: review
 generated:
   by: claude/unspecified
@@ -30,11 +30,11 @@ sources:
     rigour: 1
 ---
 
-# Writing about content during instruction gives a small gain in achievement over conventional teaching
+# Writing about content during instruction gives a small average gain in achievement over conventional teaching, with a medium-sized difference in one two-class study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r1`, 1 quant-synthesis `r?` · `q2`–`q4` · `i2` medium
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Kayaalp et al. 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 Writing about to-be-learned material — rather than only reading or listening — deepens understanding by forcing learners to organize, elaborate, and articulate ideas in their own words. The claim concerns *understanding* (conceptual knowledge, transfer), not rote recall, and applies to writing as a learning activity during instruction — not to writing instruction aimed at improving composition skill, which is a distinct outcome.

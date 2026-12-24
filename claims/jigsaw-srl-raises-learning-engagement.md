@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: Table 2 
 
 ## Related Claims
 
-- [Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no baseline difference between groups](jigsaw-tutorial-academic-motivation-postintervention.md) — the general claim this finding bears on, with the studies behind it
+- [Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no statistically significant difference between the groups at baseline](jigsaw-tutorial-academic-motivation-postintervention.md) — the general claim this finding bears on, with the studies behind it
 - [Self-assessment and mutual-assessment scores of intervention-group students rose across three time points from pre-test to post-test during the three jigsaw teaching cycles](assessment-scores-increase-across-jigsaw-cycles.md) — related
 - [Nursing students taught with jigsaw teaching built into a self-regulated learning cycle rated their self-regulated learning ability higher than students taught by traditional lectures](jigsaw-srl-instruction-raises-srl-ability-nursing.md) — related
 - [Jigsaw-plus-SRL instruction raises nursing students' learning cooperation and information literacy relative to lecture teaching](jigsaw-srl-raises-cooperation-information-literacy.md) — related

@@ -101,7 +101,7 @@ College students read expository text with or without organizational signaling d
 - [Cognitive load reduction improves learning](cognitive-load-reduction-improves-learning.md) — the broader family of extraneous-load reductions
 - [Clear structure and presentation](../principles/clear-structure.md) — the design principle this claim underwrites
 - [Cognitive load theory](../theories/cognitive-load-theory.md) — the theoretical framework explaining why structure reduces extraneous load
-- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — possibly the same claim (merge candidate)
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered learners with high prior knowledge](signaling-improves-learning.md) — possibly the same claim (merge candidate)
 - [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) — related
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — related
 - [Segmenting Improves Multimedia Learning](segmenting-improves-multimedia-learning.md) — related

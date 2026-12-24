@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 review `r?` · `q3`
-> **Currency** · newest study 2019 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2019 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 Elaborative interrogation — prompting learners to answer "why is this true?" or "why does this make sense?" about factual statements — supports learning by connecting new material to prior knowledge.
 
@@ -52,7 +52,7 @@ Elaborative interrogation — prompting learners to answer "why is this true?" o
 
 `q3 i?` In a randomised experiment with 6th and 7th graders reading prose, generating "why" elaborations produced better memory for main ideas than underlining alone. [→ Seifert 1993](#seifert-1993)
 
-`q3 i?` In an experiment with 97 adults, a prompt-based elaborative interrogation variant (learners generate removed text segments in answer to prompts) produced no retention or transfer advantage over reading the complete text, while more than doubling study time. [→ Kühl and Bertrams 2019](#kuhl-and-bertrams-2019)
+`q3 i?` In an experiment with 97 adults, a prompt-based elaborative interrogation variant (learners generate removed text segments in answer to prompts) showed no reliable retention or transfer advantage over reading the complete text, while more than doubling study time. [→ Kühl and Bertrams 2019](#kuhl-and-bertrams-2019)
 
 ## Evidence
 
@@ -76,9 +76,9 @@ Seifert, T. L. (1993). Effects of elaborative interrogation with prose passages.
 
 Kühl, T., & Bertrams, A. (2019). Is Learning With Elaborative Interrogation Less Desirable When Learners Are Depleted? *Frontiers in Psychology, 10*, 707. [doi:10.3389/fpsyg.2019.00707](https://doi.org/10.3389/fpsyg.2019.00707)
 
-`q3 · peer-reviewed randomised experiment, 2 × 2 between-subjects` · `i? · null result, no effect size reported for learning condition: no effect on retention, F(1, 91) = 0.44, p = 0.51, or on transfer, F(1, 91) = 0.20, p = 0.66` · `n=97 participants` · `causal · r2`
+`q3 · peer-reviewed randomised experiment, 2 × 2 between-subjects` · `i? · not significant, no effect size reported for learning condition: no reliable difference on retention, F(1, 91) = 0.44, p = 0.51, or on transfer, F(1, 91) = 0.20, p = 0.66` · `n=97 participants` · `causal · r2`
 
-97 participants were randomly assigned by ego depletion (yes or no) and learning condition. In the elaborative interrogation condition some segments of a text about how planes fly were removed and replaced with prompts asking for that information. The control group read the complete text with no prompts. ANCOVAs found no effect of learning condition on retention or transfer. Learners given prompts reported more mental effort and spent far longer with the material (about 360–390 s against 118–130 s). This operationalisation (generating missing text) differs from the classic "why is this true?" prompt, so it qualifies the claim rather than refuting it. The full text was read.
+97 participants were randomly assigned by ego depletion (yes or no) and learning condition. In the elaborative interrogation condition some segments of a text about how planes fly were removed and replaced with prompts asking for that information. The control group read the complete text with no prompts. ANCOVAs detected no reliable difference between the learning conditions on retention or transfer. Learners given prompts reported more mental effort and spent far longer with the material (about 360–390 s against 118–130 s). This operationalisation (generating missing text) differs from the classic "why is this true?" prompt, so it qualifies the claim rather than refuting it. The full text was read.
 
 ## Studies bearing on this claim
 

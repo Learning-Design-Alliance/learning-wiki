@@ -11,7 +11,7 @@ Not in the way most people mean. People do [have preferences about how they stud
 
 ## What to do
 
-- **Skip the quiz.** Don't sort people into types or make a separate version of a lesson for each. With no gain to show for it, researchers advise [not spending much teaching time on it](../claims/learning-styles-problematic-for-di.md).
+- **Skip the quiz.** Don't sort people into types or make a separate version of a lesson for each. With no gain to show for it, one researcher advises [not spending much teaching time on it](../claims/learning-styles-problematic-for-di.md).
 - **Let the content choose the format.** Use [diagrams to teach geometry and words to teach writing](../claims/learning-styles-matching-does-not-improve-learning.md), for everyone.
 - **Put a useful picture with the text.** Across 39 experiments, adding relevant graphics [helped readers understand a little better](../claims/dual-coding-improves-learning.md), from primary pupils to adults.
 - **Be ready to explain a second way.** When medical students learned to place a drip, [half needed more than one kind of teaching](../claims/half-students-needed-multiple-instructional-styles.md) to succeed.

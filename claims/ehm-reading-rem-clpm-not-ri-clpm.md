@@ -58,6 +58,6 @@ The review reports, citing Ehm et al. (2019), that RI-CLPMs showed no statistica
 - [Prior academic self-concept significantly predicts later achievement after controlling for initial achievement (β = 0.08)](asc-predicts-later-achievement-meta-analysis.md) — related
 - [Estimated persistent effects of a kindergarten math boost on grade 3 achievement are dramatically smaller in RI-CLPM/ST-CLPM models (.06 or below) than in CLPM estimates](kindergarten-math-boost-persistent-effects-model-dependent.md) — related
 - [Longitudinal studies of the anxiety–achievement direction yield mixed evidence: one bidirectional, one achievement-to-anxiety only](reading-anxiety-longitudinal-direction-mixed.md) — related
-- [Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect](self-belief-constructs-stronger-reciprocity.md) — related
+- [Reciprocal motivation–achievement effects are stronger for self-belief constructs; no reliable motivation-to-achievement effect was detected for non-self-belief motivation taken together](self-belief-constructs-stronger-reciprocity.md) — related
 - [Reading anxiety and reading achievement showed a bidirectional longitudinal association across first and second grade (Ramirez et al., 2019)](bidirectional-reading-anxiety-achievement-association-ramirez-2019.md) — related
 - [Reciprocal effects between math self-concept and math achievement over five secondary school years (REM)](reciprocal-effects-msc-achievement-german-secondary.md) — related

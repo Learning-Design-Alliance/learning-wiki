@@ -64,7 +64,7 @@ Second-hand attribution: the paper cites Miller et al. 2019, Petersen et al. 201
 
 
 ## Related Claims
-- [GRE score gaps by race, gender, and citizenship, combined with cutoff use, select against underrepresented groups in physics admissions](gre-cutoffs-select-against-underrepresented-groups.md) — possibly the same claim (merge candidate)
+- [GRE score gaps by race, gender, and citizenship, combined with cutoff use, can select against underrepresented groups in physics admissions](gre-cutoffs-select-against-underrepresented-groups.md) — possibly the same claim (merge candidate)
 - [GRE Verbal scores show no relationship with physics PhD completion in any model](gre-verbal-no-completion-relationship.md) — a narrower finding that bears on this claim
 - [GRE Physics Subject Test scores are not associated with physics PhD completion in any model studied](gre-physics-no-completion-prediction.md) — a narrower finding that bears on this claim
 - [GRE subtest scores do not predict graduating with a Ph.D. among biomedical graduate students after controlling for other admissions criteria](gre-no-predict-phd-completion.md) — related

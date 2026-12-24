@@ -45,7 +45,7 @@ Randomised controlled trial: 81 students who consented to videotaping (32 contro
 
 ## Related Claims
 
-- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — the general claim this finding bears on, with the studies behind it
+- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, though one study favoured expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — the general claim this finding bears on, with the studies behind it
 - [Teaching-associate and instructor-led training produce no significant difference in Global Rating Scale communication and interaction scores](grs-communication-no-group-difference.md) — related
 - [The teaching-associate advantage in head and skull examination skills persists at 4 months on a summative OSCE with a small-to-moderate effect size](ta-training-long-term-retention-4-months.md) — related
 - [Summative OSCE scores were numerically higher in the peer-led mock OSCE group but did not reach statistical significance](mock-osce-osce-performance-non-significant-trend.md) — related

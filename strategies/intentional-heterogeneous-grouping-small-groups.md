@@ -44,7 +44,7 @@ The essay recommends instructor-assigned heterogeneous grouping using beginning-
 
 - [Resistance can be reduced when instructors communicate the purpose of group work, and evidence-based explanations of its importance increased student participation and perceived value.](../claims/communicating-purpose-reduces-resistance.md) [+W]
 - [Group work implementation increases average student performance compared with lecture alone in undergraduate biology classrooms.](../claims/group-work-increases-average-performance-biology.md) [+M]
-- [A recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups.](../claims/no-difference-heterogeneous-vs-random-biology-lab.md) [~W]
+- [In an undergraduate biology lab study, no reliable difference in performance was detected between maximally heterogeneous groups and randomly assigned groups](../claims/no-difference-heterogeneous-vs-random-biology-lab.md) [~W]
 - [The Ringelmann effect describes declining average contribution as group size increases, with large groups of five or more often dividing work into subtasks and reducing motivation and collaboration.](../claims/ringelmann-effect-group-size-contribution-declines.md) [+W]
 - [A dynamic skill-weighted matching algorithm achieves higher percentage of skills fulfilled than manual and random assignment across both evaluated semesters](../claims/dynamic-skill-matching-higher-skill-coverage.md) [-W]
 - [50% of neurodivergent students report some discomfort with semester-long teams compared to 22% of neurotypical students](../claims/nd-semester-long-team-discomfort.md) [+W]

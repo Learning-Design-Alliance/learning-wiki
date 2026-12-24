@@ -70,7 +70,7 @@ In the full model with end-of-year test performance and teacher-rated grade as o
 
 ## Related Claims
 
-- [Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect](self-belief-constructs-stronger-reciprocity.md) — the general claim this finding bears on, with the studies behind it
+- [Reciprocal motivation–achievement effects are stronger for self-belief constructs; no reliable motivation-to-achievement effect was detected for non-self-belief motivation taken together](self-belief-constructs-stronger-reciprocity.md) — the general claim this finding bears on, with the studies behind it
 - [Co-teaching does not differ from solo teaching in the development of students' mathematics self-concept and interest](co-teaching-no-motivation-development-benefit.md) — related
 - [Co-teaching predicts better teacher-rated mathematics grades at year end, but not test performance](co-teaching-predicts-teacher-rated-grades-not-test.md) — related
 - [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — reports the opposite

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students provided with diagrams performed significantly worse than prompted and no-support students on two electrostatics quiz problems, with large effect sizes
-description: Students provided with diagrams performed significantly worse than prompted and no-support students on two electrostatics quiz problems, with large effect sizes
+title: "Students provided with diagrams performed significantly worse than prompted and no-support students on two electrostatics quiz problems"
+description: "Students provided with diagrams performed significantly worse than prompted and no-support students on two electrostatics quiz problems"
 id: provided-diagrams-worse-electrostatics-quizzes
 aliases: [given-diagram-worse-initial-final-conditions-problems]
 status: review
@@ -10,6 +10,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: alexandru-maries-and-chandralekha-singh-2018
     resource: "https://doi.org/10.1103/PhysRevPhysEducRes.14.010114"
@@ -29,7 +30,7 @@ sources:
     rigour: 1
   - id: alex-maries-and-chandralekha-singh-2016
     resource: "https://doi.org/10.48550/arXiv.1601.04357"
-    title: "Alex Maries and Chandralekha Singh. (2016). Should Students be Provided Diagrams or Asked to Draw Them While Solving Introductory Physics Problems?. Originally published 2010. [doi:10.48550/arXiv.1601.04357](https://doi.org/10.48550/arXiv.1601.04357)"
+    title: "Alex Maries and Chandralekha Singh. (2016). Should Students be Provided Diagrams or Asked to Draw Them While Solving Introductory Physics Problems?. [doi:10.48550/arXiv.1601.04357](https://doi.org/10.48550/arXiv.1601.04357)"
     author: Alex Maries and Chandralekha Singh
     q: 3
     i: "?"
@@ -37,11 +38,11 @@ sources:
     rigour: 1
 ---
 
-# Students provided with diagrams performed significantly worse than prompted and no-support students on two electrostatics quiz problems, with large effect sizes
+# Students provided with diagrams performed significantly worse than prompted and no-support students on two electrostatics quiz problems
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 2 causal `r1`–`r2` · `q3` · `i2`–`i3`
-> **Currency** · newest study 2018 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 > **Design limits** · Alexandru Maries and Chandralekha Singh 2018: groups were assigned but students were analysed as independent · Alexandru Maries and Chandralekha Singh 2018 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-18)
 
 ## Subclaims
@@ -75,7 +76,7 @@ Same study 1 quiz data: on problem 2 the DO group averaged 6.4 out of 10 versus 
 
 ### Alex Maries and Chandralekha Singh 2016
 
-Alex Maries and Chandralekha Singh. (2016). Should Students be Provided Diagrams or Asked to Draw Them While Solving Introductory Physics Problems?. Originally published 2010. [doi:10.48550/arXiv.1601.04357](https://doi.org/10.48550/arXiv.1601.04357)
+Alex Maries and Chandralekha Singh. (2016). Should Students be Provided Diagrams or Asked to Draw Them While Solving Introductory Physics Problems?. [doi:10.48550/arXiv.1601.04357](https://doi.org/10.48550/arXiv.1601.04357)
 
 `q3 · i?` · `causal · r1`
 

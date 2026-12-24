@@ -47,5 +47,5 @@ Problems in the article itself, found on checking this page against it: The pool
 ## Related Claims
 - [Studies of AI-driven chatbots reported larger pooled effects on student science performance than studies of rule-based chatbots, of which there were only two](ai-driven-chatbots-larger-effect-than-rule-based.md) — related
 - [Gen-AI has a moderate positive overall effect on students' higher-order thinking (g = 0.609) across 29 experimental and quasi-experimental studies](genai-moderate-positive-effect-hot.md) — related
-- [GenAI-assisted education produces significantly higher learning motivation than non-GenAI approaches (g = 0.81)](genai-learning-motivation-g081.md) — related
+- [Two meta-analyses find higher learning motivation with GenAI-assisted education than without it (g = 0.76 and 0.81)](genai-learning-motivation-g081.md) — related
 - [MIT-based instruction shows a large overall positive effect on students' academic achievement in a meta-analysis of 75 Turkish experimental theses and dissertations](mit-instruction-large-overall-effect-achievement.md) — a broader claim this one bears on

@@ -20,7 +20,7 @@ Neither wins outright; much depends on how much guidance students get. Leaving s
 ## When this may not hold
 
 - Very young children may need more explaining. In one trial, 4- and 5-year-olds [learned more about sinking and floating from clear teaching](../claims/enhanced-discovery-beats-other-instruction.md) than from supported discovery.
-- Students who already know the topic [probably need less guidance](../principles/inquiry-based-learning.md), but this has not been tested in science investigations.
+- Students who already know the topic [probably need less guidance](../principles/inquiry-based-learning.md), but we found no test of this in science investigations.
 - What lasts is less clear. One ten-week study found direct teaching was [neither needed nor enough](../claims/direct-instruction-advantages-vanish-long-term.md) for students to learn and keep the skill of planning a fair test.
 
 ## What this rests on

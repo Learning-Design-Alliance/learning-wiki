@@ -68,7 +68,7 @@ Same theme: 'The students miss social contact with their fellow students, as the
 
 ## Related Claims
 
-- [Over half of surveyed students in summer 2020 remote introductory physics and astronomy courses report rarely or never feeling connected with classmates during lecture](remote-physics-reduced-social-connection.md) — the general claim this finding bears on, with the studies behind it
+- [Over half of surveyed students in summer 2020 remote physics and astronomy courses report rarely or never feeling connected with classmates during lecture](remote-physics-reduced-social-connection.md) — the general claim this finding bears on, with the studies behind it
 - [Lack of interpersonal engagement, interaction and collaboration, plus reduced social contact and isolation (45%), negatively impacted many students' online learning experience](lost-interaction-community-lockdown.md) — related
 - [Students report mixed social perceptions of DPBL, with some feeling isolated and others valuing the focused learning environment](dpbl-mixed-social-perceptions-isolation-focus.md) — related
 - [Relying on the student-tutor relationship alone is judged sufficient but not advisable in online research supervision: students need contact with peers, which virtual communities make easier, to counter loneliness](virtual-communities-counter-supervision-isolation.md) — related

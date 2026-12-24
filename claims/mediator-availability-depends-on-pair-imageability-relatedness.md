@@ -45,6 +45,6 @@ Normative rating study with 31 admission-interview subjects rating the 40 pairs,
 
 
 ## Related Claims
-- [Imagery instructions substantially improve paired-associate recall of common concrete nouns relative to standard instructions](imagery-instructions-improve-paired-associate-recall.md) — related
+- [Students recalled more pairs of common concrete nouns under imagery instructions than under standard instructions](imagery-instructions-improve-paired-associate-recall.md) — related
 - [Imagery instructions selectively increase the effectiveness of imaginal mediators but not of other mediator types](imagery-instructions-selectively-increase-imaginal-effectiveness.md) — related
 - [Imaginal mediators are more effective than verbal mediators, and all elaborative mediator types outrank repetition, which outranks no mediator](imaginal-mediators-more-effective-than-verbal.md) — related

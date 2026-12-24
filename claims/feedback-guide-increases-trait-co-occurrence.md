@@ -48,5 +48,5 @@ Co-occurrence analysis of coded comments from both groups, shown in Fig. 8. A ch
 ## Related Claims
 - [Even with the guide, few comments displayed all five S.P.A.R.K. traits, showing limited comprehensive feedback ability](comprehensive-feedback-remains-limited.md) — related
 - [An instructional guide and examples led peer reviewers to write longer feedback comments, with a small effect size](feedback-guide-increases-comment-length.md) — related
-- [Students trained to give feedback wrote a higher percentage of comments with traits of high-quality feedback than untrained students, though no test of the difference is reported](feedback-guide-increases-spark-trait-presence.md) — related
+- [Students given a guide and examples for writing feedback wrote a higher percentage of comments with traits of high-quality feedback than students without them](feedback-guide-increases-spark-trait-presence.md) — related
 - [Specific feedback was the most common trait and actionable feedback the least common in both trained and untrained groups](specific-most-actionable-least-trait.md) — related

@@ -45,7 +45,7 @@ Quasi-experimental post-test comparison of EG1 (writing poems, N = 11, mean rank
 
 ## Related Claims
 
-- [Writing about content during instruction gives a small gain in achievement over conventional teaching](writing-to-learn-improves-understanding.md) — the general claim this finding bears on, with the studies behind it
+- [Writing about content during instruction gives a small average gain in achievement over conventional teaching, with a medium-sized difference in one two-class study](writing-to-learn-improves-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [Writing-to-learn activities were implemented over four weeks within a seven-week study plan with identical teaching across groups](four-week-writing-implementation-plan.md) — related
 - [Keeping a journal as a writing-to-learn activity showed no statistically significant achievement difference from conventional instruction](journal-keeping-no-achievement-effect.md) — related
 - [The three groups did not differ in prior achievement before the Force and Motion intervention](pretest-homogeneity-writing-groups.md) — related

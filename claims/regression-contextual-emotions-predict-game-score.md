@@ -49,7 +49,7 @@ Linear regression on the CRYSTAL ISLAND study data using emotion-difference cova
 
 ## Related Claims
 
-- [Negative activating academic emotions (confusion, anxiety, anger) can positively affect learning in some observational and intervention contexts](negative-academic-emotions-sometimes-improve-learning.md) — the general claim this finding bears on, with the studies behind it
+- [One review reports that negative activating academic emotions (anxiety, anger, confusion) went with better learning in a few small studies](negative-academic-emotions-sometimes-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Adding contextualized emotion features to a worksheet-submission baseline model significantly improved prediction of overall game score](emotion-features-improve-over-baseline-model.md) — possibly the same claim (merge candidate)
 - [Students experienced less confusion after positive scan results than after negative scan results](less-confusion-after-positive-scan.md) — related
 - [No significant correlations between contextual emotion differences and overall game score after Holm-Bonferroni correction](no-significant-emotion-game-score-correlations.md) — related

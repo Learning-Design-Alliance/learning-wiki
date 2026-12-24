@@ -80,7 +80,7 @@ Null moderator analyses within the meta-analysis: intervention duration and moti
 
 ## Related Claims
 
-- [GenAI-assisted education produces significantly higher learning motivation than non-GenAI approaches (g = 0.81)](genai-learning-motivation-g081.md) — the general claim this finding bears on, with the studies behind it
+- [Two meta-analyses find higher learning motivation with GenAI-assisted education than without it (g = 0.76 and 0.81)](genai-learning-motivation-g081.md) — the general claim this finding bears on, with the studies behind it
 - [GenAI used on mobile devices shows a larger motivational effect than GenAI used on computers (exploratory)](genai-motivation-effect-larger-mobile-devices.md) — related
 - [The motivational effect of GenAI is larger in higher education than in primary and secondary education (exploratory)](genai-motivation-effect-larger-university-than-school.md) — related
 - [GenAI's motivational effect varies by subject domain, largest for language learning and smallest for science (exploratory)](genai-motivation-effect-varies-subject-domain-language-largest.md) — related

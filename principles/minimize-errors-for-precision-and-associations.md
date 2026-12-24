@@ -140,7 +140,7 @@ Learners, tasks and outcomes differ across these claims (pigeons, students with 
 - *For associations and recall items, does an error help or hurt once the correct answer follows it, and must it be corrected at once?* [Feedback Enhances Retrieval Practice](../claims/feedback-enhances-retrieval-practice.md) [+S]
 - *Does practice that invites or includes errors lead to better later performance than practice that avoids them?* [Both errorful learning methods (self- and other-generated invalid designs) improve near transfer of experimental design principles more than errorless practice, and self-generated deliberate errors yield the best near transfer](../claims/deliberate-erring-improves-near-transfer-experimental-design.md) [~M]
 - *Does practice arranged to keep errors rare still teach the skill or the association?* [Near-errorless learning: participants acquiring procedural knowledge under accuracy instructions learned despite minimizing response errors](../claims/response-errors-not-needed-procedural-learning.md) [+W]
-- *Does giving learners a mediator, such as an image or keyword, to link two items improve recall of the pair?* [Imagery instructions substantially improve paired-associate recall of common concrete nouns relative to standard instructions](../claims/imagery-instructions-improve-paired-associate-recall.md) [+M]
+- *Does giving learners a mediator, such as an image or keyword, to link two items improve recall of the pair?* [Students recalled more pairs of common concrete nouns under imagery instructions than under standard instructions](../claims/imagery-instructions-improve-paired-associate-recall.md) [+M]
 
 ## Further evidence, not yet read against this model
 

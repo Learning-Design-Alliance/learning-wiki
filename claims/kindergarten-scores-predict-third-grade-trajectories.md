@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 recheck_by: 2029
 sources:
   - id: megan-kuhfeld-2026
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Of students scoring in the bottom fifth at the start of kindergarten, 13.9% reached third-grade proficiency in reading and 10.3% in math; of those in the bottom fifth at the end of first grade, 2.5% and 2.1% did. [→ Megan Kuhfeld 2026](#megan-kuhfeld-2026)

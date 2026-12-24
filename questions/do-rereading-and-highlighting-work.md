@@ -21,7 +21,7 @@ Only a little, and testing yourself works better. A large review of ten study me
 
 - Highlighting helped college students but [did not reliably help school pupils](../claims/annotating-improves-learning.md).
 - If the test is minutes away, [reading again can beat testing yourself](../claims/retrieval-practice-improves-retention.md).
-- Plenty of good students reread. In one college survey, those who did [had slightly higher grades, other habits being equal](../claims/rereading-endorsement-related-to-gpa.md). That does not show the rereading caused them.
+- In one college survey, students who reread [had slightly higher grades, other habits being equal](../claims/rereading-endorsement-related-to-gpa.md). That does not show the rereading caused them.
 
 ## What this rests on
 

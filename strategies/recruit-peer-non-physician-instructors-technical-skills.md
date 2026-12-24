@@ -41,7 +41,7 @@ Based on the majority of reviewed controlled studies showing basic practical ski
 
 ## Claims
 
-- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization](../claims/peer-and-non-physician-instructors-equally-effective.md) [+W]
+- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, though one study favoured expert teaching of bladder catheterization](../claims/peer-and-non-physician-instructors-equally-effective.md) [+W]
 - [Peer-to-peer ultrasound teaching achieves learning outcomes comparable to faculty-led instruction when students have pre-existing anatomical knowledge](../claims/peer-tutors-comparable-outcomes-ultrasound.md) [+W]
 
 ## Related Strategies

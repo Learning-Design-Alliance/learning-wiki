@@ -7,14 +7,14 @@ group: Training at work and for teachers
 
 ## The short answer
 
-The best-supported approach is coaching: someone watches a teacher teach, gives feedback, and repeats. Across 43 studies, coaching [clearly improved teaching](../claims/coaching-pooled-instruction-effect-0-49-sd.md) on average. Gains in [pupils' test scores](../claims/coaching-pooled-achievement-effect-0-18-sd.md) were real but much smaller. Beyond a certain point, more hours do not seem to help, and studies disagree about how much coaching adds to a workshop.
+Coaching has good evidence behind it: someone watches a teacher teach, gives feedback, and repeats. Across 43 studies, coaching [clearly improved teaching](../claims/coaching-pooled-instruction-effect-0-49-sd.md) on average. Gains in [pupils' test scores](../claims/coaching-pooled-achievement-effect-0-18-sd.md) were real but much smaller. Beyond a certain point, more hours do not seem to help, and studies disagree about how much coaching adds to a workshop.
 
 ## What to do
 
 - Pick one thing to change that you could see in a lesson, such as waiting longer after a question. Then run [short cycles](../patterns/professional-development.md) of planning, teaching, and talking it over.
 - Give teachers the lesson materials and train them to use those. Training about [using classroom materials](../claims/pd-focus-on-using-curriculum-materials-larger-effects.md) went with better pupil results in a review of maths and science programmes.
 - Combine group sessions with coaching. Programmes that did [both](../claims/coaching-complementary-elements-moderators.md) tended to change teaching more.
-- Bring teachers from the same school together, and hold follow-up meetings to solve problems. Both [went with better pupil results](../claims/pd-format-moderators-meetings-collaboration-summer-online.md).
+- Bring teachers from the same school together, and hold follow-up meetings to solve problems. In the same review, both [went with better pupil results](../claims/pd-format-moderators-meetings-collaboration-summer-online.md).
 - Spend hours carefully. In a trial in 107 schools, [eight rounds of coaching in a year](../claims/coaching-dosage-null-effect.md) did no better than five. The eight were squeezed into the same year, so each was shorter.
 
 ## When this may not hold

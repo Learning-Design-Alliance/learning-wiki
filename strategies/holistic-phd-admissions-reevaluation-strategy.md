@@ -38,7 +38,7 @@ The article recommends that physics communities reevaluate admissions criteria s
 
 ## Claims
 
-- [GRE score gaps by race, gender, and citizenship, combined with cutoff use, select against underrepresented groups in physics admissions](../claims/gre-cutoffs-select-against-underrepresented-groups.md) [+M]
+- [GRE score gaps by race, gender, and citizenship, combined with cutoff use, can select against underrepresented groups in physics admissions](../claims/gre-cutoffs-select-against-underrepresented-groups.md) [+M]
 - [GRE Physics Subject Test scores are not associated with physics PhD completion in any model studied](../claims/gre-physics-no-completion-prediction.md) [+M]
 - [GRE Quantitative scores predict physics PhD completion in only two of four models, with small practical significance](../claims/gre-quantitative-weak-limited-prediction.md) [+M]
 - [GRE Verbal scores show no relationship with physics PhD completion in any model](../claims/gre-verbal-no-completion-relationship.md) [+M]

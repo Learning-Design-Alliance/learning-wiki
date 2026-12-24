@@ -77,7 +77,7 @@ In a MOOC writing course, the study compared students given "guided rubric" trai
 
 - [Coached peer review improves the specificity of reviewer comments and receivers' uptake of feedback](coached-peer-review-improves-comment-quality-and-uptake.md) — the general claim this finding bears on, with the studies behind it
 
-- [Students trained to give feedback wrote a higher percentage of comments with traits of high-quality feedback than untrained students, though no test of the difference is reported](feedback-guide-increases-spark-trait-presence.md) — the general claim this finding bears on, with the studies behind it
+- [Students given a guide and examples for writing feedback wrote a higher percentage of comments with traits of high-quality feedback than students without them](feedback-guide-increases-spark-trait-presence.md) — the general claim this finding bears on, with the studies behind it
 
 - [Raters differed significantly in severity/leniency in the MFRM analysis](raters-differed-severity-mfrm.md) — the general claim this finding bears on, with the studies behind it
 

@@ -48,7 +48,7 @@ The article reports research finding that underrepresented minoritized faculty r
 - [States banning race-conscious admissions saw declines in underrepresented minoritized medical school enrollment while control states saw increases](admissions-bans-reduce-urm-medical-enrollment.md) — related
 - [CBA and HA implementation is associated with increased diversity of admitted students](cba-ha-increased-diversity.md) — related
 - [PBPM pathways admit a substantially higher proportion of underrepresented-in-medicine students than the broader matriculant cohort](pbpm-pathways-increase-urim-representation.md) — related
-- [GRE score gaps by race, gender, and citizenship, combined with cutoff use, select against underrepresented groups in physics admissions](gre-cutoffs-select-against-underrepresented-groups.md) — related
+- [GRE score gaps by race, gender, and citizenship, combined with cutoff use, can select against underrepresented groups in physics admissions](gre-cutoffs-select-against-underrepresented-groups.md) — related
 - [The authors interpret their modeling results as evidence that rubric-based holistic review could make physics graduate admissions more equitable](rubric-holistic-review-could-increase-equity.md) — related
 - [Selecting a cohort using Casper-weighted admission scores produced no statistically significant demographic differences from the actually admitted cohort, with about 46% overlap](casper-weighted-selection-no-significant-diversity-change.md) — related
 - [Traditional graduate admissions measures, particularly the GRE and Physics GRE, disproportionately exclude underrepresented groups and are poor predictors of PhD completion](gre-pgre-exclude-urm-poor-predictors.md) — related

@@ -7,7 +7,7 @@ group: Working together
 
 ## The short answer
 
-Yes. Across 65 studies of school tutoring programmes, the pupils who were tutored did better on tests, and [the pupils doing the tutoring learned too](../claims/peer-tutoring-improves-achievement.md). In maths, 50 studies point the same way, though the average gain is small. Simply pairing pupils up can help too, but [well-organised programmes, with set roles and steps, did better](../claims/structured-peer-tutoring-outperforms-unstructured.md).
+Yes. Across 65 studies of school tutoring programmes, the pupils who were tutored did better on tests, and [the pupils doing the tutoring learned too](../claims/peer-tutoring-improves-achievement.md). In maths, a review of 50 studies points the same way, though the average gain is small. Simply pairing pupils up can help too, but [well-organised programmes, with set roles and steps, did better](../claims/structured-peer-tutoring-outperforms-unstructured.md).
 
 ## What to do
 

@@ -45,7 +45,7 @@ Same ANCOVA on posttest scores as the labeling finding: color coding showed no s
 
 ## Related Claims
 
-- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered learners with high prior knowledge](signaling-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Labeling improves undergraduates' learning about posterior probability from a text-and-table lesson](labeling-improves-posterior-probability-learning.md) — related
 - [Labeling increases visual attention to labeled table cells, but color coding does not increase attention to color-coded cells](labeling-increases-attention-labeled-cells.md) — related
 - [Labeling increases time spent with the lesson, but color coding does not](labeling-increases-time-with-lesson.md) — related

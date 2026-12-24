@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Imagery instructions substantially improve paired-associate recall of common concrete nouns relative to standard instructions
-description: Imagery instructions substantially improve paired-associate recall of common concrete nouns relative to standard instructions
+title: "Students recalled more pairs of common concrete nouns under imagery instructions than under standard instructions"
+description: "Students recalled more pairs of common concrete nouns under imagery instructions than under standard instructions"
 id: imagery-instructions-improve-paired-associate-recall
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 1998
+source_checked: 2026-12-24
 sources:
   - id: richardson-1998
     resource: "https://doi.org/10.3758/bf03208837"
@@ -20,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# Imagery instructions substantially improve paired-associate recall of common concrete nouns relative to standard instructions
+# Students recalled more pairs of common concrete nouns under imagery instructions than under standard instructions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 1998 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1998 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Subjects recalled 73.8% of pairs learned under imagery instructions versus 56.5% under standard instructions, a highly significant difference. [→ Richardson 1998](#richardson-1998)
@@ -37,7 +38,7 @@ Richardson, J. T. E. (1998). The availability and effectiveness of reported medi
 
 `q3 · i?` · `causal · r1`
 
-Classroom experiment with 515 first-year undergraduates learning two 20-pair lists of common concrete nouns, within-subjects manipulation of instructions (standard vs. imagery). The article reports "73.8%" recall under imagery instructions versus 56.5% under standard instructions, min F'(1,84) = 118.24, p < .001.
+Classroom experiment with 515 first-year undergraduates learning two 30-pair lists of common concrete nouns, each with 20 tested pairs and 10 filler pairs, within-subjects manipulation of instructions (standard vs. imagery). All students had standard instructions for the first list and imagery instructions for the second, so instructions were not separated from order. The article reports "73.8%" recall under imagery instructions versus 56.5% under standard instructions, min F'(1,84) = 118.24, p < .001.
 
 > "The SIS subjects recalled 56.5% of the pairs that they had learned under standard instructions, but they recalled 73.8% of the pairs that they had learned under imagery instructions. The difference between these figures was highly significant [min F'(1,84) = 118.24,p < .001]."
 

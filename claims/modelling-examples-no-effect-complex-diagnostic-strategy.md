@@ -74,7 +74,7 @@ ANOVA on posttest-only measures (second diagnosis, intrinsic, germane, and extra
 - [Restudy of an evidence summary alone produces no measurable skill improvement between simulator attempts](restudy-alone-no-skill-improvement.md) — related
 - [All participants reported higher teaching self-efficacy after the teaching-simulation training](teaching-simulation-training-raises-self-efficacy.md) — related
 - [Problem-solving facilitates diagnostic competences independent of learners' professional knowledge base](problem-solving-facilitates-diagnostic-competences-regardless-knowledge-base.md) — related
-- [Adding modeling videos and prompts during video analysis does not improve posttest or follow-up professional vision outcomes beyond the basic VLE](modeling-videos-prompts-no-additional-vision-gains.md) — related
+- [Adding modeling videos and prompts during video analysis brought no reliable gain in posttest or follow-up professional vision beyond the basic VLE](modeling-videos-prompts-no-additional-vision-gains.md) — related
 - [In one study of medical students, residents' self-explanations with prompts led to much better diagnostic performance than solving word puzzles](self-explanation-prompts-beats-word-puzzles-diagnostic-performance.md) — related
 - [Experienced learners reported lower confidence in recognizing complications after video-based teaching, which the authors attribute to videos showing only ideal scenarios](video-lower-complication-confidence-experienced.md) — related
 - [Grade-one teachers' knowledge of students' problem-solving correlated meaningfully with student performance](teacher-pck-correlated-with-student-performance-arithmetic.md) — related

@@ -45,7 +45,7 @@ Paired comparison of course-end and six-month evaluations in the randomized coho
 
 ## Related Claims
 
-- [Procedural skill performance declines in nearly all students within 3 to 6 months regardless of teaching method](skill-decline-nearly-all-students.md) — the general claim this finding bears on, with the studies behind it
+- [In one randomised trial, nearly all first-year medical students performed nasogastric tube insertion and intravenous cannulation on manikins less well 3 to 6 months after training, under both teaching methods tested](skill-decline-nearly-all-students.md) — the general claim this finding bears on, with the studies behind it
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
 - [Total practical skills scores decreased in both groups between the post-test and the six-month retention test](bls-practical-skills-decay-six-months.md) — related
 - [Providers' hands-on resuscitation skills (OSCE B) scores declined significantly from immediately post-training to 4 and 9 months after training in one uncontrolled pre-post study](osce-b-skills-decline-after-training.md) — related

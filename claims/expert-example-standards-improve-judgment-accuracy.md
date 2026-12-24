@@ -9,6 +9,7 @@ generated:
   at: 2026-10-19
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: linda-froese-2023
     resource: "https://doi.org/10.1007/s11409-023-09347-w"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2`–`r3` · `q3` · `i2` medium
-> **Currency** · newest study 2023 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Providing expert example standards during self-evaluation significantly reduced bias in judging self-generated examples, but only for learners who did not also receive negative example standards. [→ Linda Froese 2023](#linda-froese-2023)
@@ -75,7 +76,7 @@ Linda Froese, Julian Roelle. (2023). Expert example but not negative example sta
 
 `q3 · i2` · `causal · r3`
 
-For relative accuracy (intra-individual gamma correlations; n = 8 participants excluded due to indeterminate gammas), expert example standards significantly enhanced ranking accuracy, "F(1, 114) = 4.82, p = .030, ηp2 = .04", a medium-sized effect.
+For relative accuracy (intra-individual gamma correlations; n = 8 participants excluded due to indeterminate gammas), expert example standards significantly enhanced ranking accuracy, "F(1, 114) = 4.82, p = .030, ηp2 = .04", which lies between the values the authors give for small (.01) and medium (.06) effects.
 
 > "In line with Hypothesis 1a, we found that expert example standards enhanced relative accuracy, F(1, 114) = 4.82, p = .030, ηp2 = .04."
 

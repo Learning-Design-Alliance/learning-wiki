@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: strong
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: patall-2023
     resource: "https://doi.org/10.1080/00461520.2023.2274104"
@@ -24,11 +25,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q4` · `i1` small
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i1` Structure interventions yield an average effect of g = 0.33 on achievement. [→ Patall 2023](#patall-2023)
-`q4 i1` Structure interventions yield an average effect of g = 0.46 on engagement. [→ Patall 2023](#patall-2023)
+`q4 i2` Structure interventions yield an average effect of g = 0.46 on engagement. [→ Patall 2023](#patall-2023)
 `q4 i1` Structure interventions reduce disengagement with an average effect of g = -0.34. [→ Patall 2023](#patall-2023)
 `q4 i1` The average intervention effect on competence beliefs (g = 0.26) is statistically non-significant. [→ Patall 2023](#patall-2023)
 
@@ -40,7 +41,7 @@ Patall, E. A., Yates, N., Lee, J., Chen, M., Bhat, B. H., Lee, K., Beretvas, S. 
 
 `q4 · i1` · `quant-synthesis · r2`
 
-A meta-analysis of intervention studies with control groups pooled 71 samples from 46 structure intervention studies, reporting a "positive statistically significant average effect (g) on achievement (0.33), engagement (0.46), and disengagement (-0.34)". The competence beliefs effect (g = 0.26) was not significant; these g values fall below d = 0.4 (and the achievement and disengagement values below d = 0.4 on the standard thresholds), so impact is coded as 1.
+A meta-analysis of intervention studies with control groups pooled 71 samples from 46 structure intervention studies, reporting a "positive statistically significant average effect (g) on achievement (0.33), engagement (0.46), and disengagement (-0.34)". The competence beliefs effect (g = 0.26) was not significant; the achievement, disengagement and competence beliefs effects are smaller than 0.4 in size, so impact is coded as 1 for them, while the engagement effect is above 0.4 and is coded as 2.
 
 > "A meta-analysis of 71 samples from 46 structure intervention studies revealed a positive statistically significant average effect (g) on achievement (0.33), engagement (0.46), and disengagement (-0.34), but a statistically non-significant effect for competence beliefs (0.26)."
 

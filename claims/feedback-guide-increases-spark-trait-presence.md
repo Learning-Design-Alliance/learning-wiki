@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students trained to give feedback wrote a higher percentage of comments with traits of high-quality feedback than untrained students, though no test of the difference is reported"
-description: "Students trained to give feedback wrote a higher percentage of comments with traits of high-quality feedback than untrained students, though no test of the difference is reported"
+title: "Students given a guide and examples for writing feedback wrote a higher percentage of comments with traits of high-quality feedback than students without them"
+description: "Students given a guide and examples for writing feedback wrote a higher percentage of comments with traits of high-quality feedback than students without them"
 id: feedback-guide-increases-spark-trait-presence
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: george-gyamfi-2024
     resource: "https://doi.org/10.1007/s11423-024-10346-0"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Students trained to give feedback wrote a higher percentage of comments with traits of high-quality feedback than untrained students, though no test of the difference is reported
+# Students given a guide and examples for writing feedback wrote a higher percentage of comments with traits of high-quality feedback than students without them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` A higher percentage of trained-group comments (71.20%) displayed at least one S.P.A.R.K. trait than untrained-group comments (59.10%). [→ George Gyamfi 2024](#george-gyamfi-2024)
@@ -37,7 +38,7 @@ George Gyamfi, Barbara E. Hanna, Hassan Khosravi. (2024). Impact of an instructi
 
 `q3 · i?` · `causal · r2`
 
-Content analysis of sampled comments (285 trained, 305 untrained, every tenth comment by time of creation) coded in NVIVO against the adapted S.P.A.R.K. criteria. The comparison of percentages showed the trained group produced "a higher percentage of comments containing traits of high-quality feedback."
+Content analysis of sampled comments (285 trained, 305 untrained, every tenth comment by time of creation) coded in NVIVO against the adapted S.P.A.R.K. criteria. The comparison of percentages showed the trained group produced "a higher percentage of comments containing traits of high-quality feedback." A chi-square test found a significant difference between the groups in how far each trait was displayed (p < 0.05). The article gives no separate test of the 71.20% against 59.10% comparison and no effect size for the traits.
 
 > "A higher percentage of comments from the trained group, 71.20%, displayed at least one S.P.A.R.K. trait compared to those from the untrained group (59.10%)."
 

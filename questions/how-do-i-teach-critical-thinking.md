@@ -7,7 +7,7 @@ group: Teaching and explaining
 
 ## The short answer
 
-Teach thinking steps openly (such as checking for other explanations), then have learners use them on real questions in your subject and argue about them with each other. Hundreds of study results agree that lessons aimed at critical thinking help, but [the average gain is modest](../claims/ct-effect-no-significant-design-moderation.md). A review of 33 university studies found that [explaining the steps, showing them, coaching and small-group talk](../claims/direct-ct-instruction-outperforms-implicit-strategies.md) worked more reliably than hoping learners would pick them up.
+Teach thinking steps openly (such as checking for other explanations), then have learners use them on real questions in your subject and argue about them with each other. Pooling hundreds of study results shows that lessons aimed at critical thinking help on average, but [the gain is modest](../claims/ct-effect-no-significant-design-moderation.md). A review of 33 university studies found that [explaining the steps, showing them, coaching and small-group talk](../claims/direct-ct-instruction-outperforms-implicit-strategies.md) worked more reliably than hoping learners would pick them up.
 
 ## What to do
 

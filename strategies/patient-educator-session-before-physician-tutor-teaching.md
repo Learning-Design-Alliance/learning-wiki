@@ -45,7 +45,7 @@ The article recommends: "Course directors and curriculum planners could honour a
 - [Students taught MSK physical examination by trained patient educators show no significant differences in OSCE physical examination or interpersonal skills scores compared with students taught by non-MSK specialist physician tutors](../claims/patient-educator-msk-osce-equivalent-to-physician-tutor.md) [+W]
 - [In exploratory analysis, patient educator taught students show significantly greater improvement than physician tutor taught students in 12 of 22 comfort questions, including three of five patient-centred learning questions](../claims/patient-educators-greater-comfort-gains-exploratory.md) [+W]
 - [Students rate patient educators significantly higher than physician tutors on ten of fourteen instructor evaluation questions](../claims/patient-educators-rated-higher-on-instructor-evaluations.md) [+W]
-- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization](../claims/peer-and-non-physician-instructors-equally-effective.md) [+M]
+- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, though one study favoured expert teaching of bladder catheterization](../claims/peer-and-non-physician-instructors-equally-effective.md) [+M]
 - [Teaching musculoskeletal examination skills by trained patient educators produced no significant OSCE score difference compared with physician teaching](../claims/patient-educators-no-osce-difference.md) [+W]
 
 ## Related Strategies

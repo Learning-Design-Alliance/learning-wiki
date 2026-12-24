@@ -43,7 +43,7 @@ The article recommends that systematic assessment of inquiry-based laboratory cu
 
 - [Published undergraduate biology inquiry-based laboratory exercises are most often guided-inquiry exercises in molecular subdisciplines aimed at upper-level majors courses](../claims/biology-lab-exercises-mostly-guided-inquiry-upper-level.md) [~W]
 - [Effect sizes for inquiry-based biology labs appear greatest in introductory courses and course-based research experiences, with the largest gains in disciplinary content knowledge](../claims/inquiry-lab-effect-sizes-greatest-introductory-research.md) [+W]
-- [Inquiry-based biology laboratory courses produce significantly higher learning gains than non-inquiry laboratory courses, with a mean effect size of 0.73 in controlled studies](../claims/inquiry-labs-significantly-higher-learning-gains.md) [+W]
+- [In controlled studies, inquiry-based biology laboratory courses show higher learning gains than non-inquiry courses, with a mean effect size of 0.73 across 40 assessments from the 10 studies with sufficient data](../claims/inquiry-labs-significantly-higher-learning-gains.md) [+W]
 
 ## Related Strategies
 - 

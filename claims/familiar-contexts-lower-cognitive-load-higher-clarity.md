@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: Abstract
 
 ## Related Claims
 
-- [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
+- [Students solved logic problems better when the content was food or animals than invented maths or grammar, and in two of three experiments they also reported more motivation and confidence and less cognitive load](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Culturally familiar word problems predict higher self-reported engagement, lower self-reported anxiety and greater perceived relevance](cultural-familiarity-predicts-engagement-anxiety-relevance.md) — related
 - [Culturally familiar mathematics word problems produce significantly higher problem-solving accuracy than culturally unfamiliar problems in multilingual Ghanaian classrooms](culturally-familiar-word-problems-higher-math-performance.md) — related
 - [Students report higher test anxiety when tests seem difficult, are presented as consequential, or are of an unfamiliar kind](perceived-difficulty-evaluative-tests-higher-test-anxiety-meta.md) — related

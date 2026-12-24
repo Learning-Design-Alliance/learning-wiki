@@ -1,7 +1,7 @@
 ---
 type: claim
-title: 3D stereoscopic vision yields better laparoscopic task performance than 2D for novices on operative time, path length, and technical errors
-description: 3D stereoscopic vision yields better laparoscopic task performance than 2D for novices on operative time, path length, and technical errors
+title: "Novices performed laparoscopic tasks faster and with fewer technical errors under 3D stereoscopic vision than under 2D, with shorter path lengths in two of three tasks"
+description: "Novices performed laparoscopic tasks faster and with fewer technical errors under 3D stereoscopic vision than under 2D, with shorter path lengths in two of three tasks"
 id: 3d-laparoscopy-better-performance-novices
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: harada-hitoshi-2017
     resource: "https://doi.org/10.1007/s00464-017-5654-2"
@@ -28,11 +29,11 @@ sources:
     rigour: 2
 ---
 
-# 3D stereoscopic vision yields better laparoscopic task performance than 2D for novices on operative time, path length, and technical errors
+# Novices performed laparoscopic tasks faster and with fewer technical errors under 3D stereoscopic vision than under 2D, with shorter path lengths in two of three tasks
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2017 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Scores for all tasks performed under the 3D system were significantly better than under the 2D system, except for mean path length in task 1. [→ Harada Hitoshi 2017 (2)](#harada-hitoshi-2017-2)
@@ -45,7 +46,7 @@ Harada Hitoshi, Kanaji Shingo, Nishi Masayasu, Otake Yoshito, Hasegawa Hiroshi, 
 
 `q3 · i?` · `causal · r2`
 
-Randomized crossover comparison of 40 novices (20 medical students, 20 junior residents) performing three phantom tasks ten times each, with performance recorded by an optical position tracker. Median operative times favored 3D (e.g., task 2: 26.2 vs 19.5 s, P < 0.001), and median technical errors favored 3D on all tasks (e.g., task 2: 2.8 vs 0.9, P < 0.001).
+Randomized crossover comparison of 40 novices (20 medical students, 20 junior residents) performing three phantom tasks ten times each, with performance recorded by an optical position tracker. Median operative times favored 3D (e.g., task 2: 26.2 vs 19.5 s, P < 0.001), and median technical errors favored 3D on all tasks (e.g., task 2: 2.8 vs 0.9, P < 0.001). Path length was shorter under 3D in tasks 2 and 3, with no reliable difference detected in task 1 (1407.3 vs 1276.6 mm, P = 0.120).
 
 > "Each score for all tasks performed under 3D was significantly better compared to those with the 2D system except for mean path length in task 1."
 

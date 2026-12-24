@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In one class of about 15 students with no comparison group, inquiry physics with explicit reasoning activities was followed by a normalised gain of 0.68 on a scientific reasoning test"
-description: "In one class of about 15 students with no comparison group, inquiry physics with explicit reasoning activities was followed by a normalised gain of 0.68 on a scientific reasoning test"
+title: "In one class of about 15 students, inquiry physics with explicit reasoning activities was followed by a normalised gain of 0.68 on a scientific reasoning test, against 0.11 in earlier similar courses without them"
+description: "In one class of about 15 students, inquiry physics with explicit reasoning activities was followed by a normalised gain of 0.68 on a scientific reasoning test, against 0.11 in earlier similar courses without them"
 id: explicit-reasoning-instruction-preliminary-large-gains
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2011
+source_checked: 2026-12-24
 sources:
   - id: moore-2011
     resource: "https://doi.org/10.48550/arxiv.1110.2764"
@@ -20,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# In one class of about 15 students with no comparison group, inquiry physics with explicit reasoning activities was followed by a normalised gain of 0.68 on a scientific reasoning test
+# In one class of about 15 students, inquiry physics with explicit reasoning activities was followed by a normalised gain of 0.68 on a scientific reasoning test, against 0.11 in earlier similar courses without them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A test class with explicit reasoning intervention achieved an average normalized LCTSR gain of 68% (n=14) versus 11% (n=42) in prior similar courses, with DIRECT and TUG-K gains also higher. [→ Moore 2011](#moore-2011)
@@ -37,7 +38,7 @@ Moore, J. C., & Rubbo, L. J. (2011). Scientific reasoning abilities of non-scien
 
 `q2 · i?` · `causal · r1`
 
-Preliminary test class (15 students from both physics-major and general-education populations) embedded Lawson-style IAT activities and activities targeting proportional, control-of-variables, probability, and correlation reasoning within Physics by Inquiry content. Table III: DIRECT g=0.60 (N=15), TUG-K g=0.55 (N=14), LCTSR g=0.68 (N=14).
+Preliminary test class compared with earlier courses, not with a concurrent or randomly assigned group (15 students from both physics-major and general-education populations) embedded Lawson-style IAT activities and activities targeting proportional, control-of-variables, probability, and correlation reasoning within Physics by Inquiry content. Table III: DIRECT g=0.60 (N=15), TUG-K g=0.55 (N=14), LCTSR g=0.68 (N=14).
 
 > "As shown in tab. III, an average normalized gain of 68% (n=14) was achieved on the LCTSR in comparison to 11% (n=42) for previous courses taught similarly with respect to content, though lacking explicit reasoning intervention."
 

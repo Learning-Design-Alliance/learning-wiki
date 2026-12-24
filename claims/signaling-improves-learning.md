@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge"
+title: "Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered learners with high prior knowledge"
 status: review
 generated:
   by: claude/unspecified
@@ -39,7 +39,7 @@ sources:
     rigour: "?"
 ---
 
-# Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge
+# Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered learners with high prior knowledge
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 quant-synthesis `r?`, 1 causal `r?` · `q2`–`q4` · `i1`–`i2`

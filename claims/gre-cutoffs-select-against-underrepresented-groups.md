@@ -1,7 +1,7 @@
 ---
 type: claim
-title: GRE score gaps by race, gender, and citizenship, combined with cutoff use, select against underrepresented groups in physics admissions
-description: GRE score gaps by race, gender, and citizenship, combined with cutoff use, select against underrepresented groups in physics admissions
+title: "GRE score gaps by race, gender, and citizenship, combined with cutoff use, can select against underrepresented groups in physics admissions"
+description: "GRE score gaps by race, gender, and citizenship, combined with cutoff use, can select against underrepresented groups in physics admissions"
 id: gre-cutoffs-select-against-underrepresented-groups
 status: review
 generated:
@@ -9,10 +9,11 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: casey-w-miller-2019
     resource: "https://doi.org/10.1126/sciadv.aat7550"
-    title: "Casey W. Miller, Benjamin M. Zwickl, Julie R. Posselt, Rachel T. Silvestrini, Theodore Hodapp. (2019). Typical Physics PhD Admissions Criteria Limit Access to Underrepresented Groups but Fail to Predict Doctoral Completion. Draft preprint; journal version in Science Advances. Originally published 2018. [doi:10.1126/sciadv.aat7550](https://doi.org/10.1126/sciadv.aat7550)"
+    title: "Casey W. Miller, Benjamin M. Zwickl, Julie R. Posselt, Rachel T. Silvestrini, Theodore Hodapp. (2019). Typical Physics PhD Admissions Criteria Limit Access to Underrepresented Groups but Fail to Predict Doctoral Completion. Draft preprint; journal version in Science Advances. [doi:10.1126/sciadv.aat7550](https://doi.org/10.1126/sciadv.aat7550)"
     author: Casey W. Miller, Benjamin M. Zwickl, Julie R. Posselt, Rachel T. Silvestrini, Theodore Hodapp
     q: 2
     i: "?"
@@ -20,11 +21,11 @@ sources:
     rigour: 3
 ---
 
-# GRE score gaps by race, gender, and citizenship, combined with cutoff use, select against underrepresented groups in physics admissions
+# GRE score gaps by race, gender, and citizenship, combined with cutoff use, can select against underrepresented groups in physics admissions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Roughly 25% of physics PhD programs publicize a minimum GRE-P score around 700, and above that threshold the representation of Hispanics, Blacks, and women drops sharply relative to their share of test takers. [→ Casey W. Miller 2019](#casey-w-miller-2019)
@@ -33,13 +34,13 @@ sources:
 
 ### Casey W. Miller 2019
 
-Casey W. Miller, Benjamin M. Zwickl, Julie R. Posselt, Rachel T. Silvestrini, Theodore Hodapp. (2019). Typical Physics PhD Admissions Criteria Limit Access to Underrepresented Groups but Fail to Predict Doctoral Completion. Draft preprint; journal version in Science Advances. Originally published 2018. [doi:10.1126/sciadv.aat7550](https://doi.org/10.1126/sciadv.aat7550)
+Casey W. Miller, Benjamin M. Zwickl, Julie R. Posselt, Rachel T. Silvestrini, Theodore Hodapp. (2019). Typical Physics PhD Admissions Criteria Limit Access to Underrepresented Groups but Fail to Predict Doctoral Completion. Draft preprint; journal version in Science Advances. [doi:10.1126/sciadv.aat7550](https://doi.org/10.1126/sciadv.aat7550)
 
 `q2 · i?` · `associational · r3`
 
-Descriptive analysis of ETS test-taker data (test years 2009-2015) showing demographic composition shifts above a 700 GRE-P cutoff used by about 25% of programs. Percentages are descriptive; no effect size is printed.
+Descriptive analysis of ETS test-taker data (test years 2009-2015) showing demographic composition shifts above a 700 GRE-P cutoff publicized by about 25% of programs. Percentages are descriptive; no effect size is printed. The authors infer selection from the score gaps and the use of cutoffs; they did not observe admissions decisions.
 
-> "Hispanics and Blacks are 6.2% and 1.8% of test takers, but only 4.1% and 0.6% of those whose scores exceed 700; Asians are 7.8% of test takers, but their above-700 representation is 11.4%; the representation of Whites is unchanged at 78%; women are 20% percent of test takers, but only 11% of those scoring above 700."
+> "Hispanics and Blacks are 6.2 and 1.8% of test takers, respectively, but only 4.1 and 0.6% of those whose scores exceed 700; Asians are 7.8% of test takers, but their above-700 representation is 11.4%; the representation of Whites is unchanged at 78%; women are 20% of test takers, but only 11% of those scoring above 700."
 
 ## Studies bearing on this claim
 

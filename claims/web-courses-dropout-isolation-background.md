@@ -46,4 +46,4 @@ Background claim asserted in the article's introduction, citing prior literature
 
 ## Related Claims
 - [An article on engagement strategies asserts, without giving data for it, that student engagement in online courses raises satisfaction, motivation and performance and reduces isolation](engagement-benefits-satisfaction-motivation-isolation-performance.md) — related
-- [Over half of surveyed students in summer 2020 remote introductory physics and astronomy courses report rarely or never feeling connected with classmates during lecture](remote-physics-reduced-social-connection.md) — related
+- [Over half of surveyed students in summer 2020 remote physics and astronomy courses report rarely or never feeling connected with classmates during lecture](remote-physics-reduced-social-connection.md) — related

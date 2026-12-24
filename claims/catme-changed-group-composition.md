@@ -47,6 +47,6 @@ Manipulation check comparing group structures (Table 2) across formation strateg
 ## Related Claims
 - [In the spring semester only, maximally heterogeneous group assignment eliminated a racial disparity in lab report grades present under random assignment, but this result was not robust](spring-heterogeneous-groups-eliminated-urm-report-grade-gap.md) — related
 - [In the fall semester course, group formation strategy (maximally heterogeneous vs. random) had no detectable effect on students' lab report grades](fall-lab-report-grade-null-group-formation.md) — related
-- [A recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups.](no-difference-heterogeneous-vs-random-biology-lab.md) — related
+- [In an undergraduate biology lab study, no reliable difference in performance was detected between maximally heterogeneous groups and randomly assigned groups](no-difference-heterogeneous-vs-random-biology-lab.md) — related
 - [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](heterogeneous-teams-more-benefits-than-homogeneous.md) — a broader claim this one bears on
 - [Section A more than halved its number of detected communities over the semester, indicating fewer students working in isolation](section-a-community-count-halved.md) — related

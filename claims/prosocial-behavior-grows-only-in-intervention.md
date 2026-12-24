@@ -48,7 +48,7 @@ Longitudinal analysis of weekly CCOP prosocial behavior (Figure 3, n = 20 classr
 
 ## Related Claims
 
-- [Cooperative learning techniques in university classrooms improve teamwork social skills overall, while students in traditionally organised group work significantly decline in total score, self-assertion and imparting information](cooperative-learning-improves-teamwork-social-skills-university.md) — the general claim this finding bears on, with the studies behind it
+- [University students taught with cooperative learning techniques improved in self-reported teamwork social skills, while students in traditionally organised group work declined slightly in total score and self-assertion](cooperative-learning-improves-teamwork-social-skills-university.md) — the general claim this finding bears on, with the studies behind it
 - [Intervention classrooms showed higher whole-class prosocial behavior and discussion practices than comparison classrooms](interdependent-cooperative-learning-raises-class-collaboration.md) — related
 - [Preschool First Step intervention improves teacher-reported social skills (ESP-ABI) in preschoolers with challenging behaviors](pfs-improves-teacher-reported-social-skills-abi.md) — related
 - [Tertiary First Step improves teacher- and parent-rated adaptive and social skills relative to a comparison group](tertiary-first-step-improves-prosocial-outcomes.md) — related

@@ -7,7 +7,7 @@ group: Working together
 
 ## The short answer
 
-Keep groups small, give them a task that needs more than one person, and make sure each member has to learn it, not just the group. The best-supported step is the last one. Across 99 school studies, groups rewarded for what every member learned [did better than groups marked on one shared product](../claims/cooperative-learning-group-rewards-and-individual-accountability.md). The evidence for other tips, such as group size and who goes with whom, is thinner.
+Keep groups small, give them a task that needs more than one person, and make sure each member has to learn it, not just the group. The last step is best supported. Across 99 school studies, groups rewarded for what every member learned [did better than groups marked on one shared product or not rewarded](../claims/cooperative-learning-group-rewards-and-individual-accountability.md). The evidence for other tips, such as group size and who goes with whom, is thinner.
 
 ## What to do
 

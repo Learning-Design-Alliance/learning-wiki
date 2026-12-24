@@ -52,7 +52,7 @@ Discussion-section assertion of the review, attributed to prior literature (Stow
 - [Students taking online and proctored online exams report higher test anxiety than students taking on-campus exams and non-proctored online exams](proctored-online-exams-increase-test-anxiety.md) — related
 - [Moving oral assessments online reduced required support staff hours from almost 8 days to 3 days](online-oral-assessments-reduced-staff-hours.md) — related
 - [Proctoring effects on exam performance are mixed, and technical difficulties and cheating were reported in open-book online exams](proctoring-technical-cheating-mixed-findings.md) — related
-- [Meta-analysis shows open-book exams yield higher STEM exam scores than closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity](obe-higher-scores-than-cbe-meta-analysis.md) — related
+- [Meta-analysis shows STEM students scored higher in open-book than in closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity](obe-higher-scores-than-cbe-meta-analysis.md) — related
 - [WhatsApp's most cited benefit is enabling learning anytime and anywhere, but intrusiveness, message volume and cognitive load impede learning](whatsapp-anytime-anywhere-benefit-intrusiveness-limit.md) — related
 - [The 2020 online open book mid-semester mean score (62.8%) was statistically significantly lower than the 2019 invigilated mid-semester mean (71.8%), a pattern the author reads as evidence against cheating](online-open-book-midsemester-lower-mean-no-cheating.md) — related
 - [Students expect open-note testing to confer an exam advantage, and expectations differ by the condition students are assigned to](students-expect-open-note-advantage.md) — related

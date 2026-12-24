@@ -82,7 +82,7 @@ Work by another group bears on part of this claim. Student teachers given catego
 
 ## Related Claims
 
-- [Adding modeling videos and prompts during video analysis does not improve posttest or follow-up professional vision outcomes beyond the basic VLE](modeling-videos-prompts-no-additional-vision-gains.md) — the general claim this finding bears on, with the studies behind it
+- [Adding modeling videos and prompts during video analysis brought no reliable gain in posttest or follow-up professional vision beyond the basic VLE](modeling-videos-prompts-no-additional-vision-gains.md) — the general claim this finding bears on, with the studies behind it
 
 - [Assisting self-explanation prompts particularly foster conceptual knowledge, an effect mediated by self-explanations on the rationale of a principle](assisting-prompts-foster-conceptual-knowledge.md) — the general claim this finding bears on, with the studies behind it
 

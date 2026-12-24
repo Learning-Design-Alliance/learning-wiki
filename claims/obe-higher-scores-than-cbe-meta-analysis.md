@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Meta-analysis shows open-book exams yield higher STEM exam scores than closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity
-description: Meta-analysis shows open-book exams yield higher STEM exam scores than closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity
+title: "Meta-analysis shows STEM students scored higher in open-book than in closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity"
+description: "Meta-analysis shows STEM students scored higher in open-book than in closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity"
 id: obe-higher-scores-than-cbe-meta-analysis
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: mizori-r-2025
     resource: "https://doi.org/10.1111/tct.13839"
@@ -28,11 +29,11 @@ sources:
     rigour: 2
 ---
 
-# Meta-analysis shows open-book exams yield higher STEM exam scores than closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity
+# Meta-analysis shows STEM students scored higher in open-book than in closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r1`–`r2` · `q3`
-> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students scored higher in open-book exam settings relative to closed-book settings (overall mean difference 5.91, 95% CI 2.79 to 9.04, p < 0.01). [→ Mizori R 2025](#mizori-r-2025)
@@ -46,7 +47,7 @@ Mizori R, Sadiq M, Ahmad MT, Siu A, Ahmad RR, Yang Z, et al. (2025). STEM exam p
 
 `q3 · i?` · `quant-synthesis · r1`
 
-Random-effects meta-analysis of eight peer-reviewed studies (2013 onwards) of university STEM students, using standardised mean differences scaled 0–100. The review reports "an overall mean difference of 5.91 (95% CI: 2.79 to 9.04)" favouring OBEs; Figure 2a shows significance at p < 0.01.
+Random-effects meta-analysis of eight peer-reviewed observational and quasi-experimental studies (2013 onwards) of university STEM students, using standardised mean differences scaled 0–100. The review reports "an overall mean difference of 5.91 (95% CI: 2.79 to 9.04)" favouring OBEs; Figure 2a shows significance at p < 0.01. The authors describe an association and could not attribute the difference to a specific factor.
 
 > "The meta‐analysis revealed a notable increase in marks for OBEs compared to CBEs (see Figure 2a ), with an overall mean difference of 5.91 (95% CI: 2.79 to 9.04)."
 

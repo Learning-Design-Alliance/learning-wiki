@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization
-description: Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization
+title: "Educated peers or non-physicians teach most basic practical skills as effectively as physicians, though one study favoured expert teaching of bladder catheterization"
+description: "Educated peers or non-physicians teach most basic practical skills as effectively as physicians, though one study favoured expert teaching of bladder catheterization"
 id: peer-and-non-physician-instructors-equally-effective
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: mixed
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: vogel-daniela-2016
     resource: "https://doi.org/10.3205/zma001063"
@@ -28,15 +29,15 @@ sources:
     rigour: 2
 ---
 
-# Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization
+# Educated peers or non-physicians teach most basic practical skills as effectively as physicians, though one study favoured expert teaching of bladder catheterization
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2016 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the majority of reviewed studies, being taught by instructed peers or trained personnel, generalists or specialists, led to similar student skill performance. [→ Vogel Daniela 2016](#vogel-daniela-2016)
-`q2 i?` Two exceptions contrast this pattern: students performed better in bladder catheterization after expert teaching, and students taught by full-time faculty performed better than those taught by part-time faculty. [→ Vogel Daniela 2016 (2)](#vogel-daniela-2016-2)
+`q2 i?` One study ran against this pattern: students performed better in bladder catheterization after expert teaching. In another, students taught by full-time faculty performed better than those taught by part-time faculty, a comparison that did not include peers or non-physicians. [→ Vogel Daniela 2016 (2)](#vogel-daniela-2016-2)
 
 ## Evidence
 
@@ -56,7 +57,7 @@ Vogel Daniela, Harendza Sigrid. (2016). Basic practical skills teaching and lear
 
 `q2 · i?` · `review · r2`
 
-Review synthesis noting the countervailing results: the bladder catheterization expert-teaching study and the full-time versus part-time faculty trial, both cited against the general equivalence pattern.
+Review synthesis noting two results the authors set beside the general pattern: the bladder catheterization study, which favoured expert teaching, and a trial comparing full-time with part-time faculty. The second did not compare faculty with peers or non-physicians.
 
 > "However, one study demonstrated that students showed better performance of bladder catheterization after being taught by an expert [58] and students who had been taught by full-time faculty performed better than students who were taught by part-time faculty [64]."
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: birch-saj-2025
     resource: "https://doi.org/10.3389/fpsyg.2025.1534125"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r2` · `q2`
-> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A single short session on biases is reported to reduce bias for months. [→ Birch SAJ 2025](#birch-saj-2025)

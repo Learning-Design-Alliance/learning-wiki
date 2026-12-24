@@ -60,7 +60,7 @@ Same randomized experiment, post-test one-way ANOVA on accuracy: plain action ob
 
 ## Related Claims
 
-- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered learners with high prior knowledge](signaling-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Only text cue-based action observation shortens novices' decision-making response time relative to all other groups; graphic cues do not beat plain action observation](text-cue-action-observation-fastest-response-time.md) — related
 - [Novices in all three action-observation groups became more accurate and faster at badminton formation decisions from pre-test to post-test, while the control group did not (significant group-by-session interactions)](group-session-interaction-cognitive-performance.md) — related
 - [Teaching Games for Understanding improves tactical decision-making more than traditional physical education instruction.](teaching-games-for-understanding-improves-tactical-decision-making.md) — related

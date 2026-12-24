@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: olga-chernikova-2020
     resource: "https://doi.org/10.3102/0034654320933544"
@@ -51,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 quant-synthesis `r1`–`r2`, 1 causal `r2` · `q3`–`q4` · `i2`–`i3`
-> **Currency** · newest study 2020 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Simulations resembling reality at a high level had larger effects (g = 0.86) than low authenticity simulations (g = 0.58). [→ Olga Chernikova 2020](#olga-chernikova-2020)
@@ -97,7 +98,7 @@ Beal, M. D., Kinnear, J., Anderson, C. R., Martin, T. D., Wamboldt, R., & Hooper
 
 `q4 · meta-analysis of randomised trials (registered protocol)` · `i3 · large effect, SMD 1.00 for high over low fidelity (two trials)` · `n=130 medical students in 2 pooled trials` · `quant-synthesis · r1`
 
-This registered review of randomised trials in critical care teaching looked at trials that directly compared high-fidelity with low-fidelity simulators. Two trials with 130 medical students favoured high fidelity (effect size 1.00, 95% CI 0.63 to 1.37). A third, with 43 participants, reported only medians and favoured low fidelity (29 vs 26, p=0.03). Fidelity here means how realistic the manikin is, which is narrower than the authenticity of the whole simulation. Chernikova et al. searched the same field up to April 2018; whether these trials are in both was not checked trial by trial.
+This registered review of randomised trials in critical care teaching looked at trials that directly compared high-fidelity with low-fidelity simulators. Two trials with 130 medical students favoured high fidelity (effect size 1.00, 95% CI 0.63 to 1.37). A third, with 43 participants, reported only medians and favoured low fidelity (29 vs 26, p=0.03). The review does not define fidelity, and says researchers use the word for environmental, functional or psychological fidelity, so it may not match authenticity as Chernikova et al. use it. Chernikova et al. searched the same field up to April 2018; whether these trials are in both was not checked trial by trial.
 
 > "effect size of 1.00 (95% CI 0.63 to 1.37; p<0.001).33, 34 The other study (43 participants) 6 favoured low fidelity simulation over high fidelity simulation, with a median (Interquartile 7 Range) of 29 (29 to 30) and 26 (25 to 28) respectively (p=0.03)"
 

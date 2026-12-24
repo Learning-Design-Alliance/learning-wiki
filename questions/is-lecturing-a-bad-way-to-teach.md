@@ -21,12 +21,12 @@ Not always, but lecturing alone is usually a weak choice. When 225 studies of co
 
 - The big reviews are about college students. The evidence for [school classes is much thinner](../principles/active-learning.md).
 - "Active" does not mean "work it out yourself". For beginners, [clear teaching beats being left to discover things alone](../claims/minimal-guidance-less-effective-for-novices.md).
-- Most of the courses compared [changed several things at once](../claims/most-comparisons-differ-on-multiple-features.md), so nobody can say which change helped most.
+- In one review, most of the courses compared [changed several things at once](../claims/most-comparisons-differ-on-multiple-features.md), so nobody can say which change helped most.
 
 ## What this rests on
 
 - [Traditional lecture-based instruction](../patterns/traditional-lecture-based-instruction.md): when a lecture fits, and how to run one.
 - [Active learning](../principles/active-learning.md): what to add to a lecture, and for whom.
-- [Exam scores with and without class activity](../claims/active-learning-improves-exam-performance.md): 225 college studies pooled.
+- [Exam scores with and without class activity](../claims/active-learning-improves-exam-performance.md): 158 of the 225 college studies pooled.
 - [Failing under lectures](../claims/lecturing-increases-stem-failure-rates.md): 67 comparisons pooled.
 - [What lectures are good for](../claims/discussion-promotes-more-active-thought-than-lecture.md): two older reviews and one classroom study.

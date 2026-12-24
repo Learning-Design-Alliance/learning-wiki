@@ -96,7 +96,7 @@ Each question links a general claim whose page gathers the studies behind it in 
 - *Do classroom activity breaks or active lessons improve children's attention and thinking skills on tests?* [In-classroom physical activity breaks show no significant pooled gains in children's executive function or attention](../claims/icpab-no-effect-cognition.md) [-M]
 - *Do pupils move more during an active lesson than during an ordinary one?* [Physically active lessons produce large, significant increases in lesson-time physical activity compared to control lessons](../claims/active-lessons-large-increase-lesson-time-pa.md) [+M]
 - *Does movement in class raise how active children are over the whole school day or week?* [Classroom-based physical activity interventions showed no statistically significant pooled effect on children's physical activity levels (SMD = 0.40, CI crossing zero)](../claims/classroom-physical-activity-no-effect-overall-pa.md) [-M]
-- *Do learners remember more when the movement matches the content than when it is unrelated to it?* [Movements that match the meaning of the words bring larger embodied vocabulary learning effects than movements that do not, in both between- and within-subject studies](../claims/movement-meaning-congruency-moderates-vocabulary-learning.md) [+M]
+- *Do learners remember more when the movement matches the content than when it is unrelated to it?* [Embodied vocabulary learning effects are larger for movements that match the meaning of the words than for movements that do not, in both between- and within-subject studies](../claims/movement-meaning-congruency-moderates-vocabulary-learning.md) [+M]
 
 ## Elements and limits
 

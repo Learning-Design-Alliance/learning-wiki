@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials"
-description: "In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials"
+title: "In ten randomised trials with nursing students, gamified learning has a large average effect on skill performance that varies widely between trials"
+description: "In ten randomised trials with nursing students, gamified learning has a large average effect on skill performance that varies widely between trials"
 id: gamified-learning-skill-performance-largest-effect
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: chen-w-l-2026
     resource: "https://doi.org/10.1097/jnr.0000000000000772"
@@ -20,11 +21,11 @@ sources:
     rigour: 3
 ---
 
-# In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials
+# In ten randomised trials with nursing students, gamified learning has a large average effect on skill performance that varies widely between trials
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i3` Meta-analysis of 10 RCTs (n=856) shows gamified learning significantly improves skill performance (SMD=1.64, 95% CI [0.96, 2.32]), the largest effect among the outcome domains. [→ Chen W.-L. 2026](#chen-w-l-2026)
@@ -37,7 +38,7 @@ Chen W.-L., Winitchayothin S., Cheng C.-H., Tonapa S.I., Chou F.-H., & Zimmerman
 
 `q4 · i3` · `quant-synthesis · r3`
 
-Random-effects meta-analysis of 10 randomized controlled trials pooling 856 undergraduate nursing students. The review reports a very large pooled effect, SMD = 1.64, quoting "a standardized mean difference of 1.64 (95% CI [0.96, 2.32], p<.001)"; heterogeneity was very high (I2=95%).
+Random-effects meta-analysis of 10 randomized controlled trials pooling 856 undergraduate nursing students. The review reports a large pooled effect, SMD = 1.64, quoting "a standardized mean difference of 1.64 (95% CI [0.96, 2.32], p<.001)"; heterogeneity was very high (I2=95%).
 
 > "A meta-analysis of 10 studies comprising 856 students was used to assess the impact of gamified learning on skill performance. The pooled analysis demonstrated a large effect size with a standardized mean difference of 1.64 (95% CI [0.96, 2.32], p<.001)."
 

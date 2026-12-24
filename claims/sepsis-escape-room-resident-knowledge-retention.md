@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: rafi-alireza-2025
     resource: "https://doi.org/10.1186/s12909-025-07367-5"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The review reports, citing Alejandre et al., that pre- and post-escape room knowledge tests showed score improvement from 7.85 to 8.75/9 with sustained retention of 8.30/9 after 3 months among 48 pediatric nursing and medical residents. [→ Rafi Alireza 2025](#rafi-alireza-2025)
@@ -37,7 +38,7 @@ Rafi Alireza, Habibi Amin, Kalantarion Masomeh. (2025). Traditional medical educ
 
 `q2 · i?` · `review · r2`
 
-The review reports a prospective observational investigation of 48 pediatric nursing and medical residents using a sepsis escape room designed with Nicholson's RECIPE mnemonic, where knowledge tests "revealed considerable amelioration in scores (7.85 to 8.75/9)". No standardized effect size is printed, so impact is coded i? (no magnitude reported; not a null effect).
+The review reports a prospective observational investigation of 48 pediatric nursing and medical residents using a sepsis escape room designed with Nicholson's RECIPE mnemonic, where knowledge tests "revealed considerable amelioration in scores (7.85 to 8.75/9)". The scores rose by 0.90 points out of 9 and were 0.45 points above the starting score after 3 months. The review prints these raw scores but no standardized effect size, so impact is coded i? (not a null effect).
 
 > "Pre- and post-escape room knowledge tests revealed considerable amelioration in scores (7.85 to 8.75/9), with sustained retention (8.30/9) after 3 months."
 

@@ -68,6 +68,6 @@ Univariate contrasts in the same MANCOVA showed, per the article's text, differe
 
 ## Related Claims
 - [Students who worked cooperatively for a full academic year reported greater gains in teamwork social skills than students who did so for one semester, in a comparison confounded with degree programme](cooperative-learning-duration-continuity-effect.md) — related
-- [Cooperative learning techniques in university classrooms improve teamwork social skills overall, while students in traditionally organised group work significantly decline in total score, self-assertion and imparting information](cooperative-learning-improves-teamwork-social-skills-university.md) — related
+- [University students taught with cooperative learning techniques improved in self-reported teamwork social skills, while students in traditionally organised group work declined slightly in total score and self-assertion](cooperative-learning-improves-teamwork-social-skills-university.md) — related
 - [Working in stable formal groups versus changing informal groups shows no significant difference in social-skill development](formal-informal-grouping-no-effect.md) — related
 - [The sport education programme produced significant overall pre-test–post-test differences between conditions across the five outcome measures](sport-education-manicova-omnibus-effect.md) — related

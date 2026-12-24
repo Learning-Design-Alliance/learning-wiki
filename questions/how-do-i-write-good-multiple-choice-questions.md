@@ -7,7 +7,7 @@ group: Feedback, tests and grades
 
 ## The short answer
 
-Ask one clear question, offer wrong answers that someone who has not learned the material would really pick, and remove clues that give the answer away. [Three good options are usually enough](../claims/mcq-option-number-no-validity-reliability-difference.md): in small studies, tests with three options sorted stronger from weaker students about as well as tests with four or five. Much of the other advice, including some below, is [textbook advice](../elements/selected-response-assessment-items.md) that we did not find tested directly.
+Ask one clear question, offer wrong answers that someone who has not learned the material would really pick, and remove clues that give the answer away. [Three good options are often enough](../claims/mcq-option-number-no-validity-reliability-difference.md): in one study, tests with three options sorted stronger from weaker students about as well as tests with four or five. Much of the other advice, including some below, is [textbook advice](../elements/selected-response-assessment-items.md) that we did not find tested directly.
 
 ## What to do
 

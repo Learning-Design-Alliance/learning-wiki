@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 1991
+source_checked: 2026-12-24
 recheck_by: 1994
 sources:
   - id: dunbar-1991
@@ -25,10 +26,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 1991 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1994**: tool and model accuracy changes quickly
+> **Currency** · newest study 1991 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 1994**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Across reliability studies of direct writing assessments, score reliability was consistently lower than rater reliability. [→ Dunbar 1991](#dunbar-1991)
+`q2 i?` Across reliability studies of direct writing assessments, score reliability tended to be lower than rater reliability, often markedly; it was lower in each of the six studies, of nine tabulated, that reported both. [→ Dunbar 1991](#dunbar-1991)
 
 ## Evidence
 
@@ -38,7 +39,7 @@ Dunbar, S. B., Koretz, D. M., & Hoover, H. D. (1991). Quality Control in the Dev
 
 `q2 · i?` · `review · r2`
 
-Narrative synthesis of reliability studies of direct writing assessments (Table 1), with coefficients adjusted to one rater and one task; the authors report score reliability "tends to be lower-often markedly lower-than rater reliability" across the studies.
+Narrative synthesis of reliability studies of direct writing assessments (Table 1), with coefficients adjusted to one rater and one task; the authors report score reliability "tends to be lower-often markedly lower-than rater reliability". Three of the nine tabulated studies report only one of the two coefficients.
 
 > "the studies in Table 1 provide clear evidence that score reliability tends to be lower-often markedly lower-than rater reliability"
 

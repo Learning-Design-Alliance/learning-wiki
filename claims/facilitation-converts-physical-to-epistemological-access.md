@@ -48,7 +48,7 @@ Conceptual argument (§4.2), drawing the physical/epistemological access distinc
 
 ## Related Claims
 
-- [Among eligible students, Chicago Connected participation increased remote learning engagement for high pre-pandemic GPA students but decreased it for low pre-pandemic GPA students](chicago-connected-participation-heterogeneous-engagement-effects.md) — the general claim this finding bears on, with the studies behind it
+- [Among eligible students, Chicago Connected participation was associated with higher remote learning engagement for high pre-pandemic GPA students but lower engagement for low pre-pandemic GPA students](chicago-connected-participation-heterogeneous-engagement-effects.md) — the general claim this finding bears on, with the studies behind it
 -
 - [AI facilitation of ISLE inquiry is fragile: under student pressure in one of three pairs, the Gem crossed from scaffolding reasoning to inventing data](ai-facilitation-fragile-invents-data.md) — a narrower finding that bears on this claim
 - [Struggling to encode, retrieve, and reorganize information produces deeper comprehension and retention, and AI-supplied ready-made solutions short-circuit these processes](ai-removing-struggle-short-circuits-desirable-difficulties.md) — a broader claim this one bears on

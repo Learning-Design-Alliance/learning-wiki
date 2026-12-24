@@ -45,7 +45,7 @@ Randomized experiment in one mechanics course at the University of Sarajevo: 66 
 
 ## Related Claims
 
-- [Students provided with diagrams performed significantly worse than prompted and no-support students on two electrostatics quiz problems, with large effect sizes](provided-diagrams-worse-electrostatics-quizzes.md) — the general claim this finding bears on, with the studies behind it
+- [Students provided with diagrams performed significantly worse than prompted and no-support students on two electrostatics quiz problems](provided-diagrams-worse-electrostatics-quizzes.md) — the general claim this finding bears on, with the studies behind it
 - [Among students not provided with diagrams, self-construction of free-body diagrams strongly and positively correlated with problem-solving performance and prior Mechanics achievement](self-constructed-fbd-correlates-with-performance.md) — related
 - [Printing finished free-body diagrams in mechanics problems lowered students' scores reliably only on the two of five problems whose diagrams split forces into components](fbds-with-force-decomposition-impede-most.md) — a narrower finding that bears on this claim
 - [Self-constructed representations can be easier for students to use effectively than externally provided representations](self-constructed-beats-provided-representations.md) — a broader claim this one bears on

@@ -45,7 +45,7 @@ Pre-test post-test control group experiment with 30 matched novice Photoshop stu
 
 ## Related Claims
 
-- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered learners with high prior knowledge](signaling-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [EMME-guided and unguided video groups did not differ significantly on post-test knowledge scores](emme-no-posttest-knowledge-difference.md) — related
 - [Photoshop novices whose videos carried expert-based signals still outperformed novices without signals on weekly tasks after the signals were faded](fading-signaling-preserves-second-half-advantage.md) — related
 - [Most EMME experiments that measured immediate learning scores reported at least one positive effect of gaze visualization on immediate learning](emme-positive-immediate-learning-effects.md) — a broader claim this one bears on

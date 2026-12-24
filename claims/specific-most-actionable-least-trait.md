@@ -47,6 +47,6 @@ Per-trait analysis of the sampled coded comments from both groups. The article r
 ## Related Claims
 - [Even with the guide, few comments displayed all five S.P.A.R.K. traits, showing limited comprehensive feedback ability](comprehensive-feedback-remains-limited.md) — related
 - [An instructional guide and examples led peer reviewers to write longer feedback comments, with a small effect size](feedback-guide-increases-comment-length.md) — related
-- [Students trained to give feedback wrote a higher percentage of comments with traits of high-quality feedback than untrained students, though no test of the difference is reported](feedback-guide-increases-spark-trait-presence.md) — related
+- [Students given a guide and examples for writing feedback wrote a higher percentage of comments with traits of high-quality feedback than students without them](feedback-guide-increases-spark-trait-presence.md) — related
 - [The guide increased co-occurrence of multiple S.P.A.R.K. traits within a single feedback comment](feedback-guide-increases-trait-co-occurrence.md) — related
 - [Most student-generated MCQs received no peer comment, and most comments were brief praise, although peer feedback was encouraged](shallow-peer-feedback-student-mcqs.md) — related

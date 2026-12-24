@@ -98,7 +98,7 @@ Each question links a general claim whose page gathers the studies behind it in 
 
 - *Do teachers learn to notice and interpret classroom events better by analysing video?* [Preservice teachers who used a video-based virtual learning environment gained more in multiperspective professional vision of classroom management and instructional support than a non-randomised, untreated control group](../claims/vle-improves-multiperspective-professional-vision.md) [+M]
 - *Do experienced teachers see more in a classroom than beginners do?* [Expert teachers interpret complex classroom phenomena more accurately and fluidly than novices and postulants](../claims/expert-teachers-interpret-classroom-phenomena-better.md) [+M]
-- *Does adding models, prompts, worked examples or annotation to video analysis improve what teachers learn from it?* [Adding modeling videos and prompts during video analysis does not improve posttest or follow-up professional vision outcomes beyond the basic VLE](../claims/modeling-videos-prompts-no-additional-vision-gains.md) [-M]
+- *Does adding models, prompts, worked examples or annotation to video analysis improve what teachers learn from it?* [Adding modeling videos and prompts during video analysis brought no reliable gain in posttest or follow-up professional vision beyond the basic VLE](../claims/modeling-videos-prompts-no-additional-vision-gains.md) [-M]
 
 ## Elements and limits
 

@@ -49,7 +49,7 @@ Qualitative theme from questionnaire open-ended responses, individual interviews
 
 ## Related Claims
 
-- [Over half of surveyed students in summer 2020 remote introductory physics and astronomy courses report rarely or never feeling connected with classmates during lecture](remote-physics-reduced-social-connection.md) — the general claim this finding bears on, with the studies behind it
+- [Over half of surveyed students in summer 2020 remote physics and astronomy courses report rarely or never feeling connected with classmates during lecture](remote-physics-reduced-social-connection.md) — the general claim this finding bears on, with the studies behind it
 - [Loss of routine/structure was the most frequently reported challenge among New Zealand university students studying online during the 2020 lockdown, named by 59% of respondents](loss-of-routine-biggest-lockdown-challenge.md) — related
 - [An article on engagement strategies asserts, without giving data for it, that student engagement in online courses raises satisfaction, motivation and performance and reduces isolation](engagement-benefits-satisfaction-motivation-isolation-performance.md) — a broader claim this one bears on
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](motivation-and-lost-interaction-challenges-remote.md) — related

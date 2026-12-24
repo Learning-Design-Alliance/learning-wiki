@@ -47,7 +47,7 @@ Experimental contrast on ASSIST student outcomes from the RCT (N = 158 teachers)
 
 ## Related Claims
 
-- [The IY TCM program increased teacher-reported prosocial behavior and overall social competence (d = 0.13 each)](iy-tcm-increased-prosocial-and-social-competence.md) — the general claim this finding bears on, with the studies behind it
+- [The IY TCM program increased teacher-reported prosocial behavior and overall social competence (d = 0.13 to 0.14)](iy-tcm-increased-prosocial-and-social-competence.md) — the general claim this finding bears on, with the studies behind it
 
 - [Classroom management programmes reduce disruptive behaviour on average, but the size ranges from large in one review to small in randomised trials, and one large trial finds no reliable effect](universal-classroom-management-reduces-problem-behavior.md) — the general claim this finding bears on, with the studies behind it
 - [Coached teachers were observed to use significantly more proactive behavior management and greater anticipation of and responsiveness to student problems than comparison teachers](coaching-improves-observed-proactive-management.md) — related

@@ -62,7 +62,7 @@ Content-based pre-/post-tests given to introductory physics students during reci
 ## Related Claims
 
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — related
-- [All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — related
+- [All semesters using research-based Tutorials in recitation had higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — related
 - [A semester using the textbook's workbook materials with similar group-work practices produced gains comparable to Tutorials](workbook-gains-comparable-to-tutorials.md) — related
 - [Students who scored 0-33% before research-based electrostatics tutorials scored far higher on the post-test (no untreated comparison)](tutorials-help-low-pretest-scorers.md) — related
 - [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no comparison group for these gains)](electrostatics-tutorials-pre-post-gains.md) — related

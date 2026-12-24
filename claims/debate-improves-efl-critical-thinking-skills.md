@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: tous-et-al-2015
     resource: "https://doi.org/10.14434/josotl.v15i4.13191"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The experimental group's CCTST scores improved significantly from pre-test to post-test, while the control group's did not. [→ Tous et al. 2015](#tous-et-al-2015)
+`q3 i?` Critical thinking (CCTST) scores changed by +3.34 points on average in the debate group and by −0.93 in the lecture-based control group, a significant difference between the groups. [→ Tous et al. 2015](#tous-et-al-2015)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Danaye Tous, M., Tahriri, A., and Haghighi, S. (2015). The Effect of Instructing
 
 `q3 · i?` · `causal · r2`
 
-A two-way ANOVA on CCTST pre-post gain scores showed a significant main effect of participant group (F(1, 84) = 217.15, p = 0.000), with the debate group improving significantly on critical thinking skills.
+A two-way ANOVA on CCTST pre-post gain scores showed a significant main effect of participant group (F(1, 84) = 217.15, p = 0.000), with a mean change of +3.34 points in the debate group and −0.93 in the control group. The article reports no separate test of the change within each group.
 
 > "The results revealed that the main effect of “participant” was significant, F (1, 84) = 217.15, p = 0.000 < 0.05. This showed that the scores of the experimental group differed significantly from pre-test to post-test to the benefit of post -test."
 

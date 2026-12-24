@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Procedural skill performance declines in nearly all students within 3 to 6 months regardless of teaching method
-description: Procedural skill performance declines in nearly all students within 3 to 6 months regardless of teaching method
+title: "In one randomised trial, nearly all first-year medical students performed nasogastric tube insertion and intravenous cannulation on manikins less well 3 to 6 months after training, under both teaching methods tested"
+description: "In one randomised trial, nearly all first-year medical students performed nasogastric tube insertion and intravenous cannulation on manikins less well 3 to 6 months after training, under both teaching methods tested"
 id: skill-decline-nearly-all-students
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-24
 recheck_by: 2018
 sources:
   - id: herrmann-werner-a-2013
@@ -21,14 +22,14 @@ sources:
     rigour: 2
 ---
 
-# Procedural skill performance declines in nearly all students within 3 to 6 months regardless of teaching method
+# In one randomised trial, nearly all first-year medical students performed nasogastric tube insertion and intravenous cannulation on manikins less well 3 to 6 months after training, under both teaching methods tested
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2018**: baselines and conditions change
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2018**: baselines and conditions change
 
 ## Subclaims
-`q3 i?` Within each group there was a significant loss of checklist performance at 3 and 6 months; only 7 of 91 students (3 BPSL, 4 TRAD) improved from t0 to follow-up, all having been bottom performers at baseline. [→ Herrmann-Werner A 2013](#herrmann-werner-a-2013)
+`q3 i?` Within each group of first-year medical students there was a significant loss of checklist performance in nasogastric tube insertion and intravenous cannulation on manikins at 3 or 6 months, smaller after best-practice skills lab training (BPSL) than after "see one, do one" teaching (TRAD); only 7 of 91 students (3 BPSL, 4 TRAD) improved from t0 to follow-up, all having been bottom performers at baseline. [→ Herrmann-Werner A 2013](#herrmann-werner-a-2013)
 
 ## Evidence
 

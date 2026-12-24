@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: strong
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: jitendra-2015
     resource: "https://doi.org/10.1037/edu0000039"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q4`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` Students in SBI classrooms scored significantly higher than control students on the proportional problem-solving posttest after adjusting for covariates in multilevel models. [→ Jitendra 2015](#jitendra-2015)

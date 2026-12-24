@@ -64,7 +64,7 @@ Pretest and post-traditional-instruction results on the Seismologist question (T
 
 ## Related Claims
 
-- [All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — the general claim this finding bears on, with the studies behind it
+- [All semesters using research-based Tutorials in recitation had higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — the general claim this finding bears on, with the studies behind it
 - [Students treat observers at rest relative to one another as being in separate reference frames, with only 15% to 40% answering the Seismologist question correctly](students-treat-rest-observers-as-separate-frames.md) — related
 - [On the Spacecraft question, about half of introductory and advanced students answer correctly after tutorial instruction, versus fewer than 30% before](tutorials-half-correct-spacecraft-question.md) — related
 - [Tutorial instruction improves performance on the quantitative Explosions question (about 60% introductory and 70% advanced correct, versus 45% and 30% after traditional instruction)](tutorials-improve-quantitative-explosions-question.md) — related

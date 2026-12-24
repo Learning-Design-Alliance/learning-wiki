@@ -113,7 +113,7 @@ The earlier page tagged the whole-task and specific-goals claims `[~S]`; each re
 ## The evidence by question
 - *Who should control the pace: the system or the learner?* [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](../claims/learner-paced-beats-system-paced-complex-material.md) [~M]
 - *Does practising the parts of a skill first beat practising the whole skill from the start?* [Whole practice versus part practice shows no statistically significant difference on procedural performance tests](../claims/whole-vs-part-practice-no-significant-difference.md) [~W]
-- *Do skills and knowledge from a short course fade in the months after it?* [Procedural skill performance declines in nearly all students within 3 to 6 months regardless of teaching method](../claims/skill-decline-nearly-all-students.md) [~M]
+- *Do skills and knowledge from a short course fade in the months after it?* [In one randomised trial, nearly all first-year medical students performed nasogastric tube insertion and intravenous cannulation on manikins less well 3 to 6 months after training, under both teaching methods tested](../claims/skill-decline-nearly-all-students.md) [~M]
 - *Does training built around deliberate practice (repetition with feedback to a standard) beat ordinary training?* [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](../claims/simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) [+M]
 
 ## Further evidence, not yet read against this model

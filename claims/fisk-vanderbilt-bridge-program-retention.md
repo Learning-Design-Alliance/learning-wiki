@@ -52,7 +52,7 @@ The article reports, citing Miller & Stassun (2014), that the Fisk-Vanderbilt br
 - [Cornell University's physics program, which has not applied a GRE cutoff since the late 1990s, graduated 73% of its women PhD students between 1993 and 2011, above the NSF-reported average of 59%](cornell-physics-no-gre-cutoff-retention.md) — related
 - [GRE V and GRE Q scores do not predict STEM PhD completion for women](gre-scores-no-prediction-women-stem-phd.md) — related
 - [Women enrolled in STEM PhD programs had GRE Q scores averaging about 40 points lower than men at each institution while completing at similar rates](gre-q-gender-gap-similar-completion.md) — related
-- [GRE score gaps by race, gender, and citizenship, combined with cutoff use, select against underrepresented groups in physics admissions](gre-cutoffs-select-against-underrepresented-groups.md) — related
+- [GRE score gaps by race, gender, and citizenship, combined with cutoff use, can select against underrepresented groups in physics admissions](gre-cutoffs-select-against-underrepresented-groups.md) — related
 - [Of 127 scholars who applied to PhD programs since the program's 2014 inception, 72% were accepted to a PhD program and another 18% enrolled in MS programs planning to continue to a PhD](cal-bridge-phd-application-success-rate.md) — related
 - [Cal-Bridge scholars show high PhD matriculation in the programme's first four years](cal-bridge-scholars-phd-matriculation.md) — related
 - [Fisk–Vanderbilt bridge students show high PhD retention and completion rates](fisk-vanderbilt-bridge-retention-completion.md) — related

@@ -21,7 +21,7 @@ Test yourself from memory, check your answers, and do it on several different da
 
 - If the test is minutes away, reading again can win. It [came out ahead after five minutes, and behind after two days](../claims/retrieval-practice-improves-retention.md).
 - If you can recall almost nothing and never see the answers, [self-testing may not help](../claims/retrieval-failure-reduces-benefit.md). Study the material first.
-- Self-testing is best proven for words, facts and passages, but not every time. In one study of a complex science text, filling in blanks [worked no better than studying it again](../claims/coherent-text-no-testing-benefit-fill-in-blank.md).
+- Self-testing is best proven for words, facts and passages, but not every time. In one study of a clear, well-connected science text, filling in blanks [worked no better than studying it again](../claims/coherent-text-no-testing-benefit-fill-in-blank.md).
 - In real school classrooms the average gain from spreading practice out was small, and the gain from self-testing [varied widely between studies](../claims/ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md).
 
 ## What this rests on

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations
-description: All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations
+title: "All semesters using research-based Tutorials in recitation had higher learning gains than any semester with traditional recitations"
+description: "All semesters using research-based Tutorials in recitation had higher learning gains than any semester with traditional recitations"
 id: tutorials-beat-traditional-recitations
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2008
+source_checked: 2026-12-24
 sources:
   - id: steven-j-pollock-and-noah-d-finkelstein-2008
     resource: "https://doi.org/10.1103/physrevstper.4.010110"
@@ -20,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations
+# All semesters using research-based Tutorials in recitation had higher learning gains than any semester with traditional recitations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q3`
-> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2008 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In first-semester courses, every Tutorial semester's normalized gain exceeded every traditional-recitation semester's gain, though all courses used interactive lectures. [→ Steven J. Pollock and Noah D. Finkelstein 2008](#steven-j-pollock-and-noah-d-finkelstein-2008)
@@ -37,7 +38,7 @@ Steven J. Pollock and Noah D. Finkelstein. (2008). Sustaining Educational Reform
 
 `q3 · i?` · `associational · r1`
 
-Comparison of FMCE normalized gains across eight first-semester courses (Table 1, N matched 213–400 per term), all of which used Peer Instruction and online homework; the contrast is Tutorial versus traditional recitation. The article reports Tutorial semesters' gains (0.45–0.64) exceed traditional ones (0.25–0.42); no standardized effect size is printed.
+Comparison of normalized gains on a concept test (the FMCE, or the FCI in one term) across ten first-semester courses (Table 1, N matched 213–400 per term), six with Tutorials, three with traditional recitations and one with workbooks, all of which used Peer Instruction and online homework; the contrast is Tutorial versus traditional recitation, in semesters that also had different instructors. The article reports Tutorial semesters' gains (0.45–0.64) exceed traditional ones (0.25–0.42); no standardized effect size is printed.
 
 > "we note that at CU, all courses with Tutorial experiences lead to learning gains higher than all classes that have traditional recitation experiences."
 

@@ -14,7 +14,7 @@ grain_size: lesson
 # Context-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (16 for, 14 mixed, 3 against) · 32 studies (15 causal, 5 review, 4 qualitative, 3 design, 3 theoretical, 1 quant-synthesis), `q1`–`q3` · 9 of 32 report an effect size · 31 claims rest on one study
+> **Evidence** · 33 claims (16 for, 14 mixed, 3 against) · 32 studies (15 causal, 5 review, 4 qualitative, 3 design, 3 theoretical, 1 quant-synthesis), `q1`–`q3` · 10 of 32 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -86,7 +86,7 @@ Ask for three facts when the brief omits them: **whether the context is familiar
 Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
 
 - *Does teaching a topic through real-life contexts raise achievement over the usual teaching?* [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](../claims/cbl-positive-overall-effect-academic-achievement.md) [+M]
-- *Do learners reason better, or with less effort, when a problem is set in a familiar context than in an unfamiliar or abstract one?* [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](../claims/primary-knowledge-framing-efficiency-motivation.md) [+W]
+- *Do learners reason better, or with less effort, when a problem is set in a familiar context than in an unfamiliar or abstract one?* [Students solved logic problems better when the content was food or animals than invented maths or grammar, and in two of three experiments they also reported more motivation and confidence and less cognitive load](../claims/primary-knowledge-framing-efficiency-motivation.md) [+W]
 - *Do learners carry what they learned in one context over to a similar problem in a different context on their own?* [Introductory students can reproduce a just-studied solved isomorphic problem yet still fail to transfer that learning to a three-step isomorphic quiz problem](../claims/reproduction-does-not-imply-transfer.md) [-M]
 - *Does learning across varied contexts or varied tasks of a type, rather than repeating one, produce transfer to new cases?* [Encoding variability across varied example contexts produces decontextualization supporting transfer (review reports DiVesta and Peverly)](../claims/encoding-variability-decontextualization-transfer.md) [+M]
 

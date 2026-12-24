@@ -80,7 +80,7 @@ Experiment 3 two-time-practice conditions (116 of the 233 MTurk participants): t
 
 ## Related Claims
 
-- [Imagery instructions substantially improve paired-associate recall of common concrete nouns relative to standard instructions](imagery-instructions-improve-paired-associate-recall.md) — the general claim this finding bears on, with the studies behind it
+- [Students recalled more pairs of common concrete nouns under imagery instructions than under standard instructions](imagery-instructions-improve-paired-associate-recall.md) — the general claim this finding bears on, with the studies behind it
 - [The planned catalytic keyword-testing contrast was significant with two rounds of retrieval practice but not with four; at two rounds the overall interaction was only marginal (Experiment 3)](catalytic-interaction-limited-to-low-testing-dose.md) — related
 - [Spontaneous keyword mnemonic use occurred without instruction and was associated with somewhat better final test performance (Experiment 1)](spontaneous-keyword-use-better-learning.md) — related
 - [With a 1-week delay, retrieval practice enhanced recall only when combined with keyword encoding, and the catalytic interaction contrast was significant (Experiment 2)](exp2-catalytic-keyword-testing-interaction.md) — related

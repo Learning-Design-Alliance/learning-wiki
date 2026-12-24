@@ -23,7 +23,7 @@ The systems-contextual (SC) perspective is an ecological model for dissemination
 
 ### Claims
 
-- [In a review of therapist training studies, training that addressed only the therapist improved rated skill in some studies but left trainees below proficiency](../claims/behavior-change-requires-all-sc-levels-active-learning.md) [+W]
+- [In a review of therapist training studies, training that addressed only therapist variables improved rated skill in some studies, but trainees often scored below proficiency](../claims/behavior-change-requires-all-sc-levels-active-learning.md) [+W]
 - [Trainees rarely reach proficiency in adherence or skill after EBP training, even with gold-standard training](../claims/proficiency-adherence-skill-rarely-reached.md) [+W]
 - [Higher-dosage training (manual plus didactic training plus supervision) produced the highest adherence and skill in CBT for substance abuse](../claims/training-dosage-adherence-skill-sholomskas.md) [+W]
 - [Dissemination and policy change efforts fail in isolation because they omit beliefs, culture, and incentives](../claims/dissemination-policy-efforts-fail-in-isolation.md) [+W]

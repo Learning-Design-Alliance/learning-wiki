@@ -45,7 +45,7 @@ Testing-phase analysis of the four-group counterbalanced experiment on total tes
 
 ## Related Claims
 
-- [3D stereoscopic vision yields better laparoscopic task performance than 2D for novices on operative time, path length, and technical errors](3d-laparoscopy-better-performance-novices.md) — the general claim this finding bears on, with the studies behind it
+- [Novices performed laparoscopic tasks faster and with fewer technical errors under 3D stereoscopic vision than under 2D, with shorter path lengths in two of three tasks](3d-laparoscopy-better-performance-novices.md) — the general claim this finding bears on, with the studies behind it
 - [On a novel laparoscopic task, participants tested in 3D complete it significantly faster than those tested in 2D, regardless of training mode](novel-task-3d-testing-faster-regardless-of-training.md) — a narrower finding that bears on this claim
 - [Switching viewing mode between training and testing changes test performance: 2D→3D transfer outperforms 2D-only control, while 3D→2D transfer underperforms 3D-only control](viewing-mode-switch-changes-test-performance.md) — reports the opposite
 - [After crossover to the non-familiar viewing mode, 3D-trained and 2D-4 K-trained novices do not differ significantly in time or success rate on a precision transfer task](crossover-nonfamiliar-system-no-performance-difference.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: strong
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: al-otaiba-2023
     resource: "https://doi.org/10.1002/rrq.458"
@@ -32,11 +33,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q3` · `i1`–`i2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In one K-3 meta-analysis of 72 studies (Wanzek et al., 2015), reading interventions, most of them code-focused, had an overall average ES of 0.54 on standardized code-focused reading measures. [→ Al Otaiba 2023](#al-otaiba-2023)
-`q3 i1` Across 33 methodologically rigorous WWC-qualified studies in Grades 1-3, reading interventions yielded an overall average ES of 0.39 on reading outcomes. [→ Al Otaiba 2023 (2)](#al-otaiba-2023-2)
+`q3 i1` Across 33 methodologically rigorous WWC-qualified studies in Grades 1-3, reading interventions yielded an overall average ES of 0.39 on reading outcomes of all kinds, and 0.41 on word reading (Gersten et al., 2020). [→ Al Otaiba 2023 (2)](#al-otaiba-2023-2)
 
 ## Evidence
 
@@ -46,7 +47,7 @@ Al Otaiba, S., McMaster, K., Wanzek, J., & Zaru, M. W. (2023). What We Know and 
 
 `q3 · i2` · `review · r2`
 
-Meta-analysis of K-3 interventions for students at risk or with reading difficulties, most targeting code-focused skills. It reported "an overall average ES of 0.54 on standardized measures of code-focused reading skills" (ES = 0.54, a moderate effect), similar to Slavin et al.'s teacher-led explicit tutoring (ES = 0.56).
+Review of published syntheses of reading interventions. The figure is from one of them, a meta-analysis by Wanzek et al. (2015) of K-3 interventions for students at risk or with reading difficulties, most targeting code-focused skills. It reported "an overall average ES of 0.54 on standardized measures of code-focused reading skills" (ES = 0.54, a moderate effect), similar to Slavin et al.'s teacher-led explicit tutoring (ES = 0.56).
 
 > "Wanzek et al. (2015) reported an overall average ES of 0.54 on standardized measures of code-focused reading skills, which is similar to the ES of 0.56 reported by Slavin et al. (2011) for the subset of teacher-led explicit and systematic tutoring."
 
@@ -56,7 +57,7 @@ Al Otaiba, S., McMaster, K., Wanzek, J., & Zaru, M. W. (2023). What We Know and 
 
 `q3 · i1` · `review · r2`
 
-Meta-analysis of 33 studies in Grades 1-3 meeting WWC standards for moderate-to-strong evidence, with at-risk and minimal-risk participants. It reported "an overall average ES for reading interventions on reading outcomes of 0.39" (ES = 0.39, a small-to-moderate effect).
+Review of published syntheses of reading interventions. The figure is from one of them, a meta-analysis by Gersten et al. (2020) of 33 studies in Grades 1-3 meeting WWC standards for moderate-to-strong evidence, with at-risk and minimal-risk participants. It reported "an overall average ES for reading interventions on reading outcomes of 0.39" (ES = 0.39, a small-to-moderate effect). By outcome, the averages were 0.41 for word reading, 0.32 for comprehension and 0.31 for fluency.
 
 > "Interventionists included certified teachers, paraprofessionals, and research staff. They reported an overall average ES for reading interventions on reading outcomes of 0.39."
 

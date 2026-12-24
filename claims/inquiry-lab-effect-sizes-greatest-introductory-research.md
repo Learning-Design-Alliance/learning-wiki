@@ -45,7 +45,7 @@ Descriptive comparison of effect sizes by course level, inquiry type, and assess
 
 
 ## Related Claims
-- [Inquiry-based biology laboratory courses produce significantly higher learning gains than non-inquiry laboratory courses, with a mean effect size of 0.73 in controlled studies](inquiry-labs-significantly-higher-learning-gains.md) — a broader claim this one bears on
+- [In controlled studies, inquiry-based biology laboratory courses show higher learning gains than non-inquiry courses, with a mean effect size of 0.73 across 40 assessments from the 10 studies with sufficient data](inquiry-labs-significantly-higher-learning-gains.md) — a broader claim this one bears on
 - [Prior randomized and quasi-experimental studies of labs as a treatment generally found no significant difference in content-knowledge outcomes](prior-lab-treatment-studies-no-content-gain.md) — related
 - [Published undergraduate biology inquiry-based laboratory exercises are most often guided-inquiry exercises in molecular subdisciplines aimed at upper-level majors courses](biology-lab-exercises-mostly-guided-inquiry-upper-level.md) — related
 - [Student preference for inquiry-based versus scripted laboratory exercises varies by exercise, with one exercise showing greater preference for scripted versions](scripted-lab-preference-exception-one-exercise.md) — related

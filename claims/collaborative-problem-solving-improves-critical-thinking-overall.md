@@ -9,6 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: xu-2023
     resource: "https://doi.org/10.1057/s41599-023-01508-1"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q4` · `i3` large
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i3` Across 79 effect quantities from 36 studies, collaborative problem-solving has a statistically significant positive overall effect on students' critical thinking (ES = 0.82, 95% CI [0.69, 0.95]). [→ Xu 2023](#xu-2023)
@@ -37,7 +38,7 @@ Xu, E., Wang, W., & Wang, Q. (2023). The effectiveness of collaborative problem 
 
 `q4 · i3` · `quant-synthesis · r2`
 
-Random-effects meta-analysis of 79 effect quantities from 36 experimental or quasi-experimental studies published 2000–2021, analyzed in Rev-Man 5.4. The pooled effect size was ES = 0.82, "statistically significant (z = 12.78, P < 0.01, 95% CI [0.69, 0.95])". Heterogeneity was high (I2 = 86%), requiring a random effect model.
+Random-effects meta-analysis of 79 effect quantities from 36 studies published 2000–2021 (randomized, quasi-experimental and natural experiments were eligible), analyzed in Rev-Man 5.4. The pooled effect size was ES = 0.82, "statistically significant (z = 12.78, P < 0.01, 95% CI [0.69, 0.95])". Heterogeneity was high (I2 = 86%), requiring a random effect model.
 
 > "the cumulative impact size of cooperative problem-solving is 0.82, which is statistically significant (z = 12.78, P < 0.01, 95% CI [0.69, 0.95]), and can encourage learners to practice critical thinking."
 

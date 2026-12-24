@@ -64,7 +64,7 @@ Same training-phase analysis, on total performance score (time + error penalties
 
 ## Related Claims
 
-- [3D stereoscopic vision yields better laparoscopic task performance than 2D for novices on operative time, path length, and technical errors](3d-laparoscopy-better-performance-novices.md) — the general claim this finding bears on, with the studies behind it
+- [Novices performed laparoscopic tasks faster and with fewer technical errors under 3D stereoscopic vision than under 2D, with shorter path lengths in two of three tasks](3d-laparoscopy-better-performance-novices.md) — the general claim this finding bears on, with the studies behind it
 - [Laparoscopy novices training under 3D vision were faster and had lower fitted time plateaus than those under 2D, while error counts did not differ significantly](3d-lower-learning-plateaus-than-2d-laparoscopic-box-trainer.md) — related
 - [3D-trained novices' final 2D performance was not significantly better than 2D-trained novices' performance](3d-trained-final-2d-performance-not-significantly-better.md) — reports the opposite
 - [3D-trained novices performed significantly faster than 2D-trained novices on every repetition of both box-trainer tasks](3d-faster-than-2d-every-repetition-box-trainer.md) — related

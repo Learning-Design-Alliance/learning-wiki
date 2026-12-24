@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 recheck_by: 2031
 sources:
   - id: mutebi-j-2026
@@ -33,11 +34,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r1`–`r2` · `q2`
-> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
 `q2 i?` 70% of students use AI for brainstorming, yet only 12% explicitly tell their teachers about it. [→ Mutebi J 2026](#mutebi-j-2026)
-`q2 i?` Covert AI use creates a black box in the learning process where the polished product hides unevaluated skill growth, and unclear regulations increase concealment. [→ Mutebi J 2026 (2)](#mutebi-j-2026-2)
+`q2 i?` Covert AI use creates a black box in the learning process where the polished product hides unevaluated skill growth; the review also cites a figure that students are 45% more likely to conceal AI use when regulations are unclear. [→ Mutebi J 2026 (2)](#mutebi-j-2026-2)
 
 ## Evidence
 

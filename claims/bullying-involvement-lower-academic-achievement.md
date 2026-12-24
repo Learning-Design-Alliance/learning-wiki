@@ -47,7 +47,7 @@ sources:
 `q3 i1` Children involved in bullying behaviour are significantly more likely to have low academic achievement (k = 14, OR = 0.61, 95% CI 0.47-0.79, p = 0.000). [→ Muthanna 2021](#muthanna-2021)
 `q3 i1` Victims only are also more likely to have low academic achievement (k = 10, OR = 0.62, 95% CI 0.47-0.83, p = 0.001). [→ Muthanna 2021 (2)](#muthanna-2021-2)
 
-`q3 i1` Across k = 14 studies, bullying involvement was significantly associated with low academic achievement (OR = 0.61, 95% CI 0.47–0.79, p = 0.000). [→ Muthanna 2021](#muthanna-2021)
+`q3 i1` Across 14 effect sizes from 11 studies, bullying involvement was significantly associated with low academic achievement (OR = 0.61, 95% CI 0.47–0.79, p = 0.000). [→ Muthanna 2021](#muthanna-2021)
 
 ## Evidence
 
@@ -77,7 +77,7 @@ Samara, M., Da Silva Nascimento, B., El-Asam, A., Hammuda, S., & Khattab, N. (20
 
 `q3 · i1`
 
-Random-effects meta-analysis of k = 14 studies of bullying involvement and academic achievement, pooled as odds ratios in CMA software. The article reports the pooled OR = 0.61 with 95% CI (0.47, 0.79), p = 0.000, and significant heterogeneity (I2 = 98.66%).
+Random-effects meta-analysis of 14 effect sizes, from 11 included studies, for bullying involvement and academic achievement, pooled as odds ratios in CMA software. The article reports the pooled OR = 0.61 with 95% CI (0.47, 0.79), p = 0.000, and significant heterogeneity (I2 = 98.66%).
 
 > "The combined pooled effect size showed that children who are involved in bullying behaviour were significantly more likely to have low academic achievement (k = 14) (OR = 0.61, 95% CI (0.47, 0.79), p = 0.000)."
 

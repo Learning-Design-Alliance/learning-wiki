@@ -56,7 +56,7 @@ The paper's most important methodological caution is built into its own framing:
 
 ## Related Claims
 
-- [Negative activating academic emotions (confusion, anxiety, anger) can positively affect learning in some observational and intervention contexts](negative-academic-emotions-sometimes-improve-learning.md) — the general claim this finding bears on, with the studies behind it
+- [One review reports that negative activating academic emotions (anxiety, anger, confusion) went with better learning in a few small studies](negative-academic-emotions-sometimes-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [PF design fidelity predicts larger PS-I effects, with four of seven fidelity criteria showing significant or marginally significant subgroup differences](pf-fidelity-predicts-psi-effect-size.md) — the general claim this finding bears on, with the studies behind it
 

@@ -46,7 +46,7 @@ Component-question correlation analysis within the same 160-course dataset; the 
 
 ## Related Claims
 
-- [Factor, correlation, and ANOVA analyses of six-trait writing ratings supported a unifactor interpretation with strong rater halo error](writing-traits-unifactor-halo-interpretation.md) — the general claim this finding bears on, with the studies behind it
+- [Factor and correlation analyses of six-trait writing ratings supported a unifactor interpretation with strong rater halo error, while an ANOVA gave weak evidence for separate voice and conventions traits](writing-traits-unifactor-halo-interpretation.md) — the general claim this finding bears on, with the studies behind it
 - [Course evaluations show a small but statistically significant negative correlation with independent VEA learning measures in veterinary education](set-negatively-correlated-with-vea-learning.md) — related
 - [VEA scores correlate negatively with the proportion of A-grades awarded in veterinary courses](vea-negatively-correlated-with-a-grades.md) — related
 - [Mean course evaluations are significantly positively correlated with median course grades and with the proportion of A-grades in veterinary basic-science courses](set-positively-correlated-with-course-grades-veterinary.md) — related
