@@ -230,7 +230,7 @@ actions:
         in:
         - teams
     - claim: escape-room-team-performance-completion
-      marker: ~M
+      marker: ~W
       anchor: Sequence and conditional policy
       contrast: descriptive
       scope:

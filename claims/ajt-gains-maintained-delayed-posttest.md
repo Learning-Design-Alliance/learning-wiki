@@ -43,7 +43,7 @@ Repeated-measures follow-up analyses on AJT scores reported alongside Figure 2 a
 > "the two treatment groups made significant gains from the pre-test to the post-test, F (1, 28) = 44.92, p = .000 < .05, Eta2 = .616, and the positive effects for the two treatments between the post-test and the delayed post-test were maintained, F (1, 28) = 2.29, p = .141 > .05, Eta2 = .076"
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The article prints impossible or contradictory statistics for the production test: Eta2 = .976 with F(2, 42) = 18.46 (which gives about .47), and an interaction F(4, 42) = 3.49 with p = .142. The claims checked here rest on the judgment test, whose figures are consistent.
+Problems in the article itself, found on checking this page against it: The article prints impossible or contradictory statistics for the production test: Eta2 = .976 with F(2, 42) = 18.46 (which gives about .47), and an interaction F(4, 42) = 3.49 with p = .142.
 
 ## Related Claims
 - [Two input-based ways of teaching English request hedges both beat no pragmatics teaching at judging which requests are acceptable, with no significant difference between them](both-treatments-beat-control-ajt.md) — possibly the same claim (merge candidate)

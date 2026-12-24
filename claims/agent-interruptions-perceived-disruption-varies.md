@@ -42,8 +42,6 @@ The editors report this as a secondary finding of the Tegos et al. conversationa
 > "Another interesting finding is the students’ perception of the disruptive aspect of the agent ’s interventions, and that the students experience and react to the automatic disruptions differently."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The study is Tegos, Demetriadis, Papadopoulos and Weinberger (2016), in the same issue; it should be read and cited instead.
-
 ## Related Claims
 - [Synchronous autonomous AI suggestions increased perceived writing efficiency but also caused distraction and mental overload during writing](synchronous-suggestions-efficiency-and-distraction.md) — related
 - [Qualitative studies describe distress, relational disruption, and meaningful companion loss when chatbot use becomes emotionally significant](qualitative-distress-companion-loss-emotionally-significant-use.md) — related

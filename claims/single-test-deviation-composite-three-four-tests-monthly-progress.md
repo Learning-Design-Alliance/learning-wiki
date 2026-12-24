@@ -43,7 +43,5 @@ Analysis of Table VI deviations of 1-4 test composites from the 5-test composite
 > "This means that if we wish to measure monthly progress, we will need to secure a composite score of 3 or 4 tests, requiring 1}^ to 2 hours time. To measure adequately the monthly progress of each individual will require at least 3 tests."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The scanned text garbles a sentence: "for 4 tests about 3^5 of a year"; Table VI gives 0.04 of a school year. The quotation also carries a garbled "1}^ to 2 hours".
-
 ## Related Claims
 - [Practice effects on the Thorndike-McCall test over two or more hours of testing are very small](thorndike-mccall-practice-effect-small.md) — related

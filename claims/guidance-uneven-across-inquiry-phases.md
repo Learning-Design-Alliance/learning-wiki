@@ -43,8 +43,6 @@ This is a finding the response article attributes to Zacharia et al.'s (2015) li
 > "the orientation/conclusion/discussion phases received the least amount of guidance, while there were many more tools and strategies for providing guidance in the conceptualization/investigation phases"
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The finding is second-hand: the article restates Zacharia et al. (2015), Educational Technology Research and Development, 63(2), 257-302, which should be the source cited.
-
 ## Related Claims
 - [Guidance tools in CoSIL increased ease of use but failed to personalize support to individual students, as reported by the reviewed literature](cosil-guidance-ease-of-use-not-personalized.md) — related
 - [ChatGPT applications in STEAM IBL cluster in the investigation, conceptualization and discussion phases, leaving orientation and conclusion largely unexplored](chatgpt-ibl-phase-coverage-imbalance.md) — related

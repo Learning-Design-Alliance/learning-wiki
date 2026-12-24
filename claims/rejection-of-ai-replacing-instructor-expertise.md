@@ -44,8 +44,6 @@ Descriptive item statistics from the 19 belief items in a survey of 72 higher ed
 > "agreement with the item "AI can replace instructor expertise in some cases" was sharply lower (M = 2.18, SD = 1.01), with 71% of respondents disagreeing or strongly disagreeing and only 14% agreeing."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The quoted sentence ("was sharply lower (M = 2.18, SD = 1.01) ...") is not in this copy of the article, which says "few agreed that AI can replace instructor expertise in some cases (14%; 71% disagreed)"; it may come from an earlier version. The figures agree.
-
 ## Related Claims
 - [Students oppose preferring AI videos over instructor-recorded videos and distrust AI video information as much as human-presented information](students-oppose-ai-videos-replacing-instructors.md) — related
 - [Perceived GenAI role is systematically associated with metacognitive dimensions activated: replacement-tool users show no evaluation or elaboration, collaborator users show predominantly higher-order activity](genai-role-metacognitive-profiles.md) — related

@@ -61,8 +61,6 @@ Post hoc ancillary comparison across trial groups; the article reports the contr
 > "In the Control Group (CST-exp) we observed a slight improvement of low performers. However, this increase was significantly lower than that of the Intervention Group (CST-behav). Finally, high performers in the Control Group (CST-exp) even declined slightly (Fig. 3)."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Two printed statistics cannot be right, neither used by the claim: Table 2 gives p = 1.93 for "Start of conversation", and the standardized patients' rating change (6.44, SD 2.28 to 8.15, SD 1.53) is given as ES = 1.62 where those figures imply about 0.9.
-
 ## Related Claims
 - [Low-level students showed stage-based fluctuation with a time-lag effect in which thinking improvement preceded writing improvement, while high-level students remained stable](wise-agent-time-lag-low-level-fluctuation.md) — related
 - [In an experiment on computer-assisted instruction, low- and high-SES students benefited equally relative to conventional instruction, and the SES achievement gap remained the same](cai-equal-ses-benefits-gap-unchanged.md) — related

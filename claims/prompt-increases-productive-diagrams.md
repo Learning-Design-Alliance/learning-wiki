@@ -43,8 +43,6 @@ Chi-square (and Fisher's exact test where expected cell frequencies were smaller
 > "It appears that students in PO are more likely than students in DO and NS to draw productive diagrams. Also, it appears that students in DO were somewhat less likely than students in the comparison group (NS) to draw productive diagrams."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: In partial-diagram-intervention-worse-quiz-performance the two entries (Maries and Singh 2013; Singh and Maries 2023) appear to report the same experiment (same 118 students, groups and quiz), so they count as one study.
-
 ## Related Claims
 - [Students given a partial diagram (empty tube) scored significantly worse on the standing-wave quiz than students prompted to draw a diagram or given no support](partial-diagram-intervention-worse-quiz-performance.md) — related
 - [Among students using a primarily mathematical approach, those who also drew a productive diagram scored better than those who did not, in both quiz and midterm](productive-diagram-helps-math-approach.md) — related

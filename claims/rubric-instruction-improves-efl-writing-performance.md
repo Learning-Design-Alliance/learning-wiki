@@ -43,8 +43,6 @@ Quasi-experiment with 38 intermediate-level university EFL students: treatment g
 > "The results showed that  there was statistically significant difference between two groups in the sense that the experimental group distinctively performed better than the control group in writi ng composition papers; (experimental group mean (M=74), control group mean (M = 58), t(df2)=: 9.987, p>.05."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Prints "t(df2) = 9.987, p>.05" for a difference it calls statistically significant; the claim already says so.
-
 ## Related Claims
 - [At post-test, the multiple intelligences group significantly outperformed the traditionally instructed control group on the writing test](mi-group-outperformed-control-post-test-writing.md) — related
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related

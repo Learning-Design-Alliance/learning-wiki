@@ -42,8 +42,6 @@ In the same addressing experiment, transfer was measured alongside retention; th
 > "Addressing had an influence on retention , but deeper learning processes like transfer performance w ere not enhanced."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The article is Beege's dissertation (TU Chemnitz, 2019), but the DOI given, 10.1016/j.compedu.2018.05.001, is the DOI of its study 3 (Beege, Schneider, Nebel, Häßler & Rey, 2018, Mood-Affect Congruency, Computers & Education, 123, 85-96).
-
 ## Related Claims
 - [Struggling to encode, retrieve, and reorganize information produces deeper comprehension and retention, and AI-supplied ready-made solutions short-circuit these processes](ai-removing-struggle-short-circuits-desirable-difficulties.md) — a broader claim this one bears on
 - [The authors attribute the spaced-practice knowledge benefit to deeper learning or transfer, because quiz and final-test items were never repeated](spaced-practice-benefit-reflects-transfer-not-item-memorization.md) — related

@@ -42,8 +42,6 @@ Same computer-based learning experiment with think-aloud process data; the artic
 > "The EG exhibited significantly more metacognitive learning events than did the CG. Furthermore, these regulatory activities correspond positively with learning outcomes."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Printed statistics have small slips: t(69) with n = 70 in two groups (df should be 68), and an indirect effect called significant with a CI of -0.01 to 1.09. The claims do not rest on the second.
-
 ## Related Claims
 - [Metacognitive prompts increase metacognitive learning events during a computer-based learning task](metacognitive-prompts-increase-metacognitive-learning-events.md) — related
 - [Process mining shows differences in the process models of prompted and unprompted learners, demonstrating the added value of activity order](process-models-differ-eg-cg-regulatory-patterns.md) — related

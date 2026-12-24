@@ -44,8 +44,6 @@ Correlational and hierarchical multiple-regression study of 60 ESL graduate stud
 > "Efficiency in phonological and orthographic processing contributed significantly to individual differences on the reading measures."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The text supplied is Khatib and Fat'hi (2011), which summarises Nassaji and Geva (1999), not the cited article itself; the claim was checked only against that summary.
-
 ## Learner Variables
 - [Decoding](../learner-variables/decoding.md) — predictor: learners who differ on it differ in outcomes
 - [Phonological Awareness](../learner-variables/phonological-awareness.md) — predictor: learners who differ on it differ in outcomes

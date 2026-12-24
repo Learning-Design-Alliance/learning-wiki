@@ -83,8 +83,6 @@ Within-phase-2 process measure from the 49-student study: team consensus answers
 > "The proportion of correct answers was significantly higher during GRAT compared to IRAT (GRAT 62/78, 79.5% vs IRAT 207/332, 62.3%; p = 0.006)"
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The individual-test denominator printed (207/332) is larger than 49 students answering six or seven questions each could give (at most 319); the percentages are quoted as printed.
-
 ## Related Claims
 
 - [In TBL ethics courses, teams scored higher on group readiness assurance tests than individuals did on individual readiness assurance tests](tbl-grat-outperforms-irat.md) — a broader claim this one bears on

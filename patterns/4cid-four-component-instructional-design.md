@@ -148,7 +148,7 @@ This pattern is scoped to complex skills where whole-task transfer is the object
 - [For rats, whole and pure part maze learning show no difference in trials, but the whole method saves time and errors](../claims/rats-whole-method-time-errors-advantage.md) [~W]
 - [The motor habit for a maze section shows practically no disintegration over the intervals between part-learning trials](../claims/negligible-motor-disintegration-over-interval.md) [~W]
 - [Design guidelines from motivational and complex-skill theories (4C/ID, ARCS, CLT) contradict multimedia learning guidelines (CTML), producing seven specific design dilemmas](../claims/seven-design-dilemmas-multimedia-vs-complex-skill-guidelines.md) [~W]
-- [After an Alice and 4C-ID programming course, logical reasoning scores rose significantly in one class but not in a smaller class of very low socioeconomic status](../claims/ecdl-logical-reasoning-change-mixed-groups.md) [-W]
+- [After an Alice and 4C-ID programming course, logical reasoning scores rose significantly in one class but not in a smaller class of very low socioeconomic status](../claims/ecdl-logical-reasoning-change-mixed-groups.md) [~W]
 
 ## Related Patterns
 - [Problem-Based Learning (PBL)](problem-based-learning.md)

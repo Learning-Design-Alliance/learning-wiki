@@ -162,7 +162,7 @@ This pattern is scoped to building understanding of a `concept` or `principle` o
 - [Misconceptions did not impair transfer in the strong control condition, but learners with more misconceptions in the think-sheet group transferred better](../claims/think-sheet-misconceptions-positive-transfer-effect.md) [~W]
 - [Assisting self-explanation prompts particularly foster conceptual knowledge, an effect mediated by self-explanations on the rationale of a principle](../claims/assisting-prompts-foster-conceptual-knowledge.md) [+W]
 - [Self-explanation support produced no significant difference in Answer-item post-test performance even though the explanation condition completed only half as many problems](../claims/answer-items-no-difference-self-explanation-tutor.md) [-W]
-- [Readers with misconceptions spend more time reading law sentences than readers without misconceptions, but only in refutation texts](../claims/misconception-slower-reading-refutation-law-sentences.md) [~M]
+- [Readers with misconceptions spend more time reading law sentences than readers without misconceptions, but only in refutation texts](../claims/misconception-slower-reading-refutation-law-sentences.md) [~W]
 - [Prompting self-explanation in a physics electricity unit led to accelerated future learning in a subsequent magnetism unit](../claims/self-explanation-accelerated-future-learning-physics.md) [+W]
 - [Conceptual change interventions in biology produce large effects on conceptual understanding compared with traditional teaching, with refutational text the most effective single intervention type](../claims/biology-cc-interventions-large-effects-refutational-text-best.md) [~W]
 - [Active-processing focus-support techniques such as testing, self-explaining, concept mapping, and drawing show positive effects on learning](../claims/focus-support-active-processing-techniques-positive-effects.md) [+W]
@@ -175,7 +175,7 @@ This pattern is scoped to building understanding of a `concept` or `principle` o
 - [High prior knowledge students scored significantly higher on SE prompts overall and on conceptual SE prompts, but not on procedural SE prompts](../claims/hp-students-score-higher-se-prompts.md) [~W]
 - [Topics treated explicitly produced large knowledge gains, while sketchily or indirectly treated topics were not learned by most reservists](../claims/explicit-treatment-large-gains-sketchy-not-learned.md) [+W]
 - [Self-explanation prompts placed before instruction are more effective than those embedded during or placed after instruction](../claims/self-explanation-prompts-before-instruction-most-effective.md) [~W]
-- [Some alternative conceptions about impulse, momentum and collisions became less frequent after explanation-assisted REACT instruction, while others appeared or grew](../claims/react-explanation-eliminates-some-conceptions.md) [+W]
+- [Some alternative conceptions about impulse, momentum and collisions became less frequent after explanation-assisted REACT instruction, while others appeared or grew](../claims/react-explanation-eliminates-some-conceptions.md) [~W]
 
 ## Related Patterns
 - [Gagne's 9 Events of Instruction](gagnes-9-events-of-instruction.md)

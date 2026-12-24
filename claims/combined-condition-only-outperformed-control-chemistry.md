@@ -42,7 +42,7 @@ Laboratory-based experiment with 117 undergraduate students randomly assigned to
 > "Results show that only the combined condition outperformed the control condition on a test of chemistry knowledge."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The abstract says only the combined condition outperformed control; the results section reports that contrast as marginal (p = .10), qualified by spatial skills. The supporting quotation is from the abstract.
+Problems in the article itself, found on checking this page against it: The abstract says only the combined condition outperformed control; the results section reports that contrast as marginal (p = .10), qualified by spatial skills.
 
 ## Related Claims
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](analogy-strategy-improves-organic-chemistry-achievement.md) — related

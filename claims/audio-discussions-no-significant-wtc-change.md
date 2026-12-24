@@ -44,8 +44,6 @@ Repeated-measures Wilcoxon signed-rank analysis of Part 2 self-assessment WTC sc
 > "Although the Wilcoxon signed-rank test did not produce any results indicating significant changes in WTC levels, these figures demonstrated that over the course of the semester, the majority of participants did not experience any negative effects in WTC"
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The address given, http://www.voicethread.com, is the home page of the tool used in the study, not the article (Dimension 2014, starting at p. 74).
-
 ## Related Claims
 
 - [Studies directly measuring WTC consistently report positive effects of AI on EFL learners' WTC across tool types, contexts, and age groups](ai-directly-enhances-efl-wtc.md) — the general claim this finding bears on, with the studies behind it

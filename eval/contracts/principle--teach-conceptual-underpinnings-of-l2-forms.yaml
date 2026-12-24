@@ -296,7 +296,7 @@ actions:
       quote: Present the core sense first, with a diagram.
     evidence:
     - claim: cl-core-sense-preposition-instruction-improves-use
-      marker: +M
+      marker: +W
       anchor: Default design, while the relationship is untested
       contrast: descriptive
       scope:

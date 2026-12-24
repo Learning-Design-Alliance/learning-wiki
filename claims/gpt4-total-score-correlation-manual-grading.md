@@ -44,8 +44,6 @@ Correlation analysis of AI vs. manual total scores for 25 sample solutions gener
 > "The scores for the best solutions agree fairly well with the linear interpolation (R2 ≈ 0.83), but fluctuations are higher in partial credit situations. On the average, GPT assigns total scores that are almost 0.9 points higher than those by the author"
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Rev. Phys. Educ. It reports R² = 0.84 against three human graders, with GPT about a quarter of a grade point higher, where the entry gives the preprint figures (0.83, the author as grader, almost 0.9 points higher).
-
 ## Related Claims
 - [GPT-4 grading shows high score variability across repeated rounds, especially for numerical correctness](gpt4-grading-score-variability.md) — related
 - [The revised Round II grading workflow reduced AI over-awarding and total-score MAD, most clearly for OE1 (7.1% to 4.8%) and QM (9.4% to 3.8%)](revised-workflow-reduces-overawarding-mad.md) — related

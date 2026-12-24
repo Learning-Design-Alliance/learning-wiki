@@ -42,7 +42,7 @@ Nonparametric Mann-Whitney tests on school-level in-school and out-of-school sus
 > "Mann-Whitney tests indicated that the changes of suspension rates of SW-PBIS cohort group were not significantly different from those of the comparison group."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Table 3 is mislabelled or misprinted: the averaged coefficients (-0.83, 0.91, 0.24, -0.17) appear in a row called 'Test statistics', and the printed p values (.59, .64, .19, .14) do not follow from those coefficients and their standard errors. No result is significant either way, so the claims stand.
+Problems in the article itself, found on checking this page against it: Table 3 is mislabelled or misprinted: the averaged coefficients (-0.83, 0.91, 0.24, -0.17) appear in a row called 'Test statistics', and the printed p values (.59, .64, .19, .14) do not follow from those coefficients and their standard errors.
 
 ## Related Claims
 - [SW-PBIS implementation showed no statistically significant longitudinal effects on elementary and middle school academic achievement in Minnesota](swpbis-no-significant-academic-achievement-effects-minnesota.md) — related

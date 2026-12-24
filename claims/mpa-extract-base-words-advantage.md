@@ -62,8 +62,6 @@ ANOVA of gain scores on four informal target-word assessments in the same trial;
 > "Both groups made large gains on outcome measures of Read Words, Spell Words, Match Deﬁnitions, and Complete Sentences, with no signiﬁcant differences between the groups."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Table 2 prints identical means and SDs for the SM-MPA group on Match Definitions and Complete Sentences (22.31, 28.56, gain 6.25), so one of the two rows is probably a copying error; the claim does not rest on those figures.
-
 ## Learner Variables
 - [Decoding](../learner-variables/decoding.md) — outcome: measured as an outcome of the instruction studied
 

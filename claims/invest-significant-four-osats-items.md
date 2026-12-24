@@ -42,8 +42,6 @@ Item-level analysis of the randomized trial's OSATS ratings found "a statistical
 > "Analysis of the absolute and relative improvements in the seven separate skills on the OSATS global rating scale indicated a statistically significant (P < 0.05) and clinically relevant (ES > 0.80) difference in skills acquisition in favor of the INVEST group for the following skills: time and motion, use of assistants, flow of operation, and knowledge of the procedure (Table 1)."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The abstract gives the control group mean absolute improvement as 14.0; Table 1 gives 16.4 (its item means sum to 14.0). The claim does not use this figure.
-
 ## Related Claims
 - [Continued training yields significant gains in most OSATS subdomains except knowledge of instruments](continued-training-osats-subdomain-gains.md) — related
 - [From pre-test to post-test, fellows' global rating scale scores rose in all domains except Preparation, while the most senior group continues to lead in Time and Motion, Flow, and Overall performance](global-rating-improvements-seniority-gaps-persist.md) — related

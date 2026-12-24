@@ -42,8 +42,6 @@ This is the article's own conceptual argument, not an empirical test: the author
 > "We explain how the twin approach helps mitigate validity threats by triangulating evidence across pedagogically valuable, yet GenAI-vulnerable, assessment formats."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The quotation in the entry is not in it (its abstract says "across complementary formats"), so the quotation needs checking against the published version.
-
 ## Related Claims
 
 - [Proposition 4: evidence gathered through distinct demands supports capability claims better than multiple records of the same performance](proposition-4-distinct-evidence-demands.md) — the general claim this finding bears on, with the studies behind it

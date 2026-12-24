@@ -64,7 +64,7 @@ Pretest-posttest comparison of two existing classes, not randomised, with 23 stu
 > "The result of the independent t test which was administered in order to determine whether or not the data regarding the final test of the experiment and control groups were meaningful showed that the difference was meaningful in favor of the experiment gro up (t= 41.318, p(.000)<.05)."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Table 8 prints t = 41.318 (df 22) for means 83.04 (SD 6.61) and 71.96 (SD 6.17), n = 23 each; those figures give t of about 5.9. Table 7 gives the same jigsaw final mean as 83.70. The direction and the means are usable, the t value is not. The quotation in the claim still carries it.
+Problems in the article itself, found on checking this page against it: Table 8 prints t = 41.318 (df 22) for means 83.04 (SD 6.61) and 71.96 (SD 6.17), n = 23 each; those figures give t of about 5.9. Table 7 gives the same jigsaw final mean as 83.70. The direction and the means are usable, the t value is not.
 
 Problems in the article itself, found on checking this page against it: The article contradicts itself on assignment (the abstract says students were picked at random from both classes; the method says one of two classes was selected). Table 1 gives maximum scores of 15 and 25, yet the means run from 44 to 74.
 

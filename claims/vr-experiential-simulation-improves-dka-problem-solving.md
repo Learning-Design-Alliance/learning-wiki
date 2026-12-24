@@ -42,7 +42,7 @@ Single-blind RCT with 44 third- and fourth-year nursing students randomly assign
 > "The problem-solving ability of the experimental group increased from 3.25 ± 0.31 before the intervention to 4.34 ± 0.47 after the intervention, which was higher than that of the control group"
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Table statistics for two other outcomes do not follow from the printed means and SDs (n=22 per group): baseline performance confidence 3.55±0.42 vs 4.08±0.46 is printed as t=-1.012, p=.316 but gives t about -4.0; practice immersion 4.54±0.50 vs 4.33±0.35 is printed as t=3.612 but gives about 1.6. The problem-solving figures used by the claim are consistent.
+Problems in the article itself, found on checking this page against it: Table statistics for two other outcomes do not follow from the printed means and SDs (n=22 per group): baseline performance confidence 3.55±0.42 vs 4.08±0.46 is printed as t=-1.012, p=.316 but gives t about -4.0; practice immersion 4.54±0.50 vs 4.33±0.35 is printed as t=3.612 but gives about 1.6.
 
 ## Related Claims
 - [The Kolb-based VR program improves performance confidence more than e-book-based case simulation, with the control group's confidence declining](vr-experiential-simulation-improves-dka-performance-confidence.md) — related

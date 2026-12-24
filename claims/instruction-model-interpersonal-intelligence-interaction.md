@@ -42,7 +42,7 @@ Two intact university classes of 38 were taught with one model each, and the 11 
 > "It means that there is an influen ce of the interaction between the instruction model and interpersonal intelligence on student social studies learning outcomes."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The text on the fourth hypothesis says a difference was found for students low in interpersonal intelligence, then says it is not significant (Q = 0.076 against 3.84). The claim now follows the table.
+Problems in the article itself, found on checking this page against it: The text on the fourth hypothesis says a difference was found for students low in interpersonal intelligence, then says it is not significant (Q = 0.076 against 3.84).
 
 ## Related Claims
 - [For students with low interpersonal intelligence, reciprocal and direct instruction do not differ significantly in social studies outcomes](no-significant-difference-low-interpersonal-intelligence.md) — a narrower finding that bears on this claim

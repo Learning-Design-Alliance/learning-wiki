@@ -68,8 +68,6 @@ Evaluation of GPT detectors on essays by non-native and native English writers: 
 > "While the detectors accurately classified the US student essays, they incorrectly labeled more than half of the TOEFL essays as "AI-generated" (average false-positive rate: 61.3%)."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The figure itself is supported by the other entry (Liang et al. 2023).
-
 ## Related Claims
 
 - [A detector can achieve high aggregate accuracy while producing materially different over-detection rates across author groups](aggregate-accuracy-group-fairness-detectors.md) — a broader claim this one bears on

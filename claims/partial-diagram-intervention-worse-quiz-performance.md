@@ -65,8 +65,6 @@ Quasi-experimental comparison of three recitation interventions (PO, DO, NS) on 
 > "ANOVA indicates that the groups show statistically significantly different performance and pair -wise t -tests between the different groups (corrected for multiple comparisons using the Scheffe method), shown in Table 3, indicate that students in DO performed significantly worse than students in the other two groups"
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: In partial-diagram-intervention-worse-quiz-performance the two entries (Maries and Singh 2013; Singh and Maries 2023) appear to report the same experiment (same 118 students, groups and quiz), so they count as one study.
-
 ## Related Claims
 
 - [Most physics graduate students (76%) chose the diagrammatic approach over the provided equations on the standing-wave problem](experts-prefer-diagrammatic-approach.md) — related

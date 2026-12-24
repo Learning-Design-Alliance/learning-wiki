@@ -43,8 +43,6 @@ Randomized trial with 34 medical students, assessed by a blinded evaluator two d
 > "In this study, the HUSP simulator enabled students to reach level 2 of the Kirkpatrick evaluation model, focusing on the acquisition of knowledge and skills following educational intervention. Specifically, students learned to identify the relevant anatomical landmarks for nerve block procedures using ultrasound."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Some printed P values do not fit their own figures: P=.40 for beta 102.80 (95% CI 5.03 to 200.57), and P=.07 for 1/17 against 2/17 failures. None is used in the claim.
-
 ## Related Claims
 - [Simulation-based and traditional training produce no statistically significant differences in ultrasound-guided nerve identification success rates across most anatomical approaches](husp-simulation-no-success-rate-difference.md) — related
 - [Isolated feature comparisons: multiple learning strategies with repetitive practice increased self‐reported block success, and AI‐assisted nerve identification reduced patient complications](usra-isolated-feature-trials.md) — related

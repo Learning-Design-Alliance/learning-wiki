@@ -42,7 +42,7 @@ Propensity score matched quasi-experimental analysis of Minnesota schools using 
 > "Based on the t-test derived from the above, we found that the elementary school cohort equation has a negative regression coefficient,"
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Table 3 is mislabelled or misprinted: the averaged coefficients (-0.83, 0.91, 0.24, -0.17) appear in a row called 'Test statistics', and the printed p values (.59, .64, .19, .14) do not follow from those coefficients and their standard errors. No result is significant either way, so the claims stand.
+Problems in the article itself, found on checking this page against it: Table 3 is mislabelled or misprinted: the averaged coefficients (-0.83, 0.91, 0.24, -0.17) appear in a row called 'Test statistics', and the printed p values (.59, .64, .19, .14) do not follow from those coefficients and their standard errors.
 
 ## Related Claims
 - [SW-PBIS showed no significant effect on school-level suspension rates in Minnesota](swpbis-no-significant-suspension-rate-effects.md) — related

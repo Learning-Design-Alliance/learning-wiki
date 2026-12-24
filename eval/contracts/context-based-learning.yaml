@@ -270,7 +270,7 @@ actions:
       quote: 'Add an explicit bridging step: the instructor revoices context statements in the concept''s terms.'
     evidence:
     - claim: integrating-everyday-experiences-with-conceptual-knowledge-is-challenging
-      marker: -M
+      marker: -W
       anchor: Sequence and conditional policy
       contrast: descriptive
       scope:

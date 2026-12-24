@@ -43,8 +43,6 @@ The introduction's summary of the Zimmerman, Land, Faimon, and Chiu study of fam
 > "Findings from this research illustrate how families’ understandings of geologic time and geoscience processes were impacted by the immersive qualities of Time Explorers."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The cited work is the special issue introduction; the finding belongs to Zimmerman, Land, Faimon and Chiu, Mobile Augmented Reality Supporting Families' Immersive Collaborative Learning, in the same issue, which should be cited instead.
-
 ## Related Claims
 - [Sensory immersion prompted by the MAR app supported families' geoscientific talk and observation of rock features during place-based LOTM.](sensory-immersion-prompted-geoscientific-observation.md) — a narrower finding that bears on this claim
 - [Families engaged in multiple immersive processes at the same microsites, combining sense-making conversations, observational inquiry, and deep geoscience engagement.](multiple-immersive-processes-at-microsites.md) — a narrower finding that bears on this claim

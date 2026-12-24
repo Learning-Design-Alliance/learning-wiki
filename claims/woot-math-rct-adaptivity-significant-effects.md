@@ -43,8 +43,6 @@ Company-reported evaluation study: Woot Math, funded by an NSF SBIR grant, condu
 > "We conducted a multi- site randomized controlled trial that demonstrated that Woot Math’s adaptivity (i.e., its ability to adjust to a student’s needs) contributed significant effects in learning and retention."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Both claims are second-hand: the guide cites an unnamed survey and quotes a company about its own trial.
-
 ## Related Claims
 
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it

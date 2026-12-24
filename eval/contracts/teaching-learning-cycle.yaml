@@ -194,7 +194,7 @@ actions:
       quote: Name lexical and discourse features explicitly in phase 2 and keep a shared checklist
     evidence:
     - claim: explicit-task-based-outperform-implicit-self-study-classified-ads
-      marker: +M
+      marker: +W
       anchor: Choosing configurations from evidence
       contrast: causal
       scope:

@@ -42,8 +42,6 @@ A 2×2 between-subject experiment (N=90 university students) manipulated agent a
 > "Figure 15. Influence of age of the agent and primed age of the text on transfer in study 2."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The article is Beege's dissertation (TU Chemnitz, 2019), but the DOI given, 10.1016/j.compedu.2018.05.001, is the DOI of its study 3 (Beege, Schneider, Nebel, Häßler & Rey, 2018, Mood-Affect Congruency, Computers & Education, 123, 85-96).
-
 ## Related Claims
 - [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) — a broader claim this one bears on
 - [2D pedagogical agents tended to be more effective than 3D agents (g+ = 0.38 vs. g+ = 0.11), as predicted by the redundancy effect and the coherence principle](2d-agents-tend-more-effective-than-3d.md) — related

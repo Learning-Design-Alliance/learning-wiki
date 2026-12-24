@@ -45,8 +45,6 @@ Wilcoxon signed-rank tests on Part 3 of the self-assessment form comparing perce
 > "The test revealed that 15 of the 36 participating students (42%) reported less difficulty regarding comprehensibility, the ability to speak in a clear and understandable manner that requires little or no interpretation on the part of the listener, and reached significance (Z = -2.120, p < .05)."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The address given, http://www.voicethread.com, is the home page of the tool used in the study, not the article (Dimension 2014, starting at p. 74).
-
 ## Learner Variables
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — outcome: instruction changes it
 

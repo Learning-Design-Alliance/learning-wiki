@@ -42,8 +42,6 @@ An editorial summary of a study by Borge and colleagues: a 16-week study with 37
 > "The study shows that more high-quality discussion took place in the groups using the evidence-based condition. Borge et al. emphasize that in this condition students had to pay attention to identify how group members differ in their contributions. This stimulated regulatory processes for themselves and for the entire group."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The cited article is the editorial introducing the journal issue; the finding belongs to the Borge et al. paper in the same issue, which should be cited instead.
-
 ## Related Claims
 
 - [Video-modeling of collaboration, especially with prompted reflection, produced more lasting learning about collaboration than scripted practice once script supports were withdrawn](modeling-outlasts-scripting-after-withdrawal.md) — related

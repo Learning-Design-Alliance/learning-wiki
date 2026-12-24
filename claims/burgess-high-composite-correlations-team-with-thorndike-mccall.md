@@ -43,8 +43,6 @@ Correlational analysis of the Burgess test against rate and comprehension compos
 > "On the whole, the correlation with the composites are high, higher than those yielded by any other test and equally high with rate and comprehension; 0.82 and 0.80 respectively."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The scanned text garbles a sentence: "for 4 tests about 3^5 of a year"; Table VI gives 0.04 of a school year. The quotation also carries a garbled "1}^ to 2 hours".
-
 ## Related Claims
 - [The Thorndike-McCall correlates about 0.50 with other single comprehension tests and 0.69 with a composite of group intelligence tests](thorndike-mccall-correlations-comprehension-intelligence.md) — related
 - [Correlations of reading tests with Stanford mental age rise steeply from grade III to grade VI](mental-age-reading-correlation-rises-with-grade.md) — related

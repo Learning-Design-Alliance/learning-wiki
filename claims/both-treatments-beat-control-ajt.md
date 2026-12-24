@@ -43,7 +43,7 @@ Post-hoc Scheffé contrasts from a two-way repeated-measures ANOVA on acceptabil
 > "the pragmalinguistics- and sociopragmatics-focused (CI) and the sociopragmatics-focused instruction (SI) groups performed significantly better than the control group on the post-test and delayed post-test test; (b) there were no statistically significant differences between the pragmalinguistics- and sociopragmatics-focused instruction (CI) and the sociopragmatics-focused instruction (SI) groups on the post-test and the delayed post-test."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The article prints impossible or contradictory statistics for the production test: Eta2 = .976 with F(2, 42) = 18.46 (which gives about .47), and an interaction F(4, 42) = 3.49 with p = .142. The claims checked here rest on the judgment test, whose figures are consistent.
+Problems in the article itself, found on checking this page against it: The article prints impossible or contradictory statistics for the production test: Eta2 = .976 with F(2, 42) = 18.46 (which gives about .47), and an interaction F(4, 42) = 3.49 with p = .142.
 
 ## Related Claims
 - [Learners taught English request hedges judged request acceptability better after teaching, with no significant loss at the delayed test](ajt-gains-maintained-delayed-posttest.md) — possibly the same claim (merge candidate)

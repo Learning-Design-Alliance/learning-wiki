@@ -238,7 +238,7 @@ actions:
         - unknown
     source:
       anchor: Default design, while the relationship is untested
-      quote: 'Basis: a narrative review states that smartphone use in class is a distraction that may compromise grades'
+      quote: 'smartphone use in class is a distraction that may compromise grades'
     evidence:
     - claim: smartphone-class-distraction-grades
       marker: +W

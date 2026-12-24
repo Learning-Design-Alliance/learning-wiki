@@ -141,7 +141,7 @@ Claims the earlier page cited, and neighbouring claims, that are not core eviden
 - [Viewing of the personalized AI videos declined sharply across the quarter, with views of the first week-9 video set suggesting fewer than 10% of the course population was watching voluntarily by the end of the course](../claims/video-views-declined-across-quarter.md) [~W] — voluntary video viewing in a campus course, not a MOOC; a parallel to the fall-off in optional MOOC content.
 - [Video-watching sequences involving pausing and rewinding are negatively correlated with math task performance in a flipped precalculus lesson](../claims/video-pause-rewind-sequences-negative-performance.md) [~W] — correlations in one flipped lesson; a possible signal in viewing logs, not tested in MOOCs.
 - [Potential early adopters of micro-credentials are driven by intrinsic motivations and heavy informal professional learning](../claims/early-vs-late-adopter-motivation-profiles.md) [~W] — a teacher survey in which early adopters were four times as likely to try a MOOC; bears on who enrols in a teachers' PD MOOC.
-- [A course website of student-written content drew over 10,000 views a year, and some student-built modules were being chosen for reuse on edX](../claims/student-modules-online-use-cmooc-reuse.md) [~W] — an authors' plan (`q1`), not a result; does not bear on the model.
+- [A course website of student-written content drew over 10,000 views a year, and some student-built modules were being chosen for reuse on edX](../claims/student-modules-online-use-cmooc-reuse.md) [~W] — a count of page views and the authors' plan (`q1`), not a learning result; does not bear on the model.
 
 ## Illustrative design instance and observation record
 

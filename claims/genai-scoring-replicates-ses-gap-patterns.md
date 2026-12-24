@@ -43,8 +43,6 @@ Robustness analysis reported in the Supplementary Materials of Study 3, rescorin
 > "Supplementary Materials further show that, when using GenAI instead of hand-coded scores, the patterns of SES gaps match precisely those documented in Study 2: high-SES students only outperform low-SES ones in the presence of reading requirements."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The block quotation in rct-reading-requirements-eliminate-ses-gap says the gap "is less than 1/3 (0.068 s.d.)"; the article text supplied reads "is nearly 50% lower (0.068 s.d.)", so the quotation needs replacing by hand.
-
 ## Related Claims
 - [In PISA 2022-like creativity items, low-SES students scored slightly higher than high-SES students when enumerators read the prompts, and no SES gap appeared when students read them](pisa-items-ses-gap-reverses-without-reading.md) — related
 - [Prompt quality and detailed scoring rubrics significantly influence the accuracy and consistency of LLM-generated grades](prompt-rubric-quality-drives-llm-grading.md) — a broader claim this one bears on

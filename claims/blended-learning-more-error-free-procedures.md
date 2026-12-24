@@ -42,7 +42,7 @@ First-period analysis of the percentage of participants completing each procedur
 > "Participants in the BL group performed more error‐free procedures than those in the FFL group, although this was not statistically significant. Cardioversion was the procedure with the highest rate of errors."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Table 2's P values for error-free procedures do not follow from its counts by the Fisher's exact test it names: 5/50 against 3/51 gives about .49 (printed .19), 15/50 against 10/51 about .26 (printed .14). None is significant either way, so the claims stand.
+Problems in the article itself, found on checking this page against it: Table 2's P values for error-free procedures do not follow from its counts by the Fisher's exact test it names: 5/50 against 3/51 gives about .49 (printed .19), 15/50 against 10/51 about .26 (printed .14).
 
 ## Related Claims
 - [Providers exposed to blended learning show a non-significant trend toward fewer median total errors per participant across the three electrical procedures pooled than those exposed to face-to-face learning only](blended-learning-fewer-total-defibrillator-errors-trend.md) — related

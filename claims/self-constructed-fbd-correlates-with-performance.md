@@ -42,8 +42,6 @@ Correlational analysis within the 18-student control group: 13 of 18 students cr
 > "Correlational analyses showed that there was a statistically significant correlation between number of problems for which  free-body diagrams have been created and score on the five -problem set  (r=0.7, p= 0.001), as well as between number of problems for which free-body diagrams have been created and achievement on the Mechanics exam that had been conducted one week earlier (r=0.72, p=0.001)."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The address given for this article is the ISSN record of the journal, not a page for the article itself; authors, title, volume and issue are right.
-
 ## Related Claims
 - [First-year physics students given mechanics problems without free-body diagrams, most of whom drew their own, outscored students given ready-made diagrams](self-constructed-beats-provided-representations.md) — related
 - [A student who guessed on an exam problem she could solve used free-body diagrams successfully once prompted, then earned straight A's — her error was epistemological framing, not missing knowledge](case-student-reframing-straight-as.md) — related

@@ -42,8 +42,6 @@ Secondary endpoints from the randomized pretest-posttest trial of 16 endoscopist
 > "The colonoscopy withdrawal time among cases with no polyps significantly increased in the feedback group (4.9–5.9 minutes, P < 0.01). However, the CIR did not improve significantly after Endo.Adm audit and feedback (94.2%–96.6%, P = 0.077, OR 0.59, 95% CI 0.329–1.059)"
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Some printed statistics do not fit: advanced adenoma detection doubling (4.4% to 8.7%) is given OR 0.96 (0.939-0.982), and the polyp detection OR 1.761 does not sit centrally in its interval (1.030-5.237). The claim does not use them.
-
 ## Related Claims
 - [Endo.Adm computed endoscopy quality indicators with high accuracy in an independent case test set](endo-adm-accuracy-case-validation.md) — related
 - [Endo.Adm feedback also improved advanced adenoma detection and polyp detection rate in the feedback group only](endo-adm-feedback-advanced-adr-pdr.md) — related

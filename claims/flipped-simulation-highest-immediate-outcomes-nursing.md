@@ -42,7 +42,7 @@ Quasi-experimental pretest-posttest control group study of 101 nursing students 
 > "The nursing competency score of intervention group 1 was 116.35, the core basic nursing skill (subcutaneous injection) performance score of intervention group 1 was 88.47, the self-efficacy score of the intervention group 1 was 91.68, and the learning satisfaction score of the intervention group 1 was 100.79, which was higher than intervention group 2 and the control group"
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Some printed statistics look doubtful: in Table 4 the group F values (22,757 to 73,173) do not fit the group means and are probably the intercept, and the post-hoc order a > b > c for injection skill contradicts the means, where simulation only (82.82; 71.41) is below control (83.58; 73.03). The means behind both claims are consistent across tables. The researchers who ran the teaching also scored competency and skill.
+Problems in the article itself, found on checking this page against it: Some printed statistics look doubtful: in Table 4 the group F values (22,757 to 73,173) do not fit the group means and are probably the intercept, and the post-hoc order a > b > c for injection skill contradicts the means, where simulation only (82.82; 71.41) is below control (83.58; 73.03). The researchers who ran the teaching also scored competency and skill.
 
 ## Related Claims
 - [The flipped-learning simulation group's advantage on all four outcomes persisted two weeks after the intervention](flipped-simulation-advantage-persists-two-weeks.md) — related

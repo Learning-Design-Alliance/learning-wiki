@@ -43,8 +43,6 @@ Focus-group study with fifth-year clerkship students (n=104) exposed to at least
 > "Five student focus groups revealed 10 principles of VP design. To facilitate learning, Virtual Patients should be relevant, encompass an appropriate level of difficulty, be interactive, provide specific feedback, utilize different, appropriate media"
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The article is a summary report of a PhD built on five earlier studies; both claims come from its short account of studies published separately (its references 10 and 11).
-
 ## Related Claims
 - [Students rate virtual patient cases as a rewarding learning experience that prepares them for real patients, but only partially experience authentic clinical decision-making](vp-design-evaluation-student-ratings.md) — related
 - [Students identify six themes for optimal implementation of Virtual Patients in a clerkship, including increasing complexity and a lecture–VP–small-group–real-patient sequence](vp-implementation-six-themes-clerkship.md) — related

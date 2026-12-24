@@ -272,7 +272,7 @@ actions:
       quote: Widen the list and teach sourcing in search queries before the Investigate step
     evidence:
     - claim: sourcing-intervention-improves-search-queries
-      marker: +M
+      marker: +W
       anchor: Fitting the design to a situation
       contrast: causal
       scope:

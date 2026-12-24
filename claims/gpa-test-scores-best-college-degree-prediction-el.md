@@ -63,8 +63,6 @@ Models with school fixed effects show that differences between high schools acco
 > "But the strength of relationship of test scores with college outcomes partially results because students with high test score s are more likely to be at particular high schools and when you compare students with different test scores in the same high schoo ls the relationship weakens (see Table 5 in the study)."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The two > quotations on the claim page ("The combination of GPA with test scores was the best prediction of which students..." and "But the strength of relationship of test scores...") do not occur in the July 2025 working paper; they appear to come from another summary of the study. The findings themselves are in the paper (Tables 4 and 5).
-
 ## Related Claims
 
 - [Testimony at a 1987 congressional hearing argued that the SAT underpredicts girls' academic performance, citing averages 61 points below boys' despite higher grades](sat-underpredicts-girls-performance.md) — the general claim this finding bears on, with the studies behind it

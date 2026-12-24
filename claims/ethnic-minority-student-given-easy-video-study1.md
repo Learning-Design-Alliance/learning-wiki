@@ -42,7 +42,7 @@ Experimental vignette study with 108 preservice teachers in a between-subjects d
 > "A non-parametric test revealed differences in the frequencies, χ2(df = 1) = 101.32, p < .001."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Study 1 prints χ2(1) = 101.32 for 108 participants, but 82% versus 11% in two groups of about 54 gives roughly 55; 101 is what results from treating the percentages as counts. The difference stays significant. The claim still quotes the figure in its blockquote.
+Problems in the article itself, found on checking this page against it: Study 1 prints χ2(1) = 101.32 for 108 participants, but 82% versus 11% in two groups of about 54 gives roughly 55; 101 is what results from treating the percentages as counts. The difference stays significant.
 
 ## Related Claims
 

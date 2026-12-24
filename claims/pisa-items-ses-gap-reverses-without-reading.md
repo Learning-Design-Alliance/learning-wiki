@@ -61,8 +61,6 @@ Secondary analysis within Study 3 of full-credit shares on the "Generate Diverse
 > "Consistent with the main text, SES differences in the share of students who receive full credit in the first item (based on the PISA's scoring guidelines) are reversed in the absence of reading requirements (p-value of difference-in-difference = 0.043)."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The block quotation in rct-reading-requirements-eliminate-ses-gap says the gap "is less than 1/3 (0.068 s.d.)"; the article text supplied reads "is nearly 50% lower (0.068 s.d.)", so the quotation needs replacing by hand.
-
 ## Learner Variables
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — moderator: an instructional effect differs by group
 

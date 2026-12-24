@@ -43,8 +43,6 @@ Experimental study comparing a prompted experimental group with an unsupported c
 > "Data regarding learning processes were obtained by concurrent think-aloud protocols. The EG exhibited significantly more metacognitive learning events than did the CG."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Printed statistics have small slips: t(69) with n = 70 in two groups (df should be 68), and an indirect effect called significant with a CI of -0.01 to 1.09. The claims do not rest on the second.
-
 ## Learner Variables
 - [Metacognition](../learner-variables/metacognition.md) — outcome: measured as an outcome of the instruction studied
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: measured as an outcome of the instruction studied

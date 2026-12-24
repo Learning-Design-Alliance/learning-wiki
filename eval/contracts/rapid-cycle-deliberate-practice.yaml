@@ -276,7 +276,7 @@ actions:
       quote: 'Give one brief, directive correction: what to do instead, and why in one sentence.'
     evidence:
     - claim: process-mining-feedback-reduces-rework-cvc
-      marker: +M
+      marker: +W
       anchor: Choosing configurations from evidence
       contrast: causal
       scope:
@@ -285,7 +285,7 @@ actions:
         - procedure
         - complex-skill
     - claim: repetitive-practice-intermittent-feedback-improves-procedural-skills
-      marker: ~M
+      marker: ~W
       anchor: Choosing configurations from evidence
       contrast: causal
       scope:

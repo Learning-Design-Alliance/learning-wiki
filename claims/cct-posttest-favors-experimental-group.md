@@ -43,8 +43,6 @@ Quasi-experimental non-equivalent control group study with 23 experimental and 2
 > "Post -test scores show significant differences between experimental and control group students ( t(44)= 3.787; p< 0.05)."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The effect sizes are eta squared printed as percentages without the sign (24.5 matches t(44) = 3.787). The within-group value 36.5 was computed with df 44 instead of 22, so it understates that one; it is not used here.
-
 ## Related Claims
 - [Seventh graders taught technical education with a hypertext didactic text scored higher on a final didactic test than pupils taught by traditional methods](hypertext-didactic-text-higher-didactic-test-scores-grade-7.md) — related
 - [The post-test advantage of the SLI-SRL group over the control group in conceptual understanding remained significant after controlling for pre-test scores.](sli-srl-ancova-posttest-advantage.md) — related

@@ -42,7 +42,7 @@ Pretest–posttest control group quasi-experiment with two 6th-grade classes fro
 > "the arithmetic mean of the post“attitude scores of the experimental group is 108,90, while it is 78,63 for the control group. These data show that the average of the post“attitude scores of the experimental group is higher than the scores of control group. This difference between two group s is statistically significant ( t(58) =7.743, p<.01)."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Table 1 prints t(58) = 1.138 with p = .891 for means 66.63 and 67.53 (SDs 24.49 and 25.98); those means give t of about 0.14, which fits the p value, so the printed t is an error. The post-test statistics used in the claims are consistent.
+Problems in the article itself, found on checking this page against it: Table 1 prints t(58) = 1.138 with p = .891 for means 66.63 and 67.53 (SDs 24.49 and 25.98); those means give t of about 0.14, which fits the p value, so the printed t is an error.
 
 ## Related Claims
 - [Pre-service classroom teachers in an outdoor environmental education course reported stronger environmental attitudes, uses and concern afterward than those in a lecture course on another campus](outdoor-education-posttest-advantage-attitudes-uses-concern.md) — related

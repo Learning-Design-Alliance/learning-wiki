@@ -42,8 +42,6 @@ Subgroup analysis in Table 3 of the meta-analysis by student level. Junior stude
 > "a subgroup analysis of the level of training showed that the CBL teaching model also significantly improved the knowledge scores of senior and 5th-year students (table 3)."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The abstract prints the comprehensive ability SMD as 1.91 with 95% CI 1.74 to 4.07; the results section prints 2.91 with the same interval, so the abstract figure is a misprint. Not used by these claims.
-
 ## Related Claims
 - [Problem-solving benefits of modern methods hold across durations, designs, sample sizes, and sophomore/senior grades, but not third-year students](problem-solving-benefits-robust-across-moderators.md) — related
 - [PBL implementation shows the best performance in sophomore students, with a nonsignificant effect in juniors](pbl-sophomore-grade-best-performance.md) — related

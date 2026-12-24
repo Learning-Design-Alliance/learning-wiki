@@ -43,8 +43,6 @@ Hierarchical regression on the high-stakes sample (nHS = 160): covariates (GPA, 
 > "The positive relation between the communal scale of the CD-SJT and OSCE Interaction performance in the high-stakes sample remained significant when controlling for GPA, HAM-Nat, and gender (√Я = 0.18, 95% CI [0.03; 0.33], pвАЙ=.020; see Table¬†2)."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The article text and the quotations in the claims carry garbled characters (for example "вАЙ" for a thin space, "вИТ" for a minus sign, "√Я" for β); the quotations need repair from a clean copy.
-
 ## Related Claims
 - [The communal scale of the CD-SJT is positively related to OSCE Interaction performance in the high-stakes admission sample (r = .20)](cd-sjt-communion-predicts-osce-interaction-high-stakes.md) — related
 - [After correcting for range restriction, the HAM-SJT's relation to OSCE Interaction performance in the high-stakes sample rises to r = .20, comparable to the communal scale](ham-sjt-range-restriction-corrected-osce.md) — related

@@ -43,8 +43,6 @@ Multicenter prospective study in which 60 participants across three experience g
 > "Significant differences between the novices, intermediates and experts were observed regarding the total completion time (41 s vs 29 s vs 22 s p = 0.003), mean non zero force (29 N vs 33 N vs 19 N p = 0.032), maximum impulse (40 Ns vs 31 Ns vs 20 Ns p = 0.001) and force volume (38 N3 vs 32 N3 vs 22 N3 p = 0.018)"
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The group values quoted with units (41 s, 29 N, 40 Ns) look like Kruskal-Wallis mean ranks, not measurements: they sum to about 91.5 across three groups of 20, and Table 3 prints median times of 72 to 164 s and mean forces near 1 N.
-
 ## Related Claims
 - [Experts outperform intermediates on mean non-zero force, maximum impulse and force volume in robotic suturing](experts-better-than-intermediates-force-parameters.md) — a narrower finding that bears on this claim
 - [Force parameters decrease over trials for novices and experts but not intermediates](force-decrease-learning-curve-novices-experts-only.md) — related

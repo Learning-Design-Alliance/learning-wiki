@@ -42,8 +42,6 @@ One group of eight trainees, all with extensive abdominal ultrasound experience,
 > "Common pathological findings demonstrated the highest success rates: identification of pathologic segments, BWT measurement, and qualitative vascularization assessment each achieved primary competence in 5/8 trainees (62.5%)"
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The results text miscounts its own Table 4 (for example '3/8 trainees (50.0%)' and '3/8 trainees (12.5%)'); the 5/8 (62.5%) figures used in the claim agree in both places.
-
 ## Related Claims
 - [Advanced IUS findings show more pronounced learning curves than basic parameters, improving from κ = 0.728 to κ = 0.854](advanced-ius-findings-steeper-learning-curves.md) — related
 - [Trainees with prior abdominal ultrasound experience achieve substantial baseline agreement with experts for basic IUS parameters immediately after initial training, improving modestly from κ = 0.792 to κ = 0.842](basic-ius-parameters-high-baseline-agreement-modest-gains.md) — a broader claim this one bears on

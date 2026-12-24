@@ -62,7 +62,7 @@ Review reports Liabsuetrakul et al.'s one-group pre-test/post-test studies measu
 > "Overall scores for EBM skills were significantly higher from baseline to week one (p < 0.001) [47, 48] and at 37 weeks post intervention (p = 0.003) [48], after students were given more time to reflect and conduct some individual learning."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The review prints two p values inconsistently between Table 2 and the text: nursing credibility 0.070 vs 0.70, nutrition credibility 0.039 vs 0.39 (called significant). The conclusions used in the claim hold for nursing either way.
+Problems in the article itself, found on checking this page against it: The review prints two p values inconsistently between Table 2 and the text: nursing credibility 0.070 vs 0.70, nutrition credibility 0.039 vs 0.39 (called significant).
 
 ## Related Claims
 

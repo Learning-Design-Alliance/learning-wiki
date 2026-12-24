@@ -42,7 +42,7 @@ Before-and-after quasi-experiment with 50 students comparing checklist performan
 > "Significant differences were obtained in all items assessed, from hand hygiene (<0.001), procedure guidance (0.016), all domains of clinical anamnesis, such as patient identification (0.016), assessment of emotional status (<0.001), nutritional assessment (<0.001)"
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Some printed figures do not fit together: Cohen D values bear no relation to the size of the changes (heat 40% to 100% has D 0.10, vital signs 32% to 86% has D 0.25), "proceeds with cleaning" is 100% both times with p=0.250, the semester counts (21+29+14) sum to 64 for a sample of 50, and 40 women is given as 75.5%. The D values cited (0.72, 0.92) are as printed.
+Problems in the article itself, found on checking this page against it: Some printed figures do not fit together: Cohen D values bear no relation to the size of the changes (heat 40% to 100% has D 0.10, vital signs 32% to 86% has D 0.25), "proceeds with cleaning" is 100% both times with p=0.250, the semester counts (21+29+14) sum to 64 for a sample of 50, and 40 women is given as 75.5%.
 
 ## Related Claims
 - [Some post-simulation referral-and-guidance skills showed no significant improvement, mixed with significant gains on other guidance items](guidance-skills-mixed-improvement-after-simulation.md) — related

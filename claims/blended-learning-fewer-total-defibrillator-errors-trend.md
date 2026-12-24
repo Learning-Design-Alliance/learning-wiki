@@ -42,7 +42,7 @@ Randomized controlled trial of 101 nurses and residents randomized 1:1 to blende
 > "Health care providers exposed to BL showed fewer median total errors per participant for the three electrical procedures pooled (2 [IQR: 1‐4]) than those exposed to FFL only (3 [IQR: 2‐5]), approaching statistical significance (P = .06)"
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Table 2's P values for error-free procedures do not follow from its counts by the Fisher's exact test it names: 5/50 against 3/51 gives about .49 (printed .19), 15/50 against 10/51 about .26 (printed .14). None is significant either way, so the claims stand.
+Problems in the article itself, found on checking this page against it: Table 2's P values for error-free procedures do not follow from its counts by the Fisher's exact test it names: 5/50 against 3/51 gives about .49 (printed .19), 15/50 against 10/51 about .26 (printed .14).
 
 ## Related Claims
 - [The effect of blended learning on errors is not modified by PALS training or years of experience, while occupation category favours error reduction for residents exposed to blended learning versus nurses](blended-learning-effect-modifiers-occupation-category.md) — related

@@ -360,7 +360,7 @@ actions:
       quote: Return comments before the grade
     evidence:
     - claim: insufficient-writing-feedback-scores-over-feedback
-      marker: ~M
+      marker: ~W
       anchor: Fitting the design to a situation
       contrast: descriptive
       scope:

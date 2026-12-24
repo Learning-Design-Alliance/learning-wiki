@@ -42,8 +42,6 @@ Re-test of 17 subjects 3–9 months after Experiment 1A: contrary to the retrogr
 > "the reduction in performance between the last training session and re-test was comparable between the early and late groups (all p > 0.05)."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The > quotation in the claim is garbled PDF text. The article reads: "the reduction in performance between the last training session and re-test was comparable between the early and late groups (all p > 0.05)."
-
 ## Related Claims
 - [Later sequence position worsens initial performance in low- and mid-level perceptual tasks (Experiment 1A)](anterograde-interference-initial-performance-exp1a.md) — related
 - [Experiment 2 replicates Vernier anterograde interference and Shape independence with no retrograde interference](exp2-vernier-interference-shape-independence.md) — a narrower finding that bears on this claim

@@ -368,7 +368,7 @@ actions:
       quote: Offer a few open prompts instead of one fixed format
     evidence:
     - claim: reflective-portfolio-dissatisfaction-forced-reflection
-      marker: -M
+      marker: -W
       anchor: Fitting the design to a situation
       contrast: descriptive
       scope:

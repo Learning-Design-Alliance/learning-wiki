@@ -263,7 +263,7 @@ actions:
         in:
         - classroom
     - claim: deep-engagement-llm-feedback-reflection-rebuttal-acceptance
-      marker: +M
+      marker: +W
       anchor: Choosing configurations from evidence
       contrast: descriptive
       scope:

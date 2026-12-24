@@ -62,7 +62,7 @@ Same under-18 primary NMA: "Nonlinear ranked second (P-score = 0.812; SMD = 1.24
 > "Nonlinear ranked second (P-score = 0.812; SMD = 1.24, 95% CI 0.47 to 2.01), and Functional games ranked third (P-score = 0.738; SMD = 1.05, 95% CI 0.32 to 1.78)."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Table 4 prints Traditional SMD -0.15 (-0.90 to 0.61) and Linear -0.93 (-1.92 to 0.06), but the text gives -0.01 and -0.45. The three estimates in the claim agree in both places. The authors call the network sparse, heterogeneous and inconsistent.
+Problems in the article itself, found on checking this page against it: Table 4 prints Traditional SMD -0.15 (-0.90 to 0.61) and Linear -0.93 (-1.92 to 0.06), but the text gives -0.01 and -0.45. The authors call the network sparse, heterogeneous and inconsistent.
 
 ## Learner Variables
 - [Visual Processing](../learner-variables/visual-processing.md) — outcome: instruction changes it

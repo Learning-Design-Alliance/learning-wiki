@@ -42,8 +42,6 @@ Subgroup analysis reported in Table 2 of the meta-analysis. Theoretical courses 
 > "The outcome revealed that there were significant differences in the effects of CBL on knowledge scores, skill scores and comprehensive ability scores when comparing theoretical and practical courses."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The abstract prints the comprehensive ability SMD as 1.91 with 95% CI 1.74 to 4.07; the results section prints 2.91 with the same interval, so the abstract figure is a misprint. Not used by these claims.
-
 ## Related Claims
 
 - [Subgroup results: CBL ranks best for clinical curricula and across educational backgrounds, while PBL ranks best for basic courses, developing countries, and operational skills](nma-subgroup-cbl-clinical-pbl-basic.md) — related

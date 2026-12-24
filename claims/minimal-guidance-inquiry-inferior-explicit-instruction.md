@@ -82,7 +82,7 @@ The article attributes to the same meta-analysis the finding that explicit instr
 > "Random effects analyses of 580 comparisons revealed that outcomes were favorable for explicit instruction when compared with unassisted discovery under most conditions"
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The article only repeats another paper's abstract for this finding (Alfieri et al., 2011, Journal of Educational Psychology 103(1), 1-18); its own experiment does not test it. The original should be the source cited.
+Problems in the article itself, found on checking this page against it: The article only repeats another paper's abstract for this finding (Alfieri et al., 2011, Journal of Educational Psychology 103(1), 1-18); its own experiment does not test it.
 
 ## Related Claims
 

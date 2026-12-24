@@ -322,7 +322,7 @@ actions:
       quote: Learners manipulate a physical or digital model of the same system from outside
     evidence:
     - claim: concrete-materials-shift-student-responses
-      marker: +M
+      marker: +W
       anchor: Sequence and conditional policy
       contrast: descriptive
       scope:
@@ -330,7 +330,7 @@ actions:
         in:
         - concept
     - claim: bidimensional-schemes-hinder-phase-learning
-      marker: -M
+      marker: -W
       anchor: Sequence and conditional policy
       contrast: descriptive
       scope:

@@ -42,8 +42,6 @@ Training study in which 31 monolingual English speakers were randomly assigned t
 > "The results showed a larger acceleration in the learning trajectory for the participants in the VE context than those in the traditional learning context. The results suggest that simulated embodied experience in the VE may have aided vocabulary acquisition in a second language."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The article is the special-issue editorial, not the studies: the scaffolding claim comes from Huang and Huang and the Chinese vocabulary claim from Lan, Fang, Legault and Li, each summarised in a few sentences; the original papers should be cited.
-
 ## Related Claims
 - [Desktop virtual-world learners needed about half the exposures of associative learners and showed exploratory navigation patterns that predict learning success](virtual-world-fewer-exposures-roaming-entropy.md) — possibly the same claim (merge candidate)
 - [Grasping virtual objects in VR improves foreign language vocabulary retention for learners with low language aptitude, but not for those with high aptitude](vr-grasping-vocabulary-low-aptitude-learners.md) — related

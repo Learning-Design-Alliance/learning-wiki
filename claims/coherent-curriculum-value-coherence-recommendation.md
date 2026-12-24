@@ -42,8 +42,6 @@ Authors' forward-looking recommendation drawn from the expectations-based interp
 > "students will be able to exploit analogical reasoning effectively only if instructional strategies embedded within a coherent curriculum forces students to learn to value coherence in problem-solving, e.g., by modeling it in class and grading for it on exams."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The two claims cite the same preprint differently: the second says "Originally published 2008", while the first names a 2011 published version. The article text gives no publication year.
-
 ## Related Claims
 - [A coherence/expectations framework explains the analogy failure: students who do not value consistency in physics resort to memorized formulas and disregard the paired problem.](coherence-expectations-analogy-failure.md) — related
 - [A journeyman student can nest Calculation, Physical Mapping, and Invoking Authority framings within an overarching framing that values coherence among lines of reasoning](overarching-coherency-valuing-framing.md) — related

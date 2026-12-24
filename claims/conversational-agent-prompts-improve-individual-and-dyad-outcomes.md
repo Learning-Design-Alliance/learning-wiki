@@ -43,8 +43,6 @@ The editors report the experimental study by Tegos, Demetriadis, Papadopoulos, a
 > "The results show that the prompt by the conversational agents lead to improved outcomes for the students, not only at the individual level but also at the level of the dyad as a whole."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The study is Tegos, Demetriadis, Papadopoulos and Weinberger (2016), in the same issue; it should be read and cited instead.
-
 ## Related Claims
 - [In a 2x2 experiment on jigsaw dyads, the implicit gaze awareness tool affected dialogue processes much more than the explicit pedagogical conversational agent, which compensated when gaze awareness was absent](gaze-awareness-tool-more-effective-than-explicit-agent-jigsaw-dyads.md) — related
 - [Pre-written prompts increase Justifications and Alternative ideas in children's pair-programming talk and shift the role of Simple questions](prompts-increase-exploratory-talk-elements-pair-programming.md) — related

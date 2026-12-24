@@ -42,8 +42,6 @@ Thematic analysis of 24 group reflective reports by 96 final-year undergraduates
 > "The results suggest that the students developed a more nuanced understanding of the capabilities and limitations, enabling them to engage with it as a support tool rather than a substitute for the original work."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The passage quoted in the claim ('The results suggest that the students developed a more nuanced understanding...') does not occur in the article text.
-
 ## Related Claims
 - [AI assistance that substitutes for learning activities may improve immediate performance while impeding long-term skill development](ai-substitution-impedes-long-term-skill-development.md) — related
 - [Engineering students develop implicit rules for using GenAI as a self-directed, efficient learning tool when traditional educational tools fall short](genai-implicit-rules-self-directed-efficient-learning.md) — related

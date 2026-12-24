@@ -43,8 +43,6 @@ The review reports Nipaspong and Chinokul's (2010) three-group study (explicit f
 > "results from a pragmatic awareness multiple-choice test and qualitative data revealed a significant increase in pragmatic awareness, especially with regard to unconventional refusal expressions, for the prompts group over the explicit feedback and the control groups."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The finding belongs to Nipaspong and Chinokul (2010), University of Sydney Papers in TESOL, 5, 101-146, reported second-hand; the original could be cited.
-
 ## Related Claims
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — related
 - [Corrective feedback facilitates L2 grammatical development, with explicit feedback stronger immediately and implicit feedback better maintained over time](cf-facilitates-l2-grammar-explicit-implicit-durability.md) — related

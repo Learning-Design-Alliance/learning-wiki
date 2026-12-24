@@ -47,7 +47,7 @@ Ask for three facts when the brief omits them: **how will the learner's current 
 | Novices and more expert learners share the same materials | Give assistance to the novices first; providing it to novices mattered more than withholding it from experts | [The expertise reversal effect is asymmetric](../claims/expertise-reversal-asymmetric-provide-assistance.md) [~M] |
 | Learners with high mathematics anxiety | Offer a ladder of difficulty rather than only hard problems; under high difficulty they accepted far fewer challenges | [High-anxiety learners avoided high-difficulty problems](../claims/hma-avoid-high-difficulty-math-acceptance.md) [~M] |
 | A difficult task where learners watch a model first | Show a coping model (one who struggles and recovers) rather than only a flawless one | [Coping models helped more than mastery models on a difficult task](../claims/coping-versus-mastery-models-task-difficulty.md) [+M] |
-| Learners choose their own difficulty (games, self-paced practice) | Expect learners to abandon what feels insurmountable and lose interest in what is too easy; self-report only | [Optimal challenge sustained gaming engagement](../claims/optimal-challenge-sustains-gaming-engagement.md) [~M]; [Skill-matched challenge and accomplishment made learning fun](../claims/challenge-accomplishment-fun-primary.md) [~M] |
+| Learners choose their own difficulty (games, self-paced practice) | Expect learners to abandon what feels insurmountable and lose interest in what is too easy; self-report only | [Optimal challenge sustained gaming engagement](../claims/optimal-challenge-sustains-gaming-engagement.md) [~M]; [Students said skill-matched challenge and accomplishment made learning fun](../claims/challenge-accomplishment-fun-primary.md) [~W] |
 | The goal is transfer and self-regulation, and the system would set all difficulty | Leave some control of progression to the learner; system-controlled adaptation does not necessarily yield more transfer | [System control is not superior for transfer](../claims/system-control-not-superior-transfer.md) [~M]; [Adaptable task progression descriptively beat fixed progression in simulations](../claims/adaptable-task-progression-higher-effects.md) [~M] |
 
 ## Default design, while the target level is untested
@@ -100,13 +100,13 @@ Record performance at a stated difficulty with the support given; "too hard" is 
 ## Further evidence, not yet read against this model
 
 - [Dynamic difficulty outperformed progressive difficulty in a VR task](../claims/dda-adaptation-direction-determines-outcomes.md) [+M]
-- [Self-adaptive game design associated with intervention effectiveness](../claims/self-adaptation-supports-effectiveness.md) [+M]
+- [Self-adaptive game design associated with intervention effectiveness](../claims/self-adaptation-supports-effectiveness.md) [+W]
 - [Complexity and desirable difficulty did not interact on performance](../claims/complexity-difficulty-interaction-not-significant-performance.md) [~M]
 - [Complexity and desirable difficulties did not affect interest or expectancies](../claims/complexity-and-difficulty-no-effect-self-task-perception.md) [~M]
 - [Bringing desirable difficulties into education requires addressing motivation](../claims/motivation-required-to-adopt-desirable-difficulties.md) [~M]
-- [AI-supplied solutions short-circuit desirable difficulties](../claims/ai-removing-struggle-short-circuits-desirable-difficulties.md) [~M]
+- [AI-supplied solutions short-circuit desirable difficulties](../claims/ai-removing-struggle-short-circuits-desirable-difficulties.md) [~W]
 - [The desirable-difficulties and cognitive-load recommendations may differ by kind of knowledge](../claims/desirable-difficulties-cognitive-load-opposition.md) [~W]
-- [Generation as the sole desirable difficulty did not harm L2 recall](../claims/generation-no-detriment-l2-recall.md) [~M]
+- [Writing original sentences with new L2 words neither harmed nor significantly helped recall](../claims/generation-no-detriment-l2-recall.md) [~W]
 - [Removing GPT hints on harder tasks lowered initial performance](../claims/gpt-hint-removal-initial-performance-drop.md) [~M]
 - [Imbalanced challenge and support makes novices give up or stay dependent](../claims/challenge-support-imbalance-effects-novice-learners.md) [~W]
 - [Static assessment misses emerging functions](../claims/static-assessment-misses-emerging-functions.md) [~W]

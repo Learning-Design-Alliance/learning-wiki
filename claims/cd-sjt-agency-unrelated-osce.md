@@ -43,8 +43,6 @@ Correlational analysis in the high-stakes sample (nHS = 160); the agentic scale'
 > "Correlations between OSCE Interaction or OSCE Other performance and the agentic scale of the CD-SJT (rвАЙ=вИТ.04, pвАЙ=.646 and rвАЙ=.02, pвАЙ=.850) or the HAM-SJT (rвАЙ=.14, pвАЙ=.083 and rвАЙ=.09, pвАЙ=.252) remained insignificant."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The article text and the quotations in the claims carry garbled characters (for example "вАЙ" for a thin space, "вИТ" for a minus sign, "√Я" for β); the quotations need repair from a clean copy.
-
 ## Related Claims
 - [No SJT scale correlated significantly with OSCE performance in the low-stakes sample](sjt-osce-null-low-stakes.md) — related
 - [The communal scale of the CD-SJT is positively related to OSCE Interaction performance in the high-stakes admission sample (r = .20)](cd-sjt-communion-predicts-osce-interaction-high-stakes.md) — related

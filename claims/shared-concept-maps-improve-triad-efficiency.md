@@ -43,8 +43,6 @@ The editorial describes the Engelmann and Hesse experiment investigating how inf
 > "Triads with access to each other's concept maps proved to be more efficient in their collaborative problem solving."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The article is a journal editorial; the finding belongs to the Engelmann and Hesse paper in the same issue (2010), which should be cited instead.
-
 ## Related Claims
 - [Concept mapping improves learning over most comparison conditions by a moderate average amount, but not over time-matched retrieval practice](concept-mapping-improves-learning.md) — a broader claim this one bears on
 - [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) — a broader claim this one bears on

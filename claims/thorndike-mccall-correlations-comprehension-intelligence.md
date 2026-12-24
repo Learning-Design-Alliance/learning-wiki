@@ -44,8 +44,6 @@ Correlational survey of the Thorndike-McCall against other reading tests and int
 > "It yields a correlation of 0.50 with almost any other single test of comprehension except the Brown, and a somewhat smaller coefficient with single measures of rate. It yields correlations of 0.50 with vocabulary tests and 0.57 with an oral reading test."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The scanned text garbles a sentence: "for 4 tests about 3^5 of a year"; Table VI gives 0.04 of a school year. The quotation also carries a garbled "1}^ to 2 hours".
-
 ## Related Claims
 - [The Burgess test correlates more highly with rate and comprehension composites (0.82 and 0.80) than any other single test, and pairs well with the Thorndike-McCall](burgess-high-composite-correlations-team-with-thorndike-mccall.md) — related
 - [Rate and comprehension composites of silent reading tests correlate 0.84 in elementary grades](rate-comprehension-composites-correlate-084.md) — related

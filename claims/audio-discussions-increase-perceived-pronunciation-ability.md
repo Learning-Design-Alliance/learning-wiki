@@ -44,8 +44,6 @@ Wilcoxon signed-rank test on self-assessment forms from 36 of the 37 consenting 
 > "The test revealed that between the first and final VT activity, the audio discussion activities elicited a statistically significant change in perceived ability in regards to pronunciation skills (Z = -2.321, p < .05)."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The address given, http://www.voicethread.com, is the home page of the tool used in the study, not the article (Dimension 2014, starting at p. 74).
-
 ## Learner Variables
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: instruction changes it
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — outcome: instruction changes it

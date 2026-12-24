@@ -119,7 +119,7 @@ Claims bearing on transfer that the wiki holds and this model does not use. None
 - [Collins argues that teaching in multiple contexts and generalizing across them makes knowledge both specific and general, and so easier to transfer](../claims/multiple-contexts-generalization-transfer.md) [+W]: a theoretical argument in Collins (1988), with no data. Cited in the default design only as argument.
 - [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](../claims/pretraining-improves-transfer.md) [+M]: one `randomized` experiment (n = 93). A video naming a tool's parts before an immersive-VR lesson led to fewer errors on a real-life transfer task than the same lesson without it. It bears on securing the original learning for novices before transfer (step 1 of the default design), not on varied contexts.
 - [Training transfer among neurosurgical specialty nurses is an adaptive reconstruction process, not linear replication of training content](../claims/training-transfer-as-adaptive-reconstruction.md) [~W]: an interview study (the same programme as above) suggesting that on-the-job transfer is local adaptation, which a test of replication would miss; not read further.
-- [Latent Ef Factor Preferred Ecls K Math](../claims/latent-ef-factor-preferred-ecls-k-math.md) [+M]
+- [Latent Ef Factor Preferred Ecls K Math](../claims/latent-ef-factor-preferred-ecls-k-math.md) [+W]
 - [Meta Analytic Replication Latent Ef Model](../claims/meta-analytic-replication-latent-ef-model.md) [+M]
 - [Math achievement correlates more strongly with EF components than EF components correlate with each other in early childhood](../claims/math-correlates-more-with-ef-than-ef-internally.md) [+W]
 - [Under the components model in ECLS-K, working memory is the most closely associated EF component with math, but only at time point 1 does it show a positive residual correlation beyond latent EF](../claims/working-memory-strongest-component-association-ecls-k.md) [+W]
@@ -147,7 +147,7 @@ Recall of the taught items, near transfer, far transfer, delayed transfer and us
 
 ## Claims
 
-- [The training-by-content interaction did not differ between fact and skill test questions, which the authors read as some transfer between skill and fact learning](../claims/no-three-way-interaction-test-question-type-transfer.md) [+W]
+- [The training-by-content interaction did not differ between fact and skill test questions, which the authors read as some transfer between skill and fact learning](../claims/no-three-way-interaction-test-question-type-transfer.md) [~W]
 - [Transfer of test-enhanced learning is greatest across test formats, to application and inference questions, to medical diagnosis problems, and to mediator and related word cues](../claims/transfer-greatest-test-formats-application-inference-medical-mediator-cues.md) [+W]
 - [Learning techniques have much smaller effects on deep learning and far transfer than on surface learning and near transfer](../claims/learning-techniques-smaller-effects-on-deep-learning-and-far-transfer.md) [~M]
 - [Variation-theory-based teaching significantly improves students' alternation of points of view on novel, untaught societal issues (transfer), with smaller effects than on the taught task](../claims/variation-theory-transfer-novel-issues.md) [+W]

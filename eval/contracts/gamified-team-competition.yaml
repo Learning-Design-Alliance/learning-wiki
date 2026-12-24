@@ -241,7 +241,7 @@ actions:
       quote: Run sequenced challenges aligned to the briefing, awarding points for accuracy and, where used, speed.
     evidence:
     - claim: team-based-kahoot-quiz-scores-higher-than-individual
-      marker: +M
+      marker: +W
       anchor: Choosing configurations from evidence
       contrast: causal
       scope:
@@ -249,7 +249,7 @@ actions:
         in:
         - immediate-performance
     - claim: repeated-kahoot-quiz-enhances-team-scores
-      marker: +M
+      marker: +W
       anchor: Choosing configurations from evidence
       contrast: causal
       scope:
@@ -285,7 +285,7 @@ actions:
         in:
         - motivation-affect
     - claim: leaderboard-top-motivator-residents-kaizen-im
-      marker: +M
+      marker: +W
       anchor: Choosing configurations from evidence
       contrast: descriptive
       scope:

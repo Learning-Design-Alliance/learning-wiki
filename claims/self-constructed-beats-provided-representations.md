@@ -42,8 +42,6 @@ Randomized experiment with 36 first-year physics students, 18 per group, in whic
 > "More precisely, sometimes for the students it is easier to solve a physics problem by relying on self -constructed repres entations, than to rely on representations provided by the teacher."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The address given for this article is the ISSN record of the journal, not a page for the article itself; authors, title, volume and issue are right.
-
 ## Related Claims
 - [Among students not provided with diagrams, self-construction of free-body diagrams strongly and positively correlated with problem-solving performance and prior Mechanics achievement](self-constructed-fbd-correlates-with-performance.md) — related
 - [Reducing extraneous load can also remove affordances for germane processes](extraneous-load-reduction-may-remove-germane-affordances.md) — related

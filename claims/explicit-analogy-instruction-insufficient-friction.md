@@ -43,8 +43,6 @@ Recitation-class study of a single group of 37 students in an algebra-based intr
 > "We find that, even with an explicit instruction to make an analogy with the problem involving tension, only 35% of the students were able to solve the quiz problem involving friction."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The two claims cite the same preprint differently: the second says "Originally published 2008", while the first names a 2011 published version. The article text gives no publication year.
-
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 

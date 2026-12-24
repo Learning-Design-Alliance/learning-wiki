@@ -42,8 +42,6 @@ Focus-group study in a paediatric clerkship in which at least ten VPs were integ
 > "The analysis of eight focus group interviews revealed six themes which were deemed by students to be important for the optimal implementation of VPs: continuous and stable online access, increasing complexity, adapted to students' knowledge"
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: The article is a summary report of a PhD built on five earlier studies; both claims come from its short account of studies published separately (its references 10 and 11).
-
 ## Related Claims
 - [Students identify ten design principles for Virtual Patients that foster learning of clinical reasoning, and perceive well-designed VPs as preparing them better than any previously experienced method](vp-ten-design-principles-student-focus-groups.md) — related
 - [Core barriers to VP training implementation were limited physical examination fidelity, a restrictive documentation interface, transfer difficulty, and variable workshop effectiveness](vp-training-implementation-barriers.md) — related

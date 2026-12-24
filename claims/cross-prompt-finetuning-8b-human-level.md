@@ -43,8 +43,6 @@ Figure 6 experiment comparing cross-prompt finetuning (combined data from 21 tar
 > "For 18 out of the 21 prompts, the model performance was either the same or improved. Even though the cross-prompt ﬁnetuned model was trained on only 50 instances per prompt, it exhibited an average QWK of 0.85, which is comparable to that of professional human graders (0.87)."
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: Its figures match the claim, but the wording of the quotation is not in the preprint.
-
 ## Related Claims
 - [LLMs cannot effectively perform in-context learning for short answer scoring, but cross-prompt pre-finetuning substantially boosts their zero-shot performance](llm-icl-insufficient-prefinetuning-boosts-zero-shot.md) — related
 - [Two-phase cross-prompt pre-finetuning with key phrases significantly improves short answer scoring accuracy when in-prompt training data is limited](cross-prompt-prefinetuning-key-phrases-low-resource-gain.md) — related

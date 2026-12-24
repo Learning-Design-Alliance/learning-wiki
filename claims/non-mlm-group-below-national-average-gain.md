@@ -42,8 +42,6 @@ CSEM normalized gain data from the two non-MLM semesters (Fa10 and Sp11, n = 44)
 > "the non-MLM group had an average normalized gain of (18 ± 2)%, which is lower than the national average gain observed for courses not utilizing active engagement pedagogies (23%)"
 
 ## Discussion
-Problems in the article itself, found on checking this page against it: It prints 22 ± 2% (statistically equivalent to the 23% national average) and 35 ± 3%; the published MDPI page, checked for this, prints 18 ± 2% and 34 ± 3% in Table 4, so the published figures are kept.
-
 ## Related Claims
 - [Students completing multimedia learning modules before tutorials achieve significantly higher normalized learning gains on the CSEM than students preparing via textbook reading and lecture](mlm-preparation-higher-csem-normalized-gain.md) — related
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — related
