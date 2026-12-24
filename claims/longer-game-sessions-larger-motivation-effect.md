@@ -44,7 +44,7 @@ Moderator analysis of the pooled studies on game characteristics. The review rep
 
 ## Related Claims
 - [Intervention duration significantly moderates Gen-AI's effect on HOT, with the strongest effects at 8–16 weeks (ES = 0.759) and weaker effects for shorter (0.494) and longer (0.372) interventions](genai-intervention-duration-moderator.md) — related
-- [Simulations shorter than 800 minutes show larger effects than simulations of 800 minutes or more](simulation-duration-under-800-minutes-larger-effects.md) — reports the opposite
+- [Disability simulations shorter than 800 minutes had a larger average effect on elementary students than longer ones, though the confidence intervals overlap](simulation-duration-under-800-minutes-larger-effects.md) — reports the opposite
 - [Shorter interventions (15 hours or less) show significantly larger mean effects than interventions of 26 hours or more](shorter-interventions-larger-effects.md) — reports the opposite
 - [Monitoring tool effects were larger in shorter interventions, contrary to the duration hypothesis](monitoring-effects-larger-shorter-interventions.md) — reports the opposite
 - [VBC session length of over 20 minutes is likely optimal, with shorter sessions more often failing to show significant benefit](vbc-session-length-over-20-minutes.md) — related

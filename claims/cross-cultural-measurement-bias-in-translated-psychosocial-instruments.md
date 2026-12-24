@@ -15,7 +15,7 @@ sources:
     resource: "https://eric.ed.gov/?id=ED420007"
     title: "Kim, Saekyung; Gaa, John; Swank, Paul; Liberman, Dov. (1998). Identity Transformation of Korean Immigrants. https://eric.ed.gov/?id=ED420007"
     author: Kim, Saekyung; Gaa, John; Swank, Paul; Liberman, Dov
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` The Korean MPD showed acceptable reliability and internal consistency, but correlation coefficients for the sample were unsatisfactory, suggesting cross-cultural error. [→ Kim 1998](#kim-1998)
+`q1 i?` The Korean MPD showed acceptable reliability and internal consistency, but correlation coefficients for the sample were unsatisfactory, suggesting cross-cultural error. [→ Kim 1998](#kim-1998)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Kim, Saekyung; Gaa, John; Swank, Paul; Liberman, Dov. (1998). Identity Transformation of Korean Immigrants. https://eric.ed.gov/?id=ED420007
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
-Psychometric evaluation of the Korean-translated MPD in the 79-subject sample: Rho of .882, .875, and .875 and alphas of .82, .91, and .84 for identity, intimacy, and generativity scales, but inter-trait correlations were low and some positively-valued pairs should have been inversely related.
+Psychometric evaluation of the Korean-translated MPD in the 79-subject sample: Rho of .882, .875, and .875 and alphas of .82, .91, and .84 for identity, intimacy, and generativity scales, but correlations between positive and negative traits were very low, and some were positive where the traits should be inversely related. The authors suspect cross-cultural error, but add that the instrument is not necessarily culturally biased and call their results inconclusive.
 
 > "the correlation coefficient of the MPD for this specific group was not satisfactory (table 6)."
 

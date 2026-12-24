@@ -38,7 +38,7 @@ Diamond, K.E., Justice, L.M., Siegler, R.S., & Snyder, P.A. (2013). Synthesis of
 
 `q2 · i?` · `review · r2`
 
-The synthesis reports, citing Cabell et al., a study of 492 preschool children in programs targeting at-risk enrollment. Kindergarten follow-up showed children with low preschool profiles continued to show lower language and literacy levels.
+The synthesis reports, citing Cabell et al., a study of 492 preschool children in programs targeting at-risk enrollment. At kindergarten follow-up, children with low preschool profiles still had lower reading skill than children with higher profiles.
 
 > "Using a person-centered approach to analyses, Cabell and her colleagues identified five different profiles that characterized children's early literacy and language competence."
 

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.3233/faia240195"
     title: "Lars Krupp, Steffen Steinert, Maximilian Kiefer-Emmanouilidis, Karina E. Avila, Paul Lukowicz, Jochen Kuhn, Stefan K¨uchemann, Jakob Karolus. (2024). Unreflected Acceptance - Investigating the Negative Consequences of ChatGPT-Assisted Problem Solving in Physics Education. arXiv preprint. Originally published 2023. [doi:10.3233/faia240195](https://doi.org/10.3233/faia240195)"
     author: Lars Krupp, Steffen Steinert, Maximilian Kiefer-Emmanouilidis, Karina E. Avila, Paul Lukowicz, Jochen Kuhn, Stefan K¨uchemann, Jakob Karolus
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across the ChatGPT condition, copy & paste was the most frequent interaction strategy (84 uses), ahead of preprocessing (37), postprocessing (36) and transformation (16); final answers were 'extracted from ChatGPT' in 62% of cases. [→ Lars Krupp 2024](#lars-krupp-2024)
+`q1 i?` Across the ChatGPT condition, copy & paste was the most frequent interaction strategy (84 uses), ahead of preprocessing (37), postprocessing (36) and transformation (16); final answers were 'extracted from ChatGPT' in 62% of cases. [→ Lars Krupp 2024](#lars-krupp-2024)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Lars Krupp, Steffen Steinert, Maximilian Kiefer-Emmanouilidis, Karina E. Avila, Paul Lukowicz, Jochen Kuhn, Stefan K¨uchemann, Jakob Karolus. (2024). Unreflected Acceptance - Investigating the Negative Consequences of ChatGPT-Assisted Problem Solving in Physics Education. arXiv preprint. Originally published 2023. [doi:10.3233/faia240195](https://doi.org/10.3233/faia240195)
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Interaction-log analysis of 272 prompts created by the 27 ChatGPT-condition participants, with prompts coded into four interaction types. The article reports "copy & paste was the most used interaction strategy, being used 84 times"; no effect size is printed. Separately, 62% of answers were assigned the strategy 'extracted from ChatGPT'.
 

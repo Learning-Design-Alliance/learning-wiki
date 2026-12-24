@@ -66,4 +66,4 @@ A t-test of dependent means examined within-group change from recall to a retent
 
 
 ## Related Claims
-- [Structured CAI with spaced practice and spaced review produced better recall and retention than unstructured CAI](structured-cai-spacing-improves-recall-and-retention.md) — related
+- [Undergraduates given a computer lesson with spaced practice and spaced review scored higher at once and a week later than those given the same content without them](structured-cai-spacing-improves-recall-and-retention.md) — related

@@ -122,7 +122,7 @@ Concrete load-reduction levers documented elsewhere in this wiki include [chunki
 - [Cognitive Load Management](cognitive-load-management.md) — related
 - [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) — possibly the same claim (merge candidate)
 - [Redundancy Effect Impairs Learning](redundancy-principle.md) — related
-- [Placing heavier cognitive demands on learners can be counterproductive in mapping tasks](heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) — related
+- [The authors report that an earlier study suggests heavier cognitive demands in concept-mapping tasks can be counterproductive](heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) — related
 - [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — related
 - [Despite ignorance of CLT, surveyed teachers report using some of its principles when designing instructions](teachers-use-clt-principles-despite-ignorance.md) — related
 - [A narrative review cites one study in which simultaneous notes, worked example and explanation aided understanding, and another in which temporally contiguous instruction lowered perceived cognitive load](temporal-contiguity-lower-cognitive-load.md) — related

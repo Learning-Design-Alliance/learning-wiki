@@ -45,6 +45,6 @@ Part-by-part interpretation of the curved graph using on-screen hints, contraste
 
 
 ## Related Claims
-- [Comparing a quadratic height-time graph with a linear graph shifted two middle school students' covariational reasoning from gross coordination of values to chunky continuous covariation](comparison-linear-quadratic-graphs-fostered-chunky-continuous-covariation.md) — related
+- [Two ninth-graders' covariational reasoning moved from gross coordination of values to chunky continuous covariation as they compared a curved height-time graph with a linear one](comparison-linear-quadratic-graphs-fostered-chunky-continuous-covariation.md) — related
 - [A student conceived of the non-canonical height-time graph as a trace of a point whose position was determined by the covarying quantities height and time](graph-as-trace-of-covarying-quantities.md) — related
 - [Middle school students constructed a meaning for linear relationships in which the change in one quantity remains constant when the change in the other quantity is constant](linear-relationship-meaning-constant-change-both-quantities.md) — related

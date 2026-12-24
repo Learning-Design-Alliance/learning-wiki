@@ -38,7 +38,7 @@ The study's treatment followed a 14-week integrated sequence printed in Table 1,
 
 ### Claims
 
-- [Integrating dynamic speaking assessments with standardized criterion-referenced assessments significantly improves post-test performance](../claims/integrated-dynamic-standardized-assessment-improves-post-cra.md) [+W]
+- [A class given dynamic speaking assessments built on the content of a criterion-referenced test scored higher on that test than the previous year's class](../claims/integrated-dynamic-standardized-assessment-improves-post-cra.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

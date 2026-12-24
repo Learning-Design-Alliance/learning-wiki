@@ -14,7 +14,7 @@ sources:
     resource: "https://eric.ed.gov/?id=ED679063"
     title: "Neitzel, A.J., & Storey, N. (2025). Air Reading: A randomized evaluation of a virtual tutoring model in Louisiana schools. Center for Research and Reform in Education, Johns Hopkins University. https://eric.ed.gov/?id=ED679063"
     author: "Neitzel, A.J., & Storey, N."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Both high- and low-dosage treatment groups outperformed controls, but neither estimate alone reached statistical significance, and the difference between high- and low-dosage groups was also not significant. [→ Neitzel 2025](#neitzel-2025)
+`q2 i?` Both high- and low-dosage treatment groups outperformed controls, but neither estimate alone reached statistical significance, and the difference between high- and low-dosage groups was also not significant. [→ Neitzel 2025](#neitzel-2025)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Neitzel, A.J., & Storey, N. (2025). Air Reading: A randomized evaluation of a virtual tutoring model in Louisiana schools. Center for Research and Reform in Education, Johns Hopkins University. https://eric.ed.gov/?id=ED679063
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Dosage analysis in the Louisiana RCT replaced the treatment indicator with attendance measures; high dosage was defined as 56 or more sessions. On average treatment students "attended 54.2 sessions (SD = 14.5), and 56% reached the high-dosage threshold of 56 or more sessions". The article reports "no significant relationship between level of dosage of tutoring session and achievement".
+Dosage analysis in the Louisiana RCT replaced the treatment indicator with attendance measures; high dosage was defined as 56 or more sessions. On average treatment students "attended 54.2 sessions (SD = 14.5), and 56% reached the high-dosage threshold of 56 or more sessions". The article reports "no significant relationship between level of dosage of tutoring session and achievement". Students were randomly assigned to tutoring but not to a number of sessions, and the authors say the smaller dosage groups (45 high, 36 low) reduced statistical power.
 
 > "Both high- and low-dosage groups outperformed controls, but neither estimate alone reached statistical significance when compared to control."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The report contradicts itself in places: the text gives 86 tutored and 92 control students randomised, but the analysed groups as "89E, 81C" while Table 6 has 89 control and 81 treatment; Table 4 prints the adjusted means as control +0.15 and treatment -0.17 beside a positive impact of 0.30, so those labels look swapped.
 
 ## Learner Variables
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — predictor: learners who differ on it differ in outcomes

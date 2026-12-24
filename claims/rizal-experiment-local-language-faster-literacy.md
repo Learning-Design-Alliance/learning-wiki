@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` The Rizal Experiment demonstrated that literacy was achieved more quickly when instruction used the local and national language rather than English, yet this finding has been continually ignored in language-of-instruction policy decisions. [→ Doronila 1997](#doronila-1997)
+`q2 i?` The Rizal Experiment demonstrated that literacy was achieved more quickly when instruction shifted to the local and national language, yet the author says this finding has been continually glossed over in decisions about the language of instruction. [→ Doronila 1997](#doronila-1997)
 
 ## Evidence
 

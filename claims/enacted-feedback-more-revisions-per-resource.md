@@ -47,4 +47,4 @@ Negative-binomial GLMM on revision counts capped at the empirical 99th percentil
 ## Related Claims
 - [Enacted Feedback yields higher workflow-specific uptake of AI-generated feedback than Directed and Self-Directed Feedback workflows](enacted-feedback-higher-uptake-than-directed-self-directed.md) — related
 - [In the Enacted Feedback workflow most resources moved from AI feedback to suggestion selection, while optional AI assistance was rarely entered](event-flow-selection-versus-optional-assistance-use.md) — related
-- [Revision after chatbot feedback predominantly results in successful uptake, indicating effective error correction](penny-feedback-successful-uptake.md) — related
+- [When EFL learners revised their writing after chatbot feedback, the revision repaired at least one error about 69% of the time](penny-feedback-successful-uptake.md) — related

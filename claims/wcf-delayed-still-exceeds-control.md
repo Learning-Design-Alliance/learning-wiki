@@ -50,4 +50,4 @@ Descriptive comparison reported in the results section: the experimental group's
 - [Retention trajectories diverged by centre: Centre 1 retained gains at 30 days while Centre 2 showed significant post-to-delayed decay](podcast-retention-divergence-massed-vs-distributed.md) — related
 - [Input flood treatment improves EFL learners' collocation knowledge relative to regular instruction in both immediate and delayed post-tests](input-flood-improves-collocation-knowledge-short-and-long-term.md) — related
 - [Input flood benefits field-dependent learners over control only on the immediate post-test, not the delayed post-test](field-dependent-input-flood-benefit-immediate-only.md) — related
-- [Concept mapping supports retention of science knowledge over five days](concept-mapping-supports-retention-delayed-posttest.md) — a narrower finding that bears on this claim
+- [Third graders who made concept maps lost fewer points over five days after a science unit than peers who answered teacher questions, though the difference in loss was not tested](concept-mapping-supports-retention-delayed-posttest.md) — a narrower finding that bears on this claim

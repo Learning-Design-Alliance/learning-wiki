@@ -42,7 +42,7 @@ Because the survey showed a general lack of reflection after problem solving in 
 
 - [Only about 25% of introductory students report reflecting on and learning from solved homework problems, and reflection is limited in every surveyed group](../claims/intro-students-lack-post-solution-reflection.md) [+W]
 - [Students and faculty alike report a general lack of reflection after solving physics problems](../claims/lack-of-reflection-after-problem-solving.md) [+W]
-- [Most students engaged only superficially with the reflective homework reports, and report quality and practice quantity did not correlate with grades or problem-solving proficiency.](../claims/superficial-reflection-no-correlation-with-grades.md) [-W]
+- [In one physics section of 24 students, most reflected only superficially in homework reports, and neither report quality nor amount of reported practice correlated with grades](../claims/superficial-reflection-no-correlation-with-grades.md) [-W]
 
 ## Related Strategies
 

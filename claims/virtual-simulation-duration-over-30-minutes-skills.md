@@ -48,7 +48,7 @@ Subgroup analysis of skills demonstration outcomes comparing learning durations:
 - [Trials of nonimmersive 2D virtual simulation showed larger skills effects than trials of immersive 3D environments, but the nonimmersive trials were also the ones with longer sessions](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related
 - [SEM sessions of at least 60 minutes are most effective; shorter sessions show smaller effects](sem-session-duration-moderator.md) — related
 - [VBC session length of over 20 minutes is likely optimal, with shorter sessions more often failing to show significant benefit](vbc-session-length-over-20-minutes.md) — related
-- [Simulations shorter than 800 minutes show larger effects than simulations of 800 minutes or more](simulation-duration-under-800-minutes-larger-effects.md) — related
+- [Disability simulations shorter than 800 minutes had a larger average effect on elementary students than longer ones, though the confidence intervals overlap](simulation-duration-under-800-minutes-larger-effects.md) — related
 - [Exercise session time of 30 minutes or less yields a larger working memory effect than longer sessions in chronic exercise interventions](shorter-session-time-larger-working-memory-effect.md) — related
 - [Game duration moderates the effect of game-based learning on motivation, with longer game sessions showing a larger effect than shorter sessions](longer-game-sessions-larger-motivation-effect.md) — related
 - [Mean SAT performance increased with longer total test sessions, contradicting the expectation that longer tests impair performance](ackerman-kanfer-sat-performance-increased-longer-sessions.md) — related

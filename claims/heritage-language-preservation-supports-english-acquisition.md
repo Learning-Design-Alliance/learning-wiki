@@ -94,7 +94,7 @@ This account describes how preserving two shared languages between parent and ch
 | [Cummins 1979](https://doi.org/10.3102/00346543049002222) | q2 · theoretical · r3 | i? | [In two studies Cummins cites, more use of minority children's first language at school or at home went with stronger first-language skills at no cost to English](l1-maintenance-supports-l2-without-cost.md) (supports); [Preservation of the mother tongue predicts second-language achievement among migrant child](mother-tongue-preservation-predicts-l2-achievement.md) (supports); [Semilingualism — less than native-like skill in both languages — is associated with detrim](semilingualism-associated-with-negative-cognitive-effects.md) (qualifies) |
 | Rolla 2024 | q2 · review · r2 | i? | [Young Spanish–English bilinguals who knew more Spanish at school entry were more likely to have higher English skills at the end of the year](spanish-home-use-does-not-limit-english-learning.md) (supports) |
 | Cummins 1999 | q2 · theoretical · r2 | i? | [L1 and L2 CALP are interdependent: strong promotion of L1 literacy in the early grades ent](l1-l2-calp-interdependence-no-adverse-consequences.md) (supports) |
-| Rivera 1984 | q2 · review · r2 | i? | [L1 and L2 academic proficiencies are developmentally interdependent, so instruction in eit](l1-l2-academic-interdependence-transfer.md) (supports) |
+| Rivera 1984 | q2 · review · r2 | i? | [Cummins' interdependence hypothesis holds that first- and second-language academic proficiency develop interdependently, so instruction in either language could build a shared academic proficiency](l1-l2-academic-interdependence-transfer.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

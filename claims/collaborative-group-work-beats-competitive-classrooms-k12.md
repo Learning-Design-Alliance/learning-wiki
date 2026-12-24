@@ -15,7 +15,7 @@ sources:
     resource: "https://eric.ed.gov/?id=ED376329"
     title: "Philadelphia Mayor's Commission on Literacy. (1994). Collaborative Learning: An Alternative Approach to Adult Literacy Instruction. https://eric.ed.gov/?id=ED376329"
     author: "Philadelphia Mayor's Commission on Literacy"
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 1
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Primary and secondary research shows students learn more and better through non-competitive collaborative group work than in highly individualized and competitive classrooms; the guide assumes the same holds for adults without confirming evidence. [→ Philadelphia Mayor's Commission on Literacy 1994](#philadelphia-mayors-commission-on-literacy-1994)
+`q1 i?` Primary and secondary research shows students learn more and better through non-competitive collaborative group work than in highly individualized and competitive classrooms; the guide assumes the same holds for adults without confirming evidence. [→ Philadelphia Mayor's Commission on Literacy 1994](#philadelphia-mayors-commission-on-literacy-1994)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Philadelphia Mayor's Commission on Literacy. (1994). Collaborative Learning: An Alternative Approach to Adult Literacy Instruction. https://eric.ed.gov/?id=ED376329
 
-`q2 · i?` · `design · r1`
+`q1 · i?` · `design · r1`
 
 The guide cites research at primary and secondary educational levels as the basis for its pragmatic rationale, stating students "learn more and learn better through non-competitive, collaborative group work." No effect size or specific study is reported, and the guide admits the adult extension is an untested assumption.
 

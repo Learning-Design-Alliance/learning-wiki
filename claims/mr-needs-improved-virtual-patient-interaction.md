@@ -48,6 +48,6 @@ Inductive qualitative content analysis (Mayring) of open-ended responses from MR
 - [Medical first responders in mixed reality training reported considerably lower social presence, and slightly lower physical presence, than those in real-life exercises](mr-lower-social-presence-than-rle.md) — related
 - [MR-MCI training shows promise in preparing medical first responders for mass casualty incidents and may increase training frequency](mr-mci-training-shows-promise.md) — related
 - [Perceived learning gains are moderate for MR participants and high for RLE participants](mr-moderate-rle-high-learning-gains.md) — related
-- [Expert evaluation found the virtual patient realistic and immediate ACT feedback increased therapists' awareness of intervention choices](expert-evaluation-realism-and-feedback-awareness.md) — related
+- [Two psychologists rated an AI virtual patient as realistic and said its immediate ACT feedback made them more aware of their intervention choices](expert-evaluation-realism-and-feedback-awareness.md) — related
 - [Students treated the genAI avatar as a sophisticated question base rather than a virtual patient, using predominantly closed-ended, efficiency-focused questioning](genai-avatar-treated-as-question-base.md) — related
 - [MR and RLE groups report similar stress, exhaustion, and self-efficacy levels after mass casualty incident training](mr-rle-similar-stress-exhaustion-self-efficacy.md) — related

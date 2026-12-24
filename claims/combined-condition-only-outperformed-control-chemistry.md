@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: The abst
 
 ## Related Claims
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](analogy-strategy-improves-organic-chemistry-achievement.md) — related
-- [Discussion method produced higher chemistry achievement than lecture method in a quasi-experiment with SSII students](discussion-method-beats-lecture-chemistry-achievement.md) — related
+- [Senior secondary students taught organic chemistry naming by discussion gained more on an achievement test than students in lecture classes](discussion-method-beats-lecture-chemistry-achievement.md) — related
 - [Post-test scores were significantly higher for the combined-method group than the lecture-only group](combined-method-outperformed-lecture-posttest.md) — related
 - [Scores rose after virtual lab simulations for blood typing, with reported motivation benefits and technical and language barriers](virtual-labs-improve-blood-typing-knowledge-motivation.md) — related
 - [In a prior fractions experiment, only the understanding-perception condition outperformed the control condition](prior-fractions-experiment-only-combination-outperformed.md) — related

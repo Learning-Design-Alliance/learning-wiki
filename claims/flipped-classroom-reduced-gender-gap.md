@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The flipped classroom significantly reduced, but did not eliminate, the gender gap in introductory physics performance
-description: The flipped classroom significantly reduced, but did not eliminate, the gender gap in introductory physics performance
+title: "The gender gap in introductory physics scores was generally smaller in flipped than in traditional classes by the same instructors, except in mechanics, and it remained in every flipped course"
+description: "The gender gap in introductory physics scores was generally smaller in flipped than in traditional classes by the same instructors, except in mechanics, and it remained in every flipped course"
 id: flipped-classroom-reduced-gender-gap
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# The flipped classroom significantly reduced, but did not eliminate, the gender gap in introductory physics performance
+# The gender gap in introductory physics scores was generally smaller in flipped than in traditional classes by the same instructors, except in mechanics, and it remained in every flipped course
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Design limits** · Chad T. Kishimoto 2018: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-18)
 
 ## Subclaims
-`q2 i?` The gender gap parameter was generally closer to zero for flipped courses than for traditional courses with the same instructor, but remained negative in all flipped courses analyzed. [→ Chad T. Kishimoto 2018](#chad-t-kishimoto-2018)
+`q2 i?` The gender gap parameter was generally closer to zero for flipped courses than for traditional courses with the same instructor in a different term. The mechanics courses showed no overall improvement, one of them had a wider gap, and the parameter remained negative in all flipped courses analyzed. [→ Chad T. Kishimoto 2018](#chad-t-kishimoto-2018)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Chad T. Kishimoto, Michael G. Anderson, and Joe P. Salamon. (2018). Flipping the
 
 `q2 · i?` · `causal · r2`
 
-Chi-squared-minimization fit of a one-parameter gender gap model f−m=a·m(1−m) to per-question female and male scores, with bootstrap uncertainty estimation, comparing flipped and traditional courses by the same instructors. The parameter "generally closer to zero" in flipped fits; no standardized effect size printed.
+Chi-squared-minimization fit of a one-parameter gender gap model f−m=a·m(1−m) to per-question female and male scores, with bootstrap uncertainty estimation, comparing flipped and traditional courses by the same instructors. The parameter was "generally closer to zero" in flipped fits. The narrowing was clear in the electricity and magnetism and waves/modern physics courses but not in mechanics, where one course had a wider gap. Classes were not randomly assigned, and no standardized effect size is printed.
 
 > "Qualitatively, the gender gap parameter a is generally closer to zero for each of the ﬂipped classroom ﬁts as com- pared to the traditional ﬁts, indicating that our ﬂipped classroom methodology signiﬁcantly reduced the gender gap."
 

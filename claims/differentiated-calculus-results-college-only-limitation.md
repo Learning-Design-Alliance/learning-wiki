@@ -47,6 +47,6 @@ Stated limitation in section 4.3. The authors suggest future studies apply diffe
 
 ## Related Claims
 - [The EVD KAP questionnaire lacks criterion-related validity testing and its findings may not generalize beyond the Chinese context](evd-kap-scale-validity-limitations.md) — related
-- [Nearly 60% of surveyed college students said their summative assessment results matched other college-readiness information not very well or very little](students-report-misalignment-assessment-other-indicators.md) — related
+- [In a survey of 47 mostly low-income college students, over half said their high school statewide test results matched other college-readiness information not very well or very little](students-report-misalignment-assessment-other-indicators.md) — related
 - [The corpus-tool production advantage is bounded: findings are limited to verb-noun collocations in one Turkish ELT setting](corpus-tool-collocation-findings-scope-limits.md) — related
 - [VRS effects for IV injection may not generalize beyond single-college convenience samples and students with prior practical IV injection experience](vrs-iv-injection-generalization-limits.md) — a narrower finding that bears on this claim

@@ -75,7 +75,7 @@ Second, and just as important: **treat students' existing beliefs with respect**
 - [Reading standard, positive, or negative refutation texts yields significantly higher open-ended explanation scores than reading non-refutation texts in adults](../claims/refutation-texts-explanation-knowledge-revision-adults.md) [+W]
 - [Refutation text type shows no significant effect on binary True/False posttest scores](../claims/refutation-texts-no-tf-effect.md) [-M]
 - [The proportion of product-misconception errors among LCM errors increases significantly across trials despite feedback](../claims/product-misconception-increases-across-trials.md) [~W]
-- [Ordinary physics courses produce negative or zero shifts in students' expert-like beliefs, while model-building and explicit belief-development courses produce positive shifts](../claims/physics-instruction-belief-shifts-meta-analysis.md) [+W]
+- [Students' expert-like beliefs about physics fell on average in ordinary physics courses and rose in courses focused on model-building or on developing beliefs](../claims/physics-instruction-belief-shifts-meta-analysis.md) [+W]
 - [Students in all three instructional groups hold the misconception that no ions pass through the salt bridge to maintain load balance in a working electrochemical cell](../claims/salt-bridge-ion-passage-misconception-all-groups.md) [~W]
 - [Students' difficulties and misconceptions about symmetry fall into four main areas](../claims/symmetry-misconceptions-four-areas.md) [+W]
 - [Interviews show constructivist-taught students explained path difference and fringe formation, while control students retained path-difference misconceptions](../claims/interview-path-difference-understanding-difference.md) [~W]

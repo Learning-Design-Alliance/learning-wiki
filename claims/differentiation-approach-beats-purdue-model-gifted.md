@@ -50,5 +50,5 @@ A quasi-experimental comparison with gifted 5th graders in a private school (n =
 ## Related Claims
 - [The differentiation approach significantly increased mathematics achievement of gifted students compared with the Ministry of National Education curriculum.](differentiation-approach-beats-national-curriculum-gifted.md) — related
 - [Gifted 6th graders taught with a new differentiation approach outscored a small comparison group taught with the Program for Noticing Individual Skills in mathematics](differentiation-approach-beats-pnis-gifted-achievement.md) — related
-- [A differentiated mathematics program significantly increased the mathematics attitudes of fifth-grade gifted students from pre-test to post-test](differentiated-math-program-increases-gifted-attitude.md) — related
+- [Twelve gifted fifth-graders' mathematics attitude scores rose during a differentiated mathematics program, but did not differ from the comparison group's at the end](differentiated-math-program-increases-gifted-attitude.md) — related
 - [The differentiation approach, designed for gifted students, also significantly increased mathematics achievement of non-gifted students.](differentiation-approach-benefits-non-gifted-students.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: iPod inquiry teaching produced significantly better air concept comprehension than regular teaching for third graders
-description: iPod inquiry teaching produced significantly better air concept comprehension than regular teaching for third graders
+title: "Third graders taught an air unit with iPod inquiry teaching scored significantly higher on air concept comprehension than third graders taught in the regular way"
+description: "Third graders taught an air unit with iPod inquiry teaching scored significantly higher on air concept comprehension than third graders taught in the regular way"
 id: ipod-inquiry-improves-air-concept-comprehension
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# iPod inquiry teaching produced significantly better air concept comprehension than regular teaching for third graders
+# Third graders taught an air unit with iPod inquiry teaching scored significantly higher on air concept comprehension than third graders taught in the regular way
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -39,7 +39,7 @@ Lai, C. (2016). Third graders' understanding of air concepts facilitated by the 
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental study of 53 experimental and 53 control third graders taught by a single science teacher, with pre-test scores as covariate in ANCOVA. Post-test means were 27.09 (SD 5.09) versus 21.58 (SD 5.67); the article reports the experimental group was "significantly better than" the control group.
+Quasi-experimental study of 53 experimental and 53 control third graders (two classes each, with no random assignment reported) taught by a single science teacher, with pre-test scores as covariate in ANCOVA. Post-test means were 27.09 (SD 5.09) versus 21.58 (SD 5.67); the article reports the experimental group was "significantly better than" the control group.
 
 > "after excluding the influence of the pre -test scores, the post -test scores of the experimental group for the Air Concept Comprehension Test were significantly better than for those of the control group ( F = 48.496, p <.001)"
 

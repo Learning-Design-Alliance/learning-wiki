@@ -50,5 +50,5 @@ Independent-samples t-test on posttest scores of two intact Grade 11 classes aft
 
 ## Related Claims
 - [Teaching vocabulary through semantic mapping significantly improves EFL learners' overall vocabulary achievement compared with usual vocabulary instruction](semantic-mapping-improves-vocabulary-achievement.md) — related
-- [A semantic-mapping treatment produced a significantly larger vocabulary size than the control group at post-test in Turkish undergraduate EFL learners](semantic-mapping-treatment-larger-vocabulary-size-posttest.md) — related
+- [Turkish undergraduate EFL learners who practised semantic mapping for a semester had a larger vocabulary size at post-test than a comparison group](semantic-mapping-treatment-larger-vocabulary-size-posttest.md) — related
 - [Semantic mapping produced significantly greater vocabulary gains than rote memorisation in a small UAE grade-12 experiment](semantic-mapping-outperforms-rote-memorisation-l2-vocabulary.md) — related

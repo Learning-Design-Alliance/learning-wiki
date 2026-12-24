@@ -38,7 +38,7 @@ The study closes with recommendations for schools, teachers, practitioners, and 
 
 ## Claims
 
-- [Educational games instruction produced significantly higher literacy skill assessment scores than TIP instruction among Saudi kindergarten children after eight weeks](../claims/educational-games-outperform-tip-kindergarten-literacy-saudi.md) [+W]
+- [Educational computer games produced higher literacy test scores than tutorial instructional programmes among Saudi kindergarten children after eight weeks](../claims/educational-games-outperform-tip-kindergarten-literacy-saudi.md) [+W]
 
 ## Related Strategies
 - 

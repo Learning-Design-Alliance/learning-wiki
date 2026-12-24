@@ -64,7 +64,7 @@ Concept mapping supports meaningful learning by forcing learners to identify rel
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Graphic Organizers Support Novice Comprehension](../claims/graphic-organizers-support-novice-comprehension.md) [+M]
-- [Placing heavier cognitive demands on learners can be counterproductive in mapping tasks](../claims/heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) [-W]
+- [The authors report that an earlier study suggests heavier cognitive demands in concept-mapping tasks can be counterproductive](../claims/heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) [-W]
 - [Teacher-initiated and student-mediated semantic mapping did not differ significantly in their effects on EFL reading comprehension](../claims/teacher-initiated-and-student-mediated-mapping-no-difference.md) [~W]
 - [Younger adults outperform older adults in concept-map performance, and older adults show no concept-map improvement](../claims/concept-map-performance-age-difference.md) [~W]
 - [Younger adults show higher learning performance than older adults in collaborative concept-map learning of psychological concepts, and older adults show no learning gain](../claims/older-adults-no-learning-gain-cscl-concept-maps.md) [~W]
@@ -151,7 +151,7 @@ A graphic organizer in which concepts are represented as nodes and their relatio
 <!- - Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] - ->
 - [Graphic Organizers Support Novice Comprehension](../claims/graphic-organizers-support-novice-comprehension.md) [+M]
 - [Concept mapping improves learning over most comparison conditions by a moderate average amount, but not over time-matched retrieval practice](../claims/concept-mapping-improves-learning.md) [+M]
-- [Placing heavier cognitive demands on learners can be counterproductive in mapping tasks](../claims/heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) [-W]
+- [The authors report that an earlier study suggests heavier cognitive demands in concept-mapping tasks can be counterproductive](../claims/heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) [-W]
 - [Teacher-initiated and student-mediated semantic mapping did not differ significantly in their effects on EFL reading comprehension](../claims/teacher-initiated-and-student-mediated-mapping-no-difference.md) [~W]
 
 ## Related Elements

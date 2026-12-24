@@ -120,7 +120,7 @@ This meta-analysis synthesized 24 quantitative studies of higher-education stude
 - [Facebook-based peer comment activities significantly improve students' writing quality over a semester](facebook-peer-comments-improve-writing-quality.md) — a narrower finding that bears on this claim
 - [Paper-and-pen peer comment activities significantly improve students' writing quality over a semester](paper-pen-peer-comments-improve-writing-quality.md) — a narrower finding that bears on this claim
 - [Facebook-based peer comments outperform paper-and-pen peer comments on post-test writing quality](facebook-peer-comments-outperform-paper-pen.md) — a narrower finding that bears on this claim
-- [Unstructured peer observation without guidance produces vague, negative feedback that is unhelpful to presenters](unstructured-peer-feedback-vague-negative.md) — related
+- [When ten engineering students gave feedback on peers' seminars without guidance on what to observe, the author judged it vague, mostly negative and unhelpful to presenters](unstructured-peer-feedback-vague-negative.md) — related
 - [Peer assessment functions as a learning activity: evaluating peers helps students review their own knowledge and clinical skills](peer-assessment-as-learning-activity.md) — related
 - [Students regarded feedback as an important component of peer assessment, valuing corrective and suggestive comments beyond bare marking](peer-feedback-importance-corrective-suggestive.md) — related
 - [Peer feedback training improves writing outcomes but not always assessment knowledge](peer-feedback-training-improves-writing.md) — a narrower finding that bears on this claim

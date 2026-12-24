@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Programs should facilitate cognitive disequilibrium so students question ethnocentric views and consider other cultural perspectives
-description: Programs should facilitate cognitive disequilibrium so students question ethnocentric views and consider other cultural perspectives
+title: "Graduate leadership programs should facilitate cognitive disequilibrium so that students question their ethnocentric views and consider other cultural perspectives"
+description: "Graduate leadership programs should facilitate cognitive disequilibrium so that students question their ethnocentric views and consider other cultural perspectives"
 id: programs-facilitate-cognitive-disequilibrium-ethnocentric-views
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Programs should facilitate cognitive disequilibrium so students question ethnocentric views and consider other cultural perspectives
+# Graduate leadership programs should facilitate cognitive disequilibrium so that students question their ethnocentric views and consider other cultural perspectives
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r1` · `q1`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` A graduate program must facilitate a cognitive disequilibrium during which students identify and question their ethnocentric views, consider the efficacy of other cultural perspectives, and move toward cultural competence. [→ Farmer & Higham 2007](#farmer-higham-2007)
+`q1 i?` The authors argue that a graduate program for culturally responsive leaders must facilitate a cognitive disequilibrium during which students identify and question their ethnocentric views, consider the efficacy of other cultural perspectives, and ultimately modify their leadership behaviors. [→ Farmer & Higham 2007](#farmer-higham-2007)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Farmer & Higham. (2007). Culturally Responsive Leadership: Graduate Program Egal
 
 `q1 · i?` · `theoretical · r1`
 
-Authors' program-design recommendation in the curriculum-content discussion, presented as a normative requirement rather than a measured outcome. The paper states a "graduate program must facilitate a cognitive disequilibrium" in which students question ethnocentric views; no study or effect size is reported.
+Authors' program-design recommendation in the discussion of program implementation, presented as a normative requirement rather than a measured outcome. The paper states a "graduate program must facilitate a cognitive disequilibrium" in which students question ethnocentric views; no study or effect size is reported.
 
 > "graduate program must facilitate a cognitive disequilibrium during which students identify and question their ethnocentric views, consider the efficacy of other cultural perspectives"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Russell Higham III, and it was presented at the UCEA annual meeting, November 16, 2007.
 
 ## Related Claims
 - [ACTA study of global leaders identified expertise components including reading people closely, bridging cross-cultural communication, and perspective taking](acta-global-leadership-expertise-components.md) — related

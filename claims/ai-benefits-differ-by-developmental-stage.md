@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The impact of AI on learning, motivation, and meaning differs by life stage: AI functions as a supplement for those with established skills but risks bypassing foundational experiences for younger learners"
-description: "The impact of AI on learning, motivation, and meaning differs by life stage: AI functions as a supplement for those with established skills but risks bypassing foundational experiences for younger learners"
+title: "The impact of AI on learning, motivation, and meaning may differ by life stage: the authors argue that AI can supplement those with established skills but risks letting younger learners bypass foundational experiences"
+description: "The impact of AI on learning, motivation, and meaning may differ by life stage: the authors argue that AI can supplement those with established skills but risks letting younger learners bypass foundational experiences"
 id: ai-benefits-differ-by-developmental-stage
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1038/s44271-026-00402-1"
     title: "Emily Zohar, Paul Bloom & Michael Inzlicht. (2026). Against frictionless AI. Communications Psychology 4:39. https://doi.org/10.1038/s44271-026-00402-1"
     author: "Emily Zohar, Paul Bloom & Michael Inzlicht"
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 3
 ---
 
-# The impact of AI on learning, motivation, and meaning differs by life stage: AI functions as a supplement for those with established skills but risks bypassing foundational experiences for younger learners
+# The impact of AI on learning, motivation, and meaning may differ by life stage: the authors argue that AI can supplement those with established skills but risks letting younger learners bypass foundational experiences
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Individuals in later life stages who have already developed skills to persevere through difficulty can benefit from AI as a supplement, while individuals in earlier developmental stages risk bypassing experiences that build those foundational skills. [→ Emily Zohar 2026](#emily-zohar-2026)
+`q1 i?` Individuals in later life stages who have already developed skills to persevere through difficulty can benefit from AI as a supplement, while individuals in earlier developmental stages risk bypassing experiences that build those foundational skills. [→ Emily Zohar 2026](#emily-zohar-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Emily Zohar, Paul Bloom & Michael Inzlicht. (2026). Against frictionless AI. Communications Psychology 4:39. https://doi.org/10.1038/s44271-026-00402-1
 
-`q2 · i?` · `theoretical · r3`
+`q1 · i?` · `theoretical · r3`
 
 Theoretical argument in the comment's timing section. The authors argue that for people in later stages of life "AI functions as a supplement rather than a substitute," while younger learners need to struggle, reason, and revise before benefiting from shortcuts. No new data are reported.
 

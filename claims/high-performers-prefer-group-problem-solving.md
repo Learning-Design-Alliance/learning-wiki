@@ -45,5 +45,5 @@ Questionnaire taken right before the final exam in Semester 2013, comparing sati
 
 
 ## Related Claims
-- [Students whose final exam scores declined relative to the midterm in the 1/2-lecture class preferred face-to-face lecture over group problem solving](declining-students-prefer-lecture.md) — related
+- [Students whose relative exam standing slipped slightly tended to rate group problem solving lower in a half-lecture class than in a one-third-lecture class, a difference short of the 5% level](declining-students-prefer-lecture.md) — related
 - [GTAs consistently rate the Orientation as useful and valuable and prefer its interactive activities over lecturing](gtas-rate-orientation-useful-interactive.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Structured CAI with spaced practice and spaced review produced better recall and retention than unstructured CAI
-description: Structured CAI with spaced practice and spaced review produced better recall and retention than unstructured CAI
+title: "Undergraduates given a computer lesson with spaced practice and spaced review scored higher at once and a week later than those given the same content without them"
+description: "Undergraduates given a computer lesson with spaced practice and spaced review scored higher at once and a week later than those given the same content without them"
 id: structured-cai-spacing-improves-recall-and-retention
 status: review
 generated:
@@ -15,13 +15,13 @@ sources:
     resource: "https://eric.ed.gov/?id=ED427772"
     title: "Caple, Carlous. (1996). The Effects of Spaced Practice and Spaced Review on Recall and Retention Using Computer Assisted Instruction. Doctoral Dissertation, North Carolina State University. https://eric.ed.gov/?id=ED427772"
     author: Caple, Carlous
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: "?"
 ---
 
-# Structured CAI with spaced practice and spaced review produced better recall and retention than unstructured CAI
+# Undergraduates given a computer lesson with spaced practice and spaced review scored higher at once and a week later than those given the same content without them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Group 1, receiving structured CAI with spaced practice and spaced review, performed better than Group 2, receiving unstructured CAI, on both recall and retention. [→ Caple 1996](#caple-1996)
+`q3 i?` Students given the computer lesson with spaced practice and spaced review scored higher than those given the lesson without them, both immediately (91.4 against 81.4 out of 100) and one week later (87.8 against 69.2). [→ Caple 1996](#caple-1996)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Caple, Carlous. (1996). The Effects of Spaced Practice and Spaced Review on Recall and Retention Using Computer Assisted Instruction. Doctoral Dissertation, North Carolina State University. https://eric.ed.gov/?id=ED427772
 
-`q2 · i?` · `causal · r?`
+`q3 · i?` · `causal · r?`
 
-The dissertation's pretest-posttest control-group experiment analyzed between-group differences with ANCOVA, using the pretest as covariate. It reports "a statistically significant different between treatment groups on both recall and retention" favoring the structured group; no effect size is printed.
+Thirty-six undergraduate volunteers (18 per group) were randomly assigned to one of two computer lessons on African-American scientists and inventors; 9 of the 45 who started did not return for the second test. Groups were compared with ANCOVA, using the pretest as covariate. It reports "a statistically significant different between treatment groups on both recall and retention" favoring the structured group; no effect size is printed.
 
 > "Findings indicated a statistically significant different between treatment groups on both recall and retention. Group 1, which received the structured CAI program as treatment, performed better than Group 2, which received the unstructured CAI program as treatment."
 

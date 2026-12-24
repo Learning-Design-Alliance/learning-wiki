@@ -15,7 +15,7 @@ sources:
     resource: "https://learningpolicyinstitute.org/product/instructional-leadership-corps-teachers-leading"
     title: "Lotan, R. A., & Burns, D. (2019). The Instructional Leadership Corps: Teachers leading sustainable professional learning in their communities. Palo Alto, CA: Learning Policy Institute. https://learningpolicyinstitute.org/product/instructional-leadership-corps-teachers-leading"
     author: "Lotan, R. A., & Burns, D."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Lasting changes in pedagogy are more likely when teachers have opportunities to try out new strategies, receive feedback, address implementation challenges, and iteratively improve over multiple workshops with advisors and coaches at hand. [→ Lotan 2019](#lotan-2019)
+`q1 i?` Lasting changes in pedagogy are more likely when teachers have opportunities to try out new strategies, receive feedback, address implementation challenges, and iteratively improve over multiple workshops with advisors and coaches at hand. [→ Lotan 2019](#lotan-2019)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Lotan, R. A., & Burns, D. (2019). The Instructional Leadership Corps: Teachers leading sustainable professional learning in their communities. Palo Alto, CA: Learning Policy Institute. https://learningpolicyinstitute.org/product/instructional-leadership-corps-teachers-leading
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Cross-case observational finding from the Lessons Learned chapter (Lesson 4); the authors report this from observing ILC teams across four sites. Follow-up frequency and quality were described as "variable yet indispensable."
 

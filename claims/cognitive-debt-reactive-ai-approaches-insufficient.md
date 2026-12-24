@@ -46,7 +46,7 @@ Conceptual argument in the introduction, attributing the cognitive debt construc
 
 ## Related Claims
 - [Students given AI assistance in peer feedback tended to rely on the AI-generated feedback and struggled to perform the task when the assistance was removed](ai-assistance-peer-feedback-overreliance.md) — a narrower finding that bears on this claim
-- [Performance improvements from generative AI assistance diminished once the assistance was removed](genai-performance-gains-diminish-without-assistance.md) — a narrower finding that bears on this claim
+- [In one study of undergraduate peer feedback, performance gains from generative AI assistance diminished once the assistance was removed](genai-performance-gains-diminish-without-assistance.md) — a narrower finding that bears on this claim
 - [Five common AI misconceptions debunked: AI does not think like humans, create original ideas, replace teachers, or guarantee accuracy, and well-designed AI use need not lower rigor](five-ai-misconceptions-for-educators.md) — related
 - [Excessive dependence on AI may reduce human interaction and dehumanize adult education](over-reliance-ai-reduces-human-interaction.md) — related
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — a broader claim this one bears on

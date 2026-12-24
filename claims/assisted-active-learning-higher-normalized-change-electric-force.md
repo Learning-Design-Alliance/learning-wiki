@@ -46,7 +46,7 @@ Quasi-experiment with 140 second-year engineering students in four groups (two c
 
 
 ## Related Claims
-- [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
+- [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored higher on the post-test than peers taught by traditional lecture, but the reported significance does not match the printed scores](simulation-method-higher-posttest-human-body-unit.md) — related
 - [Newton's Third Law in the electric-force context is not intuitive for students, and simulation-based discovery produced the largest gains on those items](newtons-third-law-nonintuitive-simulation-gains.md) — a narrower finding that bears on this claim
 - [Seventh graders in a class taught with WebQuests scored higher on a science achievement test than a class taught by the usual methods](webquest-improves-science-achievement-grade-7.md) — related
 - [Assisted active learning develops better comprehension than regular instruction, measured by score and concentration factor changes](active-learning-better-comprehension-concentration-factor.md) — related

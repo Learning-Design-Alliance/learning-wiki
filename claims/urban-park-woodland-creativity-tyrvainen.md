@@ -45,4 +45,3 @@ The review reports this within-subjects experiment in which 77 adults walked in 
 
 
 ## Related Claims
-- [The packet's authors assert that pre-, on-site, and post-visit activities build on students' newly gained knowledge when performed in series](field-trip-activity-series-builds-knowledge.md) — related

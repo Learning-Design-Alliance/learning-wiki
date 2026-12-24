@@ -59,6 +59,6 @@ In the cohort 1 randomized experiment, treatment teachers reported significantly
 - [Students in Playworks schools reported better behavior and attention in class after sports, games, and play](playworks-students-reported-better-behavior-attention-after-play.md) — related
 - [Having some recess is associated with better teacher-reported classroom behavior than no or minimal recess](recess-associated-better-teacher-reported-behavior.md) — related
 - [Recess quality is associated with adaptive classroom behavior, resilience, and lower externalizing problems](recess-quality-associated-behavior-resilience.md) — related
-- [The prior RCT found no treatment effects on recess social interactions or academic skills](schoolmax-no-effect-recess-academic-outcomes.md) — related
+- [In a cluster randomised trial of schoolMAX for children with autism, no differences from usual services were found on recess social interactions or academic skills](schoolmax-no-effect-recess-academic-outcomes.md) — related
 - [Students and teachers perceive increased physical activity inside and outside the classroom and reduced screen time, but observed no changes in children's physical fitness](pal-perceived-pa-gains-no-fitness-change.md) — related
 - [Schools with Playworks programs show more physical activity, less bullying, and more attentive students than schools without](playworks-impact-findings.md) — a broader claim this one bears on

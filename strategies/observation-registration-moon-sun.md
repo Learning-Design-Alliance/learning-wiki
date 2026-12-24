@@ -40,7 +40,7 @@ The chapter prescribes observation and registration as the central procedures of
 ## Claims
 
 - [Many students cannot link an observation such as the new Moon to an explanation of the lunar phases, offering descriptive instead of explanatory answers](../claims/students-descriptive-not-explanatory-new-moon.md) [+W]
-- [Working with concrete materials such as styrofoam spheres and light sources pushed students away from lived-experience answers toward spatially relating the three bodies](../claims/concrete-materials-shift-student-responses.md) [+W]
+- [When prospective teachers explained the lunar phases with styrofoam spheres and a light source, their answers moved from everyday experience toward relating the Sun, Earth and Moon in space, though often still incorrectly](../claims/concrete-materials-shift-student-responses.md) [+W]
 
 ## Related Strategies
 

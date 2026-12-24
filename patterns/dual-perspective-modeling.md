@@ -96,8 +96,8 @@ The pattern is scoped to phenomena where the same system is seen from inside and
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Los estudiantes de secundaria tienen dificultades persistentes para reconocer los cambios observables en el movimiento aparente del Sol y los momentos singulares del año](../claims/students-difficulties-solar-movement-observable-changes.md) [+M]
-- [Para el ciclo día-noche el modelo más frecuente coincide con el científico aceptado, aunque algunas alumnas apelaron a un modelo geocéntrico](../claims/ciclo-dia-noche-modelo-cientifico-frecuente.md) [~M]
-- [Causalidad inversa y teoría del alejamiento en las explicaciones de las estaciones del año](../claims/estaciones-causalidad-inversa-teoria-alejamiento.md) [+M]
+- [En una prueba piloto con 16 futuras docentes, el modelo más frecuente para explicar el ciclo día-noche coincidió con el científico, aunque algunas apelaron a un modelo geocéntrico](../claims/ciclo-dia-noche-modelo-cientifico-frecuente.md) [~M]
+- [En una prueba piloto con 16 futuras docentes, muchas explicaron las estaciones del año por el clima (causalidad inversa) y otras por la distancia al Sol](../claims/estaciones-causalidad-inversa-teoria-alejamiento.md) [+M]
 - [A non-negligible share of the general public holds misconceptions about the seasons, the poles, and the Sun's zenith position](../claims/general-public-astronomy-misconceptions-kahoot-2020.md) [+M]
 - [The tactile sky models were well accepted by sighted students and teachers in outreach activities](../claims/tactile-models-accepted-sighted-students-teachers.md) [+W]
 - [In model creation, experienced AIM-Bio instructors' overall goal was that students create explanatory models of their own ideas, supported by encouraging modeling as a cognitive tool and building a supportive classroom culture.](../claims/model-creation-goal-explanatory-models.md) [~M]

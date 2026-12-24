@@ -38,7 +38,7 @@ An introductory level SQL Course designed using Google Course Builder's infrastr
 
 ### Claims
 
-- [The blended learning group showed a slight but statistically significant improvement in SQL test scores from the first-week mid-test to the final test](../claims/blended-group-slight-significant-gain-mid-to-final.md) [+W]
+- [Students in a two-week blended SQL course scored higher on the final test than on a different first-week test, but lower on the final test than students taught face to face](../claims/blended-group-slight-significant-gain-mid-to-final.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

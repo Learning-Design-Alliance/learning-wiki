@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A differentiated mathematics program significantly increased the mathematics attitudes of fifth-grade gifted students from pre-test to post-test
-description: A differentiated mathematics program significantly increased the mathematics attitudes of fifth-grade gifted students from pre-test to post-test
+title: "Twelve gifted fifth-graders' mathematics attitude scores rose during a differentiated mathematics program, but did not differ from the comparison group's at the end"
+description: "Twelve gifted fifth-graders' mathematics attitude scores rose during a differentiated mathematics program, but did not differ from the comparison group's at the end"
 id: differentiated-math-program-increases-gifted-attitude
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# A differentiated mathematics program significantly increased the mathematics attitudes of fifth-grade gifted students from pre-test to post-test
+# Twelve gifted fifth-graders' mathematics attitude scores rose during a differentiated mathematics program, but did not differ from the comparison group's at the end
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The experimental group's mathematics attitude scores increased significantly after the differentiated mathematics program (z=-3.063, p=.002). [→ Deringöl 2020](#deringol-2020)
+`q2 i?` The experimental group's self-reported mathematics attitude scores rose from 108.16 to 117.75 (z=-3.063, p=.002) while the comparison group's did not change significantly (117.33 to 115.83), but post-test scores did not differ between the groups (U=71.5, p=.977). [→ Deringöl 2020](#deringol-2020)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Deringöl, Y., & Davaslıgil, Ü. (2020). The effect of differentiated mathemati
 
 `q2 · i?` · `causal · r1`
 
-Wilcoxon signed-ranks test on the 12-student experimental group in a controlled pre-test post-test study; the article reports "z=-3.063; p<.05" and concludes the differentiated mathematics education increased mathematics attitudes. No effect size is printed.
+Wilcoxon signed-ranks test on the 12-student experimental group in a controlled pre-test post-test study; the article reports "z=-3.063; p<.05" and concludes the differentiated mathematics education increased mathematics attitudes. The 24 students were matched on attitude scores and split into two groups of 12, and the post-test difference between the groups was not significant (U=71.5, p=.977). No effect size is printed.
 
 > "A significant difference was found between the Mathematics Attitude Pre -Test and Post-Test scores of the experimental group (z=-3.063; p<.05)"
 

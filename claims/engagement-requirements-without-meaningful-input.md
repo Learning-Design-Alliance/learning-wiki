@@ -45,7 +45,7 @@ The brief argues that statutes requiring public hearings collect feedback on pro
 
 
 ## Related Claims
-- [Educators sustained the student voice and leadership tenet by incorporating student input and co-leadership into their ongoing roles](student-voice-tenet-sustained-educator-practice.md) — related
+- [After co-designing solutions with students, some educators reported building student input and co-leadership into their ongoing roles](student-voice-tenet-sustained-educator-practice.md) — related
 - [District officials and CBO leaders believed WSS implementation success should be assessed along multiple dimensions including engagement, student outcomes, district resources, and experiences](wss-multidimensional-success-measures.md) — related
 - [CBO leaders cautioned that assessing WSS outcomes without accounting for district inputs obscures how resource allocation determines policy success](wss-outcomes-need-input-transparency.md) — related
 - [Case study districts show potential underinvestment in family support and engagement, with most reporting no English Learner family/community liaisons](underinvestment-in-el-family-engagement-liaisons.md) — related

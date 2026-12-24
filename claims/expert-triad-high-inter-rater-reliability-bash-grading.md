@@ -60,7 +60,7 @@ Inter-rater reliability analysis of the three instructors' independent blind gra
 - [Automated essay scoring can achieve high agreement with human raters but faces calibration constraints](aes-high-agreement-calibration-constraint.md) — related
 - [Rubrics built for two introductory physics tasks show how students' skill in directing and critiquing GenAI could be scored from their prompts and critiques](ai-interaction-competencies-observable-scorable.md) — related
 - [Human inter-rater agreement on the writing rubric is imperfect: no rubric item reaches full agreement and the most discrepant rater generally falls below 80%](human-inter-rater-agreement-imperfect-upper-bound.md) — reports the opposite
-- [Experts rated KITE's feedback positively on scaffolding, guidance, coherence, and tone in 93.18% of judgments, with high interrater agreement (κ = 0.88)](kite-feedback-high-expert-rubric-ratings.md) — related
+- [Experts judged the KITE tutor's feedback to a simulated student well scaffolded, clear and encouraging in 93% of interactions, but its handling of mistakes in 64%, mostly because the other answers were already correct](kite-feedback-high-expert-rubric-ratings.md) — related
 - [In Study 2, inter-rater agreement for rating creative problem solving ideas was good to excellent across indicators](cps-idea-ratings-good-excellent-interrater-agreement.md) — related
 - [The rule-based recipe annotation system reaches near-perfect inter-annotator agreement (Cohen's Kappa 0.85) and average accuracy 0.95 in a validation on sampled recipe segments.](relex-annotation-validation-kappa-accuracy.md) — related
 - [Inter-rater reliability between human experts and AI coding is very low](low-irr-experts-vs-ai-coding.md) — related

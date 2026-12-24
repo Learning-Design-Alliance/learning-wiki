@@ -53,7 +53,7 @@ The article describes prior research on the same platform using a between-group 
 - [Confounding may explain the large retention effects reported for the Course Signals early warning system](course-signals-confounding-number-of-classes.md) — related
 - [Sensitivity analysis indicated medium-to-large unobserved confounding would be needed to eliminate the reported pandemic effects](unobserved-confounder-sensitivity-pandemic-effects.md) — related
 - [Large-scale online platforms can run continuously-randomized trials across thousands of participants varying dozens or hundreds of parameters (per the article, citing prior work)](large-scale-platforms-randomized-trials.md) — related
-- [The article reports that usage of specialized software increased the positive effect of CAE on mathematics achievement](specialized-software-increased-cae-effect.md) — related
+- [A meta-analysis of computer-assisted mathematics teaching in Turkey says specialized software increased its effect, but reports significant differences between studies only by region](specialized-software-increased-cae-effect.md) — related
 - [No significant correlation between total platform usage time and score improvement](cataract-vsim-usage-time-no-correlation.md) — reports the opposite
 - [Time spent on e-learning modules and number of authentic videos watched did not correlate with MSE test performance](engagement-no-correlation-mse-scores.md) — related
 - [Platform usage metrics showed a positive correlation with final grades, with quiz questions answered showing a moderate significant correlation (r = 0.279)](osmosis-usage-correlates-with-grades.md) — related

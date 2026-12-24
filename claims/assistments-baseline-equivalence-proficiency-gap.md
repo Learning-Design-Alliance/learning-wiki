@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Baseline equivalence held between conditions, but both groups scored far below the grade 8 proficiency cut score
-description: Baseline equivalence held between conditions, but both groups scored far below the grade 8 proficiency cut score
+title: "Schools assigned to use ASSISTments in grade 7 scored slightly higher in grade 8 math (g = 0.10), but their average stayed 8 points below the proficiency cut score"
+description: "Schools assigned to use ASSISTments in grade 7 scored slightly higher in grade 8 math (g = 0.10), but their average stayed 8 points below the proficiency cut score"
 id: assistments-baseline-equivalence-proficiency-gap
 status: review
 generated:
@@ -15,13 +15,13 @@ sources:
     resource: "https://eric.ed.gov/?id=ED630781"
     title: "Feng, M., Huang, C.-W., & Collins, K. (2023). Technology-based support shows promising long-term impact on math learning: Initial results from a randomized controlled trial in middle schools. WestEd. https://eric.ed.gov/?id=ED630781"
     author: "Feng, M., Huang, C.-W., & Collins, K."
-    q: 2
-    i: "?"
+    q: 4
+    i: 0
     kind: causal
     rigour: 3
 ---
 
-# Baseline equivalence held between conditions, but both groups scored far below the grade 8 proficiency cut score
+# Schools assigned to use ASSISTments in grade 7 scored slightly higher in grade 8 math (g = 0.10), but their average stayed 8 points below the proficiency cut score
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Design limits** · Feng 2023: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` Intervention and comparison groups performed equivalently at baseline (Hedges' g = 0.08, not significant), and after the intervention both remained about 8 points below the Level 3 proficiency cut score. [→ Feng 2023](#feng-2023)
+`q4 i0` One year after grade 7 use of ASSISTments, students in intervention schools averaged 535.13 on the grade 8 state math test against 534.33 in comparison schools (Hedges' g = 0.10, p = 0.011); both averages were 8 to 9 points below the Level 3 proficiency cut score of 543. [→ Feng 2023](#feng-2023)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Feng, M., Huang, C.-W., & Collins, K. (2023). Technology-based support shows promising long-term impact on math learning: Initial results from a randomized controlled trial in middle schools. WestEd. https://eric.ed.gov/?id=ED630781
 
-`q2 · i?` · `causal · r3`
+`q4 · i0` · `causal · r3`
 
-Baseline equivalency test of grade 6 EOG math scores between randomized groups. Authors also note the estimated intervention mean (535) is 8 points short of the Level 3 "Proficient" cut score of 543, highlighting urgency of pandemic learning-loss recovery.
+Preregistered trial that randomly assigned 63 North Carolina schools to ASSISTments or usual practice in grade 7, with 5,991 students tested at the end of grade 8. Grade 6 scores did not differ significantly between the groups. The authors note the estimated intervention mean (535) is 8 points short of the Level 3 "Proficient" cut score of 543, highlighting urgency of pandemic learning-loss recovery.
 
 > "The difference is small and not statistically significant at the 0.05 level (545.70 for intervention versus 545.03 for comparison, Hedges' g = 0.08), indicating that both groups performed equally at the end of 6th grade prior to participating in the study."
 

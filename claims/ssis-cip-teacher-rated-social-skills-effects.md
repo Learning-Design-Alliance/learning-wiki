@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SSIS-CIP produces small-to-medium positive effects on teacher-rated social skills in primary-grade classrooms
-description: SSIS-CIP produces small-to-medium positive effects on teacher-rated social skills in primary-grade classrooms
+title: "SSIS-CIP raised teacher-rated social skills by a small amount in primary classrooms, mainly in classes that started low, with no difference in independently observed social behavior"
+description: "SSIS-CIP raised teacher-rated social skills by a small amount in primary classrooms, mainly in classes that started low, with no difference in independently observed social behavior"
 id: ssis-cip-teacher-rated-social-skills-effects
 status: review
 generated:
@@ -16,19 +16,19 @@ sources:
     title: "DiPerna, J. C., Lei, P., Bellinger, J., & Cheng, W. (2014). Efficacy of the Social Skills Improvement System – Classwide Intervention Program (SSIS – CIP) in the Primary Grades. SREE Spring 2014 Conference. https://eric.ed.gov/?id=ED562704"
     author: "DiPerna, J. C., Lei, P., Bellinger, J., & Cheng, W."
     q: 3
-    i: 2
+    i: 1
     kind: causal
     rigour: 2
 ---
 
-# SSIS-CIP produces small-to-medium positive effects on teacher-rated social skills in primary-grade classrooms
+# SSIS-CIP raised teacher-rated social skills by a small amount in primary classrooms, mainly in classes that started low, with no difference in independently observed social behavior
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` In a cluster randomized trial, SSIS-CIP classrooms showed higher posttest teacher-rated social skills than business-as-usual control classrooms, with adjusted effect sizes from .22 (self-control) to .38 (social engagement). [→ DiPerna 2014](#diperna-2014)
+`q3 i1` In a cluster randomized trial, SSIS-CIP classrooms had higher posttest teacher-rated social skills than business-as-usual classrooms on most scales, with adjusted effect sizes up to .38 (social engagement); the differences for assertion (.26) and self-control (.22) were not significant. [→ DiPerna 2014](#diperna-2014)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 DiPerna, J. C., Lei, P., Bellinger, J., & Cheng, W. (2014). Efficacy of the Social Skills Improvement System – Classwide Intervention Program (SSIS – CIP) in the Primary Grades. SREE Spring 2014 Conference. https://eric.ed.gov/?id=ED562704
 
-`q3 · i2` · `causal · r2`
+`q3 · i1` · `causal · r2`
 
-Multi-site cluster randomized trial in 39 classrooms (20 SSIS-CIP, 19 control) in two Pennsylvania districts; multilevel models adjusted for pretest and covariates. The article reports printed effect sizes of .22 (self-control) to .38 (social engagement): "SSIS-CIP effect sizes on posttest teacher ratings ranged from .22 (self-control) to .38 (social engagement)".
+Multi-site cluster randomized trial in 39 classrooms (20 SSIS-CIP, 19 control) in two Pennsylvania districts; multilevel models adjusted for pretest and covariates. Teachers rated their own students. On most scales the gain was larger in classes with low average pretest scores and absent in classes with high ones, and observers recorded no difference in positive social behavior (effect size 0). The article reports printed effect sizes of .22 (self-control) to .38 (social engagement): "SSIS-CIP effect sizes on posttest teacher ratings ranged from .22 (self-control) to .38 (social engagement)".
 
 > "SSIS-CIP effect sizes on posttest teacher ratings ranged from .22 (self-control) to .38 (social engagement)."
 

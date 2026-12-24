@@ -41,7 +41,7 @@ A specific recipe for securing student buy-in in a large active classroom where 
 
 - [Specific active strategies — completing problem sets, self-quizzing, and explaining concepts — were uniquely predictive of biology exam performance, while passive strategies were nonsignificant or negative](../claims/specific-active-strategies-uniquely-predictive-biology.md) [+M]
 - [Students in large-enrollment flipped introductory physics classes performed significantly better than students in traditional classes by the same instructors on identical quiz and final-exam questions](../claims/flipped-identical-questions-significant-gains.md) [+M]
-- [The flipped classroom significantly reduced, but did not eliminate, the gender gap in introductory physics performance](../claims/flipped-classroom-reduced-gender-gap.md) [+M]
+- [The gender gap in introductory physics scores was generally smaller in flipped than in traditional classes by the same instructors, except in mechanics, and it remained in every flipped course](../claims/flipped-classroom-reduced-gender-gap.md) [+M]
 
 ## Related Strategies
 

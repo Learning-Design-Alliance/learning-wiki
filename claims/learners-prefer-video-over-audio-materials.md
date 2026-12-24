@@ -47,7 +47,7 @@ Frequency analysis of the first questionnaire completed by 36 of the 41 informan
 ## Related Claims
 - [Embedded questions in video as synchronized subtitles do not affect SFL audiovisual comprehension test performance](embedded-subtitled-questions-no-test-performance-effect.md) — related
 - [Most learners report that visual input helps them understand speakers](visual-input-helps-comprehension-perceptions.md) — related
-- [Video-based listening instruction produced a larger score improvement than audio-based instruction in an Indonesian EFL high-school experiment](video-beats-audio-listening-gain.md) — related
+- [An Indonesian high-school class taught EFL listening with video gained more on a listening test (21 points) than a class taught with audio (8 points)](video-beats-audio-listening-gain.md) — related
 - [Interactive multimedia materials using Wondershare Quizcreator produced significantly higher posttest listening scores than audio materials in a quasi-experiment with 72 undergraduates](wondershare-quizcreator-multimedia-higher-posttest-listening.md) — related
 - [PowerPoint-enhanced teaching (visual input) produced significantly better listening comprehension post-test scores than traditional teaching for Iranian intermediate EFL learners](powerpoint-visual-input-improves-efl-listening-comprehension.md) — related
 - [Video-group students self-reported better understanding of the material than textbook-group students (44% vs 36% felt they understood well or very well)](video-group-higher-self-reported-understanding.md) — related

@@ -45,5 +45,5 @@ Pretest–posttest control group quasi-experiment with two 6th-grade classes fro
 Problems in the article itself, found on checking this page against it: Table 1 prints t(58) = 1.138 with p = .891 for means 66.63 and 67.53 (SDs 24.49 and 25.98); those means give t of about 0.14, which fits the p value, so the printed t is an error. The post-test statistics used in the claims are consistent.
 
 ## Related Claims
-- [An outdoor education program produced higher post-test environmental attitudes, uses and concern than traditional lecturing among pre-service classroom teachers](outdoor-education-posttest-advantage-attitudes-uses-concern.md) — related
+- [Pre-service classroom teachers in an outdoor environmental education course reported stronger environmental attitudes, uses and concern afterward than those in a lecture course on another campus](outdoor-education-posttest-advantage-attitudes-uses-concern.md) — related
 - [Within the experimental group, environmental attitudes improved significantly from pre-test to post-test after case-study instruction](experimental-group-pre-post-attitude-gain.md) — related

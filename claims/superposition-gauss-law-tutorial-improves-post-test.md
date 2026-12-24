@@ -68,7 +68,7 @@ Pre/post-test percentage scores reported in the supplementary results section fo
 ## Related Claims
 - [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no untreated comparison)](electrostatics-tutorials-pre-post-gains.md) — a broader claim this one bears on
 - [Students who used the tutorials significantly outperformed Honors students and upper-level undergraduates, but not first-year graduate students, on a cumulative test](tutorial-group-outperforms-honors-upperlevel-not-grads.md) — related
-- [The tutorials helped students who performed poorly (0-33%) on the pre-test after traditional instruction](tutorials-help-low-pretest-scorers.md) — related
+- [Students who scored 0-33% before research-based electrostatics tutorials scored far higher on the post-test (no untreated comparison)](tutorials-help-low-pretest-scorers.md) — related
 - [Upper-level E&M students do not perform significantly better than introductory students on the symmetry and Gauss's law concept test](upper-level-em-no-significant-gain.md) — related
 - [A common student difficulty is adding the magnitudes of electric field contributions without considering direction when combining Gauss's law with superposition](adding-magnitudes-ignoring-direction-difficulty.md) — related
 - [Graduate students significantly outperform undergraduates overall on the test but show similar misconceptions on Problems 13 and 17](graduate-students-75-percent-similar-misconceptions.md) — related

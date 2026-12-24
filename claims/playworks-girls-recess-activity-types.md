@@ -56,7 +56,7 @@ Observational recess data collected alongside accelerometer measurement in the 2
 - [Pokémon Go increases physical activity for otherwise sedentary players, but gains do not persist after play ends and do not exceed active non-players](pokemon-go-activity-sedentary-nonpersistent.md) — related
 - [No significant accelerometer-based differences in physical activity were found for boys in Playworks schools compared with control schools](playworks-no-boys-accelerometer-effect.md) — related
 - [First-graders using Kid Space showed physical activity during play-based learning, in an exploratory case study without a comparison](kid-space-more-physical-activity.md) — related
-- [The prior RCT found no treatment effects on recess social interactions or academic skills](schoolmax-no-effect-recess-academic-outcomes.md) — related
+- [In a cluster randomised trial of schoolMAX for children with autism, no differences from usual services were found on recess social interactions or academic skills](schoolmax-no-effect-recess-academic-outcomes.md) — related
 - [During the motor intervention, time spent in solitary playground engagement decreases significantly in the experimental group](motor-intervention-decreases-solitary-engagement.md) — related
 - [The motor skill intervention does not significantly change accelerometer-measured physical activity levels in young children with ASD](motor-intervention-no-pa-change-asd.md) — related
 - [Schools with Playworks programs show more physical activity, less bullying, and more attentive students than schools without](playworks-impact-findings.md) — a broader claim this one bears on

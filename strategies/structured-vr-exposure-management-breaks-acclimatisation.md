@@ -44,7 +44,7 @@ Because cybersickness symptoms were common though mostly mild, the article recom
 - [Physical symptoms such as dizziness and nausea are common during VR MCI training and can degrade training quality for some users](../claims/vr-mci-training-physical-symptoms.md) [+W]
 - [The mixed reality device was well tolerated, with most participants reporting no symptoms](../claims/mr-device-well-tolerated-few-adverse-events.md) [-W]
 - [Five of 20 midwives reported mild cybersickness after VR training, resolving within 5 minutes without any participant stopping the session](../claims/virgid-mild-cybersickness-five-midwives-transient.md) [+W]
-- [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](../claims/vr-immersion-no-cybersickness.md) [-W]
+- [Trainee teachers' simulator sickness scores did not change significantly after a first session in a virtual classroom](../claims/vr-immersion-no-cybersickness.md) [-W]
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](../claims/photon-fusion-minimal-vr-sickness-ssq.md) [-W]
 
 ## Related Strategies

@@ -98,7 +98,7 @@ Contrast finding from the same reflection analysis: when staff assumed too much 
 - [Grade 5 students can sustain productive knowledge-building collaboration over a whole school year with a facilitative rather than guiding teacher](grade-5-sustain-productive-collaboration-whole-year-knowledge-building.md) — a narrower finding that bears on this claim
 - [Inclusive school leadership plays a critical role in building teachers' capacity for school improvement](inclusive-leadership-builds-teacher-capacity.md) — related
 - [District staff and external partners report that engaging students in analyzing and discussing student experience data creates authentic engagement and shows responsiveness](students-as-partners-in-data-use.md) — related
-- [Educators sustained the student voice and leadership tenet by incorporating student input and co-leadership into their ongoing roles](student-voice-tenet-sustained-educator-practice.md) — related
+- [After co-designing solutions with students, some educators reported building student input and co-leadership into their ongoing roles](student-voice-tenet-sustained-educator-practice.md) — related
 - [Staff observed increased student engagement, independence, and communication skills during the AI-supported project](staff-observed-increased-engagement-independence.md) — related
 - [Staff reflections identify partner skills, knowledge, and dispositions that support full participation in Collaborative Innovation](staff-reflections-capacities-collaborative-innovation.md) — related
 - [Teacher buy-in and willingness to engage are viewed as strong mediators of coaching benefits](teacher-buy-in-mediates-coaching-benefit.md) — related

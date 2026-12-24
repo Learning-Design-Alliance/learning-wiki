@@ -41,7 +41,7 @@ The study's strategy for defining fidelity begins with an expert review of stude
 
 ## Claims
 
-- [HQIM teacher guides differ substantially in the depth of educative guidance they provide for the same pedagogical practice](../claims/hqim-teacher-guides-vary-in-educative-guidance-depth.md) [+W]
+- [Four highly rated maths curricula all include the same five discussion practices in their teacher guides but differ in how far they explain why and how to use them](../claims/hqim-teacher-guides-vary-in-educative-guidance-depth.md) [+W]
 
 ## Related Strategies
 - 

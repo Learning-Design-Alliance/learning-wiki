@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The article reports that usage of specialized software increased the positive effect of CAE on mathematics achievement
-description: The article reports that usage of specialized software increased the positive effect of CAE on mathematics achievement
+title: "A meta-analysis of computer-assisted mathematics teaching in Turkey says specialized software increased its effect, but reports significant differences between studies only by region"
+description: "A meta-analysis of computer-assisted mathematics teaching in Turkey says specialized software increased its effect, but reports significant differences between studies only by region"
 id: specialized-software-increased-cae-effect
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# The article reports that usage of specialized software increased the positive effect of CAE on mathematics achievement
+# A meta-analysis of computer-assisted mathematics teaching in Turkey says specialized software increased its effect, but reports significant differences between studies only by region
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
 > **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The authors state in the discussion that specialized software usage increased the positive effect of CAE on mathematics achievement, and on that basis propose using CAE at every level of the education system. [→ Demir 2014](#demir-2014)
+`q2 i?` The authors state in the discussion that specialized software usage increased the positive effect of CAE on mathematics achievement, and on that basis propose using CAE at every level of the education system; their homogeneity tests found significant differences only by region, not by software use. [→ Demir 2014](#demir-2014)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Demir, S., & Başol, G. (2014). Effectiveness of Computer-Assisted Mathematics E
 
 `q2 · i?` · `quant-synthesis · r2`
 
-Authors' discussion statement about the moderator 'usage of specialized software' among the coded study characteristics; descriptive data show specialized software was used in 55.0% of the included studies. No test statistic or effect size for this moderator is printed.
+Authors' discussion statement about the moderator 'usage of specialized software' among the coded study characteristics; descriptive data show specialized software was used in 55.0% of the included studies. No test statistic or effect size for this moderator is printed, and the authors report that the studies differed significantly only by region. The overall effect of computer-assisted teaching on mathematics achievement was 0.90 (95% CI 0.67 to 1.13).
 
 > "The usage of specialized software increased the positive effect of CAE on mathematics achievements. Due to this result, it is possible to propose the usage of CAE in every level of the education system."
 

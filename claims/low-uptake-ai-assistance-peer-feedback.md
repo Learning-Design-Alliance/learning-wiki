@@ -47,7 +47,7 @@ Log analysis of 7670 peer feedback instances from 433 students in a semester-lon
 ## Related Claims
 - [AI-led assistance in prior work tended to be more descriptive and lacked specific, actionable suggestions compared to peer feedback](ai-led-assistance-more-descriptive-than-peer-feedback.md) — related
 - [Less accurate, less complete, or less positively worded AI assistance was more likely to prompt revision, with small-to-medium effect sizes](ai-assistance-characteristics-predict-uptake.md) — related
-- [Revision after chatbot feedback predominantly results in successful uptake, indicating effective error correction](penny-feedback-successful-uptake.md) — related
+- [When EFL learners revised their writing after chatbot feedback, the revision repaired at least one error about 69% of the time](penny-feedback-successful-uptake.md) — related
 - [Some students and teachers described an interactive AI dialogue feature, available at three of five schools, as supporting engagement and agency during revision](interactive-genai-dialogue-promotes-engagement.md) — related
 - [In the Enacted Feedback workflow most resources moved from AI feedback to suggestion selection, while optional AI assistance was rarely entered](event-flow-selection-versus-optional-assistance-use.md) — related
 - [Most AI assistance focused on pedagogical strengths, with 79% of instances addressing feedback effectiveness](ai-assistance-focused-on-pedagogical-strengths.md) — related

@@ -14,9 +14,9 @@ sources:
     resource: "https://doi.org/10.1016/j.edurev.2025.100757"
     title: "Brouhier, Q., Raemdonck, I., & März, V. (2026). Professional Learning of Late-career Teachers: A Systematic Literature Review. Educational Research Review, 50, 100757. https://doi.org/10.1016/j.edurev.2025.100757"
     author: "Brouhier, Q., Raemdonck, I., & März, V."
-    q: 2
+    q: 3
     i: "?"
-    kind: quant-synthesis
+    kind: review
     rigour: "?"
 ---
 
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The review identifies late-career teachers' preference for socially embedded and collaborative learning opportunities, such as mentoring, dialogue and reflective practice. [→ Brouhier 2026](#brouhier-2026)
+`q3 i?` The review identifies late-career teachers' preference for socially embedded and collaborative learning opportunities, such as mentoring, dialogue and reflective practice. [→ Brouhier 2026](#brouhier-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Brouhier, Q., Raemdonck, I., & März, V. (2026). Professional Learning of Late-career Teachers: A Systematic Literature Review. Educational Research Review, 50, 100757. https://doi.org/10.1016/j.edurev.2025.100757
 
-`q2 · i?` · `quant-synthesis · r?`
+`q3 · i?` · `review · r?`
 
 Synthesis across the 12 reviewed studies of teachers aged 50 and above identifies a preference for "socially embedded and collaborative learning opportunities", with mentoring, dialogue and reflective practice named as examples.
 

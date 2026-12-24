@@ -49,7 +49,7 @@ Its concluding argument is systemic. A single innovation foreign to the rest of 
 ## Claims
 
 - [An innovation foreign to the rest of its system may be rejected; lasting change needs a coordinated bundle of innovations.](../claims/isolated-innovations-are-rejected-by-the-system-they-enter.md) [+W]
-- [Change is a specialized instance of the general communication model](../claims/change-as-specialized-communication-instance.md) [+W]
+- [Ellsworth's framework, building on Rogers, treats educational change as communication: a change agent conveys an innovation to an intended adopter through a change environment where resistance can disrupt it](../claims/change-as-specialized-communication-instance.md) [+W]
 - [One student's resistance to GenAI was entangled with neurodiversity, a biological conception of authentic effortful learning, and anxieties about rapid technological change](../claims/genai-resistance-entangled-neurodiversity-authenticity.md) [~W]
 - [In a survey of Saudi university staff, more favourable perceptions of AI's innovation attributes went with stronger intention to use AI-enabled systems and, much more weakly, with reported adoption](../claims/innovation-attributes-drive-intention-and-adoption.md) [~W]
 - [Student dyads given planning software enacted changed practices not intended by designers or facilitators](../claims/planning-software-enactment-practices-changed-unintended.md) [~W]

@@ -46,5 +46,5 @@ Comparison of achievement gains on New York's high-stakes state assessment with 
 
 
 ## Related Claims
-- [High-stakes testing without investment did not improve achievement and narrowed instruction](high-stakes-testing-without-investment-failed.md) — related
+- [New Mexico's 8th-grade score progress stalled while the state relied on high-stakes testing without investment, and instruction narrowed toward the tests](high-stakes-testing-without-investment-failed.md) — related
 - [Performance under high-stakes archival SAT conditions exceeded laboratory study performance by 52.09 points on average](lab-sat-performance-below-high-stakes-records.md) — related

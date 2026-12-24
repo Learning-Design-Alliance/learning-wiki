@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In a preliminary exploratory study across ten institutions, Skynet-based observing experiences were one of only two course components that led to a statistically significant improvement in STEM attitudes once expected grade and career plans were controlled for
-description: In a preliminary exploratory study across ten institutions, Skynet-based observing experiences were one of only two course components that led to a statistically significant improvement in STEM attitudes once expected...
+title: "In an exploratory study across ten institutions, Skynet-based observing experiences were one of only two course components associated with a significant improvement in STEM attitudes after controlling for expected grade and career plans"
+description: "In an exploratory study across ten institutions, Skynet-based observing experiences were one of only two course components associated with a significant improvement in STEM attitudes after controlling for expected grade and career plans"
 id: skynet-observing-significant-stem-attitude-improvement
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: "?"
 ---
 
-# In a preliminary exploratory study across ten institutions, Skynet-based observing experiences were one of only two course components that led to a statistically significant improvement in STEM attitudes once expected grade and career plans were controlled for
+# In an exploratory study across ten institutions, Skynet-based observing experiences were one of only two course components associated with a significant improvement in STEM attitudes after controlling for expected grade and career plans
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Once obvious factors such as expected grade and career plans were controlled for, Skynet-based observing experiences significantly improved STEM attitudes, while traditional telescope labs, non-telescope labs, and in-class activities known to yield learning gains did not have a similar effect. [→ Daniel E. Reichart 2021](#daniel-e-reichart-2021)
+`q2 i?` Once obvious factors such as expected grade and career plans were controlled for, Skynet-based observing experiences were associated with a significant improvement in STEM attitudes, while traditional telescope labs, non-telescope labs, and in-class activities known to yield learning gains were not. [→ Daniel E. Reichart 2021](#daniel-e-reichart-2021)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Daniel E. Reichart. (2021). Robotic Telescope Labs for Survey-Level Undergraduat
 
 `q2 · i?` · `associational · r?`
 
-A preliminary/exploratory study across ten adopting institutions and all delivery formats, funded by an NSF TUES award, as reported in the OPIS! section. The article reports statistical significance for attitudes but prints no effect size, so impact is coded i? (no magnitude reported; not a null effect).
+A preliminary/exploratory study across ten adopting institutions and all delivery formats, funded by an NSF TUES award, as reported in the OPIS! section. The article summarises an earlier paper and describes no random assignment. It reports statistical significance for attitudes but prints no effect size, so impact is coded i? (no magnitude reported; not a null effect).
 
 > "The study found that once obvi ous factors, such as the grade that each student ex- pected to receive, and their career plans, were controlled for, Skynet -based observing experiences were one of only two course components that led to a statistically signif- icant improvement in STEM attitud es [7]."
 

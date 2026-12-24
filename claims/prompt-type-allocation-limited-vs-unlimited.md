@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Limited-access participants concentrate prompts on major revisions while unlimited-access participants concentrate on minor mechanical revisions.
-description: Limited-access participants concentrate prompts on major revisions while unlimited-access participants concentrate on minor mechanical revisions.
+title: "In a small trial, students with limited LLM access spent a larger share of prompts on major revisions, and students with unlimited access a larger share on minor revisions"
+description: "In a small trial, students with limited LLM access spent a larger share of prompts on major revisions, and students with unlimited access a larger share on minor revisions"
 id: prompt-type-allocation-limited-vs-unlimited
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Limited-access participants concentrate prompts on major revisions while unlimited-access participants concentrate on minor mechanical revisions.
+# In a small trial, students with limited LLM access spent a larger share of prompts on major revisions, and students with unlimited access a larger share on minor revisions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The limited group allocated 35% of prompts to major revisions and 20% to minor revisions, while the unlimited group spent 36% on minor revisions. [→ Christenson 2026](#christenson-2026)
+`q2 i?` The limited group (three short-answer prompts at most) spent 35% of prompts on major revisions and 20% on minor revisions, against 8% and 36% in the unlimited group; brainstorming took 35% and 53%. [→ Christenson 2026](#christenson-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Christenson, J., de Langis, K., Hayati, S. A., & Kang, D. (2026). Effects of Var
 
 `q2 · i?` · `causal · r2`
 
-Analysis of prompt logs from the two LLM-assisted groups in the randomized pilot. The article reports that "the limited users distributed prompts differently, with 35% on major revisions, and 20% on minor revisions," while the unlimited group concentrated on minor revisions.
+Analysis of prompt logs from the two LLM-assisted groups in the randomized pilot. The article reports that "the limited users distributed prompts differently, with 35% on major revisions, and 20% on minor revisions," while the unlimited group spent 36% on minor revisions and 8% on major ones. Brainstorming and argument development was the largest use in the unlimited group (53%) and tied with major revisions in the limited group (35%). Each group had eight students, who averaged 2.5 and 4.5 prompts, and the difference was not tested statistically.
 
 > "Following argument-focused prompts, the unlimited group spent 36% of their prompts on minor revisions to the text. The limited users distributed prompts differently, with 35% on major revisions, and 20% on minor revisions."
 

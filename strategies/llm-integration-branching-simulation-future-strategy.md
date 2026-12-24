@@ -42,7 +42,7 @@ As a future study perspective, the authors propose integrating Large Scale Langu
 
 - [Developers of a metaverse examination prototype report that LLM-driven virtual patients can hold context-sensitive medical interviews; it has not been tested with learners](../claims/llm-virtual-patient-realistic-interviews.md) [+W]
 - [Students perceived the GPT-based virtual patient encounters as realistic and easy to converse with](../claims/ai-virtual-patient-perceived-realistic.md) [+W]
-- [Expert evaluation found the virtual patient realistic and immediate ACT feedback increased therapists' awareness of intervention choices](../claims/expert-evaluation-realism-and-feedback-awareness.md) [+W]
+- [Two psychologists rated an AI virtual patient as realistic and said its immediate ACT feedback made them more aware of their intervention choices](../claims/expert-evaluation-realism-and-feedback-awareness.md) [+W]
 - [Coherence is the weakest Dialogue Authenticity Scale dimension for LLM-based virtual patients, compromised by limited inferential reasoning and role-constraint violations](../claims/coherence-weakest-dimension-limited-inferential-reasoning.md) [~W]
 - [The LLM cooperated with the trainer by improvising scripts and adjusting its attitude on instruction, but sometimes violated timing and role-boundary directives](../claims/llm-cooperates-with-trainer-but-breaks-instructions.md) [~W]
 

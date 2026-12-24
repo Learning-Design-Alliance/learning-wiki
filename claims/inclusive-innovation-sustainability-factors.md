@@ -49,9 +49,9 @@ Thematic analysis of semi-structured interviews and focus groups conducted in sp
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Viki M. Young 2024 | q2 · qualitative · r2 | i? | this claim; [Educators sustained the student voice and leadership tenet by incorporating student input ](student-voice-tenet-sustained-educator-practice.md) (supports); [Participants identified staff turnover as a critical factor threatening sustainability of ](turnover-threatens-sustainability-inclusive-innovation.md) (qualifies) |
+| Viki M. Young 2024 | q2 · qualitative · r2 | i? | this claim; [After co-designing solutions with students, some educators reported building student input and co-leadership into their ongoing roles](student-voice-tenet-sustained-educator-practice.md) (supports); [Participants identified staff turnover as a critical factor threatening sustainability of ](turnover-threatens-sustainability-inclusive-innovation.md) (qualifies) |
 | [Latia P. White 2026](https://doi.org/10.51388/20.500.12265/315) | q2 · qualitative · r2 | i? | [Deeper co-leadership emerges when staff support lets partners progressively take on respon](calibrated-support-co-leadership.md) (supports) |
-| Wiles 1986 | q1 · theoretical · r2 | i? | [A standing committee structure sustains middle school change despite personnel turnover](committee-structure-sustains-change-despite-turnover.md) (supports) |
+| Wiles 1986 | q1 · theoretical · r2 | i? | [Wiles and Bondi argue that a standing committee structure can sustain middle school change despite personnel turnover](committee-structure-sustains-change-despite-turnover.md) (supports) |
 | Johnson 2026 | q1 · qualitative · r3 | i? | [The article argues the durability of the WSS co-design approach depends on institutionaliz](wss-sustainability-requires-institutionalization.md) (supports) |
 | [barrier-themes](https://doi.org/10.51388/20.500.12265/214) | q2 · qualitative · r2 | i? | [Core Teams identified communication challenges, school and district leadership turnover, a](inclusive-innovation-implementation-barriers.md) (qualifies) |
 <!-- synthesis:end -->
@@ -68,10 +68,10 @@ Thematic analysis of semi-structured interviews and focus groups conducted in sp
 - [Middle school students and teachers broadly buy in to an AI system that visualizes classroom community agreements](cobi-broad-buy-in-students-teachers.md) — related
 - [CSCL initiatives have produced sustainable educational change at classroom, school, and school-system levels](cscl-sustainable-change-three-levels.md) — related
 - [In Quebec's Remote Networked School initiative, teacher collaborative design proved to be relevant, feasible, and sustainable despite systemic limits](rns-collaborative-design-relevant-feasible-sustainable.md) — related
-- [Educators sustained the student voice and leadership tenet by incorporating student input and co-leadership into their ongoing roles](student-voice-tenet-sustained-educator-practice.md) — related
+- [After co-designing solutions with students, some educators reported building student input and co-leadership into their ongoing roles](student-voice-tenet-sustained-educator-practice.md) — related
 - [One school district experienced a 25 percent increase in the recruitment of Black male educators through Inclusive Innovation](black-male-educator-recruitment-25-percent-increase.md) — related
 - [Applying the adapted CTA framework in the discharge pilot uncovered previously unknown stakeholders and barriers](cta-application-revealed-hidden-process-knowledge.md) — related
-- [A standing committee structure sustains middle school change despite personnel turnover](committee-structure-sustains-change-despite-turnover.md) — related
+- [Wiles and Bondi argue that a standing committee structure can sustain middle school change despite personnel turnover](committee-structure-sustains-change-despite-turnover.md) — related
 - [Illinois districts implementing PERA-era teacher evaluation systems experienced challenges cultivating buy-in and understanding among school personnel](pera-districts-challenge-cultivating-buy-in-understanding.md) — related
 - [The M&E Checklist structures validation as stakeholder-collaborative evidence building culminating in a large pilot study](me-checklist-phase4-structure-claim.md) — related
 - [Development of collaborative classrooms and effective CSCL curriculum is a multi-year, multi-iteration process requiring sustained institutional commitment](cscl-teacher-development-multi-year-multi-iteration.md) — related

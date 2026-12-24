@@ -40,7 +40,7 @@ Both factors come from the LVN's PK-3 literacy area. They lead into [phonologica
 
 ## Claims
 <!-- Claims reporting findings about this variable, with evidence tags -->
-- [A year of West Virginia Pre-K produced substantial gains in print awareness at kindergarten entry, and the program meets all 10 NIEER quality standards](../claims/wv-prek-print-awareness-gains.md) [+W] — instruction changes it
+- [A 2016 report on state preschool systems cites earlier research finding substantial print-awareness gains after a year of West Virginia Pre-K, a program that meets all 10 NIEER quality standards](../claims/wv-prek-print-awareness-gains.md) [+W] — instruction changes it
 - [Alphabetics improvement-index findings for Waterford Early Reading Program™ were inconsistent across outcomes, ranging from –26 to +37 percentile points](../claims/werp-alphabetics-effects-vary-by-outcome.md) [~W] — instruction changes it
 - [An 11-week teacher-delivered phonological awareness intervention significantly improves kindergarten children's phoneme segmentation, letter knowledge, reading, and invented spelling](../claims/teacher-delivered-phoneme-awareness-kindergarten-improves-early-literacy.md) [+M] — instruction changes it
 - [Bright Beginnings shows a substantively important positive effect on the TERA-3 print knowledge measure (effect size 0.32) but no discernible effect on the print knowledge domain overall](../claims/bright-beginnings-print-knowledge-tera3-mixed.md) [~M] — instruction changes it

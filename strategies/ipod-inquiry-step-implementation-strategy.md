@@ -45,7 +45,7 @@ The article gives implementation principles for each step. For invitation, textb
 
 ## Claims
 
-- [iPod inquiry teaching produced significantly better air concept comprehension than regular teaching for third graders](../claims/ipod-inquiry-improves-air-concept-comprehension.md) [+W]
+- [Third graders taught an air unit with iPod inquiry teaching scored significantly higher on air concept comprehension than third graders taught in the regular way](../claims/ipod-inquiry-improves-air-concept-comprehension.md) [+W]
 - [iPod inquiry teaching produced significantly more positive scientific attitudes than regular teaching for third graders](../claims/ipod-inquiry-improves-scientific-attitudes.md) [+W]
 - [Primary students hold characteristic misconceptions about air and air pressure](../claims/primary-students-air-pressure-misconceptions.md) [+W]
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Undergraduate students taught circular and rotational motion with concept mapping achieved significantly higher post-test scores than students taught with tutorial sheets
-description: Undergraduate students taught circular and rotational motion with concept mapping achieved significantly higher post-test scores than students taught with tutorial sheets
+title: "First-year physics students who worked on circular and rotational motion by building concept maps in tutorials scored significantly higher on a post-test than students who used tutorial sheets"
+description: "First-year physics students who worked on circular and rotational motion by building concept maps in tutorials scored significantly higher on a post-test than students who used tutorial sheets"
 id: concept-mapping-outperforms-tutorial-sheets-achievement
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1068159"
     title: "Dennis Luchembe, Kaumba Chinyama, Jack Jumbe. (2014). The Effect of Using Concept Mapping on Student's Attitude and Achievement When Learning the Physics Topic of Circular and Rotational Motion. European J of Physics Education, Volume 5 Issue 4. https://eric.ed.gov/?id=EJ1068159"
     author: Dennis Luchembe, Kaumba Chinyama, Jack Jumbe
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Undergraduate students taught circular and rotational motion with concept mapping achieved significantly higher post-test scores than students taught with tutorial sheets
+# First-year physics students who worked on circular and rotational motion by building concept maps in tutorials scored significantly higher on a post-test than students who used tutorial sheets
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The experimental (concept mapping) group's post-test mean of 69.37 was significantly higher than the control (tutorial sheet) group's mean of 63.03, t(64.05) = -2.15, p < 0.05. [→ Luchembe et al. 2014](#luchembe-et-al-2014)
+`q3 i?` The experimental (concept mapping) group's post-test mean of 69.37 was significantly higher than the control (tutorial sheet) group's mean of 63.03, t(64.05) = -2.15, p < 0.05. [→ Luchembe et al. 2014](#luchembe-et-al-2014)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Dennis Luchembe, Kaumba Chinyama, Jack Jumbe. (2014). The Effect of Using Concept Mapping on Student's Attitude and Achievement When Learning the Physics Topic of Circular and Rotational Motion. European J of Physics Education, Volume 5 Issue 4. https://eric.ed.gov/?id=EJ1068159
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Pretest-posttest experiment in which 70 first-year prospective physics teachers at Mukuba University were randomly assigned by lottery to a concept-mapping group (n=35) or tutorial-sheet group (n=35). The independent-samples t-test on post-test scores showed "This difference is statistically significant, t(64.05) = -2.15 , p < 0.05"; no effect size was printed.
+Pretest-posttest experiment in which 70 first-year prospective physics teachers at Mukuba University were randomly assigned by lottery to a concept-mapping group (n=35) or tutorial-sheet group (n=35), after the whole class had the same week of lectures and a pre-test on which the groups did not differ. The independent-samples t-test on post-test scores showed "This difference is statistically significant, t(64.05) = -2.15 , p < 0.05"; no effect size was printed.
 
 > "The mean for the experimental group post test scores (M=69.37, SD=10.70) is higher than the mean for the control group post test scores (63.03, SD =13.79).This difference is statistically significant, t(64.05) = -2.15 , p < 0.05"
 

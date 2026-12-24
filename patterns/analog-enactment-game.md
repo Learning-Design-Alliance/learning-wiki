@@ -104,12 +104,11 @@ This pattern is scoped to one lesson built on one analog. The analog is only as 
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [97 per cent of students reported that coupling gameplay to authentic quantum research gave them a higher or much higher motivation for learning](../claims/research-games-boosted-motivation-97-percent.md) [~M]
 - [Anecdotal trial: a few children who played Quantum Focus became motivated to learn quantum mechanics](../claims/children-playing-quantum-focus-want-to-learn-quantum-mechanics.md) [+W]
-- [Particle in a Box improved undergraduates' conceptual understanding of probability, and Psi and Delta qualitatively showed effective engagement with basic quantum concepts](../claims/georgia-tech-quantum-games-evaluations.md) [~M]
+- [Undergraduates showed better conceptual understanding of probability in an evaluation of the quantum game Particle in a Box, and qualitative evaluations found that Psi and Delta engaged students with basic quantum concepts](../claims/georgia-tech-quantum-games-evaluations.md) [~M]
 - [The authors argue that a puzzle-game format is well suited to learning Feynman diagram rules because learning to draw diagrams is rule application and problem solving, the format in which players readily learn complicated rules through play](../claims/puzzle-game-format-for-feynman-diagram-rules.md) [~W]
-- [The game builds on the qubit-based card game Q|Cards⟩ by extending it to high-dimensional quantum states and new game modes](../claims/endless-fun-extends-qcards.md) [~W]
 - [Particle Builder study (N=225) found students learned concepts directly related to the game's core mechanics](../claims/particle-builder-n225-learned-core-mechanic-concepts.md) [+M]
 - [Game-based learning with visual clues helps address quantum literacy by engaging learners and building analytical skills](../claims/games-quantum-literacy-engagement.md) [+W]
-- [Nearly all interviewed students correctly determined that two adjacent same-orientation CNOT gates cancel in the three-CNOT circuit](../claims/all-but-one-correct-three-cnot-cancellation.md) [~M]
+- [Interviewed students nearly all saw that two adjacent same-orientation CNOT gates cancel (28 of 29), but only 16 of 29 answered correctly on whether an entangling circuit affects the control qubit](../claims/all-but-one-correct-three-cnot-cancellation.md) [~M]
 
 ## Related Patterns
 - [Peer Instruction](../patterns/peer-instruction.md): built around a conceptual question with a committed individual answer and peer discussion. Here the evidence for the concept comes from outcomes the students generate by playing, followed by an explicit mapping.

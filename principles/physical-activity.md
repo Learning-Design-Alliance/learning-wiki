@@ -184,7 +184,7 @@ Claims this page cited before it was rewritten as a conditional model, and other
 - [Whether PA itself causes the positive mathematics effects remains unclear, with engagement, attention from adults and innovative teaching proposed as alternative explanations](../claims/pa-math-causality-alternative-explanations.md) [~W]
 - [Across 29 controlled studies, positive overall effects of school-based PA on mathematics performance appear in 45% of studies and neutral effects in 52%, with only one negative subgroup result](../claims/pa-interventions-45-percent-positive-math.md) [~W]
 - [Classroom-based physical activity interventions showed no statistically significant pooled effect on children's physical activity levels (SMD = 0.40, CI crossing zero)](../claims/classroom-physical-activity-no-effect-overall-pa.md) [~W]
-- [The prior RCT found no treatment effects on recess social interactions or academic skills](../claims/schoolmax-no-effect-recess-academic-outcomes.md) [-M]
+- [In a cluster randomised trial of schoolMAX for children with autism, no differences from usual services were found on recess social interactions or academic skills](../claims/schoolmax-no-effect-recess-academic-outcomes.md) [-M]
 
 ## Related Principles
 - [Mindfulness Activities](mindfulness-activities.md) — both can function as readiness and regulation supports before or during learning.

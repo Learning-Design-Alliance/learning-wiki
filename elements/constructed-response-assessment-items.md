@@ -60,7 +60,7 @@ The central disadvantage of extended-response items is unreliable scoring: diffe
 - [Newer LLM generations such as GPT-4 generally outperform GPT-3.5 in short-answer grading accuracy, but this advantage is not consistent across all tasks and domains](../claims/gpt4-advantage-uneven-across-tasks.md) [+W]
 - [Prompt quality and detailed scoring rubrics significantly influence the accuracy and consistency of LLM-generated grades](../claims/prompt-rubric-quality-drives-llm-grading.md) [~W]
 - [AI-assigned total scores on a handwritten chemistry exam align strongly with TA-assigned totals (R2 = 0.91), while per-problem agreement is lower (R2 = 0.61–0.85)](../claims/ai-total-scores-align-with-ta-grades-chemistry-exam.md) [+W]
-- [The GED essay is scored holistically on a six-point scale by two independent readers](../claims/ged-essay-holistic-six-point-two-readers.md) [+W]
+- [The 1988 GED essay was to be scored holistically on a six-point scale by two independent readers, with a third when their scores differed by more than one point](../claims/ged-essay-holistic-six-point-two-readers.md) [+W]
 - [Human inter-rater reliability with a single rubric exceeded the ±5-point equivalence margin used for rubric-source comparisons](../claims/human-inter-rater-disagreement-exceeds-margin.md) [+W]
 - [A page-by-page, rubric-guided multimodal LLM workflow graded an authentic handwritten exam in about three hours at roughly $100 in token costs, versus about $3,500 in TA time](../claims/ai-grading-workflow-feasibility-cost.md) [~W]
 - [Adapting the scoring mechanism substantially reduced ceiling effects found in the pilot study](../claims/skt-srl-scoring-reduced-ceiling-effects.md) [~W]

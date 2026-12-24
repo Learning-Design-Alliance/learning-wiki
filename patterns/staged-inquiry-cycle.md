@@ -110,7 +110,7 @@ This pattern is scoped to a lesson or short sequence in which learners can pose 
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [In a preliminary exploratory study across ten institutions, Skynet-based observing experiences were one of only two course components that led to a statistically significant improvement in STEM attitudes once expected grade and career plans were controlled for](../claims/skynet-observing-significant-stem-attitude-improvement.md) [+M]
+- [In an exploratory study across ten institutions, Skynet-based observing experiences were one of only two course components associated with a significant improvement in STEM attitudes after controlling for expected grade and career plans](../claims/skynet-observing-significant-stem-attitude-improvement.md) [+M]
 - [Introducing the OPIS! robotic-telescope curriculum at UNC-Chapel Hill coincided with a >100% increase in introductory astronomy enrollment over five years and an ≈300% increase in astronomy-track majors and minors](../claims/opis-introduction-enrollment-and-majors-increases.md) [+M]
 - [The 'Astronomy from Archival Data' project registered almost 1000 students from 25 countries for its virtual training course](../claims/astronomy-from-archival-data-1000-students-25-countries.md) [~M]
 - [A cross-institutional teacher group defining open inquiry moves through temporal phases in which bringing information dominates first, taking and consensus grow, and consensus finally predominates](../claims/nflc-bring-take-consensus-phases.md) [~W]

@@ -80,7 +80,6 @@ IRT item-parameter analysis of the main-study data using the 3PL1p model. Mean d
 - [AI literacy scales show good structural validity and internal consistency but are rarely tested for other measurement properties](ai-scales-structural-validity-strong-other-properties-untested.md) — related
 - [The DIGISOC instrument was developed through a literature review, dimension and item construction, and validity and reliability assessment](digisoc-development-process.md) — related
 - [The abbreviated 21-item German CTt had modest internal consistency (alpha .64), which its authors judge adequate for the age group, and a one-factor structure in third and fourth graders](abbreviated-ctt-reliability-primary-school.md) — related
-- [The basic science process skills test used showed a Cronbach's Alpha of 0.876 across 10 items](basic-science-process-skills-test-reliability-0876.md) — related
 - [The DKSCQ-N demonstrates high internal consistency (Cronbach's α = 0.906) and excellent test-retest stability (ICC = 0.829) over two weeks.](dkscqn-reliability-alpha-icc.md) — related
 - [The Teachers' Generative AI Professional Competence Scale showed high internal consistency and good convergent and discriminant validity among 648 Saudi teachers](reliability-validity-evidence-generative-ai-teacher-scale.md) — related
 - [The ICCAS showed satisfactory internal consistency in this study despite slight post-test declines in some domains](iccas-reliability-satisfactory-post-test-declines.md) — related

@@ -64,5 +64,5 @@ Same comparative grade analysis across the two policy groups (69 vs 66 students)
 
 
 ## Related Claims
-- [Notetaking sections showed a roughly 10-point higher average midterm score and a lower score spread than no-notetaking sections](notetaking-higher-average-midterm-score-physics.md) — related
+- [Physics sections taught notetaking and allowed to use their handwritten notes in the exam averaged about 10 points higher on a midterm than sections from other semesters without the scheme](notetaking-higher-average-midterm-score-physics.md) — related
 - [Hybrid-section students who took handwritten or typed notes earned significantly higher final grades than those who did not bring notes to class](note-taking-associated-higher-final-grades-hybrid.md) — related

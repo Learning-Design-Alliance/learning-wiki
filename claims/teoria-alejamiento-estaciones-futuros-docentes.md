@@ -67,4 +67,4 @@ Pregunta 5 del cuestionario final (81 datos totales). El 36% alega "la lejanía 
 ## Related Claims
 - [Algunos futuros docentes explican las estaciones usando el clima como causa, confundiendo causa y efecto (causalidad singular)](causalidad-singular-clima-estaciones.md) — related
 - [Los futuros docentes muestran serias dificultades con términos astronómicos del lenguaje cotidiano: menos del 20% identificó correctamente qué es una estrella fugaz y solo 3 de 51 identificaron el lucero con Venus](estrella-fugaz-lucero-dificultad-cultural.md) — related
-- [Causalidad inversa y teoría del alejamiento en las explicaciones de las estaciones del año](estaciones-causalidad-inversa-teoria-alejamiento.md) — related
+- [En una prueba piloto con 16 futuras docentes, muchas explicaron las estaciones del año por el clima (causalidad inversa) y otras por la distancia al Sol](estaciones-causalidad-inversa-teoria-alejamiento.md) — related

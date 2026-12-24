@@ -71,4 +71,4 @@ Between-subjects tests (Table 7) on the same 26 experimental and 24 control part
 ## Related Claims
 - [Experimental-group learners show significantly higher awareness than control-group learners on both the potency and the evaluative dimensions in pairwise comparisons](pairwise-dimension-differences-favor-semantic-mapping.md) — a narrower finding that bears on this claim
 - [Teaching vocabulary through semantic mapping significantly improves EFL learners' overall vocabulary achievement compared with usual vocabulary instruction](semantic-mapping-improves-vocabulary-achievement.md) — related
-- [A semantic-mapping treatment produced a significantly larger vocabulary size than the control group at post-test in Turkish undergraduate EFL learners](semantic-mapping-treatment-larger-vocabulary-size-posttest.md) — related
+- [Turkish undergraduate EFL learners who practised semantic mapping for a semester had a larger vocabulary size at post-test than a comparison group](semantic-mapping-treatment-larger-vocabulary-size-posttest.md) — related

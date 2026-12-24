@@ -48,7 +48,7 @@ Propuesta de trabajo para el aula, sin datos propios. Su introducción resume, s
 
 ## Related Claims
 - [SEP national monitoring reports indicate insufficient teacher training for the reform: 35% of surveyed teachers requested training in planning and design of didactic activities, and about 30% of directors rated induction-workshop information as poorly adequate or inadequate](reform-teacher-training-insufficient.md) — related
-- [Causalidad inversa y teoría del alejamiento en las explicaciones de las estaciones del año](estaciones-causalidad-inversa-teoria-alejamiento.md) — related
+- [En una prueba piloto con 16 futuras docentes, muchas explicaron las estaciones del año por el clima (causalidad inversa) y otras por la distancia al Sol](estaciones-causalidad-inversa-teoria-alejamiento.md) — related
 - [En la prueba piloto, ninguna encuestada se animó a explicar los temas lunares y muchas sorprendidas de que la Luna muestre siempre la misma cara](piloto-16-alumnas-preguntas-luna-sin-respuesta.md) — related
 - [Respuestas muy variadas sobre definiciones astronómicas corrientes y terminología cotidiana](terminologia-cotidiana-respuestas-variadas.md) — related
 - [Respuestas unánimes sobre verticalidad sin explicación: el conocimiento de la dirección del campo gravitatorio no resulta una estructura conceptual estable](verticalidad-respuesta-unanime-sin-explicacion.md) — related

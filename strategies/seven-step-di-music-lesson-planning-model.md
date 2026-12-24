@@ -39,7 +39,7 @@ The researchers present a seven-step set of lesson planning principles for class
 
 ## Claims
 
-- [A 10-minute-per-lesson Direct Instruction music literacy program significantly improves Year 7 students' music literacy over one trimester](../claims/di-music-literacy-significant-improvement-year7.md) [+W]
+- [Year 7 classes given 10 minutes of Direct Instruction at the start of each music lesson gained on a music literacy test over one trimester, while classes without it did not](../claims/di-music-literacy-significant-improvement-year7.md) [+W]
 
 ## Related Strategies
 

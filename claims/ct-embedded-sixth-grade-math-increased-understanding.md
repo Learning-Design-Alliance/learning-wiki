@@ -46,6 +46,6 @@ The article reports, citing Calao et al. (2015), a study in which CT ideas were 
 
 ## Related Claims
 - [Sixth-grade girls in one class using an adaptive AI-based STEM program scored higher on a deep learning test than a class taught traditionally, though with one class per condition the program cannot be separated from class differences](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — related
-- [Sixth graders scored significantly higher on posttests that included the seven-step problem-solving plan than on unformatted posttests](formatted-problem-solving-plan-posttest-advantage.md) — related
+- [Sixth-grade classes whose word-problem posttest had a seven-step plan printed on each page scored higher than classes given the posttest without it, though a testing effect could not be ruled out](formatted-problem-solving-plan-posttest-advantage.md) — related
 - [Computer-supported environments can support development of mathematical understanding toward formalization even when domain experts are not present](vmt-supports-mathematical-formalization-without-experts.md) — related
 - [Embedding test-taking strategies and ACT practice items in algebra improved practice ACT mathematics scores (McMann, 1994; effect size 0.34)](algebra-embedded-act-strategies-improve-math-mcmann.md) — related

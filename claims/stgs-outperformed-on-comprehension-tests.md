@@ -65,4 +65,3 @@ Third-test contrasts printed in Table 6: mean difference of 14.70 (effect size 0
 
 ## Related Claims
 - [Scaffolded Think-Group-Share learning produced significantly higher learner satisfaction than Group Investigation and Learning Together in Indonesian elementary EFL classes](stgs-higher-satisfaction-than-gi-lt.md) — related
-- [Think–Pair–Share instruction produces a large statistically significant achievement advantage over traditional teaching in third-grade science](tps-large-achievement-advantage-third-grade-science.md) — related

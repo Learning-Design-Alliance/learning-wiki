@@ -189,7 +189,7 @@ This pattern is scoped to changing one observable teaching practice through enac
 - [Three preschool teachers kept using Pyramid Model practices after coaching on them ended, two of them with brief reminders](../claims/pyramid-practice-maintenance-after-coaching-ends.md) [~W]
 - [Coaching produced no additional experimental gains on teacher self-reported efficacy or stress, and no significant pre-post ODR changes appeared in the full sample](../claims/no-coaching-effect-on-teacher-self-reports.md) [-W]
 - [CON-ELM teachers changed significantly more than ELM-ELM teachers for three of four teaching practices](../claims/con-elm-greater-change-than-elm-elm.md) [+W]
-- [SEED PD increased the minutes students spent writing per week](../claims/seed-pd-increased-student-writing-time.md) [+W]
+- [SEED professional development increased the minutes per week that teachers reported their students spent writing](../claims/seed-pd-increased-student-writing-time.md) [+W]
 - [Teachers in comprehensive induction reported more classroom observations by their mentor and more informal feedback on teaching than control teachers](../claims/cti-more-mentor-observations-feedback.md) [+W]
 - [Past trials of MTP web-mediated coaching yielded moderate to large improvements in teacher implementation and teaching practices](../claims/mtp-past-trial-improvements.md) [+W]
 
@@ -521,7 +521,7 @@ The toolkit states that core curricula choices "greatly impact student learning 
 ### Claims
 
 - [Student reports of standards-aligned instructional practices improved more in Chicago middle-grade schools with more extensive CCSS-M professional learning](../claims/standards-aligned-practice-reports-improved-with-pl.md) [+W]
-- [HQIM teacher guides differ substantially in the depth of educative guidance they provide for the same pedagogical practice](../claims/hqim-teacher-guides-vary-in-educative-guidance-depth.md) [~W]
+- [Four highly rated maths curricula all include the same five discussion practices in their teacher guides but differ in how far they explain why and how to use them](../claims/hqim-teacher-guides-vary-in-educative-guidance-depth.md) [~W]
 
 ## Related Principles
 

@@ -45,7 +45,7 @@ In an experimental cross-sectional study, the experimental group worked in small
 ## Claims
 
 - [Analogies taught in small groups did not produce a statistically significant difference in clinical-case exam performance compared with traditional instruction in a wound-healing unit.](../claims/analogies-small-groups-no-significant-difference-surgery.md) [-W]
-- [The analogy group's distribution of correct answers differed radically from the traditional group's, suggesting student-centered methodologies may favor academic performance in Higher Education.](../claims/analogy-group-radically-different-curve-performance.md) [+W]
+- [Medical students taught wound healing with analogies in small groups did not score significantly differently from students taught in the traditional way](../claims/analogy-group-radically-different-curve-performance.md) [+W]
 - [An 11th-grade physics class taught with analogies scored higher on an electric concept test than a class taught traditionally](../claims/analogical-instruction-higher-electric-concept-achievement.md) [+M]
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](../claims/analogy-strategy-improves-organic-chemistry-achievement.md) [+M]
 

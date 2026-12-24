@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Discussion method produced higher chemistry achievement than lecture method in a quasi-experiment with SSII students
-description: Discussion method produced higher chemistry achievement than lecture method in a quasi-experiment with SSII students
+title: "Senior secondary students taught organic chemistry naming by discussion gained more on an achievement test than students in lecture classes"
+description: "Senior secondary students taught organic chemistry naming by discussion gained more on an achievement test than students in lecture classes"
 id: discussion-method-beats-lecture-chemistry-achievement
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Discussion method produced higher chemistry achievement than lecture method in a quasi-experiment with SSII students
+# Senior secondary students taught organic chemistry naming by discussion gained more on an achievement test than students in lecture classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -43,7 +43,7 @@ Non-equivalent pretest-posttest control quasi-experiment with 118 SSII students 
 > "There was significant difference in students performance when discussion and lecture strategies were used to teach chemistry (F cal = 4.65 > F crit = 3.85 at P < 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Prints statistics that cannot be right: Table 2 has a negative sum of squares (-70.54) and mean squares that do not follow from the sums, and the boys' and girls' post-test means in Table 3 (29.98 and 25.58) cannot average to the discussion group's 25.78 in Table 1.
 
 ## Related Claims
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](analogy-strategy-improves-organic-chemistry-achievement.md) — related

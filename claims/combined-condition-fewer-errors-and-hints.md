@@ -55,7 +55,7 @@ Problems in the article itself, found on checking this page against it: abstract
 - [Students learning fractions with an AIED system achieved the best outcomes in a condition mixing individual and collaborative work rather than wholly either mode](combined-individual-collaborative-its-best-outcomes.md) — related
 - [Uncontrolled hint use can considerably reduce students' learning and autonomous solving capacity](uncontrolled-hint-use-reduces-learning.md) — related
 - [Hints in multiple-try feedback reduce the likelihood of making errors during the learning phase](hints-in-multiple-try-feedback-reduce-learning-phase-errors.md) — related
-- [Students in the mixed condition had higher learning gains than those in the collaborative-only or individual-only conditions](mixed-condition-higher-learning-gains-than-either-alone.md) — related
+- [In a fractions tutoring study, students who mixed collaborative and individual work had higher learning gains than students who did only one, mainly in 4th grade](mixed-condition-higher-learning-gains-than-either-alone.md) — related
 - [Guided hints achieve the largest learning gains over baseline in problem solving, with a frustration reversal as engagement increases](guided-hints-largest-learning-gains.md) — related
 - [Elementary students using a collaborative ITS and those using it individually show equivalent learning gains on conceptual fraction test items](collaborative-its-equal-conceptual-gains-elementary.md) — related
 - [Students in a collaborative ITS complete significantly fewer problems than individual students within the same time, yet match their learning gains](collaborative-its-fewer-problems-same-gains.md) — related

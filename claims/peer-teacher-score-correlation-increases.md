@@ -15,8 +15,8 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1057346"
     title: "Chun-Yi Lee. (2015). The Effects of Online Peer Assessment and Family Entrepreneurial Experience on Students' Business Planning Performance. The Turkish Online Journal of Educational Technology, 14(1). https://eric.ed.gov/?id=EJ1057346"
     author: Chun-Yi Lee
-    q: 3
-    i: 3
+    q: 2
+    i: "?"
     kind: causal
     rigour: 2
 ---
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i3` Correlation coefficients between teacher and student review scores were 0.528, 0.715, and 0.939 across the three rounds, indicating increasing consistency. [→ Chun-Yi Lee 2015](#chun-yi-lee-2015)
+`q2 i?` Correlation coefficients between teacher and student review scores were 0.528, 0.715, and 0.939 across the three rounds, indicating increasing consistency. [→ Chun-Yi Lee 2015](#chun-yi-lee-2015)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Chun-Yi Lee. (2015). The Effects of Online Peer Assessment and Family Entrepreneurial Experience on Students' Business Planning Performance. The Turkish Online Journal of Educational Technology, 14(1). https://eric.ed.gov/?id=EJ1057346
 
-`q3 · i3` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Correlation analysis of three-round review scores provided by the teacher and students in the quasi-experiment; the printed correlation coefficients rose from r = 0.528 to r = 0.715 to r = 0.939, and the article reports peer scores became increasingly consistent with teacher evaluations.
+Correlation analysis of the scores that the teacher and student reviewers gave to business plans in three review rounds, within a quasi-experiment with 128 students; the printed correlation coefficients rose from r = 0.528 to r = 0.715 to r = 0.939, and the article reports peer scores became increasingly consistent with teacher evaluations.
 
 > "The significant correlation coefficients of three-round review were 0.528, 0.715, and 0.939 respectively, showing a strong correlation between the scores marked by peers and the expert scores."
 

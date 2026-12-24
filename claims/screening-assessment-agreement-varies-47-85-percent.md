@@ -65,8 +65,7 @@ Analysis of the roughly 3 to 4 percent of students per period who took more than
 > "Rates of agreement between screening assessments— that is, whether students would be considered at risk of reading difficulty— varied from 47 percent to 85 percent depending on screening assessment combinations."
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: The report prints two ranges for screener agreement: 47 to 85 percent in the executive summary (and Table B2), 62 to 85 percent in the background section.
 
 ## Related Claims
 

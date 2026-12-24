@@ -64,9 +64,9 @@ Line-by-line analysis of transcribed dialogue for two event types: isolation of 
 
 
 ## Related Claims
-- [Students engage in model-based reasoning throughout the troubleshooting process, with EMF phases interacting within a troubleshooting cycle](students-model-based-reasoning-throughout-troubleshooting.md) — possibly the same claim (merge candidate)
+- [In an analysed excerpt, one pair of physics students used model-based reasoning throughout troubleshooting, moving between model construction, prediction, comparison and proposal](students-model-based-reasoning-throughout-troubleshooting.md) — possibly the same claim (merge candidate)
 - [The framework reliably captures and differentiates students' model-based reasoning in think-aloud lab interviews](framework-captures-and-differentiates-student-reasoning.md) — a broader claim this one bears on
-- [Model Construction enables Prediction, which in turn facilitates the Split-Half troubleshooting strategy](model-construction-enables-prediction-and-split-half.md) — a narrower finding that bears on this claim
+- [For one pair of physics students, constructing a model of the circuit enabled a prediction, which facilitated the Split-Half troubleshooting strategy](model-construction-enables-prediction-and-split-half.md) — a narrower finding that bears on this claim
 - [Metacognitive interactions between paired students help them efficiently rule out troubleshooting approaches that would not be productive](metacognition-rules-out-unproductive-troubleshooting-approaches.md) — related
 - [The Socially Mediated Metacognition Framework coding scheme adequately captures students' metacognitive interactions during circuit troubleshooting](smmf-suitable-for-troubleshooting-analysis.md) — related
 - [Collaborative negotiation about whether and when to move between modeling phases lies beyond the scope of the EMF](phase-navigation-negotiation-beyond-emf.md) — related

@@ -66,7 +66,7 @@ Results section, Table 10 discussion: least frequent behaviors across the sample
 
 
 ## Related Claims
-- [Upper-level students most often reported contextual analysis, setting the purpose for reading, monitoring comprehension, and rereading](secondary-students-top-metacognitive-behaviors.md) — related
+- [After their teachers were trained in reading strategies, students in grades 7-12 most often named contextual analysis, setting a purpose for reading, monitoring comprehension and rereading](secondary-students-top-metacognitive-behaviors.md) — related
 - [Learners Misjudge Retrieval Benefit](learners-misjudge-effective-learning-strategies.md) — related
 - [Metacognitive strategies and products of metacognitive processes were more diverse and frequent in reading strategy instruction groups than in the no-instruction group](strategy-instruction-increases-metacognitive-strategy-use.md) — related
 - [In both interaction-log and think-aloud records from a GenAI-assisted instructional-design task, regulation was the most frequent operational label and monitoring the least frequent](regulation-most-frequent-monitoring-least-genai-logs-and-think-aloud.md) — related

@@ -46,7 +46,7 @@ Quasi-experimental pretest/posttest control group study of 62 intermediate femal
 
 ## Related Claims
 - [Traditional vocabulary techniques alone produced no statistically significant pretest-to-posttest gain in the control group](traditional-techniques-no-significant-gain.md) — a narrower finding that bears on this claim
-- [Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction](corpus-based-activities-improve-verb-noun-collocation-learning.md) — related
+- [EFL students taught verb-noun collocations with COCA concordance lines scored higher on a collocation recognition test than students taught with dictionary meanings and coursebook exercises](corpus-based-activities-improve-verb-noun-collocation-learning.md) — related
 - [Corpus-tool instruction produces no statistically significant advantage over traditional instruction on EFL student teachers' verb-noun collocation knowledge](corpus-tools-no-significant-collocation-knowledge-gain.md) — related
 - [The collocation group's mean score rose from 8.2 to 17.7 while the control group's rose from 8.7 to 11.1](collocation-group-gain-9-5-versus-control-2-4.md) — a narrower finding that bears on this claim
 - [At the start of the school year the two groups differed significantly in three vocabulary learning strategies](pilot-start-of-year-strategy-differences.md) — related

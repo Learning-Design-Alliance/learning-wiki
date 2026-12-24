@@ -47,5 +47,5 @@ The review's synthesis of nine studies of supporting elements (goal setting and 
 ## Related Claims
 - [Goal setting combined with performance feedback showed a positive effect on reading fluency](goal-setting-plus-performance-feedback-fluency.md) — related
 - [In a review that found only four studies of oral reading feedback and motivation, feedback on reading self-efficacy had a positive effect in one study, while error-focused feedback and rewards had mixed effects on long-term interest and engagement](feedback-motivation-self-efficacy-positive-rewards-mixed.md) — related
-- [Performance improvements from generative AI assistance diminished once the assistance was removed](genai-performance-gains-diminish-without-assistance.md) — related
+- [In one study of undergraduate peer feedback, performance gains from generative AI assistance diminished once the assistance was removed](genai-performance-gains-diminish-without-assistance.md) — related
 - [Learning through feedback, especially when corrective, significantly boosts learning efficiency](corrective-feedback-boosts-learning-efficiency.md) — related

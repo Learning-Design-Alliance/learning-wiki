@@ -43,7 +43,7 @@ Pair low-achieving tutees with high-achieving tutors from the same classroom, pr
 
 ## Claims
 
-- [RAP strategy instruction without a motivational system produced no noteworthy reading comprehension enhancement in either group during the first three weeks](../claims/rap-alone-no-significant-gain.md) [~W]
+- [Three weeks of peer-tutored RAP strategy instruction with only a simple token economy brought no significant reading comprehension gain in low-achieving fourth graders](../claims/rap-alone-no-significant-gain.md) [~W]
 - [Peer Tutoring Improves Achievement](../claims/peer-tutoring-improves-achievement.md) [+W]
 
 ## Related Strategies

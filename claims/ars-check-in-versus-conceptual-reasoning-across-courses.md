@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s40594-018-0116-5"
     title: "Koretsky, M., Keeler, J., Ivanovitch, J., & Cao, Y. (2018). The role of pedagogical tools in active learning: a case for sense-making. International Journal of STEM Education 5:18. https://doi.org/10.1186/s40594-018-0116-5"
     author: "Koretsky, M., Keeler, J., Ivanovitch, J., & Cao, Y."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1186/s40594-018-0116-5"
     title: "Koretsky, M., Keeler, J., Ivanovitch, J., & Cao, Y. (2018). The role of pedagogical tools in active learning: a case for sense-making. International Journal of STEM Education 5:18. https://doi.org/10.1186/s40594-018-0116-5"
     author: "Koretsky, M., Keeler, J., Ivanovitch, J., & Cao, Y."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the biology course, 75% of ARS questions targeted immediate recall with no evidence of intended conceptual reasoning, while the engineering ARS questions were intended to elicit recognition of concepts (73%) and conceptual reasoning (73%) and included quantitative reasoning (60%). [→ Koretsky 2018](#koretsky-2018)
-`q2 i?` Reflective interviews corroborate the difference: the biology instructor used ARS to check in with students in large classes, while the engineering instructor used ARS to push students beyond procedural problem solving toward building knowledge structures for transfer. [→ Koretsky 2018 (2)](#koretsky-2018-2)
+`q1 i?` In the biology course, 75% of ARS questions targeted immediate recall with no evidence of intended conceptual reasoning, while the engineering ARS questions were intended to elicit recognition of concepts (73%) and conceptual reasoning (73%) and included quantitative reasoning (60%). [→ Koretsky 2018](#koretsky-2018)
+`q1 i?` Reflective interviews corroborate the difference: the biology instructor used ARS to check in with students in large classes, while the engineering instructor used ARS to push students beyond procedural problem solving toward building knowledge structures for transfer. [→ Koretsky 2018 (2)](#koretsky-2018-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Koretsky, M., Keeler, J., Ivanovitch, J., & Cao, Y. (2018). The role of pedagogical tools in active learning: a case for sense-making. International Journal of STEM Education 5:18. https://doi.org/10.1186/s40594-018-0116-5
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Analysis of think-aloud interviews with the two instructors about their ARS questions, coded with emergent coding (engineering: 15 of 31 questions analyzed; biology: all 31). Percentages of questions coded per thinking process are reported; the engineering questions "also included elements of quantitative reasoning (60%)".
 
@@ -54,7 +54,7 @@ Analysis of think-aloud interviews with the two instructors about their ARS ques
 
 Koretsky, M., Keeler, J., Ivanovitch, J., & Cao, Y. (2018). The role of pedagogical tools in active learning: a case for sense-making. International Journal of STEM Education 5:18. https://doi.org/10.1186/s40594-018-0116-5
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Interpretive analysis from the reflective interview study, triangulated with think-aloud interview coding and student ARS response data. The description quotes the article's own interpretive synthesis; no effect sizes are printed.
 
@@ -64,5 +64,5 @@ Interpretive analysis from the reflective interview study, triangulated with thi
 
 
 ## Related Claims
-- [Despite different implementations, both courses' ARS and GIW tools were intended to engage students in conceptual reasoning and quantitative reasoning around key disciplinary topics](shared-sense-making-targets-across-tools.md) — reports the opposite
+- [Despite using ARS and guided inquiry worksheets differently, both courses' weekly active learning activities, taken as a whole, were intended to engage students in conceptual and quantitative reasoning](shared-sense-making-targets-across-tools.md) — reports the opposite
 - [The biology GIWs were self-contained stand-alone activities while the engineering GIWs required students to reference lecture notes and prior ARS work, with quantitative reasoning dominating](giw-stand-alone-versus-lecture-referencing.md) — related

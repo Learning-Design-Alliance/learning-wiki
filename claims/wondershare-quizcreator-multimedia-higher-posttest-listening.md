@@ -51,7 +51,7 @@ Quasi-experimental non-equivalent control group study: 36 students per group, ex
 - [A class taught listening through cooperative learning scored higher on the posttest than a traditionally taught class](cl-posttest-higher-than-traditional-listening.md) — related
 - [EFL learners taught with dictogloss tasks significantly outperform learners taught with dicto-phrase tasks on listening comprehension posttests](dictogloss-outperforms-dicto-phrase-listening.md) — related
 - [CALL instruction produced significantly better TOEIC listening score gains than traditional textbook instruction in a quasi-experiment with two groups of 25 Vietnamese college students](call-improves-toeic-listening-scores-over-traditional.md) — related
-- [Video-based listening instruction produced a larger score improvement than audio-based instruction in an Indonesian EFL high-school experiment](video-beats-audio-listening-gain.md) — related
+- [An Indonesian high-school class taught EFL listening with video gained more on a listening test (21 points) than a class taught with audio (8 points)](video-beats-audio-listening-gain.md) — related
 - [Traditional classroom listening instruction produced significantly higher post-test achievement than online learning after one month](traditional-classroom-outperformed-online-listening-post-test.md) — related
 - [Most of 36 surveyed learners of Spanish had no preference between audio and video for classroom listening practice; those who did chose video more often (31%) than audio (11%)](learners-prefer-video-over-audio-materials.md) — related
 - [Audio-only listening test group outperformed video-only group on overall listening comprehension scores](audio-outperforms-video-efl-listening-test.md) — reports the opposite

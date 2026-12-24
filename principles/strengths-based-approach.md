@@ -159,7 +159,7 @@ Teacher expectations, recognized competence in a familiar form, self-efficacy, p
 
 ## Claims
 
-- [Field testing the Persuasion across Time and Space unit changed teachers' beliefs about ELL students' capabilities](../claims/complex-texts-unit-changed-teacher-beliefs.md) [+W]
+- [The developer of the Persuasion across Time and Space unit reports that teachers who field-tested it came to see English language learners as more capable](../claims/complex-texts-unit-changed-teacher-beliefs.md) [+W]
 - [An immersive storybook taught entirely in French was designed to help teachers recognize multilingual learners' assets](../claims/french-storybook-immersive-multilingual-experience.md) [+W]
 - [Strict emotional regimes contribute to the production of vulnerability that can precipitate deficit narratives from asset-oriented teachers](../claims/emotional-regimes-vulnerability-deficit-narratives.md) [~W]
 - [In one video debrief, colleagues met a teacher's persistent harsh self-criticism by saying students had missed the opportunities they were given, which cast the teachers in a better light](../claims/case2-students-foils-missed-opportunities.md) [-W]

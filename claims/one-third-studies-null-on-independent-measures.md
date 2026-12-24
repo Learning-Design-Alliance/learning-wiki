@@ -46,4 +46,4 @@ Descriptive within-study comparison of 50 studies containing at least one resear
 
 ## Related Claims
 - [Bright Beginnings shows a substantively important positive effect on the TERA-3 print knowledge measure (effect size 0.32) but no discernible effect on the print knowledge domain overall](bright-beginnings-print-knowledge-tera3-mixed.md) — a narrower finding that bears on this claim
-- [Across and within studies, researcher and developer measures show larger average effect sizes than broad and narrow measures, and narrow measures exceed broad measures by +0.07](researcher-developer-measures-larger-effect-sizes-full-sample.md) — related
+- [In What Works Clearinghouse studies, researcher and developer measures show larger average effect sizes than broad and narrow measures, while narrow measures exceed broad ones significantly (+0.07) only when differences across studies are included](researcher-developer-measures-larger-effect-sizes-full-sample.md) — related

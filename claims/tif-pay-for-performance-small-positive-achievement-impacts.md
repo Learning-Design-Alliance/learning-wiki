@@ -59,4 +59,4 @@ The snapshot's key findings report impacts from the third year of a national, mu
 - [Small career-ladder bonuses can affect teacher behavior without necessarily producing large effects](small-bonuses-affect-behavior-not-large-effects.md) — related
 - [Paying students for performance on standardized tests or for course grades does not increase achievement test scores in urban public schools](output-incentives-no-achievement-gains.md) — related
 - [Input-based incentives produce achievement gains at lower cost than major education reforms of recent decades](input-incentives-cost-effective-comparison.md) — related
-- [No additional benefit identified for the 49 schools that self-funded a second year](ctg-no-additional-benefit-second-year.md) — related
+- [Challenge the Gap showed no overall attainment benefit in the 49 schools that paid for a second year, compared with matched schools](ctg-no-additional-benefit-second-year.md) — related

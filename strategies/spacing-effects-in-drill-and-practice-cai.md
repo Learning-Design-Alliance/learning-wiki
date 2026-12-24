@@ -38,7 +38,7 @@ The dissertation reviews five categories of computer assisted instruction — tu
 
 ### Claims
 
-- [Structured CAI with spaced practice and spaced review produced better recall and retention than unstructured CAI](../claims/structured-cai-spacing-improves-recall-and-retention.md) [+W]
+- [Undergraduates given a computer lesson with spaced practice and spaced review scored higher at once and a week later than those given the same content without them](../claims/structured-cai-spacing-improves-recall-and-retention.md) [+W]
 - [Test scores did not fall significantly over one week after computer-assisted instruction with spaced practice and review, but did after the same kind of program without spacing](../claims/structured-cai-maintains-memory-recall-to-retention.md) [+W]
 
 ## Related Patterns

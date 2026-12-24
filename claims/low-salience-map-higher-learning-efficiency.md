@@ -48,5 +48,5 @@ An ANOVA on instructional efficiency (van Gog & Paas formula) in the N = 122 exp
 - [Manipulating concept map structure salience and node count produced no significant learning performance differences](concept-map-design-no-learning-performance-effect.md) — related
 - [Concept maps with low salience of map structure increase learners' perceived disorientation compared with high-salience maps](low-salience-concept-map-structure-increases-disorientation.md) — related
 - [Concept map structure salience and node count showed no significant effects on perceived intrinsic or extraneous cognitive load](concept-map-design-no-cognitive-load-effect.md) — related
-- [Placing heavier cognitive demands on learners can be counterproductive in mapping tasks](heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) — related
+- [The authors report that an earlier study suggests heavier cognitive demands in concept-mapping tasks can be counterproductive](heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) — related
 - [Serial mediation: map-structure salience affects disorientation, which affects extraneous load and learning performance; the chain is only partially confirmed](salience-disorientation-ecl-serial-mediation.md) — related

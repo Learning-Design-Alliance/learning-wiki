@@ -66,7 +66,7 @@ Analysis of transcript lines 14-36 reports a "cyclic interaction" between the pa
 ## Related Claims
 - [Metacognitive interactions between paired students help them efficiently rule out troubleshooting approaches that would not be productive](metacognition-rules-out-unproductive-troubleshooting-approaches.md) — related
 - [Collaborative negotiation about whether and when to move between modeling phases lies beyond the scope of the EMF](phase-navigation-negotiation-beyond-emf.md) — related
-- [Students engage in model-based reasoning throughout the troubleshooting process, with EMF phases interacting within a troubleshooting cycle](students-model-based-reasoning-throughout-troubleshooting.md) — related
+- [In an analysed excerpt, one pair of physics students used model-based reasoning throughout troubleshooting, moving between model construction, prediction, comparison and proposal](students-model-based-reasoning-throughout-troubleshooting.md) — related
 - [All eight student pairs repairing a faulty circuit used model-based reasoning, whether in isolating the faulty stage, evaluating the repair, or both](model-based-reasoning-during-troubleshooting.md) — related
 - [Reciprocated metacognitive dialogue (clusters) arose when students were collectively strategizing about measurements or reaching a shared understanding of circuit behavior](clusters-arise-collective-strategizing-shared-understanding.md) — related
 - [Pairs of students engage in socially mediated metacognition while collaboratively troubleshooting a malfunctioning electric circuit](pairs-engage-smm-collaborative-circuit-troubleshooting.md) — related

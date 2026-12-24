@@ -97,7 +97,7 @@ A review synthesising the classroom-environment literature into two channels. **
 | [Cheryan et al. 2014](https://doi.org/10.1177/2372732214548677) | q2 · review · r? | i? | this claim |
 | [Imms and Byers 2016](https://doi.org/10.1007/s10984-016-9210-0) | q2 · causal · r? | i2 · medium-to-very-large positive effects for two classes, small negative effects for a third (d range -0.46 to +1.98) | [Learning Space Redesign Alone Insufficient](learning-space-redesign-alone-insufficient.md) (qualifies) |
 | Digital Promise and the Institute for Applied Neuroscience 2019 | q2 · review · r2 | i? | [Physical environment elements — sunlight, nature views, temperature, and lighting — affect](physical-environment-affects-learning.md) (supports) |
-| Perez 2024 | q2 · review · r1 | i? | [Natural lighting and green window views benefit mood, sleep, cognition, and test performan](daylight-green-views-benefit-students.md) (supports) |
+| Perez 2024 | q2 · review · r1 | i? | [Research reviewed in a WestEd brief links natural light to better mood, concentration and sleep, and window views of green space to better test performance and faster recovery from stress](daylight-green-views-benefit-students.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -124,7 +124,7 @@ A review synthesising the classroom-environment literature into two channels. **
 - [Classroom student characteristics affect teacher observation results for some instruments, more often in English language arts than in math classes](student-characteristics-affect-observation-results-more-in-ela-than-math.md) — related
 - [Belongingness is among the factors that most strongly and reliably affect learners' academic motivation and achievement](belongingness-strongly-affects-motivation-achievement.md) — related
 - [Physical environment elements — sunlight, nature views, temperature, and lighting — affect learning](physical-environment-affects-learning.md) — a narrower finding that bears on this claim
-- [Natural lighting and green window views benefit mood, sleep, cognition, and test performance](daylight-green-views-benefit-students.md) — related
+- [Research reviewed in a WestEd brief links natural light to better mood, concentration and sleep, and window views of green space to better test performance and faster recovery from stress](daylight-green-views-benefit-students.md) — related
 - [Poor indoor air quality harms student health and can hinder academic success directly or indirectly](poor-iaq-harms-student-health-and-learning.md) — related
 - [Cluttered classroom walls distract children and reduce learning, while intermediate-stimulation orderly classrooms support it](orderly-classroom-environments-support-learning.md) — a narrower finding that bears on this claim
 - [In a same-teacher study of different math classes, student characteristics contributed 7–13% of variance in instructional quality across individual lessons](student-characteristics-7-13-percent-variance-instructional-quality.md) — related

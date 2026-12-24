@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1088/1361-6404/ad336c"
     title: "Ghimire, A. and Singh, C. (2024). How often does unguided peer interaction lead to correct response consensus? An example from Conceptual Survey of Electricity and Magnetism. [doi:10.1088/1361-6404/ad336c](https://doi.org/10.1088/1361-6404/ad336c)"
     author: Ghimire, A. and Singh, C.
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After unguided peer discussion, graduate students' average CSEM score rose from (77 ± 3)% individually to (91 ± 2)% in groups, and items below 85% individual accuracy fell from 19 to 6. [→ Ghimire 2024](#ghimire-2024)
+`q1 i?` After unguided peer discussion, graduate students' average CSEM score rose from (77 ± 3)% individually to (91 ± 2)% in groups, and items below 85% individual accuracy fell from 19 to 6. [→ Ghimire 2024](#ghimire-2024)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Ghimire, A. and Singh, C. (2024). How often does unguided peer interaction lead to correct response consensus? An example from Conceptual Survey of Electricity and Magnetism. [doi:10.1088/1361-6404/ad336c](https://doi.org/10.1088/1361-6404/ad336c)
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 In-class study in a graduate TA professional development course: 42 first-year graduate students answered the CSEM individually for 50 minutes, then 20 self-chosen groups (two groups of three) retook it without instructor guidance or feedback. The article reports "the average individual score was (77  ± 3)%" versus (91 ± 2)% in groups; no overall effect size is printed.
 

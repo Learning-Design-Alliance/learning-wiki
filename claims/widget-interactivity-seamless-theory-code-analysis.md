@@ -45,5 +45,5 @@ Authors' interpretive conclusion from their demonstration notebook (Fig. 4), not
 
 
 ## Related Claims
-- [Ancillary boilerplate code in notebooks dilutes students' focus and repetitive rerun actions hinder learning in computational experiments](boilerplate-code-dilutes-student-focus.md) — related
+- [Developers of a notebook widget library argue that boilerplate code dilutes students' focus and that repeated rerun steps hinder learning in computational experiments](boilerplate-code-dilutes-student-focus.md) — related
 - [Qiskit-based exercises agree with theoretical predictions and support introducing quantum computing to undergraduates](qiskit-agrees-with-theory-classroom-effectiveness.md) — related

@@ -105,7 +105,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Live and video lectures produce statistically indistinguishable exam performance across the complete clinical medical-exam content](../claims/video-live-lectures-equal-exam-performance.md) [~M]
 - [Live lectures and videos produced similar knowledge test scores in dental ergonomics, with no statistically significant difference between formats](../claims/live-lectures-videos-similar-ergonomics-outcomes.md) [~M]
 - [In a within-subject study, Tutorly improved post-test performance from 61.9% to 76.6% for learners studying exploratory data analysis from a streamcast](../claims/tutorly-within-subject-post-test-gain.md) [+M]
-- [Time-on-task rose from 31.8 minutes under traditional video to 54.5 minutes with the AI tutor (71.1%), measured sequentially within the same group](../claims/ai-tutor-increased-engagement-duration-71-percent.md) [+M]
+- [Learners spent 54.5 minutes on a video lecture with an AI tutor, against 31.8 minutes on the plain video they had all watched first](../claims/ai-tutor-increased-engagement-duration-71-percent.md) [+M]
 - [Approximately 93% of surveyed students reported that LPQs helped them better understand the lecture](../claims/lpq-aided-lecture-comprehension.md) [+M]
 - [Students identify mirrored advantages and disadvantages of instructor-only and instructor–tutee videos](../claims/video-type-advantages-disadvantages-mirror.md) [~M]
 - [Screen-recording video modeling examples were ineffective for training self-regulated learning skills, and redesigning them so the model writes out each step made them more effective](../claims/modeling-example-design-affects-training-success.md) [~M]

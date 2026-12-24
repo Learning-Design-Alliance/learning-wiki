@@ -54,7 +54,7 @@ Meléndez conducted an embedded, interventionist ethnography of Chicago's Ward 4
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Meléndez 2021](https://doi.org/10.1080/10508406.2020.1807349) | q2 · qualitative · r2 | i? | this claim |
-| Duchesneau 2023 | q2 · qualitative · r3 | i? | [District leaders filtered student and community voices through their own perspectives, so ](leaders-filter-community-voices-security-retained.md) (supports) |
+| Duchesneau 2023 | q2 · qualitative · r3 | i? | [In two districts that kept school security personnel despite calls to end policing in schools, part of the reason was that leaders filtered student and community voices through their own beliefs](leaders-filter-community-voices-security-retained.md) (supports) |
 | Ojetunde 2024 | q1 · qualitative · r2 | i? | [Youth advisors report students are inadequately involved in school decision-making and wan](youth-advisors-report-inadequate-involvement-in-decisions.md) (supports) |
 | [Babineau 2025](https://doi.org/10.51388/20.500.12265/254) | q2 · qualitative · r2 | i? | [Committee members hold that driving systems-level change requires actively and directly en](active-community-engagement-over-passive-feedback.md) (supports) |
 <!-- synthesis:end -->
@@ -65,7 +65,7 @@ As a single embedded case with the researcher acting as co-designer of the inter
 ## Related Claims
 
 - [An innovation foreign to the rest of its system may be rejected; lasting change needs a coordinated bundle of innovations.](isolated-innovations-are-rejected-by-the-system-they-enter.md) — the general claim this finding bears on, with the studies behind it
-- [A standing committee structure sustains middle school change despite personnel turnover](committee-structure-sustains-change-despite-turnover.md) — related
+- [Wiles and Bondi argue that a standing committee structure can sustain middle school change despite personnel turnover](committee-structure-sustains-change-despite-turnover.md) — related
 - [Early-exit transitional bilingual programs that provide minimal early-grade English literacy and then transition students to all-English classrooms with no support are inappropriate](early-exit-transitional-transition-unsupported-inappropriate.md) — related
 - [Committee members hold that driving systems-level change requires actively and directly engaging local communities rather than passively asking for feedback](active-community-engagement-over-passive-feedback.md) — related
 - [Content taught only in a foreign language produced lower learning outcomes than native-language or bilingual instruction in two studies, which a preprint extends by argument to English-only AI tutors](double-burden-language-of-ai-instruction.md) — related

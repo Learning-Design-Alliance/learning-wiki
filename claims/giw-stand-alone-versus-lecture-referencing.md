@@ -46,4 +46,4 @@ Think-aloud interview analysis of two selected engineering GIWs (one conceptual,
 
 ## Related Claims
 - [In the biology course ARS questions were intended mainly to check in and elicit immediate recall, while the engineering course used ARS questions to prompt conceptual and quantitative reasoning on new scenarios](ars-check-in-versus-conceptual-reasoning-across-courses.md) — related
-- [Despite different implementations, both courses' ARS and GIW tools were intended to engage students in conceptual reasoning and quantitative reasoning around key disciplinary topics](shared-sense-making-targets-across-tools.md) — related
+- [Despite using ARS and guided inquiry worksheets differently, both courses' weekly active learning activities, taken as a whole, were intended to engage students in conceptual and quantitative reasoning](shared-sense-making-targets-across-tools.md) — related

@@ -46,4 +46,4 @@ Theoretical argument in the comparison section, not a tested result. The article
 
 
 ## Related Claims
-- [The proposed method identifies unfair items with positive item-total correlations that the traditional method misses, supported by expert judgments](method-finds-unfair-items-positive-correlation.md) — related
+- [On one 40-item test, a regression-based method flagged three unfair items, supported by expert judgment, that a negative item-total correlation rule would have missed](method-finds-unfair-items-positive-correlation.md) — related

@@ -46,7 +46,7 @@ Narrative synthesis of 17 satisfaction studies, mostly item-by-item survey compa
 
 ## Related Claims
 - [Virtual patient design variants rarely differed in knowledge outcomes (1 of 8 studies), while 3 of 4 studies found a design difference in skills outcomes](vp-design-variants-mostly-null.md) — related
-- [Expert evaluation found the virtual patient realistic and immediate ACT feedback increased therapists' awareness of intervention choices](expert-evaluation-realism-and-feedback-awareness.md) — related
+- [Two psychologists rated an AI virtual patient as realistic and said its immediate ACT feedback made them more aware of their intervention choices](expert-evaluation-realism-and-feedback-awareness.md) — related
 - [Learner self-reported improvement after AI-generated virtual patient training is sometimes discordant with observed or cohort-comparison performance](ai-virtual-patient-self-report-performance-discordance.md) — related
 - [Evidence comparing virtual patient design variants is too sparse to give clear recommendations, with only isolated significant design effects](vp-design-variants-insufficient-evidence.md) — related
 - [Students valued VSP convenience but rated realism and feedback value below human standardized patients](vsp-student-feedback-convenience-high-realism-low.md) — a narrower finding that bears on this claim

@@ -39,7 +39,7 @@ This allocation strategy balances groups on initial performance before the inter
 ## Claims
 
 - [Chatbot and search engine classes showed no significant baseline differences in science learning ability and knowledge before the intervention](../claims/class-level-baseline-equivalence-chatbot-vs-search-engine.md) [+W]
-- [Baseline equivalence held between conditions, but both groups scored far below the grade 8 proficiency cut score](../claims/assistments-baseline-equivalence-proficiency-gap.md) [+W]
+- [Schools assigned to use ASSISTments in grade 7 scored slightly higher in grade 8 math (g = 0.10), but their average stayed 8 points below the proficiency cut score](../claims/assistments-baseline-equivalence-proficiency-gap.md) [+W]
 - [Experimental and control groups of pre-school children did not differ in pattern recognition skills at pre-test](../claims/preschool-pattern-groups-equivalent-at-pretest.md) [+W]
 - [Baseline EMQ scores did not differ between GGR and SNAPPS groups, ensuring equivalent starting clinical reasoning skills](../claims/ggr-snapps-equivalent-baseline.md) [+W]
 - [The experimental and control groups were not equivalent at pre-test, with more positive results in the experimental group](../claims/pre-test-nonequivalence-robotics-groups.md) [-W]

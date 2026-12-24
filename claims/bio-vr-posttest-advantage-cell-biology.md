@@ -48,7 +48,7 @@ Quasi-experimental nonequivalent control group comparison of two intact grade 10
 ## Related Claims
 - [Pre-session MCQ knowledge scores did not differ significantly between the VR and conventional groups](vr360-pre-mcqs-no-difference.md) — related
 - [Fourth-year medical students taught with 360° VR videos scored significantly higher on post-session MCQs than students taught by interactive lecture](vr360-post-mcqs-higher-than-lecture.md) — related
-- [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
+- [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored higher on the post-test than peers taught by traditional lecture, but the reported significance does not match the printed scores](simulation-method-higher-posttest-human-body-unit.md) — related
 - [Seventh-grade students taught science with an educational modules strategy significantly outperform conventionally taught students on the direct (immediate) achievement test](modules-strategy-superior-direct-achievement-science.md) — related
 - [Ninth-standard students taught the circulatory and skeletal systems through virtual reality scored significantly higher on the post-test than control-group peers](vr-biology-posttest-beats-control-ninth-standard.md) — related
 - [Students taught by teachers who participated in the online video-based professional development program scored significantly higher on the biology posttest than control students (d = 0.26)](pd-program-higher-biology-posttest.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Performance improvements from generative AI assistance diminished once the assistance was removed
-description: Performance improvements from generative AI assistance diminished once the assistance was removed
+title: "In one study of undergraduate peer feedback, performance gains from generative AI assistance diminished once the assistance was removed"
+description: "In one study of undergraduate peer feedback, performance gains from generative AI assistance diminished once the assistance was removed"
 id: genai-performance-gains-diminish-without-assistance
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Performance improvements from generative AI assistance diminished once the assistance was removed
+# In one study of undergraduate peer feedback, performance gains from generative AI assistance diminished once the assistance was removed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`

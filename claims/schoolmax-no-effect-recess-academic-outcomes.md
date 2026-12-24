@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The prior RCT found no treatment effects on recess social interactions or academic skills
-description: The prior RCT found no treatment effects on recess social interactions or academic skills
+title: "In a cluster randomised trial of schoolMAX for children with autism, no differences from usual services were found on recess social interactions or academic skills"
+description: "In a cluster randomised trial of schoolMAX for children with autism, no differences from usual services were found on recess social interactions or academic skills"
 id: schoolmax-no-effect-recess-academic-outcomes
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The prior RCT found no treatment effects on recess social interactions or academic skills
+# In a cluster randomised trial of schoolMAX for children with autism, no differences from usual services were found on recess social interactions or academic skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` No differences were found between schoolMAX and SAU on recess social interactions or academic skills. [→ Lopata 2020](#lopata-2020)
+`q3 i?` No differences were found between schoolMAX and services as usual (SAU) on recess social interactions or academic skills. [→ Lopata 2020](#lopata-2020)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Lopata, C., Donnelly, J. P., Thomeer, M. L., Rodgers, J. D., Lodi-Smith, J., Boo
 
 `q3 · i?` · `causal · r2`
 
-Null results from the prior cluster RCT of schoolMAX versus SAU reported in the introduction's summary of the linear mixed effects model analyses; no effect sizes are printed for these outcomes, so equivalence was not established.
+Null results from an earlier cluster RCT of schoolMAX versus SAU (103 children with autism spectrum disorder without intellectual disability, 35 schools), reported in the introduction's summary of the linear mixed effects model analyses; no effect sizes are printed for these outcomes, so equivalence was not established.
 
 > "No differences were found on recess social interactions or academic skills."
 

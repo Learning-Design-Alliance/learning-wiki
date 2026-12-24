@@ -38,7 +38,7 @@ The article proffers two linked recommendations: teachers should effectively emp
 
 ## Claims
 
-- [Discussion method produced higher chemistry achievement than lecture method in a quasi-experiment with SSII students](../claims/discussion-method-beats-lecture-chemistry-achievement.md) [+W]
+- [Senior secondary students taught organic chemistry naming by discussion gained more on an achievement test than students in lecture classes](../claims/discussion-method-beats-lecture-chemistry-achievement.md) [+W]
 
 ## Related Strategies
 - 

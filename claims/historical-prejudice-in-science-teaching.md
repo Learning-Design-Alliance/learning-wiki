@@ -47,4 +47,4 @@ Historical-narrative argument in Section 2: examples include Lord Kelvin and Mac
 ## Related Claims
 - [Siegel argues that critical science education should teach philosophy of science and have students compare rival theories](critical-science-education-philosophy-of-science.md) — a broader claim this one bears on
 - [Conference participants concluded that central to science is argumentation, criticism, and analysis, and students need to understand this](central-to-science-argumentation-criticism-analysis.md) — related
-- [Students who learn about scientists who got wrong answers come to see scientific answers as elusive rather than found in the back of a book](wrong-answer-scientists-teach-answers-are-elusive.md) — related
+- [A physics teacher argues that teaching about scientists who got wrong answers can show students that scientific answers are elusive rather than found in the back of a book](wrong-answer-scientists-teach-answers-are-elusive.md) — related

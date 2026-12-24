@@ -115,7 +115,7 @@ An immediate change in a rating, a delayed change in attitude, more accurate inf
 - [Role play in CST is reported to increase empathy and provide safe practice, but students note artificiality and poor acting authenticity](../claims/role-play-benefits-and-artificiality-cst.md) [+W]
 - [Caregivers' questionnaire ratings of empathy and confidence in caring were higher after the Through the D'mentia Lens virtual reality simulation and e-learning course, in one group with no comparison](../claims/tdl-virtual-reality-improved-empathy-confidence.md) [+W]
 - [Among well-described quantitative NM programme evaluations, statistically significant impacts were reported for increased empathy (three programmes) and increased perspective-taking/reflection (one programme)](../claims/nm-significant-gains-empathy-perspective-taking.md) [+W]
-- [Simulated disability sport activities (wheelchair basketball, wheelchair rugby, boccia) were perceived by the authors as the most important activities leading to positive attitude change](../claims/simulated-disability-sports-most-important-activity.md) [+W]
+- [The authors of a disability awareness camp study suggest that simulated disability sports (wheelchair basketball, wheelchair rugby, boccia) were perhaps the activity that did most for attitudes, but did not test activities separately](../claims/simulated-disability-sports-most-important-activity.md) [+W]
 - [A family-member AI teaching agent prompted to be more empathic scored high on role-play quality but lowest of eight agents on knowledge coverage](../claims/a8-empathy-revision-lowest-knowledge-coverage.md) [-W]
 
 ## Related Principles

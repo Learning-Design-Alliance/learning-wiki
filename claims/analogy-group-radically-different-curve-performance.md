@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The analogy group's distribution of correct answers differed radically from the traditional group's, suggesting student-centered methodologies may favor academic performance in Higher Education."
-description: "The analogy group's distribution of correct answers differed radically from the traditional group's, suggesting student-centered methodologies may favor academic performance in Higher Education."
+title: "Medical students taught wound healing with analogies in small groups did not score significantly differently from students taught in the traditional way"
+description: "Medical students taught wound healing with analogies in small groups did not score significantly differently from students taught in the traditional way"
 id: analogy-group-radically-different-curve-performance
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# The analogy group's distribution of correct answers differed radically from the traditional group's, suggesting student-centered methodologies may favor academic performance in Higher Education.
+# Medical students taught wound healing with analogies in small groups did not score significantly differently from students taught in the traditional way
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The curve obtained with the experimental method is radically different to the one obtained with the traditional method, with more positive results in the experimental group. [→ Corona and Vindel 2012](#corona-and-vindel-2012)
+`q2 i?` Exam scores did not differ significantly between the analogy group and the traditional group (t(64) = -.56, p > .05); the authors still read the shape of the score distribution as more positive in the analogy group. [→ Corona and Vindel 2012](#corona-and-vindel-2012)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ José Luis Jiménez Corona, Isabel Mª Ferrándiz Vindel. (2012). The Use Of Ana
 
 `q2 · i?` · `causal · r1`
 
-Pedagogical re-analysis of each answer in the same cross-sectional study, conducted after the non-significant statistical analysis. The authors interpret the different distributions as suggesting student-centered methodologies can favor academic performance in Higher Education.
+Two groups of second-year medical students (66 in all) were taught a wound healing unit, one traditionally and one with analogies and in groups of six, and then sat the same multiple-choice exam on clinical cases. The difference was not significant, and the authors went on to compare the two score distributions. The authors interpret the different distributions as suggesting student-centered methodologies can favor academic performance in Higher Education.
 
 > "If we analyze the results, we can observe that the curve obtained with the experimental method is radically different to the one obtained with the traditional method. The results are more positive in the experimental group."
 

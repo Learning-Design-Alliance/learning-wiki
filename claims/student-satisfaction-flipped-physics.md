@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students valued the flipped classroom positively (6.2) and the follow-up sessions (6.4) but preferred traditional teaching
-description: Students valued the flipped classroom positively (6.2) and the follow-up sessions (6.4) but preferred traditional teaching
+title: "First-year physics students surveyed after an online flipped unit (n = 11) rated it positively and valued rewatching the videos, but missed immediate answers to their questions and preferred more traditional teaching"
+description: "First-year physics students surveyed after an online flipped unit (n = 11) rated it positively and valued rewatching the videos, but missed immediate answers to their questions and preferred more traditional teaching"
 id: student-satisfaction-flipped-physics
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.26754/cinaic.2021.0098"
     title: "Ruiz-Galende, P., Montoya, M., Pablo-Lerchundi, I., Almendros, P., Revuelta, F. (2021). El aula invertida para la docencia de Física. VI Congreso Internacional sobre Aprendizaje, Innovación y Cooperación (CINAIC 2021). [doi:10.26754/cinaic.2021.0098](https://doi.org/10.26754/cinaic.2021.0098)"
     author: Ruiz-Galende, P., Montoya, M., Pablo-Lerchundi, I., Almendros, P., Revuelta, F.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Students valued the flipped classroom positively (6.2) and the follow-up sessions (6.4) but preferred traditional teaching
+# First-year physics students surveyed after an online flipped unit (n = 11) rated it positively and valued rewatching the videos, but missed immediate answers to their questions and preferred more traditional teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students rated the flipped classroom positively (mean 6.2) and the post-video sessions (mean 6.4), yet their responses indicated a preference for more traditional teaching; 73% watched videos more than once. [→ Ruiz-Galende 2021](#ruiz-galende-2021)
+`q1 i?` The 11 students surveyed rated the flipped classroom positively (mean 6.2) and the post-video sessions (mean 6.4), yet their responses indicated a preference for more traditional teaching; 73% watched videos more than once. [→ Ruiz-Galende 2021](#ruiz-galende-2021)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Ruiz-Galende, P., Montoya, M., Pablo-Lerchundi, I., Almendros, P., Revuelta, F. (2021). El aula invertida para la docencia de Física. VI Congreso Internacional sobre Aprendizaje, Innovación y Cooperación (CINAIC 2021). [doi:10.26754/cinaic.2021.0098](https://doi.org/10.26754/cinaic.2021.0098)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 15-item satisfaction survey of the 2020/21 cohort (11 respondents reported); students missed immediate doubt resolution but valued rewatching videos — "valoran positivamente poder ver los vídeos más de una vez".
 

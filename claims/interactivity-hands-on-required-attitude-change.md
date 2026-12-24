@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Multimedia materials alone are insufficient: attitude changes required interactivity and hands-on use"
-description: "Multimedia materials alone are insufficient: attitude changes required interactivity and hands-on use"
+title: "Students' attitudes to physics improved in a class using interactive simulations hands-on, but not in a class taught with less interactive multimedia presentations"
+description: "Students' attitudes to physics improved in a class using interactive simulations hands-on, but not in a class taught with less interactive multimedia presentations"
 id: interactivity-hands-on-required-attitude-change
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Multimedia materials alone are insufficient: attitude changes required interactivity and hands-on use
+# Students' attitudes to physics improved in a class using interactive simulations hands-on, but not in a class taught with less interactive multimedia presentations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The group using lower-interactivity CD presentations (ESB) showed no significant attitude change, indicating that presenting multimedia demonstrations without hands-on student work is not enough. [→ Záhorec 2010](#zahorec-2010)
+`q2 i?` The group using lower-interactivity CD presentations (ESB) showed no significant attitude change, while the group using interactive simulations did; the authors conclude that presenting multimedia demonstrations without hands-on student work is not enough. [→ Záhorec 2010](#zahorec-2010)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Záhorec, J., Hašková, A., & Munk, M. (2010). Impact of Electronic Teaching Ma
 
 `q2 · i?` · `causal · r1`
 
-Comparison of the two multimedia groups: ESB used a CD material with "a lower level of interactivity and with a lower possibility of hands-on activities", while ESA used flash animations and interactive simulations with hands-on access at school or home.
+Comparison of the two multimedia groups: ESB used a CD material with "a lower level of interactivity and with a lower possibility of hands-on activities", while ESA used flash animations and interactive simulations with hands-on access at school or home. The groups were intact classes, not randomly assigned, and differed in curriculum (ESA extended informatics, ESB extended foreign languages), so the difference cannot be put down to interactivity alone.
 
 > "this was the case of the experimental group ESB and multimedia teaching material Physics Teaching Supporting Teaching Presentation used in it. To elicite the changes, the students must also have the possibility to work with these materials, to have hands-on experience"
 

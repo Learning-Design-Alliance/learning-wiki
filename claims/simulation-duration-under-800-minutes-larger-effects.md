@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulations shorter than 800 minutes show larger effects than simulations of 800 minutes or more
-description: Simulations shorter than 800 minutes show larger effects than simulations of 800 minutes or more
+title: "Disability simulations shorter than 800 minutes had a larger average effect on elementary students than longer ones, though the confidence intervals overlap"
+description: "Disability simulations shorter than 800 minutes had a larger average effect on elementary students than longer ones, though the confidence intervals overlap"
 id: simulation-duration-under-800-minutes-larger-effects
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Simulations shorter than 800 minutes show larger effects than simulations of 800 minutes or more
+# Disability simulations shorter than 800 minutes had a larger average effect on elementary students than longer ones, though the confidence intervals overlap
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q3`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The weighted effect size for simulations under 800 minutes (.86) exceeds that for 800 minutes or more (.67), though the median for the longer group falls below .50. [→ Mookyung Jeon 2018](#mookyung-jeon-2018)
+`q3 i?` The weighted effect size for simulations under 800 minutes (.86) exceeds that for 800 minutes or more (.67), with overlapping 95% confidence intervals (.48 to 1.23 and .36 to .98). [→ Mookyung Jeon 2018](#mookyung-jeon-2018)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Mookyung Jeon. (2018). Meta-Analysis of Disability Simulation Research for Eleme
 
 `q3 · i?` · `quant-synthesis · r1`
 
-Moderator analysis by duration in the meta-analysis (Table 2): less than 800 minutes weighted ES .86; 800 minutes and more weighted ES .67 with median below .50. Reported durations ranged from 480 to 1200 minutes. The article calls the cause of this observation unclear.
+Moderator analysis by duration in the meta-analysis (Table 2): less than 800 minutes weighted ES .86; 800 minutes and more weighted ES .67 with median below .50. Reported durations ranged from 480 to 1200 minutes. The 95% confidence intervals overlap (.48 to 1.23 and .36 to .98) and no test of the difference is reported. The effects are on perception, attitude and behaviour toward people with disabilities, from eight Korean studies, many of them single-group. The article calls the cause of this observation unclear and says confounding variables may explain it.
 
 > "The median and weighted effect size for less than 800 minutes exceed .80. The weighted effect size for 800 min and more exceed .50 whereas the median effect size is less than .50."
 

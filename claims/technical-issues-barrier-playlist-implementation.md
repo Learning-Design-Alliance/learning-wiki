@@ -78,7 +78,7 @@ Observations and interviews at the two after-school sites that used the playlist
 - [Insufficient technical support, infrastructure, and resources negatively impacted uptake and learning outcomes of educational technologies in PBL](insufficient-support-infrastructure-negative-uptake.md) — a broader claim this one bears on
 - [Legal and technical issues are described as the main challenges of developing and using virtual patients](vp-challenges-legal-technical.md) — related
 - [Perceived barriers to website use include internet connection difficulties, insufficiently interactive material, and preference for paper-based materials](website-use-barriers-connection-interactivity-paper-preference.md) — related
-- [School administration reported practical difficulties with tablet implementation, including teacher workload, battery life, and off-task device use](tablet-implementation-difficulties-administration.md) — related
+- [The principal and assistant principal of one school reported practical difficulties with tablets in first grade, including teacher workload, battery life and off-task use](tablet-implementation-difficulties-administration.md) — related
 - [Iraqi EFL learners reported infrastructure, technology, and social barriers to flipped classroom implementation](fci-implementation-barriers-iraq.md) — a narrower finding that bears on this claim
 - [Students reported technical difficulties with Edmodo more than financial ones, with the small mobile screen and slow internet the top challenges](edmodo-technical-and-financial-challenges.md) — related
 - [Students report technical, typing, time, topic, presentation, and grouping challenges when participating in synchronous online forum discussions](ofd-implementation-challenges.md) — related

@@ -55,7 +55,7 @@ A Dutch cohort of roughly 11,000 students entering secondary school in 1999 was 
 |---|---|---|---|
 | [de Boer et al. 2010](https://doi.org/10.1037/a0017289) | q2 · associational · r2 | i? | this claim |
 | Funds of Knowledge: Learning from Language Minority Households. ERIC Digest 1994 | q1 · qualitative · r2 | i? | [Teachers who took part in funds of knowledge household research are reported to have come ](funds-of-knowledge-research-raises-teacher-expectations.md) (supports) |
-| Helping English Learners Rise to the Challenge of Complex Texts 2014 | q1 · design · r2 | i? | [Field testing the Persuasion across Time and Space unit changed teachers' beliefs about EL](complex-texts-unit-changed-teacher-beliefs.md) (supports) |
+| Helping English Learners Rise to the Challenge of Complex Texts 2014 | q1 · design · r2 | i? | [The developer of the Persuasion across Time and Space unit reports that teachers who field-tested it came to see English language learners as more capable](complex-texts-unit-changed-teacher-beliefs.md) (supports) |
 | Gifted and talented students at risk for underachievement 2008 | q2 · review · r1 | i? | [Teachers underrefer culturally and linguistically diverse students for gifted identificati](teacher-underreferral-diverse-gifted.md) (supports) |
 | [Littenberg-Tobias 2021](https://doi.org/10.1177/23328584211045685) | q2 · associational · r1 | i? | [In Coach Wright, Asset-mindset participants noticed Jeremy's positive behaviors while Defi](coach-wright-topics-track-asset-deficit-mindsets.md) (qualifies) |
 | [Tan et al. 2026](https://doi.org/10.1145/3785022.3785113) | q2 · causal · r2 | i? | [Race prompts elicit culturally stereotyped feedback: Black, Hispanic, and Asian students a](race-prompts-cultural-stereotype-feedback.md) (qualifies); [Prompting a learning disability shifts feedback toward word- and sentence-level remediatio](learning-disability-feedback-lowered-expectations.md) (qualifies) |
@@ -91,7 +91,7 @@ For learning designers, the practical implication is risk management, not exploi
 - [Effective teachers compound their advantage over consecutive years, and low-achieving students are disproportionately assigned to ineffective ones](teacher-effectiveness-compounds-over-consecutive-years.md) — related
 - [Students raised concerns that performance forecasts cannot capture personal circumstances affecting study](forecast-concerns-personal-circumstances.md) — related
 - [About three in five students identified as high-achieving in the first year remained high-achieving in the last year of the study](three-in-five-high-achievers-remain-high-achieving.md) — related
-- [Field testing the Persuasion across Time and Space unit changed teachers' beliefs about ELL students' capabilities](complex-texts-unit-changed-teacher-beliefs.md) — related
+- [The developer of the Persuasion across Time and Space unit reports that teachers who field-tested it came to see English language learners as more capable](complex-texts-unit-changed-teacher-beliefs.md) — related
 - [A high class rank at age 11 has a large robust effect on secondary school achievement at age 14](class-rank-effect-secondary-achievement.md) — related
 - [Prompting a learning disability shifts feedback toward word- and sentence-level remediation, simplified vocabulary, and lowered expectations](learning-disability-feedback-lowered-expectations.md) — related
 - [Teachers underrefer culturally and linguistically diverse students for gifted identification](teacher-underreferral-diverse-gifted.md) — related

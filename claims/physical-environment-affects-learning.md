@@ -49,7 +49,7 @@ The synthesis reports that "views of nature from the classroom" and sunlight boo
 ## Related Claims
 - [Classroom Design Affects Learning Progress](classroom-design-affects-learning-progress.md) — a broader claim this one bears on
 - [Higher temperatures most strongly affect math scores on test days](heat-most-strongly-affects-math-scores.md) — related
-- [Natural lighting and green window views benefit mood, sleep, cognition, and test performance](daylight-green-views-benefit-students.md) — possibly the same claim (merge candidate)
+- [Research reviewed in a WestEd brief links natural light to better mood, concentration and sleep, and window views of green space to better test performance and faster recovery from stress](daylight-green-views-benefit-students.md) — possibly the same claim (merge candidate)
 - [Nature exposure relieves stress in learners, including experimentally demonstrated reductions in heart rate and self-reported stress](nature-exposure-reduces-learner-stress.md) — a narrower finding that bears on this claim
 - [Classroom views of greenery improve children's concentration compared with built views or windowless classrooms](green-classroom-views-boost-concentration.md) — a narrower finding that bears on this claim
 - [The school-built environment, including access to nature and green spaces, positively impacts children, teachers, and the school community](school-built-environment-positive-impact.md) — a broader claim this one bears on

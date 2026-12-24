@@ -45,7 +45,7 @@ Self-reported student feedback from the Discussion section of the preliminary te
 
 
 ## Related Claims
-- [Tutorial use improved graduate students' ability to predict lock-in output signals, from under 40% on the pretest to over 85% on the posttest](lockin-tutorial-predicting-output-gains.md) — related
+- [Physics graduate students' average score on questions asking them to sketch the lock-in output signal rose from under 40% before a simulation-based tutorial to over 85% after it](lockin-tutorial-predicting-output-gains.md) — related
 - [Confidence in understanding and interest in the topic are the highest-endorsed factors influencing active learning participation, followed by teacher factors](contextual-and-teacher-factors-drive-participation.md) — a broader claim this one bears on
 - [Low and medium Knowledge Confidence heighten curiosity, contradicting the predicted inverted U-shaped relationship](low-medium-knowledge-confidence-heighten-curiosity.md) — related
 - [64.41% of students reported heightened curiosity for scientific research after Nobel laureate case studies, and 71.19% reported improved literature-reading skills](nobel-cases-research-motivation-literature-skills.md) — related

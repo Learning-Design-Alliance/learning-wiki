@@ -15,7 +15,7 @@ sources:
     resource: "https://learningpolicyinstitute.org/product/deeper-learning-to-scale"
     title: "Noguera, P. (2017). Taking deeper learning to scale. Palo Alto, CA: Learning Policy Institute. https://learningpolicyinstitute.org/product/deeper-learning-to-scale"
     author: Noguera, P.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2020**: local conditions change quickly
 
 ## Subclaims
-`q2 i?` Observations across 545 classrooms found most teachers relied on passive lecture rather than deeper-learning engagement strategies, and students reported feeling bored even in honors courses. [→ Noguera 2017](#noguera-2017)
+`q1 i?` Observations across 545 classrooms found most teachers relied on passive lecture rather than deeper-learning engagement strategies, and students reported feeling bored even in honors courses. [→ Noguera 2017](#noguera-2017)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Noguera, P. (2017). Taking deeper learning to scale. Palo Alto, CA: Learning Policy Institute. https://learningpolicyinstitute.org/product/deeper-learning-to-scale
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Classroom observations conducted as part of the OUSD equity review, alongside student focus groups. The report states "most teachers throughout the district did not utilize strategies aimed at engaging students in deeper learning" and that students were expected to listen passively to lectures, feeling insufficiently challenged even in honors and AP courses.
 

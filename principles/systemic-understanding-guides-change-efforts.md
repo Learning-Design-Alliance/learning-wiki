@@ -142,7 +142,7 @@ Settings, innovations and outcomes differ across these claims: dissemination of 
 
 Claims bearing on the topic that have been read but are not part of the model above, each with how far it bears on the page.
 
-- [Change is a specialized instance of the general communication model](../claims/change-as-specialized-communication-instance.md) [+W]: the framing behind the Ellsworth framework (Rogers, reported by the digest); background to the model's categories, not evidence about the relationship.
+- [Ellsworth's framework, building on Rogers, treats educational change as communication: a change agent conveys an innovation to an intended adopter through a change environment where resistance can disrupt it](../claims/change-as-specialized-communication-instance.md) [+W]: the framing behind the Ellsworth framework (Rogers, reported by the digest); background to the model's categories, not evidence about the relationship.
 - [School change efforts under the reform are classifiable as either systemic or unfocused](../claims/systemic-versus-unfocused-change-classification.md) [+W]: a classification from a study of Chicago school reform. The claim page gives the classification but no comparison of outcomes between the two types, so it does not test this page's relationship; a claim from that study comparing outcomes would.
 - [Individual user goals, such as avoiding cognitive load, can contradict the objectives of the educational community](../claims/user-goals-contradict-educational-objectives.md) [+W]
 - [Boston Controlled Choice Most Students Get First Or Second Choice](../claims/boston-controlled-choice-most-students-get-first-or-second-choice.md) [+M]

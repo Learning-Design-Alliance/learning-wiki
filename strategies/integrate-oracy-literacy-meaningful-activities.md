@@ -38,7 +38,7 @@ The brief recommends lessons in which students read, write, listen, and speak to
 
 ## Claims
 
-- [In the Reading in Four Voices task, students connected story values to a distance–time graph by engaging in both literacy and oracy](../claims/reading-four-voices-connects-story-and-graph.md) [+W]
+- [The Reading in Four Voices task is designed to have students connect story values to a distance–time graph through both literacy and oracy](../claims/reading-four-voices-connects-story-and-graph.md) [+W]
 
 ## Related Strategies
 

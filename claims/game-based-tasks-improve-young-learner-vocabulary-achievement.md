@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Game-based vocabulary tasks improve young elementary-level EFL learners' vocabulary achievement compared with traditional instruction"
-description: "Game-based vocabulary tasks improve young elementary-level EFL learners' vocabulary achievement compared with traditional instruction"
+title: "Young elementary-level EFL learners who practised new words with games scored higher on a vocabulary post-test than a comparison group taught without games"
+description: "Young elementary-level EFL learners who practised new words with games scored higher on a vocabulary post-test than a comparison group taught without games"
 id: game-based-tasks-improve-young-learner-vocabulary-achievement
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Game-based vocabulary tasks improve young elementary-level EFL learners' vocabulary achievement compared with traditional instruction
+# Young elementary-level EFL learners who practised new words with games scored higher on a vocabulary post-test than a comparison group taught without games
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -38,7 +38,7 @@ Masoumeh Mehregan. (2014). Game-Based Tasks for Foreign Language Instruction: Pe
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experiment with 40 Iranian young learners (20 per group) homogenized at elementary level via the KET reading section; independent samples T-test on post-test scores after 20 treatment sessions. The article reports a statistically significant group difference with "t (38) = -5.52, p < 0.05"; no effect size is printed.
+Quasi-experiment with 40 Iranian young learners (20 per group) homogenized at elementary level via the KET reading section; independent samples T-test on post-test scores after 20 treatment sessions. The article reports a statistically significant group difference with "t (38) = -5.52, p < 0.05"; no effect size is printed. Means were 8.60 for the game group and 4.95 for the comparison group. The games filled the last 20 minutes of each session, and the article does not say how learners were assigned to groups.
 
 > "The results of independent samples T-test show statistically significant differences (t (38) = -5.52, p < 0.05) between the experimental and comparison groups in the post-test."
 

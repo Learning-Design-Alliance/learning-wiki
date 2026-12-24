@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The standalone intervention significantly improved grade 2 FRA Sentence Comprehension only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)
-description: The standalone intervention significantly improved grade 2 FRA Sentence Comprehension only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)
+title: "The standalone early literacy intervention raised grade 2 FRA Sentence Comprehension more than the embedded intervention only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)"
+description: "The standalone early literacy intervention raised grade 2 FRA Sentence Comprehension more than the embedded intervention only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)"
 id: grade2-sentence-comprehension-low-vocabulary-cohort1
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# The standalone intervention significantly improved grade 2 FRA Sentence Comprehension only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)
+# The standalone early literacy intervention raised grade 2 FRA Sentence Comprehension more than the embedded intervention only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3` · `i1` small
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Among grade 2 cohort 1 students with an FRA Vocabulary Pairs baseline one standard deviation below the mean, the standalone intervention produced a 38-point higher FRA Sentence Comprehension outcome, equivalent to 0.38 standard deviation and 15 percentile rank points. [→ Foorman 2017](#foorman-2017)
+`q3 i1` Among grade 2 cohort 1 students with an FRA Vocabulary Pairs baseline one standard deviation below the mean, the standalone intervention produced a 38-point higher FRA Sentence Comprehension outcome than the embedded intervention, equivalent to 0.38 standard deviation and 15 percentile rank points. [→ Foorman 2017](#foorman-2017)
 
 ## Evidence
 

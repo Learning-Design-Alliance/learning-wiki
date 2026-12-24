@@ -39,7 +39,7 @@ The article recommends using the model's results to interpret illumination effec
 
 ## Claims
 
-- [Bidimensional textbook schemes of the lunar phases hinder understanding of the three-dimensional phenomenon and blur the distinction between phases and eclipses](../claims/bidimensional-schemes-hinder-phase-learning.md) [+W]
+- [Astronomy educators argue that flat textbook diagrams of the lunar phases make the three-dimensional phenomenon harder to understand and obscure the difference between phases and eclipses](../claims/bidimensional-schemes-hinder-phase-learning.md) [+W]
 
 ## Related Strategies
 

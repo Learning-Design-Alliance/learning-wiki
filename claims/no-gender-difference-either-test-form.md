@@ -73,7 +73,7 @@ Main-effect t-tests of gender on pretest and posttest scores; both non-significa
 - [Prior research attributes growing male superiority in word problem solving to age, with onset debated between sixth grade and high school](gender-gap-word-problems-increases-with-age.md) — reports the opposite
 - [Student interviews indicate the formatted plan demanded more work and time, with mixed perceptions of step helpfulness](interview-perceptions-problem-solving-plan-steps.md) — related
 - [In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second](time-by-group-interaction-problem-solving-plan.md) — related
-- [Sixth graders scored significantly higher on posttests that included the seven-step problem-solving plan than on unformatted posttests](formatted-problem-solving-plan-posttest-advantage.md) — related
+- [Sixth-grade classes whose word-problem posttest had a seven-step plan printed on each page scored higher than classes given the posttest without it, though a testing effect could not be ruled out](formatted-problem-solving-plan-posttest-advantage.md) — related
 - [Pre-experimental knowledge and education level relate to specific knowledge categories](prior-knowledge-education-relate-knowledge-categories.md) — related
 - [No significant gender differences in CTAT performance within either educational pathway](no-gender-differences-ctat-performance.md) — related
 - [No significant gender differences on anxiety or reading measures at either time point](no-gender-differences-anxiety-reading-measures.md) — related

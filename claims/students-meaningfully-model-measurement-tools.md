@@ -47,7 +47,7 @@ Benjamin M. Zwickl, Dehui Hu, Noah Finkelstein, and H. J. Lewandowski. (2014). M
 
 `q2 · i?` · `qualitative · r2`
 
-Think-aloud laboratory interviews with eight students from an upper-division optics lab course, with three analyzed in detail and coded with the modeling framework. The article reports the making measurements code occupied only about 4 minutes while other modeling activities occurred for comparable lengths of time.
+Think-aloud laboratory interviews with eight students from an upper-division optics lab course, with three analyzed in detail and coded with the modeling framework. For Student A, whose pattern the authors call representative, the making measurements code occupied only about 4 minutes, while other modeling activities occurred for comparable lengths of time.
 
 > "As Fig. 5 shows, each of the students spent a significant fraction of their time using and modeling the measurement tools in this particular upper-division lab activity."
 
@@ -72,8 +72,8 @@ Qualitative transcript excerpts from the think-aloud activity "span four diﬀer
 - [Preliminary observation: in a short lab activity students spent about twice as much time on measurement tools as on the physical system, and students who did not articulate model simplifications struggled to connect to limitations](preliminary-measurement-tool-time-twice-physical-system.md) — related
 - [The framework reliably captures and differentiates students' model-based reasoning in think-aloud lab interviews](framework-captures-and-differentiates-student-reasoning.md) — a broader claim this one bears on
 - [An explicit emphasis on modeling gives labs a natural way to integrate systematic-error analysis through model assumptions, idealizations, and refinement](modeling-integrates-systematic-error-analysis.md) — related
-- [Students engage in model-based reasoning throughout the troubleshooting process, with EMF phases interacting within a troubleshooting cycle](students-model-based-reasoning-throughout-troubleshooting.md) — related
+- [In an analysed excerpt, one pair of physics students used model-based reasoning throughout troubleshooting, moving between model construction, prediction, comparison and proposal](students-model-based-reasoning-throughout-troubleshooting.md) — related
 - [No assessments of students' modeling ability exist for upper-division physics labs](no-upper-division-modeling-assessments.md) — related
-- [Think-aloud interviews validate the framework's focus on measurement system models](think-aloud-validation-measurement-system-models.md) — possibly the same claim (merge candidate)
+- [In think-aloud interviews, eight physics students built, revised and questioned models of their measurement equipment, which the authors take as support for treating measurement systems as a focus of modeling](think-aloud-validation-measurement-system-models.md) — possibly the same claim (merge candidate)
 - [Upper-division students working on an op-amp circuit spent the most time making measurements, making comparisons, and enacting revisions, and much less time proposing causes and constructing models](students-most-time-measurements-comparisons-revisions.md) — related
 - [Student think-aloud interviews were used iteratively to test and refine the simulation, the PDL+CODAP platform, and the lab activities](student-interview-testing-refinement-pdl.md) — related

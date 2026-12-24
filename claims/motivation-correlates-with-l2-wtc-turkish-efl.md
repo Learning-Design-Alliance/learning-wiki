@@ -50,7 +50,7 @@ Correlational analysis of questionnaire data from 106 preparatory students at U�
 ## Related Claims
 - [Adult immigrants' perspectives of learning formats, self-directed learning, and motivation correlate significantly with English skills acquisition and integration](learning-format-perspectives-correlate-immigrant-integration.md) — related
 - [Turkish EFL preparatory students were somewhat willing to communicate in English](turkish-efl-students-somewhat-willing-communicate.md) — related
-- [Second language learners' private speech is associated with L2 development and motivation to learn the language](private-speech-associated-l2-development-motivation.md) — related
+- [University language students who were interested in learning the language reported frequent private speech in it, while those meeting a requirement reported little](private-speech-associated-l2-development-motivation.md) — related
 - [Turkish EFL learners in this sample were generally extrinsically motivated, indicating moderate self-determination](turkish-efl-learners-generally-extrinsically-motivated.md) — related
 - [English pronunciation self-efficacy is strongly and positively associated with willingness to communicate in English among Chinese EFL learners](pronunciation-self-efficacy-associated-with-wtc.md) — related
 - [Introductory French students' overall willingness to communicate did not change significantly over three interpersonal audio discussions, and most reported it unchanged or increased](audio-discussions-no-significant-wtc-change.md) — related

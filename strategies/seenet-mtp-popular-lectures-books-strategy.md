@@ -43,7 +43,7 @@ The Network promoted science to broad publics through attractive public lectures
 ## Claims
 
 - [Enrollment in the specialized 'physicists' class increased across generations, which the authors attribute to attractive curricula and enriched activities](../claims/physicists-class-enrollment-growing.md) [+W]
-- [Multimedia materials alone are insufficient: attitude changes required interactivity and hands-on use](../claims/interactivity-hands-on-required-attitude-change.md) [~W]
+- [Students' attitudes to physics improved in a class using interactive simulations hands-on, but not in a class taught with less interactive multimedia presentations](../claims/interactivity-hands-on-required-attitude-change.md) [~W]
 - [In all ten multimedia conditions, post-test electricity scores were higher than pre-test scores (d = .34 to .86); no untaught comparison group was included](../claims/all-treatments-produced-significant-gains.md) [+W]
 - [Multimedia-assisted physics teaching significantly reduced students' negative attitudes to physics across all five measured aspects](../claims/multimedia-teaching-reduced-negative-physics-attitudes.md) [+W]
 

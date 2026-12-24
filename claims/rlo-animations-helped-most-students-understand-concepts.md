@@ -48,6 +48,6 @@ Descriptive percentage from the student evaluation of the RLOs; the abstract sta
 - [MetaLight's interface is designed to develop understanding of forest plots, statistical models, and funnel plot construction](metalight-interface-design-for-understanding.md) — related
 - [Most students who used online learning objects on meta-analysis after a lecture said they did not need a lecturer's help to understand the content](minority-students-needed-lecturer-support-alongside-rlos.md) — related
 - [Healthcare students' self-reported understanding of five meta-analysis concepts improved significantly after RLO use in both MPH and PGD groups](rlo-use-improves-perceived-meta-analysis-understanding.md) — related
-- [Experiment-group students reported in interviews that caricature animations helped them understand the subjects better](interviews-students-understand-better-with-caricatures.md) — related
+- [Seventh graders whose online science units included caricature animations scored higher on both unit tests than a class using the same environment without them](interviews-students-understand-better-with-caricatures.md) — related
 - [RLO completion rates were low for most RLOs, ranging from 5.6% to 85%, but exceeded 70% for curriculum-integrated RLOs](rlo-completion-rates-low-except-curriculum-integrated.md) — related
 - [In interviews, students taught with animated representations mostly described an infinite sum as a completed whole, while some still saw it as unfinished after a first viewing](dmr-totality-qualitative-mechanism.md) — related

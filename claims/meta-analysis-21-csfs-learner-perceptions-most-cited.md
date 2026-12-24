@@ -42,6 +42,6 @@ Systematic literature review using meta-analysis technique of 19 quantitative m-
 > "A total of 21 factors were discovered in the studies that researchers considered to be important for the success of m-Learning in higher educational institutions."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article is inconsistent: Table 2 prints 15 studies for learner perceptions but lists 14, the text says every study included it, and one of the 19 studies is dated 2005 despite a 2007 cut-off.
 
 ## Related Claims

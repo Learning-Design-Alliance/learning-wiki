@@ -43,7 +43,7 @@ Two equivalent-group quasi-experiment with 20 students per group matched on pre-
 > "It is inferred from the Table 1 that there is a significant difference between control and experimental group students in their gain scores. That is, the experimental group students are better than the control group students in their gain scores."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several printed t values do not follow from the printed means and SDs (gain scores: 3.58 printed, about 4.4 recomputed; application objective: 2.23 printed, about 1.7 recomputed, not significant). The overall gain difference is significant either way.
 
 ## Related Claims
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related

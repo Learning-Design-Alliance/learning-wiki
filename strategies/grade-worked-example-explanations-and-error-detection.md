@@ -38,8 +38,8 @@ Where problem-solving performance counts toward grading or exam admission, the a
 
 ## Claims
 
-- [The four-step worked-example approach was implemented across multiple theoretical physics courses with active student participation and most students solving the final problem](../claims/four-step-worked-examples-feasible-upper-division-physics.md) [+W]
-- [The Lagrangian mechanics four-step example was tested in a 90-minute online seminar with satisfying student performance](../claims/lagrangian-example-90min-seminar-test.md) [+W]
+- [Instructors report using a four-step worked-example approach in several theoretical physics courses, with active participation and most students solving the final problem](../claims/four-step-worked-examples-feasible-upper-division-physics.md) [+W]
+- [A four-step worked-example set on Lagrangian mechanics fits a 90-minute seminar, with the last example as short homework for some students](../claims/lagrangian-example-90min-seminar-test.md) [+W]
 - [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [+M]
 
 ## Related Strategies

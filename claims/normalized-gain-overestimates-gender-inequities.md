@@ -16,7 +16,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1612.09180"
     title: "Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen. (2016). A comparison of normalized gain and Cohen's d for analyzing gains on concept inventories. [doi:10.48550/arXiv.1612.09180](https://doi.org/10.48550/arXiv.1612.09180)"
     author: Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -46,7 +46,7 @@ sources:
 
 ## Subclaims
 
-`q3 i?` g showed a larger effect on males in 33 of 43 courses while d indicated a larger effect on males in 22 of 43 courses, a statistically reliable difference (χ2(1) = 6.10, p = 0.013). [→ Jayson M. Nissen 2016](#jayson-m-nissen-2016)
+`q2 i?` g showed a larger effect on males in 33 of 43 courses while d indicated a larger effect on males in 22 of 43 courses, a statistically reliable difference (χ2(1) = 6.10, p = 0.013). [→ Jayson M. Nissen 2016](#jayson-m-nissen-2016)
 
 `q2 i?` Across 43 courses, g showed a larger effect on males in 33 of 43 courses whereas d showed a larger effect on males in 22 of 43 courses; a chi-square test of independence found the disagreement pattern statistically reliable. [→ Nissen et al. 2018](#nissen-et-al-2018)
 
@@ -58,7 +58,7 @@ sources:
 
 Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen. (2016). A comparison of normalized gain and Cohen's d for analyzing gains on concept inventories. [doi:10.48550/arXiv.1612.09180](https://doi.org/10.48550/arXiv.1612.09180)
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Analysis of gender differences in effect sizes within 43 courses from the LASSO dataset, where male students typically had higher pretest means, found g indicated larger male effects in 33 of 43 courses versus 22 for d. A chi-squared test of independence confirmed the disagreement pattern was statistically reliable, χ2(1) = 6.10, p = 0.013.
 

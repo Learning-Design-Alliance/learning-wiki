@@ -41,7 +41,7 @@ The article presents a progression of example tasks typical for an undergraduate
 
 ## Claims
 
-- [Interactive electrophilic aromatic substitution lets students directly witness the stereoelectronic effect of directing groups through reaction energies](../claims/eas-directing-group-energies-interactive.md) [+W]
+- [An interactive quantum chemistry simulation of electrophilic aromatic substitution is designed to let students see the effect of directing groups through reaction energies](../claims/eas-directing-group-energies-interactive.md) [+W]
 - [The authors expect the immersive interactive learning setting to significantly improve learning outcomes, pending rigorous user studies](../claims/immersive-qc-learning-outcome-expectation.md) [+W]
 
 ## Related Strategies

@@ -45,7 +45,6 @@ Course-project case report: each of the ﬁfteen enrolled students in the Spring
 
 
 ## Related Claims
-- [A four-quadrant FEA-supported experiential module was implemented across three heat transfer topics without formal assessment](elt-fea-module-implemented-three-topics-unassessed.md) — related
 - [A course website of student-written content drew over 10,000 views a year, and some student-built modules were being chosen for reuse on edX](student-modules-online-use-cmooc-reuse.md) — related
 - [The multimedia learning module advantage over the textbook persists on a retention test administered two weeks after the lessons](mlm-retention-advantage-two-weeks.md) — related
 - [Students who completed more DLC reflection modules exhibited a more strategic approach to solving an exam problem on angular momentum](dlc-interaction-strategic-approach.md) — related

@@ -38,8 +38,8 @@ Estrategia del proyecto: comenzar por un diagnóstico situacional de los docente
 
 ## Claims
 
-- [Para el ciclo día-noche el modelo más frecuente coincide con el científico aceptado, aunque algunas alumnas apelaron a un modelo geocéntrico](../claims/ciclo-dia-noche-modelo-cientifico-frecuente.md) [+W]
-- [Causalidad inversa y teoría del alejamiento en las explicaciones de las estaciones del año](../claims/estaciones-causalidad-inversa-teoria-alejamiento.md) [+W]
+- [En una prueba piloto con 16 futuras docentes, el modelo más frecuente para explicar el ciclo día-noche coincidió con el científico, aunque algunas apelaron a un modelo geocéntrico](../claims/ciclo-dia-noche-modelo-cientifico-frecuente.md) [+W]
+- [En una prueba piloto con 16 futuras docentes, muchas explicaron las estaciones del año por el clima (causalidad inversa) y otras por la distancia al Sol](../claims/estaciones-causalidad-inversa-teoria-alejamiento.md) [+W]
 - [En la prueba piloto, ninguna encuestada se animó a explicar los temas lunares y muchas sorprendidas de que la Luna muestre siempre la misma cara](../claims/piloto-16-alumnas-preguntas-luna-sin-respuesta.md) [+W]
 - [Respuestas muy variadas sobre definiciones astronómicas corrientes y terminología cotidiana](../claims/terminologia-cotidiana-respuestas-variadas.md) [+W]
 - [Respuestas unánimes sobre verticalidad sin explicación: el conocimiento de la dirección del campo gravitatorio no resulta una estructura conceptual estable](../claims/verticalidad-respuesta-unanime-sin-explicacion.md) [+W]

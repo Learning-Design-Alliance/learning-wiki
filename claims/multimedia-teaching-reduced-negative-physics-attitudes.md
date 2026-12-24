@@ -46,6 +46,6 @@ Quasi-experimental pedagogical intervention with pre/post questionnaire in a Slo
 
 ## Related Claims
 - [The interactive multimedia group (ESA) differed significantly from both other groups on post-test physics popularity](esa-significant-difference-posttest-popularity.md) — a narrower finding that bears on this claim
-- [Multimedia materials alone are insufficient: attitude changes required interactivity and hands-on use](interactivity-hands-on-required-attitude-change.md) — reports the opposite
+- [Students' attitudes to physics improved in a class using interactive simulations hands-on, but not in a class taught with less interactive multimedia presentations](interactivity-hands-on-required-attitude-change.md) — reports the opposite
 - [Perceived difficulty of physics showed the greatest pre-post shift in the interactive multimedia group](perceived-difficulty-greatest-shift-esa.md) — a narrower finding that bears on this claim
 - [Attitude effects of innovative teaching decrease with student grade level](attitude-effects-decrease-with-grade-level.md) — related

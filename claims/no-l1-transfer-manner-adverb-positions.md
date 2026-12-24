@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learners show no first-language transfer for manner adverbs, judging sentence-final placement acceptable and pre-verbal placement unacceptable despite Chinese word order
-description: Learners show no first-language transfer for manner adverbs, judging sentence-final placement acceptable and pre-verbal placement unacceptable despite Chinese word order
+title: "In four test sentences, ten Chinese college learners of English all accepted manner adverbs at the end and rejected them before the verb or at the start, which the author reads as no first-language transfer"
+description: "In four test sentences, ten Chinese college learners of English all accepted manner adverbs at the end and rejected them before the verb or at the start, which the author reads as no first-language transfer"
 id: no-l1-transfer-manner-adverb-positions
 status: review
 generated:
@@ -15,13 +15,13 @@ sources:
     resource: "https://eric.ed.gov/?id=ED514708"
     title: "ZHANG Zi-hong. (2010). The syntactic positions of adverbs and the Second Language Acquisition. Sino-US English Teaching, 7(9), 48-54. https://eric.ed.gov/?id=ED514708"
     author: ZHANG Zi-hong
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# Learners show no first-language transfer for manner adverbs, judging sentence-final placement acceptable and pre-verbal placement unacceptable despite Chinese word order
+# In four test sentences, ten Chinese college learners of English all accepted manner adverbs at the end and rejected them before the verb or at the start, which the author reads as no first-language transfer
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` For sentences with manner adverbs, all ten learners agreed on acceptability, and the author attributes this pattern to UG-based parameter setting rather than L1 transfer. [→ ZHANG Zi-hong 2010](#zhang-zi-hong-2010)
+`q1 i?` For four test sentences with the manner adverbs "loudly" and "badly", all ten learners agreed on acceptability, and the author attributes this pattern to UG-based parameter setting rather than L1 transfer. [→ ZHANG Zi-hong 2010](#zhang-zi-hong-2010)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 ZHANG Zi-hong. (2010). The syntactic positions of adverbs and the Second Language Acquisition. Sino-US English Teaching, 7(9), 48-54. https://eric.ed.gov/?id=ED514708
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
-In the ten-student judgment study, sentences d and f (manner adverbs sentence-finally) were judged well-formed and e and g unacceptable, with "no disagreement" among participants. The author states there is no influence of first language transfer because in Chinese these adverbs occur directly before verbs.
+In the ten-student judgment study, sentences d and f (manner adverbs sentence-finally) were judged well-formed while e (adverb at the start of the sentence) and g (adverb before the verb) were judged unacceptable, with "no disagreement" among participants. The author states there is no influence of first language transfer because in Chinese these adverbs occur directly before verbs.
 
 > "for sentences d, e, f and g, there is no disagreement. All of them consider d and f are well -formed, while e and g are unacceptable."
 

@@ -45,5 +45,5 @@ Student survey (N = 189) on subject-specific learning difficulties: "Mathematics
 
 
 ## Related Claims
-- [Systemic approach in in-service teacher education promotes holistic thinking but short, fragmented training hinders it (review reports Khisty, 1997)](systemic-approach-in-service-teacher-education.md) — related
+- [Khisty (1997), as reported in a review, suggests that a systemic approach to in-service teacher education promotes holistic thinking, while short, fragmented training hinders it](systemic-approach-in-service-teacher-education.md) — related
 - [OMR difficulty is compounded because its conceptual and mathematical prerequisites are strongly interrelated, making total task solution probability the product of the component probabilities](omr-interrelated-prerequisite-complexity.md) — related

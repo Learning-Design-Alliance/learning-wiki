@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students can exploit analogical reasoning effectively only if a coherent curriculum forces them to value coherence, e.g., by modeling it in class and grading for it on exams.
-description: Students can exploit analogical reasoning effectively only if a coherent curriculum forces them to value coherence, e.g., by modeling it in class and grading for it on exams.
+title: "Lin and Singh suggest, without testing it, that students will use analogies effectively only if a coherent curriculum teaches them to value coherence, for example by modelling it in class and grading for it"
+description: "Lin and Singh suggest, without testing it, that students will use analogies effectively only if a coherent curriculum teaches them to value coherence, for example by modelling it in class and grading for it"
 id: coherent-curriculum-value-coherence-recommendation
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Students can exploit analogical reasoning effectively only if a coherent curriculum forces them to value coherence, e.g., by modeling it in class and grading for it on exams.
+# Lin and Singh suggest, without testing it, that students will use analogies effectively only if a coherent curriculum teaches them to value coherence, for example by modelling it in class and grading for it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The expectations-based interpretation implies instructional strategies embedded within a coherent curriculum are needed, with coherence modeled in class and graded on exams. [→ Shih-Yin Lin and Chandralekha Singh 2016](#shih-yin-lin-and-chandralekha-singh-2016)
+`q1 i?` The authors' expectations-based interpretation suggests that instructional strategies embedded within a coherent curriculum are needed, with coherence modeled in class and graded on exams. [→ Shih-Yin Lin and Chandralekha Singh 2016](#shih-yin-lin-and-chandralekha-singh-2016)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Authors' forward-looking recommendation drawn from the expectations-based interp
 > "students will be able to exploit analogical reasoning effectively only if instructional strategies embedded within a coherent curriculum forces students to learn to value coherence in problem-solving, e.g., by modeling it in class and grading for it on exams."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The two claims cite the same preprint differently: the second says "Originally published 2008", while the first names a 2011 published version. The article text gives no publication year.
 
 ## Related Claims
 - [A coherence/expectations framework explains the analogy failure: students who do not value consistency in physics resort to memorized formulas and disregard the paired problem.](coherence-expectations-analogy-failure.md) — related

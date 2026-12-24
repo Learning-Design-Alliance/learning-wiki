@@ -37,7 +37,6 @@ The Sea Turtle Trek packet structures a park field trip as three sequential acti
 - 
 
 ### Claims
-- [Field Trip Activity Series Builds Knowledge](../claims/field-trip-activity-series-builds-knowledge.md) [+W]
 - [Learning Cycle Effective Science Learning](../claims/learning-cycle-effective-science-learning.md) [+W]
 
 ## Sequence

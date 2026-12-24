@@ -53,7 +53,7 @@ A pre-test/post-test comparison in a single classroom of 24 students, with no co
 |---|---|---|---|
 | Stein 1998 | q1 · causal · r1 | i? | this claim |
 | Bassler 1972 | q1 / q2 · causal · r2 | i? | [Polya Method students outscore Dahmus Method students on the equation criterion for verbal](polya-method-beats-dahmus-on-equation-criterion.md) (qualifies); [Polya and Dahmus methods do not differ on the problem solution criterion](no-treatment-difference-problem-solution-criterion.md) (qualifies); [Dahmus Method students translated phrases successfully but failed to combine them into a s](dahmus-students-translate-but-no-single-equation.md) (qualifies) |
-| Zambo 1994 | q2 · causal · r1 | i? | [Sixth graders scored significantly higher on posttests that included the seven-step proble](formatted-problem-solving-plan-posttest-advantage.md) (supports) |
+| Zambo 1994 | q2 · causal · r1 | i? | [Sixth-grade classes whose word-problem posttest had a seven-step plan printed on each page scored higher than classes given the posttest without it, though a testing effect could not be ruled out](formatted-problem-solving-plan-posttest-advantage.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -67,5 +67,5 @@ A pre-test/post-test comparison in a single classroom of 24 students, with no co
 - [GBSRI significantly improved Thai undergraduates' overall English paragraph writing scores after eight weeks](gbsri-improves-thai-undergraduate-writing-scores.md) — related
 - [Final-test reading comprehension after retrieval practice does not differ significantly between an immediate test and a test delayed by three weeks](retrieval-practice-reading-comprehension-no-significant-retention-interval-difference.md) — related
 - [On the problem solution criterion, verbal problem solving scores do not decline over four weeks and rise on the more complex problems](verbal-problem-scores-resistant-to-forgetting.md) — reports the opposite
-- [Sixth graders scored significantly higher on posttests that included the seven-step problem-solving plan than on unformatted posttests](formatted-problem-solving-plan-posttest-advantage.md) — related
+- [Sixth-grade classes whose word-problem posttest had a seven-step plan printed on each page scored higher than classes given the posttest without it, though a testing effect could not be ruled out](formatted-problem-solving-plan-posttest-advantage.md) — related
 - [Training effects on flexibility and word problem solving are delayed, appearing at four-week follow-up but not directly after the training](delayed-training-effects-word-problems.md) — related

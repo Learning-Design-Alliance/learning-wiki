@@ -41,7 +41,7 @@ The article recommends consciously involving ChatGPT in take-home exams instead 
 
 ## Claims
 
-- [Requiring ChatGPT use in a take-home exam showed no noticeable overlap in answers across 13 groups given the same questions](../claims/ai-integrated-exam-no-overlap-across-groups.md) [+W]
+- [When 13 student groups were required to use and document ChatGPT on the same two take-home questions, the instructor saw no noticeable overlap in their answers](../claims/ai-integrated-exam-no-overlap-across-groups.md) [+W]
 
 ## Related Strategies
 

@@ -38,7 +38,7 @@ As a future direction, the authors propose new 'Keys to X' courses with a differ
 
 ## Claims
 
-- [Students generally resisted learning topics on their own outside the classroom and preferred instructor-led learning in class](../claims/fc-student-resistance-self-learning.md) [-W]
+- [Some students in a flipped computer course said they would rather learn topics from the instructor in class than on their own outside it](../claims/fc-student-resistance-self-learning.md) [-W]
 - [Students who facilitated outreach reported greater ability to explain physics ideas to audiences inside and outside their discipline](../claims/outreach-explaining-confidence-in-out-of-discipline.md) [+W]
 - [86%–90% of students reported gains in career preparedness, including communicating outside their discipline and workplace confidence](../claims/el-career-preparedness-gains-86-90-percent.md) [+W]
 

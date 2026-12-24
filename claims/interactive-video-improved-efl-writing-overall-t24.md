@@ -45,5 +45,5 @@ Single-group quasi-experiment (n = 25 eighth graders, one eastern Riyadh public 
 Problems in the article itself, found on checking this page against it: The abstract and results print different post-test means (sentence construction 4.2 vs 3.8, cohesion 4.0 vs 3.7) and correlations (.72-.89 vs .58-.75), and d = 0.82 is given for coherence, cohesion and comprehension in turn.
 
 ## Related Claims
-- [Video-based listening instruction produced a larger score improvement than audio-based instruction in an Indonesian EFL high-school experiment](video-beats-audio-listening-gain.md) — related
+- [An Indonesian high-school class taught EFL listening with video gained more on a listening test (21 points) than a class taught with audio (8 points)](video-beats-audio-listening-gain.md) — related
 - [Overall EFL pre-service teacher speaking performance rose from pre-test to post-test after MI-based instruction, in one group with no comparison group](mi-instruction-improves-efl-preservice-speaking-overall.md) — related

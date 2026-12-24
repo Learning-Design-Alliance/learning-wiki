@@ -50,7 +50,7 @@ Qualitative Likert ratings (7-point scale) collected after each of the 20 interv
 - [Expert raters' MADRS scores of LLM-based virtual patients fall near predefined clinical profile scores, with a mean item difference of 0.52 (SD 0.75)](virtual-patients-madrs-score-alignment.md) — related
 - [Interrater reliability for total MADRS score across expert raters interviewing the same virtual patients was high (ICC 0.90, 95% CI 0.68-0.99), though preliminary](virtual-patient-interrater-reliability-icc.md) — related
 - [Expert raters systematically scored virtual patients as moderately more severe than configured, with a mean absolute error of 5.80 on total MADRS score](systematic-severity-overestimation-virtual-patients.md) — related
-- [Expert evaluation found the virtual patient realistic and immediate ACT feedback increased therapists' awareness of intervention choices](expert-evaluation-realism-and-feedback-awareness.md) — related
+- [Two psychologists rated an AI virtual patient as realistic and said its immediate ACT feedback made them more aware of their intervention choices](expert-evaluation-realism-and-feedback-awareness.md) — related
 - [Developers of a metaverse examination prototype report that LLM-driven virtual patients can hold context-sensitive medical interviews; it has not been tested with learners](llm-virtual-patient-realistic-interviews.md) — a broader claim this one bears on
 - [Students perceived the GPT-based virtual patient encounters as realistic and easy to converse with](ai-virtual-patient-perceived-realistic.md) — related
 - [Medical students rate the virtual patients as realistic and comprehensible, with face validity exceeding the acceptability threshold](vp-acceptable-face-validity.md) — related

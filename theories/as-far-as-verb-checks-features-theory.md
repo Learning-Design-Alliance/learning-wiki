@@ -38,7 +38,7 @@ The author proposes a principle, named the "as-far-as-a-verb-can-check-its-featu
 
 ### Claims
 
-- [Learners show no first-language transfer for manner adverbs, judging sentence-final placement acceptable and pre-verbal placement unacceptable despite Chinese word order](../claims/no-l1-transfer-manner-adverb-positions.md) [+W]
+- [In four test sentences, ten Chinese college learners of English all accepted manner adverbs at the end and rejected them before the verb or at the start, which the author reads as no first-language transfer](../claims/no-l1-transfer-manner-adverb-positions.md) [+W]
 
 ## Related Theories
 

@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2011
 sources:
-  - id: jason-paul-siko-2011
-    resource: "https://doi.org/10.1080/07380569.2012.734430"
-    title: "Jason Paul Siko. (2011). Homemade PowerPoint Games. https://eric.ed.gov/?id=EJ1007072 [doi:10.1080/07380569.2012.734430](https://doi.org/10.1080/07380569.2012.734430)"
-    author: Jason Paul Siko
+  - id: siko-2013
+    resource: "https://eric.ed.gov/?id=EJ1007072"
+    title: "Siko, J. P. (2013). Are They Climbing the Pyramid? Rating Student-Generated Questions in a Game Design Project. Canadian Journal of Learning and Technology. https://eric.ed.gov/?id=EJ1007072"
+    author: Siko, J. P.
     q: 2
     i: "?"
     kind: associational

@@ -68,4 +68,4 @@ GEE analysis of incongruent items, pretest to delayed test. The main effect was 
 
 ## Related Claims
 - [Only the expository-text group shows a significant long-term learning gain on the total fraction test at six weeks](expository-only-long-term-total-test-gain.md) — related
-- [Both refutation and expository texts produce significant short-term learning gains in fraction comparison accuracy, with no significant condition difference](refutation-expository-short-term-fraction-gains.md) — related
+- [Fourth graders compared fractions more accurately right after reading either a refutation or an expository text, with no significant difference in gain between the texts](refutation-expository-short-term-fraction-gains.md) — related

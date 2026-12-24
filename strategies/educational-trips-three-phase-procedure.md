@@ -38,7 +38,6 @@ The article details an implementable field-trip recipe: before the trip the teac
 
 ## Claims
 
-- [The packet's authors assert that pre-, on-site, and post-visit activities build on students' newly gained knowledge when performed in series](../claims/field-trip-activity-series-builds-knowledge.md) [+W]
 
 ## Related Strategies
 

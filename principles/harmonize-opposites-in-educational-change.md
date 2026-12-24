@@ -192,7 +192,7 @@ Combining two methods, the share of time each gets, the order of the two, and th
 - [LTM outperforms the traditional method on comprehension, application and skills achievement, but the traditional method is superior on the knowledge component](../claims/ltm-component-achievement-pattern.md) [+W]
 - [Combined instruction produced significantly greater attitudinal improvement than either software alone or teacher alone](../claims/combined-instruction-best-for-attitudes.md) [+W]
 - [The balanced knowledge acquisition policy achieved more even task distribution across learning goals than free collaboration](../claims/balanced-knowledge-policy-task-distribution.md) [+W]
-- [Students in the mixed condition had higher learning gains than those in the collaborative-only or individual-only conditions](../claims/mixed-condition-higher-learning-gains-than-either-alone.md) [+W]
+- [In a fractions tutoring study, students who mixed collaborative and individual work had higher learning gains than students who did only one, mainly in 4th grade](../claims/mixed-condition-higher-learning-gains-than-either-alone.md) [+W]
 
 ## Related Principles
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students critiqued the broad grain size of teacher-in-the-loop personalization and personalization itself met resistance
-description: Students critiqued the broad grain size of teacher-in-the-loop personalization and personalization itself met resistance
+title: "A few students (9 of 422 response sets) critiqued how teacher-in-the-loop personalization was implemented, including some who objected to personalization itself"
+description: "A few students (9 of 422 response sets) critiqued how teacher-in-the-loop personalization was implemented, including some who objected to personalization itself"
 id: students-critique-grain-size-personalization-resistance
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/978-3-032-29770-9_5"
     title: "Walkington, C., Beauchamp, T., Ikram, F., Koçyiğit Gürbüz, M., Xia, F., Lee, M., Lan, A. (2025). Mathematics Teachers’ Interactions with a Multi-Agent System for Personalized Problem Generation. https://arxiv.org/abs/2604.12066. [doi:10.1007/978-3-032-29770-9_5](https://doi.org/10.1007/978-3-032-29770-9_5)"
     author: Walkington, C., Beauchamp, T., Ikram, F., Koçyiğit Gürbüz, M., Xia, F., Lee, M., Lan, A.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Students critiqued the broad grain size of teacher-in-the-loop personalization and personalization itself met resistance
+# A few students (9 of 422 response sets) critiqued how teacher-in-the-loop personalization was implemented, including some who objected to personalization itself
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Only 9 of 422 student response sets contained meta comments critiquing how personalization was implemented, including requests for student-chosen interests and objections to personalization itself. [→ Walkington 2025](#walkington-2025)
+`q1 i?` Only 9 of 422 student response sets contained meta comments critiquing how personalization was implemented, including requests for student-chosen interests and objections to personalization itself. [→ Walkington 2025](#walkington-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Walkington, C., Beauchamp, T., Ikram, F., Koçyiğit Gürbüz, M., Xia, F., Lee, M., Lan, A. (2025). Mathematics Teachers’ Interactions with a Multi-Agent System for Personalized Problem Generation. https://arxiv.org/abs/2604.12066. [doi:10.1007/978-3-032-29770-9_5](https://doi.org/10.1007/978-3-032-29770-9_5)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Coding of students' open-ended feedback found 9 meta comments critiquing the personalization approach. One student suggested students should input their own interests; another objected to personalization itself, stating they did not want to like math. The authors note personalization is not universally desirable.
+Coding of students' open-ended feedback found 9 meta comments critiquing the personalization approach. One student suggested students should input their own interests; others objected to personalization itself, one of them stating that they did not want to like math. The authors note personalization is not universally desirable.
 
 > "An additional 9 student responses (out of the 422 response sets)  were coded as  “meta” comments critiquing how the personalization was being implemented."
 

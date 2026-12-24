@@ -67,7 +67,7 @@ Questionnaire items on perceived mutual understanding (111 completed questionnai
 
 ## Related Claims
 
-- [Anchored discussion strengthens referrals to content and prompts rereading of relevant passages](anchored-discussion-content-referrals-rereading.md)
+- [Discussing a text in an anchored discussion tool, compared with a regular forum, produces more direct reference to the content of the text and of other messages, and students report rereading passages more often before replying](anchored-discussion-content-referrals-rereading.md)
 - [Anchored discussion produces more meaning-oriented discussion of academic texts than traditional forum discussion](anchored-discussion-more-meaning-oriented.md)
 - [Forum discussion shows more argumentation and confirmation, partly mediated by its opinion-oriented subject matter](argumentation-mediated-by-message-subject.md)
 - [Forum discussion contains more social and regulative comments and longer messages; anchored discussion is briefer with more messages](forum-more-social-regulative-comments.md)

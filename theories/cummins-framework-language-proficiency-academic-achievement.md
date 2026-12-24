@@ -39,7 +39,7 @@ Cummins proposes that a framework relating language proficiency to academic achi
 
 ### Claims
 
-- [L1 and L2 academic proficiencies are developmentally interdependent, so instruction in either language can build underlying academic ability](../claims/l1-l2-academic-interdependence-transfer.md) [+W]
+- [Cummins' interdependence hypothesis holds that first- and second-language academic proficiency develop interdependently, so instruction in either language could build a shared academic proficiency](../claims/l1-l2-academic-interdependence-transfer.md) [+W]
 - [Assuming conversational fluency indicates English proficiency has led to bilingual children being misdiagnosed as learning disabled or retarded and to premature exit from support programs](../claims/conversational-fluency-misleading-proficiency-indicator.md) [+W]
 - [L1 and L2 CALP are interdependent: strong promotion of L1 literacy in the early grades entails no adverse consequences for English](../claims/l1-l2-calp-interdependence-no-adverse-consequences.md) [+W]
 

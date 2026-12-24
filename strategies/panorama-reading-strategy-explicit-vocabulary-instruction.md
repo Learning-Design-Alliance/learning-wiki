@@ -39,7 +39,7 @@ PANORAMA (Edwards, 1973) is an eight-stage reading strategy — Purpose, Adaptab
 
 ## Claims
 
-- [Explicit vocabulary instruction produced higher ESP reading comprehension posttest scores than implicit vocabulary instruction](../claims/explicit-vocabulary-instruction-higher-esp-reading-comprehension-than-implicit.md) [+W]
+- [Mechatronics students in a class taught vocabulary explicitly scored higher on ESP reading comprehension than a class taught it implicitly](../claims/explicit-vocabulary-instruction-higher-esp-reading-comprehension-than-implicit.md) [+W]
 
 ## Related Strategies
 

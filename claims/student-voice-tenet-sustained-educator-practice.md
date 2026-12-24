@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Educators sustained the student voice and leadership tenet by incorporating student input and co-leadership into their ongoing roles
-description: Educators sustained the student voice and leadership tenet by incorporating student input and co-leadership into their ongoing roles
+title: "After co-designing solutions with students, some educators reported building student input and co-leadership into their ongoing roles"
+description: "After co-designing solutions with students, some educators reported building student input and co-leadership into their ongoing roles"
 id: student-voice-tenet-sustained-educator-practice
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Educators sustained the student voice and leadership tenet by incorporating student input and co-leadership into their ongoing roles
+# After co-designing solutions with students, some educators reported building student input and co-leadership into their ongoing roles
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across all four pilots, participants reported that hearing and working directly with students fundamentally altered their orientation toward youth and shaped their subsequent practice. [→ Viki M. Young 2024](#viki-m-young-2024)
+`q2 i?` Across all four pilots, multiple participants reported that hearing and working directly with students changed their outlook toward youth, and some educators gave examples of using student input in their later practice. [→ Viki M. Young 2024](#viki-m-young-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Viki M. Young, Ph.D. and Alexandra Merritt Johnson, Ph.D. (2024). Sustainability
 
 `q2 · i?` · `qualitative · r2`
 
-Thematic coding of spring 2023 interviews and focus groups across the four pilots. The report states "multiple participants stressed the powerful impact that hearing students and working directly with students" had on their outlook, with examples including principals supporting student-led surveys and teachers soliciting student feedback on assignments.
+Thematic coding of spring 2023 interviews and focus groups across the four pilots. The report states "multiple participants stressed the powerful impact that hearing students and working directly with students" had on their outlook, with examples including a principal supporting a student-led survey of the school and a teacher asking her classes for feedback on assignments. The interviews covered 21 students, 8 teachers and coaches, and 3 school and district leaders, and changes in practice were self-reported.
 
 > "In each Inclusive Innovation pilot, multiple participants stressed the powerful impact that hearing students and working directly with students to understand and solve substantive education challenges had on their outlook."
 

@@ -49,7 +49,7 @@ Reported classroom observation in the section on motion and parametric equations
 - [Multiple representations improve learning](multiple-representations-improve-learning.md) — a broader claim this one bears on
 - [Students showed difficulties distinguishing vectors from their magnitudes and with radian-degree conversion during the circular motion modelling activities](student-difficulties-vector-magnitude-radian-conversion.md) — related
 - [Sensorimotor action supports learning when it makes concept-relevant relations easier to process](action-helps-when-concept-relevant-relations-easier.md) — a broader claim this one bears on
-- [In the Reading in Four Voices task, students connected story values to a distance–time graph by engaging in both literacy and oracy](reading-four-voices-connects-story-and-graph.md) — related
+- [The Reading in Four Voices task is designed to have students connect story values to a distance–time graph through both literacy and oracy](reading-four-voices-connects-story-and-graph.md) — related
 - [Instructors judged that the real-time link between Modellus animations and model mathematics helped students resolve difficulties in key concepts](modellus-real-time-correspondence-resolved-difficulties.md) — a broader claim this one bears on
 - [Students reacted positively to the Modellus workshops and preferred team work with guidance, and Modellus enabled students to act as authors of models](modellus-workshops-positive-student-reactions.md) — a broader claim this one bears on
 - [Computational modelling activities with Modellus identified and resolved student difficulties with key physical and mathematical concepts during class](modellus-activities-identify-resolve-student-difficulties.md) — a broader claim this one bears on

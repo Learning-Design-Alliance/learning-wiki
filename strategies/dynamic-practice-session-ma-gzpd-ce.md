@@ -40,7 +40,7 @@ The study used a three-class dynamic practice session prior to each DSA, in whic
 
 ## Claims
 
-- [Integrating dynamic speaking assessments with standardized criterion-referenced assessments significantly improves post-test performance](../claims/integrated-dynamic-standardized-assessment-improves-post-cra.md) [+W]
+- [A class given dynamic speaking assessments built on the content of a criterion-referenced test scored higher on that test than the previous year's class](../claims/integrated-dynamic-standardized-assessment-improves-post-cra.md) [+W]
 
 ## Related Strategies
 - 

@@ -45,7 +45,7 @@ Moderator analysis grouping studies with sample size greater than 60 as large (n
 
 
 ## Related Claims
-- [Learning context (ESL vs EFL) does not significantly moderate the gloss effect, though EFL contexts showed a nominally larger effect](learning-context-not-significant-gloss-moderator.md) — related
+- [The advantage of text-plus-visual glosses over text-only glosses does not differ significantly between ESL and EFL contexts, though it was nominally larger in EFL](learning-context-not-significant-gloss-moderator.md) — related
 - [Research design does not significantly moderate the gloss effect: randomized (ES = 1.16) versus matched (ES = 0.71) studies do not differ significantly](research-design-not-significant-gloss-moderator.md) — related
 - [Program intensity is a significant moderator: high-duration gloss interventions yield larger effects (ES = 1.48) than low-duration ones (ES = 0.57)](program-intensity-moderates-gloss-effect.md) — related
 - [Sampling size is not an effective moderator of AR effects, with large samples (50+) at 0.647 and small samples (1-49) at 0.262](ar-effect-sample-size-not-effective.md) — related

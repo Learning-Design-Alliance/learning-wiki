@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture"
-description: "Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture"
+title: "Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored higher on the post-test than peers taught by traditional lecture, but the reported significance does not match the printed scores"
+description: "Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored higher on the post-test than peers taught by traditional lecture, but the reported significance does not match the printed scores"
 id: simulation-method-higher-posttest-human-body-unit
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture
+# Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored higher on the post-test than peers taught by traditional lecture, but the reported significance does not match the printed scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2015 · checked against its sources 2026-11-02 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Post-test achievement of the simulation-taught experimental group was significantly higher than that of the lecture-taught control group (F=25.160, p<0.05), with Bonferroni correction showing the difference favored the experimental group. [→ Teke 2015](#teke-2015)
+`q2 i?` The simulation-taught class had a higher post-test mean than the lecture-taught class (57.08 against 49.88). The article reports the difference as significant (F=25.160, p<0.05), but its printed means and standard deviations give F of about 1.9, which is not significant. [→ Teke 2015](#teke-2015)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Teke, H., Dogan, B., & Duran, A. (2015). Influence of the Simulation Method on 7
 
 `q2 · i?` · `causal · r1`
 
-Pretest/post-test control-group quasi-experiment with 35 experimental and 35 control seventh-graders taught for five weeks. The one-way ANOVA on post-test scores gave "F= 25.160, p<0.05"; Bonferroni correction showed the experimental mean (57.08) exceeded the control mean (49.88).
+Pretest/post-test control-group quasi-experiment with 35 experimental and 35 control seventh-graders taught for five weeks. The one-way ANOVA on post-test scores gave "F= 25.160, p<0.05"; the experimental mean (57.08, SD 20.96) exceeded the control mean (49.88, SD 23.20). With 35 students in each class, those figures give F of about 1.9 (p of about .18), so the reported test cannot be right. The two groups were two intact classes, one picked at random for the simulation method.
 
 > "As is seen in Table 9, there is a statistically significant difference between the access -level test post -test results of the experimental and control groups (F= 25.160, p<0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANOVA in Table 9 cannot come from the means and SDs in Table 7: they give F(1,68) of about 1.9, p of about .18, not F = 25.16, p = .002 (itself an impossible pair).
 
 ## Related Claims
 - [Smart board-supported teaching of the 7th-grade unit 'electricity in our lives' produced higher post-test achievement than the 2005 Science and Technology curriculum](smart-board-higher-posttest-achievement-electricity-unit.md) — related

@@ -48,5 +48,5 @@ Quasi-experimental pre-test post-test control group study of 480 SSII students i
 - [The demonstration method produced a larger mean gain in achievement scores than the conventional lecture method](demonstration-method-larger-mean-gain.md) — possibly the same claim (merge candidate)
 - [Male students scored higher than female students on the agricultural science achievement test under both teaching methods](male-students-outperform-female-agricultural-science.md) — related
 - [Descriptive post-test means show the demonstration group (M = 58.57) scored higher than the control group (M = 48.13)](descriptive-posttest-means-demonstration-versus-control.md) — possibly the same claim (merge candidate)
-- [Discussion method produced higher chemistry achievement than lecture method in a quasi-experiment with SSII students](discussion-method-beats-lecture-chemistry-achievement.md) — related
+- [Senior secondary students taught organic chemistry naming by discussion gained more on an achievement test than students in lecture classes](discussion-method-beats-lecture-chemistry-achievement.md) — related
 - [Student grades were higher in the 2013 demonstration-rich course than in the conventionally taught 2011 course, and 2013 students rated the course highly](demonstration-rich-course-grade-improvement-2013.md) — related

@@ -38,7 +38,7 @@ The report distills the shared approach of Michigan, West Virginia, Washington, 
 
 ## Claims
 
-- [A year of West Virginia Pre-K produced substantial gains in print awareness at kindergarten entry, and the program meets all 10 NIEER quality standards](../claims/wv-prek-print-awareness-gains.md) [+W]
+- [A 2016 report on state preschool systems cites earlier research finding substantial print-awareness gains after a year of West Virginia Pre-K, a program that meets all 10 NIEER quality standards](../claims/wv-prek-print-awareness-gains.md) [+W]
 
 ## Related Strategies
 - 

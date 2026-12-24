@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Explicit phonetic transcription instruction improves Iranian undergraduate EFL students' word stress learning compared with listen-and-repeat exposure"
-description: "Explicit phonetic transcription instruction improves Iranian undergraduate EFL students' word stress learning compared with listen-and-repeat exposure"
+title: "Iranian undergraduate EFL students in a class taught phonetic transcription scored higher on a word stress test than a class taught by listening and repeating"
+description: "Iranian undergraduate EFL students in a class taught phonetic transcription scored higher on a word stress test than a class taught by listening and repeating"
 id: phonetic-transcription-improves-word-stress-learning
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Explicit phonetic transcription instruction improves Iranian undergraduate EFL students' word stress learning compared with listen-and-repeat exposure
+# Iranian undergraduate EFL students in a class taught phonetic transcription scored higher on a word stress test than a class taught by listening and repeating
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

@@ -45,7 +45,7 @@ Baseline balance analysis for the full analytic sample (1,049 treatment students
 
 
 ## Related Claims
-- [Baseline equivalence held between conditions, but both groups scored far below the grade 8 proficiency cut score](assistments-baseline-equivalence-proficiency-gap.md) — related
+- [Schools assigned to use ASSISTments in grade 7 scored slightly higher in grade 8 math (g = 0.10), but their average stayed 8 points below the proficiency cut score](assistments-baseline-equivalence-proficiency-gap.md) — related
 - [Across the full sample, students receiving the ASSISTments intervention performed comparably to their virtual comparison peers on end-of-year MAP Growth](assistments-full-sample-no-significant-effect.md) — related
 - [Students with lower baseline performance (below the 50th percentile) showed significantly greater math achievement gains with ASSISTments than matched virtual peers](assistments-low-performers-significant-gains.md) — related
 - [vPLC-augmented ASSISTments did not significantly improve overall middle school math achievement relative to a virtual comparison group](vplc-assistments-no-significant-overall-effect.md) — related

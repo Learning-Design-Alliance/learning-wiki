@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Across and within studies, researcher and developer measures show larger average effect sizes than broad and narrow measures, and narrow measures exceed broad measures by +0.07
-description: Across and within studies, researcher and developer measures show larger average effect sizes than broad and narrow measures, and narrow measures exceed broad measures by +0.07
+title: "In What Works Clearinghouse studies, researcher and developer measures show larger average effect sizes than broad and narrow measures, while narrow measures exceed broad ones significantly (+0.07) only when differences across studies are included"
+description: "In What Works Clearinghouse studies, researcher and developer measures show larger average effect sizes than broad and narrow measures, while narrow measures exceed broad ones significantly (+0.07) only when differences across studies are included"
 id: researcher-developer-measures-larger-effect-sizes-full-sample
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Across and within studies, researcher and developer measures show larger average effect sizes than broad and narrow measures, and narrow measures exceed broad measures by +0.07
+# In What Works Clearinghouse studies, researcher and developer measures show larger average effect sizes than broad and narrow measures, while narrow measures exceed broad ones significantly (+0.07) only when differences across studies are included
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i0` negligible
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i0` In the full-sample model, narrow measures showed statistically significant larger effect sizes than broad measures by an average of +0.07. [→ Wolf 2021](#wolf-2021)
+`q3 i0` In the full-sample model, narrow measures showed statistically significant larger effect sizes than broad measures by an average of +0.07; within the same studies the difference was not significant. [→ Wolf 2021](#wolf-2021)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Wolf, R. (2021). Average differences in effect sizes by outcome measure type (WW
 
 `q3 · i0` · `quant-synthesis · r2`
 
-Same full-sample meta-regression; the narrow-versus-broad contrast reached significance only in this model. The article reports narrow measures "showed statistically significant larger effect sizes than broad measures (by an average of +0.07)".
+Meta-regression of 1,553 findings from 373 studies. In the full-sample model, researcher measures exceeded broad measures by +0.28 and narrow measures by +0.21, and developer measures exceeded them by +0.31 and +0.24. The narrow-versus-broad contrast reached significance only in this model, and the author notes it may be confounded with differences between studies. The article reports narrow measures "showed statistically significant larger effect sizes than broad measures (by an average of +0.07)".
 
 > "Unlike the results from the previous model, narrow measures showed statistically significant larger effect sizes than broad measures (by an average of +0.07)."
 

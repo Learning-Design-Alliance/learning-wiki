@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: Tables 3
 
 ## Related Claims
 - [After explicit metacognitive strategy instruction, ESL learners reported using more monitoring and assessment strategies but not more planning strategies](metacognitive-instruction-increases-monitoring-assessment-not-planning.md) — related
-- [Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students](strategy-instruction-significant-prepost-gain-efl.md) — a broader claim this one bears on
+- [Ethiopian EFL university students taught reading strategies gained significantly from pre-test to post-test but did not significantly outscore a class taught conventionally](strategy-instruction-significant-prepost-gain-efl.md) — a broader claim this one bears on
 - [Grade 11 ESL learners who received explicit reading strategy instruction achieved statistically and practically significantly higher reading comprehension scores than control-group learners](strategy-instruction-improves-grade11-esl-reading-comprehension.md) — a broader claim this one bears on
 - [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
 - [Grade 11 ESL learners given explicit reading strategy instruction reported using some reading strategies more often than control-group learners](explicit-instruction-increases-reading-strategy-use.md) — related

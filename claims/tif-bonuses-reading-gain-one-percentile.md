@@ -57,4 +57,4 @@ Impact evaluation of the 2010 TIF grantees after two years in 10 districts: the 
 - [By the second year of implementation, TIF performance bonuses improved reading and math achievement by 1 to 2 percentile points, equivalent to about four weeks of additional learning](tif-bonuses-improved-achievement-1-2-percentile-points.md) — related
 - [The TIF evaluation provides an in-depth analysis of implementation and pay-for-performance impacts for ten districts after three years, and program-wide implementation descriptions for all 2010 grantees](tif-evaluation-scope-ten-districts-three-years.md) — related
 - [Input-based incentives produce achievement gains at lower cost than major education reforms of recent decades](input-incentives-cost-effective-comparison.md) — related
-- [No additional benefit identified for the 49 schools that self-funded a second year](ctg-no-additional-benefit-second-year.md) — related
+- [Challenge the Gap showed no overall attainment benefit in the 49 schools that paid for a second year, compared with matched schools](ctg-no-additional-benefit-second-year.md) — related

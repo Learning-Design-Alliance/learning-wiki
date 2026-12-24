@@ -16,7 +16,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1612.09180"
     title: "Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen. (2016). A comparison of normalized gain and Cohen's d for analyzing gains on concept inventories. [doi:10.48550/arXiv.1612.09180](https://doi.org/10.48550/arXiv.1612.09180)"
     author: Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -24,7 +24,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1612.09180"
     title: "Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen. (2016). A comparison of normalized gain and Cohen's d for analyzing gains on concept inventories. [doi:10.48550/arXiv.1612.09180](https://doi.org/10.48550/arXiv.1612.09180)"
     author: Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -46,8 +46,8 @@ sources:
 
 ## Subclaims
 
-`q3 i?` g was moderately to strongly correlated with pretest mean (0.43) and pretest standard deviation (0.44), while d was not reliably correlated with either, indicating g is biased toward higher pretest populations. [→ Jayson M. Nissen 2016](#jayson-m-nissen-2016)
-`q3 i?` In multiple linear regressions, adding pretest mean or pretest standard deviation to a model with d increased explained variance in g from 55% to 82% or 89%, and all three variables together explained 92%. [→ Jayson M. Nissen 2016 (2)](#jayson-m-nissen-2016-2)
+`q2 i?` g was moderately to strongly correlated with pretest mean (0.43) and pretest standard deviation (0.44), while d was not reliably correlated with either, indicating g is biased toward higher pretest populations. [→ Jayson M. Nissen 2016](#jayson-m-nissen-2016)
+`q2 i?` In multiple linear regressions, adding pretest mean or pretest standard deviation to a model with d increased explained variance in g from 55% to 82% or 89%, and all three variables together explained 92%. [→ Jayson M. Nissen 2016 (2)](#jayson-m-nissen-2016-2)
 
 `q2 i3` g correlates with pretest mean (0.43) and pretest standard deviation (0.44), both statistically significant, whereas the corresponding correlations with d (-0.11 and -0.18) are small and not statistically reliable. [→ Nissen et al. 2018](#nissen-et-al-2018)
 
@@ -57,7 +57,7 @@ sources:
 
 Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen. (2016). A comparison of normalized gain and Cohen's d for analyzing gains on concept inventories. [doi:10.48550/arXiv.1612.09180](https://doi.org/10.48550/arXiv.1612.09180)
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Correlational analysis of course-level data found g correlated with pretest mean (0.43) and pretest standard deviation (0.44), while correlations between d and both pretest statistics "were small to very small and were not statistically reliable." The authors interpreted this as strong evidence of positive bias in g.
 
@@ -67,7 +67,7 @@ Correlational analysis of course-level data found g correlated with pretest mean
 
 Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen. (2016). A comparison of normalized gain and Cohen's d for analyzing gains on concept inventories. [doi:10.48550/arXiv.1612.09180](https://doi.org/10.48550/arXiv.1612.09180)
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Multiple linear regression models with g as the dependent variable showed that pretest mean and pretest standard deviation explained most of the difference between g and d. The authors concluded that "g was biased in favor of groups with higher pretest means."
 

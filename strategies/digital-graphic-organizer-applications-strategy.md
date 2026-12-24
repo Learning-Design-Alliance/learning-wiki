@@ -40,7 +40,7 @@ The article highlights technology applications featuring graphic organizers that
 
 ## Claims
 
-- [Concept mapping supports retention of science knowledge over five days](../claims/concept-mapping-supports-retention-delayed-posttest.md) [+W]
+- [Third graders who made concept maps lost fewer points over five days after a science unit than peers who answered teacher questions, though the difference in loss was not tested](../claims/concept-mapping-supports-retention-delayed-posttest.md) [+W]
 - [Learner-constructed graphic organizers are not shown to outperform provided ones: the one direct test, with college readers, favoured provided organizers on transfer](../claims/learner-constructed-graphic-organizers-outperform-provided.md) [~W]
 
 ## Related Strategies

@@ -46,7 +46,7 @@ The article reports this as a research finding, citing a meta-analysis of 24 stu
 
 ## Related Claims
 - [Teaching method is the strongest predictor of CLASS/MPEX belief shifts, with modeling and explicit-focus methods significantly outperforming ordinary methods](teaching-method-strongest-predictor-belief-shifts.md) — a broader claim this one bears on
-- [Ordinary physics courses produce negative or zero shifts in students' expert-like beliefs, while model-building and explicit belief-development courses produce positive shifts](physics-instruction-belief-shifts-meta-analysis.md) — a narrower finding that bears on this claim
+- [Students' expert-like beliefs about physics fell on average in ordinary physics courses and rose in courses focused on model-building or on developing beliefs](physics-instruction-belief-shifts-meta-analysis.md) — a narrower finding that bears on this claim
 - [Small classes show significantly greater positive belief shifts than large classes](small-classes-greater-belief-shifts.md) — related
 - [MPEX Reality Link scores typically deteriorate over a semester of physics instruction](mpex-reality-link-negative-shift-instruction.md) — related
 - [No significant interactions between teaching method, class size, and student population on belief shifts, though the dataset is deeply unbalanced](no-interactions-belief-shift-factors.md) — related

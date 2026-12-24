@@ -207,7 +207,7 @@ Pair performance, each learner's immediate unaided performance, delayed retentio
 - [Peer tutoring significantly improved achievement at the application level of the cognitive domain](../claims/peer-tutoring-application-level-achievement.md) [+W]
 - [Peer tutoring significantly improved achievement at the comprehension level of the cognitive domain](../claims/peer-tutoring-comprehension-level-achievement.md) [+W]
 - [Teachers in a 16-week cross-age peer tutoring RCT reported high implementation fidelity and support, with 94% reporting that pairs worked well together always or most of the time](../claims/teacher-reported-high-fidelity-peer-tutoring-implementation.md) [+W]
-- [Being the peer teacher showed a slight, non-significant trend toward higher test scores on the content the student prepared and presented](../claims/peer-teacher-slight-nonsignificant-score-advantage.md) [~W]
+- [Physiotherapy students did not score significantly differently on content they had taught to peers than on content taught by peers or by a clinical educator](../claims/peer-teacher-slight-nonsignificant-score-advantage.md) [~W]
 - [Peer tutoring interventions are effective for students with EBD, and those with EBD benefit most among students with disabilities](../claims/peer-tutoring-effective-ebd.md) [~W]
 - [A review reports that computer-assisted elaborative feedback with partner exchange helped Japanese EFL majors sharpen their reading skills](../claims/computer-assisted-feedback-reading-skills.md) [+W]
 - [Tutees attribute their learning during peer tutoring to significant materials, direct and adjusted help from tutors, and dialogue between partners](../claims/focus-group-tutee-learning-causes.md) [+W]

@@ -49,4 +49,4 @@ Subgroup t-test for city-located schools (Table 3): t = 9.227, df = 48, Sig. 0.0
 - [In village-located primary schools, PBL yielded a significantly greater mathematical literacy increase than DI](pbl-beats-di-village-schools.md) — related
 - [In transition-area primary schools, PBL yielded a significantly greater mathematical literacy increase than DI](pbl-beats-di-transition-schools.md) — related
 - [Fifth graders taught geometry with problem-based learning gained more in mathematical literacy than those taught with direct instruction, in a non-randomised study](pbl-greater-literacy-gain-than-direct-instruction.md) — a broader claim this one bears on
-- [A 10-minute-per-lesson Direct Instruction music literacy program significantly improves Year 7 students' music literacy over one trimester](di-music-literacy-significant-improvement-year7.md) — related
+- [Year 7 classes given 10 minutes of Direct Instruction at the start of each music lesson gained on a music literacy test over one trimester, while classes without it did not](di-music-literacy-significant-improvement-year7.md) — related

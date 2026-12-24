@@ -37,7 +37,7 @@ Argenta M. Price, Candice J. Kim, Eric W. Burkholder, Amy V. Fritz, and Carl E. 
 
 `q2 · i?` · `qualitative · r2`
 
-Analysis of the interview narratives: experts began with different decisions (importance/goals, curious observations, or important features), showed "flexible connections between decisions and repeated iterations," and sometimes considered multiple decisions simultaneously.
+Analysis of the interview narratives: experts began with different decisions (importance/goals, curious observations, or important features), showed "flexible connections between decisions and repeated iterations," and sometimes considered multiple decisions simultaneously. The authors could not determine how much of the variation came from real differences in process and how much from the way experts recalled and described their work.
 
 > "We were struck by how variable the sequence of decisions was in the descriptions provided."
 

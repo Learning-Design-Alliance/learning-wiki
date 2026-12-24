@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students who learn about scientists who got wrong answers come to see scientific answers as elusive rather than found in the back of a book
-description: Students who learn about scientists who got wrong answers come to see scientific answers as elusive rather than found in the back of a book
+title: "A physics teacher argues that teaching about scientists who got wrong answers can show students that scientific answers are elusive rather than found in the back of a book"
+description: "A physics teacher argues that teaching about scientists who got wrong answers can show students that scientific answers are elusive rather than found in the back of a book"
 id: wrong-answer-scientists-teach-answers-are-elusive
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1119/1.3670077"
     title: "Christopher M. Graney. (2011). Teaching Galileo? Get to Know Riccioli! What a Forgotten Italian Astronomer Can Teach Students About How Science Works. [doi:10.1119/1.3670077](https://doi.org/10.1119/1.3670077)"
     author: Christopher M. Graney
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
 ---
 
-# Students who learn about scientists who got wrong answers come to see scientific answers as elusive rather than found in the back of a book
+# A physics teacher argues that teaching about scientists who got wrong answers can show students that scientific answers are elusive rather than found in the back of a book
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
 > **Currency** · newest study 2011 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teaching about scientists who got the wrong answers conveys to students that in science answers are often elusive, not found in a book or produced by a stroke of genius. [→ Christopher M. Graney 2011](#christopher-m-graney-2011)
+`q1 i?` The author argues that teaching about scientists who got the wrong answers can show students that in science answers are often elusive, not found in a book or produced by a stroke of genius. [→ Christopher M. Graney 2011](#christopher-m-graney-2011)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Christopher M. Graney. (2011). Teaching Galileo? Get to Know Riccioli! What a Forgotten Italian Astronomer Can Teach Students About How Science Works. [doi:10.1119/1.3670077](https://doi.org/10.1119/1.3670077)
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
 The author's theoretical argument opening the essay: students rarely encounter science history, and what they encounter portrays scientists as people with the right answers; wrong-answer scientists such as Riccioli correct this. This is an argued position, with the author's own classroom experience described later.
 

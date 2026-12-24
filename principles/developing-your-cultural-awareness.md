@@ -144,7 +144,7 @@ A changed scenario response, a changed tally, a changed learner experience and a
 
 ## Claims
 
-- [Racial differences in suspension rates reflect policies and adult biases, not differences in behavior](../claims/suspension-disparities-reflect-policies-and-adult-biases.md) [+W]
+- [A 2020 guide, citing earlier studies, states that Black and Native girls' higher suspension rates reflect policies and adult biases, not differences in behavior](../claims/suspension-disparities-reflect-policies-and-adult-biases.md) [+W]
 - [Simply inserting a name indicating Turkish-origin background produced less favorable judgments of otherwise identical student descriptions](../claims/name-activates-ethnic-stereotyping-judgments.md) [+W]
 - [White teachers' deficit thinking about Black students produces a negative campus racial climate and unfriendly teacher-student relationships](../claims/deficit-thinking-negative-climate-relationships.md) [+W]
 - [Equity-oriented leadership preparation through applied and reflective learning can deepen aspiring principals' understanding of bias and equitable practices](../claims/equity-oriented-principal-preparation.md) [+W]

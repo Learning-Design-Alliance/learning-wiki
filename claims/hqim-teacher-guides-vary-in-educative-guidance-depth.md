@@ -1,7 +1,7 @@
 ---
 type: claim
-title: HQIM teacher guides differ substantially in the depth of educative guidance they provide for the same pedagogical practice
-description: HQIM teacher guides differ substantially in the depth of educative guidance they provide for the same pedagogical practice
+title: "Four highly rated maths curricula all include the same five discussion practices in their teacher guides but differ in how far they explain why and how to use them"
+description: "Four highly rated maths curricula all include the same five discussion practices in their teacher guides but differ in how far they explain why and how to use them"
 id: hqim-teacher-guides-vary-in-educative-guidance-depth
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# HQIM teacher guides differ substantially in the depth of educative guidance they provide for the same pedagogical practice
+# Four highly rated maths curricula all include the same five discussion practices in their teacher guides but differ in how far they explain why and how to use them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the report's curriculum review, all four reviewed HQIM referenced the five Practices for Orchestrating Productive Mathematical Discussions, but they varied from naming practices without explanation to providing rationale, worked examples, and implementation guidance. [→ Perry 2026](#perry-2026)
+`q2 i?` In the report's curriculum review, all four reviewed HQIM referenced the five Practices for Orchestrating Productive Mathematical Discussions, but they varied from naming practices without explanation to providing rationale, examples, and implementation guidance. [→ Perry 2026](#perry-2026)
 
 ## Evidence
 

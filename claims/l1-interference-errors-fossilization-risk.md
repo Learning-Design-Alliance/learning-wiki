@@ -65,7 +65,7 @@ Diary-based argument about advanced learners who already have working grammar an
 
 ## Related Claims
 - [Errors serve as valuable feedback for teachers and learners, but unhandled errors risk fossilization](errors-as-feedback-fossilization-risk.md) — a broader claim this one bears on
-- [Learners show no first-language transfer for manner adverbs, judging sentence-final placement acceptable and pre-verbal placement unacceptable despite Chinese word order](no-l1-transfer-manner-adverb-positions.md) — reports the opposite
+- [In four test sentences, ten Chinese college learners of English all accepted manner adverbs at the end and rejected them before the verb or at the start, which the author reads as no first-language transfer](no-l1-transfer-manner-adverb-positions.md) — reports the opposite
 - [Learner errors arise from interlingual transfer, intralingual overgeneralization, cultural interference, and communicative strategies](error-sources-interlingual-intralingual-cultural.md) — a broader claim this one bears on
 - [Teaching preselected grammar points may keep learners from picking up each other's errors: in one study the teacher saw fewer repeated peer errors than in classes corrected reactively](proactive-fof-reduces-error-fossilization.md) — related
 - [The learner's first language influences target-language pronunciation and is a significant factor in foreign accents, causing errors in aspiration, intonation, and rhythm](native-language-interference-shapes-pronunciation-errors.md) — a broader claim this one bears on

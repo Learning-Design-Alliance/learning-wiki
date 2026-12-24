@@ -47,7 +47,7 @@ Self-report SSQ administered immediately after the first session and after the f
 ## Related Claims
 - [Sustained attention (CPT-IP T scores) increased significantly over 24 weeks of VR-SST in psychiatric day-care patients](cpt-ip-t-score-increase-24-week-vr-sst.md) — related
 - [Everyday memory (RBMT screening z scores) increased significantly over 24 weeks of VR-SST in psychiatric day-care patients](rbmt-everyday-memory-increase-24-week-vr-sst.md) — related
-- [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](vr-immersion-no-cybersickness.md) — related
+- [Trainee teachers' simulator sickness scores did not change significantly after a first session in a virtual classroom](vr-immersion-no-cybersickness.md) — related
 - [Cybersickness decreased significantly over time for novice firefighters but not for experts, and individual susceptibility to cybersickness varied widely, with one participant terminating participation](vr-cybersickness-novice-decrease-expert-increase.md) — related
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](photon-fusion-minimal-vr-sickness-ssq.md) — related
 - [A commercially available cinematic VR-SST program could be delivered in routine psychiatric day care over 24 weeks with high completion and attendance and no documented adverse events](vr-sst-routine-day-care-delivery-feasibility.md) — related

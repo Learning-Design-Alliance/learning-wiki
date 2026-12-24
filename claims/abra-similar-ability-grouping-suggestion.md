@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The process evaluation suggested both interventions may be best delivered in groups of similar rather than mixed ability
-description: The process evaluation suggested both interventions may be best delivered in groups of similar rather than mixed ability
+title: "Teaching assistants delivering a small-group reading programme felt that groups of similar ability worked better than mixed-ability groups"
+description: "Teaching assistants delivering a small-group reading programme felt that groups of similar ability worked better than mixed-ability groups"
 id: abra-similar-ability-grouping-suggestion
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# The process evaluation suggested both interventions may be best delivered in groups of similar rather than mixed ability
+# Teaching assistants delivering a small-group reading programme felt that groups of similar ability worked better than mixed-ability groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Process-evaluation evidence indicated similar-ability grouping may work better than mixed-ability grouping for both the ICT and non-ICT interventions. [→ McNally et al. 2016](#mcnally-et-al-2016)
+`q2 i?` In the process evaluation, teaching assistants felt that similar-ability groups worked better than mixed-ability groups, particularly for the ICT intervention; no outcome was compared between the two groupings. [→ McNally et al. 2016](#mcnally-et-al-2016)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Sandra McNally, Jenifer Ruiz-Valenzuela and Heather Rolfe. (2016). ABRA: Online 
 
 `q2 · i?` · `qualitative · r?`
 
-Finding from the qualitative process evaluation of six intervention schools. In practice TAs grouped pupils into groups of three to four guided by ability, behaviour, SEN status, and personality. The report hedges with "may be best delivered".
+Finding from the qualitative process evaluation of six intervention schools. Teaching assistants felt that mixed-ability groups worked less well because pupils of similar ability could move on at the same pace and not become bored; the trial did not test grouping. In practice TAs grouped pupils into groups of three to four guided by ability, behaviour, SEN status, and personality. The report hedges with "may be best delivered".
 
 > "The process evaluation found that both the ICT and non-ICT interventions may be best delivered in groups of similar rather than mixed ability."
 

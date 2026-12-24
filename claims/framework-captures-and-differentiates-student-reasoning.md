@@ -67,7 +67,7 @@ Coding reliability for the three interviews analyzed in detail: two authors inde
 ## Related Claims
 - [Troubleshooting in the lab can become rapid model-based reasoning cycles of qualitative prediction and test](model-based-troubleshooting-episodes.md) — related
 - [Students in an upper-division physics lab engage in meaningful modeling of measurement tools, not just knob-turning](students-meaningfully-model-measurement-tools.md) — a narrower finding that bears on this claim
-- [Students engage in model-based reasoning throughout the troubleshooting process, with EMF phases interacting within a troubleshooting cycle](students-model-based-reasoning-throughout-troubleshooting.md) — a narrower finding that bears on this claim
+- [In an analysed excerpt, one pair of physics students used model-based reasoning throughout troubleshooting, moving between model construction, prediction, comparison and proposal](students-model-based-reasoning-throughout-troubleshooting.md) — a narrower finding that bears on this claim
 - [All eight student pairs repairing a faulty circuit used model-based reasoning, whether in isolating the faulty stage, evaluating the repair, or both](model-based-reasoning-during-troubleshooting.md) — a narrower finding that bears on this claim
 - [Tibetan students showed lower proficiency coding in Mathematica than their Han peers in think-aloud interviews](tibetan-lower-mathematica-coding-proficiency.md) — related
 - [Student think-aloud interviews were used iteratively to test and refine the simulation, the PDL+CODAP platform, and the lab activities](student-interview-testing-refinement-pdl.md) — a narrower finding that bears on this claim

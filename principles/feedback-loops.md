@@ -187,7 +187,7 @@ Following the information on the corrected item, unaided performance on a new it
 - [Developers of a digital formative assessment argue that dashboards showing only correctness seldom help teachers improve learning, and should support setting learning goals and monitoring understanding](../claims/dashboards-need-actionable-information-beyond-correctness.md) [+W]
 - [A review reports that Thai learners of English got better at forming questions when they could modify their output after negative feedback](../claims/feedback-plus-modified-output-question-development.md) [+W]
 - [Experts supported needs-based instruction informed by ongoing observation and assessment](../claims/experts-support-needs-based-instruction-ongoing-assessment.md) [~W]
-- [OIF group outperformed EF group on writing accuracy in revised compositions (uptake)](../claims/oif-outperformed-ef-accuracy-uptake.md) [~W]
+- [EFL learners given oral interactive feedback made fewer errors in their revised compositions than learners given explicit correction](../claims/oif-outperformed-ef-accuracy-uptake.md) [~W]
 
 ## Related Principles
 - [Immediate Feedback](immediate-feedback.md)

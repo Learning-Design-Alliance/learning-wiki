@@ -113,7 +113,7 @@ What limits or qualifies the model:
 - [One Korean ESL student used prepositions significantly less accurately when editing his writing, the most monitored style](../claims/monitoring-lowers-preposition-accuracy.md) [~W]: one Korean ESL student's preposition accuracy was lower in edited writing than in less monitored styles (`q2`). One learner, but it touches the very forms (prepositions) whose teachability the earlier page said is questioned.
 - [Practice of grammar rules improves only the practiced skill, showing skill specificity of L2 automatization](../claims/skill-specificity-l2-grammar-practice.md) [~M]: a review reporting DeKeyser (1997); practice in comprehension or production improved the skill practised. An explanation is not a substitute for practice in the target skill.
 - [Low-frequency or low-salience L2 elements are hard or impossible to learn through mere exposure and require extensive practice to proceduralize form-meaning mappings](../claims/low-salience-elements-need-extensive-practice.md) [~W]: a theoretical argument ([DeKeyser 2010](https://doi.org/10.6018/ijes/2010/1/114021)) that such mappings take a very large amount of practice.
-- [Learners show no first-language transfer for manner adverbs, judging sentence-final placement acceptable and pre-verbal placement unacceptable despite Chinese word order](../claims/no-l1-transfer-manner-adverb-positions.md) [~W]: ten Chinese learners in a judgement study (associational `r1`); not every L2 difficulty, or its absence, follows the L1.
+- [In four test sentences, ten Chinese college learners of English all accepted manner adverbs at the end and rejected them before the verb or at the start, which the author reads as no first-language transfer](../claims/no-l1-transfer-manner-adverb-positions.md) [~W]: ten Chinese learners in a judgement study (associational `r1`); not every L2 difficulty, or its absence, follows the L1.
 - [In a diary self-study, an advanced Chinese-speaking learner of English traced most errors to first-language interference and argued that relying on compensatory strategies risks fossilization](../claims/l1-interference-errors-fossilization-risk.md) [+W]: one learner's diary (qualitative, `q1`), attributing most of his errors to translation from Chinese.
 
 Learners, forms and sources differ across these claims, so do not rank them by label. None measures appropriate use of a form in learners' own unplanned production at a delay.
@@ -152,7 +152,7 @@ Understanding the core sense, choosing correctly on practice items, choosing cor
 ## Claims
 
 - [The connective and is multifunctional in L1 essays, functioning as resultive and other relations, which may explain its lower frequency in L2 writing](../claims/and-multifunctional-l1-essays.md) [+W]
-- [After instruction, the experimental group used more conjunctions and fewer conjunctive adjuncts in Theme position, moving toward native-speaker-like patterns](../claims/conjunction-conjunctive-adjunct-shift-after-instruction.md) [+W]
+- [After instruction in thematic choice, Chinese college students' essays had a slightly larger share of conjunctions and a smaller share of conjunctive adjuncts in Theme position](../claims/conjunction-conjunctive-adjunct-shift-after-instruction.md) [+W]
 
 ## Related Principles
 - [Error Analysis](error-analysis.md) — learners studying errors beside correct examples; the teacher's analysis of learner language is the diagnostic step here.

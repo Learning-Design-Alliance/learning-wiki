@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1088/1361-6404/aae3ce"
     title: "Dimitri R. Dounas-Frazer and H. J. Lewandowski. (2018). The Modeling Framework for Experimental Physics: Description, development, and applications. [doi:10.1088/1361-6404/aae3ce](https://doi.org/10.1088/1361-6404/aae3ce)"
     author: Dimitri R. Dounas-Frazer and H. J. Lewandowski
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` During think-aloud troubleshooting interviews, students engaged in constructing models and making comparisons most often while isolating the malfunction, whereas making comparisons, proposing causes, and enacting revisions dominated while evaluating the repaired circuit. [→ Dimitri R. Dounas-Frazer and H. J. Lewandowski 2018](#dimitri-r-dounas-frazer-and-h-j-lewandowski-2018)
+`q1 i?` During think-aloud troubleshooting interviews, students engaged in constructing models and making comparisons most often while isolating the malfunction, whereas making comparisons, proposing causes, and enacting revisions dominated while evaluating the repaired circuit. [→ Dimitri R. Dounas-Frazer and H. J. Lewandowski 2018](#dimitri-r-dounas-frazer-and-h-j-lewandowski-2018)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Dimitri R. Dounas-Frazer and H. J. Lewandowski. (2018). The Modeling Framework for Experimental Physics: Description, development, and applications. [doi:10.1088/1361-6404/aae3ce](https://doi.org/10.1088/1361-6404/aae3ce)
 
-`q2 · i?` · `theoretical · r3`
+`q1 · i?` · `theoretical · r3`
 
 Think-aloud study of eight student pairs from two institutions troubleshooting a malfunctioning circuit. The article reports that "diﬀerent phases of troubleshooting corresponded to diﬀerent combinations of subtasks" and that students engaged in multiple modeling cycles.
 
@@ -45,6 +45,6 @@ Think-aloud study of eight student pairs from two institutions troubleshooting a
 
 
 ## Related Claims
-- [Students engage in model-based reasoning throughout the troubleshooting process, with EMF phases interacting within a troubleshooting cycle](students-model-based-reasoning-throughout-troubleshooting.md) — a broader claim this one bears on
+- [In an analysed excerpt, one pair of physics students used model-based reasoning throughout troubleshooting, moving between model construction, prediction, comparison and proposal](students-model-based-reasoning-throughout-troubleshooting.md) — a broader claim this one bears on
 - [All eight student pairs repairing a faulty circuit used model-based reasoning, whether in isolating the faulty stage, evaluating the repair, or both](model-based-reasoning-during-troubleshooting.md) — a broader claim this one bears on
 - [All pairs of modeling subtasks occurred in close temporal proximity, with measurement-comparison, measurement-revision, and comparison-revision pairs most prevalent](all-adjacent-subtask-pairs-present-op-amp.md) — related

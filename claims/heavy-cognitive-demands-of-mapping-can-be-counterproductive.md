@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Placing heavier cognitive demands on learners can be counterproductive in mapping tasks
-description: Placing heavier cognitive demands on learners can be counterproductive in mapping tasks
+title: "The authors report that an earlier study suggests heavier cognitive demands in concept-mapping tasks can be counterproductive"
+description: "The authors report that an earlier study suggests heavier cognitive demands in concept-mapping tasks can be counterproductive"
 id: heavy-cognitive-demands-of-mapping-can-be-counterproductive
 status: review
 generated:
@@ -10,17 +10,17 @@ generated:
 evidence_strength: weak
 newest_evidence: 1984
 sources:
-  - id: jonassen-1984
-    resource: "https://eric.ed.gov/?id=ED258538"
-    title: "Jonassen, D. H. (1984). Semantic relationships and structural knowledge acquisition in introductory psychology. https://eric.ed.gov/?id=ED258538"
-    author: Jonassen, D. H.
+  - id: jonassen-1993
+    resource: "https://eric.ed.gov/?id=ED362170"
+    title: "Jonassen, D. H., & Cole, P. (1993). Learner-Generated vs. Instructor-Provided Analysis of Semantic Relationships. https://eric.ed.gov/?id=ED362170"
+    author: "Jonassen, D. H., & Cole, P."
     q: 1
     i: "?"
     kind: theoretical
     rigour: "?"
 ---
 
-# Placing heavier cognitive demands on learners can be counterproductive in mapping tasks
+# The authors report that an earlier study suggests heavier cognitive demands in concept-mapping tasks can be counterproductive
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r?` · `q1`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` When mapping tasks impose too great a cognitive load, benefits may be reduced; the study limited term lists to optimize cognitive demands. [→ Jonassen 1993](#jonassen-1993)
+`q1 i?` An earlier study by the authors suggested that extra terms in the list made the cognitive load of a mapping task too great, so this study listed only the terms used in the map and filled in at least one term in each set. [→ Jonassen 1993](#jonassen-1993)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Jonassen, D. H., & Cole, P. (1993). Learner-Generated vs. Instructor-Provided An
 
 `q1 · i?` · `theoretical · r?`
 
-The article offers this as an author interpretation rather than a tested result: "placing heavier cognitive demands on learners can be counter-productive". Term lists were deliberately shortened to avoid excessive load; no effect size is reported.
+The article reports this from an earlier study (Jonassen, Cole and Bamford, 1992) and did not test it: results of that study suggest that "placing heavier cognitive demands on learners can be counter-productive". Term lists were therefore limited to the terms used in the maps; no effect size is reported.
 
 > "placing heavier cognitive demands on learners can be counter-productive"
 

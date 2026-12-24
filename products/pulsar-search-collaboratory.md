@@ -23,7 +23,7 @@ Pulsar Search Collaboratory is a research-participation programme run by its org
 - **PSC II program design: online training, near-peer mentoring, Capstone seminars, and summer camp around authentic research**: PSC II organizes authentic research participation through recurring components: a six-week online workshop with certification tests, an online community forum, annual Capstone seminars, and a summer camp at the Green Bank Observatory. The article lists innovations over PSC I including "mentoring by near-peer undergraduate students to build strong bonds with high school students" and an online learning and discovery environment, while retaining core elements such as school-based clubs and pulsar data analysis. (Blumer et al. (2019))
 
 ### Claims
-- [Undergraduate mentors' self-rated self-efficacy toward research skills (d = 1.5) and research understanding (d = 2.2) rose from pre-test to post-test in PSC II, in one uncontrolled pre-post study](../claims/psc-mentor-research-self-efficacy-increase.md) [+M]
+- [Undergraduate mentors rated their self-efficacy toward research skills (d = 1.5) and research understanding (d = 2.2) higher after PSC II than before it, in one uncontrolled survey](../claims/psc-mentor-research-self-efficacy-increase.md) [+M]
 - [Participation in PSC II significantly increased high school teachers' confidence in conducting scientific research (d = 0.63)](../claims/psc-teacher-confidence-in-research-increase.md) [+M]
 - [After the PSC Summer Camp, 85% of participants reported increased understanding and competency, with 80% feeling part of a team](../claims/psc-summer-camp-understanding-gains.md) [+M]
 

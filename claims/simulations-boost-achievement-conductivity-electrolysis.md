@@ -66,7 +66,7 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [Achievement, motivation, and classroom climate are strongly positively correlated among eighth graders learning electrical conductivity](achievement-motivation-climate-correlations.md) — related
-- [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
+- [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored higher on the post-test than peers taught by traditional lecture, but the reported significance does not match the printed scores](simulation-method-higher-posttest-human-body-unit.md) — related
 - [Eighth graders taught with simulation-integrated lessons rated their classroom climate higher than traditionally taught classes](simulations-improve-classroom-climate.md) — related
 - [Eighth-grade boys and girls did not differ significantly in achievement, motivation or classroom climate after a simulation study](simulations-no-gender-differences.md) — related
 - [Low-achieving eighth graders reportedly gained most from simulation-integrated science lessons, though no subgroup results are printed](simulation-gains-largest-for-low-achievers.md) — related

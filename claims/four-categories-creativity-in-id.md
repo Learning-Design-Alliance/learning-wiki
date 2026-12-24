@@ -47,4 +47,4 @@ Phenomenographic analysis of 2019 unstructured Zoom interviews and 2023 open-end
 ## Related Claims
 - [Experts experience creativity as vital to instructional design practice but unacknowledged in the field and its curricula](creativity-unacknowledged-in-id.md) — related
 - [Experts describe reliance on linear, systematic ID process models as a risk that can suppress rather than foster creative thinking](linear-id-models-suppress-creativity.md) — a narrower finding that bears on this claim
-- [Phenomenographic analysis revealed qualitatively different levels of student understanding, from descriptive recall to causal interpretation to abstract inference](phenomenographic-levels-analogical-reasoning.md) — related
+- [In a black-box activity modelling Rutherford's experiment, 15 students' worksheets ranged from descriptive recall to causal interpretation to abstract inference about hidden structure](phenomenographic-levels-analogical-reasoning.md) — related

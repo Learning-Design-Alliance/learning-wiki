@@ -45,4 +45,4 @@ Wave 4 ANCOVA of Illinois Standards Achievement Test reading and math scale scor
 
 
 ## Related Claims
-- [Baseline equivalence held between conditions, but both groups scored far below the grade 8 proficiency cut score](assistments-baseline-equivalence-proficiency-gap.md) — related
+- [Schools assigned to use ASSISTments in grade 7 scored slightly higher in grade 8 math (g = 0.10), but their average stayed 8 points below the proficiency cut score](assistments-baseline-equivalence-proficiency-gap.md) — related

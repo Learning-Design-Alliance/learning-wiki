@@ -45,5 +45,5 @@ Quasi-experimental non-equivalent control group study of 78 SS2 students in two 
 
 
 ## Related Claims
-- [Discussion method produced higher chemistry achievement than lecture method in a quasi-experiment with SSII students](discussion-method-beats-lecture-chemistry-achievement.md) — related
+- [Senior secondary students taught organic chemistry naming by discussion gained more on an achievement test than students in lecture classes](discussion-method-beats-lecture-chemistry-achievement.md) — related
 - [SS2 chemistry students taught distillation with cultural resources scored higher on chemistry achievement than students taught with conventional methods](cultural-resources-improve-chemistry-achievement.md) — related

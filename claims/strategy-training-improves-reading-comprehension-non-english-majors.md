@@ -49,5 +49,5 @@ Five-week quasi-experiment with two groups of second-year non-English majors; th
 
 ## Related Claims
 - [Students trained in reading strategies scored higher than a comparison group on a summarizing posttest, but not reliably higher on an objective reading test](strategy-training-posttest-group-differences.md) — related
-- [Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students](strategy-instruction-significant-prepost-gain-efl.md) — related
+- [Ethiopian EFL university students taught reading strategies gained significantly from pre-test to post-test but did not significantly outscore a class taught conventionally](strategy-instruction-significant-prepost-gain-efl.md) — related
 - [Paper-based reading comprehension scores also improved significantly after the Web-based strategy training](paper-based-reading-comprehension-improved.md) — a narrower finding that bears on this claim

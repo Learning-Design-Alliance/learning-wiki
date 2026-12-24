@@ -45,7 +45,7 @@ Subgroup probes of treatment interactions in the hierarchical linear models; the
 
 
 ## Related Claims
-- [The standalone intervention significantly improved grade 2 FRA Sentence Comprehension only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)](grade2-sentence-comprehension-low-vocabulary-cohort1.md) — related
+- [The standalone early literacy intervention raised grade 2 FRA Sentence Comprehension more than the embedded intervention only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)](grade2-sentence-comprehension-low-vocabulary-cohort1.md) — related
 - [A standalone tier 2 early literacy intervention did not significantly improve reading or language outcomes relative to an embedded intervention in grades K–2, except for grade 2 spelling](standalone-not-better-than-embedded-tier2-literacy-except-spelling.md) — a broader claim this one bears on
 - [At-risk K–2 students in both intervention groups improved on average 13–25 percentile points on reading outcomes and 6–25 percentile points on language outcomes](k2-atrisk-gains-percentile-both-interventions.md) — related
 - [In kindergarten, English learner students benefited more from the embedded intervention in phonological awareness while non–English learner students benefited more from the standalone intervention in word reading](kindergarten-english-learner-status-interactions.md) — related

@@ -46,5 +46,4 @@ Scoring phase of the same study: two assessors rated pretest and posttest essays
 
 
 ## Related Claims
-- [PET speaking scores showed significant inter-rater agreement between the two raters](pet-speaking-inter-rater-reliability-significant.md) — related
 - [The NoTSUS rating scale correlates strongly with the validated NoTSS scale and shows inter-rater agreement between the two NTS-trained expert raters](notsus-scale-correlates-with-notss.md) — related

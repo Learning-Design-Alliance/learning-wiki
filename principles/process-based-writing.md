@@ -160,7 +160,7 @@ Better drafts with help, better final versions, better unaided writing on the ne
 
 - [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](../claims/essay-quality-improves-from-initial-to-revised.md) [+W]
 - [Children's plan quality improves substantially after receiving LLM-generated adaptive feedback](../claims/plan-quality-improves-after-llm-adaptive-feedback.md) [~W]
-- [Revision after chatbot feedback predominantly results in successful uptake, indicating effective error correction](../claims/penny-feedback-successful-uptake.md) [~W]
+- [When EFL learners revised their writing after chatbot feedback, the revision repaired at least one error about 69% of the time](../claims/penny-feedback-successful-uptake.md) [~W]
 - [Writers reported that suggestions from a synchronous AI agent shaped what they wrote next, giving new ideas but risking their own voice and argument](../claims/synchronous-suggestions-shape-subsequent-writing.md) [~W]
 - [AI-assisted peer feedback enhanced lexical diversity only in the first writing task, with the group advantage disappearing by the second task](../claims/lexical-diversity-advantage-first-task-only.md) [~W]
 - [Teachers adapt feedback focus across draft stages in five types while the best model shows significant changes in only three](../claims/teacher-draft-stage-adaptivity-exceeds-llms.md) [+W]
@@ -170,7 +170,7 @@ Better drafts with help, better final versions, better unaided writing on the ne
 - [Process writing yields a meaningful but not statistically significant effect (g = 0.51) on US ELL students' writing](../claims/process-writing-nonsignificant-us-ell-writing.md) [~W]
 - [Process-based and product-based feedback produce larger performance gains than no feedback, with rubric-based feedback only marginal](../claims/process-product-feedback-strongest-performance-gains.md) [+W]
 - [Students tended to make more edits than substantive revisions when responding to MI Write's automated feedback](../claims/more-edits-than-revisions-mi-write.md) [-W]
-- [Feedback is found to result in gains in writing development across kinds of feedback](../claims/feedback-results-in-writing-development-gains.md) [+W]
+- [Feedback on student writing produces moderate gains in writing development compared with control groups, though not among L1-English writers](../claims/feedback-results-in-writing-development-gains.md) [+W]
 - [Developmental writing students' drafts scored higher after teacher feedback, with no significant difference between oral, written and combined feedback](../claims/drafts-improved-significantly-raters-scores.md) [+W]
 - [Developmental writing students' revised drafts were longer than their first drafts, and the added length differed by type of feedback](../claims/word-count-increased-significantly-revisions.md) [+W]
 - [Pupils at Level 4a and above, who received the intervention only in Year 6, showed no significant writing benefit](../claims/srsd-no-effect-level-4a-above-year6-only.md) [~W]

@@ -236,7 +236,7 @@ The expectation should weaken if new comparisons with comparable learners, holdi
 - [The PF section's midterm advantage over active learning was largest among low-achieving students, at about eight points](../claims/pf-largest-gain-low-achievers-midterm.md) [+W]
 - [PF advantage on condition topics did not reach significance on the final exam overall](../claims/pf-final-exam-null-overall.md) [~W]
 - [On the final exam, low-performing students in the PF section scored almost seven points higher than AL peers, a difference that fell short of significance (p = .060), with no significant differences for medium or high achievers](../claims/pf-final-exam-ability-split.md) [~W]
-- [At this age level the problem-solving method need not be more time-consuming than expository instruction](../claims/problem-solving-not-more-time-consuming.md) [~W]
+- [In a six-week trial with 48 secondary students, those taught mathematics by problem solving scored higher on the post-test than those taught by exposition](../claims/problem-solving-not-more-time-consuming.md) [~W]
 - [PFS effects did not differ by implementation site or cohort](../claims/pfs-effects-no-site-or-cohort-moderation.md) [+W]
 
 ## Related Principles

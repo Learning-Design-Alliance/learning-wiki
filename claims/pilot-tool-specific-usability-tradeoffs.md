@@ -46,5 +46,5 @@ Classroom experience with Miro.com during the pilot: teachers reported "long loa
 
 
 ## Related Claims
-- [Simultaneous use of multiple platforms produced a fragmented lesson experience that confused students and teachers](multi-platform-use-fragmented-lesson-experience.md) — related
+- [Switching among several digital platforms in one physics unit was reported as confusing for students and teachers and as fragmenting the lesson](multi-platform-use-fragmented-lesson-experience.md) — related
 - [Students reported implementation challenges with flipped learning: technical difficulties, workload, and deadlines](fl-implementation-challenges-technical-workload-deadlines.md) — related

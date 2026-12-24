@@ -65,5 +65,5 @@ Pairwise follow-ups of the delayed-test interaction. "Only in the group of learn
 
 ## Related Claims
 - [On incongruent items targeting the magnitude misconception, both text conditions show comparable short- and long-term gains](incongruent-items-comparable-gains-both-texts.md) — related
-- [Both refutation and expository texts produce significant short-term learning gains in fraction comparison accuracy, with no significant condition difference](refutation-expository-short-term-fraction-gains.md) — related
+- [Fourth graders compared fractions more accurately right after reading either a refutation or an expository text, with no significant difference in gain between the texts](refutation-expository-short-term-fraction-gains.md) — related
 - [The reaction-time signature of the natural number bias weakens at posttest and is absent at the six-week delayed test in both conditions](reaction-time-bias-disappears-delayed-test.md) — related

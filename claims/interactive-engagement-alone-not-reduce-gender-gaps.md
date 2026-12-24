@@ -69,5 +69,5 @@ The review reports a study comparing CSEM performance in traditional lecture-bas
 ## Related Claims
 - [Active learning and studio physics show mixed effects on gender gaps, depending on course design and implementation details](active-learning-gender-gap-effects-mixed.md) — possibly the same claim (merge candidate)
 - [Interactive engagement teaching methods show both increases and decreases in the gender gap from pre- to posttest, so they do not reliably reduce it](interactive-engagement-not-reliably-reduce-gap.md) — possibly the same claim (merge candidate)
-- [The flipped classroom significantly reduced, but did not eliminate, the gender gap in introductory physics performance](flipped-classroom-reduced-gender-gap.md) — related
+- [The gender gap in introductory physics scores was generally smaller in flipped than in traditional classes by the same instructors, except in mechanics, and it remained in every flipped course](flipped-classroom-reduced-gender-gap.md) — related
 - [Equality of Learning was not achieved in either lecture-based or collaborative courses: every marginalized group's gains trailed equally prepared White male peers, and gaps were the same across course types](equality-of-learning-not-achieved-physics.md) — related

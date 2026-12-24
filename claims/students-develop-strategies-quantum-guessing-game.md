@@ -65,9 +65,8 @@ The same informal observations describe the strategy progression: students began
 
 ## Related Claims
 - [Female players significantly outperform male players on tutorial scores even though males play more games per day](females-outperform-males-tutorial-scores.md) — related
-- [Students experienced playing Quantum Moves as directly doing an experiment, in contrast with only calculating results in normal teaching](eqm-feeling-of-directly-doing-experiment.md) — related
+- [In a class interview, high school students described playing Quantum Moves as feeling like doing an experiment, unlike normal teaching where they only calculate results](eqm-feeling-of-directly-doing-experiment.md) — related
 - [Participating in real scientific research was the primary motivating factor for Class 1 students playing the educational Quantum Moves game](eqm-real-research-primary-motivation-class1.md) — related
 - [The authors hypothesize that understanding gained in Potential Penguin transfers to Quantum Moves performance and quantum understanding](hypothesis-inter-game-transfer-penguin-to-quantum-moves.md) — related
 - [The makers of the physics game Quantum 3 reported that festival playtesters memorized baryon formulas and predicted how to form baryons they had not seen](quantum3-passive-baryon-learning-playtests.md) — related
 - [A kinesthetic game in which students play qubits and scientists lets high-school students experience quantum features and discover underlying rules from experimental data first-hand](kinesthetic-qubit-game-first-hand-experience.md) — related
-- [The game builds on the qubit-based card game Q|Cards⟩ by extending it to high-dimensional quantum states and new game modes](endless-fun-extends-qcards.md) — related

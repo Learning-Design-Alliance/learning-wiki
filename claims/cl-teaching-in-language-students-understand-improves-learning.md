@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2023
 sources:
-  - id: foundational-learning-2023
-    resource: "https://www.worldbank.org/en/topic/education/brief/foundational-learning"
-    title: "Foundational Learning. (2023). World Bank. https://www.worldbank.org/en/topic/education/brief/foundational-learning"
-    author: Foundational Learning
+  - id: bullard-2023
+    resource: "https://eric.ed.gov/?id=ED646979"
+    title: "Bullard, K. (2023). Evidence for System Transformation Brief: Foundational Learning. Global Partnership for Education. https://eric.ed.gov/?id=ED646979"
+    author: Bullard, K.
     q: 2
     i: "?"
     kind: review

@@ -35,7 +35,7 @@ A North Central Regional Educational Laboratory professional-development program
 
 ### Claims
 - [Asked what they do when reading, students in grades 2 to 12 most often described predicting, using contextual analysis and rereading, and rarely mentioned deciding when to stop or time for independent reading](../claims/predicting-contextual-analysis-rereading-most-frequent.md) [+W]
-- [Upper-level students most often reported contextual analysis, setting the purpose for reading, monitoring comprehension, and rereading](../claims/secondary-students-top-metacognitive-behaviors.md) [+W]
+- [After their teachers were trained in reading strategies, students in grades 7-12 most often named contextual analysis, setting a purpose for reading, monitoring comprehension and rereading](../claims/secondary-students-top-metacognitive-behaviors.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -112,7 +112,7 @@ STRP is a research-based instructional improvement and staff development project
 ### Claims
 
 - [Asked what they do when reading, students in grades 2 to 12 most often described predicting, using contextual analysis and rereading, and rarely mentioned deciding when to stop or time for independent reading](../claims/predicting-contextual-analysis-rereading-most-frequent.md) [+W]
-- [Upper-level students most often reported contextual analysis, setting the purpose for reading, monitoring comprehension, and rereading](../claims/secondary-students-top-metacognitive-behaviors.md) [+W]
+- [After their teachers were trained in reading strategies, students in grades 7-12 most often named contextual analysis, setting a purpose for reading, monitoring comprehension and rereading](../claims/secondary-students-top-metacognitive-behaviors.md) [+W]
 
 ## Related Theories
 

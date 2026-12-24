@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mistranslations of technical physics terms changed the physical meaning of specific FI questions, causing incorrect LLM answers despite sound reasoning
-description: Mistranslations of technical physics terms changed the physical meaning of specific FI questions, causing incorrect LLM answers despite sound reasoning
+title: "Mistranslated physics terms changed the meaning of some Force Concept Inventory questions, so the LLM gave answers that fitted the altered question but were wrong for the original"
+description: "Mistranslated physics terms changed the meaning of some Force Concept Inventory questions, so the LLM gave answers that fitted the altered question but were wrong for the original"
 id: technical-term-mistranslations-change-physics-meaning
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Mistranslations of technical physics terms changed the physical meaning of specific FI questions, causing incorrect LLM answers despite sound reasoning
+# Mistranslated physics terms changed the meaning of some Force Concept Inventory questions, so the LLM gave answers that fitted the altered question but were wrong for the original
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Translation errors such as rendering "arithmetic sum" as "vector sum" in eight languages for question 9, "perpendicular" as "opposing" in Somali for question 22, and adding "smooth" to question 27 in Somali altered the physics of problems and produced wrong multiple-choice selections. [→ Marina Babayeva 2025](#marina-babayeva-2025)
+`q2 i?` GPT-4o translation errors altered the physics of some problems and led to answers marked wrong: "arithmetic sum" became "vector sum" in the English back-translations of question 9 from eight languages, "perpendicular" became "opposing" in the Somali version of question 22, and "smooth" was added to the floor in the Somali back-translation of question 27. [→ Marina Babayeva 2025](#marina-babayeva-2025)
 
 ## Evidence
 

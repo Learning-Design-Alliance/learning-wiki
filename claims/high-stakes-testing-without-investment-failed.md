@@ -1,7 +1,7 @@
 ---
 type: claim
-title: High-stakes testing without investment did not improve achievement and narrowed instruction
-description: High-stakes testing without investment did not improve achievement and narrowed instruction
+title: "New Mexico's 8th-grade score progress stalled while the state relied on high-stakes testing without investment, and instruction narrowed toward the tests"
+description: "New Mexico's 8th-grade score progress stalled while the state relied on high-stakes testing without investment, and instruction narrowed toward the tests"
 id: high-stakes-testing-without-investment-failed
 status: review
 generated:
@@ -14,21 +14,21 @@ sources:
     resource: "https://learningpolicyinstitute.org/product/improving-education-new-mexico-way"
     title: "Oakes, J., Espinoza, D., Darling-Hammond, L., Gonzales, C., DePaoli, J., Kini, T., Hoachlander, G., Burns, D., Griffith, M., & Leung, M. (2020). Improving education the New Mexico way: An evidence-based approach. Palo Alto, CA: Learning Policy Institute. https://learningpolicyinstitute.org/product/improving-education-new-mexico-way"
     author: "Oakes, J., Espinoza, D., Darling-Hammond, L., Gonzales, C., DePaoli, J., Kini, T., Hoachlander, G., Burns, D., Griffith, M., & Leung, M."
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# High-stakes testing without investment did not improve achievement and narrowed instruction
+# New Mexico's 8th-grade score progress stalled while the state relied on high-stakes testing without investment, and instruction narrowed toward the tests
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` New Mexico's accountability strategy of high-stakes testing with sanctions, unaccompanied by investment or support, did not have its intended impact; 8th-grade reading and math score progress stalled and some scores declined. [→ Oakes 2020](#oakes-2020)
-`q2 i?` Test-pressure diverted attention from untested subjects, and instruction in tested subjects tended to mimic the tests' content and format. [→ Oakes 2020](#oakes-2020)
+`q1 i?` The report judges that New Mexico's accountability strategy of high-stakes testing with sanctions, unaccompanied by investment or support, did not have its intended impact: 8th-grade reading and math score progress stalled and some scores declined. [→ Oakes 2020](#oakes-2020)
+`q1 i?` The report says that pressure to raise scores diverted attention from untested subjects, and instruction in tested subjects tended to mimic the tests' content and format. [→ Oakes 2020](#oakes-2020)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Oakes, J., Espinoza, D., Darling-Hammond, L., Gonzales, C., DePaoli, J., Kini, T., Hoachlander, G., Burns, D., Griffith, M., & Leung, M. (2020). Improving education the New Mexico way: An evidence-based approach. Palo Alto, CA: Learning Policy Institute. https://learningpolicyinstitute.org/product/improving-education-new-mexico-way
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
-The report's analysis of New Mexico accountability policy after 2011, when disinvestments in school funding were accompanied by high-stakes standardized testing tied to sanctions, public labeling of schools as failing, and threats of closure. NAEP trend data (Figure 1) cover 2003-19. No effect size is printed.
+The report's analysis of New Mexico accountability policy after 2011, when disinvestments in school funding were accompanied by high-stakes standardized testing tied to sanctions, public labeling of schools as failing, and threats of closure. NAEP trend data (Figure 1) cover 2003-19 for one state, with funding cuts and the testing policy happening together, so the trend cannot show what caused the stall. No effect size is printed.
 
 > "The policy of high-stakes testing without investing in or supporting improvement did not have its intended impact. New Mexico 8th-grade reading and math score progress stalled, and some scores declined."
 

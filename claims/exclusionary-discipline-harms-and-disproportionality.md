@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Exclusionary discipline harms students and disproportionately affects students of color, so tracking suspension data can promote positive interventions
-description: Exclusionary discipline harms students and disproportionately affects students of color, so tracking suspension data can promote positive interventions
+title: "Students removed from school for discipline are more likely to drop out, and students of color are suspended more often for the same offenses; tracking discipline data by student group can highlight such disparities"
+description: "Students removed from school for discipline are more likely to drop out, and students of color are suspended more often for the same offenses; tracking discipline data by student group can highlight such disparities"
 id: exclusionary-discipline-harms-and-disproportionality
 status: review
 generated:
@@ -22,7 +22,7 @@ sources:
     rigour: 1
 ---
 
-# Exclusionary discipline harms students and disproportionately affects students of color, so tracking suspension data can promote positive interventions
+# Students removed from school for discipline are more likely to drop out, and students of color are suspended more often for the same offenses; tracking discipline data by student group can highlight such disparities
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q2`
@@ -39,7 +39,7 @@ Cook-Harvey, C.M., Darling-Hammond, L., Lam, L., Mercer, C., & Roc, M. (2016). E
 
 `q2 · i?` · `review · r1`
 
-The report cites research indicating that subgroup tracking of discipline data highlights racially disparate practices and promotes positive behavioral interventions; no effect sizes are printed.
+The report cites research that removing students from school for discipline sharply increases the likelihood that they will drop out, and that students of color are typically suspended at higher rates than white peers for the same offenses. It also cites research indicating that subgroup tracking of discipline data highlights racially disparate practices and promotes positive behavioral interventions; no effect sizes are printed.
 
 > "Research also indicates that tracking suspension and expulsion data by student group can help highlight racially disparate practices, and promote positive behavioral interventions that will improve student engagement and academic success."
 

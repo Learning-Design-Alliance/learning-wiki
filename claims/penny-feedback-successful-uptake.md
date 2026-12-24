@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Revision after chatbot feedback predominantly results in successful uptake, indicating effective error correction
-description: Revision after chatbot feedback predominantly results in successful uptake, indicating effective error correction
+title: "When EFL learners revised their writing after chatbot feedback, the revision repaired at least one error about 69% of the time"
+description: "When EFL learners revised their writing after chatbot feedback, the revision repaired at least one error about 69% of the time"
 id: penny-feedback-successful-uptake
 status: review
 generated:
@@ -22,14 +22,14 @@ sources:
     rigour: 2
 ---
 
-# Revision after chatbot feedback predominantly results in successful uptake, indicating effective error correction
+# When EFL learners revised their writing after chatbot feedback, the revision repaired at least one error about 69% of the time
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` When learners revised after feedback, the next state was successful_uptake with probability 0.69, and successful_uptake (7.25% of events) significantly exceeded unsuccessful (1.66%) or no uptake (1.55%). [→ Steve Woollaston 2026](#steve-woollaston-2026)
+`q2 i?` When learners revised after feedback, the next state was successful_uptake (one or more errors repaired) with probability 0.69, and successful_uptake (7.25% of events) significantly exceeded unsuccessful (1.66%) or no uptake (1.55%). [→ Steve Woollaston 2026](#steve-woollaston-2026)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Steve Woollaston, Brendan Flanagan, Yuko Toyokawa and Hiroaki Ogata. (2026). Pen
 
 `q2 · i?` · `associational · r2`
 
-Coded behavioural analysis of 63,328 events from the same 119-learner log dataset. Learner revisions following feedback were classified as successful, unsuccessful, or no uptake, with LLM classification validated by researchers (Fleiss' κ of 0.71); "successful_uptake (7.25%) was observed significantly more often".
+Coded behavioural analysis of 63,328 events from the same 119-learner log dataset. Learner revisions following feedback were classified as successful (one or more errors repaired), unsuccessful, or no uptake, with LLM classification validated by researchers (Fleiss' κ of 0.71); "successful_uptake (7.25%) was observed significantly more often". Learners moved straight to revising after about 43% of feedback turns, and there was no comparison group.
 
 > "successful_uptake (7.25%) was observed significantly more often than unsuccessful_uptake (1.66%) or no_uptake (1.55%), suggesting that learners frequently and effectively incorporated the feedback provided."
 
@@ -62,4 +62,4 @@ Coded behavioural analysis of 63,328 events from the same 119-learner log datase
 - [Most AI assistance was correct and specific, but most instances lacked justifications](ai-assistance-informativeness-correct-but-lacking-justifications.md) — related
 - [Uptake of AI assistance in peer feedback was low, with just 9% of AI suggestions leading to revisions](low-uptake-ai-assistance-peer-feedback.md) — related
 - [In a university ESL writing study, high-affordance feedback tools such as clear grammar corrections went with accurate self-assessment, while low-affordance tools often hindered self-reflection](feedback-affordance-self-assessment.md) — related
-- [OIF group outperformed EF group on writing accuracy in revised compositions (uptake)](oif-outperformed-ef-accuracy-uptake.md) — related
+- [EFL learners given oral interactive feedback made fewer errors in their revised compositions than learners given explicit correction](oif-outperformed-ef-accuracy-uptake.md) — related

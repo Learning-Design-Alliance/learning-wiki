@@ -143,7 +143,7 @@ Dwell time, voluntary return, self-extended projects, explained understanding at
 - [Grades themselves, regardless of formula, detrimentally affect creative thinking, long-term retention, interest in learning, and preference for challenging tasks](../claims/grades-detrimental-creative-thinking-retention.md) [+W]
 - [In Experiment 1, both the high-grade and no-grade conditions produced higher self-report task interest than the standard-grade condition](../claims/high-and-no-grade-raise-task-interest-vs-standard.md) [~W]
 - [In the High-Agency condition, HPK students selected significantly more challenging preparatory tasks than LPK students ('step size' U = 21, p = .038)](../claims/step-size-hpk-challenging-selection.md) [~W]
-- [Graded readers motivated adult Hispanic ESL students to read books of different genres inside and outside the classroom, without grade incentives](../claims/graded-readers-motivate-voluntary-reading.md) [+W]
+- [Adult Hispanic ESL students in a graded-reader programme with in-class reading time and teacher conferences read 6 to 15 books each over 14 weeks without grade incentives](../claims/graded-readers-motivate-voluntary-reading.md) [+W]
 
 ## Related Principles
 - [Learner Choice](autonomy.md) — a related but distinct concept: bounded choice offered inside an otherwise fixed course, versus free-choice design's assumption of no externally imposed curriculum at all

@@ -66,5 +66,5 @@ Posttest comparison of low-achiever subgroups (10 per group); means were "39.8 a
 
 ## Related Claims
 - [High achievers taught with the contextual method outperformed high achievers taught with the structural method on the posttest](contextual-method-better-for-high-achievers-posttest.md) — reports the opposite
-- [Students taught with the structural method of vocabulary teaching scored significantly higher than students taught with the contextual method on the posttest](structural-method-outperforms-contextual-posttest-vocabulary.md) — a broader claim this one bears on
+- [Average and low achievers scored higher on a vocabulary posttest with the structural method, while high achievers scored higher with the contextual method](structural-method-outperforms-contextual-posttest-vocabulary.md) — a broader claim this one bears on
 - [Average achievers taught with the structural method significantly outscored average achievers taught with the definitional method on the posttest](smtv-average-achievers-posttest.md) — related

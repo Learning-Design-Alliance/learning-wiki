@@ -48,7 +48,7 @@ The article leverages PhET sims' design features—allowing students to change p
 - [Interview analysis of PhET-simulation scenarios provides validity evidence for every level and sublevel of the blended Math-Sci sensemaking framework](../claims/blended-sensemaking-framework-validity-evidence.md) [+M]
 - [In two minimally-guided PhET simulation activities, spectral clustering consistently identifies a larger systematic-inquiry cluster and a smaller free-exploration cluster across all three feature paradigms](../claims/systematic-free-inquiry-clusters-simulations.md) [+M]
 - [Authors report that flexibility in sim access supports student agency while students tend to explore in a productive sequence](../claims/flexibility-supports-agency-productive-sequence.md) [+W]
-- [Students show consistent sub-level MSS assignments across Physics and Chemistry disciplinary scenarios, supporting MSS as a discipline-independent construct](../claims/mss-consistent-across-disciplinary-contexts.md) [+M]
+- [In an interview study, 22 undergraduates generally engaged in math-science sensemaking at the same broad level in a physics and a chemistry scenario](../claims/mss-consistent-across-disciplinary-contexts.md) [+M]
 - [Most chemistry groups progressed from level 1 to level 3 of the cognitive framework after the Heat Capacity activity](../claims/chemistry-groups-progress-level-1-to-level-3-heat-capacity.md) [+M]
 - [Engaging in level 2 quantitative Pattern sensemaking appears critical for transitioning to level 3](../claims/level-2-pattern-engagement-critical-for-level-3-transition.md) [+M]
 - [Relating quantitative patterns to equation structure (level 3 Pattern) was the most common student struggle](../claims/level-3-pattern-most-common-student-struggle.md) [+M]

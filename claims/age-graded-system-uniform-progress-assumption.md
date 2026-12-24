@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The age-graded system was designed around an expectation that most students progress at grade level, yet many lagged or accelerated, and grade failure carried higher stigma than slow progress in a competency progression. [→ David Dockterman 2018](#david-dockterman-2018)
+`q2 i?` The age-graded system was designed around an expectation that most students progress at grade level, yet many lagged or accelerated, and the author argues that failing a grade is in theory more stigmatizing than moving slowly through one of several competency progressions. [→ David Dockterman 2018](#david-dockterman-2018)
 
 ## Evidence
 

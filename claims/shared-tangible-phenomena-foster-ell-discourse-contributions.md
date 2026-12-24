@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In first-grade ELL classrooms, discussions grounded in shared, tangible phenomena foster spontaneous and substantial student contributions to scientific reasoning
-description: In first-grade ELL classrooms, discussions grounded in shared, tangible phenomena foster spontaneous and substantial student contributions to scientific reasoning
+title: "In one first-grade class of English learners, a student who usually refused to join group discussions offered several evidence-based explanations when the class discussed a boat test they had all just watched"
+description: "In one first-grade class of English learners, a student who usually refused to join group discussions offered several evidence-based explanations when the class discussed a boat test they had all just watched"
 id: shared-tangible-phenomena-foster-ell-discourse-contributions
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1307.3613"
     title: "Suarez, E. and Otero, V. (2012). Physics as a Mechanism for Including ELLs in Classroom Discourse. [doi:10.48550/arXiv.1307.3613](https://doi.org/10.48550/arXiv.1307.3613)"
     author: Suarez, E. and Otero, V.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# In first-grade ELL classrooms, discussions grounded in shared, tangible phenomena foster spontaneous and substantial student contributions to scientific reasoning
+# In one first-grade class of English learners, a student who usually refused to join group discussions offered several evidence-based explanations when the class discussed a boat test they had all just watched
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2012 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A beginner/intermediate ELL first-grader who typically refused to participate in group discussions spontaneously and substantially contributed evidence-based claims about why a boat capsized, when the discussion was anchored in a shared, tangible testing experience. [→ Suarez 2012](#suarez-2012)
+`q1 i?` A beginner/intermediate ELL first-grader who typically refused to participate in group discussions spontaneously and substantially contributed evidence-based claims about why a boat capsized, when the discussion was anchored in a shared, tangible testing experience. [→ Suarez 2012](#suarez-2012)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Suarez, E. and Otero, V. (2012). Physics as a Mechanism for Including ELLs in Classroom Discourse. [doi:10.48550/arXiv.1307.3613](https://doi.org/10.48550/arXiv.1307.3613)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Video-based case analysis of one session of an Engineering Design unit with 21 first-grade SEIP students, focusing on discussion of Diana and Sarita's capsizing boat. The authors report that Ellie, a Chinese student who had typically refused to participate, made multiple evidence-based claims, and that "the tangible and shared aspects of students' observations were crucial in generating ideas and conversations about them."
 
@@ -49,4 +49,4 @@ Video-based case analysis of one session of an Engineering Design unit with 21 f
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Participating in phenomenon-based discussion appears to bolster ELL students' confidence to contribute despite limited English vocabulary](phenomenon-discussion-bolsters-ell-confidence.md) — a narrower finding that bears on this claim
+- [In a single classroom case, a first-grade English learner with limited vocabulary joined a discussion of a shared boat test through speech and gesture, which the authors read as a gain in confidence](phenomenon-discussion-bolsters-ell-confidence.md) — a narrower finding that bears on this claim

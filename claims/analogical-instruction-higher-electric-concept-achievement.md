@@ -47,7 +47,7 @@ Independent group t-test comparing post Electric Concept Test scores in a non-eq
 
 ## Related Claims
 - [Detailed analogies produce significantly higher post-test success in learning computer hardware than traditional instruction](detailed-analogies-improve-computer-hardware-learning.md) — related
-- [The analogy group's distribution of correct answers differed radically from the traditional group's, suggesting student-centered methodologies may favor academic performance in Higher Education.](analogy-group-radically-different-curve-performance.md) — related
+- [Medical students taught wound healing with analogies in small groups did not score significantly differently from students taught in the traditional way](analogy-group-radically-different-curve-performance.md) — related
 - [Students significantly improved overall DIRECT performance after instruction, yet TMA showed they did not typically have solid understanding of direct current circuit power](overall-gain-masks-unstable-resource-activation.md) — related
 - [Control groups taught with traditional instruction showed no statistically significant change in beliefs about physics and learning physics in either country](stem-pjbl-control-no-belief-change.md) — related
 - [A vocational class taught wireframing with project-based blended learning scored higher than a conventionally taught class, but it already had higher wireframe scores beforehand](pjbl-improves-wireframe-learning-outcomes.md) — related

@@ -38,7 +38,7 @@ The article recommends that Thai English teachers develop and implement multimed
 
 ## Claims
 
-- [Multimedia learning delivered in an integrated text, picture, and sound mode improved third-grade Thai pupils' achievement in size of vocabulary knowledge](../claims/multimedia-improves-size-vocabulary-thai-third-grade.md) [+W]
+- [Third-grade Thai pupils scored higher on picture vocabulary tests after multimedia lessons than before them, in one group with no comparison](../claims/multimedia-improves-size-vocabulary-thai-third-grade.md) [+W]
 
 ## Related Strategies
 

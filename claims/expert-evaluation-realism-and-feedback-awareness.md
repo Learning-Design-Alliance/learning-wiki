@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Expert evaluation found the virtual patient realistic and immediate ACT feedback increased therapists' awareness of intervention choices"
-description: "Expert evaluation found the virtual patient realistic and immediate ACT feedback increased therapists' awareness of intervention choices"
+title: "Two psychologists rated an AI virtual patient as realistic and said its immediate ACT feedback made them more aware of their intervention choices"
+description: "Two psychologists rated an AI virtual patient as realistic and said its immediate ACT feedback made them more aware of their intervention choices"
 id: expert-evaluation-realism-and-feedback-awareness
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2606.17786"
     title: "Pascal Riachi, Sofie Kamber, Stella Brogna, Andrew Gloster, Rafael Wampfler. (2026). Toward Accessible Psychotherapy Training Using AI-Driven Interactive Patient Avatars. https://arxiv.org/abs/2606.17786 [doi:10.48550/arxiv.2606.17786](https://doi.org/10.48550/arxiv.2606.17786)"
     author: Pascal Riachi, Sofie Kamber, Stella Brogna, Andrew Gloster, Rafael Wampfler
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Expert evaluation found the virtual patient realistic and immediate ACT feedback increased therapists' awareness of intervention choices
+# Two psychologists rated an AI virtual patient as realistic and said its immediate ACT feedback made them more aware of their intervention choices
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Two practicing psychologists rated the virtual patient as realistic and reported that turn-by-turn ACT feedback and the retry mechanism increased awareness of therapeutic language and intervention choices. [→ Pascal Riachi 2026](#pascal-riachi-2026)
+`q1 i?` Two practicing psychologists rated the virtual patient as realistic and reported that turn-by-turn ACT feedback and the retry mechanism increased awareness of therapeutic language and intervention choices. [→ Pascal Riachi 2026](#pascal-riachi-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Pascal Riachi, Sofie Kamber, Stella Brogna, Andrew Gloster, Rafael Wampfler. (2026). Toward Accessible Psychotherapy Training Using AI-Driven Interactive Patient Avatars. https://arxiv.org/abs/2606.17786 [doi:10.48550/arxiv.2606.17786](https://doi.org/10.48550/arxiv.2606.17786)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Mixed-methods expert evaluation with two female psychologists (ages 25–30), one licensed with 4–7 years of experience and one in training with 1–3 years, each using the system for approximately 90 minutes. Participants reported that the feedback mechanism "increased awareness of therapeutic language and intervention choices". No effect sizes were reported.
+Mixed-methods expert evaluation with two female psychologists (ages 25–30), one licensed with 4–7 years of experience and one in training with 1–3 years, each using the system for approximately 90 minutes. Participants reported that the feedback mechanism "increased awareness of therapeutic language and intervention choices". They also noted that the virtual patient sometimes appeared overly cooperative and that the feedback was occasionally too narrow. No effect sizes were reported.
 
 > "Both participants valued the immediate, turn-by-turn ACT feedback, reporting that the visual ACT score and retry/continue mechanism increased awareness of therapeutic language and intervention choices."
 

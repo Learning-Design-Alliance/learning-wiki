@@ -38,7 +38,7 @@ The article proposes that if not used for grading exams, GPT or similar tools co
 
 ## Claims
 
-- [GPT-4 rubric grades of written physics solutions correlate positively with manual grading, with R² ≈ 0.83 for total scores](../claims/gpt4-total-score-correlation-manual-grading.md) [+M]
+- [GPT-4 rubric grades of 25 AI-generated solutions to a physics problem correlate positively with manual grading, with R² ≈ 0.83 for total scores](../claims/gpt4-total-score-correlation-manual-grading.md) [+M]
 - [AI total scores correlate strongly with official human scores on handwritten physics assessments (r = 0.91–0.97 in Round I; 0.93–0.96 in Round II)](../claims/ai-human-total-score-correlation-handwritten-physics.md) [+M]
 - [AI-assigned total scores on a handwritten chemistry exam align strongly with TA-assigned totals (R2 = 0.91), while per-problem agreement is lower (R2 = 0.61–0.85)](../claims/ai-total-scores-align-with-ta-grades-chemistry-exam.md) [+M]
 - [GPT-4 grading feedback sounds plausible but frequently contains incorrect or misleading statements](../claims/gpt4-feedback-plausible-but-misleading.md) [~M]

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A student's epistemological wall between formal and everyday reasoning is associated with between-type reconciliation in only 13% of opportunities versus 46% within type"
-description: "A student's epistemological wall between formal and everyday reasoning is associated with between-type reconciliation in only 13% of opportunities versus 46% within type"
+title: "In a case study, one physics student reconciled conflicting ideas in 13 of 28 cases when both were formal or both everyday, but in 1 of 8 cases when one was formal and the other everyday"
+description: "In a case study, one physics student reconciled conflicting ideas in 13 of 28 cases when both were formal or both everyday, but in 1 of 8 cases when one was formal and the other everyday"
 id: epistemology-wall-between-type-reconciliation
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1119/1.1848115"
     title: "Lising, L., & Elby, A. (2005). The impact of epistemology on learning: A case study from introductory physics. Submitted to the American Journal of Physics. [doi:10.1119/1.1848115](https://doi.org/10.1119/1.1848115)"
     author: "Lising, L., & Elby, A."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -22,20 +22,20 @@ sources:
     resource: "https://doi.org/10.1119/1.1848115"
     title: "Lising, L., & Elby, A. (2005). The impact of epistemology on learning: A case study from introductory physics. Submitted to the American Journal of Physics. [doi:10.1119/1.1848115](https://doi.org/10.1119/1.1848115)"
     author: "Lising, L., & Elby, A."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# A student's epistemological wall between formal and everyday reasoning is associated with between-type reconciliation in only 13% of opportunities versus 46% within type
+# In a case study, one physics student reconciled conflicting ideas in 13 of 28 cases when both were formal or both everyday, but in 1 of 8 cases when one was formal and the other everyday
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2`–`r3` · `q2`
 > **Currency** · newest study 2005 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In coded clinical interviews, Jan reconciled conflicting lines of reasoning about 46% of the time when both lines were of the same type (formal or everyday/intuitive) but only 13% of the time when the lines were of different types, supporting an epistemological barrier between the two reasoning types. [→ Lising 2005](#lising-2005)
+`q1 i?` In coded clinical interviews, Jan, the one student studied, reconciled conflicting lines of reasoning about 46% of the time when both lines were of the same type (formal or everyday/intuitive) but only 13% of the time when the lines were of different types, which the authors read as a barrier in her epistemology between the two reasoning types. [→ Lising 2005](#lising-2005)
 
 ## Evidence
 
@@ -43,7 +43,7 @@ sources:
 
 Lising, L., & Elby, A. (2005). The impact of epistemology on learning: A case study from introductory physics. Submitted to the American Journal of Physics. [doi:10.1119/1.1848115](https://doi.org/10.1119/1.1848115)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Coding of 36 reconciliation opportunities from 106 coded reasoning lines across five interviews with one case-study student. Within type (28 opportunities) Jan reconciled 13 times; between types (8 codings) she reconciled once. The authors note the small number of codings "does not give very reliable statistics."
 
@@ -53,7 +53,7 @@ Coding of 36 reconciliation opportunities from 106 coded reasoning lines across 
 
 Lising, L., & Elby, A. (2005). The impact of epistemology on learning: A case study from introductory physics. Submitted to the American Journal of Physics. [doi:10.1119/1.1848115](https://doi.org/10.1119/1.1848115)
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Reliability check on the interview coding: an external education researcher coded a subset including deliberately difficult cases, and "The external coder's codings matched our codings 80% of the time," with the same general trends in reconciliation rates.
 
@@ -64,7 +64,7 @@ Reliability check on the interview coding: an external education researcher code
 
 ## Related Claims
 - [Hybrid reasoning integrating formal and everyday/intuitive ideas appeared in 13 of 106 coded lines, mostly where connections were transparent or repeatedly stressed by the instructor](hybrid-reasoning-instructor-scaffolded.md) — related
-- [Alternative explanations of Jan's tutorial difficulties — math facility, informal-reasoning skill, checking skill, formal expectations, and confidence — cannot account for her behavior without epistemology](epistemology-refutes-alternative-explanations.md) — related
+- [The authors of a one-student case study argue that math facility, informal-reasoning skill, checking skill, formal expectations and confidence cannot explain her tutorial difficulties without her epistemology](epistemology-refutes-alternative-explanations.md) — related
 - [Students from the reformed mechanics class showed both higher accuracy and greater intuitive reconciliation of Newton's third law answers than traditionally taught peers](split-task-reformed-vs-traditional-reconciliation.md) — related
 - [An interviewed student held the pictures that bond breaking in ATP releases energy and that bond forming releases energy simultaneously, and had not fully reconciled them](wylie-holds-conflicting-bond-energy-pictures-simultaneously.md) — related
 - [A student's epistemological stance can shift subtly in the moment toward expecting mathematical formalism to mesh with everyday experience, triggered by a conceptual cue](epistemological-stance-shifts-with-conceptual-cue.md) — related

@@ -68,4 +68,4 @@ Descriptive comparison within sampled non-CMC questions. The article states the 
 - [CMC questions offer no practical differentiation benefit over non-CMC questions for identifying top-performing students](cmc-no-differentiation-benefit-top-performers.md) — related
 - [Most individual students answer a higher fraction of non-CMC than CMC questions correctly](individual-students-perform-better-on-non-cmc.md) — related
 - [Students perform about 8 percentage points worse on complex multiple-choice questions than on non-CMC questions in introductory physics](cmc-questions-8-points-harder-than-non-cmc.md) — a broader claim this one bears on
-- [CMC questions disproportionately harm female, low-income, and domestic students relative to their peers](cmc-questions-disproportionately-harm-marginalized-groups.md) — related
+- [Female students had a wider accuracy gap on complex multiple-choice physics questions than male students, while evidence for other groups is limited and depends on the model](cmc-questions-disproportionately-harm-marginalized-groups.md) — related

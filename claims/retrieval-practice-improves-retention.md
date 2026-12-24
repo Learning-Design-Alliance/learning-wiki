@@ -48,7 +48,7 @@ sources:
     resource: "https://doi.org/10.1038/s41539-017-0018-1"
     title: "Rebecca A. Markovits and Yana Weinstein. (2018). Can cognitive processes help explain the success of instructional techniques recommended by behavior analysts? npj Science of Learning 3:2. https://doi.org/10.1038/s41539-017-0018-1"
     author: Rebecca A. Markovits and Yana Weinstein
-    q: 3
+    q: 2
     i: "?"
     kind: review
     rigour: 2
@@ -78,7 +78,7 @@ Actively recalling information from memory (rather than rereading or reviewing i
 
 `q3 i2` The chapter reports that Rowland's (2014) meta-analysis found an overall retrieval practice versus repeated study effect of g = 0.50, with 81% of comparisons favoring retrieval practice. [→ Karpicke 2017](#karpicke-2017)
 
-`q3 i?` Performance on a delayed test is better after retrieval practice than after restudy, a consistent finding across variations in practice type, materials, and feedback, supported by a meta-analysis of 217 retrieval practice studies. [→ Rebecca A. Markovits and Yana Weinstein 2018](#rebecca-a-markovits-and-yana-weinstein-2018)
+`q2 i?` Performance on a delayed test is better after retrieval practice than after restudy, a consistent finding across variations in practice type, materials, and feedback, supported by a meta-analysis of 217 retrieval practice studies. [→ Rebecca A. Markovits and Yana Weinstein 2018](#rebecca-a-markovits-and-yana-weinstein-2018)
 
 ## Evidence
 
@@ -140,7 +140,7 @@ The chapter reports Rowland's (2014) meta-analysis as its quantitative synthesis
 
 Rebecca A. Markovits and Yana Weinstein. (2018). Can cognitive processes help explain the success of instructional techniques recommended by behavior analysts? npj Science of Learning 3:2. https://doi.org/10.1038/s41539-017-0018-1
 
-`q3 · i?` · `review · r2`
+`q2 · i?` · `review · r2`
 
 The article summarizes the retrieval-practice literature: experiments compare study-then-retrieval-practice conditions against restudy controls with a final test, varying practice format, materials, and feedback. A meta-analysis of "217 retrieval practice studies" is cited; no pooled effect size is printed in this article.
 

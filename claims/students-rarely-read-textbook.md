@@ -16,7 +16,7 @@ sources:
     title: "Stelzer, Gladding, Mestre, and Brookes. (2008). Comparing the efficacy of multimedia modules with traditional textbooks for learning introductory physics content. https://arxiv.org/abs/0806.0405 [doi:10.48550/arxiv.0806.0405](https://doi.org/10.48550/arxiv.0806.0405)"
     author: Stelzer, Gladding, Mestre, and Brookes
     q: 2
-    i: 1
+    i: "?"
     kind: causal
     rigour: 2
 ---
@@ -37,9 +37,9 @@ sources:
 
 Stelzer, Gladding, Mestre, and Brookes. (2008). Comparing the efficacy of multimedia modules with traditional textbooks for learning introductory physics content. https://arxiv.org/abs/0806.0405 [doi:10.48550/arxiv.0806.0405](https://doi.org/10.48550/arxiv.0806.0405)
 
-`q2 · i1` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Self-report survey question administered at the end of the retention session to all three groups; the article notes this usage was similar to a three-year UIUC survey (Table I) in which about 70% of both majors reported rarely or never reading before class.
+Self-report survey question administered at the end of the retention session to all three groups (45 volunteers from one university mechanics course); the article notes this usage was similar to a three-year UIUC survey (Table I) in which about 70% of both majors reported rarely or never reading before class.
 
 > "Only 16% of all students who finished the study reported that they read their textbooks once per week or more and 50% claim to never have used the textbook the entire semester!"
 

@@ -64,7 +64,7 @@ Hierarchical linear model analyses by grade with baseline covariates found "no o
 
 
 ## Related Claims
-- [The standalone intervention significantly improved grade 2 FRA Sentence Comprehension only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)](grade2-sentence-comprehension-low-vocabulary-cohort1.md) — a narrower finding that bears on this claim
+- [The standalone early literacy intervention raised grade 2 FRA Sentence Comprehension more than the embedded intervention only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)](grade2-sentence-comprehension-low-vocabulary-cohort1.md) — a narrower finding that bears on this claim
 - [Relative effects of the standalone versus embedded intervention were inconsistent across cohorts and baseline scores, favoring first one intervention and then the other](inconsistent-relative-effects-cohort-baseline.md) — a narrower finding that bears on this claim
 - [At-risk K–2 students in both intervention groups improved on average 13–25 percentile points on reading outcomes and 6–25 percentile points on language outcomes](k2-atrisk-gains-percentile-both-interventions.md) — related
 - [In kindergarten, English learner students benefited more from the embedded intervention in phonological awareness while non–English learner students benefited more from the standalone intervention in word reading](kindergarten-english-learner-status-interactions.md) — related

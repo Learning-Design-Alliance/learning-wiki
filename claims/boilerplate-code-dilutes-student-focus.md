@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Ancillary boilerplate code in notebooks dilutes students' focus and repetitive rerun actions hinder learning in computational experiments"
-description: "Ancillary boilerplate code in notebooks dilutes students' focus and repetitive rerun actions hinder learning in computational experiments"
+title: "Developers of a notebook widget library argue that boilerplate code dilutes students' focus and that repeated rerun steps hinder learning in computational experiments"
+description: "Developers of a notebook widget library argue that boilerplate code dilutes students' focus and that repeated rerun steps hinder learning in computational experiments"
 id: boilerplate-code-dilutes-student-focus
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Ancillary boilerplate code in notebooks dilutes students' focus and repetitive rerun actions hinder learning in computational experiments
+# Developers of a notebook widget library argue that boilerplate code dilutes students' focus and that repeated rerun steps hinder learning in computational experiments
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Notebooks populated by ancillary code that does not contribute to core learning outcomes dilute students' focus, and learning is hindered by repetitive actions needed to rerun experiments. [→ Goscinski 2025](#goscinski-2025)
+`q1 i?` The authors argue, without testing it, that notebooks full of ancillary code dilute students' focus and that the repetitive actions needed to rerun experiments hinder learning. [→ Goscinski 2025](#goscinski-2025)
 
 ## Evidence
 

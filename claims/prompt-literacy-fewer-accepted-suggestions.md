@@ -47,4 +47,4 @@ Correlational analysis of pre-survey and post-session measures within both LLM-a
 ## Related Claims
 - [In the unlimited-access group, perceived critical thinking demands correlate negatively with essay–LLM cosine similarity (r = −0.79), suggesting students who evaluated LLM output more rigorously produced more original work.](critical-thinking-negative-correlation-llm-similarity.md) — related
 - [Limited LLM access yields higher perceived ownership than unlimited access, with 62.5% vs. 25% willing to submit the essay as independent work.](limited-llm-access-higher-essay-ownership.md) — related
-- [Limited-access participants concentrate prompts on major revisions while unlimited-access participants concentrate on minor mechanical revisions.](prompt-type-allocation-limited-vs-unlimited.md) — related
+- [In a small trial, students with limited LLM access spent a larger share of prompts on major revisions, and students with unlimited access a larger share on minor revisions](prompt-type-allocation-limited-vs-unlimited.md) — related

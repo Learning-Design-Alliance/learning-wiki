@@ -45,9 +45,9 @@ Eight weeks after the first episode, the same group worked the Light and Shadow 
 
 
 ## Related Claims
-- [Alternative explanations of Jan's tutorial difficulties — math facility, informal-reasoning skill, checking skill, formal expectations, and confidence — cannot account for her behavior without epistemology](epistemology-refutes-alternative-explanations.md) — related
+- [The authors of a one-student case study argue that math facility, informal-reasoning skill, checking skill, formal expectations and confidence cannot explain her tutorial difficulties without her epistemology](epistemology-refutes-alternative-explanations.md) — related
 - [Incremental conceptual change adds or deletes single resources, and the two incremental changes in the light-and-shadow tutorial can be independent of each other](incremental-change-independent-additions-light-shadow.md) — related
 - [In a shadows-and-light tutorial episode, evidence supports the individual, not the group, as the unit of cognitive analysis](individual-unit-shadows-light-episode.md) — related
-- [A student's epistemological wall between formal and everyday reasoning is associated with between-type reconciliation in only 13% of opportunities versus 46% within type](epistemology-wall-between-type-reconciliation.md) — related
+- [In a case study, one physics student reconciled conflicting ideas in 13 of 28 cases when both were formal or both everyday, but in 1 of 8 cases when one was formal and the other everyday](epistemology-wall-between-type-reconciliation.md) — related
 - [Learning with ChatGPT produced a feeling of knowing that overestimated actual knowledge, which external expert assessment later revealed](overestimated-knowledge-feeling-of-knowing-chatgpt.md) — related
 - [On two case-oriented assignments, homework reports written jointly by teams scored higher than reports written individually (Cohen's d = 1.20, from six team reports)](collaborative-homework-case-assignments-performance.md) — related

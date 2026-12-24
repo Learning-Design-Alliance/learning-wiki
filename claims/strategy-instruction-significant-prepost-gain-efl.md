@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students
-description: Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students
+title: "Ethiopian EFL university students taught reading strategies gained significantly from pre-test to post-test but did not significantly outscore a class taught conventionally"
+description: "Ethiopian EFL university students taught reading strategies gained significantly from pre-test to post-test but did not significantly outscore a class taught conventionally"
 id: strategy-instruction-significant-prepost-gain-efl
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students
+# Ethiopian EFL university students taught reading strategies gained significantly from pre-test to post-test but did not significantly outscore a class taught conventionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After a semester of explicit reading strategy instruction, the experimental group's post-test reading comprehension mean was significantly higher than its pre-test mean at p<0.05. [→ Bogale 2018](#bogale-2018)
+`q2 i?` After a semester of explicit reading strategy instruction, the experimental group's post-test reading comprehension mean was significantly higher than its pre-test mean at p<0.05, but the difference from the control class at post-test was not significant. [→ Bogale 2018](#bogale-2018)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Bogale, Y. N. (2018). Conceptualizing Reading to Learn: Strategy Instruction and
 
 `q2 · i?` · `causal · r1`
 
-Paired-samples t-test on the experimental group (n=55) in a pretest posttest quasi-experimental design; Table 2 reports pre-test mean 58.27 (SD 7.279) and post-test mean 62.73 (SD 6.993). The article reports the difference as "significantly different from their pre- test mean score" with no effect size printed.
+Paired-samples t-test on the experimental group (n=55) in a pretest posttest quasi-experimental design; Table 2 reports pre-test mean 58.27 (SD 7.279) and post-test mean 62.73 (SD 6.993). The article reports the difference as "significantly different from their pre- test mean score" with no effect size printed. The control class (n=54), taught with conventional skill-based teaching, moved from 58.61 to 60.56 (p = .094), and the post-test difference between the two classes was not statistically significant (reported p = .695).
 
 > "the post-test means scores of the participants instructed with the reading strategy instruction wa s significantly different from their pre- test mean score at a significant level of 0.05, indicating that the reading strategy instruction helped in enhancing students' reading comprehension."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract says the 123 students were randomly assigned, but the methods say two intact classes were. The printed test values do not fit together: the between-group post-test t(107) = 1.401 is given p = .695, and Table 2 pairs the experimental group's pre/post means with the between-group t values. 109 students are analysed, not 123.
 
 ## Related Claims
 - [Team teaching produces significantly higher EFL eleventh-grade reading comprehension post-test scores than traditional single-teacher instruction](team-teaching-improves-efl-reading-comprehension.md) — related

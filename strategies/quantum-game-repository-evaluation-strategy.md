@@ -41,9 +41,9 @@ The article recommends building evaluation infrastructure for quantum games: fir
 
 ## Claims
 
-- [Particle in a Box improved undergraduates' conceptual understanding of probability, and Psi and Delta qualitatively showed effective engagement with basic quantum concepts](../claims/georgia-tech-quantum-games-evaluations.md) [+W]
+- [Undergraduates showed better conceptual understanding of probability in an evaluation of the quantum game Particle in a Box, and qualitative evaluations found that Psi and Delta engaged students with basic quantum concepts](../claims/georgia-tech-quantum-games-evaluations.md) [+W]
 - [Blog-post companions to the Hello Quantum game reached more learners than the app itself, and Hello Qiskit served an integrated role in the Qiskit textbook](../claims/hello-quantum-blog-views-outperform-app.md) [+W]
-- [A compact two-afternoon Quantum TiqTaqToe school intervention showed a high degree of effectiveness in supporting operational understanding of quantum state, superposition, and entanglement](../claims/quantum-tiqtaqtoe-school-intervention-effective.md) [+W]
+- [After a two-afternoon Quantum TiqTaqToe intervention in one Italian high school, questionnaires indicated that the game supported students' operational understanding of quantum state, superposition and entanglement](../claims/quantum-tiqtaqtoe-school-intervention-effective.md) [+W]
 
 ## Related Strategies
 

@@ -48,7 +48,6 @@ Data-quality checks in the same survey: de-identified fourth-year anatomy result
 ## Related Claims
 - [ChiroCon and magical health beliefs scores decline over the years of study, with final-year students scoring significantly lower than second-year students](chirocon-mhb-decline-across-years-of-study.md) — related
 - [High magical thinking and high chiropractic conservatism overlap only partially: 74% of high-ChiroCon students scored high on magical beliefs, but only 30% of high-MHB students were high on ChiroCon](mhb-chirocon-overlap-partial-74-versus-30-percent.md) — related
-- [The Statistical Reasoning Assessment instrument showed acceptable internal consistency (Cronbach alpha .82) in a 30-subject pilot study](sra-instrument-cronbach-alpha-82-pilot.md) — related
 - [Alpha of knowledge tests is higher for language than for science, and higher for language and mathematics than for social sciences and humanities](knowledge-test-alpha-domain-differences.md) — related
 - [GRAS-DK showed acceptable internal consistency and no overall floor or ceiling effects](gras-dk-internal-consistency-acceptable.md) — related
 - [The post-study survey instrument showed high internal consistency (alpha = 0.90)](cyberagents-survey-alpha-090.md) — related

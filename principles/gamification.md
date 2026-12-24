@@ -273,7 +273,7 @@ The expectation should weaken if controlled comparisons of the same practice wit
 - [The authors observed higher engagement, enthusiasm, and peer study-group use in the Kahoot group than in the control group](../claims/kahoot-engagement-peer-study-groups-observed.md) [+W]
 - [The gamified class achieved a higher average final grade (61% vs 53%), with correlation to gamification unconfirmed](../claims/gamification-higher-final-grades-python-course.md) [~W]
 - [After a month of cooperative learning, the experimental group scored 25.5 percentage points above the control group on five fluency items, having started 6.2 points ahead](../claims/fluency-posttest-item-percentages-experimental-gain.md) [+W]
-- [Weekly gain scores favored the treatment group throughout the course, rising from the low 40s to the low 60s while control stayed near 30 points](../claims/equity-pedagogy-weekly-gain-scores-higher.md) [+W]
+- [Weekly pre-to-post gains were higher in a course section whose teaching was adjusted to student data (low 40s rising to low 60s) than in one that was not (about 30 points, 43 in the final week)](../claims/equity-pedagogy-weekly-gain-scores-higher.md) [+W]
 - [Most students in two gamified courses built on cooperative team competition said they enjoyed group work, though no comparison course was surveyed](../claims/cooperative-team-competition-group-work-enjoyment.md) [~W]
 - [Students rated the option to wager points in review games as helping to keep them engaged, especially when their team was off the leaderboard](../claims/wager-questions-engagement.md) [~W]
 

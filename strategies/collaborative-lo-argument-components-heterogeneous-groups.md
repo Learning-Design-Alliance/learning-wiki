@@ -38,7 +38,7 @@ The article recommends that LOs intended for pairs include facilities that keep 
 
 ## Claims
 
-- [Individual and collaborative study modes of learning objects produced no significant pre-post gain differences in three of four learning units](../claims/lo-modes-no-significant-difference-three-of-four-units.md) [~W]
+- [Grade 7 and 9 students' gains did not differ significantly between individual and paired study of digital learning objects in three of four units; in the fourth, individual study gained more](../claims/lo-modes-no-significant-difference-three-of-four-units.md) [~W]
 
 ## Related Patterns
 - [Collaborative Learning](../patterns/collaborative-learning.md): carries out Joint-reasoning task
