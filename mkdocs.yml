@@ -51,7 +51,6 @@ theme:
         name: Switch to light mode
   features:
     - navigation.sections
-    - navigation.top
     - navigation.tracking
     - navigation.path
     - navigation.prune
