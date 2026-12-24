@@ -4,7 +4,7 @@ title: Simulation Based Education With Deliberate Practice Improves Clinical Ski
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: simulation-based-education-with-deliberate-practice-improves-clinical-outcomes
 evidence_strength: moderate
 newest_evidence: 2011
@@ -33,6 +33,9 @@ Simulation-based education that incorporates deliberate practice — repeated, g
 ## Subclaims
 
 `q3 i3` A meta-analysis of 14 studies (1990–2010) found simulation-based medical education with deliberate practice (SBME+DP) produced a large advantage in clinical skill acquisition (pooled effect size correlation 0.71) over traditional clinical education or, in four pre-post studies, a pre-intervention baseline. [→ McGaghie et al. 2011](#mcgaghie-et-al-2011)
+`q3 i?` In a small randomised trial, residents who practised chest tube insertion to a mastery standard scored higher on embalmed bodies than residents in usual training. [→ De Mol et al. 2024](#de-mol-et-al-2024)
+`q3 i?` Adding deliberate practice on a simulator raised checklist scores on the simulator, but not with patients in the operating room. [→ Udani et al. 2014](#udani-et-al-2014)
+`q3 i?` Adding simulator practice to a mastery standard improved interns' adherence to procedure steps with real patients, but not first-attempt success or complications. [→ Peltan et al. 2015](#peltan-et-al-2015)
 
 ## Evidence
 
@@ -43,6 +46,36 @@ McGaghie, W. C., Issenberg, S. B., Cohen, E. R., Barsuk, J. H., & Wayne, D. B. (
 `q3 · meta-analysis (14 studies, comparative-effectiveness design, not pre-registered)` · `i3 · large effect, pooled effect size correlation r=0.71` · `n=14 studies` · `quant-synthesis · r?`
 
 Systematic review and meta-analysis of 3,742 identified articles, of which 14 met inclusion criteria comparing simulation-based medical education (SBME) that incorporated deliberate practice (DP) — repeated, goal-directed rehearsal with mastery standards and immediate feedback — with traditional clinical education in ten studies (six randomized trials, three cohort studies, one case-control study) and with a pre-intervention baseline in four single-group pre-post studies, all on procedural and psychomotor clinical skills such as ACLS, laparoscopic and central-line procedures. The pooled effect size correlation favoring SBME with DP was 0.71 (95% CI 0.65–0.76, P < .001), which the authors class as a large effect. The authors describe the result as consistent and "without exception" across the included studies, supporting skill-acquisition outcomes; they note the number of studies is still small and call for further research to extend the finding to broader clinical and patient-level outcomes.
+
+### De Mol et al. 2024
+
+De Mol, L., Van Herzeele, I., Van de Voorde, P., Vanommeslaeghe, H., Konge, L., Desender, L., & Willaert, W. (2024). A structured simulation-based mastery learning curriculum in chest tube insertion results in superior skills compared to traditional training programs. *World Journal of Surgery, 49*(1), 89–97. [https://doi.org/10.1002/wjs.12439](https://doi.org/10.1002/wjs.12439)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=17 junior residents` · `causal · r2`
+
+Seventeen junior residents in emergency medicine, surgery and pulmonology were randomised to a mastery curriculum, with coached deliberate practice on a pig-rib model until a set standard was met, or to their usual residency with reading material. Blinded raters scored a chest tube insertion on embalmed bodies out of 68 points. The trained group was tested the week after training and the usual-residency group up to three months later. Trained residents scored higher (57.6 vs 43.6, p<0.001), and 8 of 8 passed against 1 of 8. The group-by-time interaction was significant per protocol (p=0.026) but not by intention to treat (p=0.06), and no patients were involved.
+
+> "The intervention group outperformed the control group at summative assessment (43.6±8.1 vs. 57.6±5.7, p<0.001)"
+
+### Udani et al. 2014
+
+Udani, A. D., Macario, A., Nandagopal, K., Tanaka, M. A., & Tanaka, P. P. (2014). Simulation-based mastery learning with deliberate practice improves clinical performance in spinal anesthesia. *Anesthesiology Research and Practice, 2014*, 1–10. [https://doi.org/10.1155/2014/659160](https://doi.org/10.1155/2014/659160)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=21 anesthesia residents` · `causal · r2`
+
+Twenty-one anesthesia residents took a base course on spinal block (reading and video). Half were randomised to add coached, repeated practice on a task trainer. On the trainer straight afterwards, checklist scores rose from 73% to 98% with deliberate practice and from 81% to 91% without it, a larger gain with practice (P < 0.03). With real patients in the operating room a few days later there was no reliable difference: 81% of steps correct with deliberate practice and 84% without. Attending physicians took over 7 of 28 patients in the practice group and 1 of 21 in the comparison group.
+
+> "which was a significantly greater increase than observed in the control group (P < 0.03)"
+
+### Peltan et al. 2015
+
+Peltan, I. D., Shiga, T., Gordon, J. A., & Currier, P. F. (2015). Simulation improves procedural protocol adherence during central venous catheter placement: A randomized controlled trial. *Simulation in Healthcare, 10*(5), 270–276. [https://doi.org/10.1097/sih.0000000000000096](https://doi.org/10.1097/sih.0000000000000096)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=52 interns, 87 catheter placements` · `causal · r2`
+
+Medical interns were randomised to standard training for central venous catheter placement, or to the same training plus supervised deliberate practice on a simulator until they passed a mastery test. Blinded supervisors and nurses rated 87 placements on real intensive care patients. Interns with the added practice did more of the key steps correctly (93% vs 82%, p=0.024). The primary outcome, success at the first needle attempt, did not differ, and neither did overall success, global ratings or complications. The authors say the study may have been too small to detect such differences.
+
+> "Simulation-trained interns exhibited better adherence to prescribed procedural technique than interns who received only standard training (p=0.024). There were no significant differences detected in first-attempt or overall cannulation success rates, mean needle passes, global assessment scores or complication rates."
 
 ## Studies bearing on this claim
 
@@ -72,6 +105,8 @@ Systematic review and meta-analysis of 3,742 identified articles, of which 14 me
 **Design implications.** Effective programs set explicit mastery benchmarks, require learners to continue until criteria are met rather than for a fixed time, use immediate expert or technology-based feedback, and increase task difficulty across repetitions. Debriefing quality is a key moderator — reflective debriefing converts a rehearsal into a learning event.
 
 **Open questions.** The dose–response relationship between amount of deliberate practice and magnitude of clinical outcome improvement is not well characterized, and most evidence comes from procedural and psychomotor skills; transfer to complex team-based or decision-making competencies is less firmly established. Cost and faculty time for high-quality feedback loops remain practical barriers to scaling mastery-based simulation.
+
+Three later trials by other teams agree that deliberate practice on a simulator raises scores on simulated tests when it is set against, or added to, usual training. Results with real patients are weaker. One trial found no difference in the operating room, and another found better adherence to procedure steps but no difference in first-attempt success or complications. All three trials were small.
 
 ## Related Claims
 
@@ -148,3 +183,4 @@ Systematic review and meta-analysis of 3,742 identified articles, of which 14 me
 - [Meta-analysis finds simulation-based medical education with deliberate practice significantly more effective for clinical skill acquisition than traditional clinical education (p<0.001)](simulation-deliberate-practice-beats-traditional-clinical-education.md) — possibly the same claim (merge candidate)
 - [Mastery-based instruction and a multimodal problem-oriented teaching strategy outperformed standard formats](cognitive-enrichment-pocus-formats-superior.md) — a narrower finding that bears on this claim
 - [Mechanism-guided practice improves badminton skill acquisition more than level-only feedback alone](mechanism-guided-practice-improves-skill-acquisition.md) — a narrower finding that bears on this claim
+- [Simulation-based mastery training added to standard training improves composite procedural protocol adherence during central venous catheter placement by internal medicine interns](simulation-mastery-training-improves-cvc-protocol-adherence.md) — narrower: the source page for Peltan et al. 2015

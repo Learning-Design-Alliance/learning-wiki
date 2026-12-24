@@ -5,8 +5,8 @@ description: "Cognitive skills are the most probable student characteristic to m
 id: cognitive-skills-moderate-picture-effects
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-19
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2026
 source_checked: 2026-12-10
@@ -38,6 +38,7 @@ sources:
 ## Subclaims
 `q2 i?` Students low in general mathematics performed better on text-only versions than with representational pictures, while students low in reading comprehension and visuospatial executive functioning performed better with representational pictures. [→ Terhi Vessonen 2026](#terhi-vessonen-2026)
 `q2 i?` Arithmetic skills did not relate to the association between representational pictures and performance. [→ Terhi Vessonen 2026 (2)](#terhi-vessonen-2026-2)
+`q2 i?` Across 62 articles on pictures in test items, student ability was slightly more often not a moderator of the picture effect than a moderator. [→ Schewior & Lindner 2024](#schewior-lindner-2024)
 
 ## Evidence
 
@@ -61,11 +62,23 @@ Review synthesis reporting that representational pictures "had similar effects f
 
 > "arithmetic skills were not shown to relate to the association between of representational pictures and students' performance (Berens & Van Lieshout, 2009; Van Lieshout & Xenidou-Dervou, 2018)."
 
+### Schewior & Lindner 2024
+
+Schewior, L., & Lindner, M. A. (2024). Revisiting picture functions in multimedia testing: A systematic narrative review and taxonomy extension. *Educational Psychology Review, 36*(2), 49. [https://doi.org/10.1007/s10648-024-09883-0](https://doi.org/10.1007/s10648-024-09883-0)
+
+`q2 · systematic narrative review` · `i? · no effect size reported` · `n=62 articles on pictures in test and problem-solving items` · `review · r3`
+
+This review covered 62 articles on pictures in test and problem-solving items, across subjects and ages. Slightly more studies found that student ability did not change the effect of pictures than found that it did. No moderating effect was found for arithmetic, general cognitive or reading ability in several studies. In others, pictures mattered more for students in lower school tracks or with less prior knowledge, or were used better by students with stronger mathematics. The authors call for more primary studies before drawing conclusions. The items were not only mathematical word problems, and not only for elementary pupils.
+
+> "A slightly greater proportion of studies in our database indicate that the level of student abilities is not a significant moderator of multimedia effects in testing."
+
 ## Discussion
 
+Vessonen et al. (2026) and Schewior and Lindner (2024) draw on some of the same primary studies but differ in scope: mathematical word problems in grades 1 to 6 in the first, test items across subjects and ages in the second. In the first, the finding on low reading comprehension rests on one 1985 study. The second finds ability slightly more often not a moderator. Together they leave it open whether low performers are helped or hindered by pictures.
 
 ## Related Claims
 - [Affective variables and gender do not relate to picture effects on elementary schoolers' word problem-solving performance](affective-gender-no-moderation.md) — related
 - [Representational pictures relate to better word problem-solving performance only with relatively simple tasks, with the largest effects for first-position-of-the-unknown problems](representational-pictures-help-simple-word-problems.md) — related
 - [Representational pictures show consistently null effects for word problems with demanding characteristics such as rational numbers, probabilistic reasoning, or realistic considerations](representational-pictures-null-demanding-tasks.md) — related
 - [Informative pictures relate to poorer word problem-solving performance, with negative effects from g = −1.08 to −0.08](informative-pictures-negative-effects.md) — related
+- [Decorative pictures in test items show no meaningful effect on performance, time on task, or metacognition compared to text-only items](decorative-pictures-no-effect-mmt.md) — work by the same reviewers on decorative pictures in test items

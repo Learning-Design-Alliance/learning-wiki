@@ -283,7 +283,7 @@ Experiment 1 of the article; numbers read from the authors' accepted manuscript.
 - [Alternative-strategy practices are most effective for improving procedural flexibility, with weaker evidence for conceptual and procedural knowledge](alternative-strategies-most-effective-for-procedural-flexibility.md) — related
 - [Teaching reflective questioning or using graphical representations improves procedural and conceptual knowledge across diverse populations](reflective-questioning-graphical-representations-improve-algebra-outcomes.md) — related
 - [Relational understandings of the equals sign are associated with middle grades mathematics success](relational-equals-sign-understanding-middle-grades-success.md) — related
-- [PS-I fosters learning only if specific design features (contrasting cases or building instruction on student solutions) are implemented](ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) — related
+- [Problem solving before instruction tends to help more when it uses contrasting cases or when the instruction builds on student solutions, but the evidence does not show that these features are required or enough](ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) — related
 - [Activation improves learning.](activation-improves-learning.md) — retrieval of relevant prior knowledge supplies the source analog
 - [Advance organizers improve learning.](advance-organizers-improve-learning.md) — organizers can frame new material as analogous to known structures
 - [Deep understanding is characterized by coherent, interconnected mental schemas that make knowledge transferable](understanding-as-connected-coherent-schemas.md) — related

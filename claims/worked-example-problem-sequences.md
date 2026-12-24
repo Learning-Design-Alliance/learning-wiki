@@ -141,7 +141,7 @@ Do not conflate example→problem pairs with completion problems: the latter omi
 
 - [Identical pairs qualify an example-first final-test advantage](identical-example-problem-order-advantage-not-detected-at-final-test.md)
 - [Fading and principle prompts in probability learning](fading-and-principle-prompts-improve-probability-transfer.md)
-- [PS-I fosters learning only if specific design features (contrasting cases or building instruction on student solutions) are implemented](ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) — reports the opposite
+- [Problem solving before instruction tends to help more when it uses contrasting cases or when the instruction builds on student solutions, but the evidence does not show that these features are required or enough](ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) — reports the opposite
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Worked examples reduce unnecessary search for novices.](worked-examples-reduce-novice-search.md)
 - [CLT-aligned e-learning modules improved cognitive load profiles and OSCE performance in simulation-based medical training (review-attributed to Gutierrez et al., 2023)](clt-aligned-e-learning-modules-improve-osce-performance.md) — related

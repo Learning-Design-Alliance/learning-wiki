@@ -6,8 +6,8 @@ id: guidance-improves-inquiry-learning-outcomes
 aliases: [simulation-guidance-moderate-effect-dangelo]
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-13
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2016
 sources:
@@ -32,6 +32,9 @@ sources:
 `q4 i2` Across the synthesized studies, guidance had a facilitative overall effect on learning outcomes, d = 0.50, 95% CI [0.37, 0.62]. [→ Lazonder 2016](#lazonder-2016)
 
 `q2 i2` The review reports, citing D'Angelo et al. (2014), that supplementing a simulation with learner guidance had a modest effect on learning outcomes (d = 0.49) and inquiry skills (d = 0.41), independent of guidance type. [→ Lazonder 2016](#lazonder-2016)
+`q4 i2` Computer-based scaffolding for ill-structured STEM problems improved cognitive outcomes compared with teaching without it, g = 0.46, across 144 studies. [→ Belland et al. 2016](#belland-et-al-2016)
+`q3 i3` In guided-inquiry biochemistry lessons, adding stepwise, fading support improved near-transfer problem solving (d = 1.08) but not basic knowledge. [→ Halmo et al. 2020](#halmo-et-al-2020)
+`q3 i1` In simulation-based inquiry, prompts for inquiry steps improved rule learning (partial eta squared = 0.07), while guidance to self-explain with principles did not. [→ Fukuda et al. 2024](#fukuda-et-al-2024)
 
 ## Evidence
 
@@ -56,6 +59,36 @@ Narrative review reporting the D'Angelo et al. (2014) meta-analysis: supplementi
 
 > "A more solid conclusion from this meta-analysis was that supplementing a simulation with some form of learner guidance had a modest effect on learning outcomes (d = 0.49) and inquiry skills (d = 0.41) but these effects proved independent of the type of guidance."
 -->
+
+### Belland et al. 2016
+
+Belland, B. R., Walker, A. E., Kim, N. J., & Lefler, M. (2016). Synthesizing Results From Empirical Research on Computer-Based Scaffolding in STEM Education: A Meta-Analysis. *Review of Educational Research, 87*(2), 309-344. [https://doi.org/10.3102/0034654316670999](https://doi.org/10.3102/0034654316670999)
+
+`q4 · meta-analysis` · `i2 · medium effect, g = 0.46` · `n=144 studies (333 outcomes)` · `quant-synthesis · r2`
+
+A random-effects meta-analysis of 144 studies (333 outcomes) of computer-based scaffolding for learners from primary school to adult education who were working on ill-structured STEM problems. Control groups were taught but got no scaffolding, and need not have been doing inquiry. Scaffolding improved cognitive outcomes, g = 0.46, with varied results across studies (I2 = 69.7%). It covers one kind of guidance, given by software, in problem-centred teaching more broadly than inquiry. A synthesis. Some of its 144 primary studies may also be in Lazonder and Harmsen (2016); the two lists were not compared, so the pooled results are not wholly separate evidence.
+
+> "Results of our random effect meta-analysis (a) indicate that computer-based scaffolding showed a consistently positive (ḡ = 0.46) effect on cognitive outcomes across various contexts of use, scaffolding characteristics, and levels of assessment"
+
+### Halmo et al. 2020
+
+Halmo, S. M., Sensibaugh, C. A., Reinhart, P., Stogniy, O., Fiorella, L., & Lemons, P. P. (2020). Advancing the Guidance Debate: Lessons from Educational Psychology and Implications for Biochemistry Learning. *CBE—Life Sciences Education, 19*(3), ar41. [https://doi.org/10.1187/cbe.19-11-0260](https://doi.org/10.1187/cbe.19-11-0260)
+
+`q3 · randomised experiment (conditions spread over two semesters)` · `i3 · large effect on near transfer, d = 1.08; no difference in basic knowledge` · `n=189 undergraduates (42 unscaffolded, 28 scaffolded guided inquiry)` · `causal · r2`
+
+Undergraduates (189 in all) were randomly assigned within a semester to one of four 35- to 45-minute biochemistry lessons. Two were guided inquiry: in one, instructors only answered questions while students worked on four problems (n = 42); in the other the same problems were also broken into steps with support that faded (n = 28). Tested straight after, the scaffolded group did better on problems like those practised (d = 1.08, p = 0.008), but the four groups did not differ in basic knowledge, F(3, 183) = 0.48, p = 0.69. The two inquiry versions ran in different semesters, so students were not randomised between them.
+
+> "Post hoc comparisons using the least-squares means Tukey adjusted test indicate that the mean near-transfer problem-solving performance for the unscaffolded guidance condition was significantly lower than the worked examples plus practice condition (d = 0.72), the productive failure condition (d = 0.65), and the scaffolded guidance condition (d = 1.08; Table 3)"
+
+### Fukuda et al. 2024
+
+Fukuda, M., Nesbit, J. C., & Winne, P. H. (2024). Effects of just-in-time inquiry prompts and principle-based self-explanation guidance on learning and use of domain texts in simulation-based inquiry learning. *Frontiers in Education, 9*, 1446941. [https://doi.org/10.3389/feduc.2024.1446941](https://doi.org/10.3389/feduc.2024.1446941)
+
+`q3 · randomised experiment` · `i1 · partial eta squared = 0.07 for inquiry prompts; self-explanation guidance not significant` · `n=80 university students` · `causal · r2`
+
+Eighty university students outside science explored electric circuits in a simulation and were randomly assigned to get inquiry prompts, guidance to explain what they found with principles from a text, both, or neither (20 per group). On a test of applying the rules right after the session, inquiry prompts helped, F(1, 75) = 5.614, p = 0.02, partial eta squared = 0.07. The self-explanation guidance made no reliable difference, F(1, 75) = 1.451, p = 0.23. The prompts helped only students who already knew something about the topic.
+
+> "The result revealed a statistically detectable main eﬀect of inquiry prompts [F(1, 75) = 5.614, p = 0.02, partial η2 = 0.07]. However, there was neither a statistically detectable main eﬀect of principle-based self-explanation guidance [F(1, 75) = 1.451, p = 0.23, partial η2 = 0.02]"
 
 ## Studies bearing on this claim
 
@@ -82,7 +115,7 @@ Narrative review reporting the D'Angelo et al. (2014) meta-analysis: supplementi
 
 ## Discussion
 
-
+Later and separate work points the same way as the 2016 meta-analysis on average, but it also shows that the benefit depends on the guidance and on the test. One meta-analysis covers software scaffolding in problem-centred STEM teaching, with controls that were not always doing inquiry. In two experiments one kind of guidance helped and another did not, or guidance helped near transfer but not basic knowledge. All were short or immediate tests, so they do not show lasting gains.
 
 ## Related Claims
 
@@ -111,3 +144,5 @@ Narrative review reporting the D'Angelo et al. (2014) meta-analysis: supplementi
 - [Guidance improves K–12 students' learning outcomes across inquiry-based practices and STEM domains, but high levels of guidance can harm students with high knowledge or abilities](guidance-improves-k12-inquiry-outcomes-inverted-u.md) — possibly the same claim (merge candidate)
 - [Students given minimal guidance engaged in discovery learning minimally, with low overall simulator usage](minimal-guidance-low-simulator-usage.md) — related
 - [Guided inquiry-based teaching yields greater cognitive and affective benefits than completely open inquiry without teacher support (systematic review finding)](guided-inquiry-outperforms-open-inquiry-review.md) — possibly the same claim (merge candidate)
+- [Scaffolding effectiveness depends on knowledge base: high-guidance scaffolding suits less advanced learners, high-self-regulation scaffolding suits advanced learners](scaffolding-guidance-self-regulation-moderated-by-knowledge-base.md) — prior knowledge as a condition on how much guidance helps
+- [Guidance during initial problem solving does not translate into better learning from subsequent instruction](initial-guidance-does-not-improve-learning-from-instruction.md) — opposite pattern when guidance precedes a separate instruction phase

@@ -47,7 +47,7 @@ Authors' interpretation of student feedback from the intervention group, reporte
 ## Related Claims
 - [Medical students taught with a flipped classroom using clinical scenarios and educational technology scored significantly higher on theoretical post-tests than students taught with subject-based lectures](flipped-classroom-clinical-scenarios-higher-theory-posttest.md) — related
 - [Students perceive that contextualizing physiology in clinical cases improves conceptual clarity, retention and understanding of abstract mechanisms](cbl-perceived-conceptual-clarity-retention.md) — related
-- [Problem-based learning shows null or negative effects on basic knowledge acquisition but positive effects on conceptual understanding and transfer relative to direct instruction](pbl-null-basic-knowledge-positive-transfer.md) — related
+- [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](pbl-null-basic-knowledge-positive-transfer.md) — related
 - [Lack of long-term follow-up limits evidence on sustained effectiveness of active methodologies](lack-follow-up-limits-long-term-evidence.md) — related
 - [Students perceive interactive virtual exploration of a case family as deepening understanding and aiding retention compared with traditional teaching](vr-exploration-deeper-understanding-retention.md) — related
 - [Students perceived the flipped classroom as more interactive and thought-provoking but rated teachers as less helpful and called preparation time-consuming](fc-student-perception-interactive-time-consuming.md) — related

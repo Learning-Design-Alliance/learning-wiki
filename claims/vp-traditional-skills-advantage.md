@@ -6,8 +6,8 @@ id: vp-traditional-skills-advantage
 aliases: [vp-vs-traditional-skills-favored, vp-vs-traditional-skills-smd-090]
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-17
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2019
 source_checked: 2026-12-23
@@ -35,6 +35,8 @@ sources:
 `q3 i3` Pooled analysis favors virtual patients over traditional education for skills (SMD=0.90, 95% CI 0.49 to 1.32), a moderate to large effect. [→ Kononowicz AA 2019](#kononowicz-aa-2019)
 
 `q3 i3` Pooled analysis favors virtual patients over traditional education for skills (SMD=0.90, 95% CI 0.49 to 1.32), with improvements in clinical reasoning, procedural skills, and a mix of procedural and team skills. [→ Kononowicz AA 2019](#kononowicz-aa-2019)
+`q2 i?` A 12-week course with virtual patients gave slightly higher clinical, reasoning and communication scores than teacher-led case discussion. [→ Yang et al. 2023](#yang-et-al-2023)
+`q3 i?` Playing two virtual patient cases with debriefing improved nursing students' clinical reasoning no more than paper cases and a lecture. [→ Blanié et al. 2020](#blanié-et-al-2020)
 
 ## Evidence
 
@@ -71,9 +73,29 @@ Random-effects meta-analysis of randomized trials comparing virtual patients wit
 > "The pooled effect on skills outcomes was (SMD=0.90, 95% CI 0.49 to 1.32, I2=88%, n=897; Figure 4). Overall, this suggests that virtual patients have moderate to large positive effects in comparison with traditional education in the investigated types of skills."
 -->
 
+### Yang et al. 2023
+
+Yang, H., Xiao, X., Wu, X., Fu, X., Du, Q., Luo, Y., Li, B., Zeng, J., & Zhang, Y. (2023). Virtual standardized patients versus traditional academic training for improving clinical competence among traditional Chinese medicine students: Prospective randomized controlled trial. *Journal of Medical Internet Research, 25*, e43763. [https://doi.org/10.2196/43763](https://doi.org/10.2196/43763)
+
+`q2 · randomised experiment` · `i? · no effect size reported` · `n=84 medical students` · `causal · r2`
+
+Eighty-four students of traditional Chinese medicine were randomised to a 12-week practical course taught with virtual patients or with teacher-led case discussion of the same length. In the final exam with trained actors, the virtual-patient group scored slightly higher on clinical technique (87.86 vs 86.19 of 100), diagnosis and treatment planning (90.93 vs 89.60) and communication (90.67 vs 88.24). Medical record writing did not differ reliably, and neither did physical examination or treatment skill in the mid-course ratings. Each group had its own teacher, which may also explain some of the difference.
+
+> "The VSP-TCM group performed better in the application of TCM skills (mean 87.86, SD 3.04, vs mean 86.19, SD 3.08; t82=2.464, P=.02"
+
+### Blanié et al. 2020
+
+Blanié, A., Amorim, M.-A., & Benhamou, D. (2020). Comparative value of a simulation by gaming and a traditional teaching method to improve clinical reasoning skills necessary to detect patient deterioration: A randomized study in nursing students. *BMC Medical Education, 20*(1), 53. [https://doi.org/10.1186/s12909-020-1939-6](https://doi.org/10.1186/s12909-020-1939-6)
+
+`q3 · randomised experiment (registered)` · `i? · no effect size reported` · `n=146 nursing students` · `causal · r2`
+
+At four French nursing schools, 146 second-year students were randomised to a two-hour session. One group played two virtual patient cases as the nurse in a serious game and then had a group debriefing. The other worked through the same two cases on paper and had a lecture. A validated test of clinical reasoning showed no significant difference straight afterwards (58.9 vs 57.8, p = 0.43) or a month later (58.5 vs 58, p = 0.77). Students liked the game more.
+
+> "Immediately after the session, the mean SCT scores were 58.9 ± 9.1 in the SG group and 57.8 ± 8 in the TT group with no significant difference (p = 0.43)"
+
 ## Discussion
 
-
+Later trials agree with the pooled result only in part. A 12-week course with virtual patients gave slightly higher scores on several clinical skills, by one to three points in 100. A two-hour session with virtual cases in a serious game did no better than paper cases and a lecture on a reasoning test, straight away or a month later. The trials differ in dose, learners and outcome, so they do not show which of these explains the difference.
 
 ## Related Claims
 
@@ -109,3 +131,6 @@ Random-effects meta-analysis of randomized trials comparing virtual patients wit
 - [High-fidelity mannequin or physical-environment simulation showed larger effects than VR sensory-environment simulation, with VP case-based T-ES showing the largest EMM of any modality](mannequin-physical-simulation-larger-effect-than-vr.md) — related
 - [Digital technology-enhanced simulation outperforms traditional teaching with a large overall effect across 59 randomized studies of physicians and nurses](tes-large-overall-effect-vs-traditional-teaching.md) — related
 - [VR-based training significantly improves procedural/technical performance compared with traditional teaching methods in health professions education (SMD = 0.90), with considerable heterogeneity](vr-procedural-outcomes-meta-analysis-smd-090.md) — related
+- [VSP training produced significantly greater improvement in total virtual clinical reasoning training system test scores than traditional teaching](cl-vsp-greater-vsp-system-total-score-gains.md) — supports it, but tested on the training software itself
+- [VSP-based training produced significantly higher post-intervention clinical interview scores than traditional practice in a small randomized controlled trial](vsp-training-improves-interview-skills-rct.md) — narrower: interview skills in a small trial
+- [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — mixed results in psychiatry

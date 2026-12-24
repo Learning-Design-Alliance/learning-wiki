@@ -40,7 +40,7 @@ A 3D computer-generated participatory simulation built on sociocultural learning
 
 ## Claims
 
-- [The problem-based group achieved significantly larger content-knowledge gains, while the simulation group made no knowledge gains](../claims/problem-based-larger-knowledge-gains.md) [-W]
+- [In one study of seventh and eighth graders, a problem-based group gained significantly more content knowledge than a simulation group, which made no knowledge gains](../claims/problem-based-larger-knowledge-gains.md) [-W]
 - [The participatory simulation group achieved significantly larger application gains than the problem-based group](../claims/simulation-larger-application-gains.md) [+W]
 - [The participatory simulation group showed significantly larger overall (combined knowledge and application) gains than the problem-based group after four weeks](../claims/simulation-larger-overall-il-gains.md) [+W]
 

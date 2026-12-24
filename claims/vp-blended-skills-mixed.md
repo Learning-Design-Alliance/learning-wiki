@@ -6,8 +6,8 @@ id: vp-blended-skills-mixed
 aliases: [vp-blended-skills-pooled-nonsignificant, vp-blended-skills-smd-060]
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-17
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2019
 source_checked: 2026-12-23
@@ -35,6 +35,8 @@ sources:
 `q3 i2` The pooled skills effect of virtual patient blended learning versus traditional education alone is moderate in magnitude (SMD=0.60) but its confidence interval crosses zero. [→ Kononowicz AA 2019](#kononowicz-aa-2019)
 
 `q3 i2` Pooled skills effect for blended virtual patients versus traditional education alone is SMD=0.60 (95% CI −0.07 to 1.27), a moderate positive effect with a CI crossing zero. [→ Kononowicz AA 2019](#kononowicz-aa-2019)
+`q3 i2` Students who added artificial-intelligence patients to usual teaching scored moderately higher in history taking than matched students who did not. [→ He et al. 2026](#he-et-al-2026)
+`q3 i?` Adding three online patient cases to usual teaching improved one of three observed reasoning skills. [→ Plackett et al. 2020](#plackett-et-al-2020)
 
 ## Evidence
 
@@ -71,9 +73,29 @@ Random-effects meta-analysis of blended-learning skills outcomes. The pooled "SM
 > "The pooled effect for skills outcomes (SMD=0.60, 95% CI −0.07 to 1.27, I2=83%, n=247; Figure 5) suggests that virtual patients blended with traditional education have moderate positive effects in comparison with traditional education alone."
 -->
 
+### He et al. 2026
+
+He, Y., Chen, C., Yin, R., Zhang, W., Chang, H., Yang, W., Li, F., Li, X., Xia, Z., Xie, X., Huang, J., Zeng, Q., Yang, G., & Wu, J. (2026). Effect of large language model–powered virtual standardized patients on history-taking among undergraduate medical students: Propensity-matched cohort study. *JMIR Medical Education, 12*, e92486. [https://doi.org/10.2196/92486](https://doi.org/10.2196/92486)
+
+`q3 · quasi-experiment, matched volunteers` · `i2 · medium effect, d = 0.52` · `n=80 matched medical students` · `causal · r2`
+
+Third-year medical students in China could sign up to practise history taking with artificial-intelligence patients, one case a week for 11 cases, on top of the usual teaching with actors and at the bedside. The study matched 40 users with 40 non-users on starting skill and background. In an end-of-term exam with live actors, users scored higher (87.71 vs 83.74 of 100, d = 0.52, 95% CI 0.06 to 0.97). Students chose whether to take part, so motivation may explain some of the difference.
+
+> "The average total score of group A in MHT was 3.98 points higher than that of group B (mean 87.71, SD 7.29 vs mean 83.74, SD 8.06; P=.02; mean difference 3.98, 95% CI 0.55-7.40; Cohen d=0.52)"
+
+### Plackett et al. 2020
+
+Plackett, R., Kassianos, A. P., Kambouri, M., Kay, N., Mylan, S., Hopwood, J., Schartau, P., Gray, S., Timmis, J., Bennett, S., Valerio, C., Rodrigues, V., Player, E., Hamilton, W., Raine, R., Duffy, S., & Sheringham, J. (2020). Online patient simulation training to improve clinical reasoning: A feasibility randomised controlled trial. *BMC Medical Education, 20*(1), 245. [https://doi.org/10.1186/s12909-020-02168-4](https://doi.org/10.1186/s12909-020-02168-4)
+
+`q3 · randomised feasibility trial` · `i? · no effect size reported` · `n=264 medical students, 148 analysed on the skill test` · `causal · r2`
+
+Final-year medical students at three UK schools were randomised to three online patient cases on top of usual teaching, or to usual teaching alone. A month after they joined, 148 of the 264 completed a test case on the same software. Students with the cases gathered more of the essential information (62% vs 53%, odds ratio 1.40, 95% CI 1.12 to 1.75). They did not differ reliably in how relevant their questions were or in how often they revised their diagnosis, nor in self-rated reasoning.
+
+> "The intervention group identified significantly more essential information than the control group (62% vs 53%). The control group sought more relevant information than the intervention group (85% vs 81%) but this difference was not significant."
+
 ## Discussion
 
-
+Two later studies added virtual patients to usual teaching. A matched comparison of volunteers found a moderate gain in history taking, close in size to the pooled estimate but without random assignment. A randomised feasibility trial found a gain in one of three observed reasoning skills. Together they leave the picture as it was: a likely moderate benefit that depends on the skill tested.
 
 ## Related Claims
 
@@ -90,3 +112,5 @@ Random-effects meta-analysis of blended-learning skills outcomes. The pooled "SM
 - [Patient-in-classroom teaching was rated higher in overall teaching quality than traditional lectures, with a large effect size](patient-in-classroom-higher-teaching-quality.md) — related
 - [Blended learning produces significantly better knowledge outcomes than traditional learning in health professions education (pooled SMD 1.07)](blended-learning-knowledge-outcomes-meta-analysis.md) — related
 - [Blended learning designs show no significant pooled effect on students' perceptions of learning, though most individual studies favour interventions](blended-learning-student-perceptions-mixed.md) — related
+- [Just over half of experimental evaluations report that virtual patient tools significantly improve undergraduate medical students’ clinical reasoning skills](vp-tools-positive-effect-reasoning-majority.md) — broader: about half of evaluations report better clinical reasoning
+- [Virtual patient tools improve case-specific clinical reasoning domains (data gathering, ideas about diagnoses, patient management) more consistently than general reasoning domains](vp-case-specific-domains-improve-more-consistently.md) — consistent with the new trial: data gathering improves more than general reasoning

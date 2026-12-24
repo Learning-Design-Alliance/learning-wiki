@@ -38,7 +38,7 @@ Based on its synthesis, the review supports implementing PS-I with one of two sp
 
 ## Claims
 
-- [PS-I fosters learning only if specific design features (contrasting cases or building instruction on student solutions) are implemented](../claims/ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) [+W]
+- [Problem solving before instruction tends to help more when it uses contrasting cases or when the instruction builds on student solutions, but the evidence does not show that these features are required or enough](../claims/ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) [+W]
 
 ## Related Strategies
 

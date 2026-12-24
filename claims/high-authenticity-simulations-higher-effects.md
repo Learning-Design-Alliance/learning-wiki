@@ -5,8 +5,8 @@ description: High authenticity simulations show higher effects than low authenti
 id: high-authenticity-simulations-higher-effects
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-17
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2020
 source_checked: 2026-12-05
@@ -29,6 +29,9 @@ sources:
 
 ## Subclaims
 `q3 i2` Simulations resembling reality at a high level had larger effects (g = 0.86) than low authenticity simulations (g = 0.58). [→ Olga Chernikova 2020](#olga-chernikova-2020)
+`q3 i2` In three pooled trials of neonatal resuscitation training, realistic manikins gave better skill performance than simpler ones right after training. [→ Huang et al. 2019](#huang-et-al-2019)
+`q3 i?` A more realistic manikin and room gave no better knowledge or resuscitation performance than a basic one. [→ Massoth et al. 2019](#massoth-et-al-2019)
+`q4 i3` In direct comparisons with medical students, two trials favoured high-fidelity simulators and one favoured low-fidelity simulators. [→ Beal et al. 2017](#beal-et-al-2017)
 
 ## Evidence
 
@@ -42,8 +45,39 @@ Metaregression moderator analysis of authenticity, with printed effects "g = 0.5
 
 > "Simulations that resembled reality at the low level had an effect of g = 0.58, SE = 0.18, N = 26, while high authenticity simulations, which represented all aspects of highly realistic situations, had an effect of g = 0.86, SE = 0.10, N = 76."
 
+### Huang et al. 2019
+
+Huang, J., Tang, Y., Tang, J., Shi, J., Wang, H., Xiong, T., Xia, B., Zhang, L., Qu, Y., & Mu, D. (2019). Educational efficacy of high-fidelity simulation in neonatal resuscitation training: A systematic review and meta-analysis. *BMC Medical Education, 19*(1), 323. [https://doi.org/10.1186/s12909-019-1763-z](https://doi.org/10.1186/s12909-019-1763-z)
+
+`q3 · meta-analysis of randomised trials` · `i2 · medium effect, SMD 0.64 for skill` · `n=3 randomised trials for each outcome` · `quant-synthesis · r2`
+
+This review pooled randomised trials of neonatal resuscitation training that compared realistic, computer-driven manikins with simpler ones. Learners were medical students, residents and health staff. Right after training, realistic manikins gave better skill performance (SMD 0.64, 95% CI 0.06 to 1.21) and slightly better knowledge (SMD 0.39, 95% CI 0.08 to 0.71), with three trials behind each figure. Several of the individual trials found no significant difference in skill, and the authors call long-term retention controversial. A name search found none of the trials comparing realistic and simpler manikins in the reference list of Chernikova et al.
+
+> "Additionally, a moderate benefit in skill performance (SMD 0.64; 95% CI 0.06–1.21) and a small benefit was shown in knowledge (SMD 0.39; 95% CI 0.08–0.71) with high-fidelity simulation when compared with low-fidelity simulation."
+
+### Massoth et al. 2019
+
+Massoth, C., Röder, H., Ohlenburg, H., Hessler, M., Zarbock, A., Pöpping, D. M., & Wenk, M. (2019). High-fidelity is not superior to low-fidelity simulation but leads to overconfidence in medical students. *BMC Medical Education, 19*(1), 29. [https://doi.org/10.1186/s12909-019-1464-7](https://doi.org/10.1186/s12909-019-1464-7)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=135 medical students` · `causal · r2`
+
+In a course on advanced life support, 135 fourth-year medical students were randomised in groups to a realistic computer-driven manikin in a simulated intensive care room, or to a basic manikin in a ward room. Teaching content was the same. Knowledge rose in both groups with no significant difference between them (16.5 vs 16 points of 20 after the course). Rated performance in a cardiac arrest scenario was similar on most items, and the basic-manikin group did better on four. Students in the realistic group were more often convinced that they had an advantage.
+
+> "Both groups improved their theoretical knowledge significantly (p < 0.001), however, no significant intergroup differences were detected"
+
+### Beal et al. 2017
+
+Beal, M. D., Kinnear, J., Anderson, C. R., Martin, T. D., Wamboldt, R., & Hooper, L. (2017). The effectiveness of medical simulation in teaching medical students critical care medicine: A systematic review and meta-analysis. *Simulation in Healthcare, 12*(2), 104–116. [https://doi.org/10.1097/sih.0000000000000189](https://doi.org/10.1097/sih.0000000000000189)
+
+`q4 · meta-analysis of randomised trials (registered protocol)` · `i3 · large effect, SMD 1.00 for high over low fidelity (two trials)` · `n=130 medical students in 2 pooled trials` · `quant-synthesis · r1`
+
+This registered review of randomised trials in critical care teaching looked at trials that directly compared high-fidelity with low-fidelity simulators. Two trials with 130 medical students favoured high fidelity (effect size 1.00, 95% CI 0.63 to 1.37). A third, with 43 participants, reported only medians and favoured low fidelity (29 vs 26, p=0.03). Fidelity here means how realistic the manikin is, which is narrower than the authenticity of the whole simulation. Chernikova et al. searched the same field up to April 2018; whether these trials are in both was not checked trial by trial.
+
+> "effect size of 1.00 (95% CI 0.63 to 1.37; p<0.001).33, 34 The other study (43 participants) 6 favoured low fidelity simulation over high fidelity simulation, with a median (Interquartile 7 Range) of 29 (29 to 30) and 26 (25 to 28) respectively (p=0.03)"
+
 ## Discussion
 
+The original result compares different studies with each other. Trials that assign learners to more or less realistic simulators give mixed answers. Pooled trials in neonatal resuscitation favour realistic manikins right after training, a trial of life support training with 135 students found no advantage, and critical care trials point both ways. These trials vary the realism of the manikin and room, while the meta-analysis coded the authenticity of the whole task, so they do not test exactly the same thing.
 
 ## Learner Variables
 - [Domain Context](../learner-variables/domain-context.md) — moderator: an instructional effect differs with it
@@ -60,3 +94,8 @@ Metaregression moderator analysis of authenticity, with printed effects "g = 0.5
 - [VR-trained trainees show shorter screw penetration distances and fewer displaced screws per resident](vr-training-shorter-penetration-fewer-displaced-screws.md) — a narrower finding that bears on this claim
 - [Body donor models are perceived by postgraduate trainees as authentic and of high educational value for laparoscopic training](bdm-perceived-authentic-high-educational-value.md) — a narrower finding that bears on this claim
 - [VR learning units do not per se lead to better learning success; quality and design of the unit are decisive](vr-units-not-per-se-better-design-decisive.md) — related
+- [High-fidelity simulation shows only small-to-moderate benefits over low-fidelity simulation in skill performance (SMD 0.64) and knowledge (SMD 0.39)](hf-vs-lf-small-moderate-benefit.md) — narrower: the source page for Huang et al. 2019
+- [In all eight reviewed laparoscopic skill training studies, high-fidelity simulators did not yield outcomes superior to low-fidelity simulators](laparoscopic-hf-not-superior-eight-studies.md) — opposite: no advantage of high fidelity in laparoscopic training
+- [Post-test medical knowledge performance was statistically equivalent between low-fidelity table-top and high-fidelity simulation groups in undergraduate emergency medicine education](post-test-equivalence-low-vs-high-fidelity-simulation.md) — opposite: equivalent knowledge scores
+- [No significant difference in acquired or retained intubation skills between residents trained on high- versus low-fidelity mannequins at any assessment point](no-fidelity-difference-intubation-skills.md) — opposite: no difference in intubation skill
+- [High-fidelity simulation training produced greater chest compression depth than standard low-fidelity manikin training in fourth-year medical students](sim-training-greater-compression-depth.md) — supports it for one skill: deeper chest compressions

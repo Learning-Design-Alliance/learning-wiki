@@ -5,8 +5,8 @@ description: Dual-mode (auditory plus visual) presentation of worked examples en
 id: dual-mode-worked-example-presentation
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-13
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: mixed
 newest_evidence: 2000
 sources:
@@ -28,6 +28,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Under high-visual-search conditions, dual-mode presentation showed little or no effect relative to visual-only presentation. [→ Atkinson 2000](#atkinson-2000)
+`q2 i?` In self-paced worked examples on probability, spoken explanations were no more efficient than written ones. [→ Opfermann et al. 2006](#opfermann-et-al-2006)
 
 ## Evidence
 
@@ -41,7 +42,19 @@ The review reports, citing Jeung, Chandler, and Sweller, an experiment comparing
 
 > "although participants in the audio-visual condition solved several of the problems on the four-item posttest faster than their visual-visual counterparts when encountering low-search material, there was little or no effect for presenting information in dual modes under high-visual search conditions."
 
+### Opfermann et al. 2006
+
+Opfermann, M., Gerjets, P., & Scheiter, K. (2006). How does hypermedia support learning? The role of different representational formats and varying levels of learner control for the applicability of multimedia design principles. *ASCILITE Publications*, 615-622. [https://doi.org/10.65106/apubs.2006.2948](https://doi.org/10.65106/apubs.2006.2948)
+
+`q2 · experiment, assignment not described` · `i? · no effect size reported` · `n=196 high-school pupils in seven groups; 16 to 25 per compared group` · `causal · r1`
+
+High-school pupils in Germany (196 in all, grades 10 and 11) learned probability from eight worked examples at their own pace. Explanations of each step were written (n = 20) or spoken (n = 16), or written or spoken with an animation (n = 25 and 18). The outcome combined post-test score and study time. Spoken explanations were not more efficient: written ones had a marginal edge for conceptual knowledge (F(1,34) = 3.52; p < .10), and with animations no difference was significant. The outcome is efficiency of learning and not speed on later problems, visual search was not varied, and the paper does not say how pupils were assigned. The paper does not say how pupils were assigned, and the groups were small.
+
+> "When contrasting “written text + animation” with “spoken text + animation”, none of the differences were significant."
+
 ## Discussion
+
+The two sources do not measure the same thing. The experiment described by Atkinson et al. (2000) compared how fast participants solved geometry problems after spoken or written explanations, and the benefit depended on how much visual search the diagram needed. Opfermann et al. (2006) let pupils set the pace and scored learning against study time, and found no advantage for speech. Self-pacing gives time to reread written steps, which may explain the difference, but neither study tests this directly.
 
 ## Learner Variables
 - [Visual Processing](../learner-variables/visual-processing.md) — moderator: an instructional effect differs with it

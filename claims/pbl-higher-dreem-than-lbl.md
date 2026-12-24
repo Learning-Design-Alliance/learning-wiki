@@ -5,8 +5,8 @@ description: "PBL is associated with higher student ratings of the medical educa
 id: pbl-higher-dreem-than-lbl
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-11-01
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2016
 sources:
@@ -28,6 +28,8 @@ sources:
 
 ## Subclaims
 `q3 i?` Pooled across six trials the review classes as RCTs (in three, researchers chose the groups), PBL groups scored significantly higher than LBL groups on overall DREEM scores (WMD 9.10, 95% CI 5.98–12.21, p < 0.00001). [→ Qin Yongjie 2016](#qin-yongjie-2016)
+`q2 i?` Saudi medical students in a problem-based curriculum rated their educational environment higher than classmates still in the lecture-based curriculum. [→ Alquliti et al. 2019](#alquliti-et-al-2019)
+`q2 i2` French and Swiss medical students rated an integrated problem-based curriculum above integrated and traditional lecture-based ones, but the lecture groups were all in a competitive first year. [→ Gustin et al. 2018](#gustin-et-al-2018)
 
 ## Evidence
 
@@ -41,8 +43,29 @@ Random-effects meta-analysis of six trials classed as RCTs, three of which assig
 
 > "Compared with the control LBL group, the pooled effect size showed a significant difference in medical educational environment scores (WMD 9.10, 95% CI 5.98–12.21, p < 0.00001) in favor of the PBL group"
 
+### Alquliti et al. 2019
+
+Alquliti, A., Abd Elmoneim, E., Albouq, N., Aboonq, M., Jalali, K., Arabi, S., & Alshamrani, A. (2019). Students' approaches to learning and perception of learning environment: A comparison between traditional and problem based learning medical curricula. *The Egyptian Journal of Hospital Medicine, 74*(6), 1242-1250. [https://doi.org/10.21608/ejhm.2019.26607](https://doi.org/10.21608/ejhm.2019.26607)
+
+`q2 · cross-sectional comparison of two curricula` · `i? · no effect size reported` · `n=101 third-year medical students` · `associational · r1`
+
+Third-year medical students at one Saudi college answered the DREEM questionnaire while the college was moving from a lecture-based curriculum to a problem-based one; 49 followed the old curriculum and 52 the new. The problem-based group rated the educational environment higher overall (136.98 against 111.59 of 200, p <0.001) and on every subscale. Whole curricula were compared, not single courses, and about a third of the students answered (35.6%), so the difference cannot be put down to problem-based learning alone. The text read is a version of the same study printed in another journal in 2019 (Indo American Journal of Pharmaceutical Sciences, first author Aboonq), not the version cited here.
+
+> "PBL curriculum students showed a significantly higher overall DREEM [136.98 ±21.45 vs. 111.59 ±27.93; p <0.001) as well as all its subscales."
+
+### Gustin et al. 2018
+
+Gustin, M.-P., Abbiati, M., Bonvin, R., Gerbase, M. W., & Baroffio, A. (2018). Integrated problem-based learning versus lectures: a path analysis modelling of the relationships between educational context and learning approaches. *Medical Education Online, 23*(1), 1489690. [https://doi.org/10.1080/10872981.2018.1489690](https://doi.org/10.1080/10872981.2018.1489690)
+
+`q2 · cross-sectional comparison of curricula` · `i2 · medium effect, 0.69 (PBL against integrated lectures)` · `n=1394 medical students` · `associational · r2`
+
+Medical students at three French and Swiss schools rated their educational environment on the DREEM questionnaire. Ratings were highest in an integrated problem-based curriculum (136.3), lower in an integrated lecture-based one (123.3) and lowest in a traditional lecture-based one (105.4); the effect size between the two integrated curricula was 0.69. All lecture groups were first-year students in a competitive selection year, and all problem-based groups were second- and third-year students, so teaching format cannot be separated from year of study.
+
+> "It was better in the PBL-based integrated curriculum (C: total 136.3 ± 17.3), followed by the lecture-based integrated curriculum (B: 123.3 ± 19.8) and finally by the lecture-based traditional curriculum (A: 105.4 ± 21.3)."
+
 ## Discussion
 
+The meta-analysis pooled Chinese courses taught one way or the other, while the Saudi and the French and Swiss studies compared whole curricula. All point the same way, but the two newer studies are surveys without random assignment. In the French and Swiss study integration alone, without problem-based learning, was also linked to higher ratings, so part of the difference may come from how the curriculum is organised. No readable study found equal or lower ratings with problem-based learning, though several comparisons could not be read. A study of 86 students in Malaysia (Kim, 2023) that also reports higher ratings with problem-based learning is not counted, because its printed p values do not fit its own table.
 
 ## Related Claims
 

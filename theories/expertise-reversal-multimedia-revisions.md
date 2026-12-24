@@ -40,7 +40,7 @@ The expertise reversal effect is the phenomenon in which "guidance intended to a
 
 - [Revised Visuals Cognitive Load Text Prior Knowledge Interaction](../claims/revised-visuals-cognitive-load-text-prior-knowledge-interaction.md) [+M]
 - [Revised Visuals Cognitive Load Math Visuals Interaction](../claims/revised-visuals-cognitive-load-math-visuals-interaction.md) [+M]
-- [Revisions to visuals had no effect on post-lesson test scores, though prior knowledge predicted performance](../claims/revised-visuals-no-learning-effect.md) [~W]
+- [Revising the visuals in an algebra lesson on several design principles made no statistically significant difference to middle-school students’ post-lesson test scores, though prior knowledge predicted performance](../claims/revised-visuals-no-learning-effect.md) [~W]
 - [Revised visuals reduce cognitive processing of math-relevant visuals for low prior knowledge students but increase it for middle prior knowledge students](../claims/revised-visuals-processing-math-visuals-interaction.md) [+W]
 - [Revised visuals reduce cognitive processing of lesson text for low prior knowledge students but increase it for middle prior knowledge students](../claims/revised-visuals-processing-text-prior-knowledge-interaction.md) [+W]
 - [Revisions made no reliable difference to total time spent with the lesson](../claims/revisions-no-effect-time-with-lesson.md) [~W]

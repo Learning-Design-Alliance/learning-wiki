@@ -5,8 +5,8 @@ description: Video modeling examples improve hypothesis and argumentation qualit
 id: video-modeling-improves-inquiry-products-training
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-21
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2022
 source_checked: 2026-12-22
@@ -39,6 +39,8 @@ sources:
 ## Subclaims
 `q3 i2` Participants in the VMP and VM conditions produced higher-quality hypotheses than the control group in the training task (d = 0.49). [→ Omarchevska 2022](#omarchevska-2022)
 `q3 i2` Participants in the VMP and VM conditions produced higher-quality argumentation than the control group in the training task (d = 0.52). [→ Omarchevska 2022 (2)](#omarchevska-2022-2)
+`q2 i?` When the inquiry itself was guided by prompts and feedback, a video modeling example did not reliably improve the experimental plans and method discussions that school students wrote. [→ Kaiser & Mayer 2019](#kaiser-mayer-2019)
+`q2 i?` In a small two-class study of primary pupils, video worked examples went with gains in identifying variables and planning investigations, but not in forming hypotheses. [→ Solé-Llussà et al. 2022](#solé-llussà-et-al-2022)
 
 ## Evidence
 
@@ -62,8 +64,29 @@ Same randomized contrast analysis, on argumentation quality coded with the claim
 
 > "and higher ar gumentation qual- ity, t(124) = 2.75, p = 0.007, d = 0.52, t han the control group, see Fig. 5"
 
+### Kaiser & Mayer 2019
+
+Kaiser, I., & Mayer, J. (2019). The Long-Term Benefit of Video Modeling Examples for Guided Inquiry. *Frontiers in Education, 4*, 104. [https://doi.org/10.3389/feduc.2019.00104](https://doi.org/10.3389/feduc.2019.00104)
+
+`q2 · quasi-experiment` · `i? · no effect size reported` · `n=174 sixth and seventh graders; 89 in the comparison of inquiry products` · `causal · r1`
+
+Sixth and seventh graders carried out a hands-on biology inquiry, some a week after a computer session with a video modeling example and some without it. Classes chose which they had. In the guided inquiry groups, the quality of the experimental plans and method discussions written during the inquiry was not reliably higher after the video example (means 17.30 and 14.59 out of 33), t(87) = 1.91, p = 0.060. On a separate skills test taken before the inquiry, students who had seen the video scored higher (d = 0.97), but scores right after the inquiry were equal. Both groups had prompts and feedback during the inquiry, so this is not a comparison with unguided inquiry, and hypotheses and arguments were not scored separately.
+
+> "No signiﬁcant beneﬁts of combining video modeling examples with guided inquiry were observed with respect to generation success, t(87) = 1.91, p = 0.060, although a clear descriptive diﬀerence was observed (Table 3)."
+
+### Solé-Llussà et al. 2022
+
+Solé-Llussà, A., Aguilar, D., & Ibáñez, M. (2022). The Effect of an Instructional Intervention Based on the Use of Video-Worked Examples to Promote Elementary Students’ Science Process Skills. *International Journal of Education in Mathematics, Science and Technology, 10*(3), 753-772. [https://doi.org/10.46328/ijemst.2158](https://doi.org/10.46328/ijemst.2158)
+
+`q2 · quasi-experiment` · `i? · no effect size reported` · `n=44 fifth and sixth graders` · `causal · r1`
+
+Two classes of fifth and sixth graders in one Spanish school (24 and 20 pupils) did two structured inquiries. One class used video worked examples, and in the other the teacher explained the same steps. Skills were tested before each inquiry and fifteen days after it, on a different topic. Pupils with the videos improved in identifying variables and planning an investigation after both inquiries, and the teacher-led class did not. Forming hypotheses did not improve reliably with the videos (p = .893 and .177), while the teacher-led class improved after the second inquiry (p = .015). The article tested change within each class and did not compare the classes directly.
+
+> "after the second inquiry task, a significant improvement was found exclusively in the control group"
+
 ## Discussion
 
+The original finding is that university students who saw video modeling examples wrote better hypotheses and arguments during an inquiry than students left without guidance. Two studies with school pupils do not repeat that comparison, because their control groups were also guided. They narrow the claim: with prompts and feedback already in place, a video example did not reliably improve what pupils wrote (Kaiser & Mayer 2019), and in a small two-class study hypotheses did not improve with video examples although planning did (Solé-Llussà et al. 2022). Both have weak comparisons.
 
 ## Related Claims
 - [Unguided inquiry students overestimate their hypothesis quality in the transfer task more than video modeling students](control-overestimates-hypothesis-quality-transfer.md) — related

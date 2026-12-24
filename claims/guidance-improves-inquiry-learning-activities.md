@@ -5,8 +5,8 @@ description: "Guidance during inquiry learning produces a medium-to-large improv
 id: guidance-improves-inquiry-learning-activities
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-13
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: strong
 newest_evidence: 2016
 sources:
@@ -37,6 +37,7 @@ sources:
 ## Subclaims
 `q4 i2` Across 20 studies, guided inquiry led to more proficient use of inquiry skills than unguided inquiry, d = 0.66. [→ Lazonder 2016](#lazonder-2016)
 `q4 i?` Neither outcome focus, publication type, study design, duration, nor type of guidance significantly moderated the effect on learning activities. [→ Lazonder 2016 (2)](#lazonder-2016-2)
+`q3 i?` Among eighth graders who at first did not design controlled experiments, automatic help during earlier inquiries led more of them to do so in a later inquiry without help. [→ Sao Pedro et al. 2014](#sao-pedro-et-al-2014)
 
 ## Evidence
 
@@ -60,7 +61,19 @@ Q-test moderator analyses in the same meta-analysis examined whether between-stu
 
 > "Results showed that this was not the case, as neither outcome focus nor publication type, study design, and duration moderated the findings."
 
+### Sao Pedro et al. 2014
+
+Sao Pedro, M. A., Gobert, J. D., & Baker, R. S. (2014). The Impacts of Automatic Scaffolding on Students’ Acquisition of Data Collection Inquiry Skills. Conference paper, ERIC ED614547. [https://eric.ed.gov/?id=ED614547](https://eric.ed.gov/?id=ED614547)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=123 eighth graders for designing experiments and 95 for testing hypotheses, of 299 taking part` · `causal · r2`
+
+Eighth graders worked through simulation inquiries on melting and boiling. Software randomly gave some of them automatic help when their data collection went off track, and both groups had help with writing a hypothesis. In a fifth inquiry with all help removed, 92.9% of the helped students designed controlled experiments, against 58.5% of the others, and 91.7% against 53.2% tested their stated hypothesis (both p < .001). The analysis covers only students who did not show the skill at the start. It shows skill use after the guidance was withdrawn, on the same topic, and not while guidance was present. This study may be among those pooled by a synthesis already on this page; that could not be checked, so it is not counted as separate confirmation.
+
+> "92.9% of students who did not initially design controlled experiments in the DCS condition did so in the unscaffolded Phase Change activity compared 58.5% of the students in the NoDCS condition"
+
 ## Discussion
+
+Sao Pedro et al. (2014) point the same way as the meta-analysis but answer a narrower question: experiment design was better after automatic help had been removed, among students who lacked the skill at first. The study gives no effect size that can be set beside the pooled one.
 
 ## Related Claims
 
@@ -79,3 +92,4 @@ Q-test moderator analyses in the same meta-analysis examined whether between-stu
 - [Guidance improves K–12 students' learning outcomes across inquiry-based practices and STEM domains, but high levels of guidance can harm students with high knowledge or abilities](guidance-improves-k12-inquiry-outcomes-inverted-u.md) — related
 - [Teacher guidance more than doubles the effect of inquiry-based learning in science](teacher-guidance-moderates-inquiry-based-science-learning.md) — related
 - [Mathematical ability shows no significant main or interaction effect on physics achievement in a guided versus minimally guided inquiry comparison](math-ability-no-significant-effect-physics-inquiry-comparison.md) — related
+- [Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs](phase-appropriate-guidance-benefits-inquiry-labs.md) — broader: guidance matched to phases of inquiry in virtual laboratories
