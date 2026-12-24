@@ -30,6 +30,7 @@ from collections import defaultdict
 sys.path.insert(0, str(Path(__file__).parent))
 import okf_lib as ok
 import hypothesis_lib
+import simulator_line_lib
 
 WIKI_ROOT = Path(__file__).parent.parent
 
@@ -459,6 +460,25 @@ def check_hypotheses(pages: dict[str, Path]) -> list[dict]:
         folder = path.relative_to(WIKI_ROOT).parts[0]
         for problem in hypothesis_lib.problems(text, folder):
             issues.append({"file": str(path.relative_to(WIKI_ROOT)), "type": "hypothesis",
+                           "detail": problem})
+    return issues
+
+
+def check_simulator_lines(pages: dict[str, Path]) -> list[dict]:
+    """The one labelled line in which a page may say what LearnerSim predicts must be in its exact
+    form, on its own, outside every section that holds evidence, and at most one a page; no other
+    mention of the simulator is allowed on a page of design guidance (simulator_line_lib, maintainer
+    2026-12-23)."""
+    issues = []
+    for slug, path in each_page(pages):
+        folder, *rest = path.relative_to(WIKI_ROOT).parts
+        if not rest:
+            continue    # CLAUDE.md and the other root documents describe the line; they are not pages
+        text = path.read_text(encoding="utf-8")
+        if not simulator_line_lib.MENTION_RE.search(text):
+            continue
+        for problem in simulator_line_lib.problems(text, folder):
+            issues.append({"file": str(path.relative_to(WIKI_ROOT)), "type": "simulator_line",
                            "detail": problem})
     return issues
 
@@ -1018,6 +1038,7 @@ CHECKS = {
     "dimensions":    check_evidence_dimensions,
     "misfiled_kind": check_misfiled_kind,
     "hypotheses":    check_hypotheses,
+    "simulator_lines": check_simulator_lines,
 }
 
 

@@ -41,6 +41,9 @@ jobs:
         run: python3 scripts/test_contract_view.py
       - name: Claim index tests
         run: python3 scripts/test_claim_index.py
+      # The labelled simulator line: its form, and that no evidence tool counts it.
+      - name: Simulator line tests
+        run: python3 scripts/test_simulator_line.py
       - name: Merging batch branches keeps corrected wording and new links
         run: python3 scripts/test_merge_batches.py
       - name: Downloads check every address they are redirected to

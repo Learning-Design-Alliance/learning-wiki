@@ -225,7 +225,7 @@ def draft(view: str, model: str, key: str, rounds: int, examples: tuple, readme:
           checker: str | None = None) -> dict:
     from scripts.eval import openrouter_client as oc
     path = CV.page_path(view)
-    text = path.read_text(encoding="utf-8")
+    text = CV.simulator_line_lib.strip(path.read_text(encoding="utf-8"))  # a model's prediction is not a source
     cid = contract_id(view)
     role = "principle" if view.startswith("principle/") else "operation"
     prompt = PROMPT.format(readme=readme, vocab=vocab, claims=cited_claims(text), ex1=examples[0], ex2=examples[1],
