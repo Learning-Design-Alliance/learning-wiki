@@ -5,6 +5,11 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-24 · A deploy refused by a preview's push tries again
+
+- A deploy of main failed because a pull request's preview had written to `gh-pages` during its 40 minutes ("fetch first").
+  `docs.yml` now runs the publish step a second time, from a fresh copy, when the first is refused; a second failure still fails the run.
+
 ## 2026-12-23 · One labelled simulator line is allowed on a page of design guidance
 
 - **The rule of 2026-11-27 changed** (maintainer: "Yes, allow the labeled simulator line on wiki pages"). It had let a
