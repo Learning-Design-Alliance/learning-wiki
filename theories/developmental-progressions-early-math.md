@@ -5,19 +5,23 @@ title: Developmental progressions as an organizing framework for early math inst
 description: "Developmental progressions are \"sequences of skills and concepts that children acquire as they build math knowledge.\" The guide uses them as a road map: Recommendations 1 and 2 outline how each early math content area..."
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-09
+  by: "process:article-ingest"
+  at: 2026-12-24
 sources:
   - id: frye-2013
     resource: "https://ies.ed.gov/ncee/wwc/PracticeGuide/18"
     title: "Frye, D., Baroody, A. J., Burchinal, M., Carver, S. M., Jordan, N. C., & McDowell, J. (2013). Teaching math to young children: A practice guide (NCEE 2014-4005). Washington, DC: National Center for Education Evaluation and Regional Assistance (NCEE), Institute of Education Sciences, U.S. Department of Education. https://ies.ed.gov/ncee/wwc/PracticeGuide/18"
     author: "Frye, D., Baroody, A. J., Burchinal, M., Carver, S. M., Jordan, N. C., & McDowell, J"
+  - id: sarama-2021
+    resource: "https://doi.org/10.1177/23328584211026657"
+    title: "Sarama, J., Clements, D. H., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Shi, J., & Cong, M. (2021). Testing a theoretical assumption of a learning-trajectories approach in teaching length measurement to kindergartners. AERA Open, 7(1), 1–15. https://doi.org/10.1177/23328584211026657"
+    author: "Sarama, J., Clements, D. H., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Shi, J., & Cong, M."
 ---
 
 # Developmental progressions as an organizing framework for early math instruction and assessment
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (1 causal, 1 review), `q3` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 Developmental progressions are "sequences of skills and concepts that children acquire as they build math knowledge." The guide uses them as a road map: Recommendations 1 and 2 outline how each early math content area should be taught in developmental order, and the panel developed a specific progression for number knowledge (subitizing, meaningful object counting, counting-based comparisons, number-after knowledge, mental comparisons, number-after equals one more). Understanding progressions is also described as necessary for progress monitoring, which tracks individual children along the progression's steps.
@@ -42,6 +46,7 @@ Developmental progressions are "sequences of skills and concepts that children a
 - [No Direct Evidence Developmental Progression Versus Unguided](../claims/no-direct-evidence-developmental-progression-versus-unguided.md) [~M]
 - [Targeted instruction in number and operations improves young children's early math achievement, with a moderate level of supporting evidence](../claims/number-operations-instruction-improves-early-math-achievement.md) [+M]
 - [Implementing the guide's five recommendations together improves students' math achievement, while no component's isolated effectiveness was established](../claims/five-recommendations-together-improve-achievement.md) [+W]
+- [In one randomized trial, kindergartners taught length measurement in learning-trajectory order scored higher at posttest than those taught through the trajectory in reverse](../claims/trajectory-order-beats-reverse-order-length-kindergarten.md) [+W]
 
 ## Related Theories
 
@@ -54,3 +59,4 @@ Developmental progressions are "sequences of skills and concepts that children a
 
 ## Key Sources
 - Frye, D., Baroody, A. J., Burchinal, M., Carver, S. M., Jordan, N. C., & McDowell, J. (2013). Teaching math to young children: A practice guide (NCEE 2014-4005). Washington, DC: National Center for Education Evaluation and Regional Assistance (NCEE), Institute of Education Sciences, U.S. Department of Education. https://ies.ed.gov/ncee/wwc/PracticeGuide/18
+- Sarama, J., Clements, D. H., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Shi, J., & Cong, M. (2021). Testing a theoretical assumption of a learning-trajectories approach in teaching length measurement to kindergartners. *AERA Open, 7*(1), 1–15. [doi:10.1177/23328584211026657](https://doi.org/10.1177/23328584211026657)

@@ -5,8 +5,8 @@ description: Building Blocks for Math outperformed Pre-K Mathematics with DLM Ex
 id: building-blocks-outperformed-pre-k-mathematics-head-to-head
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-07
+  by: "process:article-ingest"
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2007
 source_checked: 2026-10-07
@@ -52,3 +52,4 @@ Head-to-head curriculum comparison within the 2006 randomized trial (21 teachers
 - [Pre-K Mathematics with DLM Early Childhood Express Math produces statistically significant positive effects on preschool children's math outcomes](prek-mathematics-positive-math-effects.md) — related
 - [Pre-K Mathematics remains effective at the state scale, with a positive and statistically significant effect of .30 on the ECLS-B Mathematics Assessment](pre-k-mathematics-effective-state-scale-es-30.md) — related
 - [In a 28-classroom cluster randomized trial, Building Blocks raised end-of-intervention REMA scores with an effect size of 1.07 (improvement index +36)](building-blocks-clements-2008-large-effect.md) — related
+- [In one randomized trial, kindergartners taught length measurement in learning-trajectory order scored higher at posttest than those taught through the trajectory in reverse](trajectory-order-beats-reverse-order-length-kindergarten.md) — a trial of trajectory order against its reverse

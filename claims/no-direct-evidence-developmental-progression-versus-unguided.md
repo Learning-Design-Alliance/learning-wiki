@@ -5,8 +5,8 @@ description: No reviewed study directly compared developmental-progression-guide
 id: no-direct-evidence-developmental-progression-versus-unguided
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-09
+  by: "process:article-ingest"
+  at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2013
 source_checked: 2026-10-09
@@ -50,3 +50,4 @@ The panel's systematic review found that of the 23 studies in the Recommendation
 - [Implementing the guide's five recommendations together improves students' math achievement, while no component's isolated effectiveness was established](five-recommendations-together-improve-achievement.md) — related
 - [Targeted instruction in number and operations improves young children's early math achievement, with a moderate level of supporting evidence](number-operations-instruction-improves-early-math-achievement.md) — related
 - [A WWC expert panel distilled recent research into seven recommendations for preschool educators on preparing young children for school](wwc-seven-recommendations-preschool-school-readiness.md) — related
+- [In one randomized trial, kindergartners taught length measurement in learning-trajectory order scored higher at posttest than those taught through the trajectory in reverse](trajectory-order-beats-reverse-order-length-kindergarten.md) — a later trial making this comparison for one topic
