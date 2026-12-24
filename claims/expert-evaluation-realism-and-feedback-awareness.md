@@ -56,7 +56,7 @@ Mixed-methods expert evaluation with two female psychologists (ages 25–30), on
 - [Student satisfaction with virtual patients is generally positive, with item-level comparisons dominating and some confidence exceptions](vp-satisfaction-generally-positive.md) — related
 - [Qualitative data indicate a need to improve interaction opportunities with virtual patients in MR training](mr-needs-improved-virtual-patient-interaction.md) — related
 - [Clearest LLM-teaching signals appear in settings with clearly defined tasks, immediate feedback, and repeated practice, such as simulated patients and structured feedback](llm-teaching-benefits-task-defined-feedback-settings.md) — related
-- [Usability evaluations of e-learning interventions in undergraduate clinical medicine uniformly reported positive feedback, with simple intuitive interactive design identified as key](elearning-usability-evaluations-all-positive.md) — a broader claim this one bears on
+- [All twelve usability evaluations in a review of e-learning for undergraduate clinical medicine were positive, but only one used a formal tool; that study called for simple, intuitive, interactive and enjoyable design](elearning-usability-evaluations-all-positive.md) — a broader claim this one bears on
 - [Simulated-patient and expert rating convergence may depend on comprehensive simulated-patient training](simulated-patient-training-supports-expert-congruence.md) — related
 - [Participants rate SOPHIE's actionable feedback highest among system features, above avatar realism](sophie-actionable-feedback-highest-rated-feature.md) — related
 - [Expert raters rated the virtual patients' profile consistency, character cohesion, and dialogue realism favorably across 20 interviews](virtual-patient-qualitative-realism-ratings.md) — related
@@ -66,6 +66,6 @@ Mixed-methods expert evaluation with two female psychologists (ages 25–30), on
 - [Conversation length with virtual patients increased significantly after VITAL-COMS training in both scenarios](vital-coms-conversation-length-increase.md) — related
 - [Medical students rated the LLM patient simulation as highly accurate, feasible, and realistic](students-rate-llm-patient-simulation-realistic-accurate.md) — related
 - [Students, teachers and standardised patients rated the OSS-worn encounter as realistic, with no significant difference between groups](oss-realistic-encounter-all-groups.md) — related
-- [Participants reported learning from deliberately exploring wrong paths in the virtual patient, taking advantage of corrective and consequential feedback embedded in the scenarios](vp-mooc-learning-from-errors.md) — related
+- [Some participants reported deliberately exploring wrong paths in the virtual patient to learn from the feedback built into the scenarios](vp-mooc-learning-from-errors.md) — related
 - [Approximately 30 repurposed virtual patients were produced during evaluation, and 48 students rated them positively on the eViP questionnaire](olabx-repurposed-cases-positive-evaluation.md) — related
 - [Experts preferred multiple-choice testing with immediate per-question feedback and challenging realistic questions for assessing trauma-management learning](expert-assessment-preferences-mcq-feedback.md) — related

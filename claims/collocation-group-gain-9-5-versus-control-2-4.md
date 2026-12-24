@@ -45,5 +45,5 @@ Paired and independent t-tests on the 40-item medical collocation test: the coll
 
 
 ## Related Claims
-- [Experimental (ABSI) group's achievement scores increased significantly from pre-test to post-test, while the control group's did not](absi-within-group-gain-significant.md) — related
+- [The classes taught with argument-based inquiry gained significantly from pre-test to post-test and the control class did not, but their post-test scores did not differ](absi-within-group-gain-significant.md) — related
 - [Teaching medical vocabulary through collocations produced higher posttest scores than traditional techniques in Iranian EFL medical students](collocation-instruction-outperforms-traditional-medical-vocabulary-teaching.md) — a broader claim this one bears on

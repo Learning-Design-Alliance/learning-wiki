@@ -16,7 +16,7 @@ sources:
     author: Baxmann Martin, Kárpáti Krisztina, Baráth Zoltán
     q: 2
     i: "?"
-    kind: quant-synthesis
+    kind: review
     rigour: 2
 ---
 
@@ -35,9 +35,9 @@ sources:
 
 Baxmann Martin, Kárpáti Krisztina, Baráth Zoltán. (2025). A systematic review of the content and delivery of clinical knowledge in orthodontic postgraduate programs. BMC Medical Education. https://doi.org/10.1186/s12909-025-07361-x
 
-`q2 · i?` · `quant-synthesis · r2`
+`q2 · i?` · `review · r2`
 
-The review reports that "Feedback-oriented and interactive methods were consistently associated with improvements in clinical reasoning, procedural skills, and learner confidence" across the 30 included studies.
+The review reports that "Feedback-oriented and interactive methods were consistently associated with improvements in clinical reasoning, procedural skills, and learner confidence" in a narrative synthesis of 30 included studies, many of them surveys. The studies were too different to pool, and the authors caution that few controlled for confounding factors.
 
 > "Feedback-oriented and interactive methods were consistently associated with improvements in clinical reasoning, procedural skills, and learner confidence."
 
@@ -51,7 +51,7 @@ The review reports that "Feedback-oriented and interactive methods were consiste
 - [Scenario-based learning significantly improves critical thinking and practical skills in orthodontic postgraduate training](scenario-based-learning-improves-orthodontic-critical-thinking.md) — a narrower finding that bears on this claim
 - [Across the reviewed studies, simulation-based interventions consistently improved paediatric undergraduate learning outcomes, including clinical reasoning, procedural skills and confidence](sbe-consistently-improved-paediatric-ume-outcomes.md) — related
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](vr-enhances-practical-skill-acquisition-with-barriers.md) — related
-- [Problem-based learning in orthodontic postgraduate education enhances student engagement and understanding](problem-based-learning-enhances-orthodontic-engagement.md) — related
+- [In one study of 18 postgraduate dental students, students reported greater engagement and understanding with problem-based learning in orthodontic training](problem-based-learning-enhances-orthodontic-engagement.md) — related
 - [Most digital teaching methods demonstrated positive effects on practical skills acquisition, particularly simulation-based, VR-supported or interactive formats, but effect magnitude and consistency varied substantially](digital-methods-mostly-positive-practical-skills-effects.md) — related
 - [Effects of emerging teaching methods vary by student grade and subject, with no significant differences in orthodontics and oral and maxillofacial surgery](grade-and-subject-moderators-dental-meta.md) — related
 - [Scenario simulation combined with case teaching improved doctor-patient communication skills more than traditional lecture-based training](scenario-simulation-improves-doctor-patient-communication.md) — related

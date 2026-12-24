@@ -47,11 +47,11 @@ Practitioner-guide interpretation illustrated by an opening anecdote: the distri
 
 - [An innovation foreign to the rest of its system may be rejected; lasting change needs a coordinated bundle of innovations.](isolated-innovations-are-rejected-by-the-system-they-enter.md) — the general claim this finding bears on, with the studies behind it
 - [Technical restorative practices implementation falls short when the adaptive components of values, mindsets, and beliefs have not shifted](adaptive-shift-precedes-technical-restorative-success.md) — related
-- [Continuous improvement for equity requires trust and courageous conversations; without trusting relationships, the improvement process will not help](ci-equity-requires-trust-and-courageous-conversations.md) — related
+- [Education leaders say continuous improvement for equity depends on trust and courageous conversations, and that it will not help a team without trusting relationships](ci-equity-requires-trust-and-courageous-conversations.md) — related
 - [Relational trust built through prior rigorous evaluation was a precondition for introducing participatory approaches](relational-trust-precondition-participatory.md) — a broader claim this one bears on
 - [Reflections from research-practice partnerships credit relational trust and rapid-response adaptation with sustaining them through acute disruption](rpp-adaptive-practices-sustain-partnerships-during-disruption.md) — related
 - [Social trust predicts which urban schools improve, and trust is built by reducing staff vulnerability](social-trust-vulnerability-school-change.md) — related
-- [Continuous improvement can fall short when it becomes a compliance-based checklist activity detached from purpose and equity](ci-compliance-activity-undermines-equity.md) — related
+- [Education leaders warn that continuous improvement falls short on equity when it becomes a compliance checklist detached from its purpose](ci-compliance-activity-undermines-equity.md) — related
 - [Relational trust shapes whether SWOT functions as organisational learning or superficial compliance](trust-determines-swot-diagnostic-quality.md) — a broader claim this one bears on
 - [A mentoring group begins meaningful reflective discourse when a member dares to address a personally challenging topic, and an atmosphere of security and interest is a precondition for this pivotal point](pivotal-point-courage-security-reflective-groups.md) — a narrower finding that bears on this claim
 - [Restorative processes are appropriate only when harm, affected parties, voluntary participation, responsibility, repair, and reintegration are substantively addressed](restorative-processes-conditional-on-six-requirements.md) — related

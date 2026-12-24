@@ -10,7 +10,7 @@ generated:
 sources:
   - id: patall-2023
     resource: "https://eric.ed.gov/?id=ED631356"
-    title: "Patall, E. A., Yates, N., Lee, J., Chen, S., Bhat, P., Lee, K., Beretvas, S. N., Guan, S., Cohen, M., Zhai, F., Brecht-Heitz, S., DeLorenzo, D., & Gonzales, K. (2023). A meta-analysis of teachers’ provision of structure in the classroom and students’ academic competence beliefs, engagement, and achievement. Educational Psychologist. https://eric.ed.gov/?id=ED631356"
+    title: "Patall, E. A., Yates, N., Lee, J., Chen, M., Bhat, B. H., Lee, K., Beretvas, S. N., Lin, S., Yang, S. M., Jacobson, N. G., Harris, E., & Hanson, D. J. (2023). A meta-analysis of teachers’ provision of structure in the classroom and students’ academic competence beliefs, engagement, and achievement. Educational Psychologist. https://eric.ed.gov/?id=ED631356"
     author: "Patall, E. A., Yates, N., Lee, J., Chen, S., Bhat, P., Lee, K., Beretvas, S. N., Guan, S., Cohen, M., Zhai, F., Brecht-Heitz, S., DeLorenzo, D., & Gonzales, K"
 ---
 
@@ -54,4 +54,4 @@ Based on the moderator findings, the article recommends that teachers emphasize 
 -
 
 ## Key Sources
-- Patall, E. A., Yates, N., Lee, J., Chen, S., Bhat, P., Lee, K., Beretvas, S. N., Guan, S., Cohen, M., Zhai, F., Brecht-Heitz, S., DeLorenzo, D., & Gonzales, K. (2023). A meta-analysis of teachers’ provision of structure in the classroom and students’ academic competence beliefs, engagement, and achievement. Educational Psychologist. https://eric.ed.gov/?id=ED631356
+- Patall, E. A., Yates, N., Lee, J., Chen, M., Bhat, B. H., Lee, K., Beretvas, S. N., Lin, S., Yang, S. M., Jacobson, N. G., Harris, E., & Hanson, D. J. (2023). A meta-analysis of teachers’ provision of structure in the classroom and students’ academic competence beliefs, engagement, and achievement. Educational Psychologist. https://eric.ed.gov/?id=ED631356

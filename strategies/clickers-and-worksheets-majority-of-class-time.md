@@ -40,7 +40,7 @@ The course spends only a small amount of time lecturing, with the considerable m
 
 ## Claims
 
-- [Predominantly lecture-based courses are associated with less engagement, while class discussion and group work time are associated with more](../claims/lecture-decreases-discussion-groupwork-increase-engagement.md) [+W]
+- [Students who report more lecture time in a course report less engagement, while those who report more class discussion and group work report more](../claims/lecture-decreases-discussion-groupwork-increase-engagement.md) [+W]
 - [Individual Thinking clicker class sessions devote significantly more time to instructor lecturing and student listening than the other two clicker-use modes.](../claims/individual-thinking-mode-more-lecture.md) [~W]
 - [Using clickers alone does not significantly change the percentage of class time spent on instructor lecturing or student listening.](../claims/clickers-alone-no-lecture-time-change.md) [~W]
 

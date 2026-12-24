@@ -186,7 +186,6 @@ Claims this page cited before it was rewritten as a conditional model, and other
 - [Across 29 controlled studies, positive overall effects of school-based PA on mathematics performance appear in 45% of studies and neutral effects in 52%, with only one negative subgroup result](../claims/pa-interventions-45-percent-positive-math.md) [~W]
 - [Classroom-based physical activity interventions showed no statistically significant pooled effect on children's physical activity levels (SMD = 0.40, CI crossing zero)](../claims/classroom-physical-activity-no-effect-overall-pa.md) [~W]
 - [The prior RCT found no treatment effects on recess social interactions or academic skills](../claims/schoolmax-no-effect-recess-academic-outcomes.md) [-M]
-- [During jumping task based on CPS lessons, 44% of experimental-class students were rated strongly active and 29% active by observers](../claims/observation-student-activity-jumping-task-cps.md) [~W]
 
 ## Related Principles
 - [Mindfulness Activities](mindfulness-activities.md) — both can function as readiness and regulation supports before or during learning.

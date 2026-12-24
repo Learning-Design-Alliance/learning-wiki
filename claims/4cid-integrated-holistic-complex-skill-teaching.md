@@ -1,7 +1,7 @@
 ---
 type: claim
-title: 4C/ID shifts instruction from fragmented teaching toward integrated, holistic learning of complex professional skills
-description: 4C/ID shifts instruction from fragmented teaching toward integrated, holistic learning of complex professional skills
+title: "A review names as the main advantage of 4C/ID the possibility of moving from fragmented teaching toward integrated, holistic learning of complex professional skills"
+description: "A review names as the main advantage of 4C/ID the possibility of moving from fragmented teaching toward integrated, holistic learning of complex professional skills"
 id: 4cid-integrated-holistic-complex-skill-teaching
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# 4C/ID shifts instruction from fragmented teaching toward integrated, holistic learning of complex professional skills
+# A review names as the main advantage of 4C/ID the possibility of moving from fragmented teaching toward integrated, holistic learning of complex professional skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`

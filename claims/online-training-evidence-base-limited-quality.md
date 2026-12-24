@@ -65,7 +65,7 @@ The review authors' limitations section states effect sizes were "imprecise with
 
 ## Related Claims
 
-- [Online training shows no difference from taught lectures for knowledge or practical skills in licensed health professionals, at very low evidence quality](online-vs-lecture-no-difference-hcp.md)
+- [Online training and taught lectures showed no significant difference in knowledge or practical skills among licensed health professionals, on very low quality evidence](online-vs-lecture-no-difference-hcp.md)
 - [Online training was more effective than written manuals for knowledge (SMD 0.99) but showed no difference for clinical behaviour, at very low evidence quality](online-vs-manual-knowledge-superior.md)
 - [Online training shows no difference from interactive workshops for knowledge, practical skills, clinical behaviour, self-efficacy, or satisfaction in licensed health professionals, at low or very low evidence quality](online-vs-workshop-no-difference-hcp.md)
 - [The overall certainty of evidence for educational programme effects on nurses' knowledge and practice is very low (GRADE), driven by bias, inconsistency and imprecision](grade-very-low-certainty-nurse-foot-education.md) — a broader claim this one bears on

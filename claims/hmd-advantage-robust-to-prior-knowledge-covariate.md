@@ -46,4 +46,4 @@ Two ANCOVAs in the same randomized trial controlled for quiz points and correct 
 
 ## Related Claims
 - [HMD VR improves learning achievement more effectively than desktop VR in a virtual ecological environment for the Taipei tree frog](hmd-vr-more-effective-than-desktop-vr-tree-frog.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite

@@ -39,7 +39,7 @@ McLachlan JC, Auta A, Ajiboye A. (2025). Assessment and evaluation of prescribin
 
 `q2 · i?` · `review · r2`
 
-The review's narrative synthesis of predictive validity studies (peer ratings, prescribing indicators, supervisor ratings, disciplinary outcomes) concludes that "written tests of declarative knowledge, practical tests such as OSCEs, and Situational Judgement Tests all have predictive validity for later clinical practice."
+Some of the studies behind this conclusion measured clinical skills other than prescribing, and none of the 54 articles on prescribing assessments in the systematic review reported predictive validity. The review's narrative synthesis of predictive validity studies (peer ratings, prescribing indicators, supervisor ratings, disciplinary outcomes) concludes that "written tests of declarative knowledge, practical tests such as OSCEs, and Situational Judgement Tests all have predictive validity for later clinical practice."
 
 > "The unequivocal conclusion that can be drawn is that written tests of declarative knowledge, practical tests such as OSCEs, and Situational Judgement Tests all have predictive validity for later clinical practice."
 

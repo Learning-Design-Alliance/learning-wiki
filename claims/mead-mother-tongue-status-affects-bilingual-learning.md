@@ -52,7 +52,7 @@ The report quotes Mead's 1971 article "Early Childhood Experience and Later Educ
 - [Multimodal, culturally grounded formative assessment supports engagement and agency](multimodal-culturally-grounded-assessment-supports-engagement-and-agency.md) — related
 - [A learner's mother language affects second language acquisition, particularly in production of absent sounds](mother-tongue-affects-sla-production.md) — related
 - [Reviews and clinical guidance recommend supporting a bilingual student's heritage language alongside English; no study cited here tests whether doing so aids English acquisition](heritage-language-preservation-supports-english-acquisition.md) — related
-- [Mead observed that rapid change makes yesterday's knowledge useless, requiring education to teach coping with change rather than fixed content](mead-rapid-change-obsoletes-knowledge.md) — related
+- [Mead argued that because technological and scientific change makes yesterday's knowledge useless, the major problem in education is how to teach young people to cope with rapid change](mead-rapid-change-obsoletes-knowledge.md) — related
 - [Exceptional mismatches between test rank and school grade are explicable by social circumstances](test-grade-mismatches-explained-by-home-conditions.md) — related
 - [Teachers in South African multilingual classrooms use code-switching, offering English content but switching to the mother tongue for elaboration and discussion](teachers-code-switch-english-to-mother-tongue.md) — related
 - [First-language and bilingual programs in Peru, Bolivia, and the United States show students are better off acquiring knowledge in their mother tongues](international-mother-tongue-programs-better-off.md) — related

@@ -156,7 +156,7 @@ Behaviour, civic commitment, ethical reasoning, attitudes, achievement and what 
 ## Claims
 
 - [Students' perceptions of ethicality and of rule compliance were strongly and positively correlated, with rule ratings consistently higher than ethicality ratings](../claims/ethicality-and-rule-compliance-perceptions-strongly-correlated.md) [~W]
-- [Conflict resolution, peace education and peer mediation programs have a large overall positive effect on students' conflict resolution skills (Hedge's g = 1.256)](../claims/cre-pe-pm-large-overall-effect-conflict-resolution-skills.md) [+W]
+- [Across 23 Turkish studies with control groups, students given conflict resolution, peace education or peer mediation programs scored much higher on conflict resolution scales (Hedges' g = 1.256)](../claims/cre-pe-pm-large-overall-effect-conflict-resolution-skills.md) [+W]
 
 ## Related Principles
 - [Social-Emotional Learning (pattern)](../patterns/social-emotional-learning.md) — explicit teaching of named social and emotional skills; overlaps with character education programmes, owns the skill sequence

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Peer reflective groups encourage student teachers to challenge existing theories and model collaborative professional development
-description: Peer reflective groups encourage student teachers to challenge existing theories and model collaborative professional development
+title: "In one interview study cited by an ERIC digest, peer reflective groups encouraged student teachers to question theories and their own views of teaching, and modeled collaborative professional development"
+description: "In one interview study cited by an ERIC digest, peer reflective groups encouraged student teachers to question theories and their own views of teaching, and modeled collaborative professional development"
 id: peer-reflective-groups-challenge-student-teacher-views
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Peer reflective groups encourage student teachers to challenge existing theories and model collaborative professional development
+# In one interview study cited by an ERIC digest, peer reflective groups encouraged student teachers to question theories and their own views of teaching, and modeled collaborative professional development
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -50,7 +50,7 @@ The digest reports a 1996 study of third-year teaching students in which researc
 - [Collaboration](../learner-variables/collaboration.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Reflective practice yields deeper understanding of teachers' own teaching style and greater classroom effectiveness](reflective-practice-deeper-understanding-effectiveness.md) — related
+- [An ERIC digest states that reflective practice gives teachers a deeper understanding of their teaching style and makes them more effective, but gives no study results for this](reflective-practice-deeper-understanding-effectiveness.md) — related
 - [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](reflective-practice-evidence-mixed-in-professional-education.md) — related
 - [Active and collaborative approaches promote higher-order thinking and complex reasoning (attributed to earlier studies in a framework paper)](active-collaborative-approaches-higher-order-thinking.md) — related
 - [Educator-led peer professional development reinforced educators' own understanding and connected LVN to existing practice](peer-pd-reinforces-variability-understanding.md) — a narrower finding that bears on this claim

@@ -48,7 +48,7 @@ Comparison-group posttest-only study of 184 intermediate EFL students; immediate
 ## Related Claims
 - [Delayed vocabulary retention did not differ significantly between incidental and intentional groups, with the incidental group slightly ahead](delayed-retention-no-significant-difference-incidental-ahead.md) — related
 - [The intentional group accessed 20.6% more glosses than the incidental group without corresponding test gains](gloss-access-advantage-no-test-advantage.md) — reports the opposite
-- [Incidental vocabulary acquisition through comprehensible input is more powerful than intentional vocabulary learning](incidental-vocabulary-acquisition-more-powerful-than-intentional.md) — reports the opposite
+- [One narrative review argues that vocabulary picked up from comprehensible input is learned more efficiently and lasts better than words studied intentionally, although studies it cites found larger gains from intentional study](incidental-vocabulary-acquisition-more-powerful-than-intentional.md) — reports the opposite
 - [The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group](intentional-group-greater-loss-delayed-retention.md) — related
 - [Explicit instruction combined with an intentional learning environment produced higher self-reported receptive knowledge of target vocabulary in fifth-grade ESL learners than the same lesson taught by another teacher](explicit-instruction-intentional-learning-improve-vocabulary-reception.md) — related
 - [Reading comprehension did not differ significantly between incidental and intentional groups](comprehension-no-significant-difference-hypertext-gloss.md) — related

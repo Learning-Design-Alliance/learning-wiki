@@ -201,7 +201,7 @@ The expectation should weaken if new system-paced comparisons, with comparable l
 - [Domain-specific interference, attributed by the embedded-processes model to similarity-based interference, underpins multimedia learning's modality benefits](../claims/domain-specific-interference-basis-of-multimedia-learning.md) [+W]
 - [Transient information effect: lengthy spoken text can reverse the modality effect, while shorter spoken text restores the conventional modality advantage](../claims/transient-information-effect-reverse-modality-length.md) [~W]
 - [The modality effect may disappear or reverse for lengthy, complex spoken text](../claims/modality-effect-reversal-complex-spoken-text.md) [~W]
-- [The modality effect on inference-based questions is serially mediated by personal references and comprehensiveness of explanations](../claims/serial-mediation-social-presence-comprehensiveness.md) [~W]
+- [For a difficult text, the advantage of oral over written explaining on inference questions was statistically mediated by more personal references and then more concepts in the explanations](../claims/serial-mediation-social-presence-comprehensiveness.md) [~W]
 - [Pupils using the audio-and-image (AI) mode significantly outperformed pupils using the audio-image-text (AIT) mode on the music theory post-test](../claims/ai-mode-outperformed-ait-mode-music-theory.md) [~W]
 - [There was no significant difference in music theory post-test scores between pupils using the text-and-image (TI) mode and the audio-image-text (AIT) mode](../claims/ti-vs-ait-no-significant-difference.md) [-W]
 

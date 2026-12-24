@@ -44,7 +44,7 @@ Learners who take part in school peer-tutoring programs, as tutees or as tutors,
 
 `q3 i?` A meta-analysis of 65 independent tutoring-program evaluations found tutoring raised tutees' academic performance and attitudes relative to controls, with parallel gains for the students who served as tutors. [→ Cohen et al. 1982](#cohen-et-al-1982)
 
-`q4 i1` A meta-analysis of 50 peer-tutoring studies in mathematics found a small-to-moderate average positive effect on academic achievement, moderated by educational stage, study design, program duration, tutor knowledge level, time of day and sample size. [→ Alegre-Ansuategui et al. 2017](#alegre-ansuategui-et-al-2017)
+`q4 i1` A meta-analysis of 50 peer-tutoring studies in mathematics found a small average positive effect on academic achievement (g = 0.333). Educational stage, study design, program duration, tutor knowledge level, time of day and sample size were significant moderators in the fixed-effects model, but no moderator was significant in the mixed-effects model. [→ Alegre-Ansuategui et al. 2017](#alegre-ansuategui-et-al-2017)
 
 ## Evidence
 
@@ -62,7 +62,7 @@ Alegre-Ansuategui, F. J., Moliner, L., Lorenzo, G., & Maroto, A. (2017). Peer Tu
 
 `q4 · meta-analysis` · `i1 · small effect, Hedge's g = 0.333` · `n=50 studies` · `quant-synthesis · r?`
 
-A meta-analysis of 50 independent studies of peer-tutoring programs in mathematics across multiple educational stages found that 88% of the programs had a positive effect on participants' academic performance, with a pooled Hedge's g of 0.333. Moderator analyses found tutee/tutor age, assigned roles, tutee ability level (disabled/at-risk vs. not), session length and frequency were not significant moderators, while educational stage, study design, program duration, tutor knowledge level, time of day (in-school vs. out-of-school) and sample size were significant moderators of the effect. Crossref carries no page range for this record; the article's own header gives pp. 337–354 (2018;14(1)), which is noted here but not asserted as the Crossref-verified value.
+A meta-analysis of 50 independent studies of peer-tutoring programs in mathematics across multiple educational stages found that 88% of the programs had a positive effect on participants' academic performance, with a pooled Hedge's g of 0.333. Moderator analyses found tutee/tutor age, assigned roles, tutee ability level (disabled/at-risk vs. not), session length and frequency were not significant moderators, while educational stage, study design, program duration, tutor knowledge level, tutor training, time of day (in-school vs. out-of-school) and sample size were significant moderators in the fixed-effects model only; none was significant in the mixed-effects model. Crossref carries no page range for this record; the article's own header gives pp. 337–354 (2018;14(1)), which is noted here but not asserted as the Crossref-verified value.
 
 ## Studies bearing on this claim
 

@@ -144,7 +144,7 @@ Learners, materials and outcomes differ across these (grade 6 and 7 science fact
 
 - *Does answering "why is this true?" about each statement improve memory and understanding of it over reading it, and when does it not?* [Elaborative Interrogation Improves Learning](../claims/elaborative-interrogation-improves-learning.md) [+M]
 - *Does having learners generate their own elaborations improve learning, compared with no elaboration or with elaborations supplied to them?* [Elaborative Encoding Improves Retention](../claims/generative-processing-improves-learning.md) [+M]
-- *Does knowing more about the material beforehand mean learning more from it?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [~M] (its table counts 3 distinct studies before this page's additions; a meta-analysis there finds prior knowledge strongly predicts later knowledge but barely predicts normalised gains)
+- *Does knowing more about the material beforehand mean learning more from it?* [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](../claims/prior-knowledge-determines-new-learning.md) [~M] (its table counts 3 distinct studies before this page's additions; a meta-analysis there finds prior knowledge strongly predicts later knowledge but barely predicts normalised gains)
 
 ## Further evidence, not yet read against this model
 

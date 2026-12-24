@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Sharing a projected display with multiple mice produced significant collaborative-learning gains for a whole classroom
-description: Sharing a projected display with multiple mice produced significant collaborative-learning gains for a whole classroom
+title: "An editorial reports significant collaborative-learning gains when a whole class shared one projected display with multiple mice and worked together silently"
+description: "An editorial reports significant collaborative-learning gains when a whole class shared one projected display with multiple mice and worked together silently"
 id: multiple-mice-shared-display-collaborative-gains
 status: review
 generated:
@@ -14,13 +14,13 @@ sources:
     resource: "https://doi.org/10.1007/s11412-011-9135-7"
     title: "Gerry Stahl. (2011). Collaborating around the tabletop. International Journal of Computer-Supported Collaborative Learning, 6:485–490. https://doi.org/10.1007/s11412-011-9135-7"
     author: Gerry Stahl
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: "?"
 ---
 
-# Sharing a projected display with multiple mice produced significant collaborative-learning gains for a whole classroom
+# An editorial reports significant collaborative-learning gains when a whole class shared one projected display with multiple mice and worked together silently
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Gerry Stahl 2011: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` A Chile group's approach of silent collaboration through mouse-based icon exchanges on a shared projected display yielded significant collaborative-learning gains. [→ Gerry Stahl 2011](#gerry-stahl-2011)
+`q1 i?` An editorial reports that a Chile group's approach of silent collaboration through mouse-based icon exchanges on a shared projected display yielded significant collaborative-learning gains. [→ Gerry Stahl 2011](#gerry-stahl-2011)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Gerry Stahl. (2011). Collaborating around the tabletop. International Journal of Computer-Supported Collaborative Learning, 6:485–490. https://doi.org/10.1007/s11412-011-9135-7
 
-`q2 · i?` · `causal · r?`
+`q1 · i?` · `causal · r?`
 
-The editorial reports on the Szewkis, Nussbaum and colleagues study in Chile, where a whole classroom of students shared a projected computer display using multiple mice and instituted 'silent collaboration' exchanges of computer icons between dyads. No effect size is printed.
+The editorial reports on the Szewkis, Nussbaum and colleagues study in Chile, where a whole classroom of students shared a projected computer display using multiple mice and instituted 'silent collaboration' exchanges of computer icons between dyads. The editorial does not describe the comparison, the sample size or the measure, and no effect size is printed.
 
 > "The experimental results indicate significant collaborative-learning gains with this approach."
 

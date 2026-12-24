@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners
-description: Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners
+title: "In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades"
+description: "In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades"
 id: flca-linked-with-oral-performance-japanese-efl
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners
+# In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` In this two-participant case study, anxiety in foreign language classroom learning experiences was linked with oral performance, including worry about speaking being associated with poor oral grades. [→ Andrew Leichsenring 2010](#andrew-leichsenring-2010)
+`q1 i?` In this two-participant case study, one learner recalled always getting a poor oral grade when she felt worried about speaking, and said she overcame the worry by speaking more in class. The author took this as a link between classroom anxiety and oral performance. [→ Andrew Leichsenring 2010](#andrew-leichsenring-2010)
 
 ## Evidence
 
@@ -55,8 +55,8 @@ Qualitative case study of two Japanese adult EFL learners using reflective journ
 
 - [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](math-anxiety-degrades-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Fear of making mistakes is the most significant cause of foreign language speaking anxiety among Iranian EFL learners (81%)](fear-of-mistakes-top-speaking-anxiety-iranian-efl.md) — related
-- [Sociocultural factors, learner motivation, self-efficacy and perceptions of the classroom environment influence FLCA learning outcomes and oral performance](flca-influences-outcomes-four-factors.md) — a broader claim this one bears on
-- [Speaking practice opportunities and teacher support reduced classroom anxiety and increased self-efficacy for one learner](speaking-practice-reduced-flca-increased-self-efficacy.md) — related
+- [In a case study of two Japanese learners, accounts of classroom anxiety pointed to sociocultural factors, motivation, self-efficacy and perceptions of the classroom as influences on oral performance](flca-influences-outcomes-four-factors.md) — a broader claim this one bears on
+- [One Japanese learner's account linked years in an English speaking club and a teacher's encouragement to less classroom anxiety and more confidence](speaking-practice-reduced-flca-increased-self-efficacy.md) — related
 - [Lack of practice ranks fourth among speaking anxiety sources, which the authors suggest may be due to teacher-centered Iranian classrooms](lack-of-practice-teacher-centered-anxiety.md) — related
 - [Motivational SRL factors correlate with but do not directly predict Japanese EFL learners' proficiency](motivational-factors-correlate-not-predict-efl-proficiency.md) — related
 - [Low- and high-proficiency EFL learners differ significantly in self-efficacy, intrinsic goal orientation, and test anxiety](proficiency-groups-differ-motivational-factors.md) — related
@@ -75,7 +75,7 @@ Qualitative case study of two Japanese adult EFL learners using reflective journ
 - [Interviewed students reported reduced anxiety, more active participation, and improved listening and oral skills under CL](cl-interviews-anxiety-participation.md) — related
 - [Speaking proficiency and speaking anxiety were significantly negatively correlated at posttest](speaking-proficiency-anxiety-negative-correlation.md) — related
 - [Collaboration and private speech fostered a supportive classroom climate](sct-tblt-classroom-climate.md) — related
-- [Teaching mathematics in English using CLIL improved pupils' motivation and reduced fear of the subject.](clil-maths-motivation-fear-reduction.md) — related
+- [Authors of a CLIL mathematics project say pupils became more motivated and less afraid of mathematics and English, but report no measure of either change](clil-maths-motivation-fear-reduction.md) — related
 - [Proficiency-level mismatch in Lingua Franca telecollaboration debates increased anxiety of less proficient pupils, while more proficient pupils became less anxious and more confident](tila-proficiency-mismatch-increases-anxiety-less-proficient.md) — a narrower finding that bears on this claim
 - [63.9% of surveyed neuroanatomy students reported increased stress or anxiety from pre-class tests](pre-class-tests-increase-stress-anxiety.md) — related
 - [English anxiety is negatively related to self-efficacy](english-anxiety-negatively-related-to-self-efficacy.md) — related

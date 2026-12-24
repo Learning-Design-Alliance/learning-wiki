@@ -47,7 +47,6 @@ Secondary outcome: VSG-group students (n = 38) completed an evaluation form afte
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
 - [Participants held positive attitudes toward Web-based reading strategy instruction](positive-attitudes-toward-web-based-strategy-instruction.md) — a broader claim this one bears on
 - [Participants reported high satisfaction with simulation sessions but criticized time allocation and group size](simulation-session-satisfaction-time-group-size.md) — related
-- [Interviewed experimental students overwhelmingly reported liking formative evaluation and improved learning, and no longer feared tests](interviews-students-favor-formative-evaluation.md) — related
 - [All three teachers expressed positive opinions about the CLE and reciprocal peer teaching treatment](cle-peer-teaching-positive-teacher-opinions.md) — related
 - [Trial games with voluntary physics students showed considerably improved understanding of quantum operations and positive feedback](endless-fun-trial-games-improved-understanding.md) — related
 - [Students experienced the serious game as fun, interesting, and educational](students-experienced-health-claims-game-as-educational-and-fun.md) — related

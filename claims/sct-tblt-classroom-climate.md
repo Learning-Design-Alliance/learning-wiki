@@ -49,8 +49,8 @@ Qualitative observation from videotaped sessions. The article describes this as 
 - [AI reduces foreign language anxiety and strengthens self-efficacy and self-confidence, supporting the Affective Foundation Pathway](ai-reduces-fl-anxiety-private-practice.md) — related
 - [The authors claim that making teachers' own mistakes, struggles, and fears central to the curriculum lessens students' fear of making mistakes in a new endeavor](teacher-self-disclosure-normalizes-mistakes.md) — related
 - [Fear of making mistakes is the most significant cause of foreign language speaking anxiety among Iranian EFL learners (81%)](fear-of-mistakes-top-speaking-anxiety-iranian-efl.md) — related
-- [Speaking practice opportunities and teacher support reduced classroom anxiety and increased self-efficacy for one learner](speaking-practice-reduced-flca-increased-self-efficacy.md) — related
+- [One Japanese learner's account linked years in an English speaking club and a teacher's encouragement to less classroom anxiety and more confidence](speaking-practice-reduced-flca-increased-self-efficacy.md) — related
 - [EFL students report that games reduce speaking stress and improve speaking skills](games-reduce-speaking-stress-improve-skills.md) — related
-- [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](flca-linked-with-oral-performance-japanese-efl.md) — related
+- [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](flca-linked-with-oral-performance-japanese-efl.md) — related
 - [The researcher observed reduced speaking anxiety and free expression in the voice-message chat rooms](reduced-anxiety-voice-chat-rooms.md) — possibly the same claim (merge candidate)
 - [Thai primary students say working in groups on vocabulary games makes them less afraid of mistakes](group-vocabulary-games-less-fear-of-mistakes-thai-primary.md) — related

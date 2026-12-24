@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1038/s41539-025-00301-w"
     title: "Küchemann, S., Avila, K. E., Dinc, Y., Hortmann, C., Revenga, N., Ruf, V., Stausberg, N., Steinert, S., Fischer, F., Fischer, M., Kasneci, E., Kasneci, G., Kuhr, T., Kutyniok, G., Malone, S., Sailer, M., Schmidt, A., Stadler, M., Weller, J. & Kuhn, J. (2025). On opportunities and challenges of large multimodal foundation models in education. npj Science of Learning. https://doi.org/10.1038/s41539-025-00301-w"
     author: "Küchemann, S., Avila, K. E., Dinc, Y., Hortmann, C., Revenga, N., Ruf, V., Stausberg, N., Steinert, S., Fischer, F., Fischer, M., Kasneci, E., Kasneci, G., Kuhr, T., Kutyniok, G., Malone, S., Sailer, M., Schmidt, A., Stadler, M., Weller, J. & Kuhn, J."
-    q: 2
+    q: 1
     i: "?"
     kind: review
     rigour: 2
@@ -36,8 +36,8 @@ sources:
 > **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The perspective article (an overview, not an empirical or systematic review) asserts a risk that students overly rely on LMFM outcomes without critically reflecting on them, and that overuse in learning situations may impede critical thinking, research skills, and independent problem-solving abilities. [→ Küchemann 2025](#kuchemann-2025)
-`q2 i?` The perspective article, citing Anderson and colleagues, argues AI may erode human abilities and create dependence, with students potentially dependent on tools for tasks they should accomplish independently. [→ Küchemann 2025 (2)](#kuchemann-2025-2)
+`q1 i?` The perspective article (an overview, not an empirical or systematic review) asserts a risk that students overly rely on LMFM outcomes without critically reflecting on them, and that overuse in learning situations may impede critical thinking, research skills, and independent problem-solving abilities. [→ Küchemann 2025](#kuchemann-2025)
+`q1 i?` The perspective article, citing Anderson and colleagues, argues AI may erode human abilities and create dependence, with students potentially dependent on tools for tasks they should accomplish independently. [→ Küchemann 2025 (2)](#kuchemann-2025-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Küchemann, S., Avila, K. E., Dinc, Y., Hortmann, C., Revenga, N., Ruf, V., Stausberg, N., Steinert, S., Fischer, F., Fischer, M., Kasneci, E., Kasneci, G., Kuhr, T., Kutyniok, G., Malone, S., Sailer, M., Schmidt, A., Stadler, M., Weller, J. & Kuhn, J. (2025). On opportunities and challenges of large multimodal foundation models in education. npj Science of Learning. https://doi.org/10.1038/s41539-025-00301-w
 
-`q2 · i?` · `review · r2`
+`q1 · i?` · `review · r2`
 
 Authors' interpretive warning in the challenges section, not a tested result: LMFMs generate images and diagrams that complicate output verification, and "there is a risk that students m ight overly rely on the outcomes provided by LMFMs".
 

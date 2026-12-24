@@ -47,6 +47,6 @@ The review reports CUSUM-based learning curve studies finding that "residents re
 ## Related Claims
 - [Proficiency-based training, including mastery learning, is effective for achieving competence in neuraxial access](proficiency-based-training-effective-neuraxial-competence.md) — related
 - [Skill retention after neuraxial technical training tends to decline over time](skill-retention-declines-after-neuraxial-training.md) — related
-- [Simulation-based training enhances outcomes across multiple Kirkpatrick levels in neuraxial space access education](simulation-based-training-enhances-neuraxial-outcomes.md) — related
+- [A scoping review found better outcomes at several Kirkpatrick levels after simulation-based training in neuraxial access, mostly in single-group studies](simulation-based-training-enhances-neuraxial-outcomes.md) — related
 - [Resident self-assessments converged with supervisor assessments after a mean of about 1.3 procedures](self-assessment-converges-supervisor-feedback.md) — related
 - [PBP-trained trainees show a lower clinical learning-curve failure rate than simulation-only trainees across their first 10 epidurals](pbp-learning-curve-failure-rate-lower.md) — related

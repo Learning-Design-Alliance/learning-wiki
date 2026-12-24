@@ -38,12 +38,12 @@ John Hattie, Timothy O'Leary. (2025). Learning Styles, Preferences, or Strategie
 
 `q2 · i?` · `review · r2`
 
-The review cites MetaX database averages to argue against the assumption that each learner needs tailored individualized teaching: individual instruction d = 0.24 and one-on-one laptops d = 0.16 versus cooperative learning d = 0.55 and collaborative learning d = 0.46. These are printed d values, not standardized effect sizes for a single test.
+The review cites MetaX database averages to argue against the assumption that each learner needs tailored individualized teaching: individual instruction d = 0.24 and one-on-one laptops d = 0.16 versus cooperative learning d = 0.55 and collaborative learning d = 0.46. The article lists these d values side by side and reports no direct test between them.
 
 > "Visible Learning MetaX shows the low effects of individualized programs: Individual instruction d = 0.24, one-on-one laptops d = 0.16 compared to cooperative learning d = 0.55, and collaborative learning d = 0.46."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article cites Mayer and colleagues (2019) for synced narration, but its reference list gives that work as a study of learner-controlled pacing of a slideshow, so the source of the synced-narration finding may be miscited in the article.
 
 ## Related Claims
 - [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — related

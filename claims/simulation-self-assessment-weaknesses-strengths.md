@@ -47,4 +47,4 @@ DHC class 3 from the qualitative corpus captured students' reflective self-asses
 ## Related Claims
 - [Prospective teachers' qualitative feedback credited CCCT with communication, teamwork and engagement gains but noted unequal participation and time constraints](ccct-qualitative-strengths-challenges.md) — related
 - [The competency profiles differ by overall level, with all seven CIRN dimensions increasing synchronously, rather than by divergent strength-and-weakness combinations](synchronous-dimension-increases-across-profiles.md) — related
-- [Radar charts after feedback helped novice nurses identify strengths, weaknesses and track progress across clinical domains](mini-cex-dops-radar-charts-progress-tracking.md) — related
+- [Educators said radar charts of assessment scores show novice nurses their strengths, weaknesses and progress](mini-cex-dops-radar-charts-progress-tracking.md) — related

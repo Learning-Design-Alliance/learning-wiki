@@ -138,7 +138,7 @@ Claims this page cited before it was rewritten. All three now appear in the mode
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [~S] — about the capacity of immediate memory and encoding, not about retention over time; bears on this page only through how material is organized before recall
 - [Five-year-olds struggle with memory-taxing serial motor tasks but perform nearly as well as nine-year-olds when the task is simple](../claims/serial-motor-task-complexity-age.md) [+W]
 - [Short Term Training Challenges Long Term Skill Retention](../claims/short-term-training-challenges-long-term-skill-retention.md) [+W]
-- [Professional development needs roughly 50 hours in a specific area, and long-term content-specific support outperforms one-shot sessions](../claims/fifty-hours-content-specific-pd.md) [~W]
+- [A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions](../claims/fifty-hours-content-specific-pd.md) [~W]
 - [AI training for pre-service primary teachers is predominantly short-term interventions embedded within existing courses rather than standalone AI courses](../claims/ai-training-short-term-embedded-existing-courses.md) [-W]
 
 ## Objective and learner-valued goal
@@ -158,7 +158,7 @@ End-of-session performance, delayed recall, use in later tasks and use in the se
 - [Practicing cover letter writing with an AI tool improved unassisted writing skill more than practicing without AI or not practicing, with benefits persisting one day later](../claims/ai-practice-improved-writing-skill-persisted-one-day.md) [+W]
 - [Immediate task success does not establish learning that persists without AI support](../claims/immediate-performance-not-evidence-of-independent-learning.md) [+W]
 - [Vocabulary retention declines between immediate and first delayed recall, then rises slightly between the first and second delayed tests](../claims/vocabulary-forgetting-pattern-decline-then-rise.md) [~W]
-- [AI-generated and prebuilt simulations produced higher immediate conceptual-assessment scores than physical laboratory work, but the advantage did not persist in later examinations](../claims/simulation-advantage-immediate-not-sustained.md) [-W]
+- [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptual questions than students in a physical lab, but the difference did not persist in later examinations](../claims/simulation-advantage-immediate-not-sustained.md) [-W]
 - [One week later, the AI-access group's lead on unaided assessments shrinks to 3.9 pp (0.21 SD), short of statistical significance (p = 0.068)](../claims/genai-learning-gain-persists-one-week.md) [+W]
 - [Falsifiable hypothesis: unrestricted AI use on deep-processing tasks will produce a product–process dissociation—higher-rated assignments but lower unaided delayed transfer](../claims/h3-product-process-dissociation-hypothesis.md) [+W]
 - [Mastery learning gains persist at follow-up examinations about eight weeks after instruction](../claims/mastery-learning-gains-persist-at-follow-up.md) [+M]
@@ -179,21 +179,21 @@ End-of-session performance, delayed recall, use in later tasks and use in the se
 - [Novice quiz performance rises after a one-hour static mechanics lesson and then declines over subsequent weeks, following a quadratic learning curve](../claims/quadratic-quiz-learning-curve-brief-stem-lesson.md) [+W]
 - [Task errors (drops, collisions, collision duration) decrease significantly over teleoperation training and are retained](../claims/teleoperation-error-metrics-decrease-over-training.md) [+W]
 - [Gesture-enacted L2 vocabulary learning yields significantly better memory and more sustained retention than non-gesture learning, lasting 2–6 months](../claims/gesture-learning-sustained-l2-retention.md) [~W]
-- [IVR knowledge benefits appear immediately post-intervention but attenuate at later follow-up](../claims/ivr-knowledge-gains-attenuate-at-follow-up.md) [+W]
+- [The knowledge benefit of IVR simulation was significant immediately after the intervention but not at later follow-up, though the two did not differ significantly](../claims/ivr-knowledge-gains-attenuate-at-follow-up.md) [+W]
 - [Hands-on booster practice produced significantly fewer life-supporting skill errors than video booster or control at follow-up](../claims/hands-on-booster-fewer-life-supporting-errors.md) [+W]
 - [CPR skills deteriorate within three to six months without frequent practice or retraining](../claims/cpr-skills-decay-3-6-months.md) [+W]
 - [Compression depth and ventilated volume declined over twelve months in nursing students without monthly VAM practice, and differed from those who practised monthly](../claims/monthly-practice-depth-volume-decline.md) [+W]
 - [Outcomes measured immediately after the intervention show larger ITS effects than end-of-year measurement](../claims/its-larger-effects-immediate-measurement.md) [~W]
 - [A single two-hour EBM literature searching workshop did not significantly improve medical students' overall EBM literature searching skills at one week (10.51 vs. 10.50, P=0.99)](../claims/single-workshop-no-literature-searching-gain.md) [+W]
-- [Preposition accuracy gains from written corrective feedback are retained two weeks after treatment](../claims/wcf-gains-retained-delayed-posttest.md) [~W]
+- [Students given written corrective feedback with an oral grammar tutorial still used prepositions more accurately than a comparison group two weeks later](../claims/wcf-gains-retained-delayed-posttest.md) [~W]
 - [PI+EI outperformed PBI+EI on the aural interpretation task at the immediate posttest, but the advantage did not persist at the delayed posttest](../claims/pi-ei-beats-pbi-ei-interpretation-immediate-only.md) [~W]
-- [Combining ten-minute and 24-hour spaces was the most promising SMART Spaces variant in a small pilot RCT](../claims/combined-ten-minute-and-24-hour-spacing-most-promising-smart-spaces-variant.md) [+W]
+- [Combining ten-minute and 24-hour spaces was the most promising SMART Spaces variant in a small pilot trial, with very small gains over controls](../claims/combined-ten-minute-and-24-hour-spacing-most-promising-smart-spaces-variant.md) [+W]
 - [In repeated testing after one month, paper-form students did not reach their earlier score while electronic-form students had no problems gaining a satisfactory score](../claims/repeated-testing-electronic-satisfactory-score.md) [~W]
 - [Both groups lost a statistically significant number of learnt words between the immediate post-test and the delayed test ten days later](../claims/vocabulary-loss-delayed-post-test-both-groups.md) [~W]
 - [All treatment groups showed positive gains immediately after instruction, followed by losses between the contemporaneous and post-instruction assessments](../claims/immediate-gains-then-decay-all-groups.md) [+W]
 - [Tree-thinking gains from the experimental curriculum were retained on an unannounced closed-book posttest given 5–6 weeks after primary instruction](../claims/tree-thinking-gains-retained-unannounced-delayed-posttest.md) [+W]
 - [Both treatment groups made significant pre-test to post-test gains on the acceptability judgment test, and the gains were maintained at delayed post-test](../claims/ajt-gains-maintained-delayed-posttest.md) [~W]
-- [Control-group success rates mostly declined from week one to week two](../claims/control-group-success-declined-second-week.md) [+W]
+- [English word knowledge fell from the first to the second week for most Turkish 6th graders taught conventionally, while it rose for most of those taught by phonetic association](../claims/control-group-success-declined-second-week.md) [+W]
 - [DMC is superior to DOC on short-term improvement of implicit knowledge, but its effect wears off over time.](../claims/dmc-superior-doc-short-term-implicit-knowledge.md) [~W]
 - [Technical and non-technical ACLS skills decline by 12 months post-training across all simulation groups](../claims/acls-skill-decline-at-twelve-months.md) [-W]
 - [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](../claims/pr-knowledge-decline-at-3-months-above-baseline.md) [~W]
@@ -358,7 +358,7 @@ The protocol argues that skill-based training programmes delivered alongside the
 ### Claims
 
 - [Short Term Training Challenges Long Term Skill Retention](../claims/short-term-training-challenges-long-term-skill-retention.md) [+W]
-- [Professional development needs roughly 50 hours in a specific area, and long-term content-specific support outperforms one-shot sessions](../claims/fifty-hours-content-specific-pd.md) [~W]
+- [A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions](../claims/fifty-hours-content-specific-pd.md) [~W]
 - [AI training for pre-service primary teachers is predominantly short-term interventions embedded within existing courses rather than standalone AI courses](../claims/ai-training-short-term-embedded-existing-courses.md) [-W]
 
 ## Related Principles

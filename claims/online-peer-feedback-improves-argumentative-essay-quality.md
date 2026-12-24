@@ -46,5 +46,5 @@ Problems in the article itself, found on checking this page against it: The prin
 
 ## Related Claims
 - [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](essay-quality-improves-from-initial-to-revised.md) — a broader claim this one bears on
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — a broader claim this one bears on
+- [In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies](peer-feedback-improves-writing.md) — a broader claim this one bears on
 - [The written peer feedback condition produced higher argumentative essay quality than the unwritten and managed conditions](written-peer-feedback-condition-superior-essay-quality.md) — related

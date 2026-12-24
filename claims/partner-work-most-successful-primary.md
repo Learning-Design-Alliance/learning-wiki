@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Partner work was most successful grouping format for primary students
-description: Partner work was most successful grouping format for primary students
+title: "Two teacher candidates observed that partner work kept grades 1–3 students more engaged than groups of three or more"
+description: "Two teacher candidates observed that partner work kept grades 1–3 students more engaged than groups of three or more"
 id: partner-work-most-successful-primary
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.11114/jets.v4i11.1915"
     title: "Michele Hollingsworth Koomen. (2016). Practitioner Inquiry with Early Program Teacher Candidates. Journal of Education and Training Studies. https://doi.org/10.11114/jets.v4i11.1915"
     author: Michele Hollingsworth Koomen
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Partner work was most successful grouping format for primary students
+# Two teacher candidates observed that partner work kept grades 1–3 students more engaged than groups of three or more
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Partner work was the most successful grouping arrangement for primary students, while in groups of three or more one student became less engaged. [→ Koomen 2016](#koomen-2016)
+`q1 i?` In one multi-age classroom (grades 1–3), two teacher candidates judged partner work the most successful grouping for engagement, while in groups of three or more one student became less engaged. [→ Koomen 2016](#koomen-2016)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Michele Hollingsworth Koomen. (2016). Practitioner Inquiry with Early Program Teacher Candidates. Journal of Education and Training Studies. https://doi.org/10.11114/jets.v4i11.1915
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Alissa and Eleanor (multi-age grades 1-3) studied student engagement across grouping scenarios in math and science lessons. Video review revealed that in groups of three or more, one student became less engaged while the other two did the majority of the work.
 

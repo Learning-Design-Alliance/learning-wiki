@@ -46,7 +46,7 @@ Thematic analysis of optional qualitative feedback from 57 of 72 questionnaire r
 
 
 ## Related Claims
-- [Informants valued realistic scenarios and repetitive practice as learning features that changed clinical PPH behaviour](realism-repetition-valued-pph-simulation.md) — related
+- [Informants valued realistic scenarios and repetitive practice, which they said changed how they handled postpartum haemorrhage in the clinic](realism-repetition-valued-pph-simulation.md) — related
 - [Male nursing students experience initial anxiety with maternal-newborn mannequins that decreases through instructor support and repeated practice](hfs-initial-anxiety-eased-by-instructors-and-repetition.md) — related
 - [Dental students trained with HVRS reported higher agreement than mannequin-trained peers on items of visual realism, tissue differentiation, tactile feedback and fine motor skill improvement](hvrs-higher-perceived-realism-motor-skills.md) — related
 - [Scenario realism and interaction with standardized patients, rather than mannequins, generate immersion and emotional involvement in novice nursing students](sp-realism-drives-immersion-and-involvement.md) — related

@@ -49,6 +49,6 @@ Linear regression of ΔGRS on MRT in the 150-novice RCT (Fig. 5C). The article r
 
 ## Related Claims
 - [No significant associations between baseline anatomical knowledge or visuospatial ability and ultrasound performance](no-baseline-predictors-ultrasound-performance.md) — related
-- [Visuo-spatial ability impacts operative simulator performance in minimally invasive surgery, mainly in inexperienced novices](vsa-predicts-mis-simulator-performance-novices.md) — reports the opposite
+- [In a systematic review, visuo-spatial ability was related to performance on minimally invasive surgery simulators, mainly among inexperienced novices](vsa-predicts-mis-simulator-performance-novices.md) — reports the opposite
 - [Spatial ability correlates with educational performance across many STEM disciplines and sub-disciplines](spatial-ability-correlates-stem-performance.md) — reports the opposite
 - [Visuospatial ability (MRT-A) was not significantly associated with competency improvement in this HoloLens tutorial format](mrt-a-not-associated-competency-gain-hololens.md) — related

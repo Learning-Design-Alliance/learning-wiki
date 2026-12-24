@@ -42,7 +42,7 @@ Meta-analysis of two RCTs comparing random and blocked practice on orthopaedic s
 > "For the post-acquisition test 31 participants were included. The effect size was moderate (SMD: 0.63) and in favour for random practice (95 % CI -0.10 to 1.36). However, the result was statistically not significant (p: 0.09). Heterogeneity between studies was low (I2: 0 %)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The feedback post-acquisition result is printed as SMD 0.01 with 95% CI -0.46 to 0.33; the point estimate is not at the centre of its interval (about -0.07), so it is probably a misprint.
 
 ## Related Claims
 - [Low (blocked) and high (random/serial) contextual interference practice do not differ significantly in acute skill gains (Δ pre-post) in PE and sports contexts](ci-no-acquisition-advantage-difference.md) — a broader claim this one bears on

@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.5539/elt.v15n9p95"
     title: "Lihui Lv & Chunyan Liu. (2022). Recast, Task Complexity and Child Learners' L2 Development. English Language Teaching, 15(9). https://doi.org/10.5539/elt.v15n9p95"
     author: "Lihui Lv & Chunyan Liu"
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -29,7 +29,7 @@ sources:
 <!-- title before 2026-10-15: Recasts facilitate child EFL learners' acquisition of the third person singular -s verb form in task-based lessons -->
 
 ## Subclaims
-`q2 i?` Child learners' oral and written production of the third person singular -s form improved significantly after task performance with recasts. [→ Lihui Lv & Chunyan Liu 2022](#lihui-lv-chunyan-liu-2022)
+`q1 i?` Child learners' oral and written production of the third person singular -s form improved significantly after task performance with recasts. [→ Lihui Lv & Chunyan Liu 2022](#lihui-lv-chunyan-liu-2022)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Lihui Lv & Chunyan Liu. (2022). Recast, Task Complexity and Child Learners' L2 Development. English Language Teaching, 15(9). https://doi.org/10.5539/elt.v15n9p95
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Quasi-experimental pretest-posttest study of 92 Grade-5 learners in three intact classes; paired-samples t-tests compared pretest and post-test scores. Oral scores rose from 0.00 to 0.84 and written from 6.78 to 10.59, with the article reporting "recasts have a positive effect on learning the target form".
+Quasi-experimental pretest-posttest study of 92 Grade-5 learners in three intact classes; paired-samples t-tests compared pretest and post-test scores. Oral scores rose from 0.00 to 0.84 out of 8, with only a few students in each group using the form correctly, and written scores from 6.78 to 10.59 out of 25, with the article reporting "recasts have a positive effect on learning the target form".
 
 > "The paired sample t-test showed significant difference (t=-4.447, p=0.000<0.01) between the pretest and post-test of oral production scores of all participants. The results indicated that recasts have a positive effect on learning the target form."
 

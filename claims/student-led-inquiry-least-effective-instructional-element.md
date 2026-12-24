@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student-led inquiry-based investigation is identified as the least effective instructional element in PISA 2015 analyses
-description: Student-led inquiry-based investigation is identified as the least effective instructional element in PISA 2015 analyses
+title: "In an analysis of PISA 2015, highly student-driven inquiry, especially investigation activities, was the dimension of inquiry least often associated with high science achievement"
+description: "In an analysis of PISA 2015, highly student-driven inquiry, especially investigation activities, was the dimension of inquiry least often associated with high science achievement"
 id: student-led-inquiry-least-effective-instructional-element
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Student-led inquiry-based investigation is identified as the least effective instructional element in PISA 2015 analyses
+# In an analysis of PISA 2015, highly student-driven inquiry, especially investigation activities, was the dimension of inquiry least often associated with high science achievement
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Using PISA 2015 results, student-led inquiry-based investigation was identified as the instructional element least associated with science achievement, with investigation steps showing negative associations. [→ Lin Zhang 2022](#lin-zhang-2022)
+`q2 i?` In correlational analyses of PISA 2015, highly student-driven inquiry, particularly procedural investigation activities, was least often associated with high science achievement, and involving students in investigation steps had negative associations with performance. [→ Lin Zhang 2022](#lin-zhang-2022)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Lin Zhang, Paul A. Kirschner, William W. Cobern, John Sweller. (2022). There is 
 
 `q2 · i?` · `theoretical · r3`
 
-The commentary reports, citing Forbes et al. (2020), an analysis of PISA 2015 instructional factors in which student-led inquiry dimensions were least associated with achievement. The commentary attributes this finding to that study; no effect size is printed.
+The commentary reports, citing Forbes et al. (2020), an analysis of PISA 2015 instructional factors in which student-led inquiry dimensions were least associated with achievement. The commentary attributes this finding to that study; no effect size is printed. The PISA analyses are correlational and rest on self-reported learning experiences, so they do not show that student-led investigation lowers achievement.
 
 > "Forbes et al. (2020) noted that "highly student-driven dimensions of inquiry, particularly procedural activities associated with investigation, are least frequently associated with high levels of student science achievement""
 

@@ -48,6 +48,5 @@ The TPOT, administered as an approximately 2-hr observation plus 15- to 20-min i
 - [Training and coaching with performance feedback increased three preschool teachers' use of targeted Pyramid Model practices, establishing a functional relation](coaching-performance-feedback-increases-pyramid-model-practices.md) — related
 - [Effects of teachers' Pyramid Model implementation on classroom-wide challenging behavior were mixed across the three classrooms](mixed-effects-on-classroom-wide-challenging-behavior.md) — related
 - [Generalization of coached Pyramid Model practices to untrained activities was mixed across the three teachers](mixed-generalization-of-coached-practices.md) — related
-- [Teachers rated the coaching process positively and agreed they would continue using the Pyramid Model practices](teachers-rate-pyramid-coaching-positively.md) — related
 - [Most reviewed coaching studies did not collect maintenance data, so sustained use of coached practices cannot be confirmed](coaching-maintenance-rarely-measured.md) — related
-- [Teachers maintained Pyramid Model practices after coaching ended, with two of three teachers needing only brief reminders](pyramid-practice-maintenance-after-coaching-ends.md) — related
+- [Three preschool teachers kept using Pyramid Model practices after coaching on them ended, two of them with brief reminders](pyramid-practice-maintenance-after-coaching-ends.md) — related

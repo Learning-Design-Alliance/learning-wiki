@@ -1,7 +1,7 @@
 ---
 type: claim
-title: E-learning fosters learner autonomy and self-directed learning by enabling students to control pace, time, and content
-description: E-learning fosters learner autonomy and self-directed learning by enabling students to control pace, time, and content
+title: "Thai business-English students interviewed after a blended course said its e-learning let them control the time and pace of study and take responsibility for their own learning"
+description: "Thai business-English students interviewed after a blended course said its e-learning let them control the time and pace of study and take responsibility for their own learning"
 id: elearning-fosters-learner-autonomy-self-direction
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1107134"
     title: "Banditvilai, C. (2016). Enhancing Students’ Language Skills through Blended Learning. The Electronic Journal of e-Learning, Volume 14 Issue 3, pp220-229. https://eric.ed.gov/?id=EJ1107134"
     author: Banditvilai, C.
-    q: 2
+    q: 1
     i: "?"
-    kind: causal
+    kind: qualitative
     rigour: 1
 ---
 
-# E-learning fosters learner autonomy and self-directed learning by enabling students to control pace, time, and content
+# Thai business-English students interviewed after a blended course said its e-learning let them control the time and pace of study and take responsibility for their own learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Interview data show students took responsibility for their own learning and planned their own study time. [→ Banditvilai 2016](#banditvilai-2016)
+`q1 i?` In interviews, students said they took responsibility for their own learning and planned their own study time. [→ Banditvilai 2016](#banditvilai-2016)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Banditvilai, C. (2016). Enhancing Students’ Language Skills through Blended Learning. The Electronic Journal of e-Learning, Volume 14 Issue 3, pp220-229. https://eric.ed.gov/?id=EJ1107134
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `qualitative · r1`
 
-Semi-structured interviews with 15 randomly selected experimental-group students revealed themes of self-directed learning; students reported they could "control what they wanted to learn and how they wanted to learn it."
+Semi-structured interviews with 15 randomly selected experimental-group students revealed a theme of self-directed learning; the author summarises that e-learning gave students more freedom to "control what they wanted to learn and how they wanted to learn it." Autonomy itself was not measured.
 
 > "Data from the semi-structure interview showed that e-learning reinforced students learning with parallel lessons, thus sparing the students the embarrassment of asking the teacher to repeat something over and over again. In addition, it gave the students more freedom to control what they wanted to learn and how they wanted to learn it."
 

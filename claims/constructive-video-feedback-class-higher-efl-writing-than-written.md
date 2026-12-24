@@ -66,4 +66,4 @@ The article's effect-size table for the same quasi-experiment gives r = 0.50, re
 
 ## Related Claims
 - [Constructive Feedback Classes Higher Efl Writing Than Corrective Product Feedback](constructive-feedback-classes-higher-efl-writing-than-corrective-product-feedback.md)
-- [Most Omani EFL students report receiving and preferring direct written corrective feedback over indirect](students-prefer-direct-wcf.md) — related
+- [More Omani EFL students in one class found direct written corrective feedback effective (68%) than indirect (28%)](students-prefer-direct-wcf.md) — related

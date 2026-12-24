@@ -48,5 +48,5 @@ Post-test experiment, which the authors call quasi-experimental, conducted in th
 - [The 2D video group achieved statistically higher comprehension and recall scores than the 360° video group using virtual reality glasses](2d-video-outperforms-vr-glasses-comprehension-recall.md) — related
 - [Immersive HMD viewing of a 360° video improves incidental cued recall compared to non-immersive touchscreen viewing](ivr-360-video-hmd-incidental-recall-advantage.md) — related
 - [Media immersiveness does not significantly affect cued recall, though immersive conditions show a trend of more low scores](immersiveness-no-cued-recall-difference.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [Perceived presence does not differ significantly between 360° video viewed on computers and 360° video viewed with VR glasses](presence-no-difference-computer-vs-vr-glasses.md) — related

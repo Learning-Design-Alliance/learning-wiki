@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2608.28373"
     title: "Tsim, F., Gutoreva, A., Weiss, A., & Dubosh, N. (2026). AI as Teammate: Rethinking Task Distribution in Medical Training. Correspondence: fenditsim@gmail.com. https://arxiv.org/abs/2608.28373 [doi:10.48550/arxiv.2608.28373](https://doi.org/10.48550/arxiv.2608.28373)"
     author: "Tsim, F., Gutoreva, A., Weiss, A., & Dubosh, N."
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A performance–metacognition dissociation occurs in AI-mediated environments: error-detection accuracy falls with increasing reliance while user confidence holds steady. [→ Tsim 2026](#tsim-2026)
+`q1 i?` A performance–metacognition dissociation occurs in AI-mediated environments: error-detection accuracy falls with increasing reliance while user confidence holds steady. [→ Tsim 2026](#tsim-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Tsim, F., Gutoreva, A., Weiss, A., & Dubosh, N. (2026). AI as Teammate: Rethinking Task Distribution in Medical Training. Correspondence: fenditsim@gmail.com. https://arxiv.org/abs/2608.28373 [doi:10.48550/arxiv.2608.28373](https://doi.org/10.48550/arxiv.2608.28373)
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
 The article reports, citing Fernandes et al. (2026) and Klingbeil et al. (2024), this dissociation as documented in recent work; the review attributes it to those studies, which were not read directly, and frames it as a failure of metacognitive monitoring.
 

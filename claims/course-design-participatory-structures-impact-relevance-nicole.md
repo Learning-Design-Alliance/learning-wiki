@@ -49,5 +49,5 @@ Qualitative case study of Nicole, a genetics major in the BLiSS Physics course, 
 - [Domain Context](../learner-variables/domain-context.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [A scaffolded participatory exercise in which students deliberated on and endorsed rules, proposed by an AI-generated assignment, governing the instructor's own AI use produced an accountability framework the instructor found more usable than institutional guidance](student-authored-instructor-ai-rules-accountability.md) — related
+- [A scaffolded exercise in which students deliberated on and endorsed AI-proposed rules for the instructor's own AI use produced an accountability framework the instructor found more usable than most institutional guidance](student-authored-instructor-ai-rules-accountability.md) — related
 - [Concurrent enrollment in a disciplinary course alongside physics amplified a life-science major's sense of physics relevance through mesosystem connections](mesosystem-cross-course-connections-amplify-relevance-maria.md) — related

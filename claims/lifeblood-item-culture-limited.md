@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The 'heart and soul' effort item is suitable for learning contexts in Mandarin Chinese and Spanish but not in the other interviewed cultures"
-description: "The 'heart and soul' effort item is suitable for learning contexts in Mandarin Chinese and Spanish but not in the other interviewed cultures"
+title: "Interviewees judged a 'heart and soul' effort item suitable for learning only in Mandarin Chinese and Spanish, yet it later improved the effort scale in English, Chinese and German samples"
+description: "Interviewees judged a 'heart and soul' effort item suitable for learning only in Mandarin Chinese and Spanish, yet it later improved the effort scale in English, Chinese and German samples"
 id: lifeblood-item-culture-limited
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: "?"
 ---
 
-# The 'heart and soul' effort item is suitable for learning contexts in Mandarin Chinese and Spanish but not in the other interviewed cultures
+# Interviewees judged a 'heart and soul' effort item suitable for learning only in Mandarin Chinese and Spanish, yet it later improved the effort scale in English, Chinese and German samples
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Testing of the 'lifeblood' item during interviews showed it fits effort expression in Mandarin Chinese and Spanish learning contexts only. [→ Tino Endres 2025](#tino-endres-2025)
+`q2 i?` In interviews, the 'lifeblood' item was judged to fit learning contexts in Mandarin Chinese and Spanish only. In the later experiment, including it gave the effort scale better reliability and validity in the English, Chinese and German samples, least clearly in German. [→ Tino Endres 2025](#tino-endres-2025)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Tino Endres, Lisa Bender, Stoo Sepp, Shirong Zhang, Louise David, Melanie Trypke
 
 `q2 · i?` · `qualitative · r?`
 
-Qualitative interview finding from the translation phase with bilingual participants. The article reports the "lifeblood"-item test "revealed that this expression of effort is suitable for learning contexts in Mandarin Chinese and Spanish, but not in the other cultures interviewed". Descriptive qualitative result; no effect size.
+Qualitative interview finding from the translation phase with bilingual participants. The article reports the "lifeblood"-item test "revealed that this expression of effort is suitable for learning contexts in Mandarin Chinese and Spanish, but not in the other cultures interviewed". Descriptive qualitative result; no effect size. The experiment that followed (N = 131) nevertheless kept the item in the recommended scales for English, Chinese and German.
 
 > "Finally, our test of the "lifeblood"-item revealed that this expression of effort is suitable for learning contexts in Mandarin Chinese and Spanish, but not in the other cultures interviewed."
 

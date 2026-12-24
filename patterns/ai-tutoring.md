@@ -451,7 +451,6 @@ This pattern is scoped to the tutor's moves within tasks and the handoff to peop
 - [Signalling, integrated pictures and words, and pedagogical agents probably improve learning outcomes.](../claims/signalling-integrated-pictures-and-pedagogical-agents-probably-improve-learning.md) [+W]
 - [Over-reliance on AI leading to superficial learning is the most frequently raised learning concern, in 65.52% of reviewed studies](../claims/overreliance-superficial-learning-risk.md) [~W]
 - [Personalized feedback is the most frequently reported pedagogical benefit of AI agents, reported in 44.83% of reviewed studies](../claims/personalized-feedback-top-benefit.md) [+W]
-- [Leveraging reminders was the most common way to enhance the user-system dialogue in the reviewed interventions](../claims/reminders-most-common-dialogue-support.md) [~W]
 - [Student attitudes toward VOLTA were positive when it supplemented TA help but mixed when it replaced TA assistance](../claims/volta-attitudes-positive-with-ta-mixed-without.md) [~W]
 - [Tutor-intervention did not produce a statistically significant improvement in writing scores from pretest to posttest within the tutor group.](../claims/tutor-intervention-no-significant-writing-gain.md) [-W]
 - [GenAI-assisted progressive-disclosure CBL is associated with modestly higher delayed final exam performance in a nonrandomized class-level comparison](../claims/genai-progressive-disclosure-cbl-final-exam.md) [~W]

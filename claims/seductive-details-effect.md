@@ -59,8 +59,8 @@ sources:
     title: "Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms of working memory capacity. *Memory & Cognition, 34*(2), 344-355. [doi:10.3758/bf03193412](https://doi.org/10.3758/bf03193412)"
     author: "Sanchez, C. A., & Wiley, J."
     q: 3
-    i: "?"
-    n: moderate (college student sample)
+    i: 3
+    n: 72 (Experiment 1); 10 (Experiment 2)
     kind: causal
     rigour: "?"
 ---
@@ -73,7 +73,7 @@ sources:
 <!-- deprecated title (2026-09-30, overstated its evidence): Interesting but irrelevant details impair learning -->
 <!-- deprecated title (2026-10-05, did not fit the three absorbed studies, and only one entry prints an effect size): Interesting but irrelevant details can impair learning, but the recorded effects are small and depend on the material and the learner -->
 
-Interesting but irrelevant text, pictures, or audio added to instructional materials can impair learning, usually explained as diverting attention and working-memory resources away from the essential content. This is the "seductive details effect" — the general learning-science formulation of what multimedia researchers call the coherence principle. Six studies are recorded: a meta-analysis that finds the effect depends on design features; three earlier experiments (Garner et al. 1992, Harp & Mayer 1998, Sanchez & Wiley 2006) that found poorer recall of main ideas or poorer transfer, the last mainly in readers with lower working-memory capacity; and two decorative-picture studies, one finding no overall harm (Lenzner et al. 2013) and one a small harm (η² = .04) that, on harder texts, appeared only in students with low attentional inhibition (González et al. 2019). Only that one study prints an effect size.
+Interesting but irrelevant text, pictures, or audio added to instructional materials can impair learning, usually explained as diverting attention and working-memory resources away from the essential content. This is the "seductive details effect" — the general learning-science formulation of what multimedia researchers call the coherence principle. Six studies are recorded: a meta-analysis that finds the effect depends on design features; three earlier experiments (Garner et al. 1992, Harp & Mayer 1998, Sanchez & Wiley 2006) that found poorer recall of main ideas or poorer transfer, the last mainly in readers with lower working-memory capacity; and two decorative-picture studies, one finding no overall harm (Lenzner et al. 2013) and one a small harm (η² = .04) that, on harder texts, appeared only in students with low attentional inhibition (González et al. 2019). Two of the six entries, González et al. and Sanchez and Wiley, record an effect size.
 <!-- deprecated (2026-10-05, overstated its evidence): Interesting but irrelevant text, pictures, or audio added to instructional materials impairs learning by diverting attention and working-memory resources away from the essential content. This is the "seductive details effect" — the general learning-science formulation of what multimedia researchers call the coherence principle. -->
 
 ## Subclaims
@@ -88,7 +88,7 @@ Interesting but irrelevant text, pictures, or audio added to instructional mater
 
 `q3 i?` Learners who read passages with seductive details performed worse on problem-solving transfer tests of the passage's causal/explanatory content than learners who read the same passage without the added details. [→ Harp and Mayer 1998](#harp-and-mayer-1998)
 
-`q3 i?` The size of the seductive-details effect is not uniform across learners: students who are already struggling academically are more distractible and more prone to misunderstanding from added but irrelevant interesting material than students who are already learning successfully, an effect partly explained by differences in working memory capacity. [→ Sanchez and Wiley 2006](#sanchez-and-wiley-2006)
+`q3 i3` Interesting but irrelevant illustrations lowered comprehension of a science text only for undergraduates with low working-memory capacity, who recalled fewer causes in an essay (η² = .19) and scored lower on an inference test (η² = .39) than similar readers of the unillustrated text. Readers with high working-memory capacity were not harmed. [→ Sanchez and Wiley 2006](#sanchez-and-wiley-2006)
 
 ## Evidence
 
@@ -136,9 +136,9 @@ Across several experiments on science-text passages (e.g., explaining lightning 
 
 Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms of working memory capacity. *Memory & Cognition, 34*(2), 344-355. [doi:10.3758/bf03193412](https://doi.org/10.3758/bf03193412)
 
-`q3 · peer-reviewed experimental study measuring individual differences · i? · no source text available to check; the entry prints no effect size · n=moderate (college student sample)` · `causal · r?`
+`q3 · peer-reviewed experiment, readers grouped by working-memory capacity · i3 · large effect for low-capacity readers only, η²=.19 and .39 · n=72 (Experiment 1); 10 (Experiment 2)` · `causal · r?`
 
-This study found that the seductive details effect was not uniform: readers with lower working memory capacity were substantially more susceptible to distraction and misunderstanding from added irrelevant-but-interesting content than higher-capacity readers, suggesting the effect is at least partly a working-memory-capacity phenomenon rather than a universal property of all learners.
+In Experiment 1, 72 undergraduates (36 high and 36 low in working-memory capacity, all with little prior knowledge) were randomly assigned to read a text on the causes of ice ages with no illustrations, relevant illustrations or interesting but irrelevant ones. Illustration type had no overall effect, but it interacted with working-memory capacity on the essay (η² = .09) and the inference test (η² = .15): only low-capacity readers did worse with the irrelevant illustrations. In Experiment 2, eye tracking of 10 readers of the irrelevantly illustrated text showed that high-capacity readers looked at fewer of the illustrations and for less time. The authors conclude that the effect depends on control of attention.
 
 ## Studies bearing on this claim
 
@@ -163,6 +163,7 @@ This study found that the seductive details effect was not uniform: readers with
 <!-- synthesis:end -->
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: In Study 2 the printed regression slopes (text only B = -0.14, with images B = -0.01) seem to run against the authors' own reading that images hurt students with low attentional inhibition; the slope labels may be swapped.
 
 **Mechanism.** The effect is usually explained through [cognitive load theory](../theories/cognitive-load-theory.md): seductive details consume limited working-memory capacity and induce attentional split between essential and incidental material, producing the same overload documented in [cognitive overload degrades learning](cognitive-overload-degrades-learning.md) [-M]. They are closely related to the [coherence principle](coherence-principle-irrelevant-material-hurts-learning.md) [+M], which generalizes the finding to irrelevant words, sounds, and graphics in multimedia design.
 
@@ -258,7 +259,7 @@ This study found that the seductive details effect was not uniform: readers with
 - [Adding seductive details to multimedia instruction significantly worsens recall of pertinent content compared with instruction without seductive details](seductive-details-worsen-recall-versus-control.md) — a narrower finding that bears on this claim
 - [The relevance and level of students' knowledge moderates activation effectiveness: mobilizing irrelevant information impaired comprehension, while open-ended mobilization benefited students with lower topic knowledge more](knowledge-relevance-and-level-moderate-activation-effects.md) — related
 - [Performance benefits of UVIs may be limited to the perceived-useful content unless usefulness generalizes or interest develops](uvi-performance-benefits-context-limited.md) — related
-- [Coherence principle: people learn better when extraneous material is excluded rather than included (d = 0.86 across 19 tests)](coherence-principle-extraneous-material-effect.md) — related
+- [Coherence principle: people learn better when extraneous material is excluded rather than included (effect size 0.86 across 19 tests)](coherence-principle-extraneous-material-effect.md) — related
 - [Redundant and decorative elements, including emotional design embellishments, can enhance learning despite constituting potential extraneous load](emotional-design-redundancy-enhance-learning.md) — reports the opposite
 - [Realistic visual detail can raise retention despite higher extraneous load ratings (the realism paradox), with benefits tied to test objectives](realism-paradox-detail-retention-load.md) — related
 - [Weeding seductive details fostered learning only in a mandatory (high-reward) learning situation, not a voluntary one](weeding-effective-only-mandatory-learning.md) — related

@@ -52,4 +52,4 @@ The review reports Torgesen (1977), a comparison of cognitive strategy use by fo
 - [Students with disabilities benefited similarly from PACT but remained about 1 standard deviation behind nondisabled peers at posttest](students-with-disabilities-similar-gains-remain-behind.md) — related
 - [A short visual-imagery strategy training improves paired-associate recognition performance across age groups, most strongly for recombined and new word pairs](strategy-training-improves-recognition-performance.md) — related
 - [Students with a learning disability started about one standard deviation lower in reading comprehension and did not catch up to typically developing peers by fourth grade, which the authors interpret as a developmental deficit](ld-reading-comprehension-developmental-deficit.md) — related
-- [Low reading-group first graders read far fewer words than high-group peers, limiting elaboration](low-group-first-graders-read-few-words.md) — related
+- [First graders in low reading groups read silently only about 12 words a day in one classroom study, far fewer than children in high groups](low-group-first-graders-read-few-words.md) — related

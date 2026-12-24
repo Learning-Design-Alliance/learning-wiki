@@ -15,7 +15,7 @@ sources:
     resource: "https://eric.ed.gov/?id=ED608115"
     title: "Li, L., Maher, B., Weiser, G., Orenstein, A., Chow, E., & Atienza, S. (2019). Hero Elementary playlist pilot study in after-school programs. San Francisco, CA: WestEd. https://eric.ed.gov/?id=ED608115"
     author: "Li, L., Maher, B., Weiser, G., Orenstein, A., Chow, E., & Atienza, S."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -29,7 +29,7 @@ sources:
 > **Design limits** · Li 2019: no comparison group (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` Facilitating connections across activities and playlists was not consistently included in educators' scaffolding, and most educators did not observe students making connections. [→ Li 2019](#li-2019)
+`q1 i?` Facilitating connections across activities and playlists was not consistently included in educators' scaffolding, and most educators did not observe students making connections. [→ Li 2019](#li-2019)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Li, L., Maher, B., Weiser, G., Orenstein, A., Chow, E., & Atienza, S. (2019). Hero Elementary playlist pilot study in after-school programs. San Francisco, CA: WestEd. https://eric.ed.gov/?id=ED608115
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 Observational study of educator support across introductions, in-game assistance, and debriefings, supplemented by educator interviews. Introductions focused on instructions and logistics, in-game help on logistics and troubleshooting, and debriefings were often unstructured reviews of the activity. Most educators reported in interviews that they did not observe students making connections between playlists, between activities, or to their own lives (two recalled a single instance each), and researchers observed none in sessions; observed educators also rarely contextualized e-book content or connected the notebook to other activities.
 

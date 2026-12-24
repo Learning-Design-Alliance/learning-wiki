@@ -51,7 +51,7 @@ Analysis of the gender-comparison bar chart (Fig. 7); the article states "Studen
 ## Related Claims
 - [Learning from a male model is more enjoyable and leads to greater willingness to receive similar instruction for male students than for female students](gender-interaction-instruction-enjoyment.md) — related
 - [Observing a male model enhances perceived competence more from pretest to posttest than observing a female model, for both male and female observers](male-model-boosts-perceived-competence.md) — related
-- [Model-observer gender combination affects mental effort invested during example study: male students invest less effort with a male model, female students more effort with a male model](gender-interaction-mental-effort-example-study.md) — related
+- [Male students reported less mental effort studying a video example with a male model than with a female model, and less than female students reported with the male model](gender-interaction-mental-effort-example-study.md) — related
 - [Male faculty report modestly higher self-perceived GenAI knowledge than female faculty in TK and TPK, with small effect sizes](gender-differences-technological-genai-knowledge-small-effects.md) — related
 - [Male secondary students report higher self-efficacy than female students after learning from video modeling examples, without higher performance](male-students-higher-self-efficacy-video-modeling.md) — related
 - [Male students report significantly higher overall technological self-efficacy than female students (p = 0.001)](overall-gender-gap-technological-confidence.md) — related

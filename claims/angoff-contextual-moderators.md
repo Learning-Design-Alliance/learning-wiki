@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Contextual factors (learner level, discipline, format) moderate Angoff outcomes
-description: Contextual factors (learner level, discipline, format) moderate Angoff outcomes
+title: "Angoff standards tend to be more lenient for undergraduates and OSCEs, and stricter for postgraduates and in dentistry"
+description: "Angoff standards tend to be more lenient for undergraduates and OSCEs, and stricter for postgraduates and in dentistry"
 id: angoff-contextual-moderators
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-08300-6"
     title: "Kannan, S., & Gowri, S. (2025). Angoff methods in standard setting in health professional education: a systematic review and meta-analysis. BMC Medical Education, 25, 1727. [doi:10.1186/s12909-025-08300-6](https://doi.org/10.1186/s12909-025-08300-6)"
     author: "Kannan, S., & Gowri, S."
-    q: 2
+    q: 3
     i: "?"
     kind: quant-synthesis
     rigour: 2
 ---
 
-# Contextual factors (learner level, discipline, format) moderate Angoff outcomes
+# Angoff standards tend to be more lenient for undergraduates and OSCEs, and stricter for postgraduates and in dentistry
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Outcomes are significantly moderated by learner level, academic discipline, and assessment format, with more lenient standards for undergraduates and OSCE formats, and stricter standards for postgraduates and dentistry. [→ Kannan 2025](#kannan-2025)
+`q3 i?` In subgroup analyses, pass rates with Angoff methods tended to be higher (more lenient standards) for undergraduates and OSCE/OSPE formats, and lower (stricter standards) for postgraduates and in dentistry. [→ Kannan 2025](#kannan-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Kannan, S., & Gowri, S. (2025). Angoff methods in standard setting in health professional education: a systematic review and meta-analysis. BMC Medical Education, 25, 1727. [doi:10.1186/s12909-025-08300-6](https://doi.org/10.1186/s12909-025-08300-6)
 
-`q2 · i?` · `quant-synthesis · r2`
+`q3 · i?` · `quant-synthesis · r2`
 
-Subgroup analyses were performed according to discipline, item type, and learner level. The analysis found "a tendency towards more lenient standards (higher pass rates) with Angoff methods for undergraduate learners and in OSCE/OSPE formats" and "a trend towards stricter standards (lower pass rates) ... at the postgraduate level and within the dentistry discipline."
+Subgroup analyses were performed according to discipline, item type, and learner level; the article reports the pattern as a tendency and prints no test of the difference between subgroups. The analysis found "a tendency towards more lenient standards (higher pass rates) with Angoff methods for undergraduate learners and in OSCE/OSPE formats" and "a trend towards stricter standards (lower pass rates) ... at the postgraduate level and within the dentistry discipline."
 
 > "The overarching pattern indicated a tendency towards more lenient standards (higher pass rates) with Angoff methods for undergraduate learners and in OSCE/OSPE formats. In contrast, a trend towards stricter standards (lower pass rates) was observed at the postgraduate level and within the dentistry discipline."
 

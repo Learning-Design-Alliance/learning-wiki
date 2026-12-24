@@ -45,5 +45,5 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [Participants who learned object locations in the real room made the smallest placement errors, followed by those using a head-mounted display and then those using a desktop](real-world-hmd-desktop-placement-error-ordering.md) — related
 - [In a high-detail virtual environment, participants who learned object locations with a head-mounted display placed them more accurately than those who learned on a desktop](hmd-beats-desktop-high-detail-object-location-memory.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [XR participants spent longer in the learning activity than Desktop participants (mean session time 723.7 s vs 578.5 s)](xr-longer-session-time-engagement.md) — related

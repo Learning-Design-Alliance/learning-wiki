@@ -1,7 +1,7 @@
 ---
 type: claim
-title: IVR knowledge benefits appear immediately post-intervention but attenuate at later follow-up
-description: IVR knowledge benefits appear immediately post-intervention but attenuate at later follow-up
+title: "The knowledge benefit of IVR simulation was significant immediately after the intervention but not at later follow-up, though the two did not differ significantly"
+description: "The knowledge benefit of IVR simulation was significant immediately after the intervention but not at later follow-up, though the two did not differ significantly"
 id: ivr-knowledge-gains-attenuate-at-follow-up
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# IVR knowledge benefits appear immediately post-intervention but attenuate at later follow-up
+# The knowledge benefit of IVR simulation was significant immediately after the intervention but not at later follow-up, though the two did not differ significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3`

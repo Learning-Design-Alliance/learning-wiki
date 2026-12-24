@@ -48,6 +48,6 @@ Regression model (R² = .454, F = 13.92**) predicting post-test scores from pre-
 - [Identity](../learner-variables/identity.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [The hypothesized mediated moderation was not supported because motivation did not increase](mediated-moderation-not-supported.md) — related
+- [Studying incorrect worked examples did not raise students' competence expectancy or sense of belonging, so motivation could not explain why it helped students with low prior knowledge](mediated-moderation-not-supported.md) — related
 - [Sense of mathematics belonging predicts algebra learning, even after controlling for prior knowledge and background factors](mathematics-belonging-predicts-algebra-learning.md) — possibly the same claim (merge candidate)
 - [Belonging, task relevance, and individual mindset together predict classroom self-efficacy, with belonging the strongest predictor](belonging-task-relevance-mindset-predict-self-efficacy.md) — related

@@ -46,6 +46,6 @@ Fidelity analysis across the four exercise administrations during the 2011-2012 
 
 
 ## Related Claims
-- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](self-affirmation-improves-outcomes.md) — related
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — related
 - [Treated students showed high fidelity to the cognitive process of values affirmation, while student engagement varied regardless of condition assignment](high-fidelity-to-treatment-student-engagement-varies.md) — related
 - [A large-scale replication of self-affirmation writing exercises found no evidence of treatment benefits for potentially threatened students in the new cohort 2 study.](cohort-2-self-affirmation-null-replication.md) — related

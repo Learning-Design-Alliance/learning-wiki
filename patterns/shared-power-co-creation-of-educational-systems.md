@@ -155,7 +155,7 @@ This pattern is scoped to sharing a real decision with a group the existing proc
 - [Centering teachers of color as leaders, designers, and implementers throughout design is the most broadly appreciated aspect of the Design Team process](../claims/centering-teacher-of-color-voice-distributed-leadership.md) [+W]
 - [With participatory redesign, significant differences from controls were more often positive on the aspects of instruction targeted by the improvements than on other aspects](../claims/pd-relevant-scales-more-positive-effects.md) [+W]
 - [Power should be conceptualized as diffuse and structural, and as people's capacity to act under constraint](../claims/power-as-structural-and-capacity-to-act.md) [~W]
-- [A scaffolded participatory exercise in which students deliberated on and endorsed rules, proposed by an AI-generated assignment, governing the instructor's own AI use produced an accountability framework the instructor found more usable than institutional guidance](../claims/student-authored-instructor-ai-rules-accountability.md) [+W]
+- [A scaffolded exercise in which students deliberated on and endorsed AI-proposed rules for the instructor's own AI use produced an accountability framework the instructor found more usable than most institutional guidance](../claims/student-authored-instructor-ai-rules-accountability.md) [+W]
 - [Deliberative policy proposals center on inclusive decision making governed by nonrepression and nondiscrimination principles](../claims/deliberative-policy-nonrepression-nondiscrimination.md) [+W]
 - [Dialogic leadership is democratic: every participating individual has agency and power in decision-making](../claims/dialogic-leadership-democratic-decision-making.md) [+W]
 

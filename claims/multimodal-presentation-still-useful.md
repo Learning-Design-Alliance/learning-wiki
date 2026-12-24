@@ -50,5 +50,5 @@ The author's concluding interpretation, offered without new data: presenting the
 - [Redundancy effect: auditory content redundant to visual material deteriorates learning performance, especially with high complexity](redundancy-effect-two-modalities.md) — related
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](redundancy-hurts-learning.md) — related
 - [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
-- [Redundant on-screen text impairs learning when it competes with a visualization, though written text duplicating narration alone can help](redundancy-principle.md) — related
+- [Adding on-screen text that repeats the narration of a visualization can impair learning, though results are mixed, while written text added to narration alone helped in most studies](redundancy-principle.md) — related
 - [Some neuroscience knowledge does not protect against neuromyth endorsement](neuroscience-knowledge-not-protective.md) — related

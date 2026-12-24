@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Interventions in higher Grades tend to have somewhat lower effect sizes; other study characteristics show few significant moderator effects
-description: Interventions in higher Grades tend to have somewhat lower effect sizes; other study characteristics show few significant moderator effects
+title: "Interventions in higher Grades tend to have slightly lower effect sizes (about 0.03 less per Grade); other study characteristics show no significant moderation"
+description: "Interventions in higher Grades tend to have slightly lower effect sizes (about 0.03 less per Grade); other study characteristics show no significant moderation"
 id: grade-level-moderates-effect-size
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Interventions in higher Grades tend to have somewhat lower effect sizes; other study characteristics show few significant moderator effects
+# Interventions in higher Grades tend to have slightly lower effect sizes (about 0.03 less per Grade); other study characteristics show no significant moderation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3`
@@ -37,7 +37,7 @@ Dietrichson, J., Filges, T., Seerup, J. K., Klokker, R. H., Viinholt, B. C. A., 
 
 `q3 · i?` · `quant-synthesis · r3`
 
-Meta-regression moderator analyses across participant and study characteristics in the review; the grade-level association is a tendency, the listed contrasts were not statistically significant, and no effect size is printed.
+Meta-regression moderator analyses across participant and study characteristics in the review; mean Grade was the only statistically significant study characteristic, with effect sizes about 0.03 lower per Grade, and the listed contrasts were not statistically significant.
 
 > "Interventions in higher Grades tend to have somewhat lower effect sizes, whereas there were no significant differences between QES and RCTs, general tests and tests of subdomains, and math tests and reading tests."
 

@@ -45,5 +45,5 @@ The supplied text is truncated before the Year 2 results section, so only the ab
 
 
 ## Related Claims
-- [RAVE instruction did not produce significant gains on a text comprehension recall task in Year 1](rave-no-text-recall-effect-year1.md) — related
+- [Sixth graders taught with RAVE did not recall significantly more than control students from a text containing the taught words](rave-no-text-recall-effect-year1.md) — related
 - [RAVE instruction did not improve standardized general reading comprehension in Year 1](rave-no-gmrt-effect-year1.md) — related

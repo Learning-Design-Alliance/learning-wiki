@@ -45,7 +45,7 @@ Moderator analysis within the meta-analysis of intervention studies on skills (F
 
 
 ## Related Claims
-- [Professional development needs roughly 50 hours in a specific area, and long-term content-specific support outperforms one-shot sessions](fifty-hours-content-specific-pd.md) — related
+- [A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions](fifty-hours-content-specific-pd.md) — related
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — related
 - [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](reflective-practice-evidence-mixed-in-professional-education.md) — related
 - [Effective skill training combines theory presentation, demonstration, practice with feedback, and coaching for transfer (review attribution)](skill-training-effective-techniques.md) — a broader claim this one bears on

@@ -65,7 +65,7 @@ Thematic synthesis codes 31 studies to self-efficacy and self-confidence enhance
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Zhang S 2026](https://doi.org/10.3389/feduc.2026.1927432) | q2 · review · r3 | i? | this claim |
-| Andrew Leichsenring 2010 | q1 · qualitative · r2 | i? | [Speaking practice opportunities and teacher support reduced classroom anxiety and increase](speaking-practice-reduced-flca-increased-self-efficacy.md) (supports) |
+| Andrew Leichsenring 2010 | q1 · qualitative · r2 | i? | [One Japanese learner's account linked years in an English speaking club and a teacher's encouragement to less classroom anxiety and more confidence](speaking-practice-reduced-flca-increased-self-efficacy.md) (supports) |
 | [Junko Yamashita 2013](https://doi.org/10.64152/10125/66872) | q2 · causal · r1 | i2; i?; i3 | [Extensive reading reduced Japanese EFL learners' anxiety about foreign-language reading (r](er-reduced-anxiety-efl-reading-attitude.md) (supports); [A 15-week extensive reading course increased Japanese EFL learners' feelings of comfort wi](er-increased-comfort-efl-reading-attitude.md) (supports) |
 | [Jaeseok Yang 2013](https://doi.org/10.5539/elt.v6n7p19) | q2 · review · r2 | i? | [Tablet-PC-supported peer-assisted learning reduced EFL learners' anxiety and promoted moti](tablet-pc-peer-assisted-learning-reduces-anxiety.md) (supports) |
 | Ismayilli 2025 | q2 · qualitative · r2 | i? | [EFL students report that games reduce speaking stress and improve speaking skills](games-reduce-speaking-stress-improve-skills.md) (supports) |
@@ -83,9 +83,9 @@ Thematic synthesis codes 31 studies to self-efficacy and self-confidence enhance
 
 - [Studies directly measuring WTC consistently report positive effects of AI on EFL learners' WTC across tool types, contexts, and age groups](ai-directly-enhances-efl-wtc.md) — the general claim this finding bears on, with the studies behind it
 - [AI-powered corrective feedback and repeated practice enhance oral language skills (Communicative Capacity Pathway)](ai-improves-speaking-proficiency-feedback-practice.md) — related
-- [Speaking practice opportunities and teacher support reduced classroom anxiety and increased self-efficacy for one learner](speaking-practice-reduced-flca-increased-self-efficacy.md) — related
+- [One Japanese learner's account linked years in an English speaking club and a teacher's encouragement to less classroom anxiety and more confidence](speaking-practice-reduced-flca-increased-self-efficacy.md) — related
 - [Fear of making mistakes is the most significant cause of foreign language speaking anxiety among Iranian EFL learners (81%)](fear-of-mistakes-top-speaking-anxiety-iranian-efl.md) — related
-- [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](flca-linked-with-oral-performance-japanese-efl.md) — related
+- [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](flca-linked-with-oral-performance-japanese-efl.md) — related
 - [Lack of practice ranks fourth among speaking anxiety sources, which the authors suggest may be due to teacher-centered Iranian classrooms](lack-of-practice-teacher-centered-anxiety.md) — related
 - [EFL students report that games reduce speaking stress and improve speaking skills](games-reduce-speaking-stress-improve-skills.md) — related
 - [The authors claim that making teachers' own mistakes, struggles, and fears central to the curriculum lessens students' fear of making mistakes in a new endeavor](teacher-self-disclosure-normalizes-mistakes.md) — related
@@ -97,7 +97,7 @@ Thematic synthesis codes 31 studies to self-efficacy and self-confidence enhance
 - [EFL learners perceive AI-mediated instruction as engaging, personalized, anxiety-reducing, and empowering for autonomous learning](learner-perceptions-ai-engagement-personalization.md) — related
 - [88% of AI-assisted students reported increased self-efficacy and confidence during independent practicals](ai-feedback-88-percent-self-efficacy-increase.md) — a narrower finding that bears on this claim
 - [Combining AI-generated information with teacher intervention is associated with improved student performance, participation, confidence, and reduced anxiety in K-12 AI-based instruction](ai-plus-teacher-intervention-student-benefits.md) — related
-- [Sociocultural factors, learner motivation, self-efficacy and perceptions of the classroom environment influence FLCA learning outcomes and oral performance](flca-influences-outcomes-four-factors.md) — related
+- [In a case study of two Japanese learners, accounts of classroom anxiety pointed to sociocultural factors, motivation, self-efficacy and perceptions of the classroom as influences on oral performance](flca-influences-outcomes-four-factors.md) — related
 - [Students view games as relaxing and fun, building confidence for speaking](games-relaxing-fun-confidence.md) — related
 - [Tablet-PC-supported peer-assisted learning reduced EFL learners' anxiety and promoted motivation and confidence in collaborative reading](tablet-pc-peer-assisted-learning-reduces-anxiety.md) — related
 - [Student-centered writing environments are argued to lower anxiety, increase confidence, and provide natural language contexts](student-centered-environments-lower-anxiety-increase-confidence.md) — related

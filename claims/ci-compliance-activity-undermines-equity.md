@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Continuous improvement can fall short when it becomes a compliance-based checklist activity detached from purpose and equity
-description: Continuous improvement can fall short when it becomes a compliance-based checklist activity detached from purpose and equity
+title: "Education leaders warn that continuous improvement falls short on equity when it becomes a compliance checklist detached from its purpose"
+description: "Education leaders warn that continuous improvement falls short on equity when it becomes a compliance checklist detached from its purpose"
 id: ci-compliance-activity-undermines-equity
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Continuous improvement can fall short when it becomes a compliance-based checklist activity detached from purpose and equity
+# Education leaders warn that continuous improvement falls short on equity when it becomes a compliance checklist detached from its purpose
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Engaging in continuous improvement methods only in a rote, compliance-oriented way removes the possibility of truly improving equity. [→ Valdez 2020](#valdez-2020)
+`q2 i?` Several interviewed leaders said that continuous improvement methods cannot advance equity when they are used only in a rote, compliance-oriented way. [→ Valdez 2020](#valdez-2020)
 
 ## Evidence
 

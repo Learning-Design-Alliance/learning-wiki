@@ -71,8 +71,8 @@ Tukey post-hoc comparisons in Experiment 2's discussion show the cross-format co
 - [Computer-based distractions (phone calls, texts, emails, notifications) do not significantly impair comprehension of lecture videos at 1x or 2x speed](on-screen-distractions-no-comprehension-cost.md) — related
 - [Instructional video clips improved macroeconomics test scores relative to control](instructional-video-clips-improve-macroeconomics-test-scores.md) — related
 - [Students prefer weblectures with a visible lecturer over audio and slides only](student-preference-visible-lecturer-weblectures.md) — related
-- [The comprehension cost of instructor visuals replicates across different instructors and lecture lengths in a combined analysis](instructor-comprehension-cost-replication.md) — reports the opposite
-- [Adding visuals of the instructor to online video lectures impairs comprehension relative to audio-only and audio+text formats](instructor-visuals-impair-lecture-comprehension.md) — related
+- [Across two randomised experiments combined, showing the instructor lowered lecture comprehension slightly relative to audio alone, though the second experiment was not significant by itself](instructor-comprehension-cost-replication.md) — reports the opposite
+- [In one randomised experiment, adding a video of the instructor to a 24-minute audio lecture lowered comprehension relative to audio alone and to audio with captions](instructor-visuals-impair-lecture-comprehension.md) — related
 - [Course sections whose video lectures included lecturer-generated summaries scored higher on recall quizzes than sections without summaries](lecturer-generated-summaries-improve-video-recall.md) — related
 - [Hybrid-section students who used both audio and visual components of the online lecture reported higher midterm grades than those who used only the visual component](audio-use-associated-higher-midterm-grades.md) — related
 - [A storyline format better holds the attention of the audience than a lecture-style physics show, according to the authors' experience](storyline-holds-audience-attention-physics-show.md) — related

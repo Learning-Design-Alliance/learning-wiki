@@ -48,6 +48,6 @@ Author's synthesis across the meta-analysis: focused feedback on English article
 ## Related Claims
 - [Direct correction produces a large positive effect on learners' accurate use of English articles in delayed post-tests](direct-correction-large-delayed-effect-english-articles.md) — a narrower finding that bears on this claim
 - [The benefit of corrective feedback is not limited to specific grammatical error types](cf-benefit-across-error-types.md) — related
-- [Focused written corrective feedback showed positive effect sizes in all cases, while comprehensive feedback showed negative effects for direct CF and mixed results for indirect CF](focused-feedback-positive-comprehensive-negative.md) — a broader claim this one bears on
+- [In a synthesis of ten small studies, focused written corrective feedback had a positive effect size in every case, while results for comprehensive feedback were mixed and partly miscoded](focused-feedback-positive-comprehensive-negative.md) — a broader claim this one bears on
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — a broader claim this one bears on
 - [Corrective feedback facilitates L2 grammatical development, with explicit feedback stronger immediately and implicit feedback better maintained over time](cf-facilitates-l2-grammar-explicit-implicit-durability.md) — a broader claim this one bears on

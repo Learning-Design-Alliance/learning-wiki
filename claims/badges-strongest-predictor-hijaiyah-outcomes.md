@@ -45,7 +45,7 @@ A multiple linear regression analysis was performed to isolate the impact of spe
 
 
 ## Related Claims
-- [Students using the badge-equipped gamified response system RB-G-SIDRA obtained higher final exam grades than students using the non-gamified SIDRA and the ranking-only R-G-SIDRA.](badges-gamified-crs-higher-final-exam-grades.md) — related
+- [Across three academic-year cohorts, students using the gamified response system with badges (RB-G-SIDRA) obtained higher final exam grades than those using non-gamified SIDRA or the gamified R-G-SIDRA without badges](badges-gamified-crs-higher-final-exam-grades.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [MCQ test scores were higher with both gamified systems than with the non-gamified SIDRA, but ranking plus teams plus points without badges did not differ from badges.](gamified-crs-higher-mcq-scores.md) — reports the opposite
 - [Earning badges was associated with greater completion of remaining questions only in round 2, with no significant badge effect in rounds 1 and 3.](badge-effect-on-completion-mixed-by-round.md) — related

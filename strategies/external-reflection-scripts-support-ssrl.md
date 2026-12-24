@@ -40,7 +40,6 @@ The article recommends supporting socio-emotional regulation in PBCL through ref
 
 - [Co-regulation of emotion is also important for coping with socio-emotional challenges in collaboration, contrary to research emphasizing only socially-shared regulation](../claims/co-regulation-emotion-important-pbcl.md) [+W]
 - [In a failing PBCL group, the member facing the most challenges relied on self-regulation instead of co- and socially-shared regulation](../claims/f3-self-regulation-only-group-failure.md) [+W]
-- [A regulation macro script structured collaboration to support socio-cognitive and socio-emotional monitoring among teacher-education students](../claims/regulation-macro-script-monitoring-support.md) [+M]
 - [Reflection increased in the adaptable and non-adaptable script conditions, but only the adaptable script had positive effects on monitoring, supporting overall positive effects on self-regulation](../claims/adaptable-script-monitoring-self-regulation-effects.md) [+M]
 - [Learner-chosen adaptivity in a collaboration script was feasible as guidance design, but impacted regulatory actions only among students with more advanced self-regulation skills](../claims/learner-agency-adaptive-guidance-only-advanced-regulators.md) [~M]
 

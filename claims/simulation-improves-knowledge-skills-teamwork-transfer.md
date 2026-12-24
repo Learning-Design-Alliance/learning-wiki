@@ -51,7 +51,7 @@ The Viewpoint's argument, citing simulation systematic reviews (Cook et al., 201
 ## Related Claims
 - [Team training programs in hospitals produce sustained improvements in teamwork knowledge, skills, attitudes, and behaviors on the job, up to 12 months after training](team-training-sustained-ksa-transfer-hospitals.md) — related
 - [Virtual reality was particularly effective for procedural skill development and knowledge retention in paediatric undergraduate training](vr-effective-procedural-skills-retention.md) — a narrower finding that bears on this claim
-- [Since 2017, enhancing technologies such as simulation/VR, scenario-based learning, and gamification were effective for knowledge and behavior-related outcomes](enhancing-technologies-effective-knowledge-behavior.md) — related
+- [A scoping review of asynchronous e-learning for nurses reports that simulation or virtual reality, scenario-based learning and gamification improved knowledge and behaviour-related outcomes in the few studies that used them since 2017](enhancing-technologies-effective-knowledge-behavior.md) — related
 - [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
 - [Reflective and cognitively oriented CPR approaches show potential for enhancing long-term skill retention, particularly at follow-up](reflective-practice-enhances-cpr-retention.md) — related
 - [Technology-enhanced simulation may result in superior retention of clinical knowledge and skills compared to traditional teaching methods alone, with durable retention for months to years](simulation-improves-knowledge-retention.md) — related

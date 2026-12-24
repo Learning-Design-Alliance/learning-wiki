@@ -152,6 +152,11 @@ def place(text: str, old: str, new: str, repeated: bool):
     at = text.index("\n# ")
     if k > 1 and text[at:].count(old) == 1:      # once in the body, again in the frontmatter mirror
         return text[:at] + text[at:].replace(old, new, 1)
+    # an entry merged into another keeps its old wording in a comment: only the copy a reader sees counts
+    seen = re.sub(r"<!--.*?-->", lambda m: "\0" * len(m.group(0)), text, flags=re.S)
+    if seen[at:].count(old) == 1:
+        at = seen.index(old, at)
+        return text[:at] + new + text[at + len(old):]
     return None
 
 
@@ -239,8 +244,10 @@ def cmd_apply(args):
                                     "at": datetime.date.today().isoformat()}, ensure_ascii=False) + "\n")
                 # what is said about our copy or our page, not about the article, stays in the record only
                 about = " ".join(x for x in re.split(r"(?<=[.;]) +(?=[A-Z])", note) if not re.search(
-                    r"abstract only|not retracted|wiki|citation|editor and reviewers|appl(y|ying) (the |this |each )?edit", x, re.I))
-                if not about.strip():
+                    r"abstract only|not retracted|wiki|\bcit(ation|es the|ed as)|editor and reviewers|appl(y|ying) (the |this |each )?edit"
+                    r"|src_|\b(text|source|copy|file|packet)\b.{0,40}\b(is|are|holds|contains|stops|has) (only|just|the|a|an|cut|before|not)\b|landing page|abstract page"
+                    r"|could not be (checked|read|confirmed|judged)|not checked|\b(claims?|entry|entries|page) (here|above|quotes?|follows?|prints?|rests?|uses?|depends?)\b|this claim|\bclaim\b.*-.*-", x, re.I))
+                if len(about.strip()) < 60 or re.search(r"\bcitation|author list|\bno (retained )?(claim|entry)\b|do(es)? not affect the claim", note, re.I):
                     continue
                 line = "Problems in the article itself, found on checking this page against it: " + about.strip()
                 for slug in study["claims"]:

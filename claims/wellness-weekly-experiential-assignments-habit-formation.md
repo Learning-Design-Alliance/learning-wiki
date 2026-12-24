@@ -46,4 +46,4 @@ Inductive reflexive thematic analysis of open-ended postcourse survey narratives
 
 ## Related Claims
 - [Students request clearer course organization, reminders, and more experiential practice opportunities while affirming overall satisfaction with the wellness courses](student-feedback-course-structure-improvements.md) — related
-- [Pharmacy students reported applying their learning to personal health behaviours and community outreach beyond the campaign.](pharmacy-students-behavioural-application-and-outreach.md) — related
+- [Pharmacy students who ran a breast cancer awareness campaign said in focus groups that they applied what they learned to their own health habits and to further outreach](pharmacy-students-behavioural-application-and-outreach.md) — related

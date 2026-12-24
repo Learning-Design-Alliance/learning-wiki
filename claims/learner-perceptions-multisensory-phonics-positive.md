@@ -52,4 +52,4 @@ Focus group interview with six purposefully selected students (two high, two mid
 - [Students perceive a low-stress climate—supportive teacher behavior and an undistressed social environment—as a critical condition for fun in learning](low-stress-climate-fun-element.md) — related
 - [Phoneme identification scores rose from 2.95 to 14.05 in the multisensory phonics class and from 3.05 to 11.35 in the textbook-taught class](multisensory-group-phoneme-identification-within-gain.md) — related
 - [Phoneme segmentation scores rose from 2.10 to 14.15 in the multisensory phonics class and from 2.05 to 11.40 in the textbook-taught class](multisensory-group-phoneme-segmentation-within-gain.md) — related
-- [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](flca-linked-with-oral-performance-japanese-efl.md) — related
+- [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](flca-linked-with-oral-performance-japanese-efl.md) — related

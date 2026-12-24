@@ -48,7 +48,7 @@ Descriptive synthesis of technical performance outcomes across included studies 
 - [Checklist-supported simulation teams missed fewer critical actions (6%) than unsupported teams (23%) in simulated crises](checklists-reduce-missed-critical-actions-simulation.md) — related
 - [Seniors outperformed juniors in determining taxonomy and method-technique, but not in self-efficacy or strategy determination](seniors-better-taxonomy-method-technique.md) — related
 - [Senior kindergarten teachers integrated on- and off-computer activities to a significantly higher extent than junior kindergarten teachers](senior-teachers-higher-technology-integration.md) — related
-- [Supervised resident training reduced operative time after 30–50 cases, approximating senior benchmarks](supervised-resident-training-reduces-operative-time-30-50-cases.md) — related
+- [In one two-centre cohort, residents' operative time for thyroidectomy fell after 30–50 supervised cases, approaching that of senior surgeons](supervised-resident-training-reduces-operative-time-30-50-cases.md) — related
 - [User performance differences favor more experienced participants in XR simulation, but not consistently across all metrics](xr-performance-favors-experienced-users.md) — a broader claim this one bears on
 - [A meta-analysis tends to show a minimal negative impact of resident participation in thyroidectomy procedures when adequately supervised.](resident-thyroidectomy-participation-minimal-impact.md) — related
 - [Significant gaps persist in perceived adequacy of rhinoplasty training exposure, with 72% of senior residents reporting adequate training versus only 13% of junior residents.](rhinoplasty-training-exposure-gap-senior-junior-residents.md) — related

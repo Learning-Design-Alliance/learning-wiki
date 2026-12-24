@@ -147,7 +147,7 @@ A learning-phase efficiency gain, immediate performance, near transfer, delayed 
 ## Claims
 
 - [Element interactivity can be estimated by counting interacting elements, illustrated with about 28 elements for solving a/b = c and about 25 for a composite geometry area problem](../claims/counting-interacting-elements-examples.md) [+W]
-- [Sequencing of exploration and explicit instruction shows inconsistent results, moderated by task complexity per the expertise reversal account](../claims/exploration-first-versus-instruction-first-sequencing-mixed.md) [~W]
+- [Studies of whether exploration or explicit instruction should come first give inconsistent results, and task complexity has been proposed as the explanation](../claims/exploration-first-versus-instruction-first-sequencing-mixed.md) [~W]
 - [The worked example effect failed to replicate for geometry and kinematics problems, and was reinstated when worked examples were restructured to reduce split attention](../claims/worked-example-effect-split-attention-replication-history.md) [~W]
 - [Tracing along a poster displaying a cycle reduced extraneous cognitive load and improved learning outcomes](../claims/tracing-water-cycle-reduces-extraneous-load.md) [+W]
 - [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](../claims/primary-knowledge-framing-efficiency-motivation.md) [~W]
@@ -160,9 +160,9 @@ A learning-phase efficiency gain, immediate performance, near transfer, delayed 
 - [Teachers valued the VCL for removing the physicality of practical work and raising the cognitive level of problem-solving](../claims/vcl-removes-physicality-raises-cognition.md) [+W]
 - [An AR application produced smaller test-score gains than cross-section study, while the cross-section group reported higher relevance and extraneous cognitive load (Henssen et al.)](../claims/henssen-ar-lower-gains-higher-extraneous-load.md) [+W]
 - [Cognitive load theory explains how clinical reasoning learning manages working memory capacity](../claims/cognitive-load-theory-clinical-reasoning-working-memory.md) [+W]
-- [Teaching orientation strategies to final-year medical students new to laparoscopy significantly increased performance and reduced cognitive burden](../claims/orientation-strategies-improve-novice-laparoscopic-performance.md) [+W]
+- [In one reviewed study, teaching orientation strategies to final-year medical students improved their performance on laparoscopic video and reduced cognitive burden](../claims/orientation-strategies-improve-novice-laparoscopic-performance.md) [+W]
 - [Authors attribute the integrated component's limited efficacy to cognitive load from transcribing between notations for at-risk learners](../claims/cognitive-load-transcribing-limits-integrated-benefit.md) [+W]
-- [Mediation hypotheses via extraneous cognitive load and mental effort are unsupported](../claims/humour-mediation-cognitive-load-unsupported.md) [-W]
+- [Extraneous cognitive load did not explain the lower transfer caused by irrelevant humour, and relevant humour did not raise learning through mental effort](../claims/humour-mediation-cognitive-load-unsupported.md) [-W]
 
 ## Related Principles
 - [Scaffolding](scaffolding.md)

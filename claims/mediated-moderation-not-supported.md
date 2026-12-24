@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The hypothesized mediated moderation was not supported because motivation did not increase
-description: The hypothesized mediated moderation was not supported because motivation did not increase
+title: "Studying incorrect worked examples did not raise students' competence expectancy or sense of belonging, so motivation could not explain why it helped students with low prior knowledge"
+description: "Studying incorrect worked examples did not raise students' competence expectancy or sense of belonging, so motivation could not explain why it helped students with low prior knowledge"
 id: mediated-moderation-not-supported
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The hypothesized mediated moderation was not supported because motivation did not increase
+# Studying incorrect worked examples did not raise students' competence expectancy or sense of belonging, so motivation could not explain why it helped students with low prior knowledge
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

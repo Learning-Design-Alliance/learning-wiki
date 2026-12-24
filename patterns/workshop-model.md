@@ -146,7 +146,7 @@ This pattern is scoped to building skill in a practice learners can carry out at
 ## Claims
 
 - [Individual studies excluded from meta-analysis mostly showed no significant between-group differences, with single exceptions favouring the workshop for practical skills and online for satisfaction](../claims/excluded-studies-single-exceptions-favour-each-arm.md) [~W]
-- [Writer's Workshop with sharing shifted first-grade ELL students' writing attitudes from mechanics-focused to strategies-focused](../claims/writers-workshop-writing-attitudes-ell.md) [+W]
+- [In one teacher's action research, first graders came to describe good writing by strategies rather than mechanics during a Writer's Workshop programme](../claims/writers-workshop-writing-attitudes-ell.md) [+W]
 - [Process writing component scores rose from pre-test to post-test after the writing workshop program, in one uncontrolled pre-post study](../claims/writing-workshop-improves-process-writing-component.md) [+W]
 
 ## Related Patterns

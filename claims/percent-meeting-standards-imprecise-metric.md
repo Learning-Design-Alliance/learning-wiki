@@ -75,6 +75,6 @@ Re-analysis of Era 2 score distributions reported in Chapter 2. The widespread b
 - [Reading score distributions within A–F letter grades overlap heavily, so letter grades misrepresent the achievement of many individual students](letter-grades-hide-within-grade-score-variation.md) — related
 - [Reliability of state test scores is highest near cut-scores or the mean and much lower for very high- or low-performing students](conditional-reliability-low-at-score-tails.md) — related
 - [A mean-classification cut-score method outperformed a contrasting-groups-style mean method because it was more robust to outliers](mean-classification-cut-score-method-robust.md) — related
-- [Classification accuracy declines near the median score threshold due to overlap between low‐ and high‐skill feature distributions](accuracy-declines-near-median-threshold.md) — related
+- [A deep-learning classifier of surgical skill is less accurate for scores near the median that separates low from high skill, probably because the two groups overlap there](accuracy-declines-near-median-threshold.md) — related
 - [Rewards or sanctions for schools with scores at either extreme primarily affect small schools and provide weak incentives to large ones](extreme-score-rewards-sanctions-fall-on-small-schools.md) — a narrower finding that bears on this claim
 - [School-level test scores are quite imprecise measures of school performance because the median elementary school contains only 69 children per grade level](school-level-test-scores-imprecise-small-grade-cohorts.md) — related

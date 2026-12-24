@@ -45,5 +45,5 @@ Authors' interpretation in the discussion, from their co-development experience 
 
 
 ## Related Claims
-- [Community partners report that co-planning under the CSL model gives them a voice in what the service project will be and how it is implemented](csl-co-planning-gives-community-partners-voice-in-project.md) — related
+- [A community partner reports that co-planning a critical service-learning course gave the community a voice in what the project would be and how it was implemented](csl-co-planning-gives-community-partners-voice-in-project.md) — related
 - [Dispositions such as openness and shared responsibility are shaped by conditions, not fixed individual traits](dispositions-shaped-by-conditions.md) — related

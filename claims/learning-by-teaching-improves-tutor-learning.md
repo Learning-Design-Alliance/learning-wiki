@@ -145,7 +145,7 @@ This meta-analysis synthesised 65 independent evaluations of school tutoring pro
 - [Non-interactive teaching is more than a special case of retrieval practice, with generative processing and social presence linked to its effects](noninteractive-teaching-beyond-retrieval.md) — related
 - [Teaching expectancy may moderate the non-interactive teaching effect, but this moderation often fails to replicate](teaching-expectancy-moderation-mixed.md) — related
 - [Multi-turn teaching by LLM teacher agents yields larger student gains than knowledge-point exposure alone](multi-turn-teaching-beats-knowledge-point-exposure.md) — related
-- [Pedagogical experts tutoring in biology generated less deep learning than less pedagogically expert, more interactive tutors](pedagogical-experts-less-deep-learning-tutoring.md) — related
+- [Pedagogical experts tutoring in biology fell back on explaining, and less deep learning followed than with less expert but more interactive tutors](pedagogical-experts-less-deep-learning-tutoring.md) — related
 - [The review reports that college tutors who espoused a malleable view of intelligence to their tutees improved their own academic performance, with benefits for tutees as well](tutor-espousing-malleable-intelligence-gains.md) — related
 - [Teaching (writing a verbatim lecture script) produces better create question generation than explaining (writing a textbook explanation)](teaching-beats-explaining-question-generation.md) — related
 - [The competitive Game Show increased students' tutoring engagement relative to baseline](game-show-increases-tutoring-engagement.md) — a narrower finding that bears on this claim

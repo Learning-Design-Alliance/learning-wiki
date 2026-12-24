@@ -48,5 +48,5 @@ Observational analysis of the same coded video episode, plotting percentage of o
 ## Related Claims
 - [Directional network analysis identified Herb as initiating predominantly off-topic interactions, a possible cause of Group 2's off-topic trend](herb-off-topic-initiations-group2.md) — related
 - [Normalized overall interaction rates showed no clear differences between groups despite differing raw tie counts](normalized-ties-no-group-differences.md) — related
-- [During observed playlist sessions, students were mostly on task and concentrating, though off-task behavior rose when the digital notebook was repeated](bromp-observation-mostly-on-task-concentrating.md) — related
+- [During three of four observed playlist sessions, students were mostly on task and concentrating; off-task behavior was far more frequent in the session where the digital notebook was used for a second day in a row](bromp-observation-mostly-on-task-concentrating.md) — related
 - [Trait-score trajectories over time are inconclusive as learning-curve evidence: one StudyChat trait increases while the significant SWE-Chat traits stay flat](trait-temporal-trends-inconclusive-learning-curves.md) — related

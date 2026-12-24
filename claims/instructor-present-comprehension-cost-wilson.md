@@ -45,5 +45,5 @@ Narrative review attribution: the article reports, citing Wilson et al., that in
 
 
 ## Related Claims
-- [The comprehension cost of instructor visuals replicates across different instructors and lecture lengths in a combined analysis](instructor-comprehension-cost-replication.md) — possibly the same claim (merge candidate)
-- [Adding visuals of the instructor to online video lectures impairs comprehension relative to audio-only and audio+text formats](instructor-visuals-impair-lecture-comprehension.md) — related
+- [Across two randomised experiments combined, showing the instructor lowered lecture comprehension slightly relative to audio alone, though the second experiment was not significant by itself](instructor-comprehension-cost-replication.md) — possibly the same claim (merge candidate)
+- [In one randomised experiment, adding a video of the instructor to a 24-minute audio lecture lowered comprehension relative to audio alone and to audio with captions](instructor-visuals-impair-lecture-comprehension.md) — related

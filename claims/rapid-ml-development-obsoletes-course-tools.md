@@ -64,7 +64,7 @@ Authors' recommendation in the same section: "This is not to say we should look 
 
 
 ## Related Claims
-- [Mead observed that rapid change makes yesterday's knowledge useless, requiring education to teach coping with change rather than fixed content](mead-rapid-change-obsoletes-knowledge.md) — a broader claim this one bears on
+- [Mead argued that because technological and scientific change makes yesterday's knowledge useless, the major problem in education is how to teach young people to cope with rapid change](mead-rapid-change-obsoletes-knowledge.md) — a broader claim this one bears on
 - [The author argues that machine learning foundations should be part of the standard Physics curriculum because they are becoming standard research tools and build transferable career skills.](ml-foundations-standard-physics-curriculum.md) — related
 - [Teaching data science and machine learning courses helps instructors understand the material at a deeper level and benefits their HEP research](teaching-dsml-deepens-instructor-understanding.md) — related
 - [Lack of coding and mathematics preparation can lead to frustration, stress and possibly failure in physics DS/ML courses, with equity concerns about prerequisite enforcement](coding-prerequisite-gaps-cause-frustration-failure.md) — related

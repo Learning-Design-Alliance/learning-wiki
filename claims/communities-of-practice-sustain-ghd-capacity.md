@@ -47,4 +47,4 @@ The review's key insights section reports the role of communities of practice: "
 ## Related Claims
 - [Nurses' competence in optimising evidence transfer comprises training and skill development, mentorship and supportive leadership, research understanding and confidence, resource sharing and peer support, and access to reputable sources and time constraints](nurses-ebhc-competence-evidence-transfer-sf3.md) — related
 - [Student-generated Facebook groups constitute a hidden curriculum that supports learning outside the formal design studio](student-generated-hidden-curriculum-sns.md) — related
-- [Ongoing professional development and mentorship are critical to coaches' growth and confidence in their coaching skills](ongoing-pd-mentorship-critical-coach-growth.md) — related
+- [Ongoing professional development is described as critical to coaches' growth and confidence in their coaching skills, and coaches also benefit from mentorship](ongoing-pd-mentorship-critical-coach-growth.md) — related

@@ -60,7 +60,7 @@ Quasi-experimental "Non-randomized Control Group Pretest-Posttest Design" with 4
 - [A science learning video integrated with a local MHP plant improves junior high students' concept mastery more than PowerPoint images-narration](mhp-video-improves-concept-mastery-gain.md) — related
 - [Multimedia-based biology instruction produces higher biology achievement than teacher-centred instruction](mbio-higher-achievement-than-tcbio.md) — related
 - [The multimedia group's adjusted post-test mean (21.01) exceeded the teacher-centred group's (15.07)](mbio-post-mean-21-vs-15.md) — a narrower finding that bears on this claim
-- [Regular classroom use of mobile devices with 3G was associated with higher total course achievement scores than the lecture-only section](mobile-3g-use-higher-achievement-scores.md) — a narrower finding that bears on this claim
+- [A course section using 3G mobile devices averaged higher total course scores (84 against 78) than a parallel section without them](mobile-3g-use-higher-achievement-scores.md) — a narrower finding that bears on this claim
 - [Content-Based Instruction was more effective than Problem-Based Learning for teaching EFL writing in a quasi-experimental comparison](cbi-more-effective-than-pbl-efl-writing.md) — related
 - [Course sections whose video lectures included lecturer-generated summaries scored higher on recall quizzes than sections without summaries](lecturer-generated-summaries-improve-video-recall.md) — related
 - [RAT was preferred over PowerPoint-based lectures across all nine comparative pedagogical domains, ranging from 55.3% (self-paced learning) to 84.0% (curriculum integration)](rat-preferred-over-powerpoint-all-nine-domains.md) — related

@@ -60,7 +60,7 @@ ANOVAs in the same experiment at the higher Bloom levels found "no main effects 
 
 
 ## Related Claims
-- [RAVE instruction did not produce significant gains on a text comprehension recall task in Year 1](rave-no-text-recall-effect-year1.md) — related
+- [Sixth graders taught with RAVE did not recall significantly more than control students from a text containing the taught words](rave-no-text-recall-effect-year1.md) — related
 - [Agency of regulation (system vs. self) has no main effect on learning performance or self-efficacy](no-agency-of-regulation-main-effect.md) — related
 - [No treatment effects transferred to independent reading: treatment groups performed no better than controls on the transfer passage](no-transfer-to-independent-reading.md) — related
 - [Advance organizers produce a small average learning benefit, larger for high-ability than for low-ability learners](advance-organizers-improve-learning.md) — related

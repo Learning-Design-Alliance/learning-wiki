@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Peer Feedback Improves Writing
+title: "In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies"
 status: review
 generated:
   by: claude/unspecified
@@ -22,19 +22,19 @@ sources:
     rigour: "?"
 ---
 
-# Peer Feedback Improves Writing
+# In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i3` large · n=24 studies
 > **Currency** · newest study 2019 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
-Formative peer feedback improves higher-education students' academic writing performance: in one meta-analysis of 24 studies, students who gave and/or received peer feedback improved more than no-feedback controls (g = 0.91) and than students who only self-assessed (g = 0.33), and about as much as with teacher feedback (an interval crossing zero). The recorded evidence pools giving and receiving, so it does not show that giving feedback by itself strengthens the giver's own writing; that route is a proposed mechanism (see Discussion). The pooled studies were formative peer-feedback interventions with varying levels of guidance and structure, rather than informal comment exchange.
+Formative peer feedback improves higher-education students' academic writing performance: in one meta-analysis, students who gave and/or received peer feedback improved more than no-feedback controls (g = 0.91, from two studies) and than students who only self-assessed (g = 0.33, from three studies), and did not differ significantly from students given teacher feedback (three studies, an interval crossing zero). The recorded evidence pools giving and receiving, so it does not show that giving feedback by itself strengthens the giver's own writing; that route is a proposed mechanism (see Discussion). The pooled studies were formative peer-feedback interventions with varying levels of guidance and structure, rather than informal comment exchange.
 
 <!-- deprecated 2026-10-05 (giving and receiving are not separated in the entry): Structured peer feedback on writing improves the quality of subsequent drafts and revisions, and engaging students as reviewers of others' writing can also strengthen their own writing. The claim covers both directions of the exchange — receiving feedback and giving it — and applies to structured peer review arrangements rather than informal comment exchange. -->
 
 ## Subclaims
 
-`q4 i3` A meta-analysis of 24 higher-education studies finds engagement in formative peer feedback produces a large improvement in subsequent academic writing performance relative to no-feedback controls, a smaller but reliable gain relative to self-assessment, and improvements comparable to teacher feedback. [→ Huisman et al. 2019](#huisman-et-al-2019)
+`q4 i3` A meta-analysis of 24 higher-education studies finds that formative peer feedback improves academic writing by a large amount relative to no feedback (two studies) and by a small amount relative to self-assessment (three studies), with no significant difference from teacher feedback (three studies). [→ Huisman et al. 2019](#huisman-et-al-2019)
 
 ## Evidence
 
@@ -42,9 +42,9 @@ Formative peer feedback improves higher-education students' academic writing per
 
 Huisman, B., Saab, N., van den Broek, P., & van Driel, J. (2019). The impact of formative peer feedback on higher education students’ academic writing: a Meta-Analysis. *Assessment & Evaluation in Higher Education, 44*(6), 863–880. [doi:10.1080/02602938.2018.1545896](https://doi.org/10.1080/02602938.2018.1545896)
 
-`q4 · meta-analysis (24 studies)` · `i3 · large effect vs. no-feedback control, g=0.91` · `n=24 studies` · `quant-synthesis · r?`
+`q4 · meta-analysis (24 studies)` · `i3 · large effect vs. no-feedback control, g=0.91 (2 studies)` · `n=24 studies` · `quant-synthesis · r?`
 
-This meta-analysis synthesized 24 quantitative studies of higher-education students' academic writing performance after engaging in formative peer feedback, with varying levels of guidance and structure. Students who gave and/or received peer feedback showed significantly larger writing improvements than students in no-feedback control conditions (g = 0.91, 95% CI [0.41, 1.42] — a large effect) and than students who only self-assessed their own writing (g = 0.33, 95% CI [0.01, 0.64] — a small-to-moderate but reliable effect). Peer feedback and teacher feedback produced similar-sized improvements (g = 0.46), but this comparison's confidence interval crossed zero ([-0.44, 1.36]), so peer feedback cannot be said to outperform or reliably match teacher feedback from this analysis alone. The nature of the peer feedback (qualitative comments, quantitative grades or ranks, or both) significantly moderated the size of the effect, while the number of peers a student engaged with did not moderate it significantly. The authors also note that well-controlled primary studies in this area are still scarce, which widens the confidence intervals above.
+This meta-analysis synthesized 24 quantitative studies of higher-education students' academic writing performance after engaging in formative peer feedback, with varying levels of guidance and structure. Students who gave and/or received peer feedback showed significantly larger writing improvements than students in no-feedback control conditions (g = 0.91, 95% CI [0.41, 1.42], a large effect from only two studies) and than students who only self-assessed their own writing (g = 0.33, 95% CI [0.01, 0.64], a small effect from three studies). Against teacher feedback the three available studies gave a non-significant difference (g = 0.46, 95% CI [-0.44, 1.36]) with mixed directions, so peer feedback cannot be said to outperform or reliably match teacher feedback from this analysis alone. The nature of the peer feedback (qualitative comments, quantitative grades or ranks, or both) significantly moderated the size of the effect among studies without a comparison group, with comments and grades together giving larger gains than either alone, while the number of peers a student engaged with did not moderate it significantly. The authors also note that well-controlled primary studies in this area are still scarce, which widens the confidence intervals above.
 
 ## Studies bearing on this claim
 

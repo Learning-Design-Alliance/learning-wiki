@@ -24,8 +24,8 @@ sources:
     title: "Cipriano, C., Strambler, M. J., Naples, L. H., Ha, C., Kirk, M., Wood, M., Sehgal, K., Zieher, A. K., Eveleigh, A., McCarthy, M., Funaro, M., Ponnock, A., Chow, J. C., & Durlak, J. (2023). The state of evidence for social and emotional learning: A contemporary meta-analysis of universal school-based SEL interventions. *Child Development, 94*(5), 1181–1204. [doi:10.1111/cdev.13968](https://doi.org/10.1111/cdev.13968)"
     author: "Cipriano, C., Strambler, M. J., Naples, L. H., Ha, C., Kirk, M., Wood, M., Sehgal, K., Zieher, A. K., Eveleigh, A., McCarthy, M., Funaro, M., Ponnock, A., Chow, J. C., & Durlak, J."
     q: 4
-    i: "?"
-    n: 424 studies (575,361 students)
+    i: 0
+    n: 424 studies (575,361 students), 258 studies in the meta-analysis
     kind: quant-synthesis
     rigour: "?"
   - id: zhao-and-sang-2025
@@ -46,14 +46,14 @@ sources:
 > **Currency** · newest study 2025 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): SEL Programs Improve Behavior And Achievement -->
 
-School-based social-emotional learning (SEL) programs that explicitly teach self-regulation, social skills, and responsible decision-making improve students' behavioral outcomes. Their effect on academic achievement is positive but small in the 2011 synthesis (ES 0.27) and negligible in a 2025 synthesis restricted to rigorous designs (g = 0.08; 0.063 in randomised trials).
+School-based social-emotional learning (SEL) programs that explicitly teach self-regulation, social skills, and responsible decision-making improve students' behavioral outcomes. Their effect on academic achievement is positive but small in the 2011 synthesis (ES 0.27), smaller in a 2023 synthesis (g = 0.109) and negligible in a 2025 synthesis restricted to rigorous designs (g = 0.08; 0.063 in randomised trials).
 <!-- deprecated wording (2026-10-05, overstated its evidence): School-based social-emotional learning (SEL) programs that explicitly teach self-regulation, social skills, and responsible decision-making improve students' behavioral outcomes and academic achievement. -->
 
 ## Subclaims
 
 `q4 i1` Across 213 universal school-based SEL programs (K–12), participants outperformed controls on conduct problems, positive social behaviour and academic performance at post-test, with small effects (ES 0.22–0.27), and academic gains were significant only when school staff delivered the program. [→ Durlak et al. 2011](#durlak-et-al-2011)
 
-`q4 i?` A contemporary meta-analysis of 424 studies (2008–2020, 53 countries) reports significantly improved behaviours, school functioning and academic achievement for students in universal school-based SEL interventions; effect sizes were not read here (abstract only). [→ Cipriano et al. 2023](#cipriano-et-al-2023)
+`q4 i0` A contemporary review of 424 studies (2008–2020, 53 countries), 258 of them in the meta-analysis, reports significant but small gains over controls for students in universal school-based SEL interventions: prosocial behaviours (g = 0.178), externalizing behaviours (g = 0.162), school functioning (g = 0.122) and academic achievement (g = 0.109). [→ Cipriano et al. 2023](#cipriano-et-al-2023)
 
 `q3 i0` Restricted to RCTs and rigorous quasi-experiments reporting quantitative achievement outcomes (2011–2021), SEL programs' effect on overall academic achievement is positive but negligible (g = 0.08), and smaller still in randomised studies (g = 0.063), which qualifies the size of the achievement claim. [→ Zhao and Sang 2025](#zhao-and-sang-2025)
 
@@ -81,9 +81,9 @@ A meta-analysis of 213 universal, school-based social and emotional learning pro
 
 Cipriano, C., Strambler, M. J., Naples, L. H., Ha, C., Kirk, M., Wood, M., Sehgal, K., Zieher, A. K., Eveleigh, A., McCarthy, M., Funaro, M., Ponnock, A., Chow, J. C., & Durlak, J. (2023). The state of evidence for social and emotional learning: A contemporary meta-analysis of universal school-based SEL interventions. *Child Development, 94*(5), 1181–1204. [doi:10.1111/cdev.13968](https://doi.org/10.1111/cdev.13968)
 
-`q4 · systematic review and meta-analysis` · `i? · effect sizes not in the abstract read` · `n=424 studies (575,361 students)` · `quant-synthesis · r?`
+`q4 · systematic review and meta-analysis` · `i0 · g=0.109 academic achievement, g=0.162 externalizing behaviours` · `n=424 studies (575,361 students), 258 studies in the meta-analysis` · `quant-synthesis · r?`
 
-A systematic review and meta-analysis of universal school-based SEL interventions for kindergarten to 12th-grade students, covering studies from 2008 through 2020: 424 studies from 53 countries, 252 distinct interventions and 575,361 students. Compared with control conditions, participating students showed significantly improved skills, attitudes, behaviours, school climate and safety, peer relationships, school functioning and academic achievement. Substantial heterogeneity in program content, features, context and implementation quality moderated outcomes. Only the abstract was read, so no pooled effect size is recorded here.
+A systematic review and meta-analysis of universal school-based SEL interventions for kindergarten to 12th-grade students, covering studies from 2008 through 2020: 424 studies from 53 countries, 252 distinct interventions and 575,361 students. Compared with control conditions, participating students showed significantly improved skills, attitudes, behaviours, school climate and safety, peer relationships, school functioning and academic achievement. The overall effect after the intervention was g = 0.194 (95% CI 0.166 to 0.221). By outcome it was g = 0.293 for school climate and safety, 0.219 for SEL skills, 0.178 for prosocial behaviours, 0.162 for externalizing behaviours, 0.122 for school functioning and 0.109 for academic achievement (77 effect sizes). No significant effect was found on discipline, physical health or family relationships. Heterogeneity was very high (I² = 93.7%), and only 42 studies supplied achievement data.
 
 <!-- merged 2026-10-05: a second write-up of this study, kept verbatim. It came from sel-programs-improve-academic-achievement and differs from the entry above only in its rigour code (r3); read from the abstract only, the entry does not show a bias assessment, so the kept entry stays r?.
 ### Cipriano et al. 2023
@@ -121,6 +121,7 @@ A meta-analysis of 22 studies (17 universal, 5 targeted programs; 2011–2021) o
 <!-- synthesis:end -->
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Some printed statistics do not agree with each other: the trim-and-fill paragraph gives d = 0.046 [0.011, 0.084] as "the same" as the main result (g = 0.08 [0.05, 0.12]); two elementary-school moderators are called significant at p = 0.14; the English language arts design subgroup has 77 effect sizes against 34 for that subject and 76 overall.
 
 **Scope and mechanism.** The claim covers universal, school-based SEL curricula (e.g., sequenced lessons teaching emotion regulation, empathy, and interpersonal problem-solving), not one-off workshops or purely punitive behavior-management systems. The proposed mechanism is that improved self-regulation and classroom climate free attentional and motivational resources for learning — connecting to [Self-regulated learning](../theories/self-regulated-learning.md) and [Belonging](../elements/belonging.md). A second, complementary pathway runs through classroom climate: students who trust peers and teachers participate more, persist longer, and are less absent, which is why SEL is often framed as a precondition for [collaborative learning](../patterns/collaborative-learning.md) rather than a competitor to academic instruction.
 

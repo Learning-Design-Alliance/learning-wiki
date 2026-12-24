@@ -64,7 +64,7 @@ This is a genuine, well-instrumented quasi-experiment with interrater reliabilit
 - [The scaffolding intervention unintentionally increased small groups' independent working time, roughly doubling it from premeasurement to postmeasurement](scaffolding-intervention-increases-independent-working-time.md) — related
 - [Teachers who completed a scaffolding intervention program increased the contingency of their support far more than non-participating teachers](scaffolding-intervention-increases-teacher-contingency.md) — related
 - [In ABSI-taught lessons, student turn-taking frequency is high (71%) while in conventionally taught lessons it is low (14%), with the teacher dominant in the control group](absi-raises-student-dialogue-share.md) — related
-- [The authors conclude ABSI is one of the practices aiming to increase students' success and motivate participation in in-class dialogues](absi-conclusion-success-practice.md) — related
+- [In classes taught with argument-based inquiry students took 71% of the talk turns, against 14% in the class taught as usual, though post-test achievement did not differ](absi-conclusion-success-practice.md) — related
 - [Group work and discussion in the flipped classroom provided immediate feedback and supported shy students' participation, per the authors' observations](group-work-immediate-feedback-shy-students.md) — related
 - [Treatment teachers provide significantly more minutes of focal, scaffolded, small-group math support than control teachers](treatment-teachers-more-math-support-minutes.md) — related
 - [Encouraging teachers to discuss feedback with their class increases the effect of student feedback interventions](discuss-feedback-with-class-increases-effect.md) — related

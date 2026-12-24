@@ -48,7 +48,7 @@ One-way ANOVA (IBM SPSS Statistics Version 29) on attempts to pass each Versius 
 - [The suture-and-knot console exercise was the only task not completed by all participants, with difficulties attributed to the lack of tactile and haptic feedback](knot-tying-exercise-haptic-feedback-limitation.md) — related
 - [Approximately 86.61% of trainees prioritize suturing and knot-tying practice as the most critical simulator training component](suturing-knot-tying-most-critical-component.md) — related
 - [Knot Tying showed the lowest and most variable expert scores on FRS VR, likely due to poor interaction fidelity](frs-vr-knot-tying-poor-interaction-fidelity.md) — related
-- [High‐skill recognition is better for knot tying, whereas low‐skill recognition is better for the more demanding tasks (CS and IS)](task-dependent-skill-recognition-asymmetry.md) — related
+- [A deep-learning model reading hand motion recognised high-skill trainees better in knot tying and low-skill trainees better in the more demanding suturing tasks](task-dependent-skill-recognition-asymmetry.md) — related
 - [Robot-system training requires significantly fewer repetitions than VR training to reach proficiency in three of six FRS tasks](robot-training-fewer-repetitions-to-proficiency.md) — related
 - [Skills trained in the FLS suture-with-intracorporeal-knot exercise did not easily transfer to the more complex SUTT1 stitching and knot-tying task](fls-suture-skills-poor-transfer-sutt1.md) — related
 - [Senior and junior trainees disagree on which suturing component step is most difficult](perceived-difficulty-suturing-steps-differs-by-level.md) — related

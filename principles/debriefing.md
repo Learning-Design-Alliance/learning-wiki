@@ -176,7 +176,7 @@ A good debrief conversation, a correct stated change, the next performance, dela
 - [Feedback and debriefing are the most important educational components of simulation-based learning in cardiac arrest education](../claims/feedback-debriefing-most-important-simulation-components.md) [+W]
 - [Post-assessment debriefing supported positive effects on non-technical skills ability in four studies](../claims/debriefing-positive-effect-on-nts-ability.md) [+W]
 - [Debriefing was a central element of nearly all reviewed palliative/EOL communication SBLEs, but methods varied widely](../claims/debriefing-central-sble-palliative-communication.md) [+W]
-- [Roundtable debriefing in the emergency department produced no statistically significant reduction in patient fall rates](../claims/roundtable-debriefing-no-fall-reduction.md) [-W]
+- [Roundtable debriefing in an emergency department was not followed by a statistically significant reduction in patient falls](../claims/roundtable-debriefing-no-fall-reduction.md) [-W]
 - [Trainees valued grief training activities involving reflection, debriefing with peers and the direct involvement of bereaved caregivers](../claims/trainees-value-reflective-and-bereaved-caregiver-involvement.md) [+W]
 - [CHW trainees value real-time SP feedback and debriefing for refining MI techniques and deepening learning](../claims/chws-value-sp-feedback-and-debriefing-in-mi-simulation-training.md) [+W]
 

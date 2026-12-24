@@ -42,7 +42,7 @@ Review's account of the Gon et al. randomized crossover study (N = 80 pathology 
 > "The final study compared 2 months of WhatsApp® learning with didactic lectures, using a control group and pre−/post-intervention testing [23]. Significant improvements in learner knowledge were reported in each group but not between groups."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review gives two durations for the Gon et al. study: 2 months in the text and 5 months in Table 1.
 
 ## Related Claims
 - [Blended WhatsApp-plus-lecture conditions produced significantly higher knowledge outcomes than lectures alone, with no difference between two blended configurations](blended-whatsapp-lectures-higher-than-lectures-alone.md) — related

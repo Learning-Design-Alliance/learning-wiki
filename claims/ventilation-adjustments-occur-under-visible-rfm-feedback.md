@@ -45,9 +45,9 @@ Video-recorded adjustment analysis across both manikins in the crossover simulat
 
 
 ## Related Claims
-- [Participants who first trained with visible RFM feedback maintained high ventilation performance after feedback removal, suggesting a carry-over learning effect](rfm-carryover-learning-effect-after-feedback-removal.md) — related
+- [Clinicians who began with visible monitor feedback kept up their ventilation of a preterm manikin when the display was hidden minutes later](rfm-carryover-learning-effect-after-feedback-removal.md) — related
 - [In hidden-first participants ventilating a preterm manikin, visible RFM feedback significantly increased the proportion of breaths with leak≤30%](visible-rfm-feedback-increases-low-leak-breaths-preterm.md) — related
-- [In hidden-first participants ventilating a preterm manikin, visible RFM feedback significantly reduced breath-to-breath variability in tidal volume and mask leak](visible-rfm-feedback-reduces-ventilation-variability-preterm.md) — related
+- [Clinicians who first ventilated a preterm manikin without monitor feedback were steadier once the display became visible; no such change appeared with a term manikin](visible-rfm-feedback-reduces-ventilation-variability-preterm.md) — related
 - [In hidden-first participants ventilating a term manikin, visible RFM feedback significantly increased mean expired tidal volume](visible-rfm-feedback-increases-mean-vte-term-manikin.md) — related
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on
 - [Real-time feedback training does not improve ventilation quality; both groups fail the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — related

@@ -53,4 +53,4 @@ The study is a three-group experiment (one control and two experimental groups o
 - [Supplementary textbook use (Gaj) improves reading comprehension of Iranian female high school EFL learners compared with the national textbook alone](gaj-supplementary-textbook-improves-reading-comprehension.md) — related
 - [Supplementary textbook use (Khate Sefid) improves reading comprehension of Iranian female high school EFL learners compared with the national textbook alone](khate-sefid-supplementary-textbook-improves-reading-comprehension.md) — related
 - [CDA-based instruction is associated with high self-reported motivation, attitude change, and interest in text analysis among EFL students](cda-instruction-increases-student-motivation.md) — related
-- [Formative evaluation was associated with increased interest, confidence and study time among adult ESL students](formative-evaluation-increases-adult-interest-confidence.md) — related
+- [Adult ESL students reported more interest, confidence and willingness to study after a semester of formative evaluation, with no comparison group for these ratings](formative-evaluation-increases-adult-interest-confidence.md) — related

@@ -57,5 +57,5 @@ Delayed posttest results for dictogloss writing accuracy in the four-session exp
 - [Most students judge written corrective feedback alone insufficient and want accompanying metalinguistic explanation](wcf-alone-insufficient-need-metalinguistic-explanation.md) — related
 - [Both feedback conditions outperformed the no-feedback control group on grammar posttest scores](feedback-groups-outperform-control-grammar-young-efl.md) — related
 - [Writing gains from written corrective feedback decline between post-test and delayed post-test](wcf-gains-decline-delayed-posttest.md) — reports the opposite
-- [Written corrective feedback in general is inconclusive as a predictor of long-term improvement in L2 writing accuracy, with roughly 55% of studies showing positive effects](wcf-inconclusive-predictor-long-term-accuracy.md) — related
+- [Written corrective feedback in general was an inconclusive predictor of long-term improvement in L2 writing accuracy, with five of nine studies (about 55%) showing a positive effect](wcf-inconclusive-predictor-long-term-accuracy.md) — related
 - [Written corrective feedback facilitates acquisition of both explicit and implicit knowledge of English articles among low-intermediate EFL learners.](written-cf-facilitates-explicit-and-implicit-knowledge-articles.md) — a broader claim this one bears on

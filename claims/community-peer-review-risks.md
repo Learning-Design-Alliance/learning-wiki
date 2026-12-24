@@ -46,5 +46,5 @@ Authors' interpretation (type e) in the community peer review section of the per
 
 ## Related Claims
 - [A facilitated Community of Practice helped isolated state American Indian Education Directors build relationships that broke down silos and combated professional isolation](cop-relationships-combat-aie-director-isolation.md) — related
-- [The student-tutor relationship alone is judged insufficient: peer mixing and virtual communities are needed to counter isolation in online research supervision](virtual-communities-counter-supervision-isolation.md) — related
+- [Relying on the student-tutor relationship alone is judged sufficient but not advisable in online research supervision: students need contact with peers, which virtual communities make easier, to counter loneliness](virtual-communities-counter-supervision-isolation.md) — related
 - [School-level concentration of low income students and racial isolation are associated with higher early literacy risk rates](school-segregation-associated-higher-literacy-risk.md) — related

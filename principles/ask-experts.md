@@ -146,11 +146,10 @@ The present evidence establishes no length or frequency of consultation, no numb
 
 - [One-to-one human tutoring lifts an ordinary student well beyond the average classroom with an effect of about d = 0.79 (VanLehn, 2011, as reported)](../claims/human-tutoring-effect-d-079.md) [+W]
 - [SMEs and students rated human TA responses higher than ChatGPT's on instructor voice, understanding of the student and helpfulness for most laboratory questions](../claims/human-tas-stronger-teaching-effectiveness-than-chatgpt.md) [+W]
-- [Pedagogical experts tutoring in biology generated less deep learning than less pedagogically expert, more interactive tutors](../claims/pedagogical-experts-less-deep-learning-tutoring.md) [-W]
+- [Pedagogical experts tutoring in biology fell back on explaining, and less deep learning followed than with less expert but more interactive tutors](../claims/pedagogical-experts-less-deep-learning-tutoring.md) [-W]
 - [First-year students do not attach great importance to the tutor's domain specific expertise, which may explain why staff tutors' extra expertise does not yield achievement advantages](../claims/domain-expertise-less-important-first-year-pbl.md) [~W]
 - [Teacher satisfaction with consultation was high in both conditions, with multi-component ratings generally higher but not significantly so](../claims/high-teacher-satisfaction-both-consultation-conditions.md) [~W]
 - [Teachers without barriers (Latent Class 1, high baseline skills) benefited nearly equivalently from both consultation conditions](../claims/no-barrier-teachers-benefit-equally-both-conditions.md) [~W]
-- [Cadaveric hands-on training and expert guidance were indicated as the most valued aspects of the course](../claims/cadaver-hands-on-training-most-valued-aspect.md) [~W]
 
 ## Related Principles
 - [Mentoring/Coaching](mentoring-and-coaching.md) — a broader relationship structure in which expert guidance is sustained over time rather than episodic

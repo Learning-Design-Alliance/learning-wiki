@@ -97,7 +97,7 @@ Do not combine these into one strength or rank them: their comparators (face-to-
 <!-- Restored 2026-10-02: claims this page cited before the 2026-10-02 rewrite and did not use in the model above. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.
 
-- [Blended teaching shifted the teacher's self-identity from facilitator to co-facilitator and co-designer with students](../claims/blended-teaching-shifts-identity-to-co-facilitator.md) [+W] — not yet checked against its sources
+- [In a single-teacher case study, a teacher said that teaching a blended class led her to see students as co-facilitators and as co-designers of the curriculum](../claims/blended-teaching-shifts-identity-to-co-facilitator.md) [+W] — not yet checked against its sources
 - [In a survey of 236 blended-learning students, learners readily ranked teacher, student and content interaction, which the authors read as supporting both theses of the Interaction Equivalency Theorem](../claims/theorem-theses-confirmed-by-survey.md) [+W] — checked by the judge: all 1 entries pass (full text)
 - [In Pennsylvania districts using hybrid instruction with precautions in fall 2020, increases in student and staff infections were no greater than community increases outside school](../claims/hybrid-instruction-infection-increases-no-greater-than-community.md) [~M] — attached 2026-10-08 from Brian Gill (2021), which proposed "Pair hybrid instruction with precautions such as mask-wearing and physical distancing to mitigate in-school virus transmission".
 - [Blended implementation models matched to learner skill level: high-touch blended for lowest-skilled learners, online courses for more advanced students](../claims/blended-high-touch-lowest-skilled-adults.md) [+W] — attached 2026-10-09 from Constantakis (2016), which proposed "Support multiple, evolving blended implementation models with flexibility combined with structure".
@@ -256,7 +256,7 @@ This pattern is scoped to dividing a course between online and in-person work. I
 - [Hybrid students significantly outperformed online students on weekly assignments](../claims/hybrid-outperform-weekly-assignments.md) [+W]
 - [No significant difference in final examination scores between online and hybrid students](../claims/no-significant-difference-final-examination.md) [~W]
 - [Online students were as successful as hybrid students in overall course performance](../claims/online-as-successful-as-hybrid-overall-performance.md) [~W]
-- [Supplementing classroom instruction with e-learning raises post-test achievement more than classroom-only instruction](../claims/blended-elearning-raises-esp-posttest-scores.md) [+W]
+- [Students whose business-English class was supplemented with required e-learning scored higher on the post-test than a classroom-only group, in a non-randomised comparison](../claims/blended-elearning-raises-esp-posttest-scores.md) [+W]
 - [Blended learning achieves higher student satisfaction than traditional lectures in practical immunohematology training](../claims/blended-learning-higher-satisfaction-immunohematology.md) [+W]
 - [Blended learning achieves higher hospital OSPE scores than traditional lectures in practical immunohematology training](../claims/blended-learning-higher-hospital-ospe-immunohematology.md) [+M]
 - [Most nurses are willing to attend frailty training and prefer blended online-offline formats, short sessions, and practice-oriented content](../claims/nurses-frailty-training-preferences.md) [+W]
@@ -348,7 +348,7 @@ A large U.S. Department of Education meta-analysis of K-12 and higher-education 
 ## Claims
 
 - [Blended Learning Improves Outcomes](../claims/blended-learning-improves-outcomes.md) [+W]
-- [Blended teaching shifted the teacher's self-identity from facilitator to co-facilitator and co-designer with students](../claims/blended-teaching-shifts-identity-to-co-facilitator.md) [+W]
+- [In a single-teacher case study, a teacher said that teaching a blended class led her to see students as co-facilitators and as co-designers of the curriculum](../claims/blended-teaching-shifts-identity-to-co-facilitator.md) [+W]
 - [In a survey of 236 blended-learning students, learners readily ranked teacher, student and content interaction, which the authors read as supporting both theses of the Interaction Equivalency Theorem](../claims/theorem-theses-confirmed-by-survey.md) [+W]
 -->
 - [ND and NT students both prefer some instructor involvement and in-person collaboration over fully student-directed and online collaboration](../claims/nd-nt-prefer-some-instructor-involvement-in-person.md) [~W]

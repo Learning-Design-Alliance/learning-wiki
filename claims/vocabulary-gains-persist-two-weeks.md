@@ -68,7 +68,7 @@ Delayed posttest administered 2 weeks after the first session to 14 of the initi
 - [Vocabulary knowledge measured after audiovisual instruction remained stable between week one and week two, with changes restricted to one or two words](audiovisual-group-stable-retention-weeks.md) — related
 - [Vocabulary gains from textual gloss use occur immediately but are not maintained over three weeks across all proficiency levels](gloss-gains-not-maintained-three-weeks.md) — reports the opposite
 - [The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group](intentional-group-greater-loss-delayed-retention.md) — related
-- [Intentional learning produced lasting retention of collocations at delayed posttest with moderate effect size 0.7](intentional-learning-retention-collocations.md) — related
+- [Collocations studied for an announced test were recalled better three weeks later than collocations met a third time incidentally (effect size 0.7)](intentional-learning-retention-collocations.md) — related
 - [Knowledge scores decline significantly between an immediate quiz and an eight-week quiz after both eModule and Wikipedia-like learning activities](significant-knowledge-decline-after-both-cal-activities.md) — related
 - [Retention and transfer knowledge decreased significantly between the immediate posttest and the test one week later across conditions and groups](retention-transfer-decrease-over-one-week.md) — reports the opposite
 - [Variable delay between tutoring and the delayed test did not significantly affect delayed-test scores](delay-timing-no-effect-delayed-test.md) — related

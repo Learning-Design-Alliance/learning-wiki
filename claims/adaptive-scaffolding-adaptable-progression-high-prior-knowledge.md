@@ -52,4 +52,4 @@ Prior-knowledge moderator analysis (Table 3): adaptive scaffolding with adaptabl
 - [Adaptable task progression is descriptively more beneficial than fixed task progression in simulation-based learning](adaptable-task-progression-higher-effects.md) — related
 - [For learners with low prior knowledge, adaptable scaffolding shows the worst effects, while non-personalized scaffolding with adaptable task progression is descriptively most beneficial](low-prior-knowledge-personalization-patterns.md) — related
 - [BKT scaffolding significantly benefits low prior knowledge students, who outperformed low prior knowledge controls](bkt-benefits-low-prior-knowledge-students.md) — reports the opposite
-- [Most primary studies in simulation-based learning do not personalize scaffolding or task progression](most-studies-lack-personalization.md) — related
+- [Most simulation-based learning studies that describe their support do not personalize scaffolding or task progression](most-studies-lack-personalization.md) — related

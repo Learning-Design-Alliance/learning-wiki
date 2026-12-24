@@ -71,4 +71,4 @@ Ratios-unit ANCOVA: topic-specific prerequisite knowledge and school did not sig
 - [Students with very different prior math achievement generate similar numbers of representations and solution methods during Productive Failure](prior-achievement-weakly-associated-inventive-production.md) — related
 - [The two schools differed drastically in prior math achievement as measured by the PSLE](schools-differ-drastically-psle-prior-achievement.md) — related
 - [Pretest performance and average math grade correlate with conceptual knowledge but not procedural knowledge posttest scores](pretest-grade-correlate-conceptual-not-procedural.md) — related
-- [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — a broader claim this one bears on
+- [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — a broader claim this one bears on

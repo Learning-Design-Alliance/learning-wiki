@@ -130,7 +130,7 @@ Do not rank coaching against workshops, or one PD model against another, from th
 - *Does coaching or sustained professional development raise the achievement of the teachers' students?* [Teacher coaching raises student achievement on standardized tests by a pooled 0.18 SD across 31 causal studies](../claims/coaching-pooled-achievement-effect-0-18-sd.md) [+M]
 - *Which features of a coaching programme go with larger effects: what it is paired with, its dose, its scale, its target or its mode?* [Pairing coaching with group trainings is associated with larger effects on instruction and achievement; instructional materials with larger, and video libraries with smaller, effects on instruction](../claims/coaching-complementary-elements-moderators.md) [~M]
 - *Do schools that take part in more professional learning show more change in practice?* [Student reports of standards-aligned instructional practices improved more in Chicago middle-grade schools with more extensive CCSS-M professional learning](../claims/standards-aligned-practice-reports-improved-with-pl.md) [+W]
-- *Do coached teachers experience PD as more sustained and job-embedded than non-coached peers?* [In one survey, coached teachers more often report sustained, followed-up professional development than non-coached peers, and more than 81% received at least 30 minutes of one-on-one coaching a week](../claims/sustained-coaching-contact-hours.md) [+W]; [Coaching is more effective when it is job-embedded with frequent face-to-face interaction between coach and teacher](../claims/job-embedded-coaching-active-learning.md) [+W]
+- *Do coached teachers experience PD as more sustained and job-embedded than non-coached peers?* [In one survey, coached teachers more often report sustained, followed-up professional development than non-coached peers, and more than 81% received at least 30 minutes of one-on-one coaching a week](../claims/sustained-coaching-contact-hours.md) [+W]; [Coached teachers rated one-to-one meetings and classroom visits as among their most valuable interactions with a coach, and more often than non-coached peers said they had time to try and evaluate new ideas](../claims/job-embedded-coaching-active-learning.md) [+W]
 - *Is coaching teachers associated with school-level achievement?* [Frequent feedback and coaching for teachers is positively associated with charter school achievement impacts](../claims/teacher-feedback-coaching-associated-charter-success.md) [+W]
 
 ## Further evidence, not yet read against this model
@@ -165,15 +165,15 @@ This pattern is scoped to changing one observable teaching practice through enac
 
 - [Coaching shows strong positive effects on educators' instruction and modest effects on student outcomes in P-12 settings, with larger effects for content-specific and smaller programs](../claims/coaching-pooled-instruction-effect-0-49-sd.md) [+W]
 - [Effective professional development is content focused, active, collaborative, modeled, coached, feedback-rich, and sustained over time](../claims/effective-pd-seven-features.md) [+W]
-- [Professional development needs roughly 50 hours in a specific area, and long-term content-specific support outperforms one-shot sessions](../claims/fifty-hours-content-specific-pd.md) [+W]
+- [A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions](../claims/fifty-hours-content-specific-pd.md) [+W]
 - [Lasting pedagogical change is more likely when teachers try out strategies, receive feedback, and iteratively improve across multiple workshops](../claims/iterative-follow-up-supports-lasting-change.md) [+W]
 - [Coaching and expert support appeared in 30 of 35 studies, with coached classrooms showing larger gains in a randomized trial](../claims/pd-coaching-expert-support-gains.md) [+W]
 - [In one survey, coached teachers more often report sustained, followed-up professional development than non-coached peers, and more than 81% received at least 30 minutes of one-on-one coaching a week](../claims/sustained-coaching-contact-hours.md) [+W]
-- [District leaders must take an active role in removing barriers and fostering a supportive culture for coaching programs to succeed](../claims/district-leaders-active-role-coaching-success.md) [~W]
+- [District leaders need to take an active role in removing barriers and fostering a supportive culture to get the most from a coaching program, a Digital Promise brief concludes](../claims/district-leaders-active-role-coaching-success.md) [~W]
 - [Interventions lasting one to two months show the largest effect, and effects do not increase consistently with longer duration](../claims/ai-effect-duration-one-to-two-months-peak.md) [~W]
 - [Monthly external coaching from Digital Promise held Design Teams accountable and generated ideas no one else in the room had](../claims/external-coaching-accountability-idea-generation.md) [+W]
 - [Coached teachers report more frequent impactful technology use practices developing student skills](../claims/coaching-increases-impactful-technology-use-practices.md) [+W]
-- [Coaching is more effective when it is job-embedded with frequent face-to-face interaction between coach and teacher](../claims/job-embedded-coaching-active-learning.md) [+W]
+- [Coached teachers rated one-to-one meetings and classroom visits as among their most valuable interactions with a coach, and more often than non-coached peers said they had time to try and evaluate new ideas](../claims/job-embedded-coaching-active-learning.md) [+W]
 - [Repeating one short lesson six times with small groups gave the mentee repeated opportunities to review and modify her classroom management strategies and build confidence](../claims/repeated-short-lessons-scaffold-mentee-behaviour-management.md) [+W]
 - [Frequent feedback and coaching for teachers is positively associated with charter school achievement impacts](../claims/teacher-feedback-coaching-associated-charter-success.md) [+W]
 - [Teachers who worked with the model of contingent teaching increased their teaching quality more than teachers who did not participate, especially on the contingent-teaching steps](../claims/mct-pd-increased-teaching-quality-more-than-control.md) [+W]
@@ -186,7 +186,7 @@ This pattern is scoped to changing one observable teaching practice through enac
 - [Fewer than half of teachers and principals opened online growth reports despite well-attended webinars; printed reports the next year reached nearly all of them](../claims/feedback-measures-implemented-as-planned.md) [~W]
 - [CSC coaching produced no statistically significant improvement in standardized instructional strategy counts](../claims/csc-coaching-no-significant-instructional-count-gains.md) [~W]
 - [The 93-hour PD was implemented with high fidelity, and treatment teachers received 95 more hours of math-related PD than controls](../claims/pd-implemented-with-high-fidelity-95-hour-contrast.md) [~W]
-- [Teachers maintained Pyramid Model practices after coaching ended, with two of three teachers needing only brief reminders](../claims/pyramid-practice-maintenance-after-coaching-ends.md) [~W]
+- [Three preschool teachers kept using Pyramid Model practices after coaching on them ended, two of them with brief reminders](../claims/pyramid-practice-maintenance-after-coaching-ends.md) [~W]
 - [Coaching produced no additional experimental gains on teacher self-reported efficacy or stress, and no significant pre-post ODR changes appeared in the full sample](../claims/no-coaching-effect-on-teacher-self-reports.md) [-W]
 - [CON-ELM teachers changed significantly more than ELM-ELM teachers for three of four teaching practices](../claims/con-elm-greater-change-than-elm-elm.md) [+W]
 - [SEED PD increased the minutes students spent writing per week](../claims/seed-pd-increased-student-writing-time.md) [+W]
@@ -433,7 +433,7 @@ At the third level, mentoring turns inward: coaches attend district, regional, a
 
 - [Literacy coaching responsibilities fall into two major areas: teacher mentoring and literacy program advocacy](../claims/coaching-responsibilities-mentoring-and-advocacy.md) [+W]
 - [The complexity of coaching responsibilities may fragment the coaching process and reduce its impact](../claims/coaching-complexity-may-fragment-impact.md) [-W]
-- [Ongoing professional development and mentorship are critical to coaches' growth and confidence in their coaching skills](../claims/ongoing-pd-mentorship-critical-coach-growth.md) [+W]
+- [Ongoing professional development is described as critical to coaches' growth and confidence in their coaching skills, and coaches also benefit from mentorship](../claims/ongoing-pd-mentorship-critical-coach-growth.md) [+W]
 
 ## Related Patterns
 
@@ -475,7 +475,7 @@ The article casts the coach as an advocate, not an evaluator, who supports stron
 
 ### Claims
 
-- [Ongoing professional development and mentorship are critical to coaches' growth and confidence in their coaching skills](../claims/ongoing-pd-mentorship-critical-coach-growth.md) [+W]
+- [Ongoing professional development is described as critical to coaches' growth and confidence in their coaching skills, and coaches also benefit from mentorship](../claims/ongoing-pd-mentorship-critical-coach-growth.md) [+W]
 - [Monthly coaching sessions helped teachers use and integrate MI Write with their instruction](../claims/monthly-coaching-helped-teachers-integrate-mi-write.md) [~W]
 
 ## Related Principles
@@ -576,7 +576,7 @@ MISE's core guiding principles for professional development remained constant ac
 ## The evidence by question
 
 - *Does professional development tied to the curriculum teachers teach, modelled by accomplished teachers and sustained with on-site support change teaching and students' results?* [Effective professional development is content focused, active, collaborative, modeled, coached, feedback-rich, and sustained over time](../claims/effective-pd-seven-features.md) [+M]
-- *How much professional development, over how long, before teaching and student results change?* [Professional development needs roughly 50 hours in a specific area, and long-term content-specific support outperforms one-shot sessions](../claims/fifty-hours-content-specific-pd.md) [+M]
+- *How much professional development, over how long, before teaching and student results change?* [A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions](../claims/fifty-hours-content-specific-pd.md) [+M]
 
 ## Related Principles
 - 

@@ -49,4 +49,4 @@ Observation-based fidelity data summarized in Table 4 across three Developing Ta
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — a broader claim this one bears on
 - [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — related
 - [The script improved adherence to the prescribed order of grounding discussions before group activities, with an additional effect of the structured interface](script-improves-adherence-activity-order.md) — related
-- [DP adherence varied widely across studies, with the most structured programs yielding the greatest benefits](dp-adherence-variability-influences-outcomes.md) — a narrower finding that bears on this claim
+- [Laparoscopic simulation programs varied widely in how fully they used deliberate practice, and skill gains did not track the number of its elements used](dp-adherence-variability-influences-outcomes.md) — a narrower finding that bears on this claim

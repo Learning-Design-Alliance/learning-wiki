@@ -41,7 +41,6 @@ In Harney and Hogan's experimental study in an undergraduate Psychology course, 
 
 ## Claims
 
-- [An editorial describes a study of peer-to-peer prompts on collaborative argumentation, consensus and perceived efficacy as having promising results, without reporting its effects](../claims/peer-prompts-argumentation-consensus-efficacy.md) [+W]
 
 ## Related Strategies
 

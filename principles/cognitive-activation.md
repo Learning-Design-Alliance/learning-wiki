@@ -162,7 +162,7 @@ Immediate understanding, near transfer, delayed retention and use in the setting
 - [Providing key features during case comparison improves student teachers' ability to explain teacher behavior with operant conditioning principles, but not lower levels of understanding](../claims/key-features-improve-explanation-in-case-comparison.md) [~W]
 - [Closed-book self-explanation prompts show no added value on delayed posttest performance, even with prior active processing of instructional explanations](../claims/closed-book-no-delayed-posttest-added-value.md) [-W]
 - [Student teachers struggled to self-explain expert features from faded double-content examples and to transfer them to their analyses](../claims/struggled-self-explain-faded-examples.md) [-W]
-- [Comparison prompts are strongly concentrated in process diagrams (93%) and rare in photos (20%)](../claims/comparison-frequency-varies-by-image-type.md) [~W]
+- [In middle school science textbooks, 93% of process diagrams prompted students to make a comparison, against 20% of photos](../claims/comparison-frequency-varies-by-image-type.md) [~W]
 - [Assisting self-explanation prompts particularly foster conceptual knowledge, an effect mediated by self-explanations on the rationale of a principle](../claims/assisting-prompts-foster-conceptual-knowledge.md) [+W]
 - [Static self-explanation prompts in the Geometry Cognitive Tutor produced greater gains on Reason and Not Enough Info test items than problem-solving practice alone](../claims/self-explanation-prompts-geometry-tutor-robust-learning.md) [+W]
 - [Prompting self-explanation in a physics electricity unit led to accelerated future learning in a subsequent magnetism unit](../claims/self-explanation-accelerated-future-learning-physics.md) [+W]

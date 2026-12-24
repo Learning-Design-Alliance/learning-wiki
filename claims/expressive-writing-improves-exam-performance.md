@@ -102,7 +102,7 @@ A meta-analysis of the single-session expressive-writing literature (the paradig
 - [Belonging interventions improve outcomes.](belonging-interventions-improve-outcomes.md) — brief pre-assessment psychological interventions with similar logic
 - [Active learning improves exam performance.](active-learning-improves-exam-performance.md) — an alternative lever on the same exam-performance outcome
 - [Expressive Writing Improves Health Outcomes](expressive-writing-improves-health-outcomes.md) — a broader claim this one bears on
-- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](self-affirmation-improves-outcomes.md) — related
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — related
 - [Writing To Learn Improves Understanding](writing-to-learn-improves-understanding.md) — related
 - [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](growth-mindset-improves-achievement.md) — related
 - [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](math-anxiety-degrades-performance.md) — related

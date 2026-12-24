@@ -42,10 +42,10 @@ Open-ended questionnaire responses, thematically analysed. Students described fo
 > "Regarding students’ views on focused and unfocused WCF, 88% of the respondents expressed their preference for focused WCF as they reported that it facilitates learning from their mistakes, reduces frustration and helps them narrow down their attention to particular points at a time."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article itself prints 'only two students (12%)', but 2 of 25 is 8%; the d values (4.28, 4.62) follow from 2t/√df rather than from the printed means and SDs (about 3.6 and 4.5).
 
 ## Related Claims
-- [Most Omani EFL students report receiving and preferring direct written corrective feedback over indirect](students-prefer-direct-wcf.md) — related
+- [More Omani EFL students in one class found direct written corrective feedback effective (68%) than indirect (28%)](students-prefer-direct-wcf.md) — related
 - [Most students judge written corrective feedback alone insufficient and want accompanying metalinguistic explanation](wcf-alone-insufficient-need-metalinguistic-explanation.md) — related
 - [Language proficiency, beliefs, feedback literacy and learning objectives moderate students' engagement with and uptake of WCF](student-factors-moderate-wcf-engagement.md) — related
 - [Corrective feedback facilitates L2 grammatical development, with explicit feedback stronger immediately and implicit feedback better maintained over time](cf-facilitates-l2-grammar-explicit-implicit-durability.md) — related

@@ -218,9 +218,9 @@ Reported engagement, end-of-unit understanding, exam performance, delayed retent
 - [Instructors reported role transformation toward facilitation, shifted assessment toward performance-based formats, and identified professional development and integrity needs](../claims/instructor-adaptation-themes-genai.md) [+W]
 - [Teachers' lack of explicit references to guiding strategies in the CLE classroom indicates a need for better understanding of guidance of student learning and classroom social structure](../claims/teachers-lack-references-to-guiding-strategies-in-cle-classroom.md) [~W]
 - [Facilitation competencies for IPE include commitment, credibility, role modeling, understanding of interactive learning methods, group dynamics knowledge, flexibility with professional differences, and balancing individual and group needs](../claims/ipe-facilitation-competencies-seven-areas.md) [+W]
-- [In mobile-3G classrooms the lecturer's role shifted from presenter of knowledge to facilitator of learning, requiring altered planning and class structure](../claims/mobile-use-shifts-lecturer-to-facilitator.md) [+W]
+- [In a course section using 3G mobile devices, the instructor's role was observed to shift from presenter of knowledge towards facilitator, with altered planning and class structure, though lecturing remained the main approach](../claims/mobile-use-shifts-lecturer-to-facilitator.md) [+W]
 - [G-DA instruction improved L2 writing performance: the experimental group outperformed the control group on the posttest](../claims/gda-outperformed-control-writing-posttest.md) [+W]
-- [The M/A group showed a positive shift in the perceived meaningfulness of learning mathematics.](../claims/clil-maths-meaningfulness-shift.md) [+W]
+- [Pupils taught mathematics in English (CLIL) with computer activities rated learning mathematics as more meaningful than pupils in ordinary mathematics classes](../claims/clil-maths-meaningfulness-shift.md) [+W]
 
 ## Related Principles
 - [Constructivism](cognitive-activation.md)

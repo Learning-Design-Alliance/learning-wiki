@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Coaching time focused on instructional delivery improves coached teachers' practices, while time focused on behavioral management is associated with a significant decrease in practice quality"
-description: "Coaching time focused on instructional delivery improves coached teachers' practices, while time focused on behavioral management is associated with a significant decrease in practice quality"
+title: "Coaching time focused on instructional delivery is associated with improvement in coached teachers' practices, while time focused on behavioural management is associated with a significant decrease in practice quality"
+description: "Coaching time focused on instructional delivery is associated with improvement in coached teachers' practices, while time focused on behavioural management is associated with a significant decrease in practice quality"
 id: coaching-focus-instructional-delivery-versus-behavior-management
 status: review
 generated:
@@ -15,13 +15,13 @@ sources:
     resource: "https://digitalpromise.dspacedirect.org/items/2f8e7466-5d96-49c4-b8cc-5b70690e0db9"
     title: "Tina Ehsanipour & Florencia Gomez Zaccarelli. (2017). Exploring Coaching for Powerful Technology Use in Education. Center to Support Excellence in Teaching - Stanford University. https://digitalpromise.dspacedirect.org/items/2f8e7466-5d96-49c4-b8cc-5b70690e0db9"
     author: "Tina Ehsanipour & Florencia Gomez Zaccarelli"
-    q: 3
+    q: 2
     i: "?"
     kind: review
     rigour: 2
 ---
 
-# Coaching time focused on instructional delivery improves coached teachers' practices, while time focused on behavioral management is associated with a significant decrease in practice quality
+# Coaching time focused on instructional delivery is associated with improvement in coached teachers' practices, while time focused on behavioural management is associated with a significant decrease in practice quality
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
@@ -29,8 +29,8 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q3 i?` A combination of focus on instructional delivery and time spent on that focus is associated with positive, statistically significant improvement in coached teachers' practices. [→ Tina Ehsanipour & Florencia Gomez Zaccarelli 2017](#tina-ehsanipour-florencia-gomez-zaccarelli-2017)
-`q3 i?` Coaching time focused on behavioral management is associated with a negative, statistically significant decrease in the quality of teachers' practices, including behavioral-management practices. [→ Tina Ehsanipour & Florencia Gomez Zaccarelli 2017](#tina-ehsanipour-florencia-gomez-zaccarelli-2017)
+`q2 i?` A combination of focus on instructional delivery and time spent on that focus is associated with positive, statistically significant improvement in coached teachers' practices. [→ Tina Ehsanipour & Florencia Gomez Zaccarelli 2017](#tina-ehsanipour-florencia-gomez-zaccarelli-2017)
+`q2 i?` Coaching time focused on behavioral management is associated with a negative, statistically significant decrease in the quality of teachers' practices, including behavioral-management practices. [→ Tina Ehsanipour & Florencia Gomez Zaccarelli 2017](#tina-ehsanipour-florencia-gomez-zaccarelli-2017)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ sources:
 
 Tina Ehsanipour & Florencia Gomez Zaccarelli. (2017). Exploring Coaching for Powerful Technology Use in Education. Center to Support Excellence in Teaching - Stanford University. https://digitalpromise.dspacedirect.org/items/2f8e7466-5d96-49c4-b8cc-5b70690e0db9
 
-`q3 · i?` · `review · r2`
+`q2 · i?` · `review · r2`
 
 The paper reports Blazar and Kraft's (2015) study showing "a combination of focus on instructional delivery and time spent on coaching with that focus is associated with positive and statistically significant improvement" in coached teachers' practices. No effect sizes are printed.
 

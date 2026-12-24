@@ -49,7 +49,7 @@ Retrospective single-institution study of 30 residents in a skill decay group re
 - [Task completion time worsens after training gaps, with efficiency loss evident by six months](robotic-simulation-efficiency-loss-by-six-months.md) — related
 - [Higher baseline OSATS predicts subsequent measurable skill decline](higher-baseline-osats-predicts-decline.md) — related
 - [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
-- [Robotic simulation training independently associated with higher OSATS and TSM scores after adjustment](robotic-simulation-training-higher-performance.md) — related
+- [Surgeons and residents with robotic simulation training scored higher on a simulated laparoscopic crural repair than those with no simulation training, after adjusting for training level](robotic-simulation-training-higher-performance.md) — related
 - [Knowledge and skills decline significantly at 3 months after both training modalities](knowledge-and-skills-decline-significantly-at-3-months.md) — related
 - [Respondents reported a median of 5 hours of simulation training on a robotic console, and restricted simulation access was a key barrier](median-5-hours-simulation-training-restricted-access-barrier.md) — related
 - [Image acquisition skills are more vulnerable to decay than theoretical knowledge after ultrasound training](acquisition-decays-faster-than-knowledge.md) — related

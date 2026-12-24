@@ -48,10 +48,10 @@ Pre-posttest with control group using SFS civic engagement (N participants = 18,
 - [Civic Mindedness](../learner-variables/civic-mindedness.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Professor-student relationship quality correlates with multiple civic engagement outcomes in both directions](professor-relationship-quality-civic-engagement-bidirectional.md) — related
+- [Professor-student relationship quality correlates with civic attitudes: guidance, satisfaction and reassurance of competence positively with civic action and political awareness, conflict and antagonism negatively with social justice and diversity attitudes](professor-relationship-quality-civic-engagement-bidirectional.md) — related
 - [Positive SLAM-student relationship qualities correlate with civic action](slam-relationship-quality-correlates-civic-action.md) — related
 - [Exploration of diversity is associated with all civic competence outcomes in community-based learning courses](diversity-enhances-all-civic-competence-outcomes.md) — related
-- [Positive relationships with professors, community partners, and peer mentors are associated with increased intention to be civically engaged](positive-relationships-increase-civic-engagement-intention.md) — related
+- [Service-learning students who rate their relationships with professors, community partners and peer mentors more positively report greater intention to be civically engaged](positive-relationships-increase-civic-engagement-intention.md) — related
 - [A specific civic education subject provides valuable knowledge but is insufficient on its own to develop civic competence](civic-subject-alone-insufficient.md) — related
 - [Service-learning students with a SLAM peer mentor scored higher on posttest civic action than non-mentored students, in a non-randomised comparison](peer-mentoring-increases-civic-action-service-learning.md) — related
 - [Seven of ten self-reported CSAS subscale scores showed no significant pre–post change after service-learning in one group with no comparison group](seven-csas-subscales-no-change-ceiling.md) — related

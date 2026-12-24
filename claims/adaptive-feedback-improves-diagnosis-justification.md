@@ -24,7 +24,7 @@ sources:
     title: "Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia; Gurevych, Iryna; Fischer, Frank. (2022). Adaptive Feedback from Artificial Neural Networks Facilitates Pre-Service Teachers' Diagnostic Reasoning in Simulation-based Learning. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2022.101620"
     author: Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia; Gurevych, Iryna; Fischer, Frank
     q: 3
-    i: "?"
+    i: 3
     kind: causal
     rigour: "?"
 ---
@@ -39,7 +39,7 @@ sources:
 
 `q2 i?` In an experimental study in teacher education, pre-service teachers receiving adaptive feedback justified their diagnoses better than prospective teachers receiving static feedback. [→ Kasneci 2023](#kasneci-2023)
 
-`q3 i?` Compared with static expert-solution feedback, automatic adaptive feedback improved the quality of pre-service teachers' justifications in written assignments. [→ Sailer 2022](#sailer-2022)
+`q3 i3` Compared with static expert-solution feedback, automatic adaptive feedback improved the quality of pre-service teachers' written justifications, during practice and on a later test without feedback, but had no overall effect on diagnostic accuracy. [→ Sailer 2022](#sailer-2022)
 
 ## Evidence
 
@@ -57,16 +57,13 @@ Narrative review attribution in Section 2.2: the paper reports Sailer et al.'s e
 
 Sailer, Michael; Bauer, Elisabeth; Hofmann, Riikka; Kiesewetter, Jan; Glas, Julia; Gurevych, Iryna; Fischer, Frank. (2022). Adaptive Feedback from Artificial Neural Networks Facilitates Pre-Service Teachers' Diagnostic Reasoning in Simulation-based Learning. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2022.101620
 
-`q3 · i?` · `causal · r?`
+`q3 · i3 · large effect, partial η²=0.158 at post-test` · `causal · r?`
 
-Experimental study with N = 178 pre-service teachers working on simulations of pupils with learning difficulties, comparing ANN-based adaptive feedback with static expert-solution feedback. The article reports that "adaptive feedback facilitates pre-service teachers' quality of justifications in written assignments". No effect size is printed in the available text.
+Experiment in which 178 pre-service teachers (analysed as 60 individuals and 58 dyads) were randomly assigned to ANN-based adaptive feedback or a static expert solution while working on simulations of pupils with learning difficulties. The article reports that "adaptive feedback facilitates pre-service teachers' quality of justifications in written assignments". The effect was large both during learning (partial η² = 0.233) and on the post-test without feedback (F(1,112) = 21.02, p < .001, partial η² = 0.158), where adjusted scores were about .44 against .34. Adaptive feedback helped diagnostic accuracy only for learners working in dyads.
 
 > "Results show that adaptive feedback facilitates pre-service teachers' quality of justifications in written assignments, but not their diagnostic accuracy."
 
 ## Discussion
-
-
-
 ## Related Claims
 
 - [Direct GenAI-supported feedback improves immediate argument-quality gain over peer feedback, while reflective and hybrid designs outperform direct GenAI feedback](genai-feedback-design-argument-quality-gain.md) — the general claim this finding bears on, with the studies behind it
@@ -78,7 +75,7 @@ Experimental study with N = 178 pre-service teachers working on simulations of p
 - [Adaptive feedback outperforms generic feedback for pre-service teachers' noticing in a virtual classroom](adaptive-noticing-feedback-outperforms-generic.md) — related
 - [Adaptive feedback does not improve pre-service teachers' diagnostic accuracy in simulation-based learning](ann-adaptive-feedback-no-diagnostic-accuracy-effect.md) — related
 - [Static expert-solution feedback had detrimental effects on the learning process when pre-service teachers worked in dyads](static-feedback-detrimental-dyads.md) — related
-- [Collaboration format (individual vs. dyad) was experimentally manipulated alongside feedback format in simulation-based teacher learning](individual-versus-dyad-simulation-collaboration.md) — related
+- [Pre-service teachers who worked in dyads with static expert-solution feedback diagnosed less accurately than those working alone or in dyads with adaptive feedback](individual-versus-dyad-simulation-collaboration.md) — related
 - [The field's greatest need is an extensive experimental and critical study of the relative diagnostic value of available individual tests, followed by establishment of norms](need-for-critical-study-of-test-relative-value-and-norms.md) — related
 - [Students criticized the feedback for limited adaptivity to individual, valid alternative solution approaches](llm-feedback-limited-adaptivity.md) — related
 - [FIT-based adaptive feedback raises VR learners' motivation more than static feedback](fit-adaptive-feedback-raises-vr-motivation.md) — related

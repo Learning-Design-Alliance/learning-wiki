@@ -42,7 +42,7 @@ The article reports implementation enhancements drawn from the literature and it
 
 ## Claims
 
-- [Video-assisted debriefing enhances precision but risks psychological safety and narrows reflection to individual performance](../claims/video-debriefing-precision-safety-tradeoffs.md) [~W]
+- [In mountain rescue training, video-assisted debriefing added precision but brought potential risks to psychological safety and a tendency to focus on individual rather than team performance](../claims/video-debriefing-precision-safety-tradeoffs.md) [~W]
 - [A substantial minority of dental students report worsened poverty attitudes after a poverty simulation](../claims/poverty-simulations-worsen-attitudes-minority.md) [~W]
 - [Most dental students evaluate the poverty simulation positively, but agreement with intention-to-treat statements declines over time](../claims/simulation-evaluations-positive-but-intention-declines.md) [~W]
 

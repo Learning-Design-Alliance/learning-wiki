@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Peer correction improves EFL learners' pronunciation significantly over a semester of narrative tasks"
-description: "Peer correction improves EFL learners' pronunciation significantly over a semester of narrative tasks"
+title: "EFL learners who corrected each other's pronunciation in pairs improved over a semester of narrative tasks and ended ahead of teacher-corrected learners"
+description: "EFL learners who corrected each other's pronunciation in pairs improved over a semester of narrative tasks and ended ahead of teacher-corrected learners"
 id: peer-correction-improves-efl-pronunciation
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "http://dx.doi.org/10.7575/aiac.alls.v.5n.1p.81"
     title: "Ahangari, S. (2014). The Effect of Self, Peer and Teacher Correction on the Pronunciation Improvement of Iranian EFL Learners. Advances in Language and Literary Studies, 5(1). http://dx.doi.org/10.7575/aiac.alls.v.5n.1p.81"
     author: Ahangari, S.
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Peer correction improves EFL learners' pronunciation significantly over a semester of narrative tasks
+# EFL learners who corrected each other's pronunciation in pairs improved over a semester of narrative tasks and ended ahead of teacher-corrected learners
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The peer-correction group showed a significant increase in pronunciation accuracy from pretest to posttest. [→ Ahangari 2014](#ahangari-2014)
+`q3 i?` The peer-correction group showed a significant increase in pronunciation accuracy from pretest to posttest (.615 to .736) and scored higher at posttest than the teacher-correction group (.623). [→ Ahangari 2014](#ahangari-2014)
 
 ## Evidence
 
@@ -35,16 +35,16 @@ sources:
 
 Ahangari, S. (2014). The Effect of Self, Peer and Teacher Correction on the Pronunciation Improvement of Iranian EFL Learners. Advances in Language and Literary Studies, 5(1). http://dx.doi.org/10.7575/aiac.alls.v.5n.1p.81
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Paired samples t-test on the peer-correction group (n=15) in the quasi-experiment. The article reports "t (14) = -3.757, p= 0.002"; no effect size is printed.
+Paired samples t-test on the peer-correction group (n=15), one of three groups to which 45 learners were randomly divided. At posttest this group scored higher than the teacher-correction group (p=.005) but lower than the self-correction group. The article reports "t (14) = -3.757, p= 0.002"; no effect size is printed.
 
 > "the mean of the pronunciation scores in the posttest (.736) is bigger than pretest (.615) and significance level is smaller than 0.05 (t (14) = -3.757, p= 0.002)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article calls the design quasi-experimental but says participants from intact classes were randomly divided into three groups; it prints no pretest mean for the teacher-correction group.
 
 ## Related Claims
-- [Self-correction improves EFL learners' pronunciation significantly over a semester of narrative tasks](self-correction-improves-efl-pronunciation.md) — related
+- [EFL learners who corrected their own pronunciation errors from the teacher's notes improved over a semester and ended ahead of peer- and teacher-corrected learners](self-correction-improves-efl-pronunciation.md) — related
 - [Self-correction group outperformed peer-correction and teacher-correction groups in posttest pronunciation](self-correction-outperforms-peer-and-teacher-correction.md) — reports the opposite
 - [Peer correction group outperformed teacher correction (control) group in posttest pronunciation](peer-correction-outperforms-teacher-correction.md) — related

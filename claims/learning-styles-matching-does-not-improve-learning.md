@@ -120,6 +120,7 @@ The review's synthesis of experimental tests of the meshing hypothesis, includin
 <!-- synthesis:end -->
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The interaction is printed as F(1, 38) for 34 students, while the other tests in the same ANOVA use F(1, 32); the degrees of freedom look like a misprint.
 
 **The meshing hypothesis.** The claim at issue is the "meshing hypothesis": that presenting visual learners with visual formats and verbal learners with verbal formats improves outcomes. Studies that have directly tested meshing — assigning learners to matched versus mismatched formats based on a style inventory — consistently fail to find the predicted interaction, and several find the opposite pattern (e.g., self-identified verbalizers sometimes learn *better* from visual presentations). No published study using a sound experimental design has supported meshing (unsourced on this page; the nearest entry, Pashler et al. 2008, found one study that potentially qualified and judged its evidence weak).
 

@@ -41,7 +41,7 @@ A mobile learning design in which nursing students work through patient safety t
 
 - [Vr App Patient Safety Knowledge Gain](../claims/vr-app-patient-safety-knowledge-gain.md) [+M]
 - [Tutors and students identified advantages of the fully online format, including participation from across Africa, cost-effectiveness and learning at one's own time and pace](../claims/online-ebm-module-advantages-global-access-flexibility.md) [+W]
-- [E-learning fosters learner autonomy and self-directed learning by enabling students to control pace, time, and content](../claims/elearning-fosters-learner-autonomy-self-direction.md) [+W]
+- [Thai business-English students interviewed after a blended course said its e-learning let them control the time and pace of study and take responsibility for their own learning](../claims/elearning-fosters-learner-autonomy-self-direction.md) [+W]
 - [Nursing students raised concerns about group formation, teaching pace, evaluation methods, and off-task risk during self-directed study](../claims/concerns-grouping-pace-evaluation-self-discipline.md) [~W]
 - [Learners appreciated pace control and topic repetition in a technology-enhanced language learning program](../claims/pace-flexibility-appreciated-language-learning-study.md) [+W]
 

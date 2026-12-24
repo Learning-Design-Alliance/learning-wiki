@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-08300-6"
     title: "Kannan, S., & Gowri, S. (2025). Angoff methods in standard setting in health professional education: a systematic review and meta-analysis. BMC Medical Education, 25, 1727. [doi:10.1186/s12909-025-08300-6](https://doi.org/10.1186/s12909-025-08300-6)"
     author: "Kannan, S., & Gowri, S."
-    q: 2
+    q: 3
     i: "?"
     kind: quant-synthesis
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Mastery Angoff and Mastery Angoff with reality check are associated with significantly higher cut scores compared to other Angoff methods. [→ Kannan 2025](#kannan-2025)
+`q3 i?` Mastery Angoff and Mastery Angoff with reality check are associated with significantly higher cut scores compared to other Angoff methods. [→ Kannan 2025](#kannan-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Kannan, S., & Gowri, S. (2025). Angoff methods in standard setting in health professional education: a systematic review and meta-analysis. BMC Medical Education, 25, 1727. [doi:10.1186/s12909-025-08300-6](https://doi.org/10.1186/s12909-025-08300-6)
 
-`q2 · i?` · `quant-synthesis · r2`
+`q3 · i?` · `quant-synthesis · r2`
 
 The meta-analysis pooled cut scores across Angoff variants and found that "Mastery Angoff and Mastery Angoff with reality check were associated with significantly higher cut scores compared to other Angoff methods."
 

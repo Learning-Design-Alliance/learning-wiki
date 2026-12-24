@@ -48,7 +48,7 @@ Systematic review and meta-analysis following PRISMA, pooling 11 RCTs comparing 
 - [IVR simulation significantly improves nursing students' self-efficacy but not satisfaction or confidence](ivr-improves-self-efficacy-not-satisfaction-confidence.md) — related
 - [IVR simulation does not significantly improve nursing students' skill performance](ivr-no-significant-skill-performance-effect.md) — related
 - [Debriefing presence shows a numerical trend toward stronger knowledge gains but the subgroup difference is not significant](ivr-debriefing-knowledge-subgroup-trend.md) — a narrower finding that bears on this claim
-- [IVR knowledge benefits appear immediately post-intervention but attenuate at later follow-up](ivr-knowledge-gains-attenuate-at-follow-up.md) — a narrower finding that bears on this claim
+- [The knowledge benefit of IVR simulation was significant immediately after the intervention but not at later follow-up, though the two did not differ significantly](ivr-knowledge-gains-attenuate-at-follow-up.md) — a narrower finding that bears on this claim
 - [High-fidelity simulation training improves knowledge acquisition among practising registered nurses (moderate pooled effect)](hfs-knowledge-acquisition-practising-nurses.md) — related
 - [Simulation-based learning consistently improves nursing students' knowledge and skills acquisition across diverse designs and simulation topics](sbl-improves-nursing-knowledge-skills-acquisition.md) — a broader claim this one bears on
 - [Simulation-based education shows a small-moderate pooled patient benefit versus no intervention (Hedges' g = 0.47)](simulation-patient-outcomes-vs-no-intervention-g047.md) — related

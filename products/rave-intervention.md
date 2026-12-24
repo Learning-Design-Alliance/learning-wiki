@@ -24,11 +24,11 @@ A scripted academic-vocabulary curriculum developed by McKeown et al. that teach
 - **RAVE-O: a fluency-oriented program connecting orthographic, semantic, syntactic, and morphological systems around core words**: RAVE-O (Retrieval, Automaticity, Vocabulary, Engagement with Language, and Orthography) "extends traditional emphases on phonological decoding processes to incorporate systematic emphases on four other targeted linguistic systems" — orthography, semantics, syntax, and morphology. Its basic premise is that the more a child knows about a word, the faster it is decoded, retrieved, and comprehended. Children learn weekly core words, make explicit cross-system connections, use metacognitive strategies such as "Ender Benders", and practice retrieval and vocabulary with computerized games and specially written RAVE-O Minute Stories. (Morris Robin D. et al. (2012))
 
 ### Claims
-- [RAVE instruction enhances middle school students' knowledge of academic words on a researcher-designed measure](../claims/rave-improves-word-knowledge-year1.md) [+M]
-- [RAVE instruction enhances efficiency of lexical access to instructed words](../claims/rave-improves-lexical-access-year1.md) [+M]
+- [Sixth graders taught with RAVE scored higher than control students on a researcher-designed test of the taught academic words](../claims/rave-improves-word-knowledge-year1.md) [+M]
+- [Sixth graders taught with RAVE recognised the taught words faster than matched untaught words, while control students did not](../claims/rave-improves-lexical-access-year1.md) [+M]
 - [Sixth graders in the RAVE vocabulary intervention recognised taught bound roots far better than control students](../claims/large-treatment-effect-root-recognition-grade-6.md) [+S]
 - [The direct route—explicitly applying bound-root meanings—was the most common morphological problem-solving strategy for all groups, and RAVE and Honors RAVE students used it more frequently than control students](../claims/direct-route-bound-roots-intervention-higher-rate.md) [+M]
-- [RAVE instruction did not produce significant gains on a text comprehension recall task in Year 1](../claims/rave-no-text-recall-effect-year1.md) [-M]
+- [Sixth graders taught with RAVE did not recall significantly more than control students from a text containing the taught words](../claims/rave-no-text-recall-effect-year1.md) [-M]
 - [In Year 2, small advances in comprehension were found for RAVE students](../claims/rave-small-comprehension-advances-year2.md) [+W]
 - [Control students used the indirect route—inferring meaning via root-related words—more frequently than intervention students](../claims/indirect-route-control-students-more-frequent.md) [~M]
 - [In seventh grade, recognition of taught bound roots differed significantly among the Honors RAVE, RAVE, and control groups](../claims/grade-7-recognition-group-difference.md) [+M]

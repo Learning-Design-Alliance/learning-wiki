@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Effort was consistently described as willful, motivation-dependent investment, whereas load was described as imposed and difficult to control
-description: Effort was consistently described as willful, motivation-dependent investment, whereas load was described as imposed and difficult to control
+title: "Interviewees in six languages described effort as willful, motivation-dependent investment; English and French speakers described load as imposed and hard to control"
+description: "Interviewees in six languages described effort as willful, motivation-dependent investment; English and French speakers described load as imposed and hard to control"
 id: effort-willful-load-imposed
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Effort was consistently described as willful, motivation-dependent investment, whereas load was described as imposed and difficult to control
+# Interviewees in six languages described effort as willful, motivation-dependent investment; English and French speakers described load as imposed and hard to control
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across cultures, interviewees characterized effort as active, willful, motivation-dependent investment and load as something imposed that cannot easily be controlled. [→ Tino Endres 2025](#tino-endres-2025)
+`q2 i?` Across six languages, interviewees characterized effort as active, willful, motivation-dependent investment. English- and French-speaking interviewees described load as something imposed that cannot easily be controlled, while Spanish and Chinese interviewees saw it as covering all aspects of working on a task. [→ Tino Endres 2025](#tino-endres-2025)
 
 ## Evidence
 

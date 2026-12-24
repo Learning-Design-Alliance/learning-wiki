@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Positive feedback from experienced surgeons during XR-based surgical training enhances learning (social influence)
-description: Positive feedback from experienced surgeons during XR-based surgical training enhances learning (social influence)
+title: "An umbrella review suggests that encouragement from experienced surgeons can raise trainees' acceptance of XR surgical training"
+description: "An umbrella review suggests that encouragement from experienced surgeons can raise trainees' acceptance of XR surgical training"
 id: xr-social-influence-surgeon-feedback
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Positive feedback from experienced surgeons during XR-based surgical training enhances learning (social influence)
+# An umbrella review suggests that encouragement from experienced surgeons can raise trainees' acceptance of XR surgical training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` From a social influence standpoint, XR technologies enhanced learning by providing positive feedback from experienced surgeons during surgical training. [→ Esmaeel T 2024](#esmaeel-t-2024)
+`q2 i?` Positive feedback from experienced surgeons can enhance trainees' acceptance and use of XR, according to an umbrella review, which also cites work in which virtual instructors or peers, particularly experts, improved skill acquisition for novice surgeons. [→ Esmaeel T 2024](#esmaeel-t-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Esmaeel T, Elham T, Fereidooni Mahsa, Ayatollahi Haleh. (2024). Acceptance and u
 
 `q2 · i?` · `quant-synthesis · r2`
 
-Descriptive UTAUT synthesis of the included reviews. The review reports that XR "enhanced learning by providing positive feedback from experienced surgeons during surgical training"; no effect sizes are printed.
+Descriptive UTAUT synthesis of 44 included reviews, 39 of them rated critically low in quality. The results section says that positive feedback from experienced surgeons can enhance trainees' acceptance and use of XR, citing one review, and that virtual instructors or peers can improve skill acquisition for novices, citing another. The abstract words this as XR that "enhanced learning by providing positive feedback from experienced surgeons during surgical training"; no effect sizes are printed.
 
 > "From a social influence standpoint, XR technologies enhanced learning by providing positive feedback from experienced surgeons during surgical training."
 

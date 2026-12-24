@@ -45,7 +45,7 @@ This is a follow-up analysis of the cohort 1 randomized trial using grade 8 GPA 
 
 
 ## Related Claims
-- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](self-affirmation-improves-outcomes.md) — a broader claim this one bears on
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — a broader claim this one bears on
 - [The null effects in cohort 2 were significantly different from the persistent benefits observed in cohort 1 in the same setting.](cohort-difference-significant.md) — related
 - [A large-scale replication of self-affirmation writing exercises found no evidence of treatment benefits for potentially threatened students in the new cohort 2 study.](cohort-2-self-affirmation-null-replication.md) — related
 - [A district-wide randomized trial of values affirmation in 7th grade produced significant but relatively modest impacts compared to prior studies](values-affirmation-district-trial-modest-impacts.md) — related

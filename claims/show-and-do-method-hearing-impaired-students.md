@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Hearing-impaired students learn library skills quickly via the \"showand do\" demonstration method and are often misjudged as unready"
-description: "Hearing-impaired students learn library skills quickly via the \"showand do\" demonstration method and are often misjudged as unready"
+title: "Librarians assert, without data, that hearing-impaired students learn library skills quickly through \"show and do\" demonstration and may be mistaken for unready"
+description: "Librarians assert, without data, that hearing-impaired students learn library skills quickly through \"show and do\" demonstration and may be mistaken for unready"
 id: show-and-do-method-hearing-impaired-students
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Hearing-impaired students learn library skills quickly via the "showand do" demonstration method and are often misjudged as unready
+# Librarians assert, without data, that hearing-impaired students learn library skills quickly through "show and do" demonstration and may be mistaken for unready
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r1` · `q1`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` Hearing-impaired students may appear unready and unable and be mistakenly placed in quadrant one, yet they learn quickly through the "showand do" method, often needing only a one-time demonstration before working independently. [→ Carder 1996](#carder-1996)
+`q1 i?` Hearing-impaired students may appear unready and unable and be mistakenly placed in quadrant one, yet they are said to learn quickly through the "show and do" method, usually needing only a one-time demonstration before working independently. [→ Carder 1996](#carder-1996)
 
 ## Evidence
 

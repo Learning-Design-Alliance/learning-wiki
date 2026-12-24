@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Immediate post-feedback improvement is near zero on average and does not differ significantly across feedback conditions
-description: Immediate post-feedback improvement is near zero on average and does not differ significantly across feedback conditions
+title: "Pass-rate change right after feedback was near zero on average, and the chance of improving did not differ significantly between AI hints, AI test cases and no AI feedback"
+description: "Pass-rate change right after feedback was near zero on average, and the chance of improving did not differ significantly between AI hints, AI test cases and no AI feedback"
 id: baseline-post-feedback-gains-near-zero-no-condition-differences
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2606.08807"
     title: "Hasnain Heickal and Andrew Lan. (2026). A Classroom Study of LLM-Generated Feedback Intervention in Introductory Programming. https://arxiv.org/abs/2606.08807 [doi:10.48550/arxiv.2606.08807](https://doi.org/10.48550/arxiv.2606.08807)"
     author: Hasnain Heickal and Andrew Lan
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Immediate post-feedback improvement is near zero on average and does not differ significantly across feedback conditions
+# Pass-rate change right after feedback was near zero on average, and the chance of improving did not differ significantly between AI hints, AI test cases and no AI feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Mean change in pass rate between consecutive submissions was near zero across all groups, with no significant differences across conditions (Wald test, p = 0.50). [→ Hasnain Heickal and Andrew Lan 2026](#hasnain-heickal-and-andrew-lan-2026)
+`q2 i?` Mean change in pass rate between consecutive submissions was near zero in all groups (0.017 to 0.027), and the probability of improving (31% to 35%) did not differ significantly across conditions (Wald test, p = 0.50). [→ Hasnain Heickal and Andrew Lan 2026](#hasnain-heickal-and-andrew-lan-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Hasnain Heickal and Andrew Lan. (2026). A Classroom Study of LLM-Generated Feedback Intervention in Introductory Programming. https://arxiv.org/abs/2606.08807 [doi:10.48550/arxiv.2606.08807](https://doi.org/10.48550/arxiv.2606.08807)
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Descriptive and regression analysis of Δ pass rate over valid submission transitions in the classroom dataset. Fewer than 35% of transitions resulted in positive gains, and the large standard deviation reflected substantial heterogeneity in short-term responses.
 

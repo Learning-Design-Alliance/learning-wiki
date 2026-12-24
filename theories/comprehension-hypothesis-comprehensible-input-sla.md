@@ -39,9 +39,9 @@ The Comprehension Hypothesis (CH) states that language is acquired when learners
 ### Claims
 
 - [Single exposures yield partial word knowledge, and repeated encounters in varied contexts build complete word meaning (fast mapping then full mapping)](../claims/fast-mapping-full-mapping-word-learning.md) [+W]
-- [Adult ESL students who read a short story could use incidentally acquired words in sentences, while students who learned word meanings in isolation could not](../claims/incidental-reading-enables-productive-word-use.md) [+W]
-- [Incidental vocabulary acquisition through comprehensible input is more powerful than intentional vocabulary learning](../claims/incidental-vocabulary-acquisition-more-powerful-than-intentional.md) [+W]
-- [Incidentally acquired vocabulary is retained over time while intentionally learned (focus-on-form) words are rapidly forgotten](../claims/incidental-vocabulary-retained-intentional-forgotten.md) [+W]
+- [Adult ESL students who read a short story gained in using its words in sentences, while students who studied dictionary meanings of the words did not gain significantly](../claims/incidental-reading-enables-productive-word-use.md) [+W]
+- [One narrative review argues that vocabulary picked up from comprehensible input is learned more efficiently and lasts better than words studied intentionally, although studies it cites found larger gains from intentional study](../claims/incidental-vocabulary-acquisition-more-powerful-than-intentional.md) [+W]
+- [Words gained from reading alone held up at a delayed test while much of the gain from direct word study was lost, though the students taught directly still scored higher](../claims/incidental-vocabulary-retained-intentional-forgotten.md) [+W]
 - [Reading proficiency level moderates incidental vocabulary gains: higher-proficiency readers gained more, consistent with i+1](../claims/proficiency-level-moderates-incidental-vocabulary-gains.md) [+W]
 - [Reading a single authentic novel yields incidental vocabulary gains, with more gains for words occurring more than five times](../claims/single-novel-reading-incidental-vocabulary-gains.md) [+W]
 

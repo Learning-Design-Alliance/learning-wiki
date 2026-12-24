@@ -69,5 +69,5 @@ Study 2, a preregistered replication with a more population-representative Click
 ## Related Claims
 - [In a student sample, a science text attributed to a high-expertise author is rated more credible than the identical text attributed to a low-expertise author, with no effect of author gender](expertise-cue-raises-credibility-student-sample.md) — related
 - [The expertise effect on perceived message credibility did not replicate in a more demographically diverse general sample](expertise-effect-not-replicated-diverse-sample.md) — related
-- [Model gender and observer gender do not affect learning outcomes or near transfer from video modeling examples](no-gender-effects-learning-transfer-video-modeling.md) — related
+- [No effects of model gender or observer gender were detected on learning or near transfer from video modeling examples](no-gender-effects-learning-transfer-video-modeling.md) — related
 - [Perceived sociability and distance learning motivation in synchronous distance courses do not differ by gender](sociability-motivation-no-gender-difference.md) — related

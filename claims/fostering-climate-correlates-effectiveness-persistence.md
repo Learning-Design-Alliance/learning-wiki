@@ -66,7 +66,7 @@ Comparison of academic performance across perceived-effectiveness groups in the 
 ## Related Claims
 - [Female students perceive science classes as more teacher-centered (Transmitting) than male peers, and both genders perceive CEGEP as more Transmitting than high school](females-perceive-classes-more-transmitting.md) — related
 - [Faculty with pedagogical training (a degree or diploma in Education) are more likely to create a Fostering classroom atmosphere](pedagogical-training-fostering-climate.md) — related
-- [Sociocultural factors, learner motivation, self-efficacy and perceptions of the classroom environment influence FLCA learning outcomes and oral performance](flca-influences-outcomes-four-factors.md) — a broader claim this one bears on
+- [In a case study of two Japanese learners, accounts of classroom anxiety pointed to sociocultural factors, motivation, self-efficacy and perceptions of the classroom as influences on oral performance](flca-influences-outcomes-four-factors.md) — a broader claim this one bears on
 - [Perceived helpfulness of in-class lectures is positively correlated with science attitudes, while the instructor-attitude correlation disappears in that subset](lecture-helpfulness-correlated-attitude.md) — related
 - [Students who perceive assessment demands as assessing deep, higher-level cognitive processing employ deep approaches, while those perceiving rote-recall demands employ surface approaches](perceived-assessment-demands-approaches.md) — related
 - [Factor analysis of student and faculty perceptions yields a three-factor student model and a two-factor faculty model, not the four conceptions of the Scardamalia-Bereiter framework](perception-factor-models-three-two-factors.md) — related

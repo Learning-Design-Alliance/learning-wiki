@@ -282,9 +282,9 @@ A gain in the game, a gain on an aligned outside test, delayed retention, transf
 - [First graders in the game group nearly all learned to identify negative integers after playing the board game, far exceeding control gains](../claims/negative-integer-identification-gains.md) [+M]
 - [Students showed strong interest and full participation during marble-game lessons, per the authors' observations](../claims/marble-game-student-interest-participation.md) [~W]
 - [Students learning a system analysis unit with a 3D game-based learning system achieve higher post-test scores than students taught by traditional face-to-face instruction](../claims/3d-game-based-learning-higher-posttest-software-engineering.md) [+W]
-- [In Year 3, students reported that their game-based coursework felt like work and play more frequently than like work (50% of the time compared to 41%).](../claims/year3-game-based-coursework-like-work-and-play-50-compared-to-41.md) [+W]
+- [Students in a game-based engineering course reported that coursework felt like both work and play 50% of the time and like work 41%, while an earlier cohort without the game reported it felt like work 76% of the time](../claims/year3-game-based-coursework-like-work-and-play-50-compared-to-41.md) [+W]
 - [Teacher satisfaction with the clinical encounter was significantly higher in the serious game group than in the control group](../claims/serious-game-burn-teacher-satisfaction.md) [~W]
-- [The serious game intervention produced statistically significant post-intervention improvements in all seven Mini-CEX skill domains with large effect sizes (partial η² 0.71–0.90)](../claims/serious-game-all-seven-mini-cex-domains.md) [+W]
+- [Medical students given a serious burn-management game on top of standard training were rated higher than controls in all seven Mini-CEX skill domains (partial η² 0.71–0.90)](../claims/serious-game-all-seven-mini-cex-domains.md) [+W]
 - [In a quasi-experimental study reported in a review, nursing students given game-based training with precision teaching scored higher on disaster knowledge and behavioral fluency than students given case-based training, with no significant fluency decline at one month](../claims/game-based-precision-teaching-improved-fluency.md) [+W]
 
 ## Related Principles

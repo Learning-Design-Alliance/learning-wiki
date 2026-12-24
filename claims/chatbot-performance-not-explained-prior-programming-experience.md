@@ -49,4 +49,4 @@ Pre-survey responses on prior written programming experience were cross-tabulate
 - [The overall pattern of associations between interaction patterns and AI knowledge outcomes was unlikely to have occurred by chance](correlation-pattern-nonrandom-monte-carlo.md) — related
 - [Dialogic competence is a prerequisite for meaningful engagement with LLM-based chatbots](dialogic-competence-prerequisite-meaningful-ai-engagement.md) — related
 - [High-frequency LLM users show higher minimum course outcomes and reduced score variability, though interaction level is not a dominant outcome predictor](high-usage-lower-variance-higher-minimum.md) — related
-- [Descriptive user-study patterns that the authors read as GPT output possibly scaffolding IVDA students and reducing CV students' performance, an interpretation by prior knowledge that the study did not measure](gpt-output-effect-depends-on-prior-knowledge-and-domain.md) — related
+- [In a small randomised study in two master's courses, showing students GPT-4o's answers to multiple-choice questions had no significant effect on their scores](gpt-output-effect-depends-on-prior-knowledge-and-domain.md) — related

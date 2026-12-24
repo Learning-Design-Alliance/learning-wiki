@@ -66,7 +66,7 @@ Same RCT, follow-up assessment (A2) 2 months after the intervention using the sa
 
 ## Related Claims
 - [Nursing students' knowledge of bleeding control rose from pre-training to immediately post-training and remained above pre-training levels at three months after training with a low-cost haemorrhage-control task simulator in a high-fidelity scenario, in one uncontrolled pre-post study](task-simulator-improves-bleeding-control-knowledge.md) — related
-- [IVR knowledge benefits appear immediately post-intervention but attenuate at later follow-up](ivr-knowledge-gains-attenuate-at-follow-up.md) — related
+- [The knowledge benefit of IVR simulation was significant immediately after the intervention but not at later follow-up, though the two did not differ significantly](ivr-knowledge-gains-attenuate-at-follow-up.md) — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [SVVR training produces greater gains in nurses' delirium care knowledge than noninteractive video education immediately after training and at 1-month follow-up](svvr-greater-delirium-knowledge-gains-than-video.md) — related
 - [Midwives' knowledge gains from e-learning decay: one-month retention knowledge is significantly lower than immediately post-intervention but still significantly above pre-intervention](knowledge-decays-one-month-after-e-learning-but-stays-above-baseline.md) — related

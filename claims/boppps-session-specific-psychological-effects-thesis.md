@@ -48,6 +48,6 @@ Between-group trajectory comparison across the six sessions of the randomized co
 - [BOPPPS teaching was associated with lower self-reported learning burnout, significant at T2 and P2, with the between-group gap widest at those middle sessions](boppps-lowers-learning-burnout-mid-course.md) — a narrower finding that bears on this claim
 - [BOPPPS teaching showed no significant difference in assignment and practical examination scores at any session](boppps-no-performance-advantage-any-session.md) — related
 - [BOPPPS teaching was associated with higher self-reported academic self-efficacy at the second practical session, and with higher scores on its learning-behaviour dimension only at the first theoretical session](boppps-raises-academic-self-efficacy-session-specific.md) — related
-- [IVR knowledge benefits appear immediately post-intervention but attenuate at later follow-up](ivr-knowledge-gains-attenuate-at-follow-up.md) — related
+- [The knowledge benefit of IVR simulation was significant immediately after the intervention but not at later follow-up, though the two did not differ significantly](ivr-knowledge-gains-attenuate-at-follow-up.md) — related
 - [Immediate task success does not establish learning that persists without AI support](immediate-performance-not-evidence-of-independent-learning.md) — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related

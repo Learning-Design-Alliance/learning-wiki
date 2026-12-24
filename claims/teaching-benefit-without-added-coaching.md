@@ -47,5 +47,5 @@ Study-design statement from the Methods: in this randomized cross-over study eac
 ## Related Claims
 - [E-TRIALS' Get Help button design prevents post-randomization selection bias when analyzing only students who requested support](e-trials-get-help-avoids-selection-bias.md) — related
 - [Study designs that randomly assign students within schools involve trade-offs, illustrated by the Teach For America evaluation experience](within-school-randomization-trade-offs-tfa.md) — related
-- [Ongoing professional development and mentorship are critical to coaches' growth and confidence in their coaching skills](ongoing-pd-mentorship-critical-coach-growth.md) — related
+- [Ongoing professional development is described as critical to coaches' growth and confidence in their coaching skills, and coaches also benefit from mentorship](ongoing-pd-mentorship-critical-coach-growth.md) — related
 - [Including late pretest data in RCT analyses can bias post-test impact estimates because pretests are collected after random assignment](late-pretest-inclusion-can-bias-posttest-estimates.md) — related

@@ -49,7 +49,7 @@ In the randomized 2 × 2 MANOVA on construction scores from the online experimen
 - [Modal and codal redundancy interacted on construction learning, with modal redundancy mitigating codal redundancy's negative effect](modal-codal-redundancy-interaction-construction-learning.md) — related
 - [On construction tasks, modal redundancy reduced mental load while codal redundancy increased it](modal-codal-redundancy-mental-load-construction.md) — related
 - [Codal redundancy significantly increased perceived task difficulty for both construction and recall tasks](codal-redundancy-increases-perceived-task-difficulty.md) — related
-- [Redundant on-screen text impairs learning when it competes with a visualization, though written text duplicating narration alone can help](redundancy-principle.md) — related
+- [Adding on-screen text that repeats the narration of a visualization can impair learning, though results are mixed, while written text added to narration alone helped in most studies](redundancy-principle.md) — related
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](redundancy-hurts-learning.md) — related
 - [Verbal redundancy does not facilitate learning when materials include images or animation](images-animation-eliminate-redundancy-benefit.md) — related
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — related

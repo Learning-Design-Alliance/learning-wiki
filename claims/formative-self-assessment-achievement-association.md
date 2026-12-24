@@ -62,4 +62,4 @@ Meta-analysis of 10 studies reported in this review: it yielded an average weigh
 ## Related Claims
 - [Meta-analyses report self-assessment interventions boost subsequent test performance, though some effect sizes are negative](self-assessment-boosts-performance-meta-analytic.md) — possibly the same claim (merge candidate)
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](peer-assessment-improves-performance.md) — related
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — related
+- [In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies](peer-feedback-improves-writing.md) — related

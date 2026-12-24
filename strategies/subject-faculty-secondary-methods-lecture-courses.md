@@ -38,7 +38,7 @@ The department offers twelve short lecture courses in secondary methods taught b
 
 ## Claims
 
-- [Predominantly lecture-based courses are associated with less engagement, while class discussion and group work time are associated with more](../claims/lecture-decreases-discussion-groupwork-increase-engagement.md) [-W]
+- [Students who report more lecture time in a course report less engagement, while those who report more class discussion and group work report more](../claims/lecture-decreases-discussion-groupwork-increase-engagement.md) [-W]
 
 ## Related Strategies
 

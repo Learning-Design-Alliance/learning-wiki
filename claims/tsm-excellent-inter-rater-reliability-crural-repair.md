@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Task-specific metrics show excellent inter-rater reliability for simulated laparoscopic crural repair assessment
-description: Task-specific metrics show excellent inter-rater reliability for simulated laparoscopic crural repair assessment
+title: "Three trained graders agreed well when scoring simulated laparoscopic crural repair with task-specific metrics (ICC = 0.85)"
+description: "Three trained graders agreed well when scoring simulated laparoscopic crural repair with task-specific metrics (ICC = 0.85)"
 id: tsm-excellent-inter-rater-reliability-crural-repair
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s00464-026-12767-9"
     title: "Garces-Palacios S, Desir A, Pise A, Holcomb C, Scott DJ, Sankaranarayanan G. (2026). External validity of task-specific metrics for performance assessment in laparoscopic crural repair. Surgical Endoscopy. https://doi.org/10.1007/s00464-026-12767-9"
     author: Garces-Palacios S, Desir A, Pise A, Holcomb C, Scott DJ, Sankaranarayanan G.
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Task-specific metrics show excellent inter-rater reliability for simulated laparoscopic crural repair assessment
+# Three trained graders agreed well when scoring simulated laparoscopic crural repair with task-specific metrics (ICC = 0.85)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Inter-rater reliability across three independent graders was excellent for TSMs (ICC = 0.85) and OSATS (ICC = 0.88). [→ Garces-Palacios S 2026](#garces-palacios-s-2026)
+`q1 i?` Inter-rater reliability across three independent graders was good for task-specific metrics (TSMs) (ICC = 0.85) and OSATS (ICC = 0.88). [→ Garces-Palacios S 2026](#garces-palacios-s-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Garces-Palacios S, Desir A, Pise A, Holcomb C, Scott DJ, Sankaranarayanan G. (2026). External validity of task-specific metrics for performance assessment in laparoscopic crural repair. Surgical Endoscopy. https://doi.org/10.1007/s00464-026-12767-9
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Reliability analysis of a random subset of 10 videos independently evaluated by three trained graders at the 2024 SAGES Annual Meeting. The article reports "The ICC was 0.85 (95% CI 0.81–0.89; p < 0.001) for TSMs" with values above 0.90 interpreted as excellent.
+Reliability analysis of a random subset of 10 of the 30 videos recorded at the 2024 SAGES meeting, each scored independently by three trained graders. The article reports "The ICC was 0.85 (95% CI 0.81–0.89; p < 0.001) for TSMs" and its methods treat values from 0.75 to 0.90 as good and values above 0.90 as excellent, although its results call both values excellent.
 
 > "The ICC was 0.85 (95% CI 0.81–0.89; p < 0.001) for TSMs and 0.88 (95% CI 0.80–0.93; p < 0.001) for OSATS."
 
@@ -47,7 +47,7 @@ Reliability analysis of a random subset of 10 videos independently evaluated by 
 
 ## Related Claims
 - [Experienced participants scored significantly higher than novices on both OSATS and TSMs in simulated crural repair](experienced-outperform-novices-osats-tsm.md) — related
-- [Robotic simulation training independently associated with higher OSATS and TSM scores after adjustment](robotic-simulation-training-higher-performance.md) — related
+- [Surgeons and residents with robotic simulation training scored higher on a simulated laparoscopic crural repair than those with no simulation training, after adjusting for training level](robotic-simulation-training-higher-performance.md) — related
 - [TSM and OSATS scores strongly positively correlated (Spearman's ρ = 0.88)](tsm-osats-strong-correlation.md) — related
 - [In Study 2, inter-rater agreement for rating creative problem solving ideas was good to excellent across indicators](cps-idea-ratings-good-excellent-interrater-agreement.md) — a broader claim this one bears on
 - [Two independent observers showed excellent interrater agreement when assessing nursing students' VAP prevention skill performance in simulation](excellent-interrater-agreement-vap-checklist.md) — related

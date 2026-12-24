@@ -46,7 +46,7 @@ In the same N = 178 experimental study, diagnostic reasoning was operationalised
 
 ## Related Claims
 - [Automatic adaptive feedback based on artificial neural networks facilitates pre-service teachers' quality of justifications in written assignments in simulation-based learning](adaptive-feedback-improves-diagnosis-justification.md) — related
-- [Collaboration format (individual vs. dyad) was experimentally manipulated alongside feedback format in simulation-based teacher learning](individual-versus-dyad-simulation-collaboration.md) — related
+- [Pre-service teachers who worked in dyads with static expert-solution feedback diagnosed less accurately than those working alone or in dyads with adaptive feedback](individual-versus-dyad-simulation-collaboration.md) — related
 - [Real-time adaptive scaffolding based on note-coded proof indicators elicited more elaborate diagnostic reasoning](adaptive-scaffolding-diagnostic-reasoning.md) — related
 - [Adaptive feedback outperforms generic feedback for pre-service teachers' noticing in a virtual classroom](adaptive-noticing-feedback-outperforms-generic.md) — related
 - [Static expert-solution feedback had detrimental effects on the learning process when pre-service teachers worked in dyads](static-feedback-detrimental-dyads.md) — related

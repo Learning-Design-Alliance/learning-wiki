@@ -115,12 +115,11 @@ Revise it if comparable learners using criteria-based self-assessment with a rev
 
 ## Claims
 
-- [Immediate post-feedback improvement is near zero on average and does not differ significantly across feedback conditions](../claims/baseline-post-feedback-gains-near-zero-no-condition-differences.md) [-W]
+- [Pass-rate change right after feedback was near zero on average, and the chance of improving did not differ significantly between AI hints, AI test cases and no AI feedback](../claims/baseline-post-feedback-gains-near-zero-no-condition-differences.md) [-W]
 - [Teacher feedback as part of formative assessment has been shown by multiple studies to move student learning forward](../claims/teacher-feedback-moves-learning-forward.md) [+W]
 - [Three Type Competency Assessment Taxonomy](../theories/three-type-competency-assessment-taxonomy.md) [+M]
 - [Actionable and descriptive feedback moves student learning forward, and effective feedback differs from less-effective feedback on identifiable qualities](../claims/actionable-descriptive-feedback-moves-learning-forward.md) [~W]
 - [Descriptively, monitoring interventions with teacher feedback on entries and direct revision opportunities showed higher effects](../claims/teacher-feedback-and-revision-descriptive-advantage.md) [~W]
-- [Interviewed experimental students overwhelmingly reported liking formative evaluation and improved learning, and no longer feared tests](../claims/interviews-students-favor-formative-evaluation.md) [+W]
 - [Experts supported needs-based instruction informed by ongoing observation and assessment](../claims/experts-support-needs-based-instruction-ongoing-assessment.md) [+W]
 
 ## Related Principles

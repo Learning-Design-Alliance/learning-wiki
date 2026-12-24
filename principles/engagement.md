@@ -154,7 +154,7 @@ On-task behaviour, interest, completion, voluntary persistence and learning of t
 
 ## Claims
 
-- [During observed playlist sessions, students were mostly on task and concentrating, though off-task behavior rose when the digital notebook was repeated](../claims/bromp-observation-mostly-on-task-concentrating.md) [~W]
+- [During three of four observed playlist sessions, students were mostly on task and concentrating; off-task behavior was far more frequent in the session where the digital notebook was used for a second day in a row](../claims/bromp-observation-mostly-on-task-concentrating.md) [~W]
 - [Randomized A/B tests of interventions encouraging higher-level study increased lessons completed per level by more than 10% and increased overall studying activity](../claims/ab-tests-level-interventions-increase-lessons.md) [+W]
 - [30 of 32 participants preferred the AI+Robot condition, describing the robot as making success and failure visible, though a minority found AI-Only useful for focusing on block construction](../claims/preference-ai-plus-robot-condition.md) [~W]
 - [Most students submitted JoLs out of curiosity about the system rating, often without attending to the LA graphs, and reported behaviour change more from JoL than from the agent](../claims/self-reported-jol-motivation-and-behaviour-change.md) [~W]
@@ -163,7 +163,7 @@ On-task behaviour, interest, completion, voluntary persistence and learning of t
 - [Students entered the projects strongly motivated to shape their neighborhood, and disagreement that the area was fine as it is rose to 84%](../claims/ccs-student-motivation-change-neighborhood.md) [+W]
 - [High social challenge dyads show more off-task activities than low social challenge dyads](../claims/high-challenge-dyads-more-off-task.md) [~W]
 - [Episodes of off-task play with maker materials caused temporal fragmentation of groups' joint attention on the learning challenge](../claims/temporal-fragmentation-joint-attention-makerspace.md) [~W]
-- [A personal utility prompt in journal writing improves learning motivation and comprehension](../claims/personal-utility-prompt-motivation-comprehension.md) [~W]
+- [A personal utility prompt in journal writing raises motivation for the content, but its effect on comprehension is mixed](../claims/personal-utility-prompt-motivation-comprehension.md) [~W]
 - [Relative weights analysis identifies behavioral engagement for achievement, agentic for social support, and emotional for motivation and well-being](../claims/relative-weights-engagement-correlates.md) [~W]
 - [Participants attended the implicit task well, with high hit rates and low false alarm rates across all blocks.](../claims/color-detection-task-high-compliance.md) [+W]
 - [Microanalysis shows on-task and off-task participation is multilayered, with students frequently on- and off-task simultaneously through different modalities](../claims/multilayered-on-off-task-microanalysis.md) [~W]
@@ -175,9 +175,8 @@ On-task behaviour, interest, completion, voluntary persistence and learning of t
 - [Blogging fostered positive student engagement and interest in learning activities across most studies, though experimental evidence was mixed](../claims/blogging-positive-engagement-mixed-experimental.md) [+W]
 - [PTR-YC increases preschool children's directly observed engaged time more than business-as-usual](../claims/ptr-yc-increases-engaged-time-vs-bau.md) [+W]
 - [72% of treatment students found the CALL teacher's method interesting and motivating, while 28% disliked it due to unfamiliarity](../claims/call-teacher-method-perceived-motivating.md) [+W]
-- [Mobile-3G use in class was observed to increase student engagement and involvement in learning activities](../claims/mobile-use-increases-classroom-engagement.md) [+W]
+- [Students in a course section using 3G mobile devices were observed to be more active and involved than students in a parallel section without them](../claims/mobile-use-increases-classroom-engagement.md) [+W]
 - [Students showed strong interest and full participation during marble-game lessons, per the authors' observations](../claims/marble-game-student-interest-participation.md) [~W]
-- [Pupils found CLIL mathematics activities interesting, challenging and enjoyable.](../claims/clil-maths-activities-interesting-challenging.md) [~W]
 
 ## Related Principles
 - [Learner Choice](autonomy.md) — meaningful choice is one common route to stronger engagement

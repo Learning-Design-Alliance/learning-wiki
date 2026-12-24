@@ -45,7 +45,7 @@ Feedback directed at the task (how well the work meets the goal) and at the proc
 
 `q4 i2` In a meta-analysis of feedback interventions on performance generally (not only education), feedback effectiveness decreased as feedback drew attention up the hierarchy toward the self and away from the task, although the average effect was positive (d = .41) and over a third of interventions lowered performance. [→ Kluger & DeNisi 1996](#kluger-denisi-1996)
 
-`q3 i3` Type of feedback is a statistically significant moderator: high-information feedback (k = 42 effect sizes, d = 0.99) outperforms corrective feedback (k = 238, d = 0.46) and reinforcement/punishment (k = 39, d = 0.24). [→ Wisniewski B 2020](#wisniewski-et-al-2020)
+`q4 i3` Type of feedback is a statistically significant moderator: high-information feedback (k = 42 effect sizes, d = 0.99) outperforms corrective feedback (k = 238, d = 0.46) and reinforcement/punishment (k = 39, d = 0.24). [→ Wisniewski B 2020](#wisniewski-et-al-2020)
 
 `q4 i3` In a meta-analysis of 435 educational studies, the 42 effect sizes for feedback carrying high information (task, process and sometimes self-regulation level) showed a very large effect (d = 0.99), far above simple reinforcement or punishment (d = 0.24, k = 39 effect sizes); the meta-analysis coded information content, not the four levels directly, so it supports the claim indirectly. [→ Wisniewski et al. 2020](#wisniewski-b-2020)
 

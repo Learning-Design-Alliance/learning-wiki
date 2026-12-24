@@ -46,5 +46,5 @@ Focus-group findings on assessment and feedback. Students said they know what th
 
 
 ## Related Claims
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — related
+- [In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies](peer-feedback-improves-writing.md) — related
 - [GenAI can provide personalised feedback in group work, but the depth of personalisation is contested](genai-personalised-feedback-contested-depth.md) — related

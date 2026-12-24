@@ -163,7 +163,7 @@ Accuracy of judgement, on-task behaviour, immediate task performance, delayed re
 - [Providing a standard answer to compare against improves the accuracy of students' retrospective monitoring judgments](../claims/answer-standard-improves-retrospective-monitoring.md) [~W]
 - [A review of relative monitoring accuracy concludes that concept mapping and drawing seem to need relation-focused instructions, and that accuracy benefited only when students lacked access to their products during judgment, so retrieval might be necessary](../claims/mapping-drawing-boundary-conditions-instructions-and-retrieval.md) [~W]
 - [Students feel quite confident about their monitoring and regulation judgments even before self-scoring](../claims/students-confident-judgments-before-self-scoring.md) [~W]
-- [High-affordance feedback tools supported accurate self-assessment while low-affordance tools hindered self-reflection](../claims/feedback-affordance-self-assessment.md) [~W]
+- [In a university ESL writing study, high-affordance feedback tools such as clear grammar corrections went with accurate self-assessment, while low-affordance tools often hindered self-reflection](../claims/feedback-affordance-self-assessment.md) [~W]
 
 ## Related Principles
 - [Goal Setting & Monitoring](goal-setting-monitoring.md) — monitoring depends on having a target worth tracking.

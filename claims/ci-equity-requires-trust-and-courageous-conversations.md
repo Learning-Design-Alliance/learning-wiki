@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Continuous improvement for equity requires trust and courageous conversations; without trusting relationships, the improvement process will not help
-description: Continuous improvement for equity requires trust and courageous conversations; without trusting relationships, the improvement process will not help
+title: "Education leaders say continuous improvement for equity depends on trust and courageous conversations, and that it will not help a team without trusting relationships"
+description: "Education leaders say continuous improvement for equity depends on trust and courageous conversations, and that it will not help a team without trusting relationships"
 id: ci-equity-requires-trust-and-courageous-conversations
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Continuous improvement for equity requires trust and courageous conversations; without trusting relationships, the improvement process will not help
+# Education leaders say continuous improvement for equity depends on trust and courageous conversations, and that it will not help a team without trusting relationships
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Conversations about race and class within continuous improvement are emotionally sensitive, take time, and require trust and psychological safety. [→ Valdez 2020](#valdez-2020)
+`q2 i?` Interviewed education leaders described conversations about race and class within continuous improvement as emotionally sensitive, and said they take time, trust and psychological safety. [→ Valdez 2020](#valdez-2020)
 
 ## Evidence
 

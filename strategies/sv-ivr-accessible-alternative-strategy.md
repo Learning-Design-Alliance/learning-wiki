@@ -45,7 +45,7 @@ The article recommends SV-IVR over 3D model-based VR for courses needing situate
 - [Learning with the SV-IVR system did not significantly change students' cognitive load compared with conventional technology-supported learning](../claims/sv-ivr-no-cognitive-load-difference.md) [+M]
 - [A single 50-minute SV-IVR session did not significantly change students' self-efficacy compared with conventional technology-supported learning](../claims/sv-ivr-no-self-efficacy-effect.md) [~M]
 - [In a switching-replications experiment with third-grade pupils, 360°-video virtual field trips produced consistently higher content-recall increases than regular-video VFTs, significant in only one quarter](../claims/360v-higher-content-recall-gains-one-quarter-significant.md) [+W]
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](../claims/immersion-principle-no-vr-benefit.md) [~W]
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](../claims/immersion-principle-no-vr-benefit.md) [~W]
 - [Students who experienced the virtual field trip via a 3D HMD scored higher on a delayed posttest roughly three weeks later than 2D-video students](../claims/hmd-virtual-field-trip-better-delayed-retention.md) [+W]
 
 ## Related Strategies

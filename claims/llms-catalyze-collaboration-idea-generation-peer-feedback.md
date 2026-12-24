@@ -57,7 +57,7 @@ Synthesis in the RQ1 findings section of the review: LLMs can "simulate evaluati
 - [Large language models can support learning and teaching across education levels, from reading and writing support for elementary students to professional training](llm-support-learning-across-education-levels.md) — a broader claim this one bears on
 - [Most studies used online peer feedback to improve students' task performance](peer-feedback-function-task-performance-dominant.md) — related
 - [GenAI can most effectively support knowledge building in the Collaboration Zone as a dialogic 'sparring partner'](genai-collaboration-zone-sparring-partner.md) — related
-- [Computer-assisted elaborative feedback with partner exchange sharpened Japanese EFL majors' reading skills](computer-assisted-feedback-reading-skills.md) — related
+- [A review reports that computer-assisted elaborative feedback with partner exchange helped Japanese EFL majors sharpen their reading skills](computer-assisted-feedback-reading-skills.md) — related
 - [Qualitative interviews suggest narrative features acted as a catalyst for meaning-making and peer-assisted elements provided social scaffolding for skill development](nm-pal-qualitative-mechanisms-meaning-making-scaffolding.md) — related
 - [Students experienced ethically scaffolded AI tools as cognitive partners, metacognitive mirrors, and equity tools in EFL writing](ai-cognitive-partner-metacognitive-mirror-equity-roles.md) — related
 - [GenAI could act as a catalyst for systemic change in teacher education in developing countries by alleviating the burden of content knowledge acquisition, freeing time for pedagogical modeling and performance-based assessments](genai-frees-educators-from-content-burden-for-modeling.md) — related

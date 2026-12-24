@@ -99,7 +99,7 @@ Each question below links a general claim that gathers the studies behind it int
 
 - Does community-based or service learning change civic commitment, attitudes and self-reported growth? [Service-learning within integrated projects is associated with improvements in students' self-efﬁcacy, self-esteem, social responsibility, and community participation](../claims/service-learning-improves-civic-and-personal-outcomes.md) [+M]: 3 distinct studies.
 - Which course features go with better outcomes: an explicit link to course concepts, diversity, structured reflection? [A syllabus that clearly connects service work to course content shows the strongest relationship with civic competence outcomes](../claims/syllabus-service-content-connection-strongest-pedagogical-relationship.md) [+M]: 3 distinct studies.
-- How much do relationships with mentors, professors and community partners matter? [Positive relationships with professors, community partners, and peer mentors are associated with increased intention to be civically engaged](../claims/positive-relationships-increase-civic-engagement-intention.md) [~M]: 3 distinct studies.
+- How much do relationships with mentors, professors and community partners matter? [Service-learning students who rate their relationships with professors, community partners and peer mentors more positively report greater intention to be civically engaged](../claims/positive-relationships-increase-civic-engagement-intention.md) [~M]: 3 distinct studies.
 
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02: claims this page cited before the 2026-10-02 rewrite. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
@@ -144,7 +144,7 @@ Civic attitudes, self-reported self-efficacy, the quality of reflection, content
 - [Service learning participation is associated with increased self-efficacy for ASD-specific oral health tasks](../claims/service-learning-increases-self-efficacy-asd-oral-health.md) [+W]
 - [Service learning participation is associated with more positive attitudes and greater willingness toward oral health practice](../claims/service-learning-improves-attitudes-willingness.md) [+W]
 - [Service learning participation is associated with improved dental knowledge scores in fourth-year dental students](../claims/service-learning-improves-dental-knowledge-scores.md) [+W]
-- [Pharmacy students reported applying their learning to personal health behaviours and community outreach beyond the campaign.](../claims/pharmacy-students-behavioural-application-and-outreach.md) [+W]
+- [Pharmacy students who ran a breast cancer awareness campaign said in focus groups that they applied what they learned to their own health habits and to further outreach](../claims/pharmacy-students-behavioural-application-and-outreach.md) [+W]
 
 ## Related Principles
 - [Communities of Practice](communities-of-practice.md) — emphasizes learning through increasing participation in a practice community

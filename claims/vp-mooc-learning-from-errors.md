@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Participants reported learning from deliberately exploring wrong paths in the virtual patient, taking advantage of corrective and consequential feedback embedded in the scenarios
-description: Participants reported learning from deliberately exploring wrong paths in the virtual patient, taking advantage of corrective and consequential feedback embedded in the scenarios
+title: "Some participants reported deliberately exploring wrong paths in the virtual patient to learn from the feedback built into the scenarios"
+description: "Some participants reported deliberately exploring wrong paths in the virtual patient to learn from the feedback built into the scenarios"
 id: vp-mooc-learning-from-errors
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s40596-017-0706-4"
     title: "Berman A.H., Biguet G., Stathakarou N., Westin-Hägglöf B., Jeding K., McGrath C., Zary N., Kononowicz A.A. (2017). Virtual Patients in a Behavioral Medicine Massive Open Online Course (MOOC): A Qualitative and Quantitative Analysis of Participants' Perceptions. Academic Psychiatry. https://doi.org/10.1007/s40596-017-0706-4"
     author: Berman A.H., Biguet G., Stathakarou N., Westin-Hägglöf B., Jeding K., McGrath C., Zary N., Kononowicz A.A.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Participants reported learning from deliberately exploring wrong paths in the virtual patient, taking advantage of corrective and consequential feedback embedded in the scenarios
+# Some participants reported deliberately exploring wrong paths in the virtual patient to learn from the feedback built into the scenarios
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A secondary analysis subtheme identified that participants were aware of the opportunity to learn from errors and deliberately explored wrong paths of action to learn from embedded feedback. [→ Berman A.H. 2017](#berman-ah-2017)
+`q1 i?` A secondary analysis subtheme identified, in several comments, that participants were aware of the opportunity to learn from errors and deliberately explored wrong paths of action to learn from embedded feedback. [→ Berman A.H. 2017](#berman-ah-2017)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Berman A.H., Biguet G., Stathakarou N., Westin-Hägglöf B., Jeding K., McGrath C., Zary N., Kononowicz A.A. (2017). Virtual Patients in a Behavioral Medicine Massive Open Online Course (MOOC): A Qualitative and Quantitative Analysis of Participants' Perceptions. Academic Psychiatry. https://doi.org/10.1007/s40596-017-0706-4
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Subtheme from the secondary inductive analysis of qualitative comments (Theme 2, what participants learned). The article reports that learners "deliberately explored wrong paths of action to learn from the corrective and consequential feedback embedded in our virtual patients."
 

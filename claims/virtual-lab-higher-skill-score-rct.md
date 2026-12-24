@@ -47,7 +47,7 @@ Same randomized controlled trial (n = 34 per group); practical skills in sample 
 ## Related Claims
 - [Virtual laboratory training produced higher theoretical knowledge scores than traditional instruction in the randomized trial](virtual-lab-higher-theory-score-rct.md) — related
 - [In the same RCT, the experimental group showed greater score gains than the control group in both written examination (22.24 ± 5.20 vs. 10.64 ± 5.96) and practical operation (21.80 ± 4.71 vs. 12.12 ± 4.79) outcomes](pbl-virtual-simulation-greater-score-gains-trauma-orthopedics.md) — related
-- [Medical students using a virtual simulation experiment system achieved higher operational skill scores than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
+- [Medical students who used a virtual simulation system before hands-on experiments were rated higher on operational skills than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
 - [In a randomized controlled trial, residents trained on the virtual laboratory platform achieved higher total composite scores than residents receiving traditional instruction](virtual-lab-higher-total-score-rct.md) — related
 - [Students in a VR lab with an attentional guidance mechanism achieve higher academic performance than students in a VR lab without it](vr-attentional-guidance-higher-academic-performance.md) — related
 - [In six Uzbek schools, Grade 7 classes taught biology with a virtual laboratory platform scored higher on the post-test than classes taught without it (Cohen's d = 0.80–1.80)](virtual-lab-grade7-biology-higher-posttest.md) — related

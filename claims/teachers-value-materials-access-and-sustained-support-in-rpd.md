@@ -48,7 +48,7 @@ Phenomenological interview study with 13 high school physics teachers from the f
 - [All 13 teachers valued exchanging and developing pedagogical ideas and instructional materials with peers in the responsive PD community](peer-pedagogical-sharing-valued-by-all-teachers.md) — related
 - [Effective professional development is content focused, active, collaborative, modeled, coached, feedback-rich, and sustained over time](effective-pd-seven-features.md) — a broader claim this one bears on
 - [Micro-credentials incorporate prominent features of effective professional development: they are content-focused, job-embedded, and incorporate active learning](micro-credentials-features-of-effective-professional-development.md) — related
-- [Coaching is more effective when it is job-embedded with frequent face-to-face interaction between coach and teacher](job-embedded-coaching-active-learning.md) — related
+- [Coached teachers rated one-to-one meetings and classroom visits as among their most valuable interactions with a coach, and more often than non-coached peers said they had time to try and evaluate new ideas](job-embedded-coaching-active-learning.md) — related
 - [Flexibility in uptake and implementation of university materials was a responsive feature that gave teachers agency to adopt resources at their own pace](flexibility-in-uptake-gives-teachers-agency.md) — related
 - [Interviews highlighted the value of tangible materials, repeatable instructions, and teacher guidance in the SSB](ssb-interviews-tangible-repeatable-guidance.md) — related
 - [Students valued organizational features consistently, with the calendar universally recognized as the most useful feature](calendar-most-useful-feature-tiria.md) — related

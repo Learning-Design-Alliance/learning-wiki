@@ -46,5 +46,4 @@ Wilcoxon signed-rank tests on the 51 students' videos; Table 2 prints p-values o
 
 ## Related Claims
 - [Hand gestures rose from pre-test to post-test after SP-based communication training in one uncontrolled pre-post study](sp-training-increases-hand-gestures.md) — related
-- [The checklist assessment showed strong interrater reliability, contributing validation evidence](checklist-interrater-reliability-kappa-0875.md) — related
 - [In one uncontrolled pre-post study, frequencies of open body position and adequate facial expression rose, while frequencies of unnecessary silence, un-purposive movements, and giggling fell from pre-course interview to post-course OSCE](sp-training-improves-specific-nonverbal-behaviors.md) — related

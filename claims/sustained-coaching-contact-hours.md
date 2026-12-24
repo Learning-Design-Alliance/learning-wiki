@@ -68,11 +68,11 @@ Descriptive survey data from DLP coached teachers on coaching dosage: "more than
 
 ## Related Claims
 - [Teachers who report coaching as a partnership report more improvement in classroom challenges and higher technology-use confidence; voluntary participation and non-evaluative support correlate with improvement in classroom challenges](coaching-partnership-voluntary-non-evaluative.md) — related
-- [Coaching is more effective when it is job-embedded with frequent face-to-face interaction between coach and teacher](job-embedded-coaching-active-learning.md) — related
-- [Coaching is more effective when support is personalized to teachers' needs and classroom contexts](personalized-coaching-coherence-fit.md) — related
-- [Coached teachers report increases in how often students and teachers use technology, compared to non-coached peers](coaching-increases-technology-use-frequency.md) — related
+- [Coached teachers rated one-to-one meetings and classroom visits as among their most valuable interactions with a coach, and more often than non-coached peers said they had time to try and evaluate new ideas](job-embedded-coaching-active-learning.md) — related
+- [Teachers whose coaching was tailored to them more often said their professional development fit their needs than non-coached peers did, and better fit went with higher confidence in using technology with students](personalized-coaching-coherence-fit.md) — related
+- [Coached teachers more often report that technology use by their students and in their courses increased over the year than non-coached peers do](coaching-increases-technology-use-frequency.md) — related
 - [Leader Teachers’ practice changed dramatically over three years of intensive professional development, but spread of the reform to colleagues was uneven](leader-teacher-diffusion-uneven.md) — a broader claim this one bears on
-- [Professional development needs roughly 50 hours in a specific area, and long-term content-specific support outperforms one-shot sessions](fifty-hours-content-specific-pd.md) — a broader claim this one bears on
+- [A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions](fifty-hours-content-specific-pd.md) — a broader claim this one bears on
 - [Frequency of coaching field support varies across California induction programs and is positively related to administrators' ratings of program effectiveness](coaching-frequency-related-to-induction-effectiveness.md) — related
 - [In five scaled early learning coaching systems, coach-to-site ratios averaged about 1 coach per 22 sites, dosage varied widely, and participants perceived benefits in educator satisfaction, practice, and program quality](scaled-coaching-systems-case-study-findings.md) — related
 - [Full Algebra Toolkit implementation requires roughly 14–22 hours of educator time across PD sessions, preparation, and classroom implementation](algebra-toolkit-educator-time-requirements.md) — related

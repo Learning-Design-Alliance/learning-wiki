@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students who could already self-regulate their learning had less need for the reflection app
-description: Students who could already self-regulate their learning had less need for the reflection app
+title: "Two nursing students who did not use a reflection app already had their own structured approach to learning, suggesting that self-regulating students may need such an app less"
+description: "Two nursing students who did not use a reflection app already had their own structured approach to learning, suggesting that self-regulating students may need such an app less"
 id: self-regulating-students-less-need-reflection-app
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Students who could already self-regulate their learning had less need for the reflection app
+# Two nursing students who did not use a reflection app already had their own structured approach to learning, suggesting that self-regulating students may need such an app less
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
@@ -45,5 +45,5 @@ Interview findings on the two nonusers: both noted meaningful situations in phys
 
 
 ## Related Claims
-- [Smartphone-based reflection app lowered practical barriers to structural reflection and decreased the mental burden of self-regulated learning for nursing students on clinical placement](reflection-app-lowers-barriers-structural-reflection-nursing-placement.md) — related
+- [Nursing students on clinical placement said a smartphone reflection app made regular reflection easier and lowered their mental workload](reflection-app-lowers-barriers-structural-reflection-nursing-placement.md) — related
 - [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](reflective-practice-evidence-mixed-in-professional-education.md) — a broader claim this one bears on

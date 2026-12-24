@@ -46,7 +46,7 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [Self Monitoring Improves On Task Behavior](../claims/self-monitoring-improves-on-task-behavior.md) [+S] — instruction changes it
 - [Smartphone use during class is a distraction with potential to compromise grades (review attribution)](../claims/smartphone-class-distraction-grades.md) [+W] — instruction changes it
 - [Split Attention Effect Degrades Learning](../claims/split-attention-effect-degrades-learning.md) [+M] — learners who differ on it differ in outcomes
-- [Students are more attentive to the teacher's model track when they hear their own recording first](../claims/student-recording-first-increases-attention-to-model.md) [+M] — instruction changes it
+- [The developer of a language-lab video tool reports that students attended more to the teacher's model when they heard their own recording first](../claims/student-recording-first-increases-attention-to-model.md) [+M] — instruction changes it
 - [Students in Playworks schools reported better behavior and attention in class after sports, games, and play](../claims/playworks-students-reported-better-behavior-attention-after-play.md) [+W] — instruction changes it
 - [The attention-guiding effect of narration-plus-animation is phase-dependent: children look more at the other language's text once the animation ends, though the target text still draws more looking](../claims/animation-phase-dependent-attention-to-print.md) [+W] — instruction changes it
 - [The physical stability of material artifacts such as stacked tickertape strips and worksheets stabilizes students' attention, action, and knowledge use](../claims/material-artifact-stability-stabilizes-thinking.md) [+M] — instruction changes it

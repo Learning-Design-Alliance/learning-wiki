@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Among health professionals, a high-fidelity active simulator configuration supported improved performance during hands-on training
-description: Among health professionals, a high-fidelity active simulator configuration supported improved performance during hands-on training
+title: "Health professionals on a high-fidelity simulator with real-time feedback came closest to ventilation targets in practice, but not in the final test"
+description: "Health professionals on a high-fidelity simulator with real-time feedback came closest to ventilation targets in practice, but not in the final test"
 id: high-fidelity-active-best-for-experienced-professionals
 status: review
 generated:
@@ -29,14 +29,14 @@ sources:
     rigour: 3
 ---
 
-# Among health professionals, a high-fidelity active simulator configuration supported improved performance during hands-on training
+# Health professionals on a high-fidelity simulator with real-time feedback came closest to ventilation targets in practice, but not in the final test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q3`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The health professionals' high-fidelity active group achieved the target pressure in most trials, improved pressure consistency, and more closely approached the target ventilation rate compared with the other groups during practical training. [→ Mocellin D 2026](#mocellin-d-2026)
+`q3 i?` The health professionals' high-fidelity active group achieved the target pressure in most trials, improved pressure consistency, and more closely approached the target ventilation rate compared with the other groups during practical training, but at the final test, given without the real-time feedback, its ventilation rate moved away from the target. [→ Mocellin D 2026](#mocellin-d-2026)
 `q3 i?` The health professionals' high-fidelity passive group showed a progressive upward pressure trend, with significantly higher pressures in trials 4 through 6 compared with trial 1, and did not reach the target in any trial. [→ Mocellin D 2026 (2)](#mocellin-d-2026-2)
 
 ## Evidence
@@ -47,7 +47,7 @@ Mocellin D, Maglio S, Nanyaro M-W, Belardi P, Borellini M, Shayo EH, Ferrari A, 
 
 `q3 · i?` · `causal · r2`
 
-Authors' summary of the linear mixed-effects model results across 6 hands-on trials for health professionals randomized to the high-fidelity active configuration, from the Discussion. The Results section reports the group "failed to reach the target only in trial 2" for mean pressure and showed improved pressure consistency in trials 4 and 6.
+Authors' summary of the linear mixed-effects model results across 6 hands-on trials for health professionals randomized to the high-fidelity active configuration, from the Discussion. The Results section reports the group "failed to reach the target only in trial 2" for mean pressure and showed improved pressure consistency in trials 4 and 6. No group reached the target rate of 40 breaths/min during training. At the final test the active group averaged 48.8 breaths/min, and the authors say its training gains were not fully transferred.
 
 > "Among health professionals, the best performance during practical training was observed in the high-fidelity active group, which achieved the target pressure in most trials, improved pressure consistency, and more closely approached the target ventilation rate compared with the other groups."
 
@@ -65,7 +65,7 @@ Linear mixed-effects model of mean pressure across 6 trials among health profess
 
 
 ## Related Claims
-- [Among students, a medium-fidelity passive simulator configuration was associated with improved ventilation frequency and pressure during hands-on training](medium-fidelity-best-for-novice-students.md) — related
+- [Students on a medium-fidelity simulator improved their ventilation rate and held target pressure in practice, but the three set-ups did not differ at the final test](medium-fidelity-best-for-novice-students.md) — related
 - [A significant difference in mean ventilation rate across configurations was observed among health professionals at the final assessment, with the high-fidelity passive group closest to the reference rate](professionals-final-bpm-difference.md) — related
 - [TAM analysis found perceived usefulness predicted behavioral intention and fidelity was associated with behavioral intention only among health professionals](tam-fidelity-motivates-experienced-clinicians.md) — related
 - [Simulation-based neonatal ventilation training improved theoretical knowledge in both medical students and health professionals in Tanzania](simulation-training-improves-neonatal-ventilation-knowledge.md) — related

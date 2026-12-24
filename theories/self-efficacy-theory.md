@@ -185,7 +185,7 @@ High self-efficacy for a task produces three effects, each with an upside and a 
 - [Video-assisted PBL enhances academic self-efficacy more than traditional PBL](../claims/video-assisted-pbl-enhances-academic-self-efficacy.md) [+W]
 - [Pre-health students' self-reported confidence in clinical identification and emergency skills rose from pre-test to post-test after clinical simulation in one uncontrolled pre-post study.](../claims/simulation-increases-clinical-confidence.md) [+W]
 - [Perceived confidence in CPR skill retention improved markedly between 3 and 6 months in both groups](../claims/retention-confidence-self-report-trajectory.md) [~W]
-- [SBL produced greater gains in teaching efficacy than OCL (significant group × time interaction)](../claims/sbl-greater-efficacy-gains-than-ocl.md) [+W]
+- [Teachers who chose simulation-based learning reported larger gains in teaching efficacy than teachers who chose online collaborative learning, from a lower starting point](../claims/sbl-greater-efficacy-gains-than-ocl.md) [+W]
 - [CHW trainees rated their confidence in applying MI skills higher after a one-day MI lecture and simulation training than before it (single group, no comparison)](../claims/simulation-mi-training-increases-chw-confidence-applying-mi-skills.md) [+W]
 - [Both OCL and SBL significantly improved teachers' teaching efficacy after the intervention](../claims/ocl-sbl-improve-teaching-efficacy.md) [+W]
 - [Self-efficacy and motivation positively predict self-directed learning, with motivation the strongest predictor](../claims/se-mov-positive-predict-sdl-henan-sem.md) [+W]

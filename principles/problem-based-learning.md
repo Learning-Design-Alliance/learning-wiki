@@ -173,7 +173,7 @@ At the curriculum level, the expectation of a small and variable average should 
 - [PBL effect sizes on science achievement do not differ significantly between studies conducted in Turkey and abroad](../claims/pbl-effect-similar-national-vs-international.md) [~W]
 - [Secondary students taught with PBL score higher in science achievement than conventionally taught students (pooled ES = .871, from quasi-experiments)](../claims/pbl-large-positive-effect-secondary-science-achievement.md) [-W]
 - [Students taught with PBL plus virtual simulation scored higher in clinical biochemistry theory and practical skills than a non-randomised group taught by lectures and traditional labs](../claims/pbl-virtual-simulation-improves-theory-and-skills.md) [+W]
-- [Problem-based learning in orthodontic postgraduate education enhances student engagement and understanding](../claims/problem-based-learning-enhances-orthodontic-engagement.md) [+W]
+- [In one study of 18 postgraduate dental students, students reported greater engagement and understanding with problem-based learning in orthodontic training](../claims/problem-based-learning-enhances-orthodontic-engagement.md) [+W]
 - [3D + PBL improves communication ability in orthopedic education](../claims/3d-pbl-improves-communication-ability-orthopedics.md) [+W]
 - [3D + PBL improves passing rate of exams in orthopedic education](../claims/3d-pbl-improves-exam-passing-rate.md) [~W]
 - [A scoping review reports that PBL and active learning support self-directed learning while lectures and tests do not, though evidence is inconsistent](../claims/pbl-promotes-sdl-lectures-deter.md) [~W]

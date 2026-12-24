@@ -60,7 +60,7 @@ The articles do not agree on how well the hypothesis is supported. Ellis (eric-e
 - [Oral and written output-based instruction do not differ significantly in effect on vocabulary learning of reflective EFL learners](../claims/no-oral-written-difference-reflective-vocabulary.md) [~W]
 - [The authors attribute the dictogloss advantage to depth of processing, discovery learning, pushed output, noticing, awareness raising, negotiation, and collaboration](../claims/dictogloss-advantage-processing-noticing-negotiation-account.md) [+W]
 - [Within the output-producing group, high-feedback receivers significantly outperformed both low-feedback receivers and the input-only control group](../claims/high-feedback-receivers-outperform-low-feedback-and-control.md) [+W]
-- [Negative feedback combined with opportunities to modify output improved Thai learners' English question development](../claims/feedback-plus-modified-output-question-development.md) [+W]
+- [A review reports that Thai learners of English got better at forming questions when they could modify their output after negative feedback](../claims/feedback-plus-modified-output-question-development.md) [+W]
 - [A writing task generated more discussion about linguistic forms than orally-oriented tasks](../claims/writing-task-increases-form-focused-discussion.md) [+W]
 - [Practicing French vocabulary by writing or typing leads to higher spelling scores than practicing by multiple choice](../claims/writing-typing-beat-multiple-choice-spelling.md) [+W]
 

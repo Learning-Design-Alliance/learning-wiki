@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students are more attentive to the teacher's model track when they hear their own recording first"
-description: "Students are more attentive to the teacher's model track when they hear their own recording first"
+title: "The developer of a language-lab video tool reports that students attended more to the teacher's model when they heard their own recording first"
+description: "The developer of a language-lab video tool reports that students attended more to the teacher's model when they heard their own recording first"
 id: student-recording-first-increases-attention-to-model
 status: review
 generated:
@@ -15,13 +15,13 @@ sources:
     resource: "https://eric.ed.gov/?id=ED444508"
     title: "Toma, Tony. (2000). Real-Time Courseware Design: The LAVAC Video Sequencer. https://eric.ed.gov/?id=ED444508"
     author: Toma, Tony
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Students are more attentive to the teacher's model track when they hear their own recording first
+# The developer of a language-lab video tool reports that students attended more to the teacher's model when they heard their own recording first
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` In the video sequencer's sequential listening mode, playing the student's recording before the teacher's master track made students much more attentive to the teacher's production than the opposite order. [→ Toma 2000](#toma-2000)
+`q1 i?` In the video sequencer's sequential listening mode, the developer reports that students were much more attentive to the teacher's production when their own recording was played before the teacher's master track than in the opposite order. [→ Toma 2000](#toma-2000)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Toma, Tony. (2000). Real-Time Courseware Design: The LAVAC Video Sequencer. https://eric.ed.gov/?id=ED444508
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Classroom tests with the LAVAC video sequencer's sequential listening mode, reported in the Results section. The author reversed the classical language-lab order, starting the listening phase with the student's recording, and found students "much more attentive to the teacher's production" afterwards. No effect size is printed.
+Unspecified tests with the LAVAC video sequencer's sequential listening mode, mentioned in the Results section without saying how many students took part, how they were assigned or how attention was measured. The author reversed the classical language-lab order, starting the listening phase with the student's recording, and found students "much more attentive to the teacher's production" afterwards. No effect size is printed, and the author says the reason for the result still needs checking.
 
 > "Tests proved that students were much more attentive to the teacher's production (the master track in that instance) after they have heard their production than in the opposite way."
 
@@ -50,6 +50,6 @@ Classroom tests with the LAVAC video sequencer's sequential listening mode, repo
 - [Attention](../learner-variables/attention.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Students pause the video after a few sequences to consult a segment menu and judge workload by segment count](students-pause-video-to-view-segment-menu.md) — related
+- [Most students using a segmented-video language tool paused after three or four segments to see the segment menu and gauge the work ahead, its developer reports](students-pause-video-to-view-segment-menu.md) — related
 - [Recording and listening to his own read-alouds helped the student read more accurately and comprehend more than following a teacher's read-aloud](self-recorded-reading-playback-improved-accuracy-case.md) — related
 - [Screen-recording video modeling examples were ineffective for training self-regulated learning skills, and redesigning them so the model writes out each step made them more effective](modeling-example-design-affects-training-success.md) — related

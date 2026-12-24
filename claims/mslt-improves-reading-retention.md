@@ -49,4 +49,4 @@ Independent samples t-test of reading retention scores administered a month afte
 - [Multisensory language teaching improves post-test reading achievement in young English learners compared with mainstream coursebook instruction.](mslt-improves-post-test-reading-achievement.md) — a broader claim this one bears on
 - [Retention scores four weeks after treatment significantly favored both experiment groups over control group 2](retention-favors-experiment-groups-over-control2.md) — related
 - [Multimedia glosses improve EFL students' vocabulary retention two weeks after treatment relative to no glosses](multimedia-glosses-improve-efl-vocabulary-retention.md) — related
-- [Preposition accuracy gains from written corrective feedback are retained two weeks after treatment](wcf-gains-retained-delayed-posttest.md) — related
+- [Students given written corrective feedback with an oral grammar tutorial still used prepositions more accurately than a comparison group two weeks later](wcf-gains-retained-delayed-posttest.md) — related

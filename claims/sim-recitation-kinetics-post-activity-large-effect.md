@@ -49,4 +49,4 @@ Quasi-experimental two-group post-test study in second-term general chemistry; A
 - [No significant difference in incoming academic preparation between the treatment groups on the Chemical Concept Inventory (p = 0.606)](cci-baseline-no-group-difference.md) — related
 - [Chemical kinetics learning gains persisted to the final exam but diminished in magnitude, with a 28.4% decrease in experimental-group mean scores](kinetics-concept-retention-diminished-final-exam.md) — related
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
-- [Medical students using a virtual simulation experiment system achieved higher operational skill scores than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
+- [Medical students who used a virtual simulation system before hands-on experiments were rated higher on operational skills than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related

@@ -183,7 +183,7 @@ A learning-phase efficiency gain, immediate performance, near transfer, delayed 
 - [Invested mental effort and perceived task difficulty are significantly positively correlated at all measurement points except MP2.5, with correlations increasing as material complexity rises](../claims/effort-difficulty-positively-correlated-except-mp25.md) [~W]
 - [Delayed ratings of intrinsic cognitive load exceed the average of ratings made during learning only when complexity decreases across the learning material](../claims/delayed-icl-exceeds-average-only-decreasing-complexity.md) [~W]
 - [Self-rated prior knowledge correlates negatively with delayed ICL and ECL ratings and positively with delayed GCL ratings, consistent with meta-analytic findings](../claims/prior-knowledge-correlates-with-load-types.md) [~W]
-- [Coherence principle: people learn better when extraneous material is excluded rather than included (d = 0.86 across 19 tests)](../claims/coherence-principle-extraneous-material-effect.md) [~W]
+- [Coherence principle: people learn better when extraneous material is excluded rather than included (effect size 0.86 across 19 tests)](../claims/coherence-principle-extraneous-material-effect.md) [~W]
 - [Presenting primary knowledge first and then secondary knowledge was more efficient in both performance and motivation](../claims/primary-first-sequencing-benefits.md) [+W]
 - [Students invest more mental effort in paper-based questions than in equivalent computer-based questions](../claims/greater-mental-effort-paper-questions.md) [~W]
 - [Perceived task difficulty relates to cognitive strategy use with both a linear and a negative quadratic (inverted U) component, and the quadratic relationship is fully mediated by cognitive load](../claims/task-difficulty-inverted-u-cognitive-strategies.md) [~W]
@@ -196,7 +196,7 @@ A learning-phase efficiency gain, immediate performance, near transfer, delayed 
 - [Students used GPT dialogue to manage perceived conceptual complexity, with simplification the most evident cognitive load management strategy, though cognitive load was not measured directly](../claims/gpt-cognitive-load-management-strategies.md) [+W]
 - [Cognitive load theory explains how clinical reasoning learning manages working memory capacity](../claims/cognitive-load-theory-clinical-reasoning-working-memory.md) [+W]
 - [Authors attribute the integrated component's limited efficacy to cognitive load from transcribing between notations for at-risk learners](../claims/cognitive-load-transcribing-limits-integrated-benefit.md) [~W]
-- [High‐skill recognition is better for knot tying, whereas low‐skill recognition is better for the more demanding tasks (CS and IS)](../claims/task-dependent-skill-recognition-asymmetry.md) [~W]
+- [A deep-learning model reading hand motion recognised high-skill trainees better in knot tying and low-skill trainees better in the more demanding suturing tasks](../claims/task-dependent-skill-recognition-asymmetry.md) [~W]
 
 ## Related Principles
 - [Segmenting Principle](segmenting.md)

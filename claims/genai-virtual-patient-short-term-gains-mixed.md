@@ -86,7 +86,7 @@ The review reports countervailing findings in the same category, including that 
 - [CLT-aligned e-learning modules improved cognitive load profiles and OSCE performance in simulation-based medical training (review-attributed to Gutierrez et al., 2023)](clt-aligned-e-learning-modules-improve-osce-performance.md) — related
 - [In an evaluative study, medical learners interpreted MedEasy as a connected consultation environment and used its components together to judge case coherence](learners-interpret-medeasy-connected-environment.md) — related
 - [Patient simulation is the most prevalent role in higher education, concentrated in medical training contexts](higher-education-patient-simulator-role.md) — related
-- [Some VSP history-taking behaviors correlated with clinical reasoning metrics](vsp-behaviors-correlate-clinical-reasoning.md) — related
+- [Some history-taking behaviours with a virtual standardised patient correlated weakly with clinical reasoning measures](vsp-behaviors-correlate-clinical-reasoning.md) — related
 - [Learner self-reported improvement after AI-generated virtual patient training is sometimes discordant with observed or cohort-comparison performance](ai-virtual-patient-self-report-performance-discordance.md) — related
 - [AI-generated virtual patients in HPE are used mainly for teaching and learning communication skills, diagnostic reasoning and management reasoning, with assessment a minority use case](ai-virtual-patients-hpe-use-case-range.md) — related
 - [Clearest LLM-teaching signals appear in settings with clearly defined tasks, immediate feedback, and repeated practice, such as simulated patients and structured feedback](llm-teaching-benefits-task-defined-feedback-settings.md) — related
@@ -112,7 +112,7 @@ The review reports countervailing findings in the same category, including that 
 - [Multiple-choice question scores may not fully represent medical students' overall performance](mcq-scores-limited-assessment-scope.md) — related
 - [OSCE use in orthodontic education improves diagnostic accuracy, procedural proficiency, and communication skills through simulated patient interactions](osce-improves-orthodontic-clinical-competence.md) — related
 - [Structured clinical assessments such as Mini-CEX and OSCE improve diagnostic accuracy, patient communication, and procedural skills in orthodontic postgraduate education](structured-assessments-mini-cex-osce-improve-orthodontic-competencies.md) — related
-- [Virtual patient simulators show construct validity for assessing psychopharmacology proficiency](virtual-patient-simulator-construct-validity-psychopharmacology.md) — related
+- [Scores on one virtual patient simulator correlated, at class level, with residents' exam scores in somatic therapies, which suggests construct validity for assessing psychopharmacology proficiency](virtual-patient-simulator-construct-validity-psychopharmacology.md) — related
 - [ChatGPT-4 outscored two human candidates in an MRCOG Part 3 virtual OSCE, as the review reports citing Li et al.](chatgpt-4-outscored-humans-virtual-osce.md) — related
 - [Faculty and standardized patient evaluations of student professionalism differed significantly in relationship-building and information-sharing domains](faculty-sp-professionalism-score-discrepancies.md) — related
 - [Scenario simulation combined with case teaching improved doctor-patient communication skills more than traditional lecture-based training](scenario-simulation-improves-doctor-patient-communication.md) — related

@@ -56,6 +56,6 @@ Feature-difference analysis across the 59 studies, examining the 14 course featu
 
 
 ## Related Claims
-- [Game-based learning improved pharmacy students' literature searching course scores in one reported study](game-based-learning-improves-literature-searching-scores-pharmacy.md) — related
+- [In one drug information course that used game-based learning, pharmacy students' average literature searching scores rose from 79.9% to 90.6% between 2021 and 2023](game-based-learning-improves-literature-searching-scores-pharmacy.md) — related
 - [Active learning conditions more often include quizzes, homework, and learning/exam preparation than lecture conditions](active-learning-conditions-more-other-pedagogical-features.md) — a narrower finding that bears on this claim
 - [Time-on-task is frequently unequal across compared conditions, with active learning conditions typically requiring more home time](time-on-task-unequal-in-active-learning-comparisons.md) — a narrower finding that bears on this claim

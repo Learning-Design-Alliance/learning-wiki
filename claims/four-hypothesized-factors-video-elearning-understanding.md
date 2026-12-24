@@ -46,7 +46,7 @@ Authors' interpretation offered without direct tests of the individual factors; 
 
 ## Related Claims
 - [Students rate the smartphone video learning materials positively, but about half report videos freezing](student-questionnaire-video-freezing-issue.md) — related
-- [Smartphone-based reflection app lowered practical barriers to structural reflection and decreased the mental burden of self-regulated learning for nursing students on clinical placement](reflection-app-lowers-barriers-structural-reflection-nursing-placement.md) — related
+- [Nursing students on clinical placement said a smartphone reflection app made regular reflection easier and lowered their mental workload](reflection-app-lowers-barriers-structural-reflection-nursing-placement.md) — related
 - [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related
 - [Smartphone e-learning video materials produce significantly larger pre-to-post examination score gains than no learning material in dental hygiene students](smartphone-elearning-dental-treatment-videos-outperform-no-material.md) — related

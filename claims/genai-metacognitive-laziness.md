@@ -67,7 +67,7 @@ The report attributes to cited research (Fan et al., 2024; Gerlich, 2025; Kosmyn
 - [Low-prior-knowledge students struggle to deploy key self-regulatory processes during learning](low-prior-knowledge-students-struggle-self-regulation.md) — related
 - [In the performance phase, AI tools helped learners organize tasks and supported metacognitive monitoring, but sometimes inaccurately reflected tasks and lacked in-depth responses](ai-performance-phase-benefits-and-drawbacks.md) — related
 - [Students in virtual, technology-enhanced environments generally do not deploy effective metacognitive strategies unless guided by appropriate scaffolding](vle-learners-need-metacognitive-scaffolding.md) — related
-- [User-friendly XR systems are accessible to trainees with various levels of expertise (effort expectancy)](xr-effort-expectancy-user-friendly-systems.md) — related
+- [Reviews of XR surgical training describe VR and AR interfaces as intuitive for users with different levels of technical expertise](xr-effort-expectancy-user-friendly-systems.md) — related
 - [Deployed LLM-based systems risk overreliance because users may anthropomorphize conversational agents](anthropomorphization-overreliance-deployed-llms.md) — related
 - [Previously identified metacognitive difficulties persist among novices using GenAI tools and can be compounded by them](genai-compounds-existing-metacognitive-difficulties.md) — related
 - [Struggling students expressed cognitive dissonance, overestimated their performance, and finished with an illusion of competence](genai-illusion-of-competence.md) — related

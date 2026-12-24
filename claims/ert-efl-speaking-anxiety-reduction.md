@@ -50,5 +50,5 @@ Follow-up student-level ANCOVA in the same quasi-experiment, controlling for pre
 - [Emotion regulation training was associated with higher oral performance after baseline adjustment in Chinese undergraduate EFL learners](ert-efl-oral-performance-improvement.md) — related
 - [Speaking anxiety scores decreased significantly from pretest to posttest after self-regulated strategy instruction, in one group of Egyptian EFL university students with no comparison group](srl-strategy-instruction-reduced-speaking-anxiety.md) — related
 - [Speaking proficiency and speaking anxiety were significantly negatively correlated at posttest](speaking-proficiency-anxiety-negative-correlation.md) — related
-- [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](flca-linked-with-oral-performance-japanese-efl.md) — related
+- [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](flca-linked-with-oral-performance-japanese-efl.md) — related
 - [Training in Wolters' motivational regulation strategies significantly reduces posttest test anxiety among undergraduate students after adjustment for pretest scores](motivational-regulation-training-reduces-test-anxiety.md) — related

@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1038/s41539-025-00364-9"
     title: "Brod, G., Holstein, E., Weindorf, L., Colantonio, J., Bonawitz, E. & Theobald, M. (2025). Do it yourself: discerning the effects of self-directed activity on conceptual learning. npj Science of Learning. https://doi.org/10.1038/s41539-025-00364-9"
     author: "Brod, G., Holstein, E., Weindorf, L., Colantonio, J., Bonawitz, E. & Theobald, M."
-    q: 3
+    q: 4
     i: 2
     kind: causal
     rigour: 3
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1038/s41539-025-00364-9"
     title: "Brod, G., Holstein, E., Weindorf, L., Colantonio, J., Bonawitz, E. & Theobald, M. (2025). Do it yourself: discerning the effects of self-directed activity on conceptual learning. npj Science of Learning. https://doi.org/10.1038/s41539-025-00364-9"
     author: "Brod, G., Holstein, E., Weindorf, L., Colantonio, J., Bonawitz, E. & Theobald, M."
-    q: 3
+    q: 4
     i: 1
     kind: causal
     rigour: 3
@@ -36,8 +36,8 @@ sources:
 > **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Children aged 5-7 who generated their own predictions before seeing outcomes performed significantly better on a posttest of water displacement concepts than children who observed predictions matched to their own prior beliefs (d = 0.45). [→ Brod 2025](#brod-2025)
-`q3 i1` The DIY advantage extends to transfer performance (d = 0.36), indicating deeper conceptual internalization rather than mere memory for trained items. [→ Brod 2025 (2)](#brod-2025-2)
+`q4 i2` Children aged 5-7 who generated their own predictions before seeing outcomes performed significantly better on a posttest of water displacement concepts than children who observed predictions matched to their own prior beliefs (d = 0.45). [→ Brod 2025](#brod-2025)
+`q4 i1` The DIY advantage extends to transfer performance (d = 0.36), indicating deeper conceptual internalization rather than mere memory for trained items. [→ Brod 2025 (2)](#brod-2025-2)
 
 ## Evidence
 
@@ -45,9 +45,9 @@ sources:
 
 Brod, G., Holstein, E., Weindorf, L., Colantonio, J., Bonawitz, E. & Theobald, M. (2025). Do it yourself: discerning the effects of self-directed activity on conceptual learning. npj Science of Learning. https://doi.org/10.1038/s41539-025-00364-9
 
-`q3 · i2` · `causal · r3`
+`q4 · i2` · `causal · r3`
 
-Preregistered experiment (N = 95, ages 5–7) comparing children who generated predictions themselves (active) to children who observed predictions of a Bayesian-matched fictitious peer (yoked). "children in the active condition performed signiﬁcantly better than children in the yoked con- dition" on the posttest (d = 0.45).
+Preregistered experiment (N = 95, ages 5–7) comparing children who generated predictions themselves (active) to children who observed predictions of a Bayesian-matched fictitious peer (yoked). "children in the active condition performed signiﬁcantly better than children in the yoked con- dition" on the posttest (d = 0.45, one-tailed test), where both groups were close to ceiling. The change from pretest to posttest did not differ significantly between conditions.
 
 > "children in the active condition performed signiﬁcantly better than children in the yoked con- dition ( t(93) = 2.21, one-tailed p = 0.015, d = 0.45; active: M = 0.91, SD = 0.18; yoked: M = 0.81, SD = 0.24)"
 
@@ -55,9 +55,9 @@ Preregistered experiment (N = 95, ages 5–7) comparing children who generated p
 
 Brod, G., Holstein, E., Weindorf, L., Colantonio, J., Bonawitz, E. & Theobald, M. (2025). Do it yourself: discerning the effects of self-directed activity on conceptual learning. npj Science of Learning. https://doi.org/10.1038/s41539-025-00364-9
 
-`q3 · i1` · `causal · r3`
+`q4 · i1` · `causal · r3`
 
-In the transfer test, where "performance in both groups was well below ceiling," the active condition showed significantly better overall performance than the yoked condition (d = 0.36; active M = 0.75 vs. yoked M = 0.67), indicating children in the active condition "internalized the correct concept more deeply."
+In the transfer test, where "performance in both groups was well below ceiling," the active condition showed significantly better overall performance than the yoked condition (d = 0.36; active M = 0.75 vs. yoked M = 0.67), indicating children in the active condition "internalized the correct concept more deeply." Tested separately, only the receptive transfer task showed a significant difference (d = 0.40); the productive and explicit concept tasks did not.
 
 > "children in the active condition exhibited signiﬁcantly better overall p e r f o r m a n c et h a nc h i l d r e ni nt h ey o k e dc o n d i t i o n(t(93) = 1.77, one-tailed p =0 . 0 4 0 ,d = 0.36; active:M = 0.75, SD =0 . 2 0"
 

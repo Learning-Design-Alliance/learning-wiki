@@ -48,4 +48,4 @@ This is the article's concluding assertion, offered without any reported study, 
 - [Dewey argues the scientific attitude is achieved by pupils taking a hand in the making of knowledge through inquiry](dewey-making-knowledge-through-inquiry.md) — a broader claim this one bears on
 - [The article argues that continued simple, single-object experiments tend to make pupils unguarded and hasty in their conclusions, and that premise-testing experiments should correct this.](simple-experiments-hasty-judgments.md) — related
 - [Enrollment in the specialized 'physicists' class increased across generations, which the authors attribute to attractive curricula and enriched activities](physicists-class-enrollment-growing.md) — related
-- [Teaching mathematics in English using CLIL improved pupils' motivation and reduced fear of the subject.](clil-maths-motivation-fear-reduction.md) — related
+- [Authors of a CLIL mathematics project say pupils became more motivated and less afraid of mathematics and English, but report no measure of either change](clil-maths-motivation-fear-reduction.md) — related

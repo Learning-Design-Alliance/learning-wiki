@@ -24,7 +24,7 @@ sources:
     title: "Nesbit, J. C., & Adesope, O. O. (2006). Learning with concept and knowledge maps: A meta-analysis. *Review of Educational Research, 76*(3), 413–448. [doi:10.3102/00346543076003413](https://doi.org/10.3102/00346543076003413)"
     author: "Nesbit, J. C., & Adesope, O. O."
     q: 4
-    i: "?"
+    i: 2
     n: 55 studies (67 effect sizes, 5,818 participants)
     kind: quant-synthesis
     rigour: "?"
@@ -52,7 +52,7 @@ Learners who construct node-and-link diagrams of relationships among concepts sh
 
 `q4 i2` Across 142 effect sizes, learning with concept maps beat comparison conditions by a moderate margin (g = 0.58), and constructing maps (g = 0.72) helped more than studying supplied ones (g = 0.43), in both STEM and non-STEM domains. [→ Schroeder et al. 2018](#schroeder-et-al-2018)
 
-`q4 i?` An earlier meta-analysis of 55 experimental and quasi-experimental studies (Grade 4 to postsecondary) found concept-map use associated with better knowledge retention, with effects ranging from small to large depending on how maps were used and what they were compared against. [→ Nesbit & Adesope 2006](#nesbit-adesope-2006)
+`q4 i2` An earlier meta-analysis of 55 experimental and quasi-experimental studies (Grade 4 to postsecondary) found a moderate overall advantage for concept maps (g = 0.60). Constructing maps had a large advantage over lectures or discussions (g = 0.74, k = 10) but only a small one over constructing text or outlines (g = 0.19, k = 7). [→ Nesbit & Adesope 2006](#nesbit-adesope-2006)
 
 `q3 i3` When learning time is matched, building a concept map while viewing the text produced much less learning than retrieval practice (d = 1.50 in Experiment 1), and was not significantly better than rereading; this sharply qualifies the claim against generative alternatives. [→ Karpicke & Blunt 2011](#karpicke-blunt-2011)
 
@@ -70,9 +70,9 @@ A random-effects meta-analysis of 142 independent effect sizes from studies in w
 
 Nesbit, J. C., & Adesope, O. O. (2006). Learning with concept and knowledge maps: A meta-analysis. *Review of Educational Research, 76*(3), 413–448. [doi:10.3102/00346543076003413](https://doi.org/10.3102/00346543076003413)
 
-`q4 · meta-analysis of experimental and quasi-experimental studies` · `i? · no pooled effect size in the abstract read` · `n=55 studies (67 effect sizes, 5,818 participants)` · `quant-synthesis · r?`
+`q4 · meta-analysis of experimental and quasi-experimental studies` · `i2 · medium effect, g=0.60 overall` · `n=55 studies (67 effect sizes, 5,818 participants)` · `quant-synthesis · r?`
 
-A meta-analysis of experimental and quasi-experimental studies in which students learned by constructing, modifying or viewing node-link diagrams. The pool was 67 standardized mean differences from 55 studies with 5,818 participants, from Grade 4 to postsecondary, in domains such as science, psychology, statistics and nursing. Using concept maps was associated with better knowledge retention across conditions and settings. Mean effects ranged from small to large depending on how maps were used and on the comparison treatment, and most subsets were significantly heterogeneous. Read from the abstract only, so no pooled effect size is recorded here.
+A meta-analysis of experimental and quasi-experimental studies in which students learned by constructing, modifying or viewing node-link diagrams. The pool was 67 standardized mean differences from 55 studies with 5,818 participants, from Grade 4 to postsecondary, in domains such as science, psychology, statistics and nursing. The overall weighted mean effect was g = 0.604 (k = 67). It was 0.819 for constructing maps (k = 27) and 0.373 for studying supplied maps (k = 40). Among studies of constructed maps, the effect was 0.742 against lectures or discussions (k = 10) and 0.194 against constructing text or outlines (k = 7), so the authors attribute much of the benefit to greater engagement than in reading or listening. Most subsets were significantly heterogeneous.
 
 ### Karpicke & Blunt 2011
 

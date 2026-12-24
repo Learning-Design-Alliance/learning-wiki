@@ -39,7 +39,7 @@ Self-paced learning is the element in which learners control the rate or sequenc
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](../claims/learner-paced-beats-system-paced-complex-material.md) [+W]
 - [E-learning platforms allow self-paced navigation, enabling focus on areas of difficulty](../claims/e-learning-self-paced-navigation.md) [+W]
 - [Reported benefits of asynchronous e-learning include cost-effectiveness, self-paced learning, flexibility, and immediate feedback](../claims/asynchronous-elearning-benefits-nurses.md) [+W]
-- [E-learning fosters learner autonomy and self-directed learning by enabling students to control pace, time, and content](../claims/elearning-fosters-learner-autonomy-self-direction.md) [+W]
+- [Thai business-English students interviewed after a blended course said its e-learning let them control the time and pace of study and take responsibility for their own learning](../claims/elearning-fosters-learner-autonomy-self-direction.md) [+W]
 
 ## Related Elements
 - [Digital Learning](digital-learning.md)

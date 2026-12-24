@@ -194,7 +194,7 @@ A year-long study of 35 fourth-graders across two classrooms implementing Qualit
 - [Prior research indicates argumentative scripts improve argumentation skill development but not participation and interactivity](argumentative-scripts-improve-skills-not-participation.md) — related
 - [Formative reflection led to dropping the group reciprocal-teaching stage from the EDI structure](edi-group-reciprocal-teaching-dropped.md) — related
 - [In ABSI-taught lessons, student turn-taking frequency is high (71%) while in conventionally taught lessons it is low (14%), with the teacher dominant in the control group](absi-raises-student-dialogue-share.md) — a narrower finding that bears on this claim
-- [The authors conclude ABSI is one of the practices aiming to increase students' success and motivate participation in in-class dialogues](absi-conclusion-success-practice.md) — related
+- [In classes taught with argument-based inquiry students took 71% of the talk turns, against 14% in the class taught as usual, though post-test achievement did not differ](absi-conclusion-success-practice.md) — related
 - [The authors attribute the null effect to off-topic group talk and inadequate participation, citing discussion-practice conditions](null-effect-attributed-off-topic-talk-participation.md) — related
 - [The article concludes Relevance Theory-based reading teaching has advantages over traditional teaching but leaves evaluation questions open](relevance-theory-reading-conclusion-advantages.md) — related
 - [Students reported that analysing authentic TED talks was motivating and that self/peer evaluation of their video-recorded speaking tasks helped them overcome anxiety and track their progress](task-cycle-activities-reported-benefits.md) — related

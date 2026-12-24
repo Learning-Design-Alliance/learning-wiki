@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` Within both active-learning sections, students exhibited statistically significant IMCA learning gains with large effect sizes (Cohen's d = 0.43 and 0.85), while the between-section difference in normalized gains was not statistically significant (p = 0.077). [→ Cleveland Lacy M. 2017](#cleveland-lacy-m-2017)
+`q2 i2` Within both active-learning sections, students exhibited statistically significant IMCA learning gains (Cohen's d = 0.43 in the graphic-organizer section and 0.85 in the clicker-case section), while the between-section difference in normalized gains was not statistically significant (p = 0.077). [→ Cleveland Lacy M. 2017](#cleveland-lacy-m-2017)
 
 ## Evidence
 
@@ -42,12 +42,12 @@ Quasi-experimental matched comparison of two large-lecture introductory biology 
 > "This analysis revealed no statistically significant difference between the student learning gains observed in Jennifer’s section of the course (M = 16.07%; SEM = 3.73%) and those observed in Matthew’s section of the course (M = 7.11%; SEM = 3.38%) (t(130) = −1.78; p = 0.077)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article states that a Cohen's d above 0.08 is a large effect (three times); this looks like a misprint for 0.8, so its 'large effect size' for d = 0.43 should not be repeated.
 
 ## Related Claims
 - [The two active-learning environments differed on two of seven CLASS-Bio attitude scales, with graphic-organizer/worksheet students showing more expert-like Enjoyment and Real-World Connections shifts](attitude-shifts-differ-two-class-bio-scales.md) — related
 - [COPUS observation documented distinct pedagogical profiles: the case-study instructor used clicker-question discussion heavily while the worksheet instructor used worksheet exercises and board writing](copus-pedagogical-profiles-two-instructors.md) — related
-- [Instructors with different educational backgrounds (science education vs. biology PhDs) effectively implemented active-learning strategies with similar student learning and motivation outcomes](instructors-different-backgrounds-implement-active-learning.md) — related
+- [In two introductory biology sections using active learning, students of an instructor with a science education PhD and of one with a biology PhD both gained in conceptual understanding, with no significant difference in gains or motivation](instructors-different-backgrounds-implement-active-learning.md) — related
 - [No between-section differences in motivation were observed across all five BMQ factors after controlling for conceptual understanding](no-motivation-differences-bmq-active-learning.md) — related
 - [Among group-work subtypes, only the presence of worksheets showed a clear effect on learning gains; clicker questions showed a very weak effect](worksheets-clear-effect-clickers-weak.md) — related
 - [Using clickers alone does not significantly change the percentage of class time spent on instructor lecturing or student listening.](clickers-alone-no-lecture-time-change.md) — related

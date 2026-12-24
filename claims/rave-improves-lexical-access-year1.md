@@ -1,7 +1,7 @@
 ---
 type: claim
-title: RAVE instruction enhances efficiency of lexical access to instructed words
-description: RAVE instruction enhances efficiency of lexical access to instructed words
+title: "Sixth graders taught with RAVE recognised the taught words faster than matched untaught words, while control students did not"
+description: "Sixth graders taught with RAVE recognised the taught words faster than matched untaught words, while control students did not"
 id: rave-improves-lexical-access-year1
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.3102/0002831217744181"
     title: "McKeown, M. G., Crosson, A. C., Moore, D. W., & Beck, I. L. (2018). Word Knowledge and Comprehension Effects of an Academic Vocabulary Intervention for Middle School Students. American Educational Research Journal. https://doi.org/10.3102/0002831217744181"
     author: "McKeown, M. G., Crosson, A. C., Moore, D. W., & Beck, I. L."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# RAVE instruction enhances efficiency of lexical access to instructed words
+# Sixth graders taught with RAVE recognised the taught words faster than matched untaught words, while control students did not
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` RAVE students responded significantly faster to RAVE words than matched words, while controls showed no such difference. [→ McKeown 2018](#mckeown-2018)
+`q2 i?` RAVE students responded significantly faster to RAVE words than matched words, while controls showed no such difference. [→ McKeown 2018](#mckeown-2018)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 McKeown, M. G., Crosson, A. C., Moore, D. W., & Beck, I. L. (2018). Word Knowledge and Comprehension Effects of an Academic Vocabulary Intervention for Middle School Students. American Educational Research Journal. https://doi.org/10.3102/0002831217744181
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
 Computer-based lexical decision task with sixth graders comparing RAVE words to frequency- and complexity-matched words. The group-by-word-type interaction was significant, F(1, 97) = 7.35, p = .008, and the RAVE group was faster than controls on RAVE words, t(97) = 2.75, p = .04.
 
@@ -50,5 +50,5 @@ Computer-based lexical decision task with sixth graders comparing RAVE words to 
 ## Related Claims
 - [Words encountered in diverse contexts are identified faster, with a mean 26-ms advantage](diverse-contexts-speed-word-identification.md) — related
 - [Reading times for unknown words decrease significantly after three to four encounters, and by eight encounters unknown words are read like known words](reading-times-drop-three-four-encounters.md) — related
-- [RAVE instruction enhances middle school students' knowledge of academic words on a researcher-designed measure](rave-improves-word-knowledge-year1.md) — related
+- [Sixth graders taught with RAVE scored higher than control students on a researcher-designed test of the taught academic words](rave-improves-word-knowledge-year1.md) — related
 - [Children's lexical decision accuracy improved significantly for words learned in their own classroom but not for words assigned to other classrooms, with no difference in the learning effect across the three classes](learning-sprint-behavioral-accuracy-gain.md) — related

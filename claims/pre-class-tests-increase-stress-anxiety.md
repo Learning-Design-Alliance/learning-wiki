@@ -50,6 +50,6 @@ Direct survey item in the 144-student pilot; two students did not respond. The a
 
 ## Related Claims
 - [63.9% of students reported increased confidence in neuroanatomy over time despite low baseline confidence](pre-class-tests-confidence-growth-over-time.md) — related
-- [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](flca-linked-with-oral-performance-japanese-efl.md) — related
+- [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](flca-linked-with-oral-performance-japanese-efl.md) — related
 - [Youth focus groups surfaced four key digital well-being challenge themes: addiction and compulsive use, impact on thinking, effects on social skills, and effects on mental health](youth-focus-groups-four-digital-wellbeing-challenge-themes.md) — related
 - [Pre-class tests motivated 80.5% of neuroanatomy students to prepare more thoroughly for class](pre-class-tests-motivate-neuroanatomy-preparation.md) — related

@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s11251-009-9102-0"
     title: "Slava Kalyuga, Alexander Renkl. (2010). Expertise reversal effect and its instructional implications: introduction to the special issue. Instructional Science. https://doi.org/10.1007/s11251-009-9102-0"
     author: Slava Kalyuga, Alexander Renkl
-    q: 3
+    q: 2
     i: "?"
     kind: review
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2010 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In two longitudinal field studies of journal writing (Nückles et al., summarized in this special-issue introduction), prompted students in Experiment 1 applied more strategies and learned more than an unprompted control in the first half of the term but performed worse and were less motivated by its end; in Experiment 2, prompts faded adaptively sustained strategy use and gave substantially better end-of-term learning than permanently presented prompts. [→ Slava Kalyuga 2010](#slava-kalyuga-2010)
+`q2 i?` In two longitudinal field studies of journal writing (Nückles et al., summarized in this special-issue introduction), prompted students in Experiment 1 applied more strategies and learned more than an unprompted control in the first half of the term but performed worse and were less motivated by its end; in Experiment 2, prompts faded adaptively sustained strategy use and gave substantially better end-of-term learning than permanently presented prompts. [→ Slava Kalyuga 2010](#slava-kalyuga-2010)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Slava Kalyuga, Alexander Renkl. (2010). Expertise reversal effect and its instructional implications: introduction to the special issue. Instructional Science. https://doi.org/10.1007/s11251-009-9102-0
 
-`q3 · i?` · `review · r2`
+`q2 · i?` · `review · r2`
 
 The special-issue introduction's summary of Nückles et al.'s two longitudinal field studies in developmental psychology courses: Experiment 1 compared cognitive-plus-metacognitive prompts with no prompts over a term; Experiment 2 introduced fading of each prompt once the prompted strategy was applied satisfactorily. The fading group applied increasingly more cognitive strategies while the permanent prompts group applied increasingly less.
 

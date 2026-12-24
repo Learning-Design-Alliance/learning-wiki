@@ -126,7 +126,7 @@ This pattern is scoped to a short routine embedded in a larger lesson. It is not
 - [Fine-grained matching by ability level is reported to be optimal except in pairs where both students are at the very low ability level](../claims/fine-matching-optimal-except-very-low-pairs.md) [~W]
 - [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](../claims/tps-roundtable-cooperative-learning-critical-thinking-gains.md) [+W]
 - [An individual preparation phase before collaborative concept mapping yields significantly more clarification and positioning statements and less non-task talk in the epistemic dimension](../claims/wip-more-clarification-positioning-epistemic.md) [+W]
-- [Wait time increased student participation in classroom discussion](../claims/wait-time-increases-participation.md) [+W]
+- [In one 4th-grade class, more students raised their hands when teacher candidates allowed wait time than when they did not](../claims/wait-time-increases-participation.md) [+W]
 - [Free-text comments raised fairness concerns about pairing with a weaker partner and technical and organizational issues with the digital format](../claims/whisper-exam-fairness-and-digital-format-criticisms.md) [~W]
 
 ## Related Patterns

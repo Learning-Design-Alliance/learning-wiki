@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Medical students using a virtual simulation experiment system achieved higher operational skill scores than students taught by traditional laboratory methods
-description: Medical students using a virtual simulation experiment system achieved higher operational skill scores than students taught by traditional laboratory methods
+title: "Medical students who used a virtual simulation system before hands-on experiments were rated higher on operational skills than students taught by traditional laboratory methods"
+description: "Medical students who used a virtual simulation system before hands-on experiments were rated higher on operational skills than students taught by traditional laboratory methods"
 id: vse-higher-operational-skill-scores
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Medical students using a virtual simulation experiment system achieved higher operational skill scores than students taught by traditional laboratory methods
+# Medical students who used a virtual simulation system before hands-on experiments were rated higher on operational skills than students taught by traditional laboratory methods
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In a six-week randomized controlled study, the VSE group outperformed the traditional teaching group on instructor-rated operational skills (89.6 ± 5.2 vs. 81.8 ± 6.3, t = 6.343, p < 0.01). [→ Li Kaiyue 2025](#li-kaiyue-2025)
+`q3 i?` In a six-week randomized controlled study, the group that used VSE before hands-on experiments outperformed the traditional teaching group on instructor-rated operational skills (89.6 ± 5.2 vs. 81.8 ± 6.3, t = 6.343, p < 0.01). [→ Li Kaiyue 2025](#li-kaiyue-2025)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Li Kaiyue, Li Qun, Wang Linding, Wang Xiaonan, Ding Xiaojuan, Liu Boyu. (2025). 
 
 `q3 · i?` · `causal · r2`
 
-Randomized controlled experiment with 90 medical students assigned to a VSE experimental group or traditional teaching control group over six weeks; skills were rated by two independent instructors using the Composition Evaluation Scale. The experimental group's score "significantly surpassed the control group's score of 81.8 ± 6.3 (t = 6.343, p < 0.01)".
+Randomized controlled experiment with 90 medical students assigned to VSE followed by hands-on experiments or to traditional laboratory teaching over six weeks; skills were rated by two independent instructors using the Composition Evaluation Scale. The experimental group's score "significantly surpassed the control group's score of 81.8 ± 6.3 (t = 6.343, p < 0.01)". The text calls these average scores, while Table 1 prints them for one dimension, correctness of procedures; the other three dimensions also favoured the VSE group (t = 5.121 to 7.138, all p < 0.01).
 
 > "achieving an average score of 89.6 ± 5.2, which significantly surpassed the control group's score of 81.8 ± 6.3 (t = 6.343, p < 0.01)"
 

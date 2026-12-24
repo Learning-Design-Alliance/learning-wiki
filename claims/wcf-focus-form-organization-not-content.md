@@ -46,5 +46,5 @@ Corpus analysis of the 1500 collected essays coded feedback focus per Lee's cate
 
 ## Related Claims
 - [Students overwhelmingly prefer focused written corrective feedback targeting specific errors at a time](students-prefer-focused-wcf.md) — related
-- [Focused written corrective feedback showed positive effect sizes in all cases, while comprehensive feedback showed negative effects for direct CF and mixed results for indirect CF](focused-feedback-positive-comprehensive-negative.md) — related
+- [In a synthesis of ten small studies, focused written corrective feedback had a positive effect size in every case, while results for comprehensive feedback were mixed and partly miscoded](focused-feedback-positive-comprehensive-negative.md) — related
 - [Nearly all supervisor feedback addresses process-related aspects regardless of outcome or valence](feedback-predominantly-process-focused.md) — related

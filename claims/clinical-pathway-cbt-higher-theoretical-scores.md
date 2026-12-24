@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` After a four-week rotation, residents taught with integrated clinical pathway and case-based teaching achieved significantly higher theoretical examination scores than residents taught traditionally (90.7 ± 1.4 vs. 82.4 ± 0.9). [→ Chen Xiaolin 2026](#chen-xiaolin-2026)
+`q3 i?` After a four-week rotation, residents taught with integrated clinical pathway and case-based teaching achieved significantly higher theoretical examination scores than residents taught traditionally (90.7 ± 1.4 vs. 82.4 ± 0.9, mean ± standard error). [→ Chen Xiaolin 2026](#chen-xiaolin-2026)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Chen Xiaolin, Huang Yan, Cai Yuli, Chen Qiong. (2026). The integration of clinic
 
 `q3 · i?` · `causal · r2`
 
-Randomized trial of 87 residents (43 control, 44 experimental) over a four-week endocrinology rotation; post-training theoretical scores favored the experimental group, "90.7 ± 1.4 vs. 82.4 ± 0.9, p < 0.00". Pre-training scores did not differ (74.8 ± 2.4 vs. 75.0 ± 1.8, p = 0.94).
+Randomized trial of 87 residents (43 control, 44 experimental) over a four-week endocrinology rotation; post-training theoretical scores favored the experimental group, "90.7 ± 1.4 vs. 82.4 ± 0.9, p < 0.00". Pre-training scores did not differ (74.8 ± 2.4 vs. 75.0 ± 1.8, p = 0.94). Figures after ± are standard errors.
 
 > "However, after the training, participants in the experimental group achieved significantly higher scores compared to those in the control group (90.7 ± 1.4 vs. 82.4 ± 0.9, p < 0.00; 27.2 ± 0.4 vs. 24.1 ± 0.3, p < 0.00)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The methods say residents were assigned by a random number table, but the ethics statement says the teaching method was "voluntarily chosen by participating students". Table 2 also prints t = 0.07 for pre-training Mini-CEX means of 14.9 ± 0.5 and 15.9 ± 0.4 (SEM), which does not fit those figures.
 
 ## Related Claims
 - [Integrated clinical pathway and case-based teaching yields higher Mini-CEX clinical skills scores than traditional teaching](clinical-pathway-cbt-higher-mini-cex-scores.md) — related
@@ -50,7 +50,7 @@ Randomized trial of 87 residents (43 control, 44 experimental) over a four-week 
 - [AI-assisted PBL-CBL combined teaching raises medical interns' theoretical examination scores in post-herpetic neuralgia compared with lecture-based teaching](ai-pbl-cbl-improves-theoretical-examination-scores.md) — related
 - [The 10-minute two-station four-domain modified OSCE is more sensitive than the end-of-rotation comprehensive score in detecting key competency differences from pathway-driven training.](modified-osce-more-sensitive-than-comprehensive-score.md) — related
 - [Integrated model improves all seven Mini-CEX domains, largest gain in physical examination](microskills-cptm-minicex-all-domains.md) — related
-- [Integrated teaching raises satisfaction with the teaching approach on learning interest, disease comprehension, and clinical reasoning, but not on research awareness or communication](integrated-teaching-approach-survey-mixed.md) — related
+- [Residents taught with integrated clinical pathways and cases rated the teaching higher for learning interest, disease comprehension and clinical reasoning, but not for research awareness or communication](integrated-teaching-approach-survey-mixed.md) — related
 - [In a randomised trial of 80 first-year postgraduate oncology trainees, a CBL group that also had PowerPoint teaching reported significantly higher examination scores and satisfaction than lecture-based teaching, though confidence intervals crossed the null for examination results](bi-rct-cbl-higher-posttest-scores-satisfaction.md) — related
 - [SKIT raises theoretical exam and OSCE scores versus traditional teaching for cross-department emergency rotators](skit-higher-theory-osce-scores-emergency-rotation.md) — related
 - [Residents trained with DwGJ-integrated CBL scored higher on the post-course theoretical examination than residents receiving conventional CBL](dwgj-cbl-higher-theoretical-exam-scores.md) — related

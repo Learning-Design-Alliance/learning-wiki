@@ -181,7 +181,7 @@ An engaging experience, an immediate skill gain, an explanation, near transfer, 
 - [High school students in a project-based robotics + AI curriculum developed robotics understanding by troubleshooting hardware and operational factors of physical robots](../claims/hardware-troubleshooting-builds-robotics-understanding.md) [+W]
 - [Playful and creative engagement with robots supported students' learning of robotics and AI, including recognizing that robot behavior is driven by sensor data rather than human-like perception](../claims/playful-exploration-supports-robotics-ai-learning.md) [+W]
 - [Included research studies suggest TES with land-based and experiential pedagogies deepens student engagement in post-secondary education](../claims/tes-land-based-experiential-engagement.md) [+W]
-- [Interpersonal feedback improved creativity transfer to novel tasks more than all control conditions](../claims/if-improves-creativity-transfer.md) [+W]
+- [Two-way interpersonal feedback raised flexibility on new divergent-thinking tasks more than one-way feedback, unrelated talk or no feedback, but fluency and uniqueness only more than no feedback](../claims/if-improves-creativity-transfer.md) [+W]
 - [Subjective memory strength is higher for images from experiential than observational learning trials](../claims/memory-strength-higher-experiential.md) [+W]
 - [Step 1 (Work on an activity) of the VAS facilitated participants' reflection on both their knowledge and their teaching experiences](../claims/vas-step1-facilitated-reflection-knowledge-teaching.md) [+W]
 - [In two small uncontrolled studies, learners repeated a deaf-patient simulation after feedback, and better performance was noted on later attempts](../claims/second-go-feedback-iteration-simulation.md) [+W]
@@ -195,7 +195,6 @@ An engaging experience, an immediate skill gain, an explanation, near transfer, 
 - [Experiential learning approaches improve fruit and vegetable consumption or preference (Md = 0.68), within the Zone of Desired Effects](../claims/experiential-learning-fv-consumption-md-0-68.md) [+W]
 - [Students taught with the Experiential Learning Approach scored significantly higher on the Mathematical Creativity Test than students taught with Conventional Teaching Methods](../claims/ela-higher-mathematical-creativity-than-ctm.md) [+W]
 - [A model routing maternal interaction through Experiential Learning Care fits independence outcomes better than direct interaction alone](../claims/elc-path-model-better-fit-than-direct-interaction.md) [+W]
-- [Pharmacy students reported strong engagement and positive reactions to the campaign as an experiential learning activity.](../claims/pharmacy-students-strong-engagement-experiential-campaign.md) [+W]
 - [Nurses in an operational exercise empowerment program had higher disaster response competence than a comparison group after the program and at three months, in a quasi-experimental study](../claims/operational-exercise-program-increased-disaster-competence.md) [+W]
 
 ## Related Principles

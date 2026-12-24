@@ -68,6 +68,6 @@ Problems in the article itself, found on checking this page against it: Table 4 
 - [Training seventh graders to elaborate produced better long-term recall than questions stimulating elaboration, and the training transferred to new passages](trained-elaboration-beats-question-stimulated-elaboration.md) — related
 - [Repeated peer reading did not produce transferable fluency gains on the AIMSweb posttest for most struggling adolescent readers](repeated-reading-no-fluency-transfer-adolescents.md) — related
 - [Isolated (bottom-up) vocabulary training was associated with lower comprehension on the transfer text than on the control text](bottom-up-training-lower-comprehension.md) — related
-- [RAVE instruction did not produce significant gains on a text comprehension recall task in Year 1](rave-no-text-recall-effect-year1.md) — related
+- [Sixth graders taught with RAVE did not recall significantly more than control students from a text containing the taught words](rave-no-text-recall-effect-year1.md) — related
 - [Repeated testing produces better transfer of learning than repeated studying, including far transfer to new knowledge domains](retrieval-practice-enhances-transfer-butler.md) — related
 - [Scaffolding improves recall of learning content but not comprehension or transfer](scaffolding-improves-recall-not-comprehension-transfer.md) — related

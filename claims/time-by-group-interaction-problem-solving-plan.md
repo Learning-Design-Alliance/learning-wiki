@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores
-description: Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores
+title: "In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second"
+description: "In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second"
 id: time-by-group-interaction-problem-solving-plan
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores
+# In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` A one-way repeated measures ANOVA found a significant effect of time of testing (p = .001). [→ Zambo 1994](#zambo-1994)
-`q2 i?` The Time-of-test by Group interaction was significant (p = .006), with group defined by gender and test sequence. [→ Zambo 1994 (2)](#zambo-1994-2)
+`q2 i?` The Time-of-test by Group interaction was significant (p = .006), with group defined by gender and by whether the test with the printed problem-solving plan came first or second. [→ Zambo 1994 (2)](#zambo-1994-2)
 
 ## Evidence
 

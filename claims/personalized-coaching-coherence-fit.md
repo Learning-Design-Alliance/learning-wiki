@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Coaching is more effective when support is personalized to teachers' needs and classroom contexts"
-description: "Coaching is more effective when support is personalized to teachers' needs and classroom contexts"
+title: "Teachers whose coaching was tailored to them more often said their professional development fit their needs than non-coached peers did, and better fit went with higher confidence in using technology with students"
+description: "Teachers whose coaching was tailored to them more often said their professional development fit their needs than non-coached peers did, and better fit went with higher confidence in using technology with students"
 id: personalized-coaching-coherence-fit
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Coaching is more effective when support is personalized to teachers' needs and classroom contexts
+# Teachers whose coaching was tailored to them more often said their professional development fit their needs than non-coached peers did, and better fit went with higher confidence in using technology with students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Coached teachers in core subjects more often reported their PD fit their current teaching needs (56% vs. 36%, Chi-Sq p < .001), and fit correlated with ITU confidence (corr = .3, p < .001). [→ Mahsa Bakhshaei 2020](#mahsa-bakhshaei-2020)
+`q2 i?` Coached teachers in core subjects more often reported their PD fit their current teaching needs (56% vs. 36%, Chi-Sq p < .001), and reported fit correlated with teachers' confidence in impactful technology use (corr = .3, p < .001). The study did not compare personalised with non-personalised coaching. [→ Mahsa Bakhshaei 2020](#mahsa-bakhshaei-2020)
 
 ## Evidence
 
@@ -47,7 +47,7 @@ DLP year 2 survey: coached core-subject teachers reported better PD fit than non
 
 ## Related Claims
 - [Teachers who report coaching as a partnership report more improvement in classroom challenges and higher technology-use confidence; voluntary participation and non-evaluative support correlate with improvement in classroom challenges](coaching-partnership-voluntary-non-evaluative.md) — related
-- [Coaching is more effective when it is job-embedded with frequent face-to-face interaction between coach and teacher](job-embedded-coaching-active-learning.md) — related
+- [Coached teachers rated one-to-one meetings and classroom visits as among their most valuable interactions with a coach, and more often than non-coached peers said they had time to try and evaluate new ideas](job-embedded-coaching-active-learning.md) — related
 - [In one survey, coached teachers more often report sustained, followed-up professional development than non-coached peers, and more than 81% received at least 30 minutes of one-on-one coaching a week](sustained-coaching-contact-hours.md) — related
 - [Teachers described an ideal technology coach as prepared, patient, observant, and using current research-based methods](pr-ideal-coach-characteristics-teacher-voice.md) — related
 - [Intervention students reported significantly higher exam confidence than controls (M=4.3 vs 3.4 on a 5-point scale, d=0.76)](automated-marking-higher-exam-confidence.md) — related

@@ -48,6 +48,6 @@ A correlational analysis of the combined sample of children who played the game 
 ## Related Claims
 - [In Study 1, fraction number line estimation accuracy rose greatly from pretest to posttest after a brief fraction number line game intervention, in one group with no comparison group](fraction-game-large-number-line-gains-study1.md) — related
 - [Initial level and growth were negatively related within phonological awareness and letter-name knowledge, consistent with a compensatory pattern](negative-intercept-slope-within-code-related-skills.md) — possibly the same claim (merge candidate)
-- [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — related
+- [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — related
 - [Children with lower prior certainty beliefs benefited more from the intervention than those with higher prior certainty beliefs](lower-prior-certainty-benefited-more.md) — related
 - [The board-game classroom's advantage over the comparison classroom was larger for children with medium and high initial skill, becoming significant above a pretest score of about 73](board-game-effects-stronger-medium-high-initial-skill.md) — related

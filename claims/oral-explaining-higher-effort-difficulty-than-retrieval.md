@@ -66,4 +66,4 @@ Repeated measures ANOVA on subjective difficulty ratings from the same experimen
 ## Related Claims
 - [Mental effort did not explain the testing effect: retrieval practice effort did not predict delayed test scores](mental-effort-does-not-explain-testing-effect.md) — related
 - [Oral explaining yields more accurate meta-comprehension judgments than written explaining and retrieval practice](oral-explaining-improves-meta-comprehension-accuracy.md) — related
-- [For the low-difficult text, oral explaining, written explaining, and retrieval practice yield comparable learning outcomes](low-difficult-text-no-modality-differences.md) — related
+- [After an easier text, oral explaining, written explaining and retrieval practice showed no significant differences in learning outcomes](low-difficult-text-no-modality-differences.md) — related

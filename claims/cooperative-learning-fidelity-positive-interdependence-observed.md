@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Intervention schools showed significantly higher observed positive interdependence in classrooms than control schools
-description: Intervention schools showed significantly higher observed positive interdependence in classrooms than control schools
+title: "Training teachers in cooperative learning led to more observed positive interdependence in their classrooms than in control schools"
+description: "Training teachers in cooperative learning led to more observed positive interdependence in their classrooms than in control schools"
 id: cooperative-learning-fidelity-positive-interdependence-observed
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Intervention schools showed significantly higher observed positive interdependence in classrooms than control schools
+# Training teachers in cooperative learning led to more observed positive interdependence in their classrooms than in control schools
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Blinded classroom observations found significantly higher levels of positive interdependence in intervention schools (F(1,98) = 10.79, p < .01, R2 = .10). [→ Van Ryzin 2018](#van-ryzin-2018)
+`q3 i?` After three half-day training sessions with check-ins and resources, blinded classroom observations found significantly higher levels of positive interdependence in intervention schools (F(1,98) = 10.79, p < .01, R2 = .10). [→ Van Ryzin 2018](#van-ryzin-2018)
 
 ## Evidence
 

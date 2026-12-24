@@ -45,5 +45,5 @@ Teacher-reported outcome from the month-long evaluation in which Environment 1 (
 
 
 ## Related Claims
-- [Adult ESL students who read a short story could use incidentally acquired words in sentences, while students who learned word meanings in isolation could not](incidental-reading-enables-productive-word-use.md) — related
+- [Adult ESL students who read a short story gained in using its words in sentences, while students who studied dictionary meanings of the words did not gain significantly](incidental-reading-enables-productive-word-use.md) — related
 - [L2 learners pick up vocabulary incidentally from meaning-focused input, with reading the most-studied mode and listening yielding similar proportions of words learned](incidental-vocabulary-learning-through-reading-for-meaning.md) — a broader claim this one bears on

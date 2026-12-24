@@ -38,7 +38,7 @@ Genovesi Elisa, Gaches Akhina, McKenzie Judith, Hanlon Charlotte, Hoekstra Rosa 
 
 `q2 · i?` · `review · r3`
 
-Thematic synthesis of qualitative extracts. Teachers "sensitised typically developing learners to maintain low levels of noise", created "safety zones" for learners with autism, established clear routines, introduced "disability issues" in the curriculum, and gave children with DD leadership roles to foster peers' acceptance and self-esteem.
+Thematic synthesis of qualitative extracts. Teachers "sensitised typically developing learners to maintain low levels of noise", created "safety zones" for learners with autism, established clear routines, introduced "disability issues" in the curriculum, and gave children with DD responsibilities and leadership roles to empower them and foster peers' acceptance.
 
 > "Teachers adopted a whole-class approach when promoting an inclusive environment, by organizing time and space and fostering peer inclusion."
 

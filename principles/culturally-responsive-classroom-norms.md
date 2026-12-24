@@ -148,7 +148,7 @@ Response quality during questioning, accuracy of the teacher's judgement, partic
 - [Teachers give disinvited students less wait time than invited students when they cannot answer questions](../claims/wait-time-invited-disinvited-students.md) [-W]
 - [Chinese teachers emphasize competition among students more than Flemish teachers, while perceived power distance and collaboration are similar across the two groups](../claims/chinese-teachers-emphasize-competition-more.md) [~W]
 - [Sociocultural classroom diversity can produce inequality when school-home discontinuities make children perform below their abilities](../claims/school-home-discontinuities-inequality-superdiverse-classrooms.md) [+W]
-- [Wait time increased student participation in classroom discussion](../claims/wait-time-increases-participation.md) [+W]
+- [In one 4th-grade class, more students raised their hands when teacher candidates allowed wait time than when they did not](../claims/wait-time-increases-participation.md) [+W]
 
 ## Related Principles
 - [Social Interdependence](social-interdependence.md) — cooperative-learning structures directly serve students whose cultural background favors an interdependent self-concept

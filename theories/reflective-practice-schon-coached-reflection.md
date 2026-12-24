@@ -38,8 +38,8 @@ Reflective practice, introduced by Schon in 1987, is a critical process for refi
 
 ### Claims
 
-- [Reflective practice yields deeper understanding of teachers' own teaching style and greater classroom effectiveness](../claims/reflective-practice-deeper-understanding-effectiveness.md) [+W]
-- [Peer reflective groups encourage student teachers to challenge existing theories and model collaborative professional development](../claims/peer-reflective-groups-challenge-student-teacher-views.md) [+W]
+- [An ERIC digest states that reflective practice gives teachers a deeper understanding of their teaching style and makes them more effective, but gives no study results for this](../claims/reflective-practice-deeper-understanding-effectiveness.md) [+W]
+- [In one interview study cited by an ERIC digest, peer reflective groups encouraged student teachers to question theories and their own views of teaching, and modeled collaborative professional development](../claims/peer-reflective-groups-challenge-student-teacher-views.md) [+W]
 
 ## Related Theories
 

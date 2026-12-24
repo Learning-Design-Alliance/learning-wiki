@@ -42,7 +42,6 @@ The strategy is to randomize MCQ item order across test versions to balance acad
 - [No significant main effect of testing phase or question order, and no significant sequencing × phase interaction in repeated-measures ANOVA](../claims/no-sequence-by-phase-interaction-mcq.md) [+W]
 - [Descriptive trends show slightly higher performance under forward sequencing, suggesting possible small or context-dependent sequencing effects](../claims/descriptive-forward-sequencing-trend-undergraduate-mcq.md) [~W]
 - [GPA does not moderate the sequencing–performance relationship, but GPA has a significant main effect on MCQ performance](../claims/gpa-main-effect-no-moderation-mcq-sequencing.md) [~W]
-- [Smaller local LLMs show a minor position bias toward option ordering and partially guessing-like error variation, but accuracy remains relatively stable across permutations and repeated sampling runs](../claims/minor-position-bias-and-partial-guessing-in-small-llms.md) [~W]
 
 ## Related Strategies
 - 

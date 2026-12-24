@@ -45,8 +45,7 @@ Qualitative finding from the Level 2 (Learning) theme of the focus group themati
 
 
 ## Related Claims
-- [Pharmacy students reported applying their learning to personal health behaviours and community outreach beyond the campaign.](pharmacy-students-behavioural-application-and-outreach.md) — related
-- [Pharmacy students reported strong engagement and positive reactions to the campaign as an experiential learning activity.](pharmacy-students-strong-engagement-experiential-campaign.md) — related
+- [Pharmacy students who ran a breast cancer awareness campaign said in focus groups that they applied what they learned to their own health habits and to further outreach](pharmacy-students-behavioural-application-and-outreach.md) — related
 - [Pharmacy students perceived broader community impact and role-identity formation from participating in the campaign.](pharmacy-students-perceived-community-impact-role-identity.md) — related
 - [Reviewed peer-tutoring simulation studies mostly reached only Kirkpatrick Level 2, with no assessment of behavior change or clinical-practice results](kirkpatrick-level2-ceiling-peer-tutoring-sbe.md) — related
 - [Bilingual mathematics classes may support acquisition of mathematical knowledge by building technical terms in two language structures](bilingual-math-classes-two-language-term-building.md) — related

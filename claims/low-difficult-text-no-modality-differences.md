@@ -1,7 +1,7 @@
 ---
 type: claim
-title: For the low-difficult text, oral explaining, written explaining, and retrieval practice yield comparable learning outcomes
-description: For the low-difficult text, oral explaining, written explaining, and retrieval practice yield comparable learning outcomes
+title: "After an easier text, oral explaining, written explaining and retrieval practice showed no significant differences in learning outcomes"
+description: "After an easier text, oral explaining, written explaining and retrieval practice showed no significant differences in learning outcomes"
 id: low-difficult-text-no-modality-differences
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# For the low-difficult text, oral explaining, written explaining, and retrieval practice yield comparable learning outcomes
+# After an easier text, oral explaining, written explaining and retrieval practice showed no significant differences in learning outcomes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` On text-based questions there was no interaction between text difficulty and learning activity, F(2, 111) = 0.58, p = .563, η²p = .003. [→ Jacob 2019](#jacob-2019)
+`q3 i?` On text-based questions there was no significant main effect of learning activity (p = .459, η²p = .007) and no interaction with text difficulty, F(2, 111) = 0.58, p = .563, η²p = .003; on inference-based questions, oral explaining beat written explaining only for the difficult text. [→ Jacob 2019](#jacob-2019)
 
 ## Evidence
 
@@ -48,7 +48,7 @@ ANCOVA on text-based questions from the same mixed-design experiment. The articl
 - [Generating explanations (oral or written) outperforms retrieval practice on inference-based questions for the high-difficult text](explaining-outperforms-retrieval-high-difficult-text.md) — related
 - [Oral explaining yields more accurate meta-comprehension judgments than written explaining and retrieval practice](oral-explaining-improves-meta-comprehension-accuracy.md) — related
 - [Text difficulty moderates the effect of explaining modality: oral explaining outperforms written explaining on inference-based questions only for the high-difficult text](text-difficulty-moderates-explaining-modality-effect.md) — related
-- [The modality effect on inference-based questions is serially mediated by personal references and comprehensiveness of explanations](serial-mediation-social-presence-comprehensiveness.md) — related
+- [For a difficult text, the advantage of oral over written explaining on inference questions was statistically mediated by more personal references and then more concepts in the explanations](serial-mediation-social-presence-comprehensiveness.md) — related
 - [Oral explanations contain more personal references and more concepts than written explanations, but not more elaborations](oral-explanations-more-references-concepts.md) — related
 - [Students report more mental effort and subjective difficulty during oral explaining than during retrieval practice](oral-explaining-higher-effort-difficulty-than-retrieval.md) — related
 - [Enjoyment, but not mental effort, mediated the effect of explaining on text-based comprehension in exploratory analyses](enjoyment-mediation-explaining-effect.md) — related

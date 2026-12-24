@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Automated speech recognition tutoring supports early reading in three areas: word identification, attention to meaning, and motivation"
-description: "Automated speech recognition tutoring supports early reading in three areas: word identification, attention to meaning, and motivation"
+title: "A 2024 vendor white paper describes three ways speech-recognition reading tutors may help early readers: word identification, attention to meaning, and motivation"
+description: "A 2024 vendor white paper describes three ways speech-recognition reading tutors may help early readers: word identification, attention to meaning, and motivation"
 id: asr-tutoring-supports-word-identification-attention-motivation
 status: review
 generated:
@@ -37,16 +37,16 @@ sources:
     rigour: 1
 ---
 
-# Automated speech recognition tutoring supports early reading in three areas: word identification, attention to meaning, and motivation
+# A 2024 vendor white paper describes three ways speech-recognition reading tutors may help early readers: word identification, attention to meaning, and motivation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r1` · `q2`
 > **Currency** · newest study 2024 · checked against its sources 2026-10-18 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Automated speech recognition software listens to students' miscues and provides immediate feedback on stuck or misread words, supporting word identification. [→ MAP Reading Fluency with Coach Evidence Base 2024](#map-reading-fluency-with-coach-evidence-base-2024)
-`q2 i?` ASR technology detects disfluent reading and provides scaffolded supports that let students reread fluently, freeing cognitive load to attend to meaning. [→ MAP Reading Fluency with Coach Evidence Base 2024 (2)](#map-reading-fluency-with-coach-evidence-base-2024-2)
-`q2 i?` ASR gives striving readers an attentive, non-judgmental audience, providing a safe environment to practice oral reading and supporting motivation. [→ MAP Reading Fluency with Coach Evidence Base 2024 (3)](#map-reading-fluency-with-coach-evidence-base-2024-3)
+`q2 i?` The paper says speech recognition software listens to students' miscues and gives immediate feedback on words they get stuck on or misread, which it describes as support for word identification. [→ MAP Reading Fluency with Coach Evidence Base 2024](#map-reading-fluency-with-coach-evidence-base-2024)
+`q2 i?` The paper says the software detects disfluent reading and offers supports for rereading, which it argues frees attention for meaning. [→ MAP Reading Fluency with Coach Evidence Base 2024 (2)](#map-reading-fluency-with-coach-evidence-base-2024-2)
+`q2 i?` The paper argues that the software gives striving readers an attentive, non-judgmental audience and so a safe place to practice oral reading; it reports no measure of motivation. [→ MAP Reading Fluency with Coach Evidence Base 2024 (3)](#map-reading-fluency-with-coach-evidence-base-2024-3)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ MAP Reading Fluency with Coach Evidence Base. (2024). NWEA. https://www.nwea.org
 
 `q2 · i?` · `review · r1`
 
-The white paper attributes to Mostow & Aist (1999) the finding that ASR technologies support word identification by listening to miscues and giving immediate feedback, including hints for words a child "misreads, or is likely to misread based on previous error patterns."
+The white paper, citing Mostow & Aist (1999), calls the software "promising" for word identification and describes it as listening to miscues and giving immediate feedback, including hints for words a child "misreads, or is likely to misread based on previous error patterns."
 
 > "Technologies using automated speech recognition software "listen" to the student's miscue and provide immediate feedback by speaking (or giving a hint for) a word that the child gets stuck on, clicks on for help, misreads, or is likely to misread based on previous error patterns."
 

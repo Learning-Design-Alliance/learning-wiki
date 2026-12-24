@@ -48,4 +48,4 @@ Exploratory subgroup analysis within the pilot RCT comparing skill scores betwee
 - [Nurses trained with simulation showed higher skill retention at 3 months than nurses trained with video-based instruction (exploratory)](simulation-higher-skill-retention-nurses-exploratory.md) — related
 - [Virtual simulations are less effective than mannequins or real persons for procedural skills among nursing participants](vs-less-effective-procedural-skills-nursing.md) — related
 - [HF simulation improves ALS skill performance at course conclusion versus LF simulation and traditional training (pooled SMD = 0.63) with high heterogeneity](hf-simulation-improves-als-skill-course-conclusion.md) — related
-- [Both video-based and simulation-based training significantly improve paediatric BLS knowledge immediately after training](video-and-simulation-improve-bls-knowledge-immediately.md) — related
+- [Paediatric basic life support knowledge scores rose from before to just after both video-based and simulation-based training, with no significant difference between the two](video-and-simulation-improve-bls-knowledge-immediately.md) — related

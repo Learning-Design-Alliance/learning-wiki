@@ -64,7 +64,7 @@ Preregistered OLS regression (Model 7) comparing additive group work to individu
 
 
 ## Related Claims
-- [Conjunctive group work shows mixed evidence of lower task procrastination than individual work among high trait-procrastinators](conjunctive-group-work-lower-procrastination.md) — related
-- [Both conjunctive and additive group work raise prospective negative task-related affect versus individual work, with no retrospective difference](group-work-higher-prospective-negative-affect.md) — related
+- [Conjunctive group work shows mixed evidence of lower self-rated task procrastination than individual work among high trait-procrastinators](conjunctive-group-work-lower-procrastination.md) — related
+- [Conjunctive and additive group work both raised negative feelings about the task beforehand compared with individual work, with no significant difference afterwards](group-work-higher-prospective-negative-affect.md) — related
 - [Additive group work does not differ from individual work in task procrastination](additive-group-work-no-procrastination-effect.md) — related
-- [Perceived indispensability does not differ between conjunctive and additive group work](indispensability-no-difference-task-structures.md) — related
+- [No significant difference in perceived indispensability was found between conjunctive and additive group work](indispensability-no-difference-task-structures.md) — related

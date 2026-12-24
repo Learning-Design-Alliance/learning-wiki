@@ -68,7 +68,7 @@ Null indicator-level result from the same 45-student study: the article reports 
 
 ## Related Claims
 - [Prior meta-analytic evidence indicates 3D visualization technology yields superior anatomical knowledge and satisfaction compared to 2D materials](3dvt-meta-analysis-superior-knowledge-satisfaction.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [A short PBL-VR training session significantly increased both apparel spatial visualization and fit correction skills](pbl-vr-improves-spatial-visualization-fit-correction.md) — related
 - [Virtual dissection showed tendential benefit on muscle listing and 2D/3D reporting of anatomical structures, but not on listing vessels, nerves and bones](virtual-dissection-2d-3d-reporting-tendential-benefit.md) — related
 - [Student teachers' spatial communication scores rose over seven weeks with an AI-based digital textbook (r = 0.86, no comparison group), most on spatial argumentation (r = 0.82)](ai-textbook-communication-gains.md) — related

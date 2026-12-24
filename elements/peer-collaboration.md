@@ -115,7 +115,7 @@ Collaboration supports learning when it forces learners to articulate reasoning 
 - [Paired and grouped collaborative activities in blended learning promoted authorial production and reflective meta-analysis in the studied dyad](../claims/blended-collaborative-activities-promote-authorial-production.md) [+W]
 - [Students perceive cooperative learning as less effective for English competency and learning efficiency than for practice and interest](../claims/cooperative-learning-perceived-competency-efficiency-lower.md) [~W]
 - [The meaning-making process was characterised by shared management, joint attention, mutual influence and reciprocal positioning](../claims/meaning-making-shared-management-joint-attention.md) [+W]
-- [Partner work was most successful grouping format for primary students](../claims/partner-work-most-successful-primary.md) [+W]
+- [Two teacher candidates observed that partner work kept grades 1–3 students more engaged than groups of three or more](../claims/partner-work-most-successful-primary.md) [+W]
 - [Dutch pupils continuously took the floor to discuss task issues while Finnish pupils adopted a more receptive role, in contrast to more symmetrical discussions in the Dutch control group](../claims/tila-unequal-floor-patterns-dutch-finnish.md) [~W]
 - [No effect of conjunctive or additive group work on task performance among high trait-procrastinators](../claims/group-work-no-performance-effect.md) [~W]
 

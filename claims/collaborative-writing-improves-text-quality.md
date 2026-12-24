@@ -76,7 +76,7 @@ Twenty-eight 10- and 11-year-olds in one mixed-ability class were all trained in
 
 - [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — the general claim this finding bears on, with the studies behind it
+- [In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies](peer-feedback-improves-writing.md) — the general claim this finding bears on, with the studies behind it
 
 - [Collaborative learning improves outcomes.](collaborative-learning-improves-outcomes.md) — the broader claim that structured peer collaboration raises achievement, of which collaborative writing is a specific case
 - [Authentic audiences improve student work.](authentic-audiences-improve-student-work.md) — a co-writer is an immediate, authentic audience, one proposed mechanism for quality gains
@@ -94,6 +94,6 @@ Twenty-eight 10- and 11-year-olds in one mixed-ability class were all trained in
 - [Revision skill was not related to writing quality in either grade group](revision-not-related-writing-quality.md) — related
 - [Thesis Writer supports the scaling of writing instruction in group assignment settings](thesis-writer-scales-writing-instruction-group-assignments.md) — a narrower finding that bears on this claim
 - [Students perceive peer review as improving composition quality, with ideas and structure benefiting most](peer-review-composition-quality-perception.md) — a narrower finding that bears on this claim
-- [Writer's Workshop with sharing shifted first-grade ELL students' writing attitudes from mechanics-focused to strategies-focused](writers-workshop-writing-attitudes-ell.md) — a narrower finding that bears on this claim
+- [In one teacher's action research, first graders came to describe good writing by strategies rather than mechanics during a Writer's Workshop programme](writers-workshop-writing-attitudes-ell.md) — a narrower finding that bears on this claim
 - [Collaborative and individual writing tasks showed similar patterns of intervention effects on text quality](collaborative-and-individual-tasks-similar-effects.md) — related
 - [Collaborative writing improved on all measures except text length in both intervention conditions](collaborative-writing-improved-all-measures-except-length.md) — a narrower finding that bears on this claim

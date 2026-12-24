@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Usability evaluations of e-learning interventions in undergraduate clinical medicine uniformly reported positive feedback, with simple intuitive interactive design identified as key
-description: Usability evaluations of e-learning interventions in undergraduate clinical medicine uniformly reported positive feedback, with simple intuitive interactive design identified as key
+title: "All twelve usability evaluations in a review of e-learning for undergraduate clinical medicine were positive, but only one used a formal tool; that study called for simple, intuitive, interactive and enjoyable design"
+description: "All twelve usability evaluations in a review of e-learning for undergraduate clinical medicine were positive, but only one used a formal tool; that study called for simple, intuitive, interactive and enjoyable design"
 id: elearning-usability-evaluations-all-positive
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Usability evaluations of e-learning interventions in undergraduate clinical medicine uniformly reported positive feedback, with simple intuitive interactive design identified as key
+# All twelve usability evaluations in a review of e-learning for undergraduate clinical medicine were positive, but only one used a formal tool; that study called for simple, intuitive, interactive and enjoyable design
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Twelve studies (29%) evaluated usability and all reported positive feedback; only one used a formal usability assessment tool. [→ Delungahawatta T. 2022](#delungahawatta-t-2022)
+`q3 i?` Twelve studies (29%) evaluated usability and all reported positive feedback; only one used a formal usability assessment tool. That study found that a usable intervention should be simple and intuitive and, for learners, interactive and enjoyable. [→ Delungahawatta T. 2022](#delungahawatta-t-2022)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Delungahawatta T., Dunne S. S., Hyde S., Halpenny L., McGrath D., O'Regan A., Du
 
 `q3 · i?` · `review · r3`
 
-Systematic review of 42 studies; the abstract-level usability finding is corroborated in Results: twelve of 21 acceptability-evaluating studies assessed usability, "all with positive outcomes, but only one used a formal usability assessment tool". Farrimond et al. found a usable intervention should be simple, intuitive, interactive and enjoyable.
+Systematic review of 42 studies; the abstract-level usability finding is corroborated in Results: twelve of 21 acceptability-evaluating studies assessed usability, "all with positive outcomes, but only one used a formal usability assessment tool". The one study that used a formal tool, Farrimond et al., found a usable intervention should be simple, intuitive, interactive and enjoyable.
 
 > "Twelve studies (29%) evaluated usability, all of which reported positive feedback."
 

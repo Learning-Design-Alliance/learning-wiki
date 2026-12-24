@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Large-scale psychiatry MOOC achieved steady test-score gains despite low completion rate
-description: Large-scale psychiatry MOOC achieved steady test-score gains despite low completion rate
+title: "In a large psychiatry MOOC on CBT, average weekly test scores rose slightly from the first to the final week, and 26% of enrolled participants completed the course"
+description: "In a large psychiatry MOOC on CBT, average weekly test scores rose slightly from the first to the final week, and 26% of enrolled participants completed the course"
 id: psychiatry-mooc-cbt-score-gains-low-completion
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.2196/64773"
     title: "Mohd Amiruddin Mohd Kassim, Sidi Muhammad Yusoff Azli Shah, Jane Tze Yn Lim, Tuti Iryani Mohd Daud. (2025). Online-Based and Technology-Assisted Psychiatric Education for Trainees: Scoping Review. JMIR Medical Education. https://doi.org/10.2196/64773"
     author: Mohd Amiruddin Mohd Kassim, Sidi Muhammad Yusoff Azli Shah, Jane Tze Yn Lim, Tuti Iryani Mohd Daud
-    q: 2
+    q: 1
     i: "?"
     kind: review
     rigour: 2
 ---
 
-# Large-scale psychiatry MOOC achieved steady test-score gains despite low completion rate
+# In a large psychiatry MOOC on CBT, average weekly test scores rose slightly from the first to the final week, and 26% of enrolled participants completed the course
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the First European Psychiatric Association MOOC on CBT, average test scores increased steadily from week 1 to the final week, though only 26% of 7116 enrolled participants completed the course. [→ Mohd Amiruddin Mohd Kassim 2025](#mohd-amiruddin-mohd-kassim-2025)
+`q1 i?` In the First European Psychiatric Association MOOC on CBT, average weekly test scores rose from 21.4 to 23.13 out of 25 between the first and the final week, with no comparison group, and 26% of 7116 enrolled participants completed the course. [→ Mohd Amiruddin Mohd Kassim 2025](#mohd-amiruddin-mohd-kassim-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Mohd Amiruddin Mohd Kassim, Sidi Muhammad Yusoff Azli Shah, Jane Tze Yn Lim, Tuti Iryani Mohd Daud. (2025). Online-Based and Technology-Assisted Psychiatric Education for Trainees: Scoping Review. JMIR Medical Education. https://doi.org/10.2196/64773
 
-`q2 · i?` · `review · r2`
+`q1 · i?` · `review · r2`
 
-The review describes the First European Psychiatric Association MOOC on CBT, a month-long self-paced course: "the self-paced MOOC had large participation, with 7116 participants enrolling from at least 49 countries. Although the eventual completion rate was 26%, a large number of participants (n=1828) completed the MOOC and the average score for the tests increased steadily from 21.4 out of 25 in the first week to 23.13 out of 25 in the final week."
+The review describes the First European Psychiatric Association MOOC on CBT, a month-long self-paced course. The scores are averages on the weekly tests of a single group, so the rise does not show how much participants learned from the course: "the self-paced MOOC had large participation, with 7116 participants enrolling from at least 49 countries. Although the eventual completion rate was 26%, a large number of participants (n=1828) completed the MOOC and the average score for the tests increased steadily from 21.4 out of 25 in the first week to 23.13 out of 25 in the final week."
 
 > "the self-paced MOOC had large participation, with 7116 participants enrolling from at least 49 countries. Although the eventual completion rate was 26%, a large number of participants (n=1828) completed the MOOC and the average score for the tests increased steadily from 21.4 out of 25 in the first week to 23.13 out of 25 in the final week"
 

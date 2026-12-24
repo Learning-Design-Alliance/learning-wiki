@@ -64,6 +64,6 @@ Survey responses from the 36 junior trainees attending a 2-day basic laparoscopi
 
 
 ## Related Claims
-- [High‐skill recognition is better for knot tying, whereas low‐skill recognition is better for the more demanding tasks (CS and IS)](task-dependent-skill-recognition-asymmetry.md) — related
+- [A deep-learning model reading hand motion recognised high-skill trainees better in knot tying and low-skill trainees better in the more demanding suturing tasks](task-dependent-skill-recognition-asymmetry.md) — related
 - [Difficulty varied significantly across Versius Trainer tasks, with endoscope control, suturing and knot-tying the hardest to pass](task-difficulty-varies-endoscope-suturing-knot-tying-hardest.md) — related
 - [Approximately 86.61% of trainees prioritize suturing and knot-tying practice as the most critical simulator training component](suturing-knot-tying-most-critical-component.md) — related

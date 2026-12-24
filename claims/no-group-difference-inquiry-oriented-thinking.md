@@ -45,6 +45,6 @@ Quasi-experimental comparison of 56 and 55 gifted eighth-grade students in intac
 
 ## Related Claims
 - [In a quasi-experimental study of gifted eighth-grade students, the effectiveness of modelling-centred PBL with rotational roles on scientific creativity varied depending on students' baseline creativity levels (significant Group × Pre-test interaction)](modelling-pbl-rotational-roles-baseline-creativity-interaction.md) — related
-- [Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies](student-centred-methods-outperform-teacher-centred.md) — reports the opposite
+- [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](student-centred-methods-outperform-teacher-centred.md) — reports the opposite
 - [In the experimental group, higher engagement in the problem poser role was strongly correlated with post-test creativity (r = .63), other roles less so, and no role was an independent predictor](role-participation-associates-with-creativity-problem-poser.md) — related
 - [Critical thinking scores changed significantly from pre-test to post-test within all three treatment groups (paired t-tests)](paired-t-ct-gains-all-three-groups.md) — related

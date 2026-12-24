@@ -57,7 +57,7 @@ Qusay H. Mahmoud. (2026). Judgment-Centred Software Engineering Education: A Pos
 
 `q2 · i?` · `review · r2`
 
-The review attributes to Kumar et al.'s systematic review of 72 primary studies "robust short-term efficiency gains" and "weak transfer from AI-assisted completion to independent skill"; other 2026 reviews (Katona; Adejumo; Agbo) converge on benefits conditional on pedagogical strategy.
+The review attributes to Kumar et al.'s systematic review of 72 primary studies "robust short-term efficiency gains" and "weak transfer from AI-assisted completion to independent skill"; it also cites Katona and Katonane Gyonyoru (benefits most defensible with adaptive scaffolding, process-oriented feedback and human judgment), Adejumo et al. (support for problem solving, but misleading outputs that raise cognitive burden and over-reliance) and Agbo et al. (benefits and risks that depend on pedagogical strategy).
 
 > "Kumar, Wongsirichot, and Nanthaamornphong’s systematic review of 72 primary studies reports robust short-term efficiency gains, recurring over-reliance, weak transfer from AI-assisted completion to independent skill, and strong evidence for assessment redesign."
 

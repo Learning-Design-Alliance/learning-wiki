@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Informants valued realistic scenarios and repetitive practice as learning features that changed clinical PPH behaviour
-description: Informants valued realistic scenarios and repetitive practice as learning features that changed clinical PPH behaviour
+title: "Informants valued realistic scenarios and repetitive practice, which they said changed how they handled postpartum haemorrhage in the clinic"
+description: "Informants valued realistic scenarios and repetitive practice, which they said changed how they handled postpartum haemorrhage in the clinic"
 id: realism-repetition-valued-pph-simulation
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Informants valued realistic scenarios and repetitive practice as learning features that changed clinical PPH behaviour
+# Informants valued realistic scenarios and repetitive practice, which they said changed how they handled postpartum haemorrhage in the clinic
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`

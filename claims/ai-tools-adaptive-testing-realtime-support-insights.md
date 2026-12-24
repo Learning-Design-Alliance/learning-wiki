@@ -45,7 +45,7 @@ This narrative synthesis reports that "AI-enhanced tools facilitate adaptive tes
 
 
 ## Related Claims
-- [AI-driven PBL environments enhance educator and student collaboration via real-time feedback, intelligent scaffolding, and data-informed instructional decisions](ai-pbl-enhances-educator-student-collaboration.md) — related
+- [A systematic review of AI in problem-based learning states that AI supports educator and student collaboration through real-time feedback, scaffolding and data-informed decisions, but reports no outcome data](ai-pbl-enhances-educator-student-collaboration.md) — related
 - [Adult learners expect AI to foster involvement by sparking questions, tapping interests, and providing continuous feedback and effort acknowledgment](ai-fosters-adult-learner-involvement.md) — related
 - [AI-driven methodologies in chemistry laboratory classes foster deeper understanding of chemical phenomena while raising questions about human intuition and creativity](ai-lab-methodologies-deeper-understanding-questions-intuition.md) — related
 - [AI-supported adaptive systems are reported to enhance adult learner engagement, motivation, and outcomes when aligned with learner goals and prior knowledge](ai-adaptive-systems-enhance-adult-engagement.md) — related

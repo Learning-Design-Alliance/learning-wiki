@@ -48,6 +48,5 @@ Semi-structured emotions interview, adapted from the Achievement Emotions Questi
 - [The experimental group showed significantly more positive attitudes towards learning English than the control group on the post-test attitude scale](e-mind-maps-attitude-posttest-advantage.md) — a broader claim this one bears on
 - [Students showed a very positive attitude toward the exergame, driven by novelty, fun, music and their affinity with technology](student-positive-attitude-exergame-affinity.md) — related
 - [Participants in the experimental group held positive attitudes toward contemplative and transformative L2 instruction](positive-attitudes-contemplative-instruction.md) — related
-- [Interviewed experimental students overwhelmingly reported liking formative evaluation and improved learning, and no longer feared tests](interviews-students-favor-formative-evaluation.md) — related
 - [Students reported increased motivation toward vocabulary learning and strategy training after the intervention](vls-training-motivation-interview-findings.md) — related
 - The gamified immersive information-contextual intervention positively affected pre-service teachers' motivation, engagement, and confidence in using English in professional contexts — related

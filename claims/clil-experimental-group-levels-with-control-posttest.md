@@ -48,7 +48,7 @@ Problems in the article itself, found on checking this page against it: Table 3 
 - [Item-level gains differed by group: the experimental group improved significantly on items E and F while the control group did not, and vice versa for items A and C](clil-item-level-gain-differences-by-group.md) — related
 - [CLIL and non-CLIL groups were homogeneous in language and content knowledge at pretest](clil-and-non-clil-groups-homogeneous-at-pretest.md) — reports the opposite
 - [CLIL groups started with higher marks before CLIL introduction, making the later convergence likely coincidental](clil-group-higher-baseline-marks.md) — related
-- [Teaching mathematics in English using CLIL improved pupils' motivation and reduced fear of the subject.](clil-maths-motivation-fear-reduction.md) — related
+- [Authors of a CLIL mathematics project say pupils became more motivated and less afraid of mathematics and English, but report no measure of either change](clil-maths-motivation-fear-reduction.md) — related
 - [Mathematics students' written English competence scores rose slightly over one semester of project-based CLIL, but the study reports no valid test of the change](project-based-clil-improves-written-english-competence.md) — related
 - [CLIL students scored higher than non-CLIL students on a mathematics test of quadratic equations](clil-students-score-higher-math-test.md) — related
 - [The insertion of Balinese local culture helped both groups find the English reading content easier to understand](local-culture-insertion-eases-reading-both-groups.md) — related

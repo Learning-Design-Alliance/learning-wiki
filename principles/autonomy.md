@@ -220,10 +220,10 @@ Motivation during a task, free-choice engagement afterwards, immediate learning,
 - [No significant quantitative change in autonomy after the SDT-based online unit](../claims/sdt-based-online-unit-autonomy-not-significant.md) [-W]
 - [Fifth graders in classes that created situational comic plays outperformed a conventionally taught class in English and reported greater learning autonomy](../claims/comic-drama-creation-improved-english-autonomy.md) [+W]
 - [Teachers tend to exert more control online while students are underprepared for autonomy, per cited literature](../claims/teacher-control-versus-student-autonomy-online.md) [~W]
-- [Hybrid models combining SDVT with real-time feedback may enhance learner autonomy while maintaining instructional oversight](../claims/hybrid-sdvt-rt-feedback-benefits.md) [+W]
+- [Some surgical training studies propose that combining self-directed virtual teaching with live remote teaching could increase learner autonomy while keeping instructor oversight](../claims/hybrid-sdvt-rt-feedback-benefits.md) [+W]
 - [No significant difference between the models in perceived option or pressure/tension dimensions](../claims/sem-no-difference-perceived-option-pressure-tension.md) [~W]
 - [Experts agreed that literacy motivation and engagement are fostered through offering children choices in reading and writing](../claims/experts-agree-choice-fosters-motivation-engagement.md) [+W]
-- [E-learning fosters learner autonomy and self-directed learning by enabling students to control pace, time, and content](../claims/elearning-fosters-learner-autonomy-self-direction.md) [+W]
+- [Thai business-English students interviewed after a blended course said its e-learning let them control the time and pace of study and take responsibility for their own learning](../claims/elearning-fosters-learner-autonomy-self-direction.md) [+W]
 
 ## Related Principles
 - [Check-ins](check-ins.md) — regular, non-controlling check-ins are a core teacher behavior of autonomy support, signaling interest rather than surveillance

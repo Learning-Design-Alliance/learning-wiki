@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Explicit video-based instruction improved sixth graders' skills to question the credibility of less credible online texts relative to control, with a large condition-level effect"
-description: "Explicit video-based instruction improved sixth graders' skills to question the credibility of less credible online texts relative to control, with a large condition-level effect"
+title: "Sixth graders in classes given explicit video-based instruction questioned less credible online texts better than control classes, with a large condition-level difference"
+description: "Sixth graders in classes given explicit video-based instruction questioned less credible online texts better than control classes, with a large condition-level difference"
 id: video-explicit-instruction-questioning-credibility
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Explicit video-based instruction improved sixth graders' skills to question the credibility of less credible online texts relative to control, with a large condition-level effect
+# Sixth graders in classes given explicit video-based instruction questioned less credible online texts better than control classes, with a large condition-level difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -38,7 +38,7 @@ Kiili, C., Kiili, K., Räikkönen, E., & Coiro, J. (2025). Explicit Video-Based 
 
 `q2 · i3` · `causal · r2`
 
-Quasi-experimental ANCOVA across storified (n = 106), non-storified (n = 123), and control (n = 102) conditions, controlling for pre-test, reading comprehension, topic order, and home language. The main effect on questioning credibility was significant with the printed effect size ηp2 = 0.18 ("F(2, 323) = 35.15, p < .001, ηp2 = 0.18"), and both intervention conditions outperformed control in post-test questioning.
+ANCOVA in a quasi-experiment with 20 intact classes, across storified (n = 106), non-storified (n = 123), and control (n = 102) conditions, controlling for pre-test, reading comprehension, topic order, and home language. The main effect on questioning credibility was significant with the printed effect size ηp2 = 0.18 ("F(2, 323) = 35.15, p < .001, ηp2 = 0.18"), and both intervention conditions outperformed control in post-test questioning.
 
 > "There was a statistically significant main effect of the condition on questioning the credibility after adjusting for the covariates (F(2, 323) = 35.15, p < .001, ηp2 = 0.18). Multiple comparisons showed that both the non-storified condition (MDiff = 0.79, p < .001; 95% CI = [0.54; 1.04]) and storified condition (MDiff = 0.72, p < .001; 95% CI = [0.47, 0.98]) performed better in questioning the credibility than the control condition."
 
@@ -48,5 +48,5 @@ Quasi-experimental ANCOVA across storified (n = 106), non-storified (n = 123), a
 ## Related Claims
 - [Storified and non-storified explicit video-based instruction improved online credibility evaluation skills similarly, with no added benefit from storification](storified-non-storified-equally-effective.md) — related
 - [Explicit video-based instruction did not improve sixth graders' skills to confirm the credibility of more credible online texts, nor increase skepticism toward them](video-explicit-instruction-confirming-null.md) — related
-- [Explicit video-based instruction nearly doubled students' relevant justifications of overall credibility evaluations relative to control](video-explicit-instruction-justifying-credibility.md) — related
+- [Sixth graders in classes given explicit video-based instruction gave nearly twice as many relevant justifications of credibility as control classes](video-explicit-instruction-justifying-credibility.md) — related
 - [At the individual level, most students showed no reliable change in credibility evaluation skills, while 9–18% showed reliable positive change depending on the skill](individual-level-rci-credibility-change.md) — related

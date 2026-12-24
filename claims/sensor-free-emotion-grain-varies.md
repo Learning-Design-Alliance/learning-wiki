@@ -47,5 +47,5 @@ The review's analysis of grain level across selected papers reports observation 
 
 ## Related Claims
 - [Boredom, confusion, frustration, and engagement are the most detected emotions in sensor-free affect detection, appearing in more than 84% of reviewed works](sensor-free-most-detected-emotions-four.md) — related
-- [During observed playlist sessions, students were mostly on task and concentrating, though off-task behavior rose when the digital notebook was repeated](bromp-observation-mostly-on-task-concentrating.md) — related
+- [During three of four observed playlist sessions, students were mostly on task and concentrating; off-task behavior was far more frequent in the session where the digital notebook was used for a second day in a row](bromp-observation-mostly-on-task-concentrating.md) — related
 - [Prior research established correlations between observable student experiences such as frustration and clickstream data in ASSISTments, enabling experience-variable equity research without demographic data](bromp-frustration-clickstream-correlations.md) — related

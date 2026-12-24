@@ -65,7 +65,7 @@ In the same subdomain analysis, expression ability and communication skills did 
 
 ## Related Claims
 - [Step-by-step teaching yields significantly higher theoretical examination and skills assessment scores than traditional teaching in postgraduate reproductive ultrasound training](sbs-improves-theory-and-skills-scores-reproductive-ultrasound.md) — related
-- [Step-by-step teaching yields a significantly higher total clinical competence score than traditional teaching in postgraduate reproductive ultrasound training](sbs-improves-total-clinical-competence-score.md) — a broader claim this one bears on
+- [Step-by-step teaching yields a higher teacher-rated work-ability score (attitude, expression, communication, team spirit, problem analysis) than traditional teaching in postgraduate reproductive ultrasound training](sbs-improves-total-clinical-competence-score.md) — a broader claim this one bears on
 - [Students taught with step-by-step teaching rate their instructors' teaching ability and teaching methods significantly higher than traditionally taught students do](sbs-students-rate-teaching-ability-methods-higher.md) — related
 - [Overall training satisfaction is descriptively higher under step-by-step teaching (96.0% vs. 72.0%) but not statistically significant](sbs-overall-satisfaction-not-significant.md) — related
 - [Questionnaire results show PBL superior to conventional teaching for learning interest, independent analysis skills, scope of knowledge, self-study, team spirit, and oral expression](pbl-questionnaire-superiority-six-outcomes.md) — related

@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.29140/jaltcall.v18n1.569"
     title: "Qi, G. Y., & Wang, Y. (2022). Challenges and responses: A Complex Dynamic Systems approach to exploring language teacher agency in a blended classroom. The JALT CALL Journal, 18(1). https://doi.org/10.29140/jaltcall.v18n1.569"
     author: "Qi, G. Y., & Wang, Y."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2022 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across three rounds of improvement of a weekly speaking task, Text Chat feedback in Week 2 drew only four students, notetaking in Chat in Week 3 produced more specific and varied notes (which the authors read as a much more engaged class), and Week 5 moved notetaking to an anonymous two-column Whiteboard, which the teacher found more effective than Chat; engagement was not measured. [→ Qi 2022](#qi-2022)
+`q1 i?` Across three rounds of improvement of a weekly speaking task, Text Chat feedback in Week 2 drew only four students, notetaking in Chat in Week 3 produced more specific and varied notes (which the authors read as a much more engaged class), and Week 5 moved notetaking to an anonymous two-column Whiteboard, which the teacher found more effective than Chat; engagement was not measured. [→ Qi 2022](#qi-2022)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Qi, G. Y., & Wang, Y. (2022). Challenges and responses: A Complex Dynamic Systems approach to exploring language teacher agency in a blended classroom. The JALT CALL Journal, 18(1). https://doi.org/10.29140/jaltcall.v18n1.569
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Stimulated-recall and class-recording evidence from Period 3: Week 2 Text Chat feedback drew only four students, Week 3 notetaking drew more specific and varied notes, and Week 5 added an anonymous two-column Whiteboard which, placed at the centre of the interface, "could easily draw the attention of both cohorts"; the article does not measure engagement in Week 5.
 

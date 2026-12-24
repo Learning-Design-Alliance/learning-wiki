@@ -56,7 +56,7 @@ Genovesi Elisa, Gaches Akhina, McKenzie Judith, Hanlon Charlotte, Hoekstra Rosa 
 
 `q2 · i?` · `review · r3`
 
-Thematic synthesis across studies in Zimbabwe, South Africa, Uganda, and Botswana. Examples include extra schoolwork assigned to children with ADHD to keep them busy, described as "highly questionable", remedial classes misused for strategies that should benefit all, and fixed ability groups that learners experienced as stigmatizing.
+Thematic synthesis across studies in Zimbabwe, South Africa, Uganda, and Botswana. Examples include extra schoolwork assigned to children with ADHD to keep them busy, described as "highly questionable", remedial classes misused for strategies that should benefit all, and ability groups that are, or seem, fixed, which some study authors said leave weaker students open to discrimination and feeling unable to improve.
 
 > "highlighted how some of the strategies used for task/curriculum differentiation and to give extra attention to children with learning and behavioral difficulties could foster discrimination of the same learners, when they were applied segregating children with DD, rather than addressing each learner’s needs."
 

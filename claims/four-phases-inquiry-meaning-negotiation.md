@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Teachers negotiating the meaning of \"inquiry\" through lesson-sharing moved through four phases to a shared definition: socially constructing evidence-based meaning of phenomena through intentionally sequenced events"
-description: "Teachers negotiating the meaning of \"inquiry\" through lesson-sharing moved through four phases to a shared definition: socially constructing evidence-based meaning of phenomena through intentionally sequenced events"
+title: "Four teachers sharing lessons moved through four phases in negotiating the meaning of \"inquiry\": ambiguous use, recognising gaps in their understanding, agreeing a shared definition, and using it to lead workshops"
+description: "Four teachers sharing lessons moved through four phases in negotiating the meaning of \"inquiry\": ambiguous use, recognising gaps in their understanding, agreeing a shared definition, and using it to lead workshops"
 id: four-phases-inquiry-meaning-negotiation
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1408.2502"
     title: "Mike Ross, Ben Van Dusen, Valerie Otero. (2014). Becoming Agents of Change through Participation in a Teacher-Driven Professional Research Community. [doi:10.48550/arXiv.1408.2502](https://doi.org/10.48550/arXiv.1408.2502)"
     author: Mike Ross, Ben Van Dusen, Valerie Otero
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Teachers negotiating the meaning of "inquiry" through lesson-sharing moved through four phases to a shared definition: socially constructing evidence-based meaning of phenomena through intentionally sequenced events
+# Four teachers sharing lessons moved through four phases in negotiating the meaning of "inquiry": ambiguous use, recognising gaps in their understanding, agreeing a shared definition, and using it to lead workshops
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2014 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Longitudinal analysis of teacher talk yielded four phases of meaning negotiation of "inquiry," ending in the shared definition that inquiry is "socially constructing evidence-based meaning of phenomena through intentionally sequenced events." [→ Mike Ross 2014](#mike-ross-2014)
+`q1 i?` Longitudinal analysis of teacher talk yielded four phases of meaning negotiation of "inquiry": ambiguous use, recognising an incomplete understanding, negotiating a shared definition ("socially constructing evidence-based meaning of phenomena through intentionally sequenced events"), and using that definition in workshops for other teachers. [→ Mike Ross 2014](#mike-ross-2014)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Mike Ross, Ben Van Dusen, Valerie Otero. (2014). Becoming Agents of Change through Participation in a Teacher-Driven Professional Research Community. [doi:10.48550/arXiv.1408.2502](https://doi.org/10.48550/arXiv.1408.2502)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Qualitative longitudinal study of the first cohort of four teachers using lesson-sharing, periodic reflections, a scenario-based scientific inquiry survey, and videos, coded a-priori against NSES inquiry elements plus open coding. The analysis "yielded four phases of meaning negotiation." No effect size is printed.
 

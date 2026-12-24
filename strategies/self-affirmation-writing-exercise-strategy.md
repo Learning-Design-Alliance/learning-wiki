@@ -42,7 +42,7 @@ Students receive a personalized list of things that could be important to them (
 
 ## Claims
 
-- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](../claims/self-affirmation-improves-outcomes.md) [~M]
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](../claims/self-affirmation-improves-outcomes.md) [~M]
 - [Student and teacher engagement with the values-affirmation exercise declined notably by the fourth administration](../claims/engagement-declines-by-fourth-exercise.md) [-W]
 - [A district-wide randomized trial of values affirmation in 7th grade produced significant but relatively modest impacts compared to prior studies](../claims/values-affirmation-district-trial-modest-impacts.md) [+W]
 

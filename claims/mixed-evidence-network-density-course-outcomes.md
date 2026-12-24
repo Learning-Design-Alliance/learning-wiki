@@ -64,7 +64,7 @@ The review reports reviewed authors' own interpretation that "density is not the
 
 ## Related Claims
 - [Network measurement in undergraduate SNA research shows little consistency even when research questions overlap](inconsistent-network-measures-undergrad-sna.md) — a broader claim this one bears on
-- [Predominantly lecture-based courses are associated with less engagement, while class discussion and group work time are associated with more](lecture-decreases-discussion-groupwork-increase-engagement.md) — related
+- [Students who report more lecture time in a course report less engagement, while those who report more class discussion and group work report more](lecture-decreases-discussion-groupwork-increase-engagement.md) — related
 - [Interactive pedagogy increased nearly half a standard deviation for below-norm students in homogeneous double-dose algebra classes](interactive-pedagogy-increased-below-norm.md) — related
 - [SNA, particularly when combined with content analysis, can provide a detailed understanding of interactions between network members, supporting optimisation of course design, learner-group composition and dropout identification](sna-combined-content-analysis-understanding-interactions.md) — related
 - [Classroom help networks that are theoretically most beneficial for achievement are highly uncommon in practice](beneficial-help-networks-highly-uncommon.md) — a narrower finding that bears on this claim

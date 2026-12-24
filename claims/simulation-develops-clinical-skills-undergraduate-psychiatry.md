@@ -47,7 +47,7 @@ The review's concluding synthesis of four included studies, including a quasi-ex
 ## Related Claims
 - [Behavioural competencies are the most consistently represented and directly assessed domain in simulation-based undergraduate psychiatry](behavioural-competence-most-represented-psychiatric-simulation.md) — a narrower finding that bears on this claim
 - [Integrative competencies were rarely operationalised as explicit assessment constructs in the reviewed simulation-based psychiatry literature](integrative-competence-rarely-operationalised.md) — related
-- [A simulation-based group showed stronger emotional and clinical preparedness and knowledge-to-practice conversion than a seminar-based comparison group](sble-group-stronger-than-seminar-eol-preparedness.md) — related
+- [In interviews after clinical placement, nursing students trained by simulation came across as better prepared for end-of-life care than students trained by seminar](sble-group-stronger-than-seminar-eol-preparedness.md) — related
 - [Students performed better at the beginning of the interview than at the end, consistent with prior communication-skills evaluations](better-performance-early-interview.md) — related
 - [Limited placement exposure is perceived to contribute to underdeveloped therapeutic interpersonal skills and task-focused practice](limited-placement-underdeveloped-therapeutic-skills.md) — related
 - [AI-simulated psychiatric patients provided a psychologically safe, controlled context for undergraduate nursing students to develop therapeutic communication and assessment skills, per the authors' first-year reflective account](ai-voice-simulated-patient-psych-safety.md) — a narrower finding that bears on this claim

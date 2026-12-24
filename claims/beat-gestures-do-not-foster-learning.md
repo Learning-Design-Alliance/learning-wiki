@@ -12,7 +12,7 @@ newest_evidence: 2020
 sources:
   - id: maik-beege-2020
     resource: "https://doi.org/10.1016/j.compedu.2020.103955"
-    title: "Maik Beege, Manuel Ninaus, Sascha Schneider, Steve Nebel, Julia Schlemmel, Jasmin Weidenmüller, Korbinian Moeller, Günter Daniel Rey. (2020). Investigating the effects of beat gestures and deictic gestures of a lecturer in educational videos. Psychology of learning with digital media, Chemnitz University of Technology. https://doi.org/10.1016/j.compedu.2020.103955"
+    title: "Maik Beege, Manuel Ninaus, Sascha Schneider, Steve Nebel, Julia Schlemmel, Jasmin Weidenmüller, Korbinian Moeller, Günter Daniel Rey. (2020). Investigating the effects of beat gestures and deictic gestures of a lecturer in educational videos. Computers & Education. https://doi.org/10.1016/j.compedu.2020.103955"
     author: Maik Beege, Manuel Ninaus, Sascha Schneider, Steve Nebel, Julia Schlemmel, Jasmin Weidenmüller, Korbinian Moeller, Günter Daniel Rey
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Maik Beege 2020
 
-Maik Beege, Manuel Ninaus, Sascha Schneider, Steve Nebel, Julia Schlemmel, Jasmin Weidenmüller, Korbinian Moeller, Günter Daniel Rey. (2020). Investigating the effects of beat gestures and deictic gestures of a lecturer in educational videos. Psychology of learning with digital media, Chemnitz University of Technology. https://doi.org/10.1016/j.compedu.2020.103955
+Maik Beege, Manuel Ninaus, Sascha Schneider, Steve Nebel, Julia Schlemmel, Jasmin Weidenmüller, Korbinian Moeller, Günter Daniel Rey. (2020). Investigating the effects of beat gestures and deictic gestures of a lecturer in educational videos. Computers & Education. https://doi.org/10.1016/j.compedu.2020.103955
 
 `q3 · i?` · `causal · r2`
 

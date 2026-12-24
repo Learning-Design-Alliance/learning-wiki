@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Sharing task based on CPS produced better problem-solving ability than conventional lecture-based instruction
-description: Sharing task based on CPS produced better problem-solving ability than conventional lecture-based instruction
+title: "A class taught with sharing tasks based on creative problem solving scored higher on problem solving than a class taught conventionally"
+description: "A class taught with sharing tasks based on creative problem solving scored higher on problem solving than a class taught conventionally"
 id: sharing-task-cps-better-than-conventional
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.29333/iji.2020.13126a"
     title: "Hobri, Ummah, I. K., Yuliati, N., & Dafik (2020). The Effect of Jumping Task Based on Creative Problem Solving on Students’ Problem Solving Ability. International Journal of Instruction, 13(1), 387-406. https://doi.org/10.29333/iji.2020.13126a"
     author: "Hobri, Ummah, I. K., Yuliati, N., & Dafik"
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Sharing task based on CPS produced better problem-solving ability than conventional lecture-based instruction
+# A class taught with sharing tasks based on creative problem solving scored higher on problem solving than a class taught conventionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students taught with sharing tasks based on CPS significantly outperformed students taught with the conventional model on problem-solving ability. [→ Hobri 2020](#hobri-2020)
+`q2 i?` Students taught with sharing tasks based on CPS significantly outperformed students taught with the conventional model on problem-solving ability. [→ Hobri 2020](#hobri-2020)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Hobri, Ummah, I. K., Yuliati, N., & Dafik (2020). The Effect of Jumping Task Based on Creative Problem Solving on Students’ Problem Solving Ability. International Journal of Instruction, 13(1), 387-406. https://doi.org/10.29333/iji.2020.13126a
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Bonferroni post hoc comparison in the quasi-experiment: experimental class x2 (sharing task + CPS) exceeded control class x3 by a printed mean difference of 8.353 (sig. .020), while scoring 11.235 below x1.
+Bonferroni post hoc comparison in a quasi-experiment with one class of 34 per condition: experimental class x2 (sharing task + CPS) exceeded control class x3 by a printed mean difference of 8.353 (sig. .020), while scoring 11.235 below x1.
 
 > "Experimental class (x 2) has an average difference of -11.235 with experimental class (x 1) and 8.353 with control class (x3)."
 

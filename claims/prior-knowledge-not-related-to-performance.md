@@ -56,7 +56,7 @@ Nist, S. L., & Hogrebe, M. C. (1985). The Effects of High and Low Relevant Text 
 
 ## Related Claims
 
-- [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Prior knowledge activation improves learning.](activation-improves-learning.md) — the positive general finding this null result must be read against
 - [Worked examples can become redundant or counterproductive for advanced learners.](worked-examples-less-effective-with-expertise.md) — prior knowledge as a moderator of strategy effectiveness

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: During observed playlist sessions, students were mostly on task and concentrating, though off-task behavior rose when the digital notebook was repeated
-description: During observed playlist sessions, students were mostly on task and concentrating, though off-task behavior rose when the digital notebook was repeated
+title: "During three of four observed playlist sessions, students were mostly on task and concentrating; off-task behavior was far more frequent in the session where the digital notebook was used for a second day in a row"
+description: "During three of four observed playlist sessions, students were mostly on task and concentrating; off-task behavior was far more frequent in the session where the digital notebook was used for a second day in a row"
 id: bromp-observation-mostly-on-task-concentrating
 status: review
 generated:
@@ -14,13 +14,13 @@ sources:
     resource: "https://eric.ed.gov/?id=ED608115"
     title: "Li, L., Maher, B., Weiser, G., Orenstein, A., Chow, E., & Atienza, S. (2019). Hero Elementary playlist pilot study in after-school programs. San Francisco, CA: WestEd. https://eric.ed.gov/?id=ED608115"
     author: "Li, L., Maher, B., Weiser, G., Orenstein, A., Chow, E., & Atienza, S."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# During observed playlist sessions, students were mostly on task and concentrating, though off-task behavior rose when the digital notebook was repeated
+# During three of four observed playlist sessions, students were mostly on task and concentrating; off-task behavior was far more frequent in the session where the digital notebook was used for a second day in a row
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Li 2019: no comparison group (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` In three of four observed BROMP sessions, 83–94% of coded behavior and affect was on task and concentrating; in Session 4 only 52% of 128 observations showed on-task behavior. [→ Li 2019](#li-2019)
+`q1 i?` In three of four observed BROMP sessions, 83–94% of coded behavior and affect was on task and concentrating; in Session 4 only 52% of 128 observations showed on-task behavior. [→ Li 2019](#li-2019)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Li, L., Maher, B., Weiser, G., Orenstein, A., Chow, E., & Atienza, S. (2019). Hero Elementary playlist pilot study in after-school programs. San Francisco, CA: WestEd. https://eric.ed.gov/?id=ED608115
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Observational study using the BROMP protocol across four sessions; researchers coded behavior (on task, conversation, off task, undefined) and affect (concentrating, bored, confused, frustrated, undefined). Earlier sessions showed 83–94% on-task, concentrating behavior; Session 4 off-task behavior was attributed to notebook repetition.
+Observational study using the BROMP protocol across four sessions; researchers coded behavior (on task, conversation, off task, undefined) and affect (concentrating, bored, confused, frustrated, undefined). Earlier sessions showed 83–94% on-task, concentrating behavior; the authors thought off-task behavior in Session 4 was likely due to students using the notebook for the second day in a row.
 
 > "In Session 4, students were far more frequently off task, with only 52% of recorded observations (128 total) showing on-task behavior."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A simulation-based group showed stronger emotional and clinical preparedness and knowledge-to-practice conversion than a seminar-based comparison group
-description: A simulation-based group showed stronger emotional and clinical preparedness and knowledge-to-practice conversion than a seminar-based comparison group
+title: "In interviews after clinical placement, nursing students trained by simulation came across as better prepared for end-of-life care than students trained by seminar"
+description: "In interviews after clinical placement, nursing students trained by simulation came across as better prepared for end-of-life care than students trained by seminar"
 id: sble-group-stronger-than-seminar-eol-preparedness
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# A simulation-based group showed stronger emotional and clinical preparedness and knowledge-to-practice conversion than a seminar-based comparison group
+# In interviews after clinical placement, nursing students trained by simulation came across as better prepared for end-of-life care than students trained by seminar
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the Venkatasalu et al. study reviewed, students randomly assigned to simulation-based learning (n = 49) were stronger than the seminar-based group (n = 139) on emotional and clinical preparedness and converting knowledge into practice. [→ Smith Madison B. RN 2018](#smith-madison-b-rn-2018)
+`q2 i?` In the Venkatasalu et al. study reviewed, junior nursing students were randomly assigned to simulation-based (n = 49) or seminar-based (n = 139) learning. Interviews after they had cared for end-of-life patients indicated that the simulation group was stronger in emotional and clinical preparedness and in converting knowledge into practice. [→ Smith Madison B. RN 2018](#smith-madison-b-rn-2018)
 
 ## Evidence
 

@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Receiving additional hints increased the proportion of correct answers in the learning phase by 3.7%, and by 4.7% when only finished exercises were counted. [→ Jakob Schwerter 2022](#jakob-schwerter-2022)
+`q3 i?` Receiving additional hints increased the proportion of correct answers in the learning phase by 3.7 percentage points, and by 4.7 points when only finished exercises were counted; the immediate test at the end of the session showed no significant gain. [→ Jakob Schwerter 2022](#jakob-schwerter-2022)
 
 ## Evidence
 

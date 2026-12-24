@@ -45,10 +45,10 @@ Moderator analysis of course design characteristics: "The provision of learning 
 
 
 ## Related Claims
-- [Feedback in course design predicts larger SRL training effects for metacognitive strategies, resource management strategies, and motivation](feedback-moderates-srl-training-effects.md) — related
+- [Teacher feedback in SRL training programs predicts larger effects on self-reported metacognitive strategies, resource management strategies, and motivation](feedback-moderates-srl-training-effects.md) — related
 - [SRL training effects vary by outcome category, largest for metacognitive strategies (g = .40) and smallest for cognitive strategies (g = .32)](srl-training-effects-by-outcome-category.md) — related
 - [The pooled effect of self-regulated learning does not differ significantly by strategy type (cognitive, metacognitive, resource management, motivational)](srl-effect-no-strategy-type-difference.md) — related
-- [Extended SRL training programs enhance university students' academic performance, SRL strategies, and motivation (overall g = .38)](srl-training-university-students-overall-g38.md) — related
-- [SRL training programs targeting older students and students with lower prior academic achievement show larger effects on resource management strategies](student-characteristics-moderate-resource-management-effects.md) — related
-- [Cooperative learning arrangements predict larger SRL training effects for cognitive and metacognitive strategies](cooperative-learning-moderates-srl-training-effects.md) — related
+- [Extended SRL training programs enhance university students' academic performance, self-reported SRL strategies, and motivation (overall g = .38)](srl-training-university-students-overall-g38.md) — related
+- [SRL training programs targeting older students and underachieving students show larger effects on self-reported resource management strategies](student-characteristics-moderate-resource-management-effects.md) — related
+- [Cooperative learning arrangements predict larger SRL training effects on self-reported cognitive and metacognitive strategy use](cooperative-learning-moderates-srl-training-effects.md) — related
 - [Provision of teacher training on digital tool use significantly moderates the effect of digital tools on learning](teacher-training-moderates-digital-tool-effect.md) — related

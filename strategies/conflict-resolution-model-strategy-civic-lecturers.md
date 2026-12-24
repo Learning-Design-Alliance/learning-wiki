@@ -44,7 +44,7 @@ The article recommends that civic education lecturers "consider the use of confl
 - [Students learning civic education with the conflict resolution learning model outperformed students taught with the conventional model](../claims/conflict-resolution-model-beats-conventional-civic-outcomes.md) [+W]
 - [Learning model and assessment type interacted significantly on civic education learning outcomes](../claims/model-assessment-interaction-civic-outcomes.md) [+W]
 - [No significant difference in civic education learning outcomes between portfolio-assessed and objective-assessed students](../claims/portfolio-vs-objective-assessment-no-difference-civic.md) [~W]
-- [Conflict resolution, peace education and peer mediation programs have a large overall positive effect on students' conflict resolution skills (Hedge's g = 1.256)](../claims/cre-pe-pm-large-overall-effect-conflict-resolution-skills.md) [+W]
+- [Across 23 Turkish studies with control groups, students given conflict resolution, peace education or peer mediation programs scored much higher on conflict resolution scales (Hedges' g = 1.256)](../claims/cre-pe-pm-large-overall-effect-conflict-resolution-skills.md) [+W]
 
 ## Related Strategies
 

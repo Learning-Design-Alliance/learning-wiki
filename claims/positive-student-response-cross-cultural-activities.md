@@ -56,7 +56,7 @@ The authors' evaluation in the Conclusion section is based on informal feedback 
 - [Student teachers report high satisfaction with virtual exchange](student-teachers-satisfied-with-virtual-exchange.md) — related
 - [Virtual exchange participation develops student teachers' intercultural competence](virtual-exchange-develops-intercultural-competence-student-teachers.md) — related
 - [Foreign language competence development through virtual exchange is contextual and not measured by standardised tests](virtual-exchange-foreign-language-gains-contextual.md) — related
-- [Computer-assisted elaborative feedback with partner exchange sharpened Japanese EFL majors' reading skills](computer-assisted-feedback-reading-skills.md) — related
+- [A review reports that computer-assisted elaborative feedback with partner exchange helped Japanese EFL majors sharpen their reading skills](computer-assisted-feedback-reading-skills.md) — related
 - [Students most enjoyed conducting experiments during the inquiry-based process and generally gave no negative feedback](students-enjoyed-conducting-experiments-most.md) — related
 - [Culture-based activities improve EFL learners' communicative and linguistic competence](culture-based-activities-improve-communicative-linguistic-competence.md) — related
 - [Perceived cultural differences and experienced crises mediate the exchange program's learning effects](cultural-difference-crisis-mediate-exchange-learning.md) — related

@@ -226,15 +226,15 @@ This is the article's described classroom pattern for formative assessment in la
 - [Accurately judging cue manifestations, not merely using diagnostic cues, improves teachers' monitoring accuracy; non-diagnostic student cues hamper it](../claims/accurate-cue-manifestation-judgment-improves-teacher-monitoring.md) [~W]
 - [The tests had diagnostic value, corroborating teachers' experience and illuminating difficult cases](../claims/mental-tests-diagnostic-value-corroborate-teachers.md) [+W]
 - [Reviewer questions whether action responses guarantee meaning or become direct cues to responses](../claims/action-response-meaning-question.md) [~W]
-- [In an online replication, adding feedback in the second half improved immediate extraction of concrete word meanings for congruent trials only, replicating the laboratory effect](../claims/exp2-adding-feedback-improves-congruent-extraction.md) [~W]
+- [In an online replication, adding feedback in the second half improved immediate extraction of word meanings on congruent trials only, whereas the laboratory experiment had found the gain on both congruent and incongruent trials](../claims/exp2-adding-feedback-improves-congruent-extraction.md) [~W]
 - [In one reviewed study, no explicit teacher actions followed from about a quarter of dashboard consultations](../claims/quarter-dashboard-consultations-no-action.md) [-W]
 - [Education level does not significantly moderate the effect of formative assessment on student learning](../claims/education-level-no-moderation-formative-assessment.md) [~W]
 - [A prior meta-analysis cited in the review found feedback interventions worsened performance in 50 of 131 well-designed studies](../claims/kluger-denis-feedback-worse-50-of-131.md) [~M]
 - [Feedback and validation, including feedback on actions taken and provision of examples and explanations, are perceived as enabling critical thinking development in SBL using technology](../claims/feedback-validation-enabler-sbl.md) [~W]
 - [Trainee feedback is an inappropriate measure of teacher quality because it may not measure teaching goals, lacks actionable information, and can be manipulated](../claims/trainee-feedback-inappropriate-teacher-quality-measure.md) [~W]
-- [Written corrective feedback in general is inconclusive as a predictor of long-term improvement in L2 writing accuracy, with roughly 55% of studies showing positive effects](../claims/wcf-inconclusive-predictor-long-term-accuracy.md) [~W]
+- [Written corrective feedback in general was an inconclusive predictor of long-term improvement in L2 writing accuracy, with five of nine studies (about 55%) showing a positive effect](../claims/wcf-inconclusive-predictor-long-term-accuracy.md) [~W]
 - [Prior reviews of formative assessment effectiveness report widely different estimates, ranging from 0.40-0.70 standard deviations to 0.20](../claims/formative-assessment-effect-estimates-vary-across-reviews.md) [~W]
-- [Negative feedback combined with opportunities to modify output improved Thai learners' English question development](../claims/feedback-plus-modified-output-question-development.md) [~W]
+- [A review reports that Thai learners of English got better at forming questions when they could modify their output after negative feedback](../claims/feedback-plus-modified-output-question-development.md) [~W]
 
 ## Key Sources
 

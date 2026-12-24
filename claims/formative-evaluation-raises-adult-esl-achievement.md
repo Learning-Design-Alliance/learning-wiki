@@ -45,7 +45,7 @@ Quasi-experiment with 40 experimental and 40 controlled adult students taught by
 
 
 ## Related Claims
-- [Formative evaluation was associated with increased interest, confidence and study time among adult ESL students](formative-evaluation-increases-adult-interest-confidence.md) — related
+- [Adult ESL students reported more interest, confidence and willingness to study after a semester of formative evaluation, with no comparison group for these ratings](formative-evaluation-increases-adult-interest-confidence.md) — related
 - [Cooperative learning produced significantly higher posttest listening scores than traditional teaching in this study](cl-posttest-higher-than-traditional-listening.md) — related
 - [The experimental group's descriptive pre- and post-test means were higher than the control group's, but the unadjusted difference was not tested](mi-descriptive-pre-post-means.md) — related
 - [Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students](strategy-instruction-significant-prepost-gain-efl.md) — related

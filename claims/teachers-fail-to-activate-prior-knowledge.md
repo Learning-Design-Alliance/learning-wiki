@@ -47,5 +47,5 @@ The authors' observational claim, drawn from their personal experiences and disc
 ## Related Claims
 - [Most surveyed teachers make small customizations to OpenSciEd materials often or daily, commonly to shorten lessons, increase engagement, support prior knowledge and increase relevance](teacher-customizations-storyline-curriculum.md) — related
 - [Most surveyed teachers report accounting for learner prior knowledge and material complexity in instructional design](teachers-account-for-prior-knowledge-and-complexity.md) — reports the opposite
-- [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — related
+- [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — related
 - [Pre-service teachers struggle with instructional design and lesson planning despite existing standards and coursework](pre-service-teachers-struggle-lesson-design.md) — related

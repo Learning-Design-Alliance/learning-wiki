@@ -24,12 +24,12 @@ A multilingual self-report instrument developed by Tino Endres et al. for assess
 
 ### Claims
 
-- [The 'heart and soul' effort item is suitable for learning contexts in Mandarin Chinese and Spanish but not in the other interviewed cultures](../claims/lifeblood-item-culture-limited.md) [+W]
-- [In a preregistered within-subjects experiment (N = 131, eight measurements), the translated scale showed criterion validity via sensitivity to task complexity, extraneous load, and motivation](../claims/mel-ts-criterion-validity.md) [+W]
-- [The scale showed convergent and incremental validity through medium-size correlations with established cognitive load measures](../claims/mel-ts-convergent-incremental-validity.md) [+W]
+- [Interviewees judged a 'heart and soul' effort item suitable for learning only in Mandarin Chinese and Spanish, yet it later improved the effort scale in English, Chinese and German samples](../claims/lifeblood-item-culture-limited.md) [+W]
+- [In a within-subjects experiment (N = 131), load ratings rose strongly with task complexity, but distracting details and incentives had small effects that were not consistent across languages](../claims/mel-ts-criterion-validity.md) [+W]
+- [Mental load and mental effort ratings correlated with matching cognitive load measures, and load ratings detected distracting details that a difficulty rating missed](../claims/mel-ts-convergent-incremental-validity.md) [+W]
 - [Bilingual interviewees across six languages all recognized the effort–load distinction but emphasized different aspects of each construct](../claims/cross-cultural-effort-load-understanding.md) [+W]
 - [Invested mental effort and perceived task difficulty are strongly correlated yet relate differently to relative task difficulty, indicating the two ratings measure different aspects of overall cognitive load](../claims/mental-effort-and-task-difficulty-ratings-differ.md) [+W]
-- [Effort was consistently described as willful, motivation-dependent investment, whereas load was described as imposed and difficult to control](../claims/effort-willful-load-imposed.md) [+W]
+- [Interviewees in six languages described effort as willful, motivation-dependent investment; English and French speakers described load as imposed and hard to control](../claims/effort-willful-load-imposed.md) [+W]
 
 ## Related Products and Programmes
 

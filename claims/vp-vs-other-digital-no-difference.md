@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Comparisons of virtual patients with other digital education (video-recorded lecture, static Web course, electronic module, video recordings) showed no significant differences in knowledge outcomes, and skills comparisons were mostly non-significant. [→ Kononowicz A A 2019](#kononowicz-a-a-2019)
+`q3 i?` Two comparisons of virtual patients with other digital education (a video-recorded lecture and a static Web course) showed no significant differences in knowledge outcomes; of three skills comparisons, those with an electronic module and with video recordings were also non-significant, and one favoured virtual patients. [→ Kononowicz A A 2019](#kononowicz-a-a-2019)
 
 ## Evidence
 

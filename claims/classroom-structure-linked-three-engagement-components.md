@@ -48,4 +48,3 @@ Multilevel analyses of questionnaire data from 744 ninth-grade students in 51 cl
 - [Main effects and the interaction of classroom autonomy support and structure were tested on the three engagement components using multilevel analyses](multilevel-test-autonomy-structure-interaction-engagement.md) — related
 - [Positive Greetings At The Door Improve Engagement](positive-greetings-at-the-door-improve-engagement.md) — related
 - [Co-regulation strategies were reported to create a safe, positive classroom climate and to help youth manage emotions](co-regulation-supports-climate-and-youth-emotion-regulation.md) — related
-- [A regulation macro script structured collaboration to support socio-cognitive and socio-emotional monitoring among teacher-education students](regulation-macro-script-monitoring-support.md) — related

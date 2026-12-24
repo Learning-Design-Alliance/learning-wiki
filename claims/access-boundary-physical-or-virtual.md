@@ -65,4 +65,4 @@ The review's synthesis of access-boundary scholarship concludes that while membe
 
 ## Related Claims
 - [Functional boundaries: learning communities can be defined by what members do together, which is particularly useful for online communities](functional-boundary-what-members-do.md) — related
-- [The student-tutor relationship alone is judged insufficient: peer mixing and virtual communities are needed to counter isolation in online research supervision](virtual-communities-counter-supervision-isolation.md) — related
+- [Relying on the student-tutor relationship alone is judged sufficient but not advisable in online research supervision: students need contact with peers, which virtual communities make easier, to counter loneliness](virtual-communities-counter-supervision-isolation.md) — related

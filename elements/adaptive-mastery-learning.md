@@ -68,7 +68,7 @@ Adaptive mastery systems ensure that foundational gaps are closed before higher-
 - [Teachers in the formative study agreed lesson plans need adjustment when student ability diverges, with STEM subjects more amenable to difficulty scaling than humanities subjects](../claims/stem-more-amenable-difficulty-scaling.md) [~W]
 - [A multi-site randomized controlled trial found Woot Math's adaptivity contributed significant effects in learning and retention](../claims/woot-math-rct-adaptivity-significant-effects.md) [+W]
 - [Adaptive learning showed a statistically significant effect on learning skills but not on building factual knowledge in a meta-analysis of 21 Health & Welfare studies](../claims/adaptive-learning-effect-learning-skills-not-factual-knowledge.md) [~W]
-- [Most primary studies in simulation-based learning do not personalize scaffolding or task progression](../claims/most-studies-lack-personalization.md) [~W]
+- [Most simulation-based learning studies that describe their support do not personalize scaffolding or task progression](../claims/most-studies-lack-personalization.md) [~W]
 - [Teaching efficiency is impossible without continuous adjustment of the work to pupils' advancing attainments](../claims/continuous-adjustment-attainments-teaching-efficiency.md) [+W]
 - [Log analysis shows adaptive condition concentrates practice on unmastered concepts while random condition over-practices easy ones](../claims/bkt-adaptivity-log-practice-allocation.md) [+W]
 - [The student model rapidly adapts to a child's knowledge level, reaching the first key skill after about 148 tasks](../claims/rapid-adaptation-to-learner-knowledge-level.md) [+W]

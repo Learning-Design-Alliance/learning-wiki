@@ -47,5 +47,5 @@ Fivefold cross-validation results reported in the Results section; Table 1 print
 
 ## Related Claims
 - [A CNN-LSTM deep learning network classifies suturing versus dissection actions from robotic cardiac surgery simulation video with 93% test accuracy](dl-action-recognition-93-percent-robotic-cardiac-wetlab.md) — related
-- [High‐skill recognition is better for knot tying, whereas low‐skill recognition is better for the more demanding tasks (CS and IS)](task-dependent-skill-recognition-asymmetry.md) — related
+- [A deep-learning model reading hand motion recognised high-skill trainees better in knot tying and low-skill trainees better in the more demanding suturing tasks](task-dependent-skill-recognition-asymmetry.md) — related
 - [The predictive certainty of the trained networks was high (99% for action recognition, 95% for skill assessment) despite differing accuracies](predictive-certainty-ar-99-sa-95.md) — related

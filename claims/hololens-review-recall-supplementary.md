@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09881-6"
     title: "Lin Joseph, Ghazi Sarmad, Kuss Ethan, Shehata Sarah. (2026). Medical students’ experiences of mixed-reality-based anatomy instruction in a non-cadaveric curriculum: a qualitative case study. BMC Medical Education. https://doi.org/10.1186/s12909-026-09881-6"
     author: Lin Joseph, Ghazi Sarmad, Kuss Ethan, Shehata Sarah
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students linked perceived recall benefits to interactivity and repeated three-dimensional review, but framed HoloLens as supplementary rather than sufficient on its own. [→ Lin Joseph 2026](#lin-joseph-2026)
+`q1 i?` Students linked perceived recall benefits to interactivity and repeated three-dimensional review, but framed HoloLens as supplementary rather than sufficient on its own. [→ Lin Joseph 2026](#lin-joseph-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Lin Joseph, Ghazi Sarmad, Kuss Ethan, Shehata Sarah. (2026). Medical students’ experiences of mixed-reality-based anatomy instruction in a non-cadaveric curriculum: a qualitative case study. BMC Medical Education. https://doi.org/10.1186/s12909-026-09881-6
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Qualitative interview study of 12 first-year medical students; thematic analysis found perceived memory support was tied to how HoloLens was integrated into broader study practices, with a smaller group reporting little clear advantage over conventional digital anatomy tools.
 

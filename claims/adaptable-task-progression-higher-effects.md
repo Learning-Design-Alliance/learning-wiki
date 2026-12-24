@@ -47,7 +47,7 @@ Random-effects meta-analysis (Hedges g) of studies coded for task progression; T
 
 ## Related Claims
 - [For learners with low prior knowledge, adaptable scaffolding shows the worst effects, while non-personalized scaffolding with adaptable task progression is descriptively most beneficial](low-prior-knowledge-personalization-patterns.md) — related
-- [Most primary studies in simulation-based learning do not personalize scaffolding or task progression](most-studies-lack-personalization.md) — related
+- [Most simulation-based learning studies that describe their support do not personalize scaffolding or task progression](most-studies-lack-personalization.md) — related
 - [Fully adaptable learning environments are significantly less beneficial than non-personalized environments](fully-adaptable-environments-less-beneficial.md) — related
 - [Adaptive scaffolding combined with adaptable task progression is descriptively most effective for high prior knowledge learners but not for low prior knowledge learners](adaptive-scaffolding-adaptable-progression-high-prior-knowledge.md) — related
 - [Adaptive scaffolding shows descriptively higher effects than adaptable scaffolding in simulation-based learning, though the difference is not statistically significant](adaptive-scaffolding-descriptively-higher-than-adaptable.md) — related

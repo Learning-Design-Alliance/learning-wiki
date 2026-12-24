@@ -66,7 +66,7 @@ Task 2 post-workshop survey. The article reports "98 percent of educators said t
 ## Related Claims
 - [A brief self-guided engagement with the LVN shifted most educators' perception of the importance of learner variability](lvn-brief-engagement-shifts-variability-perception.md) — related
 - [Educators reported the LVN strategy bank improved their understanding, use, and identification of strategies](lvn-strategy-bank-improves-practice.md) — related
-- [Peer reflective groups encourage student teachers to challenge existing theories and model collaborative professional development](peer-reflective-groups-challenge-student-teacher-views.md) — a broader claim this one bears on
+- [In one interview study cited by an ERIC digest, peer reflective groups encouraged student teachers to question theories and their own views of teaching, and modeled collaborative professional development](peer-reflective-groups-challenge-student-teacher-views.md) — a broader claim this one bears on
 - [Educators reported increased confidence across all four pillars of the whole-child model after LVN use](lvn-confidence-gains-four-pillars.md) — related
 - [Time to plan, more than tools or training, was the largest reported barrier to implementing LVN strategies](time-biggest-barrier-strategy-implementation.md) — related
 - [Educators reported that LVN-selected strategies supported student engagement, content knowledge, confidence, and collaboration](lvn-strategies-support-engagement-and-knowledge.md) — related

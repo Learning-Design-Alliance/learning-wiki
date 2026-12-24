@@ -45,7 +45,6 @@ The evaluation phase employs the Kirkpatrick model "across its four levels—rea
 - [No included SDL studies measured Kirkpatrick Level 4 (patient/system) outcomes](../claims/sdl-no-kirkpatrick-level-4-outcomes.md) [~W]
 - [Evidence for technology-enhanced basic robotic skills training is concentrated at Kirkpatrick level 2, with no studies reporting transfer to operative behaviour or patient outcomes](../claims/kirkpatrick-level2-only-evidence-base.md) [~W]
 - [Simulation training reached Kirkpatrick level 3 (behavioral change) in five studies, but no study assessed patient outcomes](../claims/simulation-kirkpatrick-level3-behavior-no-patient-outcomes.md) [+W]
-- [Pharmacy students reported strong engagement and positive reactions to the campaign as an experiential learning activity.](../claims/pharmacy-students-strong-engagement-experiential-campaign.md) [~W]
 
 ## Related Strategies
 

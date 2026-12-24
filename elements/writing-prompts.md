@@ -59,7 +59,7 @@ Writing prompts leverage the "generation effect": producing explanations and arg
 - [Assessment shifts from the quality of AI-generated text to articulating tasks, justifying prompt choices, and reflexively evaluating AI behaviour](../claims/assessment-shift-task-articulation-over-text-quality.md) [+W]
 - [No significant medium, context, or medium-by-context effects on written response length as a measure of behavioral engagement](../claims/no-medium-context-effect-response-length.md) [~W]
 - [Experimental research on free writing's effectiveness for improving writing is inconclusive](../claims/free-writing-experimental-evidence-inconclusive.md) [~W]
-- [For the low-difficult text, oral explaining, written explaining, and retrieval practice yield comparable learning outcomes](../claims/low-difficult-text-no-modality-differences.md) [~W]
+- [After an easier text, oral explaining, written explaining and retrieval practice showed no significant differences in learning outcomes](../claims/low-difficult-text-no-modality-differences.md) [~W]
 - [After 8 weeks, the AWT experimental group scored significantly higher than the control group on all five writing criteria, with lower error count](../claims/awt-posttest-outperforms-traditional-writing.md) [+W] — attached 2026-11-01 from Nazife Burcu TAKIL (2016), which proposed "“Ask, write, throw” (AWT) peer question-exchange writing technique"; tests this page's relationship.
 
 ## The evidence by question

@@ -46,6 +46,6 @@ This is a moderator highlighted in the review's synthesis of Hewitt et al.'s vid
 
 ## Related Claims
 - [All interviewed facilitators preferred video-assisted debriefing over verbal debriefing because video allowed precise, objective feedback that they felt participants accepted more readily across differences in hierarchy](facilitators-prefer-vad-objective-feedback.md) — related
-- [Video-assisted debriefing enhances precision but risks psychological safety and narrows reflection to individual performance](video-debriefing-precision-safety-tradeoffs.md) — related
+- [In mountain rescue training, video-assisted debriefing added precision but brought potential risks to psychological safety and a tendency to focus on individual rather than team performance](video-debriefing-precision-safety-tradeoffs.md) — related
 - [After comparing their decisions with other teachers' reflections, a majority (70% to 80%) of pre-service teachers modified or entirely re-invented their responses to classroom challenges](video-comparative-reflection-response-modification.md) — related
 - [Students initially preferred group reflection over individual reflection, but the preference faded over time](student-preference-group-reflection-faded-over-time.md) — related

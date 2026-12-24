@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Stepwise constructive-conflict guidance reduced new idea generation, while the antagonistic agent played a more balanced role
-description: Stepwise constructive-conflict guidance reduced new idea generation, while the antagonistic agent played a more balanced role
+title: "Designers given stepwise constructive-conflict prompts added fewer new ideas than designers who reflected on their own, while those working with an antagonistic agent did not differ significantly from either group"
+description: "Designers given stepwise constructive-conflict prompts added fewer new ideas than designers who reflected on their own, while those working with an antagonistic agent did not differ significantly from either group"
 id: stepwise-conflict-guidance-reduces-idea-addition
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Stepwise constructive-conflict guidance reduced new idea generation, while the antagonistic agent played a more balanced role
+# Designers given stepwise constructive-conflict prompts added fewer new ideas than designers who reflected on their own, while those working with an antagonistic agent did not differ significantly from either group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
@@ -46,7 +46,7 @@ Howard Ziyu Han, Nikolas Martelaro. (2026). Enacting Constructive Conflicts with
 
 `q3 · i3` · `causal · r2`
 
-Kruskal–Wallis on ideas added in the second iteration (H(2) = 9.12, p = .010, ε² = .21): Stepwise Guidance participants added significantly fewer ideas than Self Reflection, Hedges' g = −1.03, a large effect.
+Experiment with 45 design students randomly assigned to three groups of 15; Kruskal–Wallis on ideas added in the second iteration (H(2) = 9.12, p = .010, ε² = .21): Stepwise Guidance participants added significantly fewer ideas than Self Reflection, Hedges' g = −1.03, a large effect.
 
 > "Post-hoc tests showed that participants in the Stepwise Guidance condition (𝑀= 0.80, SD= 1.15) added significantly fewer ideas than those in the Self Reflection condition (𝑀= 2.13,𝑆𝐷= 1.36;𝑝𝑎𝑑 𝑗 =. 008, Hedges’ g=− 1.03, large effect)."
 
@@ -67,7 +67,7 @@ Same idea-addition analysis: the agent condition's mean fell between the other g
 - [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — the general claim this finding bears on, with the studies behind it
 - [Only the interactive antagonistic agent, not stepwise guidance, significantly shifted novice designers' design thinking relative to self-reflection](agent-enacted-conflict-shifts-design-thinking.md) — related
 - [Both constructive-conflict conditions produced substantially more idea editing between design iterations than unsupported self-reflection](constructive-conflict-increases-idea-editing.md) — related
-- [Both stepwise constructive-conflict guidance and the antagonistic agent led novice designers to reconsider what makes a design effective more than unsupported self-reflection](constructive-conflict-guidance-increases-reconsideration.md) — related
+- [Novice designers given stepwise constructive-conflict prompts or an antagonistic agent reported reconsidering what makes a design effective more than designers who reflected without support](constructive-conflict-guidance-increases-reconsideration.md) — related
 - [Novice designers deleted ideas only when confronted with stakeholder friction; unsupported self-reflection produced no deletions](idea-deletion-requires-stakeholder-friction.md) — related
 - [The antagonistic agent surfaced a broader set of stakeholder concerns than novice designers reached on their own](antagonistic-agent-broadens-stakeholder-coverage.md) — related
 - [In a within-subjects lab study (n = 12), Glitter improved discussion engagement, sparked new ideas, supported reflection, and increased preparedness for in-class activities](glitter-lab-study-improves-pre-class-engagement.md) — related

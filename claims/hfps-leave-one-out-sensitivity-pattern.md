@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Pooled satisfaction and self-confidence effects are sensitive to individual studies, while knowledge, performance and self-efficacy effects are robust in leave-one-out analysis
-description: Pooled satisfaction and self-confidence effects are sensitive to individual studies, while knowledge, performance and self-efficacy effects are robust in leave-one-out analysis
+title: "High-fidelity simulation's pooled advantage for nursing students' knowledge and performance held whichever study was left out, while the non-significant satisfaction and self-confidence results depended on single studies"
+description: "High-fidelity simulation's pooled advantage for nursing students' knowledge and performance held whichever study was left out, while the non-significant satisfaction and self-confidence results depended on single studies"
 id: hfps-leave-one-out-sensitivity-pattern
 status: review
 generated:
@@ -29,14 +29,14 @@ sources:
     rigour: 3
 ---
 
-# Pooled satisfaction and self-confidence effects are sensitive to individual studies, while knowledge, performance and self-efficacy effects are robust in leave-one-out analysis
+# High-fidelity simulation's pooled advantage for nursing students' knowledge and performance held whichever study was left out, while the non-significant satisfaction and self-confidence results depended on single studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2`–`r3` · `q3`
 > **Currency** · newest study 2019 · checked against its sources 2026-11-01 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Removing single studies made the satisfaction pooled effect significant (0.51, p=0.002; 0.48, p=0.018; 0.42, p=0.047), while objective outcomes remained robust (knowledge 0.38–0.58; performance 0.43–0.57). [→ La Cerra Carmen 2019](#la-cerra-carmen-2019)
+`q3 i?` Removing single studies made the satisfaction pooled effect significant (0.51, p=0.002; 0.48, p=0.018; 0.42, p=0.047), and the self-confidence effect also became significant when any one of five studies was removed (0.25 each time), while the objective outcomes stayed significant throughout (knowledge 0.38–0.58; performance 0.43–0.57). [→ La Cerra Carmen 2019](#la-cerra-carmen-2019)
 `q3 i?` Self-efficacy showed no change in leave-one-out analysis, remaining non-significant in all cases (ranging from −0.13 to 0.26). [→ La Cerra Carmen 2019 (2)](#la-cerra-carmen-2019-2)
 
 ## Evidence

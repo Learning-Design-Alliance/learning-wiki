@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In Year 3, students reported that their game-based coursework felt like work and play more frequently than like work (50% of the time compared to 41%)."
-description: "In Year 3, students reported that their game-based coursework felt like work and play more frequently than like work (50% of the time compared to 41%)."
+title: "Students in a game-based engineering course reported that coursework felt like both work and play 50% of the time and like work 41%, while an earlier cohort without the game reported it felt like work 76% of the time"
+description: "Students in a game-based engineering course reported that coursework felt like both work and play 50% of the time and like work 41%, while an earlier cohort without the game reported it felt like work 76% of the time"
 id: year3-game-based-coursework-like-work-and-play-50-compared-to-41
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1076061"
     title: "B. D. Coller, D. J. Shernoff, and A. D. Strati. (2011). Measuring Engagement as Students Learn Dynamic Systems and Control with a Video Game. Advances in Engineering Education. https://eric.ed.gov/?id=EJ1076061"
     author: B. D. Coller, D. J. Shernoff, and A. D. Strati
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# In Year 3, students reported that their game-based coursework felt like work and play more frequently than like work (50% of the time compared to 41%).
+# Students in a game-based engineering course reported that coursework felt like both work and play 50% of the time and like work 41%, while an earlier cohort without the game reported it felt like work 76% of the time
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In Year 1, students reported that their coursework felt like work the vast majority (76%) of the time; in Year 3, game-based coursework was reported as like work and play more frequently than like work. [→ Coller et al. 2011](#coller-et-al-2011)
+`q2 i?` In Year 1, before the game was used, students reported that their coursework felt like work the vast majority (76%) of the time; in Year 3, game-based coursework was reported as like work and play more frequently than like work. [→ Coller et al. 2011](#coller-et-al-2011)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 B. D. Coller, D. J. Shernoff, and A. D. Strati. (2011). Measuring Engagement as Students Learn Dynamic Systems and Control with a Video Game. Advances in Engineering Education. https://eric.ed.gov/?id=EJ1076061
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Aggregating responses to the item that asked if the activity felt like work, play, both, or neither while doing homework or labwork yielded an average percentage of time that each student marked a given category. In both years, students responded like work and like work and play a combined total of 91% of the time.
+Aggregating responses to the item that asked if the activity felt like work, play, both, or neither while doing homework or labwork yielded an average percentage of time that each student marked a given category. In both years, students responded like work and like work and play a combined total of 91% of the time. The two years were different, non-randomised cohorts.
 
 > "in Y ear 1, the students reported that their coursework felt “like work” the vast majority (76%) of the time. In Y ear 3, the students reported that their game-based coursework was “like work and play” more frequently than “like work” (50% of the time compared to 41%)."
 

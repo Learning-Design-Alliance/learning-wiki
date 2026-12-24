@@ -45,7 +45,7 @@ SLAMs are undergraduate students with prior service-learning experience who serv
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Peer mentoring shows a trend toward higher posttest social justice attitudes](../claims/peer-mentoring-trend-social-justice-attitudes.md) [+W]
 - [Service-learning students with a SLAM peer mentor scored higher on posttest civic action than non-mentored students, in a non-randomised comparison](../claims/peer-mentoring-increases-civic-action-service-learning.md) [+W]
-- [Positive relationships with professors, community partners, and peer mentors are associated with increased intention to be civically engaged](../claims/positive-relationships-increase-civic-engagement-intention.md) [+W]
+- [Service-learning students who rate their relationships with professors, community partners and peer mentors more positively report greater intention to be civically engaged](../claims/positive-relationships-increase-civic-engagement-intention.md) [+W]
 - [Positive SLAM-student relationship qualities correlate with civic action](../claims/slam-relationship-quality-correlates-civic-action.md) [+W]
 
 ## Related Elements

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Incidentally acquired vocabulary is retained over time while intentionally learned (focus-on-form) words are rapidly forgotten
-description: Incidentally acquired vocabulary is retained over time while intentionally learned (focus-on-form) words are rapidly forgotten
+title: "Words gained from reading alone held up at a delayed test while much of the gain from direct word study was lost, though the students taught directly still scored higher"
+description: "Words gained from reading alone held up at a delayed test while much of the gain from direct word study was lost, though the students taught directly still scored higher"
 id: incidental-vocabulary-retained-intentional-forgotten
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Incidentally acquired vocabulary is retained over time while intentionally learned (focus-on-form) words are rapidly forgotten
+# Words gained from reading alone held up at a delayed test while much of the gain from direct word study was lost, though the students taught directly still scored higher
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q2`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Re-analysis of File and Adams data (Mason & Krashen 2010) shows subjects retained incidentally acquired words at delayed test, while focus-on-form (intentionally learned) words were rapidly forgotten within 16 days after treatment. [→ Ponniah 2011](#ponniah-2011)
+`q2 i?` In File and Adams' data as re-analysed by Mason & Krashen (2010), the reading-only group kept its small gain at a delayed test (19.6 to 21.9 to 23), while the two groups also taught the words lost much of a larger gain within 16 days (18.3 to 33.6 to 24.6, and 18 to 37.1 to 25.1) but still scored higher than the reading-only group. [→ Ponniah 2011](#ponniah-2011)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Ponniah, R. J. (2011). The Effectiveness of the Comprehension Hypothesis: A Revi
 
 `q2 · i?` · `review · r1`
 
-Re-analysis (Mason & Krashen 2010) of File and Adams' data reported in the review. Table 1 gives pretest, posttest and delayed scores for Incidental (Reading), Integrated, and Isolated groups; the incidental group's gains persisted at delayed test while isolated-group gains fell back.
+Re-analysis (Mason & Krashen 2010) of File and Adams' data reported in the review. Table 1 gives pretest, posttest and delayed scores for Incidental (Reading), Integrated, and Isolated groups; the incidental group's gains persisted at delayed test while the gains of both taught groups fell back, though both still ended with higher scores and larger gains from pretest than the reading-only group.
 
 > "Re analysis of the data (Mason and Krashen 2010) of File and Adam confirms that subjects could retain the incidentally acquired words and the focus-on-form words (intentional learning) were rapidly forgotten in 16 days, after the treatment period"
 
@@ -45,8 +45,8 @@ Re-analysis (Mason & Krashen 2010) of File and Adams' data reported in the revie
 
 
 ## Related Claims
-- [Adult ESL students who read a short story could use incidentally acquired words in sentences, while students who learned word meanings in isolation could not](incidental-reading-enables-productive-word-use.md) — related
-- [Incidental vocabulary acquisition through comprehensible input is more powerful than intentional vocabulary learning](incidental-vocabulary-acquisition-more-powerful-than-intentional.md) — a broader claim this one bears on
+- [Adult ESL students who read a short story gained in using its words in sentences, while students who studied dictionary meanings of the words did not gain significantly](incidental-reading-enables-productive-word-use.md) — related
+- [One narrative review argues that vocabulary picked up from comprehensible input is learned more efficiently and lasts better than words studied intentionally, although studies it cites found larger gains from intentional study](incidental-vocabulary-acquisition-more-powerful-than-intentional.md) — a broader claim this one bears on
 - [Generation effects are larger in incidental than intentional learning studies, though the direct intentional-vs-incidental contrast was not significant](intentionality-moderator-generation-effect.md) — related
 - [Combining intentional and incidental vocabulary learning produces greater gains and better retention than either mode alone](combined-intentional-incidental-greater-gains.md) — reports the opposite
 - [Delayed vocabulary retention did not differ significantly between incidental and intentional groups, with the incidental group slightly ahead](delayed-retention-no-significant-difference-incidental-ahead.md) — reports the opposite

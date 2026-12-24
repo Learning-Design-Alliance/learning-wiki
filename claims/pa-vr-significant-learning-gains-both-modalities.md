@@ -47,7 +47,7 @@ Comparative experiment with 92 undergraduates randomly split into control (3D de
 ## Related Claims
 - [Learning gains do not differ significantly between VR-based and computer-based pedagogical agents](no-significant-learning-gain-difference-vr-vs-desktop-pas.md) — related
 - [Students who used videos and 3D animations in class or as homework gave fewer incorrect answers about basic computer units after instruction (descriptive pre-post counts, no untreated control)](videos-3d-animations-remedy-misconceptions.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Participants positively accept both VR-based and computer-based pedagogical agents across UTAUT dimensions, with no significant group differences](positive-utaut-acceptance-both-pa-modalities-no-difference.md) — related
 - [Focus-group participants report that VR-based pedagogical agents positively impacted their learning through engagement and deep understanding](vr-pas-focus-groups-positive-learning-experience.md) — related
 - [Focus-group participants report generally positive acceptance of VR-based pedagogical agents across all four investigated UTAUT dimensions](vr-pas-focus-groups-positive-acceptance.md) — related

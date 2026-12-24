@@ -1,7 +1,7 @@
 ---
 type: claim
-title: DP adherence varied widely across studies, with the most structured programs yielding the greatest benefits
-description: DP adherence varied widely across studies, with the most structured programs yielding the greatest benefits
+title: "Laparoscopic simulation programs varied widely in how fully they used deliberate practice, and skill gains did not track the number of its elements used"
+description: "Laparoscopic simulation programs varied widely in how fully they used deliberate practice, and skill gains did not track the number of its elements used"
 id: dp-adherence-variability-influences-outcomes
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# DP adherence varied widely across studies, with the most structured programs yielding the greatest benefits
+# Laparoscopic simulation programs varied widely in how fully they used deliberate practice, and skill gains did not track the number of its elements used
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Variability in how faithfully DP principles were implemented across the ten studies influenced outcomes, with the most structured programs showing the greatest benefit. [→ Wickramasinghe D 2025](#wickramasinghe-d-2025)
+`q2 i?` Across ten studies, use of deliberate practice (DP) elements varied widely, and reported skill gains did not directly correlate with the number of elements used, although the abstract says the most structured programs yielded the greatest benefits. [→ Wickramasinghe D 2025](#wickramasinghe-d-2025)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Wickramasinghe D, Vincent J. (2025). The use of deliberate practice in simulatio
 
 `q2 · i?` · `quant-synthesis · r2`
 
-The review reports that "Variability in DP adherence across studies influenced outcomes, with the most structured programs yielding the greatest benefits". No quantified adherence–outcome relationship is printed.
+The review reports that "Variability in DP adherence across studies influenced outcomes, with the most structured programs yielding the greatest benefits". That sentence appears only in the abstract. The results section says the improvements in skill "did not show a direct correlation with the number of items of DP implemented", and the discussion repeats this, adding that how fully each element was built in is hard to quantify. No quantified adherence–outcome relationship is printed.
 
 > "Variability in DP adherence across studies influenced outcomes, with the most structured programs yielding the greatest benefits."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract says the most structured programs gave the greatest benefits; the results and discussion say skill gains did not track the number of deliberate-practice elements used.
 
 ## Related Claims
 - [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — a broader claim this one bears on

@@ -124,7 +124,7 @@ Claims linked to this page later go here until they are read against the model.
 - [Dual Language Programs Gap Closure Longitudinal](../claims/dual-language-programs-gap-closure-longitudinal.md) [+M] — (not about this page) read 2026-10-19: a second-hand report of programme-type outcomes in dual-language schooling; says nothing about words and pictures.
 - [In all ten multimedia conditions, post-test electricity scores were higher than pre-test scores (d = .34 to .86); no untaught comparison group was included](../claims/all-treatments-produced-significant-gains.md) [+W] — read 2026-10-19: pre-to-post gains within each condition, no comparison between configurations, so it cannot choose one; the between-condition tests from the same study are used above.
 - [Diagram-comprehension scores were already high before the treatment and showed no significant pre-to-post increase](../claims/visigarp-diagram-prepost-null.md) [-W] — read 2026-10-19: a 30-person evaluation of a tool for inspecting qualitative models, at ceiling; not a test of pairing words with pictures.
-- [Anatomy images were more likely than evolution images to have direct placement only](../claims/anatomy-more-direct-placement-than-evolution.md) [~W] — read 2026-10-19: a content analysis of textbook images, with no learner outcome.
+- [In middle school science textbooks, comparison images in anatomy chapters were more likely than those in evolution chapters to place matched parts directly for comparison](../claims/anatomy-more-direct-placement-than-evolution.md) [~W] — read 2026-10-19: a content analysis of textbook images, with no learner outcome.
 - [Readers judge a diagram's argumentative position above chance in all conditions except when both text and color are absent, and deleting graphics is more detrimental than deleting text](../claims/reading-position-judgments-cue-conditions.md) [~W] — read 2026-10-19: perception of argument diagrams in 4-second judgments, not learning from an explanation; does not change the model.
 - [Prior research failed to find clear evidence that animated graphics improve comprehension over static graphics](../claims/animation-research-lacks-clear-evidence-over-static.md) [~W] — read 2026-10-19: an article's introductory characterisation of earlier work, no new data; the animation-or-static rule above rests on the experiments and meta-analysis.
 - [Students adapted representation choices to task: the model was viewed more for the three-dimensional dihedral animation, the graph more for the two-dimensional bending and stretching animations](../claims/representation-choice-varies-with-animation-content.md) [~W] — read 2026-10-19: ten chemistry students choosing among linked representations; multiple representations are scoped out of this page.
@@ -184,9 +184,9 @@ This pattern is scoped to explanations of structures, processes and relations pr
 - [Pictures of an object or act aid foreign vocabulary learning when the criterion is writing the words](../claims/pictures-aid-foreign-vocabulary-learning.md) [+W]
 - [Visual cognitive style, pacing, and visualization interact: highly developed visualizers learn poorer with self-paced static pictures than with system-paced static pictures](../claims/triple-interaction-visual-style-pacing-visualization.md) [~W]
 - [Instructional video clips improved macroeconomics test scores relative to control](../claims/instructional-video-clips-improve-macroeconomics-test-scores.md) [+W]
-- [Adding visuals of the instructor to online video lectures impairs comprehension relative to audio-only and audio+text formats](../claims/instructor-visuals-impair-lecture-comprehension.md) [-W]
+- [In one randomised experiment, adding a video of the instructor to a 24-minute audio lecture lowered comprehension relative to audio alone and to audio with captions](../claims/instructor-visuals-impair-lecture-comprehension.md) [-W]
 - [Modality shows no major role in students' source citations or global source memory](../claims/no-modality-effect-source-memory-citations.md) [~W]
-- [Combining video-based feedback with verbal feedback enhanced both skill acquisition and knowledge retention](../claims/video-plus-verbal-feedback-enhances-retention.md) [~W]
+- [Adding video to verbal debriefing gave mixed results in resuscitation training: faster skills in one study, no added benefit in another, and better knowledge retention with verbal debriefing alone](../claims/video-plus-verbal-feedback-enhances-retention.md) [~W]
 - [Teaching with multimedia required the teacher to adjust and sometimes rewind the material to accommodate new-old information strategies](../claims/teacher-adjust-rewind-multimedia-listening.md) [~W]
 - [Students who used videos and 3D animations in class or as homework gave fewer incorrect answers about basic computer units after instruction (descriptive pre-post counts, no untreated control)](../claims/videos-3d-animations-remedy-misconceptions.md) [+W]
 - [The benefit of fine art integration was greatest for Powers and smallest for Perimeter, a topic the authors note is already visual by nature](../claims/art-integration-effect-varies-by-topic-visuality.md) [~W]
@@ -281,7 +281,7 @@ Multimedia Learning is the short-form canonical target for patterns that combine
 
 ## Claims
 
-- [Redundant on-screen text impairs learning when it competes with a visualization, though written text duplicating narration alone can help](../claims/redundancy-principle.md) [~W]
+- [Adding on-screen text that repeats the narration of a visualization can impair learning, though results are mixed, while written text added to narration alone helped in most studies](../claims/redundancy-principle.md) [~W]
 - [Redundancy Effect Impairs Learning](../claims/redundancy-principle.md) [~M]
 - [Redundancy Hurts Learning](../claims/redundancy-hurts-learning.md) [~S]
 -->

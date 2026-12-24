@@ -164,7 +164,7 @@ The expectation should weaken if direct comparisons with comparable learners and
 
 ## Claims
 
-- [Concrete-task participants conducted a significantly lower percentage of exploratory experiments than intermediate-task participants, whose exploratory percentage matched the abstract condition](../claims/concrete-task-lower-exploratory-experiments.md) [~W]
+- [Students given a simulation with familiar, inferable relations ran a significantly lower percentage of exploratory experiments than students given familiar variables without inferable relations, who did not differ significantly from students given unfamiliar variables](../claims/concrete-task-lower-exploratory-experiments.md) [~W]
 - [Concreteness fading may not be as broadly generalizable across mathematics and natural science domains as has been suggested](../claims/concreteness-fading-limited-domain-generalizability.md) [~W]
 - [Concreteness fading studies in mathematics show mixed transfer results, with some studies favoring fading and others favoring generic symbols or reversed sequences](../claims/math-concreteness-fading-mixed-transfer-results.md) [~W]
 - [Physics studies show no clear-cut advantage for concreteness fading, with some results favoring concrete-only or reversed (concreteness introduction) sequences](../claims/physics-concreteness-fading-no-clear-advantage.md) [-W]

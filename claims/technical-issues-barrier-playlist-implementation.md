@@ -15,7 +15,7 @@ sources:
     resource: "https://eric.ed.gov/?id=ED608115"
     title: "Li, L., Maher, B., Weiser, G., Orenstein, A., Chow, E., & Atienza, S. (2019). Hero Elementary playlist pilot study in after-school programs. San Francisco, CA: WestEd. https://eric.ed.gov/?id=ED608115"
     author: "Li, L., Maher, B., Weiser, G., Orenstein, A., Chow, E., & Atienza, S."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Technical issues frustrated students to the point of disengagement and impeded implementation, engagement, and playlist completion. [→ Li 2019](#li-2019)
+`q1 i?` Technical issues frustrated students to the point of disengagement and impeded implementation, engagement, and playlist completion. [→ Li 2019](#li-2019)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Li, L., Maher, B., Weiser, G., Orenstein, A., Chow, E., & Atienza, S. (2019). Hero Elementary playlist pilot study in after-school programs. San Francisco, CA: WestEd. https://eric.ed.gov/?id=ED608115
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Observational and interview study of four after-school sites; educators reported unreliable tablet internet connections, scanning login failures, projector setup difficulty, and app glitches (e.g., games freezing), with the authors expecting fixes through further development of the digital assets.
+Observations and interviews at the two after-school sites that used the playlists; educators reported unreliable tablet internet connections, scanning login failures, projector setup difficulty, and app glitches (e.g., games freezing), with the authors expecting fixes through further development of the digital assets.
 
 > "Technical issues created a significant barrier to implementation and student engagement. The biggest barriers were: (1) the log-in process; (2) the logistics of using devices such as the mi-fi and the projector; and (3) various glitches in digital activities."
 

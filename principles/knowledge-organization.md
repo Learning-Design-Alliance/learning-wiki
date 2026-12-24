@@ -157,7 +157,6 @@ Assisted sorting, unaided rebuilding, integrative-task performance, detail recal
 - [Better diagrammatic reasoners sort external representations into fewer, more cohesive and more accurately named categories than poorer diagrammatic reasoners](../claims/card-sort-diagrammatic-reasoning-differences.md) [~W]
 - [In classroom-learned history content, sorting-task network overlap with an expert network correlates significantly with both lesson test and unit test scores one month later](../claims/sorting-overlap-correlates-classroom-test-scores.md) [+W]
 - [Sorting tasks elicited networks with more expert overlap than essay writing, suggesting sorting better captures nascent conceptual structures](../claims/sorting-elicits-more-overlap-than-essays.md) [~W]
-- [Students rated the bridging function of the course most highly, with the top course model items being strengthened basic-clinical linkage (4.72) and helped construct a coherent medical knowledge framework (4.70).](../claims/pbl-bridge-course-top-items-basic-clinical-linkage.md) [+W]
 
 ## Related Principles
 - [Cognitive Load Management](cognitive-load-management.md) — knowledge organization is often one concrete route to load reduction

@@ -86,7 +86,7 @@ The review narrates a TeamSTEPPS study in surgical and pediatric intensive care 
 
 - [Performance support tools (briefings, handoffs, and checklists) introduced in the work setting produced sustained improvements in teamwork processes for 6 to 18 months after implementation](support-tools-sustained-process-improvements.md)
 - [Reflective and cognitively oriented CPR approaches show potential for enhancing long-term skill retention, particularly at follow-up](reflective-practice-enhances-cpr-retention.md)
-- [Condensed TeamSTEPPS training coupled with simulation exercises reduced weighted adverse outcome scores, whereas training alone did not](simulation-plus-teamtraining-reduced-adverse-outcomes.md) — related
+- [In one study, weighted adverse outcome scores fell in the group given condensed TeamSTEPPS training plus simulation exercises, but not in the training-only group](simulation-plus-teamtraining-reduced-adverse-outcomes.md) — related
 - [Team training in hospitals was associated with improved clinical processes, including guideline compliance, decision accuracy, and reduced delays](team-training-improved-clinical-processes.md) — related
 - [NTS training for emergency department professionals is associated with consistent pre- to post-training improvements in knowledge, teamwork attitudes, and self-confidence (low to moderate certainty).](nts-training-improves-ed-learning-outcomes.md) — related
 - [Delivery-quality improvements are highest in the medium term (6–12 months) and decrease by 12 months](delivery-quality-improvements-highest-medium-term-decrease-long-term.md) — related

@@ -45,8 +45,8 @@ Content analysis of tape-recorded lessons in the experimental group, transcribed
 
 
 ## Related Claims
-- [The authors conclude ABSI is one of the practices aiming to increase students' success and motivate participation in in-class dialogues](absi-conclusion-success-practice.md) — related
-- [Experimental (ABSI) group's achievement scores increased significantly from pre-test to post-test, while the control group's did not](absi-within-group-gain-significant.md) — related
+- [In classes taught with argument-based inquiry students took 71% of the talk turns, against 14% in the class taught as usual, though post-test achievement did not differ](absi-conclusion-success-practice.md) — related
+- [The classes taught with argument-based inquiry gained significantly from pre-test to post-test and the control class did not, but their post-test scores did not differ](absi-within-group-gain-significant.md) — related
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — a broader claim this one bears on
 - [Group-level scaffolding training increases teacher process support and student participation](group-level-scaffolding-training-increases-teacher-process-support-and-student-participation.md) — related
 - [Interaction mode moderates the INS-learning-outcome relationship: high turn-taking frequency yields a significant pooled correlation](high-turn-taking-mode-moderates-ins-outcome-relation.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learners have a strong natural tendency to induce a rationale from discovered relations, which can evoke erroneous hypotheses about undiscovered relations and reduce inquiry success
-description: Learners have a strong natural tendency to induce a rationale from discovered relations, which can evoke erroneous hypotheses about undiscovered relations and reduce inquiry success
+title: "Experimenters' informal observations suggest that learners tend to infer a rationale from relations they have discovered, which can lead to wrong hypotheses about relations not yet discovered"
+description: "Experimenters' informal observations suggest that learners tend to infer a rationale from relations they have discovered, which can lead to wrong hypotheses about relations not yet discovered"
 id: natural-tendency-to-induce-rationale-evokes-error-prone-hypotheses
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Learners have a strong natural tendency to induce a rationale from discovered relations, which can evoke erroneous hypotheses about undiscovered relations and reduce inquiry success
+# Experimenters' informal observations suggest that learners tend to infer a rationale from relations they have discovered, which can lead to wrong hypotheses about relations not yet discovered
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`

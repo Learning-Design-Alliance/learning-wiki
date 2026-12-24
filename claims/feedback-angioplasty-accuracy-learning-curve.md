@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Feedback improves balloon placement accuracy and yields a smoother learning curve in simulated renal artery angioplasty
-description: Feedback improves balloon placement accuracy and yields a smoother learning curve in simulated renal artery angioplasty
+title: "Feedback improves balloon placement accuracy in simulated renal artery angioplasty"
+description: "Feedback improves balloon placement accuracy in simulated renal artery angioplasty"
 id: feedback-angioplasty-accuracy-learning-curve
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Feedback improves balloon placement accuracy and yields a smoother learning curve in simulated renal artery angioplasty
+# Feedback improves balloon placement accuracy in simulated renal artery angioplasty
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Feedback improved balloon placement accuracy (p=0.041) and resulted in a smoother learning curve and earlier plateau in performance in simulated renal artery angioplasty. [→ Trehan Abhishek 2015](#trehan-abhishek-2015)
+`q3 i?` Feedback improved balloon placement accuracy (p=0.041) in simulated renal artery angioplasty; a smoother learning curve and earlier plateau were noted but not tested statistically. [→ Trehan Abhishek 2015](#trehan-abhishek-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Trehan Abhishek, Barnett-Vanes Ashton, Carty Matthew J, McCulloch Peter, Marutha
 
 `q3 · i?` · `review · r3`
 
-Three-armed RCT by Boyle et al in simulated renal artery angioplasty with 18 surgeons, six cases per surgeon, assessing procedure-specific outcomes including contrast volume, fluoroscopic time, balloon placement accuracy, residual stenosis and lesion coverage. Balloon placement accuracy improved significantly in the feedback group.
+Three-armed RCT by Boyle et al in simulated renal artery angioplasty with 18 surgeons, six cases per surgeon, assessing procedure-specific outcomes including contrast volume, fluoroscopic time, balloon placement accuracy, residual stenosis and lesion coverage. Balloon placement accuracy was significantly better in those receiving feedback, and error scores were lower (p=0.004). Procedure time did not differ significantly, and the smoother learning curve was not shown by statistical methods.
 
 > "balloon placement accuracy was shown to be significantly improved in those receiving feedback (p=0.041)"
 

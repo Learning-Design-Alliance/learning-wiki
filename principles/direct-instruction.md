@@ -122,7 +122,7 @@ Immediate procedural performance, conceptual understanding, transfer, delayed re
 - [Recent developments in instructional research and instructional design models support guidance during instruction](../claims/recent-design-models-support-guidance-during-instruction.md) [+W]
 - [The TBI advantage over SBI is larger under open-ended tasks than under structured tasks](../claims/tbi-advantage-larger-under-oet-interaction.md) [~W]
 - [Unguided or minimally guided instructional approaches are popular and intuitively appealing but ignore human cognitive architecture and the empirical evidence](../claims/minimally-guided-approaches-ignore-cognitive-architecture.md) [+W]
-- [Feedback effectiveness varied by content recency: guidance-heavy feedback performed less consistently on newer material released after the model's knowledge cutoff](../claims/content-recency-moderates-feedback-effectiveness.md) [~W]
+- [On newer course material only diagnostic LLM feedback, which names errors without suggesting fixes, significantly shortened time to a correct solution, while single-issue feedback worked better on older material](../claims/content-recency-moderates-feedback-effectiveness.md) [~W]
 - [Do-it-yourself digital learning alone can exacerbate digital inequalities because learners hit a wall requiring direct guided instruction](../claims/diy-digital-learning-hits-wall.md) [+W]
 - [Instructional method and prior knowledge interact on conceptual understanding of statistics (expertise reversal effect)](../claims/expertise-reversal-conceptual-understanding-statistics.md) [~W]
 - [Guided discovery outperformed both unguided discovery and direct instruction in classic studies](../claims/guided-discovery-outperformed-both-extremes.md) [-W]
@@ -131,7 +131,7 @@ Immediate procedural performance, conceptual understanding, transfer, delayed re
 - [Prior studies reviewed show exploratory learning outperformed proceduralized instruction for training performance and transfer](../claims/prior-evidence-exploratory-beats-proceduralized.md) [-W]
 - [Instructional approaches that include inquiry learning are more effective than direct instruction for acquiring conceptual knowledge, per the review's synthesis of meta-analyses](../claims/inquiry-more-effective-than-direct-conceptual-knowledge.md) [-W]
 - [Explicit teaching of the control-of-variables strategy shows no advantage over not explicitly teaching it, per the Schwichow et al. meta-analysis cited in the review](../claims/cvs-explicit-teaching-no-advantage.md) [-W]
-- [Sequencing of exploration and explicit instruction shows inconsistent results, moderated by task complexity per the expertise reversal account](../claims/exploration-first-versus-instruction-first-sequencing-mixed.md) [~W]
+- [Studies of whether exploration or explicit instruction should come first give inconsistent results, and task complexity has been proposed as the explanation](../claims/exploration-first-versus-instruction-first-sequencing-mixed.md) [~W]
 - [Video modeling examples improve hypothesis and argumentation quality in an inquiry training task compared to unguided inquiry](../claims/video-modeling-improves-inquiry-products-training.md) [+W]
 - [Instruction in methods of study improved school children's work when the instruction was specific to the tasks being undertaken](../claims/study-methods-instruction-improves-work.md) [+W]
 - [In young elementary students with a comparing-and-contrasting activity in instruction, problem solving prior to instruction (PF) showed no advantage over direct instruction (DI) for conceptual knowledge](../claims/pf-no-advantage-young-students-conceptual-knowledge.md) [+W]
@@ -139,7 +139,7 @@ Immediate procedural performance, conceptual understanding, transfer, delayed re
 - [Prior meta-analytic evidence reported by the article indicates direct instruction succeeds in teaching academic skills to students with special needs](../claims/kinder-meta-analysis-direct-instruction-special-needs.md) [+W]
 - [The study could not determine which instruction type was better; per Figure 2 the implicit group slightly outperformed the explicit group by a small margin](../claims/instruction-type-comparison-inconclusive-implicit-slight-edge.md) [~W]
 - [The reviewed literature indicates mathematically disabled learners' problems can be addressed through appropriate, explicit and early instruction and intervention](../claims/early-explicit-intervention-math-disabilities-review.md) [+W]
-- [Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies](../claims/student-centred-methods-outperform-teacher-centred.md) [-W]
+- [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](../claims/student-centred-methods-outperform-teacher-centred.md) [-W]
 
 ## Related Principles
 - [Modeling](modeling.md) — direct instruction depends on visible demonstration, not verbal explanation alone

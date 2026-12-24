@@ -64,10 +64,10 @@ Authors' interpretation in the discussion, offered as an explanation for reduced
 
 
 ## Related Claims
-- [Regular classroom use of mobile devices with 3G was associated with higher total course achievement scores than the lecture-only section](mobile-3g-use-higher-achievement-scores.md) — related
+- [A course section using 3G mobile devices averaged higher total course scores (84 against 78) than a parallel section without them](mobile-3g-use-higher-achievement-scores.md) — related
 - [Interviewed students reported increased motivation and learning support from mobile learning, alongside technical problems](mobile-learning-student-views-motivation-technical-issues.md) — related
 - [Mobile-3G classroom use increased communication between students and between instructor and students, including course-related instant messaging during lectures](mobile-use-increases-student-instructor-interactions.md) — reports the opposite
 - [Within the mobile-3G classroom group, self-reported student confidence rose and self-reported anxiety fell from pre-test to post-test over a term of regular use, while self-reported liking and general usefulness showed no significant change](mobile-use-confidence-anxiety-attitude-changes.md) — related
 - [Mobile devices make education more accessible anytime and anywhere, but this attractiveness comes with limitations for adoption and usage](mobile-access-anytime-anywhere-with-adoption-limits.md) — a broader claim this one bears on
-- [Mobile-3G use in class was observed to increase student engagement and involvement in learning activities](mobile-use-increases-classroom-engagement.md) — related
+- [Students in a course section using 3G mobile devices were observed to be more active and involved than students in a parallel section without them](mobile-use-increases-classroom-engagement.md) — related
 - [Teamwork communication pedagogy through electronic networking sites increased student interest in learning](teamwork-electronic-networking-increased-interest.md) — reports the opposite

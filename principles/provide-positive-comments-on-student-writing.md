@@ -108,7 +108,7 @@ Writers, tasks and outcomes differ across these claims (children's reasoning pro
 
 The earlier page cited two findings for its reason, that feedback can threaten a writer's identity and that affirmation buffers the threat. Both limit rather than support it:
 
-- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](../claims/self-affirmation-improves-outcomes.md) [~S]: a 15-minute values-writing exercise, not a teacher's positive comment, with seventh graders; two small experiments found grade gains and a larger replication of the same protocol found none (d = -0.07). It does not test praise in feedback, and its own page treats the claim as mixed. The earlier page cited it as [+W].
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](../claims/self-affirmation-improves-outcomes.md) [~S]: a 15-minute values-writing exercise, not a teacher's positive comment, with seventh graders; two small experiments found grade gains and a larger replication of the same protocol found none (d = -0.07). It does not test praise in feedback, and its own page treats the claim as mixed. The earlier page cited it as [+W].
 - [The agent's praise was indiscriminate affirmation: validation followed about half of participant turns regardless of what the participant said](../claims/indiscriminate-affirmation-reflection-agent.md) [-M]: a reflection agent praised about half of participants' turns (48–57%) whatever they had said. It shows what affirmation detached from content looks like; it measures no effect on learning. The earlier page cited it as [-W].
 
 ## The evidence by question
@@ -187,7 +187,7 @@ Because instructional feedback is inherently evaluative and can pose identity th
 
 ### Claims
 
-- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](../claims/self-affirmation-improves-outcomes.md) [+W]
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](../claims/self-affirmation-improves-outcomes.md) [+W]
 - [The agent's praise was indiscriminate affirmation: validation followed about half of participant turns regardless of what the participant said](../claims/indiscriminate-affirmation-reflection-agent.md) [-W]
 
 ## Related Principles

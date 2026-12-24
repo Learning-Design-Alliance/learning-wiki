@@ -64,6 +64,6 @@ PLS-SEM structural model of TAM survey responses, reported in the Results sectio
 
 
 ## Related Claims
-- [Among health professionals, a high-fidelity active simulator configuration supported improved performance during hands-on training](high-fidelity-active-best-for-experienced-professionals.md) — related
+- [Health professionals on a high-fidelity simulator with real-time feedback came closest to ventilation targets in practice, but not in the final test](high-fidelity-active-best-for-experienced-professionals.md) — related
 - [Perceived ease of use has a positive significant effect on perceived usefulness of mobile library applications](peou-positive-effect-pu-mla.md) — related
 - [Perceived usefulness partially mediates the effect of perceived ease of use on behavioral intention to use m-learning apps](pu-partially-mediates-peou-bi.md) — related

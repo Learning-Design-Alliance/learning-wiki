@@ -60,7 +60,7 @@ Rubrics are the element in which criteria and performance levels are made explic
 - [By the final assessment, 82% of artefacts demonstrated mapping between content descriptors, assessment tasks, and success criteria aligned with AITSL Graduate Standards 2.1, 2.2, and 3.2](../claims/artefact-pedagogical-alignment-improvement.md) [+W]
 - [Global entrustment scales and standardised rubrics dominate EPA assessment, but validation of assessment tools is reported in only a small minority of studies](../claims/epa-assessment-tools-validation-gap.md) [~W]
 - [Students and faculty generally view rubrics positively but emphasize different functions](../claims/positive-student-faculty-perceptions-of-rubrics.md) [~W]
-- [Rubrics enhance grading consistency and inter-rater reliability in dental education assessment](../claims/rubrics-enhance-grading-consistency-dental-education.md) [+W]
+- [Rubric-based grading in dental education mostly showed high inter-rater reliability, especially among faculty](../claims/rubrics-enhance-grading-consistency-dental-education.md) [+W]
 - [Training reviewers and using rubrics reduces inconsistent evaluation and bias in CBA/HA](../claims/reviewer-training-rubrics-reduce-bias.md) [+W]
 - [Rubric-guided grading pipelines can approach human-level agreement when explicit rubrics, exemplars, and calibration are used](../claims/rubric-guided-grading-human-agreement.md) [~W]
 - [Year-averaged classroom observation scores provided reliable information to distinguish overall teacher performance (reliabilities .53–.61 and .70–.77), but dimension-level differences had limited reliability (.35–.43 and .18–.30)](../claims/observation-scores-reliable-overall-not-dimension.md) [~W]

@@ -89,7 +89,7 @@ The claim also sits within the wider evidence base on [collaborative learning im
 
 ## Related Claims
 
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — the general claim this finding bears on, with the studies behind it
+- [In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies](peer-feedback-improves-writing.md) — the general claim this finding bears on, with the studies behind it
 
 - [Assessment for learning improves achievement.](../claims/assessment-for-learning-improves-achievement.md) — the evaluative act itself, not just its outcomes, drives learning
 - [One-session checklist (CRAAP) instruction in source evaluation did no better than the alternative methods it was compared with in two quasi-experiments](../claims/checklist-evaluation-ineffective-online.md) — related: checklists for evaluating web sources, not peer review <!-- deprecated (2026-10-05, misapplied): a caution on one common structuring device for peer review -->

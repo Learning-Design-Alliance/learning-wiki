@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.3205/zma001805"
     title: "Paridon H. (2026). Evidence-based teaching: The examination and use of psychological theories in medical education research using the example of cognitive load theory. GMS Journal for Medical Education. [doi:10.3205/zma001805](https://doi.org/10.3205/zma001805)"
     author: Paridon H.
-    q: 3
+    q: 2
     i: 2
     kind: theoretical
     rigour: 2
@@ -49,7 +49,7 @@ When learners must mentally integrate information that is physically or temporal
 
 `q4 i2` A meta-analysis of 58 independent comparisons (n=2426) found that spatially integrating mutually referring text and diagrams produced a medium-to-large learning benefit over spatially separated presentation, g=0.63. [→ Schroeder Cenkci 2018](#schroeder-cenkci-2018)
 
-`q3 i2` A meta-analysis showed integrated designs improve learning across many moderator variables with an overall effect size of g=0.63. [→ Paridon H 2026](#paridon-h-2026)
+`q2 i2` A review for medical educators cites the Schroeder and Cenkci meta-analysis (g=0.63) and adds that the split-attention effect has mainly been shown for learners with low prior knowledge. [→ Paridon H 2026](#paridon-h-2026)
 
 `q2 i?` Learning from integrated information sources imposes lower extraneous load than learning from sources distributed in space or time, yielding better learning. [→ Paas 2020](#paas-2020)
 
@@ -81,9 +81,9 @@ The article reports, citing Schroeder and Cenkci (2018), a meta-analysis of 36 s
 
 Paridon H. (2026). Evidence-based teaching: The examination and use of psychological theories in medical education research using the example of cognitive load theory. GMS Journal for Medical Education. [doi:10.3205/zma001805](https://doi.org/10.3205/zma001805)
 
-`q3 · i2` · `theoretical · r2`
+`q2 · i2` · `theoretical · r2`
 
-The review reports a meta-analysis on spatial contiguity and split-attention effects in multimedia learning environments, finding integrated designs improve learning with overall effect size g=0.63 across many moderator variables.
+This narrative article reports no new data. It cites the Schroeder and Cenkci (2018) meta-analysis, the same one described above, for the benefit of integrated designs (g=0.63), and notes that the effect has mainly been shown for learners with low prior knowledge and not for those with high prior knowledge.
 
 > "A meta-analysis showed that integrated designs improve learning across many moderator variables with an overall effect size of g=0.63"
 

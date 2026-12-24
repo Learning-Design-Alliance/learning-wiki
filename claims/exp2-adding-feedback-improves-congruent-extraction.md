@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In an online replication, adding feedback in the second half improved immediate extraction of concrete word meanings for congruent trials only, replicating the laboratory effect
-description: In an online replication, adding feedback in the second half improved immediate extraction of concrete word meanings for congruent trials only, replicating the laboratory effect
+title: "In an online replication, adding feedback in the second half improved immediate extraction of word meanings on congruent trials only, whereas the laboratory experiment had found the gain on both congruent and incongruent trials"
+description: "In an online replication, adding feedback in the second half improved immediate extraction of word meanings on congruent trials only, whereas the laboratory experiment had found the gain on both congruent and incongruent trials"
 id: exp2-adding-feedback-improves-congruent-extraction
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# In an online replication, adding feedback in the second half improved immediate extraction of concrete word meanings for congruent trials only, replicating the laboratory effect
+# In an online replication, adding feedback in the second half improved immediate extraction of word meanings on congruent trials only, whereas the laboratory experiment had found the gain on both congruent and incongruent trials
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -37,7 +37,7 @@ Vavra, P., Sokolovič, L., Porcu, E., Ripollés, P., Rodriguez-Fornells, A., & N
 
 `q3 · i?` · `causal · r2`
 
-GLMM on day-1 meaning extraction in the online experiment (N = 73, typed responses, forced answering); congruence-by-order (χ2(1) = 4.25, p = 0.039) and three-way interaction were significant.
+GLMM on day-1 meaning extraction in the online experiment (N = 73, typed responses, forced answering); congruence-by-order (χ2(1) = 4.25, p = 0.039) and three-way interaction were significant. In the laboratory experiment the gain from later feedback had not differed between congruent and incongruent trials.
 
 > "Participants extracted concrete meanings best when they receiv- ing feedback (47.8%) after having first done the task without any feedback (40.5%, odds-ratio = 1.34 ± 0.14, p = 0.005) while the group of participants who started with feedback did not change their performance significantly replicating the results from the first experiment"
 

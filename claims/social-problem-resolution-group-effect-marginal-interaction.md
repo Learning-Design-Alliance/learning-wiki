@@ -45,7 +45,7 @@ Repeated-measures ANOVA on 121 experimental and 119 control children on the Soci
 ## Related Claims
 - [The training shows no significant transfer to academic learning tasks, with only a marginal post-test advantage in number conservation](weak-academic-transfer-number-conservation-marginal.md) — related
 - [The classroom training is associated with a greater DCCS flexibility gain in the experimental group, though the printed ANOVA table reports a non-significant interaction](dccs-flexibility-gain-training-group.md) — related
-- [Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores](time-by-group-interaction-problem-solving-plan.md) — related
+- [In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second](time-by-group-interaction-problem-solving-plan.md) — related
 - [MIXER had no significant far-transfer effect on children's social interaction skills (MESSY)](mixer-no-messy-far-transfer.md) — related
 - [Middle-term ToM and SIP training improves preschoolers' social problem solving more than free play](middle-term-sip-training-improves-preschool-social-problem-solving.md) — related
 - [Short-term ToM and SIP trainings produced differential improvements in pre-schoolers' social cognition, with gains in social problem-solving for both experimental groups](differential-effects-short-term-tom-sip-training-preschoolers.md) — related

@@ -39,7 +39,7 @@ The authors recommend broadening the game's use beyond school settings: "'Tuberc
 
 ## Claims
 
-- [Pharmacy students reported applying their learning to personal health behaviours and community outreach beyond the campaign.](../claims/pharmacy-students-behavioural-application-and-outreach.md) [+W]
+- [Pharmacy students who ran a breast cancer awareness campaign said in focus groups that they applied what they learned to their own health habits and to further outreach](../claims/pharmacy-students-behavioural-application-and-outreach.md) [+W]
 
 ## Related Strategies
 

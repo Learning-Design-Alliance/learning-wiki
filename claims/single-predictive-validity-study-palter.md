@@ -48,7 +48,7 @@ The review reports this as the only included study of predictive validity (Palte
 ## Related Claims
 - [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — a broader claim this one bears on
 - [Only one identified training study evaluated transfer to clinical outcomes, finding no impact](single-study-clinical-transfer-no-impact.md) — related
-- [Supervised resident training reduced operative time after 30–50 cases, approximating senior benchmarks](supervised-resident-training-reduces-operative-time-30-50-cases.md) — related
+- [In one two-centre cohort, residents' operative time for thyroidectomy fell after 30–50 supervised cases, approaching that of senior surgeons](supervised-resident-training-reduces-operative-time-30-50-cases.md) — related
 - [A moulded rubber TEP box trainer programme produced higher composite operative scores (P = 0.01) and suggested transfer of skills to real operations](box-trainer-tep-transfer-operative-practice.md) — related
 - [XR simulator training of residents improved live-patient surgical outcomes compared to residents not trained with XR](xr-training-transfers-to-live-patient-outcomes.md) — a broader claim this one bears on
 - [A review of simulation-based laparoscopic training argues it has the potential to increase patient safety, citing fewer operating-room errors by trained residents](simulation-training-contributes-to-patient-safety.md) — related

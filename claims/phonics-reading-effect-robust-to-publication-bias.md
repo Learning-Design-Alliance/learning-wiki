@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1371/journal.pone.0089900"
     title: "Galuschka Katharina, Ise Elena, Krick Kathrin, Schulte-Körne Gerd. (2014). Effectiveness of Treatment Approaches for Children and Adolescents with Reading Disabilities: A Meta-Analysis of Randomized Controlled Trials. PLoS ONE. https://doi.org/10.1371/journal.pone.0089900"
     author: Galuschka Katharina, Ise Elena, Krick Kathrin, Schulte-Körne Gerd
-    q: 3
+    q: 4
     i: 0
     kind: quant-synthesis
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i0` Duval and Tweedie's trim and fill analysis trimmed 10 studies and estimated an unbiased effect size of g' = 0.198 (95% CI [0.039, 0.357]), which is small but still statistically significant. [→ Galuschka Katharina 2014](#galuschka-katharina-2014)
+`q4 i0` Duval and Tweedie's trim and fill analysis trimmed 10 studies and estimated an unbiased effect size of g' = 0.198 (95% CI [0.039, 0.357]), which is small but still statistically significant. [→ Galuschka Katharina 2014](#galuschka-katharina-2014)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Galuschka Katharina, Ise Elena, Krick Kathrin, Schulte-Körne Gerd. (2014). Effectiveness of Treatment Approaches for Children and Adolescents with Reading Disabilities: A Meta-Analysis of Randomized Controlled Trials. PLoS ONE. https://doi.org/10.1371/journal.pone.0089900
 
-`q3 · i0` · `quant-synthesis · r2`
+`q4 · i0` · `quant-synthesis · r2`
 
 Publication bias analysis (Duval and Tweedie's trim and fill) applied to the phonics instruction studies with reading performance as the dependent variable, whose funnel plot "displayed asymmetry with a gap on the left of the graph". The adjusted effect size was g = 0.198 (95% CI [0.039, 0.357]) after 10 studies were trimmed.
 

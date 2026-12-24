@@ -47,7 +47,7 @@ Reliability analysis of the trial's blinded video ratings by two experienced oto
 
 ## Related Claims
 - [Scores in both the mental practice and textbook study groups were higher on the second mastoidectomy than on the first, but the within-group gains were not statistically significant](both-groups-nonsignificant-second-dissection-gain.md) — related
-- [Task-specific metrics show excellent inter-rater reliability for simulated laparoscopic crural repair assessment](tsm-excellent-inter-rater-reliability-crural-repair.md) — a broader claim this one bears on
+- [Three trained graders agreed well when scoring simulated laparoscopic crural repair with task-specific metrics (ICC = 0.85)](tsm-excellent-inter-rater-reliability-crural-repair.md) — a broader claim this one bears on
 - [Mental practice showed no statistically significant difference from textbook study on the Global Evaluation of Mastoidectomy secondary outcome](mental-practice-no-gain-global-evaluation-mastoidectomy.md) — related
 - [Interrater correlation between the two OSATS evaluators was moderate (r = 0.58) for total score](osats-interrater-moderate-total-score.md) — a broader claim this one bears on
 - [Blinded video-based scoring showed acceptable inter-rater agreement for technical and non-technical performance](inter-rater-agreement-video-performance-scoring-shoulder-dystocia.md) — a broader claim this one bears on

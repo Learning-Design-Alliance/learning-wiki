@@ -49,7 +49,7 @@ Longitudinal experimental study in which 100 Vietnamese pre-intermediate EFL lea
 - [Reading-while-listening is more beneficial for incidental collocation learning than reading-only](reading-while-listening-beats-reading-only-collocations.md) — a narrower finding that bears on this claim
 - [Learners' prior vocabulary knowledge significantly predicts incidental collocation learning gains](prior-vocabulary-knowledge-predicts-collocation-gains.md) — related
 - [Congruency of collocations significantly predicts incidental collocation learning gains](collocation-congruency-predicts-learning-gains.md) — related
-- [Intentional learning outperformed incidental learning on durability of initially learned collocations](intentional-learning-durability-collocations.md) — related
+- [Students kept more of the collocations they already knew when they studied them for an announced test than when they met them a third time incidentally](intentional-learning-durability-collocations.md) — related
 - [Combining intentional and incidental vocabulary learning produces greater gains and better retention than either mode alone](combined-intentional-incidental-greater-gains.md) — related
 - [Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading](intentional-beats-incidental-vocabulary-gains.md) — related
-- [Intentional learning produced lasting retention of collocations at delayed posttest with moderate effect size 0.7](intentional-learning-retention-collocations.md) — related
+- [Collocations studied for an announced test were recalled better three weeks later than collocations met a third time incidentally (effect size 0.7)](intentional-learning-retention-collocations.md) — related

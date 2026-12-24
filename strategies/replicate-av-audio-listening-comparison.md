@@ -41,8 +41,8 @@ To permit greater confidence in the results, the article proposes further resear
 - [Audio-visual listening tasks produce higher oral accuracy than audio-only listening tasks for intermediate Iranian EFL learners](../claims/av-listening-tasks-higher-oral-accuracy-than-audio-only.md) [+W]
 - [The audio-visual and audio-only groups were homogeneous in general L2 proficiency before treatment](../claims/pet-homogeneity-av-a-groups.md) [+W]
 - [Audio-visual lecture clips produce better comprehension than audio-only clips, and the multimedia advantage holds at accelerated speed](../claims/audio-visual-outperforms-audio-only-at-speed.md) [+M]
-- [The comprehension cost of instructor visuals replicates across different instructors and lecture lengths in a combined analysis](../claims/instructor-comprehension-cost-replication.md) [-W]
-- [Adding visuals of the instructor to online video lectures impairs comprehension relative to audio-only and audio+text formats](../claims/instructor-visuals-impair-lecture-comprehension.md) [-W]
+- [Across two randomised experiments combined, showing the instructor lowered lecture comprehension slightly relative to audio alone, though the second experiment was not significant by itself](../claims/instructor-comprehension-cost-replication.md) [-W]
+- [In one randomised experiment, adding a video of the instructor to a 24-minute audio lecture lowered comprehension relative to audio alone and to audio with captions](../claims/instructor-visuals-impair-lecture-comprehension.md) [-W]
 - [Preregistered Wave 2 replicated Wave 1's finding of poorer audio-visual associative learning in children with dyslexia](../claims/wave2-replication-av-learning-deficit-dyslexia.md) [~W]
 - [Children with developmental dyslexia reach lower asymptotic accuracy in non-linguistic audio-visual associative learning than age-matched and reading-matched typically-developing peers](../claims/dd-lower-asymptotic-accuracy-nonlinguistic-av-learning.md) [~W]
 

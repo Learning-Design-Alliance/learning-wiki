@@ -15,8 +15,8 @@ sources:
     title: "Carpenter, S. K., Wilford, M. M., Kornell, N., & Mullaney, K. M. (2013). Appearances can be deceiving: Instructor fluency increases perceptions of learning without increasing actual learning. *Psychonomic Bulletin & Review, 20*(6), 1350–1356. [doi:10.3758/s13423-013-0442-z](https://doi.org/10.3758/s13423-013-0442-z)"
     author: "Carpenter, S. K., Wilford, M. M., Kornell, N., & Mullaney, K. M."
     q: 3
-    i: "?"
-    n: not stated in the abstract read
+    i: 3
+    n: 112 undergraduates (42 and 70)
     kind: causal
     rigour: "?"
   - id: rhodes-castel-2008
@@ -41,7 +41,7 @@ The subjective ease of processing information (fluency) is often mistaken by lea
 
 ## Subclaims
 
-`q3 i?` Undergraduates who watched a fluent instructor predicted they had learned more than those who watched a disfluent one, but recalled no more. Their study time did not change either, so this study shows the illusion misleading self-assessment and does not show it redirecting later study. [→ Carpenter et al. 2013](#carpenter-et-al-2013)
+`q3 i3` Undergraduates who watched a fluent instructor predicted they would recall more than those who watched a disfluent one (d = 1.03), but recalled no more. Their study time did not change either, so this study shows the illusion misleading self-assessment and does not show it redirecting later study. [→ Carpenter et al. 2013](#carpenter-et-al-2013)
 
 `q3 i?` Words shown in a larger font received higher judgments of learning but were recalled no better. The bias survived repeated study-test cycles and an explicit warning, and it disappeared when the large-font words were made harder to read, which points to encoding fluency as the cause. [→ Rhodes & Castel 2008](#rhodes-castel-2008)
 
@@ -51,9 +51,9 @@ The subjective ease of processing information (fluency) is often mistaken by lea
 
 Carpenter, S. K., Wilford, M. M., Kornell, N., & Mullaney, K. M. (2013). Appearances can be deceiving: Instructor fluency increases perceptions of learning without increasing actual learning. *Psychonomic Bulletin & Review, 20*(6), 1350–1356. [doi:10.3758/s13423-013-0442-z](https://doi.org/10.3758/s13423-013-0442-z)
 
-`q3 · peer-reviewed experiment (two experiments)` · `i? · no effect size in the abstract read` · `n=not stated in the abstract read` · `causal · r?`
+`q3 · peer-reviewed experiment (two experiments)` · `i3 · large effect on predicted recall, d = 1.03; no significant effect on actual recall` · `n=112 undergraduates (42 and 70)` · `causal · r?`
 
-Participants watched one of two short videos of an instructor explaining a science concept. In one video the instructor spoke fluently, stood upright and kept eye contact. In the other, the same instructor slumped, looked away and read haltingly from notes. Perceived learning was significantly higher after the fluent lecture (Experiment 1), and the fluent instructor was rated as more prepared and effective in both experiments. However, lecture fluency did not significantly change how much was learned, and when participants were given the script to study (Experiment 2), their study time did not differ significantly either. This supports the miscalibration half of the claim but not the "misdirects further study" half.
+Participants were randomly assigned to watch one of two 65-second videos of an instructor explaining a science concept. In one video the instructor spoke fluently, stood upright and kept eye contact. In the other, the same instructor slumped, looked away and read haltingly from notes. Predicted recall was significantly higher after the fluent lecture (Experiment 1, d = 1.03), students in both experiments felt they had learned the material better (d = 1.78 and 1.08), and the fluent instructor was rated as more prepared and effective in both experiments. However, lecture fluency did not significantly change how much was learned, and when participants were given the script to study (Experiment 2), their study time did not differ significantly either. This supports the miscalibration half of the claim but not the "misdirects further study" half.
 
 ### Rhodes & Castel 2008
 

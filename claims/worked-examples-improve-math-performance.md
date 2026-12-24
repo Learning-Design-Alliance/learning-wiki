@@ -19,9 +19,9 @@ sources:
     resource: "https://doi.org/10.1016/j.lindif.2016.04.001"
     title: "Barbieri, C., & Booth, J. L. (2016). Support for struggling students in algebra: Contributions of incorrect worked examples. *Learning and Individual Differences, 48*, 36-44. [https://doi.org/10.1016/j.lindif.2016.04.001](https://doi.org/10.1016/j.lindif.2016.04.001)"
     author: "Barbieri, C., & Booth, J. L."
-    q: 2
+    q: 3
     i: "?"
-    n: classroom sample
+    n: 125
     kind: causal
     rigour: "?"
 id: worked-examples-improve-math-performance
@@ -41,7 +41,7 @@ In mathematics learning, worked examples can improve performance by making solut
 ## Subclaims
 `q3 i?` For novices, studying worked examples instead of solving conventional algebra problems led to faster, more accurate solutions on later problems of the same structure, though not on problems of a different structure. [→ Sweller & Cooper 1985](#sweller-cooper-1985)
 
-`q2 i?` Variants of worked examples can improve mathematics understanding when they direct attention to structure and error. [→ Barbieri & Booth 2016](#barbieri-booth-2016)
+`q3 i?` In regular Algebra I classrooms, neither correct nor incorrect worked examples improved post-test scores overall compared with problem solving; incorrect examples helped students with low prior knowledge more than the other two conditions did. [→ Barbieri & Booth 2016](#barbieri-booth-2016)
 
 ## Evidence
 
@@ -59,9 +59,9 @@ In five experiments on algebra manipulation problems, worked examples took consi
 
 Barbieri, C., & Booth, J. L. (2016). Support for struggling students in algebra: Contributions of incorrect worked examples. *Learning and Individual Differences, 48*, 36-44. [https://doi.org/10.1016/j.lindif.2016.04.001](https://doi.org/10.1016/j.lindif.2016.04.001)
 
-`q2 · peer-reviewed experiment` · `i? · no source text available to check; the entry prints no effect size` · `n=classroom sample` · `causal · r?`
+`q3 · peer-reviewed experiment, students randomised within classrooms` · `i? · no standardized mean difference printed for learning` · `n=125` · `causal · r?`
 
-This algebra study found that worked-example variants, including incorrect worked examples, supported struggling students by making mathematical structure and common errors more visible.
+In five Algebra I classrooms, 125 middle school students were randomly assigned to worksheets with incorrect worked examples, correct worked examples or problems only during a unit on systems of equations. All groups improved, and gains did not differ by condition (F(2,122) = 1.18, p = .310). Prior knowledge moderated the effect of incorrect examples (β = −.18, p = .045): students who began with low scores benefited more from them than from the other worksheets. The authors note that the study was slightly underpowered (.70).
 
 ## Discussion
 

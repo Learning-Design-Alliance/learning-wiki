@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.3102/0002831217744181"
     title: "McKeown, M. G., Crosson, A. C., Moore, D. W., & Beck, I. L. (2018). Word Knowledge and Comprehension Effects of an Academic Vocabulary Intervention for Middle School Students. American Educational Research Journal. https://doi.org/10.3102/0002831217744181"
     author: "McKeown, M. G., Crosson, A. C., Moore, D. W., & Beck, I. L."
-    q: 3
+    q: 2
     i: 3
     kind: causal
     rigour: 1
@@ -39,9 +39,9 @@ sources:
 
 `q2 i3` A one-way ANOVA on the recognition dimension in sixth grade revealed a significant difference between groups, with a large treatment effect (partial η² = .616). [→ Amy C. Crosson & Margaret G. McKeown 2016](#amy-c-crosson-margaret-g-mckeown-2016)
 
-`q3 i3` RAVE students scored significantly higher than controls on root recognition, with partial η² = 0.61. [→ McKeown 2018](#mckeown-2018)
+`q2 i3` RAVE students scored significantly higher than controls on root recognition, with partial η² = 0.61. [→ McKeown 2018](#mckeown-2018)
 
-`q3 i2` RAVE students scored higher on root meaning and on using root meaning to comprehend sentences, with partial η² of 0.19 and 0.23. [→ McKeown 2018](#mckeown-2018)
+`q2 i2` RAVE students scored higher on root meaning and on using root meaning to comprehend sentences, with partial η² of 0.19 and 0.23. [→ McKeown 2018](#mckeown-2018)
 
 ## Evidence
 
@@ -59,7 +59,7 @@ Quasi-experimental comparison of 17 intervention and 12 control sixth graders on
 
 McKeown, M. G., Crosson, A. C., Moore, D. W., & Beck, I. L. (2018). Word Knowledge and Comprehension Effects of an Academic Vocabulary Intervention for Middle School Students. American Educational Research Journal. https://doi.org/10.3102/0002831217744181
 
-`q3 · i3` · `causal · r1`
+`q2 · i3` · `causal · r1`
 
 Dynamic assessment of morphological analysis administered individually to 29 students (17 RAVE, 12 control) sampled across GMRT quartiles. The article reports partial η² = 0.61 for recognition, characterizing effects as small for meaning and comprehension and large for recognition in this small sample.
 
@@ -76,7 +76,7 @@ Dynamic assessment of morphological analysis administered individually to 29 stu
 - [Kindergartners with mathematics difficulties randomly assigned to the ROOTS intervention made significantly greater fall-to-spring gains than control students on the NSB, ASPENS, TEMA-3, and RAENS](roots-replication-significant-gains-four-measures.md) — related
 - [The ROOTS intervention produced greater fall-to-spring kindergarten gains than control instruction on four of five outcome measures for at-risk students](roots-greater-kindergarten-gains-four-of-five-measures.md) — related
 - [The Boston replication reproduced significant effects on the TEMA-3, ASPENS, and RAENS and newly found significant effects on the NSB and SESAT, with effect sizes within or exceeding the Oregon study's bounds](roots-effects-replicated-boston.md) — related
-- [RAVE instruction enhances middle school students' knowledge of academic words on a researcher-designed measure](rave-improves-word-knowledge-year1.md) — related
+- [Sixth graders taught with RAVE scored higher than control students on a researcher-designed test of the taught academic words](rave-improves-word-knowledge-year1.md) — related
 - [Conflation of the instructed word's meaning with the root's meaning was more frequent among intervention students than control students](conflation-more-frequent-intervention-students.md) — related
 - [Control students used the indirect route—inferring meaning via root-related words—more frequently than intervention students](indirect-route-control-students-more-frequent.md) — related
 - [A 6-week computerized Latin and Greek root-word program improved SAT verbal scores (Holmes & Keffer, 1995; effect size 0.49)](root-word-computer-program-improves-sat-verbal-holmes-keffer.md) — related

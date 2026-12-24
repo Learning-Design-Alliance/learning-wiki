@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Negative feedback combined with opportunities to modify output improved Thai learners' English question development"
-description: "Negative feedback combined with opportunities to modify output improved Thai learners' English question development"
+title: "A review reports that Thai learners of English got better at forming questions when they could modify their output after negative feedback"
+description: "A review reports that Thai learners of English got better at forming questions when they could modify their output after negative feedback"
 id: feedback-plus-modified-output-question-development
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: "?"
 ---
 
-# Negative feedback combined with opportunities to modify output improved Thai learners' English question development
+# A review reports that Thai learners of English got better at forming questions when they could modify their output after negative feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
@@ -38,7 +38,7 @@ L. Quentin Dixon & Shuang Wu. (2014). Understanding Language Learning: Review of
 
 `q2 · i?` · `causal · r?`
 
-The review reports, citing McDonough (2005), a study of the combined effects of negative feedback and modified output opportunities on Thai learners' English question development. Improvement occurred when learners could "modify their own output after receiving negative feedback"; no effect size is printed.
+The review reports, citing McDonough (2005), a study of the combined effects of negative feedback and modified output opportunities on Thai learners' English question development. Improvement occurred when learners could "modify their own output after receiving negative feedback"; it does not describe how learners were assigned or how improvement was measured, and no effect size is printed.
 
 > "McDonough (2005) found that the Thai learners of English made improvement in English question development when they were allowed to modify their own output after receiving negative feedback from the native English-speaking lecturers."
 

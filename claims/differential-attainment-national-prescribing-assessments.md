@@ -1,7 +1,7 @@
 ---
 type: claim
-title: National demographic data show significant differential attainment on prescribing-related assessments by age, sex and ethnicity
-description: National demographic data show significant differential attainment on prescribing-related assessments by age, sex and ethnicity
+title: "In one national pharmacist recruitment programme, White and Chinese candidates scored higher than Asian, Black, Mixed and Other candidates on numeracy and situational judgement tests, while differences by age and sex were small"
+description: "In one national pharmacist recruitment programme, White and Chinese candidates scored higher than Asian, Black, Mixed and Other candidates on numeracy and situational judgement tests, while differences by age and sex were small"
 id: differential-attainment-national-prescribing-assessments
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 3
 ---
 
-# National demographic data show significant differential attainment on prescribing-related assessments by age, sex and ethnicity
+# In one national pharmacist recruitment programme, White and Chinese candidates scored higher than Asian, Black, Mixed and Other candidates on numeracy and situational judgement tests, while differences by age and sex were small
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
@@ -38,7 +38,7 @@ McLachlan JC, Auta A, Ajiboye A. (2025). Assessment and evaluation of prescribin
 
 `q2 · i?` · `review · r3`
 
-Analysis of the NHS National Pharmacist Recruitment Programme 2022–2023 assessment reports found that "For ethnicity, self‐identifying White and Chinese candidates scored higher than Asian, Black, Mixed and Other candidates both on the numeracy test and the SJT, with a medium effect size."
+In the NHS National Pharmacist Recruitment Programme for 2022–2023, differences by age and sex were small. The review prints no numerical effect sizes and says the causes of the differences remain obscure. It reports that "For ethnicity, self‐identifying White and Chinese candidates scored higher than Asian, Black, Mixed and Other candidates both on the numeracy test and the SJT, with a medium effect size."
 
 > "For ethnicity, self‐identifying White and Chinese candidates scored higher than Asian, Black, Mixed and Other candidates both on the numeracy test and the SJT, with a medium effect size."
 

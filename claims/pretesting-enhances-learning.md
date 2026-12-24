@@ -32,7 +32,7 @@ sources:
     resource: "https://doi.org/10.1007/s10648-023-09814-5"
     title: "Steven C. Pan, Shana K. Carpenter. (2023). Prequestioning and Pretesting Effects: a Review of Empirical Research, Theoretical Perspectives, and Implications for Educational Practice. Educational Psychology Review. https://doi.org/10.1007/s10648-023-09814-5"
     author: Steven C. Pan, Shana K. Carpenter
-    q: 3
+    q: 2
     i: "?"
     kind: review
     rigour: 3
@@ -59,7 +59,7 @@ Attempting to answer questions about material before it has been taught — even
 `q3 i3` Testing readers on passage content *before* they had read it ("pretesting") produced better retention than giving equivalent extra study time; every pretest was followed by reading the full passage, so the study shows the unsuccessful attempt enhancing the reading that followed it, and does not test a pretest without that reading. [→ Richland et al. 2009](#richland-kornell-and-kao-2009)
 <!-- deprecated (2026-10-05, overstated its evidence): Testing readers on passage content *before* they had read it ("pretesting") produced better retention than giving equivalent extra study time, but again every pretest was immediately followed by reading the full passage — the unsuccessful retrieval attempt enhanced encoding of the answer that followed it, rather than substituting for encoding. -->
 
-`q3 i?` Participants who attempted practice questions before reading a text passage outperformed controls on posttest questions targeting that content, both immediately and after one week. [→ Steven C. Pan 2023](#steven-c-pan-2023)
+`q2 i?` Participants who attempted practice questions before reading a text passage outperformed controls on posttest questions targeting that content, both immediately and after one week. [→ Steven C. Pan 2023](#steven-c-pan-2023)
 
 ## Evidence
 
@@ -103,9 +103,9 @@ Experiment 1: 25 UCLA undergraduates were given fictional trivia questions (inve
 
 Steven C. Pan, Shana K. Carpenter. (2023). Prequestioning and Pretesting Effects: a Review of Empirical Research, Theoretical Perspectives, and Implications for Educational Practice. Educational Psychology Review. https://doi.org/10.1007/s10648-023-09814-5
 
-`q3 · i?` · `review · r3`
+`q2 · i?` · `review · r3`
 
-Narrative review of Richland et al. (2009), in which participants attempted five practice questions on a cerebral achromatopsia passage before reading; the review reports that "participants in the experimental group consistently outperformed the control group" on immediate and one-week delayed posttests.
+Narrative review of research on testing before instruction. This finding comes from its account of Richland et al. (2009), in which participants attempted five practice questions on a cerebral achromatopsia passage before reading; the review reports that "participants in the experimental group consistently outperformed the control group" on immediate and one-week delayed posttests.
 
 > "When the test questions were re-administered on an immediate posttest (experiments 1–3) or on a one-week delayed posttest (experiment 4), however, participants in the experimental group consistently outperformed the control group"
 

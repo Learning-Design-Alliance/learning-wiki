@@ -38,8 +38,8 @@ The author, as a cognitive scientist and linguist, designed "the implementation 
 
 ### Claims
 
-- [Students are more attentive to the teacher's model track when they hear their own recording first](../claims/student-recording-first-increases-attention-to-model.md) [+W]
-- [Students pause the video after a few sequences to consult a segment menu and judge workload by segment count](../claims/students-pause-video-to-view-segment-menu.md) [+W]
+- [The developer of a language-lab video tool reports that students attended more to the teacher's model when they heard their own recording first](../claims/student-recording-first-increases-attention-to-model.md) [+W]
+- [Most students using a segmented-video language tool paused after three or four segments to see the segment menu and gauge the work ahead, its developer reports](../claims/students-pause-video-to-view-segment-menu.md) [+W]
 
 ## Related Patterns
 - 

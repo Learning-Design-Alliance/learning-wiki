@@ -46,5 +46,4 @@ Flip-rate analysis (Table 1) over the MMLU simulation, with the control answer a
 
 
 ## Related Claims
-- [Smaller local LLMs show a minor position bias toward option ordering and partially guessing-like error variation, but accuracy remains relatively stable across permutations and repeated sampling runs](minor-position-bias-and-partial-guessing-in-small-llms.md) — related
 - [The sycophancy effect holds across almost all high-school and college subjects in the MMLU dataset](sycophancy-holds-across-educational-subjects.md) — related

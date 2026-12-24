@@ -47,7 +47,7 @@ Quasi-experimental post-test-only study of 120 third-grade diploma vocational ac
 ## Related Claims
 - [Experiential learning and adversity quotient interact significantly, though weakly, on problem-solving ability](experiential-learning-adversity-quotient-interaction.md) — related
 - [Polya Method students outscore Dahmus Method students on the equation criterion for verbal problems](polya-method-beats-dahmus-on-equation-criterion.md) — related
-- [Sharing task based on CPS produced better problem-solving ability than conventional lecture-based instruction](sharing-task-cps-better-than-conventional.md) — related
+- [A class taught with sharing tasks based on creative problem solving scored higher on problem solving than a class taught conventionally](sharing-task-cps-better-than-conventional.md) — related
 - [Students with high adversity quotient show better problem-solving ability than students with low adversity quotient](high-adversity-quotient-better-problem-solving.md) — related
 - [10th-grade students taught with a problem solving strategy scored higher in mathematical communication than students taught with the scientific approach in a quasi-experiment](problem-solving-strategy-more-effective-communication.md) — related
 - [Ninth graders taught pre-vocational education with practical presentations had higher raw post-test means than peers taught by lecturing, but the pre-test-adjusted difference was reported at p = 0.053](practical-presentations-higher-achievement-than-lecturing.md) — related

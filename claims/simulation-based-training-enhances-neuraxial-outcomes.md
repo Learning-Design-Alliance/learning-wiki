@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulation-based training enhances outcomes across multiple Kirkpatrick levels in neuraxial space access education
-description: Simulation-based training enhances outcomes across multiple Kirkpatrick levels in neuraxial space access education
+title: "A scoping review found better outcomes at several Kirkpatrick levels after simulation-based training in neuraxial access, mostly in single-group studies"
+description: "A scoping review found better outcomes at several Kirkpatrick levels after simulation-based training in neuraxial access, mostly in single-group studies"
 id: simulation-based-training-enhances-neuraxial-outcomes
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# Simulation-based training enhances outcomes across multiple Kirkpatrick levels in neuraxial space access education
+# A scoping review found better outcomes at several Kirkpatrick levels after simulation-based training in neuraxial access, mostly in single-group studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across the included studies, simulation-based training enhanced outcomes at multiple Kirkpatrick levels, although study quality was generally low. [→ Nielsen Martine Siw 2025](#nielsen-martine-siw-2025)
+`q2 i?` Across the included studies, outcomes at multiple Kirkpatrick levels were better after simulation-based training, but 63 of the 99 studies had a single group and methodological quality was generally low. [→ Nielsen Martine Siw 2025](#nielsen-martine-siw-2025)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Nielsen Martine Siw, Ilkjær Frederik Veitland, Grejs Anders Morten, Nielsen And
 
 `q2 · i?` · `review · r3`
 
-The review's synthesis of 99 included studies reports that "simulation-based training enhances outcomes across multiple Kirkpatrick levels", while noting the generally low methodological quality of the underlying studies.
+The review's synthesis of 99 included studies reports that "simulation-based training enhances outcomes across multiple Kirkpatrick levels", while noting the generally low methodological quality of the underlying studies: 39 were single-group pre-test and post-test designs, 24 single-group post-test-only designs, 12 non-randomised comparisons and 24 RCTs.
 
 > "Consistent findings indicate that simulation-based training enhances outcomes across multiple Kirkpatrick levels, although the studies generally have low methodological quality."
 

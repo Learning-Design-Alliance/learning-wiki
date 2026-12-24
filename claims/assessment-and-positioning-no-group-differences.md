@@ -66,6 +66,6 @@ Descriptive result of the controlled simulation trial (Table 4): correct body po
 ## Related Claims
 - [Endline skill scores for managing a non-breathing baby were 2.89 points higher in the intervention arm, the largest between-arm difference among the skill subtests](eenc-non-breathing-baby-skill-2-89-points-higher.md) — related
 - [Simulation-based PBLS training significantly improves specific life-support skills including airway opening, rescue breathing, and chest compression quality](simulation-pbls-improves-specific-pbls-steps.md) — related
-- [Among students, a medium-fidelity passive simulator configuration was associated with improved ventilation frequency and pressure during hands-on training](medium-fidelity-best-for-novice-students.md) — related
+- [Students on a medium-fidelity simulator improved their ventilation rate and held target pressure in practice, but the three set-ups did not differ at the final test](medium-fidelity-best-for-novice-students.md) — related
 - [In a mixed-effects model, intervention group, baseline knowledge and midline health assessment skill positively predicted endline competency, while age was negatively associated](mixed-model-predictors-of-cadre-competency.md) — related
 - [Item-level completeness of the survey differs by group, with low scores in breathing-related items](item-level-survey-completeness-patterns.md) — related

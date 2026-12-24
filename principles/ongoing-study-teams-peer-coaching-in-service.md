@@ -185,7 +185,6 @@ Observed practice, student achievement, teacher satisfaction and maintenance aft
 - [RAISE's impacts on reported teacher practices grew between year 1 and year 2, which the authors attribute to additional summer professional development and on-site support](../claims/raise-teacher-impacts-increased-year1-to-year2.md) [+W]
 - [Ongoing technical and pedagogical support plus ample mathematics resources were the two elements teachers identified as key to successful implementation](../claims/mathsflip-implementation-support-resources.md) [+W]
 - [CSC coaching produced no statistically significant improvement in standardized instructional strategy counts](../claims/csc-coaching-no-significant-instructional-count-gains.md) [-W]
-- [Teachers rated the coaching process positively and agreed they would continue using the Pyramid Model practices](../claims/teachers-rate-pyramid-coaching-positively.md) [+W]
 - [Both experimental and control teachers reduced fractions errors, with greater reduction in the lesson study with resource kit group](../claims/fraction-errors-reduced-both-groups-greater-in-experimental.md) [+W]
 - [Treatment teachers showed higher engagement in specific learning activities such as working with study groups and observing other teachers](../claims/cti-higher-engagement-learning-activities.md) [+W]
 
@@ -271,7 +270,7 @@ Drawing on Licklider's 1997 review of adult learning theory, the digest argues t
 
 ### Claims
 
-- [Peer reflective groups encourage student teachers to challenge existing theories and model collaborative professional development](../claims/peer-reflective-groups-challenge-student-teacher-views.md) [+W]
+- [In one interview study cited by an ERIC digest, peer reflective groups encouraged student teachers to question theories and their own views of teaching, and modeled collaborative professional development](../claims/peer-reflective-groups-challenge-student-teacher-views.md) [+W]
 - [Collaboration with colleagues around instruction has consistently positive relationships with math and science instructional practices](../claims/colleague-collaboration-consistently-positive-practices.md) [+M] — attached 2026-10-08 from District supports for teachers' standards-aligned instructional practices in the Chicago Public Schools (2015), which proposed "Education leaders should prioritize professional learning, especially colleague collaboration around instruction, when supporting standards-aligned math and science teaching"; tests this page's relationship.
 - [Daily teaching demands competed with and distracted from a sustained developmental focus on instructional improvement](../claims/daily-demands-compete-with-developmental-focus.md) [+M] — attached 2026-10-08 from Stevens et al. (2006), which proposed "Support teacher professional communities by making instructional discussion a regular, formally led part of meetings".
 - [Students of e2L-coached teachers outperformed students in comparison schools on end-of-year STAAR math in a propensity-score-matched study](../claims/e2l-coaching-staar-math-outperformed.md) [+W] — attached 2026-10-09 from engage2learn (e2L): Evidence Rating (2022), which proposed "Partner districts with coaching providers that customize job-embedded professional learning to district priorities and align educator growth with learner outcomes"; tests this page's relationship.
@@ -465,7 +464,7 @@ The report argues that the traditional pattern of one-shot workshops, without fo
 
 - [Only 20 Percent Teachers Prepared Integrate Technology](../claims/only-20-percent-teachers-prepared-integrate-technology.md) [+M]
 - [Technology Training Spending Inadequate](../claims/technology-training-spending-inadequate.md) [+M]
-- [Professional development needs roughly 50 hours in a specific area, and long-term content-specific support outperforms one-shot sessions](../claims/fifty-hours-content-specific-pd.md) [+W]
+- [A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions](../claims/fifty-hours-content-specific-pd.md) [+W]
 - [Tutor engagement in Ubuntu professional learning sessions was high in both districts, with 82 percent of District A tutors and 94 percent of District B tutors attending all three sessions](../claims/air-tutors-tutor-ubuntu-attendance-high.md) [~W]
 - [Coached teachers report greater impact of their technology use on student engagement and learning](../claims/coaching-increases-perceived-itu-impact-engagement-learning.md) [+W]
 

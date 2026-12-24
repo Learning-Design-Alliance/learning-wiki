@@ -74,6 +74,6 @@ The review reports, citing Arnold (2021), that 'SL builds competences that go be
 - [Exploration of diversity is associated with all civic competence outcomes in community-based learning courses](diversity-enhances-all-civic-competence-outcomes.md) — related
 - [SL outcomes vary by study cycle, area of study, and prior participation in university service activities](sl-outcome-moderators-cycle-area-prior-service.md) — related
 - [Service-learning students rated the connection between the studied subject and real life slightly higher after their projects than before, but no higher than conventional-methodology peers at posttest](sl-eg-improved-subject-real-life-connection.md) — related
-- [Positive relationships with professors, community partners, and peer mentors are associated with increased intention to be civically engaged](positive-relationships-increase-civic-engagement-intention.md) — a narrower finding that bears on this claim
+- [Service-learning students who rate their relationships with professors, community partners and peer mentors more positively report greater intention to be civically engaged](positive-relationships-increase-civic-engagement-intention.md) — a narrower finding that bears on this claim
 - [Positive SLAM-student relationship qualities correlate with civic action](slam-relationship-quality-correlates-civic-action.md) — related
 - [Service-learning meta-analysis of 62 studies finds significant gains in civic engagement, social skills, academic performance, and attitudes](service-learning-civic-gains-celio.md) — related

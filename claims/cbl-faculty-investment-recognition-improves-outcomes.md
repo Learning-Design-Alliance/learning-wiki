@@ -46,4 +46,4 @@ This realist review reports, citing Nordquist (2012), that in a surgical CBL imp
 
 ## Related Claims
 - [Active participation and commitment of teaching staff were essential for successful CA-supported LO assessment, fostered by clear actionable data and institutional support](faculty-engagement-essential-for-ca-assessment-success.md) — related
-- [District leaders must take an active role in removing barriers and fostering a supportive culture for coaching programs to succeed](district-leaders-active-role-coaching-success.md) — a broader claim this one bears on
+- [District leaders need to take an active role in removing barriers and fostering a supportive culture to get the most from a coaching program, a Digital Promise brief concludes](district-leaders-active-role-coaching-success.md) — a broader claim this one bears on

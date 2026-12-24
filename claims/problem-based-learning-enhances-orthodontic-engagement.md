@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Problem-based learning in orthodontic postgraduate education enhances student engagement and understanding
-description: Problem-based learning in orthodontic postgraduate education enhances student engagement and understanding
+title: "In one study of 18 postgraduate dental students, students reported greater engagement and understanding with problem-based learning in orthodontic training"
+description: "In one study of 18 postgraduate dental students, students reported greater engagement and understanding with problem-based learning in orthodontic training"
 id: problem-based-learning-enhances-orthodontic-engagement
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-07361-x"
     title: "Baxmann Martin, Kárpáti Krisztina, Baráth Zoltán. (2025). A systematic review of the content and delivery of clinical knowledge in orthodontic postgraduate programs. BMC Medical Education. https://doi.org/10.1186/s12909-025-07361-x"
     author: Baxmann Martin, Kárpáti Krisztina, Baráth Zoltán
-    q: 2
+    q: 1
     i: "?"
     kind: review
     rigour: 2
 ---
 
-# Problem-based learning in orthodontic postgraduate education enhances student engagement and understanding
+# In one study of 18 postgraduate dental students, students reported greater engagement and understanding with problem-based learning in orthodontic training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students reported enhanced engagement and understanding with problem-based learning in orthodontic postgraduate education. [→ Baxmann Martin 2025](#baxmann-martin-2025)
+`q1 i?` In one study of 18 postgraduate dental students, students reported enhanced engagement and understanding with problem-based learning in orthodontic training. [→ Baxmann Martin 2025](#baxmann-martin-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Baxmann Martin, Kárpáti Krisztina, Baráth Zoltán. (2025). A systematic review of the content and delivery of clinical knowledge in orthodontic postgraduate programs. BMC Medical Education. https://doi.org/10.1186/s12909-025-07361-x
 
-`q2 · i?` · `review · r2`
+`q1 · i?` · `review · r2`
 
-The review reports that "Students reported enhanced engagement and understanding with problem-based learning" based on Bearn & Chadwick (2010) with 18 postgraduate dental students involved in problem-based learning in orthodontic training.
+The review reports that "Students reported enhanced engagement and understanding with problem-based learning" based on Bearn & Chadwick (2010) with 18 postgraduate dental students involved in problem-based learning in orthodontic training. The review describes no comparison group for this study.
 
 > "Students reported enhanced engagement and understanding with problem-based learning"
 

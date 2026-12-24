@@ -48,4 +48,4 @@ Analysis of the first spell, in which a group of 10 students observed presentati
 - [Peer observation and feedback increased student participation, interest and sense of responsibility in technical seminar presentations](peer-observation-increases-participation.md) — reports the opposite
 - [Students reported feeling more comfortable giving technical seminars before peers than before teachers](students-more-comfortable-presenting-to-peers.md) — related
 - [A structured feedback format enabled peer observers to observe systematically and helped presenters identify areas to improve](structured-peer-feedback-format-improves-presentations.md) — related
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — related
+- [In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies](peer-feedback-improves-writing.md) — related

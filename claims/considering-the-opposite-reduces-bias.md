@@ -28,11 +28,11 @@ sources:
 
 <!-- title before 2026-10-15: Considering The Opposite Reduces Bias -->
 
-Deliberately reasoning about hypotheses and evidence that contradict one's initial belief reduces confirmation bias in judgment and evaluation. The strategy operates at the moment of judgment: learners are prompted to ask how the evidence might support the rival view rather than whether it supports their own.
+Considering the opposite means asking people to consider why their initial judgment could be wrong. The review says the strategy has been shown to reduce various biases.
 
 ## Subclaims
 
-`q3 i?` A systematic review of cognitive-bias-mitigation research identifies "consider the opposite" as an established strategy shown to reduce judgment biases, citing prior experimental work on hindsight bias and anchoring, though the review's own quantitative synthesis addresses retention of bias-mitigation training generally rather than this strategy specifically. [→ Korteling et al. 2021](#korteling-et-al-2021)
+`q3 i?` A systematic review of cognitive-bias-mitigation research identifies "consider the opposite" as an established strategy shown to reduce judgment biases, citing prior experimental work on hindsight bias and anchoring, though the review itself covers the retention and transfer of bias-mitigation training, mostly games, rather than this strategy. [→ Korteling et al. 2021](#korteling-et-al-2021)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Korteling, J. E. (Hans), Gerritsma, J. Y. J., & Toet, A. (2021). Retention and t
 
 `q3 · systematic review (PRISMA-based)` · `i? · no effect size reported for this specific strategy` · `n=12 studies (17 experiments) reviewed overall` · `review · r2`
 
-This PRISMA-based systematic review screened 86 articles down to 12 studies (17 experiments) on the retention and transfer of cognitive-bias-mitigation interventions, most of them serious-game-based training programs targeting biases such as confirmation bias, anchoring, and bias blind spot. In its background section the authors name "consider the opposite" — prompting people to ask why their initial judgment could be wrong — as a distinct, previously validated debiasing method, citing Arkes, Faust, Guilmette, and Hart (1988) on hindsight bias and Mussweiler, Strack, and Pfeiffer (2000) on anchoring as the supporting primary studies. The review's own 17-experiment dataset does not isolate "consider the opposite" as a manipulation — it evaluates whether other training formats (mainly games) retain their debiasing effects over time — so this entry supports the claim's basic premise (the strategy has documented bias-reducing effects) rather than quantifying its magnitude. Note for the reviewing editor: the two primary studies this review cites for the effect — Lord, Lepper, & Preston (1984), *J. Personality and Social Psychology, 47*(6), 1231–1243, doi:10.1037/0022-3514.47.6.1231 (the paper that coined the strategy), and Mussweiler, Strack, & Pfeiffer (2000), *Pers. Soc. Psychol. Bull., 26*(9), 1142–1150, doi:10.1177/01461672002611010 — were confirmed against Crossref for identity, but neither had a readable full text or abstract available (APA/SAGE blocked all access attempts; no open-access copy on OpenAlex or Semantic Scholar; Unpaywall was not used since it requires an email address). They are named here only as leads for a future pass with full-text access, not asserted as evidence entries.
+This PRISMA-based systematic review screened 86 articles down to 12 studies (17 experiments) on the retention and transfer of cognitive-bias-mitigation interventions, most of them serious-game-based training programs targeting biases such as confirmation bias, anchoring, and bias blind spot. In its background section the authors name "consider the opposite" — prompting people to ask why their initial judgment could be wrong — as a distinct, previously validated debiasing method, citing Arkes, Faust, Guilmette, and Hart (1988) on hindsight bias and Mussweiler, Strack, and Pfeiffer (2000) on anchoring as the supporting primary studies. The review's own 17-experiment dataset does not isolate "consider the opposite" as a manipulation — it evaluates whether other training formats (mainly games) retain their debiasing effects over time — so this entry supports the claim's basic premise (the strategy has documented bias-reducing effects) rather than quantifying its magnitude.
 
 ## Discussion
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Three-year formative assessment training improved teachers' eliciting and interpreting skills, leading to better student learning"
-description: "Three-year formative assessment training improved teachers' eliciting and interpreting skills, leading to better student learning"
+title: "Over a three-year study of formative assessment, teachers got better at eliciting and interpreting student progress, and student learning improved"
+description: "Over a three-year study of formative assessment, teachers got better at eliciting and interpreting student progress, and student learning improved"
 id: formative-assessment-training-improves-information-on-results
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Three-year formative assessment training improved teachers' eliciting and interpreting skills, leading to better student learning
+# Over a three-year study of formative assessment, teachers got better at eliciting and interpreting student progress, and student learning improved
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Over three years, teachers improved their practices and could procure better information on the results of their teaching, which in turn led to better learning of students. [→ H. P. A. Boshuizen 2016](#h-p-a-boshuizen-2016)
+`q1 i?` Over three years, teachers improved their practices and could procure better information on the results of their teaching, which the editorial credits for better student learning. [→ H. P. A. Boshuizen 2016](#h-p-a-boshuizen-2016)
 
 ## Evidence
 
@@ -37,13 +37,11 @@ H. P. A. Boshuizen. (2016). Teaching as regulation and dealing with complexity. 
 
 `q1 · i?` · `theoretical · r3`
 
-The editorial reports, citing Furtak et al. (this issue), a three-year study of formative assessment skill development. Crucial to improvement was teachers' improved skills in "eliciting and interpreting information on students’ progress".
+The editorial reports, citing Furtak et al. (this issue), a three-year study of formative assessment skill development; the editorial describes no comparison group. Crucial to improvement was teachers' improved skills in "eliciting and interpreting information on students’ progress".
 
 > "Over the course of 3 years, teachers improved their practices and therefore could procure better information on the results of their teaching, which in turn led to better learning of students."
 
 ## Discussion
-
-
 ## Related Claims
 - [Peer assessment skills are complex and not automatically acquired, so training and guidance are a crucial design variable](peer-assessment-skills-need-training.md) — related
 - [After one year of TEFA professional development, videotaped lessons showed increased discussion time, more student-student interactions, less IRE interaction, and more varied discussion formats](tefa-pd-year-one-observable-practice-changes.md) — related

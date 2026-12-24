@@ -46,8 +46,7 @@ Content analysis of answers to Task 1 (drawing ions in anode, cathode and salt b
 
 
 ## Related Claims
-- [The three study groups differed significantly in prior knowledge of electrochemical cells before instruction, with the CLMG group starting highest](pretest-differences-electrochemical-groups.md) — related
 - [Misconceptions about matter collecting or deficit on electrode parts are less frequent in the STAD-with-models group than in the other groups](electrode-matter-misconceptions-lower-with-models.md) — related
 - [Teaching electrochemical cells via STAD cooperative learning combined with models raises undergraduate achievement more than STAD alone or traditional teaching](stad-with-models-beats-stad-and-traditional-electrochemical-cells.md) — related
-- [STAD cooperative learning alone and traditional teaching have approximately equal effects on undergraduate achievement in electrochemical cells](stad-alone-equals-traditional-teaching-electrochemical-cells.md) — related
+- [In a small quasi-experiment, STAD cooperative learning alone did not raise first-year undergraduates' electrochemical cells scores significantly above traditional teaching](stad-alone-equals-traditional-teaching-electrochemical-cells.md) — related
 - [LLM misconception analysis that ties student errors to instructional content reveals insights not apparent from performance data alone](llm-misconception-analysis-reveals-insights-beyond-performance-data.md) — related

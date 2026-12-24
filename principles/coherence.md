@@ -192,14 +192,14 @@ The expectation should weaken if independent comparisons with comparable learner
 - [Seductive detail amount did not significantly affect transfer performance in Study 1](../claims/sd-amount-no-transfer-effect-study1.md) [-W]
 - [Weeding extraneous information such as music and complex backgrounds improves retention and transfer from video](../claims/weeding-extraneous-content-improves-video-learning.md) [+W]
 - [Working memory capacity interacts with illustration type: seductive illustrations impair comprehension only for low-WMC readers](../claims/wmc-moderates-seductive-details-effect.md) [~W]
-- [Coherence principle: people learn better when extraneous material is excluded rather than included (d = 0.86 across 19 tests)](../claims/coherence-principle-extraneous-material-effect.md) [+W]
+- [Coherence principle: people learn better when extraneous material is excluded rather than included (effect size 0.86 across 19 tests)](../claims/coherence-principle-extraneous-material-effect.md) [+W]
 - [Weeding seductive details fostered learning only in a mandatory (high-reward) learning situation, not a voluntary one](../claims/weeding-effective-only-mandatory-learning.md) [~W]
 - [Practice-test and retention-test scores were lower in the experiment using scrambled facts than in the one using the coherent text (untested comparison across experiments)](../claims/coherence-disruption-lowered-recall-performance.md) [+W]
 - [In the Standard condition, gaze shifts away from text and fixations to extraneous details are negatively associated with reading comprehension](../claims/extraneous-fixations-negatively-associated-comprehension.md) [+W]
 - [In the lab study, adding irrelevant information impaired performance only among low-working-memory participants in the distal condition](../claims/irrelevant-info-impairs-low-kmax-distal.md) [~W]
 - [Children most prone to looking away from text and fixating extraneous details gain the most comprehension from the streamlined book](../claims/greatest-comprehension-gains-for-attentionally-vulnerable-children.md) [+W]
 - [Control experiment suggests streamlined-book effects are not solely due to enhanced text saliency, and replicates the negative gaze-comprehension association](../claims/control-experiment-rules-out-text-saliency.md) [+W]
-- [Learners prefer and believe they learn best from lectures with visuals of the instructor, despite objective comprehension costs](../claims/instructor-presence-effect-liking-learning-dissociation.md) [-W]
+- [Learners enjoyed a captioned lecture most, and believed they learned best from it, when the instructor was visible, although their comprehension was no better](../claims/instructor-presence-effect-liking-learning-dissociation.md) [-W]
 
 ## Related Principles
 - [Modality Principle](modality.md)

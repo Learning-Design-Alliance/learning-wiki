@@ -45,4 +45,4 @@ Within the learner-centered teaching theme of the meta-synthesis (97 coded passa
 
 ## Related Claims
 - [Students' overreliance on generative AI can limit development of critical thinking skills when AI replaces rather than scaffolds learner reasoning](generative-ai-overreliance-limits-critical-thinking-development.md) — related
-- [A systematic review of AI in problem-based learning reports, as a dominant theme of its 50 studies, that AI tools support adaptive, personalized learning linked to better engagement and problem-solving](ai-pbl-adaptive-personalized-engagement.md) — related
+- [A systematic review of AI in problem-based learning states that AI tools support adaptive, personalized learning that improves engagement and problem-solving, but reports no outcome data](ai-pbl-adaptive-personalized-engagement.md) — related

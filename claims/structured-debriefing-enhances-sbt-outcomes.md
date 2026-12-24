@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Structured debriefing after simulation sessions enhances learning outcomes and improves clinical performance
-description: Structured debriefing after simulation sessions enhances learning outcomes and improves clinical performance
+title: "A narrative review states that debriefing after simulation sessions improves learning and clinical performance, but the reference it gives there is a study of virtual reality training"
+description: "A narrative review states that debriefing after simulation sessions improves learning and clinical performance, but the reference it gives there is a study of virtual reality training"
 id: structured-debriefing-enhances-sbt-outcomes
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1097/MD.0000000000038813"
     title: "Elendu C, Amaechi DC, Okatta AU, Amaechi EC, Elendu TC, Ezeh CP, Elendu ID. (2024). The impact of simulation-based training in medical education: A review. Medicine. https://doi.org/10.1097/MD.0000000000038813"
     author: Elendu C, Amaechi DC, Okatta AU, Amaechi EC, Elendu TC, Ezeh CP, Elendu ID
-    q: 2
+    q: 1
     i: "?"
     kind: review
     rigour: 2
 ---
 
-# Structured debriefing after simulation sessions enhances learning outcomes and improves clinical performance
+# A narrative review states that debriefing after simulation sessions improves learning and clinical performance, but the reference it gives there is a study of virtual reality training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Debriefing sessions in which learners reflect on performance and receive feedback significantly enhance learning outcomes and clinical performance. [→ Elendu C 2024](#elendu-c-2024)
+`q1 i?` The review states that debriefing sessions, in which learners reflect on performance and receive feedback, enhance learning outcomes and clinical performance; it gives no results for this. [→ Elendu C 2024](#elendu-c-2024)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Elendu C, Amaechi DC, Okatta AU, Amaechi EC, Elendu TC, Ezeh CP, Elendu ID. (2024). The impact of simulation-based training in medical education: A review. Medicine. https://doi.org/10.1097/MD.0000000000038813
 
-`q2 · i?` · `review · r2`
+`q1 · i?` · `review · r2`
 
-The review describes debriefing as a guided discussion after simulation sessions where learners reflect, identify areas for improvement, and receive constructive instructor feedback, and states "Studies have shown that debriefing significantly enhances learning outcomes".
+The review describes debriefing as a guided discussion after simulation sessions where learners reflect, identify areas for improvement, and receive constructive instructor feedback, and states "Studies have shown that debriefing significantly enhances learning outcomes". The one reference given for that sentence is a pre-post study of virtual reality training on tracheostomy care and self-efficacy, and no debriefing result or effect size is reported.
 
 > "Studies have shown that debriefing significantly enhances learning outcomes and improves clinical performance."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The references do not match the statements they support: the debriefing sentence cites a virtual reality pre-post study (ref 25), and the sentence on fewer errors in patient care cites a history of simulation (ref 2). The article is a narrative review but states that participants gave informed consent.
 
 ## Related Claims
 - [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related

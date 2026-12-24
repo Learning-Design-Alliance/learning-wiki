@@ -12,7 +12,7 @@ sources:
     title: "Barrett, P., Davies, F., Zhang, Y., & Barrett, L. (2015). The impact of classroom design on pupils' learning: Final results of a holistic, multi-level analysis. *Building and Environment, 89*, 118–133. [doi:10.1016/j.buildenv.2015.02.013](https://doi.org/10.1016/j.buildenv.2015.02.013)"
     author: "Barrett, P., Davies, F., Zhang, Y., & Barrett, L."
     q: 2
-    i: 2
+    i: "?"
     n: 3766 pupils, 153 classrooms, 27 schools
     kind: associational
     rigour: 2
@@ -49,9 +49,9 @@ The physical characteristics of a classroom — daylight, air quality, temperatu
 
 ## Subclaims
 
-`q2 i2` Across 153 primary classrooms, design factors grouped as naturalness, individualisation, and stimulation were modelled as accounting for roughly 16% of the variation in pupils' learning progress over one year (the range of their predicted effects relative to the range of progress, not an R²). [→ Barrett et al. 2015](#barrett-et-al-2015)
+`q2 i?` Across 153 primary classrooms, design factors grouped as naturalness, individualisation, and stimulation were modelled as accounting for roughly 16% of the variation in pupils' learning progress over one year (the range of their predicted effects relative to the range of progress, not an R²). [→ Barrett et al. 2015](#barrett-et-al-2015)
 
-`q2 i2` Naturalness factors — daylight, air quality, and temperature — carry about half the total design effect in this observational model; the study did not test retrofits or other interventions. [→ Barrett et al. 2015](#barrett-et-al-2015)
+`q2 i?` Naturalness factors — daylight, air quality, and temperature — carry about half the total design effect in this observational model; the study did not test retrofits or other interventions. [→ Barrett et al. 2015](#barrett-et-al-2015)
 
 `q2 i?` An earlier pilot across 34 classrooms established the same multi-level structure and identified the six design parameters the later study confirmed. [→ Barrett et al. 2013](#barrett-et-al-2013)
 
@@ -65,7 +65,7 @@ The physical characteristics of a classroom — daylight, air quality, temperatu
 
 Barrett, P., Davies, F., Zhang, Y., & Barrett, L. (2015). The impact of classroom design on pupils' learning: Final results of a holistic, multi-level analysis. *Building and Environment, 89*, 118–133. [doi:10.1016/j.buildenv.2015.02.013](https://doi.org/10.1016/j.buildenv.2015.02.013)
 
-`q2 · observational multi-level regression with pupil-level controls (not randomised)` · `i2 · design factors account for ~16% of the range in year-on-year progress` · `n=3766 pupils, 153 classrooms, 27 schools` · `associational · r2`
+`q2 · observational multi-level regression with pupil-level controls (not randomised)` · `i? · no standardised effect size; modelled range across classrooms is ~16% of the observed range in progress` · `n=3766 pupils, 153 classrooms, 27 schools` · `associational · r2`
 
 The HEAD (Holistic Evidence and Design) study surveyed 153 classrooms across 27 English primary schools, coding each room on physical parameters measured on site, and matched them to 3,766 pupils' reading, writing, and mathematics progress across one academic year. A multi-level model controlling for pupils' starting attainment and attainment relative to age, free school meals, EAL and SEN status (gender was tested and was not significant) attributed about 16% of the variation in progress to classroom design; this figure is the range of model-predicted progress across the classroom factors (7.93 National Curriculum points) divided by the observed range in progress (50 points), not an R² (the whole model's R² was 58%). The effects clustered into three groups: **naturalness** (light, natural and electric and free of glare, air quality, temperature) contributing roughly half the total; **individualisation** (ownership of the space, and flexibility: floor area and shape, breakout and storage space, learning zones; the study did not test [flexible seating](../strategies/flexible-seating.md) as such); and **stimulation** (visual complexity of the room layout, ceiling and displays, and colour); complexity and colour each behaved curvilinearly, with high- and low-complexity classrooms scoring lower than intermediate ones.
 
@@ -88,11 +88,11 @@ A review synthesising the classroom-environment literature into two channels. **
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does the physical design of a classroom (light, air, temperature, layout, displays) change how much learners progress?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **6 distinct studies** (3 review, 2 associational, 1 causal), `q2`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does the physical design of a classroom (light, air, temperature, layout, displays) change how much learners progress?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **6 distinct studies** (3 review, 2 associational, 1 causal), `q2`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Barrett et al. 2015](https://doi.org/10.1016/j.buildenv.2015.02.013) | q2 · associational · r2 | i2 | this claim |
+| [Barrett et al. 2015](https://doi.org/10.1016/j.buildenv.2015.02.013) | q2 · associational · r2 | i? | this claim |
 | [Barrett et al. 2013](https://doi.org/10.1016/j.buildenv.2012.09.016) | q2 · associational · r? | i? | this claim |
 | [Cheryan et al. 2014](https://doi.org/10.1177/2372732214548677) | q2 · review · r? | i? | this claim |
 | [Imms and Byers 2016](https://doi.org/10.1007/s10984-016-9210-0) | q2 · causal · r? | i2 · medium-to-very-large positive effects for two classes, small negative effects for a third (d range -0.46 to +1.98) | [Learning Space Redesign Alone Insufficient](learning-space-redesign-alone-insufficient.md) (qualifies) |

@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09881-6"
     title: "Lin Joseph, Ghazi Sarmad, Kuss Ethan, Shehata Sarah. (2026). Medical students’ experiences of mixed-reality-based anatomy instruction in a non-cadaveric curriculum: a qualitative case study. BMC Medical Education. https://doi.org/10.1186/s12909-026-09881-6"
     author: Lin Joseph, Ghazi Sarmad, Kuss Ethan, Shehata Sarah
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students linked perceived effectiveness to implementation quality, wanting greater control over rotation, zooming, and layer removal, and recommending a hybrid instructional model in which HoloLens supplements rather than replaces traditional anatomy resources. [→ Lin Joseph 2026](#lin-joseph-2026)
+`q1 i?` Students linked perceived effectiveness to implementation quality, wanting greater control over rotation, zooming, and layer removal, and recommending a hybrid instructional model in which HoloLens supplements rather than replaces traditional anatomy resources. [→ Lin Joseph 2026](#lin-joseph-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Lin Joseph, Ghazi Sarmad, Kuss Ethan, Shehata Sarah. (2026). Medical students’ experiences of mixed-reality-based anatomy instruction in a non-cadaveric curriculum: a qualitative case study. BMC Medical Education. https://doi.org/10.1186/s12909-026-09881-6
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Thematic analysis of interviews with 12 first-year medical students found restricted manipulation, technical barriers such as lagging and Wi-Fi instability, and teacher-controlled viewing modes shaped perceived value. Students "repeatedly recommended a hybrid instructional model."
 

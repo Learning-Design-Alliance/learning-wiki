@@ -42,7 +42,7 @@ A posteriori coding of the same nine COPUS videos, tabulating analogies and real
 > "These analyses indicated that, while Matthew used a significantly greater number of analogies than Jennifer (U = 12.50; p = 0.011; Table 5), no statistically significant difference in number of real-world examples"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article states that a Cohen's d above 0.08 is a large effect (three times); this looks like a misprint for 0.8, so its 'large effect size' for d = 0.43 should not be repeated.
 
 ## Related Claims
 - [The two active-learning environments differed on two of seven CLASS-Bio attitude scales, with graphic-organizer/worksheet students showing more expert-like Enjoyment and Real-World Connections shifts](attitude-shifts-differ-two-class-bio-scales.md) — related

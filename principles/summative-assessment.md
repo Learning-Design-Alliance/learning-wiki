@@ -165,7 +165,7 @@ A summative score at the end of a course, retention months later, transfer to a 
 - [The Key Stage 3 ICT assessment has more potential than CWRA and PISA to measure the full range of 21st century capabilities](../claims/key-stage-3-assessment-potential-advantage.md) [~W]
 - [Logistic regression can identify the ELP score at which students have a probability of 0.5 of being proficient on the academic content assessment, as a candidate English-proficient standard](../claims/logistic-regression-half-probability-criterion.md) [~W]
 - [Graduate attributes ('wicked competences') may not be amenable to conventional assessment because they are context-dependent, partly specifiable and developed over years](../claims/wicked-competences-resist-conventional-assessment.md) [-W]
-- [Contextual factors (learner level, discipline, format) moderate Angoff outcomes](../claims/angoff-contextual-moderators.md) [~W]
+- [Angoff standards tend to be more lenient for undergraduates and OSCEs, and stricter for postgraduates and in dentistry](../claims/angoff-contextual-moderators.md) [~W]
 - [Final-product analysis and procedure time have mixed validity evidence and are unlikely to be useful in isolation as measures of technical proficiency](../claims/final-product-and-procedure-time-mixed-validity-adjunctive.md) [~W]
 - [Global rating scales discriminate between performance levels without a ceiling effect, making them useful for high-stakes summative assessment of advanced residents](../claims/global-rating-scales-summative-advanced-residents.md) [~W]
 - [Exploratory theme-level analyses found performance differences between exam formats varied by curricular content area](../claims/theme-dependent-performance-variation.md) [~W]

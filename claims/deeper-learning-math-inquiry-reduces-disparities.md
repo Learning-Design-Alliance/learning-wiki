@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Deeper-learning inquiry strategies in low-income mathematics classes reduced linguistic, ethnic, and class outcome disparities
-description: Deeper-learning inquiry strategies in low-income mathematics classes reduced linguistic, ethnic, and class outcome disparities
+title: "One study in mathematics classes serving low-income students found smaller linguistic, ethnic and class outcome disparities where teachers used deeper-learning strategies"
+description: "One study in mathematics classes serving low-income students found smaller linguistic, ethnic and class outcome disparities where teachers used deeper-learning strategies"
 id: deeper-learning-math-inquiry-reduces-disparities
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# Deeper-learning inquiry strategies in low-income mathematics classes reduced linguistic, ethnic, and class outcome disparities
+# One study in mathematics classes serving low-income students found smaller linguistic, ethnic and class outcome disparities where teachers used deeper-learning strategies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`

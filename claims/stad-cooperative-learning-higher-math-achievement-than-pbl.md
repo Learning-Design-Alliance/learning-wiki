@@ -48,4 +48,4 @@ A quasi-experimental randomized control-group pretest-posttest study with 25 stu
 ## Related Claims
 - [Students taught through the STAD model of cooperative learning achieved significantly higher problem solving ability than students taught through problem-based learning.](stad-cooperative-learning-higher-problem-solving-than-pbl.md) — related
 - [A cooperative learning program produced significantly higher mathematics achievement than traditional teaching in fourth-grade students](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
-- [STAD cooperative learning alone and traditional teaching have approximately equal effects on undergraduate achievement in electrochemical cells](stad-alone-equals-traditional-teaching-electrochemical-cells.md) — related
+- [In a small quasi-experiment, STAD cooperative learning alone did not raise first-year undergraduates' electrochemical cells scores significantly above traditional teaching](stad-alone-equals-traditional-teaching-electrochemical-cells.md) — related

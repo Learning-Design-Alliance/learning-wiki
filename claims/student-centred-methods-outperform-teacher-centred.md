@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies
-description: Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies
+title: "Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups"
+description: "Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups"
 id: student-centred-methods-outperform-teacher-centred
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies
+# Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` PBL groups obtained higher scores and teamwork than control groups; guided inquiry showed significant supremacy over traditional teaching; cooperative learning enhanced mathematics achievement. [→ Hassan and Ibrahim 2018](#hassan-and-ibrahim-2018)
+`q2 i?` In three separate studies, a problem-based learning group had higher mathematics scores and teamwork ratings than the control group, guided inquiry outperformed traditional teaching on the structure of matter, and cooperative learning improved mathematics achievement. [→ Hassan and Ibrahim 2018](#hassan-and-ibrahim-2018)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Sharifah Sariah Syed Hassan, Ahmad Abdullahi Ibrahim. (2018). The Art of Teachin
 
 `q2 · i?` · `review · r2`
 
-The review reports, citing Vlassi and Karaliota (2012), a comparative study of guided inquiry versus traditional teaching of the structure of matter with 8th grade Greek students, finding "significant supremacy of guided inquiry". It similarly reports PBL and cooperative learning advantages from Abdullah et al. (2010) and Zakaria et al. (2010).
+The review reports, citing Vlassi and Karaliota (2012), a comparative study of guided inquiry versus traditional teaching of the structure of matter with 8th grade Greek students, finding "significant supremacy of guided inquiry". It similarly reports PBL and cooperative learning advantages from Abdullah et al. (2010) and Zakaria et al. (2010), both in mathematics. In the PBL study the traditionally taught group showed the higher interest in mathematics. No effect sizes are given and nothing is pooled.
 
 > "Vlassi and Karaliota (2012) in their comparative research between guided inquiry and traditional method, they discovered significant supremacy of guided inquiry against the traditional teaching method."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Titled a meta-analysis, but it is a descriptive count and summary of 20 articles; no effects are extracted or pooled.
 
 ## Related Claims
 - [Physics students taught with the Inquiry Training model based on JITT show higher problem-solving ability than students taught with cooperative learning in General Physics II](it-jitt-higher-problem-solving-than-cooperative.md) — related

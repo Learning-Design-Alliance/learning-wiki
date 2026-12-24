@@ -67,6 +67,6 @@ Engberg et al. (1973) pigeon autoshaping study, criticized by Gamzu et al. and r
 - [Uncontrollability produces a negative cognitive set that retards perception of response-outcome contingency](cognitive-deficit-negative-set-uncontrollability.md) — a narrower finding that bears on this claim
 - [Learned helplessness in rats emerges only when the test response is difficult](rat-helplessness-requires-difficult-test-response.md) — related
 - [Inescapable noise produces failure to escape in humans, moderated by chance instructions and locus of control](human-helplessness-inescapable-noise-hiroto.md) — a broader claim this one bears on
-- [Prolonged reading failure leads students to attribute failure to fixed low ability and define reading as a failure situation](reading-failure-fixed-ability-attribution.md) — related
+- [Fifth-grade poor readers credited success to luck or task ease more, and to ability less, than better readers did; Walker argues that repeated failure teaches them that reading ability is fixed](reading-failure-fixed-ability-attribution.md) — related
 - [Novices reported higher temporal demand, performance, and frustration on NASA-TLX subscales than experts during peg transfer training](novices-higher-tlx-temporal-demand-performance-frustration.md) — related
 - [Some medical students experienced the digital escape rooms as overwhelming, with cognitive overload and a few quitting within 20–25 minutes](escape-rooms-overwhelming-cognitive-overload.md) — related

@@ -165,7 +165,7 @@ This pattern is scoped to regulation attached to subject-matter tasks over a uni
 - [Residents in mentor-guided SRL approaches became progressively more independent in goal setting and improved in the tasks they practised, in two studies (review-reported)](../claims/mentor-guided-srl-positive-resident-practice.md) [+W]
 - [Identified SRL interventions all focused on goal setting and monitoring and none on supporting self-evaluation](../claims/srl-interventions-neglect-self-evaluation.md) [~W]
 - [Both SRL strategies improved speaking from pre-test to immediate and delayed post-tests, with gains persisting in the long run](../claims/srl-strategies-short-long-run-speaking-gains.md) [+W]
-- [Students who could already self-regulate their learning had less need for the reflection app](../claims/self-regulating-students-less-need-reflection-app.md) [~W]
+- [Two nursing students who did not use a reflection app already had their own structured approach to learning, suggesting that self-regulating students may need such an app less](../claims/self-regulating-students-less-need-reflection-app.md) [~W]
 
 ## Examples
 

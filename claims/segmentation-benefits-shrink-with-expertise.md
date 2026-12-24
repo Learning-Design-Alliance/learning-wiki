@@ -64,7 +64,7 @@ Spanjers, I. A. E., van Gog, T., & van Merriënboer, J. J. G. (2010). A Theoreti
 
 `q3 · i?` · `review · r2`
 
-The review reports Spanjers et al.'s (2010) experiment on probability calculation procedures, in which segmented animations automatically paused after each segment and continued after 2 s, with no learner control; a significant interaction between segmentation and prior knowledge was found. No effect size is printed.
+The review reports Spanjers et al.'s (2010) experiment on probability calculation procedures, in which segmented animations automatically paused after each segment and continued after 2 s, with no learner control; a significant interaction between segmentation and prior knowledge was found. No effect size is printed. The reference list gives this experiment as in press in Computers in Human Behavior, where the Spanjers et al. (2011) article above appeared, so this is a second account of that experiment, not separate evidence.
 
 > "Students with lower levels of prior knowledge learned more efficiently from segmented animations than from non- segmented animations, while students with higher levels of prior knowledge learned equally efficiently from non-segmented and segmented ones (i.e., an expertise reversal effect; Kalyuga 2007)."
 

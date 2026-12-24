@@ -49,7 +49,7 @@ The article's theoretical synthesis of leadership and trust research reports tha
 - [Agentic engagement with lively data supports epistemically just crisis sensemaking](lively-data-and-agentic-positions-support-epistemically-just-crisis-sensemaking.md) — related
 - [Social dynamics — trust, friendship, openness, and rudeness — shape the effectiveness of dialogic interactions](trust-and-social-dynamics-shape-dialogic-effectiveness.md) — related
 - [Dispositions such as openness and shared responsibility are shaped by conditions, not fixed individual traits](dispositions-shaped-by-conditions.md) — related
-- [Continuous improvement can fall short when it becomes a compliance-based checklist activity detached from purpose and equity](ci-compliance-activity-undermines-equity.md) — related
+- [Education leaders warn that continuous improvement falls short on equity when it becomes a compliance checklist detached from its purpose](ci-compliance-activity-undermines-equity.md) — related
 - [Relational elements — trust, voice and agency, and equity — are preconditions for restorative practices to work](relational-elements-precede-technical-restorative-results.md) — a narrower finding that bears on this claim
 - [Contextual resources shape teachers' agentic responses in challenging situations, which in turn shape their interpretations of student behavior and possibilities for responsiveness](contextual-resources-shape-teacher-responsiveness.md) — related
 - [Learning is not an a priori shared goal of stakeholders in informal workplace learning settings, which undermines trust in data collection for learning](learning-non-shared-goal-workplace.md) — related

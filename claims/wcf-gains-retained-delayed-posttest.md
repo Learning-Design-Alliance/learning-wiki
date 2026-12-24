@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Preposition accuracy gains from written corrective feedback are retained two weeks after treatment
-description: Preposition accuracy gains from written corrective feedback are retained two weeks after treatment
+title: "Students given written corrective feedback with an oral grammar tutorial still used prepositions more accurately than a comparison group two weeks later"
+description: "Students given written corrective feedback with an oral grammar tutorial still used prepositions more accurately than a comparison group two weeks later"
 id: wcf-gains-retained-delayed-posttest
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Preposition accuracy gains from written corrective feedback are retained two weeks after treatment
+# Students given written corrective feedback with an oral grammar tutorial still used prepositions more accurately than a comparison group two weeks later
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` On the delayed post-test two weeks after treatment, the experimental group retained and slightly increased its improvement while the control group remained nearly unchanged, with a large effect size (d = 4.62). [→ Ahmed Ali Saleh Al Ajmi 2015](#ahmed-ali-saleh-al-ajmi-2015)
+`q2 i3` On an unannounced post-test two weeks after treatment, the group given written corrective feedback plus an oral metalinguistic tutorial kept its higher preposition accuracy while the group given general comments stayed nearly unchanged, with a large difference between groups (d = 4.62). [→ Ahmed Ali Saleh Al Ajmi 2015](#ahmed-ali-saleh-al-ajmi-2015)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Ahmed Ali Saleh Al Ajmi. (2015). The Effect of Written Corrective Feedback on Om
 
 `q2 · i3` · `causal · r1`
 
-Independent samples t-test on the delayed post-test, administered unannounced two weeks after treatment. Experimental group M = 8.08 (SD = 1.75) versus control M = 1.48 (SD = 1.08); "the effect size was large (d= 4.62)".
+Quasi-experiment with two groups of 25 students from intact classes, not randomly assigned. The experimental group received written corrective feedback, a 15-minute oral metalinguistic tutorial and a treatment task; the control group received general comments. Independent samples t-test on the delayed post-test, administered unannounced two weeks after treatment. Experimental group M = 8.08 (SD = 1.75) versus control M = 1.48 (SD = 1.08); "the effect size was large (d= 4.62)".
 
 > "The scores for the delayed post-test also showed a significant difference in the experimental group scores as they remained higher, with a slight increase, than the immediate post-test scores (M =8.08, SD =1.75)  while the control group’s scores showed no noticeable increase (M=1.48, SD=1.08), t(48)=16.001, p=.000, two-tailed), and the effect size was large (d= 4.62)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article itself prints 'only two students (12%)', but 2 of 25 is 8%; the d values (4.28, 4.62) follow from 2t/√df rather than from the printed means and SDs (about 3.6 and 4.5).
 
 ## Related Claims
 - [Written corrective feedback with an oral metalinguistic tutorial significantly improves Arabic EFL learners' preposition accuracy on an immediate post-test](wcf-improves-preposition-accuracy-immediate-posttest.md) — related
@@ -52,5 +52,5 @@ Independent samples t-test on the delayed post-test, administered unannounced tw
 - [Accuracy gains from unfocused WCF during revision do not extend to a new piece of writing after a one-month interval at the elementary level](unfocused-wcf-gains-do-not-extend-to-delayed-posttest.md) — related
 - [Delayed post-test performance of feedback recipients still exceeds control group post-test performance](wcf-delayed-still-exceeds-control.md) — related
 - [Writing gains from written corrective feedback decline between post-test and delayed post-test](wcf-gains-decline-delayed-posttest.md) — reports the opposite
-- [Written corrective feedback in general is inconclusive as a predictor of long-term improvement in L2 writing accuracy, with roughly 55% of studies showing positive effects](wcf-inconclusive-predictor-long-term-accuracy.md) — related
+- [Written corrective feedback in general was an inconclusive predictor of long-term improvement in L2 writing accuracy, with five of nine studies (about 55%) showing a positive effect](wcf-inconclusive-predictor-long-term-accuracy.md) — related
 - [Multisensory language teaching improves reading retention in young English learners a month after treatment, with a large effect size.](mslt-improves-reading-retention.md) — related

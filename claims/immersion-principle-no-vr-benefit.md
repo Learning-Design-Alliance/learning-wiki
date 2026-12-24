@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)"
-description: "Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)"
+title: "Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)"
+description: "Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)"
 id: immersion-principle-no-vr-benefit
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)
+# Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q3` · `i0` negligible
 > **Currency** · newest study 2024 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i0` Across 9 experimental tests, adding 3D immersive virtual reality did not improve learning over corresponding 2D desktop presentations, with a mean effect size of -0.10. [→ Richard E. Mayer 2024](#richard-e-mayer-2024)
+`q3 i0` Across 9 experimental tests, adding 3D immersive virtual reality did not improve learning over corresponding 2D desktop presentations, with a listed effect size of -0.10. [→ Richard E. Mayer 2024](#richard-e-mayer-2024)
 
 ## Evidence
 

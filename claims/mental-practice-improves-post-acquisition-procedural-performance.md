@@ -45,4 +45,4 @@ Meta-analysis of five RCTs of mental practice in medical education, 241 particip
 
 
 ## Related Claims
-- [Mental practice shows no effect on movement duration, and feedback timing shows no significant effect on post-acquisition or retention performance](movement-duration-and-feedback-null-findings.md) — related
+- [Mental practice shows no effect on movement duration, and feedback timing shows no significant effect on post-acquisition or retention performance, though one small trial favoured terminal feedback on a transfer test](movement-duration-and-feedback-null-findings.md) — related

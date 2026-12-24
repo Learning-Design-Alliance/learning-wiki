@@ -1,7 +1,7 @@
 ---
 type: claim
-title: High‐skill recognition is better for knot tying, whereas low‐skill recognition is better for the more demanding tasks (CS and IS)
-description: High‐skill recognition is better for knot tying, whereas low‐skill recognition is better for the more demanding tasks (CS and IS)
+title: "A deep-learning model reading hand motion recognised high-skill trainees better in knot tying and low-skill trainees better in the more demanding suturing tasks"
+description: "A deep-learning model reading hand motion recognised high-skill trainees better in knot tying and low-skill trainees better in the more demanding suturing tasks"
 id: task-dependent-skill-recognition-asymmetry
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# High‐skill recognition is better for knot tying, whereas low‐skill recognition is better for the more demanding tasks (CS and IS)
+# A deep-learning model reading hand motion recognised high-skill trainees better in knot tying and low-skill trainees better in the more demanding suturing tasks
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` High‐skill recognition was better for KT, whereas low‐skill recognition was better for the more demanding tasks, CS and IS. [→ Loukas 2026](#loukas-2026)
+`q2 i?` The model's high‐skill recognition was better for knot tying (KT), whereas its low‐skill recognition was better for the more demanding tasks, continuous suturing (CS) and interrupted suturing (IS). [→ Loukas 2026](#loukas-2026)
 
 ## Evidence
 

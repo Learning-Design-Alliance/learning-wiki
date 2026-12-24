@@ -46,7 +46,7 @@ The review reports, citing Cohen et al. (2006), that "African American students�
 
 ## Related Claims
 - [The review reports that a brief values-affirmation writing assignment raised Black students' semester grades, narrowing the Black-White achievement gap](values-affirmation-grade-gains-reported.md) — possibly the same claim (merge candidate)
-- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](self-affirmation-improves-outcomes.md) — possibly the same claim (merge candidate)
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — possibly the same claim (merge candidate)
 - [Self-affirmation effects persist over time, with cumulative GPA advantages of 0.52 points by Year 9 and higher graduation and college-entry rates up to seven to nine years later](affirmation-long-term-persistence.md) — related
 - [There was no difference by experimental condition in the trajectory of GPA across terms for Black and Hispanic students in cohort 2.](no-trajectory-difference-cohort2.md) — reports the opposite
 - [A policy report's narrative review states that values affirmation reduced stereotype-threat effects among middle-school students, with higher academic performance for Black students up to 7–9 years later](values-affirmation-long-term-benefits-black-students.md) — related

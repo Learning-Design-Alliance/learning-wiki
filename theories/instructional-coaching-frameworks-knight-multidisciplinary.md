@@ -39,7 +39,7 @@ The paper organizes coaching models in education, distinguishing coaching's "par
 ### Claims
 
 - [Coaching Meta Analysis Positive Effects Instruction Achievement](../claims/coaching-meta-analysis-positive-effects-instruction-achievement.md) [+M]
-- [Coaching time focused on instructional delivery improves coached teachers' practices, while time focused on behavioral management is associated with a significant decrease in practice quality](../claims/coaching-focus-instructional-delivery-versus-behavior-management.md) [+W]
+- [Coaching time focused on instructional delivery is associated with improvement in coached teachers' practices, while time focused on behavioural management is associated with a significant decrease in practice quality](../claims/coaching-focus-instructional-delivery-versus-behavior-management.md) [+W]
 - [Video-based analysis of teacher-student interactions mediates positive coaching outcomes, and challenging teachers supports reflection but is uncommon](../claims/video-analysis-mediation-coaching-outcomes.md) [+W]
 
 ## Related Theories

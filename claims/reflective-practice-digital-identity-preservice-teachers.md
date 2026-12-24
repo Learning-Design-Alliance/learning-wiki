@@ -66,7 +66,7 @@ Discussion-section interpretation of the updated synthesis: the review identifie
 ## Related Claims
 - [Affective characteristics — attitudes and beliefs, emotional responses, and sensitivity to technology gaps — should be taken into account when preparing preservice teachers for digital technology use](affective-dimension-preservice-technology-preparation.md) — related
 - [Familiarisation through modelling and exploration is necessary for preservice teachers to experience the potential of emerging technologies](familiarisation-modelling-exploration-preservice-teachers.md) — related
-- [Reflective practice yields deeper understanding of teachers' own teaching style and greater classroom effectiveness](reflective-practice-deeper-understanding-effectiveness.md) — possibly the same claim (merge candidate)
+- [An ERIC digest states that reflective practice gives teachers a deeper understanding of their teaching style and makes them more effective, but gives no study results for this](reflective-practice-deeper-understanding-effectiveness.md) — possibly the same claim (merge candidate)
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
 - [Boundary-crossing mechanisms unfold sequentially across levels, and broker centrality creates an involvement paradox](boundary-crossing-mechanisms-unfold-sequentially-and-brokers-face-an-involvement-paradox.md) — related
 - [Preservice teachers in web-enhanced CBA showed improved understanding of technology integration through sequenced authentic tasks](cba-sequenced-tasks-improve-preservice-tech-integration.md) — related

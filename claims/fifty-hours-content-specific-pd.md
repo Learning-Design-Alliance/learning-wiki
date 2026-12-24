@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Professional development needs roughly 50 hours in a specific area, and long-term content-specific support outperforms one-shot sessions
-description: Professional development needs roughly 50 hours in a specific area, and long-term content-specific support outperforms one-shot sessions
+title: "A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions"
+description: "A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions"
 id: fifty-hours-content-specific-pd
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 3
 ---
 
-# Professional development needs roughly 50 hours in a specific area, and long-term content-specific support outperforms one-shot sessions
+# A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
@@ -30,7 +30,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Darling-Hammond and colleagues suggest professional development must consist of roughly 50 hours in a specific area to affect teaching and learning. [→ Tina Ehsanipour & Florencia Gomez Zaccarelli 2017](#tina-ehsanipour-florencia-gomez-zaccarelli-2017)
-`q2 i?` Long-term, content-specific support has more effect on teacher pedagogy and student learning than one-shot sessions. [→ Tina Ehsanipour & Florencia Gomez Zaccarelli 2017](#tina-ehsanipour-florencia-gomez-zaccarelli-2017)
+`q2 i?` The review cites Darling-Hammond et al. (2009) for long-term, content-specific support having more of an effect on teacher pedagogy and therefore student learning, and itself judges one-shot sessions less impactful. [→ Tina Ehsanipour & Florencia Gomez Zaccarelli 2017](#tina-ehsanipour-florencia-gomez-zaccarelli-2017)
 
 ## Evidence
 
@@ -40,7 +40,7 @@ Tina Ehsanipour & Florencia Gomez Zaccarelli. (2017). Exploring Coaching for Pow
 
 `q2 · i?` · `review · r3`
 
-The paper cites Darling-Hammond et al. (2009), a nationwide survey finding 59% of teachers rated content-related professional development as useful or very useful, and argues one-shot sessions are not as impactful as consistent, content-specific opportunities.
+The paper cites Darling-Hammond et al. (2009) for the 50-hour figure, mentions a nationwide survey in which 59% of teachers rated content-related professional development as useful or very useful, and argues one-shot sessions are not as impactful as consistent, content-specific opportunities.
 
 > "Darling-Hammond, Wei, Andree, Richardson, & Orphanos (2009) suggest that in order for professional development to have an impact on teaching and learning, it must consist of roughly 50 hours in a specific area ."
 

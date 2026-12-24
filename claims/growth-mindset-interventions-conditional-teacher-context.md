@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i?` In a nationally representative double-blind clinical trial with 8,775 9th-graders and 223 math teachers, the growth mindset intervention lowered fixed-mindset beliefs for all intervention students, but only students taught by growth-mindset teachers showed significant math-grade improvements. [→ Fitz 2025](#fitz-2025)
-`q2 i?` Meta-analyses find economically disadvantaged and academically high-risk students benefit from growth mindset interventions even though effects on the overall population are weaker and debated. [→ Fitz 2025 (2)](#fitz-2025-2)
+`q3 i?` Meta-analyses find economically disadvantaged and academically high-risk students benefit from growth mindset interventions even though effects on the overall population are weaker and debated. [→ Fitz 2025 (2)](#fitz-2025-2)
 
 ## Evidence
 

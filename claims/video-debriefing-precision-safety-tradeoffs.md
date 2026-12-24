@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Video-assisted debriefing enhances precision but risks psychological safety and narrows reflection to individual performance
-description: Video-assisted debriefing enhances precision but risks psychological safety and narrows reflection to individual performance
+title: "In mountain rescue training, video-assisted debriefing added precision but brought potential risks to psychological safety and a tendency to focus on individual rather than team performance"
+description: "In mountain rescue training, video-assisted debriefing added precision but brought potential risks to psychological safety and a tendency to focus on individual rather than team performance"
 id: video-debriefing-precision-safety-tradeoffs
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Video-assisted debriefing enhances precision but risks psychological safety and narrows reflection to individual performance
+# In mountain rescue training, video-assisted debriefing added precision but brought potential risks to psychological safety and a tendency to focus on individual rather than team performance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In mountain rescue training, video-assisted debriefings enhance precision and evidentiary power but introduce risks to psychological safety and a tendency to narrow reflection to individual rather than team performance. [→ Charlott Sellberg & Oskar Lindwall 2025](#charlott-sellberg-oskar-lindwall-2025)
+`q2 i?` In mountain rescue training, video-assisted debriefings enhance precision and evidentiary power but introduce potential risks to psychological safety and a tendency to narrow reflection to individual rather than team performance. [→ Charlott Sellberg & Oskar Lindwall 2025](#charlott-sellberg-oskar-lindwall-2025)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Charlott Sellberg & Oskar Lindwall. (2025). Simulation-based training in profess
 
 `q2 · i?` · `review · r2`
 
-The editorial reports, citing Schreder et al.'s qualitative study comparing video-assisted and verbal debriefings in mountain rescue training, that video "enhances precision and evidentiary power" while posing risks to psychological safety. No effect sizes are printed.
+The editorial reports, citing Schreder et al.'s study comparing video-assisted and verbal debriefings in mountain rescue training, that video "enhances precision and evidentiary power" while posing potential risks to psychological safety. No effect sizes are printed.
 
 > "Schreder et al. (2025) compare video-assisted and verbal debriefings in mountain rescue training. While video enhances precision and evidentiary power, it also introduces challenges, including potential risks to psychological safety and a tendency to narrow reflection to individual rather than team performance."
 

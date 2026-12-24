@@ -66,4 +66,4 @@ Problems in the article itself, found on checking this page against it: Table 4'
 ## Related Claims
 - [On a novel laparoscopic task, participants tested in 3D complete it significantly faster than those tested in 2D, regardless of training mode](novel-task-3d-testing-faster-regardless-of-training.md) — reports the opposite
 - [Training on a 3D videogame outperformed 2D training and no training on hippocampal-linked memory tasks but not on a visual task](3d-videogame-enrichment-improves-hippocampal-memory.md) — reports the opposite
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on

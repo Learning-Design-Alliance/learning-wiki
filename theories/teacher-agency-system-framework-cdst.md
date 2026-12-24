@@ -42,7 +42,7 @@ The article proposes a framework of teacher agency as a complex dynamic system. 
 - [The teacher's agency system reached dynamic stability at the edge of chaos in the final period](../claims/agency-reaches-edge-of-chaos-stability.md) [+W]
 - [Teacher agency development proceeds through temporal phases in which different subsystems dominate](../claims/agency-subsystems-dominate-temporally.md) [+W]
 - [Challenges of blended delivery catalyse opportunities for teacher agency growth](../claims/blended-challenges-catalyse-agency-growth.md) [+W]
-- [Blended teaching shifted the teacher's self-identity from facilitator to co-facilitator and co-designer with students](../claims/blended-teaching-shifts-identity-to-co-facilitator.md) [+W]
+- [In a single-teacher case study, a teacher said that teaching a blended class led her to see students as co-facilitators and as co-designers of the curriculum](../claims/blended-teaching-shifts-identity-to-co-facilitator.md) [+W]
 - [A teacher's positive initial response to blended delivery was shaped by experience, TELL beliefs and personality](../claims/experience-belief-personality-shape-initial-agency-response.md) [+W]
 
 ## Related Theories

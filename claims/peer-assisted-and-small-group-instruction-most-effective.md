@@ -16,7 +16,7 @@ sources:
     title: "Dietrichson, J., Filges, T., Seerup, J. K., Klokker, R. H., Viinholt, B. C. A., Bøg, M., & Eiberg, M. (2021). Targeted school‐based interventions for improving reading and mathematics for students with or at risk of academic difficulties in Grades K‐6: A systematic review. Campbell Systematic Reviews. https://doi.org/10.1002/cl2.1152"
     author: "Dietrichson, J., Filges, T., Seerup, J. K., Klokker, R. H., Viinholt, B. C. A., Bøg, M., & Eiberg, M."
     q: 3
-    i: "?"
+    i: 1
     kind: quant-synthesis
     rigour: 3
 ---
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2021 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Peer-assisted instruction and small-group instruction by adults had large and statistically significant average effect sizes (ES around 0.35–0.45) robust across specifications in subgroup analyses; no standardised effect size statistic beyond the reported ES range is printed. [→ Dietrichson 2021](#dietrichson-2021)
+`q3 i1` Peer-assisted instruction and small-group instruction by adults had large and statistically significant average effect sizes (ES around 0.35–0.45) robust across specifications in subgroup analyses: 0.44 and 0.38 for interventions that included the method, and 0.39 and 0.38 for interventions that used only that method. [→ Dietrichson 2021](#dietrichson-2021)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Dietrichson, J., Filges, T., Seerup, J. K., Klokker, R. H., Viinholt, B. C. A., Bøg, M., & Eiberg, M. (2021). Targeted school‐based interventions for improving reading and mathematics for students with or at risk of academic difficulties in Grades K‐6: A systematic review. Campbell Systematic Reviews. https://doi.org/10.1002/cl2.1152
 
-`q3 · i?` · `quant-synthesis · r3`
+`q3 · i1` · `quant-synthesis · r3`
 
 Subgroup analysis of short-term effects across instructional methods in the review's meta-analysis; the two named methods showed effect sizes the review prints as "ES around 0.35–0.45", robust across specifications.
 

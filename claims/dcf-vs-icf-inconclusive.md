@@ -45,6 +45,6 @@ Meta-analytic comparison of CF type (Table 3). For DCF, "five studies displayed 
 
 
 ## Related Claims
-- [Focused written corrective feedback showed positive effect sizes in all cases, while comprehensive feedback showed negative effects for direct CF and mixed results for indirect CF](focused-feedback-positive-comprehensive-negative.md) — related
-- [In the Sheen et al. (2009) study, focused direct CF produced a large positive effect while unfocused (comprehensive) direct CF produced a large negative effect](sheen-focused-versus-unfocused-dcf-mixed.md) — related
-- [Written corrective feedback in general is inconclusive as a predictor of long-term improvement in L2 writing accuracy, with roughly 55% of studies showing positive effects](wcf-inconclusive-predictor-long-term-accuracy.md) — a broader claim this one bears on
+- [In a synthesis of ten small studies, focused written corrective feedback had a positive effect size in every case, while results for comprehensive feedback were mixed and partly miscoded](focused-feedback-positive-comprehensive-negative.md) — related
+- [In the Sheen et al. (2009) study, students given focused direct feedback on articles used "a" and "the" more accurately than the control group (d = 0.32), while those given unfocused direct feedback were less accurate (d = -0.45)](sheen-focused-versus-unfocused-dcf-mixed.md) — related
+- [Written corrective feedback in general was an inconclusive predictor of long-term improvement in L2 writing accuracy, with five of nine studies (about 55%) showing a positive effect](wcf-inconclusive-predictor-long-term-accuracy.md) — a broader claim this one bears on

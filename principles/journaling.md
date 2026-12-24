@@ -147,12 +147,12 @@ Better entries, more entries, self-regulation questionnaire scores, course exams
 ## Claims
 
 - [Using the chatbot-based journaling system improves self-reported SRL strategy use from pre-survey to 12-week follow-up in all groups, including baseline](../claims/journaling-system-improves-srl-all-groups.md) [~W]
-- [A personal utility prompt in journal writing improves learning motivation and comprehension](../claims/personal-utility-prompt-motivation-comprehension.md) [+W]
+- [A personal utility prompt in journal writing raises motivation for the content, but its effect on comprehension is mixed](../claims/personal-utility-prompt-motivation-comprehension.md) [+W]
 - [Learning journal writing improves learning outcomes, but learners often do not apply sufficient strategies without support; prompts, worked examples and fading are the supports studied](../claims/journal-writing-improves-outcomes-with-support.md) [+W]
 - [Learning Cycle Model, Use of Animation, Reflective Diaries and Multiple Intelligence Theory Based Teaching each had very large retention effect sizes for pre-service teachers](../claims/retention-very-large-effect-sizes-meta-analysis.md) [+W]
 - [Reflective journaling raises EFL learners' general self-efficacy: one-way ANOVA on posttest SGSES scores was significant across the four journaling conditions](../claims/reflective-journaling-raises-efl-self-efficacy-anova.md) [+W]
 - [Teacher feedback and peer feedback on collaborative journals did not differ significantly in their effect on self-efficacy](../claims/teacher-peer-feedback-no-significant-difference.md) [~W]
-- [Smartphone-based reflection app lowered practical barriers to structural reflection and decreased the mental burden of self-regulated learning for nursing students on clinical placement](../claims/reflection-app-lowers-barriers-structural-reflection-nursing-placement.md) [+W]
+- [Nursing students on clinical placement said a smartphone reflection app made regular reflection easier and lowered their mental workload](../claims/reflection-app-lowers-barriers-structural-reflection-nursing-placement.md) [+W]
 
 ## Related Principles
 - [Purposeful Reflection](reflection.md) — journaling is one concrete routine for structured reflection.

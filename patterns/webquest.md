@@ -111,7 +111,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Rubric-guided revisions measurably shifted the inquiry-level composition of the three targeted laboratory classes toward higher levels](../claims/rubric-guided-revision-shifts-inquiry-proportions.md) [~M]
 - [Secondary students' climate-change knowledge and inquiry skills rose from before to after a computer-supported collaborative inquiry lesson series](../claims/cscl-lesson-series-improves-climate-knowledge-inquiry-skills.md) [+M]
 - [Students learning with SCY missions made considerable pre-to-post-test progress in inquiry skills and domain knowledge](../claims/scy-missions-prepost-gains.md) [+M]
-- [Teachers negotiating the meaning of \"inquiry\" through lesson-sharing moved through four phases to a shared definition: socially constructing evidence-based meaning of phenomena through intentionally sequenced events](../claims/four-phases-inquiry-meaning-negotiation.md) [~M]
+- [Four teachers sharing lessons moved through four phases in negotiating the meaning of "inquiry": ambiguous use, recognising gaps in their understanding, agreeing a shared definition, and using it to lead workshops](../claims/four-phases-inquiry-meaning-negotiation.md) [~M]
 
 ## Related Patterns
 - [Problem-Based Learning](../patterns/problem-based-learning.md): learners meet an open problem and decide what they need to learn; here the task, the sources and the scaffolds are set by the teacher.

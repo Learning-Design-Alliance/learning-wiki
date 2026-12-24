@@ -46,5 +46,5 @@ Paired sample t-test within experimental group (B) (n=20): post-test mean 3.00 r
 
 ## Related Claims
 - [An integrated working memory training plus sketchnote intervention improves mathematical word problem solving of third-grade students with dyscalculia more than sketchnote alone, with a 73.2% effect size at follow-up](integrated-wm-sketchnote-improves-word-problem-solving-dyscalculia.md) — a broader claim this one bears on
-- [Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores](time-by-group-interaction-problem-solving-plan.md) — related
+- [In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second](time-by-group-interaction-problem-solving-plan.md) — related
 - [Working memory training alone accounts for 17.6% of improvement in word problem solving at post-test](wm-training-17-6-percent-posttest-improvement.md) — related

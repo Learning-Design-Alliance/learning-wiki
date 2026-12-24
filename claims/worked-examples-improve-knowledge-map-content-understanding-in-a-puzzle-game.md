@@ -61,7 +61,7 @@ Randomized two-group experiment (72 undergraduate or graduate students) with the
 - [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Worked Example Gains In A Puzzle Game Remain Small Relative To Expert Knowledge Maps](worked-example-gains-in-a-puzzle-game-remain-small-relative-to-expert-knowledge-maps.md)
 - [Worked Examples Reduce Novice Search](worked-examples-reduce-novice-search.md)
-- [Game-based learning improved pharmacy students' literature searching course scores in one reported study](game-based-learning-improves-literature-searching-scores-pharmacy.md) — related
+- [In one drug information course that used game-based learning, pharmacy students' average literature searching scores rose from 79.9% to 90.6% between 2021 and 2023](game-based-learning-improves-literature-searching-scores-pharmacy.md) — related
 - [Individually removing objectives, examples, or review from a well-designed computer-based lesson did not significantly reduce achievement](single-event-removal-no-achievement-effect.md) — related
 - [Adult players who studied worked examples scored significantly higher on a game-based problem-solving retention question than a control group](worked-examples-improve-problem-solving-strategy-retention-in-a-puzzle-game.md) — related
 - [Adult players who studied worked examples scored significantly higher on a game-based problem-solving transfer question than a control group](worked-examples-improve-problem-solving-strategy-transfer-in-a-puzzle-game.md) — related

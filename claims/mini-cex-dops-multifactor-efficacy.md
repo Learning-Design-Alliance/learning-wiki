@@ -48,7 +48,7 @@ Four subthemes from the interviews; novices reported nervousness affecting perfo
 - [Universal mini-CEX and DOPS forms lacked specialty for differing departmental patient conditions](mini-cex-dops-lack-specialty.md) — related
 - [Time-consuming assessment and manual documentation plus heavy clinical workload were primary obstacles to implementing mini-CEX and DOPS](mini-cex-dops-time-burden-primary-obstacle.md) — related
 - [Subjective differences in scoring and inconsistent evaluation standards across educators compromised mini-CEX and DOPS usefulness](mini-cex-dops-scoring-subjectivity.md) — related
-- [Radar charts after feedback helped novice nurses identify strengths, weaknesses and track progress across clinical domains](mini-cex-dops-radar-charts-progress-tracking.md) — related
+- [Educators said radar charts of assessment scores show novice nurses their strengths, weaknesses and progress](mini-cex-dops-radar-charts-progress-tracking.md) — related
 - [Immediate feedback and self-reflection-driven engagement shifted novice nurses from passive to active participation in learning](mini-cex-dops-self-reflection-active-engagement.md) — related
 - [Educators perceived mini-CEX and DOPS as giving a more accurate representation of novice nurses' clinical abilities than written examinations](mini-cex-dops-true-reflection-abilities.md) — related
 - [Most residents reported positive perceptions of the Mini-CEX plus DOPS evaluation mode, with 85% support and 15% reporting increased learning burden](resident-feedback-supports-minicex-dops-mode.md) — related

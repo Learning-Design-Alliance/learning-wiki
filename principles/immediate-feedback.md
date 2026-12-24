@@ -148,11 +148,11 @@ Accuracy during practice, delayed retention, transfer and the learner's wish for
 - [Immediate trial-by-trial feedback was more helpful than delayed feedback for children ages 8-11, but timing conclusions remain weak overall](../claims/immediate-feedback-better-than-delayed-children.md) [+W]
 - [Corrections were less effective after a two-week delay than immediately for both formats (belief regression)](../claims/belief-regression-two-week-delay-both-formats.md) [~W]
 - [In the laboratory experiment, feedback order effects on next-day recognition were specific to congruent trials, with a trend for feedback boosting incongruent-item memory regardless of timing](../claims/exp1-congruent-specific-feedback-memory-interaction.md) [~W]
-- [Mental practice shows no effect on movement duration, and feedback timing shows no significant effect on post-acquisition or retention performance](../claims/movement-duration-and-feedback-null-findings.md) [-W]
+- [Mental practice shows no effect on movement duration, and feedback timing shows no significant effect on post-acquisition or retention performance, though one small trial favoured terminal feedback on a transfer test](../claims/movement-duration-and-feedback-null-findings.md) [-W]
 - [Real-time feedback training improves compression depth control within the recommended 5–6 cm range in hands-only CPR](../claims/real-time-feedback-improves-compression-depth-hands-only.md) [+W]
 - [Real-time feedback training improves the compression target and depth control in 30:2 CPR cycles](../claims/real-time-feedback-improves-compression-30-2-cycles.md) [+W]
 - [Most ventilation adjustments occurred when RFM feedback was visible, suggesting real-time feedback prompted corrective action](../claims/ventilation-adjustments-occur-under-visible-rfm-feedback.md) [+W]
-- [Immediate feedback on incorrect operations and surgical step prompts are the most valued learning resources](../claims/cataract-vsim-feedback-prompts-most-valued.md) [+W]
+- [Medical students using a cataract surgery simulation most often named immediate feedback on errors and surgical step prompts as useful learning resources](../claims/cataract-vsim-feedback-prompts-most-valued.md) [+W]
 - [Feedback timing (immediate vs delayed) shows mixed effects, with no timing effect found in some studies](../claims/feedback-timing-mixed-evidence.md) [~W]
 
 ## Related Principles

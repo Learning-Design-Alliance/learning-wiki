@@ -149,7 +149,7 @@ Completion, achievement at the end of the course, self-reported autonomy or moti
 - [SDL and SRL are developmental processes: senior students show more self-directed and self-regulated learning across several reviewed studies](../claims/sdl-srl-developmental-processes-pbl.md) [~W]
 - [Review findings on college strategic processing: development under-studied, quality of strategy use matters more than frequency, and learner and environmental conditions determine effectiveness](../claims/strategy-use-quality-conditionality-over-frequency.md) [~W]
 - [Personalized learning systems that assume high student self-regulation can overburden students, so low performers learn less despite receiving skill-appropriate content](../claims/self-regulatory-burden-harms-low-performers.md) [~W]
-- [Hybrid models combining SDVT with real-time feedback may enhance learner autonomy while maintaining instructional oversight](../claims/hybrid-sdvt-rt-feedback-benefits.md) [~W]
+- [Some surgical training studies propose that combining self-directed virtual teaching with live remote teaching could increase learner autonomy while keeping instructor oversight](../claims/hybrid-sdvt-rt-feedback-benefits.md) [~W]
 - [SDL interventions produce significantly larger effects when SDL is the experimental condition rather than the control condition](../claims/sdl-experimental-condition-larger-effects.md) [~W]
 - [No included SDL studies measured Kirkpatrick Level 4 (patient/system) outcomes](../claims/sdl-no-kirkpatrick-level-4-outcomes.md) [-W]
 - [SDL effects are stronger for knowledge/test outcomes than for clinical performance or behavioral outcomes](../claims/sdl-stronger-knowledge-than-clinical-performance.md) [~W]
@@ -163,7 +163,7 @@ Completion, achievement at the end of the course, self-reported autonomy or moti
 - [Barriers and facilitators to SDL in CPD occur at five levels: individual, program, technological, environmental, and workplace/organizational](../claims/sdl-cpd-five-barrier-facilitator-levels.md) [~W]
 - [Physicians engage in SDL programs more when they perceive the content as useful and relevant to their clinical practice](../claims/perceived-content-relevance-drives-sdl-engagement.md) [~W]
 - [Self-directed learning scores increased significantly within all three groups over the course](../claims/sdl-gains-significant-in-all-groups.md) [~W]
-- [E-learning fosters learner autonomy and self-directed learning by enabling students to control pace, time, and content](../claims/elearning-fosters-learner-autonomy-self-direction.md) [+W]
+- [Thai business-English students interviewed after a blended course said its e-learning let them control the time and pace of study and take responsibility for their own learning](../claims/elearning-fosters-learner-autonomy-self-direction.md) [+W]
 - [In a single-group pre-post study, self-rated self-directed learning ability scores rose significantly among BA pragmatists and theorists, while no significant pre-post rise was reported among BA activists and reflectors](../claims/ba-pragmatists-theorists-only-improved-sdl-ability.md) [~W]
 - [Video-assisted PBL enhances self-directed learning readiness more than traditional PBL](../claims/video-assisted-pbl-enhances-self-directed-learning-readiness.md) [~W]
 

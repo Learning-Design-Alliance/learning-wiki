@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 1913 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The author's summized conclusion is that the combined-stimulus, directed-attention method was superior across both age groups studied, but he explicitly declines to generalize beyond the experimental conditions. [→ Winch 1913](#winch-1913)
+`q2 i?` The author's summarized conclusion is that the combined-stimulus, directed-attention method was superior across both age groups studied, but he explicitly declines to generalize beyond the experimental conditions. [→ Winch 1913](#winch-1913)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Winch, W. H. (1913). Experimental researches on learning to spell. Part II. *Jou
 
 `q2 · i?` · `causal · r2`
 
-The article's summized conclusions section spanning Parts I and II, covering Standards II and IV (ages 8 to 11) in the same London school; the author states he does "not propose to generalize the results beyond the conditions of the experiment" and accepts that children trained to work independently might do better with a visual silent method.
+The article's summarized conclusions section spanning Parts I and II, covering Standards II and IV (ages 8 to 11) in the same London school; the author states he does "not propose to generalize the results beyond the conditions of the experiment" and accepts that children trained to work independently might do better with a visual silent method.
 
 > "The method with pronounced auditory and articulatory factors, as well as visual ones, and with more direction of attention by the experimenter, showed itself definitely superior to a method more purely visual and with less direction of attention."
 
@@ -49,7 +49,7 @@ The article's summized conclusions section spanning Parts I and II, covering Sta
 - [A combined visual-motor-articulatory-auditory spelling method with teacher-directed attention produces better spelling than a predominantly visual silent method in young low-ability boys](combined-multisensory-spelling-method-superior-visual-silent-young-boys.md) — a narrower finding that bears on this claim
 - [The superiority of the combined directed method held across all ability levels, with the advantage present in every section of a grouped correlation table](spelling-method-advantage-across-ability-levels.md) — a narrower finding that bears on this claim
 - [The two word lists were confirmed to be of equal difficulty before practice, with a correlation of +.93 between performance on the two lists](equal-difficulty-word-lists-confirmed-high-correlation.md) — related
-- [Both directed multisensory and silent visual spelling methods produced large improvement from baseline after 40 minutes of practice spread over four days](both-spelling-methods-large-improvement-baseline.md) — related
+- [Boys' spelling scores rose about threefold from pre-test to post-test under both a teacher-directed combined method and a mainly visual method after 40 minutes of practice each](both-spelling-methods-large-improvement-baseline.md) — related
 - [In-class flash-card visual study with writing from memory raised Standard I dictation averages to 20.8, with every boy spelling some words correctly, though the method was time-costly and complicated](flash-card-visual-spelling-method-gains.md) — related
 - [Twelve weeks of copy-and-home-study spelling practice with next-day dictation produced no improvement in Standard I boys' ability to acquire new spellings](home-copy-dictation-no-improvement-standard-i.md) — related
 - [Multisensory facilitation of unisensory learning occurs and is more pronounced in the congruent condition](multisensory-facilitation-congruent-condition.md) — related

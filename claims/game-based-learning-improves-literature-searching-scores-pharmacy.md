@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Game-based learning improved pharmacy students' literature searching course scores in one reported study"
-description: "Game-based learning improved pharmacy students' literature searching course scores in one reported study"
+title: "In one drug information course that used game-based learning, pharmacy students' average literature searching scores rose from 79.9% to 90.6% between 2021 and 2023"
+description: "In one drug information course that used game-based learning, pharmacy students' average literature searching scores rose from 79.9% to 90.6% between 2021 and 2023"
 id: game-based-learning-improves-literature-searching-scores-pharmacy
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# Game-based learning improved pharmacy students' literature searching course scores in one reported study
+# In one drug information course that used game-based learning, pharmacy students' average literature searching scores rose from 79.9% to 90.6% between 2021 and 2023
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r?` · `q1`

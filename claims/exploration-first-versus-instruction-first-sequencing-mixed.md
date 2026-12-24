@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Sequencing of exploration and explicit instruction shows inconsistent results, moderated by task complexity per the expertise reversal account
-description: Sequencing of exploration and explicit instruction shows inconsistent results, moderated by task complexity per the expertise reversal account
+title: "Studies of whether exploration or explicit instruction should come first give inconsistent results, and task complexity has been proposed as the explanation"
+description: "Studies of whether exploration or explicit instruction should come first give inconsistent results, and task complexity has been proposed as the explanation"
 id: exploration-first-versus-instruction-first-sequencing-mixed
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Sequencing of exploration and explicit instruction shows inconsistent results, moderated by task complexity per the expertise reversal account
+# Studies of whether exploration or explicit instruction should come first give inconsistent results, and task complexity has been proposed as the explanation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r2`–`r3` · `q1`–`q2`
