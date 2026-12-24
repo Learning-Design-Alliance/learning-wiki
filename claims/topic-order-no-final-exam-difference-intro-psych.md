@@ -5,8 +5,8 @@ description: Topic order in introductory psychology made no significant differen
 id: topic-order-no-final-exam-difference-intro-psych
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-12-12
+  by: "process:article-ingest"
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 1986
 sources:
@@ -54,3 +54,4 @@ Two-section topic-order quasi-experiment (42 students per section, same instruct
 - [Midterm format has no overall effect on retention exam scores five months after the course](midterm-format-no-overall-retention-effect.md) — related
 - [Midterm format and cognitive level interact on the retention exam: non-cumulative students retain more on high-order questions](retention-cognitive-level-interaction.md) — related
 - [Students retain identical test questions better than parallel questions on retention tests](identical-questions-retained-better-than-parallel.md) — related
+- [In one randomized trial, kindergartners taught length measurement in learning-trajectory order scored higher at posttest than those taught through the trajectory in reverse](trajectory-order-beats-reverse-order-length-kindergarten.md) — an order contrast where the developmental order did better
