@@ -30,7 +30,7 @@ sources:
 # Explicit Instruction: Computer Basics
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 18 claims (12 for, 6 mixed) · 35 studies (14 causal, 9 review, 4 quant-synthesis, 3 qualitative, 3 theoretical, 1 associational, 1 design), `q1`–`q4` · 4 of 35 report an effect size · 11 claims rest on one study
+> **Evidence** · 18 claims (11 for, 7 mixed) · 35 studies (14 causal, 9 review, 4 quant-synthesis, 3 qualitative, 3 theoretical, 1 associational, 1 design), `q1`–`q4` · 4 of 35 report an effect size · 11 claims rest on one study
 
 ## Conditional relationship
 
@@ -141,7 +141,7 @@ Claims about digital skills read for this page and not used in the model, with h
 - [Across countries, the association between school autonomy and students' digital skills is conditional on teacher support, which the authors read as autonomy compensating where teacher support is low](../claims/autonomy-teacher-support-compensatory-interaction-digital-skills.md) [~W] — school-level autonomy and teacher support in PISA 2022 data for school students; an association with no printed statistic. It bears on school systems, not on teaching adults device routines.
 - [Learning Studio participation increased students' comfort with, and skills around, the Studio technologies](../claims/learning-studios-student-technology-comfort-increase.md) [+W] — school students' self-reported comfort with specific equipment over a pilot year, from surveys; no comparison group. It bears weakly on whether hands-on use raises comfort, in a different population.
 - [Training improved accuracy in every digital-forensics experience group and most generative-AI familiarity groups, with the largest estimated gains among analysts with no forensics experience and frequent generative-AI users](../claims/training-gains-across-experience-levels-largest-for-novices.md) [~W] — intelligence analysts trained to tell real from AI-generated images, in exploratory subgroups of about ten; gains were largest for those with no forensics experience. It is a judgement skill with professionals, not device routines, and bears only on the general point that novices gain most from training.
-- [Segmenting Improves Multimedia Learning](../claims/segmenting-improves-multimedia-learning.md) [+M] — a meta-analysis of 56 studies finding that presenting multimedia instruction in segments rather than continuously improves retention and transfer, with small to medium effects. It bears on the self-paced video row (one routine per segment) but has not been read against device-skills videos.
+- [Segmenting Improves Multimedia Learning](../claims/segmenting-improves-multimedia-learning.md) [~M] — a meta-analysis of 56 studies finding that presenting multimedia instruction in segments rather than continuously improves retention and transfer, with small to medium effects. Later experiments disagree: undergraduates gained from pauses in a narrated slideshow, a 14-minute video cut into three parts made no reliable difference to university students' quiz scores, and working security screeners knew slightly more after a continuous lesson than a segmented one. It bears on the self-paced video row (one routine per segment) but has not been read against device-skills videos.
 
 ## What would revise this model?
 

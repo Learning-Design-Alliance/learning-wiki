@@ -5,6 +5,14 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-24 (later) · Pages that lean on claims with a contrary study reread
+
+- 33 of the 224 claims above met an independent study with an opposite result. The **84 principle and pattern pages** that cite them were
+  reread against the claim pages by seven agents: 298 edits on 80 pages, each read before it was applied, every added number checked against the
+  claims cited. Most name the disagreeing study beside advice that stands; supporting markers became mixed (never a letter higher), and
+  a few defaults are now conditional (on-screen text for second-language learners, completion examples with a hint at each gap).
+- 11 markers and 8 quotations in the contract views follow the pages.
+
 ## 2026-12-24 · 5,594 claims behind principle and pattern pages read against their articles; second studies; a maths review rebuilt
 
 - **Articles read in full or by section by agents: 3,822 studies, 5,594 claims** (5,643 readings): 37% faithful, 59% corrected, 4% (225)

@@ -100,8 +100,7 @@ slots:
     - none
     source:
       anchor: Fitting the design to a situation
-      quote: Give the correct answer immediately after each pre-question; delayed feedback removed the benefit for paired
-        items
+      quote: Give the correct answer immediately after each pre-question as the safer default
 constraints:
   follow-through:
     kind: normative
