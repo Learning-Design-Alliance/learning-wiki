@@ -32,7 +32,7 @@ sources:
 # Some students who choose the wrong answer to a multiple-choice physics question can explain the correct one when asked to justify every option: 11 of 13 on one question, but only three on another
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r3` · `q1`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

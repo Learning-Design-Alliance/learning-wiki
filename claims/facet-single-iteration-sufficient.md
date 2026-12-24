@@ -23,7 +23,7 @@ sources:
 # The developers of FACET, a multi-agent worksheet generator, report that extra refinement iterations did not improve results over a single learner, teacher and evaluator pass
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

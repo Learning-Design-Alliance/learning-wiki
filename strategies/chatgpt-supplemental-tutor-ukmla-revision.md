@@ -17,7 +17,7 @@ sources:
 # Use ChatGPT as a supplemental AI tutor for UKMLA revision, including AI-supported mastery quizzing, while retaining traditional study methods
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 3 studies (1 causal, 1 associational, 1 design), `q2`–`q3` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (1 causal, 1 associational, 1 design), `q1`–`q3` · 0 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 The authors recommend students use ChatGPT to quiz themselves on practice items and receive immediate detailed explanations, reviewing topics "until the AI selects the correct answer, a form of mastery learning supported by AI". They argue AI tutors can scale individualized support without proportionally increasing faculty workload, but stress AI should complement, rather than replace, traditional study methods and expert-led teaching.

@@ -24,7 +24,7 @@ sources:
 # An IPLS exam problem used to illustrate how such courses typically use physics tools can be physically authentic yet not biologically authentic, because it does not require using physics tools for biological ends
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r3` · `q2`
+> **Evidence** · 1 study · theoretical `r3` · `q1`
 > **Currency** · newest study 2012 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

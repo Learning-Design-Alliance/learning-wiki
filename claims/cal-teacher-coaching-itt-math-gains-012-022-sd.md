@@ -24,7 +24,7 @@ sources:
 # Weekly coaching of teachers in using computer-assisted learning raised grade 3-6 math scores by 0.12-0.17 standard deviations over a year, with no significant effect in grades 7-8
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
+> **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
 > **Currency** · newest study 2024 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

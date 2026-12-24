@@ -32,7 +32,7 @@ sources:
 # Cognitive Load Theory
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 81 claims (38 for, 41 mixed, 2 against) · 98 studies (56 causal, 19 review, 14 theoretical, 7 quant-synthesis, 2 qualitative), `q1`–`q4` · 25 of 98 report an effect size · 59 claims rest on one study
+> **Evidence** · 80 claims (38 for, 40 mixed, 2 against) · 97 studies (56 causal, 19 review, 14 theoretical, 6 quant-synthesis, 2 qualitative), `q1`–`q4` · 25 of 97 report an effect size · 58 claims rest on one study
 
 ## Conditional relationship
 

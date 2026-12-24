@@ -24,7 +24,7 @@ sources:
 # Raters scored significantly higher than AI on Emotional Support and significantly lower than AI on Instructional Support, with no difference for Classroom Organization
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims

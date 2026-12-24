@@ -23,7 +23,7 @@ sources:
 # Flexibility in uptake and implementation of university materials was a responsive feature that gave teachers agency to adopt resources at their own pace
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

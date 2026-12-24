@@ -24,7 +24,7 @@ sources:
 # Case studies of three mathematics teachers in an online TPACK program describe a shift from teacher-centered instruction to valuing student-centered strategies for teaching with technologies
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r1` · `q2`
+> **Evidence** · 1 study · qualitative `r1` · `q1`
 > **Currency** · newest study 2018 · checked against its sources 2026-10-09 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 

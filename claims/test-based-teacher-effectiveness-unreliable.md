@@ -24,7 +24,7 @@ sources:
 # A policy brief states that standardized test data are too statistically unreliable for judging individual teachers' effectiveness and that support for this use is waning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2022**: tool and model accuracy changes quickly
 
 ## Subclaims

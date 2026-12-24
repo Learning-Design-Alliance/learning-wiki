@@ -23,7 +23,7 @@ sources:
 # Most edtech coaches said they planned to provide deep coaching online if closures extended, and expected modeling, observation, and planning to change
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

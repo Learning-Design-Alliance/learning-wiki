@@ -32,7 +32,7 @@ sources:
 # Introductory physics students typically scored 40% before and 90% after tutorials designed by undergraduate student teachers (Hake gain 0.8)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 1 causal `r?`, 1 design `r2` · `q2`
+> **Evidence** · 2 studies · 1 causal `r?`, 1 design `r2` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

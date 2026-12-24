@@ -23,7 +23,7 @@ sources:
 # A strict AI ban can leave a student who wants to comply in moral conflict without stopping their AI use, as one interviewee described
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

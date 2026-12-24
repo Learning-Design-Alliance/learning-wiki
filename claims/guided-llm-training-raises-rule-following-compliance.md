@@ -12,8 +12,8 @@ newest_evidence: 2026
 source_checked: 2026-10-20
 sources:
   - id: mohammad-amanlou-2026
-    resource: "https://github.com/MohammadAmanlou/Guided-LLM-Scaffolding"
-    title: "Mohammad Amanlou, Yasaman Amou-Jafari, Fereshte Bagheri, Fatemeh Boloukazari, Mehrad Liviyan, Elahe Khodaverdi Nadrabadi, Shahab Sherafat, Behnam Bahrak. (2026). Beyond Access: Guided LLM Scaffolding for Independent Learning in Undergraduate Statistics. Proceedings of the 34th International Conference on Computers in Education. https://github.com/MohammadAmanlou/Guided-LLM-Scaffolding"
+    resource: "https://doi.org/10.48550/arXiv.2606.01375"
+    title: "Mohammad Amanlou, Yasaman Amou-Jafari, Fereshte Bagheri, Fatemeh Boloukazari, Mehrad Liviyan, Elahe Khodaverdi Nadrabadi, Shahab Sherafat, Behnam Bahrak. (2026). Beyond Access: Guided LLM Scaffolding for Independent Learning in Undergraduate Statistics. Proceedings of the 34th International Conference on Computers in Education. https://doi.org/10.48550/arXiv.2606.01375"
     author: Mohammad Amanlou, Yasaman Amou-Jafari, Fereshte Bagheri, Fatemeh Boloukazari, Mehrad Liviyan, Elahe Khodaverdi Nadrabadi, Shahab Sherafat, Behnam Bahrak
     q: 2
     i: 3

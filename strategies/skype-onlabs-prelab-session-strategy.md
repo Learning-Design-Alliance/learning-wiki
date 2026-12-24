@@ -17,7 +17,7 @@ sources:
 # Enriched distance-lab preparation scenario: a one-hour Skype session with OnLabs one to two days before the physical lab
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article proposes an educational scenario that keeps the conventional face-to-face tutorial and adds steps in which interested students attend a one-hour Skype session where the tutor presents microscopy principles and performs a complete microscopy procedure using OnLabs, after which students repeat the procedure alone in OnLabs' instruction mode and evaluate the experience. The session is scheduled "1-2 days prior to the physical lab", with advance e-mails covering connection steps and software download.

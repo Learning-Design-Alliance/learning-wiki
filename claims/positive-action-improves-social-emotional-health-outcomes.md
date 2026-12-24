@@ -39,7 +39,7 @@ sources:
 # In the randomized Chicago trial, students in Positive Action schools reported better social-emotional, mental health and some health-related outcomes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · causal `r2` · `q2` · `i1`–`i2`
+> **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i1`–`i2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

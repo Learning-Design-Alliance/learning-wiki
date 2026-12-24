@@ -24,7 +24,7 @@ sources:
 # Only 18 percent of U.S. schools strongly agree that their teachers are sufficiently trained to use technology, and half of teachers name lack of training as one of their greatest obstacles
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r1` · `q3`
+> **Evidence** · 1 study · review `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · recheck by 2027: baselines and conditions change
 
 ## Subclaims

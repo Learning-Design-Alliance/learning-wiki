@@ -23,7 +23,7 @@ sources:
 # Reporting the number of points possible for each metric slightly raised the share of users who understood how metrics affect the STAR score
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · causal `r?` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

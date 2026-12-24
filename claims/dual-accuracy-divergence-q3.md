@@ -23,7 +23,7 @@ sources:
 # At one intermediate stage, textbook-correct and analytically valid responses diverged: strict Q3 accuracy was 10% but rose to 62% when structurally defensible step-change responses were credited
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

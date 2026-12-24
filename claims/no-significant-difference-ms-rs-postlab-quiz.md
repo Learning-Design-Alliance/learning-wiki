@@ -23,7 +23,7 @@ sources:
 # Post-lab quiz scores showed no statistically significant difference between Maximally Scaffolded and Reduced Scaffolding groups in an undergraduate electronics lab
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Evan Halstead 2016: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-17)
 

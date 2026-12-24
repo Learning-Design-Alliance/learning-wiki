@@ -17,7 +17,7 @@ sources:
 # Efficiently test school report card design changes at scale before adopting them
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article presents its study as a template for education agencies considering changes to school report card design: rather than adopting a design on intuition, policymakers can run comparative usability tests of design variants and measure usability, understanding, findability, and satisfaction. The study "illustrates how policymakers and practitioners in other states can efficiently test school report card design changes at scale."

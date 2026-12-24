@@ -17,7 +17,7 @@ sources:
 # P3 (Projects and Practices in Physics) introductory mechanics course
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 design), `q2` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 P3 is a transformed, introductory, calculus-based mechanics course for science and engineering majors grounded in evidence-based pedagogy and built on Matter & Interactions. The article states "students will solve one of these complex, real-world problems in each two-hour class meeting (twice per week)", with roughly 30 such problems across the semester, 7 of them computational modeling problems. Students negotiate approaches in groups of 4 with minimally facilitated discussion, present solutions to tutors, and the course is organized around conservation of momentum, energy, and angular momentum.

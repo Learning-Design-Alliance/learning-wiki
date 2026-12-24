@@ -32,7 +32,7 @@ sources:
 # Large positive effect on not-standardized language/comprehension measures (mean ES = 1.03) rests on only six studies, so confidence is limited.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 quant-synthesis `r2` · `q4` · `i3` large
+> **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q4` · `i3` large
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

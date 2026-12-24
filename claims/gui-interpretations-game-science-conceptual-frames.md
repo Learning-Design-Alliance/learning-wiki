@@ -23,7 +23,7 @@ sources:
 # Vocational students interpreted Quantum Dreams GUI elements in game, science, and conceptual frames, with game explanations slightly most common
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

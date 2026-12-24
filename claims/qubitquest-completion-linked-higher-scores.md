@@ -23,7 +23,7 @@ sources:
 # In an 11-person trial of QubitQuest, the four players who finished nearly all levels and all in-game quizzes averaged higher post-game scores than the group as a whole
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

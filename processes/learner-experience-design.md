@@ -14,7 +14,7 @@ grain_size: course
 # Learner Experience Design (LXD)
 
 > **Design Process** · [All design processes](index.md)
-> **Evidence** · 35 claims (20 for, 13 mixed, 2 against) · 46 studies (17 causal, 10 design, 9 review, 4 quant-synthesis, 2 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 6 of 46 report an effect size · 31 claims rest on one study
+> **Evidence** · 34 claims (19 for, 13 mixed, 2 against) · 45 studies (17 causal, 9 review, 9 design, 4 quant-synthesis, 2 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 6 of 45 report an effect size · 30 claims rest on one study
 
 ## Description
 Learner Experience Design imports the methods of user-centred design — user research, personas and scenarios, prototyping, usability testing, heuristic evaluation — into instructional design, and makes one substantive claim while doing it: **usability is not polish applied after the instruction, it is part of the instruction.**

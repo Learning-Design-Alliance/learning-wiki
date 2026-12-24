@@ -12,8 +12,8 @@ newest_evidence: 2020
 source_checked: 2026-11-05
 sources:
   - id: accardo-2020
-    resource: "http://www.schoolcommunitynetwork.org/SCJ.aspx"
-    title: "Accardo, A. L., Xin, J. F., & Shuff, M. (2020). Special Education Teacher Preparation and Family Collaboration. School Community Journal, 30(2). http://www.schoolcommunitynetwork.org/SCJ.aspx"
+    resource: "https://eric.ed.gov/?id=EJ1276815"
+    title: "Accardo, A. L., Xin, J. F., & Shuff, M. (2020). Special Education Teacher Preparation and Family Collaboration. School Community Journal, 30(2). https://eric.ed.gov/?id=EJ1276815"
     author: "Accardo, A. L., Xin, J. F., & Shuff, M."
     q: 2
     i: "?"

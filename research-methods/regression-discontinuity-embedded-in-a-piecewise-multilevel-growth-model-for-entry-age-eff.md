@@ -18,7 +18,7 @@ sources:
 # Regression discontinuity embedded in a piecewise multilevel growth model for entry-age effects
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The paper introduces a modeling approach that combines a regression discontinuity design with a piecewise multilevel growth model, allowing causal estimates of entry-age effects on both initial achievement and subsequent growth rates. The authors state, "We embed regression discontinuity into a piecewise multilevel growth model and apply it to rich assessment data from three states." This extends prior work that, per the authors, "estimated either associations between school entry age and academic growth or causal effects on achievement measured at one or two points."

@@ -24,7 +24,7 @@ sources:
 # When six earlier LLMs graded university physics solutions with a mark scheme, most over-marked weak answers, and only ChatGPT-o3 scaled its marks closely with human marks
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2` · `i3` large
+> **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims

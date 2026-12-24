@@ -17,7 +17,7 @@ sources:
 # Incorporate FCI-based identification of student alternate conceptions, with group discussion, into TA training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (2 associational, 1 causal), `q2` · 0 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 3 studies (2 associational, 1 causal), `q1`–`q2` · 0 of 3 report an effect size · 5 claims rest on one study
 
 ## Description
 In the article's semester-long TA training course, graduate students solved the FCI, identified the most common incorrect answer choice of introductory students for each question individually and then in groups, and discussed "why knowing the difficulties of the students is critical for teaching and learning to be effective in general". Group performance on the PCK task was significantly better than individual performance and discussions tended to converge on more common alternate conceptions, supporting discussion-based formats.

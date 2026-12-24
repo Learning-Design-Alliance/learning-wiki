@@ -25,7 +25,7 @@ sources:
 # In one introductory physics course, midterm and final exams of 20 and 25 multiple-choice questions scored with the IF-AT had Cronbach's alphas of 0.71 and 0.82
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2013 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2016**: tool and model accuracy changes quickly
 
 ## Subclaims

@@ -17,7 +17,7 @@ sources:
 # Pedagogical agent interventions to improve collaborative learning: keep conversation coherent, encourage deliberative discussion, and monitor peer needs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 review, 1 qualitative), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 2 studies (1 review, 1 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 The article lists example interventions a pedagogical agent can make during collaborative learning: "Attempt to keep the conversation coherent, focusing one topic at a time," help learners "reach a complete correct solution by encouraging further discussion of incomplete or incorrect solutions," and "Encourage deliberative discussion." Agents should also coach learners to interact with peers to increase knowledge and keep learners aware of other learners' needs. These are concrete agent behaviors for facilitating productive group dialogue.

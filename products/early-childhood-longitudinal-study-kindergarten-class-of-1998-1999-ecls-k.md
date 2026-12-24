@@ -19,7 +19,7 @@ sources:
 # Early Childhood Longitudinal Study, Kindergarten Class of 1998-1999 (ECLS-K)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 associational, 1 design), `q2`–`q3` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 2 studies (1 associational, 1 design), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 ECLS-K is a nationally representative longitudinal dataset tracking children from kindergarten through elementary school, conducted by the National Center for Education Statistics within the U.S. Department of Education's Institute of Education Sciences.

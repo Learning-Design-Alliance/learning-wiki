@@ -32,7 +32,7 @@ sources:
 # Teachers' panel discussions in India reported that girls had less access to shared household phones and that women carried more of the household work during online teaching
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · associational `r1` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · recheck by 2027: baselines and conditions change
 
 ## Subclaims

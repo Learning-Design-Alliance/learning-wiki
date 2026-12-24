@@ -17,7 +17,7 @@ sources:
 # Two-part lesson: Lorentzian derivation of the transformations first, then Einstein's kinematic reinterpretation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 theoretical), `q1` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The article prescribes a concrete teaching sequence: "The lesson should consist of two main parts." In the first part the preferred frame is defined only as the frame where Maxwell equations are valid, ether as a material medium is omitted, and the Lorentz transformations are derived from Lorentz-Fitzgerald contraction and Larmor dilation using two light clocks separated after synchronization. In the second part, arguments for Einstein's reinterpretation of the transformations and its advantages are discussed, including the inverse transformation and the conventionality of distant simultaneity.

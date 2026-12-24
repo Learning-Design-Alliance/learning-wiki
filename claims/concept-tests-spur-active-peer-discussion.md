@@ -23,7 +23,7 @@ sources:
 # In one quantum mechanics class, a hard concept test question was met with active peer discussion, and students who found their ideas were wrong were eager to resolve the discrepancy
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Chandralekha Singh and Guangtian Zhu 2010: no comparison group (read from the study by two models, 2026-11-17)
 

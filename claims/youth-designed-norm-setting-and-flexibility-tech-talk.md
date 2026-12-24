@@ -23,7 +23,7 @@ sources:
 # Youth designers specified norm setting and flexibility as key components of the Tech Talk game instructions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # A teacher focus group identified five areas characterizing intensive instruction courses: course characteristics, learning methods, assessment, teacher characteristics, and student characteristics
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

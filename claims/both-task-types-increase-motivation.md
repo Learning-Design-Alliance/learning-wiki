@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: marashi-2015
-    resource: "https://www.urmia.ac.ir/ijltr"
-    title: "Marashi, H., & Tahan-Shizari, P. (2015). Using convergent and divergent tasks to improve writing and language learning motivation. Iranian Journal of Language Teaching Research, 3(1), 99-117. https://www.urmia.ac.ir/ijltr"
+    resource: "https://eric.ed.gov/?id=EJ1127341"
+    title: "Marashi, H., & Tahan-Shizari, P. (2015). Using convergent and divergent tasks to improve writing and language learning motivation. Iranian Journal of Language Teaching Research, 3(1), 99-117. https://eric.ed.gov/?id=EJ1127341"
     author: "Marashi, H., & Tahan-Shizari, P."
     q: 3
     i: "?"

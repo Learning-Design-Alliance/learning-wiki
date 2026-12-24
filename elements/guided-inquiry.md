@@ -13,7 +13,7 @@ generated:
 # Guided Inquiry
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 10 studies (4 review, 3 causal, 2 quant-synthesis, 1 qualitative), `q2`–`q4` · 2 of 10 report an effect size · 4 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 mixed) · 10 studies (4 review, 3 causal, 2 quant-synthesis, 1 qualitative), `q1`–`q4` · 2 of 10 report an effect size · 4 claims rest on one study
 
 ## Description
 Guided inquiry is the element in which learners investigate questions or problems with structured prompts, facilitator support, or staged resources that keep the inquiry productive. It is useful when the goal is inquiry with support rather than direct telling or unguided discovery.

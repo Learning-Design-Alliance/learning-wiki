@@ -47,7 +47,7 @@ sources:
 # Collaborative Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 120 claims (57 for, 57 mixed, 6 against) · 120 studies (41 causal, 16 associational, 15 review, 15 theoretical, 14 quant-synthesis, 13 qualitative, 6 design), `q1`–`q4` · 27 of 120 report an effect size · 110 claims rest on one study
+> **Evidence** · 120 claims (56 for, 58 mixed, 6 against) · 120 studies (41 causal, 16 associational, 15 review, 15 theoretical, 14 quant-synthesis, 13 qualitative, 6 design), `q1`–`q4` · 27 of 120 report an effect size · 110 claims rest on one study
 
 ## Conditional relationship
 

@@ -23,7 +23,7 @@ sources:
 # Double-dose algebra improved algebra test scores for targeted students just below the cutoff, with a larger post-policy gain than for students just above the cutoff
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
+> **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Nomi & Allensworth 2009: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 

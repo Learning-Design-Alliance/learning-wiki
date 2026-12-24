@@ -13,7 +13,7 @@ generated:
 # 16-item paper-and-pencil test of inquiry skills
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A 16-item paper-and-pencil assessment for upper-secondary students that measures hypothesis formulation, experiment design, data representation, variable relationships, and error identification.

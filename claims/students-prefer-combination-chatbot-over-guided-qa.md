@@ -23,7 +23,7 @@ sources:
 # Just over half of introductory physics students (52%) preferred a combination chatbot (guidance first, answers when stuck), while few (7.6%) preferred pure guided Q&A
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

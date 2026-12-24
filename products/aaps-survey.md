@@ -13,7 +13,7 @@ generated:
 # AAPS survey
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 33-item Likert-style instrument developed by Andrew Mason and colleagues to measure students' attitudes and approaches to physics problem solving, including diagram use, reflection, persistence, and representational preferences.

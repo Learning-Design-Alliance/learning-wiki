@@ -17,7 +17,7 @@ sources:
 # Provide a visual percentage bar of incorrect answers per question so teachers can quickly identify which questions to discuss in class
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (1 causal, 1 qualitative, 1 design), `q2`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (1 causal, 1 qualitative, 1 design), `q1`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 The paper recommends a visual indicator showing the percentage of students who provided incorrect answers for each question, described as a commonly requested feature. The authors state this indicator bar "is intuitive, obviating the necessity for teachers to scroll through and manually tally instances of incorrect responses, saving valuable classroom time and precious cognitive effort". In their implementation, a visual bar showing, for example, 15% of students awarded 0 marks helps teachers quickly identify which questions to discuss in class.

@@ -12,8 +12,8 @@ newest_evidence: 2026
 recheck_by: 2029
 sources:
   - id: markus-s-feser-paul-l-tschisgale-2026
-    resource: "https://orcid.org/0000-0001-8503-0951"
-    title: "Markus S. Feser & Paul L. Tschisgale. (2026). AI-based scoring systematically underestimates conceptual understanding of linguistically weak students' explanations in physics. Physics Education, Leibniz Institute for Science and Mathematics Education, Kiel. https://orcid.org/0000-0001-8503-0951"
+    resource: "https://doi.org/10.48550/arXiv.2607.28210"
+    title: "Markus S. Feser & Paul L. Tschisgale. (2026). AI-based scoring systematically underestimates conceptual understanding of linguistically weak students' explanations in physics. Physics Education, Leibniz Institute for Science and Mathematics Education, Kiel. https://doi.org/10.48550/arXiv.2607.28210"
     author: "Markus S. Feser & Paul L. Tschisgale"
     q: 2
     i: "?"
@@ -24,7 +24,7 @@ sources:
 # Higher linguistic quality shows no consistent association with overestimation of conceptual understanding by AI-based scoring
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 

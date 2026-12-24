@@ -25,7 +25,7 @@ sources:
 # Children who enter kindergarten a year older start ahead and grow faster in kindergarten, but grow more slowly in 1st and 2nd grades, so their lead narrows
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
+> **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

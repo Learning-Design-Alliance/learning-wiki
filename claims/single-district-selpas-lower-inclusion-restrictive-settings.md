@@ -23,7 +23,7 @@ sources:
 # In California, single-district special education planning areas (SELPAs) placed more students with disabilities in general education for under 40 percent of the day than multidistrict areas did (25 versus 18 percent)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q2`
+> **Evidence** · 1 study · associational `r2` · `q2` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

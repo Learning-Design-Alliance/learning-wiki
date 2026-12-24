@@ -13,7 +13,7 @@ generated:
 # AstroTutor
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 against) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 AstroTutor is a Gemini-based multi-agent retrieval-augmented tutoring chatbot developed for astronomy education, combining course notes, textbook, and research-literature knowledge sources with moderated Socratic dialogue.

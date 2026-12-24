@@ -17,7 +17,7 @@ sources:
 # Run the shoelace pathlength exercise as a hands-on lab in under an hour, followed by laser observation of the optical pattern
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The authors prefer expanding the demonstration into a hands-on lab exercise in which students move the paperclip holding the laces, match colors, and record y values and pathlengths where the waves align. The exercise "can easily be completed in less than an hour, leaving time for students to also observe the optical double-slit interference pattern using a laser", at which point the approximations' validity should be clear.

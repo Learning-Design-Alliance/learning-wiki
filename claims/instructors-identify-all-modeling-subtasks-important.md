@@ -24,7 +24,7 @@ sources:
 # Each Modeling Framework subtask is named as an important learning outcome by several optics and electronics lab instructors, most often making measurements (80%) and least often enacting revisions (34%)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

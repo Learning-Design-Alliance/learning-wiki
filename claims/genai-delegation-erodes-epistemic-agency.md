@@ -23,7 +23,7 @@ sources:
 # Greater trust in generative AI goes with less reported critical-thinking effort, and the authors argue that routine delegation puts epistemic agency at risk
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

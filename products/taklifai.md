@@ -13,7 +13,7 @@ generated:
 # Taklif.AI
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 Taklif.AI is an LLM-powered platform developed by Kurdya et al. for automatically generating personalized college assignments based on students' extracurricular interests and cultural context.

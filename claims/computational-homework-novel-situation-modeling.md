@@ -32,7 +32,7 @@ sources:
 # After computational homework, about 60% of introductory mechanics students correctly modeled a new physical situation in a proctored programming assignment
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q1`
 > **Currency** · newest study 2011 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Marcos Daniel Caballero 2011 (2): no comparison group (read from the study by two models, 2026-11-16)
 

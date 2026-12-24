@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: evans-2015
-    resource: "https://www.thejeo.com"
-    title: "Evans, S., Steele, J., Robertson, S., & Dyer, T. (2015). Personalizing Post Titles in the Online Classroom: A Best Practice? Journal of Educators Online. https://www.thejeo.com"
+    resource: "https://eric.ed.gov/?id=EJ1150704"
+    title: "Evans, S., Steele, J., Robertson, S., & Dyer, T. (2015). Personalizing Post Titles in the Online Classroom: A Best Practice? Journal of Educators Online. https://eric.ed.gov/?id=EJ1150704"
     author: "Evans, S., Steele, J., Robertson, S., & Dyer, T."
     q: 1
     i: "?"

@@ -13,7 +13,7 @@ generated:
 # Quality Talk (QT)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 3 studies (2 causal, 1 quant-synthesis), `q2`–`q4` · 1 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 3 studies (2 causal, 1 quant-synthesis), `q1`–`q4` · 1 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 A structured small-group language-arts discussion framework developed by Quality Talk researchers that uses authentic questions, reasoning, co-constructed responses, teacher talk moves, and gradual transfer of discussion control to students.

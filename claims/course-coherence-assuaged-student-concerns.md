@@ -23,7 +23,7 @@ sources:
 # Interviewed students in a computationally integrated physics course said its coherence eased their concerns about the fast pace
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

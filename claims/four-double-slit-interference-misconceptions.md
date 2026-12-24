@@ -24,7 +24,7 @@ sources:
 # Two physics instructors describe four common student misconceptions about double-slit interference, and judge the most damaging to be that constructive interference requires both pathlengths to be integer multiples of the wavelength
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r1` · `q2`
+> **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · recheck by 2027: baselines and conditions change
 
 ## Subclaims

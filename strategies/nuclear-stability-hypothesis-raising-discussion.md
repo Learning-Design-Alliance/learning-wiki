@@ -17,7 +17,7 @@ sources:
 # Hypothesis-raising discussion on nuclear stability where no answer is wrong
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 When students cannot explain nuclear stability with known interactions, the teacher stimulates an open hypothesis-generation exercise. The article states: "Note que, nesse exerc´ıcio, n˜ao h´a respostas erradas", and stresses that "os(as) discentes exercitem sua criatividade e capacidade argumentativa na elabora¸c˜ao de suas teses e, indo ainda al´em, que tamb´em se empenhem na elabora¸c˜ao de poss´iveis maneiras de as testarem experimentalmente". Students may propose, for example, that electromagnetism is modified at nuclear distances, and then discuss how such hypotheses could be experimentally tested.

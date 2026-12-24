@@ -32,7 +32,7 @@ sources:
 # Classroom observation scores averaged over four observations gave some reliable information about overall teacher performance (reliabilities .53–.61 and .70–.77), but differences between dimensions had limited reliability (.35–.43 and .18–.30)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q1`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2020**: tool and model accuracy changes quickly
 
 ## Subclaims

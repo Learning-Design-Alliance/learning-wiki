@@ -24,7 +24,7 @@ sources:
 # Moving the link to the STAR framework from the top of the page to beneath the STAR score slightly raised the share of users who rated the school report card site as usable
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · causal `r?` · `q3`
 > **Currency** · newest study 2021 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

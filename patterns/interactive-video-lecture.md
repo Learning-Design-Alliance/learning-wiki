@@ -14,7 +14,7 @@ grain_size: lesson
 # Interactive Video Lecture
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (16 for, 11 mixed) · 24 studies (13 causal, 3 review, 3 design, 2 associational, 2 qualitative, 1 quant-synthesis), `q1`–`q4` · 3 of 24 report an effect size · 26 claims rest on one study
+> **Evidence** · 26 claims (15 for, 11 mixed) · 23 studies (13 causal, 3 review, 3 design, 2 qualitative, 1 quant-synthesis, 1 associational), `q1`–`q4` · 3 of 23 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 

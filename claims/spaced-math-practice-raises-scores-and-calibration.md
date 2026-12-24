@@ -24,7 +24,7 @@ sources:
 # Spacing mathematics practice across weeks raised Year 7 students' test scores a month later and made their score predictions more accurate than massed practice
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3` · n=not stated in the abstract
+> **Evidence** · 1 study · causal `r?` · `q2` · `i2` medium · n=99 (44 and 55)
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 Spaced practice here means distributing the problems on one concept across several assignments rather than massing them in one, the choice a textbook or course makes when it arranges practice sets.

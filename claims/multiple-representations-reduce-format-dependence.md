@@ -23,7 +23,7 @@ sources:
 # Physics education research consensus: learning with more representations makes students less affected by the representational format of problem statements
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r1` · `q2`
+> **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

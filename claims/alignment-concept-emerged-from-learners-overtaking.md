@@ -23,7 +23,7 @@ sources:
 # When pupils acted out planets overtaking one another, they came to state that the two planets line up with the Sun, in most groups after the teacher drew attention to the positions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r1` · `q2`
+> **Evidence** · 1 study · qualitative `r1` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

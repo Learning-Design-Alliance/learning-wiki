@@ -23,7 +23,7 @@ sources:
 # In physics faculty accounts, the cognitive empathy pathway is mediated by reflective witnessing, with experience and emotions as moderators
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

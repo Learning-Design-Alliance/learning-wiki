@@ -17,7 +17,7 @@ sources:
 # Metacognitive activity in which students test, extend, and locate the failures of the analogy
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 After the concept has been introduced, students are asked reflective questions about the analogy: "Where does the analogy help you understand the quantum numbers? Where does it break down?" and whether it can be extended to electron configurations and the Pauli exclusion principle. This discussion turns the cartoon into a tool for metacognition, prompting students to think about how models and analogies work in physics, so they learn both the concept and how physicists use imperfect models.

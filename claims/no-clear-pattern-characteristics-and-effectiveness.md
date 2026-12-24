@@ -24,7 +24,7 @@ sources:
 # In a randomised study of four supplemental reading comprehension curricula for fifth graders, student, teacher and school characteristics showed no clear pattern with how effective the curricula were
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q2`
+> **Evidence** · 1 study · causal `r3` · `q3`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

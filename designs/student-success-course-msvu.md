@@ -17,7 +17,7 @@ sources:
 # Student Success Course (SSC): a mandatory 14-week noncredit intervention for students on academic probation
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The SSC is a mandatory, noncredit intervention developed at Mount St. Vincent University for undergraduates placed on academic probation (term GPA between 1.0 and 1.7). Its stated objectives are to identify academic strengths and weaknesses, enhance motivation, and develop effective study skills and personal developmental skills. The article describes it as follows: "The course consists of  36 contact hours across a 14-week academic term, costs the student $350, and is taught by q ualified instructors who hold graduate degrees in Education and/or Psychology". Instruction uses diagnostic assessment (the LASSI, re-administered at the last class), lecture, group discussion, written assignments, presentations, and in-class application exercises, with classes capped at no more than 20 students.
@@ -42,7 +42,7 @@ The SSC is a mandatory, noncredit intervention developed at Mount St. Vincent Un
 - Improved GPA and removal of academic probation status
 
 ### Claims
-- [Ssc Improved Lassi Learning Strategies](../claims/ssc-improved-lassi-learning-strategies.md) [+M]
+- [Ssc Improved Lassi Learning Strategies](../claims/ssc-improved-lassi-learning-strategies.md) [+W]
 - [Ssc Improved Gpa And Removed Probation](../claims/ssc-improved-gpa-and-removed-probation.md) [+M]
 
 ## Related Designs

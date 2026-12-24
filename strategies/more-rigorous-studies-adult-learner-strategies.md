@@ -17,7 +17,7 @@ sources:
 # Conduct more rigorous studies of instructional and support strategies for adult learners
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The report's forward-looking recommendation is that the field conduct "more rigorous studies" of adult education strategies. It argues this is needed because "there is not yet much evidence to guide decision making around instructional and support strategies for adult learners." The strategy is aimed at researchers and funders building the evidence base that WIOA's evidence-based encouragement presupposes.

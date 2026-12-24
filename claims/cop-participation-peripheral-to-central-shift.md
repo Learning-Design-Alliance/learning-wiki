@@ -31,7 +31,7 @@ sources:
 # In a five-year case study, one physics teacher's participation in a community of practice shifted from support-seeking to contributing membership recognized by peers
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

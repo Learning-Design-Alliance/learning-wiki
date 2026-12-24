@@ -32,7 +32,7 @@ sources:
 # Tier 2 type reading interventions in grades K-3 show a moderate positive effect on standardized measures of foundational reading skills (mean ES = 0.49)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 quant-synthesis `r2`–`r3` · `q3`–`q4` · `i2` medium
+> **Evidence** · 1 study (2 entries) · quant-synthesis `r2`–`r3` · `q3`–`q4` · `i2` medium
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

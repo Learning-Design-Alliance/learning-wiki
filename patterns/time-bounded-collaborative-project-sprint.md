@@ -14,7 +14,7 @@ grain_size: unit
 # Time-Bounded Collaborative Project Sprint (Hackathon Format)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 23 claims (11 for, 9 mixed, 3 against) · 15 studies (9 design, 5 qualitative, 1 causal), `q1`–`q2` · 0 of 15 report an effect size · 23 claims rest on one study
+> **Evidence** · 22 claims (11 for, 8 mixed, 3 against) · 14 studies (8 design, 5 qualitative, 1 causal), `q1`–`q2` · 0 of 14 report an effect size · 22 claims rest on one study
 
 ## Description and scope
 

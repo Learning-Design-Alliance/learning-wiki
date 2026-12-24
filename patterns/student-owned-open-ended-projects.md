@@ -14,7 +14,7 @@ grain_size: course
 # Student-Owned Open-Ended Projects
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (20 for, 5 mixed, 3 against) · 21 studies (11 design, 8 qualitative, 2 associational), `q1`–`q3` · 0 of 21 report an effect size · 28 claims rest on one study
+> **Evidence** · 27 claims (19 for, 5 mixed, 3 against) · 20 studies (10 design, 8 qualitative, 2 associational), `q1`–`q2` · 0 of 20 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -52,7 +52,7 @@ A request to "add a final project" does not specify these inputs. Ask for them b
 | Teams build or collect data but do little analysis | At a check-in, ask what the data say and what would change the design. | Require an analysis step at milestones. Instructors in one survey noted that students under-analyzed their data and focused on the experiment itself [(instructor report)](../claims/instructors-report-upsides-and-mentoring-difficulty.md) [-W]. Whether milestone requirements fix this is untested. |
 | Advisors cannot tell how much to help | Ask the student what they decided and who did the work after a session. | Negotiate next steps rather than supplying them, and agree in advance what advisors will and will not do. The same instructor survey quoted mentoring difficulty as knowing how much to help without doing the project in the students' stead [(mentoring difficulty)](../claims/instructors-report-upsides-and-mentoring-difficulty.md) [-W]. |
 | One member holds the plan, others wait | Ask each member privately to explain the next step and why. | Combine a division of labour with a shared planning session. A multiple case study of three successful optics lab projects reported that students balanced their own agency with instructor mentorship and peer collaboration by dividing labour and brainstorming solutions together [(division of labour)](../claims/division-of-labor-collective-brainstorming-balance-ownership.md) [+W]. |
-| Students report the load or scope is too much | Compare the milestone plan with logged hours and what is finished. | Rescope at a check-in. Some students in one additive-manufacturing course raised concerns about the time demands and scope of open-ended term projects [(student feedback)](../claims/student-feedback-am-course-scope-concerns.md) [-M]. |
+| Students report the load or scope is too much | Compare the milestone plan with logged hours and what is finished. | Rescope at a check-in. Some students in one additive-manufacturing course raised concerns about the time demands and scope of open-ended term projects [(student feedback)](../claims/student-feedback-am-course-scope-concerns.md) [-W]. |
 | The final presentation is polished but students describe little they learned | Ask each student individually what changed in their understanding and why. | Add audience questions and an individual explanation. This is an untested proposal; no claim in this wiki tests it. |
 
 ## Choosing configurations from evidence
@@ -81,7 +81,7 @@ Ask for three facts when the brief omits them: **what the block is for** (experi
 | The course is `online-self-paced` with no advisor | Give a fixed menu, written milestones and peer review; do not expect advising effects | untested proposal |
 | Advisor time is limited or the class is large | Cap the number of teams per advisor, use peer feedback for proposals, and shorten the scope | untested proposal |
 | Students work in groups of several | Pair a division of labour with shared planning sessions, and ask each member for an individual account | [Division of labour with collective brainstorming](../claims/division-of-labor-collective-brainstorming-balance-ownership.md) [+W] |
-| Students already report heavy workloads | Rescope at a check-in and publish the time expected | [Concerns about time demands and scope](../claims/student-feedback-am-course-scope-concerns.md) [-M] |
+| Students already report heavy workloads | Rescope at a check-in and publish the time expected | [Concerns about time demands and scope](../claims/student-feedback-am-course-scope-concerns.md) [-W] |
 | The block is graded and high stakes | Grade the proposal, milestones and an individual explanation as well as the product | untested proposal |
 
 ## Elements and limits

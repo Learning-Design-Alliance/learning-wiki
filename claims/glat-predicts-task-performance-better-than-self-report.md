@@ -33,7 +33,7 @@ sources:
 # GLAT scores predicted performance on GenAI-supported tasks better than perceived ChatGPT proficiency
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 1 quant-synthesis `r1`, 1 associational `r2` · `q2`–`q3`
+> **Evidence** · 2 studies · 1 quant-synthesis `r1`, 1 associational `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims

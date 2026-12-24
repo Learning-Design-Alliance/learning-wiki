@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2026
 sources:
   - id: mohammed-q-shormani-muneef-yehia-alshawsh-2026
-    resource: "https://orcid.org/0000-0002-0138-4793"
-    title: "Mohammed Q. Shormani; Muneef Yehia Alshawsh. (2026). AI tools in Arab University English classrooms: Looking back and forward. Preprint, Ibb University, Yemen. https://orcid.org/0000-0002-0138-4793"
+    resource: "https://doi.org/10.48550/arXiv.2607.05403"
+    title: "Mohammed Q. Shormani; Muneef Yehia Alshawsh. (2026). AI tools in Arab University English classrooms: Looking back and forward. Preprint, Ibb University, Yemen. https://doi.org/10.48550/arXiv.2607.05403"
     author: Mohammed Q. Shormani; Muneef Yehia Alshawsh
     q: 2
     i: "?"

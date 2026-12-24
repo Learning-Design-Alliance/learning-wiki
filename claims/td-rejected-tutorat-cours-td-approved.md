@@ -31,7 +31,7 @@ sources:
 # Physics academics surveyed at one French university mostly favoured replacing problem-solving classes (TD) with tutoring, and 65% approved of combined lecture and problem-solving classes (cours-TD) as the only format
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · associational `r1` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

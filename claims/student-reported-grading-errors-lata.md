@@ -23,7 +23,7 @@ sources:
 # Students perceived about 0.6% of an AI autograder's first-pass rubric decisions as wrong deductions (a mean of 2.94 per term), roughly ten times the rate the instructor confirmed
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

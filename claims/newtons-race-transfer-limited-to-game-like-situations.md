@@ -24,7 +24,7 @@ sources:
 # After playing Newton's Race, players scored lower on questions about different situations than on paired questions about game-like situations
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · design `r2` · `q1` · `i2` medium
 > **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

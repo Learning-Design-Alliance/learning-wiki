@@ -23,7 +23,7 @@ sources:
 # In small pilot physics labs, the author judged activities that make invisible phenomena directly visible and open to manipulation effective for learning, without a comparison group or a reported learning measure
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r1` · `q2`
+> **Evidence** · 1 study · qualitative `r1` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

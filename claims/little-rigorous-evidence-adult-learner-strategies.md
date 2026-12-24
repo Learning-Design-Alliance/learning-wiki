@@ -24,7 +24,7 @@ sources:
 # There is not yet much rigorous evidence to guide decision making around instructional and support strategies for adult learners
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r?` · `q2`
+> **Evidence** · 1 study · review `r?` · `q3`
 > **Currency** · newest study 2021 · checked against its sources 2026-10-18 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

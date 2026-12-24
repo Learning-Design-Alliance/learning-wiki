@@ -31,7 +31,7 @@ sources:
 # In a survey of 90 student English teachers at Sultan Qaboos University, 78.9% agreed their trainers encouraged them to visit each other's classes and 81.9% agreed feedback came the same day as observation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · associational `r1` · `q1`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

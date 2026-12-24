@@ -23,7 +23,7 @@ sources:
 # In group problem solving, the prompt to state assumptions was the only one followed by conceptual discussion in all six groups, though it filled just 13% of the time
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

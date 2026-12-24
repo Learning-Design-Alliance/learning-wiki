@@ -23,7 +23,7 @@ sources:
 # About a month after an explainer video, students given low- or high-level tasks did not differ in belief of understanding, and belief matched knowledge only in the task groups
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r?` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

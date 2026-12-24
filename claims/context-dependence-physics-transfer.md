@@ -23,7 +23,7 @@ sources:
 # Physics learning is context-dependent: beginning students may not map a principle learned in one context (spinning ballerina) onto an isomorphic problem in another context (collapsing neutron star)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

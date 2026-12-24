@@ -23,7 +23,7 @@ sources:
 # More than half of surveyed physics students reported using LLMs to get solutions more often than they believe is ideal for learning, 53% before a lesson on LLMs and 75% in the smaller group surveyed after it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -30,7 +30,7 @@ sources:
 # Cooperative Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 105 claims (70 for, 35 mixed) · 100 studies (55 causal, 24 quant-synthesis, 7 review, 6 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 38 of 100 report an effect size · 86 claims rest on one study
+> **Evidence** · 104 claims (69 for, 35 mixed) · 99 studies (54 causal, 24 quant-synthesis, 7 review, 6 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 38 of 99 report an effect size · 85 claims rest on one study
 
 ## Description and scope
 

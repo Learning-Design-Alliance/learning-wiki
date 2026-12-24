@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2008
 sources:
   - id: alfonso-cuervo-2008
-    resource: "http://www.journal.lapen.org.mx"
-    title: "Alfonso Cuervo, César Mora y R. García-Salcedo. (2008). Analysis of the Educative Reform in the Secondary School Education in Mexico and its implications in Science II in the new curriculum. http://www.journal.lapen.org.mx"
+    resource: "https://doi.org/10.48550/arXiv.0906.0382"
+    title: "Alfonso Cuervo, César Mora y R. García-Salcedo. (2008). Analysis of the Educative Reform in the Secondary School Education in Mexico and its implications in Science II in the new curriculum. https://doi.org/10.48550/arXiv.0906.0382"
     author: Alfonso Cuervo, César Mora y R. García-Salcedo
     q: 2
     i: "?"

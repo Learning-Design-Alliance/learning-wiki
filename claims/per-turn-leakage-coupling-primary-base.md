@@ -23,7 +23,7 @@ sources:
 # With a simulated student, tutor turns that leaked the answer were rated more helpful by an LLM judge and were followed by less independent student work, on the primary tutor model
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

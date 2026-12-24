@@ -23,7 +23,7 @@ sources:
 # Showing year-over-year change on school report cards slightly raised the share of users who identified the most improved school but lowered usability ratings and willingness to recommend the site
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · causal `r?` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

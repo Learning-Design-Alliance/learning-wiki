@@ -31,7 +31,7 @@ sources:
 # Upper-secondary classes taught with formative assessment classroom techniques (FACTs) scored higher on an inquiry-skills post-test than classes taught by the same teachers without them
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

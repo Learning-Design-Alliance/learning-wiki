@@ -19,7 +19,7 @@ sources:
 # Open Source Physics (OSP) toolkit
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 8 claims (7 for, 1 mixed) · 6 studies (4 design, 2 qualitative), `q1`–`q2` · 0 of 6 report an effect size · 8 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 mixed) · 5 studies (3 design, 2 qualitative), `q1`–`q2` · 0 of 5 report an effect size · 6 claims rest on one study
 
 ## Description
 A free, open-source physics software toolkit, including Easy Java Simulations and Tracker, developed for creating, customizing, analyzing, and sharing computer models and video-based investigations.

@@ -17,7 +17,7 @@ sources:
 # Monitor preK and K–12 inclusion rates and collect systematic SELPA service and funding data before permitting more single-district SELPA conversions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The report recommends that if large districts are allowed to leave multidistrict SELPAs, the state should monitor inclusion rates for students receiving special education services in preK and grades K–12, review IEP placement-decision documentation during monitoring, and provide training and guidance on placement best practices. It also recommends collecting data on SELPA services, fund use, and administration costs: "the state should consider collecting additional data to better understand differences in per pupil funding within and between SELPAs."

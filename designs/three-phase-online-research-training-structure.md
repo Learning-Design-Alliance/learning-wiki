@@ -17,7 +17,7 @@ sources:
 # Three-phase structure for a virtual research-training program: live interactive sessions, guided project selection, then mentored project work and presentation
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article organises its Astronomy from Archival Data project as a sequence of three phases. The authors write that "The project consisted of three phases", beginning with live weekend zoom sessions of lectures and interactive hands-on sessions on Virtual Observatory Tools, Data Archives and Science Cases, all recorded and posted online. The second phase let students complete watching videos and select projects and interact with mentors, and the third gave students time to work on projects of their choice and present their results.

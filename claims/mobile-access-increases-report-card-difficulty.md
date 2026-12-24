@@ -24,7 +24,7 @@ sources:
 # Participants who accessed the report card site with mobile devices had more difficulty using it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · associational `r?` · `q2`
 > **Currency** · newest study 2021 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

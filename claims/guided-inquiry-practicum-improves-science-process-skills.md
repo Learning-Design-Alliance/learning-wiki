@@ -23,7 +23,7 @@ sources:
 # Physics education students' questionnaire scores for science process skills were higher after six guided inquiry practicums than after three, in one class of 15 with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -17,7 +17,7 @@ sources:
 # Illustrative early alert system for first-year gateway courses used to demonstrate LEAGUE
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article demonstrates LEAGUE's operational value on a scenario in which "Students receive a risk score from 0 to 100 based on four indicators: no LMS login for seven days, two missing assignments, attendance below 75 percent, and a current course average below 70 percent." Students scoring 60 or higher appear on an advisor dashboard, with outreach expected within 48 hours. The case is illustrative, not an empirical evaluation.
@@ -38,7 +38,7 @@ The article demonstrates LEAGUE's operational value on a scenario in which "Stud
 
 ### Claims
 - [Log Data Engagement Inference Caution](../claims/log-data-engagement-inference-caution.md) [+M]
-- [Threshold Change Governance Impact](../claims/threshold-change-governance-impact.md) [+M]
+- [Threshold Change Governance Impact](../claims/threshold-change-governance-impact.md) [+W]
 
 ## Related Designs
 - 

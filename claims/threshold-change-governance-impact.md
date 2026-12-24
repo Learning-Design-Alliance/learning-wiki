@@ -24,7 +24,7 @@ sources:
 # A governance framework for learning analytics argues that alert thresholds should not be changed informally, because a change could sharply alter how many students are flagged and advisors' workload
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims

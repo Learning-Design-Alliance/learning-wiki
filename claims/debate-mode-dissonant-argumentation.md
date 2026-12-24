@@ -23,7 +23,7 @@ sources:
 # Debate Mode: two students argue conflicting understandings with dissonant interaction style and argumentation discourse
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

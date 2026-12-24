@@ -23,7 +23,7 @@ sources:
 # Female physics students reported feeling belittled for their questions or efforts by instructors/TAs, which discouraged them from asking questions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

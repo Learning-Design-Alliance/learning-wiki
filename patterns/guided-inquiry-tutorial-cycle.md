@@ -14,7 +14,7 @@ grain_size: course
 # Guided-Inquiry Tutorial Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (18 for, 9 mixed, 1 against) · 25 studies (16 causal, 8 design, 1 qualitative), `q1`–`q3` · 3 of 25 report an effect size · 27 claims rest on one study
+> **Evidence** · 28 claims (17 for, 10 mixed, 1 against) · 25 studies (16 causal, 8 design, 1 qualitative), `q1`–`q3` · 2 of 25 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 

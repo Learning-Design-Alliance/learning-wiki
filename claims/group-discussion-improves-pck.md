@@ -31,7 +31,7 @@ sources:
 # Graduate students' identification of introductory students' alternate conceptions on the FCI rose from the individual task to group discussion in one group with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Alexandru Maries and Chandralekha Singh 1995: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-17)
 

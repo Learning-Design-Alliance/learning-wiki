@@ -23,7 +23,7 @@ sources:
 # Student performance rose from pre-test to post-test after implementing the quantum measurement MQS with peer instruction, in one group with no comparison group; questions 2b, 4b, and 4c showed major pre-test-to-post-test changes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

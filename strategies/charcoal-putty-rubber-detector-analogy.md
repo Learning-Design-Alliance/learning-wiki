@@ -17,7 +17,7 @@ sources:
 # Charcoal and putty-rubber drawing exercise as an analogy for particle-detector interaction making the invisible visible
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Students lay a charcoal ground across paper and use putty rubbers to draw by removing charcoal, creating white marks on a dark surface. The article states that "In this context it represents the particle interaction with the substance of the detector through which the particle traces become visible." The exercise encourages consideration of the whole visual field and overlapping trails to convey three-dimensional particle motion projected into two dimensions, followed by a critique linking artistic choices to real cloud and bubble chamber event features.

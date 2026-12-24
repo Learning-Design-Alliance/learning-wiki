@@ -31,7 +31,7 @@ sources:
 # After a 90-minute lesson with 3D-printed height models, year 8 students showed no significant improvement on voltage problems for parallel or mixed circuits and still had trouble telling electric potential from voltage
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

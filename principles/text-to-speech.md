@@ -29,7 +29,7 @@ sources:
 # Text-to-Speech
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 16 claims (5 for, 11 mixed) · 27 studies (10 causal, 8 review, 6 quant-synthesis, 3 theoretical), `q1`–`q4` · 8 of 27 report an effect size · 8 claims rest on one study
+> **Evidence** · 16 claims (4 for, 12 mixed) · 27 studies (10 causal, 8 review, 6 quant-synthesis, 3 theoretical), `q1`–`q4` · 8 of 27 report an effect size · 8 claims rest on one study
 
 ## Conditional relationship
 

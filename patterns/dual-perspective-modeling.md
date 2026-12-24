@@ -14,7 +14,7 @@ grain_size: unit
 # Dual-Perspective Modeling (cycling between embedded and external viewpoints)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (16 for, 9 mixed, 2 against) · 20 studies (5 causal, 5 design, 4 qualitative, 3 theoretical, 2 review, 1 associational), `q1`–`q3` · 3 of 20 report an effect size · 26 claims rest on one study
+> **Evidence** · 26 claims (15 for, 9 mixed, 2 against) · 19 studies (5 causal, 4 qualitative, 4 design, 3 theoretical, 2 review, 1 associational), `q1`–`q3` · 3 of 19 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 

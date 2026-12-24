@@ -17,7 +17,7 @@ sources:
 # Four-phase iterative user-centered design methodology combining ISTAG, Design Thinking, and UCD
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article describes a four-phase iterative user-centered design methodology drawing on the ISTAG Experience and Application Research framework, Design Thinking, and UCD (ISO 9241–210:2010). The phases are: Research and exploration (understanding users and context to specify requirements), Concept and design (developing early designs for co-design with end-users and stakeholders), Development and implementation (iterative development and evaluation by users), and Evaluation (assessing prototypes with final users for usefulness, usability, acceptance, and satisfaction). Three attributes guide assessment: viability, usability, and functionality.

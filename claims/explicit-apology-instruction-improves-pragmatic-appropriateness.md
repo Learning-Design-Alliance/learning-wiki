@@ -31,7 +31,7 @@ sources:
 # Iranian EFL classes given extra explicit instruction in apologies wrote more appropriate apologies than classes without it, at both intermediate and advanced levels
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

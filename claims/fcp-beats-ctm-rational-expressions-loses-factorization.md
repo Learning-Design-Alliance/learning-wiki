@@ -23,7 +23,7 @@ sources:
 # In a two-class comparison in college algebra, the flipped class scored higher than the conventionally taught class on rational expressions but lower on factorization
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Karjanto 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-19)
 

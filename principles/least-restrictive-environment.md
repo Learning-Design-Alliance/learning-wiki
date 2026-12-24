@@ -23,7 +23,7 @@ sources:
 # Least Restrictive Environment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (13 for, 13 mixed, 2 against) · 18 studies (7 associational, 4 causal, 3 quant-synthesis, 3 qualitative, 1 theoretical), `q1`–`q4` · 2 of 18 report an effect size · 26 claims rest on one study
+> **Evidence** · 28 claims (13 for, 13 mixed, 2 against) · 18 studies (7 associational, 4 causal, 3 quant-synthesis, 3 qualitative, 1 theoretical), `q1`–`q4` · 3 of 18 report an effect size · 26 claims rest on one study
 
 ## Conditional relationship
 

@@ -17,7 +17,7 @@ sources:
 # A hybrid interdisciplinary course structure balancing case studies, applications, and practitioner presentations
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The course was divided into three components: case studies applying physical approaches to biological problems (e.g., how high can a tree grow?), an applications approach introducing foundational physics first followed by biological uses (biophotonics, nuclear physics, MRI), and guest presentations from industry and university researchers. As the authors state, "a hybrid course that balanced case study approaches, applications approaches and presentations from biophysicists". Guest lectures comprised about 1/8 of lecture hours. The pattern suits second-year undergraduates from diverse science majors integrating physics with life sciences.

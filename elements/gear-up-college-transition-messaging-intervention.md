@@ -17,7 +17,7 @@ sources:
 # GEAR UP college transition text-messaging intervention (37 customized messages with advisor contact option)
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 4 claims (2 mixed, 2 against) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (2 mixed, 2 against) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 A low-cost behavioral nudge in which GEAR UP students were sent 37 text messages "customized to their college and including the option to communicate with an advisor." The U.S. Department of Education's IES commissioned the evaluation of this messaging strategy as a way of supporting college enrollment and completion for low-income and first-generation students.

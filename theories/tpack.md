@@ -76,7 +76,7 @@ TPACK is not additive — a teacher cannot be TPACK-competent by separately mast
 - [AI-TPACK component scores show no significant differences across MTES grades, while self-efficacy and teaching beliefs do differ](../claims/no-grade-differences-in-aick.md) [~W]
 - [Content knowledge is not significantly associated with self-perceived knowledge in any technology-integrated GenAI domain](../claims/content-knowledge-not-associated-genai-integration.md) [~W]
 - [Male faculty report modestly higher self-perceived GenAI knowledge than female faculty in TK and TPK, with small effect sizes](../claims/gender-differences-technological-genai-knowledge-small-effects.md) [~W]
-- [Online Tpack Program Shift Student Centered Strategies](../claims/online-tpack-program-shift-student-centered-strategies.md) [+M]
+- [Online Tpack Program Shift Student Centered Strategies](../claims/online-tpack-program-shift-student-centered-strategies.md) [+W]
 - [Teachers reported that students needed dedicated time to learn and explore technologies before being expected to gain mathematics understanding from them](../claims/students-need-time-learn-technology-first.md) [~W]
 - [Pre-service teachers' second-order knowledge integration is mediated by their first-order knowledge integration](../claims/first-order-knowledge-integration-mediation.md) [~W]
 - [The serial mediation model explains 32.5–37.0% of variance in AI-TPACK, self-efficacy, and AI integration intention](../claims/model-explained-variance-ai-integration-outcomes.md) [~W]

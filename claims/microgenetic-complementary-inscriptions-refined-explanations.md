@@ -23,7 +23,7 @@ sources:
 # Microgenetic case studies show learners translating across complementary inscriptions develop progressively refined explanations linking computational actions and physics concepts
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

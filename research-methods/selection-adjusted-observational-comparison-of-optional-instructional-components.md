@@ -12,7 +12,7 @@ generated:
 # Selection-adjusted observational comparison of optional instructional components
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 associational), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 Because labs are almost always paired with lecture and students self-select into them, prior small studies comparing pedagogies within labs confound the lab treatment itself. The authors apply a bounding strategy comparing unconditional and conditional correlations across increasingly restrictive regressions with lecture-section fixed effects and student covariates, arguing that if the correlation shrinks as controls are added, "selection bias is inflating the correlation." This design moves observational studies toward more credible causal interpretation.

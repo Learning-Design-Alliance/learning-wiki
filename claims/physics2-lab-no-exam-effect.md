@@ -24,7 +24,7 @@ sources:
 # Students who took a stand-alone introductory electricity and magnetism lab course showed no measurable difference from non-takers in normalized final exam performance on lab-related questions in physics 2
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

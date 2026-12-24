@@ -33,7 +33,7 @@ sources:
 # Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 1 causal `r1`, 1 quant-synthesis `r?` · `q2`–`q4` · `i3` large
+> **Evidence** · 2 studies · 1 causal `r1`, 1 quant-synthesis `r?` · `q1`–`q4` · `i3` large
 > **Currency** · newest study 2018 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Structured Discussion Methods Improve Comprehension -->
 

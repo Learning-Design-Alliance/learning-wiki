@@ -39,7 +39,7 @@ sources:
 # Classes using Dr Kawashima's Brain Training on Nintendo DS consoles for 20 minutes a day gained more in mental-maths speed and accuracy over a 10-week term than classes taught by traditional methods
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study (3 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

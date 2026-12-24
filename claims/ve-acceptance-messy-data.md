@@ -24,7 +24,7 @@ sources:
 # In surveys and interviews, distance learning students accepted a telescope simulator for hands-on work when it resembled the real interface, gave messy data, made clear how it differed from reality and was flagged as training
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

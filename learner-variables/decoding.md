@@ -13,7 +13,7 @@ generated:
 # Decoding
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 227 claims (147 show a difference, 41 mixed, 39 no difference) · 150 studies (70 causal, 33 associational, 26 quant-synthesis, 15 review, 4 design, 2 theoretical), `q1`–`q4` · 55 of 150 report an effect size · 218 claims rest on one study
+> **Evidence** · 227 claims (147 show a difference, 41 mixed, 39 no difference) · 149 studies (70 causal, 33 associational, 25 quant-synthesis, 15 review, 4 design, 2 theoretical), `q1`–`q4` · 54 of 149 report an effect size · 219 claims rest on one study
 
 ## Description
 Decoding is using knowledge of letters and their sounds to work out how an unfamiliar written word is pronounced, and so what it is. This page also covers the related word-level skills the LVN describes separately: sight recognition (knowing a word immediately, without sounding it out, which is necessary for common words that do not follow regular spelling patterns, such as *said* or *could*), orthographic processing (recognising, storing and retrieving the written form of words from memory), and, for adults, the foundational reading skills of phonics and decoding as a whole. Typical measures are reading pseudowords scored by phonics rules, timed word recognition, spelling tasks and lists of high-frequency words.

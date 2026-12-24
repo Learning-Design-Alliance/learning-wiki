@@ -40,7 +40,7 @@ sources:
 # After user testing, most elementary students' drawing-machine designs let users draw several shapes instead of one, a change the authors attribute to user feedback
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (3 entries) · design `r2` · `q1`
 > **Currency** · newest study 2014 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims

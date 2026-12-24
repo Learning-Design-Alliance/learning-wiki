@@ -12,7 +12,7 @@ newest_evidence: 2018
 sources:
   - id: adrian-leis-and-kenneth-brown-2018
     resource: "https://doi.org/10.4995/eurocall.2018.8597"
-    title: "Adrian Leis and Kenneth Brown. (2018). Flipped learning in an EFL environment: Does the teacher's experience affect learning outcomes? The EUROCALL Review, Volume 26, No. 1. https://www.eurocall-languages.org/the-eurocall-review [doi:10.4995/eurocall.2018.8597](https://doi.org/10.4995/eurocall.2018.8597)"
+    title: "Adrian Leis and Kenneth Brown. (2018). Flipped learning in an EFL environment: Does the teacher's experience affect learning outcomes? The EUROCALL Review, Volume 26, No. 1. https://eric.ed.gov/?id=EJ1187074 [doi:10.4995/eurocall.2018.8597](https://doi.org/10.4995/eurocall.2018.8597)"
     author: Adrian Leis and Kenneth Brown
     q: 2
     i: "?"

@@ -24,7 +24,7 @@ sources:
 # After a session using both Tutorly and YouTube with ChatGPT, learners scored higher on an exploratory data analysis quiz (61.9% before, 76.6% after)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

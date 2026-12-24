@@ -14,7 +14,7 @@ grain_size: course
 # Mentor Support in Self-Paced Online Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 112 claims (59 for, 47 mixed, 6 against) · 107 studies (35 causal, 20 associational, 15 review, 13 quant-synthesis, 9 qualitative, 8 theoretical, 7 design), `q1`–`q4` · 21 of 107 report an effect size · 95 claims rest on one study
+> **Evidence** · 112 claims (59 for, 47 mixed, 6 against) · 107 studies (35 causal, 20 associational, 15 review, 13 quant-synthesis, 9 qualitative, 8 theoretical, 7 design), `q1`–`q4` · 22 of 107 report an effect size · 95 claims rest on one study
 
 ## Description and scope
 

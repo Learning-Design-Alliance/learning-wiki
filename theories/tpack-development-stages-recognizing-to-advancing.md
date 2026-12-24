@@ -17,7 +17,7 @@ sources:
 # Five-stage TPACK development trajectory from recognizing to advancing
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Niess, Sadri and Lee (2007), building on Rogers' innovation-decision process, describe TPACK development as five stages: recognizing (knowledge), accepting (persuasion), adapting (decision), exploring (implementation), and advancing (confirmation). The article uses these stages to characterize where teachers are in transforming their TPACK, illustrated with contrasting spreadsheet cases (Mr. D at recognizing, Mrs. A at exploring). The stages were "proposed as an iterative process in the development of TPACK rather than a strictly linear process."

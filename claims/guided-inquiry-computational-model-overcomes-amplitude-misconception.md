@@ -24,7 +24,7 @@ sources:
 # After a demonstration and guided-inquiry worksheet most students predicted increasing gravitational-wave frequency but only about half predicted increasing amplitude, a misconception the authors report a computational model and class discussion then addressed
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2011 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

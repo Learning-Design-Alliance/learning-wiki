@@ -17,7 +17,7 @@ sources:
 # Extended open-ended group final project with student project choice fostering ownership
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 In the second half of the course, students worked in groups of 2-4 on final projects of their choosing for seven weeks, ranked from a portfolio of six instructor-research-informed projects. There were "no lab guides that students could reference," students coordinated their own time management and division of labor, and projects culminated in oral presentations and a journal-style report.
@@ -41,7 +41,7 @@ In the second half of the course, students worked in groups of 2-4 on final proj
 - ownership over projects
 
 ### Claims
-- [Pos Items 1 10 High Ownership Lasers Course](../claims/pos-items-1-10-high-ownership-lasers-course.md) [+M]
+- [Pos Items 1 10 High Ownership Lasers Course](../claims/pos-items-1-10-high-ownership-lasers-course.md) [+W]
 
 ## Patterns Used
 - [Student-Owned Open-Ended Projects](../patterns/student-owned-open-ended-projects.md): running a seven-week block of open-ended group final projects that students choose from an instructor-curated menu, with no lab guides and self-managed coordination, culminating in oral presentations and a journal-style report

@@ -39,7 +39,7 @@ sources:
 # Positive Action raised state reading and math test scores in Hawai'i schools; in Chicago overall test effects were not significant, with a large reading effect for African American boys
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · causal `r2` · `q2`–`q3` · `i1`–`i3`
+> **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i1`–`i2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -17,7 +17,7 @@ sources:
 # Add leaderboard-based virtual achievements to learning apps to increase user engagement time
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors recommend that developers and educators use incentivized achievement methods such as leaderboards to make learning platforms more engaging, based on their within-subject experiment showing increased engagement time. They write that "by using such incentivized methods, the web and app developers including educators can improve their existing systems to be more engaging for the users". The strategy targets platforms lacking an existing achievement system.

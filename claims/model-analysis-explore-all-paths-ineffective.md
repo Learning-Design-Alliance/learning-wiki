@@ -23,7 +23,7 @@ sources:
 # Model analysis of the explore all paths concept showed instruction was ineffective in shifting students from the incorrect single path model towards the correct model
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

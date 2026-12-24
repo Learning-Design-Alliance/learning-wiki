@@ -23,7 +23,7 @@ sources:
 # She-identifying students in a Team-Based Learning IPLS course report slightly higher physics self-efficacy at the end of the semester than at the start
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3` · `i1` small
+> **Evidence** · 1 study · design `r2` · `q1` · `i1` small
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

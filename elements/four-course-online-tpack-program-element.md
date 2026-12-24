@@ -17,7 +17,7 @@ sources:
 # Four-course online TPACK professional development program (SED 520, 521, 522, 594)
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The program comprises three fully online technology education courses (SED 520 multimedia technologies, SED 521 digital images and video, SED 522 dynamic spreadsheets) plus a blended course, SED 594, combining online discussion of reform-based instructional strategies with practical teaching of a five-day unit in teachers' own classrooms. As printed, the program "developed four new university graduate level courses." Teachers act as students learning with technologies, then design, implement, analyze and reflect on their teaching, gathering videos, student products, and extensive critical reflections in electronic portfolios.

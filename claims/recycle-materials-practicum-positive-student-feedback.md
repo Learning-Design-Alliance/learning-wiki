@@ -12,7 +12,7 @@ newest_evidence: 2017
 sources:
   - id: setiyo-prajoko-2017
     resource: "https://doi.org/10.11591/ijere.v6i1.6340"
-    title: "Setiyo Prajoko, Mohamad Amin, Fatchur Rohman, Muhana Gipayana. (2017). The Usage of Recycle Materials for Science Practicum: Is There Any Effect on Science Process Skills? International Journal of Evaluation and Research in Education (IJERE), Vol.6, No.1. http://iaesjournal.com/online/index.php/IJERE [doi:10.11591/ijere.v6i1.6340](https://doi.org/10.11591/ijere.v6i1.6340)"
+    title: "Setiyo Prajoko, Mohamad Amin, Fatchur Rohman, Muhana Gipayana. (2017). The Usage of Recycle Materials for Science Practicum: Is There Any Effect on Science Process Skills? International Journal of Evaluation and Research in Education (IJERE), Vol.6, No.1. https://eric.ed.gov/?id=EJ1139357 [doi:10.11591/ijere.v6i1.6340](https://doi.org/10.11591/ijere.v6i1.6340)"
     author: Setiyo Prajoko, Mohamad Amin, Fatchur Rohman, Muhana Gipayana
     q: 2
     i: "?"

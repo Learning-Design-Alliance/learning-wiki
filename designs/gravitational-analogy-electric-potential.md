@@ -17,7 +17,7 @@ sources:
 # Gravitational analogy between mechanical and electrical potential energy as a framework for teaching electric potential and voltage
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 associational, 1 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 associational, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article develops an analogy between a mass in a homogeneous gravitational field and a charge in a homogeneous electric field, formalised through potential energy differences. Electric potential is introduced as an object-independent measure, so voltage is defined as potential difference rather than as "energy per charge". Using the analogy for a two-dimensional dc circuit, the electric potential is encoded in the height dimension of a representational model, so that voltage drops can be read off as height differences. The authors argue students' preconceptions of gravitational potential energy support transfer of the energy concept to electric circuits.
@@ -40,7 +40,7 @@ The article develops an analogy between a mass in a homogeneous gravitational fi
 
 ### Claims
 
-- [After a 90-minute lesson with 3D-printed height models, year 8 students showed no significant improvement on voltage problems for parallel or mixed circuits and still had trouble telling electric potential from voltage](../claims/parallel-mixed-circuits-no-improvement.md) [+M]
+- [After a 90-minute lesson with 3D-printed height models, year 8 students showed no significant improvement on voltage problems for parallel or mixed circuits and still had trouble telling electric potential from voltage](../claims/parallel-mixed-circuits-no-improvement.md) [+W]
 - [Students have difficulty with the principle of superposition, failing to distinguish the field due to individual charges from the net electric field](../claims/superposition-principle-difficulty.md) [+W]
 
 ## Patterns Used

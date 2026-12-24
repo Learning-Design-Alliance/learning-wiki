@@ -32,7 +32,7 @@ sources:
 # Introducing the OPIS! robotic-telescope curriculum at UNC-Chapel Hill coincided with a >100% increase in introductory astronomy enrollment over five years and an ≈300% increase in astronomy-track majors and minors
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 design `r1`–`r2` · `q1`–`q2`
+> **Evidence** · 2 studies · 2 design `r1`–`r2` · `q1`
 > **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims

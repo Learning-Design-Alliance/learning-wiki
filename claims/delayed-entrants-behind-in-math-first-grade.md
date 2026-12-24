@@ -24,7 +24,7 @@ sources:
 # At the end of first grade, children whose kindergarten entry was delayed were behind their classmates who began kindergarten on time in math
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r?` · `q3`
+> **Evidence** · 1 study · associational `r?` · `q2`
 > **Currency** · newest study 2006 · checked against its sources 2026-10-16 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

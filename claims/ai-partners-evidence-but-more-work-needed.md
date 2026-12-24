@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2024
 sources:
   - id: a-hingle-2024
-    resource: "https://orcid.org/0000-0002-6178-1256"
-    title: "A Hingle, A Johri. (2024). Systematic Review of Collaborative Learning Activities for Promoting AI Literacy. https://orcid.org/0000-0002-6178-1256"
+    resource: "https://doi.org/10.48550/arXiv.2508.15111"
+    title: "A Hingle, A Johri. (2024). Systematic Review of Collaborative Learning Activities for Promoting AI Literacy. https://doi.org/10.48550/arXiv.2508.15111"
     author: A Hingle, A Johri
     q: 2
     i: "?"

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: andrzej-sokolowski-2015
-    resource: "https://journals.iafor.org/index.php/joe"
-    title: "Andrzej Sokolowski. (2015). The Effects of Mathematical Modelling on Students’ Achievement-Meta-Analysis of Research. The IAFOR Journal of Education, Volume III - Issue I - Winter 2015. https://journals.iafor.org/index.php/joe"
+    resource: "https://eric.ed.gov/?id=EJ1100614"
+    title: "Andrzej Sokolowski. (2015). The Effects of Mathematical Modelling on Students’ Achievement-Meta-Analysis of Research. The IAFOR Journal of Education, Volume III - Issue I - Winter 2015. https://eric.ed.gov/?id=EJ1100614"
     author: Andrzej Sokolowski
     q: 3
     i: "?"

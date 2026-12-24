@@ -13,7 +13,7 @@ generated:
 # AISSA
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 AISSA is a web-based platform developed by Alvaro Becerra et al. that extracts presentation-slide features and uses learning analytics and an LLM to generate rubric-based scores and actionable feedback for students, teachers, and administrators.

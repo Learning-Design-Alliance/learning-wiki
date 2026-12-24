@@ -31,7 +31,7 @@ sources:
 # Student performance on open-bank and transfer problems was highly correlated, more strongly than the average correlation between other exam problems
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

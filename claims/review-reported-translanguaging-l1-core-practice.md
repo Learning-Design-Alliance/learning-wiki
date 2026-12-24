@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2023
 sources:
   - id: philominraj-2023
-    resource: "https://www.mextesol.net/journal/"
-    title: "Philominraj, A., Ranjan, R., Ubilla Rosales, L., Cocio, A., & Brauchy Castillo, J. G. (2023). Methodology to the Teaching of English as a Foreign Language: A Systematic Review. MEXTESOL Journal, 47(2). https://www.mextesol.net/journal/"
+    resource: "https://eric.ed.gov/?id=EJ1397159"
+    title: "Philominraj, A., Ranjan, R., Ubilla Rosales, L., Cocio, A., & Brauchy Castillo, J. G. (2023). Methodology to the Teaching of English as a Foreign Language: A Systematic Review. MEXTESOL Journal, 47(2). https://eric.ed.gov/?id=EJ1397159"
     author: "Philominraj, A., Ranjan, R., Ubilla Rosales, L., Cocio, A., & Brauchy Castillo, J. G."
     q: 2
     i: "?"

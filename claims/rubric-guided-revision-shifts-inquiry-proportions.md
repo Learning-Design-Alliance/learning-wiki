@@ -39,7 +39,7 @@ sources:
 # Rewriting activities rated low on an inquiry rubric raised the share of points for guided or open inquiry in three geology laboratory classes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · causal `r2` · `q2`
+> **Evidence** · 1 study (3 entries) · causal `r2` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

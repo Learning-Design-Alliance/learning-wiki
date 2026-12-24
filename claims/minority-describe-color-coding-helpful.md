@@ -31,7 +31,7 @@ sources:
 # About 16% of survey responses described the color-coding schemes as helpful without having them pointed out, and about 27% found color in physics contexts helpful without describing color-coding
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r3` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2026
 sources:
   - id: shan-li-2026
-    resource: "https://orcid/org/0000-0001-6001-1586"
-    title: "Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. https://orcid/org/0000-0001-6001-1586"
+    resource: "https://doi.org/10.48550/arXiv.2606.12441"
+    title: "Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. https://doi.org/10.48550/arXiv.2606.12441"
     author: Shan Li, Juan Zheng
     q: 1
     i: "?"

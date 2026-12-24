@@ -17,7 +17,7 @@ sources:
 # Two-part workshop pattern: learn concepts through individual movement, then choreograph interactions in teams
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The workshop follows a two-part design: first students learn about particles and connect each particle to a dance move proposed by themselves or the dancer, assimilating names together with body movements; second, teams produce a choreography of a particle interaction such as scattering, annihilation and pair production, deciding the particles, choreography and music themselves. The article states "a requirement is that at least one of the moves developed in the ﬁrst part should be retained", linking the parts.
@@ -39,7 +39,7 @@ The workshop follows a two-part design: first students learn about particles and
 - Expressing scientific ideas through dance
 
 ### Claims
-- [Music Choice Drives Student Ownership](../claims/music-choice-drives-student-ownership.md) [+M]
+- [Music Choice Drives Student Ownership](../claims/music-choice-drives-student-ownership.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

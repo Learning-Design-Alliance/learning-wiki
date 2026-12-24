@@ -23,7 +23,7 @@ sources:
 # Edtech coaches reported frequently helping teachers use video conferencing tools, LMS platforms, and asynchronous instruction during closures
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

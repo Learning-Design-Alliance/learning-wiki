@@ -23,7 +23,7 @@ sources:
 # With LLM-simulated students, normalized learning gain from an LLM maths tutor rose from 4 to 20 dialogue rounds and levelled off thereafter
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

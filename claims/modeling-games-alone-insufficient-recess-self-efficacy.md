@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2017
 sources:
   - id: efrat-2017
-    resource: "https://clutejournals.com/index.php/cier"
-    title: "Merav W. Efrat. (2017). Exploring Strategies That Influence Children's Physical Activity Self-Efficacy. Contemporary Issues in Education Research, 10(2). https://clutejournals.com/index.php/cier"
+    resource: "https://eric.ed.gov/?id=EJ1137696"
+    title: "Merav W. Efrat. (2017). Exploring Strategies That Influence Children's Physical Activity Self-Efficacy. Contemporary Issues in Education Research, 10(2). https://eric.ed.gov/?id=EJ1137696"
     author: Merav W. Efrat
     q: 2
     i: "?"

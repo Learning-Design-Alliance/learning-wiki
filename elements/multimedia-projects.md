@@ -13,7 +13,7 @@ generated:
 # Multimedia Projects
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 11 claims (9 for, 2 mixed) · 7 studies (4 causal, 2 design, 1 associational), `q2`–`q3` · 1 of 7 report an effect size · 11 claims rest on one study
+> **Evidence** · 11 claims (9 for, 2 mixed) · 7 studies (4 causal, 2 design, 1 associational), `q1`–`q3` · 1 of 7 report an effect size · 11 claims rest on one study
 
 ## Description
 Multimedia projects are the element in which learners create artifacts that combine text, visuals, audio, video, or interaction.

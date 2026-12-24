@@ -41,7 +41,7 @@ The architecture surrounds a capable tutor LLM (the actor) with supervisor compo
 
 ### Claims
 
-- [Llm Tutor Full Compliance Four Gates](../claims/llm-tutor-full-compliance-four-gates.md) [+M]
+- [Llm Tutor Full Compliance Four Gates](../claims/llm-tutor-full-compliance-four-gates.md) [+W]
 - [Withholding failures of a capable LLM tutor form a descending over-help ladder, from blatant solution leaks to naming the exact bug to over-citing general facts](../claims/over-help-ladder-gross-to-subtle.md) [+W]
 - [Half of the apparent ceiling violations in the first run were auditor grounding rejections, not over-help; real ceiling compliance was about 77%](../claims/auditor-artifact-real-compliance-77.md) [+W]
 - [The first billed calibration run failed both pedagogy gates badly, with a 43% earnest revise rate and 54% reported hint-ceiling compliance](../claims/first-run-failed-pedagogy-gates.md) [+W]

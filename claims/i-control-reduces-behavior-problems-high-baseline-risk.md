@@ -39,7 +39,7 @@ sources:
 # I Control reduced teacher- and student-rated externalizing problems and student-rated internalizing problems, mainly among students with higher baseline risk
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · causal `r2` · `q2`
+> **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -17,7 +17,7 @@ sources:
 # Extend e-learning platforms with video-conferencing attendance verification and student payment integration
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 associational, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 associational, 1 design), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 In its recommendations for further work, the article proposes two concrete extensions to the CITADEL platform. First, "a vital functionality is to ensure that the lecturer, during video conferencing should be able to view physically, the students available for lectures," so that student attendance can be verified. Second, it recommends that "further research can also be done on how to incorporate the student payment into the study." The article also recommends further research to improve functionality and increase features.

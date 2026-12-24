@@ -19,7 +19,7 @@ sources:
 # User-Centered Design for Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 73 claims (58 for, 14 mixed, 1 against) · 61 studies (32 design, 13 causal, 7 qualitative, 5 associational, 3 review, 1 quant-synthesis), `q1`–`q4` · 5 of 61 report an effect size · 70 claims rest on one study
+> **Evidence** · 68 claims (56 for, 11 mixed, 1 against) · 56 studies (27 design, 13 causal, 7 qualitative, 5 associational, 3 review, 1 quant-synthesis), `q1`–`q4` · 5 of 56 report an effect size · 65 claims rest on one study
 
 ## Conditional relationship
 

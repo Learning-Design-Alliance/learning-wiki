@@ -39,7 +39,7 @@ CLASP organizes its one-year curriculum around a set of 27 models — collection
 
 ### Claims
 
-- [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](../claims/clasp-fci-normalized-gain.md) [+M]
+- [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](../claims/clasp-fci-normalized-gain.md) [+W]
 - [Students who took the first quarter of CLASP before general chemistry earned significantly higher chemistry grades in all three quarters of the chemistry sequence](../claims/clasp-first-quarter-boosts-chemistry-grades.md) [+M]
 - [Bioscience students who took the CLASP series had statistically significantly higher upper-division GPAs than students who took the traditional Physics 5 series](../claims/clasp-higher-udgpa-than-physics5.md) [+W]
 - [CLASP students' MCAT Physical Science scores were slightly higher than Physics 5 students', but the difference was not statistically significant; Biological Science scores were identical on average](../claims/clasp-mcat-no-significant-difference.md) [~W]

@@ -31,7 +31,7 @@ sources:
 # Students' self-rated learning strategies on the MSLQ rose significantly from before to after a Student Success Course, though repeated testing may explain part of the metacognitive gain
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Bowering 2017 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
 

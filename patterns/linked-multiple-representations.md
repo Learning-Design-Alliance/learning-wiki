@@ -14,7 +14,7 @@ grain_size: lesson
 # Linked Multiple Representations
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (20 for, 6 mixed, 4 against) · 23 studies (9 design, 4 causal, 4 qualitative, 3 review, 2 theoretical, 1 associational), `q1`–`q3` · 4 of 23 report an effect size · 29 claims rest on one study
+> **Evidence** · 29 claims (18 for, 7 mixed, 4 against) · 22 studies (8 design, 4 causal, 4 qualitative, 3 review, 2 theoretical, 1 associational), `q1`–`q3` · 4 of 22 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 

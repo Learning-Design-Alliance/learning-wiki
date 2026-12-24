@@ -33,7 +33,7 @@ sources:
 # Training in text structure improves college students' summaries, but summarizing has not been shown here to improve recall or writing more than rereading or other active reading
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r?` · `q2`–`q3`
+> **Evidence** · 2 studies · 2 causal `r?` · `q2`–`q3` · `i1` small
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Summarization Improves Learning -->
 

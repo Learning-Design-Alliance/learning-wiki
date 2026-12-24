@@ -23,7 +23,7 @@ sources:
 # Pre-K attenders' advantage over non-attenders at the start of kindergarten shrank by a little over half during the kindergarten year
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r?` · `q3`
+> **Evidence** · 1 study · associational `r?` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

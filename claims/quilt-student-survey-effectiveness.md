@@ -31,7 +31,7 @@ sources:
 # In a survey of 12 advanced quantum mechanics students, 10 found interactive tutorials (QuILTs) more useful in class than as homework, and all rated them 3 or higher out of 5 for effectiveness
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r3` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r3` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

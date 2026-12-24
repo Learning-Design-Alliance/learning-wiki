@@ -23,7 +23,7 @@ sources:
 # HCI researchers sometimes employ SDT-related design features by association, without measures verifying that the features support the intended construct
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

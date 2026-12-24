@@ -24,7 +24,7 @@ sources:
 # PhD students in an outreach training programme picked expert feedback among its most useful phases, and 10 of 12 said they particularly enjoyed learning from feedback
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

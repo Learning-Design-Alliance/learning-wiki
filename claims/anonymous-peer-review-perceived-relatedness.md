@@ -31,7 +31,7 @@ sources:
 # Students in an anonymous peer review said they learned from peers' perspectives, but some distrusted peer markers and not all completed their reviews
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -23,7 +23,7 @@ sources:
 # Twenty engineering students taught with tutorials for six weeks made only slight, fluctuating progress in interpreting motion graphs, short of the high, uniform performance the authors expected
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · causal `r?` · `q1`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

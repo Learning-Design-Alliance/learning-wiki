@@ -12,8 +12,8 @@ newest_evidence: 2016
 source_checked: 2026-11-05
 sources:
   - id: pilgrim-2016
-    resource: "https://portal.issn.org/resource/ISSN/2374-7404"
-    title: "Pilgrim, J. M., & Pilgrim, J. (2016). The use of virtual reality tools in the reading-language arts classroom. Texas Journal of Literacy Education, 4(2). https://portal.issn.org/resource/ISSN/2374-7404"
+    resource: "https://eric.ed.gov/?id=EJ1121641"
+    title: "Pilgrim, J. M., & Pilgrim, J. (2016). The use of virtual reality tools in the reading-language arts classroom. Texas Journal of Literacy Education, 4(2). https://eric.ed.gov/?id=EJ1121641"
     author: "Pilgrim, J. M., & Pilgrim, J."
     q: 2
     i: "?"
