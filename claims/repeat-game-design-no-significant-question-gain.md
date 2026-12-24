@@ -33,7 +33,7 @@ sources:
 
 ### Jason Paul Siko 2011
 
-Jason Paul Siko. (2011). Homemade PowerPoint Games. http://it.coe.uga.edu/wwild/pptgames [doi:10.1080/07380569.2012.734430](https://doi.org/10.1080/07380569.2012.734430)
+Jason Paul Siko. (2011). Homemade PowerPoint Games. https://eric.ed.gov/?id=EJ1007072 [doi:10.1080/07380569.2012.734430](https://doi.org/10.1080/07380569.2012.734430)
 
 `q2 · i?` · `associational · r?`
 

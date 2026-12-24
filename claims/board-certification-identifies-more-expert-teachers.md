@@ -37,7 +37,7 @@ sources:
 
 ### National Board for Professional Teaching Standards' National Teacher Certification and a Performance-Based Assessment System 2000
 
-National Board for Professional Teaching Standards' National Teacher Certification and a Performance-Based Assessment System. (2000). ERIC Digest. https://eric.ed.gov/
+National Board for Professional Teaching Standards' National Teacher Certification and a Performance-Based Assessment System. (2000). ERIC Digest. https://eric.ed.gov/?id=ED460126
 
 `q3 · i?` · `review · r1`
 

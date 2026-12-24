@@ -33,7 +33,7 @@ sources:
 
 ### Jason Paul Siko 2011
 
-Jason Paul Siko. (2011). Homemade PowerPoint Games. http://it.coe.uga.edu/wwild/pptgames
+Jason Paul Siko. (2011). Homemade PowerPoint Games. https://eric.ed.gov/?id=EJ1007072
 
 `q2 · i?` · `causal · r?`
 

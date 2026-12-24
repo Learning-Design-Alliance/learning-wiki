@@ -34,7 +34,7 @@ sources:
 
 ### Liu 2010
 
-Liu, C. C., & Chen, I. J. (2010). Evolution Of Constructivism. Contemporary Issues In Education Research, 3(4). https://www.cluteinstitute.com/ojs/index.php/cier
+Liu, C. C., & Chen, I. J. (2010). Evolution Of Constructivism. Contemporary Issues In Education Research, 3(4). https://eric.ed.gov/?id=EJ1072608
 
 `q2 · i?` · `review · r1`
 

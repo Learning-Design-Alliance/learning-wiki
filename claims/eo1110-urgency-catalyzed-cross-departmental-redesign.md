@@ -42,7 +42,7 @@ sources:
 
 ### Bracco 2019
 
-Bracco, K. R., Schrager, C., Calisi, G., Gutierrez, P., Salciccioli, M., & Finkelstein, N. (2019). College-ready in the California State University system: Campus experiences implementing EO 1110. San Francisco, CA: WestEd. https://www.calstate.edu/eo/EO-1110.html
+Bracco, K. R., Schrager, C., Calisi, G., Gutierrez, P., Salciccioli, M., & Finkelstein, N. (2019). College-ready in the California State University system: Campus experiences implementing EO 1110. San Francisco, CA: WestEd. https://eric.ed.gov/?id=ED595731
 
 `q2 · i?` · `qualitative · r2`
 
@@ -52,7 +52,7 @@ Interviewee-perspective finding from the implementation-process section of the n
 
 ### Bracco 2019 (2)
 
-Bracco, K. R., Schrager, C., Calisi, G., Gutierrez, P., Salciccioli, M., & Finkelstein, N. (2019). College-ready in the California State University system: Campus experiences implementing EO 1110. San Francisco, CA: WestEd. https://www.calstate.edu/eo/EO-1110.html
+Bracco, K. R., Schrager, C., Calisi, G., Gutierrez, P., Salciccioli, M., & Finkelstein, N. (2019). College-ready in the California State University system: Campus experiences implementing EO 1110. San Francisco, CA: WestEd. https://eric.ed.gov/?id=ED595731
 
 `q2 · i?` · `qualitative · r?`
 

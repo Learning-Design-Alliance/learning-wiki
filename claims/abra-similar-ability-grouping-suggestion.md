@@ -33,7 +33,7 @@ sources:
 
 ### McNally et al. 2016
 
-Sandra McNally, Jenifer Ruiz-Valenzuela and Heather Rolfe. (2016). ABRA: Online Reading Support — Evaluation report and executive summary. Education Endowment Foundation. http://www.isrctn.com/ISRCTN18254678
+Sandra McNally, Jenifer Ruiz-Valenzuela and Heather Rolfe. (2016). ABRA: Online Reading Support — Evaluation report and executive summary. Education Endowment Foundation. https://eric.ed.gov/?id=ED581099
 
 `q2 · i?` · `qualitative · r?`
 

@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The study analyzed two observed outcomes and found a significant positive effect on one and no significant difference on the other, but effect sizes could not be calculated from the reported statistics. [→ Social Skills Training 2013](#social-skills-training-2013)
+`q3 i?` The study analyzed two observed outcomes and found a significant positive effect on one and no significant difference on the other, but effect sizes could not be calculated from the reported statistics. [→ What Works Clearinghouse 2013](#what-works-clearinghouse-2013)
 
 ## Evidence
 
-### Social Skills Training 2013
+### What Works Clearinghouse 2013
 
-Social Skills Training. (2013). What Works Clearinghouse Intervention Report: Early Childhood Education Interventions for Children with Disabilities. U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/578
+What Works Clearinghouse. (2013). Social Skills Training. WWC Intervention Report: Early Childhood Education Interventions for Children with Disabilities. U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/578
 
 `q3 · i?` · `causal · r1`
 

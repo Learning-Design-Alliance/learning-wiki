@@ -37,14 +37,14 @@ sources:
 > **Design limits** · Social Skills Training 2013 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i3` Frequency of sharing behaviors was significantly higher for the social skills training group than the reinforcement-only group (effect size 1.12, improvement index +37, p < 0.05). [→ Social Skills Training 2013](#social-skills-training-2013)
-`q3 i?` Frequency of being in a group favored the training group but was not statistically significant (effect size 0.28, improvement index +11, p > 0.05). [→ Social Skills Training 2013 (2)](#social-skills-training-2013-2)
+`q3 i3` Frequency of sharing behaviors was significantly higher for the social skills training group than the reinforcement-only group (effect size 1.12, improvement index +37, p < 0.05). [→ What Works Clearinghouse 2013](#what-works-clearinghouse-2013)
+`q3 i?` Frequency of being in a group favored the training group but was not statistically significant (effect size 0.28, improvement index +11, p > 0.05). [→ What Works Clearinghouse 2013 (2)](#what-works-clearinghouse-2013-2)
 
 ## Evidence
 
-### Social Skills Training 2013
+### What Works Clearinghouse 2013
 
-Social Skills Training. (2013). What Works Clearinghouse Intervention Report: Early Childhood Education Interventions for Children with Disabilities. U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/578
+What Works Clearinghouse. (2013). Social Skills Training. WWC Intervention Report: Early Childhood Education Interventions for Children with Disabilities. U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/578
 
 `q3 · i3` · `causal · r2`
 
@@ -52,9 +52,9 @@ Randomized comparison of three classrooms receiving the Taking Part curriculum p
 
 > "Frequency of "sharing" behaviors Preschoolers 6 classrooms/ 38 children 5.69 (2.55) 2.76 (2.55) 2.93 1.12 +37 < 0.05"
 
-### Social Skills Training 2013 (2)
+### What Works Clearinghouse 2013 (2)
 
-Social Skills Training. (2013). What Works Clearinghouse Intervention Report: Early Childhood Education Interventions for Children with Disabilities. U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/578
+What Works Clearinghouse. (2013). Social Skills Training. WWC Intervention Report: Early Childhood Education Interventions for Children with Disabilities. U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/578
 
 `q3 · i?` · `causal · r2`
 

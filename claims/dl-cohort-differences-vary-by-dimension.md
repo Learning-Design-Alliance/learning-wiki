@@ -12,7 +12,7 @@ newest_evidence: 2020
 sources:
   - id: frank-reichert-2020
     resource: "https://doi.org/10.1007/s11423-020-09825-x"
-    title: "Frank Reichert, Nancy W. Y. Law, Gary K. W. Wong, Jimmy de la Torre. (2020). Exploring the structure of digital literacy competence assessed with authentic software applications. Education Tech Research Dev, 68, 2991–3013. https://doi.org/10.1007/s11423-020-09825-x"
+    title: "Frank Reichert, James Zhang, Nancy W. Y. Law, Gary K. W. Wong, Jimmy de la Torre. (2020). Exploring the structure of digital literacy competence assessed using authentic software applications. Education Tech Research Dev, 68, 2991–3013. https://doi.org/10.1007/s11423-020-09825-x"
     author: Frank Reichert, Nancy W. Y. Law, Gary K. W. Wong, Jimmy de la Torre
     q: 2
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: 2
   - id: frank-reichert-2020-2
     resource: "https://doi.org/10.1007/s11423-020-09825-x"
-    title: "Frank Reichert, Nancy W. Y. Law, Gary K. W. Wong, Jimmy de la Torre. (2020). Exploring the structure of digital literacy competence assessed with authentic software applications. Education Tech Research Dev, 68, 2991–3013. https://doi.org/10.1007/s11423-020-09825-x"
+    title: "Frank Reichert, James Zhang, Nancy W. Y. Law, Gary K. W. Wong, Jimmy de la Torre. (2020). Exploring the structure of digital literacy competence assessed using authentic software applications. Education Tech Research Dev, 68, 2991–3013. https://doi.org/10.1007/s11423-020-09825-x"
     author: Frank Reichert, Nancy W. Y. Law, Gary K. W. Wong, Jimmy de la Torre
     q: 2
     i: "?"
@@ -41,7 +41,7 @@ sources:
 
 ### Frank Reichert 2020
 
-Frank Reichert, Nancy W. Y. Law, Gary K. W. Wong, Jimmy de la Torre. (2020). Exploring the structure of digital literacy competence assessed with authentic software applications. Education Tech Research Dev, 68, 2991–3013. https://doi.org/10.1007/s11423-020-09825-x
+Frank Reichert, James Zhang, Nancy W. Y. Law, Gary K. W. Wong, Jimmy de la Torre. (2020). Exploring the structure of digital literacy competence assessed using authentic software applications. Education Tech Research Dev, 68, 2991–3013. https://doi.org/10.1007/s11423-020-09825-x
 
 `q2 · i?` · `associational · r2`
 
@@ -51,7 +51,7 @@ Multiple-group bifactor model with unconstrained means in Results (830 P5, 823 S
 
 ### Frank Reichert 2020 (2)
 
-Frank Reichert, Nancy W. Y. Law, Gary K. W. Wong, Jimmy de la Torre. (2020). Exploring the structure of digital literacy competence assessed with authentic software applications. Education Tech Research Dev, 68, 2991–3013. https://doi.org/10.1007/s11423-020-09825-x
+Frank Reichert, James Zhang, Nancy W. Y. Law, Gary K. W. Wong, Jimmy de la Torre. (2020). Exploring the structure of digital literacy competence assessed using authentic software applications. Education Tech Research Dev, 68, 2991–3013. https://doi.org/10.1007/s11423-020-09825-x
 
 `q2 · i?` · `associational · r2`
 

@@ -35,14 +35,14 @@ sources:
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A one-way ANOVA of written quiz scores among the reportorial, subjective, and objective groups was not significant (F = 2.295, p = .114). [→ Katsioloudis et al. 2012](#katsioloudis-et-al-2012)
+`q2 i?` A one-way ANOVA of written quiz scores among the reportorial, subjective, and objective groups was not significant (F = 2.295, p = .114). [→ Petros J. Katsioloudis 2013](#petros-j-katsioloudis-2013)
 `q2 i?` Descriptively, the reportorial group achieved the highest mean quiz score (36.21) versus subjective (30.57) and objective (28.66). [→ Katsioloudis et al. 2012 (2)](#katsioloudis-et-al-2012-2)
 
 ## Evidence
 
-### Katsioloudis et al. 2012
+### Petros J. Katsioloudis 2013
 
-Petros J. Katsioloudis, Todd D. Fantz, Millie Jones. (2012). A Comparative Analysis of Point-of-View Modeling for Industrial and Technology Education Courses. https://eric.ed.gov/?id=EJ1020186 [doi:10.21061/jte.v25i1.a.5](https://doi.org/10.21061/jte.v25i1.a.5)
+Petros J. Katsioloudis, Todd D. Fantz, Millie Jones. (2013). A Comparative Analysis of Point-of-View Modeling for Industrial and Technology Education Courses. Journal of Technology Education, 25(1). https://doi.org/10.21061/jte.v25i1.a.5
 
 `q2 · i?` · `causal · r1`
 

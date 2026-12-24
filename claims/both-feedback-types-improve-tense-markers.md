@@ -27,14 +27,14 @@ sources:
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Explicit correction significantly improved accurate tense-marker production from pretest to posttest (t=6.92, p<0.05). [→ Tari 2008](#tari-2008)
-`q2 i?` Or-choice feedback significantly improved accurate tense-marker production from pretest to posttest (t=4.30, p<0.05). [→ Tari 2008](#tari-2008)
+`q2 i?` Explicit correction significantly improved accurate tense-marker production from pretest to posttest (t=6.92, p<0.05). [→ Somayeh Kazemi Tari 2011](#somayeh-kazemi-tari-2011)
+`q2 i?` Or-choice feedback significantly improved accurate tense-marker production from pretest to posttest (t=4.30, p<0.05). [→ Somayeh Kazemi Tari 2011](#somayeh-kazemi-tari-2011)
 
 ## Evidence
 
-### Tari 2008
+### Somayeh Kazemi Tari 2011
 
-Somayeh Kazemi Tari. (2008). The Effect of Two Types of Feedback on Iranian EFL Learners' Tense-marker Production. https://doi.org/10.7575/aiac.alls.v.2n.1p.108
+Somayeh Kazemi Tari. (2011). The Effect of Two Types of Feedback on Iranian EFL Learners' Tense-marker Production. Advances in Language and Literary Studies, 2(1), 108-117. https://doi.org/10.7575/aiac.alls.v.2n.1p.108
 
 `q2 · i?` · `causal · r1`
 

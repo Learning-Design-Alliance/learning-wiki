@@ -13,7 +13,7 @@ generated:
 sources:
   - id: thomas-1975
     resource: "https://eric.ed.gov/?id=ED108039"
-    title: "Thomas, Mollie B. (1975). Underlying Constructs of Locus of Control of Reinforcement. https://eric.ed.gov/?id=ED108039"
+    title: "Thomas, Hollis B. (1975). Underlying Constructs of Locus of Control of Reinforcement. https://eric.ed.gov/?id=ED108039"
     author: Thomas, Mollie B
   - id: wolkowitz-2024
     resource: "https://pareonline.net/getvn.asp?v=29&n=6"
@@ -660,7 +660,7 @@ Content validity, construct validity, criterion validity, consistency across occ
 - Linn, R. L., & Miller, M. D. (2005). *Measurement and assessment in teaching* (9th ed.). Pearson.
 - Popham, W. J. (2005). *Classroom assessment: What teachers need to know* (4th ed.). Allyn & Bacon.
 - Arduini-Van Hoose, N. (2020). Selecting high-quality assessments; Methods of data collection. In *Educational psychology*. Retrieved from https://edpsych.pressbooks.sunycreate.cloud. CC BY-NC-SA 4.0.
-- Thomas, Mollie B. (1975). Underlying Constructs of Locus of Control of Reinforcement. https://eric.ed.gov/?id=ED108039
+- Thomas, Hollis B. (1975). Underlying Constructs of Locus of Control of Reinforcement. https://eric.ed.gov/?id=ED108039
 - Wolkowitz, A. A., & Smith, R. (2024). A Practical Comparison of Decision Consistency Estimates. Practical Assessment, Research & Evaluation, 29(6). https://pareonline.net/getvn.asp?v=29&n=6
 - Dozier, C. L. (2008). Literacy coaching: Engaging and learning with teachers. The Language and Literacy Spectrum, 18. https://eric.ed.gov/?id=EJ1059644
 - Haller, Archibald O. and Miller, Irwin W. (1963). The Occupational Aspiration Scale: Theory, Structure and Correlates. Michigan State University Agricultural Experiment Station. https://eric.ed.gov/?id=ED016712
@@ -754,7 +754,7 @@ The article concludes that instrument developers must attend to how situations a
 -
 
 ## Key Sources
-- Thomas, Mollie B. (1975). Underlying Constructs of Locus of Control of Reinforcement. https://eric.ed.gov/?id=ED108039
+- Thomas, Hollis B. (1975). Underlying Constructs of Locus of Control of Reinforcement. https://eric.ed.gov/?id=ED108039
 -->
 
 <!-- merged 2026-10-14 from principles/dc-estimate-guideline-085 ("Target a decision consistency estimate of at least 0.85 for high stakes exams while interpreting lower values in light of cut score location, reliability, and population heterogeneity"), folded in as a narrower page that rested on two studies or fewer after an evidence search (upgrade_worklist.py, 2026-10-14): its body as it stood. Its bullets this page lacked were added above.

@@ -34,7 +34,7 @@ sources:
 
 ### Malik Behlol & Mohammad Munir Kaini 2011
 
-Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). http://www.ccsenet.org/elt
+Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). https://eric.ed.gov/?id=EJ1080442
 
 `q3 · i?` · `causal · r1`
 

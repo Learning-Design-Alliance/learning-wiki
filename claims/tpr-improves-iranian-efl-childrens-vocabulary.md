@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` EFL learners' vocabulary scores in the TPR group increased significantly from pretest to posttest. [→ Naeini and Shahrokhi 2016](#naeini-and-shahrokhi-2016)
+`q2 i?` EFL learners' vocabulary scores in the TPR group increased significantly from pretest to posttest. [→ Nazgol Nekoui Naeini 2016](#nazgol-nekoui-naeini-2016)
 
 ## Evidence
 
-### Naeini and Shahrokhi 2016
+### Nazgol Nekoui Naeini 2016
 
-Nazgol Nekoui Naeini, Mohsen Shahrokhi. (2015). Relationship between Gender and Vocabulary Teaching Methodology among Iranian EFL Children: A Comparison of TPR and Direct Method. Advances in Language and Literary Studies 7(1). http://dx.doi.org/10.7575/aiac.alls.v.7n.1p.60
+Nazgol Nekoui Naeini, Mohsen Shahrokhi. (2016). Relationship between Gender and Vocabulary Teaching Methodology among Iranian EFL Children: A Comparison of TPR and Direct Method. Advances in Language and Literary Studies 7(1). https://doi.org/10.7575/aiac.alls.v.7n.1p.60
 
 `q2 · i?` · `causal · r1`
 

@@ -35,14 +35,14 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Focus group consensus was that VP cases may be a useful resource to integrate CanMEDS roles, with competencies introduced without disrupting the flow of the case. [→ Samira J 2018](#samira-j-2018)
-`q2 i?` Trainees expressed dissatisfaction with existing CanMEDS curricula, finding the framework's breakdown of the physician reductionist and not realistic. [→ Samira J 2018 (2)](#samira-j-2018-2)
+`q2 i?` Focus group consensus was that VP cases may be a useful resource to integrate CanMEDS roles, with competencies introduced without disrupting the flow of the case. [→ Jeimy 2018](#jeimy-2018)
+`q2 i?` Trainees expressed dissatisfaction with existing CanMEDS curricula, finding the framework's breakdown of the physician reductionist and not realistic. [→ Jeimy 2018 (2)](#jeimy-2018-2)
 
 ## Evidence
 
-### Samira J 2018
+### Jeimy 2018
 
-Samira J, Wang JY, Richardson L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes. https://doi.org/10.1186/s13104-018-3463-x
+Jeimy, S., Wang, J. Y., & Richardson, L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes, 11, 357. https://doi.org/10.1186/s13104-018-3463-x
 
 `q2 · i?` · `qualitative · r3`
 
@@ -50,9 +50,9 @@ Qualitative framework-technique analysis of two focus groups (Categories 5 and 6
 
 > "The consensus was that VP cases may be a useful resource to integrate CanMEDS roles in medical education."
 
-### Samira J 2018 (2)
+### Jeimy 2018 (2)
 
-Samira J, Wang JY, Richardson L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes. https://doi.org/10.1186/s13104-018-3463-x
+Jeimy, S., Wang, J. Y., & Richardson, L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes, 11, 357. https://doi.org/10.1186/s13104-018-3463-x
 
 `q2 · i?` · `causal · r2`
 

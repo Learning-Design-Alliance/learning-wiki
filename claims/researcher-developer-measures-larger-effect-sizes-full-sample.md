@@ -33,7 +33,7 @@ sources:
 
 ### Wolf 2021
 
-Wolf, R. (2021). Average differences in effect sizes by outcome measure type (WWC 2021). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, What Works Clearinghouse. https://github.com/betsyjwolf/Average-Effect-Sizes-by-Outcome-Measure-Type
+Wolf, R. (2021). Average differences in effect sizes by outcome measure type (WWC 2021). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, What Works Clearinghouse. https://eric.ed.gov/?id=ED610568
 
 `q3 · i0` · `quant-synthesis · r2`
 

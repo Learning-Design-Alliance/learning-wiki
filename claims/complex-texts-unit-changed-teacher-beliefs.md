@@ -34,7 +34,7 @@ sources:
 
 ### Helping English Learners Rise to the Challenge of Complex Texts 2014
 
-Helping English Learners Rise to the Challenge of Complex Texts. (2014). WestEd R&D Alert, Vol. 14, No. 3. http://ell.stanford.edu/teaching_resources/ela
+Helping English Learners Rise to the Challenge of Complex Texts. (2014). WestEd R&D Alert, Vol. 14, No. 3. https://eric.ed.gov/?id=ED559633
 
 `q1 · i?` · `design · r2`
 

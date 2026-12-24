@@ -35,13 +35,13 @@ sources:
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Six Boulder students commented that data collection was too slow in the hidden variable simulation; after the fast-forward control was added, none of the St Andrews students' improvement suggestions mentioned data-collection speed. [→ Antje Kohnle 2013](#antje-kohnle-2013)
+`q2 i?` Six Boulder students commented that data collection was too slow in the hidden variable simulation; after the fast-forward control was added, none of the St Andrews students' improvement suggestions mentioned data-collection speed. [→ Antje Kohnle 2014](#antje-kohnle-2014)
 
 ## Evidence
 
-### Antje Kohnle 2013
+### Antje Kohnle 2014
 
-Antje Kohnle, Charles Baily, Christopher Hooley and Bruce Torrance. (2013). Optimization of Simulations and Activities for a New Introductory Quantum Mechanics Curriculum. [doi:10.1088/0143-0807/35/1/015001](https://doi.org/10.1088/0143-0807/35/1/015001)
+Antje Kohnle, Charles Baily, Christopher Hooley and Bruce Torrance. (2014). Optimization of Simulations and Activities for a New Introductory Quantum Mechanics Curriculum. 2013 Physics Education Research Conference Proceedings. https://doi.org/10.1119/perc.2013.pr.040
 
 `q2 · i?` · `design · r3`
 
@@ -49,9 +49,9 @@ Post-interview survey analysis of student suggestions at Boulder. The quote is t
 
 > "From the survey questions on suggestions for improvement, there were six comments (out of 40 su ggestions for improvement) from Boulder students that it took too long to collect proper statistics, and that th ey would like some way to speed up data collection."
 
-### Antje Kohnle 2013 (2)
+### Antje Kohnle 2014 (2)
 
-Antje Kohnle, Charles Baily, Christopher Hooley and Bruce Torrance. (2013). Optimization of Simulations and Activities for a New Introductory Quantum Mechanics Curriculum. [doi:10.1088/0143-0807/35/1/015001](https://doi.org/10.1088/0143-0807/35/1/015001)
+Antje Kohnle, Charles Baily, Christopher Hooley and Bruce Torrance. (2014). Optimization of Simulations and Activities for a New Introductory Quantum Mechanics Curriculum. 2013 Physics Education Research Conference Proceedings. https://doi.org/10.1119/perc.2013.pr.040
 
 `q2 · i?` · `design · r3`
 

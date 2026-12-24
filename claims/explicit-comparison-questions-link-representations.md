@@ -35,14 +35,14 @@ sources:
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A substantial fraction of students did not comment on, or responded only superficially to, comparison questions before revision (30% and 34% omitted a comment; 16% and 30% superficial, N=81). [→ Antje Kohnle 2013](#antje-kohnle-2013)
-`q2 i?` In subsequent observation sessions after the activities were revised, students did not skip the comparison questions and gave detailed, explicit responses. [→ Antje Kohnle 2013 (2)](#antje-kohnle-2013-2)
+`q2 i?` A substantial fraction of students did not comment on, or responded only superficially to, comparison questions before revision (30% and 34% omitted a comment; 16% and 30% superficial, N=81). [→ Antje Kohnle 2014](#antje-kohnle-2014)
+`q2 i?` In subsequent observation sessions after the activities were revised, students did not skip the comparison questions and gave detailed, explicit responses. [→ Antje Kohnle 2014 (2)](#antje-kohnle-2014-2)
 
 ## Evidence
 
-### Antje Kohnle 2013
+### Antje Kohnle 2014
 
-Antje Kohnle, Charles Baily, Christopher Hooley and Bruce Torrance. (2013). Optimization of Simulations and Activities for a New Introductory Quantum Mechanics Curriculum. [doi:10.1088/0143-0807/35/1/015001](https://doi.org/10.1088/0143-0807/35/1/015001)
+Antje Kohnle, Charles Baily, Christopher Hooley and Bruce Torrance. (2014). Optimization of Simulations and Activities for a New Introductory Quantum Mechanics Curriculum. 2013 Physics Education Research Conference Proceedings. https://doi.org/10.1119/perc.2013.pr.040
 
 `q2 · i?` · `design · r3`
 
@@ -50,9 +50,9 @@ Analysis of homework responses in the St Andrews Quantum Physics course. The pri
 
 > "We  found that a substantial fraction of students (30% and 34% respectively, N=81) did not comment on having made this comparison despite calculating the probabi lities, or responded only superficially (16% and 30% respectively)."
 
-### Antje Kohnle 2013 (2)
+### Antje Kohnle 2014 (2)
 
-Antje Kohnle, Charles Baily, Christopher Hooley and Bruce Torrance. (2013). Optimization of Simulations and Activities for a New Introductory Quantum Mechanics Curriculum. [doi:10.1088/0143-0807/35/1/015001](https://doi.org/10.1088/0143-0807/35/1/015001)
+Antje Kohnle, Charles Baily, Christopher Hooley and Bruce Torrance. (2014). Optimization of Simulations and Activities for a New Introductory Quantum Mechanics Curriculum. 2013 Physics Education Research Conference Proceedings. https://doi.org/10.1119/perc.2013.pr.040
 
 `q2 · i?` · `design · r3`
 

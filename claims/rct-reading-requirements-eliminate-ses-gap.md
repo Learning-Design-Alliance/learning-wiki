@@ -39,7 +39,7 @@ Guilherme Lichand, Lêticia Lopes, Sachin Allums. (2026). Reading ability confla
 
 Randomized controlled trial (Study 2) with 1,100 students in 140 high schools across 27 Brazilian states, tablet-based AUT and DAT with verbal responses typed by enumerators; prompt-reader assignment independently randomized (control 559, treatment 541 in AUT). The article reports the gap as "nearly 50% lower" when enumerators read the prompts.
 
-> "Among participants who had to read the question prompts, we estimate a SES creativity gap similar to the unconditional one documented in Study 1 (0.134 s.d., p-value of the difference = 0.023). Conversely, among those for whom enumerators read the prompts on their behalf, the SES gap is less than 1/3 (0.068 s.d.) and no longer statistically significant (p-value of the difference = 0.249)."
+> "Among participants who had to read the question prompts, we estimate a SES creativity gap similar to the unconditional one documented in Study 1 (0.134 s.d., p-value of the difference = 0.023). Conversely, among those for whom enumerators read the prompts on their behalf, the SES gap is nearly 50% lower (0.068 s.d.) and no longer statistically significant (p-value of the difference = 0.249)."
 
 ## Discussion
 Problems in the article itself, found on checking this page against it: The block quotation in rct-reading-requirements-eliminate-ses-gap says the gap "is less than 1/3 (0.068 s.d.)"; the article text supplied reads "is nearly 50% lower (0.068 s.d.)", so the quotation needs replacing by hand.

@@ -32,5 +32,5 @@ A framework developed by Julie Sarno Owens and colleagues for a teacher-consulta
 -
 
 ## Key Sources
-- Julie Sarno Owens, Erika K. Coles, Steven W. Evans, Lina K. Himawan, Erin Girio-Herrera, Alex S. Holdaway, Allison K. Zoromski, Terah Schamberg, and Ann Schulte. (2017). Using Multi-Component Consultation to Increase the Integrity with which Teachers Implement Behavioral Classroom Interventions: A Pilot Study. School Mental Health, 9, 218-234. https://doi.org/0.1007/s12310-017-9217-4
+- Julie Sarno Owens, Erika K. Coles, Steven W. Evans, Lina K. Himawan, Erin Girio-Herrera, Alex S. Holdaway, Allison K. Zoromski, Terah Schamberg, and Ann Schulte. (2017). Using Multi-Component Consultation to Increase the Integrity with which Teachers Implement Behavioral Classroom Interventions: A Pilot Study. School Mental Health, 9, 218-234. https://doi.org/10.1007/s12310-017-9217-4
 - Farmer TW, Sterrett BI, Norwalk KE, Chen C-C, Dawes M, Hamm JV, Lee DL and Farmer AG (2021). Supporting the Inclusion of Socially Vulnerary Early Adolescents: Theory and Illustrations of the BASE Model. Front. Educ. 5:587174. https://doi.org/10.3389/feduc.2020.587174

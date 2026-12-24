@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The authors report that the reportorial group was the only group to perform well on both the hands-on demonstration and the written quiz. [→ Katsioloudis et al. 2012](#katsioloudis-et-al-2012)
+`q2 i?` The authors report that the reportorial group was the only group to perform well on both the hands-on demonstration and the written quiz. [→ Petros J. Katsioloudis 2013](#petros-j-katsioloudis-2013)
 
 ## Evidence
 
-### Katsioloudis et al. 2012
+### Petros J. Katsioloudis 2013
 
-Petros J. Katsioloudis, Todd D. Fantz, Millie Jones. (2012). A Comparative Analysis of Point-of-View Modeling for Industrial and Technology Education Courses. https://eric.ed.gov/?id=EJ1020186 [doi:10.21061/jte.v25i1.a.5](https://doi.org/10.21061/jte.v25i1.a.5)
+Petros J. Katsioloudis, Todd D. Fantz, Millie Jones. (2013). A Comparative Analysis of Point-of-View Modeling for Industrial and Technology Education Courses. Journal of Technology Education, 25(1). https://doi.org/10.21061/jte.v25i1.a.5
 
 `q2 · i?` · `causal · r1`
 

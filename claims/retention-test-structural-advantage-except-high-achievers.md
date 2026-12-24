@@ -42,7 +42,7 @@ sources:
 
 ### Malik Behlol & Mohammad Munir Kaini 2011
 
-Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). http://www.ccsenet.org/elt [doi:10.5539/elt.v4n1p90](https://doi.org/10.5539/elt.v4n1p90)
+Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). https://eric.ed.gov/?id=EJ1080442 [doi:10.5539/elt.v4n1p90](https://doi.org/10.5539/elt.v4n1p90)
 
 `q3 · i?` · `causal · r1`
 
@@ -52,7 +52,7 @@ Delayed retention test administered to control the interaction of time of measur
 
 ### Malik Behlol & Mohammad Munir Kaini 2011 (2)
 
-Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). http://www.ccsenet.org/elt
+Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). https://eric.ed.gov/?id=EJ1080442
 
 `q3 · i?` · `causal · r1`
 

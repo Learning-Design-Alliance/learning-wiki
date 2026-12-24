@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Although trainees rated the learning value of the VP case and PowerPoint presentation as similar, they preferred the VP case as a learning resource. [→ Samira J 2018](#samira-j-2018)
+`q3 i?` Although trainees rated the learning value of the VP case and PowerPoint presentation as similar, they preferred the VP case as a learning resource. [→ Jeimy 2018](#jeimy-2018)
 
 ## Evidence
 
-### Samira J 2018
+### Jeimy 2018
 
-Samira J, Wang JY, Richardson L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes. https://doi.org/10.1186/s13104-018-3463-x
+Jeimy, S., Wang, J. Y., & Richardson, L. (2018). Evaluation of virtual patient cases for teaching diagnostic and management skills in internal medicine: a mixed methods study. BMC Research Notes, 11, 357. https://doi.org/10.1186/s13104-018-3463-x
 
 `q3 · i?` · `causal · r2`
 

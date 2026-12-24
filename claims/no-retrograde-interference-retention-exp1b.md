@@ -37,9 +37,9 @@ Jia Yang, Fang-Fang Yan, Tingting Wang, Zile Wang, Qingshang Ma, Jinmei Xiao, Xi
 
 `q3 · i?` · `causal · r2`
 
-Re-test of 17 subjects 3–9 months after Experiment 1A: contrary to the retrograde-interference expectation, "the r e d u c t i o ni np e r f o r m a n c eb e t w e e nt h elast training session and re-test was comparable between the early and late groups (allp > 0.05)."
+Re-test of 17 subjects 3–9 months after Experiment 1A: contrary to the retrograde-interference expectation, "the reduction in performance between the last training session and re-test was comparable between the early and late groups (all p > 0.05)."
 
-> "the r e d u c t i o ni np e r f o r m a n c eb e t w e e nt h elast training session and re-test was comparable between the early and late groups (allp > 0.05)."
+> "the reduction in performance between the last training session and re-test was comparable between the early and late groups (all p > 0.05)."
 
 ## Discussion
 

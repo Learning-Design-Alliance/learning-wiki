@@ -34,7 +34,7 @@ sources:
 
 ### Farmer & Higham 2007
 
-Farmer & Higham. (2007). Culturally Responsive Leadership: Graduate Program Egalitarianism. https://www.ucea.org
+Farmer & Higham. (2007). Culturally Responsive Leadership: Graduate Program Egalitarianism. https://eric.ed.gov/?id=ED499063
 
 `q1 · i?` · `theoretical · r1`
 
