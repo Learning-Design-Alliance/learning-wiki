@@ -8,6 +8,7 @@ This file holds the current month. Earlier months are in `log/YYYY-MM.md`, moved
 
 ## 2026-12-24
 
+* **Ingest**: [claims/teaching-each-trajectory-level-beats-skipping-to-target](claims/teaching-each-trajectory-level-beats-skipping-to-target.md) — Clements et al. (2019), Evaluating the efficacy of a learning trajectory for early shape composition, doi:10.3102/0002831219842788
 * **Claim**: [claims/topic-order-no-final-exam-difference-intro-psych](claims/topic-order-no-final-exam-difference-intro-psych.md) — Related-claims link to trajectory-order-beats-reverse-order-length-kindergarten; finding unchanged
 * **Claim**: [claims/building-blocks-outperformed-pre-k-mathematics-head-to-head](claims/building-blocks-outperformed-pre-k-mathematics-head-to-head.md) — Related-claims link to trajectory-order-beats-reverse-order-length-kindergarten; finding unchanged
 * **Claim**: [claims/no-direct-evidence-developmental-progression-versus-unguided](claims/no-direct-evidence-developmental-progression-versus-unguided.md) — Related-claims link to trajectory-order-beats-reverse-order-length-kindergarten; finding unchanged
