@@ -13,7 +13,7 @@ generated:
 # Teachers' Generative AI Pedagogical Judgment, Ethical Leadership, and Professional Agency Scale
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 design), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A 30-item Likert-scale assessment developed by Aldighrir Wafa Mohammed to measure K–12 teachers' pedagogical judgment, ethical leadership, and professional agency in responsible generative-AI use.
@@ -23,8 +23,8 @@ A 30-item Likert-scale assessment developed by Aldighrir Wafa Mohammed to measur
 
 ### Claims
 
-- [Multigroup CFA supports configural and loading invariance across gender groups, but scalar and strict invariance could not be evaluated conclusively](../claims/multigroup-cfa-gender-invariance-partial.md) [~W]
-- [The scale demonstrates strong reliability and validity evidence including internal consistency, composite reliability, and average variance extracted](../claims/reliability-validity-evidence-generative-ai-teacher-scale.md) [+W]
+- [The Teachers' Generative AI Professional Competence Scale has the same factor structure and loadings for men and women, but whether their mean scores can be compared was not established](../claims/multigroup-cfa-gender-invariance-partial.md) [~W]
+- [The Teachers' Generative AI Professional Competence Scale showed high internal consistency and good convergent and discriminant validity among 648 Saudi teachers](../claims/reliability-validity-evidence-generative-ai-teacher-scale.md) [+W]
 
 ## Related Products and Programmes
 

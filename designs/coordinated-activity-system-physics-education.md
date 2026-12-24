@@ -40,7 +40,7 @@ The article proposes a course model whose three components — physics content s
 - metacognitive and epistemological development
 
 ### Claims
-- [Tlp Course Conceptual Gains Em](../claims/tlp-course-conceptual-gains-em.md) [+M]
+- [Tlp Course Conceptual Gains Em](../claims/tlp-course-conceptual-gains-em.md) [+W]
 - [Tlp Teaching Conceptions Shift](../claims/tlp-teaching-conceptions-shift.md) [+W]
 
 ## Patterns Used

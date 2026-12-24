@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Global entrustment scales and standardised rubrics dominate EPA assessment, but validation of assessment tools is reported in only a small minority of studies
-description: Global entrustment scales and standardised rubrics dominate EPA assessment, but validation of assessment tools is reported in only a small minority of studies
+title: "Global entrustment scales and standardised rubrics are the most often reported EPA assessment tools, but validation of assessment tools is reported in only a small minority of studies"
+description: "Global entrustment scales and standardised rubrics are the most often reported EPA assessment tools, but validation of assessment tools is reported in only a small minority of studies"
 id: epa-assessment-tools-validation-gap
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Global entrustment scales and standardised rubrics dominate EPA assessment, but validation of assessment tools is reported in only a small minority of studies
+# Global entrustment scales and standardised rubrics are the most often reported EPA assessment tools, but validation of assessment tools is reported in only a small minority of studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
@@ -37,7 +37,7 @@ Fernandes Nuno, Neves Clarinda, Donato Helena, Pêgo José Miguel, Ribeiro João
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Frequency analysis of EPA assessment tools across the included studies in this systematic review. The review reports "Global Entrustment Scales and standardised rubrics were the most used tools", and notes validation efforts in 12.8% (n = 61) of studies, with faculty the most common evaluators (58.4%, n = 279).
+Frequency analysis of EPA assessment tools across the included studies in this systematic review; 51% (n = 244) of the studies gave no information on the type of tool used. The review reports "Global Entrustment Scales and standardised rubrics were the most used tools", and notes validation efforts in 12.8% (n = 61) of studies, with faculty the most common evaluators (58.4%, n = 279).
 
 > "Global Entrustment Scales and standardised rubrics were the most used tools for the Assessment of EPAs (referred in 30.8% (n = 147) and 20.9% (n = 100) of the studies respectively)."
 

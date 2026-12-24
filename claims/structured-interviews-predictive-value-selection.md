@@ -47,7 +47,7 @@ Narrative-review assertion attributed to prior literature (BEME guide no. 45 and
 ## Related Claims
 - [EU countries' surgical trainee selection processes divide into 12 decentralized, 2 hybrid, and 14 centralized national systems](eu-27-country-selection-mapping-centralized-hybrid-decentralized.md) — related
 - [Ireland runs the most elaborate centralized selection, the only EU country formally testing technical skills and aptitude](ireland-most-elaborate-centralized-selection.md) — related
-- [Traditional unstructured/semi-structured admission interviews have low-to-moderate reliability (weighted average ra = .42), which limits their maximum attainable validity to rx'y' = .65](interview-reliability-042-limits-validity.md) — a broader claim this one bears on
+- [Traditional unstructured and semi-structured selection interviews have low-to-moderate reliability (weighted average ra = .42, mostly from employment studies), which limits their maximum attainable validity to rx'y' = .65](interview-reliability-042-limits-validity.md) — a broader claim this one bears on
 - [Swedish decentralized selection lacks standardized guidelines and operates through unannounced locum positions](sweden-decentralized-unstructured-selection.md) — related
 - [Whether surgical training is governed by an employment or educational logic is associated with centralized versus decentralized selection](employment-versus-educational-logic-selection.md) — related
 - [There is no unified pathway for training, curricula, and formal assessments across UEMS member countries](no-unified-neonatal-training-pathway-uems.md) — related

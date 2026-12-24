@@ -42,7 +42,7 @@ The article recommends school counselors deliver cross-age peer mentoring—pair
 
 ## Claims
 
-- [Tutoring is highly effective, and hiring older peers as tutors supports learning gains for both older and younger students](../claims/tutoring-and-cross-age-peer-tutors-effective.md) [+M]
+- [Tutoring can be highly effective, and hiring older peers as tutors supports learning gains for both older and younger students](../claims/tutoring-and-cross-age-peer-tutors-effective.md) [+M]
 
 ## Related Strategies
 

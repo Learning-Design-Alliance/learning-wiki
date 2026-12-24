@@ -46,6 +46,6 @@ Authors' interpretation (type e) of the day 2 to day 7 topicality shift, buildin
 
 ## Related Claims
 - [Social dynamics — trust, friendship, openness, and rudeness — shape the effectiveness of dialogic interactions](trust-and-social-dynamics-shape-dialogic-effectiveness.md) — related
-- [Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
+- [District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
 - [In episodes with no clusters, students were not metacognitively engaging in each other's ideas; one student dominating conversation precluded nodes](no-clusters-no-mutual-metacognitive-engagement.md) — related
 - [Off-task activity appeared more common in the larger six-to-seven-member teams than in the compact teams, though not in every larger team](off-task-more-common-in-larger-making-teams.md) — related

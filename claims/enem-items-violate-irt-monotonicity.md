@@ -48,6 +48,6 @@ Item characteristic curves for all 2010 Natural Sciences items fitted with the m
 ## Related Claims
 - [Female Enem candidates score lower than male candidates on the Natural Sciences test and are relatively more represented in lower score deciles](enem-gender-gap-natural-sciences.md) — related
 - [ENEM Physics items concentrate on competency 6 and some items map to more than one skill, conflicting with IRT unidimensionality](enem-items-competency-6-multiskill-unidimensionality.md) — related
-- [The assessment violates IRT assumptions of unidimensionality and local independence, which the authors identify as a likely cause of the method discrepancy](irt-assumption-violations-cause-dif-method-discrepancy.md) — related
+- [The assessment violates IRT assumptions of unidimensionality and local independence, which the authors identify as one possible cause of the discrepancy between DIF methods](irt-assumption-violations-cause-dif-method-discrepancy.md) — related
 - [Independently estimated 3PL item parameters reproduce official Enem scores (R² = 0.9992), validating the researchers' mirt-based analysis pipeline](enem-mirt-parameters-validate-official-scores.md) — related
 - [Three-parameter IRT item curves fitted with the R mirt package reproduced Inep-provided ENEM scores with correlations above 0,995 in all studied years](irt-mirt-enem-score-validation.md) — related

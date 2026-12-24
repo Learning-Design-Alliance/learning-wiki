@@ -50,7 +50,7 @@ Discussion of follow-up evidence across included studies. The shortest follow-up
 - [Thirteen of 14 included studies reported significant effects of CPR training; one RCT found no significant self-efficacy effect](cpr-training-effects-thirteen-of-fourteen-studies.md) — related
 - [School-based CPR training effectively promotes change in CPR knowledge and skills among adolescents](school-cpr-training-improves-adolescent-knowledge-skills.md) — related
 - [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — reports the opposite
-- [Technical and non-technical ACLS skills decline by 12 months post-training across all simulation groups](acls-skill-decline-at-twelve-months.md) — reports the opposite
+- [ACLS skills appeared to decline by 12 months after simulation training in all three training groups, a descriptive trend based on the 11 of 62 trainees still assessed](acls-skill-decline-at-twelve-months.md) — reports the opposite
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [A one-on-one TCT refresher training delivered 6–9 months after the original course was highly valued by participants, with 83% believing it should become standard practice](tct-refresher-training-highly-valued-by-trainers.md) — related
 - [ACLS knowledge and skill retention is poor, dropping below 40 percent in physicians and 14 percent in nurses at one year](acls-skill-retention-poor-one-year.md) — reports the opposite

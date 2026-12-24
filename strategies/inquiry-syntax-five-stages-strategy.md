@@ -40,7 +40,7 @@ A concrete lesson recipe: run inquiry learning through the stages of "problem or
 
 - [Free inquiry improves students' creating competence more than conventional teaching](../claims/free-inquiry-improves-creating-competence.md) [+W]
 - [Structured inquiry improves students' analyzing competence more than conventional teaching](../claims/structured-inquiry-improves-analyzing-competence.md) [+W]
-- [The three levels of inquiry sequence is more effective than conventional teaching for scientific reasoning overall](../claims/three-levels-inquiry-more-effective-than-conventional.md) [+W]
+- [A biology education class taught with structured, guided and free inquiry scored higher on scientific reasoning than a conventionally taught class](../claims/three-levels-inquiry-more-effective-than-conventional.md) [+W]
 
 ## Related Patterns
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): carries out the whole pattern

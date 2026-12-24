@@ -46,7 +46,7 @@ Repeated-measures ANOVA on DORA-II Meeting Foundations scores across four observ
 
 
 ## Related Claims
-- [TIPS-trained teams more often documented reductions in office discipline referrals at follow-up, with no group difference in the final year](tips-pd-odr-reduction.md) — related
+- [TIPS-trained teams more often documented reductions in office discipline referrals at follow-up than waitlist teams, a difference no longer present once the waitlist teams were also trained](tips-pd-odr-reduction.md) — related
 - [TIPS-trained teams more often documented reductions in out-of-school suspensions at follow-up](tips-pd-oss-reduction.md) — related
 - [TIPS professional development produces immediate and continuing improvements in school teams' overall problem-solving practices](tips-pd-improves-team-problem-solving.md) — related
 - [Team members rated TIPS professional development positively on efficiency, fidelity implementation, student outcomes, and worth of time invested](tips-social-validity-positive.md) — related

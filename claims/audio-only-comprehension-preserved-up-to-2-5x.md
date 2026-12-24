@@ -45,9 +45,9 @@ Experiment 1 randomly assigned 200 undergraduates to listen to two Science Podca
 
 
 ## Related Claims
-- [Audio-visual lecture clips produce better comprehension than audio-only clips, and the multimedia advantage holds at accelerated speed](audio-visual-outperforms-audio-only-at-speed.md) — related
+- [Audio-visual lecture clips produce better comprehension than audio-only clips, with no significant interaction between format and playback speed (1x or 2x)](audio-visual-outperforms-audio-only-at-speed.md) — related
 - [Interest and familiarity positively predict comprehension of speeded audio clips, but the benefit of familiarity decreases as playback speed increases](interest-familiarity-predict-speeded-comprehension.md) — related
-- [Textual slide content yields a small comprehension advantage over pictorial slide content in speeded audio-visual lectures, with no effect of speed](textual-beats-pictorial-slides-speeded-lectures.md) — related
+- [Textual slides yield a small comprehension advantage over pictorial slides in narrated lecture clips played at 1x or 2x speed, with no significant effect of speed](textual-beats-pictorial-slides-speeded-lectures.md) — related
 - [Computer-based distractions (phone calls, texts, emails, notifications) do not significantly impair comprehension of lecture videos at 1x or 2x speed](on-screen-distractions-no-comprehension-cost.md) — related
 - [Listening to podcasts improved EFL students' self-regulation more than listening to radio programs](podcasts-improved-efl-self-regulation.md) — related
 - [The self-reported altered sense of time flow dimension showed no significant change from pre-test to post-test after VRAM](vram-altered-sense-of-time-null.md) — related

@@ -46,7 +46,7 @@ A large-scale longitudinal observational analysis of multi-year panel data from 
 
 ## Related Claims
 
-- [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Prior cross-sectional between-group research on the platform found a positive usage–test-score relationship but could not rule out unobserved confounding](prior-cross-sectional-platform-usage-achievement-link.md) — related
 - [Platform treatment effects did not vary across demographic subgroups, suggesting equal benefit regardless of racial background](mastery-platform-effects-uniform-across-demographics.md) — related
 - [RM-CC5 usage metrics correlated positively with achievement, and together accounted for an additional 7.3% of variance in Grade 5 scores beyond prior achievement, though causality and relative contributions could not be inferred](rm-cc5-usage-metrics-achievement-correlation.md) — related

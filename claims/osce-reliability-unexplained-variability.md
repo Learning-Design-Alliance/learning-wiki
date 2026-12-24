@@ -47,4 +47,4 @@ The meta-analysis's discussion of the station-count relationship: the authors no
 
 ## Related Claims
 - [OSCE reliability tends to increase as the number of stations increases](osce-reliability-increases-with-station-count.md) — related
-- [Cronbach's alpha values for OSCE scores vary widely across studies, ranging from 0.43 to 0.93, with most studies not reaching good internal consistency](osce-cronbach-alpha-wide-variability.md) — related
+- [Cronbach's alpha values for OSCE scores vary widely, from 0.43 to 0.93, with 15 of 26 reported values below the 0.8 threshold for good internal consistency](osce-cronbach-alpha-wide-variability.md) — related

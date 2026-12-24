@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11251-008-9056-7"
     title: "Bas Kolloffel, Tessa H. S. Eysink, Ton de Jong, Pascal Wilhelm. (2009). The effects of representational format on learning combinatorics from an interactive computer simulation. Instr Sci 37:503–517. https://doi.org/10.1007/s11251-008-9056-7"
     author: Bas Kolloffel, Tessa H. S. Eysink, Ton de Jong, Pascal Wilhelm
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1007/s11251-008-9056-7"
     title: "Bas Kolloffel, Tessa H. S. Eysink, Ton de Jong, Pascal Wilhelm. (2009). The effects of representational format on learning combinatorics from an interactive computer simulation. Instr Sci 37:503–517. https://doi.org/10.1007/s11251-008-9056-7"
     author: Bas Kolloffel, Tessa H. S. Eysink, Ton de Jong, Pascal Wilhelm
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -31,12 +31,12 @@ sources:
 # Representational format produced no significant differences in conceptual or situational knowledge
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` No main effect of format was found on conceptual knowledge. [→ Bas Kolloffel 2009](#bas-kolloffel-2009)
-`q3 i?` No main effect of format was found on situational knowledge. [→ Bas Kolloffel 2009 (2)](#bas-kolloffel-2009-2)
+`q2 i?` No main effect of format was found on conceptual knowledge. [→ Bas Kolloffel 2009](#bas-kolloffel-2009)
+`q2 i?` No main effect of format was found on situational knowledge. [→ Bas Kolloffel 2009 (2)](#bas-kolloffel-2009-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Bas Kolloffel, Tessa H. S. Eysink, Ton de Jong, Pascal Wilhelm. (2009). The effects of representational format on learning combinatorics from an interactive computer simulation. Instr Sci 37:503–517. https://doi.org/10.1007/s11251-008-9056-7
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-ANOVA on conceptual post-test items (relations between variables) in the five-condition experiment found "no main effect of format"; equivalence was not tested and no effect size was printed.
+ANOVA on conceptual post-test items (relations between variables) in the five-condition experiment found "no main effect of format"; the article does not say how pupils were assigned to conditions, equivalence was not tested and no effect size was printed.
 
 > "With regard to conceptual knowledge no main effect of format, F(4,119) = 1.56, ns, was found."
 
@@ -54,7 +54,7 @@ ANOVA on conceptual post-test items (relations between variables) in the five-co
 
 Bas Kolloffel, Tessa H. S. Eysink, Ton de Jong, Pascal Wilhelm. (2009). The effects of representational format on learning combinatorics from an interactive computer simulation. Instr Sci 37:503–517. https://doi.org/10.1007/s11251-008-9056-7
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
 ANOVA on situational post-test items (analyzing, identifying, and classifying problems) found "no main effect of representational format"; equivalence was not tested and no effect size was printed.
 

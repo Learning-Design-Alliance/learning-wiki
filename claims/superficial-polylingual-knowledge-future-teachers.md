@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Future teachers' knowledge of the polylingual approach is superficial, with only 27% recognizing its essence and 13% knowing CLIL methodology and technologies"
-description: "Future teachers' knowledge of the polylingual approach is superficial, with only 27% recognizing its essence and 13% knowing CLIL methodology and technologies"
+title: "At two universities in Kazakhstan, only 27% of future teachers recognized the essence of the polylingual approach and 13% knew CLIL methodology and technologies"
+description: "At two universities in Kazakhstan, only 27% of future teachers recognized the essence of the polylingual approach and 13% knew CLIL methodology and technologies"
 id: superficial-polylingual-knowledge-future-teachers
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.5539/ies.v8n12p130"
     title: "Zhorabekova, A. N. (2015). Formation of Future Teachers' Professional Competence on the Basis of Polylingual Approach: The State Analysis. International Education Studies, 8(12). https://doi.org/10.5539/ies.v8n12p130"
     author: Zhorabekova, A. N.
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# Future teachers' knowledge of the polylingual approach is superficial, with only 27% recognizing its essence and 13% knowing CLIL methodology and technologies
+# At two universities in Kazakhstan, only 27% of future teachers recognized the essence of the polylingual approach and 13% knew CLIL methodology and technologies
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2020**: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Most students have superficial knowledge or knowledge of separate elements of the polylingual approach, with low percentages mastering professional terminology, curriculum content, and CLIL methodology in a second language. [→ Zhorabekova 2015](#zhorabekova-2015)
+`q1 i?` Most of the education students assessed had superficial knowledge or knowledge of separate elements of the polylingual approach, with low percentages mastering professional terminology, curriculum content, and CLIL methodology in a second language. [→ Zhorabekova 2015](#zhorabekova-2015)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Zhorabekova, A. N. (2015). Formation of Future Teachers' Professional Competence on the Basis of Polylingual Approach: The State Analysis. International Education Studies, 8(12). https://doi.org/10.5539/ies.v8n12p130
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
-Analysis of interviews, testing and students' written work on the cognitive component (Table 3). The article reports 27% recognize and understand the essence of polylingual approach, 28% master professional terminology in the second language, and 19% master curriculum content in the second language.
+Analysis of interviews, testing and students' written work on the cognitive component (Table 3), in a study of 586 education students at two universities in Kazakhstan. The article reports 27% recognize and understand the essence of polylingual approach, 28% master professional terminology in the second language, and 19% master curriculum content in the second language.
 
 > "13% of students know the methodology and technologies of content and language integrated learning, and only 15% of future teachers master diagnostic procedure and assessment of student performance on the basis of polylingual approach"
 

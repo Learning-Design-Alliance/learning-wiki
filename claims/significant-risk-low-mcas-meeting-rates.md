@@ -47,7 +47,7 @@ Linkage of screening data with state-provided MCAS data for just under 6,000 stu
 
 
 ## Related Claims
-- [Screening assessment benchmarks indicating significant risk shift up and down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times](benchmark-cut-scores-shift-on-mcas-scale.md) — related
+- [Some literacy screening benchmarks for significant risk shift up or down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times](benchmark-cut-scores-shift-on-mcas-scale.md) — related
 - [Across school years, students identified as at risk in earlier grades were more likely to get on track by the end of the next grade than students in later grades](cross-year-recovery-higher-earlier-grades.md) — related
 - [Among students below benchmark at the start of grade 1, meeting screening benchmarks earlier is associated with higher grade 3 MCAS proficiency rates](earlier-benchmark-attainment-higher-mcas.md) — related
 - [Early screening status predicts later performance: more than half of students at risk at the beginning of the year stay at risk, and among students at risk at the start of grade 1, those who meet benchmarks by the end of grade 1 are at least 1.3 times as likely to meet grade 3 MCAS expectations as those who meet them later](massachusetts-early-benchmark-status-predicts-later-mcas.md) — related

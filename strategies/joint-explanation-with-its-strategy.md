@@ -17,7 +17,7 @@ sources:
 # Instruct pairs to jointly explain problem-solving steps while working with a step-based intelligent tutoring system
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article structures collaboration loosely in two ways: instructions prompting pairs to jointly explain the steps of video-based worked examples, and the use of a step-based tutoring system. The hypothesis tested was that if self-explanation, peer collaboration, and ITS-based problem solving are combined as the context for collaboration, collaboration will be more effective than individual self-explaining. Dyads followed the same procedure as individuals, with only the instructions and prompts to jointly explain differing.
@@ -42,7 +42,7 @@ The article structures collaboration loosely in two ways: instructions prompting
 
 - [Dialog analysis suggests dyads remediated errors collaboratively and jointly interpreted top-level hints instead of requesting bottom-out hints](../claims/dyads-remediate-errors-in-dialog.md) [+W]
 - [The hint-usage advantage of joint-explanation dyads held on all problems except Problem 2](../claims/hint-advantage-all-but-problem-2.md) [+W]
-- [Dyads requested nearly half as many total on-demand hints as individual self-explainers while solving Andes physics problems](../claims/joint-explanation-fewer-on-demand-hints.md) [+M]
+- [Dyads requested about half as many on-demand hints as individual self-explainers while solving Andes physics problems](../claims/joint-explanation-fewer-on-demand-hints.md) [+M]
 - [Dyads instructed to jointly explain requested bottom-out hints at a lower rate than individual self-explainers in the Andes physics tutor](../claims/joint-explanation-lower-bottom-out-hint-rate.md) [+M]
 
 ## Related Patterns

@@ -46,7 +46,7 @@ The meta-analysis conducted moderator analyses over its study corpus, testing wh
 
 ## Related Claims
 - [Instructional approach, AI technology type, assessment instrument, educational level, and publication year do not significantly moderate AI literacy intervention effects](five-moderators-non-significant-ai-literacy.md) — reports the opposite
-- [Individual differences and program characteristics impact receptivity and effectiveness of school-based mindfulness training](individual-differences-program-characteristics-shape-mindfulness-effectiveness.md) — related
+- [The mental health effects of school mindfulness programs varied with students' age, the kind of activities and who led them](individual-differences-program-characteristics-shape-mindfulness-effectiveness.md) — related
 - [Most study, measurement, and intervention moderators did not explain significant variance in SRL intervention effect sizes](srl-intervention-moderators-most-nonsignificant.md) — reports the opposite
 - [Effects of school-based mindfulness interventions differ according to whether delivery is by an outside facilitator or by trained educators/teachers](mindfulness-facilitator-type-moderates-effects.md) — related
 - [Educational technology interventions show positive effects on constrained literacy skills in elementary school](edtech-positive-effects-constrained-skills.md) — related

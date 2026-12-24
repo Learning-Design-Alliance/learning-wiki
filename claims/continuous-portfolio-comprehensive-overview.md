@@ -46,5 +46,5 @@ An author argument (type (e)) in the Ansatz section about the benefits of portfo
 
 
 ## Related Claims
-- [Portfolio-based writing assessment produced higher final examination writing scores than traditional non-portfolio assessment in an EFL composition course](portfolio-assessment-higher-efl-writing-exam-scores.md) — related
+- [EFL students whose writing was assessed by portfolio, with feedback and revision, scored higher on a final writing test than students graded essay by essay](portfolio-assessment-higher-efl-writing-exam-scores.md) — related
 - [Students in non-confinement years did not study continuously, concentrating autonomous work in the final days before exams](students-cram-before-final-exams.md) — related

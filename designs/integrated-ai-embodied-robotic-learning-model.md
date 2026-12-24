@@ -37,8 +37,8 @@ The article proposes an integrated model of AI-based embodied robotic learning f
 - higher-order mathematical reasoning and deep learning in inclusive mathematics education
 
 ### Claims
-- [Cognitive Pause Encourages Reflection Observation](../claims/cognitive-pause-encourages-reflection-observation.md) [+M]
-- [Scaffolding Prompts Increase Persistence Observation](../claims/scaffolding-prompts-increase-persistence-observation.md) [+M]
+- [Cognitive Pause Encourages Reflection Observation](../claims/cognitive-pause-encourages-reflection-observation.md) [+W]
+- [Scaffolding Prompts Increase Persistence Observation](../claims/scaffolding-prompts-increase-persistence-observation.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

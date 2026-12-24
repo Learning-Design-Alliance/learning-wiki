@@ -43,5 +43,5 @@ Theoretical argument in the article's aging section: the embodied account attrib
 
 
 ## Related Claims
-- [Exercise Increases Hippocampal Volume](exercise-increases-hippocampal-volume.md) — related
+- [Aerobic exercise helps older adults keep hippocampal volume compared with controls, but a meta-analysis finds no significant effect on total hippocampal volume](exercise-increases-hippocampal-volume.md) — related
 - [Active virtual navigation increased object recognition in younger and older adults but not free recall, proactive interference, or semantic clustering](active-navigation-increased-object-recognition-only.md) — related

@@ -65,4 +65,4 @@ A further one-way ANOVA on the same survey found "only learning attitude differe
 
 ## Related Claims
 - [Positive attitudes towards nutrition are associated with better academic performance](nutrition-attitudes-better-academic-performance.md) — related
-- [Game-based instruction significantly improved students' food and drink habits relative to PowerPoint instruction](game-based-instruction-improves-food-drink-habits.md) — related
+- [Third graders taught nutrition with computer games rated their food and drink habits slightly higher than a class taught with PowerPoint](game-based-instruction-improves-food-drink-habits.md) — related

@@ -47,4 +47,4 @@ Two case studies in iteration 3: one teacher used the model for two months in 12
 
 ## Related Claims
 - [Teachers' motivation to analyze their teaching falls into four broad categories: self-analysis, understanding students, change, and problems](teacher-motivation-four-categories-self-analysis-students-change-problems.md) — related
-- [Teachers see high workload, habits, low-quality data and skills, and predisposition as the main constraints on data-informed analysis, and none regularly collect teaching data](teacher-data-use-obstacles-workload-habits-skills.md) — related
+- [Ten interviewed teachers named high workload, habits, low-quality data and skills, and predisposition as the main constraints on data-informed analysis, and none regularly collected data about their teaching](teacher-data-use-obstacles-workload-habits-skills.md) — related

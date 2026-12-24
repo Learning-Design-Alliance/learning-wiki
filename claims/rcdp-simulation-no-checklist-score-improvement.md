@@ -45,7 +45,7 @@ Checklist scores in the same 46-participant pilot showed no statistically signif
 
 
 ## Related Claims
-- [Simulation-based rapid-cycle deliberate practice curriculum improved GRS-rated awake fiberoptic intubation performance at three months](rcdp-simulation-improves-afio-grs.md) — related
+- [Emergency physicians' global ratings on simulated awake fiberoptic intubation were higher three months after a rapid-cycle deliberate practice course than before it, in one uncontrolled pilot study](rcdp-simulation-improves-afio-grs.md) — related
 - [Checklist-assessed procedural performance was higher at post-test than pre-test across all observed parameters in one group with no comparison group after simulation-based training with the Snaid® extrication device](snaid-simulation-training-improves-procedural-checklist.md) — reports the opposite
 - [At one-month follow-up the experimental group outperformed controls on six specific checklist tasks](modified-peyton-six-checklist-tasks-retention.md) — related
 - [Turret position moderates specific checklist items at post-test, favoring turret 12](snaid-turret-position-checklist-items.md) — related

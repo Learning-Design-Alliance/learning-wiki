@@ -24,7 +24,7 @@ A standards framework developed by the International Nursing Association for Cli
 - **Healthcare Simulation Standards of Best Practice (HSSOBP) as a design framework for simulation-based education**: The INACSL Healthcare Simulation Standards of Best Practice, first established in 2009 and updated in 2021, organize simulation-based education into eleven aspects including pre-briefing, simulation design, facilitation, debriefing, and evaluation of learning & performance. The article describes them as "a comprehensive framework that guides the design, facilitation, debriefing, and evaluation of simulation activities", emphasizing a structured approach in which each phase from pre-briefing to outcomes assessment is systematically addressed. In this study the framework structured a 12-hour obstetric simulation intervention for midwifery students. (Tu Lewei et al. (2026))
 
 ### Claims
-- [INACSL-standard-based training improves perceived simulation design, especially objectives/information and guided reflection/feedback](../claims/inacsl-simulation-improves-design-perceptions.md) [+M]
+- [Midwifery students trained to INACSL simulation standards rated the simulation's objectives/information and guided reflection/feedback higher than the previous year's cohort did](../claims/inacsl-simulation-improves-design-perceptions.md) [+M]
 - [INACSL-standard-based simulation training raises midwifery students' satisfaction compared with standard simulation training](../claims/inacsl-simulation-raises-midwifery-satisfaction.md) [+M]
 - [INACSL-standard-based simulation training increases active learning scores versus standard simulation training](../claims/inacsl-simulation-raises-active-learning.md) [+M]
 

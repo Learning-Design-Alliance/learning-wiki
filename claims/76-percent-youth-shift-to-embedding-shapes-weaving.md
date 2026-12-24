@@ -46,4 +46,4 @@ Artifact analysis of 13 youth weavers' first and last projects in a six-session 
 
 ## Related Claims
 - [30% of youth weavers shifted toward planning or implementing new over/under sequences from first to last project](30-percent-youth-shift-to-new-over-under-sequences.md) — related
-- [Twelve of thirteen youth did some experimenting or leveling up in their planned or implemented designs](twelve-of-thirteen-youth-experimented-or-leveled-up.md) — related
+- [In a six-session weaving workshop, twelve of thirteen middle schoolers tried more complex shapes or weaving sequences in their later designs](twelve-of-thirteen-youth-experimented-or-leveled-up.md) — related

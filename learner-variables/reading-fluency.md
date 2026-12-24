@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 199 claims (126 show a difference, 34 mixed, 39 no difference) · 121 studies (68 causal, 18 associational, 15 review, 14 quant-synthesis, 4 design, 2 theoretical), `q1`–`q4` · 38 of 121 report an effect size · 194 claims rest on one study
+> **Evidence** · 199 claims (126 show a difference, 34 mixed, 39 no difference) · 124 studies (71 causal, 18 associational, 15 review, 14 quant-synthesis, 4 design, 2 theoretical), `q1`–`q4` · 39 of 124 report an effect size · 193 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -63,7 +63,7 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Read Naturally® shows no discernible effects on reading fluency for students with learning disabilities, with small negative effect sizes on GORT-III accuracy and rate](../claims/read-naturally-no-discernible-reading-fluency-effects.md) [-W] — instruction changes it
 - [Reading Mastery has potentially positive effects on reading fluency for adolescent learners, with a WWC improvement index of +19 percentile points](../claims/reading-mastery-potentially-positive-fluency-adolescents.md) [+M] — instruction changes it
 - [Reading Recovery has potentially positive effects on reading fluency, from a single randomized trial](../claims/reading-recovery-potentially-positive-reading-fluency.md) [+W] — instruction changes it
-- [Repeated listening improves oral reading fluency in second-grade students, with Listening Only outgaining Reading While Listening and Reading Only](../claims/repeated-listening-improves-oral-reading-fluency.md) [+M] — instruction changes it
+- [In one seven-week study of 75 second graders, the Listening Only group gained more in oral reading fluency than the Reading Only and Reading While Listening groups](../claims/repeated-listening-improves-oral-reading-fluency.md) [+M] — instruction changes it
 - [Repeated reading shows no discernible effects on reading fluency for students with learning disabilities](../claims/repeated-reading-no-discernible-fluency-effects.md) [-W] — instruction changes it
 - [SMART® tutoring produced statistically significant positive effects on oral reading fluency on both first- and second-grade passages](../claims/smart-significant-oral-reading-fluency-effects.md) [+W] — instruction changes it
 - [Spoken–written advantages are larger for second-language and nonfluent first-language readers and for low prior knowledge learners](../claims/reader-fluency-prior-knowledge-moderate-redundancy.md) [+M] — an instructional effect differs with it

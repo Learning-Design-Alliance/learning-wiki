@@ -64,7 +64,7 @@ Model 3 covariate effect; authors explain that older retained learners may inclu
 
 
 ## Related Claims
-- [A 20-week school-based physical activity intervention significantly predicted better end-of-year academic results in disadvantaged South African primary school children (B = 0.34, p = 0.032), operating through maintenance of grades rather than gains](pa-intervention-maintains-academic-performance-cluster-rct.md) — related
+- [In an eight-school cluster trial, disadvantaged South African primary pupils given a 20-week physical activity program kept their school grades while control pupils' grades fell (adjusted B = 0.34, p = 0.032), though control pupils had started about one grade point higher](pa-intervention-maintains-academic-performance-cluster-rct.md) — related
 - [Higher self-reported physical activity, grip strength, and VO2 max are independently associated with better concentration performance in disadvantaged children](fitness-activity-associated-concentration-performance.md) — related
 - [Girls had lower physical fitness but higher academic achievement than boys in the cohort](sex-differences-fitness-achievement-bivariate.md) — related
 - [Older children and boys show worse outcomes within the sample: age relates to very poor performance and sex to special education](age-sex-demographic-differences-school-functioning.md) — related

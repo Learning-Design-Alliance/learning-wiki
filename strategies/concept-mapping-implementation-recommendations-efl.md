@@ -38,7 +38,7 @@ The article recommends EFL teachers incorporate the concept map strategy as a br
 
 ## Claims
 
-- [Paper-and-pencil concept mapping at the pre-writing stage significantly improved EFL students' argumentative essay performance across five writing aspects](../claims/concept-mapping-prewriting-improves-efl-argumentative-essays.md) [+W]
+- [EFL students taught paper-and-pencil concept mapping before writing raised their argumentative essay scores significantly on five writing aspects, while the randomly assigned control group did not](../claims/concept-mapping-prewriting-improves-efl-argumentative-essays.md) [+W]
 
 ## Related Strategies
 

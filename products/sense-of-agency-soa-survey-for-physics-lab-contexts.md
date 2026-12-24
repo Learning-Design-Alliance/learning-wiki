@@ -13,7 +13,7 @@ generated:
 # Sense of Agency (SoA) survey for physics lab contexts
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A short Likert-scale survey adapted and validated by Kalender et al. to measure introductory physics students' beliefs about the agency afforded by laboratory activities.
@@ -22,7 +22,7 @@ A short Likert-scale survey adapted and validated by Kalender et al. to measure 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Students' self-rated Sense of Agency scores rose significantly from pre-test to post-test over a semester in open-ended physics labs with gradually increased student agency, in one uncontrolled pre-post study](../claims/open-ended-labs-increase-sense-of-agency.md) [+M]
+- [Students' self-rated Sense of Agency scores rose significantly from pre-test to post-test over a semester in open-ended physics labs with gradually increased student agency, in one uncontrolled pre-post study](../claims/open-ended-labs-increase-sense-of-agency.md) [+W]
 
 ## Related Products and Programmes
 -

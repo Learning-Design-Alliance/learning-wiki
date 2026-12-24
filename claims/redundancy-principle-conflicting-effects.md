@@ -47,5 +47,5 @@ Review synthesis of studies testing the redundancy principle in traditional lear
 ## Related Claims
 - [DHH students report using redundant multimedia features for support, conflicting with the CTML redundancy principle](dhh-redundant-support-conflicts-ctml-redundancy.md) — reports the opposite
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](redundancy-hurts-learning.md) — related
-- [Redundant on-screen text impairs learning when it competes with a visualization, though written text duplicating narration alone can help](redundancy-principle.md) — related
+- [Adding on-screen text that repeats the narration of a visualization can impair learning, though results are mixed, while written text added to narration alone helped in most studies](redundancy-principle.md) — related
 - [Multimedia learning principles are almost exclusively tested in traditional environments; only five VR studies and no AR studies exist](vr-ar-principle-testing-gap.md) — related

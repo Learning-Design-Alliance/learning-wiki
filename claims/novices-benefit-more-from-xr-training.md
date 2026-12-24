@@ -45,7 +45,7 @@ Review synthesis of four longitudinal studies (n = 4) testing whether less exper
 
 
 ## Related Claims
-- [XR simulator training of residents improved live-patient surgical outcomes compared to residents not trained with XR](xr-training-transfers-to-live-patient-outcomes.md) — a broader claim this one bears on
+- [Three studies in a review of neurosurgical training reported better live-patient outcomes for residents trained on XR simulators than for residents not trained with XR](xr-training-transfers-to-live-patient-outcomes.md) — a broader claim this one bears on
 - [User performance differences favor more experienced participants in XR simulation, but not consistently across all metrics](xr-performance-favors-experienced-users.md) — related
 - [XR-based training is associated with improved user performance in cranial neurosurgical simulation compared to non-XR conditions](xr-training-improves-neurosurgical-user-performance.md) — related
 - [No significant difference in training effect between more and less experienced radiologists or between residents and radiologists](mul-training-effect-independent-of-experience.md) — reports the opposite

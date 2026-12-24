@@ -46,5 +46,4 @@ Educational evaluation using ML-predicted profiles for salt concentrations c = 0
 
 ## Related Claims
 - [Misconceptions about matter collecting or deficit on electrode parts are less frequent in the STAD-with-models group than in the other groups](electrode-matter-misconceptions-lower-with-models.md) — related
-- [The three study groups differed significantly in prior knowledge of electrochemical cells before instruction, with the CLMG group starting highest](pretest-differences-electrochemical-groups.md) — related
 - [LLM misconception analysis that ties student errors to instructional content reveals insights not apparent from performance data alone](llm-misconception-analysis-reveals-insights-beyond-performance-data.md) — related

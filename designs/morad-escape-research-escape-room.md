@@ -17,7 +17,7 @@ sources:
 # MORAD ESCAPE: a five-station research-based escape room for assessing research competencies
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 MORAD ESCAPE is a research-based escape room at Tehran University of Medical Sciences designed to assess research competencies of health professions students. The game "was structured across five stations, following a linear plot" so teams could not skip ahead, with puzzles unlocking clues rather than directly teaching content. Sessions lasted 90 minutes; 60 students in 12 groups of five participated voluntarily, and game masters monitored via cameras with two-way radios for hints.
@@ -38,7 +38,6 @@ MORAD ESCAPE is a research-based escape room at Tehran University of Medical Sci
 
 ### Claims
 - [Statistics Station Highest Difficulty Discrimination](../claims/statistics-station-highest-difficulty-discrimination.md) [+M]
-- [Morad Escape Team Competency Scores](../claims/morad-escape-team-competency-scores.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

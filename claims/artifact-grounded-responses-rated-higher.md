@@ -65,9 +65,9 @@ In the same paired rating study, accuracy showed no statistically significant di
 
 ## Related Claims
 - [Indexing LLM-generated artifacts nearly doubles retrieval recall on analytical queries compared with transcript-only retrieval, while direct queries perform comparably across configurations](artifact-indexing-improves-analytical-retrieval.md) — related
-- [Disciplinary AI interaction competencies are observable in student response artifacts and scorable with rubrics grounded in student data and expert knowledge](ai-interaction-competencies-observable-scorable.md) — related
+- [Rubrics built for two introductory physics tasks show how students' skill in directing and critiquing GenAI could be scored from their prompts and critiques](ai-interaction-competencies-observable-scorable.md) — related
 - [LLM-generated misconceptions grounded in quiz content, response patterns, and lecture transcripts are rated excellent by subject matter experts](llm-misconceptions-rated-excellent-by-experts.md) — related
-- [MAIC's script generation function outscores baseline and human script generation on five Likert-rated dimensions](maic-funcgen-outperforms-baselines.md) — related
+- [MAIC's script generation function was rated slightly higher overall than two baseline methods and human-written lecture scripts](maic-funcgen-outperforms-baselines.md) — related
 - [Research-question responses score higher Answer Relevancy (0.87) than follow-ups (0.72), while Faithfulness, Context Relevance and Response Groundedness are lower](rq-higher-relevancy-lower-grounding.md) — related
 - [An expert evaluator rated all GPT-4-generated tests as helpful and comprehensive but noted questions were too easy for specialists](expert-rated-tests-very-helpful.md) — related
 - [Blinded artifact scoring showed higher objective behavioral-output scores in the experimental group across four dimensions](blinded-artifact-scoring-experimental-group-higher.md) — related

@@ -71,7 +71,7 @@ Exploratory Pearson correlation between VRSQ total scores and GEQ tension in 45 
 - [Virtual reality sickness remained low and unchanged across the MR session, indicating the MR application was well tolerated](mr-vrsq-low-well-tolerated.md) — related
 - [VR interventions showed a favourable safety profile with only three mild motion sickness cases among 388 CRC participants](vr-safety-favorable-crc-review.md) — related
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](photon-fusion-minimal-vr-sickness-ssq.md) — related
-- [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](vr-immersion-no-cybersickness.md) — related
+- [Trainee teachers' simulator sickness scores did not change significantly after a first session in a virtual classroom](vr-immersion-no-cybersickness.md) — related
 - [Mild, transient cybersickness occurs in a minority of novices using 3D VR video acclimatisation](3d-vr-mild-transient-cybersickness.md) — related
 - [Motion sickness after the iVR experience was negligible for most participants, but a minority felt significant discomfort](ivr-motion-sickness-negligible-minority-discomfort.md) — related
 - [Delivery of VR fire-safety training was feasible, with only two mild transient adverse-symptom reports and one minor technical issue](vr-fire-safety-delivery-feasible-mild-adverse-events.md) — related

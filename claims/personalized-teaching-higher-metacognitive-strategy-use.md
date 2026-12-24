@@ -48,7 +48,7 @@ Quasi-experimental study of 120 vocational college students in two intact classe
 - [Metacognition](../learner-variables/metacognition.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Explicit metacognitive strategy instruction increases ESL learners' use of monitoring and assessment strategies but not planning strategies](metacognitive-instruction-increases-monitoring-assessment-not-planning.md) — related
+- [After explicit metacognitive strategy instruction, ESL learners reported using more monitoring and assessment strategies but not more planning strategies](metacognitive-instruction-increases-monitoring-assessment-not-planning.md) — related
 - [The personalized teaching intervention was associated with significantly greater vocabulary breadth gains than conventional instruction (d = 0.93).](personalized-teaching-vocabulary-breadth-gains.md) — related
 - [Self-reported SRL questionnaire scores rose over a five-week goal-setting intervention in all conditions, with no differences between conditions](srl-skills-increase-all-conditions.md) — related
 - [Experimental-group students who received metacognitive strategy training outperformed control-group students on the post-training vocabulary test](metacognitive-training-vocabulary-posttest-gain.md) — related

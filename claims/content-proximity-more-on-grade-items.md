@@ -54,7 +54,7 @@ Results from the spring 2022 pilot study comparing pilot and propensity-score-ma
 - [Pilot test events represented fewer grade levels overall, with more grade levels represented for low- and high-performing students, while the comparison group showed the opposite pattern](pilot-grade-representation-by-ability.md) — related
 - [Growth-norms predictions showed larger RMSDs for pilot math scores but similar predictions for reading](norms-prediction-rmsd-math-reading.md) — related
 - [EISA-based MAP Growth testing produced slightly lower fall Mathematics scores but higher winter and spring Mathematics scores than traditional MAP Growth, and equipercentile linking was used to align the two versions for norming](eisa-fall-math-dip-winter-spring-higher-equipercentile-linking.md) — related
-- [Drawing ability scores rise from grade IB to grade 8A, but the data support group norms rather than a distinctive norm for each grade](drawing-group-norms-not-per-grade-norms.md) — related
+- [Drawing scores rose unevenly from grade 1B to 8A, and the author could suggest typical scores only for groups of grades, not for each grade](drawing-group-norms-not-per-grade-norms.md) — related
 - [The Enhanced Item Selection Algorithm prioritizes on-grade items while adapting off-grade to student ability](eisa-off-grade-adaptation.md) — related
 - [The enhanced algorithm met updated reading-passage blueprint goals, delivering two passages on 90-97% of 2-5 test events and three passages on 95-97% of 6+ test events](arlis-reading-passage-blueprint-fulfillment.md) — related
 - [Pilot test events spanned fewer grade levels of item content than comparison test events, especially for typical (middle 80%) students](content-proximity-narrower-grade-span.md) — related

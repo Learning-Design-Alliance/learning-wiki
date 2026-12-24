@@ -13,7 +13,7 @@ generated:
 # Group Roles
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 7 claims (3 for, 4 mixed) · 10 studies (3 causal, 2 review, 2 design, 1 quant-synthesis, 1 associational, 1 theoretical), `q2`–`q3` · 3 of 10 report an effect size · 5 claims rest on one study
+> **Evidence** · 7 claims (3 for, 4 mixed) · 10 studies (3 causal, 2 review, 2 design, 1 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q3` · 3 of 10 report an effect size · 5 claims rest on one study
 
 ## Description
 Group roles are assigned or negotiated responsibilities — such as facilitator, recorder, checker, or resource manager — that structure how members of a small group contribute to a shared task. Roles function as a form of procedural scaffolding: they specify who does what, reduce coordination overhead, and prevent the free-riding and status hierarchies that undermine collaborative work.
@@ -56,7 +56,7 @@ Roles improve the quality of collaboration when they distribute *cognitive* work
 - [Role rotation created opportunities for perspective-taking and collaborative accountability, but also produced difficulty adapting to unfamiliar roles and uneven participation](../claims/role-rotation-perspective-taking-and-challenges.md) [~M]
 - [Transitions among higher-order collaborative behaviors were observed from pre-test to post-test after role design in human-GAI collaboration, among 58 students in 16 teams with no comparison group](../claims/role-design-facilitates-higher-order-behavior-transitions.md) [+W]
 - [Technology affordance conditions, manipulated via device-to-student ratio and scripts, shape role emergence, role coordination, and group structure in collaboration](../claims/device-ratio-affordances-role-interaction.md) [~W]
-- [Scripted roles scaffold students' cognitive responsibility for building common knowledge in knowledge-building environments](../claims/scripted-roles-scaffold-cognitive-responsibility-knowledge-building.md) [+W]
+- [In one blended undergraduate course, prescribed roles were reported to support students' shared responsibility for building common knowledge](../claims/scripted-roles-scaffold-cognitive-responsibility-knowledge-building.md) [+W]
 - [Scripting collaboration via role-assigned interfaces produced little difference in learning outcomes compared with an unscripted self-organized condition in a semester-long course](../claims/scripting-little-difference-learning-outcomes.md) [~W]
 - [In the experimental group, higher engagement in the problem poser role was strongly correlated with post-test creativity (r = .63), other roles less so, and no role was an independent predictor](../claims/role-participation-associates-with-creativity-problem-poser.md) [~W] — attached 2026-12-23 from Yermatov S et al. (2026), which proposed "Four rotational roles (problem poser, model developer, analyst, presenter) aligned with modelling-cycle stages".
 

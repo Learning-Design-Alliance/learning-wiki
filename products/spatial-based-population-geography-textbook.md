@@ -22,7 +22,7 @@ A university population-geography textbook developed by Suwito et al. with spati
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The 5E learning cycle assisted with a spatial-based population geography textbook produced a significantly higher gain score than traditional instruction in a university population geography course](../claims/5e-cycle-spatial-textbook-higher-gain-score.md) [+M]
+- [A university class taught population geography with the 5E learning cycle and a spatial-based textbook gained more from pretest to posttest than a class taught traditionally, though it started from a lower pretest score](../claims/5e-cycle-spatial-textbook-higher-gain-score.md) [+M]
 
 ## Related Products and Programmes
 -

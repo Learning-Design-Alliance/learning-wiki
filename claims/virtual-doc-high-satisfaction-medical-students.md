@@ -50,7 +50,6 @@ Prospective uncontrolled closed beta-testing study at UNSW in 2018; 26 recruited
 - [Most participants express interest in interacting with other students within the virtual reality simulation](virtual-doc-multiplayer-interest.md) — related
 - [Most participants found Virtual Doc usable and its gameplay elements useful, but only 30% found the interactive elements easy to work with](virtual-doc-gameplay-usability-mixed.md) — related
 - [Trainees report high satisfaction with simulation-based training and willingness to continue using simulators](trainees-satisfied-sbt-lapsim.md) — a broader claim this one bears on
-- [Participants rated RCDP training positively: 95.7% responded, 97% agreed the theme was important for daily practice, and 78% judged repetition more effective than traditional simulation](positive-learner-reaction-to-rcdp-pediatric-cpr-training.md) — a broader claim this one bears on
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — related
 - [Medical students report willingness to adopt ALERT STUDENT as a reference study tool](alert-student-adoption-willingness.md) — related
 - [APC participants rated the course content as relevant to their work and would recommend it](apc-survey-relevance-recommendation.md) — related

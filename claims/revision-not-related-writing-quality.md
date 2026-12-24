@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1037/a0031391"
     title: "Limpo, T., & Alves, R. A. (2013). Modeling writing development: Contribution of transcription and self-regulation to Portuguese students' text generation quality. Journal of Educational Psychology, 105, 401-413. https://doi.org/10.1037/a0031391"
     author: "Limpo, T., & Alves, R. A."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Revision skill was not related to writing quality in either grade group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The effect of revision on text generation was only marginally significant in both samples (ps > .08) and revision skills were not related to writing quality. [→ Limpo 2013](#limpo-2013)
+`q2 i?` The effect of revision on text generation was only marginally significant in both samples (ps > .08) and revision skills were not related to writing quality. [→ Limpo 2013](#limpo-2013)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Limpo, T., & Alves, R. A. (2013). Modeling writing development: Contribution of transcription and self-regulation to Portuguese students' text generation quality. Journal of Educational Psychology, 105, 401-413. https://doi.org/10.1037/a0031391
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-In the SEM of both grade groups, the revision-to-text-generation path was retained only because it was "marginally significant in both samples (ps > .08)"; the authors report revision skills were not related to writing quality. No effect size is printed.
+In the structural equation model of both grade groups (171 students in Grades 4-6 and 205 in Grades 7-9), the revision-to-text-generation path was retained only because it was "marginally significant in both samples (ps > .08)"; the authors report revision skills were not related to writing quality. No effect size is printed.
 
 > "Although students' transcription fluency predicted students' skills to revise meaning errors, these skills were not related to writing quality."
 

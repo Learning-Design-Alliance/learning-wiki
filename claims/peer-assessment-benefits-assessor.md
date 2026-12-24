@@ -89,7 +89,7 @@ The claim also sits within the wider evidence base on [collaborative learning im
 
 ## Related Claims
 
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — the general claim this finding bears on, with the studies behind it
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — the general claim this finding bears on, with the studies behind it
 
 - [Assessment for learning improves achievement.](../claims/assessment-for-learning-improves-achievement.md) — the evaluative act itself, not just its outcomes, drives learning
 - [One-session checklist (CRAAP) instruction in source evaluation did no better than the alternative methods it was compared with in two quasi-experiments](../claims/checklist-evaluation-ineffective-online.md) — related: checklists for evaluating web sources, not peer review <!-- deprecated (2026-10-05, misapplied): a caution on one common structuring device for peer review -->
@@ -129,7 +129,7 @@ The claim also sits within the wider evidence base on [collaborative learning im
 - [Improvements were attributable to the first intervention: comment box placement and a dedicated recommendations box, not to checklist reduction or a rubric hyperlink](comment-box-placement-recommendation-box-effective.md) — related
 - [Students rated the fairness of their own marking and the benefit of peer assessment highly while reporting difficulty and moderate pressure in assessing peers' works](peer-assessment-perception-ratings-statistical-methods-course.md) — related
 - [A gallery feedback activity significantly improved participants' course projects](gallery-poster-feedback-improved-projects.md) — a narrower finding that bears on this claim
-- [Peer reviewers inflate grades when they recognize the grade they are giving as final, so rubric-based training is needed for peer review to serve as assessment](peer-grade-inflation-final-assessment-video-project.md) — a narrower finding that bears on this claim
+- [Peer reviewers gave inflated grades when they recognized the grade as final, which the authors take as a sign that peer assessment needs training and a clear rubric](peer-grade-inflation-final-assessment-video-project.md) — a narrower finding that bears on this claim
 - [Peer assessment procedure factors: group assessees and non-random matching lower agreement, while voluntary participation, non-anonymity, and scores-plus-comments raise it](peer-assessment-procedure-factors-agreement.md) — related
 - [Students who perceive high utility value in giving peer feedback may give better feedback (authors' expectancy-value interpretation)](utility-value-better-peer-feedback.md) — related
 - [Students' trust in the other as an assessor was positively correlated with their performance gain on the 'relevance of the situation' criterion](trust-other-correlated-relevance-grade-gain.md) — a narrower finding that bears on this claim

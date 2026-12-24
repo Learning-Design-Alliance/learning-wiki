@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Nursing students with high‐fidelity simulation exposure scored higher combined midterm and final OSCE results than students without HFS exposure
-description: Nursing students with high‐fidelity simulation exposure scored higher combined midterm and final OSCE results than students without HFS exposure
+title: "Nursing students in two courses with high‐fidelity simulation scored higher on their OSCEs than students in two other courses without it, though the courses and their exams differed"
+description: "Nursing students in two courses with high‐fidelity simulation scored higher on their OSCEs than students in two other courses without it, though the courses and their exams differed"
 id: hfs-exposure-higher-combined-osce-results
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Nursing students with high‐fidelity simulation exposure scored higher combined midterm and final OSCE results than students without HFS exposure
+# Nursing students in two courses with high‐fidelity simulation scored higher on their OSCEs than students in two other courses without it, though the courses and their exams differed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Nursing students exposed to HFS in addition to clinical training achieved a combined midterm and final OSCE mean of 92.58 (8.40) versus 82.66 (7.66) for students without HFS exposure, a 9.92% mean difference with a p‐value of less than .01. [→ Guerrero 2023](#guerrero-2023)
+`q2 i?` Nursing students in adult health and critical care courses, who had HFS in addition to clinical training, achieved a combined midterm and final OSCE mean of 92.58 (8.40) versus 82.66 (7.66) for students in maternal and child health courses without HFS exposure, a 9.92% mean difference with a p‐value of less than .01. [→ Guerrero 2023](#guerrero-2023)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Guerrero, J. G., Rosales, N. S., & Castro, G. M. T. (2023). Impact of high‐fid
 
 `q2 · i?` · `causal · r1`
 
-Quasi‐experimental comparison using total population sampling of 192 female BSN students across four courses at one college; the HFS group's combined midterm and final OSCE mean was 92.58 (8.40) versus 82.66 (7.66) without HFS, and the 'mean difference between the groups of nursing students was 9.92%' with a p‐value of less than .01.
+Quasi‐experimental comparison using total population sampling of 192 female BSN students across four courses at one college. The groups were whole courses, not random: adult health and critical care nursing had HFS, maternal and child health nursing did not, and each course sat its own OSCE scenarios, so the difference may reflect the course or the exam. The HFS group's combined midterm and final OSCE mean was 92.58 (8.40) versus 82.66 (7.66) without HFS, and the 'mean difference between the groups of nursing students was 9.92%' with a p‐value of less than .01.
 
 > "The overall mean (SD) midterm and final OSCE results of the group of nursing students with HFS exposure and those without HFS exposure were 92.58 (8.40) and 82.66 (7.66), respectively, and the mean difference between the groups of nursing students was 9.92% supported with the p‐value of less than .01."
 

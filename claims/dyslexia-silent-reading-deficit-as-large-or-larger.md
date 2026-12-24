@@ -9,13 +9,12 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-05
 sources:
   - id: madelon-van-den-boer-2022
     resource: "https://doi.org/10.1007/s10936-022-09856-w"
     title: "Madelon van den Boer, Loes Bazen, Elise de Bree. (2022). The Same yet Different: Oral and Silent Reading in Children and Adolescents with Dyslexia. Journal of Psycholinguistic Research. https://doi.org/10.1007/s10936-022-09856-w"
     author: Madelon van den Boer, Loes Bazen, Elise de Bree
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -24,11 +23,11 @@ sources:
 # For children and adolescents with dyslexia, the silent reading deficit is as large as or larger than the oral reading deficit
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · associational `r2` · `q2`
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Across both studies, individuals with dyslexia were impaired in silent reading at least as much as in oral reading, so generalizing oral scores to silent reading is not justified from adolescence onwards. [→ Madelon van den Boer 2022](#madelon-van-den-boer-2022)
+`q2 i?` Children with dyslexia were equally impaired in oral and silent reading; adolescents with dyslexia gained less speed from reading silently than typical readers did (40.2% against 47.2%), so their silent deficit was somewhat larger. [→ Madelon van den Boer 2022](#madelon-van-den-boer-2022)
 
 ## Evidence
 
@@ -36,7 +35,7 @@ sources:
 
 Madelon van den Boer, Loes Bazen, Elise de Bree. (2022). The Same yet Different: Oral and Silent Reading in Children and Adolescents with Dyslexia. Journal of Psycholinguistic Research. https://doi.org/10.1007/s10936-022-09856-w
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Authors' conclusion across Study 1 (children) and Study 2 (adolescents): the dyslexia deficit in silent reading matched or exceeded the oral deficit; for adolescents the silent deficit was "somewhat larger than in oral reading fluency".
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Mead observed that rapid change makes yesterday's knowledge useless, requiring education to teach coping with change rather than fixed content"
-description: "Mead observed that rapid change makes yesterday's knowledge useless, requiring education to teach coping with change rather than fixed content"
+title: "Mead argued that because technological and scientific change makes yesterday's knowledge useless, the major problem in education is how to teach young people to cope with rapid change"
+description: "Mead argued that because technological and scientific change makes yesterday's knowledge useless, the major problem in education is how to teach young people to cope with rapid change"
 id: mead-rapid-change-obsoletes-knowledge
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Mead observed that rapid change makes yesterday's knowledge useless, requiring education to teach coping with change rather than fixed content
+# Mead argued that because technological and scientific change makes yesterday's knowledge useless, the major problem in education is how to teach young people to cope with rapid change
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q1`

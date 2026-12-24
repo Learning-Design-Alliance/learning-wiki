@@ -64,6 +64,6 @@ In the same regression analysis, the article reports that "a sharp increase in t
 
 
 ## Related Claims
-- [In a graduate public health course, shifting to a blended learning format significantly raised the overall course point total (d = 0.57) relative to a traditional format, controlling for prior GPA](blended-learning-raises-course-point-total-d-0-57.md) — related
+- [In a graduate public health course, course point totals were higher in a blended semester than in the earlier traditional semester (d = 0.57)](blended-learning-raises-course-point-total-d-0-57.md) — related
 - [Students with lower GPA benefited from blended learning on final scores, while high-GPA students did not differ by format](gpa-moderates-blended-learning-benefit.md) — a narrower finding that bears on this claim
 - [Incoming cumulative college GPA significantly and positively predicts exam performance in introductory biology](incoming-gpa-predicts-intro-biology-exam-performance.md) — a broader claim this one bears on

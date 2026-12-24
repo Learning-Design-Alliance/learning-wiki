@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Provided support does not influence task regulation between conditions
-description: Provided support does not influence task regulation between conditions
+title: "Tenth-grade pairs given collaboration instruction or a hypothesis tool did not differ significantly in task regulation from unsupported pairs"
+description: "Tenth-grade pairs given collaboration instruction or a hypothesis tool did not differ significantly in task regulation from unsupported pairs"
 id: support-does-not-influence-task-regulation
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Provided support does not influence task regulation between conditions
+# Tenth-grade pairs given collaboration instruction or a hypothesis tool did not differ significantly in task regulation from unsupported pairs
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` No significant differences in task regulation were found between the three conditions. [→ Saab 2012](#saab-2012)
+`q3 i?` No significant differences in task regulation were found between unsupported dyads (n = 12), dyads taught collaboration rules (RIDE, n = 21) and dyads that also had a collaborative hypothesis tool (CHT, n = 15). [→ Saab 2012](#saab-2012)
 
 ## Evidence
 
@@ -47,5 +47,5 @@ Null result from the same MANCOVA comparing conditions on task regulation freque
 ## Related Claims
 - [Support conditions did not differ from control in learning scores within the environment](no-condition-differences-learning-scores-swlep.md) — related
 - [RIDE communication instruction and RIDE plus CHT both increase team regulation relative to no support](support-increases-team-regulation.md) — reports the opposite
-- [Team regulation correlates positively with learning results only in the CHT condition](team-regulation-learning-results-correlation-cht.md) — related
+- [Team regulation correlated positively with learning results only among pairs given both collaboration instruction and a hypothesis tool](team-regulation-learning-results-correlation-cht.md) — related
 - [Instruction combining communication rules (RIDE) and a hypothesis tool (CHT) increases team regulation in computer-supported collaborative inquiry, and team regulation relates to learning outcomes only in that combined condition](ride-cht-instruction-increases-team-regulation-cscl.md) — related

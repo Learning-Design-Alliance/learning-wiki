@@ -51,7 +51,7 @@ Problems in the article itself, found on checking this page against it: The prac
 - [CBL is the highest-ranked strategy for enhancing medical students' theoretical test scores, with CBL, PBL, SBL and FC each significantly outperforming LBL](cbl-highest-ranked-theoretical-test-scores-nma.md) — related
 - [For practical skills, EBM shows the largest effect versus LBL (MD = 13.34) and the ranking is CBL > EBM > PBL > TBL > FCM > CP > LBL](practical-skills-ranking-ebm-cbl-neurology-nma.md) — reports the opposite
 - [CBL improved exam scores in both basic theory and applied psychology course subgroups, but course type did not explain the heterogeneity](cbl-subgroup-course-types-heterogeneity.md) — related
-- [CBL effects differ between theoretical and practical courses for knowledge, skill and comprehensive ability scores](cbl-subgroup-theoretical-versus-practical-courses.md) — related
+- [The advantage of case-based learning over lectures on knowledge, skill and comprehensive ability scores was larger in theoretical than in practical dental courses](cbl-subgroup-theoretical-versus-practical-courses.md) — related
 - [Subgroup analyses by intervention duration and region reduce heterogeneity only for interventions longer than six months and Western countries, without significant PBL differences in any subgroup](pbl-subgroup-duration-region-heterogeneity.md) — related
 - [Both PBL-CBL and traditional teaching groups improve theoretical and skills scores after the course](both-groups-improve-scores-after-course.md) — related
 - [Knowledge, attitude, and practice improvements were independent of physician background factors in each study group.](cme-gains-independent-of-background.md) — related

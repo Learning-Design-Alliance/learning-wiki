@@ -50,7 +50,7 @@ One-way ANOVA on course-level shift data from the meta-analysis dataset comparin
 
 ## Related Claims
 - [No significant interactions between teaching method, class size, and student population on belief shifts, though the dataset is deeply unbalanced](no-interactions-belief-shift-factors.md) — related
-- [Ordinary physics courses produce negative or zero shifts in students' expert-like beliefs, while model-building and explicit belief-development courses produce positive shifts](physics-instruction-belief-shifts-meta-analysis.md) — possibly the same claim (merge candidate)
+- [Students' expert-like beliefs about physics fell on average in ordinary physics courses and rose in courses focused on model-building or on developing beliefs](physics-instruction-belief-shifts-meta-analysis.md) — possibly the same claim (merge candidate)
 - [Teaching method remains the strongest predictor of belief shifts even when pretest scores are taken into account](teaching-method-beats-pretest-predicting-shifts.md) — related
 - [Small classes show significantly greater positive belief shifts than large classes](small-classes-greater-belief-shifts.md) — related
 - [Quasi-experimental and experimental interventions can positively change epistemic cognition, but the theory-of-change remains unidentified](interventions-change-epistemic-cognition.md) — a broader claim this one bears on

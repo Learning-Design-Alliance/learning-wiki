@@ -48,5 +48,5 @@ Categorization of AI-generated test cases in the classroom dataset as valid, fal
 ## Related Claims
 - [Submissions receiving valid LLM-generated test-case feedback had higher pass rates, but valid test cases were not associated with fewer subsequent submissions](valid-test-cases-not-fewer-submissions.md) — related
 - [Failing test case feedback shows no significant association with eventual success](test-case-feedback-no-success-association.md) — related
-- [Immediate post-feedback improvement is near zero on average and does not differ significantly across feedback conditions](baseline-post-feedback-gains-near-zero-no-condition-differences.md) — related
+- [Pass-rate change right after feedback was near zero on average, and the chance of improving did not differ significantly between AI hints, AI test cases and no AI feedback](baseline-post-feedback-gains-near-zero-no-condition-differences.md) — related
 - [ChatGPT feedback required doctoral students to validate the procedural accuracy of algorithm-generated outputs, with judgement shaped by prompt quality](chatgpt-feedback-requires-output-validation.md) — related

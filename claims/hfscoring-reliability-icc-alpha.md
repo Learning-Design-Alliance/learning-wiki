@@ -66,7 +66,7 @@ Reliability analysis of simulation scoring reported in Results (Table 3), based 
 - [The study's assessment forms for US-guided thoracocentesis and pericardiocentesis show strong inter-rater reliability and good internal consistency](assessment-forms-reliability-us-procedures.md) — related
 - [Blinded dual-rater scoring of the modified Welling Scale shows substantial inter‐rater reliability (overall ICC 0.822)](welling-scale-dual-rater-relicability-icc-0822.md) — a narrower finding that bears on this claim
 - [Blinded video-based scoring showed acceptable inter-rater agreement for technical and non-technical performance](inter-rater-agreement-video-performance-scoring-shoulder-dystocia.md) — a narrower finding that bears on this claim
-- [The assessment showed high inter-station reliability and acceptable inter-rater reliability, but 14 stations would be required for absolute (Phi ≥ 0.8) reliability](sim-assessment-reliability-alpha-icc-generalizability.md) — related
+- [In a pilot with 13 surgical trainees, an eight-station simulation assessment had good internal consistency (alpha 0.81), but an estimated 14 stations would be needed to judge reliably whether a trainee is competent](sim-assessment-reliability-alpha-icc-generalizability.md) — related
 - [The DOVCS checklist showed high internal consistency and moderate inter-rater reliability for assessing virtual consultation skills](dovcs-checklist-reliability.md) — related
 - [Participants rate all otoscopy training sessions positively and perceive high learning improvement regardless of training modality](positive-ratings-all-otoscopy-training-modalities.md) — related
 - [Objective assessment of otoscopy in a practical exam is feasible with strong interrater reliability for the OSATS checklist and good reliability for the IPPI](simulator-based-otoscopy-exam-interrater-reliability.md) — related
@@ -86,7 +86,6 @@ Reliability analysis of simulation scoring reported in Results (Table 3), based 
 - [Two independent faculty raters using the Ottawa CRM Global Rating Scale showed good interrater agreement (kappa = 0.74, 95% CI 0.66–0.82)](ottawa-crm-grs-interrater-kappa-074.md) — related
 - [The developed BLS assessment shows high overall inter-rater reliability (ICC = 0.84) across professional, student and peer assessors](bls-checklist-assessment-high-overall-icc-084.md) — related
 - [GREET checklist shows good criterion validity (ICC 0.73) and almost perfect inter-rater reliability (ICC 0.96) in psychometric testing with 31 health professional students](greet-psychometric-icc-validity-reliability.md) — related
-- [Inter-rater agreement was near perfect for the shoulder checklist (97%; kappa 0.9) and moderate for the knee (87%; kappa 0.6)](osce-shoulder-knee-interrater-agreement.md) — related
 - [Overconfidence was not observed in this cohort, though the questionnaire for it showed poor reliability](overconfidence-not-observed-poor-reliability.md) — related
 - [The error-focused checklist shows lower internal consistency than the conventional checklist despite high inter-rater reliability for both](error-focused-checklist-low-internal-consistency.md) — related
 - [Mean OSCE checklist scores do not differ between NPI and control students](npi-no-difference-mean-osce-score.md) — related

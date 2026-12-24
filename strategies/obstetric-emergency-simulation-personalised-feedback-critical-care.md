@@ -42,9 +42,9 @@ The article recommends that critical care nursing programmes add obstetric emerg
 ## Claims
 
 - [Personalised video-assisted feedback raises confidence in learning but not satisfaction with current learning](../claims/personalised-video-feedback-confidence-not-satisfaction-subdimension.md) [+W]
-- [Personalised video-assisted feedback improves selected simulation-based learning subdimensions: nursing process, patient safety and reflective behaviour](../claims/personalised-video-feedback-improves-nursing-process-safety-reflection.md) [+W]
+- [Midwifery students given personalised video-assisted feedback after simulation rated their learning higher on nursing process, patient safety and reflective behaviour than students who self-debriefed](../claims/personalised-video-feedback-improves-nursing-process-safety-reflection.md) [+W]
 - [Personalised video-assisted feedback does not significantly improve theoretical knowledge scores compared to structured self-debriefing](../claims/personalised-video-feedback-knowledge-not-significant.md) [-W]
-- [Personalised video-assisted feedback in simulation significantly increases student satisfaction and self-confidence compared to structured self-debriefing](../claims/personalised-video-feedback-raises-satisfaction-self-confidence.md) [+W]
+- [Personalised video-assisted feedback after simulation raises students' self-confidence in learning, but not their satisfaction, compared with structured self-debriefing](../claims/personalised-video-feedback-raises-satisfaction-self-confidence.md) [+W]
 - [Simulation alone significantly improves satisfaction and self-confidence within both groups regardless of feedback condition](../claims/simulation-alone-improves-satisfaction-both-groups.md) [+W]
 
 ## Related Patterns

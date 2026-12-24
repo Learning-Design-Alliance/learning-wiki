@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Interpersonal feedback improved creativity transfer to novel tasks more than all control conditions
-description: Interpersonal feedback improved creativity transfer to novel tasks more than all control conditions
+title: "Two-way interpersonal feedback raised flexibility on new divergent-thinking tasks more than one-way feedback, unrelated talk or no feedback, but fluency and uniqueness only more than no feedback"
+description: "Two-way interpersonal feedback raised flexibility on new divergent-thinking tasks more than one-way feedback, unrelated talk or no feedback, but fluency and uniqueness only more than no feedback"
 id: if-improves-creativity-transfer
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Interpersonal feedback improved creativity transfer to novel tasks more than all control conditions
+# Two-way interpersonal feedback raised flexibility on new divergent-thinking tasks more than one-way feedback, unrelated talk or no feedback, but fluency and uniqueness only more than no feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` A significant Time × Group interaction on transfer scores showed IF posttest scores exceeded NF, IC, and OF groups. [→ Junting Yin 2025](#junting-yin-2025)
+`q3 i3` A significant Time × Group interaction on transfer scores showed the interpersonal feedback (IF) group scored higher at posttest than the no-feedback (NF), irrelevant-communication (IC) and one-way feedback (OF) groups on flexibility, and higher than only the NF group on fluency and uniqueness. [→ Junting Yin 2025](#junting-yin-2025)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ Repeated-measures ANOVA on AUT transfer items (umbrella, books) across four grou
 
 
 ## Related Claims
-- [Applying feedback correlates positively and ignoring feedback negatively with creativity acquisition](feedback-uptake-correlates-creativity.md) — related
+- [Applying feedback correlates positively, and ignoring it negatively, with gains on the practised creativity task, but neither correlates with transfer to new tasks](feedback-uptake-correlates-creativity.md) — related
 - [Interpersonal feedback improved creativity acquisition more than one-way feedback, irrelevant communication, or no feedback](if-improves-creativity-acquisition.md) — related
 - [Interpersonal feedback induced higher interpersonal neural synchronization in superior frontal gyrus and inferior parietal cortex channels than control conditions](if-increases-ins-sfg-ipc.md) — related
 - [Interpersonal feedback uniquely enhanced bidirectional neural information flow between provider and receiver](if-bidirectional-granger-flow.md) — related

@@ -47,4 +47,4 @@ The authors' own stated limitation in the conclusion section; the comparison to 
 ## Related Claims
 - [Semantic mapping produced significantly greater vocabulary gains than rote memorisation in a small UAE grade-12 experiment](semantic-mapping-outperforms-rote-memorisation-l2-vocabulary.md) — related
 - [Vocabulary Knowledge Grows Incrementally With Repeated Encounters In Varied Contexts](vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) — a broader claim this one bears on
-- [Both groups declined in vocabulary scores on the delayed posttest, possibly because rare off-list words were encountered too few times](delayed-posttest-vocabulary-decline-off-list-words.md) — related
+- [With or without clickers, students recalled fewer new vocabulary words one month later than right after instruction, possibly because the rare words were met too few times](delayed-posttest-vocabulary-decline-off-list-words.md) — related

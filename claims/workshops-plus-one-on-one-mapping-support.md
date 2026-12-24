@@ -64,7 +64,7 @@ Same qualitative analysis; the article reports that lecturers working alone freq
 
 
 ## Related Claims
-- [Student pre-mapping (blueprint) condensed the NKLM so lecturers headed directly for relevant content, and portioning the catalogue reduced effort](blueprint-premapping-and-portioning.md) — related
+- [Four medical faculties report that student pre-mapping (a blueprint) let lecturers go directly to relevant NKLM content, and that portioning the catalogue temporarily reduced effort](blueprint-premapping-and-portioning.md) — related
 - [OMP preceptor training improves preceptors' teaching behaviors, self-confidence, and willingness to precept](omp-training-improves-preceptor-confidence-willingness.md) — related
 - [A single two-hour EBM literature searching workshop did not significantly improve medical students' overall EBM literature searching skills at one week (10.51 vs. 10.50, P=0.99)](single-workshop-no-literature-searching-gain.md) — related
 - [Individually processed reflection prompts alone were insufficient to foster knowledge acquisition in secondary vocational students](individual-reflection-prompts-insufficient-vocational-students.md) — related

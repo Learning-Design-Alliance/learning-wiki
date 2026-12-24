@@ -47,4 +47,4 @@ Correlational analysis of 84 participants' scaffold-use counts and CCM-estimated
 ## Related Claims
 - [Students' skill mastery for all five attributes improved during gameplay in The Nomads, with all quantiles differing significantly between halves](ccm-attribute-mastery-improved-during-gameplay.md) — related
 - [CCM-estimated skill profiles showed minor positive correlations with external pre- and post-test scores, ranging from .018 to .495](ccm-external-validation-correlations-pre-post-tests.md) — related
-- [Human tutoring has a medium effect over no tutoring, and in one small study students learned as well when tutors only prompted them as when tutors also explained and gave feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — related
+- [Human tutoring has a medium effect over no tutoring, and one small study found no reliable difference in learning when tutors only prompted students instead of explaining and giving feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — related

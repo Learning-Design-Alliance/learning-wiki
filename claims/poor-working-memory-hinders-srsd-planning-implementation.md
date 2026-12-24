@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Some SRSD students, particularly those with poor working memory, struggled to implement the planning strategies they were taught
-description: Some SRSD students, particularly those with poor working memory, struggled to implement the planning strategies they were taught
+title: "SRSD raised planning time less for students with poor working memory, whom the authors judged less likely to master the planning strategies"
+description: "SRSD raised planning time less for students with poor working memory, whom the authors judged less likely to master the planning strategies"
 id: poor-working-memory-hinders-srsd-planning-implementation
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Some SRSD students, particularly those with poor working memory, struggled to implement the planning strategies they were taught
+# SRSD raised planning time less for students with poor working memory, whom the authors judged less likely to master the planning strategies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Some students in the SRSD condition struggled to implement the taught planning strategies, particularly students with poor working memory. [→ Jonathan Fernandez 2024](#jonathan-fernandez-2024)
+`q2 i?` Working memory moderated SRSD's effect on time spent planning (b = 83.36, 95% CI 8.23 to 158.48) but no other path; the authors conclude that students with poor working memory were less likely to master the planning strategies. [→ Jonathan Fernandez 2024](#jonathan-fernandez-2024)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Jonathan Fernandez, Jessica Guilbert. (2024). Self-regulated strategy developmen
 
 `q2 · i?` · `causal · r?`
 
-Moderation finding from the same quasi-experimental study, in which working memory capacity, graphomotor skills, self-efficacy, and writing motivation were assessed as potential moderators. The article reports that "some students under the SRSD condition struggled to implement the planning strategies they were taught, particularly students with poor working memory". No effect size is printed in the supplied text.
+Moderation finding from the same quasi-experimental study, in which working memory capacity, graphomotor skills, self-efficacy, and writing motivation were assessed as potential moderators. The article reports that "some students under the SRSD condition struggled to implement the planning strategies they were taught, particularly students with poor working memory". The test behind this is narrower: working memory moderated only the effect of SRSD on time spent planning, and graphomotor skills, self-efficacy and motivation moderated nothing. No standardised effect size is printed for it.
 
 > "However, the results also indicated that some students under the SRSD condition struggled to implement the planning strategies they were taught, particularly students with poor working memory."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The two conditional effects printed for working memory contradict the sentence they support: students with better working memory are said to spend more time planning (b = 378.29) than those with less (b = 618.69); the labels look swapped.
 
 ## Learner Variables
 - [Working Memory](../learner-variables/working-memory.md) — predictor: learners who differ on it differ in outcomes

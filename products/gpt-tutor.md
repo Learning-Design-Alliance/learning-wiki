@@ -27,7 +27,7 @@ GPT Tutor is a GPT-4 chat-based mathematics tutoring interface developed and stu
 - [Guardrails in the GPT Tutor largely eliminate the negative exam effect, though no positive exam effect is observed](../claims/gpt-tutor-exam-effect-null.md) [+M]
 - [GPT-generated tutor feedback is predominantly positive or neutral in sentiment](../claims/gpt-feedback-predominantly-positive-sentiment.md) [~W]
 - [Earlier access to GPTutor was associated with higher homework scores but this benefit did not transfer to exam scores](../claims/gptutor-earlier-access-homework-not-exam.md) [+M]
-- [Chatbot usage constituted a negative associative pathway to subsequent exam performance, while proof-review usage showed no detectable independent association](../claims/chatbot-usage-negative-pathway-exam.md) [~M]
+- [Students who used an AI chatbot more scored lower on the next exam, while use of a structured proof-review tool showed no significant association](../claims/chatbot-usage-negative-pathway-exam.md) [~M]
 
 ## Related Products and Programmes
 -

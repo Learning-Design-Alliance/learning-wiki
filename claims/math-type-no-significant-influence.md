@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Type of mathematics assessed (Numerical Operations vs Mathematical Reasoning) does not significantly influence effect sizes
-description: Type of mathematics assessed (Numerical Operations vs Mathematical Reasoning) does not significantly influence effect sizes
+title: "The link between visuospatial working memory and maths performance did not differ significantly between calculation and mathematical reasoning tasks, though only two studies tested reasoning alone"
+description: "The link between visuospatial working memory and maths performance did not differ significantly between calculation and mathematical reasoning tasks, though only two studies tested reasoning alone"
 id: math-type-no-significant-influence
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s10648-019-09470-8"
     title: "Katie Allen & Steve Higgins & John Adams. (2019). The Relationship between Visuospatial Working Memory and Mathematical Performance in School-Aged Children: a Systematic Review. Educational Psychology Review. https://doi.org/10.1007/s10648-019-09470-8"
     author: "Katie Allen & Steve Higgins & John Adams"
-    q: 2
+    q: 3
     i: "?"
     kind: quant-synthesis
     rigour: 3
 ---
 
-# Type of mathematics assessed (Numerical Operations vs Mathematical Reasoning) does not significantly influence effect sizes
+# The link between visuospatial working memory and maths performance did not differ significantly between calculation and mathematical reasoning tasks, though only two studies tested reasoning alone
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q2`
+> **Evidence** · 1 study · quant-synthesis `r3` · `q3`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Although descriptive means favoured Mathematical Reasoning (0.49) over both types (0.43) and Numerical Operations only (0.35), between-group differences were not statistically significant. [→ Katie Allen & Steve Higgins & John Adams 2019](#katie-allen-steve-higgins-john-adams-2019)
+`q3 i?` The mean correlation-based effect size was 0.49 for Mathematical Reasoning (two studies), 0.43 for studies of both types (16) and 0.35 for Numerical Operations only (17); the differences were not statistically significant. [→ Katie Allen & Steve Higgins & John Adams 2019](#katie-allen-steve-higgins-john-adams-2019)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Katie Allen & Steve Higgins & John Adams. (2019). The Relationship between Visuospatial Working Memory and Mathematical Performance in School-Aged Children: a Systematic Review. Educational Psychology Review. https://doi.org/10.1007/s10648-019-09470-8
 
-`q2 · i?` · `quant-synthesis · r3`
+`q3 · i?` · `quant-synthesis · r3`
 
 Subsection analysis of effect sizes by type of mathematics across the 35 studies; only two studies considered purely Mathematical Reasoning, and the between-group test was "not statistically significant".
 

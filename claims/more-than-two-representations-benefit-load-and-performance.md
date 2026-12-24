@@ -46,6 +46,6 @@ The article's preregistered meta-analysis pooled 132 effect sizes from studies c
 
 
 ## Related Claims
-- [Benefits of learning with more than two external representations primarily depend on the provision of appropriate instructional support.](mer-benefits-depend-on-instructional-support.md) — related
-- [Learning with more than two external representations shows no notable differences in learning time compared to learning with two representations.](more-than-two-representations-no-learning-time-difference.md) — related
+- [Learning with more than two representations raised performance over two representations when instructional support was given, but not without it](mer-benefits-depend-on-instructional-support.md) — related
+- [Learning time did not differ significantly between more than two and exactly two external representations, on only five effects](more-than-two-representations-no-learning-time-difference.md) — related
 - [Both cognitive offloading and the transient information effect reduce extraneous cognitive load by making information more accessible or less transient](shared-mechanism-reducing-extraneous-load.md) — related

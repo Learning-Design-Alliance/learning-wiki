@@ -17,7 +17,7 @@ sources:
 # One-week generic EBM course for patient and consumer representatives built on four core EBM steps and controversial medical topics
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A five-day (or 2 × 3-day) generic EBM course for medical laypersons, adapted from Oxford EBM courses and prior courses for non-medical health professionals. Teaching followed "cognitive learning and teaching principles" with small-group work, a 60-page advance preparation handbook, and five additional teaching sessions on statistics, media, risk communication, drug approval, and review boards. Controversial topics such as hormone therapy, colorectal cancer screening and a homeopathy meta-analysis were used to demonstrate EBM principles.

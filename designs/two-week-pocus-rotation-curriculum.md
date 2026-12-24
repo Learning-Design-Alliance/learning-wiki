@@ -17,7 +17,7 @@ sources:
 # Two-week mandatory POCUS rotation for first-year emergency medicine residents with ten content classes and bedside learning with real patients
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The curriculum implemented in 2019 at the authors' institution is a mandatory two-week rotation for first-year emergency medicine residents combining a journal club (3 h), an image-review session (3 h), ten 30-minute didactic lectures covering cardiac, lung, abdomen, aorta, DVT, soft tissue/musculoskeletal, ocular, kidney/urinary, OB-GYN and procedural guidance content plus FAST/EFAST protocols, and "bedside ultrasound learning with real patients (18 h)". The study assessed competence outcomes after this integrated training.
@@ -37,7 +37,7 @@ The curriculum implemented in 2019 at the authors' institution is a mandatory tw
 - POCUS image acquisition, image interpretation, and clinical integration of ultrasound findings into diagnosis
 
 ### Claims
-- [Pocus Real Practice Competence Satisfactory Overall](../claims/pocus-real-practice-competence-satisfactory-overall.md) [+M]
+- [Pocus Real Practice Competence Satisfactory Overall](../claims/pocus-real-practice-competence-satisfactory-overall.md) [+W]
 - [Pocus Clinical Integration Diagnosis Concordance](../claims/pocus-clinical-integration-diagnosis-concordance.md) [+M]
 
 ## Sequence

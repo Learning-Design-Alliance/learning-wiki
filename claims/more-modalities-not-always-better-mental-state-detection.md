@@ -47,7 +47,7 @@ The review reports, citing Peng and Nagao (2021), a tool using commercial sensor
 
 
 ## Related Claims
-- [Spoken text modality does not significantly differ from signaled written text modality, or from signaled written plus spoken text, for either abstract or concrete animation](spoken-versus-signaled-written-null.md) — related
+- [In one middle-school quasi-experiment, spoken text did not differ reliably from signaled written text, or from signaled written plus spoken text, with either abstract or concrete animation](spoken-versus-signaled-written-null.md) — related
 - [Certain multimodal data combinations improve predictive model performance, with audio plus eye-tracking data most effective in one K–8 study](mmla-k8-modality-combinations-prediction.md) — related
 - [Chest-worn ECG provides the strongest cardiac-sensing performance for attention-difficulty prediction, and fusing all cardiac streams does not improve upon chest ECG alone](chest-ecg-strongest-cardiac-engagement-signal.md) — a narrower finding that bears on this claim
 - [Predictive performance of sensor configurations does not change monotonically with the number of sensing streams; preferred configuration depends on target metric and sensing cost](sensor-stream-performance-non-monotonic.md) — a narrower finding that bears on this claim

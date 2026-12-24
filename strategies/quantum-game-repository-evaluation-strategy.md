@@ -17,7 +17,7 @@ sources:
 # Categorize quantum games in a maintained repository with evaluation ratings and best practices
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends building evaluation infrastructure for quantum games: first, "categorize quantum games in terms of their basic information such as on which platform they run on and their licenses, their types, and the concepts that they are drawing upon"; second, develop a quantum games version of Physport, a repository of research-based recommendations where games receive ratings based on whether they have been evaluated; and third, collect best practices for evaluation alongside the games, denoting whether each game is actively developed, usable, or deprecated.
@@ -41,9 +41,9 @@ The article recommends building evaluation infrastructure for quantum games: fir
 
 ## Claims
 
-- [Particle in a Box improved undergraduates' conceptual understanding of probability, and Psi and Delta qualitatively showed effective engagement with basic quantum concepts](../claims/georgia-tech-quantum-games-evaluations.md) [+W]
+- [Undergraduates showed better conceptual understanding of probability in an evaluation of the quantum game Particle in a Box, and qualitative evaluations found that Psi and Delta engaged students with basic quantum concepts](../claims/georgia-tech-quantum-games-evaluations.md) [+W]
 - [Blog-post companions to the Hello Quantum game reached more learners than the app itself, and Hello Qiskit served an integrated role in the Qiskit textbook](../claims/hello-quantum-blog-views-outperform-app.md) [+W]
-- [A compact two-afternoon Quantum TiqTaqToe school intervention showed a high degree of effectiveness in supporting operational understanding of quantum state, superposition, and entanglement](../claims/quantum-tiqtaqtoe-school-intervention-effective.md) [+W]
+- [After a two-afternoon Quantum TiqTaqToe intervention in one Italian high school, questionnaires indicated that the game supported students' operational understanding of quantum state, superposition and entanglement](../claims/quantum-tiqtaqtoe-school-intervention-effective.md) [+W]
 
 ## Related Strategies
 

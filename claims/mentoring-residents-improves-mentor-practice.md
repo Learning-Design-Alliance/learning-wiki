@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Mentoring residents improves mentors' own teaching practice"
-description: "Mentoring residents improves mentors' own teaching practice"
+title: "Nearly all surveyed teacher-residency mentors (94%) reported that mentoring residents made them more effective teachers"
+description: "Nearly all surveyed teacher-residency mentors (94%) reported that mentoring residents made them more effective teachers"
 id: mentoring-residents-improves-mentor-practice
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://learningpolicyinstitute.org/product/teacher-residency"
     title: "Guha, R., Hyler, M.E., and Darling-Hammond, L. (2016). The Teacher Residency: An Innovative Model for Preparing Teachers. Palo Alto, CA: Learning Policy Institute. https://learningpolicyinstitute.org/product/teacher-residency"
     author: Guha, R., Hyler, M.E., and Darling-Hammond, L.
-    q: 2
+    q: 1
     i: "?"
     kind: review
     rigour: 2
 ---
 
-# Mentoring residents improves mentors' own teaching practice
+# Nearly all surveyed teacher-residency mentors (94%) reported that mentoring residents made them more effective teachers
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 94% of NCTR mentors participating in 2014-15 reported that mentoring residents made them a more effective teacher. [→ Guha 2016](#guha-2016)
+`q1 i?` 94% of NCTR mentors participating in 2014-15 reported that mentoring residents made them a more effective teacher. [→ Guha 2016](#guha-2016)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Guha, R., Hyler, M.E., and Darling-Hammond, L. (2016). The Teacher Residency: An Innovative Model for Preparing Teachers. Palo Alto, CA: Learning Policy Institute. https://learningpolicyinstitute.org/product/teacher-residency
 
-`q2 · i?` · `review · r2`
+`q1 · i?` · `review · r2`
 
-The report cites survey data from NCTR network mentors in 2014-15, in which the large majority "reported that mentoring residents made them a more effective teacher". A study of eight urban residency mentors also found mentors saw their role as part of urban reform and viewed a year-long placement as necessary for developing student-centered practice.
+The report cites survey data from NCTR network mentors in 2014-15, in which the large majority "reported that mentoring residents made them a more effective teacher". A study of eight urban residency mentors also found mentors saw their role as part of urban reform and viewed a year-long placement as necessary for preservice teachers to develop student-centered practice. Mentors' teaching itself was not measured.
 
 > "94% of NCTR mentors participating in 2014–15 reported that mentoring residents made them a more effective teacher"
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: LEEP scores improved over five attempts on both simulators, but only the in-house simulator retained statistically significant pairwise gains after correction
-description: LEEP scores improved over five attempts on both simulators, but only the in-house simulator retained statistically significant pairwise gains after correction
+title: "Novices' excision scores improved steadily over five attempts on an in-house 3D-printed simulator, while early gains on a commercial simulator were not sustained"
+description: "Novices' excision scores improved steadily over five attempts on an in-house 3D-printed simulator, while early gains on a commercial simulator were not sustained"
 id: leep-learning-progression-in-house-only-significant-pairwise
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# LEEP scores improved over five attempts on both simulators, but only the in-house simulator retained statistically significant pairwise gains after correction
+# Novices' excision scores improved steadily over five attempts on an in-house 3D-printed simulator, while early gains on a commercial simulator were not sustained
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2`–`i3`
@@ -46,7 +46,7 @@ Scherer-Quenzer AC, Reinhart K, Diessner J, Altides A, Buechel J, Blau-Schneider
 
 `q3 · i2` · `causal · r2`
 
-Friedman test across five attempts in the randomized student cohort (n = 60). The article prints η2 = 0.10 for the conventional and η2 = 0.227 for the in-house simulator, both statistically significant changes over time.
+Friedman test across five attempts in the randomized student cohort (n = 60). The article prints η2 = 0.10 for the conventional and η2 = 0.227 for the in-house simulator, both statistically significant changes over time. Lower scores are better: the in-house mean fell steadily from 1.233 to 0.167, while the conventional mean fell from 1.667 to 0.633 at the third attempt and rose again to 1.200 at the fifth.
 
 > "A statistically significant change in LEEP scores over time was observed for both simulators. The corresponding effect size for the conventional simulator was η2 = 0.10, whereas the in-house simulator demonstrated a larger effect size (η2 = 0.227)."
 

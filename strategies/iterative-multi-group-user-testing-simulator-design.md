@@ -17,7 +17,7 @@ sources:
 # Gather feedback from multiple trainee and expert user groups at each prototype iteration to drive simulator design improvements
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The manufacturer tested LSM prototypes across three user groups between 2017 and 2018, using closed-ended 7-point Likert and open-ended questions in an LSM Questionnaire, and used each round's feedback to make concrete design changes: smoother sides and improved areolae after resident testing, medical illustrators for four skin tones and higher-fidelity scars after student testing, and softer tissue, modified nipple tissue, and reduced weight after expert testing. Future unbiased studies are needed to test effects on knowledge and skill acquisition, retention, and transfer.
@@ -41,7 +41,6 @@ The manufacturer tested LSM prototypes across three user groups between 2017 and
 ## Claims
 
 - [Nurse-midwifery students rated Essential and Advanced LSMs realistic when engorged (6.3/7) and not engorged (6.5/7) but were unsure the skin felt realistic (4.3/7)](../claims/midwifery-student-lsm-realism-2017.md) [+W]
-- [Physician residents rated the LSM prototype's nipples and breast tissue as realistic (5.5/7) and reported it helped them learn breast assessment in a 2017 workshop](../claims/resident-lsm-prototype-realism-2017.md) [+W]
 - [A 2015 survey of five physicians at the Academy of Breastfeeding Medicine conference rated a breastfeeding simulator as valuable and defined its desired form and function](../claims/user-requirement-survey-2015-simulator-value.md) [+W]
 
 ## Related Strategies

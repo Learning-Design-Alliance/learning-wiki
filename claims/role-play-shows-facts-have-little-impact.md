@@ -45,7 +45,7 @@ Returning qualitative discovery reported on the informative dimension in the Dis
 
 
 ## Related Claims
-- [In the pig transport role play, students only recognise the performative impact of their own behaviour when observers report it back to them](observer-feedback-reveals-performative-impact.md) — related
+- [In the pig transport role play, instructors observed that students were often unaware of the impact of their own behaviour until peer observers reported it back to them](observer-feedback-reveals-performative-impact.md) — related
 - [In the pig transport role play, observer reporting of implicit value appeals makes students recognise the normative dimension of stakeholder positions, which engineering students tend to overlook](role-play-makes-implicit-value-appeals-visible.md) — related
 - [In the pig transport role play, individual moral judgment differs from assuming responsibility in the moment, and playing the role play twice helps participants move from keeping up appearances to serious negotiation](role-play-twin-rounds-individual-judgment-versus-responsibility.md) — related
 - [Players of RPGs engage in ethical decision making as part of their game play, and games under the right conditions have the potential to foster critical ethical reasoning](rpg-players-engage-ethical-decision-making.md) — related

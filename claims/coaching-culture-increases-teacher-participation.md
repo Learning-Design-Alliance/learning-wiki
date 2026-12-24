@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` The authors' research found that a district-level culture of coaching, framed as non-evaluative partnership, makes teachers more comfortable participating in coaching and owning the change process. [→ Hardy 2021](#hardy-2021)
+`q2 i?` The authors' research found that a district-level culture of coaching, framed as non-evaluative partnership, goes with teachers feeling more comfortable participating in coaching and taking ownership of the change process. [→ Hardy 2021](#hardy-2021)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Hardy, A., & Bakhshaei, M. (2021). Funding coaching is not enough: The role of t
 
 `q2 · i?` · `qualitative · r?`
 
-Qualitative finding from the authors' three-year coaching study: district encouragement of a coaching culture is reported to increase teacher comfort with participation and ownership. No effect sizes or test statistics are printed.
+Finding stated in a practice brief that draws on the authors' three-year coaching study and gives no methods or data: teachers are said to feel more comfortable participating and taking ownership when the district encourages a coaching culture. No effect sizes or test statistics are printed.
 
 > "Our research shows that when district administration encourages a culture of coaching, teachers feel more comfortable participating in coaching and taking ownership of the change process."
 
@@ -46,11 +46,11 @@ Qualitative finding from the authors' three-year coaching study: district encour
 
 
 ## Related Claims
-- [District leaders must take an active role in removing barriers and fostering a supportive culture for coaching programs to succeed](district-leaders-active-role-coaching-success.md) — related
+- [District leaders need to take an active role in removing barriers and fostering a supportive culture to get the most from a coaching program, a Digital Promise brief concludes](district-leaders-active-role-coaching-success.md) — related
 - [Deeper co-leadership emerges when staff support lets partners progressively take on responsibility, but recedes when staff carry the process](calibrated-support-co-leadership.md) — related
 - [Teachers reported increasing encouragement of risk-taking while coaches were less confident teachers actually took risks](dlp-risk-taking-perception-gap.md) — related
 - [Teachers who report coaching as a partnership report more improvement in classroom challenges and higher technology-use confidence; voluntary participation and non-evaluative support correlate with improvement in classroom challenges](coaching-partnership-voluntary-non-evaluative.md) — related
 - [Administrators' dual role as evaluator and coach can undermine the observation process's professional learning benefits](dual-evaluator-coach-role-undermines-learning.md) — related
-- [Workers and administrators who were presented with the CMR model viewed it as a comfortable transition into residential treatment](cmr-model-viewed-as-comfortable-transition.md) — related
+- [After a presentation of a gradual admission model (CMR), youth workers interviewed at one residential centre described admissions as staged and centred on youths' comfort](cmr-model-viewed-as-comfortable-transition.md) — related
 - [Community members reported that participating in a Community Socratic Circle helped them feel comfortable with teachers facilitating classroom racial discourse](community-socratic-circle-built-comfort-support.md) — related
 - [Kennedy's (2016) review finds programs fostering teachers' intellectual involvement and voluntary enrollment tended to be more effective at improving student achievement](kennedy-2016-voluntary-intellectual-involvement-effective.md) — related

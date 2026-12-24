@@ -47,6 +47,5 @@ Generalization was measured periodically with the checklists during an uncoached
 ## Related Claims
 - [Training and coaching with performance feedback increased three preschool teachers' use of targeted Pyramid Model practices, establishing a functional relation](coaching-performance-feedback-increases-pyramid-model-practices.md) — related
 - [Effects of teachers' Pyramid Model implementation on classroom-wide challenging behavior were mixed across the three classrooms](mixed-effects-on-classroom-wide-challenging-behavior.md) — related
-- [Teachers maintained Pyramid Model practices after coaching ended, with two of three teachers needing only brief reminders](pyramid-practice-maintenance-after-coaching-ends.md) — related
+- [Three preschool teachers kept using Pyramid Model practices after coaching on them ended, two of them with brief reminders](pyramid-practice-maintenance-after-coaching-ends.md) — related
 - [Coaching on specific practices improved teachers' global fidelity of Pyramid Model implementation as measured by the TPOT](tpot-global-scores-improve-with-targeted-coaching.md) — related
-- [Teachers rated the coaching process positively and agreed they would continue using the Pyramid Model practices](teachers-rate-pyramid-coaching-positively.md) — related

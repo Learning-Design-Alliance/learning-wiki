@@ -46,7 +46,7 @@ Cross-case interview data on engagement overviews; one teacher recalled "lots of
 
 ## Related Claims
 - [Excessive dependence on AI may reduce human interaction and dehumanize adult education](over-reliance-ai-reduces-human-interaction.md) — related
-- [Dialogue underpins networked learning: thinking in networks means thinking through collaborative dialogue](dialogue-underpins-networked-learning.md) — related
+- [Dennis, following Ravenscroft, argues that dialogue underpins networked learning, because thinking in networks usually means thinking through collaborative dialogue](dialogue-underpins-networked-learning.md) — related
 - [Design thesis: AI in socio-emotional teacher development is acceptable and potentially valuable when it functions as relational infrastructure rather than a substitutive emotional agent, evaluated through relational densification](ai-relational-infrastructure-design-thesis.md) — related
 - [EdTech messaging about AI over-emphasizes individual, cognitive learning while curricular frameworks emphasize social, contextual learning](edtech-ai-messaging-individual-vs-social-curricula.md) — related
 - [Human-human L2 dialogue has more and shorter turns while AI dialogue has fewer, longer turns with more words per turn](ai-dialogue-fewer-longer-turns-l2.md) — related

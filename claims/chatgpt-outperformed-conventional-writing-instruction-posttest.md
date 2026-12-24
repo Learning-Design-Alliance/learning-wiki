@@ -47,7 +47,7 @@ Independent-samples t-test on post-test overall writing scores (Jacobs et al. ru
 ## Related Claims
 - [Both the ChatGPT-assisted and the conventionally taught groups improved significantly from pre-test to post-test](significant-prepost-writing-gains-both-groups.md) — related
 - [ChatGPT-integrated instruction produced significantly higher post-test writing motivation scores than conventional instruction among EFL learners, with a medium effect size](chatgpt-instruction-enhanced-efl-writing-motivation.md) — related
-- [Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
+- [In one non-randomised comparison, a university class using ChatGPT averaged 81.81 on the final test and a conventionally taught class averaged 70.45](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
 - [Using ChatGPT during technology learning produces significantly higher post-test learning outcomes than conventional learning in a quasi-experiment of two classes of 31 students](chatgpt-technology-learning-higher-outcomes.md) — related
 - [AI-assisted ChatGPT learning outperformed traditional instruction on CSL academic writing post-test scores](ai-assisted-learning-posttest-writing-advantage-csl.md) — related
 - [AI-assisted instruction produced significantly larger writing score gains than conventional instruction, with an effect size of d = 1.03](ai-writing-gains-pakistani-esl.md) — related

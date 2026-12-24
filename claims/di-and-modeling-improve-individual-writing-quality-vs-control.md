@@ -45,7 +45,7 @@ Randomized experiment with six intact classes of 133 upper-primary students assi
 
 
 ## Related Claims
-- [Direct Instruction outperformed Modeling on sophisticated coherence devices in the collaborative task, and beat control in the individual task, while Modeling did not differ from control there](coherence-devices-direct-instruction-advantage.md) — reports the opposite
+- [Direct Instruction outperformed Modeling on sophisticated coherence devices in the collaborative task; in the individual task only Direct Instruction beat control, and the two did not differ significantly](coherence-devices-direct-instruction-advantage.md) — reports the opposite
 - [Collaborative and individual writing tasks showed similar patterns of intervention effects on text quality](collaborative-and-individual-tasks-similar-effects.md) — related
 - [Collaborative writing improved on all measures except text length in both intervention conditions](collaborative-writing-improved-all-measures-except-length.md) — related
 - [No statistically significant difference between Direct Instruction and Modeling effects on writing quality in either individual or collaborative tasks](direct-instruction-versus-modeling-no-difference-writing-quality.md) — related

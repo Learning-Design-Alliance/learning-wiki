@@ -45,5 +45,5 @@ An analytical critique showing that for two independent elements with 80 of 100 
 
 
 ## Related Claims
-- [A hierarchical internal knowledge organization facilitates performance on complex recall and problem-solving tasks more than a single-level organization of the same knowledge](hierarchical-organization-improves-complex-task-performance.md) — related
+- [In one physics experiment, learners trained on a hierarchical organization of the content did better on complex recall and problem-solving tasks than learners trained on a single-level organization](hierarchical-organization-improves-complex-task-performance.md) — related
 - [Verbalized knowledge elements produce most exceptions to postulated hierarchies, unlike intellectual skill connections](verbalized-knowledge-elements-produce-exceptions.md) — related

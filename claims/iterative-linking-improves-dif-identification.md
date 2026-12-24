@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An iterative two-stage linking procedure improves identification of DIF items
-description: An iterative two-stage linking procedure improves identification of DIF items
+title: "Earlier studies report that iterative linking improves identification of DIF items; this simulation used a two-stage version without testing it"
+description: "Earlier studies report that iterative linking improves identification of DIF items; this simulation used a two-stage version without testing it"
 id: iterative-linking-improves-dif-identification
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# An iterative two-stage linking procedure improves identification of DIF items
+# Earlier studies report that iterative linking improves identification of DIF items; this simulation used a two-stage version without testing it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Iterative linking, re-estimating equating after removing flagged DIF items, improves DIF identification; the study used a two-stage procedure for this reason. [→ Flowers 1996](#flowers-1996)
+`q2 i?` Earlier studies cited in the article report that iterative linking, which re-estimates equating after removing flagged DIF items, improves DIF identification; the study used a two-stage procedure for this reason. [→ Flowers 1996](#flowers-1996)
 
 ## Evidence
 

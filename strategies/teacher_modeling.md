@@ -12,7 +12,7 @@ generated:
 # Teacher Modeling
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 16 studies (6 causal, 6 review, 2 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 1 of 16 report an effect size
+> **Evidence** · 5 claims (4 for, 1 mixed) · 19 studies (7 causal, 7 review, 3 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 2 of 19 report an effect size
 
 ## Description
 Teacher modeling is the instructor's live demonstration of a cognitive or productive strategy — most commonly in writing instruction — by performing it in front of students while narrating the decisions, false starts, and revisions involved. Unlike a polished exemplar, modeling makes the *process* visible, including the teacher's own difficulty and self-correction. It is the classroom enactment of [Demonstration](../elements/demonstration.md) combined with [Articulation](../elements/articulation.md) of expert thinking.

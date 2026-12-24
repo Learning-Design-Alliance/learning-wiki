@@ -45,5 +45,5 @@ Repeated-measures ANOVA of quiz scores in the classroom study: mean quiz scores 
 
 
 ## Related Claims
-- [The number of quiz questions (five vs. ten) does not moderate the improvement in exam performance](quiz-question-number-does-not-moderate-testing-effect.md) — related
+- [Exam scores after five-question and ten-question quizzes did not differ significantly in one small college course](quiz-question-number-does-not-moderate-testing-effect.md) — related
 - [Quizzes increase students' practice of quiz questions as a study strategy and class participation, but not attendance or reported reading](quizzes-improve-participation-and-practice-not-attendance-reading.md) — related

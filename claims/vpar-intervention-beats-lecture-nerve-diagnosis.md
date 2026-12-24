@@ -47,7 +47,7 @@ Quasi-experimental two-group pre/post study of 44 occupational therapy students 
 
 ## Related Claims
 - [Undergraduate occupational therapy interns taught with a multi-component BOPPPS-CBL programme scored significantly higher on post-test theoretical knowledge than interns receiving traditional lecture-based learning](boppps-cbl-higher-post-test-theoretical-knowledge-ot-interns.md) — related
-- [Students taught with the deliberate practice assignments were 1.56 times more likely to answer phylogenetic final-exam questions correctly than comparison students, while nonphylogenetic performance did not differ significantly](deliberate-practice-phylogenetics-exam-odds.md) — related
+- [Students in the years that used deliberate practice assignments had 1.56 times the odds of answering phylogenetic final-exam questions correctly compared with students in earlier years, while nonphylogenetic performance did not differ significantly](deliberate-practice-phylogenetics-exam-odds.md) — related
 - [Undergraduate nursing students taught with Skinner's programmed instruction achieved higher post-intervention diabetes knowledge scores than students taught with traditional lectures](programmed-instruction-higher-diabetes-knowledge.md) — related
 - [Log analysis showed only 42.7% of virtual patient answers were correctly allocated, with system errors dominating (75%)](vr-speech-recognition-error-analysis.md) — related
 - [PBL interns formulate more differential diagnosis items and higher-quality case presentations than lecture-taught interns](pbl-differential-diagnosis-case-presentation-esophageal.md) — related

@@ -46,4 +46,4 @@ Usage tracing in the CASUS platform during the six-week course among the 114 exp
 
 ## Related Claims
 - [First-year medical students voluntarily completed a mean of 59 ECG rhythm strip practice cases when a mandatory module and summative exam were in place, yielding 18,466 feedback instances across 314 students](mean-59-ecg-rhythm-strips-practiced-18466-feedback-instances.md) — related
-- [AI-generated feedback following social robotic VP interactions improves medical students' total OSCE performance (Cohen d=0.74)](ai-feedback-sari-improves-total-osce.md) — related
+- [Medical students given AI-generated feedback after social robotic virtual patient interactions scored higher on an OSCE than students without it, in one nonrandomized study (Cohen d=0.74)](ai-feedback-sari-improves-total-osce.md) — related

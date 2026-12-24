@@ -45,5 +45,5 @@ Satisfaction questionnaire based on a Likert scale completed after the 6-month e
 
 
 ## Related Claims
-- [High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence](hfs-ect-procedural-skills.md) — reports the opposite
+- [High-fidelity simulation raised psychiatry residents' ECT procedural skills more than traditional training in two small randomised trials, while results for knowledge and confidence were mixed](hfs-ect-procedural-skills.md) — reports the opposite
 - [Pork belly simulation training improves ultrasound image quality and needle visualization scores versus traditional training](pork-belly-sim-better-image-quality-needle-visualization.md) — related

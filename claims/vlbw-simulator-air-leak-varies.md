@@ -48,5 +48,5 @@ Air leak measured at moderate ventilation intensity with three tube diameters (2
 ## Related Claims
 - [All four VLBW simulators had airway resistances up to 20 times higher and compliances up to 19 times lower than preterm infant reference values](vlbw-simulator-resistance-compliance-deviate.md) — related
 - [In hidden-first participants ventilating a preterm manikin, visible RFM feedback significantly increased the proportion of breaths with leak≤30%](visible-rfm-feedback-increases-low-leak-breaths-preterm.md) — related
-- [In hidden-first participants ventilating a preterm manikin, visible RFM feedback significantly reduced breath-to-breath variability in tidal volume and mask leak](visible-rfm-feedback-reduces-ventilation-variability-preterm.md) — related
+- [Clinicians who first ventilated a preterm manikin without monitor feedback were steadier once the display became visible; no such change appeared with a term manikin](visible-rfm-feedback-reduces-ventilation-variability-preterm.md) — related
 - [Nasal inlet to glottis and mouth aperture to glottis distances were within the cadaver reference range in only one of four VLBW simulators](vlbw-simulator-airway-distances-too-long.md) — related

@@ -47,7 +47,7 @@ ANOVA of Experiment 2 test scores from 60 Grade 5 students showed a significant 
 ## Related Claims
 - [In Experiment 1, no significant three-way interaction among instruction, phase, and element interactivity was obtained, with a negligible effect size and low statistical power.](exp1-null-three-way-interaction.md) — related
 - [For novices learning to read a bus timetable, study instructions were superior in Phase 1 but imagination instructions were superior in Phase 2, reversing the effect as expertise increased.](imagination-study-reversal-exp1-bus-timetable.md) — related
-- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect-compound.md) — a broader claim this one bears on
+- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect.md) — a broader claim this one bears on
 - [The effectiveness of instructional techniques and procedures interacts with levels of learner prior knowledge, a pattern known as the expertise reversal effect](expertise-reversal-prior-knowledge-interaction.md) — a broader claim this one bears on
 - [With Grade 5 students learning temperature line graphs, study instructions were superior in Phase 1 but imagination instructions were superior in Phase 2, replicating the reversal with a large interaction effect.](imagination-study-reversal-exp2-temperature-graphs.md) — related
 - [Prior knowledge moderates how regulation agency and scaffolding affect comprehension, replicating an expertise reversal pattern](prior-knowledge-moderates-scaffolding-comprehension.md) — related

@@ -82,9 +82,6 @@ appears_in:
   - claim: spaced-retrieval-improves-retention
     bearing: supports
     anchor: latimier-2021
-  - claim: spaced-retrieval-outperforms-restudy
-    bearing: supports
-    anchor: latimier-et-al-2021
   - claim: expanding-versus-uniform-retrieval-no-difference
     bearing: supports
     anchor: latimier-2021

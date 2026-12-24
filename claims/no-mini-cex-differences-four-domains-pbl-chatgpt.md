@@ -46,6 +46,6 @@ Table 2 of the randomized Mini-CEX comparison (n = 21 per group) prints no p-val
 
 ## Related Claims
 - [AI-assisted PBL-CBL combined teaching yields higher Mini-CEX scores than lecture-based teaching in interviewing, physical examination, clinical judgment and communication, with no statistically significant difference in humanistic qualities/professionalism or organization/efficiency](ai-pbl-cbl-improves-mini-cex-clinical-reasoning-domains.md) — reports the opposite
-- [AI simulated-patient practice improved Mini-CEX medical interviewing and organization/efficiency scores, with no significant difference detected in professionalism, clinical judgment, counseling, or overall competence](ai-simulated-patient-minicex-domains-gynecology.md) — reports the opposite
+- [Students who practised with an AI simulated patient scored higher than those who practised with an instructor-played patient on Mini-CEX interviewing and organization, with no significant difference detected in the other domains](ai-simulated-patient-minicex-domains-gynecology.md) — reports the opposite
 - [BOPPPS-CBL raises Mini-CEX clinical competence scores in six of seven dimensions but not physical examination skills](boppps-cbl-mini-cex-six-dimensions-higher.md) — reports the opposite
 - [The PBL-ChatGPT group scored significantly higher than the traditional teaching group on the Mini-CEX medical interviewing skills domain](pbl-chatgpt-higher-mini-cex-medical-interviewing-skills.md) — related

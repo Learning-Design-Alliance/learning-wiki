@@ -66,5 +66,5 @@ Narrative synthesis in the review's Results section; the review reports simulati
 ## Related Claims
 - [High-fidelity simulation yields a large pooled improvement in pediatric emergency skills with no observed heterogeneity, pooled from two studies](hfs-skills-meta-analysis-pediatric-emergency.md) — related
 - [Serious games could supplement traditional simulation-based education and enhance access to training in resource-limited areas, but clinical outcomes remain unexamined](serious-games-supplement-sbe-access-limited-evidence.md) — related
-- [High-fidelity simulation improves team collaboration, communication and leadership in pediatric emergency scenarios](hfs-teamwork-communication-narrative-synthesis.md) — related
+- [High-fidelity simulation was associated with better team collaboration, communication and leadership in pediatric emergency scenarios, on low-certainty evidence from non-randomised and mixed-methods studies](hfs-teamwork-communication-narrative-synthesis.md) — related
 - [Virtual patient preparation improves adherence to the PBLS algorithm both before and after hands-on training](vp-preparation-algorithm-adherence.md) — related

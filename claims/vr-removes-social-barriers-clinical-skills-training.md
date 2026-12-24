@@ -46,6 +46,6 @@ The authors' discussion-section claim about auscultation training, where student
 
 ## Related Claims
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](vr-enhances-practical-skill-acquisition-with-barriers.md) — a broader claim this one bears on
-- [Transfer of VR training gains to real clinical practice remains unconfirmed](vr-training-transfer-unconfirmed.md) — related
+- [A trial of VR endoscopy training tested skills only in simulated settings, so transfer to clinical practice was not verified](vr-training-transfer-unconfirmed.md) — related
 - [VR/AR implementation challenges fall on three fronts: learner distraction and discomfort, teacher classroom-management and design burdens, and school cost and infrastructure limits](vr-ar-challenges-learners-teachers-schools.md) — related
 - [Transitioning a realistic simulation to a virtual environment requires refocusing learning objectives from technical skills to non-technical competencies](virtualization-refocuses-objectives-to-nontechnical-competencies.md) — related

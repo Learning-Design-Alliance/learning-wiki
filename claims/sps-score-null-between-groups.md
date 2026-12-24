@@ -44,7 +44,7 @@ In the same quasi-experimental OSCE assessment of 100 Taiwanese nurses, standard
 > "The experimental group obtained a slightly higher average SPS score (8.06; SD = 1.78) than the control group, but the difference was not statistically significant (p = .78; Table 3)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract concludes the simulations 'would be effective' although no between-group difference was significant; the control nurses were older and more senior (p = .016, p = .020).
 
 ## Related Claims
 - [An end-of-life simulation SDM-attitude cultivation program did not significantly improve nurses' examiner-rated SDM attitudes on a two-month-post-intervention OSCE](sdma-simulation-program-null-osce-nurses.md) — related

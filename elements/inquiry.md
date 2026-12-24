@@ -13,7 +13,7 @@ generated:
 # Inquiry
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 13 claims (6 for, 7 mixed) · 28 studies (10 quant-synthesis, 8 review, 5 causal, 4 theoretical, 1 associational), `q1`–`q4` · 11 of 28 report an effect size · 7 claims rest on one study
+> **Evidence** · 13 claims (6 for, 7 mixed) · 34 studies (12 quant-synthesis, 9 review, 8 causal, 4 theoretical, 1 associational), `q1`–`q4` · 15 of 34 report an effect size · 6 claims rest on one study
 
 ## Description
 Inquiry places learners in the role of investigator: they pose or pursue questions, collect and evaluate evidence, and construct explanations with instructor support. It ranges along a continuum from structured (instructor-provided question and procedure) to open (learner-generated questions and methods), with the instructor acting as [Coaching](coaching.md) and facilitator rather than primary explainer.

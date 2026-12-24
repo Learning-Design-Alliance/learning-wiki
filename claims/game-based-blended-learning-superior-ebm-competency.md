@@ -47,7 +47,7 @@ Quasi-experimental study of 58 clerkship students cluster-assigned to puzzle-bas
 
 ## Related Claims
 - [Both game-based blended learning and interactive lecture produce significant pre-to-post EBM competency gains](both-groups-significant-ebm-gains.md) — related
-- [Advantage of game-based blended learning increases with cognitive complexity of EBM tasks, with no significant difference for question formulation](effect-size-gradient-ebm-task-complexity.md) — related
+- [Medical students taught evidence-based medicine with puzzle-based blended learning outscored lecture students on searching, appraising and applying evidence, but not on formulating questions](effect-size-gradient-ebm-task-complexity.md) — related
 - [Intervention group achieved significantly higher post-intervention total EBM scores than control group (13.11 vs 10.12)](intervention-group-higher-post-test-total-ebm.md) — related
 - [Blended and didactic learning produce no significant difference in EBM competency on the ACE tool](bl-vs-dl-no-competency-difference-ace.md) — related
 - [After adjustment for prespecified covariates, the blended-versus-traditional arm effect on the primary outcome was not significant, while having framed a research question before the course predicted higher self-assessed knowledge and skills (β=1.87)](adjusted-arm-effect-null-research-question-predictor.md) — related

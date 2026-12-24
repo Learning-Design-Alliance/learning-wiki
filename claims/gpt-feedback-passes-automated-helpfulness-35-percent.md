@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "GPT-generated feedback passes simulated-student helpfulness evaluations only about 35% of the time on real student data"
-description: "GPT-generated feedback passes simulated-student helpfulness evaluations only about 35% of the time on real student data"
+title: "Only about 35% of GPT-4's feedback passes a simulated-student helpfulness test, which also rejects much feedback that human coders approved"
+description: "Only about 35% of GPT-4's feedback passes a simulated-student helpfulness test, which also rejects much feedback that human coders approved"
 id: gpt-feedback-passes-automated-helpfulness-35-percent
 status: review
 generated:
@@ -22,14 +22,14 @@ sources:
     rigour: 2
 ---
 
-# GPT-generated feedback passes simulated-student helpfulness evaluations only about 35% of the time on real student data
+# Only about 35% of GPT-4's feedback passes a simulated-student helpfulness test, which also rejects much feedback that human coders approved
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2025 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` When applied to real student data, only approximately 35% of GPT-generated feedback passed simulated student helpfulness evaluations. [→ Reddig 2025](#reddig-2025)
+`q2 i?` When applied to real student data, only approximately 35% of GPT-generated feedback passed simulated student helpfulness evaluations, although human coders approved of over 90% of it. [→ Reddig 2025](#reddig-2025)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Reddig, J. M., Arora, A., & MacLellan, C. J. (2025). Generating In-Context, Pers
 
 `q2 · i?` · `design · r2`
 
-The article's introduction reports this result from its series of studies examining whether LLMs can autonomously evaluate the helpfulness and informativeness of the feedback they generate; the full Study 3 text was not available in the supplied excerpt.
+GPT-3.5 played ten simulated students who tried to correct each logged College Algebra error with and without GPT-4's explanation of it; 37.6% of correct explanations and 17.9% of incorrect ones passed. In a separate test, GPT-4 could correct the answer from 40.7% of the hints. The authors conclude that neither model reliably judges whether a hint is helpful.
 
 > "when applied to real student data, GPT-generated feedback only pass simulated student helpfulness evaluations approximately 35% of the time."
 
@@ -47,7 +47,7 @@ The article's introduction reports this result from its series of studies examin
 
 
 ## Related Claims
-- [Immediate post-feedback improvement is near zero on average and does not differ significantly across feedback conditions](baseline-post-feedback-gains-near-zero-no-condition-differences.md) — related
+- [Pass-rate change right after feedback was near zero on average, and the chance of improving did not differ significantly between AI hints, AI test cases and no AI feedback](baseline-post-feedback-gains-near-zero-no-condition-differences.md) — related
 - [Prompting-based student simulators maintain artificially high pass rates (~80%) from the first submission step, while fine-tuned models track real students' low-start, sharp-increase trajectories](prompted-simulators-artificially-high-pass-rates.md) — related
 - [Human scoring and feedback for HDR takes about 11 minutes 30 seconds per learner, while GPT-based scoring and feedback is nearly instant](hdr-human-scoring-time-burden.md) — related
 - [Differences in student pass-rate distributions between test splits explain the smaller INSIDE-over-SFT improvement on test_NP](pass-rate-distribution-explains-split-gap.md) — related

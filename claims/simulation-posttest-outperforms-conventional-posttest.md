@@ -43,7 +43,7 @@ Post hoc Tukey comparisons in the randomized trial (n = 20 per group). Table 3 p
 > "Post hoc analysis results further revealed that the simulation group’s post-test performance was significantly higher than both its own pre-test scores and the conventional group’s post-test scores (p <.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANOVA treats five criterion scores per student as independent (df = 380 for 40 students), so its p values are too small. The article does not say on which equipment each group's post-test was done. Table 3 prints a negative d for the C-Post against S-Pre contrast where the difference is positive.
 
 ## Related Claims
 - [Digital feedback improves accuracy across multiple tooth preparation dimensions, particularly taper angle and finish line standardization](digital-feedback-multi-dimension-accuracy-taper-finish-line.md) — a broader claim this one bears on

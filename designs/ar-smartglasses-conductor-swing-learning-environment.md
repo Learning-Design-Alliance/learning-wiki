@@ -17,7 +17,7 @@ sources:
 # AR smartglasses learning environment for the conductor swing experiment with real-time 3D magnetic field representations
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 An AR application written in Unity running on the Microsoft HoloLens 2 that overlays 3D field vector, field line, and right-hand rule representations on a physical conductor swing experiment. Real-time current and conductor displacement are measured by a circuit with a current sensor, rotary encoder, and Arduino microcontroller with Bluetooth, and the horseshoe magnet is tracked via object tracking with an attached color pattern. Learners interact through a restricted student menu while supervisors use a full supervisor menu.
@@ -42,7 +42,7 @@ An AR application written in Unity running on the Microsoft HoloLens 2 that over
 - Representational competence with magnetic field representations
 
 ### Claims
-- [Ar Lorentz Force Sus 80 Excellent Usability](../claims/ar-lorentz-force-sus-80-excellent-usability.md) [+M]
+- [Ar Lorentz Force Sus 80 Excellent Usability](../claims/ar-lorentz-force-sus-80-excellent-usability.md) [+W]
 
 ## Patterns Used
 - [Real-Time Data Representation](../patterns/real-time-data-representation.md): streaming live current and displacement measurements from the instrumented conductor swing into real-time AR overlays of field vectors, field lines, and the right-hand rule, so students link the unfolding physical phenomenon to its canonical physics representations

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped classroom students reported significantly higher understanding of humanistic goals and medical ethics than lecture students
-description: Flipped classroom students reported significantly higher understanding of humanistic goals and medical ethics than lecture students
+title: "Dental students in a flipped classroom rated their understanding of humanistic goals and medical ethics higher than students taught by lecture"
+description: "Dental students in a flipped classroom rated their understanding of humanistic goals and medical ethics higher than students taught by lecture"
 id: flipped-classroom-humanistic-ethics-understanding-gains
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Flipped classroom students reported significantly higher understanding of humanistic goals and medical ethics than lecture students
+# Dental students in a flipped classroom rated their understanding of humanistic goals and medical ethics higher than students taught by lecture
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Understanding of humanistic goals rose 11.4% and understanding of medical ethics rose 13.9%, both statistically significant. [→ Wei Yaru 2025](#wei-yaru-2025)
+`q2 i?` Self-rated understanding of humanistic goals was 11.4% higher, and of medical ethics 13.9% higher, in the flipped classroom group than in the lecture group, both statistically significant. [→ Wei Yaru 2025](#wei-yaru-2025)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Wei Yaru, Peng Zhengjun. (2025). Application of the flipped classroom model base
 
 `q2 · i?` · `causal · r1`
 
-Five-point Likert questionnaire items comparing the two groups of 16 students; Table 2 shows humanistic goals 3.5 ± 0.5 vs 3.9 ± 0.6 and medical ethics 3.6 ± 0.5 vs 4.1 ± 0.6. No effect size printed.
+Five-point Likert questionnaire items comparing the two groups of 16 students; Table 2 shows humanistic goals 3.5 ± 0.5 vs 3.9 ± 0.6 and medical ethics 3.6 ± 0.5 vs 4.1 ± 0.6 (lecture vs flipped). The groups were not randomised. No effect size printed.
 
 > "Students’ understanding of ideological and humanistic objectives as well as medical ethics were both significantly improved by 11.4% (t = 2.267, p = 0.009) and 13.9% (t = 2.600, p = 0.014), respectively."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract prints p = 0.009 for humanistic goals (t = 2.267); Table 2 and the results text print p = 0.038, which is closer to what the t value gives (about .03).
 
 ## Related Claims
 - [In one medical ethics clerkship study, TBL groups outscored lecture groups at 1 and 2 years, although end-of-clerkship scores did not differ significantly](tbl-improves-ethics-knowledge-retention.md) — related

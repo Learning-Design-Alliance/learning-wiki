@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2023
 sources:
   - id: feng-2023
-    resource: "https://osf.io/exqpn"
-    title: "Feng, M., Huang, C.-W., & Collins, K. (2023). Technology-based support shows promising long-term impact on math learning: Initial results from a randomized controlled trial in middle schools. WestEd. https://osf.io/exqpn"
+    resource: "https://eric.ed.gov/?id=ED630781"
+    title: "Feng, M., Huang, C.-W., & Collins, K. (2023). Technology-based support shows promising long-term impact on math learning: Initial results from a randomized controlled trial in middle schools. WestEd. https://eric.ed.gov/?id=ED630781"
     author: "Feng, M., Huang, C.-W., & Collins, K."
     q: 3
     i: 0
@@ -33,7 +33,7 @@ sources:
 
 ### Feng 2023
 
-Feng, M., Huang, C.-W., & Collins, K. (2023). Technology-based support shows promising long-term impact on math learning: Initial results from a randomized controlled trial in middle schools. WestEd. https://osf.io/exqpn
+Feng, M., Huang, C.-W., & Collins, K. (2023). Technology-based support shows promising long-term impact on math learning: Initial results from a randomized controlled trial in middle schools. WestEd. https://eric.ed.gov/?id=ED630781
 
 `q3 · i0` · `causal · r3`
 

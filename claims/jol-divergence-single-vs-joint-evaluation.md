@@ -64,5 +64,5 @@ In Experiment 3's joint-evaluation design, the JOL main effect was driven by hig
 
 
 ## Related Claims
-- [Adding visuals of the instructor to online video lectures impairs comprehension relative to audio-only and audio+text formats](instructor-visuals-impair-lecture-comprehension.md) — related
+- [In one randomised experiment, adding a video of the instructor to a 24-minute audio lecture lowered comprehension relative to audio alone and to audio with captions](instructor-visuals-impair-lecture-comprehension.md) — related
 - [Fluent Illusions Mislead Self Assessment](fluent-illusions-mislead-self-assessment.md) — related

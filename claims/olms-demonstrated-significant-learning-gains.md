@@ -45,7 +45,7 @@ The article asserts this as a basis for ongoing interest in further developing t
 
 
 ## Related Claims
-- [Log data from Next-TELL OLM use in three schools showed differences in visualisation usage among learners and teachers](next-tell-log-data-visualisation-usage-differences.md) — related
+- [In three schools, learners and teachers used the different visualisations of an open learner model to differing extents, which supports offering a choice of views](next-tell-log-data-visualisation-usage-differences.md) — related
 - [An evaluative study of STyLE-OLM shows the IOLM approach can improve the quality of the learner model](iolm-improves-learner-model-quality.md) — related
 - [Open learner models and visual learning analytics share the goal of making complex data interpretable but differ in that OLM inferences have already taken place](olm-vs-learning-analytics-distinction.md) — related
 - [The article reports that classroom studies with block-structured NetLogo-based environments produced significant STEM and CT learning gains.](bbpe-classroom-studies-significant-gains.md) — related

@@ -45,7 +45,7 @@ Conceptual framework exposition in the article's framework section. The authors 
 
 
 ## Related Claims
-- [Progressive scaffold fading moved teachers from guided participation toward independent justification, generalization, and task design](ai-scaffold-fading-independent-justification.md) — related
+- [Teachers described AI-guided modules that gave explicit guidance early and later asked them to justify and generalize without hints as like a coach fading away](ai-scaffold-fading-independent-justification.md) — related
 - [Self Directed IEP Increases Student Participation](self-directed-iep-increases-student-participation.md) — related
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — related
 - [Students taught with the Self-Determined Learning Model of Instruction gain in self-determination, but not significantly more than a delayed-treatment control group](self-determined-learning-model-of-instruction-improves-self-determination.md) — related

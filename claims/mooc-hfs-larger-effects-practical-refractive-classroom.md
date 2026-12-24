@@ -46,4 +46,4 @@ Between-module comparison within the same randomized trial. The experimental gro
 
 ## Related Claims
 - [MOOC-HFS blended internship improves academic performance across all assessments compared to traditional teaching](mooc-hfs-blended-improves-academic-performance.md) — a broader claim this one bears on
-- [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80), with larger effects among residents and in theoretical-course settings](flipped-classroom-procedural-skills-medical-education.md) — a broader claim this one bears on
+- [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80 across four studies), with very wide variation between studies](flipped-classroom-procedural-skills-medical-education.md) — a broader claim this one bears on

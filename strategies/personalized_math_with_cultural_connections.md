@@ -12,7 +12,7 @@ generated:
 # Personalized Math with Cultural Connections
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 13 studies (10 causal, 3 quant-synthesis), `q2`–`q4` · 3 of 13 report an effect size
+> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 13 studies (10 causal, 3 quant-synthesis), `q2`–`q4` · 4 of 13 report an effect size
 
 ## Description
 This strategy anchors mathematical concepts in contexts drawn from students' interests, communities, and cultural practices — e.g., using hip-hop lyrics for ratio problems, local sports statistics for data analysis, or community budgeting for proportional reasoning. Personalization can be done by the teacher, co-designed with students, or generated adaptively by a system. The goal is to make abstract mathematics meaningful and accessible by connecting it to knowledge students already hold.

@@ -48,22 +48,22 @@ The articles also mark the hypothesis's weak points. Barnawi (eric-ej930155) not
 
 ## Claims
 
-- [Review reports that asking students to notice particular errors decreased errors in a subsequent draft without reducing overall writing quality (Chandler)](../claims/noticing-errors-decreases-errors-preserves-quality.md) [+W]
+- [When students were asked to notice particular errors in their writing, errors fell in the next draft without lower overall quality, in one study (Chandler, 2003) as reported by Barnawi](../claims/noticing-errors-decreases-errors-preserves-quality.md) [+W]
 - [Unpressured within-task planning improves accuracy only when attention is guided to form](../claims/unpressured-within-task-planning-form-focused-accuracy.md) [+W]
 - [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](../claims/comprehensible-input-insufficient-grammar-acquisition.md) [+W]
 - [Lexical LREs dominate grammar-related LREs in young learners' L2 writing noticing](../claims/lexical-lres-dominate-grammar-lres-l2-writing.md) [~M]
 - [Learners' grammar noticing centers more on syntax than morphology, with syntax issues encountered by all participants](../claims/syntax-outweighs-morphology-in-grammar-noticing.md) [~M]
 - [Learners resolve grammar-related noticing with intuition, reasoning, rephrasing and explicit rules rather than external resources](../claims/grammar-lres-solved-with-own-resources-not-external.md) [~M]
 - [While producing L2 paragraphs, an EFL learner's self-noticed problems were overwhelmingly lexical (about 79%) rather than grammatical (about 21%)](../claims/output-noticing-predominantly-lexical.md) [~M]
-- [Comparing original texts to model paragraphs prompted noticing that was again focused on lexical features](../claims/model-comparison-noticing-lexical.md) [~W]
+- [Comparing his own texts with model paragraphs led one EFL learner to notice mainly lexical features](../claims/model-comparison-noticing-lexical.md) [~W]
 - [Proactive FOF improved grammar more than reactive FOF at both beginner and upper-intermediate proficiency levels](../claims/proactive-fof-advantage-both-proficiency-levels.md) [~M]
-- [Dialogue journals inherently meet conditions deemed necessary for second language acquisition](../claims/dialogue-journals-meet-sla-conditions.md) [+W]
-- [Successes of form-focused manipulation of input in adult L2 are illusory with respect to linguistic competence, affecting only performance](../claims/form-focused-input-manipulation-illusory-for-competence.md) [-M]
+- [Dialogue journals are argued to meet many of the conditions considered necessary for second language acquisition](../claims/dialogue-journals-meet-sla-conditions.md) [+W]
+- [A 1999 conference paper argues that gains from form-focused manipulation of input in adult L2 learning change performance but not underlying linguistic competence](../claims/form-focused-input-manipulation-illusory-for-competence.md) [-M]
 - [A 1999 conference paper reports, citing White (1991) and Schwartz and Gubala-Ryzak (1992), that explicit negative evidence on English adverb placement produced only superficial change in French learners](../claims/white-adverb-placement-negative-evidence-failed.md) [-M]
 - [Children's drawings suggested they noticed the robot's embedded integration elements and shifted attention from the robot to peer communication](../claims/children-drawings-notice-integration-elements.md) [+W]
 - [Attention Shift Meaning To Form Over Cycles](../claims/attention-shift-meaning-to-form-over-cycles.md) [+M]
 - [Lynch and Maclean's carousel task showed immediate repetition benefits in pronunciation, vocabulary and grammar](../claims/carousel-task-immediate-repetition-benefits.md) [+W]
-- [Immediate task repetition benefits oral performance, including fluency, self-correction and reduced anxiety](../claims/immediate-repetition-benefits-oral-performance.md) [+W]
+- [Studies of task repetition in second-language speaking report better fluency, and repeating a task may prompt self-correction and ease anxiety](../claims/immediate-repetition-benefits-oral-performance.md) [+W]
 - [Focused audio-appended reading tasks produced significantly higher written accuracy than unfocused tasks for the rule-bound structure (passive voice) on the posttest](../claims/focused-outperformed-unfocused-rule-bound-accuracy.md) [+W] — attached 2026-11-01 from Alavinia et al. (2018), which proposed "Noticing hypothesis and implicit focus-on-form as the explanatory account for the focused-task advantage".
 - [Cross-linguistic consciousness-raising significantly improves EFL learners' recognition of adverb-position errors](../claims/cross-linguistic-cr-improves-adverb-error-recognition.md) [+W] — attached 2026-11-02 from Seyyed Yavar Hosseininik et al. (2014), which proposed "Consciousness-raising as a form-focused technique that develops explicit awareness of target-language features".
 - [The authors attribute the dictogloss advantage to depth of processing, discovery learning, pushed output, noticing, awareness raising, negotiation, and collaboration](../claims/dictogloss-advantage-processing-noticing-negotiation-account.md) [+W]
@@ -139,7 +139,7 @@ In the post-task phase the teacher directs focus to form, posing awareness quest
 
 - [Attention Shift Meaning To Form Over Cycles](../claims/attention-shift-meaning-to-form-over-cycles.md) [+M]
 - [Lynch and Maclean's carousel task showed immediate repetition benefits in pronunciation, vocabulary and grammar](../claims/carousel-task-immediate-repetition-benefits.md) [+W]
-- [Immediate task repetition benefits oral performance, including fluency, self-correction and reduced anxiety](../claims/immediate-repetition-benefits-oral-performance.md) [+W]
+- [Studies of task repetition in second-language speaking report better fluency, and repeating a task may prompt self-correction and ease anxiety](../claims/immediate-repetition-benefits-oral-performance.md) [+W]
 
 ## Related Principles
 - 

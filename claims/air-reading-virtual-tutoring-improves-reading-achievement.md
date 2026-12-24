@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2025
 sources:
   - id: neitzel-2025
-    resource: "https://education.jhu.edu/crre"
-    title: "Neitzel, A.J., & Storey, N. (2025). Air Reading: A randomized evaluation of a virtual tutoring model in Louisiana schools. Center for Research and Reform in Education, Johns Hopkins University. https://education.jhu.edu/crre"
+    resource: "https://eric.ed.gov/?id=ED679063"
+    title: "Neitzel, A.J., & Storey, N. (2025). Air Reading: A randomized evaluation of a virtual tutoring model in Louisiana schools. Center for Research and Reform in Education, Johns Hopkins University. https://eric.ed.gov/?id=ED679063"
     author: "Neitzel, A.J., & Storey, N."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Neitzel 2025
 
-Neitzel, A.J., & Storey, N. (2025). Air Reading: A randomized evaluation of a virtual tutoring model in Louisiana schools. Center for Research and Reform in Education, Johns Hopkins University. https://education.jhu.edu/crre
+Neitzel, A.J., & Storey, N. (2025). Air Reading: A randomized evaluation of a virtual tutoring model in Louisiana schools. Center for Research and Reform in Education, Johns Hopkins University. https://eric.ed.gov/?id=ED679063
 
 `q3 · i?` · `causal · r2`
 

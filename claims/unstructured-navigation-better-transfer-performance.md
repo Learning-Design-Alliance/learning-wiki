@@ -47,4 +47,4 @@ A laboratory experiment with 40 undergraduates assigned to structured or unstruc
 ## Related Claims
 - [Both structured and unstructured condition trainees improved significantly in task performance from the transfer session to the retention session one week later.](cbt-performance-improves-transfer-to-retention.md) — related
 - [Trainees in the unstructured condition who adopted a top-down navigation style viewed fewer modules than those adopting a bottom-up style.](top-down-style-fewer-modules-viewed.md) — related
-- [Structured CAI with spaced practice and spaced review produced better recall and retention than unstructured CAI](structured-cai-spacing-improves-recall-and-retention.md) — reports the opposite
+- [Undergraduates given a computer lesson with spaced practice and spaced review scored higher at once and a week later than those given the same content without them](structured-cai-spacing-improves-recall-and-retention.md) — reports the opposite

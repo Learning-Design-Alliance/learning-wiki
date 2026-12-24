@@ -17,7 +17,7 @@ sources:
 # Implementation strategies for establishing a centralized tutor training program: central coordination, stakeholder inclusion, and evaluation of attained skills
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article distills design and implementation experiences into recommendations for comparable programs. A "central coordination point has proven itself valuable for planning, realization and administration", with a half-time (50% minimum) academically qualified position recommended. Further recommendations include including all responsible people from the start in curricular development to avoid resistance, networking individual departments to use existing school resources, holding regular group meetings such as supervisions to maintain tutor commitment, and evaluating the learning process through portfolios and supervisor feedback.
@@ -43,7 +43,6 @@ The article distills design and implementation experiences into recommendations 
 - [A total of 495 tutors have been trained in the basic course in medical teaching, which is rated with a mean overall grade of 1.7 (SD 0.6)](../claims/495-tutors-basic-course-rated-1-7.md) [+W]
 - [Graduates report the training certificate and its creditability toward the Baden-Württemberg Certificate in Academic Teaching as major incentives](../claims/certificate-creditability-major-incentive.md) [+W]
 - [Program graduates perceive themselves as more competent both as teachers and as learners compared with non-participants](../claims/graduates-perceive-competence-gains-teacher-learner.md) [+W]
-- [Enrollment in the tutor training program increased steadily across cohorts, with 27 graduates completing and 56 trainees enrolled](../claims/tutor-program-enrollment-increasing-cohorts.md) [+W]
 
 ## Related Strategies
 

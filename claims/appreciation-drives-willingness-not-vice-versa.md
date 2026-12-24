@@ -46,5 +46,5 @@ The article's summary of the Experiment 2 dissociation between willingness and e
 
 ## Related Claims
 - [In Experiment 2, active engagement alone raised all three evaluations, while completing the elaboration added a benefit specifically to understanding; processing time increased monotonically across trial types](engagement-effort-dissociation-evaluations-experiment2.md) — related
-- [Feedback valence had no significant direct effect on willingness to invest effort in four experiments, but had significant indirect effects via threat (all four) and via challenge (Experiments 1 and 2) pointing in opposite directions](feedback-willingness-indirect-challenge-threat.md) — related
+- [Feedback valence had no significant effect on willingness to invest effort in four experiments, but had indirect effects pointing in opposite directions, via threat and via challenge (Experiments 1 and 2) or self-efficacy (Experiment 4)](feedback-willingness-indirect-challenge-threat.md) — related
 - [In Experiment 3, externally imposed (forced) effort enhanced semantic understanding but did not raise interest or liking, and the Sense-Like correlation disappeared in forced-effort trials](forced-effort-understanding-not-appreciation-experiment3.md) — related

@@ -46,8 +46,6 @@ Pilot study with thirty students (twenty grade 11, ten grade 12) evaluating vali
 
 
 ## Related Claims
-- [The Statistical Reasoning Assessment instrument showed acceptable internal consistency (Cronbach alpha .82) in a 30-subject pilot study](sra-instrument-cronbach-alpha-82-pilot.md) — related
-- [The level determination exam (DBS) used to check prior knowledge showed high internal consistency (0.822)](dbs-level-determination-exam-reliability.md) — related
 - [CURrENT shows adequate internal consistency (Cronbach's alpha = 0.72)](current-adequate-internal-consistency.md) — related
 - [The parabola achievement test used was a 27-item open-ended instrument with high internal consistency (Cronbach's alpha 0.942) and near-perfect inter-rater agreement](pat-27-item-reliable-achievement-test.md) — related
 - [A script concordance test developed for first-year DPT students achieves satisfactory internal consistency (Cronbach's alpha 0.74)](sct-dpt-first-year-cronbach-alpha-074.md) — related

@@ -47,5 +47,5 @@ Independent-sample t-tests compared the two intact course sections (EIG vs EICG)
 ## Related Claims
 - [Exposure to corrective feedback significantly improves EFL students' grammatical error correction ability](cf-improves-error-correction.md) — related
 - [Exposure to corrective feedback significantly improves EFL students' grammatical error detection ability](cf-improves-error-detection.md) — related
-- [Explicit correction was more effective than implicit or-choice feedback for beginner Iranian EFL learners' production of English tense markers](explicit-correction-outperforms-or-choice-tense-markers.md) — related
+- [Beginner Iranian EFL learners given explicit correction scored higher on an English tense-marker test than a class given implicit or-choice feedback](explicit-correction-outperforms-or-choice-tense-markers.md) — related
 - [Corrective feedback facilitates L2 grammatical development, with explicit feedback stronger immediately and implicit feedback better maintained over time](cf-facilitates-l2-grammar-explicit-implicit-durability.md) — related

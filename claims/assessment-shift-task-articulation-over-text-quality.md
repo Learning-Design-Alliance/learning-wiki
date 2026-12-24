@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Assessment shifts from the quality of AI-generated text to articulating tasks, justifying prompt choices, and reflexively evaluating AI behaviour
-description: Assessment shifts from the quality of AI-generated text to articulating tasks, justifying prompt choices, and reflexively evaluating AI behaviour
+title: "A proposed task-based approach to AI literacy in journalism education assesses how students articulate tasks, justify prompts and evaluate AI behaviour, not the quality of AI-generated text"
+description: "A proposed task-based approach to AI literacy in journalism education assesses how students articulate tasks, justify prompts and evaluate AI behaviour, not the quality of AI-generated text"
 id: assessment-shift-task-articulation-over-text-quality
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-22
 sources:
   - id: laurence-dierickx-2026
     resource: "https://doi.org/10.1007/s42438-026-00690-0"
@@ -21,11 +20,11 @@ sources:
     rigour: 1
 ---
 
-# Assessment shifts from the quality of AI-generated text to articulating tasks, justifying prompt choices, and reflexively evaluating AI behaviour
+# A proposed task-based approach to AI literacy in journalism education assesses how students articulate tasks, justify prompts and evaluate AI behaviour, not the quality of AI-generated text
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The proposed pedagogy evaluates students on how they define tasks, justify prompts, and critically evaluate AI behaviour rather than on the quality of AI-generated text. [→ Laurence Dierickx 2026](#laurence-dierickx-2026)
@@ -46,6 +45,6 @@ Authors' design recommendation in the classroom-practice section, where students
 
 
 ## Related Claims
-- [Progressive scaffold fading moved teachers from guided participation toward independent justification, generalization, and task design](ai-scaffold-fading-independent-justification.md) — related
+- [Teachers described AI-guided modules that gave explicit guidance early and later asked them to justify and generalize without hints as like a coach fading away](ai-scaffold-fading-independent-justification.md) — related
 - [Teachers report ChatGPT-generated math questions misalign with grade level and topic, are unreliable or unanswerable, and cost time](chatgpt-brainstorming-concerns-misalignment-reliability.md) — related
 - [Judgement is theorized as the evaluative locus of educational integrity within GenAI-augmented authorship](judgement-locus-of-educational-integrity.md) — a broader claim this one bears on

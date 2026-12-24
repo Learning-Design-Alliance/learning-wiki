@@ -17,7 +17,7 @@ sources:
 # Offer multiple simulation sickness mitigation options in VR learning scenarios and default to the regular field of view
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (8 for) · 9 studies (5 causal, 4 design), `q2`–`q3` · 0 of 9 report an effect size · 7 claims rest on one study
+> **Evidence** · 8 claims (8 for) · 9 studies (5 causal, 4 design), `q1`–`q3` · 0 of 9 report an effect size · 7 claims rest on one study
 
 ## Description
 The study employed three mitigation techniques to minimize simulation sickness: the regular Unity field of view, an increasing reticle of glowing rings that appears with faster user rotation to keep focus on the center of view, and peripheral-view tunneling (VR Tunnelling Pro) that fades the periphery during intense motion. Participants were assigned a mitigation type at the start of the session. The authors report the regular field of view indicated fewer simulation sickness symptoms than the two new techniques, though the techniques were not significantly different from each other.
@@ -43,7 +43,7 @@ The study employed three mitigation techniques to minimize simulation sickness: 
 - [Simulator sickness was low (median SSQ 1.9) with no serious adverse events](../claims/ncpr-vr-low-simulator-sickness.md) [+W]
 - [VR sickness was minimal and unchanged by training (pretest and posttest means both 0.44)](../claims/vr-sickness-minimal-unchanged.md) [+W]
 - [Most participants prefer the physical simulator over VR, and post-exposure simulator sickness moves from minimal to significant symptoms in VR, driven mainly by three participants](../claims/pfs-preference-simulator-sickness-vr.md) [+W]
-- [Reported barriers to the VR session include headset ergonomics and occasional motion sickness](../claims/vr-barriers-headset-ergonomics-motion-sickness.md) [+W]
+- [Medical students who answered a survey after a VR anatomy session named headset ergonomics and occasional motion sickness as drawbacks](../claims/vr-barriers-headset-ergonomics-motion-sickness.md) [+W]
 - [Mild, transient cybersickness occurs in a minority of novices using 3D VR video acclimatisation](../claims/3d-vr-mild-transient-cybersickness.md) [+W]
 - [Motion sickness after the iVR experience was negligible for most participants, but a minority felt significant discomfort](../claims/ivr-motion-sickness-negligible-minority-discomfort.md) [+W]
 

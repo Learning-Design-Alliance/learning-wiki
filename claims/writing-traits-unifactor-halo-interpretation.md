@@ -85,5 +85,5 @@ Problems in the article itself, found on checking this page against it: The text
 
 ## Related Claims
 - [Total-score reliability and rater consistency were higher than trait-score values, favoring the compensatory strategy over conjunctive trait decisions](compensatory-total-score-reliability-advantage.md) — related
-- [High within-station correlations (r = 0.70–0.86) among the four MPI Likert ratings at all four stations support the presence of halo error](mpi-within-station-correlations-halo-error.md) — related
+- [High within-station correlations (r = 0.70–0.86) among the four MPI Likert ratings at all four stations are consistent with halo error](mpi-within-station-correlations-halo-error.md) — related
 - [Rank-based metrics can be misleading for analytic assessment: systems prompted for holistic scoring achieve strong, sometimes stronger, correlations with analytic scores than when prompted for those aspects](rank-based-metrics-misleading-analytic-assessment.md) — related

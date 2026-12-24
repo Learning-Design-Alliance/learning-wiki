@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Diagnosing the learner before teaching prevents instruction that misses the learner's actual need"
-description: "Diagnosing the learner before teaching prevents instruction that misses the learner's actual need"
+title: "Clinical teachers are advised to diagnose the learner's need before teaching, so that instruction does not miss it"
+description: "Clinical teachers are advised to diagnose the learner's need before teaching, so that instruction does not miss it"
 id: diagnose-learner-before-teaching-rationale
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Diagnosing the learner before teaching prevents instruction that misses the learner's actual need
+# Clinical teachers are advised to diagnose the learner's need before teaching, so that instruction does not miss it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Teaching must be targeted to a diagnosed learner need; giving information to a learner who lacks skills rather than knowledge is ineffective. [→ Glick SB 2010](#glick-sb-2010)
+`q1 i?` The authors argue that teaching should be targeted to a diagnosed learner need, because giving information to a learner who lacks skills rather than knowledge will be ineffective. [→ Glick SB 2010](#glick-sb-2010)
 
 ## Evidence
 

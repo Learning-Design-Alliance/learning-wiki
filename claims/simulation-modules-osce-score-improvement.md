@@ -45,7 +45,7 @@ Descriptive institutional analysis of Fujian Medical University records (2020–
 
 
 ## Related Claims
-- [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — a broader claim this one bears on
+- [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](simulation-higher-osce-scores-zhang.md) — a broader claim this one bears on
 - [VR-trained students outperformed control students in all three assessed competency modules in both assessment modes](vr-cataract-three-module-subscore-advantage.md) — a broader claim this one bears on
 - [CLT-aligned e-learning modules improved cognitive load profiles and OSCE performance in simulation-based medical training (review-attributed to Gutierrez et al., 2023)](clt-aligned-e-learning-modules-improve-osce-performance.md) — related
 - [AI-powered simulated patient practice with automated rubric-based feedback: medical students' headache history-taking OSCE scores rose from pre-test to post-test in a single-group pre-post study](aisp-cortex-improves-headache-osce-scores.md) — related

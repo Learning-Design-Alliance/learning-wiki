@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The correlation between number of questions answered and attainment shift was only very slight (r = 0.13; r = 0.10), so the relationship was not clearly linear
-description: The correlation between number of questions answered and attainment shift was only very slight (r = 0.13; r = 0.10), so the relationship was not clearly linear
+title: "In a voluntary mobile mathematics service, the number of questions answered was only very slightly correlated with Grade 10 attainment (r = 0.13) and with the shift in attainment from Grade 9 (r = 0.10)"
+description: "In a voluntary mobile mathematics service, the number of questions answered was only very slightly correlated with Grade 10 attainment (r = 0.13) and with the shift in attainment from Grade 9 (r = 0.10)"
 id: weak-correlation-questions-attainment-shift
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The correlation between number of questions answered and attainment shift was only very slight (r = 0.13; r = 0.10), so the relationship was not clearly linear
+# In a voluntary mobile mathematics service, the number of questions answered was only very slightly correlated with Grade 10 attainment (r = 0.13) and with the shift in attainment from Grade 9 (r = 0.10)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i1` small

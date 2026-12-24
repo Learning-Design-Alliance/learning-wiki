@@ -42,7 +42,7 @@ The intervention used a written guide refined by experts that "specified the cor
 
 - [Residents perceived preceptorship positively, reporting more structured learning and gains in knowledge, skills, and motivation](../claims/preceptorship-positive-resident-perceptions-structured-learning.md) [+W]
 - [Structured preceptorship improved SCT clinical reasoning scores in only one of 14 pediatric topics (hematology & oncology)](../claims/preceptorship-sct-hematology-oncology-only-topic-improved.md) [-W]
-- [Preceptorship implementation was suboptimal: most sessions were short and fewer than two meetings per week](../claims/preceptorship-suboptimal-implementation-short-infrequent-sessions.md) [~W]
+- [In a preceptorship trial, most residents met their preceptor less than the planned twice a week, and over a third reported sessions shorter than 30 minutes](../claims/preceptorship-suboptimal-implementation-short-infrequent-sessions.md) [~W]
 
 ## Related Strategies
 

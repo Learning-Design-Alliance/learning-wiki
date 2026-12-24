@@ -45,10 +45,10 @@ Historical controlled trial with 68 undergraduate clinical students (PBL-online 
 
 
 ## Related Claims
-- [During the cardiac surgery internship, PBL-plus-Tencent-Conference teaching produced higher participation, teacher-student interaction and acceptance/understanding scores than traditional teaching, with no difference in concentration](pbl-online-during-internship-engagement.md) — related
+- [During a cardiac surgery internship, a class taught with PBL plus Tencent Conference rated its participation, teacher-student interaction and understanding higher than a class taught traditionally, with no difference in concentration](pbl-online-during-internship-engagement.md) — related
 - [Students in the PBL-online group had significantly higher grade point averages in their internship semester than the traditional group, but the two groups were not equivalent at baseline](pbl-online-group-gpa-difference.md) — related
 - [Before the cardiac surgery internship, the PBL-online and traditional groups showed no significant differences in self-learning ability scale scores](pbl-online-no-pre-internship-difference.md) — related
 - [The two teaching modes showed no significant difference in shaping physicians' sense of professionalism after the cardiac surgery internship](pbl-online-no-professionalism-difference.md) — related
-- [PBL-plus-Tencent-Conference teaching produced higher post-internship mastery of cardiac surgical history taking and ancillary tests than traditional teaching, with no differences on overall satisfaction items](pbl-online-post-internship-skills.md) — related
+- [After a cardiac surgery internship, a class taught with PBL plus Tencent Conference rated its mastery of history taking and ancillary tests higher than a class taught traditionally, with no difference on overall satisfaction or the other mastery items](pbl-online-post-internship-skills.md) — related
 - [Online PBL students reported a stronger sense of class learning than traditional online students](online-pbl-learning-subscale-higher.md) — related
 - [One virtual simulation session is not associated with a difference in total self-reported metacognition, although one subscale, cognitive self-consciousness, is higher](single-virtual-simulation-no-difference-total-metacognition.md) — related

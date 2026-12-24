@@ -17,7 +17,7 @@ sources:
 # Nested inquiries: students pursue their own investigations intertwined with partnering scientists' projects in school-based citizen science
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Nested inquiries are cases where educators and scientists strike a balance between students' own questions and those of partnering professional scientists, offering a solution to the tension among the multiple goals of CCS in schools. The commentary states these cases "offer evidence of students' learning and deep engagement with scientific practices, the nature of science and uncertainty, and using their science for decision-making and action." It extends earlier work on youth working with nested data situated in larger datasets, projects, and communities.
@@ -40,7 +40,7 @@ Nested inquiries are cases where educators and scientists strike a balance betwe
 - identity and agency development
 
 ### Claims
-- [Open Science Platform Students Gain Design Ethics Struggle Peer Review](../claims/open-science-platform-students-gain-design-ethics-struggle-peer-review.md) [+M]
+- [Open Science Platform Students Gain Design Ethics Struggle Peer Review](../claims/open-science-platform-students-gain-design-ethics-struggle-peer-review.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

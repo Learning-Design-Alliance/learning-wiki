@@ -47,4 +47,4 @@ Paired-samples t test within the control group, which followed the regular EFL c
 ## Related Claims
 - [Experimental-group learners became significantly more willing to communicate after receiving communication strategy training](experimental-group-wtc-gain.md) — related
 - [Teaching communication strategies raises EFL learners’ classroom Willingness to Communicate more than regular instruction, with a large between-group difference (eta squared = .10)](cs-training-raises-wtc-posttest.md) — related
-- [Participation in interpersonal audio discussions produced no statistically significant changes in overall willingness to communicate, though most students reported unchanged or increased WTC](audio-discussions-no-significant-wtc-change.md) — related
+- [Introductory French students' overall willingness to communicate did not change significantly over three interpersonal audio discussions, and most reported it unchanged or increased](audio-discussions-no-significant-wtc-change.md) — related

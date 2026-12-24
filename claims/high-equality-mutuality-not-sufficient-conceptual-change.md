@@ -52,6 +52,6 @@ Case-study analysis of the Sam/Mick and Nigel/Stan dyads, whose conversational i
 - [Alternative conceptions in force and motion were very difficult to change: of 14 students, 6 showed substantial conceptual change, 1 some change, and 7 no change](force-motion-conceptions-difficult-to-change.md) — related
 - [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related
 - [Peer conflicts did not always produce conceptual change; they appeared to work only for students prepared to reflect on and reconstruct their conceptions](peer-conflicts-conditional-on-reflection.md) — related
-- [VR participants lacked mutual engagement in collaborative role-playing during the teaching simulation](vr-participants-lacked-mutual-engagement-role-playing.md) — related
+- [In a multiuser VR teaching simulation, about 55% of trainees mostly watched or read rather than acting out teaching roles with their peers](vr-participants-lacked-mutual-engagement-role-playing.md) — related
 - [Awareness prompts stimulated discourse about more concepts but did not improve shared drawing quality in elementary dyads](awareness-prompts-discourse-not-drawing-quality.md) — related
 - [Dyad composition shifts toward both-correct after peer instruction, including among initially both-incorrect dyads](dyad-composition-shifts-toward-correct.md) — related

@@ -13,7 +13,7 @@ generated:
 # Proximity
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 12 claims (8 for, 4 mixed) · 17 studies (6 causal, 4 review, 3 quant-synthesis, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 5 of 17 report an effect size · 10 claims rest on one study
+> **Evidence** · 12 claims (8 for, 4 mixed) · 21 studies (8 causal, 5 review, 4 quant-synthesis, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 7 of 21 report an effect size · 9 claims rest on one study
 
 ## Description
 Proximity (spatial contiguity) is the design principle that related pieces of information — a label and the object it names, an explanation and the graphic it describes, feedback and the work it addresses — should be placed near one another rather than separated. When corresponding words and images are integrated, learners do not have to visually search for connections or hold one representation in working memory while locating the other.
@@ -55,7 +55,7 @@ Integrating text with corresponding graphics reduces extraneous cognitive load i
 - [The authors of one robot-projection study interpret co-located AI guidance as most useful when instructions and task share a spatial frame, as in drawing](../claims/spatial-colocation-benefit-task-dependent.md) [~W]
 - [College students who study integrated annotated illustrations alongside science text generate approximately 50% more creative solutions on transfer problems than students who view the same illustrations separately after reading](../claims/integrated-illustrations-increase-creative-transfer-solutions.md) [+W] — attached 2026-10-15 from Mayer et al. (1995), which proposed "Annotated lightning-formation illustrations integrated with explanatory text"; tests this page's relationship.
 - [Fewer than half of textbook images requiring comparison have an optimal spatial layout (direct placement) for structural alignment](../claims/fewer-than-half-images-direct-placement.md) [+W]
-- [Anatomy images were more likely than evolution images to have direct placement only](../claims/anatomy-more-direct-placement-than-evolution.md) [~W]
+- [In middle school science textbooks, comparison images in anatomy chapters were more likely than those in evolution chapters to place matched parts directly for comparison](../claims/anatomy-more-direct-placement-than-evolution.md) [~W]
 - [Prior experiments report direct placement makes comparison consistently more accurate than impeded placement (d = .49 for shape triplets)](../claims/direct-placement-improves-comparison-accuracy.md) [+W]
 - [With logical structure held constant, proximity improves accuracy of low-achieving participants by 28%](../claims/proximity-low-aat-lab-logical-structure-constant.md) [+W]
 - [DHH students suggest applying spatial contiguity between interpreter and visuals to reduce split attention](../claims/dhh-spatial-contiguity-interpreter-visuals.md) [+W]

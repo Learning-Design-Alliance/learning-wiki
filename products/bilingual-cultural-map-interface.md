@@ -13,7 +13,7 @@ generated:
 # Bilingual Cultural Map Interface
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 An open-source AI-assisted bilingual geospatial visualization prototype created by the DiscoverKunshan project for mapping culinary and cultural heritage sites through categorized markers, filters, and bilingual information panels.
@@ -24,7 +24,7 @@ An open-source AI-assisted bilingual geospatial visualization prototype created 
 
 ### Claims
 - [Co-design dialogue with museum educators revealed an unmet need for digital infrastructure, which students addressed with a bilingual cultural map extending the museum's spatial storytelling](../claims/museum-codesign-revealed-digital-infrastructure-need.md) [+M]
-- [The bilingual cultural map functioned as a boundary object supporting divergent interpretations across students, museum educators, and end-users without requiring semantic consensus](../claims/cultural-map-boundary-object-distributed-cognition.md) [+M]
+- [The authors of a two-student case study interpret their bilingual cultural map as a boundary object that students, museum educators and end-users can each read differently without needing to agree on its meaning](../claims/cultural-map-boundary-object-distributed-cognition.md) [+W]
 
 ## Related Products and Programmes
 -

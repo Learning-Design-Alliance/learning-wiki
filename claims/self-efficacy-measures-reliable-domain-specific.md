@@ -68,13 +68,12 @@ Validity discussion of construct validity: self-efficacy for long division corre
 - [Cross-cultural measurement problems may bias psychosocial instruments translated across cultures](cross-cultural-measurement-bias-in-translated-psychosocial-instruments.md) — related
 - [Self-efficacy judgments correspond less well to behavior in learning settings than in performance settings](self-efficacy-accuracy-lower-in-learning-settings.md) — related
 - [Mathematics teachers differ from other teachers in data use, attitudes, and self-efficacy for DBDM](math-teachers-data-use-attitudes-self-efficacy.md) — related
-- [The full survey's test-retest reliability coefficient is 0.79, considered acceptable bordering on good](test-retest-reliability-079-full-survey.md) — a narrower finding that bears on this claim
+- [A survey of students' computing career intentions has acceptable test-retest reliability, 0.79 for the full version and 0.75 for the 12-item version](test-retest-reliability-079-full-survey.md) — a narrower finding that bears on this claim
 - [The full 32-item computing career intentions survey shows very good internal consistency (alpha = 0.94) in a large-scale field test](full-survey-internal-consistency-alpha-094.md) — a narrower finding that bears on this claim
 - [CMS shows acceptable test-retest reliability and internal consistency](cms-reliability-icc-alpha.md) — a narrower finding that bears on this claim
 - [A 12-item short form of the survey retains acceptable-to-good reliability (alpha = 0.85; test-retest = 0.75)](short-form-survey-acceptable-reliability.md) — related
 - [The tendency to follow advice shows good test-retest reliability across two sessions (~0.73), behaving as a stable trait-like bias](advice-following-test-retest-reliability.md) — related
-- [Reliability of identified procedural skills assessment tools is limited, with κ ranging from 0.65 to 0.93 and much missing entirely](limited-reliability-procedural-tools-kappa-range.md) — related
-- [The oral prosody test showed high test-retest reliability, with a correlation coefficient of 94% between assessment occasions](prosody-test-retest-reliability-94.md) — related
+- [Few procedural skills assessment tools for medical students report reliability figures, and those reported range from 0.65 to 0.93](limited-reliability-procedural-tools-kappa-range.md) — related
 - [The professional identity and self-efficacy scales showed good to excellent internal consistency (α = .844–.964)](osce-study-scales-internal-consistency.md) — a narrower finding that bears on this claim
 - [The simulator's composite score shows good test–retest reliability (ICC = 0.82) and stable performance across two sessions](ivr-fluoroscopy-test-retest-reliability-icc-082.md) — related
 - [A 50-knowledge-point Mokken scale extracted from a difficulty-rating questionnaire shows high internal consistency for measuring student self-efficacy for learning](mokken-scale-50-kp-sel-high-reliability.md) — a narrower finding that bears on this claim

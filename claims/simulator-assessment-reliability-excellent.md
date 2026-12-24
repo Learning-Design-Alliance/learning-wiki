@@ -50,7 +50,6 @@ Reliability analysis in the 19-participant feasibility study, with two blinded n
 - [Two independent observers showed excellent interrater agreement when assessing nursing students' VAP prevention skill performance in simulation](excellent-interrater-agreement-vap-checklist.md) — related
 - [Inter-assessor agreement on OSCE scores is substantial, with a pooled intraclass correlation coefficient of 0.77](pt-osce-icc-assessors-substantial.md) — related
 - [Rater reliability was good for the adapted checklist, and objective and subjective scores correlated strongly](adapted-checklist-irr-and-score-coherence.md) — related
-- [Inter-rater reliability of the drawing assessments was high, with an average-measures ICC of 0.988 for the total score](high-inter-rater-reliability-drawing-assessments.md) — related
 - [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](expert-triad-high-inter-rater-reliability-bash-grading.md) — related
 - [The 17-item pharmacopuncture OSCE checklist shows excellent inter-rater reliability within each rater pair (ICC = 0.972 and 0.986)](pharmacopuncture-osce-checklist-excellent-icc.md) — related
 - [Pooled mean student APS development was 1.965 analytical code units under integrated instruction versus 1.059 under separate-subject instruction, a difference of +0.905](integrated-curriculum-greater-aps-development-pooled.md) — related

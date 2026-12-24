@@ -47,6 +47,6 @@ Question 2 of the exploratory questionnaire asked students to relate translation
 ## Related Claims
 - [Widespread misconceptions persist among Belgian respondents about seasons, lunar phases, the Moon's light and the Moon's rotation](astronomy-misconceptions-seasons-moon-phases.md) — related
 - [Many preservice teachers explain the seasons with the proximity theory](proximity-theory-seasons-preservice-teachers.md) — related
-- [A non-negligible share of the general public holds misconceptions about the seasons, the poles, and the Sun's zenith position](general-public-astronomy-misconceptions-kahoot-2020.md) — related
+- [Among about 40 viewers who joined a live astronomy quiz, 23% thought summer comes from the Sun being closer and 25% put the polar day and night down to Earth's rotation](general-public-astronomy-misconceptions-kahoot-2020.md) — related
 - [Argentine primary and secondary minimum-content curricula include the astronomy topics most associated with alternative conceptions](argentine-curricula-include-conflictive-astronomy-topics.md) — related
 - [Only 41% of Boyacá secondary students correctly identify the layers of the Sun](boyaca-students-solar-layers-41-percent-correct.md) — related

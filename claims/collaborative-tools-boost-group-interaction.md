@@ -52,4 +52,4 @@ In the PLS-SEM analysis, the path from online collaborative tools to student int
 - [Teacher-student interaction has a positive and significant influence on student interaction in work groups during online collaborative learning.](teacher-student-interaction-boosts-group-interaction.md) — related
 - [Student interaction in work groups has a positive and significant influence on intra-group emotional support.](student-interaction-builds-emotional-support.md) — related
 - [Neither a group awareness tool alone nor combined with adaptive prompts significantly changed the equality of participation in university online collaboration](gat-prompt-no-significant-equal-participation-effect.md) — related
-- [Social presence influences how social interaction unfolds in online group learning, which in turn affects learning outcomes](social-presence-shapes-online-group-interaction-and-outcomes.md) — related
+- [Social presence is held to shape how social interaction unfolds in online group learning, and through it learning outcomes](social-presence-shapes-online-group-interaction-and-outcomes.md) — related

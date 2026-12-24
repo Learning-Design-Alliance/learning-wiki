@@ -47,6 +47,6 @@ Authors' discussion (§5.2) of the study's delivery format: Fellows taught data-
 
 ## Related Claims
 - [The four Power4Kids interventions delivered about 100 hours of pull-out instruction in small groups of three students over one school year](power4kids-100-hours-small-group-pullout-instruction.md) — related
-- [The process evaluation suggested both interventions may be best delivered in groups of similar rather than mixed ability](abra-similar-ability-grouping-suggestion.md) — related
+- [Teaching assistants delivering a small-group reading programme felt that groups of similar ability worked better than mixed-ability groups](abra-similar-ability-grouping-suggestion.md) — related
 - [Failure Free Reading, the only word-level-plus-comprehension program, showed impacts for third graders but no impacts for fifth graders](failure-free-reading-impacts-third-grade-only.md) — related
 - [A yearlong, high-dose (five days per week, 45-minute sessions, September-to-April) intervention may have been optimal for fostering meaningful reading growth in struggling third graders](high-dose-yearlong-dosage-reading-growth.md) — related

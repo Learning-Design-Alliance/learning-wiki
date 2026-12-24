@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Musical culture shapes whether an educational sonification feels relatable and understandable to its audience
-description: Musical culture shapes whether an educational sonification feels relatable and understandable to its audience
+title: "An educational sonification that works for Western audiences may not feel relatable or understandable to audiences from other musical cultures, the authors of a design case study argue"
+description: "An educational sonification that works for Western audiences may not feel relatable or understandable to audiences from other musical cultures, the authors of a design case study argue"
 id: musical-culture-shapes-sonification-relatability
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: chris-m-harrison-2025
     resource: "https://doi.org/10.1145/3771594.3771634"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Musical culture shapes whether an educational sonification feels relatable and understandable to its audience
+# An educational sonification that works for Western audiences may not feel relatable or understandable to audiences from other musical cultures, the authors of a design case study argue
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` A sonification effective for Western audiences may not feel relatable, relevant, or understandable to audiences with different cultural musical experiences, because musical perception is deeply influenced by cultural context. [→ Chris M. Harrison 2025](#chris-m-harrison-2025)

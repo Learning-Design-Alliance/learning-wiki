@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Game implementations were mostly single-institution and single-setting, limiting evidence quality and diffusion
-description: Game implementations were mostly single-institution and single-setting, limiting evidence quality and diffusion
+title: "Most serious-game projects in medical education were implemented at only one institution, which lowered the rated quality of their evidence"
+description: "Most serious-game projects in medical education were implemented at only one institution, which lowered the rated quality of their evidence"
 id: single-institution-single-setting-implementations
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Game implementations were mostly single-institution and single-setting, limiting evidence quality and diffusion
+# Most serious-game projects in medical education were implemented at only one institution, which lowered the rated quality of their evidence
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q3`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i?` 90.4% of reviewed game projects were implemented at only one institution, and games were typically implemented, tested, and reported only once in one setting, which the authors link to weak diffusion mechanisms and reduced MERSQI quality. [→ Gorbanev Iouri 2018](#gorbanev-iouri-2018)
-`q3 i?` The weakness of diffusion mechanisms explains the lack of repeated implementations across settings. [→ Gorbanev Iouri 2018 (2)](#gorbanev-iouri-2018-2)
+`q3 i?` The authors suggest that weak diffusion mechanisms explain the lack of repeated implementations across settings. [→ Gorbanev Iouri 2018 (2)](#gorbanev-iouri-2018-2)
 
 ## Evidence
 

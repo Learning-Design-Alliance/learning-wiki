@@ -46,7 +46,7 @@ Quasi-experimental 2x2 factorial study of 120 students randomized within four se
 
 
 ## Related Claims
-- [Conflict resolution, peace education and peer mediation programs have a large overall positive effect on students' conflict resolution skills (Hedge's g = 1.256)](cre-pe-pm-large-overall-effect-conflict-resolution-skills.md) — a broader claim this one bears on
+- [Across 23 Turkish studies with control groups, students given conflict resolution, peace education or peer mediation programs scored much higher on conflict resolution scales (Hedges' g = 1.256)](cre-pe-pm-large-overall-effect-conflict-resolution-skills.md) — a broader claim this one bears on
 - [An open classroom climate has a positive impact on adolescents' civic knowledge and appreciation of political conflict, controlling for individual, classroom, school, and district characteristics](open-classroom-climate-boosts-civic-knowledge-conflict-appreciation.md) — related
 - [Learning model and assessment type interacted significantly on civic education learning outcomes](model-assessment-interaction-civic-outcomes.md) — related
 - [No significant difference in civic education learning outcomes between portfolio-assessed and objective-assessed students](portfolio-vs-objective-assessment-no-difference-civic.md) — related

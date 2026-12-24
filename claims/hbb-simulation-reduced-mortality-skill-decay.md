@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skills decayed within 4–6 months without maintenance
-description: Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skills decayed within 4–6 months without maintenance
+title: "Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skill decay was found 4–6 months after training"
+description: "Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skill decay was found 4–6 months after training"
 id: hbb-simulation-reduced-mortality-skill-decay
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-04
 sources:
   - id: robinson-sja-2024
     resource: "https://doi.org/10.9745/GHSP-D-24-00187"
@@ -29,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skills decayed within 4–6 months without maintenance
+# Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skill decay was found 4–6 months after training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` HBB training in 8 Tanzanian facilities was followed by a 42% reduction in neonatal mortality. [→ Robinson SJA 2024](#robinson-sja-2024)

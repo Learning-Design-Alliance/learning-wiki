@@ -54,5 +54,5 @@ Control group of 20 students at GJSS Makera received normal reading comprehensio
 - [The control group instructed through the traditional method showed no statistically significant improvement in writing from pre-test to post-test](traditional-method-no-significant-writing-gain.md) — related
 - [Traditional reading instruction without attention to learning styles yields non-significant gains in reading comprehension and self-efficacy](traditional-efl-instruction-non-significant-gains.md) — possibly the same claim (merge candidate)
 - [The control group taught by the traditional method showed no significant pre-test to post-test improvement](traditional-group-no-vocabulary-gain.md) — related
-- [Collaborative joint reading through a teacher's blog produces significantly larger reading comprehension gains than individual reading of the same stories on paper](blog-joint-reading-improves-reading-comprehension-gains.md) — related
+- [EFL students who discussed stories with peers on a teacher's blog had larger reading comprehension gains than students who read the same stories alone on paper](blog-joint-reading-improves-reading-comprehension-gains.md) — related
 - [The combined (traditional plus active learning) teaching method significantly improved pre-to-post knowledge scores](combined-method-significant-pre-post-gain.md) — related

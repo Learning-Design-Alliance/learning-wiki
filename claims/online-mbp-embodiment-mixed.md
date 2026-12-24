@@ -46,7 +46,7 @@ Content analysis of the highest-response survey question on embodying mindfulnes
 
 ## Related Claims
 - [Lack of instructor embodiment in tutorials may limit effectiveness for DHH students](dhh-embodiment-limits-effectiveness.md) — related
-- [Post-interviews with props and embodiment revealed understanding of macro–micro particle changes that the multiple-choice post-test did not capture.](step-interview-surfaces-micro-micro-understanding.md) — related
+- [First- and second-graders showed understanding of particle behavior in interviews with props and gestures that the two hardest multiple-choice items did not capture](step-interview-surfaces-micro-micro-understanding.md) — related
 - [Text-based conversational interfaces were preferred over speech or embodied formats in healthcare AI trust studies, attributed to perceptions of reliability](text-based-interfaces-preferred-for-trust.md) — related
 - [A minority of teachers found group process, connection, and conveying themes more difficult online than in-person](online-mbp-group-process-challenges.md) — related
 - [Most online MBP teachers found online teaching as satisfactory as, or better than, in-person teaching](online-mbp-teaching-satisfaction-comparable.md) — related

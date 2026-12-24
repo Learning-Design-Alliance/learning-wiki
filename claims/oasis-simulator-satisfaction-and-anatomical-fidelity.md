@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "All participants reported satisfaction and perceived gains in knowledge and skills, and 78% judged the simulator effective at replicating anatomical structures"
-description: "All participants reported satisfaction and perceived gains in knowledge and skills, and 78% judged the simulator effective at replicating anatomical structures"
+title: "After practising on a low-cost sphincter-repair simulator, 65% of participants said they felt ready to do the repair, compared with 17% before, and 78% judged the model effective at replicating the anatomy"
+description: "After practising on a low-cost sphincter-repair simulator, 65% of participants said they felt ready to do the repair, compared with 17% before, and 78% judged the model effective at replicating the anatomy"
 id: oasis-simulator-satisfaction-and-anatomical-fidelity
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1055/s-0038-1668527"
     title: "Knobel Roxana, Volpato Lia Karina, Gervasi Liliam Cristini, Viergutz Raquel de Almeida, Trapani Alberto Júnior. (2018). A Simple, Reproducible and Low-cost Simulator for Teaching Surgical Techniques to Repair Obstetric Anal Sphincter Injuries. RBGO Gynecology & Obstetrics. https://doi.org/10.1055/s-0038-1668527"
     author: Knobel Roxana, Volpato Lia Karina, Gervasi Liliam Cristini, Viergutz Raquel de Almeida, Trapani Alberto Júnior
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -23,21 +23,21 @@ sources:
     resource: "https://doi.org/10.1055/s-0038-1668527"
     title: "Knobel Roxana, Volpato Lia Karina, Gervasi Liliam Cristini, Viergutz Raquel de Almeida, Trapani Alberto Júnior. (2018). A Simple, Reproducible and Low-cost Simulator for Teaching Surgical Techniques to Repair Obstetric Anal Sphincter Injuries. RBGO Gynecology & Obstetrics. https://doi.org/10.1055/s-0038-1668527"
     author: Knobel Roxana, Volpato Lia Karina, Gervasi Liliam Cristini, Viergutz Raquel de Almeida, Trapani Alberto Júnior
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# All participants reported satisfaction and perceived gains in knowledge and skills, and 78% judged the simulator effective at replicating anatomical structures
+# After practising on a low-cost sphincter-repair simulator, 65% of participants said they felt ready to do the repair, compared with 17% before, and 78% judged the model effective at replicating the anatomy
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` All participants were satisfied and considered the simulation improved their knowledge and skills for correcting severe perineal lacerations. [→ Knobel Roxana 2018](#knobel-roxana-2018)
-`q2 i?` The majority (78%) considered the simulator effective in replicating the anatomical structures, with inherent limitations to the model. [→ Knobel Roxana 2018 (2)](#knobel-roxana-2018-2)
+`q1 i?` Participants who said they felt ready to repair a severe laceration rose from 4 of 23 before the simulation to 15 of 23 after it, and all considered that it improved their knowledge and skills; these are self-ratings from one group. [→ Knobel Roxana 2018](#knobel-roxana-2018)
+`q1 i?` The majority (78%) considered the simulator effective in replicating the anatomical structures, with inherent limitations to the model. [→ Knobel Roxana 2018 (2)](#knobel-roxana-2018-2)
 
 ## Evidence
 
@@ -45,9 +45,9 @@ sources:
 
 Knobel Roxana, Volpato Lia Karina, Gervasi Liliam Cristini, Viergutz Raquel de Almeida, Trapani Alberto Júnior. (2018). A Simple, Reproducible and Low-cost Simulator for Teaching Surgical Techniques to Repair Obstetric Anal Sphincter Injuries. RBGO Gynecology & Obstetrics. https://doi.org/10.1055/s-0038-1668527
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Questionnaire responses from 20 residents and 4 expert obstetricians (one resident did not respond) in classroom simulations at two public hospitals in southern Brazil. Open-question content analysis found "greater security and confidence" most cited. No effect size printed.
+Questionnaire responses from 20 residents and 4 expert obstetricians (one resident did not respond) in classroom simulations at two public hospitals in southern Brazil. The questionnaire was answered three to six months after the training. Those who felt ready to do the repair rose from 17.39% to 65.22% (p < 0.05), and those who did not fell from 60.87% to 4.35%. Open-question content analysis found "greater security and confidence" most cited. There was no comparison group and no test of skill. No effect size printed.
 
 > "All the participants were satisfied with the training and considered that the simulation improved their knowledge and skills for correction of severe perineal lacerations. In the open questions, greater security and confidence in the case of necessity to perform the suture were the most cited categories."
 
@@ -55,7 +55,7 @@ Questionnaire responses from 20 residents and 4 expert obstetricians (one reside
 
 Knobel Roxana, Volpato Lia Karina, Gervasi Liliam Cristini, Viergutz Raquel de Almeida, Trapani Alberto Júnior. (2018). A Simple, Reproducible and Low-cost Simulator for Teaching Surgical Techniques to Repair Obstetric Anal Sphincter Injuries. RBGO Gynecology & Obstetrics. https://doi.org/10.1055/s-0038-1668527
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Descriptive questionnaire result on perceived anatomical fidelity of the low-cost model; participants noted the "thickness of the layers" was reliable but the model was "very simplified". No effect size printed.
 
@@ -67,7 +67,6 @@ Descriptive questionnaire result on perceived anatomical fidelity of the low-cos
 ## Related Claims
 - [At least seven participants later attended severe lacerations in practice and reported the simulation improved their confidence and surgical performance](oasis-simulator-transfer-to-clinical-cases.md) — related
 - [Simulation is limited in replicating crisis adaptation, anatomical variability, and the psychological pressures of real patient care](simulation-limits-crisis-stress-risk-replication.md) — related
-- [Participants rated RCDP training positively: 95.7% responded, 97% agreed the theme was important for daily practice, and 78% judged repetition more effective than traditional simulation](positive-learner-reaction-to-rcdp-pediatric-cpr-training.md) — related
 - [Students reported high educational satisfaction and motivation after the workshop, with 78.6% reporting increased interest in nephrology](high-satisfaction-and-nephrology-interest-after-workshop.md) — related
 - [All learner groups rate simulator-based training highly for improving practical skills and transferring theory into practice, with practical-year students rating practical-skill gains highest](sbt-rated-improving-practical-skills.md) — related
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — related

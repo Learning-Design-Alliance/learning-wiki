@@ -42,7 +42,7 @@ Based on its finding that the inquiry-based integrated thematic group outperform
 
 ## Claims
 
-- [Inquiry-based integrated thematic instruction produces significantly higher character education scores than thematic instruction in primary school students](../claims/inquiry-integrated-thematic-beats-thematic-character-education.md) [+M]
+- [Primary students taught with inquiry-based integrated thematic instruction scored higher on a character-values questionnaire than students taught with thematic instruction](../claims/inquiry-integrated-thematic-beats-thematic-character-education.md) [+M]
 - [The inquiry-based integrated thematic model was implemented at a very good level (mean RPP implementation score 92) versus good (83) for thematic instruction](../claims/implementation-fidelity-inquiry-thematic-model.md) [+M]
 - [Teachers face substantial obstacles implementing thematic and character education curricula, with many reporting unreadiness](../claims/teacher-obstacles-thematic-character-implementation.md) [~M]
 

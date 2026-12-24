@@ -50,7 +50,7 @@ The review reports a prospective cross-skill comparison of 60 participants (20 n
 - [For lower-stakes basic skills, AR shows noninferiority rather than superiority over traditional instruction](ar-noninferiority-basic-skills.md) — related
 - [Proficient learners complete the CT task faster and with fewer clicks than Novice and Developing learners](proficient-learners-task-efficiency-behaviour.md) — related
 - [Proficient learners report lower perceived task difficulty than Novice learners on the CT task](proficient-lower-perceived-difficulty.md) — related
-- [Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom](distance-simulation-superior-outcomes-three-studies.md) — related
+- [Distance simulation matched on-site training in 29 of 32 studies of technical skills, and three studies using augmented reality telementoring, remote robotic teaching, or a virtual classroom reported superior outcomes](distance-simulation-superior-outcomes-three-studies.md) — related
 - [Computer vision and machine learning enable objective, automated surgical skill assessment](computer-vision-objective-skill-assessment.md) — related
 - [Excessive tissue handling forces can cause severe complications, with reported safety thresholds between 1.3 and 11.4 Newton depending on tissue type and task](force-thresholds-tissue-damage-1-3-to-11-4-newton.md) — related
 - [Haptic simulator trials more frequently show superior accuracy outcomes when force-feedback and structured guidance are included](haptic-simulator-force-feedback-accuracy-gains.md) — related
@@ -58,7 +58,7 @@ The review reports a prospective cross-skill comparison of 60 participants (20 n
 - [Microanastomosis training models discriminated competence levels: untrained groups scored significantly lower than trained groups on the NOMAT tool](nomat-untrained-significantly-lower-than-trained.md) — related
 - [Time pressure increases errors in health-professional performance, with mastery only partially compensating](time-pressure-increases-clinical-errors.md) — related
 - [Better mean performance in the Basic module is associated with shorter suturing time and a higher final Suture Score](basic-module-score-predicts-suturing-proficiency.md) — related
-- [Higher-performing suturing groups differ mainly in suturing time, accurate needle passages, and unnecessary piercing points, not other components](suture-components-group-discrimination.md) — related
+- [Robotic surgery trainees with higher simulator suturing scores were faster and more accurate with the needle, but did not differ significantly on the score's other components](suture-components-group-discrimination.md) — related
 - [Novices take significantly longer to complete simulated WFWB procedures than intermediate and expert providers](novices-longer-completion-times-wfwb-simulation.md) — related
 - [Glove-derived force features could not distinguish clinicians by seniority but showed modest ability to classify perceived task difficulty](glove-features-seniority-null-difficulty-classification.md) — reports the opposite
 - [Expert surgeons outperformed novices on all four quantitative measures of the resection task: smaller margin errors, lower carbonization, faster resection, fewer grasps](experts-outperform-novices-four-measures.md) — related
@@ -70,7 +70,7 @@ The review reports a prospective cross-skill comparison of 60 participants (20 n
 - [Subjective gentleness ratings correlate negatively with objectively measured force on tissue during robotic suturing](gentleness-negatively-correlated-with-force.md) — related
 - [Recent microsurgical suture volume and prior robotic exposure shaped the learning curve: more microscope sutures predicted faster mean time, more loupe sutures predicted larger improvement, and prior robotic experience predicted a less steep improvement](suture-volume-and-robotic-exposure-shape-learning-curve.md) — related
 - [Force parameters decrease over trials for novices and experts but not intermediates](force-decrease-learning-curve-novices-experts-only.md) — related
-- [Force-based parameters distinguish novices, intermediates and experts on a robotic suturing task, establishing construct validity](force-parameters-distinguish-robotic-surgery-experience-groups.md) — a narrower finding that bears on this claim
+- [On a robotic suturing task, completion time, mean force, maximum impulse and force volume differed between novices, intermediates and experts, supporting their use in assessing tissue handling](force-parameters-distinguish-robotic-surgery-experience-groups.md) — a narrower finding that bears on this claim
 - [Simulator-based assessment instruments distinguish beginners from experts but not intermediate-level trainees](bstat-bset-assessment-distinguish-levels.md) — related
 - [Machine learning applied to virtual reality simulation data can automatically differentiate surgical expertise and provide feedback on operative performance](ml-differentiates-surgical-expertise-vr.md) — related
 - [The eoSim differentiates expertise groups on the intracorporeal suturing task in time and distance, demonstrating construct validity for those parameters](eosim-task1-construct-validity-time-distance.md) — related

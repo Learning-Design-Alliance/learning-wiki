@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Grid Model-based science curriculum raises 4th graders' internal goal orientation post-test scores relative to the general curriculum"
-description: "Grid Model-based science curriculum raises 4th graders' internal goal orientation post-test scores relative to the general curriculum"
+title: "Fourth graders in two classes taught a Grid Model science curriculum reported higher internal goal orientation afterwards than comparison classes taught the general curriculum"
+description: "Fourth graders in two classes taught a Grid Model science curriculum reported higher internal goal orientation afterwards than comparison classes taught the general curriculum"
 id: grid-model-raises-internal-goal-orientation
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Grid Model-based science curriculum raises 4th graders' internal goal orientation post-test scores relative to the general curriculum
+# Fourth graders in two classes taught a Grid Model science curriculum reported higher internal goal orientation afterwards than comparison classes taught the general curriculum
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Post-test internal goal orientation scores differed significantly between experimental and control groups, favoring both experimental groups over their matched controls. [→ Neşe Kutlu Abu 2018](#nese-kutlu-abu-2018)
+`q2 i?` Self-reported internal goal orientation after teaching differed significantly between groups, and the authors report both Grid Model classes ahead of their comparison classes; only the public-school Grid Model class rose significantly from its own pre-test. [→ Neşe Kutlu Abu 2018](#nese-kutlu-abu-2018)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Neşe Kutlu Abu, Murat Gökdere. (2018). The Effect of Differentiated Science Cu
 
 `q2 · i?` · `causal · r2`
 
-ANOVA on post-test MSLQ scores of 74 4th graders in two experimental and two control groups (Table 6: F = 7,485, p = ,000). The posthoc test showed "a significant difference between experimental group I and control group I, and between experimental group II and control group II".
+ANOVA on post-test scores from a self-report motivation questionnaire (MSLQ) for 74 4th graders in four intact classes, each in a different school, two experimental and two control (Table 6: F = 7,485, p = ,000). Groups did not differ significantly on this scale before teaching. The public-school experimental class rose from 5.29 to 6.32 (p = .008); the private-school one rose from 5.66 to 6.16, which was not significant (p = .098). The posthoc test showed "a significant difference between experimental group I and control group I, and between experimental group II and control group II", although Table 6 lists the second contrast as experimental II against control I.
 
 > "there is a significant difference between experimental group I and control group I, and between experimental group II and control group II in terms of internal goal orientation post test scores."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 6 (post-test) prints the same external goal orientation row as Table 5 (pre-test), and its post hoc column contradicts the text on the second internal goal orientation contrast (Control I versus Control II).
 
 ## Learner Variables
 - [Achievement Goal Orientation](../learner-variables/achievement-goal-orientation.md) — outcome: instruction changes it

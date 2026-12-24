@@ -52,4 +52,4 @@ Descriptive comparison of post-test IPPI competency levels between the control (
 - [Students learning venipuncture with a segmented-interactive video scored significantly higher on the technical component than students using a continuous video](segmented-interactive-video-technical-component-significant.md) — related
 - [Questions interpolated between video lecture segments improve subsequent test performance and reduce mind wandering](interpolated-questions-improve-video-learning.md) — a broader claim this one bears on
 - [Immediately after zone 1 training, competence did not differ significantly between groups despite 100% vs 84% competence](zone0-iv-cpr-competence-immediate-nonsignificant.md) — related
-- [Simulation-based teaching reduces the time required to complete venipuncture and arterial blood gas sampling compared with traditional teaching](simulation-reduces-procedure-completion-time.md) — related
+- [First-semester medical students taught with simulation completed venipuncture and arterial blood gas sampling faster at post-test than students taught with traditional practicals](simulation-reduces-procedure-completion-time.md) — related

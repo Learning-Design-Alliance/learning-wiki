@@ -39,7 +39,7 @@ The article recommends examining "a tiered approach to SEL by exploring the diff
 
 ## Claims
 
-- [Students with disabilities in SS-SSTP schools report greater willingness to intervene in bullying situations than control students after 2 years](../claims/sel-ssstp-willingness-intervene-disabilities.md) [+W]
+- [Students with disabilities in SS-SSTP schools reported greater willingness to intervene in bullying than control students after 2 years, but not significantly so after 3](../claims/sel-ssstp-willingness-intervene-disabilities.md) [+W]
 - [Willingness-to-intervene effect at Wave 2 was not statistically significant despite a medium effect size](../claims/wave2-willingness-intervene-nonsignificant.md) [~W]
 
 ## Related Strategies

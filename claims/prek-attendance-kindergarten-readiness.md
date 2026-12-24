@@ -49,7 +49,7 @@ The summary reports, citing the Phillips et al. (2017) consensus statement on pr
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | High-Quality Early Child Education is Associated With 2023 | q2 · review · r? | i? | this claim |
-| Wechsler 2016 | q2 · qualitative · r2 | i? | [A year of West Virginia Pre-K produced substantial gains in print awareness at kindergarte](wv-prek-print-awareness-gains.md) (supports) |
+| Wechsler 2016 | q2 · qualitative · r2 | i? | [A 2016 report on state preschool systems cites earlier research finding substantial print-awareness gains after a year of West Virginia Pre-K, a program that meets all 10 NIEER quality standards](wv-prek-print-awareness-gains.md) (supports) |
 | Ehrlich 2014 | q3 · associational · r2 | i? | [Four-year-olds who miss more preschool score lower on kindergarten readiness measures of m](preschool-absence-lower-kindergarten-readiness-scores.md) (supports); [Good attendance is more strongly related to academic gains for students who enter preschoo](attendance-benefits-strongest-low-incoming-skills.md) (supports) |
 | [Erik Ruzek 2020](https://doi.org/10.1037/dev0001115) | q3 · associational · r? | i? | [Pre-K benefits at the start of kindergarten diminish by a little more than half during the](pre-k-benefits-diminish-by-half-during-kindergarten.md) (qualifies) |
 <!-- synthesis:end -->
@@ -64,7 +64,7 @@ The summary reports, citing the Phillips et al. (2017) consensus statement on pr
 - [At the end of first grade, children whose kindergarten entry was delayed were behind their classmates who began kindergarten on time in math](delayed-entrants-behind-in-math-first-grade.md) — related
 - [At the end of first grade, children who repeated kindergarten had lower reading and math knowledge and skills than children who started on time](repeaters-lower-reading-math-end-first-grade.md) — related
 - [Full-day pre-k attendance is associated with stronger pre-k attendance and kindergarten readiness in English language development and early literacy for ELs](full-day-prek-associated-el-kindergarten-readiness.md) — a narrower finding that bears on this claim
-- [A year of West Virginia Pre-K produced substantial gains in print awareness at kindergarten entry, and the program meets all 10 NIEER quality standards](wv-prek-print-awareness-gains.md) — a narrower finding that bears on this claim
+- [A 2016 report on state preschool systems cites earlier research finding substantial print-awareness gains after a year of West Virginia Pre-K, a program that meets all 10 NIEER quality standards](wv-prek-print-awareness-gains.md) — a narrower finding that bears on this claim
 - [Enrolling in CPS pre-k before age four is associated with stronger kindergarten readiness in English language development and early reading for ELs](earlier-prek-enrollment-el-kindergarten-readiness.md) — a narrower finding that bears on this claim
 - [Pre-K benefits at the start of kindergarten diminish by a little more than half during the kindergarten year](pre-k-benefits-diminish-by-half-during-kindergarten.md) — related
 - [Preschool attendees outperform informal-care peers on academic achievement from kindergarten through early adolescence](preschool-academic-benefits-persist-through-adolescence.md) — related

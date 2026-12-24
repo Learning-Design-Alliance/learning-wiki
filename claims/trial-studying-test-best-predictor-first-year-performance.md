@@ -47,6 +47,6 @@ Observational analysis of 851 applicants to a Dutch undergraduate psychology pro
 
 ## Related Claims
 - [Predictive validity of the trial-studying test does not differ significantly from that of high school mean grades for first-year performance measures](trial-studying-predictive-validity-equals-high-school-grades.md) — related
-- [A literature-based curriculum-sampling admission test shows high, cohort-consistent operational predictive validity for first-year GPA (rc = .56) in undergraduate psychology applicants](curriculum-sampling-test-high-predictive-validity-fygpa.md) — related
+- [A literature-based curriculum-sampling admission test shows high, cohort-consistent operational predictive validity for first-year GPA (rc = .56) in an undergraduate psychology program](curriculum-sampling-test-high-predictive-validity-fygpa.md) — related
 - [Curriculum-sampling test scores show substantial incremental validity over high school GPA, with the combination explaining 37% of first-year and 49% of third-year GPA variance](curriculum-sampling-incremental-validity-over-hsgpa.md) — related
 - [Admission test scores (TMS and HAM-Nat) predict preclinical academic performance in German medical students, with correlations between 0.23 and 0.48 after range-restriction correction](tms-hamnat-predict-preclinical-performance.md) — related

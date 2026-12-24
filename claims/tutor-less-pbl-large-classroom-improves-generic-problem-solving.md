@@ -65,7 +65,7 @@ Blinded marking of the three control courses' tests by a single independent mark
 
 ## Related Claims
 - [The two PISA-based generic problem-solving tests were of equal difficulty, as beginning-of-term scores on test 1 versus test 2 did not differ significantly](parallel-pisa-problem-solving-tests-equal-difficulty.md) — related
-- [Problem-based learning shows null or negative effects on basic knowledge acquisition but positive effects on conceptual understanding and transfer relative to direct instruction](pbl-null-basic-knowledge-positive-transfer.md) — a broader claim this one bears on
+- [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](pbl-null-basic-knowledge-positive-transfer.md) — a broader claim this one bears on
 - [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — a broader claim this one bears on
 - [PBL teaching improves problem-solving, independent learning, teamwork, communication and clinical reasoning abilities more than traditional teaching in orthopaedics education](pbl-improves-process-abilities-orthopaedics.md) — related
-- [Cartoon-supported problem-based learning improves fourth-grade students' achievement on two Science, Technology and Society outcomes in Social Studies](cartoon-pbl-improves-social-studies-achievement.md) — related
+- [A fourth-grade class taught with cartoon-supported problem-based learning scored higher than a comparison class on a test of two Science, Technology and Society outcomes in Social Studies](cartoon-pbl-improves-social-studies-achievement.md) — related

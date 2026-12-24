@@ -38,7 +38,7 @@ In the studied course, the instructor used AI to generate homework assignments i
 
 ## Claims
 
-- [AI-generated homework hints were positively associated with exam performance only when exam questions closely matched the homework content](../claims/ai-hints-aligned-exam-performance-only.md) [+M]
+- [Use of AI-generated homework hints was positively associated with scores on the one exam of three that shared questions with the homework, and not on the other two](../claims/ai-hints-aligned-exam-performance-only.md) [+M]
 
 ## Related Strategies
 

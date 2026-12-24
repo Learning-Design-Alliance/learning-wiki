@@ -17,7 +17,7 @@ sources:
 # Use generative AI explanations as a supplementary source of novel insights for medical learners, especially when they answer incorrectly
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (2 for, 1 mixed, 2 against) · 4 studies (2 design, 1 causal, 1 review), `q2` · 0 of 4 report an effect size · 3 claims rest on one study
+> **Evidence** · 5 claims (2 for, 1 mixed, 2 against) · 4 studies (2 design, 1 causal, 1 review), `q1`–`q2` · 0 of 4 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends exploring ChatGPT-style explanation outputs as a learning aid for medical students, because the model surfaces novel and nonobvious concepts and preserves the directionality of relationships in its explanations. The authors state that "it may be possible for a target learner (e.g., such as a second-year medical student preparing for Step 1) to gain new or remedial knowledge from the ChatGPT AI output, particularly if answering incorrectly", and call for future quasi-controlled studies of AI-assisted versus unassisted learners.

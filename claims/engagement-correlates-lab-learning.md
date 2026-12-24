@@ -64,5 +64,5 @@ Same analysis: pre-test performance by itself was "not signiﬁcantly correlated
 
 
 ## Related Claims
-- [In-class chat engagement significantly predicts higher test scores in MAIC courses](chat-engagement-predicts-test-scores.md) — related
+- [Students who sent more and longer in-class chat messages scored higher on module tests in a MAIC course](chat-engagement-predicts-test-scores.md) — related
 - [Training activity scores in cognitive, metacognitive, and behavioral/environmental regulation each significantly related to subsequent exam performance after controlling for prior knowledge](training-scores-partial-correlations-exams.md) — related

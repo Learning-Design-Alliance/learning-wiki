@@ -51,7 +51,7 @@ The double-dose strategy created homogeneous algebra classes for organizational 
 - [Chicago's double-dose algebra policy raised algebra test scores for both low-skill and high-skill students](../claims/double-dose-algebra-raised-test-scores-both-skill-groups.md) [+W]
 - [Algebra failure rates rose post-policy for above-norm students (~3 percentage points) but fell for below-norm students (~4 points); classroom environment and peer ability explained most of the above-norm rise but not the below-norm fall](../claims/double-dose-failure-rates-divergent.md) [~W]
 - [Double-dose algebra policy increased academic demand for both high- and low-skill students, with below-norm students' gains not attributable to peer ability changes](../claims/double-dose-algebra-increased-academic-demand-both-groups.md) [+W]
-- [Tracking intensified concentration of behavioral and absentee problems in double-dose algebra classes, explained by declines in peer ability](../claims/double-dose-concentrated-behavioral-problems.md) [-W]
+- [After Chicago's double-dose algebra policy, low-skill students had classmates with more absences and discipline problems, explained by lower peer ability](../claims/double-dose-concentrated-behavioral-problems.md) [-W]
 
 ## Related Theories
 

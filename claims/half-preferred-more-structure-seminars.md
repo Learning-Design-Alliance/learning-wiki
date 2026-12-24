@@ -45,5 +45,5 @@ Survey item on preferred flexibility of in-class activities among 46 respondents
 
 
 ## Related Claims
-- [About two thirds of surveyed students preferred the flipped classroom approach over conventional teaching](flipped-classroom-two-thirds-preference-physiotherapy.md) — related
+- [About two thirds of surveyed physiotherapy students preferred a flipped classroom course over conventional teaching](flipped-classroom-two-thirds-preference-physiotherapy.md) — related
 - [Male and female faculty differ in preferred teaching styles: males allow more autonomy while females negotiate more over content and process](gender-differences-teaching-style-preferences.md) — related

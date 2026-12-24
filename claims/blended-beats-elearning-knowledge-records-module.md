@@ -66,7 +66,7 @@ Effect sizes printed for the same multilevel-model knowledge comparison; the art
 ## Related Claims
 - [Blended learning yields higher postcourse knowledge than pure e-learning for the hypertension-management module among rural Chinese primary health care workers](blended-beats-elearning-knowledge-hypertension-module.md) — related
 - [Blended learning yields higher postcourse knowledge than pure e-learning for the vaccination module](blended-beats-elearning-knowledge-vaccination-module.md) — related
-- [Blended teaching produces higher academic achievement than traditional teaching in a psychological diseases course](blended-teaching-higher-academic-achievement-medical-students.md) — related
+- [Students in a blended course built on critical-thinking activities scored higher on the final mark in a psychological diseases course than students taught traditionally](blended-teaching-higher-academic-achievement-medical-students.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
 - [Blended-learning trainees report higher interest, interaction, satisfaction, and goal achievement than pure e-learning trainees](blended-higher-satisfaction-interest-interaction.md) — related
 - [Blended and pure e-learning groups do not differ on perceived knowledge improvement, confidence, relevance, or willingness to repeat the training](no-group-differences-other-satisfaction-items.md) — related

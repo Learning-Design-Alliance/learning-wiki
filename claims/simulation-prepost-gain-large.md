@@ -42,7 +42,7 @@ Post hoc Methods × Stage comparisons (Table 3) print the S-Pre vs S-Post contra
 > "S Pre S Post -1.9869 0.140 380 -14.143 <.001 -2.0002"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANOVA treats five criterion scores per student as independent (df = 380 for 40 students), so its p values are too small. The article does not say on which equipment each group's post-test was done. Table 3 prints a negative d for the C-Post against S-Pre contrast where the difference is positive.
 
 ## Related Claims
 - [Digital feedback improves accuracy across multiple tooth preparation dimensions, particularly taper angle and finish line standardization](digital-feedback-multi-dimension-accuracy-taper-finish-line.md) — a broader claim this one bears on

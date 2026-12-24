@@ -38,7 +38,7 @@ grain_size: course, unit
 # Cognitive Apprenticeship
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 34 claims (16 for, 15 mixed, 3 against) · 33 studies (13 causal, 5 quant-synthesis, 4 review, 4 qualitative, 3 associational, 3 theoretical, 1 design), `q1`–`q4` · 4 of 33 report an effect size · 29 claims rest on one study
+> **Evidence** · 34 claims (16 for, 15 mixed, 3 against) · 37 studies (17 causal, 5 quant-synthesis, 4 review, 4 qualitative, 3 associational, 3 theoretical, 1 design), `q1`–`q4` · 6 of 37 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -125,7 +125,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Worked examples reduce unnecessary search for novices.](../claims/worked-examples-reduce-novice-search.md) [+M] — not settled: the text available could not confirm the entries (abstract)
 - [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [+S] — not settled: the text available could not confirm the entries (abstract)
 - [Mentored inquiry with staged mechanistic sensemaking supports the transition from intuitive to formal equation reasoning](../claims/mentored-inquiry-supports-transition-from-intuitive-to-formal-equation-reasoning.md) [+W]
-- [A network of three mutually overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) stabilizes students' initial thinking](../claims/network-of-intuitive-ideas-stabilizes-thinking.md) [~W]
+- [In one group of four physics students, three overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) helped sustain a mistaken first interpretation of motion](../claims/network-of-intuitive-ideas-stabilizes-thinking.md) [~W]
 - [Experts' intuitive steps in derivations are cultural norms learned as one becomes a physicist](../claims/intuitive-recognitions-are-cultural-norms.md) [+W] — attached 2026-11-16 from Edward F. Redish (2010), which proposed "Teach the hidden curriculum explicitly by attending to students' intuition and its cognitive and socio-cultural development".
 
 ## Illustrative design instance and observation record
@@ -148,7 +148,7 @@ This pattern is general across domains; a clinical round, a writing workshop or 
 - [No effect of fading on productive learning events including self-explanations was found in Experiment 2's think-aloud analysis](../claims/fading-no-effect-productive-learning-events.md) [-W]
 - [Teacher and researcher coaches both used a cognitive apprenticeship approach but differed in scaffolding style](../claims/bioworld-coaching-styles-cognitive-apprenticeship.md) [~W]
 - [Expert scaffolding is associated with ILS adoption, but the fading stage shows a comparatively low rate (8.27%) and was a non-significant predictor](../claims/expert-scaffolding-associated-with-adoption-except-fading.md) [~W]
-- [Model-observer gender combination affects mental effort invested during example study: male students invest less effort with a male model, female students more effort with a male model](../claims/gender-interaction-mental-effort-example-study.md) [~W]
+- [Male students reported less mental effort studying a video example with a male model than with a female model, and less than female students reported with the male model](../claims/gender-interaction-mental-effort-example-study.md) [~W]
 - [No significant differences in learning measures across teacher-coached, researcher-coached, and BioWorld-alone conditions](../claims/bioworld-coaching-condition-null-manova.md) [-W]
 - [Students start with video modeling examples but shift toward worked examples and practice problems as the learning phase progresses](../claims/video-examples-first-shift-to-worked-examples.md) [~W]
 - [Effects of SRL scaffolds did not differ significantly by treatment duration, though 2–4 week studies had the largest mean effect](../claims/treatment-duration-moderates-scaffold-effects.md) [~W]
@@ -159,7 +159,7 @@ This pattern is general across domains; a clinical round, a writing workshop or 
 - [Expert modeling, feedback, hints, and multiple strategies improve cognitive outcomes, but question prompts show no evident difference from control](../claims/scaffolding-strategy-moderator-question-prompts-null.md) [+W]
 - [Instructor motion is positively associated with BtBC only during scaffolding, not explanation](../claims/instructor-motion-btbc-scaffolding-only.md) [~W]
 - [Engagement was reported more during the unscaffolded fadeout phase, while curiosity and neutral were reported more during the scaffolded learning phase](../claims/affect-differences-scaffolded-fadeout-phases.md) [~W]
-- [A simulated learning companion using menu-based dialogue in an ITS encourages student reflection and articulation, enhancing learning](../claims/menu-based-learning-companion-encourages-reflection-articulation.md) [+W]
+- [The developers of a simulated learning companion with menu-based dialogue argue that it encourages students to reflect on and articulate what they are learning](../claims/menu-based-learning-companion-encourages-reflection-articulation.md) [+W]
 - [Desktop VR with scaffolded interaction and reflective self-explanation increases self-efficacy compared to traditional instruction](../claims/desktop-vr-scaffolded-self-explanation-self-efficacy.md) [+W]
 - [CA students in all four learning styles had significantly higher self-rated self-directed learning ability at post-test than at pre-test in one uncontrolled pre-post study](../claims/ca-all-learning-styles-improved-sdl-ability.md) [+W]
 
@@ -405,7 +405,7 @@ Unit (the source study analyzed an equation-focused sequence unfolding across mu
 #### Contradicting
 
 - (none yet linked)
-- [A network of three mutually overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) stabilizes students' initial thinking](../claims/network-of-intuitive-ideas-stabilizes-thinking.md) [~W]
+- [In one group of four physics students, three overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) helped sustain a mistaken first interpretation of motion](../claims/network-of-intuitive-ideas-stabilizes-thinking.md) [~W]
 
 ## Design
 

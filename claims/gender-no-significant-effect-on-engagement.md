@@ -46,7 +46,7 @@ Within the 8-week true experimental study of 151 students, the article reports t
 
 ## Related Claims
 - [No significant difference in students' cognitive engagement between the OQFC and CFC models](oqfc-cognitive-engagement-no-difference.md) — related
-- [The flipped classroom significantly reduced, but did not eliminate, the gender gap in introductory physics performance](flipped-classroom-reduced-gender-gap.md) — related
+- [The gender gap in introductory physics scores was generally smaller in flipped than in traditional classes by the same instructors, except in mechanics, and it remained in every flipped course](flipped-classroom-reduced-gender-gap.md) — related
 - [Before the 16-week intervention, the experimental and control classes were statistically equivalent on basketball skill level, study engagement, cooperation ability, and self-regulated learning ability.](mooc-flipped-basketball-pretest-equivalence.md) — related
 - [Baseline characteristics of the integrated PBL + LBC and LBC groups did not differ significantly in gender, nationality, or age](baseline-equivalence-integrated-pbl-groups.md) — related
 - [An online quiz-based flipped classroom model increased students' behavioural, agentic, and emotional engagement compared with a conventional flipped classroom over an 8-week ICT class experiment](oqfc-increased-behavioural-agentic-emotional-engagement.md) — related

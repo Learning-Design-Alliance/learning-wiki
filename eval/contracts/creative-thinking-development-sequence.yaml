@@ -226,7 +226,7 @@ actions:
         small group.
     evidence:
     - claim: brainstorming-improves-fluency-flexibility-originality
-      marker: +M
+      marker: +W
       anchor: Choosing configurations from evidence
       contrast: causal
       scope:

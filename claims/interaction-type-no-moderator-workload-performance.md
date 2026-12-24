@@ -47,5 +47,5 @@ Stepwise multiple regression in the randomized trial (n = 66) with performance a
 ## Related Claims
 - [Interaction type significantly moderated the perception-of-learning–performance relationship: positive in the learner–content group, absent in the learner–learner group](interaction-type-moderates-perception-learning-performance.md) — related
 - [Learner–learner interaction was perceived as significantly more work than learner–content interaction in an online asynchronous undergraduate course](learner-learner-interaction-perceived-more-work-than-learner-content.md) — related
-- [Learner–content interaction was perceived as significantly more helpful for learning than learner–learner interaction despite equivalent measured performance](learner-content-interaction-perceived-more-helpful-for-learning.md) — related
+- [Learner–content interaction was perceived as significantly more helpful for learning than learner–learner interaction, although measured performance did not differ significantly](learner-content-interaction-perceived-more-helpful-for-learning.md) — related
 - [Substituting learner–content interaction for learner–learner interaction produced no significant difference in measured performance](substituting-learner-content-for-learner-learner-no-performance-difference.md) — related

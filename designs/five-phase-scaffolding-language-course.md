@@ -17,7 +17,7 @@ sources:
 # Five-phase scaffolding instructional design for language courses
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article applies He's (1997) five-component scaffolding model to an emergency language course: building the scaffold (pre-testing to determine learning situation), entering the context (using movies or pictures to create emergency situations), independent exploration (teacher guidance gradually decreasing as student ability increases), collaborative learning (group work and discussion), and evaluation (student presentations with timely teacher feedback). This sequence structures an 8-week course across four emergency-event teaching units. The article describes it as a design in which "the teacher's guidance gradually decreases as the students' problem-solving ability increases until the students are able to complete the tasks independently."

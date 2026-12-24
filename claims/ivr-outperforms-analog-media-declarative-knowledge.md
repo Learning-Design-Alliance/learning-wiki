@@ -46,7 +46,7 @@ Systematic review synthesis of media-comparison studies (Table 4). The review re
 
 ## Related Claims
 - [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — possibly the same claim (merge candidate)
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
 - [HMDs increase motivation and enjoyment but do not improve anatomy knowledge test performance versus textbooks](hmd-anatomy-motivation-no-knowledge-gain.md) — reports the opposite
 - [Students who experienced the virtual field trip via a 3D HMD scored higher on a delayed posttest roughly three weeks later than 2D-video students](hmd-virtual-field-trip-better-delayed-retention.md) — related
 - [After a delayed post-test, IVR experience of a complex building yields significantly higher spatial recall of correctly placed features than real-world field trip or video walkthrough experience](ivr-outperforms-real-world-video-spatial-recall.md) — related

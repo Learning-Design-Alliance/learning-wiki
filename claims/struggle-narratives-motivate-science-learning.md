@@ -45,4 +45,4 @@ The report describes Xiaodong Lin-Siegler's conference presentation of prior res
 
 
 ## Related Claims
-- [Students who learn about scientists who got wrong answers come to see scientific answers as elusive rather than found in the back of a book](wrong-answer-scientists-teach-answers-are-elusive.md) — related
+- [A physics teacher argues that teaching about scientists who got wrong answers can show students that scientific answers are elusive rather than found in the back of a book](wrong-answer-scientists-teach-answers-are-elusive.md) — related

@@ -41,7 +41,7 @@ Based on grader feedback, the article recommends the AI "should first identify t
 
 - [Targeted dialogue with a fallible AI Peer raised post-test FCI scores by 10.5 percentage points and normalized gain by over 20 points versus a control group](../claims/ai-peer-dialogue-improves-fci-gains.md) [+M]
 - [Expert annotation found nearly 20% of AI interactions contained a definitively incorrect statement, yet 86% of students accepted the AI explanation](../claims/ai-peer-interaction-quality-annotations.md) [~M]
-- [Post-test performance was approximately equal regardless of AI explanation quality, suggesting the dialogue process rather than explanation correctness drives the gain](../claims/post-test-performance-independent-of-ai-explanation-quality.md) [+M]
+- [Students discussing their errors with an AI peer answered about 68-71% of matched post-test questions correctly whether the AI had explained the key concept clearly or inaccurately](../claims/post-test-performance-independent-of-ai-explanation-quality.md) [+M]
 
 ## Related Patterns
 - [Socratic Tutoring Dialogue](../patterns/socratic-tutoring-dialogue.md): carries out Probe errors

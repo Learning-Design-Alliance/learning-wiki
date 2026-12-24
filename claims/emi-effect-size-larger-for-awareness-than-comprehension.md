@@ -15,7 +15,7 @@ sources:
     title: "Mohamed Farrag Ahmed Badawi. (2019). The Effect of Explicit English Morphology Instruction on EFL Secondary School Students’ Morphological Awareness and Reading Comprehension. English Language Teaching, 12(4). https://doi.org/10.5539/elt.v12n4p166"
     author: Mohamed Farrag Ahmed Badawi
     q: 2
-    i: 1
+    i: "?"
     kind: causal
     rigour: 1
   - id: mohamed-farrag-ahmed-badawi-2019-2
@@ -23,7 +23,7 @@ sources:
     title: "Mohamed Farrag Ahmed Badawi. (2019). The Effect of Explicit English Morphology Instruction on EFL Secondary School Students’ Morphological Awareness and Reading Comprehension. English Language Teaching, 12(4). https://doi.org/10.5539/elt.v12n4p166"
     author: Mohamed Farrag Ahmed Badawi
     q: 2
-    i: 1
+    i: "?"
     kind: causal
     rigour: 2
 ---
@@ -31,14 +31,14 @@ sources:
 # Within the explicit morphology instruction group, the pre-to-post gain ratio was above Blake's 1.2 minimum for morphological awareness (1.28) and below it for reading comprehension (1.06)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i1` small
-> **Currency** · newest study 2019 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Mohamed Farrag Ahmed Badawi 2019: groups were assigned but students were analysed as independent · Mohamed Farrag Ahmed Badawi 2019 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 <!-- title before 2026-10-15: Effect of explicit morphology instruction is larger on morphological awareness (MGR 1.28) than on reading comprehension (MGR 1.06, below the accepted 1.2 minimum) -->
 
 ## Subclaims
-`q2 i1` Blake's modified gain ratio for morphological awareness was 1.28, above the minimum accepted value of 1.2; for reading comprehension it was 1.06, slightly below 1.2. [→ Mohamed Farrag Ahmed Badawi 2019](#mohamed-farrag-ahmed-badawi-2019)
-`q2 i1` Blake's modified gain ratio for morphological awareness was 1.28, above the minimum accepted value of 1.2. [→ Mohamed Farrag Ahmed Badawi 2019 (2)](#mohamed-farrag-ahmed-badawi-2019-2)
+`q2 i?` Blake's modified gain ratio for morphological awareness was 1.28, above the minimum accepted value of 1.2; for reading comprehension it was 1.06, slightly below 1.2. [→ Mohamed Farrag Ahmed Badawi 2019](#mohamed-farrag-ahmed-badawi-2019)
+`q2 i?` Blake's modified gain ratio for morphological awareness was 1.28, above the minimum accepted value of 1.2. [→ Mohamed Farrag Ahmed Badawi 2019 (2)](#mohamed-farrag-ahmed-badawi-2019-2)
 
 ## Evidence
 
@@ -46,9 +46,9 @@ sources:
 
 Mohamed Farrag Ahmed Badawi. (2019). The Effect of Explicit English Morphology Instruction on EFL Secondary School Students’ Morphological Awareness and Reading Comprehension. English Language Teaching, 12(4). https://doi.org/10.5539/elt.v12n4p166
 
-`q2 · i1` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Blake's modified gain ratio computed from the experimental group's pre/post RCT means (7.63 to 15.73, test score 20): the printed effect size is "(1.06) which is slightly below Blake’s minimum accepted value is (1.2)"; the article concludes EMI has little effect size on reading comprehension. Participants were 98 first-year secondary school students in two intact groups of 49; the article's own text calls them "EFL English majors".
+Blake's modified gain ratio computed from the experimental group's pre- and post-test reading comprehension means (7.63 to 15.73, test score 20): the printed effect size is "(1.06) which is slightly below Blake’s minimum accepted value is (1.2)"; the article concludes EMI has little effect size on reading comprehension. Participants were 98 first-year secondary school students in two intact groups of 49; the article's own text calls them "EFL English majors".
 
 > "Table 3 shows that the effect size of explicit morphology instruction on developing EFL English majors’ reading comprehension is (1.06) which is slightly below Blake’s minimum accepted value is (1.2)"
 
@@ -56,7 +56,7 @@ Blake's modified gain ratio computed from the experimental group's pre/post RCT 
 
 Mohamed Farrag Ahmed Badawi. (2019). The Effect of Explicit English Morphology Instruction on EFL Secondary School Students’ Morphological Awareness and Reading Comprehension. English Language Teaching, 12(4). https://doi.org/10.5539/elt.v12n4p166
 
-`q2 · i1` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
 Blake's modified gain ratio computed from the experimental group's pre/post MAT means (14.55 to 67.2, test score 90): the printed effect size is "(1.28) which is above Black’s minimum accepted value (min.=1.2 and max.=2)". Participants were 98 first-year secondary school students in two intact groups of 49; the article's own text calls them "EFL English majors".
 
@@ -71,5 +71,5 @@ Blake's modified gain ratio computed from the experimental group's pre/post MAT 
 ## Related Claims
 - [Morphological Instruction Improves Vocabulary](morphological-instruction-improves-vocabulary.md) — related
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — related
-- [Explicit morphology instruction raises EFL secondary students' morphological awareness more than regular EFL instruction alone](emi-raises-efl-morphological-awareness.md) — related
-- [Explicit morphology instruction raises EFL secondary students' reading comprehension more than regular EFL instruction alone](emi-raises-efl-reading-comprehension.md) — related
+- [A class of EFL secondary students given explicit morphology instruction outscored a class given regular EFL instruction alone on a morphological awareness post-test](emi-raises-efl-morphological-awareness.md) — related
+- [A class of EFL secondary students given explicit morphology instruction outscored a class given regular EFL instruction alone on a reading comprehension post-test](emi-raises-efl-reading-comprehension.md) — related

@@ -45,7 +45,7 @@ Results-section comparison of postoperative complications between the before-tra
 
 
 ## Related Claims
-- [The improvement after wet-laboratory training is largest among second-year residents, who show significantly lower complications and better PCIOL placement](wet-lab-benefit-largest-second-year-residents.md) — a narrower finding that bears on this claim
+- [The difference between resident cataract surgeries before and after wet-laboratory training began was largest for second-year residents, with fewer complications and more posterior chamber lenses implanted after it](wet-lab-benefit-largest-second-year-residents.md) — a narrower finding that bears on this claim
 - [Postoperative day-1 vision is better after wet-laboratory training, with 62.06% of Group B patients seeing better than 6/18 versus 38.36% in Group A](wet-lab-training-better-postoperative-day1-vision.md) — related
 - [Resident-performed MSICS after wet-laboratory training has a lower intraoperative complication rate than before its introduction (23.7% vs 15.08%)](wet-lab-training-lower-intraoperative-complications-msics.md) — related
 - [Posterior capsule rupture and vitreous loss fall from 14.3% to 6.9% after wet-laboratory training in resident-performed MSICS](wet-lab-training-reduces-pc-rupture-vitreous-loss.md) — related

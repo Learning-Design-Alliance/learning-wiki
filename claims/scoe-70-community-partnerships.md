@@ -12,8 +12,8 @@ newest_evidence: 2024
 recheck_by: 2027
 sources:
   - id: sacramento-county-office-of-education-transforming-schools-into-centers-of-wellness-2024
-    resource: "https://www.centersofwellness.scoe.net/our-work#collectiveimpact"
-    title: "Sacramento County Office of Education: Transforming Schools Into Centers of Wellness. (2024). WestEd. https://www.centersofwellness.scoe.net/our-work#collectiveimpact"
+    resource: "https://eric.ed.gov/?id=ED655787"
+    title: "Sacramento County Office of Education: Transforming Schools Into Centers of Wellness. (2024). WestEd. https://eric.ed.gov/?id=ED655787"
     author: "Sacramento County Office of Education: Transforming Schools Into Centers of Wellness"
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Sacramento County Office of Education: Transforming Schools Into Centers of Wellness 2024
 
-Sacramento County Office of Education: Transforming Schools Into Centers of Wellness. (2024). WestEd. https://www.centersofwellness.scoe.net/our-work#collectiveimpact
+Sacramento County Office of Education: Transforming Schools Into Centers of Wellness. (2024). WestEd. https://eric.ed.gov/?id=ED655787
 
 `q2 · i?` · `design · r1`
 
@@ -46,6 +46,5 @@ Program documentation brief reporting partnership counts under Project Cal-Well.
 
 
 ## Related Claims
-- [SCOE supported 3,000 educators in almost 200 schools in receiving SEL training through RULER since 2019](scoe-3000-educators-ruler-sel-training.md) — related
 - [Project Cal-Well in Stanislaus County trained 1,750 mental health workforce members and more than 12,000 non-workforce individuals between fall 2019 and December 2023](cal-well-stanislaus-training-reach.md) — related
 - [School-based mental health supports benefit students, but staffing ratios and service availability fall far short of recommendations](school-mental-health-supports-benefits-and-shortages.md) — related

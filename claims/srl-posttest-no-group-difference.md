@@ -46,4 +46,4 @@ ANCOVA of post-test scores in the same quasi-experiment with 84 undergraduates. 
 
 ## Related Claims
 - [Self-reflection prompts do not improve self-reported confidence or self-efficacy despite observed skill gains](self-reflection-no-gain-self-reported-confidence-efficacy.md) — related
-- [Unscaffolded GenAI access did not significantly change pre-service teachers' self-regulated learning relative to traditional learning](unscaffolded-genai-no-srl-change.md) — related
+- [Pre-service teachers allowed to use GenAI without scaffolding did not differ in self-reported self-regulated learning from a class that did not use it](unscaffolded-genai-no-srl-change.md) — related

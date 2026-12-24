@@ -42,7 +42,7 @@ Comparison of mean scores of first-year medical students (n=43) from two integra
 > "there was significant difference between the exam results of integrated and conventional medical courses (integrated = 72.84 ± 9.85, conventional = 78.84 ± 5.77, p<0.05)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The year 3 cardiovascular exam SD is printed as 0.34 (n = 25) against 6.9 to 14.5 in the other groups; probably a misprint, and the p < .05 for that exam depends on it. The year 3 questionnaire n is also given as 25 in the text and 29 in Table 3.
 
 ## Related Claims
 - [Year 3 medical students achieved significantly better exam scores than year 1 students in both integrated cardiovascular and respiratory courses](year3-integrated-course-exam-scores-beat-year1.md) — related

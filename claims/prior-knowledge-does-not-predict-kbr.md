@@ -52,7 +52,7 @@ Path analysis in the classroom study found pre-test scores did not significantly
 - [%KBR correlated with prior knowledge only among high-prior students, not among low-prior students](kbr-prior-correlation-only-high-prior.md) — reports the opposite
 - [Low-prior-knowledge tutors with high %KBR outperformed their low-%KBR counterparts at post-test and scored statistically equivalent to high-prior peers](low-prior-high-kbr-match-high-prior-peers.md) — related
 - [Procedural prior knowledge predicted conceptual post-test skill, but conceptual prior knowledge did not predict procedural post-test skill](procedural-prior-predicts-conceptual-post.md) — related
-- [Tutors showed significant pre-to-post gains in both conceptual knowledge and procedural skill after teaching with adaptive follow-up questioning](significant-prepost-gains-ckt-pst.md) — related
+- [Middle school students scored higher on conceptual and procedural tests after tutoring a teachable agent that asked adaptive follow-up questions, in a study with no comparison group](significant-prepost-gains-ckt-pst.md) — related
 - [Game Show availability did not affect tutor learning on either test](game-show-no-effect-tutor-learning.md) — related
 - [Tutoring after competition was rare and not predictive of procedural learning gains](low-tutoring-after-competition-not-predictive.md) — related
 - [High prior knowledge students scored significantly higher on SE prompts overall and on conceptual SE prompts, but not on procedural SE prompts](hp-students-score-higher-se-prompts.md) — related

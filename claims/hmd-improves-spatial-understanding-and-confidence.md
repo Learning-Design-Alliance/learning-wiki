@@ -47,7 +47,7 @@ Descriptive synthesis of the three head-mounted display RCTs; the review reports
 ## Related Claims
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [In one meta-analysis, modality-effect studies using virtual reality head-mounted displays show larger effects than studies using computer screens or audio-tapes](modality-effect-stronger-in-virtual-reality.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
 - [Anatomy Glove Learning System improved hand-anatomy knowledge in both groups, with 3D-group self-confidence increasing over time while 2D-group confidence declined](agls-knowledge-gains-sustained-confidence-3d-group.md) — related
 - [Systematic review by Barteit et al. found AR and VR head-mounted devices achieved results at least non-inferior to conventional teaching](ar-vr-head-mounted-non-inferior-conventional-teaching.md) — related
 - [HMDs increase motivation and enjoyment but do not improve anatomy knowledge test performance versus textbooks](hmd-anatomy-motivation-no-knowledge-gain.md) — reports the opposite

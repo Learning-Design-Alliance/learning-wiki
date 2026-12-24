@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The generic scale shows higher generalisability than the extended scale, indicating greater performance-related variance
-description: The generic scale shows higher generalisability than the extended scale, indicating greater performance-related variance
+title: "In a basic abdominal ultrasound OSCE, a generic rating scale had a higher generalisability coefficient than an extended task-specific scale, with no significance test reported for the difference"
+description: "In a basic abdominal ultrasound OSCE, a generic rating scale had a higher generalisability coefficient than an extended task-specific scale, with no significance test reported for the difference"
 id: generic-scale-higher-phi-ultrasound-osce
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# The generic scale shows higher generalisability than the extended scale, indicating greater performance-related variance
+# In a basic abdominal ultrasound OSCE, a generic rating scale had a higher generalisability coefficient than an extended task-specific scale, with no significance test reported for the difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Generalisability analysis revealed a Phi coefficient of 0.466 for the extended and 0.529 for the generic scale, suggesting generic scales show greater performance-related variance. [→ Schneider Simon 2026](#schneider-simon-2026)
+`q3 i?` Generalisability analysis revealed a Phi coefficient of 0.466 for the extended and 0.529 for the generic scale, so more of the score variance on the generic scale reflected student performance; no significance test of the difference is reported. [→ Schneider Simon 2026](#schneider-simon-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Schneider Simon, Stricker Daniel, Berendonk Christoph, Baron-Stefaniak Joanna, W
 
 `q3 · i?` · `causal · r2`
 
-Generalizability Theory analysis using the model "(examinee : series) x (station : series)" yielded an absolute generalisability coefficient (Phi) of 0.466 for the extended scale versus 0.529 for the generic scale, the generic scale capturing more variance attributable to examinee performance.
+Generalizability Theory analysis using the model "(examinee : series) x (station : series)" yielded an absolute generalisability coefficient (Phi) of 0.466 for the extended scale versus 0.529 for the generic scale, the generic scale capturing more variance attributable to examinee performance. The authors project that a Phi of 0.65 would need ten stations with the generic scale and 13 with the extended one.
 
 > "The generalisability analysis (GT) revealed a Phi coefficient of 0.466 for the extended and 0.529 for the generic scale (Table 1), suggesting that generic scales show greater performance-related variance than extended scales."
 

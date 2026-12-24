@@ -69,7 +69,7 @@ The review reports, citing Grinschgl et al. (2020), a pattern-copy task in which
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Yufei Guo & Qun Ye 2026](https://doi.org/10.1057/s41599-026-06621-5) | q2 · review · r2 | i? | this claim |
-| [Ceri Ngai and Sam J. Gilbert 2026](https://doi.org/10.1186/s41235-026-00714-0) | q3 · causal · r3 | i1 | [In Experiment 1, a five-trial metacognitive prediction-plus-feedback intervention signific](metacognitive-feedback-reduces-reminder-bias.md) (supports) |
+| [Ceri Ngai and Sam J. Gilbert 2026](https://doi.org/10.1186/s41235-026-00714-0) | q3 · causal · r3 | i1 | [Five practice trials of predicting one's memory score and getting feedback made later reminder use closer to optimal; the drop in over-use of reminders appeared in only one of two experiments](metacognitive-feedback-reduces-reminder-bias.md) (supports) |
 | [Sebastian Maier 2026](https://doi.org/10.48550/arxiv.2609.20143) | q2 / q3 · causal · r3 | i? | [In one preregistered experiment, metacognitive feedback on learners' own LLM use lowered t](metacognitive-feedback-reduces-llm-answer-offloading-improves-unaided-performance.md) (supports); [Metacognitive feedback disrupted the tendency to repeat answer offloading across consecuti](metacognitive-feedback-disrupts-repeated-answer-offloading.md) (supports); [An effort-based reward did not significantly reduce answer offloading or improve unaided p](effort-based-reward-no-effect-offloading-or-unaided-performance.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -81,8 +81,8 @@ The review reports, citing Grinschgl et al. (2020), a pattern-copy task in which
 - [Fluent Illusions Mislead Self Assessment](fluent-illusions-mislead-self-assessment.md) — related
 - [Learners misjudge which learning strategies are effective](learners-misjudge-effective-learning-strategies.md) — related
 - [Metacognitive evaluations of effort and performance, rather than objective performance, drive spontaneous offloading](subjective-expectations-drive-offloading.md) — related
-- [In Experiment 1, lower confidence predicted greater offloading beyond objective performance in the no-feedback group, but not in the feedback group](confidence-predicts-offloading-no-feedback-only.md) — related
-- [In Experiment 1, a five-trial metacognitive prediction-plus-feedback intervention significantly reduced reminder bias, producing more optimal reminder-setting behaviour](metacognitive-feedback-reduces-reminder-bias.md) — related
+- [People less confident in their memory used more reminders than their performance justified; in Experiment 1 this held only without feedback, but in Experiment 2 it held in every group](confidence-predicts-offloading-no-feedback-only.md) — related
+- [Five practice trials of predicting one's memory score and getting feedback made later reminder use closer to optimal; the drop in over-use of reminders appeared in only one of two experiments](metacognitive-feedback-reduces-reminder-bias.md) — related
 - [Older adults show reduced reminder bias relative to objective need despite setting more reminders](ageing-reminder-bias-reduced.md) — related
 - [Effort avoidance contributes to reminder overuse beyond metacognitive error](effort-avoidance-reminder-bias.md) — related
 - [External reminders dramatically reduce forgetting of delayed intentions](external-reminders-reduce-forgetting.md) — related

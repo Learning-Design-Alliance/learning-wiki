@@ -48,6 +48,6 @@ Exploratory coding of students' solution attempts against the solutions included
 
 ## Related Claims
 - [In the Bayesian-reasoning problem-solving phase, most students generated only one solution attempt, far fewer than in the original variance study](few-solution-attempts-bayesian-problem-solving.md) — related
-- [PS-I fosters learning only if specific design features (contrasting cases or building instruction on student solutions) are implemented](ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) — a broader claim this one bears on
+- [Problem solving before instruction tends to help more when it uses contrasting cases or when the instruction builds on student solutions, but the evidence does not show that these features are required or enough](ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) — a broader claim this one bears on
 - [Inventing-phase failure was unproductive: invented solutions did not correlate with transfer, but suboptimal inventions related to lower interest and learning time](inventing-failure-unproductive-no-transfer-correlation.md) — related
 - [Including typical student solutions in explicit instruction showed no significant effect on conceptual knowledge in the Bayesian-reasoning replication](typical-solutions-instruction-no-effect-bayesian.md) — related

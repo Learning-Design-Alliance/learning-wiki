@@ -42,7 +42,7 @@ A posteriori coding of the same nine COPUS videos, tabulating analogies and real
 > "These analyses indicated that, while Matthew used a significantly greater number of analogies than Jennifer (U = 12.50; p = 0.011; Table 5), no statistically significant difference in number of real-world examples"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article states that a Cohen's d above 0.08 is a large effect (three times); this looks like a misprint for 0.8, so its 'large effect size' for d = 0.43 should not be repeated.
 
 ## Related Claims
 - [The two active-learning environments differed on two of seven CLASS-Bio attitude scales, with graphic-organizer/worksheet students showing more expert-like Enjoyment and Real-World Connections shifts](attitude-shifts-differ-two-class-bio-scales.md) — related
@@ -50,4 +50,4 @@ A posteriori coding of the same nine COPUS videos, tabulating analogies and real
 - [The effectiveness of concrete representations may depend more on how relatable they are than on their real-world existence](concrete-representations-effectiveness-relatability.md) — related
 - [Support and coaching from a science education specialist appears important for developing novices' attitudes toward in-class activities](ses-support-important-novice-attitudes.md) — related
 - [Analogies in science teaching are implemented through verbal instructions, videos, and images or illustrations, often combined within one analogy](analogy-didactic-resources-verbal-video-images.md) — related
-- [Analogical bridges were the most frequently used mechanism of interest integration, with illustrative examples and contextualizing scenarios also employed](interest-integration-mechanisms-frequency.md) — related
+- [Tutors asked to teach through a student's interest used analogies most often (38 of 71 instances), then illustrative examples (23) and scenarios (10)](interest-integration-mechanisms-frequency.md) — related

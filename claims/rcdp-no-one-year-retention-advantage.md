@@ -45,5 +45,5 @@ One-year follow-up assessment by the original examiner in the randomized control
 
 
 ## Related Claims
-- [The RCDP group exhibits significantly greater skill decay over one year than the traditional teaching group](rcdp-greater-skill-decay-than-ttm.md) — related
+- [Residents trained with rapid cycle deliberate practice scored higher right after training but lost more skill over one year than traditionally taught residents, ending at the same level](rcdp-greater-skill-decay-than-ttm.md) — related
 - [RCDP training yields significantly higher immediate post-training forceps operation scores than traditional teaching among G&O residents](rcdp-higher-immediate-forceps-scores.md) — related

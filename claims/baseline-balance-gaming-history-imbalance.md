@@ -48,4 +48,4 @@ Baseline comparison of 44 randomised participants (Control n = 14, Sensory n = 1
 - [Randomization checks showed no imbalance between treatment and control conditions on student characteristics](randomization-balance-no-imbalance-set-experiment.md) — related
 - [The JOBSTART and control groups showed no statistically significant baseline differences on compared characteristics](jobstart-rct-baseline-balance.md) — related
 - [In the full-sample analysis, baseline demographic and prior-achievement differences between treatment and matched comparison groups were minimal, with effect sizes below the WWC threshold](air-tutors-full-sample-baseline-equivalence.md) — related
-- [Baseline equivalence held between conditions, but both groups scored far below the grade 8 proficiency cut score](assistments-baseline-equivalence-proficiency-gap.md) — related
+- [Schools assigned to use ASSISTments in grade 7 scored slightly higher in grade 8 math (g = 0.10), but their average stayed 8 points below the proficiency cut score](assistments-baseline-equivalence-proficiency-gap.md) — related

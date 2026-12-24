@@ -53,4 +53,4 @@ Problems in the article itself, found on checking this page against it: Two prin
 - [Morphological awareness and reading comprehension are strongly correlated in Basque](ma-reading-comprehension-correlation-basque.md) — related
 - [A class given six weeks of explicit morphological instruction did not gain significantly more in reading comprehension than comparison classes](no-significant-reading-comprehension-gains.md) — related
 - [Out-of-school exposure to Basque is positively associated with reading comprehension and morphological awareness in Basque](basque-exposure-correlates-with-literacy-skills.md) — related
-- [Explicit morphology instruction raises EFL secondary students' reading comprehension more than regular EFL instruction alone](emi-raises-efl-reading-comprehension.md) — related
+- [A class of EFL secondary students given explicit morphology instruction outscored a class given regular EFL instruction alone on a reading comprehension post-test](emi-raises-efl-reading-comprehension.md) — related

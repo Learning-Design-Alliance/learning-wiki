@@ -47,5 +47,5 @@ Repeated-trial analysis of the 31 subjects who completed two trials in the custo
 ## Related Claims
 - [Scores rose from first to second session and from second to third session in one uncontrolled pre-post study; first-to-second d = 0.89 and second-to-third d = 1.07](5cardsgame-score-effect-sizes.md) — related
 - [All three experience groups complete the robotic suturing task faster by the sixth trial](robotic-suturing-completion-time-learning-curve.md) — related
-- [Force-based parameters distinguish novices, intermediates and experts on a robotic suturing task, establishing construct validity](force-parameters-distinguish-robotic-surgery-experience-groups.md) — related
+- [On a robotic suturing task, completion time, mean force, maximum impulse and force volume differed between novices, intermediates and experts, supporting their use in assessing tissue handling](force-parameters-distinguish-robotic-surgery-experience-groups.md) — related
 - [A regression model using all four sensor streams (time, tip motion, visibility, grip) best predicted summed OSATS scores of unseen trials, within 4 points 89% of the time with correlation 0.85](tmvg-model-best-unseen-trial-osats-prediction.md) — related

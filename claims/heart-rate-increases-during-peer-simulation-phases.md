@@ -47,4 +47,4 @@ Same observational‐comparative study, with heart rate captured across all simu
 ## Related Claims
 - [Parasympathetic activity (HF heart rate variability) decreases significantly during individual patient‐observation phases of a peer‐learning simulation relative to baseline rest periods](hf-decreases-individual-observation-phases-peer-simulation.md) — related
 - [Repeated individual patient observations progressively lower parasympathetic activity within each simulation scene](repeated-observation-lowers-hf-peer-simulation.md) — related
-- [Parasympathetic activity shows no change with repetition during peer‐discussion phases of the simulation](no-hf-change-repeated-peer-discussion.md) — related
+- [In a nursing simulation, students' parasympathetic activity fell from the first to the second individual patient observation but did not change between repeated peer discussions](no-hf-change-repeated-peer-discussion.md) — related

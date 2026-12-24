@@ -49,5 +49,5 @@ Quasi-experimental study of 133 sixth-grade students in two schools; School A us
 
 ## Related Claims
 - [Bonferroni post hoc comparisons showed BW outperformed PW for both special education/at-risk students (t = 7.79) and general education students (t = 4.36)](bw-beats-pw-both-subgroups-post-hoc.md) — related
-- [Under the BW intervention the two student subgroups grew similarly (no significant difference), whereas under PW general education students outperformed special education/at-risk students](bw-closes-subgroup-gap-pw-does-not.md) — related
+- [With blueprint writing (BW) special education/at-risk and general education students grew similarly in writing, whereas with standard process writing (PW) general education students grew more](bw-closes-subgroup-gap-pw-does-not.md) — related
 - [The interaction between intervention type and student type was significant for expressive writing growth, while the main effect of student type was not](bw-pw-by-student-type-interaction-significant.md) — related

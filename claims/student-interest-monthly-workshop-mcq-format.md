@@ -64,5 +64,5 @@ Survey preference results: "a workshop style was the highest‐rated option (19 
 
 
 ## Related Claims
-- [First-year medical students score higher on immediate post-session MCQs after a self-directed learning session than after a didactic lecture on the same clinical anatomy topics](sdl-posttest-scores-exceed-didactic-lecture-clinical-anatomy.md) — related
+- [First-year medical students scored higher on an immediate MCQ after self-directed learning than after a lecture on radial nerve injury, with a much smaller difference on median nerve injury](sdl-posttest-scores-exceed-didactic-lecture-clinical-anatomy.md) — related
 - [Attendees perceived that Anatomy Club workshops improved their understanding of anatomy and medical pathologies and increased their anatomical knowledge](anatomy-club-perceived-understanding-knowledge-gains.md) — related

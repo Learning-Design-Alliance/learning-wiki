@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The blended learning treatment effect on reading scores did not differ as a function of grade
-description: The blended learning treatment effect on reading scores did not differ as a function of grade
+title: "The reading advantage of schools that adopted a blended learning programme (Core5) over comparison schools did not differ by grade, kindergarten to fifth"
+description: "The reading advantage of schools that adopted a blended learning programme (Core5) over comparison schools did not differ by grade, kindergarten to fifth"
 id: core5-treatment-effect-uniform-across-grades
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The blended learning treatment effect on reading scores did not differ as a function of grade
+# The reading advantage of schools that adopted a blended learning programme (Core5) over comparison schools did not differ by grade, kindergarten to fifth
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The interaction between treatment group and grade was not significant, indicating the treatment effect was consistent across grades. [→ Paul Macaruso 2020](#paul-macaruso-2020)
+`q2 i?` The interaction between treatment group and grade was not significant, so the advantage of the blended learning schools was similar from kindergarten to fifth grade. [→ Paul Macaruso 2020](#paul-macaruso-2020)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Paul Macaruso, Shani Wilkes, Jen Elise Prescott. (2020). An investigation of ble
 
 `q2 · i?` · `causal · r2`
 
-Two-way interaction test within the ANCOVA of treatment group by grade on posttest RIT scores. The article reports the interaction was not significant and interprets this as a treatment effect consistent across grades; no effect size is printed.
+Two-way interaction test within the ANCOVA of treatment group by grade on posttest RIT scores. The article reports the interaction was not significant and interprets this as a treatment effect consistent across grades; no effect size is printed. Three charter schools chose to adopt the programme (2,217 students) and were compared with three others (1,504 students), adjusting for pretest; schools were not randomly assigned.
 
 > "The interaction between treatment group and grade was not significant (F (5,3703) = 1.247, p = .284). This indicates that the treatment effect was consistent across grades."
 

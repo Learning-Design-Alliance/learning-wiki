@@ -48,5 +48,5 @@ Phase 2 of the study applied the same training curriculum to 42 first-year medic
 - [Medical students' TEE knowledge scores rose from pre-test to post-test after simulator-based TEE training, in a single-group pre-post study](simulator-tee-training-improves-student-knowledge.md) — related
 - [Simulator-based TEE training significantly increases medical students' confidence across all measured categories](simulator-tee-training-increases-student-confidence.md) — a narrower finding that bears on this claim
 - [All participants successfully demonstrated TEE skills after simulator-based training](simulator-tee-training-skills-mastery.md) — related
-- [Students with more prior ultrasound experience show larger confidence gains from TEE simulator training](prior-ultrasound-experience-moderates-tee-confidence-gains.md) — related
+- [Fourth-year medical students reported larger confidence gains than second-year students after transesophageal echocardiography simulator training, but the difference was not tested](prior-ultrasound-experience-moderates-tee-confidence-gains.md) — related
 - [A research-intensive constructivist course can be implemented early in the curriculum with a large cohort of 300 students per year](large-cohort-early-research-course-feasibility.md) — related

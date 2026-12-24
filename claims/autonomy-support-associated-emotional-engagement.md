@@ -47,5 +47,5 @@ In the same multilevel study of 744 ninth-grade students in 51 classes, autonomy
 ## Related Claims
 - [Teachers play a key role in engaging students in writing and improving writing outcomes in grades 6-12](teachers-key-role-secondary-writing-outcomes.md) — related
 - [The different elements of the Engagement Framework are interrelated in practice, with gains in one dimension reinforcing others](framework-elements-interrelated-in-practice.md) — related
-- [Main effects and the interaction of classroom autonomy support and structure were tested on the three engagement components using multilevel analyses](multilevel-test-autonomy-structure-interaction-engagement.md) — related
+- [Classroom autonomy support and structure interacted for students' emotional engagement, but not for behavioral or cognitive engagement](multilevel-test-autonomy-structure-interaction-engagement.md) — related
 - [Medical games are used mainly as complementary devices reinforcing traditional teaching rather than replacing it](games-complementary-not-replacement.md) — related

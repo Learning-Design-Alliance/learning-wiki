@@ -47,5 +47,5 @@ Thematic analysis of open-ended round 1 questionnaire responses from the 12-expe
 ## Related Claims
 - [Expert panellists reached consensus that all five components of the skills-based hand hygiene intervention are valid, relevant and educationally suitable for PHC nurses, each exceeding the predefined mean rating threshold of ≥ 4.0.](delphi-consensus-all-five-components-hand-hygiene.md) — related
 - [Thematic analysis of open-ended feedback found students valued interactive 3D models, concise case presentation, and clinical context, while requesting labeled structures, step-by-step platform guidance, videos, technical fixes, and embedded quizzes](xr-cbl-feedback-thematic-analysis.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [AR/VR hand hygiene training triggers the learning mechanisms of repeated practice, task realism, feedback and reminding, and interactivity](ar-vr-learning-mechanisms-hand-hygiene.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A semantic-mapping treatment produced a significantly larger vocabulary size than the control group at post-test in Turkish undergraduate EFL learners
-description: A semantic-mapping treatment produced a significantly larger vocabulary size than the control group at post-test in Turkish undergraduate EFL learners
+title: "Turkish undergraduate EFL learners who practised semantic mapping for a semester had a larger vocabulary size at post-test than a comparison group"
+description: "Turkish undergraduate EFL learners who practised semantic mapping for a semester had a larger vocabulary size at post-test than a comparison group"
 id: semantic-mapping-treatment-larger-vocabulary-size-posttest
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# A semantic-mapping treatment produced a significantly larger vocabulary size than the control group at post-test in Turkish undergraduate EFL learners
+# Turkish undergraduate EFL learners who practised semantic mapping for a semester had a larger vocabulary size at post-test than a comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Mehmet ALTAY. (2017). Raising Awareness of Lexical Semantic Relations in Undergr
 
 `q2 · i?` · `causal · r1`
 
-Independent Samples t-Test on post-test scores of 20 treatment and 20 control L2 learners of English at a Turkish state university, reported in Table 8. The article reports "a significant difference between the vocabulary sizes of the treatment group and the control group"; means were 8910.000 versus 5910.000.
+Independent Samples t-Test on post-test scores of 20 treatment and 20 control L2 learners of English at a Turkish state university, reported in Table 8. The article reports "a significant difference between the vocabulary sizes of the treatment group and the control group"; means were 8910.000 versus 5910.000, after similar pre-test means (5380 and 5510). The treatment group was selected and the control group drawn at random from the same level; learners were not randomly assigned.
 
 > "A significant difference between the vocabulary sizes of the treatment group and the control group can be inferred from Table 8 (t38 = 9,607, p ≤, 05). The mean scores also indicate a huge gap between the two groups"
 

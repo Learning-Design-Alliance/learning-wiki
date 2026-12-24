@@ -66,5 +66,5 @@ Exploratory multilevel estimates by scaffolding type. Tailored supportive inform
 ## Related Claims
 - [Tailored supportive information significantly lowered cognitive load in exploratory analyses within the nonadaptive group](tailored-supportive-information-lowered-cognitive-load.md) — possibly the same claim (merge candidate)
 - [Coincidental tailored scaffolding occurred in 64.9% of nonadaptive-group scenarios, attenuating the yoked-control comparison](coincidental-tailored-scaffolding-64-9-percent.md) — related
-- [Tailored supportive information decreased self-monitoring and tailored procedural information decreased help-seeking, while the mere presence of the extended checklist increased self-monitoring](tailored-scaffolding-self-regulation-effects.md) — related
+- [In an exploratory analysis of a medical simulation game, having an extended checklist went with more self-monitoring whether or not it was tailored, and tailored procedural information went with less help-seeking](tailored-scaffolding-self-regulation-effects.md) — related
 - [Tailored supportive information reduced self-monitoring and tailored procedural information reduced help-seeking, rather than increasing them (exploratory)](tailored-scaffolding-reduced-self-monitoring-help-seeking.md) — related

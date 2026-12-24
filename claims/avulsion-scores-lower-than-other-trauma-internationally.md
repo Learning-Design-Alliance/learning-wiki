@@ -47,7 +47,7 @@ Narrative comparison with surveys from the USA, Brazil, Malaysia, Israel, Kuwait
 
 ## Related Claims
 - [Medical students show low clinical decision accuracy in dental trauma scenarios, particularly for tooth avulsion](medical-students-low-decision-accuracy-dental-trauma.md) — a narrower finding that bears on this claim
-- [The combined webinar-plus-in-person group answered significantly better than the control group on complicated crown fracture of the immature tooth and first-aid advice for avulsed teeth](combined-intervention-better-crown-fracture-avulsion-cases.md) — related
+- [Dentists offered webinars plus an in-person course answered better than controls on two dental trauma questions, immature-tooth crown fracture and phone advice for an avulsed tooth, but not overall](combined-intervention-better-crown-fracture-avulsion-cases.md) — related
 - [Self-assessed knowledge does not significantly predict correct decision-making in fracture scenarios](self-assessed-knowledge-not-predictive-fracture-decisions.md) — related
 - [Health vocational students in Turkey show limited knowledge of dental trauma emergency management, with only 7.2% receiving first aid training that included dental trauma content](limited-dental-trauma-knowledge-turkish-vocational-students.md) — related
 - [No statistically significant difference in overall proportion of correct answers on dental trauma cases between control, webinar-only, and combined webinar-plus-in-person intervention groups of general dentists](no-significant-overall-difference-dental-trauma-cpd-groups.md) — related

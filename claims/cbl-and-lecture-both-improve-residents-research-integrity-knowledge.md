@@ -47,7 +47,7 @@ Controlled before-and-after study with propensity score matching (n=149 per grou
 
 ## Related Claims
 - [Case-based learning improves residents' perceived consequences of research misconduct in all measured aspects, while traditional lecture improves only four of seven aspects](cbl-improves-all-perceived-consequences-lecture-only-four.md) — related
-- [Traditional lecture alone does not significantly change residents' agreement toward the three most integrity-damaging misconduct behaviors (paper selling/ghost-writing, plagiarism, and data falsification)](lecture-fails-on-most-severe-misconduct-attitudes.md) — related
+- [Residents' already low agreement with paper selling or ghost-writing, plagiarism and data falsification did not fall significantly after a traditional lecture, but did after case-based learning at another hospital](lecture-fails-on-most-severe-misconduct-attitudes.md) — related
 - [In a randomised trial of 80 first-year postgraduate oncology trainees, a CBL group that also had PowerPoint teaching reported significantly higher examination scores and satisfaction than lecture-based teaching, though confidence intervals crossed the null for examination results](bi-rct-cbl-higher-posttest-scores-satisfaction.md) — reports the opposite
 - [AI-assisted CBL+FC residents significantly outperform lecture-based controls on post-course theoretical knowledge tests](ai-assisted-cbl-fc-higher-theoretical-scores.md) — reports the opposite
 - [Agreement rates endorsing research misconduct behaviors decreased significantly for all listed behaviors in the CBL group but for only four behaviors in the traditional-lecture group](cbl-decreases-all-misconduct-agreement-rates-lecture-only-four.md) — related

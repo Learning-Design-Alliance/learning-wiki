@@ -47,4 +47,4 @@ The review's concluding synthesis of the included empirical articles states that
 ## Related Claims
 - [Evidence-based learning, blended learning and computer-based learning combined with STEM showed large significant effects on learning achievement](seitla-evidence-blended-computer-large-effects.md) — a narrower finding that bears on this claim
 - [STEM education combined with a mastery learning approach produced the largest effect on learning achievement (g = 2.09)](seitla-mastery-learning-largest-effect.md) — a narrower finding that bears on this claim
-- [Integrated STEM education raised academic achievement post-test means above constructivist teaching but not significantly in 6th-grade science](integrated-stem-aat-posttest-no-significant-difference.md) — related
+- [Integrated STEM education and constructivist teaching did not differ significantly on the academic achievement post-test in 6th-grade science](integrated-stem-aat-posttest-no-significant-difference.md) — related

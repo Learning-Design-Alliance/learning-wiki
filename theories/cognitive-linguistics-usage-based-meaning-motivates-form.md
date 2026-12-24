@@ -38,7 +38,7 @@ The article presents Cognitive Linguistics (CL) as a framework in which "languag
 
 ### Claims
 
-- [Cl Core Sense Preposition Instruction Improves Use](../claims/cl-core-sense-preposition-instruction-improves-use.md) [+M]
+- [Cl Core Sense Preposition Instruction Improves Use](../claims/cl-core-sense-preposition-instruction-improves-use.md) [+W]
 - [Awareness of how learners' conceptual representations deviate from native-speaker preferences can help teachers decide where to focus classroom attention, promoting conceptual fluency](../claims/conceptual-deviation-awareness-guides-teacher-attention.md) [+W]
 - [Metaphoric competence is proposed to be central to all aspects of language use, including grammatical and sociolinguistic competence](../claims/metaphoric-competence-central-to-language-use.md) [+W]
 

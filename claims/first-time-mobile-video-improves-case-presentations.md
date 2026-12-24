@@ -45,6 +45,6 @@ Randomized pilot study of 22 fourth-year medical students completing 67 encounte
 
 
 ## Related Claims
-- [No significant difference in case presentation scores when video use is summed across the entire rotation](no-rotation-long-benefit-of-mobile-videos.md) — related
+- [Watching a short video before seeing a patient did not significantly raise medical students' case presentation scores across all encounters in a rotation](no-rotation-long-benefit-of-mobile-videos.md) — related
 - [Early versus late rotation timing of encounters shows no significant difference in presentation scores](no-early-late-timing-effect-on-presentations.md) — related
 - [Students report high confidence, preference for video review, and positive perceptions of the iPod touch videos](student-perceptions-favor-just-in-time-videos.md) — related

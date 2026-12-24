@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Low-proficiency L2 learners benefited significantly more from prompts than from recasts
-description: Low-proficiency L2 learners benefited significantly more from prompts than from recasts
+title: "Low-proficiency L2 learners in a class given prompts gained significantly more than those in a class given recasts"
+description: "Low-proficiency L2 learners in a class given prompts gained significantly more than those in a class given recasts"
 id: low-proficiency-learners-benefit-more-from-prompts
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1017/S0272263106060268"
     title: "Ahlem Ammar and Nina Spada. (2006). ONE SIZE FITS ALL?: Recasts, Prompts, and L2 Learning. Studies in Second Language Acquisition, Volume 28, Issue 4. https://doi.org/10.1017/S0272263106060268"
     author: Ahlem Ammar and Nina Spada
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Low-proficiency L2 learners benefited significantly more from prompts than from recasts
+# Low-proficiency L2 learners in a class given prompts gained significantly more than those in a class given recasts
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` For low-proficiency learners, prompts produced significantly greater gains than recasts on the target structure. [→ Ahlem Ammar and Nina Spada 2006](#ahlem-ammar-and-nina-spada-2006)
+`q2 i?` Low-proficiency learners gained significantly more with prompts than with recasts on the target structure, while high-proficiency learners gained equally with both. [→ Ahlem Ammar and Nina Spada 2006](#ahlem-ammar-and-nina-spada-2006)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Ahlem Ammar and Nina Spada. (2006). ONE SIZE FITS ALL?: Recasts, Prompts, and L2 Learning. Studies in Second Language Acquisition, Volume 28, Issue 4. https://doi.org/10.1017/S0272263106060268
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Quasi-experimental comparison of recast and prompt conditions with grade 6 Francophone ESL learners, contrasting outcomes by proficiency level. The article reports low-proficiency learners "benefited significantly more from prompts than recasts." No effect size is printed in the available text.
+Quasi-experimental comparison of recast and prompt conditions with 64 grade 6 Francophone ESL learners in three intact classes (one per condition, one a control), contrasting outcomes by proficiency level. The article reports low-proficiency learners "benefited significantly more from prompts than recasts." No effect size is printed in the available text.
 
 > "In particular, high-proficiency learners benefited equally from both prompts and recasts, whereas low-proficiency learners benefited significantly more from prompts than recasts."
 

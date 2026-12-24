@@ -17,7 +17,7 @@ sources:
 # Dual coding elucidation booklets for confusing lexical item pairs
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 Instructional booklets presenting 25 pairs of commonly confused lexical items drawn from Hancock's Is That What You Mean?, mostly high-frequency words (90% among the 2,000 most frequent items). The pictorial version contained "sentences with the target lexical items corresponding to cartoons depicting the incorrect and correct usages as well as written descriptions explaining the errors in the students' first language"; the verbal version contained the same sentences and L1 explanations without pictures. Students studied the booklets individually for 20 minutes before an intervening number task and posttests.
@@ -43,7 +43,7 @@ Instructional booklets presenting 25 pairs of commonly confused lexical items dr
 
 - [Dual coding elucidation raises adolescent EFL learners' awareness of lexical errors and correct usage more than verbal-only elucidation](../claims/dual-coding-elucidation-improves-lexical-error-awareness.md) [+M]
 - [The advantage of dual coding elucidation for correct lexical usage persists over a four-week delay](../claims/dual-coding-lexical-effects-persist-four-weeks.md) [+M]
-- [Learning style (visual-verbal) shows no significant correlation with the effectiveness of pictorial elucidation for adolescent EFL learners](../claims/learning-style-no-correlation-pictorial-elucidation-effect.md) [+W]
+- [Among adolescent EFL learners who studied word pairs with pictures, visual-verbal learning style was not significantly correlated with test scores on correct word use](../claims/learning-style-no-correlation-pictorial-elucidation-effect.md) [+W]
 - [Adolescent EFL learners perceive cartoon-based pictorial elucidation as helpful for accurate vocabulary use and engagement](../claims/students-perceive-cartoons-helpful-vocabulary-accuracy.md) [+W]
 
 ## Related Elements

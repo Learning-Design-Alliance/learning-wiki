@@ -45,7 +45,7 @@ The intervention delivered non-technical skills training "using a combined techn
 - [Control-group overall self-efficacy did not change significantly over the study period while the intervention group's did](../claims/control-group-self-efficacy-unchanged.md) [+W]
 - [Training significantly improved self-efficacy in situation awareness and in communication and teamwork, but not task management](../claims/splints-training-component-specific-self-efficacy.md) [+W]
 - [Scenario simulation combined with case teaching improved doctor-patient communication skills more than traditional lecture-based training](../claims/scenario-simulation-improves-doctor-patient-communication.md) [+W]
-- [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](../claims/simulation-higher-osce-scores-zhang.md) [+W]
+- [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](../claims/simulation-higher-osce-scores-zhang.md) [+W]
 
 ## Related Strategies
 

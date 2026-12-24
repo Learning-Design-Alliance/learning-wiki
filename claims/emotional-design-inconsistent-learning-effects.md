@@ -65,4 +65,4 @@ Discussion-section synthesis of the review's affect findings: of the studies mea
 
 ## Related Claims
 - [Emotional design features are implemented inconsistently within and between studies, especially in visual sophistication and anthropomorphic elements](emotional-design-implementation-heterogeneity.md) — related
-- [Emotion dynamics during problem-solving predict learning outcomes in a manner that depends on scaffolding design](emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) — related
+- [How students' displayed emotions during problem-solving correlate with posttest scores depends on the scaffolding design](emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) — related

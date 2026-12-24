@@ -45,6 +45,6 @@ Survey item on peer-evaluation fairness in the 2024/2025 cohort. The article sta
 
 
 ## Related Claims
-- [Students found peer evaluation the most challenging aspect of TBL, citing difficulty of honest review and relationship-dependent fairness.](tbl-peer-evaluation-challenge.md) — related
+- [In focus groups, medical students described peer evaluation as the most challenging aspect of TBL, citing difficulty of honest review and relationship-dependent fairness](tbl-peer-evaluation-challenge.md) — related
 - [Teacher and administrator perceptions of REACH changed little between Year 2 and Year 3 of implementation](reach-perceptions-stable-year-two-to-year-three.md) — related
 - [Perceived tool usefulness dropped in year two, with 37.5% rating tools not useful](tool-usefulness-mixed-second-year.md) — related

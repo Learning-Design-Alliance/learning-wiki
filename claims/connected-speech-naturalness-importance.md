@@ -38,7 +38,7 @@ Farshid Tayari Ashtiani & Amir Mahdavi Zafarghandi. (2015). The Effect of Englis
 
 `q1 · i?` · `causal · r2`
 
-The article's literature review establishes that connected speech is "the natural way we speak, linking together and emphasizing certain words, rather than each word standing alone" (Griffee, 1995), and that its absence makes non-native speech sound choppy and unnatural.
+The article did not test this; its literature review cites earlier authors for the view that connected speech is "the natural way we speak, linking together and emphasizing certain words, rather than each word standing alone" (Griffee, 1995), and that its absence makes non-native speech sound choppy and unnatural.
 
 > "Non-existence of connected speech could engender the speech of a non-native speaker sounds choppy and unnatural and discourage the listener (Brown, 2001; Celce-Murcia et al., 1996)."
 
@@ -46,6 +46,6 @@ The article's literature review establishes that connected speech is "the natura
 
 
 ## Related Claims
-- [Native-speaker raters of Arabic-accented English speech focused more on prosodic elements (stress, rhythm, intonation, speech rate, sentence melody) than on individual sounds](ns-raters-focus-on-prosodic-elements.md) — related
+- [Researchers concluded from a small pilot that native speakers rating Saudi learners' English attend mainly to stress, rhythm, intonation, and speech rate](ns-raters-focus-on-prosodic-elements.md) — related
 - [A sizable repertoire of formulaic sequences benefits second-language learners, but learners are slow to close the gap with native speakers in formulaic language](formulaic-sequences-benefit-l2-learners-but-are-slow-to-acquire.md) — related
 - [English verbal songs significantly improve connected speech aspects of adult EFL learners' speech production](english-verbal-songs-improve-connected-speech-production.md) — related

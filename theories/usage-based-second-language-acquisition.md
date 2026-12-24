@@ -13,7 +13,7 @@ generated:
 # Usage-Based Second Language Acquisition
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 13 claims (8 for, 5 mixed) · 10 studies (4 review, 2 causal, 2 quant-synthesis, 1 associational, 1 theoretical), `q2`–`q3` · 3 of 10 report an effect size · 12 claims rest on one study
+> **Evidence** · 13 claims (8 for, 5 mixed) · 10 studies (4 review, 2 causal, 2 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q3` · 3 of 10 report an effect size · 12 claims rest on one study
 <!-- Hub page (2026-09-30). The Description is compiled from the fetched articles that discuss this
 theory: eric-ej1266918, eric-ej1176947, eric-ej1435677, eric-ed600054 (the last is about first-language lexical organisation and does not use the term "usage-based"; it is used only for its argument about frequency). The primary works in Key Sources were verified against Crossref but not read. -->
 
@@ -48,7 +48,7 @@ The fetched sources do not agree on what "experience" should count. Usage-based 
 - [Translation accuracy rises with proficiency but varies substantially across individual constructions](../claims/translation-accuracy-varies-by-construction.md) [+M]
 - [Vocabulary Knowledge Grows Incrementally With Repeated Encounters In Varied Contexts](../claims/vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) [+M]
 - [Words higher in contextual diversity and semantic richness are processed more accurately and efficiently in lexical tasks](../claims/cd-semantic-richness-improves-lexical-processing.md) [~M]
-- [Advanced L2 learners taught the core senses of to, for and at with diagrams show pre- to post-test gains in knowing when to use them, in one uncontrolled study reported second-hand](../claims/cl-core-sense-preposition-instruction-improves-use.md) [~M]
+- [Advanced L2 learners taught the core senses of to, for and at with diagrams show pre- to post-test gains in understanding when to use them, in one study reported second-hand](../claims/cl-core-sense-preposition-instruction-improves-use.md) [~W]
 - [Constructions typically emerge developmentally from formula, through low-scope pattern, to construction](../claims/emergence-route-formula-low-scope-pattern-construction.md) [+W]
 - [The frequency effect was significant for the picture identification test but not for the L1 meaning-matching test](../claims/frequency-effect-picture-identification-only.md) [~W]
 - [Preschool classrooms provide few exemplars of advanced linguistic content and constrained math and science instruction, limiting learning opportunities](../claims/preschool-language-math-science-content-constrained.md) [~W]

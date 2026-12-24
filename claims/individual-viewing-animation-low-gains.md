@@ -45,6 +45,6 @@ Analysis of Test 2 results, taken by both groups after watching the film Paxi - 
 
 
 ## Related Claims
-- [A short animated film transmits a high density of information that cannot be learned in a single viewing and can negatively affect understanding](animation-information-density-single-viewing.md) — related
+- [Authors of a small first-grade study conclude that a five-minute animated film with 38 facts holds too much to learn in one viewing, after scores rose only 0.6 to 1.1 points out of 10](animation-information-density-single-viewing.md) — related
 - [Drawing the Solar System without visual support revealed that experimental-group students formed accurate representations of planet order, size, and characteristics](drawing-assessment-solar-system-representations.md) — related
-- [Teacher-mediated learning activity with an animation film produces greater gains in Solar System knowledge than individual viewing alone in first-graders](teacher-mediated-animation-film-solar-system-gains.md) — related
+- [In a group of 13 first-graders, Solar System test scores rose more after re-watching a film with teacher-led discussion (2.11 points) than after first watching it alone (1.08 points)](teacher-mediated-animation-film-solar-system-gains.md) — related

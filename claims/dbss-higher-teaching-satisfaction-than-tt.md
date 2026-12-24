@@ -46,7 +46,7 @@ Self-designed 8-item satisfaction questionnaire administered 1 week after each p
 
 ## Related Claims
 - [Teacher trainees who experienced the Clinical Supervision Model rated their university supervisors significantly higher than trainees under the traditional system](csm-higher-tt-supervisor-satisfaction.md) — related
-- [In practicing nurse anesthetists, core anesthesia nursing skill scores rose from after traditional teaching to after DBSS training in a one-group before–after study](dbss-improves-na-core-skill-scores.md) — related
+- [In one group of 43 practicing nurse anesthetists, core anesthesia nursing skill scores were higher after defect-based scenario simulation than after the traditional teaching that preceded it](dbss-improves-na-core-skill-scores.md) — related
 - [Self-rated critical thinking disposition scores of nurse anesthetists rose from the measurement after traditional teaching to the measurement after DBSS in one group with no comparison group, though both values remained below the positive-disposition threshold](dbss-improves-na-critical-thinking-disposition.md) — related
 - [All critical thinking subscales except inquisitiveness improved after DBSS; inquisitiveness showed no significant change](dbss-cctdi-subscales-except-inquisitiveness-improve.md) — related
 - [In audited clinical practice, the three most error-prone checklist items in each of three core procedures occurred less often after DBSS than after traditional teaching](dbss-reduces-clinical-practice-error-rates.md) — related

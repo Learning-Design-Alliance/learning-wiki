@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s41239-026-00585-x"
     title: "Wang, S. and Zhang, H. (2026). Pedagogical partnerships with generative AI in higher education: how dual cognitive pathways paradoxically enable transformative learning. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-026-00585-x"
     author: Wang, S. and Zhang, H.
-    q: 3
+    q: 2
     i: 2
     kind: associational
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Cognitive offloading is positively, not negatively, associated with transformative learning experience, contrary to the hypothesized negative effect
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · associational `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Cognitive offloading had a significant positive effect on transformative learning experience (β = 0.333, p < 0.001, f2 = 0.140), contradicting Hypothesis 2b. [→ Wang 2026](#wang-2026)
+`q2 i2` Self-reported cognitive offloading was positively associated with self-reported transformative learning experience (β = 0.333, p < 0.001, f2 = 0.140), contradicting Hypothesis 2b. [→ Wang 2026](#wang-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Wang, S. and Zhang, H. (2026). Pedagogical partnerships with generative AI in higher education: how dual cognitive pathways paradoxically enable transformative learning. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-026-00585-x
 
-`q3 · i2` · `associational · r2`
+`q2 · i2` · `associational · r2`
 
-PLS-SEM path analysis in the 912-student survey. Delegation of cognitive tasks to GenAI positively predicted "Transformative Learning Experience", opposite to the theory-derived negative hypothesis.
+PLS-SEM path analysis in a three-wave survey of 912 business students, all measures self-reported. Delegation of cognitive tasks to GenAI positively predicted "Transformative Learning Experience", opposite to the theory-derived negative hypothesis.
 
 > "Contrary to the hypothesized negative relationship, Cognitive Offloading also had a significant positive effect on Transformative Learning Experience (β = 0.333, p < 0.001, f2 = 0.140), thus not supporting Hypothesis 2b"
 

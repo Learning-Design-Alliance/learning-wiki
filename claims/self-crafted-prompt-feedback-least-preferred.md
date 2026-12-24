@@ -47,7 +47,7 @@ Ranking tallies from the same 1235-response Qualtrics activity: for least prefer
 
 ## Related Claims
 - [The most popular feedback (C) also elicited stronger, polarized preferences, being either liked or disliked](popular-feedback-elicits-polarized-preferences.md) — related
-- [Students overwhelmingly prefer AI feedback generated from structured prompts, ranking feedback from the prompt combining prompt engineering with effective-feedback principles first and self-crafted-prompt feedback last](students-prefer-structured-prompt-feedback.md) — possibly the same claim (merge candidate)
+- [Physics students ranked AI feedback from a prompt combining prompt engineering with effective-feedback principles as most useful, and feedback from their own prompts as least useful](students-prefer-structured-prompt-feedback.md) — possibly the same claim (merge candidate)
 - [Introductory physics students most often rank AI feedback generated from a prompt combining prompt-engineering techniques with effective-feedback principles as most useful](students-prefer-ai-feedback-from-engineered-effective-prompts.md) — possibly the same claim (merge candidate)
 - [Second-choice rankings show no common preference, with strong characteristic patterns for students whose first choice was B or C](no-common-second-choice-pattern.md) — related
 - [Valued feedback features differ by preferred feedback type: self-crafted-prompt preferers emphasized conceptual content most, while structured-prompt preferers emphasized critique, guidance, and structured presentation](valued-features-differ-by-feedback-type.md) — related

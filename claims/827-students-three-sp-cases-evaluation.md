@@ -46,4 +46,4 @@ Results section reports the evaluated sample: "A total of 827 students were eval
 
 
 ## Related Claims
-- [Dental students' communication skills with standardized patients remained consistent in several domains and improved over time in others across 2016–2022](dental-sp-communication-seven-year-trends.md) — related
+- [At one dental school, standardized patients' ratings of session closing rose across the 2016–2022 student cohorts, while the authors judged some other communication domains consistent](dental-sp-communication-seven-year-trends.md) — related

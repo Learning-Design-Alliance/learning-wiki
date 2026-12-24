@@ -47,7 +47,7 @@ Learning curve analysis of simulator metric data plotted for the first five atte
 ## Related Claims
 - [Learning curves showed proficiency gains with inflection points at session 6 (juniors) and session 4 (intermediates)](learning-curve-cusum-inflection-points.md) — related
 - [Trainees' performance plateaus by the fifth training attempt on the dVSS simulator](dvss-learning-curve-plateau-fifth-attempt.md) — related
-- [Repeated simulator attempts improve VRS performance, with expert groups showing no further improvement](vrs-simulator-performance-curves-improve.md) — a broader claim this one bears on
+- [Novices' and residents' scores on vitreoretinal surgery simulators rose over repeated attempts, while experienced surgeons' scores did not improve in two small studies](vrs-simulator-performance-curves-improve.md) — a broader claim this one bears on
 - [VR simulator training produced the largest gains on the VR-simulator post-test, outperforming box trainer, serious game, and control groups on the complex Clip Applying task](vr-training-largest-gains-complex-laparoscopic-tasks.md) — related
 - [The largest learning-curve gains in basic laparoscopic skills occur within the first three training sessions](largest-pi-gains-first-three-sessions.md) — related
 - [The decline in actor errors across sequential simulations was greatest during each standardized family member's first 12 simulations](greatest-error-decline-first-12-simulations.md) — a narrower finding that bears on this claim

@@ -47,7 +47,7 @@ The most prevalent qualitative theme from the focus groups; one learner stated, 
 ## Related Claims
 - [Near-peer teaching is experienced as relatable and lowers the barrier to asking questions compared with faculty-led sessions](near-peer-relatability-comfort-asking-questions.md) — possibly the same claim (merge candidate)
 - [The near-peer structure of the track was perceived to create a psychologically safe learning environment that facilitated peer teaching.](pedagogical-internship-track-near-peer-safety.md) — related
-- [Focus groups identified three themes about the SLPTS: high level of organization, creation of a comfortable learning environment, and effective peer teaching](slpts-focus-group-three-themes.md) — related
+- [In focus groups, preclinical medical students valued a student-led procedure training session for its organization, its comfortable learning environment and its peer teaching](slpts-focus-group-three-themes.md) — related
 - [Participation in a student-led procedure training session significantly increased preclinical medical students' self-reported confidence in performing all four trained procedures](slpts-increases-procedure-confidence.md) — related
 - [In focus groups, students reported that near-peers tended to answer their questions directly, while faculty stimulated them more to think critically about unanswered questions and how to fill competence gaps](faculty-stimulate-thinking-on-competence-gaps.md) — related
 - [First-year students' critical discourse identifies decontextualized knowledge, poor pedagogy, lack of critical thinking, and isolation from faculty in a traditional preclinical curriculum](critical-discourse-four-lines-reasoning.md) — related

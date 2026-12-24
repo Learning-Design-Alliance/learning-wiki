@@ -45,6 +45,6 @@ ICC analysis (two-way mixed, single-measures, consistency) for four pairs of rat
 
 
 ## Related Claims
-- [The 5-item DPCC-MS matches a longer validated scale on internal consistency and convergent validity but shows better inter-rater reliability](dpcc-ms-compares-favorably-to-longer-scale.md) — related
+- [The 5-item DPCC-MS matches a longer validated scale on internal consistency and convergent validity, with higher average inter-rater reliability that varied widely between rater pairs](dpcc-ms-compares-favorably-to-longer-scale.md) — related
 - [T-NOTECHS inter-rater reliability varies widely across ED video-review studies, from moderate (ICC 0.48) to excellent (ICC 0.94)](tnotechs-reliability-variable-icc-ed-video.md) — related
 - [Assessment reliability was high: intra-rater ICCs of 0.98 and 0.79 and inter-rater ICCs of 0.92 and 0.73](osats-assessor-reliability-iccs.md) — related

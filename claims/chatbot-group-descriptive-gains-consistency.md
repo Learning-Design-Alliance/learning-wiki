@@ -70,7 +70,7 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [Experimental students gained more in poetry writing quality than control students (means rising from 64.20 to 86.50 versus 63.80 to 72.10)](nbi-poetry-writing-gain-exceeds-control.md) — related
 - [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
-- [Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
+- [In one non-randomised comparison, a university class using ChatGPT averaged 81.81 on the final test and a conventionally taught class averaged 70.45](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
 - [Fourth-graders taught narrative writing with a deep learning-based chatbot had lower cognitive load scores than peers taught conventionally](chatbot-reduces-cognitive-load-narrative-writing.md) — related
 - [The chatbot group showed the largest descriptive mean gain (ΔM = 25.70) versus the traditional group (5.88) and control (4.38)](chatbot-group-largest-descriptive-gain.md) — related
 - [Fifth graders taught with blended learning and the NAFA chatbot scored higher on a respiratory-system test than a class taught without it (86.88 vs 71.61)](nafa-chatbot-blended-learning-significant-effect.md) — related

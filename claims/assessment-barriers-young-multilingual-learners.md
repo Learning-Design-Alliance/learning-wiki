@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Assessment of young multilingual learners is hampered by a dearth of valid, linguistically appropriate measures and by English-only administration
-description: Assessment of young multilingual learners is hampered by a dearth of valid, linguistically appropriate measures and by English-only administration
+title: "Assessing multilingual learners for disabilities is hampered by a shortage of valid, linguistically appropriate measures and by testing only in English, so observations, language samples and portfolios are recommended alongside tests"
+description: "Assessing multilingual learners for disabilities is hampered by a shortage of valid, linguistically appropriate measures and by testing only in English, so observations, language samples and portfolios are recommended alongside tests"
 id: assessment-barriers-young-multilingual-learners
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Assessment of young multilingual learners is hampered by a dearth of valid, linguistically appropriate measures and by English-only administration
+# Assessing multilingual learners for disabilities is hampered by a shortage of valid, linguistically appropriate measures and by testing only in English, so observations, language samples and portfolios are recommended alongside tests
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Research widely recommends nonstandardized assessments such as portfolios, language samples, holistic observations, and authentic performance-based assessments, conducted across varied content areas and contexts. [→ Burr 2022](#burr-2022)
+`q2 i?` There are few valid assessments with appropriate accommodations designed for young multilingual learners, and multilingual learners are often assessed only in English; nonstandardized assessments such as portfolios, language samples, holistic observations, and performance-based assessments, conducted across varied content areas and contexts, are widely recommended. [→ Burr 2022](#burr-2022)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Burr, E., & Burho, J. (2022). Resourcing supports for young multilingual learner
 
 `q2 · i?` · `review · r2`
 
-The report states that "research widely recommends the use of nonstandardized assessments," listing portfolios, language samples, holistic observations, and authentic performance-based assessments, ideally across varied contexts (Farnsworth, 2018).
+This literature summary with recommendations reports "a dearth of valid assessments with appropriate accommodations that are designed for young multilingual learners" and cites a 2015 Department of Justice and Office for Civil Rights finding that multilingual learners are often assessed only in English. It also states that "research widely recommends the use of nonstandardized assessments," listing portfolios, language samples, holistic observations, and authentic performance-based assessments, ideally across varied content areas and contexts (Farnsworth, 2018; Hoover et al., 2018).
 
 > "research widely recommends the use of nonstandardized assessments, such as portfolios, language samples, holistic classroom observations, narrative analysis, curriculum-based assessments, and authentic performance-based assessments (Farnsworth, 2018)"
 

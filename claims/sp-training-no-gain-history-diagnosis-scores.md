@@ -45,7 +45,7 @@ Null results from the same two-cohort checklist comparison in the Results sectio
 
 
 ## Related Claims
-- [SP training significantly improved emergency residents' physical examination, management and treatment, and total checklist scores for acute chest pain](sp-training-improves-physical-exam-management-scores.md) — related
+- [Emergency residents trained with standardized patients scored higher on physical examination, management and treatment, and total checklist score for acute chest pain than the previous year's lecture-trained residents](sp-training-improves-physical-exam-management-scores.md) — related
 - [AI-VSP teaching of history-taking skills achieves learning outcomes not significantly different from conventional SP in a randomized controlled trial](ai-vsp-non-inferior-to-sp-history-taking.md) — related
 - [OSCE performance did not differ significantly between AI-VSP and SP groups](ai-vsp-sp-osce-scores-similar.md) — related
 - [Both AI-VSP and SP groups improved significantly from pre-test to post-test, with no significant difference in score improvement between groups](ai-vsp-sp-post-test-improvement-similar.md) — related

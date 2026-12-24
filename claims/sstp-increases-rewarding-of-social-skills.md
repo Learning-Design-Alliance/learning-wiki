@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2013
 sources:
   - id: elif-sazak-pinar-2013
-    resource: "https://www.edam.com.tr/kuyeb"
-    title: "Elif SAZAK PINAR, Bülbin SUCUOGLU. (2013). The Outcomes of a Social Skills Teaching Program for Inclusive Classroom Teachers. Educational Sciences: Theory & Practice, 13(4), 2247-2261. https://www.edam.com.tr/kuyeb"
+    resource: "https://eric.ed.gov/?id=EJ1027720"
+    title: "Elif SAZAK PINAR, Bülbin SUCUOGLU. (2013). The Outcomes of a Social Skills Teaching Program for Inclusive Classroom Teachers. Educational Sciences: Theory & Practice, 13(4), 2247-2261. https://eric.ed.gov/?id=EJ1027720"
     author: Elif SAZAK PINAR, Bülbin SUCUOGLU
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Elif SAZAK PINAR 2013
 
-Elif SAZAK PINAR, Bülbin SUCUOGLU. (2013). The Outcomes of a Social Skills Teaching Program for Inclusive Classroom Teachers. Educational Sciences: Theory & Practice, 13(4), 2247-2261. https://www.edam.com.tr/kuyeb
+Elif SAZAK PINAR, Bülbin SUCUOGLU. (2013). The Outcomes of a Social Skills Teaching Program for Inclusive Classroom Teachers. Educational Sciences: Theory & Practice, 13(4), 2247-2261. https://eric.ed.gov/?id=EJ1027720
 
 `q2 · i?` · `causal · r1`
 
@@ -45,4 +45,4 @@ Authors' discussion of the observation data: although teachers rewarded academic
 
 
 ## Related Claims
-- [The observed ratio of social skills teaching techniques used by teachers rose from 55% before training to 92% after the program](sstp-technique-use-ratio-55-to-92.md) — possibly the same claim (merge candidate)
+- [After a six-hour training program, teachers began using social skills teaching techniques in observed lessons, while untrained teachers used only some rewarding](sstp-technique-use-ratio-55-to-92.md) — possibly the same claim (merge candidate)

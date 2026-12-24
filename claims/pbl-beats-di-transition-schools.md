@@ -47,4 +47,4 @@ Subgroup t-test for transition-area schools (Table 4): t = 9.793, df = 82, Sig. 
 ## Related Claims
 - [In city-located primary schools, PBL yielded a significantly greater mathematical literacy increase than DI](pbl-beats-di-city-schools.md) — related
 - [In village-located primary schools, PBL yielded a significantly greater mathematical literacy increase than DI](pbl-beats-di-village-schools.md) — related
-- [Problem-based learning produced a significantly greater increase in primary students' mathematical literacy than direct instruction](pbl-greater-literacy-gain-than-direct-instruction.md) — a broader claim this one bears on
+- [Fifth graders taught geometry with problem-based learning gained more in mathematical literacy than those taught with direct instruction, in a non-randomised study](pbl-greater-literacy-gain-than-direct-instruction.md) — a broader claim this one bears on

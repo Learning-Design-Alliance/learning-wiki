@@ -44,6 +44,6 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [Students rated ChatGPT highly for completing activities more quickly, among the highest-scoring survey items in both courses](chatgpt-rated-high-for-speed-of-completion.md) — related
-- [Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
+- [In one non-randomised comparison, a university class using ChatGPT averaged 81.81 on the final test and a conventionally taught class averaged 70.45](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
 - [Very top-performing students outscored the AI essays, while the majority of the cohort performed comparably or worse](cohort-distribution-versus-ai-scores.md) — related
 - [ChatGPT scores 100% on most database-course labs but fails UML/ER diagram tasks, scoring 28.5/30 on midterm 1 and 17/30 on midterm 2](chatgpt-database-course-variable-performance.md) — related

@@ -50,4 +50,3 @@ Likert-scale survey item compared across years with chi-square. "a higher percen
 - [Students particularly value the IRAT and AES within the closing session for gauging their own knowledge and applying it to clinically pertinent scenarios.](students-value-irat-and-aes-in-closing-session.md) — related
 - [Students reported the application increased self-confidence before meeting real patients and supported case-solving ability](mobile-vp-qualitative-confidence-case-solving.md) — related
 - [Participants rated the immersive VR hypothermia training very positively, with realism 8.87/10 and usefulness scores above 4.7/5](vr-als-training-positive-perception-ratings.md) — related
-- [Most secondary-school participants valued the service-learning collaboration positively: 60% liked collaborating with university students, 65% liked the activities, and 72% considered they had learned interesting things](secondary-students-positive-evaluation-abase-de-pros.md) — related

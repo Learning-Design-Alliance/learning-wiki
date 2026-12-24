@@ -46,9 +46,9 @@ MASEM analysis pooling correlations across studies of SRL interventions, SRL act
 ## Related Claims
 
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
-- [SRL interventions are effective in improving both SRL activity and achievement in higher education](srl-interventions-improve-activity-achievement.md) — related
+- [Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education](srl-interventions-improve-activity-achievement.md) — related
 - [Most study, measurement, and intervention moderators did not explain significant variance in SRL intervention effect sizes](srl-intervention-moderators-most-nonsignificant.md) — related
-- [Task motivation and time on task are proposed as factors potentially influencing SRL intervention effectiveness](task-motivation-time-on-task-moderators-hypothesis.md) — related
+- [Extra time on task and task motivation are proposed, but untested, explanations for part of the effect of self-regulated learning interventions on achievement](task-motivation-time-on-task-moderators-hypothesis.md) — related
 - [The authors hypothesize that self-regulated learning acts as a mediating factor linking video annotation advantages to acting performance improvement](srl-hypothesized-mediator-video-annotation-acting.md) — related
 - [Self-regulated learning partially mediates the effect of perceived teacher support on learning achievement.](srl-partially-mediate-teacher-support-achievement.md) — related
 - [Overall intervention effects on self-regulation were limited: hypotheses were only partially confirmed and effect sizes ranged from very small to moderate](srl-intervention-partial-confirmation-small-effects.md) — a narrower finding that bears on this claim

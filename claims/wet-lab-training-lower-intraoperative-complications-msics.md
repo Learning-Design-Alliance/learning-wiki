@@ -45,7 +45,7 @@ Retrospective comparative observational study of 464 resident-performed MSICS ca
 
 
 ## Related Claims
-- [The improvement after wet-laboratory training is largest among second-year residents, who show significantly lower complications and better PCIOL placement](wet-lab-benefit-largest-second-year-residents.md) — related
+- [The difference between resident cataract surgeries before and after wet-laboratory training began was largest for second-year residents, with fewer complications and more posterior chamber lenses implanted after it](wet-lab-benefit-largest-second-year-residents.md) — related
 - [Postoperative complications occur at a statistically significant lower frequency after wet-laboratory training](wet-lab-training-lower-postoperative-complications.md) — related
 - [Posterior capsule rupture and vitreous loss fall from 14.3% to 6.9% after wet-laboratory training in resident-performed MSICS](wet-lab-training-reduces-pc-rupture-vitreous-loss.md) — related
 - [Simulation training strategy showed no significant effect on intraoperative complication rates or total operation time in trainees' first three phacoemulsification surgeries](simulation-no-effect-complications-operation-time.md) — related

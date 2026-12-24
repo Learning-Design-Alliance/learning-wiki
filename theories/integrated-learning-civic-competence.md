@@ -17,7 +17,7 @@ sources:
 # Integrated Learning (IL): a philosophy linking subject contents to real-world issues to promote civic competence transversally
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 against) · 4 studies (2 causal, 1 quant-synthesis, 1 theoretical), `q2`–`q3` · 2 of 4 report an effect size · 2 claims rest on one study
 
 ## Description
 Integrated Learning is proposed as a way of educating students and promoting civic competence at informal and non-formal levels. The article states that "IL is aimed is to teach and learn different types of knowledge by establishing links between them, making attitudes more ﬂexible, and applying knowledge to the real world". It is not a method but "a philosophy, an attitude or state of mind" toward complex reality. Unlike explicit civic instruction, IL connects subject contents to real-world issues, fostering critical thinking, dialogue, teamwork, and community participation, and requires reflective habits and metacognition from students.
@@ -42,7 +42,7 @@ Integrated Learning is proposed as a way of educating students and promoting civ
 ### Claims
 
 - [A specific civic education subject provides valuable knowledge but is insufficient on its own to develop civic competence](../claims/civic-subject-alone-insufficient.md) [+W]
-- [Service-learning within integrated projects is associated with improvements in students' self-efﬁcacy, self-esteem, social responsibility, and community participation](../claims/service-learning-improves-civic-and-personal-outcomes.md) [+M]
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](../claims/service-learning-improves-civic-and-personal-outcomes.md) [+M]
 - [Traditional student participation mechanisms in Spain have been shown to be inefficient for promoting civic commitment](../claims/traditional-student-participation-inefficient-spain.md) [-W]
 
 ## Related Theories

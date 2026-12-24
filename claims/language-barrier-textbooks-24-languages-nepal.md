@@ -47,7 +47,7 @@ Narrative review citing Ministry of Education, Science and Technology (2017) and
 
 ## Related Claims
 - [Teachers in South African multilingual classrooms use code-switching, offering English content but switching to the mother tongue for elaboration and discussion](teachers-code-switch-english-to-mother-tongue.md) — related
-- [Children who begin their education in their mother tongue make a better start and continue to perform better than those who start school in a new language](mother-tongue-better-start-better-performance.md) — a broader claim this one bears on
+- [A monograph on Haitian schooling quotes Daniel (2003) that children who begin their education in their mother tongue make a better start and continue to perform better than those who start in a new language](mother-tongue-better-start-better-performance.md) — a broader claim this one bears on
 - [In the ToTAL trial, instruction in the mother tongue of Haitian Creole was associated with gains in French on skills that were not explicitly taught.](haitian-creole-instruction-french-gains.md) — related
 - [Preservation of the mother tongue predicts second-language achievement among migrant children](mother-tongue-preservation-predicts-l2-achievement.md) — related
-- [Failure to use mother tongue as the medium of instruction during at least the fundamental years has lasting detrimental impacts on students](mother-tongue-fundamental-years-detrimental-impact.md) — a broader claim this one bears on
+- [A literature review states, citing Dutcher (2004), that not teaching in the mother tongue in the fundamental years does lasting harm to students' cognitive competence and emotional stability](mother-tongue-fundamental-years-detrimental-impact.md) — a broader claim this one bears on

@@ -64,5 +64,5 @@ In the same linear mixed models, prior 3D experience was an explanatory variable
 
 
 ## Related Claims
-- [Interactive photorealistic 3D visualization produces a significantly greater pre-to-post learning effect than flyover video across THA tasks](iv-greater-learning-effect-than-flyover-video.md) — related
+- [Interactive photorealistic 3D visualization led to larger pre-to-post gains than flyover video on simulated hip replacement tasks, though post-test scores alone did not differ significantly](iv-greater-learning-effect-than-flyover-video.md) — related
 - [Prior studies report that higher-fidelity 3D and VR surgical simulation methods are appropriate alternatives to 2D conventional orthognathic surgical simulation](higher-fidelity-3d-vr-simulation-appropriate-alternative.md) — related

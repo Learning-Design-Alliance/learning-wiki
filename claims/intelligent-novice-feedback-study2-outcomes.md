@@ -48,4 +48,4 @@ Second experiment run to rule out differences in example walkthroughs by giving 
 - [Intelligent Novice Feedback Study1 Outcomes](intelligent-novice-feedback-study1-outcomes.md)
 - [Intelligent Novice error-correction tutoring produced better delayed transfer and immediate isomorphic performance than the Expert tutor in spreadsheet learning](intelligent-novice-error-correction-better-transfer.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related
-- [Problem-based learning shows null or negative effects on basic knowledge acquisition but positive effects on conceptual understanding and transfer relative to direct instruction](pbl-null-basic-knowledge-positive-transfer.md) — related
+- [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](pbl-null-basic-knowledge-positive-transfer.md) — related

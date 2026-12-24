@@ -24,7 +24,7 @@ A Committee for Children middle-school SEL curriculum for grades 6–8 that teac
 - **Second Step curriculum: a classroom-based SEL and character development program for preschool through 8th grade**: Second Step is a comprehensive, classroom-based social-emotional learning and character development curriculum aimed at inculcating skills in "the areas of empathy, perspective taking, problem solving, self-control or self-regulation, and anger management or emotion regulation for preschool through 8th grade". It makes "extensive use of social learning theory" and "social information-processing models of children's social behavior". In this study, 19 schools implemented it for four consecutive school semesters while 16 schools did not. (Top et al. (2016))
 
 ### Claims
-- [Students with disabilities in SS-SSTP schools report greater willingness to intervene in bullying situations than control students after 2 years](../claims/sel-ssstp-willingness-intervene-disabilities.md) [+M]
+- [Students with disabilities in SS-SSTP schools reported greater willingness to intervene in bullying than control students after 2 years, but not significantly so after 3](../claims/sel-ssstp-willingness-intervene-disabilities.md) [+M]
 - [Intervention students' GPA increased by half a grade after 3 years, clinically but not statistically significant](../claims/ssstp-gpa-half-grade-increase.md) [+M]
 
 ## Related Products and Programmes

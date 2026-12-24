@@ -50,7 +50,7 @@ Paragraph-count comparison across two guided and two free journal sections of th
 ## Related Claims
 
 - [Reflective Practice Improves Outcomes When Structured](reflective-practice-improves-outcomes-when-structured.md) — the general claim this finding bears on, with the studies behind it
-- [In one graduate service-learning course, guided written reflection contained more analytic and integrative paragraphs than free reflection](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) — related
+- [In small studies, reflection guided by specific questions tended to reach higher levels than free or loosely prompted reflection, though the results are not uniform](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) — related
 - [Public versus private reflection shows mixed results: private journal paragraphs were more often analytic or integrative overall, but a larger share of public blog paragraphs were integrative big-picture writing](public-vs-private-reflection-mixed.md) — related
 - [Elaborative interrogation increased perceived difficulty and time spent with the lesson](elaborative-interrogation-increases-difficulty-and-time-on-lesson.md) — related
 - [Detailed reflection instructions produced longer comments than general instructions in an online experiment](detailed-instructions-longer-comments-online.md) — related

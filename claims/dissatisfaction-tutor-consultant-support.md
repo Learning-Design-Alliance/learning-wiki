@@ -45,5 +45,5 @@ Questionnaire results (Table 5) on tutor and consultant performance; the article
 
 
 ## Related Claims
-- [Tutors and trainee researchers most value supportive attitude, mastery of the research field, and accessibility in a research project supervisor](supervisor-desirable-characteristics-survey.md) — related
+- [Tutors and trainee researchers most often name a supportive attitude, mastery of the research field, being directive, and accessibility as desirable in a research project supervisor](supervisor-desirable-characteristics-survey.md) — related
 - [Students value the UOC online model's flexibility for combining study with professional and personal life](flexibility-combine-study-work-life.md) — related

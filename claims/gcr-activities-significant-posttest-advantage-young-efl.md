@@ -43,7 +43,7 @@ Quasi-experimental pretest–posttest study with 30 experimental and 30 control 
 > "the probability associated with the t-observed value (0.00) was lower than the significant level of (0.05). Based on these results, it can be concluded that there was a significant difference between the mean scores of the two groups on grammar posttest."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on assignment: the abstract and participants section say random assignment (of classes), the design section says there was no randomisation. The q2 code is kept.
 
 ## Learner Variables
 - [Syntax](../learner-variables/syntax.md) — outcome: instruction changes it

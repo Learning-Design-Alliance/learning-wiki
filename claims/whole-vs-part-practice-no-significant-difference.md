@@ -46,4 +46,4 @@ Meta-analysis of three RCTs comparing whole and part practice, 50 participants o
 
 ## Related Claims
 - [Random practice versus blocked practice shows no statistically significant difference on procedural performance tests](random-vs-blocked-practice-no-significant-difference.md) — related
-- [Mental practice shows no effect on movement duration, and feedback timing shows no significant effect on post-acquisition or retention performance](movement-duration-and-feedback-null-findings.md) — related
+- [Mental practice shows no effect on movement duration, and feedback timing shows no significant effect on post-acquisition or retention performance, though one small trial favoured terminal feedback on a transfer test](movement-duration-and-feedback-null-findings.md) — related

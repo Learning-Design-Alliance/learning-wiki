@@ -47,12 +47,12 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [Saudi EFL preparatory students taught through a blended e-learning approach for 8 weeks outperformed a traditionally taught control group on an achievement test](blended-elearning-outperforms-traditional-efl-preparatory.md) — related
-- [Vocabulary instruction with the educational marble game produced significantly higher adjusted post-test scores than traditional instruction in a German second-foreign-language course](marble-game-higher-vocabulary-posttest-than-traditional.md) — related
+- [In a beginners' German course, students taught food vocabulary with a marble game scored higher on a vocabulary test, after adjustment for pre-test scores, than students taught traditionally](marble-game-higher-vocabulary-posttest-than-traditional.md) — related
 - [Traditional classroom listening instruction produced significantly higher post-test achievement than online learning after one month](traditional-classroom-outperformed-online-listening-post-test.md) — related
 - [Elementary EFL learners taught through web-based instruction significantly outperform traditionally taught learners in reading comprehension](web-based-instruction-outperforms-traditional-reading.md) — related
 - [EFL students taught paragraph writing with Edmodo as a blended follow-up tool outperformed traditionally taught peers on post-test paragraph writing](edmodo-blended-improves-efl-paragraph-writing.md) — related
 - [Fifth-grade students taught with a flipped classroom approach achieved significantly higher English post-test scores than peers taught traditionally in a Saudi multi-shift border school](flipped-classroom-higher-english-achievement-border-schools.md) — related
-- [Scaffolding instruction produces significantly higher learning achievement than traditional instruction in undergraduate emergency language courses.](scaffolding-higher-achievement-emergency-language.md) — related
+- [Undergraduates taught an emergency language course with scaffolding scored higher on the post-test than those taught by traditional lectures](scaffolding-higher-achievement-emergency-language.md) — related
 - [Task-based language assessment quizzes produced significantly higher posttest vocabulary scores than traditional assessment quizzes in a quasi-experimental Iranian EFL study](tbla-washback-higher-vocabulary-posttest.md) — related
 - [EFL learners in a game-based class reported stronger directed motivational currents after 8 weeks than a traditionally taught class did](gbl-raises-dmc-levels.md) — related
 - [EFL learners in a game-based class rated their L2 academic buoyancy higher after 8 weeks than a traditionally taught class did](gbl-raises-l2-academic-buoyancy.md) — related

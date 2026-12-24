@@ -47,5 +47,5 @@ Item comparisons in the randomized crossover trial: "No significant differences 
 ## Related Claims
 - [Rated Medical Interview Performance Higher With Human Than Text Ai Standardized Patient](rated-medical-interview-performance-higher-with-human-than-text-ai-standardized-patient.md)
 - [Self-rated learning satisfaction and rapport do not differ significantly between a text-based AI and a human standardized patient](no-significant-difference-satisfaction-rapport-ai-vs-human-standardized-patient.md) — related
-- [AI simulated-patient practice improved Mini-CEX medical interviewing and organization/efficiency scores, with no significant difference detected in professionalism, clinical judgment, counseling, or overall competence](ai-simulated-patient-minicex-domains-gynecology.md) — related
+- [Students who practised with an AI simulated patient scored higher than those who practised with an instructor-played patient on Mini-CEX interviewing and organization, with no significant difference detected in the other domains](ai-simulated-patient-minicex-domains-gynecology.md) — related
 - [Medical students rate their own active engagement in history taking higher with a text-based AI standardized patient than with a human one](self-rated-active-history-taking-higher-with-text-ai-than-human-standardized-patient.md) — related

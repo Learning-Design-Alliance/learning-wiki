@@ -45,12 +45,12 @@ A generalizability-theory decision study (reported in Appendix 5) projected how 
 
 
 ## Related Claims
-- [The generic scale shows higher generalisability than the extended scale, indicating greater performance-related variance](generic-scale-higher-phi-ultrasound-osce.md) — related
+- [In a basic abdominal ultrasound OSCE, a generic rating scale had a higher generalisability coefficient than an extended task-specific scale, with no significance test reported for the difference](generic-scale-higher-phi-ultrasound-osce.md) — related
 - [A generic rating scale shows higher internal consistency than an extended task-specific scale for basic abdominal ultrasound OSCE assessment](generic-scale-higher-cronbach-alpha-ultrasound-osce.md) — related
-- [OSCE designs with 5-10 stations achieve good internal consistency (Cronbach's alpha = 0.83), outperforming designs with fewer than 5 or more than 10 stations](osce-5-10-stations-optimal-reliability.md) — related
+- [Pooled Cronbach's alpha was higher for OSCEs with 5-10 stations (0.83) than for those with fewer than 5 (0.75) or more than 10 (0.77), with very high variation between studies](osce-5-10-stations-optimal-reliability.md) — related
 - [Rating-scale format differences in ultrasound OSCE scores are concentrated in anatomically complex stations (retroperitoneum, hepatic veins), with series interaction non-significant](scale-difference-station-specific-ultrasound-osce.md) — related
 - [The generic rating scale attributes significantly lower performance scores than the extended scale in abdominal ultrasound OSCEs](generic-scale-lower-scores-ultrasound-osce.md) — related
-- [D-studies indicate three raters suffice in a crossed design, while a nested design reaches Phi 0.83 with two raters and ten items](d-study-raters-items-phi-acls.md) — related
-- [The assessment showed high inter-station reliability and acceptable inter-rater reliability, but 14 stations would be required for absolute (Phi ≥ 0.8) reliability](sim-assessment-reliability-alpha-icc-generalizability.md) — related
+- [D-studies project acceptable reliability with three raters and ten items in a crossed design, but with two raters and ten items in a nested design (Phi 0.83)](d-study-raters-items-phi-acls.md) — related
+- [In a pilot with 13 surgical trainees, an eight-station simulation assessment had good internal consistency (alpha 0.81), but an estimated 14 stations would be needed to judge reliably whether a trainee is competent](sim-assessment-reliability-alpha-icc-generalizability.md) — related
 - [Measurement reliability of the formative OSCE with student examiners is fully in line with the summative comparison OSCEs (Eρ2=0.647, Φ=0.525)](formative-osce-reliability-comparable-summative.md) — related
 - [Inter-station generalizability was unchanged at 0.3 across modalities, while the index of dependability varied across administrations (0.65 to 0.83)](generalizability-indices-across-modality-studies.md) — related

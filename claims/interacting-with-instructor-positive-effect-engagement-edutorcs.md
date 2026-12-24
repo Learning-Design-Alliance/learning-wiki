@@ -1,7 +1,7 @@
 ---
 type: claim
-title: There was a significantly positive effect of interacting with the instructor on the Engagement variable, but no other significant effects produced by any of the social partner variables.
-description: There was a significantly positive effect of interacting with the instructor on the Engagement variable, but no other significant effects produced by any of the social partner variables.
+title: "In a game-based engineering course, students reported higher engagement when they were with an instructor, while being with classmates made no significant difference"
+description: "In a game-based engineering course, students reported higher engagement when they were with an instructor, while being with classmates made no significant difference"
 id: interacting-with-instructor-positive-effect-engagement-edutorcs
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1076061"
     title: "B. D. Coller, D. J. Shernoff, and A. D. Strati. (2011). Measuring Engagement as Students Learn Dynamic Systems and Control with a Video Game. Advances in Engineering Education. https://eric.ed.gov/?id=EJ1076061"
     author: B. D. Coller, D. J. Shernoff, and A. D. Strati
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# There was a significantly positive effect of interacting with the instructor on the Engagement variable, but no other significant effects produced by any of the social partner variables.
+# In a game-based engineering course, students reported higher engagement when they were with an instructor, while being with classmates made no significant difference
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The significantly positive effect of interacting with the instructor on Engagement was the only significant effect among the social partner variables. [→ Coller et al. 2011](#coller-et-al-2011)
+`q2 i?` While playing the course video game, students reported significantly higher engagement when with an instructor (the reference category was no classmates); no other social partner difference was significant on any of the six experience measures. [→ Coller et al. 2011](#coller-et-al-2011)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 B. D. Coller, D. J. Shernoff, and A. D. Strati. (2011). Measuring Engagement as Students Learn Dynamic Systems and Control with a Video Game. Advances in Engineering Education. https://eric.ed.gov/?id=EJ1076061
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Separate two-level models were conducted for each of six dependent variables using only the participants and self-reports in Year 3 in which students indicated that they were playing the video game. The w/ Instructor variable includes instances with the professor or teaching assistant.
+Separate two-level models were run for each of six self-reported experience variables, using only the 303 reports from 46 Year 3 students who said they were playing the video game when signalled. Who students were with was observed, not assigned. The w/ Instructor variable includes instances with the professor or teaching assistant.
 
 > "There was also a significantly positive effect of interacting with the instructor on the Engagement variable, but no other significant effects produced by any of the social partner variables."
 

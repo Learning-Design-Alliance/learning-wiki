@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The vast majority of ACORNS items showed no differential item functioning by gender; only the Prosimian and Penguin items showed KC performance differences
-description: The vast majority of ACORNS items showed no differential item functioning by gender; only the Prosimian and Penguin items showed KC performance differences
+title: "Most ACORNS items showed no differential functioning by gender; males had slightly more difficulty using key concepts on only two items (Prosimian and Penguin)"
+description: "Most ACORNS items showed no differential functioning by gender; males had slightly more difficulty using key concepts on only two items (Prosimian and Penguin)"
 id: dif-limited-to-prosimian-penguin-items
 status: review
 generated:
@@ -15,21 +15,21 @@ sources:
     resource: "https://doi.org/10.1187/cbe.14-01-0018"
     title: "Federer Meghan Rector, Nehm Ross H., Pearl Dennis K. (2016). Examining Gender Differences in Written Assessment Tasks in Biology: A Case Study of Evolutionary Explanations. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.14-01-0018"
     author: Federer Meghan Rector, Nehm Ross H., Pearl Dennis K.
-    q: 3
-    i: "?"
+    q: 2
+    i: 0
     kind: associational
     rigour: 3
 ---
 
-# The vast majority of ACORNS items showed no differential item functioning by gender; only the Prosimian and Penguin items showed KC performance differences
+# Most ACORNS items showed no differential functioning by gender; males had slightly more difficulty using key concepts on only two items (Prosimian and Penguin)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r3` · `q3`
+> **Evidence** · 1 study · associational `r3` · `q2` · `i0` negligible
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2019**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Independent analysis of KC and NI scores across the 12 ACORNS items revealed that the vast majority of items did not function differently across genders. [→ Federer Meghan Rector 2016](#federer-meghan-rector-2016)
-`q3 i?` KC difficulty scores were higher for males on the Prosimian (ELSP) and Penguin (SRPE) items, with no NI achievement differences on these items. [→ Federer Meghan Rector 2016](#federer-meghan-rector-2016)
+`q2 i?` Independent analysis of KC and NI scores across the 12 ACORNS items revealed that the vast majority of items did not function differently across genders. [→ Federer Meghan Rector 2016](#federer-meghan-rector-2016)
+`q2 i0` Males had more difficulty than females including key concepts (KCs) on the Prosimian (ELSP) and Penguin (SRPE) items (d = 0.18 and 0.15), with no difference in naive ideas (NIs) on these items. [→ Federer Meghan Rector 2016](#federer-meghan-rector-2016)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Federer Meghan Rector, Nehm Ross H., Pearl Dennis K. (2016). Examining Gender Differences in Written Assessment Tasks in Biology: A Case Study of Evolutionary Explanations. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.14-01-0018
 
-`q3 · i?` · `associational · r3`
+`q2 · i0` · `associational · r3`
 
-DIF analysis using the Mantel-Haenszel procedure and independent t tests of Rasch item difficulties (Table 5) found KC difficulty higher for males on two items; Table 5 prints Cohen's d of 0.18 (Prosimian) and 0.15 (Penguin), both at p < 0.05.
+DIF analysis using the Mantel-Haenszel procedure and independent t tests of Rasch item difficulties (Table 5) found KC difficulty higher for males on two items, meaning males used fewer key concepts there; Table 5 prints Cohen's d of 0.18 (Prosimian) and 0.15 (Penguin), both at p < 0.05.
 
 > "Independent analysis of KC and NI scores across the 12 ACORNS items revealed that the vast majority of items did not function differently across genders. However, measures of KCs for two items suggested possible performance differences between males and females: Prosimian (ELSP strand) and Penguin (SRPE strand; see Table 5)."
 

@@ -50,7 +50,7 @@ Qualitative SGFS findings on affective and pedagogical support: students describ
 ## Related Claims
 - [CBL facilitated active learning and enjoyment for first-year medical students at a multicultural medical school](cbl-facilitates-active-learning-multicultural-medical-students.md) — related
 - [The effectiveness of active learning in nursing education is shaped by multilevel conditions including learner readiness, psychological safety, instructional facilitation, classroom dynamics, and institutional support](multilevel-conditions-shape-active-learning-effectiveness.md) — a broader claim this one bears on
-- [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
+- [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
 - [Creating a safe and supportive learning environment is crucial for clinical reasoning development](safe-learning-environment-clinical-reasoning.md) — related
 - [Psychological safety, supported by working in the same peer group with the same facilitator, enabled CBL participation](psychological-safety-same-group-cbl-participation.md) — related
 - [Group workbench activities raise specific facilitation challenges around participation and assumptions](workbench-group-facilitation-challenges.md) — related

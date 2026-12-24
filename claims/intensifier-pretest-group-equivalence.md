@@ -45,5 +45,5 @@ Independent samples t-test on pre-test scores of the two intact groups (experime
 
 
 ## Related Claims
-- [Audio input enhancement produces a significant short-term advantage over conventional instruction in EFL learners' knowledge of English intensifiers](audio-input-enhancement-improves-intensifier-posttest.md) — related
+- [EFL students who heard English intensifiers in amplified audio before reading them scored higher on an immediate test than a class that only read them](audio-input-enhancement-improves-intensifier-posttest.md) — related
 - [Before treatment, the experimental and control groups showed no significant differences in self-efficacy or achievement](pbl-pretest-no-group-differences-jordan.md) — related

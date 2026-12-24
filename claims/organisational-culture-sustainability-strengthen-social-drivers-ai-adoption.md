@@ -48,7 +48,7 @@ Structural equation modelling of survey responses from 300 academic and administ
 ## Related Claims
 
 - [Compatibility and relative advantage strongly enhance perceived innovation attributes of AI technologies](compatibility-relative-advantage-enhance-innovation-attributes.md)
-- [Innovation attributes catalyse both intention to use and actual adoption of AI-enabled systems](innovation-attributes-drive-intention-and-adoption.md) — related
+- [In a survey of Saudi university staff, more favourable perceptions of AI's innovation attributes went with stronger intention to use AI-enabled systems and, much more weakly, with reported adoption](innovation-attributes-drive-intention-and-adoption.md) — related
 - [Guidance and Development Policy Instruments Are Individually Insufficient for Instructional Change](guidance-development-instruments-insufficient-alone.md) — related
 - [Leadership practices, teacher competence, and innovation culture collectively determine the success or failure of AI integration initiatives](three-drivers-determine-ai-integration-success.md) — related
 - [Institutional environment — leadership, policy debate, and school culture — significantly affects success in developing teachers' digital literacy](institutional-environment-affects-digital-literacy-development.md) — related

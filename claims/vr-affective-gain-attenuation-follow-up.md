@@ -45,7 +45,7 @@ Quasi-experimental study (moderate-immersion 360° chemical disaster training, I
 
 
 ## Related Claims
-- [IVR knowledge benefits appear immediately post-intervention but attenuate at later follow-up](ivr-knowledge-gains-attenuate-at-follow-up.md) — related
+- [The knowledge benefit of IVR simulation was significant immediately after the intervention but not at later follow-up, though the two did not differ significantly](ivr-knowledge-gains-attenuate-at-follow-up.md) — related
 - [Training-related improvements were retained at post-training follow-ups, which were reported in 8/13 articles ranging from 4 days to 7 months](cbat-retention-of-learning-follow-ups.md) — related
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related

@@ -45,10 +45,10 @@ Quasi-experiment with 40 experimental and 40 controlled adult students taught by
 
 
 ## Related Claims
-- [Formative evaluation was associated with increased interest, confidence and study time among adult ESL students](formative-evaluation-increases-adult-interest-confidence.md) — related
-- [Cooperative learning produced significantly higher posttest listening scores than traditional teaching in this study](cl-posttest-higher-than-traditional-listening.md) — related
+- [Adult ESL students reported more interest, confidence and willingness to study after a semester of formative evaluation, with no comparison group for these ratings](formative-evaluation-increases-adult-interest-confidence.md) — related
+- [A class taught listening through cooperative learning scored higher on the posttest than a traditionally taught class](cl-posttest-higher-than-traditional-listening.md) — related
 - [The experimental group's descriptive pre- and post-test means were higher than the control group's, but the unadjusted difference was not tested](mi-descriptive-pre-post-means.md) — related
-- [Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students](strategy-instruction-significant-prepost-gain-efl.md) — related
+- [Ethiopian EFL university students taught reading strategies gained significantly from pre-test to post-test but did not significantly outscore a class taught conventionally](strategy-instruction-significant-prepost-gain-efl.md) — related
 - [Extra instructional time raised flipped learning effects, while formative assessment and feedback and instructor consistency showed no effects](flipped-confounds-time-feedback-instructor.md) — related
 - [University students given AI-mediated formative feedback gained more on assessment scores over eight weeks than a non-equivalent control group (19.8 versus 9.0 points)](ai-formative-feedback-raises-assessment-scores-quasi-experiment.md) — related
 - [Control-group students taught by traditional methods showed no statistically significant gain in research skills](traditional-instruction-no-significant-gain.md) — related

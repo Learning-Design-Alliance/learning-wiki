@@ -50,6 +50,5 @@ The review's synthesis of measurement findings: parent involvement was limited, 
 - [Teachers and struggling-reader students rated the reading racetracks intervention positively on acceptance, understanding and feasibility.](reading-racetracks-social-validity-teachers-students.md) — related
 - [First Step was implemented with high fidelity and dosage for the at-risk-for-ASD subsample, indicating feasibility](first-step-fidelity-feasibility-asd-subsample.md) — related
 - [All three intervention programs were feasible, attended, and satisfying to families](three-program-feasibility-attendance-satisfaction.md) — related
-- [Teachers and parents reported high satisfaction with First Step, and coach-teacher alliance was high, supporting social acceptability](first-step-satisfaction-alliance-asd-subsample.md) — related
 - [Typical early childhood providers implemented PTR-YC with very high fidelity, while BAU classrooms completed almost none of the process steps](ptr-yc-high-fidelity-by-typical-providers.md) — related
 - [The automated Story Friends intervention was implemented with high fidelity in preschool classrooms](story-friends-high-implementation-fidelity.md) — related

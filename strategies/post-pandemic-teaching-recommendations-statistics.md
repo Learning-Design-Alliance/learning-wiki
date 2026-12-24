@@ -17,7 +17,7 @@ sources:
 # Post-pandemic teaching recommendations: recorded videos, online flexibility for part-time students, weighted continuous assessment, and small interactive face-to-face classes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (3 for, 3 mixed) · 4 studies (3 causal, 1 associational), `q2`–`q3` · 0 of 4 report an effect size · 3 claims rest on one study
+> **Evidence** · 6 claims (3 for, 3 mixed) · 4 studies (3 causal, 1 associational), `q1`–`q3` · 0 of 4 report an effect size · 3 claims rest on one study
 
 ## Description
 Because the face-to-face element did not improve assessment scores, the authors suggest recording teaching videos so students can "re-watch the technical parts of the course", giving online options to part-time students, weighting pre-exam assessments higher with stricter marking, and offering face-to-face teaching "in small classes with more student engagements for its value to be fully realized."

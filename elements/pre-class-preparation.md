@@ -18,7 +18,7 @@ sources:
 # Pre-Class Preparation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 9 claims (5 for, 4 mixed) · 8 studies (5 causal, 2 associational, 1 quant-synthesis), `q2`–`q3` · 2 of 8 report an effect size · 9 claims rest on one study
+> **Evidence** · 9 claims (5 for, 4 mixed) · 8 studies (5 causal, 2 associational, 1 quant-synthesis), `q1`–`q3` · 2 of 8 report an effect size · 9 claims rest on one study
 
 ## Description
 Pre-class preparation is the element in which learners engage with readings, videos, prompts, or other materials before a live class session so that class time can focus on discussion, application, or problem solving.

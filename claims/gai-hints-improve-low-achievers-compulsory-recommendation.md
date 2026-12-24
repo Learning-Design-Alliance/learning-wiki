@@ -48,7 +48,7 @@ Subgroup regression analysis in Experiment 1, a five-week randomized trial in a 
 - [In Experiment 1, neither recommendation condition significantly affected physics performance across the whole sample](exp1-whole-sample-null-achievement.md) — related
 - [Learners receiving ChatGPT-generated hints showed statistically significant learning gains compared to a no-hint control in an online mathematics tutoring experiment](chatgpt-hints-significant-gains-versus-control.md) — related
 - [Process mining shows low performers access solutions more and transition to hints after incorrect submissions more than high performers](process-mining-transitions-differ-by-quartile.md) — related
-- [AI-generated homework hints were positively associated with exam performance only when exam questions closely matched the homework content](ai-hints-aligned-exam-performance-only.md) — related
+- [Use of AI-generated homework hints was positively associated with scores on the one exam of three that shared questions with the homework, and not on the other two](ai-hints-aligned-exam-performance-only.md) — related
 - [A guardrailed GPT-4 tutor with teacher-designed hints improves assisted practice performance more than a standard GPT-4 interface](gpt-tutor-improves-practice-more-than-gpt-base.md) — related
 - [Chatbot access during mathematics practice improved practice performance but lowered subsequent unaided exam performance, and a hint-giving interface eliminated the penalty](chatbot-crutch-unaided-exam-penalty.md) — related
 - [In Experiment 1, medium-achieving students' performance declined under compulsory recommendation with conventional workbook answers (d = -0.539)](medium-achievers-declined-workbook-recommendation.md) — related

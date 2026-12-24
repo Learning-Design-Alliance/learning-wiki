@@ -46,5 +46,5 @@ The authors state in the Discussion that "the current study primarily demonstrat
 
 
 ## Related Claims
-- [The pork-based simulation model stratifies surgical competency across PGY levels](pork-model-stratifies-competency-pgy-levels.md) — a narrower finding that bears on this claim
+- [Scores on a pork-based surgical simulation separated first-year residents from second- and third-year residents, but not second-year from third-year residents](pork-model-stratifies-competency-pgy-levels.md) — a narrower finding that bears on this claim
 - [Residents rated the pork-based model higher in fidelity and satisfaction than the silicone model, with no difference in operational difficulty](pork-model-higher-fidelity-satisfaction-than-silicone.md) — related

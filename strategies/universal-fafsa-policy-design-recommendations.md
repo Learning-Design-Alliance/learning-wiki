@@ -38,7 +38,7 @@ EdTrust urges state legislators and state boards or departments of education to:
 
 ## Claims
 
-- [State accountability systems that rank schools on FAFSA completion are perceived to penalize schools whose students pursue non-college pathways](../claims/fafsa-ranking-penalizes-noncollege-pathways.md) [~W]
+- [Some school staff say that state systems ranking schools on FAFSA completion penalize schools whose students pursue non-college pathways](../claims/fafsa-ranking-penalizes-noncollege-pathways.md) [~W]
 
 ## Related Strategies
 

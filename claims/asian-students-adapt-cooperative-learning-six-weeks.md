@@ -45,5 +45,5 @@ The article draws this conclusion from the positive attitude findings across the
 
 
 ## Related Claims
-- [Cooperative learning produced significantly higher overall learning motivation than lecture-based teaching in a nine-week Vietnamese higher education course](cooperative-learning-higher-motivation-vietnamese-higher-ed.md) — related
+- [Vietnamese higher education students in a class taught with cooperative learning reported higher motivation after nine weeks than a class taught by lecture](cooperative-learning-higher-motivation-vietnamese-higher-ed.md) — related
 - [A few students in a six-week jigsaw course disliked staying in the same group, and the authors suggest rotating group membership](permanent-groups-reduce-motivation-rotation-recommended.md) — related

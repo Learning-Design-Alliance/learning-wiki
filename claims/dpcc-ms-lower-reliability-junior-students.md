@@ -47,5 +47,5 @@ Authors' interpretation of the junior-senior alpha difference in the phase 1 rot
 
 ## Related Claims
 - [The DPCC-MS shows acceptable internal consistency and item discrimination for both junior and senior medical students](dpcc-ms-acceptable-internal-consistency.md) — related
-- [The 5-item DPCC-MS matches a longer validated scale on internal consistency and convergent validity but shows better inter-rater reliability](dpcc-ms-compares-favorably-to-longer-scale.md) — related
+- [The 5-item DPCC-MS matches a longer validated scale on internal consistency and convergent validity, with higher average inter-rater reliability that varied widely between rater pairs](dpcc-ms-compares-favorably-to-longer-scale.md) — related
 - [A six-station sport medicine OSCE showed high reliability and construct validity, with senior residents outscoring junior residents](dwyer-sem-osce-reliability-validity.md) — related

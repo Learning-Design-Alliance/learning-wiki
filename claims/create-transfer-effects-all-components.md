@@ -71,7 +71,7 @@ Problems in the article itself, found on checking this page against it: One prin
 - [CREATE improves students' originality immediately after the intervention across all three originality scoring methods](create-immediate-originality-gain.md)
 - [CREATE meta-creative pedagogy raised sixth-graders' fluency and originality on the immediate post-test, but not their flexibility](create-omnibus-immediate-effect-creative-thinking.md)
 - [Students exposed to CREATE perceive their implementation of meta-creative processes to a greater extent than control students](create-higher-perceived-meta-creative-implementation.md) — related
-- [Brainstorming instruction improved each creative-thinking skill — fluency, flexibility and originality — on the posttest](brainstorming-improves-fluency-flexibility-originality.md) — related
+- [Tenth graders taught English with brainstorming scored higher than conventionally taught students on fluency, flexibility and originality after instruction](brainstorming-improves-fluency-flexibility-originality.md) — related
 - [Control group showed no significant total creativity gain, improving significantly only on fluency](control-group-no-total-creativity-gain.md) — related
 - [CREACT groups outperformed control groups on all four TTCT subcomponents (fluency, flexibility, originality, elaboration)](creact-between-group-subcomponents-significant.md) — related
 - [Blended learning improves the flexibility skill of verbal creative thinking](blended-learning-improves-flexibility-skill.md) — related

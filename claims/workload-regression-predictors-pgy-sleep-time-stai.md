@@ -66,7 +66,7 @@ Multiple regression on 76 live OR cases showed significant contributions of PGY 
 ## Related Claims
 - [PGY-3 residents report about 10% higher overall workload than PGY-7 residents in both simulated and live robotic bariatric surgery](pgy7-lower-workload-than-pgy3.md) — a narrower finding that bears on this claim
 - [Haptic feedback of instrument vibrations during simulation lowers residents' overall NASA-TLX workload in later simulated procedures, driven by a group-by-procedure interaction](haptic-feedback-lowers-simulation-workload.md) — related
-- [Simulation training with haptic feedback lowers residents' overall NASA-TLX workload during subsequent live robot-assisted sleeve gastrectomies performed without haptic feedback](haptic-training-lowers-live-or-workload.md) — related
+- [Residents trained in simulation with haptic feedback reported lower overall NASA-TLX workload than controls across later live robot-assisted sleeve gastrectomies performed without it, though not in their first three cases](haptic-training-lowers-live-or-workload.md) — related
 - [No significant workload benefit of haptic-feedback training appears in the first three live OR procedures](no-haptic-benefit-first-three-or-cases.md) — related
 - [Completion of a dVSS proficiency-based curriculum was associated with significant improvement in RO-SCORE across all domains and significant reduction in NASA-TLX workload](gerull-curriculum-improved-roscore-reduced-workload.md) — related
 - [Uterine volume was not associated with operative time, and trained residents reduced operative time despite resecting larger uteri](uterine-volume-not-associated-operative-time.md) — related

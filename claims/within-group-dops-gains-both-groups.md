@@ -45,7 +45,7 @@ Paired-samples t-tests of pre- and post-training DOPS scores in both groups of t
 
 
 ## Related Claims
-- [Improved PBL advantages for rubber dam isolation concentrate in interpersonal domains, with no significant operational-capability difference](improved-pbl-rdi-interpersonal-advantages.md) — related
+- [In rubber dam isolation, improved PBL beat conventional PBL on overall performance and interpersonal skills, but not on operational capability](improved-pbl-rdi-interpersonal-advantages.md) — related
 - [Improved PBL residents obtain patient consent better than conventional PBL residents for both root canal treatment and rubber dam isolation](improved-pbl-patient-consent-advantage.md) — related
 - [Conventional PBL residents score higher in humanistic care during root canal treatment (p < 0.001, d = -0.82)](control-group-humanistic-care-rct-advantage.md) — related
 - [Improved PBL residents outperform conventional PBL residents in operational capability for complex root canal treatment (p = 0.027, d = 0.41)](improved-pbl-rct-operational-capability.md) — related

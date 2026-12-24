@@ -50,7 +50,7 @@ Semi-experimental two-group comparison of 168 tenth-grade students (84 experimen
 
 ## Related Claims
 - [Brainstorming instruction raised English-language achievement-test scores relative to conventional teaching](brainstorming-improves-english-achievement.md) — related
-- [Brainstorming instruction improved each creative-thinking skill — fluency, flexibility and originality — on the posttest](brainstorming-improves-fluency-flexibility-originality.md) — a narrower finding that bears on this claim
+- [Tenth graders taught English with brainstorming scored higher than conventionally taught students on fluency, flexibility and originality after instruction](brainstorming-improves-fluency-flexibility-originality.md) — a narrower finding that bears on this claim
 - [Control group showed no significant total creativity gain, improving significantly only on fluency](control-group-no-total-creativity-gain.md) — related
 - [Experimental-group students showed higher creative thinking than the traditionally taught control group at the .01 level of significance](experimental-higher-creative-thinking-than-control.md) — related
 - [PBL combined with computer simulation significantly improves students’ creative thinking skills compared with PBL only and conventional instruction](pbl-simulation-improves-creative-thinking-physics.md) — related

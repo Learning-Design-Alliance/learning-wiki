@@ -46,7 +46,7 @@ The authors' argument in the discussion section, positioned against self-reports
 
 
 ## Related Claims
-- [Learners in immersive media environments tend to treat pedagogical agents as real people, relying primarily on biologically primary communication patterns](casa-primary-communication-immersive-agents.md) — related
+- [Learners in immersive media environments are expected to treat pedagogical agents much like real people, relying mainly on biologically primary communication such as speech and gesture](casa-primary-communication-immersive-agents.md) — related
 - [Immersive media environments enable higher visual and behavioral realism of pedagogical agents than non-immersive formats](xr-higher-agent-realism-than-non-immersive.md) — related
 - [The IPS evidence base predominantly addresses information search and selection, with library and ecological-validity biases limiting generalizability to broader IPS competence](ips-evidence-base-search-selection-bias.md) — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — reports the opposite

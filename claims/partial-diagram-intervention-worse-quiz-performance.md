@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1119/perc.2013.inv.006"
     title: "Alexandru Maries and Chandralekha Singh. (2013). A good diagram is valuable despite the choice of a mathematical approach to problem solving. 2013 PERC Proceedings. https://doi.org/10.1119/perc.2013.inv.006"
     author: Alexandru Maries and Chandralekha Singh
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -32,13 +32,13 @@ sources:
 # Students given a partial diagram (empty tube) scored significantly worse on the standing-wave quiz than students prompted to draw a diagram or given no support
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r1` · `q2`–`q3`
+> **Evidence** · 2 studies · 2 causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Alexandru Maries and Chandralekha Singh 2013: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-17)
 
 ## Subclaims
 
-`q3 i?` Students in the diagram-only (DO) group performed statistically significantly worse than the prompt-only (PO) and no-support (NS) groups on the quiz problem, while PO and NS did not differ significantly. [→ Alexandru Maries and Chandralekha Singh 2013](#alexandru-maries-and-chandralekha-singh-2013)
+`q2 i?` Students in the diagram-only (DO) group performed statistically significantly worse than the prompt-only (PO) and no-support (NS) groups on the quiz problem, while PO and NS did not differ significantly. [→ Alexandru Maries and Chandralekha Singh 2013](#alexandru-maries-and-chandralekha-singh-2013)
 
 `q2 i?` Students in the diagram-only group performed significantly worse on the quiz problem than students in the prompt-only and no-support groups, with no significant difference between the latter two. [→ Chandralekha Singh and Alexandru Maries 2023](#chandralekha-singh-and-alexandru-maries-2023)
 
@@ -48,9 +48,9 @@ sources:
 
 Alexandru Maries and Chandralekha Singh. (2013). A good diagram is valuable despite the choice of a mathematical approach to problem solving. 2013 PERC Proceedings. https://doi.org/10.1119/perc.2013.inv.006
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Quiz comparison of three intervention groups (PO N=50, DO N=39, NS N=29) in an algebra-based introductory physics course, scored with a rubric with at least 90% inter-rater reliability. The DO group averaged 6.6 versus 8.0 (PO) and 8.5 (NS); "students in DO performed statistically significantly worse than students in PO and NS".
+Quiz comparison of three intervention groups (PO N=50, DO N=39, NS N=29) in an algebra-based introductory physics course, formed by the recitation students chose to attend rather than by random assignment, and scored with a rubric with at least 90% inter-rater reliability. The DO group averaged 6.6 versus 8.0 (PO) and 8.5 (NS); "students in DO performed statistically significantly worse than students in PO and NS".
 
 > "T-tests on the data in Table 2 reveal that students in DO performed statistically significantly worse than students in PO and NS (p=0.007 for PO-DO comparison and p<0.001 for DO-NS comparison). The difference between PO and NS is not statistically significant."
 
@@ -65,9 +65,6 @@ Quasi-experimental comparison of three recitation interventions (PO, DO, NS) on 
 > "ANOVA indicates that the groups show statistically significantly different performance and pair -wise t -tests between the different groups (corrected for multiple comparisons using the Scheffe method), shown in Table 3, indicate that students in DO performed significantly worse than students in the other two groups"
 
 ## Discussion
-
-
-
 ## Related Claims
 
 - [Most physics graduate students (76%) chose the diagrammatic approach over the provided equations on the standing-wave problem](experts-prefer-diagrammatic-approach.md) — related

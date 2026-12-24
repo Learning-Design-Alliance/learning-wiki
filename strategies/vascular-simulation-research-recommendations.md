@@ -48,7 +48,7 @@ The review's forward-looking recommendations for integrating simulation into vas
 
 - [Only seven studies of vascular surgery simulation achieved a level of effectiveness greater than 3/5, with the majority scoring LoE 1-2/5](../claims/few-simulators-loe-above-3.md) [+W]
 - [Nontechnical-skills simulation of ruptured AAA with the Resusci Anne Simulator directly improved patient outcomes, reducing door-to-occlusion time, door-to-needle time, and 30-day mortality (LoE 4/5)](../claims/nts-rraa-simulation-patient-outcomes.md) [+W]
-- [High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings](../claims/high-fidelity-simulation-associated-with-superior-acquisition-retention.md) [+M]
+- [In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite](../claims/high-fidelity-simulation-associated-with-superior-acquisition-retention.md) [+M]
 
 ## Related Strategies
 

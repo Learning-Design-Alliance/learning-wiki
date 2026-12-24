@@ -46,7 +46,7 @@ The authors propose concrete redesigns of BLS training to remedy observed compre
 - [Compression depth and ventilated volume declined over twelve months in nursing students without monthly VAM practice, and differed from those who practised monthly](../claims/monthly-practice-depth-volume-decline.md) [+W]
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](../claims/real-time-feedback-improves-cpr-quality-simulation.md) [+W]
 - [Feedback-based CPR training is associated with more accurate chest compression performance than standard instruction](../claims/feedback-based-cpr-training-improves-compression-performance.md) [+W]
-- [Real-time feedback training does not improve ventilation quality; both groups fail the 500–600 mL tidal volume target](../claims/real-time-feedback-no-ventilation-improvement.md) [~W]
+- [Ventilation quality did not differ between medical students with and without real-time CPR feedback, and both groups fell well short of the 500–600 mL tidal volume target](../claims/real-time-feedback-no-ventilation-improvement.md) [~W]
 - [During CPR training, mean compression depth and chest recoil rose and compression rate fell from pre-test to post-test with real-time feedback devices, in one uncontrolled pre-post study](../claims/feedback-devices-improve-chest-compression-quality.md) [+W]
 
 ## Related Strategies

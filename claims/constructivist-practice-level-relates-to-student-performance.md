@@ -48,4 +48,4 @@ Observational analysis of three Experiment 1 teachers via questionnaires and an 
 ## Related Claims
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Open inquiry implementation faces challenges requiring classroom management, flexible teaching, teacher-student interaction and teacher support](open-inquiry-implementation-challenges.md) — related
-- [Students' application of teacher support predicts accurate answers in small-group work](student-uptake-of-support-predicts-small-group-answer-accuracy.md) — related
+- [Students who apply a teacher's support in small-group work are more likely to give accurate answers afterwards](student-uptake-of-support-predicts-small-group-answer-accuracy.md) — related

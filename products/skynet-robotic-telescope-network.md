@@ -29,7 +29,7 @@ A UNC-Chapel Hill-operated robotic telescope network and web portal that enables
 
 ### Claims
 - [Perceived helpfulness of Skynet-based telescope labs is positively correlated with science attitudes, while other lab components show no significant impact](../claims/skynet-lab-helpfulness-correlated-attitude.md) [+M]
-- [In a preliminary exploratory study across ten institutions, Skynet-based observing experiences were one of only two course components that led to a statistically significant improvement in STEM attitudes once expected grade and career plans were controlled for](../claims/skynet-observing-significant-stem-attitude-improvement.md) [+M]
+- [In an exploratory study across ten institutions, Skynet-based observing experiences were one of only two course components associated with a significant improvement in STEM attitudes after controlling for expected grade and career plans](../claims/skynet-observing-significant-stem-attitude-improvement.md) [+M]
 
 ## Related Products and Programmes
 

@@ -38,7 +38,7 @@ The article describes a gradual release sequence for introducing anticipatory re
 
 ## Claims
 
-- [Anticipatory reading guides significantly improve reading comprehension scores for third-grade struggling readers compared to traditional instruction.](../claims/anticipatory-reading-guides-improve-third-grade-comprehension.md) [+W]
+- [Third-grade struggling readers taught with anticipatory reading guides scored higher on a reading comprehension test than a non-randomised group taught traditionally](../claims/anticipatory-reading-guides-improve-third-grade-comprehension.md) [+W]
 
 ## Related Strategies
 

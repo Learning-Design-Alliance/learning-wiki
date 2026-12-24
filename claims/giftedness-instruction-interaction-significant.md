@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Giftedness interacts significantly with instruction type on the learning and recall outcomes in the 2×2×2 study
-description: Giftedness interacts significantly with instruction type on the learning and recall outcomes in the 2×2×2 study
+title: "Inventing before instruction led to better far transfer and calculation than studying an example first for gifted seventh graders, but not for non-gifted students"
+description: "Inventing before instruction led to better far transfer and calculation than studying an example first for gifted seventh graders, but not for non-gifted students"
 id: giftedness-instruction-interaction-significant
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-06
 sources:
   - id: lim-2023
     resource: "https://doi.org/10.1007/s11251-023-09616-w"
@@ -21,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Giftedness interacts significantly with instruction type on the learning and recall outcomes in the 2×2×2 study
+# Inventing before instruction led to better far transfer and calculation than studying an example first for gifted seventh graders, but not for non-gifted students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3` · `i2` medium
-> **Currency** · newest study 2023 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` The multivariate ANOVA found a significant interaction between giftedness and instruction (invention-first vs example-first), Wilks' λ = .923, F (5, 186) = 3.12, p = .010, η2 p = .077, a medium multivariate effect size. [→ Lim 2023](#lim-2023)
+`q3 i2` The multivariate ANOVA found a significant interaction between giftedness and instruction (invention-first vs example-first), Wilks' λ = .923, F (5, 186) = 3.12, p = .010, η2 p = .077, a medium multivariate effect size; by outcome, it was significant for far transfer and calculation but not near transfer. [→ Lim 2023](#lim-2023)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Lim, S., Jung, J. Y., & Kalyuga, S. (2023). Effectiveness of invention tasks and
 
 `q3 · i2` · `causal · r?`
 
-Multivariate ANOVA in the Results section of the randomized 2×2×2 experiment with 199 students. The article prints a significant interaction between giftedness and instruction with the printed effect size η2 p = .077, along with Wilks' λ = .923, F (5, 186) = 3.12, p = .010.
+Experiment with 199 seventh graders, randomly allocated to invention-first or example-first instruction with high- or low-contrast materials and compared by whether they were identified as gifted. The article prints a significant interaction between giftedness and instruction with the printed effect size η2 p = .077, along with Wilks' λ = .923, F (5, 186) = 3.12, p = .010. Gifted students scored higher after inventing first than after an example first on far transfer (means 3.74 and 1.48) and calculation (1.54 and 1.10); non-gifted students showed no significant difference on either.
 
 > "and a sig- nificant interaction between giftedness and instruction (Wilks' λ = .923, F (5, 186) = 3.12, p = .010, η2 p = .077)"
 

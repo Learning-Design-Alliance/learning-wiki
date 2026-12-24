@@ -12,7 +12,7 @@ newest_evidence: 1922
 sources:
   - id: gates-1922
     resource: "https://doi.org/10.1037/h0066085"
-    title: "Gates, Arthur I. (1922). Educational psychology at the Princeton meeting of the American Psychological Association. The Journal of Educational Psychology. https://en.wikipedia.org/wiki/Journal_of_Educational_Psychology [doi:10.1037/h0066085](https://doi.org/10.1037/h0066085)"
+    title: "Gates, Arthur I. (1922). Educational psychology at the Princeton meeting of the American Psychological Association. The Journal of Educational Psychology. [doi:10.1037/h0066085](https://doi.org/10.1037/h0066085)"
     author: Gates, Arthur I.
     q: 2
     i: 3
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
   - id: gates-1922-2
     resource: "https://doi.org/10.1037/h0066085"
-    title: "Gates, Arthur I. (1922). Educational psychology at the Princeton meeting of the American Psychological Association. The Journal of Educational Psychology. https://en.wikipedia.org/wiki/Journal_of_Educational_Psychology. [doi:10.1037/h0066085](https://doi.org/10.1037/h0066085)"
+    title: "Gates, Arthur I. (1922). Educational psychology at the Princeton meeting of the American Psychological Association. The Journal of Educational Psychology. [doi:10.1037/h0066085](https://doi.org/10.1037/h0066085)"
     author: Gates, Arthur I.
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Gates 1922
 
-Gates, Arthur I. (1922). Educational psychology at the Princeton meeting of the American Psychological Association. The Journal of Educational Psychology. https://en.wikipedia.org/wiki/Journal_of_Educational_Psychology [doi:10.1037/h0066085](https://doi.org/10.1037/h0066085)
+Gates, Arthur I. (1922). Educational psychology at the Princeton meeting of the American Psychological Association. The Journal of Educational Psychology. [doi:10.1037/h0066085](https://doi.org/10.1037/h0066085)
 
 `q2 · i3` · `associational · r?`
 
@@ -52,7 +52,7 @@ Conference report of Laura M. Chassell's (Ohio State University) predictive stud
 
 ### Gates 1922 (2)
 
-Gates, Arthur I. (1922). Educational psychology at the Princeton meeting of the American Psychological Association. The Journal of Educational Psychology. https://en.wikipedia.org/wiki/Journal_of_Educational_Psychology. [doi:10.1037/h0066085](https://doi.org/10.1037/h0066085)
+Gates, Arthur I. (1922). Educational psychology at the Princeton meeting of the American Psychological Association. The Journal of Educational Psychology. [doi:10.1037/h0066085](https://doi.org/10.1037/h0066085)
 
 `q2 · i?` · `review · r2`
 

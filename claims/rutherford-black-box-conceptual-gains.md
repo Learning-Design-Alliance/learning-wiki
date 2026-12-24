@@ -45,7 +45,7 @@ Post-activity Mentimeter quiz administered at the end of the half-day session wi
 
 
 ## Related Claims
-- [Students independently noted the analogy's limits of scale and missing electrostatic interaction, showing metacognitive reflection on the model](analogy-limits-metacognitive-reflection.md) — related
+- [Students noticed on their own that a black-box model of Rutherford's experiment differed in materials and scale, but the missing electrostatic force came up only in guided discussion](analogy-limits-metacognitive-reflection.md) — related
 - [Students' conceptual metaphors about the atom mostly fell into Harrison and Treagust's simple analogy category, with some enriched and one extended analogy](cma-metaphor-classification-harrison-treagust.md) — related
 - [All student groups constructed a functional black box and engaged in authentic experimental reasoning, inferring hidden obstacle shapes from marble scattering](black-box-scientific-reasoning-groups.md) — related
 - [Before the activity, students knew atomic constituents but most misjudged atomic scale](atom-scale-misconception-46-percent.md) — related

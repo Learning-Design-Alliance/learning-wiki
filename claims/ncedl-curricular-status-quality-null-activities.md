@@ -66,4 +66,4 @@ The same NCEDL descriptive and regression analyses found no significant curricul
 ## Related Claims
 - [In PCER, classrooms with a published curriculum showed more literacy and math activities and higher observed quality than classrooms without one, but adjusted differences were not significant](pcer-curricular-status-classroom-activities-quality.md) — related
 - [In NCEDL state fixed-effects models, children's math, literacy, and social skills did not differ by curricular status, though teachers reported fewer problem behaviors with a curriculum in use](ncedl-state-fe-child-outcomes-curricular-status.md) — related
-- [Across all five samples, whole-child curricular packages differed significantly in math activity quantity and classroom quality, but no package was a consistent top performer](package-anova-differences-no-top-performer.md) — related
+- [Classroom quality differed across preschool curricula in all five samples, and math activity in the four that measured it, but no package was a consistent top performer](package-anova-differences-no-top-performer.md) — related

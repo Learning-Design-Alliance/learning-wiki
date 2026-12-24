@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Overall, the experimental group's posttest average was significantly higher than the control group's despite both groups declining from pretest to posttest."
-description: "Overall, the experimental group's posttest average was significantly higher than the control group's despite both groups declining from pretest to posttest."
+title: "After a semester of Wikipedia-corpus vocabulary lessons, learners' average posttest score was only 0.2 points above that of conventionally taught learners, and both groups scored below their pretest"
+description: "After a semester of Wikipedia-corpus vocabulary lessons, learners' average posttest score was only 0.2 points above that of conventionally taught learners, and both groups scored below their pretest"
 id: wikipedia-corpus-overall-posttest-significant-advantage
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Overall, the experimental group's posttest average was significantly higher than the control group's despite both groups declining from pretest to posttest.
+# After a semester of Wikipedia-corpus vocabulary lessons, learners' average posttest score was only 0.2 points above that of conventionally taught learners, and both groups scored below their pretest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across all 48 learners, the experimental group's posttest average exceeded the control group's, a statistically significant difference, even though both groups scored lower on the posttest than the pretest. [→ Shi 2015](#shi-2015)
+`q2 i?` Across all 48 learners, the experimental group's posttest average was 13.1 and the control group's 12.9, and both groups scored lower on the posttest than the pretest (14.6 and 14.9). [→ Shi 2015](#shi-2015)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Jing Shi. (2015). An Analysis of the Application of Wikipedia Corpus on the Lexi
 
 `q2 · i?` · `causal · r1`
 
-Analysis of pretest and posttest scores from the 48-participant quasi-experiment shows the experimental group's posttest average (13.1) exceeded the control group's (12.9), and the author reports "the difference is statistically significant." No effect size is printed.
+Analysis of pretest and posttest scores from the 48-participant quasi-experiment shows the experimental group's posttest average (13.1) exceeded the control group's (12.9), and the author reports "the difference is statistically significant." No test of the overall difference and no effect size is printed, and the individual scores in Table 3 do not support a significant difference. How learners were assigned to the two groups is not described.
 
 > "The raw data reveals that both the experimental group and the control group did worse in the posttest than the pretest but the average score of the experimental group’s posttest is higher than that of the control groups’ and the difference is statistically significant."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Statistics cannot be right: 13.1 against 12.9 (n = 24 each) is called significant though Table 3 gives t of about 0.5, and Tables 5-7 print t tests with 0 degrees of freedom and no t or p value.
 
 ## Related Claims
 - [Low-level (Level III) learners performed significantly better under conventional lexical instruction than under corpus-based instruction with the Wikipedia Corpus.](wikipedia-corpus-low-level-learners-disadvantaged.md) — related

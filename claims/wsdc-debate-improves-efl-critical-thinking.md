@@ -49,7 +49,7 @@ Paired sample t-test on the quasi-experimental non-equivalent pretest-posttest g
 
 ## Related Claims
 - [Students taught with WSDC debate significantly outperformed control students on both critical thinking and speaking posttests](debate-outperforms-control-ct-and-speaking.md) — a broader claim this one bears on
-- [WSDC debate instruction significantly improved tenth-grade EFL students' speaking skill achievement within the experimental group](wsdc-debate-improves-efl-speaking-skill.md) — related
+- [Tenth-grade EFL students taught with WSDC debate had higher rated speaking skill at posttest than a comparison group given no treatment](wsdc-debate-improves-efl-speaking-skill.md) — related
 - [Instructing critical thinking through debate significantly improves EFL learners' critical thinking skills compared to lecturing](debate-improves-efl-critical-thinking-skills.md) — related
 - [Instructing critical thinking through debate significantly improves EFL learners' reading comprehension compared to lecturing](debate-improves-efl-reading-comprehension.md) — related
-- [The vast majority of EFL learners perceive debate instruction as effective for developing critical thinking skills](students-perceive-debate-effective-for-ct.md) — related
+- [Most EFL learners taught through debate said it helped them increase their critical thinking skills](students-perceive-debate-effective-for-ct.md) — related

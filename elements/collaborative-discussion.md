@@ -18,7 +18,7 @@ sources:
 # Collaborative Discussion
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 10 claims (8 for, 2 mixed) · 11 studies (4 causal, 4 qualitative, 1 quant-synthesis, 1 associational, 1 design), `q2`–`q4` · 2 of 11 report an effect size · 8 claims rest on one study
+> **Evidence** · 10 claims (8 for, 2 mixed) · 11 studies (4 causal, 4 qualitative, 1 quant-synthesis, 1 associational, 1 design), `q1`–`q4` · 2 of 11 report an effect size · 8 claims rest on one study
 
 ## Description
 Collaborative discussion is the element in which learners build understanding together through shared talk, comparison of ideas, and negotiated meaning. It is useful when the task requires collective reasoning rather than isolated response.

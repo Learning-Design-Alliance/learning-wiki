@@ -49,5 +49,5 @@ Pearson correlation analysis of GRSLSS styles against post-test achievement, run
 
 ## Related Claims
 - [Perceived power distance correlates with expert and authority roles, collaboration with facilitator and delegator roles, and competition correlates with all five teacher roles](cultural-environment-correlates-with-teacher-roles.md) — related
-- [Learning style (visual-verbal) shows no significant correlation with the effectiveness of pictorial elucidation for adolescent EFL learners](learning-style-no-correlation-pictorial-elucidation-effect.md) — related
+- [Among adolescent EFL learners who studied word pairs with pictures, visual-verbal learning style was not significantly correlated with test scores on correct word use](learning-style-no-correlation-pictorial-elucidation-effect.md) — related
 - [Learning styles have no significant effect on academic achievement in this quasi-experiment](learning-styles-no-effect-on-achievement.md) — related

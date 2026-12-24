@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Videos were especially beneficial for slower readers, with the largest studying-rate advantages at the lowest percentiles
-description: Videos were especially beneficial for slower readers, with the largest studying-rate advantages at the lowest percentiles
+title: "The studying-rate advantage of videos over illustrated texts was largest at the slow end: 37% at the 25th percentile and 3% at the 75th"
+description: "The studying-rate advantage of videos over illustrated texts was largest at the slow end: 37% at the 25th percentile and 3% at the 75th"
 id: videos-especially-beneficial-slower-readers
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Videos were especially beneficial for slower readers, with the largest studying-rate advantages at the lowest percentiles
+# The studying-rate advantage of videos over illustrated texts was largest at the slow end: 37% at the 25th percentile and 3% at the 75th
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The studying rate advantage of videos over illustrated texts was 37%, 20%, and 3% at the 25th, 50th, and 75th percentiles, indicating the greatest benefit for slower readers. [→ Mikko Haavisto 2026](#mikko-haavisto-2026)
+`q3 i?` The studying rate advantage of videos over illustrated texts was 37%, 20%, and 3% at the 25th, 50th, and 75th percentiles, so the gain in pace was greatest at the slow end; the authors read this as a particular benefit for slower readers. [→ Mikko Haavisto 2026](#mikko-haavisto-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Mikko Haavisto, Tomi Jaakkola. (2026). Fifth graders study videos faster than il
 
 `q3 · i?` · `causal · r2`
 
-Percentile comparison of studying rates from the within-subjects screen-recording study, reported in the Discussion. The article attributes the fast video studying rate to children's infrequent use of navigation options, with an average of only 1.5 backward-button clicks during the initial pass.
+Percentile comparison of studying rates from the within-subjects screen-recording study, reported in the Discussion. The percentiles describe the spread of studying rates in each condition, not a separate test of reading skill. The article attributes the relatively fast video studying rate to children's infrequent use of navigation options, so that most let the video run at its designed pace.
 
 > "the studying rate in the videos was 37%, 20%, and 3% faster for 25th, 50th, and 75th percentiles compared to the illustrated texts, respectively. This shows that the videos were especially beneficial for the slower readers."
 

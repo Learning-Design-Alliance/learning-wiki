@@ -58,7 +58,7 @@ Descriptive statistics from the SRL ANCOVA in the RCT (TG N = 31, CG N = 30); Ta
 - [Teachers hold conflicting attitudes about whether gameful assessments support students’ intrinsic motivation and desire to learn](teacher-attitudes-gameful-assessment-conflicted.md) — related
 - [Generative AI support can foster self-regulated learning more effectively than traditional AI-based implementations](generative-ai-supports-self-regulated-learning.md) — reports the opposite
 - [Intrinsic motivation ranks among the lowest-centrality factors in students' AI motivational system](intrinsic-motivation-low-centrality-ai.md) — related
-- [ChatGPT in a flipped classroom with hands-on coding significantly increased computational thinking, self-efficacy, and motivation](chatgpt-flipped-classroom-increased-ct-self-efficacy-motivation.md) — related
+- [One study cited in a review observed gains in computational thinking, programming self-efficacy, and motivation among students using ChatGPT in a flipped classroom with hands-on coding](chatgpt-flipped-classroom-increased-ct-self-efficacy-motivation.md) — related
 - [Blended instruction most strongly improves learning motivation (SMD = 0.936), with effects across six performance dimensions not significantly different](blended-instruction-dimension-effects-motivation-strongest.md) — related
 - [Neither intervention produced significant gains on most motivation components or on the reunion and comparison meanings of addition](math-routines-null-effects-other-components.md) — related
 - [Motivation and self-efficacy showed no impact on source-based essay scores in preliminary analyses](motivation-self-efficacy-no-impact-source-based-essays.md) — related

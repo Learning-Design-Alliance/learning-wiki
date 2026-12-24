@@ -41,7 +41,7 @@ Based on the null effect of anatomical variation in novices, the authors recomme
 - [Novice VR mastoidectomy learning curves show steep improvement across the first training block, then a plateau at roughly 68% and 65% of maximum score, below clinical competency](../claims/novice-mastoidectomy-learning-plateau-below-competency.md) [+M]
 - [Novice trainees who trained on case-specific 3D-printed temporal bone models scored lower in subsequent cadaveric mastoidectomy than those who trained on generic-anatomy models](../claims/case-specific-3d-printed-training-lower-cadaver-transfer-novices.md) [-W]
 - [VR anatomy training produces no significant differences from traditional training in operational time, self-assessment, expert-rated surgical outcome, or injuries in novices' first mastoidectomy](../claims/vr-training-no-difference-mastoidectomy-performance-outcomes.md) [-M]
-- [Novices trained with VR anatomy materials request less assistance during their first mastoidectomy than novices trained with traditional materials](../claims/vr-anatomy-training-less-assistance-first-mastoidectomy.md) [+M]
+- [Novices trained with VR anatomy materials asked for less assistance during their first mastoidectomy than novices trained with traditional materials, but were no faster and did no better work](../claims/vr-anatomy-training-less-assistance-first-mastoidectomy.md) [+M]
 - [Complete novices rate VR-based mastoidectomy training higher than traditional book-based training, especially for 3D perception](../claims/vr-training-higher-satisfaction-mastoidectomy-novices.md) [+M]
 
 ## Related Patterns

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Student-reported SRL promotion is associated with students' self-efficacy, utility value and attainment value for SRL at class and student levels, but not with perceived cost"
-description: "Student-reported SRL promotion is associated with students' self-efficacy, utility value and attainment value for SRL at class and student levels, but not with perceived cost"
+title: "Student-reported SRL promotion is associated with students' self-efficacy, utility value and attainment value for SRL at class and student levels, but at most negligibly with perceived cost"
+description: "Student-reported SRL promotion is associated with students' self-efficacy, utility value and attainment value for SRL at class and student levels, but at most negligibly with perceived cost"
 id: student-reported-srl-promotion-linked-to-student-motivation
 status: review
 generated:
@@ -9,27 +9,26 @@ generated:
   at: 2026-10-19
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-05
 sources:
   - id: johannes-jud-2024
     resource: "https://doi.org/10.1007/s11409-024-09393-y"
     title: "Johannes Jud, Yves Karlen, Carmen Nadja Hirt. (2024). Linking teachers' and students' motivation for self-regulated learning: is there a signal and how is it transmitted? Metacognition and Learning. https://doi.org/10.1007/s11409-024-09393-y"
     author: Johannes Jud, Yves Karlen, Carmen Nadja Hirt
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Student-reported SRL promotion is associated with students' self-efficacy, utility value and attainment value for SRL at class and student levels, but not with perceived cost
+# Student-reported SRL promotion is associated with students' self-efficacy, utility value and attainment value for SRL at class and student levels, but at most negligibly with perceived cost
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · associational `r2` · `q2`
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` At the class level, student-reported SRL promotion was significantly related to self-efficacy (β = 0.44), utility value (β = 0.78) and attainment value (β = 0.58), with similar but weaker effects at the student level (β = [0.18, 0.32]). [→ Johannes Jud 2024](#johannes-jud-2024)
-`q3 i0` Student-reported SRL promotion was not significantly associated with students' perceived cost at either level. [→ Johannes Jud 2024](#johannes-jud-2024)
+`q2 i?` At the class level, student-reported SRL promotion was significantly related to self-efficacy (β = 0.44), utility value (β = 0.78) and attainment value (β = 0.58), with similar but weaker effects at the student level (β = [0.18, 0.32]). [→ Johannes Jud 2024](#johannes-jud-2024)
+`q2 i0` The authors report no significant association between student-reported SRL promotion and students' perceived cost at either level; the student-level correlation is negligible (r = −0.04), though Table 1 marks it significant. [→ Johannes Jud 2024](#johannes-jud-2024)
 
 ## Evidence
 
@@ -37,7 +36,7 @@ sources:
 
 Johannes Jud, Yves Karlen, Carmen Nadja Hirt. (2024). Linking teachers' and students' motivation for self-regulated learning: is there a signal and how is it transmitted? Metacognition and Learning. https://doi.org/10.1007/s11409-024-09393-y
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Full-perspective multilevel SEM (167 teachers, 2,785 students); class-level results show "higher values for self-efficacy (β = 0.44), higher utility value (β = 0.78) and higher attainment value (β = 0.58)". Student-level effects were β = [0.18, 0.32]; class-level R² = [0.39, 0.79], student-level R² = [0.02, 0.13].
 

@@ -46,4 +46,4 @@ Survey of 71 trainees using a four-point Likert scale with 36 items grouped into
 
 ## Related Claims
 - [Collaborative learning did not appear to sustain trainees' motivation in the online programme](collaborative-learning-did-not-sustain-motivation.md) — related
-- [Obtaining a teaching degree and accessibility in time and place were the main factors motivating trainees to enrol in an online language teacher education programme](degree-and-accessibility-drive-enrolment-online-teacher-education.md) — related
+- [Accessibility in time and place, and for half of those interviewed a teaching degree, motivated trainees to enrol in an online language teacher education programme](degree-and-accessibility-drive-enrolment-online-teacher-education.md) — related

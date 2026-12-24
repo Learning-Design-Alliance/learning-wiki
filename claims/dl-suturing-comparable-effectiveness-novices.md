@@ -48,7 +48,7 @@ Prospective randomized controlled trial of 118 novice students randomized to fac
 - [No statistically significant differences between face-to-face and distance learners on any individual suturing checklist item](dl-suturing-checklist-items-no-differences.md) — related
 - [Two blinded independent assessors showed satisfactory agreement when scoring suturing performances](suturing-assessment-interrater-agreement.md) — related
 - [AR-assisted training improves OSATS Global scores in novice laparoscopic learners](ar-training-improves-osats-global-laparoscopic.md) — related
-- [Peer tutors using Peyton's four-step method taught basic suturing skills to undergraduates as effectively as faculty, with no significant OSCE score difference between PAL and FAL groups](pal-fal-equivalent-suturing-osce.md) — related
-- [Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom](distance-simulation-superior-outcomes-three-studies.md) — related
+- [Undergraduates taught basic suturing with Peyton's four-step method by peer tutors or by faculty did not differ significantly in OSCE scores](pal-fal-equivalent-suturing-osce.md) — related
+- [Distance simulation matched on-site training in 29 of 32 studies of technical skills, and three studies using augmented reality telementoring, remote robotic teaching, or a virtual classroom reported superior outcomes](distance-simulation-superior-outcomes-three-studies.md) — related
 - [Distance-learning suturing sessions took somewhat longer than face-to-face sessions, without statistical significance](dl-suturing-session-duration.md) — related
 - [Face-to-face learners scored slightly higher on the checklist formula score than distance learners, while OSATS total scores did not differ significantly](ffl-higher-checklist-formula-osats-equal.md) — reports the opposite

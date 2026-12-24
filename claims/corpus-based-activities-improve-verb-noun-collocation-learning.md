@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction"
-description: "Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction"
+title: "EFL students taught verb-noun collocations with COCA concordance lines scored higher on a collocation recognition test than students taught with dictionary meanings and coursebook exercises"
+description: "EFL students taught verb-noun collocations with COCA concordance lines scored higher on a collocation recognition test than students taught with dictionary meanings and coursebook exercises"
 id: corpus-based-activities-improve-verb-noun-collocation-learning
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction
+# EFL students taught verb-noun collocations with COCA concordance lines scored higher on a collocation recognition test than students taught with dictionary meanings and coursebook exercises
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -38,7 +38,7 @@ Uçar, S., & Yükselir, C. (2015). The Effect of Corpus-based Activities on Verb
 
 `q2 · i?` · `causal · r1`
 
-A two-group pre-test/post-test comparison of 30 pre-intermediate preparatory-class students (15 experimental, 15 control) at a Turkish university School of Foreign Languages. The paper says the participants "were randomly classified into two groups", which it labels prep A (experimental) and prep C (control), and does not describe how the allocation was made. The experimental group taught with COCA concordance lines scored M=65.93 (SD=20.126) versus M=41.20 (SD=15.608) for the control group on the 15-item collocation test, "a stat istically significant difference" (t(28)=-3.761, p<0.05).
+A two-group pre-test/post-test comparison of 30 pre-intermediate preparatory-class students (15 experimental, 15 control) at a Turkish university School of Foreign Languages. The paper says the participants "were randomly classified into two groups", which it labels prep A (experimental) and prep C (control), and does not describe how the allocation was made. Teaching took two two-hour sessions, and pre-test scores were similar. The experimental group taught with COCA concordance lines scored M=65.93 (SD=20.126) versus M=41.20 (SD=15.608) for the control group on the 15-item collocation test, "a stat istically significant difference" (t(28)=-3.761, p<0.05).
 
 > "Table 4 indicated that there is a stat istically significant difference between the collocation post test scores of control group (M=41.20, SD=15.608)  and experimental group (M=65.93, SD=20.126) with respect to the type of the treatment. ( t (28)=-3.761, p<0.05)."
 

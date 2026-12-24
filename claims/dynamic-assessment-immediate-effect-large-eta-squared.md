@@ -82,8 +82,7 @@ Effect size for the paired-samples t-test computed with the eta squared formula:
 
 
 ## Related Claims
-- [The effect of dynamic assessment on EFL reading comprehension persisted over a five-week interval, with no significant decrease at delayed post-test](dynamic-assessment-delayed-effect-persists-five-weeks.md) — related
 - [The dynamic assessment group showed a statistically significant pretest-to-posttest gain in reading comprehension with a large effect size](da-group-significant-pretest-posttest-gain-reading.md) — related
-- [Dynamic assessment produced significantly higher EFL reading comprehension scores than non-dynamic assessment on an immediate non-dynamic post-test](dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) — related
+- [University EFL students given five dynamic assessment sessions scored higher in reading comprehension than students in their usual classes on an immediate post-test, in a study without random assignment](dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) — related
 - [Experimental-group EFL learners had significantly higher reading-comprehension scores in the post-test and delayed post-test than in the pre-test](chatbot-group-significant-within-group-gains.md) — related
 - [EFL learners with regular reading lessons only scored higher after three weeks than before, but most of the gain was gone two weeks later](control-group-significant-reading-gains.md) — related

@@ -13,7 +13,7 @@ generated:
 # Tiered Activities
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 16 claims (9 for, 7 mixed) · 15 studies (6 causal, 3 quant-synthesis, 2 review, 2 qualitative, 2 design), `q1`–`q4` · 1 of 15 report an effect size · 15 claims rest on one study
+> **Evidence** · 15 claims (9 for, 6 mixed) · 14 studies (5 causal, 3 quant-synthesis, 2 review, 2 qualitative, 2 design), `q1`–`q4` · 1 of 14 report an effect size · 14 claims rest on one study
 
 ## Description
 
@@ -40,7 +40,7 @@ The element works by matching the amount of support to what each student current
 - Poorly paced or poorly scaffolded active tasks carry risk. An umbrella review documents [a risk of cognitive overload if pacing and scaffolding are inadequate](../claims/active-methodologies-design-dependent-effects.md) [~M].
 - Teachers' moves matter more as material support thins. [Mrs. Lewis's students outperformed Mr. Green's at Medium and Low material support but not at High](../claims/report-out-instructor-scaffolding-interaction.md) [~M]. A low-support tier is therefore only as good as the facilitation around it.
 - Tiers may change how students work without changing what they learn. In one study, [conditions differed in strategy use but not in learning gains](../claims/scaffolding-alters-strategy-use-not-learning-gains.md) [~M]. Check outcomes against the shared goal, not just activity differences.
-- A study of [pharmacy apprentices comparing structuring, problematizing, and hybrid scaffolding](../claims/pharmasim-between-groups-study-173-apprentices.md) [~W] reports only that it was conducted, with results under analysis. It offers no outcome evidence.
+- A study of pharmacy apprentices comparing structuring, problematizing, and hybrid scaffolding [~W] reports only that it was conducted, with results under analysis. It offers no outcome evidence.
 
 ### Target Learners
 

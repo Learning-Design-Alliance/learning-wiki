@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The better the five foundations are integrated, the greater the probability of success in the designed setting
-description: The better the five foundations are integrated, the greater the probability of success in the designed setting
+title: "Land and Hannafin argue that a learning environment is more likely to succeed the better its five foundations are integrated"
+description: "Land and Hannafin argue that a learning environment is more likely to succeed the better its five foundations are integrated"
 id: foundation-integration-predicts-environment-success
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# The better the five foundations are integrated, the greater the probability of success in the designed setting
+# Land and Hannafin argue that a learning environment is more likely to succeed the better its five foundations are integrated
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` The authors assert that functional integration of the five foundations increases the probability of success, and failure to account for all foundations interactively causes predictable threats to the environment's integrity. [→ Land 1996](#land-1996)
+`q1 i?` The authors assert that functional integration of the five foundations (psychological, pedagogical, technological, cultural, and pragmatic) increases the probability of success, and failure to account for all foundations interactively causes predictable threats to the environment's integrity. [→ Land 1996](#land-1996)
 
 ## Evidence
 

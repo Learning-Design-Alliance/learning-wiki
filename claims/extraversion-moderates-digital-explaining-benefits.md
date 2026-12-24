@@ -48,4 +48,4 @@ Across two experiments with university students, "learners’ level of extravers
 - [Personality Traits](../learner-variables/personality-traits.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Learning by digital explaining was superior (Experiment 1) or at least equivalent (Experiment 2) to restudy concerning deep-level knowledge](digital-explaining-superior-or-equivalent-deep-knowledge.md) — related
+- [Explaining a lecture in a digital message beat restudy on deep-level knowledge in one experiment but not in a larger second one, and the two combined showed no reliable benefit](digital-explaining-superior-or-equivalent-deep-knowledge.md) — related

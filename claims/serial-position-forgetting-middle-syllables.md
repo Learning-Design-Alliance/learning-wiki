@@ -43,5 +43,5 @@ Serial-position analysis of first-relearning recall scores (Figs 6-7), slopes co
 
 
 ## Related Claims
-- [Retention declines with interval (time-dependent forgetting) across images, details, and details-per-image measures](time-dependent-forgetting-across-intervals.md) — a broader claim this one bears on
+- [People recalled fewer images and details 9 or 28 days after viewing than after 1 hour, but only image recall fell significantly further between 9 and 28 days](time-dependent-forgetting-across-intervals.md) — a broader claim this one bears on
 - [Retention declines with retention-interval length but school-learning forgetting curves decline more slowly and level off rather than falling steeply](school-forgetting-curve-levels-off.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adult learners perceive conversational AI as thinking partners that support problem exploration without direct instruction
-description: Adult learners perceive conversational AI as thinking partners that support problem exploration without direct instruction
+title: "Adult learners designing AI for productive failure saw conversational AI as a possible thinking partner for exploring problems before formal instruction"
+description: "Adult learners designing AI for productive failure saw conversational AI as a possible thinking partner for exploring problems before formal instruction"
 id: ai-thinking-partners-support-problem-exploration
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: jinhee-kim-2026
     resource: "https://doi.org/10.1007/s11423-026-10655-6"
@@ -21,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Adult learners perceive conversational AI as thinking partners that support problem exploration without direct instruction
+# Adult learners designing AI for productive failure saw conversational AI as a possible thinking partner for exploring problems before formal instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Adult learners perceived chatbots and conversational AI as supporting problem exploration by surfacing assumptions and anticipating failure points before guidance is given. [→ Jinhee Kim 2026](#jinhee-kim-2026)
+`q2 i?` Adult learners thought that chatbots and conversational AI could support problem exploration by prompting learners to surface assumptions and anticipate failure points before guidance is given. [→ Jinhee Kim 2026](#jinhee-kim-2026)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Jinhee Kim, Xi Lin, Seongryeong Yu, Rita Detrick. (2026). Designing AI systems t
 
 `q2 · i?` · `qualitative · r?`
 
-Focus group interviews with 35 graduate students in seven cross-institutional teams, anchored in storyboards and paper prototypes, thematically analyzed. Learners described chatbots posing failure-based questions; one participant noted the chatbot encouraged learners to "surface assumptions and anticipate failure points before receiving any guidance."
+Focus group interviews with 35 graduate students in seven cross-institutional teams, anchored in storyboards and paper prototypes, thematically analyzed. Learners described chatbots posing failure-based questions; the authors describe one team's prototype chatbot as encouraging learners to "surface assumptions and anticipate failure points before receiving any guidance."
 
 > "one team’s prototype included a chatbot that posed questions such as, “Under what real-world conditions would this solution break down, and why?”, encouraging learners to surface assumptions and anticipate failure points before receiving any guidance."
 

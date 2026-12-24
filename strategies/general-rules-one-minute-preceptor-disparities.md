@@ -42,7 +42,7 @@ For learners diagnosed with a knowledge gap, the paper recommends time-effective
 
 ## Claims
 
-- [Diagnosing the learner before teaching prevents instruction that misses the learner's actual need](../claims/diagnose-learner-before-teaching-rationale.md) [+W]
+- [Clinical teachers are advised to diagnose the learner's need before teaching, so that instruction does not miss it](../claims/diagnose-learner-before-teaching-rationale.md) [+W]
 
 ## Related Strategies
 

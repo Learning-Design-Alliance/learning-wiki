@@ -12,16 +12,16 @@ newest_evidence: 2022
 sources:
   - id: spénard-sarah-2022
     resource: "https://doi.org/10.1038/s41372-022-01411-8"
-    title: "Spénard Sarah, Postlow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8"
-    author: Spénard Sarah, Postlow Fabiana, Curran Vernon
+    title: "Spénard Sarah, Postolow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8"
+    author: Spénard Sarah, Postolow Fabiana, Curran Vernon
     q: 2
     i: "?"
     kind: review
     rigour: 2
   - id: spénard-sarah-2022-2
     resource: "https://doi.org/10.1038/s41372-022-01411-8"
-    title: "Spénard Sarah, Postlow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8"
-    author: Spénard Sarah, Postlow Fabiana, Curran Vernon
+    title: "Spénard Sarah, Postolow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8"
+    author: Spénard Sarah, Postolow Fabiana, Curran Vernon
     q: 2
     i: "?"
     kind: review
@@ -42,7 +42,7 @@ sources:
 
 ### Spénard Sarah 2022
 
-Spénard Sarah, Postlow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8
+Spénard Sarah, Postolow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8
 
 `q2 · i?` · `review · r2`
 
@@ -52,7 +52,7 @@ Pre-post study of the NeoTube smartphone application (N = 20 pediatric and neona
 
 ### Spénard Sarah 2022 (2)
 
-Spénard Sarah, Postlow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8
+Spénard Sarah, Postolow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8
 
 `q2 · i?` · `review · r2`
 
@@ -72,12 +72,11 @@ Pilot study of a web-based content refresher (N = 10 NNPs): 4/5 participants in 
 - [Airway management skills decay significantly after training in both simulation-based and non-simulation based groups, with between-group differences no longer evident at follow-up](airway-skill-decay-both-training-groups.md) — related
 - [Residents' theoretical knowledge scores for shoulder dystocia management rose from pre-test to post-test after simulation training, in a single-group pre-post study](simulation-improved-theoretical-knowledge-shoulder-dystocia.md) — related
 - [Simulation-based training improved theoretical knowledge of intubation and videolaryngoscopy among ED residents (mean pretest 12.9/20 vs post-test 14.6/20, p<0.001)](simulation-improves-vl-intubation-theoretical-knowledge.md) — related
-- [No significant difference in successful intubation rate or esophageal intubation rate before and after simulation training](simulation-no-significant-success-rate-change.md) — related
 - [Patient-education knowledge scores rose from pre-test to post-test in all three student groups after theoretical training alone, in a pre-post study with no comparison group](theoretical-training-improves-knowledge-all-groups.md) — related
 - [All but one of five studies reporting resident confidence before and after an educational intervention reported increased resident confidence.](rhinoplasty-education-interventions-increase-resident-confidence.md) — a broader claim this one bears on
 - [Post-training success rates in observed procedural skills rose markedly, reaching 100% in oxygen administration and fracture stabilization and 90% in endotracheal intubation](post-training-skill-success-rates-gains.md) — related
 - [Just-in-time simulation training immediately before the procedure improves first-attempt intubation success and reduces attempt duration](jitt-improves-first-attempt-intubation-success.md) — related
-- [Rapid cycle deliberate practice improves neonatal resuscitation performance and confidence compared with standard training](rcdp-improves-neonatal-resuscitation-performance.md) — related
+- [In studies cited by a review of neonatal intubation training, residents taught with rapid cycle deliberate practice performed better in neonatal resuscitation than a control group and reported greater confidence](rcdp-improves-neonatal-resuscitation-performance.md) — related
 - [Hands-on CPR, endotracheal intubation, and defibrillation operational scores rose significantly from pre-test to post-test in paediatric postgraduates after integrated simulation with TBL, in a single-group pre-post study](simulation-tbl-improves-paediatric-cpr-skill-scores.md) — related
 - [Video-laryngoscopy assisted coaching improves first-attempt neonatal intubation success among trainees, though one curriculum study found worse outcomes for early learners taught with VL](vl-assisted-coaching-improves-neonatal-intubation-success.md) — related
 - [Daily simulation practice before shifts improved first-pass intubation rates in a retrieval service, with the significant gain in neonatal patients](frequent-mannequin-practice-improves-first-pass-intubation.md) — related

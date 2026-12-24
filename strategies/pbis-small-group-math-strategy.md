@@ -17,7 +17,7 @@ sources:
 # Implement problem-based learning in small groups of about four students for senior secondary mathematics
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 4 studies (4 causal), `q2`–`q3` · 3 of 4 report an effect size
 
 ## Description
 The article recommends that practicing mathematics teachers use problem-based learning instructional strategy in small groups (PBIS) irrespective of students' numerical ability or gender. The study's PBIS condition placed students in small groups of four subjects per group, with the teacher and students identifying problems after which students exercised control of how to carry out the research. This was the most effective condition in the study.

@@ -46,8 +46,7 @@ Conclusion of the cross-sectional descriptive survey (n = 233). The article stat
 
 ## Related Claims
 - [High connectivity cost was a potential implementation threat despite high smartphone utilization among Ghanaian health trainees](high-connectivity-cost-threat-e-learning-pilot-ghana.md) — related
-- [Tertiary institutions face substantial ICT infrastructure constraints, with 54.2% of colleges lacking well-equipped computer laboratories and only 46% ICT usage reported](ict-infrastructure-constraints-tertiary-colleges.md) — a broader claim this one bears on
 - [Trainees' main perceived challenges with the e-Learning pilot were limited computer-laboratory workspace (33%), slow internet/intranet speed (29%), and limited training of ICT staff (28%)](ghana-elearning-pilot-challenges-workspace-speed-capacity.md) — related
 - [AI in adult education risks reinforcing existing inequalities via the digital divide, particularly for rural, low-income, and marginalized learners](ai-digital-divide-reinforces-inequality.md) — a broader claim this one bears on
 - [VM users cited internet access and its cost as the main obstacles to using virtual microscopy](vm-users-internet-cost-obstacles.md) — related
-- [Geographic distance and insufficient internet bandwidth can derail rural schools' plans for cross-school professional learning communities](rural-distance-and-bandwidth-derail-plans-for-cross-school-plcs.md) — related
+- [At one remote rural school, too little internet bandwidth delayed an online professional learning community planned to overcome the distance to other schools](rural-distance-and-bandwidth-derail-plans-for-cross-school-plcs.md) — related

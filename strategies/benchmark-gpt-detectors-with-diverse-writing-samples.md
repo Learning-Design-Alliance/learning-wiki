@@ -17,7 +17,7 @@ sources:
 # Benchmark GPT detectors with diverse writing samples that reflect the heterogeneity of users
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 review), `q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The article's second recommendation is "a more comprehensive evaluation of GPT detectors" by benchmarking them "with diverse writing samples that reflect the heterogeneity of users." It argues these evaluation strategies will mitigate unjust outcomes stemming from biased detection and catalyze the development of future detection algorithms that are more fairness-aware and inclusive.

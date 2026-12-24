@@ -45,7 +45,7 @@ Independent t-test between the impulsive written output group (M = 21.75, SD = 1
 
 
 ## Related Claims
-- [Impulsive EFL learners taught with oral output-based instruction significantly outperform control-group learners, with a moderate effect](impulsive-oral-output-outperforms-control-vocabulary.md) — related
+- [Impulsive EFL learners taught with oral output-based instruction scored significantly higher on a vocabulary posttest than control-group learners, a moderate difference](impulsive-oral-output-outperforms-control-vocabulary.md) — related
 - [Impulsive EFL learners taught with written output-based instruction significantly outperform control-group learners on vocabulary posttests](impulsive-written-output-outperforms-control-vocabulary.md) — related
 - [Oral and written output-based instruction do not differ significantly in effect on vocabulary learning of reflective EFL learners](no-oral-written-difference-reflective-vocabulary.md) — related
 - [Reflective EFL learners taught with oral output-based instruction significantly outperform control-group learners on vocabulary posttests](reflective-oral-output-outperforms-control-vocabulary.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Most students engaged only superficially with the reflective homework reports, and report quality and practice quantity did not correlate with grades or problem-solving proficiency.
-description: Most students engaged only superficially with the reflective homework reports, and report quality and practice quantity did not correlate with grades or problem-solving proficiency.
+title: "In one physics section of 24 students, most reflected only superficially in homework reports, and neither report quality nor amount of reported practice correlated with grades"
+description: "In one physics section of 24 students, most reflected only superficially in homework reports, and neither report quality nor amount of reported practice correlated with grades"
 id: superficial-reflection-no-correlation-with-grades
 status: review
 generated:
@@ -9,13 +9,12 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-05
 sources:
   - id: jeffrey-a-phillips-2016
     resource: "https://doi.org/10.1119/perc.2016.pr.055"
     title: "Jeffrey A. Phillips. (2016). Student self-assessment and reflection in a learner controlled environment. arXiv:1608.00313v1 [physics.ed-ph]. [doi:10.1119/perc.2016.pr.055](https://doi.org/10.1119/perc.2016.pr.055)"
     author: Jeffrey A. Phillips
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -23,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1119/perc.2016.pr.055"
     title: "Jeffrey A. Phillips. (2016). Student self-assessment and reflection in a learner controlled environment. arXiv:1608.00313v1 [physics.ed-ph]. [doi:10.1119/perc.2016.pr.055](https://doi.org/10.1119/perc.2016.pr.055)"
     author: Jeffrey A. Phillips
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Most students engaged only superficially with the reflective homework reports, and report quality and practice quantity did not correlate with grades or problem-solving proficiency.
+# In one physics section of 24 students, most reflected only superficially in homework reports, and neither report quality nor amount of reported practice correlated with grades
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The specificity or quality of report responses did not correlate with grades or problem-solving proficiency. [→ Jeffrey A. Phillips 2016](#jeffrey-a-phillips-2016)
-`q2 i?` Neither the number nor type of practice problems reported correlated with test grades. [→ Jeffrey A. Phillips 2016 (2)](#jeffrey-a-phillips-2016-2)
+`q1 i?` The specificity or quality of report responses did not correlate with grades or problem-solving proficiency. [→ Jeffrey A. Phillips 2016](#jeffrey-a-phillips-2016)
+`q1 i?` Neither the number nor type of practice problems reported correlated with test grades. [→ Jeffrey A. Phillips 2016 (2)](#jeffrey-a-phillips-2016-2)
 
 ## Evidence
 
@@ -45,9 +44,9 @@ sources:
 
 Jeffrey A. Phillips. (2016). Student self-assessment and reflection in a learner controlled environment. arXiv:1608.00313v1 [physics.ed-ph]. [doi:10.1119/perc.2016.pr.055](https://doi.org/10.1119/perc.2016.pr.055)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Observational finding from the homework reports and course grades in the Results, Class-wide subsection. No correlation coefficient is printed, so no effect size is coded.
+Observational finding from the homework reports and course grades of one 24-student section, given in the Results, Class-wide subsection. No correlation coefficient is printed, so no effect size is coded.
 
 > "The speciﬁcity or quality of the responses on the reports did not correlate with grades or problem-solving proﬁciency."
 
@@ -55,7 +54,7 @@ Observational finding from the homework reports and course grades in the Results
 
 Jeffrey A. Phillips. (2016). Student self-assessment and reflection in a learner controlled environment. arXiv:1608.00313v1 [physics.ed-ph]. [doi:10.1119/perc.2016.pr.055](https://doi.org/10.1119/perc.2016.pr.055)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Observational analysis of reported practice versus test grades in the Results, Class-wide subsection. The article offers two possible explanations: unreported practice, or practice without metacognitive engagement not affecting learning. No coefficient is printed.
 

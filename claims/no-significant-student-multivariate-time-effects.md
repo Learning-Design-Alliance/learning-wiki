@@ -47,4 +47,4 @@ Omnibus repeated-measures MANOVA on the student questionnaire battery (n = 57), 
 ## Related Claims
 - [A significant multivariate group-by-time effect across the three outcome instruments](rmanova-omnibus-group-time-effect.md) — reports the opposite
 - [Treatment condition interacted with time: the paired session had a powerful, stable impact on children's rule use](time-condition-interaction-rule-use.md) — reports the opposite
-- [The omnibus multivariate effect of the digital game delivery method on the two achievement outcomes was non-significant with a small printed effect size (Partial η² = .04)](manova-omnibus-dgbl-effect-negligible.md) — related
+- [A 10-day digital game on swine diseases gave no significant difference from lecture and discussion in students' animal science or mathematics scores](manova-omnibus-dgbl-effect-negligible.md) — related

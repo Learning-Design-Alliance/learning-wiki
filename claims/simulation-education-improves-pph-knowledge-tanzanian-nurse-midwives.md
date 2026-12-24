@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12884-025-07590-4"
     title: "Faustine Rose, Tjoflåt Ingrid, Risa Eva Christina Furskog, Rogathi Jane, Mahande Michael Johnson. (2025). Improving Tanzanian student nurse-midwives’ knowledge, skills and attitude in postpartum hemorrhage prevention through simulation-based education: a pre-post quasi experimental study. BMC Pregnancy and Childbirth. https://doi.org/10.1186/s12884-025-07590-4"
     author: Faustine Rose, Tjoflåt Ingrid, Risa Eva Christina Furskog, Rogathi Jane, Mahande Michael Johnson
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # Student nurse-midwives' knowledge of postpartum hemorrhage prevention and management rose from pre-test to post-test after simulation-based education, in one uncontrolled pre-post study (Tanzania)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Knowledge scores were significantly higher at endline than baseline after simulation-based education (p < 0.001). [→ Faustine Rose 2025](#faustine-rose-2025)
+`q1 i?` Knowledge scores were significantly higher at endline than baseline after simulation-based education (p < 0.001). [→ Faustine Rose 2025](#faustine-rose-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Faustine Rose, Tjoflåt Ingrid, Risa Eva Christina Furskog, Rogathi Jane, Mahande Michael Johnson. (2025). Improving Tanzanian student nurse-midwives’ knowledge, skills and attitude in postpartum hemorrhage prevention through simulation-based education: a pre-post quasi experimental study. BMC Pregnancy and Childbirth. https://doi.org/10.1186/s12884-025-07590-4
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Pre-post quasi-experimental study without a control group of 55 third-year student nurse-midwives in northern Tanzania. T-test on knowledge scores showed "significantly higher than at baseline, with scores of 21.3 compared to 9.5 (t = 33.2, p = 0.001)"; the regression-reported effect size appears in a separate analysis.
+Pre-post quasi-experimental study without a control group of 55 third-year student nurse-midwives in northern Tanzania. T-test on knowledge scores showed "significantly higher than at baseline, with scores of 21.3 compared to 9.5 (t = 33.2, p = 0.001)"; an age-adjusted regression gave a difference of 11.7 points out of 22 (95% CI 11.0–12.5). The post-test was two weeks after the simulation.
 
 > "At the endline, the mean scores for knowledge and skills among student midwives were significantly higher than at baseline, with scores of 21.3 compared to 9.5 (t = 33.2, p = 0.001)"
 

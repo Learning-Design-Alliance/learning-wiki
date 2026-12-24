@@ -46,12 +46,12 @@ Self-report Likert ratings collected from the 101 participants after the VR simu
 
 ## Related Claims
 - [Health professionals achieved a mean of 69.4% correct clinical decisions in an immersive VR hypothermia/helicopter-evacuation ALS scenario](vr-als-hypothermia-mean-69-percent-correct-decisions.md) — related
-- [Perceived realism and transferability to clinical practice influenced residents' motivation to use VR simulation](realism-transferability-shape-vr-motivation.md) — a broader claim this one bears on
+- [First-year residents interviewed described realism and transferability to clinical practice as important to their motivation to use VR simulation](realism-transferability-shape-vr-motivation.md) — a broader claim this one bears on
 - [Qualitative findings indicate SVVR immersion enhanced engagement, concentration, perceived realism, patient assessment, clinical decision-making, and interdisciplinary collaboration](qualitative-immersion-enhanced-engagement-realism.md) — a broader claim this one bears on
 - [Conventional training received significantly higher ratings for perceived realism and immersion than VR-based training (r=0.774)](conventional-training-higher-realism-immersion.md) — related
 - [Trainees rated the training highly, with 69% perceiving the simulation scenarios and debrief as the most useful aspects and the resuscitation scenario particularly valued](trainees-value-simulation-debrief-most.md) — related
 - [Students rated the case-based VR simulation highly acceptable: 95% affirmed it simulated real-patient scenarios, and all 40 reported making real-life doctor decisions and finding it interesting and useful](vr-pelvic-trauma-student-acceptability-ratings.md) — related
-- [Experienced HEMS participants rate the MeTra simulator's enclosed environment and communication system as highly similar to a real helicopter](metra-simulator-fidelity-ratings.md) — related
+- [Experienced helicopter medical crew rate a simulator's enclosed space and radio communication as closer to a real helicopter than its vibration, noise and visuals](metra-simulator-fidelity-ratings.md) — related
 - [Students' self-rated scores on the enhanced simulation performance dimension rose from pre-test to post-test after the digital scenario, in one uncontrolled pre-post study](digital-scenario-better-simulation-performance.md) — related
 - [Participants rated the NoTSUS course and full immersion simulation highly, with a mean Likert score of 4.5 out of 5 across survey parameters](notsus-course-positive-educational-value.md) — related
 - [Students valued online group discussions positively, with fifth-year students valuing them most](online-group-discussions-positive-value-fifth-year.md) — related

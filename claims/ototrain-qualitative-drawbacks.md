@@ -46,4 +46,4 @@ Qualitative open-text component of the 11-expert survey. The most common suggest
 
 ## Related Claims
 - [Novices and experts rate the simulator's anatomical realism highly (means 4.4–5.39 on a 6-point scale), except the haptic realism of the pinna](vr-otoscopy-simulator-face-validity-ratings.md) — related
-- [VR neurosurgical simulators show favourable visual realism but low haptic fidelity, with only 12% of participants in one study agreeing haptics were realistic](vr-neurosurgical-simulators-low-haptic-fidelity.md) — related
+- [Users rate VR neurosurgical simulators favourably for visual realism but often low for haptic realism, with only 12% in one study agreeing the haptics matched real surgery](vr-neurosurgical-simulators-low-haptic-fidelity.md) — related

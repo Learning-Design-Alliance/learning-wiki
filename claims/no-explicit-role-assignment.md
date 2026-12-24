@@ -46,4 +46,4 @@ Video analysis of ten single-group videos (23 decomposed profiles from 17 studen
 
 ## Related Claims
 - [Neurodivergent students cope with collaborative active learning discomfort by self-selecting roles and explicitly disclosing access needs](nd-coping-self-selected-roles-self-disclosure.md) — related
-- [Coupling division of labor with collective brainstorming can help balance student agency, instructor mentorship, and peer collaboration on multiweek lab projects](division-of-labor-collective-brainstorming-balance-ownership.md) — related
+- [In three successful optics lab projects, students balanced their own agency with instructor mentorship and peer collaboration by dividing labor and brainstorming solutions together](division-of-labor-collective-brainstorming-balance-ownership.md) — related

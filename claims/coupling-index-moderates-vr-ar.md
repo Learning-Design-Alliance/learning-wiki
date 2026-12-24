@@ -64,7 +64,7 @@ Rank-transformed ANCOVA (Conover–Iman) with the Technology × CI interaction a
 
 
 ## Related Claims
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [VR's score advantage over traditional methods (SMD = 0.81) does not hold against other 2D digital methods (SMD = 0.35, non-significant)](vr-anatomy-advantage-depends-on-comparator.md) — related
 - [Improvements in objective knowledge outcomes (Kirkpatrick Level 2) from technology-enhanced learning were inconsistent across neuroanatomy interventions](tl-neuroanatomy-l2-knowledge-inconsistent.md) — related
 - [VR yields a modest but significant posttest knowledge advantage over AR after controlling for pretest knowledge in a same-site, same-task heritage serious game](vr-beats-ar-posttest-knowledge-heritage.md) — related

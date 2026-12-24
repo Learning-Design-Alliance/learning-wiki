@@ -49,5 +49,5 @@ Randomised MANCOVA with pre-test as covariate, group as independent variable, an
 - [Enjoyment of the instructional type did not differ between the movement and seated video groups, with both groups reporting high enjoyment](movement-videos-enjoyment-null-group-difference.md) — related
 - [The authors interpret the null movement effect as possibly due to experimenter-controlled video pacing obstructing children's memory encoding](experimenter-paced-segmentation-may-obstruct-encoding.md) — related
 - [In studies one essay cites, students given guiding questions while watching a video scored higher on a later test, and students who could control movement through a video learned more and were more satisfied](guiding-questions-and-video-control-improve-learning.md) — related
-- [Free-movement VR increases task-relevant bodily movement compared with seated VR](free-movement-vr-increases-task-relevant-bodily-movement.md) — related
+- [Nursing students in free-movement VR moved their hands more than students in seated VR, and their torsos more during the procedural task, while head movement did not differ significantly](free-movement-vr-increases-task-relevant-bodily-movement.md) — related
 - [Interactive video control improves learning outcomes and satisfaction compared with noninteractive video](interactive-video-control-improves-learning.md) — related

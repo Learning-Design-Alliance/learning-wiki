@@ -71,9 +71,8 @@ Reflexive thematic analysis of non-user open-ended comments (Fig. 5): "Usability
 - [The FACTRIA-aware chatbot received good usability ratings (SUS 70.84) and high usefulness ratings from most of the 11 stakeholders](factria-chatbot-usability-sus-70-84.md) — related
 - [91% of UAT participants rated the Taklif.AI user interface as intuitive](uat-91-percent-rate-interface-intuitive.md) — related
 - [General-purpose LLMs show accuracy and reliability limits, including hallucinations and task-specific accuracy below perfect, making them risky as expert advice sources](llm-accuracy-hallucination-coaching-risk.md) — related
-- [Formative evaluation by staff and students rated the MOLH positively on usability, content, and engagement.](molh-formative-evaluation-positive-ratings.md) — related
 - [Designers' intents for interactive features cluster into two themes: attention-getting and engagement techniques](design-intent-attention-and-engagement.md) — related
-- [Usability evaluations of e-learning interventions in undergraduate clinical medicine uniformly reported positive feedback, with simple intuitive interactive design identified as key](elearning-usability-evaluations-all-positive.md) — related
+- [All twelve usability evaluations in a review of e-learning for undergraduate clinical medicine were positive, but only one used a formal tool; that study called for simple, intuitive, interactive and enjoyable design](elearning-usability-evaluations-all-positive.md) — related
 - [The AI chatbot received excellent usability ratings for scenario accuracy and feedback quality, but scoring speed and understanding of traditional Korean medicine terminology fell below the satisfaction benchmark](chatbot-usability-strengths-feedback-weaknesses-tkm-speed.md) — related
 - [Both end-user groups considered the proof-of-concept easy to use](proof-of-concept-ease-of-use.md) — related
 - [Healthcare professionals rated the e-learning resource as useful, easy to use and relevant to practice, and about one-third reported applying it in clinical practice at 4 weeks](elearning-usefulness-usability-ratings.md) — related

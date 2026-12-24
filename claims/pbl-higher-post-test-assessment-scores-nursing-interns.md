@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PBL teaching produced significantly higher post-test assessment scores than traditional teaching among nursing interns (P = 0.006)
-description: PBL teaching produced significantly higher post-test assessment scores than traditional teaching among nursing interns (P = 0.006)
+title: "Nursing interns randomised to PBL combined with comparative nursing rounds scored higher on post-test assessments than interns taught with lectures (80.4 vs 77.4 out of 100, P = 0.006)"
+description: "Nursing interns randomised to PBL combined with comparative nursing rounds scored higher on post-test assessments than interns taught with lectures (80.4 vs 77.4 out of 100, P = 0.006)"
 id: pbl-higher-post-test-assessment-scores-nursing-interns
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# PBL teaching produced significantly higher post-test assessment scores than traditional teaching among nursing interns (P = 0.006)
+# Nursing interns randomised to PBL combined with comparative nursing rounds scored higher on post-test assessments than interns taught with lectures (80.4 vs 77.4 out of 100, P = 0.006)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Xue Huarong 2025: the intervention came bundled with another change (comparative nursing rounds teaching) (read from the study by two models, 2026-11-06)
 
 ## Subclaims
-`q3 i?` Nursing interns taught with PBL scored significantly higher on post-test theoretical and practical assessments than those taught with traditional lecture-based methods. [→ Xue Huarong 2025](#xue-huarong-2025)
+`q3 i?` Nursing interns taught with PBL combined with comparative nursing rounds scored significantly higher on the post-test, which covered a theory exam and a practical assessment, than those taught with traditional lecture-based methods. [→ Xue Huarong 2025](#xue-huarong-2025)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Xue, H., Lu, Y., & Liu, L. (2025). Efficacy of problem-based learning in enhanci
 
 `q3 · i?` · `causal · r2`
 
-Prospective cohort study with 142 nursing interns randomly assigned (71 per group) to traditional or PBL teaching for two months. Post-test scores: traditional 77.36 ± 6.78 vs. PBL "80.43 ± 6.15, t = 2.820, P = 0.006"; pre-test scores showed no significant difference.
+Prospective cohort study with 142 nursing interns randomly assigned (71 per group) to traditional teaching or to PBL combined with comparative nursing rounds for two months, so the effect cannot be credited to PBL alone. One score is reported for the theory and practical assessments together. Post-test scores: traditional 77.36 ± 6.78 vs. PBL "80.43 ± 6.15, t = 2.820, P = 0.006"; pre-test scores showed no significant difference.
 
 > "the post-test scores revealed a statistically significant difference (77.36 ± 6.78 vs. 80.43 ± 6.15, t = 2.820, P = 0.006)"
 

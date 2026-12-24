@@ -45,6 +45,6 @@ The article argues that connecting learning analytics with open learner models c
 
 
 ## Related Claims
-- [Log data from Next-TELL OLM use in three schools showed differences in visualisation usage among learners and teachers](next-tell-log-data-visualisation-usage-differences.md) — related
+- [In three schools, learners and teachers used the different visualisations of an open learner model to differing extents, which supports offering a choice of views](next-tell-log-data-visualisation-usage-differences.md) — related
 - [A continuum of control exists between system control, joint control and user control of the learner model](olm-control-continuum.md) — related
 - [OLMs of various kinds have demonstrated significant learning gains](olms-demonstrated-significant-learning-gains.md) — related

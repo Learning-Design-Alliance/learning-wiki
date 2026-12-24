@@ -47,7 +47,7 @@ Random-effects meta-analysis pooling studies reporting the association between c
 ## Related Claims
 - [Encouragement from clinical staff is associated with higher clinical practice competency (AOR = 3.95)](clinical-staff-encouragement-associated-competency-ethiopia.md) — related
 - [Confidence during procedures and positive attitudes are associated with higher clinical practice competency (AOR = 2.70)](confidence-positive-attitude-associated-competency-ethiopia.md) — related
-- [Instructor supervision during procedures is associated with higher clinical practice competency (AOR = 2.97)](instructor-following-procedure-associated-competency-ethiopia.md) — related
+- [Among nursing and midwifery students in Ethiopia, being followed by an instructor during procedures is associated with higher clinical practice competency (AOR = 2.97)](instructor-following-procedure-associated-competency-ethiopia.md) — related
 - [Clinical preceptor support shows the strongest association with clinical practice competency (AOR = 4.44)](preceptor-support-associated-competency-ethiopia.md) — related
 - [The pooled proportion of clinical practice competency among midwifery and nursing students in Ethiopia is 39.02%](pooled-competency-39-percent-ethiopia-nursing-midwifery.md) — related
 - [Midwifery educators' quality of life is positively and significantly correlated with students' perceived clinical education quality at the institutional level (r = 0.219, p = 0.042).](educator-qol-institutional-clinical-training-correlation.md) — related

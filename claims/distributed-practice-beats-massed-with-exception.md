@@ -49,10 +49,9 @@ The editorial reports, citing Rohrer (2015), a review of the widely endorsed spa
 
 ## Related Claims
 - [Spaced retrieval practice produces better final retention than massed retrieval even though spacing lowers initial retrieval success, and more absolute spacing enhances long-term retention](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) — a narrower finding that bears on this claim
-- [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-outperforms-restudy.md) — a narrower finding that bears on this claim
+- [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-improves-retention.md) — a narrower finding that bears on this claim
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a narrower finding that bears on this claim
 - [Spaced retrieval practice (successive relearning) produced multi-year retention of foreign language vocabulary in adults, as reported by the review](spaced-retrieval-multiyear-vocabulary-retention.md) — related
-- [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — a narrower finding that bears on this claim
 - [Relearning-to-criterion designs confound distribution of practice with amount of second-session practice](relearning-confound-distributed-practice-designs.md) — related
 - [Performance on final tests of learning is improved when multiple study sessions are spaced apart in time rather than massed in immediate succession](spacing-improves-final-test-performance.md) — possibly the same claim (merge candidate)
 - [Distributed (spaced) learning is reported to work best compared with massed study in one long session](distributed-practice-beats-cramming-principle.md) — possibly the same claim (merge candidate)

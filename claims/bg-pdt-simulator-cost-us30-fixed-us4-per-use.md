@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The simulator was built for a fixed cost of US $30 plus US $4 per use, enabling multiple iterations per assembly
-description: The simulator was built for a fixed cost of US $30 plus US $4 per use, enabling multiple iterations per assembly
+title: "A home-built simulator for bronchoscopy-guided percutaneous tracheostomy cost US $30 to build plus US $4 per use, and each assembly could be used several times"
+description: "A home-built simulator for bronchoscopy-guided percutaneous tracheostomy cost US $30 to build plus US $4 per use, and each assembly could be used several times"
 id: bg-pdt-simulator-cost-us30-fixed-us4-per-use
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# The simulator was built for a fixed cost of US $30 plus US $4 per use, enabling multiple iterations per assembly
+# A home-built simulator for bronchoscopy-guided percutaneous tracheostomy cost US $30 to build plus US $4 per use, and each assembly could be used several times
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`

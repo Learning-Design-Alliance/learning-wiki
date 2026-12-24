@@ -17,7 +17,7 @@ sources:
 # Prompt LLM chatbots for explicit justification and source-linked verification so learners use them as metacognitive scaffolds rather than answer keys
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 mixed) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size
 
 ## Description
 The article recommends a safer educational workflow: rather than treating chatbots as an answer key, learners use them as scaffolds by "prompting for explicit justification, alternative reasoning paths, and source-linked verification", which the authors say can support metacognitive checking. The strategy targets the benchmarked weakness patterns, since fluent errors can entrench misconceptions if outputs are accepted uncritically.

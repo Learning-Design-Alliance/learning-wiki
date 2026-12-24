@@ -26,7 +26,7 @@ sources:
 # Structured Questioning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 13 claims (10 for, 2 mixed, 1 against) · 23 studies (8 causal, 5 quant-synthesis, 5 review, 2 qualitative, 1 associational, 1 design, 1 theoretical), `q2`–`q4` · 3 of 23 report an effect size · 6 claims rest on one study
+> **Evidence** · 13 claims (10 for, 2 mixed, 1 against) · 24 studies (9 causal, 5 quant-synthesis, 5 review, 2 qualitative, 1 associational, 1 design, 1 theoretical), `q2`–`q4` · 3 of 24 report an effect size · 5 claims rest on one study
 
 ## Description
 Structured questioning is an instructional element in which the instructor sequences purposeful questions — moving from factual retrieval toward explanation, application, and evaluation — to guide learners through inquiry without giving answers directly. The questions function as scaffolds: each one directs attention, elicits reasoning, and prompts learners to construct and articulate understanding themselves.

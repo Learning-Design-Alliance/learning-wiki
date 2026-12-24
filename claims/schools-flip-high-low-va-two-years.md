@@ -46,7 +46,7 @@ Transition-diagram analysis (Fig 3) of VA quartile changes. For mathematics, "10
 
 
 ## Related Claims
-- [Only about one third of primary schools kept a stable VA rank quartile over two years](only-one-third-schools-stable-va-quartile.md) — related
+- [Only about a third of primary schools kept the same value-added quartile in mathematics over two years, and about four in ten did in language](only-one-third-schools-stable-va-quartile.md) — related
 - [Growth rates varied tremendously between schools regardless of poverty, with top-quartile schools producing more than double the growth of the worst quartile](school-growth-variance-exceeds-poverty-effect.md) — related
 - [School VA language scores show only moderate stability over two years (r = .37)](va-language-school-scores-moderate-two-year-stability.md) — related
 - [School VA mathematics scores show only moderate stability over two years in primary school (r = .34)](va-math-school-scores-moderate-two-year-stability.md) — a broader claim this one bears on

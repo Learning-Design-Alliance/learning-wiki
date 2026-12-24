@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The concept model of vocabulary instruction produced larger gains in content-area vocabulary test performance than the definition/sentence-writing model for all six middle school students with learning disabilities
-description: The concept model of vocabulary instruction produced larger gains in content-area vocabulary test performance than the definition/sentence-writing model for all six middle school students with learning disabilities
+title: "All six seventh-grade students with learning disabilities scored higher on weekly mathematics vocabulary tests under the concept model than under the definition/sentence-writing model"
+description: "All six seventh-grade students with learning disabilities scored higher on weekly mathematics vocabulary tests under the concept model than under the definition/sentence-writing model"
 id: concept-model-beats-definition-model-vocabulary-ld
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# The concept model of vocabulary instruction produced larger gains in content-area vocabulary test performance than the definition/sentence-writing model for all six middle school students with learning disabilities
+# All six seventh-grade students with learning disabilities scored higher on weekly mathematics vocabulary tests under the concept model than under the definition/sentence-writing model
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Across six students with learning disabilities, mean percent correct on weekly vocabulary tests rose from 63.75% under the definition model to 90.67% under the concept model, a 42.23% increase. [→ Fore III 2007](#fore-iii-2007)
+`q2 i?` Across six students with learning disabilities, mean percent correct on weekly vocabulary tests rose from 63.75% under the definition model to 90.67% under the concept model, a relative increase of 42.23%. [→ Fore III 2007](#fore-iii-2007)
 
 ## Evidence
 

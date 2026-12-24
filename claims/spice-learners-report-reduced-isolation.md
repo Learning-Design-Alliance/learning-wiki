@@ -52,5 +52,5 @@ Qualitative case-study reporting of learner experience, illustrated with student
 ## Related Claims
 
 - [Online learning communities do not simply emerge; they must be designed for and scaffolded through teaching and assessment activities](online-communities-must-be-designed-and-scaffolded.md) — the general claim this finding bears on, with the studies behind it
-- [The student-tutor relationship alone is judged insufficient: peer mixing and virtual communities are needed to counter isolation in online research supervision](virtual-communities-counter-supervision-isolation.md) — a broader claim this one bears on
-- [A facilitated Community of Practice helped isolated state American Indian Education Directors build relationships that broke down silos and combated professional isolation](cop-relationships-combat-aie-director-isolation.md) — related
+- [Relying on the student-tutor relationship alone is judged sufficient but not advisable in online research supervision: students need contact with peers, which virtual communities make easier, to counter loneliness](virtual-communities-counter-supervision-isolation.md) — a broader claim this one bears on
+- [State American Indian Education Directors described a facilitated Community of Practice as a space to build relationships, break down silos and combat the isolation of their roles](cop-relationships-combat-aie-director-isolation.md) — related

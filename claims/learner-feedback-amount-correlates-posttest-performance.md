@@ -46,5 +46,5 @@ Pearson correlation within the experimental group (N = 15) between amount of fee
 
 ## Related Claims
 - [The authors interpret corrective feedback, rather than output production alone, as the factor most responsible for the experimental group's improved receptive vocabulary performance](feedback-more-responsible-than-output-interpretation.md) — related
-- [Applying feedback correlates positively and ignoring feedback negatively with creativity acquisition](feedback-uptake-correlates-creativity.md) — related
+- [Applying feedback correlates positively, and ignoring it negatively, with gains on the practised creativity task, but neither correlates with transfer to new tasks](feedback-uptake-correlates-creativity.md) — related
 - [The amount of feedback given for a specific word correlated positively with the number of correct responses to its post-test item](word-level-feedback-correlates-item-correct-responses.md) — related

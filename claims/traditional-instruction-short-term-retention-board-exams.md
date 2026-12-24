@@ -51,7 +51,7 @@ Problems in the article itself, found on checking this page against it: abstract
 - [Problem-based learning shows a large positive pooled effect on academic achievement (REM ES = 1.560), with heterogeneous study effects](pbl-large-positive-effect-academic-achievement.md) — related
 - [Student engagement is higher during PBL than during traditional instruction](pbl-engagement-higher-than-traditional.md) — related
 - [Direct instruction's advantages do not persist over the longer term](direct-instruction-advantages-vanish-long-term.md) — related
-- [Problem-based learning shows null or negative effects on basic knowledge acquisition but positive effects on conceptual understanding and transfer relative to direct instruction](pbl-null-basic-knowledge-positive-transfer.md) — related
+- [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](pbl-null-basic-knowledge-positive-transfer.md) — related
 - [PBL students outperform traditional-curriculum students on long-term retention of core knowledge measured by progress tests](pbl-better-long-term-core-knowledge-retention.md) — reports the opposite
 - [Project-based learning improves learning attitudes, long-term retention, and skill development, often in interdisciplinary environments](pbl-improves-attitudes-retention-skills.md) — reports the opposite
 - [Most studies measuring learning and knowledge acquisition report PBL superior or equal to traditional methods, with heterogeneous designs](pbl-academic-performance-mostly-favorable.md) — reports the opposite

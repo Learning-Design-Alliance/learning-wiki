@@ -67,4 +67,4 @@ Between-group comparison at T1 on the AS-NTS scale found Group M and Group SM si
 - [Mannequin and combined simulation groups maintain consistently higher non-technical skill scores than the computer group across all five follow-up assessments](nontechnical-advantage-persists-across-timepoints.md) — related
 - [Computer, mannequin, and combined simulation all significantly improve ACLS technical skills (megacode scores, CPR initiation time, defibrillation time) with no significant between-group differences](three-simulation-modes-equal-technical-acls-gains.md) — related
 - [Mannequin and combined simulation groups report higher interest than the computer simulation group, with no differences on other satisfaction items](simulation-mode-interest-satisfaction-item.md) — related
-- [Technical and non-technical ACLS skills decline by 12 months post-training across all simulation groups](acls-skill-decline-at-twelve-months.md) — related
+- [ACLS skills appeared to decline by 12 months after simulation training in all three training groups, a descriptive trend based on the 11 of 62 trainees still assessed](acls-skill-decline-at-twelve-months.md) — related

@@ -61,8 +61,8 @@ In the same PLS-SEM structural model (N = 327), Perceived Competence was also a 
 - [In agentic AI-supported online learning, perceived autonomy, competence, and relatedness are each positively associated with learning motivation](sdt-needs-positive-learning-motivation-agentic-ai.md) — related
 - [Competence is the strongest independent psychological predictor of AI literacy performance, followed by autonomy; relatedness has no significant independent effect](competence-strongest-predictor-relatedness-null.md) — related
 - [Autonomous motivation types positively relate to school achievement while controlled types show weak negative or null relations](autonomous-vs-controlled-motivation-achievement.md) — related
-- [External Mandate shows no significant direct relationship with Deep Revision Engagement](external-mandate-no-direct-effect-deep-revision.md) — related
-- [Perceived individual and class-directed autonomy support positively predict students' intrinsic motivation, effort, and persistence](autonomy-support-predicts-intrinsic-motivation-effort-persistence.md) — related
+- [A teacher's requirement to use AI shows no significant direct relationship with university EFL students' self-reported deep revision engagement](external-mandate-no-direct-effect-deep-revision.md) — related
+- [Students who perceive more choice, and more acceptance of their own frustration, from their teacher report higher intrinsic motivation, effort and persistence](autonomy-support-predicts-intrinsic-motivation-effort-persistence.md) — related
 - [Dual Empowerment positively predicts affective, motivational, and cognitive mediating processes](dual-empowerment-predicts-psychological-mediators.md) — related
 - [Perceived competence, intrinsic motivation, external regulation, engagement, and perceived learning rose from pre-test to post-test in one group with no comparison group (path analysis)](sdt-path-engagement-mediation-tbl.md) — related
 - [Higher student writing assessment literacy is positively associated with writing achievement motivation among Chinese EFL undergraduates](swal-positively-predicts-achievement-motivation.md) — related

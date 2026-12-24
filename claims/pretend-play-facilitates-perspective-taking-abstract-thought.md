@@ -69,13 +69,13 @@ The review reports, citing Jenkins and Astington, a longitudinal study in which 
 ## Related Claims
 
 - [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — the general claim this finding bears on, with the studies behind it
-- [False-belief training improves preschoolers' theory of mind scores but the review reports it has no effect on language skills](false-belief-training-no-language-effect.md) — related
+- [False-belief training improved preschoolers' theory of mind scores but not their language skills, according to one study cited in the article](false-belief-training-no-language-effect.md) — related
 - [In pretend play the child behaves beyond her average age and daily behaviour](pretend-play-child-head-taller.md) — related
 - [Thought and language become increasingly interdependent in the first few years, with private speech evolving into inner speech as self-regulation](vygotsky-private-speech-inner-speech.md) — related
 - [Reading fiction gives at most a very small gain on theory-of-mind and social-cognition tasks, and the single-passage literary-fiction effect did not replicate](reading-literary-fiction-improves-theory-of-mind.md) — related
 - [The home environment plays an important role in early childhood development](home-environment-role-early-childhood-development.md) — related
 - [Studies measuring the amount of pretend play yield lower correlations with social competence than studies measuring the quality of pretend play](pretend-play-amount-lower-correlations-than-quality.md) — related
-- [Classroom activities and targeted interventions—peer collaboration, mind mapping, storytelling, and perspective-taking—improve children's divergent thinking](classroom-activities-interventions-improve-divergent-thinking.md) — related
+- [In single studies cited by a review, children taught with peer collaboration, mind mapping or perspective-taking activities outperformed comparison children on divergent thinking](classroom-activities-interventions-improve-divergent-thinking.md) — related
 - [The findings contradict Piaget's thesis that children under six or seven cannot decenter, supporting that preschoolers can take the perspective of others](preschoolers-decenter-contradicting-piaget.md) — related
 - [Preschool children's drawing task scores rose significantly from pre-test to post-test in one single-group pre-test/post-test study of a role play program with symbolic elements, with a medium–large average effect size of 0.45](role-play-symbolic-elements-improves-drawing-scores.md) — a narrower finding that bears on this claim
 - [Sports skills development plays a unique role in decentralization during the preschool period](sports-skills-decentralization-early-childhood.md) — related

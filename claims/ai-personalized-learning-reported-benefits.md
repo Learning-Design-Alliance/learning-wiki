@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The review reports AI-driven personalization improves student engagement and learning outcomes, and virtual teaching assistants support diverse learning needs
-description: The review reports AI-driven personalization improves student engagement and learning outcomes, and virtual teaching assistants support diverse learning needs
+title: "The review reports that AI-driven personalization can improve student engagement and learning outcomes, and that intelligent tutoring systems and virtual teaching assistants can support diverse learning needs"
+description: "The review reports that AI-driven personalization can improve student engagement and learning outcomes, and that intelligent tutoring systems and virtual teaching assistants can support diverse learning needs"
 id: ai-personalized-learning-reported-benefits
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# The review reports AI-driven personalization improves student engagement and learning outcomes, and virtual teaching assistants support diverse learning needs
+# The review reports that AI-driven personalization can improve student engagement and learning outcomes, and that intelligent tutoring systems and virtual teaching assistants can support diverse learning needs
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The review reports that AI-driven personalization leads to significant improvements in student engagement and learning outcomes, citing Tang et al. (2020). [→ Martin Sposato 2025](#martin-sposato-2025)
+`q1 i?` The review reports that AI-driven personalization can lead to significant improvements in student engagement and learning outcomes, citing Tang et al. (2020). [→ Martin Sposato 2025](#martin-sposato-2025)
 `q1 i?` The review reports that intelligent tutoring systems incorporating natural language processing and cognitive modeling have shown particular success supporting diverse learning styles and needs, citing Essel et al. (2022). [→ Martin Sposato 2025 (2)](#martin-sposato-2025-2)
 
 ## Evidence
@@ -70,7 +70,6 @@ The review reports, citing Essel et al. (2022), that intelligent tutoring system
 - [As cited second-hand in an AI-literacy framework paper: ChatGPT use improved short-term essay scores but triggered metacognitive laziness with no significant knowledge-transfer gains](chatgpt-metacognitive-laziness-fan-2025.md) — related
 - [AI in online learning offers personalization, predictive analytics, and potential reduction of instructor time on tasks](ai-online-learning-benefits-personalization-prediction-time.md) — a broader claim this one bears on
 - [AI-driven personalized and adaptive learning pathways support learner engagement and satisfaction in online courses](ai-adaptive-pathways-support-engagement.md) — related
-- [ChatGPT-generated synthesis claims benefits for personalized tutoring, automated essay grading, language translation, interactive learning, and adaptive learning, citing supporting studies](chatgpt-education-benefits-taxonomy.md) — a narrower finding that bears on this claim
 - [Reviews citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal](gpt4-access-harms-learning-after-withdrawal.md) — reports the opposite
 - [Adaptive feedback outperforms generic feedback for pre-service teachers' noticing in a virtual classroom](adaptive-noticing-feedback-outperforms-generic.md) — a narrower finding that bears on this claim
 - [The placement developed multiple facets of communication skills, including adapting explanations to diverse learner needs](anatomy-ems-communication-development.md) — related

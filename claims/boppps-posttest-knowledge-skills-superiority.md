@@ -44,10 +44,9 @@ Between-group independent t-test comparison in a two-group pre-test–post-test 
 > "However, comparison of post-test scores showed that the intervention group performed significantly better than the control group (p < 0.001, d = 0.99 for knowledge; d = 5.04 for skills)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Control-group skill post-test differs between Table 2 (51.67 ± 6.68) and Table 3 (52.60 ± 4.79), and the pre-test p values do not fit their d values (d = 0.24 with p = 0.691; d = 0.07 with p = 0.351); the article also calls participants 'randomized' although allocation was non-random. The large skill difference holds with either table.
 
 ## Related Claims
-- [Intervention students reported exceptionally high satisfaction with BOPPPS-based pre-anesthesia care training (48.53 of 50)](boppps-high-satisfaction.md) — related
 - [After baseline adjustment, the BOPPPS group scored significantly higher than controls on all three pre-anesthesia care skill subscales](boppps-skill-subscale-posttest-gains.md) — a narrower finding that bears on this claim
 - [The BOPPPS advantage in knowledge and skills remained statistically significant after ANCOVA adjustment for baseline scores](ancova-adjusted-boppps-effects.md) — a narrower finding that bears on this claim
 - [The BOPPPS group improved 26.47 points more than controls on a standardized composite of knowledge and skill scores](boppps-total-score-improvement.md) — a narrower finding that bears on this claim

@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2014**: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Interviews showed all illiterate adults had a fairly good idea of the functions and uses of literacy, yet they recognized hardly any inscription and only a few logos presented out of context. [→ Kurvers 2009](#kurvers-2009)
+`q2 i?` Interviews showed all illiterate adults had a fairly good idea of the functions and uses of literacy, yet in assessment tasks they recognized hardly any inscription and only a few logos presented out of context. [→ Kurvers 2009](#kurvers-2009)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Kurvers, J., Van Hout, R., & Vallen, T. (2009). Print awareness of adult illiter
 
 `q2 · i?` · `qualitative · r1`
 
-Interviews with the 25 illiterate adults about experiences with written language, conducted in the participant's preferred language. They reported pragmatic and religious functions and use of reader/writer helpers in their families.
+Interviews with the 25 illiterate adults about experiences with written language, conducted in the participant's preferred language. They reported mainly pragmatic functions of writing and relied on readers and writers in their families. In separate assessment tasks they recognized on average 0.48 of 18 inscriptions and 2.50 of 9 logos, no different from 24 pre-reading children and far below 23 low-educated literate adults (16.35 and 7.83).
 
 > "All illiterate adults had a fairly good idea of the functions and uses of literacy. They knew the purpose of a newspaper, they knew about subtitling on television, they knew the uses of bills and billboards, and most of them knew the working of a calendar, agenda, or phonebook"
 

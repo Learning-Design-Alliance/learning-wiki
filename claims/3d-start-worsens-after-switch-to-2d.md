@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Novices trained first on 3D performed significantly worse after switching to 2D, especially on technical errors in complicated tasks
-description: Novices trained first on 3D performed significantly worse after switching to 2D, especially on technical errors in complicated tasks
+title: "Novices trained first on a 3D laparoscopic display did worse on the harder tasks after switching to 2D, most consistently in technical errors"
+description: "Novices trained first on a 3D laparoscopic display did worse on the harder tasks after switching to 2D, most consistently in technical errors"
 id: 3d-start-worsens-after-switch-to-2d
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Novices trained first on 3D performed significantly worse after switching to 2D, especially on technical errors in complicated tasks
+# Novices trained first on a 3D laparoscopic display did worse on the harder tasks after switching to 2D, most consistently in technical errors
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` After switching to the 2D system, the 3D start group's scores worsened significantly, while the 2D start group's scores improved after switching to 3D. [→ Harada Hitoshi 2017](#harada-hitoshi-2017)
+`q3 i?` After switching to 2D, the 3D start group got significantly worse on all scores in task 2 and on technical errors in task 3, with no significant change in the simple task 1; the 2D start group improved on the same scores, and on task 1 errors, after switching to 3D. [→ Harada Hitoshi 2017](#harada-hitoshi-2017)
 
 ## Evidence
 
@@ -69,7 +69,7 @@ For task 3 in the same study, technical errors improved for the 2D start group a
 - [During the early phase of training, novices starting on 3D performed significantly better than 2D-start novices, especially on technical errors](early-phase-3d-start-advantage-technical-errors.md) — related
 - [Switching viewing mode between training and testing changes test performance: 2D→3D transfer outperforms 2D-only control, while 3D→2D transfer underperforms 3D-only control](viewing-mode-switch-changes-test-performance.md) — related
 - [Learning potential and learning speed varied widely and depended on initial values and plateaus, with 2D showing higher speed but worse final results](learning-potential-speed-vary-initial-values-plateaus.md) — related
-- [Test performance in laparoscopic tasks is dictated by the viewing mode used during testing, not the mode used during training](test-performance-dictated-by-test-viewing-mode.md) — related
+- [In basic laparoscopic tasks, novices' test performance depended on the viewing mode used during testing, with no significant difference by training mode](test-performance-dictated-by-test-viewing-mode.md) — related
 - [After crossover to the non-familiar viewing mode, 3D-trained and 2D-4 K-trained novices do not differ significantly in time or success rate on a precision transfer task](crossover-nonfamiliar-system-no-performance-difference.md) — related
 - [As attributed to Zhdan, the integrated pedagogical software tools GRAN1, GRAN-2D, GRAN-3D, DG and SAGE do not affect the success and speed of task solving of students with low and high levels of theoretical knowledge](gran-sage-tools-no-effect-success-speed-zhdan.md) — related
 - [OCHRA detects performance differences linked to viewing conditions and ergonomics, e.g., more errors with 2D than 3D laparoscopic images and higher error rates under divided attention for novices](ochra-detects-viewing-and-attention-effects.md) — related

@@ -66,14 +66,14 @@ Summary of adherence, dosage, and satisfaction data across the three Developing 
 
 ## Related Claims
 - [Teachers adhered less to scaffolding than to fully scripted curriculum components in two of three studies](scaffolding-lower-adherence-than-scripted-components.md) — a narrower finding that bears on this claim
-- [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — related
+- [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](personalized-learning-effects-vary-with-fidelity.md) — related
 - [In five scaled early learning coaching systems, coach-to-site ratios averaged about 1 coach per 22 sites, dosage varied widely, and participants perceived benefits in educator satisfaction, practice, and program quality](scaled-coaching-systems-case-study-findings.md) — related
 - [School mindfulness programs show high acceptability among students and teachers, but home practice adherence is low](mindfulness-schools-acceptability-high-home-practice-low.md) — related
 - [Perceived teacher support differed substantially across the six Scrum-implementing teachers, providing the fidelity check that split the experimental group into top-teachers and growth-teachers.](perceived-teacher-support-fidelity-check-split-experimental-group.md) — related
 - [Component-type implementation varied widely across early literacy interventions: instructional practices were universal (100 percent) while non-academic student supports were least common (38 percent)](component-type-implementation-percentages-early-literacy.md) — related
-- [DP adherence varied widely across studies, with the most structured programs yielding the greatest benefits](dp-adherence-variability-influences-outcomes.md) — a narrower finding that bears on this claim
+- [Laparoscopic simulation programs varied widely in how fully they used deliberate practice, and skill gains did not track the number of its elements used](dp-adherence-variability-influences-outcomes.md) — a narrower finding that bears on this claim
 - [Typical early childhood providers implemented PTR-YC with very high fidelity, while BAU classrooms completed almost none of the process steps](ptr-yc-high-fidelity-by-typical-providers.md) — related
-- [CBC and behavioral plan implementation were delivered with high fidelity in the rural trial](cbc-fidelity-high-rural-trial.md) — related
+- [In a rural trial, teachers in the consultation condition delivered 82% of observed behaviour-plan steps, two thirds of them at a quality rated highly effective](cbc-fidelity-high-rural-trial.md) — related
 - [Minimally trained, non-education-major college tutors implemented the structured program with high fidelity (average 96.3%)](minimally-trained-tutors-high-fidelity.md) — a narrower finding that bears on this claim
 - [Fidelity checks confirmed program differentiation: SBI elements were implemented substantially more in treatment classrooms while general instructional quality was similar](sbi-fidelity-program-differentiation.md) — a narrower finding that bears on this claim
 - [Some START-Play adherence measures and therapist effectiveness in engaging parents correlate positively with parent engagement; therapist experience showed no significant correlation with adherence or delivery quality](adherence-responsiveness-correlations-experience-null.md) — related
@@ -82,7 +82,7 @@ Summary of adherence, dosage, and satisfaction data across the three Developing 
 - [FSN coaches and teachers implemented core program components with excellent adherence, with implementation quality lower during the teacher phase than the coach phase](fsn-high-fidelity-teacher-phase-quality-lower.md) — related
 - [The automated Story Friends intervention was implemented with high fidelity in preschool classrooms](story-friends-high-implementation-fidelity.md) — related
 - [PFS was implemented with high coach and teacher fidelity and child compliance, but parent compliance was low](pfs-implementation-fidelity-high-parent-compliance-low.md) — a narrower finding that bears on this claim
-- [Teachers in a 16-week cross-age peer tutoring RCT reported high implementation fidelity and support, with 94% reporting pairs worked well together](teacher-reported-high-fidelity-peer-tutoring-implementation.md) — a narrower finding that bears on this claim
+- [Teachers in a 16-week cross-age peer tutoring RCT reported high implementation fidelity and support, with 94% reporting that pairs worked well together always or most of the time](teacher-reported-high-fidelity-peer-tutoring-implementation.md) — a narrower finding that bears on this claim
 - [Both interventions were implemented with high fidelity, good program coverage, high attendance, and low attrition](tier2-interventions-high-fidelity-implementation.md) — related
 - [Basic and Plus teachers showed fairly high and statistically similar adherence to the MTP-M/S curricula](mtp-ms-teacher-adherence-fidelity.md) — a narrower finding that bears on this claim
 - [CLI was implemented with high fidelity for teacher-facing components but low fidelity for principal coaching and professional development](cli-implementation-fidelity-varied-by-component.md) — related

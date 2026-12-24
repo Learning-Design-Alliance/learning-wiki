@@ -17,7 +17,7 @@ sources:
 # Integrate LLM-driven avatars and multimodal feedback to enable dynamic, context-dependent sales dialogue practice
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 As future work, the authors propose replacing the premade script with large language model-driven avatars so trainees can engage in flexible dialogue. They state: "In the near future, the integration of LLM will be explored to foster the training effectiveness", hypothesizing this will allow participants to respond flexibly to customer inquiries and objections. They further suggest multimodal feedback mechanisms extending beyond visual and auditory feedback to include emotional response tracking.
@@ -39,7 +39,7 @@ As future work, the authors propose replacing the premade script with large lang
 
 ## Claims
 
-- [LLM integration into virtual patient scenarios enables realistic, context-sensitive medical interviews in a metaverse environment](../claims/llm-virtual-patient-realistic-interviews.md) [+W]
+- [Developers of a metaverse examination prototype report that LLM-driven virtual patients can hold context-sensitive medical interviews; it has not been tested with learners](../claims/llm-virtual-patient-realistic-interviews.md) [+W]
 
 ## Related Strategies
 

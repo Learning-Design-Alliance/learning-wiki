@@ -45,7 +45,7 @@ The abstract reports null moderation results across the two studies: the gesture
 
 
 ## Related Claims
-- [Gesture instructions hindered specific recall for participants with lower propensity to gesture (Study 2)](gesture-instruction-hinders-low-propensity-gesturers.md) — related
+- [Gesture instructions hindered specific recall of narratives for participants with low or average propensity to gesture, but not for those with high propensity (Study 2)](gesture-instruction-hinders-low-propensity-gesturers.md) — related
 - [Instructing adults to gesture while reading narratives aloud hindered free recall relative to spontaneous gesturing (Study 1)](instructed-gesture-hinders-narrative-free-recall.md) — related
 - [Propensity to gesture and verbal memory positively predicted free recall, and the two were uncorrelated (Study 2)](propensity-gesture-verbal-memory-predict-recall.md) — related
 - [Observing typical gestures significantly benefits narrative comprehension compared with atypical or no gestures, which do not differ significantly](typical-gestures-benefit-narrative-comprehension.md) — related

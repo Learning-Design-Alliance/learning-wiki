@@ -44,7 +44,7 @@ Based on the null workshop effect, the authors recommend broader, longitudinally
 - [Residents' EBM knowledge and skills test scores increased significantly over the course of residency regardless of workshop participation](../claims/ebm-scores-increase-over-residency.md) [-W]
 - [A 4-hour interactive EBM workshop did not significantly improve internal medicine residents' EBM knowledge and skills test scores compared with control at 6 or 18 months](../claims/ebm-workshop-no-test-score-effect.md) [+W]
 - [Residents' literature searching and use of evidence-based resources increased significantly from PGY-1 to PGY-3](../claims/literature-searches-resources-increase-residency.md) [+W]
-- [Workshop participants used the Cochrane Database of Systematic Reviews more frequently than controls at PGY-2, but groups did not differ on other resources or at PGY-3](../claims/workshop-increased-cdsr-use-pgy2.md) [+W]
+- [Workshop participants reported using the Cochrane Database of Systematic Reviews more frequently than controls at PGY-2, but groups did not differ on other resources or at PGY-3](../claims/workshop-increased-cdsr-use-pgy2.md) [+W]
 - [Residents rated the EBM workshop very positively and reported perceived knowledge gains, but these perceptions were not associated with measured skill increases](../claims/workshop-satisfaction-not-linked-to-gains.md) [+W]
 
 ## Related Patterns

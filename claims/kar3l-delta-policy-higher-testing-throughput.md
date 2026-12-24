@@ -67,4 +67,4 @@ Test-mode results (Table 4 caption) report post-test response time on all cards 
 ## Related Claims
 - [KAR3L outperforms existing student models at predicting flashcard recall on seen cards, with the best AUC and calibration](kar3l-best-seen-card-recall-prediction.md) — related
 - [In a single-group pre-post simulation with no comparison group, KAR3L's recall prediction for a semantically related, unstudied flashcard rose from before to after one flashcard was correctly recalled](semantic-transfer-forgetting-curve.md) — related
-- [Medical students using spaced study followed by quizzing achieved significantly higher recall accuracy than quiz-only students in sessions s1 and s2](study-quiz-group-higher-recall-accuracy.md) — related
+- [Medical students who studied the material before quizzing themselves rated their own recall higher than quiz-only students, with 20 more minutes per session](study-quiz-group-higher-recall-accuracy.md) — related

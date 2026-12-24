@@ -17,7 +17,7 @@ sources:
 # Use historic experiments on movement, repeated hands-on by students, to induce conceptual change
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 theoretical), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends easing beginners' difficulties in physics by discussing Gassendi's experiments and having students repeat them, for example observing falling bodies in a moving vehicle such as a car, bus, lorry or boat as an out-of-school experience. It states that "Even a single experiment can induce a concept change in students; most efficient are hands-on experiments". Recalling the historic elimination of naive beliefs is presented as easing students' own conceptual change.

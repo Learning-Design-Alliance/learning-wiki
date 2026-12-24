@@ -46,5 +46,5 @@ Observational study of three intact classes (5, 10, and 15 students) at an Irani
 
 ## Related Claims
 - [Only the smallest class differs significantly from the other two; classes of 10 and 15 do not differ significantly](tukey-smallest-class-differs-only.md) — a narrower finding that bears on this claim
-- [WTC decreases as class size increases on both talk-time and turns of talk](wtc-decreases-as-class-size-increases.md) — related
+- [In three EFL classes observed for six weeks, students in the class of 5 talked longer and took more turns than students in the classes of 10 and 15](wtc-decreases-as-class-size-increases.md) — related
 - [Group dynamics-oriented instruction significantly improves Iranian EFL learners' willingness to communicate](gdoi-improves-wtc-iranian-efl.md) — related

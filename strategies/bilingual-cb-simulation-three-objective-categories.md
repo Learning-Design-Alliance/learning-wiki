@@ -17,7 +17,7 @@ sources:
 # Structure bilingual cross-border simulation training around three learning-objective categories and reduce complexity to focus on cross-border communication
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 1 mixed, 1 against) · 3 studies (1 review, 1 qualitative, 1 design), `q2` · 0 of 3 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (4 for, 1 mixed, 1 against) · 3 studies (1 review, 1 qualitative, 1 design), `q1`–`q2` · 0 of 3 report an effect size · 6 claims rest on one study
 
 ## Description
 The training was conceived around three learning objective categories: "(a) proper and barrier-free communication during CB-EMS rescue operations, (b) emergency medical knowledge and (c) specific medico-legal aspects of CB-EMS between Germany and Poland." Thirteen bilingual scenarios with bilingual debriefing were led by an interprofessional instructor team with a bilingual course coordinator, in mixed groups with a 1:1 German-Polish ratio. Based on their evaluation the authors recommend reducing complexity of emergency medical objectives to focus on CB-communication in future trainings.
@@ -45,7 +45,7 @@ The training was conceived around three learning objective categories: "(a) prop
 - [Training did not enhance perceived preparedness for CB-EMS operations, and transferability of training content was ranked lower after training](../claims/preparedness-and-transfer-not-enhanced.md) [-W]
 - [Self-assessed team performance reached a TEAM score of 39 ± 5.3 and a global rating of 8.2 ± 2.0, indicating good bilingual teamwork](../claims/team-score-good-bilingual-teamwork.md) [+W]
 - [The most frequently reported challenge of virtual simulation teaching is its lack of realism, alongside operational complexity, English-language demands, cultural mismatch, and adverse physical reactions](../claims/vs-challenges-realism-and-usability.md) [~W]
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](../claims/vr-pilot-qualitative-benefit-themes.md) [+W]
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](../claims/vr-pilot-qualitative-benefit-themes.md) [+W]
 
 ## Related Strategies
 - 

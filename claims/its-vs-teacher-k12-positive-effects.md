@@ -45,7 +45,7 @@ The review's discussion of the ITS-vs-teacher category found "seven out of eight
 
 
 ## Related Claims
-- [Effects of ITSs are mitigated when compared to non-intelligent tutoring systems: three of four comparisons found no significant difference in learning gains](its-vs-non-intelligent-ts-mitigated.md) — related
+- [Intelligent tutoring systems show mixed results against non-intelligent tutoring systems: of five K-12 studies one review describes, two favoured the intelligent system and three found no significant difference](its-vs-non-intelligent-ts-mitigated.md) — related
 - [In the grades 4-5 cluster RCT, ITSS produced statistically significant positive effects on all six comprehension outcomes (average effect size 0.24)](itss-grade45-rct-comprehension-gains.md) — a narrower finding that bears on this claim
 - [In the grade 7 cluster RCT, ITSS produced statistically significant positive effects on all eight comprehension outcomes (average effect size 0.23)](itss-grade7-rct-comprehension-gains.md) — a narrower finding that bears on this claim
 - [Pedagogical augmentations of ITSs show inconsistent effects: self-assessment helped in some studies but not others, while personalization and matched test-practice format showed benefits](its-modified-its-mixed-pedagogical-effects.md) — related

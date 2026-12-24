@@ -44,7 +44,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Only three studies (23%) reported inter-rater reliability statistics, with coefficients ranging from 0.76 to 089; no studies reported generalizability coefficients or decision consistency indices. [→ McGrath Harry 2026](#mcgrath-harry-2026)
+`q3 i?` Only three studies (23%) reported inter-rater reliability statistics, with coefficients ranging from 0.76 to 0.89; no studies reported generalizability coefficients or decision consistency indices. [→ McGrath Harry 2026](#mcgrath-harry-2026)
 `q3 i?` No studies examined whether virtual OSCE performance generalized to in-person clinical settings; the single comparative study found score equivalence without establishing true competence equivalence. [→ McGrath Harry 2026 (2)](#mcgrath-harry-2026-2)
 `q3 i?` No studies examined relationships between virtual assessment scores and subsequent clinical performance, supervisor ratings, or patient outcomes. [→ McGrath Harry 2026 (3)](#mcgrath-harry-2026-3)
 
@@ -89,8 +89,8 @@ Extrapolation-inference analysis across included studies: 'No studies examined r
 - [Inter-assessor agreement on OSCE scores is substantial, with a pooled intraclass correlation coefficient of 0.77](pt-osce-icc-assessors-substantial.md) — related
 - [High-fidelity human patient simulator assessments showed good reliability and validity but generalizability coefficients below 0.8, making them suitable for low-stakes rather than high-stakes examinations](high-fidelity-simulator-low-stakes-g-coefficients.md) — related
 - [Simulation-based assessment scoring shows strong inter-rater reliability (ICC 0.77–0.84) and internal consistency (Cronbach's alpha 0.83) across raters and scenarios](hfscoring-reliability-icc-alpha.md) — related
-- [The assessment showed high inter-station reliability and acceptable inter-rater reliability, but 14 stations would be required for absolute (Phi ≥ 0.8) reliability](sim-assessment-reliability-alpha-icc-generalizability.md) — related
-- [D-studies indicate three raters suffice in a crossed design, while a nested design reaches Phi 0.83 with two raters and ten items](d-study-raters-items-phi-acls.md) — related
+- [In a pilot with 13 surgical trainees, an eight-station simulation assessment had good internal consistency (alpha 0.81), but an estimated 14 stations would be needed to judge reliably whether a trainee is competent](sim-assessment-reliability-alpha-icc-generalizability.md) — related
+- [D-studies project acceptable reliability with three raters and ten items in a crossed design, but with two raters and ten items in a nested design (Phi 0.83)](d-study-raters-items-phi-acls.md) — related
 - [The purpose-developed portrayal instrument showed good inter-rater reliability, with ICCs of 0.62–0.82 for one assessor pair](portrayal-instrument-good-inter-rater-reliability.md) — related
 - [Rater reliability was good for the adapted checklist, and objective and subjective scores correlated strongly](adapted-checklist-irr-and-score-coherence.md) — related
 - [Angoff and Modified Angoff standard-setting show good inter-rater reliability in dental education, with reported coefficients ranging from 0.65 to 0.94](angoff-good-inter-rater-reliability-dental.md) — related

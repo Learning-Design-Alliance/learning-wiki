@@ -46,7 +46,7 @@ Item-level pre/post percentages show traditional instruction was associated with
 
 ## Related Claims
 - [Conceptual change instruction reduced specific air pressure misconceptions more than traditional instruction](conceptual-change-reduces-specific-air-pressure-misconceptions.md) — related
-- [Conceptual change texts with concept maps produced significantly higher post-test concept scores than traditional teaching for air pressure](conceptual-change-texts-concept-maps-beat-traditional-air-pressure-posttest.md) — related
+- [A 9th-grade class taught air pressure with conceptual change texts and concept maps scored higher on a concept post-test than a class taught traditionally](conceptual-change-texts-concept-maps-beat-traditional-air-pressure-posttest.md) — related
 - [Primary students hold characteristic misconceptions about air and air pressure](primary-students-air-pressure-misconceptions.md) — related
 - [Misconceptions can lead to other misconceptions as students interpret new concepts](misconceptions-interact-and-lead-to-other-misconceptions.md) — related
 - [All students in the study held buoyancy misconceptions at pretest, and misconceptions were reduced or eliminated after instruction in both groups](buoyancy-misconceptions-prevalent-reduced.md) — related

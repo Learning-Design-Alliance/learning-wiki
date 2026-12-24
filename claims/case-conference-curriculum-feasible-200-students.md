@@ -45,5 +45,5 @@ Practice report from the module 'Interprofessional Case Conference' at the Hochs
 
 
 ## Related Claims
-- [Structured debriefing after simulation sessions enhances learning outcomes and improves clinical performance](structured-debriefing-enhances-sbt-outcomes.md) — related
+- [A narrative review states that debriefing after simulation sessions improves learning and clinical performance, but the reference it gives there is a study of virtual reality training](structured-debriefing-enhances-sbt-outcomes.md) — related
 - [An on-premises LLM autograder graded a 200-student course at 1–3 minutes wall-clock time per submission across a full term](lata-onprem-autograder-throughput.md) — related

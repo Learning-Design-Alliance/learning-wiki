@@ -69,5 +69,5 @@ Trim-and-fill publication bias analysis under a random effects model imputed sev
 - [Nonresponsiveness to kindergarten intervention is persistent and predicts school-identified reading problems through third grade](nonresponsiveness-persistent-predicts-disability.md) — related
 - [Corrective Reading produced statistically significant positive effects on oral reading fluency in a randomized controlled trial of third-grade struggling readers](corrective-reading-significant-fluency-effect.md) — related
 - [Early literacy intervention reduced the proportion of nonresponders to 7.05% versus 25.35% among controls](intervention-reduces-nonresponder-rate.md) — related
-- [One-to-one and small-group tutoring programs improve reading outcomes for secondary struggling readers](secondary-tutoring-reading-programs-effective.md) — related
+- [Tutoring programs improve reading outcomes for secondary struggling readers on average, with a significant effect for one-to-one tutoring but not for small-group tutoring](secondary-tutoring-reading-programs-effective.md) — related
 - [Publication year and pretest reading ability did not predict effect sizes of intensive early reading interventions](publication-year-pretest-ability-null-moderators.md) — related

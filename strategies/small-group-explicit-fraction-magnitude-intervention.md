@@ -9,8 +9,8 @@ generated:
   at: 2026-11-01
 sources:
   - id: fuchs-2015
-    resource: "https://www.researchgate.net/publication/Fraction-Intervention-for-Students-with-Mathematics-Difficulties"
-    title: "Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A. (2015). Fraction Intervention for Students with Mathematics Difficulties: Lessons Learned from Five Randomized Control Trials. Vanderbilt University. https://www.researchgate.net/publication/Fraction-Intervention-for-Students-with-Mathematics-Difficulties"
+    resource: "https://eric.ed.gov/?id=ED569131"
+    title: "Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A. (2015). Fraction Intervention for Students with Mathematics Difficulties: Lessons Learned from Five Randomized Control Trials. Vanderbilt University. https://eric.ed.gov/?id=ED569131"
     author: "Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A"
 ---
 
@@ -59,4 +59,4 @@ The article's concluding lesson is that at-risk fourth graders can succeed with 
 -
 
 ## Key Sources
-- Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A. (2015). Fraction Intervention for Students with Mathematics Difficulties: Lessons Learned from Five Randomized Control Trials. Vanderbilt University. https://www.researchgate.net/publication/Fraction-Intervention-for-Students-with-Mathematics-Difficulties
+- Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A. (2015). Fraction Intervention for Students with Mathematics Difficulties: Lessons Learned from Five Randomized Control Trials. Vanderbilt University. https://eric.ed.gov/?id=ED569131

@@ -45,6 +45,6 @@ The focus group with the workshop experts reported that "different levels of mus
 
 
 ## Related Claims
-- [Musical culture shapes whether an educational sonification feels relatable and understandable to its audience](musical-culture-shapes-sonification-relatability.md) — related
+- [An educational sonification that works for Western audiences may not feel relatable or understandable to audiences from other musical cultures, the authors of a design case study argue](musical-culture-shapes-sonification-relatability.md) — related
 - [Sonification soundscapes evoke audience-specific emotional reactions, requiring audience knowledge and venue atmosphere preparation](soundscape-emotions-audience-reactions.md) — related
 - [Participants without disabilities viewed the sonification tool primarily as outreach software, while participants with disabilities blamed themselves for tool problems](sonouno-social-aspects-outreach-self-blame.md) — related

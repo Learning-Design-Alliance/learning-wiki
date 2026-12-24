@@ -17,7 +17,7 @@ sources:
 # Develop structured post-FLS simulation curricula with advanced skills, regular faculty coaching, and early orientation to simulation resources
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (2 for, 1 mixed, 4 against) · 3 studies (1 causal, 1 review, 1 associational), `q2`–`q3` · 0 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (2 for, 1 mixed, 4 against) · 3 studies (1 causal, 1 review, 1 associational), `q1`–`q2` · 0 of 3 report an effect size · 7 claims rest on one study
 
 ## Description
 The article recommends that residency programs develop or adopt structured simulation curricula that continue after FLS completion, including "advanced laparoscopic skills not currently assessed by FLS" aligned with progressive training milestones. It also recommends incorporating regular faculty coaching and feedback into simulation sessions, and formal orientation to simulation resources early in training, such as simulation task lists tied to clinical rotations.

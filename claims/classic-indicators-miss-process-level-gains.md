@@ -47,11 +47,10 @@ In this RCT's intergroup comparison, "there were no significant differences betw
 
 ## Related Claims
 - [Simulation-based training with deliberate practice improves residents' ultrasound-guided central venous catheter placement performance regardless of process-oriented supplementation](deliberate-practice-improves-cvc-performance-both-groups.md) — related
-- [Checklist scores correlated positively with GRS but not with total procedure time](checklist-grs-correlation-afio.md) — related
-- [Process-oriented feedback reduces rework (repetition of procedural steps) in simulated central venous catheter placement, unlike the control condition](process-mining-feedback-reduces-rework-cvc.md) — related
+- [After an awake fiberoptic intubation course, global ratings rose but checklist scores did not, although the two measures were positively correlated](checklist-grs-correlation-afio.md) — related
+- [Residents who received process-oriented feedback during simulation training repeated fewer procedural steps in central venous catheter placement at the end of training than residents who trained without it](process-mining-feedback-reduces-rework-cvc.md) — related
 - [Procedural checklist competence after simulation training does not differ significantly between residents and practicing clinicians](pudendal-block-checklist-no-difference-residents-clinicians.md) — related
 - [Both trained groups (remote and face-to-face) significantly outperformed the untrained control group on procedural performance](trained-groups-outperform-control-chest-tube.md) — related
-- [Students in ultrasound-guided CVC placement training positively evaluated all process-oriented feedback intervention actions, with 70–100% positive responses per action](process-oriented-feedback-positive-student-reaction-cvc.md) — related
 - [Self-guided simulation practice produced checklist and GRS performance equal to coached simulation practice, cautioning against excessive external feedback](self-guided-practice-equals-coached-practice.md) — related
 - [On the global rating scale, all intervention groups except the control improved significantly, and both multimedia-based groups outgained the practical training group](global-rating-scale-multimedia-groups-outgain-practical.md) — related
 - [Video-assessed technical skills (checklist and Global Rating Scale) showed no significant differences between the multimodal and simulation-only groups](checklist-grs-no-difference-cvc.md) — possibly the same claim (merge candidate)

@@ -48,5 +48,5 @@ Theoretical argument built on a close reading of Lord and Novick (1968): the ori
 
 ## Related Claims
 - [For nonergodic processes, the structure of interindividual variation differs from the analogous structure of intraindividual variation, so IEV results do not generalize to single cases](nonergodic-iev-iav-non-generalizability.md) — a broader claim this one bears on
-- [Cronbach's alpha equals the reliability of the scale score under classical test theory, domain sampling, and generalizability theory, and should be interpreted as a reliability coefficient](alpha-is-reliability-coefficient-knowledge-tests.md) — related
+- [When test items are parallel, Cronbach's alpha equals the reliability of the scale score, so it should be interpreted as a reliability coefficient](alpha-is-reliability-coefficient-knowledge-tests.md) — related
 - [The standard deviation of true scores equals the square root of the reliability coefficient times the standard deviation of obtained scores](otis-1922-true-score-sd-formula.md) — related

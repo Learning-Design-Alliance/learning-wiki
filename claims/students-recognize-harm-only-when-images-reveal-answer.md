@@ -37,7 +37,7 @@ van den Broek, G., Van Gog, T., Jansen, E., Pleijsant, M., & Kester, L. (2021). 
 
 `q3 · i?` · `causal · r?`
 
-Judgments of learning collected in the classroom experiments; students' insight into image effects was limited, with recognition occurring "only when the images clearly revealed the answer (Experiment 1)".
+Task preferences and usefulness ratings collected after practice: in Experiment 1, 62 of 80 students preferred images shown only after the retrieval attempt and rated that practice as more useful, although their predictions of recall did not differ between conditions. Students' insight into image effects was limited, with recognition occurring "only when the images clearly revealed the answer (Experiment 1)".
 
 > "The majority of students recognized the negative effects of images on their learning only when the images clearly revealed the answer (Experiment 1)"
 
@@ -45,8 +45,8 @@ Judgments of learning collected in the classroom experiments; students' insight 
 
 
 ## Related Claims
-- [Images that reveal the answer reduce recall compared with images appearing after the retrieval attempt](answer-revealing-images-worse-than-post-retrieval-images.md) — related
+- [Images that reveal the answer during vocabulary retrieval practice reduce later recall without images, compared with images shown after the retrieval attempt](answer-revealing-images-worse-than-post-retrieval-images.md) — related
 - [Students consistently overestimated how much they learned with answer-revealing images](overestimating-learning-with-answer-revealing-images.md) — related
-- [Images that reveal the answer during retrieval practice reduce vocabulary recall compared with practice without images](answer-revealing-images-reduce-vocabulary-retrieval-practice-learning.md) — related
+- [Images that hint at or reveal the answer during retrieval practice reduce later vocabulary recall without images, compared with practice without images](answer-revealing-images-reduce-vocabulary-retrieval-practice-learning.md) — related
 - [Students incorrectly considered partially hinting images helpful](students-misjudge-hint-images-as-helpful.md) — related
 - [Single-turn tutors disclose answers pervasively while challenge scores are near zero across every model and subject](single-turn-answer-disclosure-challenge-near-zero.md) — related

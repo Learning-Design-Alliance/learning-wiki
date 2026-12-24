@@ -17,7 +17,7 @@ sources:
 # Developmental-Critical Model for AI-Mediated SSH Pedagogy with Six Checkpoints
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 A three-stage pedagogical framework guiding learners from AI-dependent toward AI-critical interpretation, grounded in cognitive-developmental theory, hermeneutics, and critical pedagogy. It is "operationalized through six pedagogical checkpoints that scaffold interpretive autonomy": interpretive grounding prior to AI use, contextual anchoring of AI outputs, critical examination of algorithmic structures, hybrid authorship transparency, reflexive epistemic positioning, and dialogic engagement under human control. Each checkpoint addresses an observed risk including interpretive shortcutting, epistemic outsourcing, and loss of authorial voice, and is derived from the observed interactional patterns.
@@ -41,10 +41,10 @@ A three-stage pedagogical framework guiding learners from AI-dependent toward AI
 - Interpretive autonomy
 
 ### Claims
-- [Three Developmental Trajectories Episode Distribution](../claims/three-developmental-trajectories-episode-distribution.md) [+M]
+- [Three Developmental Trajectories Episode Distribution](../claims/three-developmental-trajectories-episode-distribution.md) [+W]
 - [Externalization Of Interpretive Cognition](../claims/externalization-of-interpretive-cognition.md) [+M]
 - [Hybridization Of Authorship Argumentation](../claims/hybridization-of-authorship-argumentation.md) [+M]
-- [Distributed Epistemic Agency Machine Authority](../claims/distributed-epistemic-agency-machine-authority.md) [+M]
+- [Distributed Epistemic Agency Machine Authority](../claims/distributed-epistemic-agency-machine-authority.md) [+W]
 
 ## Patterns Used
 - [Human-Gated AI Collaboration](../patterns/human-gated-ai-collaboration.md): Sequencing AI-mediated interpretation so learners first ground their own reading of primary materials before any AI output, the AI is kept to a constrained scaffold role, and every AI contribution is critically evaluated and finalized under human control across the six checkpoints

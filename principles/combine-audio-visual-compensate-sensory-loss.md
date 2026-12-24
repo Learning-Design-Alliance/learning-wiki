@@ -18,7 +18,7 @@ sources:
 # Compensate for age-related sensory impairments by combining audio input with visual presentation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 21 claims (9 for, 12 mixed) · 15 studies (5 review, 4 causal, 3 quant-synthesis, 2 theoretical, 1 associational), `q1`–`q3` · 3 of 15 report an effect size · 19 claims rest on one study
+> **Evidence** · 21 claims (9 for, 12 mixed) · 27 studies (15 causal, 5 review, 4 quant-synthesis, 2 theoretical, 1 associational), `q1`–`q4` · 11 of 27 report an effect size · 13 claims rest on one study
 
 ## Conditional relationship
 
@@ -123,9 +123,9 @@ Learners, outcomes and settings differ across these claims (postsecondary studen
 Claims bearing on the page that the model above uses only lightly or not at all; each says how far it bears.
 
 - [Physical environment elements — sunlight, nature views, temperature, and lighting — affect learning](../claims/physical-environment-affects-learning.md) [+W]: a learning-sciences synthesis reporting that sunlight and nature views boost achievement and well-being; it bears on "good lighting" only in general, not on visual access for learners with low vision.
-- [Natural lighting and green window views benefit mood, sleep, cognition, and test performance](../claims/daylight-green-views-benefit-students.md) [+W]: a school-facilities brief, second-hand; bears on lighting only loosely.
+- [Research reviewed in a WestEd brief links natural light to better mood, concentration and sleep, and window views of green space to better test performance and faster recovery from stress](../claims/daylight-green-views-benefit-students.md) [+W]: a school-facilities brief, second-hand; bears on lighting only loosely.
 - [Bimodal captioned input improved L2 listening skills, generalizing to unfamiliar sentences and speakers](../claims/bimodal-captioned-input-improves-segmentation.md) [+W]: reported second-hand in a pronunciation article; used above for the late-session listening stage.
-- [Hearing-impaired students learn library skills quickly via the "show and do" demonstration method](../claims/show-and-do-method-hearing-impaired-students.md) [+W]: a practitioner's assertion about library instruction; used above for learners who cannot use print.
+- [Librarians assert, without data, that hearing-impaired students learn library skills quickly through "show and do" demonstration and may be mistaken for unready](../claims/show-and-do-method-hearing-impaired-students.md) [+W]: a practitioner's assertion about library instruction; used above for learners who cannot use print.
 - [Older adults can succeed in learning another language, though adults need more deliberate learning effort than children](../claims/no-evidence-older-adults-cannot-learn-language.md) [+W] (link text shortened from the claim's title): a digest on elderly refugees; bears on the expectation set for older learners, not on presentation.
 - [Adults learn languages more quickly than children in the early stages of second language acquisition](../claims/adults-faster-early-stage-language-learning.md) [~W]: from the same 1987 digest; does not bear on sensory compensation.
 
@@ -142,7 +142,7 @@ Speech comprehension in the room, use of new material, listening without print, 
 ## Claims
 
 - [K-DTVP-2 visual perception scores decline significantly with age in Korean adults, dropping significantly from the 50s compared to the 20s](../claims/k-dtvp2-score-declines-with-aging-from-50s.md) [+W]
-- [When light is well distributed and diffuse with no extremes of surface brightness, the eye is practically independent of illumination intensity within ordinary lighting ranges](../claims/good-distribution-eye-independent-of-intensity.md) [~W]
+- [In laboratory tests published in 1917, when light was well distributed and diffuse with no extremes of surface brightness, the power to sustain clear seeing was practically independent of illumination intensity within ordinary lighting ranges](../claims/good-distribution-eye-independent-of-intensity.md) [~W]
 - [Indirect systems and semi-indirect systems with high-density reflectors produced the best results for sustaining clear seeing among the artificial lighting systems tested](../claims/indirect-and-high-density-best-results.md) [~W]
 - [Greater hearing loss predicts lower speech-in-noise comprehension accuracy, with the decline more pronounced at higher noise levels](../claims/pta-predicts-sin-accuracy-noise-dependent.md) [~W]
 

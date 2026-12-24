@@ -45,4 +45,4 @@ The game rules section specifies the scoring consequence of an invalid placement
 
 
 ## Related Claims
-- [Peer review helped students notice their own mistakes through reviewing others' work](peer-review-reveals-own-mistakes.md) — related
+- [One student reported that reviewing other groups' work showed how groups miss mistakes in their own work that they notice in others'](peer-review-reveals-own-mistakes.md) — related

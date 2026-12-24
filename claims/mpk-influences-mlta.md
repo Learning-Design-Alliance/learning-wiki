@@ -49,9 +49,9 @@ Two-way ANOVA (Table 7) shows a significant MPK effect on MLTA post-test (Sig. =
 - [Mathematical proof was the most difficult MLTA component for students in both teaching approaches](mathematical-proof-most-difficult-mlta-item.md) — related
 - [Prior knowledge significantly predicted algebra posttest scores and learning gains, with high-prior-knowledge students scoring higher and low-prior-knowledge students gaining more](prior-knowledge-moderates-algebra-outcomes.md) — a broader claim this one bears on
 - [There is no interaction between learning approach (SSML vs CL) and mathematical prior knowledge (upper, middle, low) on enhancement of MPSA](no-interaction-approach-mpk-mpsa.md) — related
-- [There is an interaction between learning approach and MPK on SRL but no interaction on MLTA](interaction-approach-mpk-srl-not-mlta.md) — related
+- [The effect of metacognitive versus conventional teaching depended on mathematical prior knowledge for self-regulated learning, but not for mathematical logical thinking](interaction-approach-mpk-srl-not-mlta.md) — related
 - [Metacognitive teaching-learning produced higher MLTA post-test scores and N-gain than conventional teaching among medium-MPK students, but not among low-MPK students or the total sample](mtl-better-mlta-medium-mpk-only.md) — related
 - [Metacognitive teaching-learning improved students' self-regulated learning more than conventional teaching, overall and at high and medium MPK levels](mtl-improves-srl-overall.md) — related
-- [Overall, there was no significant difference in MLTA post-test achievement between the metacognitive and conventional classes](no-overall-mlta-difference-mtl-conventional.md) — related
+- [Metacognitive and conventional teaching did not differ on mathematical logical thinking overall, though students with high or medium prior knowledge scored higher in the metacognitive class](no-overall-mlta-difference-mtl-conventional.md) — related
 - [The SSML advantage in MPSA enhancement is significant for middle-MPK students but not for upper- and low-MPK students](ssml-advantage-significant-only-middle-mpk.md) — related
 - [Higher mathematical prior knowledge was associated with greater increases in problem-solving, communication, and self-proficiency within the TAI class](higher-mpk-greater-gains.md) — related

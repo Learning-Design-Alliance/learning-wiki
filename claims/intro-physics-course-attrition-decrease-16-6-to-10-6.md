@@ -45,4 +45,4 @@ Observational comparison of two course cohorts (48 students in 2013, 47 in 2014)
 
 
 ## Related Claims
-- [Just-in-time teaching improves cognitive gains and decreases failure and attrition rates compared with traditional teaching](jitt-improves-gains-decreases-failure-attrition.md) — a broader claim this one bears on
+- [Studies cited in a medical physics teaching report link just-in-time teaching to larger cognitive gains than traditional teaching, and to lower failure and attrition rates](jitt-improves-gains-decreases-failure-attrition.md) — a broader claim this one bears on

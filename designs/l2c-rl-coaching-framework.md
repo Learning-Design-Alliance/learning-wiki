@@ -17,7 +17,7 @@ sources:
 # Learning to Coach (L2C): an RL pipeline combining adaptive blending, a skill-change PFA, and a surrogate reward
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 L2C is the article's trainable coaching framework built on the Coaching Game formalism. Its contributions are "threefold: (i) a closed-loop blending rule that adapts the assistance levelλto the coach's observations of both the physical environment and the learner behavior; (ii) a reformu-lation of theCoaching Gameto a single-agent POMDP, solvable via RL, through a probabilistic model of the coach's causal influence on learner skill; and (iii) a tractable surrogate reward that is provably consistent with the counterfactual V oI objective." A hybrid probabilistic finite-state automaton models skill change on success and failure events with sigmoid rates over skill; the coach policy is trained with PPO against skill improvement and deployed with Bayesian runtime skill inference and multimodal feedback.
@@ -40,7 +40,7 @@ L2C is the article's trainable coaching framework built on the Coaching Game for
 - accelerated development of independent motor-skill competence, measured by unassisted lap time and failure count
 
 ### Claims
-- [L2C Within Subject Lap Time Failure Gains](../claims/l2c-within-subject-lap-time-failure-gains.md) [+M]
+- [L2C Within Subject Lap Time Failure Gains](../claims/l2c-within-subject-lap-time-failure-gains.md) [+W]
 - [L2C Outperforms Rbf Mia Baselines](../claims/l2c-outperforms-rbf-mia-baselines.md) [+M]
 - [L2C Adaptive Assistance By Skill And Context](../claims/l2c-adaptive-assistance-by-skill-and-context.md) [+M]
 

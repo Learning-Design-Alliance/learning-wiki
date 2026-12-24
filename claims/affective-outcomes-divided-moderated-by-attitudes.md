@@ -49,6 +49,6 @@ Review synthesis of the divided affective findings. The review also reports Tsiv
 - [Combining real and virtual laboratories outperforms either single modality in physics learning outcomes](combined-real-virtual-labs-outperform-single-modes.md) — related
 - [Lecturers initially experience anxiety and intimidation when teaching in virtual worlds, but develop an enhanced sense of agency over time.](initial-vw-anxiety-then-enhanced-agency.md) — related
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Virtual laboratories match physical laboratories on conceptual mastery, with domain-specific advantages and disadvantages](virtual-matches-physical-conceptual-mastery.md) — related
 - [A prior Chemistry laboratory study found no learning-gain difference between collaborative and individual laboratory work but more positive attitudes under collaboration](cl-chemistry-lab-attitude-no-gain-difference.md) — related

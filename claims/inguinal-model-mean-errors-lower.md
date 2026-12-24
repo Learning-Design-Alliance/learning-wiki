@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mean number of errors per student was lower in the model-building group (0.09) than the lecture group (1.5)
-description: Mean number of errors per student was lower in the model-building group (0.09) than the lecture group (1.5)
+title: "Medical students who built a low-cost inguinal canal model made fewer errors on an immediate multiple-choice test than students given a slide lecture (mean 0.09 versus 1.5)"
+description: "Medical students who built a low-cost inguinal canal model made fewer errors on an immediate multiple-choice test than students given a slide lecture (mean 0.09 versus 1.5)"
 id: inguinal-model-mean-errors-lower
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Mean number of errors per student was lower in the model-building group (0.09) than the lecture group (1.5)
+# Medical students who built a low-cost inguinal canal model made fewer errors on an immediate multiple-choice test than students given a slide lecture (mean 0.09 versus 1.5)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -37,7 +37,7 @@ Ansaloni L, Catena F, Coccolini F, Ceresoli M, Pinna AD. (2014). A Low-Cost Teac
 
 `q3 · i?` · `causal · r2`
 
-Same first interim block of the randomized trial; means compared with the Independent Samples T Test as printed. The article reports "a mean of errors of 1.5 (SD 1.5, range=0 -5) and 0,09 (SD 0.3, range=0 -1) respectively (p=0.005)".
+Volunteer medical students were randomly assigned to build the model or attend a slide lecture, then took the same 13-question multiple-choice test at the end of the lesson. The trial planned 66 students but was stopped after the first block of 22 (11 per group) because the difference was already significant. Means compared with the Independent Samples T Test as printed. The article reports "a mean of errors of 1.5 (SD 1.5, range=0 -5) and 0,09 (SD 0.3, range=0 -1) respectively (p=0.005)".
 
 > "with a mean of errors of 1.5 (SD 1.5, range=0 -5) and 0,09 (SD 0.3, range=0 -1) respectively (p=0.005)"
 

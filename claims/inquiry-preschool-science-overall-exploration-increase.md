@@ -42,10 +42,10 @@ The first MANOVA on total explorations (informative plus uninformative) found "A
 > "An effect of group on the number of explorations was found in the post-test ( Mcontr = 4.30; SD= 3.13; Mexp= 6.63; SD= 2.54), F(1,56)= 9.74, p<0.003, partial η²= 0.20, but not in the pre-test, F<4."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Post-test means for percent uninformative explorations (Mcontr = 10.79, Mexp = 34.63) contradict the article's abstract, discussion and account of Figure 5; the labels look swapped. The partial eta squared of 0.20 for total explorations does not fit F(1,56) = 9.74 (about 0.15).
 
 ## Related Claims
-- [Inquiry-based preschool science intervention increased informative explorations relative to controls](inquiry-preschool-science-informative-explorations.md) — related
+- [Preschoolers in classrooms given inquiry-based science activities made more informative explorations than children in comparison classrooms](inquiry-preschool-science-informative-explorations.md) — related
 - [Intervention group showed a significant pre-test to post-test interaction for informative explorations](inquiry-preschool-science-informative-interaction.md) — related
 - [Percentage of uninformative explorations decreased from pre-test to post-test in the intervention group but not controls](inquiry-preschool-science-uninformative-decrease.md) — related
 - [Post-test percentage of uninformative explorations was significantly lower for experimentals than controls](inquiry-preschool-science-uninformative-posttest-difference.md) — related

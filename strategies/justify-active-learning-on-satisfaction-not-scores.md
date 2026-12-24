@@ -17,7 +17,7 @@ sources:
 # Justify active learning on grounds of student satisfaction and wellness rather than shelf score gains
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 quant-synthesis, 1 review), `q2`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 quant-synthesis, 1 review), `q2`–`q4` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Since active learning does not appear to decrease shelf scores but has not consistently improved them, the review suggests increasing such opportunities could still be justified on the grounds of student happiness, satisfaction, or wellness. As the review states, "increasing such opportunities could still be justified on the grounds of student happiness, satisfaction, or wellness at large". Students overall enjoy learning more when changes engage them in their education.

@@ -13,7 +13,7 @@ generated:
 # McGraw-Hill Connect
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 qualitative), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 qualitative), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 McGraw-Hill Connect is a commercial web-based courseware and assignment platform that includes the LearnSmart adaptive-learning tool for tailoring practice, feedback, and progression to learners' demonstrated performance.
@@ -25,7 +25,7 @@ McGraw-Hill Connect is a commercial web-based courseware and assignment platform
 
 ### Claims
 - [Courseware can bridge gateway math learning gaps through tailored tutorials, study tools, diagnostics, and targeted practice](../claims/courseware-bridges-learning-gaps-gateway-math.md) [+W]
-- [Web-assisted instruction with adaptive LSA modules reduced average error counts in most writing error categories compared to teacher-led instruction alone](../claims/web-assisted-instruction-reduced-writing-errors-business-communication.md) [+M]
+- [Business communication students who used adaptive web modules made fewer run-on, spelling and comma errors than the previous year's students, who had teacher-led grammar instruction](../claims/web-assisted-instruction-reduced-writing-errors-business-communication.md) [+M]
 
 ## Related Products and Programmes
 -

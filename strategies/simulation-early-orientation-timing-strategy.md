@@ -43,7 +43,7 @@ Interns recommended keeping the disorientation and anxiety of the exercise by ru
 - [All interns evaluated the patient experience simulation positively, citing realism and role modeling as strengths, and unanimously supported repeating it](../claims/interns-valued-simulation-realism-role-modeling.md) [+W]
 - [Participants identified fidelity limitations of the simulation: the prompted pain experience lacked credibility and interns' prior medical knowledge may have colored the experience](../claims/simulation-fidelity-limitations-pain-prior-knowledge.md) [~W]
 - [Interns framed good patient care as patient advocacy, responsiveness to patient and family needs and concerns, and cognizance of time and waits](../claims/simulation-lessons-advocacy-responsiveness-time.md) [+W]
-- [Four months after the simulation, interns reported applying lessons about communication content — setting expectations on process and timing and providing frequent updates — to clinical practice](../claims/simulation-lessons-communication-content.md) [+W]
+- [Four months after playing patients or family members in a simulation, emergency medicine interns named setting expectations on process and timing and giving frequent updates as lessons to apply in practice](../claims/simulation-lessons-communication-content.md) [+W]
 - [Interns identified communication delivery skills, especially making eye contact with immobilized patients, as lessons from the patient experience simulation](../claims/simulation-lessons-eye-contact-immobilized-patients.md) [+W]
 
 ## Related Strategies

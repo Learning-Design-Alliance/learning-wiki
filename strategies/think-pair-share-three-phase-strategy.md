@@ -41,8 +41,8 @@ Think-Pair-Share is a cooperative discussion strategy developed by Frank Lyman a
 
 ## Claims
 
-- [Nursing students taught with Think-Pair-Show gained significantly more critical thinking over a 17-week course than students taught without it](../claims/tps-greater-ct-gain-nursing-students.md) [+W]
-- [TPS students scored significantly higher than Non-TPS students on posttest CT subscale scores](../claims/tps-posttest-subscale-significant.md) [+W]
+- [Nursing students taught with Think-Pair-Share gained significantly more on a critical thinking test over a 17-week course than students taught without it](../claims/tps-greater-ct-gain-nursing-students.md) [+W]
+- [Nursing students in a class section taught with think-pair-share scored higher at posttest than a comparison section on four of five critical thinking subscales](../claims/tps-posttest-subscale-significant.md) [+W]
 
 ## Related Patterns
 - [Think-Pair-Share](../patterns/think-pair-share.md): carries out the whole pattern

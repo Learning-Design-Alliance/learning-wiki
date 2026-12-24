@@ -46,7 +46,7 @@ The Results section (RQ1) reports that "the Mann–Whitney U-test results show s
 
 ## Related Claims
 
-- [Deictic gestures had stronger connections to other features in the high-learning group, suggesting a more effective use of embodied representations to ground abstract concepts and direct attention.](deictic-gestures-stronger-connections-high-learning.md)
+- [In an immersive astronomy simulation, pointing gestures were more strongly connected to talk and simulation actions in student groups with higher learning gains](deictic-gestures-stronger-connections-high-learning.md)
 - [High-learning groups demonstrate more frequent and stronger cross-modal connections linking verbal explanations with digital representations and embodied gestures.](high-learning-groups-stronger-cross-modal-connections.md)
 - [Low-learning groups tended to make stronger connections from features associated with confusion and uncertainty to individual exploration and inactivity, while high-learning groups exhibited stronger connections between features related to knowledge construction.](low-learning-confusion-connections-high-learning-knowledge-construction.md)
 - [The variance explained by the T/ONA model increased as additional modalities were incorporated, from 0.139 with verbal and simulation features to 0.156 when gesture data were added.](variance-explained-increased-with-additional-modalities.md)

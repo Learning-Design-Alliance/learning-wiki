@@ -64,7 +64,7 @@ The review's synthesis of Table 2 studies (e.g., Kaminski and Sloutsky 2013; McN
 
 
 ## Related Claims
-- [Test type determines realism benefits: realistic detail aids retention as retrieval cues, schematic visuals aid transfer](test-type-moderates-realism-benefits.md) — related
+- [The type of test may decide whether realistic visuals help: realistic detail can aid retention as a retrieval cue, while schematic visuals suit transfer](test-type-moderates-realism-benefits.md) — related
 - [Realistic visual detail can raise retention despite higher extraneous load ratings (the realism paradox), with benefits tied to test objectives](realism-paradox-detail-retention-load.md) — related
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
 - [Stereoscopic display of realistic visualizations may support spatial perception and transfer-oriented learning](stereoscopic-realism-transfer-potential.md) — related

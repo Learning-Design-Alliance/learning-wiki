@@ -46,4 +46,4 @@ Observation during the study period. The article reports that "culture-based exe
 
 ## Related Claims
 - [Culture-based activities improve EFL learners' communicative and linguistic competence](culture-based-activities-improve-communicative-linguistic-competence.md) — related
-- [Computer-assisted elaborative feedback with partner exchange sharpened Japanese EFL majors' reading skills](computer-assisted-feedback-reading-skills.md) — related
+- [A review reports that computer-assisted elaborative feedback with partner exchange helped Japanese EFL majors sharpen their reading skills](computer-assisted-feedback-reading-skills.md) — related

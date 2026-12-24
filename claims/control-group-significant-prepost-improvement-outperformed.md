@@ -47,8 +47,8 @@ Matched t test on the control group's pretest and posttest vocabulary scores (me
 ## Related Claims
 - [Experimental-group learners' vocabulary knowledge rose significantly from pretest to posttest after storytelling instruction, measured within the experimental group](storytelling-experimental-group-prepost-vocabulary-gain.md) — related
 - [Digital storytelling instruction produced no statistically significant posttest achievement difference versus direct instruction, though experimental-group means were higher](digital-storytelling-math-posttest-no-significant-difference.md) — reports the opposite
-- [A storytelling approach produced significantly higher vocabulary posttest scores than traditional instruction for young Iranian EFL learners](storytelling-approach-vocabulary-posttest-advantage-young-efl.md) — related
-- [TPR instruction significantly improves EFL young learners' L2 vocabulary knowledge from pretest to posttest](tpr-improves-iranian-efl-childrens-vocabulary.md) — related
+- [Young Iranian EFL learners taught with a storytelling approach scored higher on a vocabulary posttest than a control group](storytelling-approach-vocabulary-posttest-advantage-young-efl.md) — related
+- [Iranian EFL children's vocabulary scores rose from pretest to posttest over 12 weeks of TPR instruction, and by more than under the direct method](tpr-improves-iranian-efl-childrens-vocabulary.md) — related
 - [MAPLE-CR produced greater pretest-to-posttest score gains than case-matched self-study, while the control group also improved significantly](maple-cr-greater-gain-control-also-improved.md) — related
 - [Both the experimental and control groups improved significantly from pretest to posttest on the study's second vocabulary measure, and the experimental group scored significantly higher at posttest](multimodal-vocabulary-posttest-advantage-thai-primary.md) — a broader claim this one bears on
 - [Strong treatment-by-prepost interaction in the predicted direction on overall Rational Number Test scores](moss-case-treatment-prepost-interaction-rational-number-test.md) — related

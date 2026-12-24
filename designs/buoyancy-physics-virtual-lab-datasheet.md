@@ -40,7 +40,7 @@ A physics virtual lab demonstrating buoyancy in a liquid tank, in which students
 
 ### Claims
 
-- [Critiquing problematic inquiry cases before virtual-lab inquiry augments the effect of virtual labs on middle school students' scientific literacy more than teacher demonstration](../claims/critique-before-virtual-lab-inquiry-augments-scientific-literacy.md) [+W]
+- [Middle school students who critiqued flawed inquiry cases before virtual-lab inquiry scored higher on scientific literacy afterwards than a class that watched a teacher demonstration](../claims/critique-before-virtual-lab-inquiry-augments-scientific-literacy.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

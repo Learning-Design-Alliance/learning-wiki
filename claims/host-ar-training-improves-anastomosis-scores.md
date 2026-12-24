@@ -45,7 +45,7 @@ The review reports a multi-institutional randomized controlled trial by Chowriap
 
 
 ## Related Claims
-- [Cited studies report home microsurgical training produced outcomes similar to laboratory-microscope training](home-microsurgery-training-similar-outcomes-cited.md) — related
+- [A cited trial reports similar outcomes from home and laboratory-microscope microsurgical training, and another cited study found no significant difference between unstructured home practice and structured learning](home-microsurgery-training-similar-outcomes-cited.md) — related
 - [Surgeons trained on a 3D-printed biliary-enteric anastomosis model earn higher anastomosis quality scores than surgeons trained by video observation or general suture practice](3d-printed-model-training-higher-operative-score.md) — related
 - [Surgeons trained on a 3D-printed biliary-enteric anastomosis model complete the procedure on an animal model faster than surgeons trained by video observation or general suture practice](3d-printed-model-training-shorter-transfer-operation-time.md) — related
 - [Surgeons trained on a 3D-printed biliary-enteric anastomosis model achieve higher GOALS performance scores on an animal-model transfer test than surgeons trained by video observation or general suture practice](3d-printed-model-training-higher-goals-score.md) — related

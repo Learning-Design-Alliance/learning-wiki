@@ -45,7 +45,7 @@ Simulated student pipeline using Meta-Llama-3.1-70B-Instruct as a proxy student 
 
 
 ## Related Claims
-- [Experts rated KITE's feedback positively on scaffolding, guidance, coherence, and tone in 93.18% of judgments, with high interrater agreement (κ = 0.88)](kite-feedback-high-expert-rubric-ratings.md) — related
+- [Experts judged the KITE tutor's feedback to a simulated student well scaffolded, clear and encouraging in 93% of interactions, but its handling of mistakes in 64%, mostly because the other answers were already correct](kite-feedback-high-expert-rubric-ratings.md) — related
 - [The most common answer transition after KITE feedback was Partially Correct to Correct, occurring in 14 of 44 cases (31.82%)](kite-most-common-transition-partial-to-correct.md) — related
 - [KITE's non-procedural responses show strong retrieval grounding (faithfulness 0.85, context relevance 0.94) and answer similarity 0.76, with lower factual correctness 0.45](kite-strong-grounding-lower-factual-correctness.md) — related
 - [Sycophantic failure manifests as indiscriminate correct flips rather than explicit sycophantic agreement, and SFT shifts behavior toward pushback and maintain under non-targeted feedback](sycophancy-via-correct-flip-not-verbal-agreement.md) — related

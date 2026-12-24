@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The significant effect of fine-grained matching by ability level did not hold for pairs where both partners are at the very low ability level. [→ Carolyn P. Rosé 2023](#carolyn-p-rose-2023)
+`q2 i?` Fine-grained matching by ability level was reported as optimal except for pairs where both partners are at the very low ability level. [→ Carolyn P. Rosé 2023](#carolyn-p-rose-2023)
 
 ## Evidence
 

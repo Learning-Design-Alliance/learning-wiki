@@ -43,7 +43,7 @@ This strategy pairs a learning cycle with a textbook whose embedded activities m
 
 ## Claims
 
-- [The 5E learning cycle assisted with a spatial-based population geography textbook produced a significantly higher gain score than traditional instruction in a university population geography course](../claims/5e-cycle-spatial-textbook-higher-gain-score.md) [+W]
+- [A university class taught population geography with the 5E learning cycle and a spatial-based textbook gained more from pretest to posttest than a class taught traditionally, though it started from a lower pretest score](../claims/5e-cycle-spatial-textbook-higher-gain-score.md) [+W]
 
 ## Related Patterns
 - [5E Instructional Model](../patterns/5e-instructional-model.md): carries out the whole pattern

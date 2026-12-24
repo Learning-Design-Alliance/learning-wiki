@@ -50,4 +50,4 @@ Title-level record only: the issue lists this multicenter narrative study by Akt
 ## Related Claims
 - [Students report that medical education can detract from professional identity development, through unsuitable working conditions, unsupervised negative role models, and preclinical-clinical disconnection](medical-education-can-detract-from-professional-identity.md) — related
 - [Students believe good physicians cannot be produced by formal education programs alone, attributing professional formation to role models and clinical practice](students-distrust-formal-professionalism-education.md) — related
-- [Tutoring participation fostered tutors' metacognitive development, relational skills, empathy, and emerging professional identity](tutor-development-through-peer-tutoring.md) — related
+- [Senior medical students who tutored in a near-peer program described growth in metacognition, relational skills, empathy and professional identity](tutor-development-through-peer-tutoring.md) — related

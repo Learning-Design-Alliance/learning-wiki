@@ -58,11 +58,11 @@ Descriptive direction-of-effect synthesis across haptic simulator RCTs; the revi
 - [Qualitative synthesis indicates AR shortens learning curves, reduces errors, and differentiates proficiency levels in laparoscopic training](ar-qualitative-synthesis-learning-curves-errors.md) — related
 - [Simulator feedback frequency was significantly higher than human instructor feedback in one catheterization training study](simulator-feedback-frequency-higher-than-human-instructor.md) — related
 - [XR technologies improve surgical skills and procedural accuracy while reducing risks and operating room time (performance expectancy)](xr-improves-surgical-skills-accuracy-reduces-or-time.md) — a broader claim this one bears on
-- [An augmented reality bracket navigation system enhanced bracket placement accuracy for novice orthodontists compared with a conventional method](ar-bracket-navigation-enhances-novice-placement-accuracy.md) — related
-- [Feedback improves balloon placement accuracy and yields a smoother learning curve in simulated renal artery angioplasty](feedback-angioplasty-accuracy-learning-curve.md) — related
+- [Novice orthodontists placed brackets more accurately with an augmented reality navigation system than with a conventional method, in one study reported by a scoping review](ar-bracket-navigation-enhances-novice-placement-accuracy.md) — related
+- [Feedback improves balloon placement accuracy in simulated renal artery angioplasty](feedback-angioplasty-accuracy-learning-curve.md) — related
 - [Simulation-based training should be incorporated into surgical curricula targeting novice learners](simulation-training-should-be-incorporated-into-curricula.md) — related
-- [Immediate feedback on incorrect operations and surgical step prompts are the most valued learning resources](cataract-vsim-feedback-prompts-most-valued.md) — related
-- [Observed group differences likely reflect the combined influence of modality, self-directed structure, feedback format, and instructor involvement, not VR technology alone](vr-acupuncture-confounded-comparison.md) — related
+- [Medical students using a cataract surgery simulation most often named immediate feedback on errors and surgical step prompts as useful learning resources](cataract-vsim-feedback-prompts-most-valued.md) — related
+- [The advantage of VR acupuncture training over instructor-led teaching cannot be credited to VR alone, because self-direction, feedback and instructor involvement also differed](vr-acupuncture-confounded-comparison.md) — related
 - [Virtual simulation training reduced incisor mesiodistal bracket placement deviation compared with traditional training in a pilot RCT](virtual-simulation-reduced-incisor-mesiodistal-deviation.md) — related
 - [Haptic VR training produces no significant difference in implant depth error compared to traditional mentor teaching in novice medical students](haptic-vr-hip-arthroplasty-iderror-null.md) — reports the opposite
 - [Progression-focused simulation curricula (FRS, SIMULATE) yield superior outcomes compared to traditional training methods](frs-simulate-progression-curricula-superior-outcomes.md) — related

@@ -46,7 +46,7 @@ Follow-up tests of the two-way ANOVA in the randomised controlled trial. The art
 
 ## Related Claims
 - [Post-test non-technical skill performance of the flipped learning group is significantly better than the lecture-based group on teamwork/leadership and team orientation, but not on planning/problem-solving](post-test-between-group-nts-differences.md) — related
-- [Flipped learning integrated into simulation-based training improved medical students' non-technical skill performance on all three AS-NTS dimensions, but beat lecture-based training on only two of them](flipped-learning-enhances-nts-performance-sbme.md) — related
+- [Flipped learning added to simulation training improved medical students' teamwork, leadership and team orientation more than an added lecture did, but not their planning and problem-solving](flipped-learning-enhances-nts-performance-sbme.md) — related
 - [The Time-by-Group interaction on AS-NTS performance is significant for teamwork/leadership and team orientation but not for planning/problem-solving](time-group-interaction-nts-dimensions.md) — related
 - [The flipped classroom group showed a significant pre-to-post improvement in practical performance scores while the lecture group's improvement was not significant](flipped-classroom-practical-performance-gain.md) — related
 - [Statistically significant within-group NTS improvements from baseline occurred only in the intervention group, reaching significance in all three dimensions at the fifth scenario](videolab-ig-only-significant-within-group-nts-gains.md) — related

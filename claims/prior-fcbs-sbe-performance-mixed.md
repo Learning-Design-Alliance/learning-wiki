@@ -47,4 +47,4 @@ Problems in the article itself, found on checking this page against it: Table 3'
 ## Related Claims
 - [Post-test CPR skills (BLS, ALS, and defibrillator) are higher in the FCBS group than the SBE group](fcbs-cpr-higher-skill-scores.md) — related
 - [Evidence on flipped-classroom effects in medical education is mixed, with several studies showing no difference in test scores or satisfaction](flipped-classroom-medical-education-mixed-evidence.md) — a broader claim this one bears on
-- [Prior studies cited in the article report mixed results, with Scerbo et al. finding simulated limbs outperformed a VRS for phlebotomy training while later simulator studies found advantages for simulation](mixed-prior-evidence-vrs-versus-traditional-training.md) — related
+- [Prior studies cited in the article report mixed results on virtual reality simulators for phlebotomy and IV training, with some favouring simulated limbs or traditional training and others a simulator or both combined](mixed-prior-evidence-vrs-versus-traditional-training.md) — related

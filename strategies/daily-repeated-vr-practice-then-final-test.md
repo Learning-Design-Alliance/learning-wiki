@@ -17,7 +17,7 @@ sources:
 # Schedule repeated daily VR simulation sessions with formative feedback before a delayed practical test
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's training regimen: students complete a formative test with real-time feedback and guidance, then practice the VR program repeatedly over consecutive days within the curriculum, followed by a practical test after preclinical training ends. The article required that "all the students were required to complete the offline virtual training one time each day for 5 consecutive days as part of the oral and maxilofacial surgery curriculum". Scores improved across repetitions but plateaued after 2–4 practices, informing how many sessions to schedule.
@@ -39,7 +39,7 @@ The article's training regimen: students complete a formative test with real-tim
 
 ## Claims
 
-- [Repeated practice in a case-based VR suture simulation significantly improved stomatology undergraduates' item and total scores from formative to final test](../claims/vr-facial-wound-suture-score-improvement.md) [+M]
+- [Stomatology undergraduates' scores in a case-based VR facial wound suture simulation rose from formative to final test over five days of daily practice, in a study with no comparison group](../claims/vr-facial-wound-suture-score-improvement.md) [+W]
 - [Performance in the VR suture training improved with practice repetitions but reached a plateau after 2 to 4 practices](../claims/vr-suture-practice-plateau.md) [+M]
 
 ## Related Patterns

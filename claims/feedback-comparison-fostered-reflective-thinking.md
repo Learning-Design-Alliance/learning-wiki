@@ -46,6 +46,6 @@ Content analysis of reflective journals. During interim and final presentations 
 
 ## Related Claims
 - [Co-learning with peers in TBL helps students identify knowledge gaps and practise establishing consensus](co-learning-peers-knowledge-gaps-consensus.md) — related
-- [Peer review helped students notice their own mistakes through reviewing others' work](peer-review-reveals-own-mistakes.md) — related
+- [One student reported that reviewing other groups' work showed how groups miss mistakes in their own work that they notice in others'](peer-review-reveals-own-mistakes.md) — related
 - [Lasting pedagogical change is more likely when teachers try out strategies, receive feedback, and iteratively improve across multiple workshops](iterative-follow-up-supports-lasting-change.md) — a broader claim this one bears on
 - [Peer leaders attribute critical thinking change to interacting with others, utilizing different approaches to learning, and problem solving](peer-leaders-attributed-ct-factors-three-themes.md) — related

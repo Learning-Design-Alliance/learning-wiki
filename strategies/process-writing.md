@@ -13,7 +13,7 @@ generated:
 # Process Writing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 8 studies (5 quant-synthesis, 2 causal, 1 review), `q2`–`q4` · 5 of 8 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 10 studies (6 quant-synthesis, 3 causal, 1 review), `q2`–`q4` · 6 of 10 report an effect size
 
 ## Description
 Process writing structures composition instruction around the recursive stages expert writers use — planning, drafting, revising, and editing — rather than evaluating a single finished product. Teachers model each stage, provide feedback on drafts, and give students sustained time to revise. The approach originated in the Hayes & Flower (1980) cognitive model of writing, which decomposed composing into planning, translating, and reviewing processes coordinated under working-memory load.

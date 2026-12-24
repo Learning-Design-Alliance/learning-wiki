@@ -25,7 +25,7 @@ An intelligent tutoring system developed by McNamara and colleagues that trains 
 - **iSTART Web-based reading strategy trainer**: iSTART is "a Web-based application that provides young adolescent to college-age students with high-level reading strategy training to improve comprehension of science texts." It was developed so SERT "could be made available to a large number of students at minimal cost," offering "self-paced learning and individualized training." The system is accessed via an Internet browser from a central server that records all student interactions in a database, and it preserves SERT's three phases: an introductory explanation, a demonstration, and guided practice. (Danielle S. McNamara et al. (2004))
 
 ### Claims
-- [iSTART training improved high school students' self-explanation quality at posttest](../claims/istart-improved-self-explanation-quality.md) [+M]
+- [iSTART training improved the quality of high school students' prompted self-explanations at posttest compared with no training](../claims/istart-improved-self-explanation-quality.md) [+M]
 - [iSTART training enhanced deep comprehension on a transfer task, shown by higher bridging inference scores](../claims/istart-transfer-bridging-inference-gains.md) [+M]
 - [iSTART training showed no effect on posttest comprehension when participants were prompted to self-explain](../claims/istart-no-effect-posttest-comprehension.md) [~M]
 

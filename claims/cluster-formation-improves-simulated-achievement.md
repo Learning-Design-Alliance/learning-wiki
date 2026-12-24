@@ -86,4 +86,4 @@ Validation against the real course; the article reports "the real case is very w
 - [Mean-field agent-based model reproduces group-level achievement but underestimates students with low prior knowledge and very low motivation](abm0-mean-field-reproduces-group-achievement.md) — related
 - [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — a broader claim this one bears on
 - [Collaboration facilitates learning only under specific knowledge and experience conditions; with advanced learners it can be detrimental via the expertise reversal effect](collaboration-beneficial-conditions-expertise-reversal.md) — related
-- [Heterogeneously grouped teams show more benefits than homogeneously formed teams](heterogeneous-teams-more-benefits-than-homogeneous.md) — related
+- [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](heterogeneous-teams-more-benefits-than-homogeneous.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Instruction in methods of study improved school children's work when the instruction was specific to the tasks being undertaken"
-description: "Instruction in methods of study improved school children's work when the instruction was specific to the tasks being undertaken"
+title: "A 1922 conference report says school children’s work improved after instruction in how to study, and advises tying that instruction to current classroom tasks"
+description: "A 1922 conference report says school children’s work improved after instruction in how to study, and advises tying that instruction to current classroom tasks"
 id: study-methods-instruction-improves-work
 status: review
 generated:
@@ -12,32 +12,32 @@ newest_evidence: 1922
 sources:
   - id: gates-1922
     resource: "https://doi.org/10.1037/h0066085"
-    title: "Gates, Arthur I. (1922). Educational psychology at the Princeton meeting of the American Psychological Association. The Journal of Educational Psychology. https://en.wikipedia.org/wiki/Journal_of_Educational_Psychology. [doi:10.1037/h0066085](https://doi.org/10.1037/h0066085)"
+    title: "Gates, Arthur I. (1922). Educational psychology at the Princeton meeting of the American Psychological Association. The Journal of Educational Psychology. [doi:10.1037/h0066085](https://doi.org/10.1037/h0066085)"
     author: Gates, Arthur I.
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: "?"
 ---
 
-# Instruction in methods of study improved school children's work when the instruction was specific to the tasks being undertaken
+# A 1922 conference report says school children’s work improved after instruction in how to study, and advises tying that instruction to current classroom tasks
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · causal `r?` · `q1`
 > **Currency** · newest study 1922 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Instruction of school children in methods of study resulted in improvement in their work, provided the instruction was specific and applied directly to current classroom tasks. [→ Gates 1922](#gates-1922)
+`q1 i?` A. S. Edwards reported that instructing school children in methods of study resulted in improvement in their work, and held that such instruction must be specific and apply directly to the tasks under way in the classroom. [→ Gates 1922](#gates-1922)
 
 ## Evidence
 
 ### Gates 1922
 
-Gates, Arthur I. (1922). Educational psychology at the Princeton meeting of the American Psychological Association. The Journal of Educational Psychology. https://en.wikipedia.org/wiki/Journal_of_Educational_Psychology. [doi:10.1037/h0066085](https://doi.org/10.1037/h0066085)
+Gates, Arthur I. (1922). Educational psychology at the Princeton meeting of the American Psychological Association. The Journal of Educational Psychology. [doi:10.1037/h0066085](https://doi.org/10.1037/h0066085)
 
-`q2 · i?` · `causal · r?`
+`q1 · i?` · `causal · r?`
 
-Conference report of A. S. Edwards' study with school children; improvement in work is reported without test statistics or effect sizes. A course of study in how to study was being constructed for use in the grades.
+Conference report of A. S. Edwards' study with school children; improvement in work is reported without the design, the number of children, the measure used, test statistics or effect sizes. Specific and general instruction are not said to have been compared. A course of study in how to study was being constructed for use in the grades.
 
 > "A. S. Edwards, University of Georgia, found that instruction of school children in methods of study resulted in improvement in then- work. Such instruction must be specific and apply directly to the tasks then being undertaken in the school room."
 

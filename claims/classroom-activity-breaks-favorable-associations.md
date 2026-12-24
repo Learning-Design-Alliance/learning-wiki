@@ -50,6 +50,6 @@ Review synthesis of nine classroom physical activity intervention studies involv
 - [Classroom-based physical activity showed no statistically significant pooled effect on cognitive function in primary school children (SMD = 0.33, CI crossing zero)](classroom-physical-activity-no-effect-cognitive-function.md) — related
 - [Effects of classroom physical activity breaks on academic performance in university students are mixed or inconclusive](pa-breaks-academic-performance-mixed.md) — related
 - [In-classroom physical activity breaks show no significant effect on primary school children's mathematics performance](icpab-no-effect-mathematics.md) — related
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [Active breaks do not negatively affect students' attention: no negative effect was found in any included study](active-breaks-do-not-compromise-attention.md) — a narrower finding that bears on this claim
 - [Physical activity and physical education have a neutral effect on children's academic achievement, with Evidence Category rating C](pa-pe-neutral-academic-achievement-category-c.md) — related

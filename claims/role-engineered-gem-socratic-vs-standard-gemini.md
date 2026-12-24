@@ -51,6 +51,6 @@ Authors' qualitative comparison of dialogues generated with Gemini 2.5 Pro: the 
 - [A role-engineered Gem provides multimodal feedback on hand-drawn force diagrams and enforces course-specific notational rules from a Knowledge file](gem-multimodal-force-diagram-notation-feedback.md) — related
 - [Teachers and students expect PAs to scaffold self-regulated learning by providing hints and questions rather than directly giving solutions](pa-scaffolding-hints-not-solutions.md) — related
 - [Withholding direct answers frustrated some pre-service teachers, while an updated tutor with adaptive scaffolding received an overwhelmingly positive reception from approximately 95 in-service teachers](socratic-tutor-motivation-frustration-reception.md) — related
-- [Educators redefined AI's educational role from answer provider to learning partner and tutor supporting conceptual understanding](ai-learning-partner-tutor-redefinition.md) — related
+- [In dialogue, two programming educators came to see AI as a learning partner and tutor rather than an answer provider](ai-learning-partner-tutor-redefinition.md) — related
 - [In the roller coaster loop dialogue, ChatGPT excelled at providing clear explanations, addressing misconceptions, and promoting active learning through Socratic questioning.](chatgpt-socratic-roller-coaster-active-learning.md) — related
 - [ChatGPT can generate complete, materials-specified experiment designs targeted at named physics misconceptions, as illustrated in five worked examples](chatgpt-generates-targeted-experiment-designs.md) — related

@@ -26,7 +26,7 @@ A SocioPatterns wearable RFID proximity-sensing system that records face-to-face
 ### Claims
 
 - [Face-to-face contact durations at scientific events follow a heavy-tailed distribution, with 20-second contacts most common](../claims/heavy-tailed-contact-duration-distribution.md) [+W]
-- [Longer face-to-face contact during a scientific event increases the likelihood that a researcher selects the other as a new potential collaboration partner](../claims/contact-duration-predicts-new-collaboration-partner-selection.md) [+W]
+- [Longer face-to-face contact at a scientific event is associated with a higher likelihood that a researcher names the other as a new potential collaboration partner](../claims/contact-duration-predicts-new-collaboration-partner-selection.md) [+W]
 
 ## Related Products and Programmes
 -

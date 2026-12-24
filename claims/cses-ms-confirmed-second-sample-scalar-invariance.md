@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: The abst
 
 ## Related Claims
 - [The 10-item CSeS-MS shows a one-dimensional factor structure with acceptable internal consistency in a pretest sample of 104 final-year medical students](cses-ms-one-dimensional-acceptable-consistency-sample1.md) — related
-- [Multigroup CFA supports configural and loading invariance across gender groups, but scalar and strict invariance could not be evaluated conclusively](multigroup-cfa-gender-invariance-partial.md) — related
+- [The Teachers' Generative AI Professional Competence Scale has the same factor structure and loadings for men and women, but whether their mean scores can be compared was not established](multigroup-cfa-gender-invariance-partial.md) — related
 - [Scalar measurement invariance of the GenAI-RTS holds across gender, first-generation status, and STEM/non-STEM majors](genai-rts-scalar-invariance-demographic-groups.md) — related
 - [The GenAI-SRL scale achieves measurement invariance across gender groups at metric and scalar levels](genai-srl-measurement-invariance-gender.md) — related
 - [Measurement instruments showed measurement invariance across gender, permitting multigroup SEM comparison](measurement-invariance-gender-stem-sem.md) — related

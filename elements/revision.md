@@ -13,7 +13,7 @@ generated:
 # Revision
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 24 claims (17 for, 5 mixed, 2 against) · 29 studies (14 causal, 4 associational, 4 qualitative, 3 quant-synthesis, 2 design, 1 review, 1 theoretical), `q1`–`q4` · 4 of 29 report an effect size · 20 claims rest on one study
+> **Evidence** · 24 claims (17 for, 5 mixed, 2 against) · 31 studies (15 causal, 4 quant-synthesis, 4 associational, 4 qualitative, 2 design, 1 review, 1 theoretical), `q1`–`q4` · 4 of 31 report an effect size · 19 claims rest on one study
 
 ## Description
 Revision is the process by which learners rework a product — a text, design, solution, or argument — in response to [Feedback](feedback.md) and their own [Self-Assessment](self-assessment.md). It treats the first attempt as a draft rather than a final answer, making improvement itself the object of learning.
@@ -53,7 +53,7 @@ Revision converts feedback into measurable learning gains only when learners act
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Claremont residents develop lesson planning skill through 5 weeks of iterative revision with instructor feedback before clinical placements](../claims/iterative-lesson-planning-before-clinical-placement.md) [+W]
+- [Claremont's teacher residency has residents spend 5 weeks revising one lesson plan with instructor feedback before clinical placements](../claims/iterative-lesson-planning-before-clinical-placement.md) [+W]
 - [In an exploratory pilot, a soft barrier shifted participants from direct copying toward editing, understanding, and iterative resubmission without preventing task completion](../claims/soft-barrier-shifts-users-toward-editing.md) [~W]
 - [Both constructive-conflict conditions produced substantially more idea editing between design iterations than unsupported self-reflection](../claims/constructive-conflict-increases-idea-editing.md) [+W]
 - [Students rarely rewrite specification comments: within the first 10 attempts, Unchanged (48.4%) and New (41.3%) dominate while substantial revisions total only 4.4%](../claims/low-comment-rewriting-across-attempts.md) [-W]
@@ -71,8 +71,8 @@ Revision converts feedback into measurable learning gains only when learners act
 - [Students producing high-quality revisions spent more time addressing higher order comments](../claims/high-quality-revisers-more-time-higher-order-comments.md) [+W]
 - [Process-based and product-based feedback produce larger performance gains than no feedback, with rubric-based feedback only marginal](../claims/process-product-feedback-strongest-performance-gains.md) [+W]
 - [Students tended to make more edits than substantive revisions when responding to MI Write's automated feedback](../claims/more-edits-than-revisions-mi-write.md) [-W]
-- [Developmental writing students' rubric-scored drafts improved significantly from first to revised draft across all feedback groups](../claims/drafts-improved-significantly-raters-scores.md) [+W]
-- [Revised drafts were significantly longer than first drafts, with significant effects of COMPASS score and treatment condition on word count](../claims/word-count-increased-significantly-revisions.md) [+W]
+- [Developmental writing students' drafts scored higher after teacher feedback, with no significant difference between oral, written and combined feedback](../claims/drafts-improved-significantly-raters-scores.md) [+W]
+- [Developmental writing students' revised drafts were longer than their first drafts, and the added length differed by type of feedback](../claims/word-count-increased-significantly-revisions.md) [+W]
 - [EDIT Strategy effects persist at 12 weeks for total, spelling, and punctuation errors, with a non-significant substance difference](../claims/edit-strategy-maintenance-12-weeks.md) [+W]
 
 ## The evidence by question

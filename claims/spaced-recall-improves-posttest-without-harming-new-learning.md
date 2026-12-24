@@ -71,7 +71,7 @@ Comparison of quarter three final exam (open response, group-graded) scores betw
 - [Retrieval practice and spaced retrieval improve achievement and retention by medium amounts, while interleaving helps category learning only for some materials and blocking beats it for words](desirable-difficulties-enhance-learning.md) — a broader claim this one bears on
 - [No-review, spaced review, and spaced oral review conditions yielded about the same mean post-film scores](spaced-review-similar-to-no-review.md) — related
 - [QBI students scored significantly higher on weekly formative quizzes than control students, with no difference between the two QBI platforms](qbi-formative-quiz-advantage.md) — related
-- [Formative testing with feedback alone yields higher mathematics achievement than testing without feedback](feedback-only-outperforms-test-only-control-math-jss.md) — related
+- [Junior secondary students given feedback on formative tests scored higher in mathematics than students at a school given the tests without feedback](feedback-only-outperforms-test-only-control-math-jss.md) — related
 - [Quiz-only testing with open-ended questions produced a modest but statistically significant increase in recall accuracy across spaced sessions](quiz-only-modest-recall-increase.md) — related
 - [Among students who went on to calculus, extra retrieval practice improved within-semester but not across-semester retention of precalculus knowledge](practice-amount-effect-time-limited-precalc.md) — related
 - [Increasing the spacing of retrieval practice improves within-semester retention of precalculus knowledge on the final exam](spacing-retrieval-practice-within-semester-precalc.md) — related

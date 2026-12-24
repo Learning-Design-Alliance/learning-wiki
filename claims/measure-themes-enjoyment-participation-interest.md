@@ -46,5 +46,5 @@ Thematic analysis of engagement measures across the 31 measuring studies in the 
 
 ## Related Claims
 - [Topic-related interest, but not importance, utility, or self-efficacy, predicted task-related enjoyment while secondary students learned with an ITS](interest-predicts-task-enjoyment-its.md) — related
-- [Beyond cognitive gains, the experience increased girls' interest in computing and confidence, and fostered work ethics, perseverance, social development, digital citizenship, and independent learning](e5c-beyond-cognition-themes.md) — related
+- [Girls in an online Scratch coding club and their parents described more interest and confidence in computing, along with perseverance, collaboration and independent learning](e5c-beyond-cognition-themes.md) — related
 - [Students exposed to robot storytelling report significantly higher enjoyment than students exposed to robot explanation in a 1-week classroom study](robot-storytelling-higher-enjoyment-than-explanation.md) — related

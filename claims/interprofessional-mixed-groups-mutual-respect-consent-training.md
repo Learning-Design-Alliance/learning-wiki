@@ -51,7 +51,7 @@ Theme from the same focus group thematic analysis with intervention participants
 ## Related Claims
 - [Specialty nurses and their managers describe clear role positioning and multidisciplinary support as facilitating training transfer](organizational-empowerment-enables-transfer.md) — related
 - [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
-- [Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
+- [District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
 - [Focus group participants described role-play as transformative for conceptual clarity and confidence in consent-taking](role-play-transformative-consent-clarity-confidence.md) — related
 - [Four relational components—positive feedback, rapport, mutual respect, and reciprocal trust—form the relational framework of coaching](four-relational-components-coaching-partnership.md) — related
 - [In a theory-guided in-situ simulation programme, an interprofessional primary care team progressed through the expansive learning cycle from questioning current practice to consolidating new practices](simlab-expansive-learning-cycle-progression.md) — related
@@ -98,7 +98,7 @@ Theme from the same focus group thematic analysis with intervention participants
 - [IPE increases job satisfaction among emergency department nurses and physicians](ipe-increases-job-satisfaction-emergency-department-nurses-physicians.md) — related
 - [Communication is identified as a core preparedness attribute shaping patient trust, clinical confidence, and interprofessional collaboration](communication-core-preparedness-attribute.md) — related
 - [Simulation temporarily reconfigures social and professional roles, enabling junior learners to practice explicit communication, leadership, and collaboration](simulation-social-reconfiguration-collaborative-learning.md) — related
-- [High-fidelity simulation improves team collaboration, communication and leadership in pediatric emergency scenarios](hfs-teamwork-communication-narrative-synthesis.md) — related
+- [High-fidelity simulation was associated with better team collaboration, communication and leadership in pediatric emergency scenarios, on low-certainty evidence from non-randomised and mixed-methods studies](hfs-teamwork-communication-narrative-synthesis.md) — related
 - [Three interconnection patterns among collaboration elements: goal–communication reciprocity, role clarity as foundation, and mutual respect mediating structural elements](collaboration-element-interconnections.md) — related
 - [Fifteen core collaboration elements emerged from open coding, with three primary elements appearing in over 80% of studies](fifteen-collaboration-elements-three-tiers.md) — related
 - [Students described collaborative homework as shared conceptual work, perspective-taking, and manageable coordination costs](collaborative-homework-qualitative-themes.md) — related

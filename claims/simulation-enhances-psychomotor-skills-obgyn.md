@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulation training enhances psychomotor skills and supports the transition from classroom learning to clinical practice in obstetrics and gynaecology
-description: Simulation training enhances psychomotor skills and supports the transition from classroom learning to clinical practice in obstetrics and gynaecology
+title: "The European Board and College of Obstetrics and Gynaecology recommends simulation training as a step between classroom learning and clinical practice"
+description: "The European Board and College of Obstetrics and Gynaecology recommends simulation training as a step between classroom learning and clinical practice"
 id: simulation-enhances-psychomotor-skills-obgyn
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Simulation training enhances psychomotor skills and supports the transition from classroom learning to clinical practice in obstetrics and gynaecology
+# The European Board and College of Obstetrics and Gynaecology recommends simulation training as a step between classroom learning and clinical practice
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Simulation training is known to enhance psychomotor skills and is considered an important step in the transition from classroom learning to clinical practice. [→ Zimmerman Erin 2021](#zimmerman-erin-2021)
+`q1 i?` The position statement asserts that simulation training enhances psychomotor skills and calls it an important step in the transition from classroom learning to clinical practice. [→ Zimmerman Erin 2021](#zimmerman-erin-2021)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Zimmerman Erin, Martins Nuno N., Verheijen René H.M., Mahmood Tahir. (2021). EB
 
 `q1 · i?` · `theoretical · r2`
 
-Expert position statement by the EBCOG Standards of Care and Position Statements Group, approved by the EBCOG officers group and Council on 28 November 2020. The authors assert that "Simulation training is known to enhance psychomotor skills" without presenting new data.
+Expert position statement by the EBCOG Standards of Care and Position Statements Group, approved by the EBCOG officers group and Council on 28 November 2020. The authors assert that "Simulation training is known to enhance psychomotor skills" without presenting new data. The first author worked for VirtaMed, a maker of simulators.
 
 > "Simulation training is known to enhance psychomotor skills and is considered an important step in the transition from classroom learning to clinical practice."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: More than half of surveyed LEAs employ dedicated family liaisons who bridge schools and multilingual families
-description: More than half of surveyed LEAs employ dedicated family liaisons who bridge schools and multilingual families
+title: "In a small study of Silicon Valley school districts and charter networks, more than half of respondents employed dedicated family liaisons, who link schools and multilingual families"
+description: "In a small study of Silicon Valley school districts and charter networks, more than half of respondents employed dedicated family liaisons, who link schools and multilingual families"
 id: sv-leas-family-liaisons-bridge-multilingual-families
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: "?"
 ---
 
-# More than half of surveyed LEAs employ dedicated family liaisons who bridge schools and multilingual families
+# In a small study of Silicon Valley school districts and charter networks, more than half of respondents employed dedicated family liaisons, who link schools and multilingual families
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
@@ -47,7 +47,7 @@ Expanding Equitable Access to Bilingual Education in California's Silicon Valley
 
 `q2 · i?` · `associational · r1`
 
-The LEA survey found "More than half (57%) of LEA respondents in the region indicated that they employ dedicated staff to be family liaisons as part of their English Learner programs," indicating existing capacity for family engagement.
+The LEA survey found "More than half (57%) of LEA respondents in the region indicated that they employ dedicated staff to be family liaisons as part of their English Learner programs," which the authors read as existing capacity for family engagement. Only 13 LEAs completed the survey and 8 were interviewed, and the report says the data cannot be assumed to reflect the region overall.
 
 > "More than half (57%) of LEA respondents in the region indicated that they employ dedicated staff to be family liaisons as part of their English Learner programs."
 

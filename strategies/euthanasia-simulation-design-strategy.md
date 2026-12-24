@@ -44,7 +44,7 @@ The article offers its findings to support teachers in designing and evaluating 
 
 ## Claims
 
-- [Nursing students valued the reflective DML debriefing over CRM-principles debriefing for euthanasia simulation](../claims/dml-debriefing-preferred-euthanasia-simulation.md) [+W]
+- [Nursing students in a euthanasia simulation preferred its reflective DML debriefing to the CRM-based debriefing they were used to](../claims/dml-debriefing-preferred-euthanasia-simulation.md) [+W]
 - [Students judged the simulation scenarios well-crafted, recognizable, and flexible enough to empathize fully](../claims/euthanasia-scenarios-recognizable-flexible.md) [+W]
 - [Students experienced the euthanasia taboo themselves once they stepped into their simulation roles](../claims/euthanasia-taboo-experienced-in-roleplay.md) [+W]
 - [Perceptions of the good-practice video were mixed, with no consensus on whether it should be shown before or after the simulation](../claims/good-practice-video-mixed-timing.md) [~W]

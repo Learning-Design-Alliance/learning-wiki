@@ -85,5 +85,5 @@ The review reports Considine et al.'s (2012) district hospital study of nurse-in
 ## Related Claims
 - [Team-based learning facilitates critical reasoning and team working, empowering nurses to provide safe care with confidence](tbl-facilitates-critical-reasoning-and-team-working.md) — related
 - [Midwifery students taught postpartum hemorrhage via team-based learning show significantly higher clinical reasoning scores than lecture-based learning students at post-test and 2 weeks post-test](tbl-higher-clinical-reasoning-than-lbl-midwifery.md) — related
-- [Self-assessed clinical reasoning competency rises significantly on all six measured items after team-based learning](self-assessed-clinical-reasoning-competency-improves-tbl.md) — related
+- [Self-assessed clinical reasoning competency was significantly higher on all six measured items after team-based learning, in one uncontrolled pre-post study](self-assessed-clinical-reasoning-competency-improves-tbl.md) — related
 - [The literature on team-based learning in nursing and midwifery higher education is limited and inconclusive, with no significant negative student experiences identified](tbl-literature-limited-and-inconclusive-no-negative-experiences.md) — related

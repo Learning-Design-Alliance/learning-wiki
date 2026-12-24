@@ -17,7 +17,7 @@ sources:
 # Expertise reversal effect applied to multi-principle visual revisions
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 6 claims (4 for, 2 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 mixed) · 3 studies (3 causal), `q3` · 2 of 3 report an effect size · 5 claims rest on one study
 
 ## Description
 The expertise reversal effect is the phenomenon in which "guidance intended to assist learning actually makes learning more difficult for students with higher levels of prior knowledge" because the guidance is redundant with what proficient learners already know. In this study, the authors invoke it to explain why revised visuals (with added labels, color coding, and call-out boxes) increased cognitive load for middle prior knowledge students while reducing it for low prior knowledge students. They also note an unanticipated reversal of the effect for high prior knowledge students viewing math-relevant visuals.
@@ -40,7 +40,7 @@ The expertise reversal effect is the phenomenon in which "guidance intended to a
 
 - [Revised Visuals Cognitive Load Text Prior Knowledge Interaction](../claims/revised-visuals-cognitive-load-text-prior-knowledge-interaction.md) [+M]
 - [Revised Visuals Cognitive Load Math Visuals Interaction](../claims/revised-visuals-cognitive-load-math-visuals-interaction.md) [+M]
-- [Revisions to visuals had no effect on post-lesson test scores, though prior knowledge predicted performance](../claims/revised-visuals-no-learning-effect.md) [~W]
+- [Revising the visuals in an algebra lesson on several design principles made no statistically significant difference to middle-school students’ post-lesson test scores, though prior knowledge predicted performance](../claims/revised-visuals-no-learning-effect.md) [~W]
 - [Revised visuals reduce cognitive processing of math-relevant visuals for low prior knowledge students but increase it for middle prior knowledge students](../claims/revised-visuals-processing-math-visuals-interaction.md) [+W]
 - [Revised visuals reduce cognitive processing of lesson text for low prior knowledge students but increase it for middle prior knowledge students](../claims/revised-visuals-processing-text-prior-knowledge-interaction.md) [+W]
 - [Revisions made no reliable difference to total time spent with the lesson](../claims/revisions-no-effect-time-with-lesson.md) [~W]

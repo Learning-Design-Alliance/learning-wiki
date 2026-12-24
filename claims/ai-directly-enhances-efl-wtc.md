@@ -49,7 +49,7 @@ Thematic synthesis of the 73 included studies groups findings by inferential str
 | [Zhang S 2026](https://doi.org/10.3389/feduc.2026.1927432) | q2 / q3 · review · r3 | i? | this claim; [AI reduces foreign language anxiety and strengthens self-efficacy and self-confidence, sup](ai-reduces-fl-anxiety-private-practice.md) (supports); [AI use also carries negative outcomes: technical instability, negative emotional impacts, ](ai-wtc-negative-outcomes-challenges.md) (qualifies) |
 | [Lu Y 2026](https://doi.org/10.3389/fpsyg.2026.1918980) | q2 · associational · r2 | i? | [English pronunciation self-efficacy partially mediates the association between GenAI-based](epse-partially-mediate-genai-feedback-wtc.md) (supports) |
 | [Hayo Reinders and Sorada Wattana 2015](https://doi.org/10.1017/s0958344014000226) | q2 · qualitative · r? | i? | [Gameplay increased participants' willingness to communicate in English](gameplay-increased-willingness-to-communicate.md) (supports) |
-| Lepore 2014 | q2 · design · r2 | i? | [Participation in interpersonal audio discussions produced no statistically significant cha](audio-discussions-no-significant-wtc-change.md) (qualifies) |
+| Lepore 2014 | q2 · design · r2 | i? | [Introductory French students' overall willingness to communicate did not change significantly over three interpersonal audio discussions, and most reported it unchanged or increased](audio-discussions-no-significant-wtc-change.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -57,7 +57,7 @@ Thematic synthesis of the 73 included studies groups findings by inferential str
 
 ## Related Claims
 - [Gameplay increased participants' willingness to communicate in English](gameplay-increased-willingness-to-communicate.md) — a narrower finding that bears on this claim
-- [Participation in interpersonal audio discussions produced no statistically significant changes in overall willingness to communicate, though most students reported unchanged or increased WTC](audio-discussions-no-significant-wtc-change.md) — reports the opposite
+- [Introductory French students' overall willingness to communicate did not change significantly over three interpersonal audio discussions, and most reported it unchanged or increased](audio-discussions-no-significant-wtc-change.md) — reports the opposite
 - [English pronunciation self-efficacy partially mediates the association between GenAI-based pronunciation feedback perceptions and willingness to communicate, with the indirect effect accounting for 69.9% of the total effect](epse-partially-mediate-genai-feedback-wtc.md) — related
 - [AI use also carries negative outcomes: technical instability, negative emotional impacts, over-reliance, and contextual contingency](ai-wtc-negative-outcomes-challenges.md) — reports the opposite
 - [AI reduces foreign language anxiety and strengthens self-efficacy and self-confidence, supporting the Affective Foundation Pathway](ai-reduces-fl-anxiety-private-practice.md) — related

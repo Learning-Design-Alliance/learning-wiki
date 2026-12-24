@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Diagram-comprehension scores were already high before the treatment and showed no significant pre-to-post increase
-description: Diagram-comprehension scores were already high before the treatment and showed no significant pre-to-post increase
+title: "Students' diagram-comprehension scores were already fairly high before they used VisiGarp and did not rise significantly afterwards"
+description: "Students' diagram-comprehension scores were already fairly high before they used VisiGarp and did not rise significantly afterwards"
 id: visigarp-diagram-prepost-null
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11251-008-9083-4"
     title: "Anders Bouwer, Bert Bredeweg. (2010). Graphical means for inspecting qualitative models of system behaviour. Instr Sci 38:173–208. https://doi.org/10.1007/s11251-008-9083-4"
     author: Anders Bouwer, Bert Bredeweg
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Diagram-comprehension scores were already high before the treatment and showed no significant pre-to-post increase
+# Students' diagram-comprehension scores were already fairly high before they used VisiGarp and did not rise significantly afterwards
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Mean diagram-test scores rose slightly from pre-test to post-test but the difference was not significant. [→ Anders Bouwer 2010](#anders-bouwer-2010)
+`q1 i?` Mean diagram-test scores rose slightly from pre-test (67%) to post-test (73%) but the difference was not significant. [→ Anders Bouwer 2010](#anders-bouwer-2010)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Anders Bouwer, Bert Bredeweg. (2010). Graphical means for inspecting qualitative models of system behaviour. Instr Sci 38:173–208. https://doi.org/10.1007/s11251-008-9083-4
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Paper-based diagram-comprehension pre/post tests (DIA-A/DIA-B, counterbalanced) in the same 30-participant evaluation. Pre-test mean was "M = 67%, SD = 17.6%" and post-test "M = 73%, SD = 19.5%"; the article reports the difference was not significant and equivalence was not tested.
 
@@ -45,7 +45,7 @@ Paper-based diagram-comprehension pre/post tests (DIA-A/DIA-B, counterbalanced) 
 
 
 ## Related Claims
-- [Advanced L2 learners taught the core senses of to, for and at with diagrams show pre- to post-test gains in knowing when to use them, in one uncontrolled study reported second-hand](cl-core-sense-preposition-instruction-improves-use.md) — related
+- [Advanced L2 learners taught the core senses of to, for and at with diagrams show pre- to post-test gains in understanding when to use them, in one study reported second-hand](cl-core-sense-preposition-instruction-improves-use.md) — related
 - [Thai undergraduates' business vocabulary test scores rose from pre-test to post-test after four weeks of out-of-class role-playing gamification with Mangomon, in a single-group study with no control group](mangomon-rpg-gamification-improves-business-vocabulary.md) — related
 - [University students without qualitative-reasoning experience improved their Cerrado ecology domain knowledge after interacting with VISIGARP](visigarp-domain-knowledge-gains.md) — related
 - [Participants answered the VISIGARP inspection exercises with high accuracy (M = 94.3%)](visigarp-treatment-accuracy.md) — related

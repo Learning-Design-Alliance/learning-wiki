@@ -38,7 +38,7 @@ The article recommends delivering socio-emotional learning as a universal whole-
 
 ## Claims
 
-- [SEE+ training improves 7- to 10-year-olds' performance on socio-emotional emotion recognition and theory of mind tasks relative to active and teaching-as-usual controls](../claims/see-plus-improves-socio-emotional-task-performance.md) [+W]
+- [SEE+ training slightly improves 7- to 10-year-olds' emotion recognition and theory of mind on tasks using the programme's own cartoon characters, with no strong evidence of transfer to photographs of real children](../claims/see-plus-improves-socio-emotional-task-performance.md) [+W]
 - [SEE+ shows near transfer to cartoon character faces in both year groups, but far transfer to real faces is weak and limited to Year 3](../claims/see-plus-near-transfer-cartoon-far-transfer-weak.md) [~W]
 - [SEE+ shows no benefit on the cognitive and affective theory of mind vignette task](../claims/see-plus-no-benefit-vignette-task.md) [-W]
 - [Socio-emotional task accuracy varies by task type, face type and year group, with real faces easier than cartoon faces especially for theory of mind](../claims/face-type-task-year-interactions-socio-emotional.md) [~W]

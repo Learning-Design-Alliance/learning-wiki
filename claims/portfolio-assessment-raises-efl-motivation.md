@@ -47,8 +47,8 @@ Mann-Whitney U test on motivation questionnaire posttest scores of the same 65-s
 ## Related Claims
 - [Portfolio-based instruction improves EFL learners' reading comprehension scores relative to non-portfolio instruction](portfolio-assessment-improves-efl-reading-comprehension.md) — related
 - [Students' self-reports corroborate the questionnaire finding that portfolio implementation enhanced their motivation](self-report-corroborates-portfolio-motivation-gain.md) — possibly the same claim (merge candidate)
-- [Portfolio-based writing assessment produced higher final examination writing scores than traditional non-portfolio assessment in an EFL composition course](portfolio-assessment-higher-efl-writing-exam-scores.md) — related
+- [EFL students whose writing was assessed by portfolio, with feedback and revision, scored higher on a final writing test than students graded essay by essay](portfolio-assessment-higher-efl-writing-exam-scores.md) — related
 - [Portfolio assessment is followed by a statistically significant posttest difference in idiom knowledge between Iranian upper-intermediate EFL learners who kept portfolios and those who received traditional instruction](portfolio-assessment-improves-idiom-knowledge-efl.md) — related
 - [TBLT increased EFL junior high students' motivation significantly more than traditional instruction](tblt-increases-motivation-efl-junior-high.md) — related
-- [Computer assisted project-based instruction produced significantly higher portfolio assessment scores than traditional project-based instruction](ca-pbi-higher-portfolio-scores.md) — related
+- [Seventh graders in computer assisted project-based instruction received higher portfolio scores than those in traditional project-based instruction, but each group was scored on a different form](ca-pbi-higher-portfolio-scores.md) — related
 - [EFL learners in a game-based class reported stronger directed motivational currents after 8 weeks than a traditionally taught class did](gbl-raises-dmc-levels.md) — related

@@ -48,5 +48,5 @@ Deductive codebook thematic analysis of 46 responses to the open-ended post-test
 ## Related Claims
 - [Students' self-rated critical contextualisation of knowledge (competence 1) rose most from before to after SL and PBL projects, with a rank-biserial effect of 0.73 and the lowest pre-test mean of the four competences](competence1-critical-contextualisation-large-gain.md) — related
 - [Students' self-rated action for the common good and sustainable development (competence 3) was higher after SL and PBL projects than before (rank-biserial 0.72), but its CARE dimension did not change significantly, possibly because it started high (4.21)](competence3-common-good-large-gain-care-ceiling.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Playing Spiritfarer has the potential to impact gamers' outlook, knowledge, and behaviors, especially in relation to grief, empathy, and managing loss](spiritfarer-impacts-outlook-knowledge-behaviors.md) — related

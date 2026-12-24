@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mediation hypotheses via extraneous cognitive load and mental effort are unsupported
-description: Mediation hypotheses via extraneous cognitive load and mental effort are unsupported
+title: "Extraneous cognitive load did not explain the lower transfer caused by irrelevant humour, and relevant humour did not raise learning through mental effort"
+description: "Extraneous cognitive load did not explain the lower transfer caused by irrelevant humour, and relevant humour did not raise learning through mental effort"
 id: humour-mediation-cognitive-load-unsupported
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1111/bjep.70080"
     title: "Bender, L., Renkl, A., & Endres, T. (2026). Punchline with(out) purpose: Integrating research on instructional humour and seductive details. The British Journal of Educational Psychology. https://doi.org/10.1111/bjep.70080"
     author: "Bender, L., Renkl, A., & Endres, T."
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Mediation hypotheses via extraneous cognitive load and mental effort are unsupported
+# Extraneous cognitive load did not explain the lower transfer caused by irrelevant humour, and relevant humour did not raise learning through mental effort
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Neither the hypothesized mediation of irrelevant humour's detrimental effects via extraneous cognitive load (H2.1) nor the mediation of relevant humour's benefits via mental effort (H2.2) was supported in either study. [→ Bender 2026](#bender-2026)
+`q3 i?` In neither of two experiments did rated extraneous cognitive load mediate the effect of irrelevant humour on learning (H2.1), or rated mental effort mediate an effect of relevant humour (H2.2); relevant humour did not significantly outperform the control group in either study. [→ Bender 2026](#bender-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Bender, L., Renkl, A., & Endres, T. (2026). Punchline with(out) purpose: Integrating research on instructional humour and seductive details. The British Journal of Educational Psychology. https://doi.org/10.1111/bjep.70080
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Mediation analyses using PROCESS in both studies. In Study 1, irrelevant humour raised extraneous cognitive load ratings versus control, but this did not explain learning decrements. No indirect effects emerged for any hypothesis.
+Mediation analyses using PROCESS in two experiments with random assignment to conditions (115 adults and 151 students in grades 6 and 7); cognitive load and mental effort were self-rated. In Study 1, irrelevant humour raised extraneous cognitive load ratings versus control, but this did not explain learning decrements. No indirect effects emerged for any hypothesis.
 
 > "Four mediation analyses testing our hypotheses regarding extraneous load and mental effort did not reveal any indirect effect."
 

@@ -47,6 +47,6 @@ Paired-samples analysis of the control group's attitude questionnaire. Post mean
 ## Related Claims
 - [PBL instruction produces a larger shift toward physics expert-like attitude than traditional instruction among secondary students](pbl-greater-expert-like-attitude-shift-than-traditional.md) — related
 - [Students in the Extensive section show a significantly greater expert shift in views about biology and learning biology than Moderate-section students](extensive-section-greater-expert-shift-vass.md) — related
-- [Students receiving traditional lectures showed no significant pre-post change in overall attitudes to learning English](traditional-lectures-no-attitude-change.md) — related
+- [Students' overall attitudes to learning English did not change significantly either with a cloud-based platform used at home with parental participation or with traditional lectures](traditional-lectures-no-attitude-change.md) — related
 - [Mean effect sizes are positive for every reported outcome variable, favoring the treatment group](ilst-positive-effects-all-outcome-variables.md) — related
 - [Tenth graders' interest, understanding and satisfaction rose and perceived difficulty of biology fell from pre-test to post-test after cooperative learning, in one uncontrolled pre-post study](cl-improved-attitude-toward-biology-eg.md) — related

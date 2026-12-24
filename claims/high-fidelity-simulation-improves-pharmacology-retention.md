@@ -45,14 +45,14 @@ Randomized controlled trial of 90 fifth-year Italian medical students (30 per gr
 
 
 ## Related Claims
-- [High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence](hfs-ect-procedural-skills.md) — related
-- [High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings](high-fidelity-simulation-associated-with-superior-acquisition-retention.md) — a broader claim this one bears on
+- [High-fidelity simulation raised psychiatry residents' ECT procedural skills more than traditional training in two small randomised trials, while results for knowledge and confidence were mixed](hfs-ect-procedural-skills.md) — related
+- [In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite](high-fidelity-simulation-associated-with-superior-acquisition-retention.md) — a broader claim this one bears on
 - [Adding task interruptions to ALS simulation to increase realism did not improve technical or non-technical performance, including at 3-month retention](task-interruptions-no-performance-benefit.md) — related
 - [The review reports that high-fidelity simulation outperformed case-based discussion for clinical reasoning and leadership in paediatric emergencies](hfs-superior-case-based-discussion-reasoning.md) — related
 - [Simulation-based education is reported to improve medical students' skills and shorten the learning curve](simulation-improves-biomedical-skills-learning-curve.md) — a broader claim this one bears on
 - [High-fidelity simulation yields higher stoma care skill scores than low-fidelity static models](hfs-3d-printer-moulage-higher-stoma-skills.md) — related
 - [Theoretical pharmacology knowledge scores rose from pre-test to post-test after simulation training, except for the right patient domain, in one uncontrolled pre-post study](simulation-improves-pharmacology-knowledge-except-right-patient.md) — related
 - [Both high- and medium-fidelity simulation groups showed a significant pretest-to-posttest increase in theoretical knowledge about pressure injuries](simulation-pre-post-knowledge-gain-both-fidelity-groups.md) — related
-- [High-fidelity simulation improves skill acquisition and retention compared with traditional training methods](high-fidelity-sim-improves-skill-acquisition.md) — related
-- [HFS added to frontal lessons improves knowledge of ALS algorithms and of team working/early warning scores/communication, but not technical skills](hfs-improves-algorithms-and-teamwork-not-technical-skills.md) — related
+- [A narrative review states that high-fidelity simulation improves skill acquisition and retention compared with traditional training, without reporting the studies' results](high-fidelity-sim-improves-skill-acquisition.md) — related
+- [Adding high-fidelity simulation to lectures improves knowledge of ALS algorithms and of teamwork, early warning scores and communication, with no detectable gain in knowledge of technical skills](hfs-improves-algorithms-and-teamwork-not-technical-skills.md) — related
 - [Adding open patient cases, whether low-fidelity text-based or high-fidelity game-based, did not improve novice medical students' emergency care skills over an e-module alone](open-cases-no-skill-gain-novices-emergency-care.md) — related

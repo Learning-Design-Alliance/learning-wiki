@@ -17,7 +17,7 @@ sources:
 # Use a 3-phase half-wave rectification demonstration to make the 120-degree phase separation visually concrete
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 4 studies (3 causal, 1 review), `q3` · 3 of 4 report an effect size
 
 ## Description
 The article recommends a rectifier demonstration as an application experiment: "this output give s visual idea and helps in easier understanding that each phase in a 3-phase s upply is separated by 120 o". Students build a circuit of three diodes and a load resistance connected to the simulated supply and observe the output waveform.

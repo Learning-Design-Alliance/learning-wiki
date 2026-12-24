@@ -64,7 +64,7 @@ Results section: beyond the formal curriculum, students described informal oppor
 
 
 ## Related Claims
-- [Mentorship was important to apprentices, but mentor quality and time with mentors varied across programs](rtap-mentorship-value-and-variability.md) — related
+- [Mentorship was important to teacher apprentices of color, but mentor quality and time with mentors varied between apprentices](rtap-mentorship-value-and-variability.md) — related
 - [Student-generated Facebook groups constitute a hidden curriculum that supports learning outside the formal design studio](student-generated-hidden-curriculum-sns.md) — related
 - [Most teachers participate in informal professional development activities, which generate more satisfaction than formal in-service days](informal-pd-more-satisfying-than-in-service.md) — related
 - [Medical students receive little or no formal teacher training before peer teaching assignments in the undergraduate curriculum](no-formal-training-peer-teachers-medical-curriculum.md) — related

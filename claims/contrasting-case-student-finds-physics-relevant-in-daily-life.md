@@ -51,12 +51,12 @@ Single-student case study built from three semi-structured video-recorded interv
 
 ## Related Claims
 - [A peer network, especially an engineering friend, supported a life-science student in making physics connections in social and everyday settings](peer-network-supports-everyday-physics-connections.md) — related
-- [Concurrent enrollment in a disciplinary course alongside physics amplified a life-science major's sense of physics relevance through mesosystem connections](mesosystem-cross-course-connections-amplify-relevance-maria.md) — related
+- [A microbiology major taking physiology alongside physics described the overlap between the two courses as helping her see physics as relevant](mesosystem-cross-course-connections-amplify-relevance-maria.md) — related
 - [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](student-epistemology-shifts-interdisciplinary-biology.md) — a broader claim this one bears on
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
 - [Student buy-in matters for PER-based pedagogies: explicitly discussing that struggling is integral to learning, and improving students' attitudes and beliefs about physics, supports motivation and learning](student-buy-in-struggle-physics-beliefs.md) — related
 - [Students experienced a sense of intrinsic motivation to study physics in response to the desire to find explanations for physical phenomena](contemplative-practices-intrinsic-motivation-physics.md) — related
 - [Life-science students rarely think of or talk about physics in everyday life yet make a variety of connections to the real world](life-science-students-rarely-think-physics-but-connect.md) — a broader claim this one bears on
-- [Disciplinary identity shapes the nature of students' real-world physics connections, with concurrent life-science coursework enabling cross-disciplinary connections](disciplinary-identity-shapes-physics-connections.md) — related
+- [In a case study, one student's real-world physics connections were shaped by her identity as a microbiologist and emerged when a concurrent biology course used physics ideas](disciplinary-identity-shapes-physics-connections.md) — related
 - [A wound-healing classroom activity that intersected a student's lived experience became a recurring, self-reported touchpoint for physics relevance](wound-healing-activity-lived-experience-relevance.md) — related
 - [In the studied organismal biology course, active-engagement pedagogy but not lecture improved principles and interdisciplinary reasoning expectations, while all versions deteriorated relevance attitudes](mbex-active-engagement-gains-relevance-decline.md) — related

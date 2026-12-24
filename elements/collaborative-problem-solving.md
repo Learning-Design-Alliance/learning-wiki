@@ -13,7 +13,7 @@ generated:
 # Collaborative Problem-Solving
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 52 claims (25 for, 26 mixed, 1 against) · 45 studies (11 associational, 10 causal, 7 theoretical, 6 review, 5 quant-synthesis, 4 qualitative, 2 design), `q1`–`q4` · 5 of 45 report an effect size · 50 claims rest on one study
+> **Evidence** · 51 claims (24 for, 26 mixed, 1 against) · 46 studies (11 associational, 10 causal, 7 theoretical, 6 quant-synthesis, 6 review, 4 qualitative, 2 design), `q1`–`q4` · 6 of 46 report an effect size · 48 claims rest on one study
 
 ## Description
 Collaborative problem-solving (CPS) places a small group of learners around a problem that no single member can solve alone, requiring them to pool knowledge, divide cognitive labor, negotiate approaches, and converge on a shared solution. It functions simultaneously as a content-learning activity and as practice in the social-cognitive skills — perspective-taking, task regulation, and joint reasoning — that the OECD treats as a distinct competency domain.
@@ -99,9 +99,8 @@ CPS improves learning when the group's discussion forces learners to externalize
 - [Regulatory sequencing in synchronous CSCL: cognitive interactions initiate cycles, co-regulation iterates with task execution, and SSRL follows socio-emotional interactions](../claims/regulation-sequencing-pattern-synchronous-cscl.md) [~W]
 - [Supporting the learning process includes supporting student teamwork, shared learning, and student self-efficacy through standing back and enabling student-led learning](../claims/supporting-learning-process-competencies.md) [+W]
 - [Students interviewed after jumping task based on CPS lessons reported enthusiasm and found the problems challenging](../claims/interview-positive-response-jumping-task-cps.md) [+W]
-- [Sharing task based on CPS produced better problem-solving ability than conventional lecture-based instruction](../claims/sharing-task-cps-better-than-conventional.md) [+W]
+- [A class taught with sharing tasks based on creative problem solving scored higher on problem solving than a class taught conventionally](../claims/sharing-task-cps-better-than-conventional.md) [+W]
 - [Post-test problem-solving mean scores were 78.35 for the jumping-task CPS class, 67.12 for the sharing-task CPS class, and 58.76 for the conventional class](../claims/post-test-means-three-classes-jumping-sharing-conventional.md) [+W]
-- [During jumping task based on CPS lessons, 44% of experimental-class students were rated strongly active and 29% active by observers](../claims/observation-student-activity-jumping-task-cps.md) [+W]
 - [PBL group pre-service teachers report challenging, creative, cognitive, affective, and group-related positive learning keys](../claims/pbl-positive-learning-keys-qualitative.md) [+W]
 
 ## The evidence by question

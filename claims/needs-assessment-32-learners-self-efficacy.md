@@ -45,6 +45,6 @@ Pre- and postsimulation self-efficacy assessment plus a postsimulation knowledge
 
 
 ## Related Claims
-- [A brown bag medication reconciliation simulation significantly increased second-year medical students' self-efficacy across all four assessed domains](brown-bag-simulation-increased-self-efficacy.md) — related
+- [After a brown bag medication reconciliation simulation, a larger share of responding second-year medical students rated themselves confident in all four medication-management domains than before it](brown-bag-simulation-increased-self-efficacy.md) — related
 - [Early-career psychiatrists' self-rated self-efficacy in conducting suicide risk assessments rose significantly from pre- to post-intervention after a 20-minute GenAI simulator session, in one uncontrolled pre-post study](genai-simulator-increases-suicide-assessment-self-efficacy.md) — related
 - [Barriers arising during interprofessional simulation sessions include unclear team leadership, unequal profession numbers, unfamiliar teammates, perceived hierarchies, and information-sharing gaps](sim-ipe-session-level-barriers.md) — related

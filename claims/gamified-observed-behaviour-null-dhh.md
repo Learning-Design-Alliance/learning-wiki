@@ -48,4 +48,4 @@ Structured classroom and break-time observations over two school weeks in the sa
 - [The social decision-making advantage in the gamified condition was positive but did not remain significant after multiplicity correction](gamified-decision-making-inconclusive-dhh.md) — related
 - [Deaf and hard-of-hearing children in classes using a gamified digital programme gained more in emotion recognition than children in active comparison classes](gamified-emotion-recognition-dhh.md) — related
 - [Social-situation interpretation improved more in the gamified condition than in the active comparison condition](gamified-situation-interpretation-dhh.md) — related
-- [SEL interventions improve attitudes, self-regulation, behaviour, and academic performance across reported effect-size ranges](sel-interventions-improve-school-outcomes.md) — a broader claim this one bears on
+- [A review of meta-analyses links socio-emotional learning interventions with better attitudes, behaviour and academic performance, with effects from near zero to large](sel-interventions-improve-school-outcomes.md) — a broader claim this one bears on

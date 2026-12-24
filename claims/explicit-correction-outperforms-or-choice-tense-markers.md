@@ -1,18 +1,18 @@
 ---
 type: claim
-title: "Explicit correction was more effective than implicit or-choice feedback for beginner Iranian EFL learners' production of English tense markers"
-description: "Explicit correction was more effective than implicit or-choice feedback for beginner Iranian EFL learners' production of English tense markers"
+title: "Beginner Iranian EFL learners given explicit correction scored higher on an English tense-marker test than a class given implicit or-choice feedback"
+description: "Beginner Iranian EFL learners given explicit correction scored higher on an English tense-marker test than a class given implicit or-choice feedback"
 id: explicit-correction-outperforms-or-choice-tense-markers
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-11-01
 evidence_strength: moderate
-newest_evidence: 2008
+newest_evidence: 2011
 sources:
-  - id: tari-2008
+  - id: somayeh-kazemi-tari-2011
     resource: "https://doi.org/10.7575/aiac.alls.v.2n.1p.108"
-    title: "Somayeh Kazemi Tari. (2008). The Effect of Two Types of Feedback on Iranian EFL Learners' Tense-marker Production. https://doi.org/10.7575/aiac.alls.v.2n.1p.108"
+    title: "Somayeh Kazemi Tari. (2011). The Effect of Two Types of Feedback on Iranian EFL Learners' Tense-marker Production. Advances in Language and Literary Studies, 2(1), 108-117. https://doi.org/10.7575/aiac.alls.v.2n.1p.108"
     author: Somayeh Kazemi Tari
     q: 2
     i: "?"
@@ -20,24 +20,24 @@ sources:
     rigour: 1
 ---
 
-# Explicit correction was more effective than implicit or-choice feedback for beginner Iranian EFL learners' production of English tense markers
+# Beginner Iranian EFL learners given explicit correction scored higher on an English tense-marker test than a class given implicit or-choice feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The explicit correction group outperformed the or-choice group on the posttest (t=2.12, p<0.05; posttest means 12.3 vs 10.1). [→ Tari 2008](#tari-2008)
+`q2 i?` The explicit correction group outperformed the or-choice group on the posttest (t=2.12, p<0.05; posttest means 12.3 vs 10.1). [→ Somayeh Kazemi Tari 2011](#somayeh-kazemi-tari-2011)
 
 ## Evidence
 
-### Tari 2008
+### Somayeh Kazemi Tari 2011
 
-Somayeh Kazemi Tari. (2008). The Effect of Two Types of Feedback on Iranian EFL Learners' Tense-marker Production. https://doi.org/10.7575/aiac.alls.v.2n.1p.108
+Somayeh Kazemi Tari. (2011). The Effect of Two Types of Feedback on Iranian EFL Learners' Tense-marker Production. Advances in Language and Literary Studies, 2(1), 108-117. https://doi.org/10.7575/aiac.alls.v.2n.1p.108
 
 `q2 · i?` · `causal · r1`
 
-Posttest comparison between the two intact classes of 15 learners each (n=15 per group). Table 5 prints posttest M=12.3 (SD=1.4) for the explicit correction group and M=10.1 (SD=1.8) for the or-choice group; the between-group t-test gave t=2.12, p<0.05, with no effect size printed.
+Posttest comparison between two classes of 15 female beginners each (n=15 per group) after ten sessions, on a 20-item written fill-in-the-blank test. The article does not say how learners were placed in the classes; pretest means were similar (6.8 and 6.4). Table 5 prints posttest M=12.3 (SD=1.4) for the explicit correction group and M=10.1 (SD=1.8) for the or-choice group; the between-group t-test gave t=2.12, p<0.05, with no effect size printed.
 
 > "The means of the two groups on posttest, shown in Table 5 and also evident in Figure 1 show that the explicit correction group outperformed the or-choice group on the posttest: t=2.12, p<0.05."
 

@@ -47,4 +47,3 @@ The review's thematic synthesis of subject-teacher language scaffolding in bilin
 ## Related Claims
 - [Bilingual education research identifies six characteristics of scaffolding in descriptions of language scaffolding](six-characteristics-language-scaffolding-bilingual-education.md) — related
 - [Contingency is not treated as a necessary condition of scaffolding in bilingual education research, unlike broader educational research](contingency-not-necessary-condition-bilingual-education-scaffolding.md) — related
-- [In bilingual education, scaffolding denotes support that allows learners to engage with content in a language they only partially know](scaffolding-support-partially-known-language-bilingual-education.md) — related

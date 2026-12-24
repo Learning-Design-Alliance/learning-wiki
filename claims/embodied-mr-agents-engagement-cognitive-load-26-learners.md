@@ -46,7 +46,7 @@ The review reports, citing Nguyen et al., a Design Science Research study in whi
 ## Related Claims
 
 - [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than students who created digital stories with traditional digital tools](gai-assisted-dst-improves-cps-skills.md) — the general claim this finding bears on, with the studies behind it
-- [GenAI training leaves total cognitive load comparable while marginally raising intrinsic cognitive load](genai-training-comparable-load-marginal-intrinsic-increase.md) — related
+- [GenAI scaffolding training did not significantly change students' cognitive load during AI-assisted problem solving](genai-training-comparable-load-marginal-intrinsic-increase.md) — related
 - [GenAI-assisted education produces significantly higher higher-order thinking abilities than non-GenAI approaches (g = 0.72)](genai-higher-order-thinking-g072.md) — related
 - [Adult learners view AI as a collaborative learning agent for solving complex problems, sharing knowledge, and honing higher-order thinking](ai-as-collaborative-learning-agent.md) — related
 - [AI raises the ceiling on problem complexity by reducing access complexity rather than cognitive demand](ai-raises-problem-complexity-ceiling.md) — related

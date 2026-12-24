@@ -49,7 +49,7 @@ A two-week quasi-experiment with 44 university students (38 males, 6 females) us
 - [Learning motivation, learning interaction, and self-efficacy each increased significantly after learning with VRAM](vram-motivation-interaction-selfefficacy-increased.md) — a narrower finding that bears on this claim
 - [Presence showed the largest significant increase among the five measures after learning with VRAM](vram-presence-increased-significantly.md) — a narrower finding that bears on this claim
 - [The self-reported altered sense of time flow dimension showed no significant change from pre-test to post-test after VRAM](vram-altered-sense-of-time-null.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — related
 - [Immersion enhances learning effectiveness through dual-path synergistic effects of flow state and intrinsic motivation in VR gamification teaching](immersion-dual-path-flow-intrinsic-motivation-vr.md) — related
 - [AR and 2D methods boosted knowledge similarly, but the 3D AR method drew greater satisfaction and student preference (Lopez et al.)](lopez-ar-similar-knowledge-higher-satisfaction.md) — related

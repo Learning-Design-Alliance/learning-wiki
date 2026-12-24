@@ -47,5 +47,4 @@ Contextualization of PCA posting indicators using qualitative notes on instructo
 ## Related Claims
 - [Twenty online courses cluster into four quadrants of individual participation and interactivity derived from posting-activity indicators](courses-four-quadrants-participation-interactivity.md) — related
 - [Students used the synchronous chat room far more than other communication tools, while discussion forum use was relatively low](chat-room-dominant-communication-tool-usage.md) — related
-- [A small-scale pilot study explored the impact of a variety of roles on discussion-forum interaction across participative, social, cognitive, and teaching dimensions](role-playing-forum-interaction-pilot.md) — related
 - [Students whose beliefs aligned with knowledge building showed more productive participation patterns on Knowledge Forum](kb-aligned-beliefs-productive-participation.md) — related

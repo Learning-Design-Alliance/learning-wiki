@@ -39,8 +39,8 @@ The guide presents a basic career pathway model as a structural framework for or
 
 ### Claims
 
-- [Intentionally designed career pathways with multiple entry and exit points and stackable credentials receive moderate evidence of improving student outcomes](../claims/career-pathways-design-moderate-evidence.md) [+M]
-- [The five career pathways recommendations are supported by 21 studies with participant samples ranging from 124 to 42,984 students](../claims/career-pathways-evidence-base-21-studies.md) [+W]
+- [Career pathways at community colleges have moderate evidence of raising credential attainment, short-term employment and earnings, but students in them completed fewer postsecondary degrees](../claims/career-pathways-design-moderate-evidence.md) [+M]
+- [A What Works Clearinghouse panel rated the evidence moderate for four community college career pathways recommendations and minimal for flexible delivery schedules](../claims/career-pathways-evidence-base-21-studies.md) [+W]
 
 ## Related Theories
 - Stackable Credentials Along Pathways

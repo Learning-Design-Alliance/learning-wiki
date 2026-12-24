@@ -17,7 +17,7 @@ sources:
 # Representational scripting: sequencing part-tasks and matching each tool's ontology to part-task demands
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Representational scripting integrates collaboration scripts with representational tools so that the problem-solving process is sequenced into part-tasks whose demands are made explicit, and each tool's representational guidance is congruent with those demands. According to the article, a script is "a set of instructions regarding to how the group members should interact, how they should collaborate and how they should solve the problem". A tool's ontology (its objects, relations and combination rules) makes certain concepts and interrelationships salient: less expressive, first-order ontologies support qualitative causal inference-making, while more expressive, second-order ontologies support quantitative inference-making. In the study, a causal tool was matched to the problem–solution phase and a simulation tool to the solution–evaluation phase.

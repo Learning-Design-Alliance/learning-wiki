@@ -17,7 +17,7 @@ sources:
 # Use detailed, refined marking schemes within LLM grading prompts to obtain more consistent and precise grading
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 6 studies (3 design, 2 causal, 1 review), `q2` · 2 of 6 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 6 studies (3 design, 2 causal, 1 review), `q2` · 1 of 6 report an effect size · 6 claims rest on one study
 
 ## Description
 The article's refined marking scheme function generates or refines scoring guidelines from the assignment questions, which the authors say is particularly beneficial for introductory courses where assignments depend on timely topics. Their comparison showed that with a detailed scheme "both human and AAG scores for Question 1 were more diverse, while scores for Question 2 were more concentrated," leading them to state the function "ensures more consistent and precise grading." Instructors should supply or refine detailed mark-awarding guidelines when deploying LLM grading.
@@ -38,7 +38,7 @@ The article's refined marking scheme function generates or refines scoring guide
 
 ## Claims
 
-- [Providing a mark scheme substantially improves LLM grading accuracy and consistency, with GPT-4 shifting closest to human grades](../claims/mark-scheme-improves-llm-grading.md) [+M]
+- [Giving LLMs a mark scheme brought their grades closer to human grades on 90 AI-written physics solutions, most of all for GPT-4](../claims/mark-scheme-improves-llm-grading.md) [+M]
 - [Prompt quality and detailed scoring rubrics significantly influence the accuracy and consistency of LLM-generated grades](../claims/prompt-rubric-quality-drives-llm-grading.md) [+M]
 - [Prompt composition shifts LLM grading bias: rubric-only prompts yield stricter grading, examples-only prompts more lenient grading, and combining both produces the best results](../claims/rubric-examples-prompt-variant-balances-grading-bias.md) [+M]
 - [Focused rubric refinement that made required physics and scoring conditions explicit reduced AI–official disagreements on targeted questions (e.g., Grover item MAD 1.1 to 0.4 marks, r 0.70 to 0.82)](../claims/explicit-rubric-conditions-reduce-ai-disagreement.md) [+M]

@@ -48,5 +48,5 @@ Open-ended questionnaire administered with the CCTST post-test to the 37 peer le
 - [Peer leaders' overall CCTST critical thinking scores showed no significant change from pre-test to post-test in the PLTL training and leadership-experience group](pltl-peer-leaders-no-overall-cctst-gain.md) — related
 - [Overall critical thinking scores did not significantly change from pre-test to post-test in either group](integrated-training-no-critical-thinking-gain.md) — possibly the same claim (merge candidate)
 - [Recent studies found LSAT-measured effect sizes three times smaller than CCTST-measured effect sizes for critical-thinking training](lsat-effect-sizes-smaller-than-cctst.md) — related
-- [Commercialized critical thinking measures have limited validity for nursing-specific contextual performance](commercialized-ct-measures-limited-validity.md) — related
+- [Authors of a nursing education meta-analysis argue that the CCTDI and CCTST capture only part of critical thinking and cannot show how students reason in specific patient situations](commercialized-ct-measures-limited-validity.md) — related
 - [No CCTST sub-scale (inductive, deductive, analysis and interpretation, inference, evaluation and explanation) shows a significant pre-to-post change for peer leaders, and no sub-scale differs significantly between groups](pltl-no-subscale-cctst-change.md) — related

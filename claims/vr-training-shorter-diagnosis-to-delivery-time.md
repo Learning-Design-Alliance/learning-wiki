@@ -68,4 +68,4 @@ Between-group comparison after crossover in the same trial: the VR-trained contr
 - [First-session outcomes did not differ significantly between the VR and theory groups, suggesting training order matters](first-session-outcomes-no-difference-order-matters.md) — related
 - [After crossover, caregivers trained with 360°-VR achieved significantly higher HELP-RER algorithm scores than those trained only theoretically](vr-training-higher-help-rer-scores-after-crossover.md) — related
 - [VR training after crossover was associated with significantly lower subjective workload (TLX) than theory-based training](vr-training-lower-subjective-workload-tlx.md) — related
-- [Repeated VR exposure shortens time to correct working diagnosis and time to first IM epinephrine administration in the assessment scenario](repeated-vr-exposure-faster-diagnosis-and-epinephrine.md) — related
+- [Repeated exposure to an identical VR anaphylaxis scenario shortens time to correct working diagnosis and to first IM epinephrine when the same scenario is repeated](repeated-vr-exposure-faster-diagnosis-and-epinephrine.md) — related

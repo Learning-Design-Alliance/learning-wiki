@@ -34,7 +34,7 @@ sources:
 # Example-Rule Coordination
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 22 claims (13 for, 9 mixed) · 17 studies (11 causal, 3 theoretical, 2 review, 1 quant-synthesis), `q2`–`q4` · 6 of 17 report an effect size · 21 claims rest on one study
+> **Evidence** · 22 claims (13 for, 9 mixed) · 20 studies (14 causal, 3 theoretical, 2 review, 1 quant-synthesis), `q2`–`q4` · 8 of 20 report an effect size · 18 claims rest on one study
 
 ## Conditional relationship
 
@@ -87,7 +87,7 @@ A proposal. The claims compare orders and combinations; none tests how many exam
 
 ## Claims
 
-- [The solved example mainly helps students invoke the correct principles (especially conservation of momentum), but invoking principles is not enough—students still fail to apply them correctly across connected sub-problems](../claims/invoking-versus-applying-principles.md) [+M]
+- [The solved example mainly helps students invoke the correct principles (especially conservation of momentum), but invoking principles is not enough—students still fail to apply them correctly across connected sub-problems](../claims/invoking-versus-applying-principles.md) [+W]
 
 ## Examples
 

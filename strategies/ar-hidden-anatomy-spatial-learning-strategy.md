@@ -42,7 +42,7 @@ The article recommends using AR to integrate simulated fluoroscopic imaging so u
 
 - [Task completion time for rotational alignment decreased significantly across runs and remained significantly lower at retention](../claims/ar-simulator-alignment-time-decrease.md) [+W]
 - [Experts consistently performed faster than non-experts, with performance differences decreasing across runs](../claims/ar-simulator-expert-non-expert-gap-narrowing.md) [+W]
-- [Number of simulated fluoroscopic images declined significantly for insertion and alignment across training runs](../claims/ar-simulator-fluoroscopic-image-count-decline.md) [+W]
+- [The number of simulated fluoroscopic images fell significantly across three training runs for nail insertion and alignment, but was no longer significantly below the first run at retention](../claims/ar-simulator-fluoroscopic-image-count-decline.md) [+W]
 - [Implant placement accuracy remained stable across simulation and retention runs with no significant improvement](../claims/ar-simulator-implant-accuracy-stable.md) [-W]
 - [Task completion time for nail insertion decreased significantly across simulation runs and remained stable during retention](../claims/ar-simulator-insertion-time-decrease-retention.md) [+W]
 - [Short-term skill retention after AR-guided training was stable for time and imaging metrics at a minimum one-day follow-up](../claims/ar-simulator-short-term-retention-stable.md) [+W]

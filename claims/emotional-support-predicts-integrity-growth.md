@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Higher initial Emotional Support predicted higher initial competence and greater growth in both adherence and competence
-description: Higher initial Emotional Support predicted higher initial competence and greater growth in both adherence and competence
+title: "Teachers with higher initial Emotional Support started with higher competence in delivering BEST in CLASS and showed greater growth in both adherence and competence"
+description: "Teachers with higher initial Emotional Support started with higher competence in delivering BEST in CLASS and showed greater growth in both adherence and competence"
 id: emotional-support-predicts-integrity-growth
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11121-017-0832-y"
     title: "Kevin S. Sutherland, Maureen A. Conroy, Bryce D. McLeod, James Algina. (2018). Factors Associated with Teacher Delivery of a Classroom-Based Tier 2 Prevention Program. Prevention Science. https://doi.org/10.1007/s11121-017-0832-y"
     author: Kevin S. Sutherland, Maureen A. Conroy, Bryce D. McLeod, James Algina
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Higher initial Emotional Support predicted higher initial competence and greater growth in both adherence and competence
+# Teachers with higher initial Emotional Support started with higher competence in delivering BEST in CLASS and showed greater growth in both adherence and competence
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Teachers with higher pretest Emotional Support delivered the program with greater competence initially and exhibited higher growth in both adherence and competence over time. [→ Sutherland et al. 2018](#sutherland-et-al-2018)
+`q2 i?` Teachers with higher pretest Emotional Support delivered the program with greater competence initially and exhibited higher growth in both adherence and competence over time. [→ Sutherland et al. 2018](#sutherland-et-al-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Kevin S. Sutherland, Maureen A. Conroy, Bryce D. McLeod, James Algina. (2018). Factors Associated with Teacher Delivery of a Classroom-Based Tier 2 Prevention Program. Prevention Science. https://doi.org/10.1007/s11121-017-0832-y
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Structural regression of the competence status latent variable in the 92-teacher growth model (Table 2: estimate 0.354, z = 2.032, p = .042). For growth, Emotional Support was also significant and positive for adherence (z = 2.321, p = .020) and competence (z = 2.192, p = .028). No standardized effect size value is printed.
+Structural regression of the competence status latent variable in the 92-teacher growth model (Table 2: estimate 0.354, standardized 0.450, z = 2.032, p = .042). For growth, Emotional Support was also significant and positive for adherence (standardized 0.680, z = 2.321, p = .020) and competence (standardized 0.368, z = 2.192, p = .028). Initial Emotional Support did not predict initial adherence (p = .954).
 
 > "The regression coefficient for Em otional Support was statisti- cally significant and positive and, based on the standard- ized regression coefficient, moderate in size."
 

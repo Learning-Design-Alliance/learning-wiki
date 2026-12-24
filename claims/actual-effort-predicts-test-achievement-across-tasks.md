@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Actual effort is a significant positive predictor of test achievement across all three learning tasks
-description: Actual effort is a significant positive predictor of test achievement across all three learning tasks
+title: "Effort that students report while working on a task is a significant positive predictor of test achievement across three learning tasks"
+description: "Effort that students report while working on a task is a significant positive predictor of test achievement across three learning tasks"
 id: actual-effort-predicts-test-achievement-across-tasks
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1111/bjep.70040"
     title: "Kehle, L., & Urhahne, D. (2025). Interest and effort in learning and performance. *British Journal of Educational Psychology, 96*(2), 593–611. [doi:10.1111/bjep.70040](https://doi.org/10.1111/bjep.70040)"
     author: "Kehle, L., & Urhahne, D."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Actual effort is a significant positive predictor of test achievement across all three learning tasks
+# Effort that students report while working on a task is a significant positive predictor of test achievement across three learning tasks
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Actual effort significantly and positively predicts test achievement in the CPT, the MPT, and the computer-based learning environment. [→ Kehle 2025](#kehle-2025)
+`q2 i?` Actual effort, as students rated it during the task, significantly and positively predicts test achievement in the CPT, the MPT, and the computer-based learning environment. [→ Kehle 2025](#kehle-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Kehle, L., & Urhahne, D. (2025). Interest and effort in learning and performance. *British Journal of Educational Psychology, 96*(2), 593–611. [doi:10.1111/bjep.70040](https://doi.org/10.1111/bjep.70040)
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-SEM analysis of Study 1 (N = 152 university students) with latent interest and effort variables predicting test achievement in two learning tasks. The article reports that "only actual effort emerges as a significant positive predictor of test achievement" for the MPT, alongside triggered interest for the CPT.
+SEM analysis of Study 1 (N = 152 university students) with latent interest and effort variables predicting test achievement in two learning tasks. The article reports that "only actual effort emerges as a significant positive predictor of test achievement" for the MPT, while for the CPT both triggered interest and actual effort predicted it. In Study 2 (N = 120 university students, computer-based learning environment, prior knowledge controlled), only actual effort was a significant positive predictor.
 
 > "They indicate that for the CPT, both triggered interest and actual effort significantly and positively predict test achievement. For the MPT, only actual effort emerges as a significant positive predictor of test achievement"
 

@@ -47,7 +47,7 @@ One-way MANOVA with learning tactics as the independent variable and nine learni
 ## Related Claims
 - [Content and assessment oriented tactic is a distinct, integrated tactic rather than a simple combination of content and assessment tactics](content-assessment-tactic-integrated-not-splice.md) — related
 - [Cluster analysis of MOOC trace data identifies four learning tactics: Search oriented, Content and assessment oriented, Content oriented, and Assessment oriented](four-learning-tactics-mooc-cluster-analysis.md) — related
-- [Learning tactics shaped by instructional cues are embedded in different units of study in the MOOC](instructional-cues-embed-tactics-units.md) — related
+- [MOOC learners' dominant learning tactics differed between course units in line with each unit's learning design](instructional-cues-embed-tactics-units.md) — related
 - [Sciences-oriented students reported significantly higher estimated understanding of the sorting strategy, while humanities-oriented students overestimated their understanding after the seeing phases until doing phases corrected it](estimated-understanding-group-differences-doing-phases.md) — related
 - [MANOVA shows a significant multivariate class effect favoring the video group on SPS and concept mastery combined](manova-significant-class-effect-sps-cm.md) — related
 - [Initial representational competences do not differ across feedback-strategy clusters](competences-do-not-predict-mer-strategy.md) — related

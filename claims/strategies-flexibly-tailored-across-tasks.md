@@ -67,7 +67,7 @@ Carryover analysis comparing final-block strategy of the first task with first-b
 - [Mathematical Flexibility](../learner-variables/mathematical-flexibility.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Task-order carryover effects on accuracy and strategy were small, fleeting, and did not replicate across experiments](order-effects-small-and-nonreplicating.md) — related
+- [Task-order effects on category-learning accuracy were small and short-lived, and neither they nor order differences in strategy replicated in a second experiment](order-effects-small-and-nonreplicating.md) — related
 - [Faster learning speed and higher working memory capacity predict success in both RB and II tasks, while learning stability is unrelated to success](speed-and-wm-commonly-support-success.md) — related
 - [Strategy consistency is stable within individuals across RB and II tasks](strategy-consistency-stable-across-tasks.md) — reports the opposite
 - [Learning success in RB and II category tasks is strongly correlated within individuals, with slightly higher maximum cumulative accuracy in the II task](learning-success-correlated-across-rb-ii-tasks.md) — related

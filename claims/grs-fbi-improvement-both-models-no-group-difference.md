@@ -49,6 +49,6 @@ Problems in the article itself, found on checking this page against it: Two prin
 - [Trainees rated the 3D-printed model as more educationally effective than the AirSim manikin (8.6 ± 1.0 vs. 7.9 ± 1.0; p = 0.050)](trainee-rated-3d-printed-more-educationally-effective.md) — related
 - [Prior FBI experience within 1 year was significantly associated with almost all operative-skill outcome variables](fbi-experience-predicts-operative-skills.md) — related
 - [Post-training ORSIM simulator performance did not differ significantly between the 3D-printed and manikin groups across five scenarios](orsim-no-between-group-difference.md) — related
-- [Both clock-model and manikin training improve bronchoscopic performance, with posttraining success rates near 100% in both airway tests](both-training-models-improve-bronchoscopic-performance.md) — related
+- [After 60 minutes of practice on either a clock model or an airway manikin, anesthesia residents reached the carina of a normal-airway manikin faster than before training](both-training-models-improve-bronchoscopic-performance.md) — related
 - [Anesthesia residents trained on the 12-hole clock model visualize the carina faster than manikin-trained residents in a simulated difficult airway](clock-model-faster-difficult-airway-carina-visualization.md) — related
 - [Manikin-trained residents visualize the carina faster than clock-model-trained residents in a simulated normal airway posttest](clock-model-slower-normal-airway-carina-visualization.md) — related

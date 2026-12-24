@@ -38,7 +38,7 @@ To guarantee a positive learning situation around manikin death, the article des
 
 ## Claims
 
-- [Participants perceive manikin death as reflecting inadequate resuscitation, but facilitator reassurance and debriefing resolve this](../claims/death-perceived-as-failure-mitigated-by-debrief.md) [+W]
+- [Participants tend to see a paediatric manikin's death as a sign of inadequate resuscitation, and report that facilitator reassurance and debriefing help them work through the discomfort](../claims/death-perceived-as-failure-mitigated-by-debrief.md) [+W]
 - [Self-rated perceived self-efficacy for managing sudden-death situations rose significantly from before to after the debriefing phase of a simulation involving unexpected manikin death](../claims/debriefing-increases-pse-after-simulated-death.md) [+W]
 - [Exposing undergraduate medical students to the unexpected death of a simulation manikin does not negatively affect their perceived self-efficacy for managing sudden-death situations](../claims/simulated-mankin-death-no-pse-harm.md) [+W]
 - [A specific prebriefing warning of possible manikin death makes no significant difference to students' perceived self-efficacy compared with a conventional prebriefing](../claims/death-prebriefing-no-pse-difference.md) [~W]

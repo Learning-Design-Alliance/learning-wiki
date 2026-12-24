@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Computer game-based instruction produces significantly greater world history learning achievement than non-game-based instruction in Chinese senior high school students
-description: Computer game-based instruction produces significantly greater world history learning achievement than non-game-based instruction in Chinese senior high school students
+title: "A senior high school class taught World History with a computer game scored slightly higher on the posttest than a class taught without it (18.22 vs 16.92)"
+description: "A senior high school class taught World History with a computer game scored slightly higher on the posttest than a class taught without it (18.22 vs 16.92)"
 id: cgbi-greater-world-history-achievement
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Computer game-based instruction produces significantly greater world history learning achievement than non-game-based instruction in Chinese senior high school students
+# A senior high school class taught World History with a computer game scored slightly higher on the posttest than a class taught without it (18.22 vs 16.92)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students taught World History via CGBI scored significantly higher on the posttest than students taught the same content via NCGBI. [→ Yu Zhonggen 2014](#yu-zhonggen-2014)
+`q2 i?` The class taught World History with a computer game scored higher on the 30-question posttest than the class taught the same content without it (p = .05), after similar pretest scores. [→ Yu Zhonggen 2014](#yu-zhonggen-2014)
 
 ## Evidence
 
@@ -37,15 +37,15 @@ Yu Zhonggen, Yu Wei Hua, Fan Xiaohui, Wang Xiao. (2014). An Exploration of Compu
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experiment comparing two randomly selected classes (103 students aged 17-18) taught by the same instructor for 16 weeks; paired samples comparison of posttests showed CGBI (M = 18.22) significantly higher than NCGBI (M = 16.92), described as "significantly (p  =  .05) higher".
+Quasi-experiment comparing two randomly selected classes (103 students aged 17-18) taught by the same instructor for 16 weeks; paired samples comparison of posttests showed CGBI (M = 18.22) significantly higher than NCGBI (M = 16.92), described as "significantly (p  =  .05) higher". Pretest means were similar (13.53 and 13.21). With one class per method, class differences cannot be separated from the method, and the authors note the teacher may have mixed the two styles.
 
 > "The mean score of posttest in CGBI (M  =  18.22), however, was significantly (p  =  .05) higher than that in NCGBI (M  =  16.92) at the significance level .05. This demonstrated that CGBI produced significantly greater learning achievement than NCGBI."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article compares two separate classes with paired-samples t-tests, which do not suit independent groups, so its p values are doubtful.
 
 ## Related Claims
-- [Students are significantly more motivated overall by computer game-based instruction than by traditional instruction, with availability of learning materials as the driving dimension](cgbi-higher-motivation-availability.md) — related
+- [A class taught World History with a computer game rated its instruction slightly more motivating overall than a class taught without it, because of ease of use and graphics rather than appeal or educational value](cgbi-higher-motivation-availability.md) — related
 - [Learning achievement under CGBI does not differ significantly between boys and girls](no-gender-achievement-difference-cgbi.md) — related
 - [Boys are significantly more motivated than girls by computer game-based instruction in both the CGBI and NCGBI classes](boys-more-motivated-than-girls.md) — related
 - [No significant differences between CGBI and NCGBI in the motivational dimensions of overall appeal and educational value](no-difference-appeal-educational-value.md) — related

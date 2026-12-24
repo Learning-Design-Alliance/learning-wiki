@@ -47,7 +47,7 @@ Observational assessment on two internal medicine inpatient teaching services at
 
 ## Related Claims
 - [Self-perceived competency correlates moderately with self-reported practice behavior, while objective knowledge correlates negatively with practice behavior](scs-cpbs-positive-okto-cpbs-negative-correlation.md) — related
-- [MCQ scores correlated moderately with observed bHIT ability while video interpretation did not, so neither can substitute for direct observation](indirect-assessment-does-not-substitute-bhit-observation.md) — related
+- [Among 30 senior otolaryngology residents, MCQ scores correlated moderately with observed bedside head impulse test (bHIT) skill and video-interpretation scores did not, and the authors advise assessing the skill by direct observation](indirect-assessment-does-not-substitute-bhit-observation.md) — related
 - [Self-assessed knowledge does not correlate with objective TDI-KNOW scores overall, but correlates negatively among sixth-year students](self-assessment-not-reliable-measure-of-knowledge.md) — related
 - [Resident opinion of intern consult ability correlates strongly (r = .65) with how well the consult question used the PICO framework](strong-correlation-resident-rating-pico-quality.md) — related
 - [Third-year medical students call consultations during clerkships but rarely receive feedback or formal instruction](consult-needs-assessment-third-year-feedback-gap.md) — related

@@ -45,7 +45,7 @@ The article reports, from its existing interview dataset of two studies of facul
 
 
 ## Related Claims
-- [A university-wide Deliberative Democracy process enabled higher education stakeholders to integrate situated knowledge through structured dialogue to co-produce AAI-EdTech ethical principles](dd-co-production-situated-knowledge.md) — related
+- [Students, educators and leaders interviewed after a university deliberative democracy consultation described it as a structured dialogue that drew on their situated knowledge to co-produce ethical principles for AI and analytics in educational technology](dd-co-production-situated-knowledge.md) — related
 - [Clear role assignment, training resources, and advisory support facilitated CA-supported continuous improvement and reduced faculty workload perceptions](clear-roles-and-training-support-ca-implementation.md) — related
 - [Integrating governance criteria and regulatory frameworks into CA-supported LO assessment enhanced decision-making effectiveness](governance-integration-enhances-ca-decision-making.md) — related
 - [Active participation and commitment of teaching staff were essential for successful CA-supported LO assessment, fostered by clear actionable data and institutional support](faculty-engagement-essential-for-ca-assessment-success.md) — related

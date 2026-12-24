@@ -47,4 +47,4 @@ The review reports, citing Have et al. (2018), a study of task-relevant physical
 - [Integrating task-relevant physical activity into math lessons for one school year improves math achievement in 7-year-old children more than regular math teaching](active-math-improves-math-achievement-rct.md) — possibly the same claim (merge candidate)
 - [Integrating task-relevant physical activity into academic lessons improves achievement and health outcomes](integrated-pa-lessons-improve-achievement.md) — a broader claim this one bears on
 - [A 9-month classroom-based physical activity intervention did not affect executive functions, aerobic fitness, or body mass index in 7-year-olds](active-math-no-effect-secondary-outcomes.md) — related
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related

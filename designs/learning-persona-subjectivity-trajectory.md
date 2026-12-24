@@ -39,7 +39,7 @@ The learning persona is a theoretical construct derived from user-centred design
 - Understanding bias and fairness in AI
 
 ### Claims
-- [Students Request Eliminating Disagreement](../claims/students-request-eliminating-disagreement.md) [~M]
+- [Students Request Eliminating Disagreement](../claims/students-request-eliminating-disagreement.md) [~W]
 - [Moderate Kappa Versus Perceived Consensus Gap](../claims/moderate-kappa-versus-perceived-consensus-gap.md) [~M]
 
 ## Related Designs

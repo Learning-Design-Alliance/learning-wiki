@@ -46,6 +46,6 @@ Dependent sample t-test within the intervention group (n = 25) in the randomized
 
 ## Related Claims
 - [Care-as-usual control students showed no significant change in school engagement from pre-test to post-test](care-as-usual-no-engagement-change.md) — related
-- [Video-guided educational intervention significantly improves school engagement of hearing-impaired adolescent students compared with care-as-usual at post-test](video-guided-intervention-improves-school-engagement-hearing-impaired.md) — a broader claim this one bears on
+- [Video-guided educational intervention raises self-reported school engagement of hearing-impaired adolescent students compared with care-as-usual at post-test](video-guided-intervention-improves-school-engagement-hearing-impaired.md) — a broader claim this one bears on
 - [Training satisfaction scores across all assessed dimensions rose from pre-test to post-test among critical care nurses after checklist-based core competency training, in one uncontrolled pre-post study](checklist-competency-training-higher-satisfaction-critical-care-nurses.md) — related
 - [Within the e-learning group, quiz scores improved significantly from pre- to post-quiz in all four modules of the reproductive health e-course](e-learning-module-pre-post-quiz-gains.md) — related

@@ -9,7 +9,6 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: won-ik-cho-2026
     resource: "https://doi.org/10.48550/arxiv.2605.24688"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In educational settings, AI assistance that substitutes for learning activities may raise immediate performance metrics while impeding long-term skill development, creating tension between short-term productivity and capability building. [→ Won Ik Cho 2026](#won-ik-cho-2026)
@@ -50,11 +49,11 @@ The position paper asserts this in its education section, citing Al-Obaydi & Pik
 - [AI tools can enhance short-term task performance while undermining durable learning (the learning-performance paradox)](gpt4-access-harms-learning-after-withdrawal.md) — possibly the same claim (merge candidate)
 - [Students given AI assistance in peer feedback tended to rely on the AI-generated feedback and struggled to perform the task when the assistance was removed](ai-assistance-peer-feedback-overreliance.md) — a narrower finding that bears on this claim
 - [In TBLT, teachers perceive scaffolding collapse, a shortcut paradox, invisible inequity, and task realism corrosion](tblt-four-ethical-tensions.md) — related
-- [Students in an academic writing course developed a more nuanced understanding of AI's capabilities and limitations, engaging with it as a support tool rather than a substitute for original work](ai-support-tool-nuanced-understanding-academic-writing.md) — related
+- [Student groups in an academic writing course reported treating AI output as material to verify and revise rather than accept as it stood](ai-support-tool-nuanced-understanding-academic-writing.md) — related
 - [AI access raises immediate unaided test scores by 7.2 percentage points (0.28 SD) after a timed learning phase](genai-access-raises-immediate-test-scores.md) — a narrower finding that bears on this claim
 - [GenAI undermines evidence rules by making work products ambiguous between student competence and AI capability, with substitution capacity depending on task cognitive demands](genai-disrupts-evidence-rules-asymmetrically.md) — related
-- [Performance improvements from generative AI assistance diminished once the assistance was removed](genai-performance-gains-diminish-without-assistance.md) — a narrower finding that bears on this claim
-- [The article reports observational patterns that AI assistance can improve short-term performance while reducing cognitive engagement and independent capability](ai-assistance-performance-without-internalization.md) — a narrower finding that bears on this claim
+- [In one study of undergraduate peer feedback, performance gains from generative AI assistance diminished once the assistance was removed](genai-performance-gains-diminish-without-assistance.md) — a narrower finding that bears on this claim
+- [A conceptual paper argues that AI assistance can improve short-term performance while reducing cognitive engagement, without matching gains in independent capability](ai-assistance-performance-without-internalization.md) — a narrower finding that bears on this claim
 - [Substituting tasks with generative AI may promote inclusion and free time for more demanding activities, but risks foundational-skill loss and presupposes prior knowledge](ai-substitution-inclusion-and-time-tradeoffs.md) — a narrower finding that bears on this claim
 - [Immediate task success does not establish learning that persists without AI support](immediate-performance-not-evidence-of-independent-learning.md) — a narrower finding that bears on this claim
 - [Outcome feedback (mere knowledge of results) impedes learning of complex tasks in the multiple-cue probability learning paradigm](outcome-feedback-impedes-complex-task-learning-mcpl.md) — related

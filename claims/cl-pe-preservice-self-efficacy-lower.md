@@ -47,4 +47,4 @@ The review reports, citing Cohen and Zach (2012), that pre-service teacher self-
 ## Related Claims
 - [Higher education students experienced greater achievement motivation under Cooperative Learning, per Wang (2012)](cl-pe-achievement-motivation-wang.md) — related
 - [Cooperative learning raised expectancy-component motivation (control of learning beliefs, self-efficacy for learning and performance) more than lecture-based teaching](cooperative-learning-expectancy-components-motivation.md) — related
-- [Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies](student-centred-methods-outperform-teacher-centred.md) — related
+- [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](student-centred-methods-outperform-teacher-centred.md) — related

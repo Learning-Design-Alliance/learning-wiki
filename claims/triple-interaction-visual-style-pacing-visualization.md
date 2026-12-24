@@ -85,5 +85,5 @@ In the median-split simple-effects analysis, highly developed visualizers underp
 ## Related Claims
 - [Cognitive load shows a triple interaction with visual cognitive style, pacing, and visualization, driven by the static pictures condition](cognitive-load-triple-interaction-visual-style.md) — related
 - [No significant effects of verbal cognitive style on learning outcome in the pacing and visualization experiment](verbal-cognitive-style-null-learning-outcome.md) — related
-- [System-paced multimedia learning environments with spoken narration yield higher learning outcomes than self-paced ones](system-pacing-beats-self-pacing-with-narration.md) — related
+- [Biology students learned slightly more from system-paced than from self-paced narrated visualizations, a small difference significant only on a one-tailed test](system-pacing-beats-self-pacing-with-narration.md) — related
 - [Animation outperforms static pictures for learning about a biological process with spoken narration](animation-outperforms-static-pictures-photosynthesis.md) — related

@@ -46,4 +46,4 @@ The review reports, citing Newkirk-Turner and Johnson (2018), United States find
 
 
 ## Related Claims
-- [Assessment of young multilingual learners is hampered by a dearth of valid, linguistically appropriate measures and by English-only administration](assessment-barriers-young-multilingual-learners.md) — a broader claim this one bears on
+- [Assessing multilingual learners for disabilities is hampered by a shortage of valid, linguistically appropriate measures and by testing only in English, so observations, language samples and portfolios are recommended alongside tests](assessment-barriers-young-multilingual-learners.md) — a broader claim this one bears on

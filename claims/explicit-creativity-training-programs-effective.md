@@ -49,7 +49,7 @@ Thematic synthesis of the 36 studies addressing RQ1 on explicit interventions. T
 - [Creativity](../learner-variables/creativity.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Ideation training benefits transfer by domain: verbal training raised verbal and figural creativity, figural training only figural](ideation-training-domain-specific-transfer.md) — a narrower finding that bears on this claim
+- [After verbal ideation training, primary pupils gained in both verbal and figural creativity; after figural training, only on a figural task](ideation-training-domain-specific-transfer.md) — a narrower finding that bears on this claim
 - [Implicit pedagogical approaches—inquiry, open-ended tasks, cross-disciplinary and student-centered learning—contribute significantly to creativity development](implicit-pedagogies-foster-creativity.md) — related
 - [Ideation-based interventions are a robustly implemented explicit approach that improves creative performance](ideation-interventions-improve-creative-performance.md) — a narrower finding that bears on this claim
 - [Systemic barriers—rigid curricula, limited teacher training, and innate-creativity misconceptions—marginalize creativity in mainstream education](systemic-barriers-marginalize-creativity.md) — related

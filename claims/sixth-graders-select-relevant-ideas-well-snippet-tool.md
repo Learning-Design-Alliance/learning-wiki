@@ -45,6 +45,6 @@ In this study of 162 sixth graders completing an online inquiry task, snippet se
 
 
 ## Related Claims
-- [Snippet selection contributes to integration quality over and above reading fluency and reading comprehension](snippet-selection-predicts-integration-above-reading-skills.md) — related
+- [Snippet selection predicts integration quality over and above reading fluency and reading comprehension](snippet-selection-predicts-integration-above-reading-skills.md) — related
 - [Nearly half of sixth graders' written products from multiple texts show poor integration quality](poor-integration-quality-sixth-graders-written-products.md) — related
 - [Intratextual integration dominates while intertextual integration is rare in sixth graders' multiple-text writing](intratextual-dominates-intertextual-rare-sixth-graders.md) — related

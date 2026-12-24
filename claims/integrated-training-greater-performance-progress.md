@@ -46,5 +46,5 @@ Performance progress was the difference between two course assessments (62-item 
 
 ## Related Claims
 - [An integrated ATC training program with a development portfolio increased students' self-efficacy for learning and task value, but not self-efficacy for performance](integrated-training-increases-self-efficacy-learning-task-value.md) — related
-- [The integrated training program increased total reported self-regulated learning utterances, specifically planning, monitoring, reflective evaluation, and error analysis, but not orientation, adjusting, positive evaluation, or evaluation of learning and performance](integrated-training-increases-srl-utterances-selectively.md) — related
+- [Air traffic control students in a training program with built-in self-regulation prompts showed a more favorable change in reported self-regulation than an earlier cohort, in monitoring, reflective evaluation, and error analysis](integrated-training-increases-srl-utterances-selectively.md) — related
 - [In a randomized trial of SRL interventions in an online mathematics preparation course, group and time interacted significantly on SRL knowledge, self-efficacy and the SRL overall score, with Group TDP (training + diary + peer feedback) showing the most prominent gains](srl-web-training-peer-feedback-group-by-time-interaction-online-math-prep.md) — related

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/1472-6920-10-16"
     title: "Berger B, Steckelberg A, Meyer G, Kasper J, Mühlhauser I. (2010). Training of patient and consumer representatives in the basic competencies of evidence-based medicine: a feasibility study. BMC Medical Education 10:16. https://doi.org/10.1186/1472-6920-10-16"
     author: Berger B, Steckelberg A, Meyer G, Kasper J, Mühlhauser I.
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # Course participants achieved EBM competence-test scores statistically comparable to trained undergraduate health sciences students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Participants scored a mean of 14.7 (SD 3.0, n = 123) of 19.5 points versus 14.4 (SD 3.3, n = 43) for students, with no statistically significant difference. [→ Berger B 2010](#berger-b-2010)
+`q2 i?` Participants scored a mean of 14.7 (SD 3.0, n = 123) of 19.5 points versus 14.4 (SD 3.3, n = 43) for students, with no statistically significant difference. [→ Berger B 2010](#berger-b-2010)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Berger B, Steckelberg A, Meyer G, Kasper J, Mühlhauser I. (2010). Training of patient and consumer representatives in the basic competencies of evidence-based medicine: a feasibility study. BMC Medical Education 10:16. https://doi.org/10.1186/1472-6920-10-16
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-End-of-course competence test of 123 course participants compared by unpaired t-test with 43 undergraduate students of Health Sciences and Education who completed a comparable EBM course. The article states "Differences between the scores of study participants and students were not statistically significant."
+End-of-course competence test, with no test before the course, of 123 participants (patient and consumer representatives) compared by unpaired t-test with 43 undergraduate students of Health Sciences and Education who completed a comparable EBM course. The article states "Differences between the scores of study participants and students were not statistically significant."
 
 > "Participants passed the competence test with a mean score of 14.7 (SD 3.0, n = 123) out of 19.5 points. The comparison group of students achieved a mean score of 14.4 (SD 3.3, n = 43)."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students in the mixed condition had higher learning gains than those in the collaborative-only or individual-only conditions
-description: Students in the mixed condition had higher learning gains than those in the collaborative-only or individual-only conditions
+title: "In a fractions tutoring study, students who mixed collaborative and individual work had higher learning gains than students who did only one, mainly in 4th grade"
+description: "In a fractions tutoring study, students who mixed collaborative and individual work had higher learning gains than students who did only one, mainly in 4th grade"
 id: mixed-condition-higher-learning-gains-than-either-alone
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Students in the mixed condition had higher learning gains than those in the collaborative-only or individual-only conditions
+# In a fractions tutoring study, students who mixed collaborative and individual work had higher learning gains than students who did only one, mainly in 4th grade
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` The mixed condition had significantly higher learning gains than collaborative-only (r = .18) and marginally higher than individual-only (r = .11). [→ Olsen 2017](#olsen-2017)
+`q3 i1` The mixed condition had significantly higher pretest-to-posttest gains than collaborative-only (r = .16) and individual-only (r = .20), and the advantage was larger for 4th graders than for 5th graders. [→ Olsen 2017](#olsen-2017)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Olsen, J. K., Rummel, N., & Aleven, V. (2017). Learning Alone or Together? A Com
 
 `q3 · i1` · `causal · r2`
 
-HLM analysis of pretest/posttest scores from 307 students across three conditions in a quasi-experimental classroom study. The article reports "a significant difference between collaborative only and mixed" and "a marginally significant difference between individual only and mixed."
+HLM analysis of pretest/posttest scores from 307 students across three conditions in a classroom study the authors call quasi-experimental; 18 whole classes were randomly assigned, and the collaborative-only group started with lower pretest scores. For learning gains, the interaction of test time and condition favored mixed over collaborative-only (p < .05, r = .16) and over individual-only (p < .05, r = .20). For test scores overall, mixed was significantly higher than collaborative-only (r = .18) and marginally higher than individual-only (p = .07, r = .11). In 5th grade the collaborative-only students had the highest gains, which the authors say may reflect pretest differences.
 
 > "there was a significant difference between collaborative only and mixed, t(297) = -3.12, p < .05, r = .18, and a marginally significant difference between individual only and mixed, t(297) = -1.83, p = .07, r = .11, with mixed condition having higher test scores than the other conditions"
 

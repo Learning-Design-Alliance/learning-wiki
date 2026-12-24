@@ -46,6 +46,6 @@ Analysis of retention, defined as continued enrollment from fall of first year t
 
 ## Related Claims
 - [Summer Bridge participants in cohorts 2014 and 2015 had significantly higher gatekeeper pass rates, semester GPA, and earned credit hours than controls](summer-bridge-significantly-higher-gpa-credit-hours.md) — related
-- [In one NVCC summer bridge cohort, 100 percent of students continued to the next semester, described as much higher than normal retention rates](nvcc-bridge-program-full-retention.md) — related
+- [In one NVCC summer bridge cohort, 100 percent of students who completed the program were reported to continue to the next semester, described as much higher than normal retention](nvcc-bridge-program-full-retention.md) — related
 - [Prior studies reviewed report that summer bridge participants persist to the second year and earn higher GPAs than non-participants](prior-studies-bridge-persistence-gpa.md) — a broader claim this one bears on
 - [Summer Bridge participants at a Hispanic-serving community college outperformed non-participants in gatekeeper course pass rates, with gains growing across cohorts](summer-bridge-gatekeeper-pass-rates-hispanic-community-college.md) — related

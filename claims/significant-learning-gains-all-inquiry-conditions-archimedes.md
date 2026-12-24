@@ -50,7 +50,7 @@ Controlled experiment with 120 third-year pre-university students (86 analyzed) 
 - [Providing the Experiment Design Tool did not improve conceptual knowledge gains overall compared to control conditions](edt-no-overall-difference-between-conditions.md) — related
 - [Seventh-graders' conceptual understanding scores in physics rose from pre-test to post-test across a guided remote lesson with virtual and video experiments](remote-inquiry-virtual-video-experiments-improve-conceptual-understanding.md) — a broader claim this one bears on
 - [Combining a video experiment with a virtual experiment does not foster conceptual understanding more than a virtual experiment alone during remote schooling](video-virtual-combination-no-advantage-over-virtual-only.md) — related
-- [Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs](phase-appropriate-guidance-benefits-inquiry-labs.md) — related
+- [A commentary on a review of virtual and remote science labs holds that guidance benefits student inquiry when its type is matched to the phase of inquiry](phase-appropriate-guidance-benefits-inquiry-labs.md) — related
 - [Virtual laboratories match physical laboratories on conceptual mastery, with domain-specific advantages and disadvantages](virtual-matches-physical-conceptual-mastery.md) — related
 - [Scores rose after virtual lab simulations for blood typing, with reported motivation benefits and technical and language barriers](virtual-labs-improve-blood-typing-knowledge-motivation.md) — related
 - [Pre-test to post-test scores rose significantly on all three topics after pre-class assignments, in one single-group pre-post study](preclass-assignment-learning-gains.md) — related

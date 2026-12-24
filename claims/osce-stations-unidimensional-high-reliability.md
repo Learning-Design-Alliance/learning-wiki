@@ -47,5 +47,5 @@ Maximum-likelihood factor analysis with oblimin rotation plus Cronbach's alpha w
 
 ## Related Claims
 - [A four-item communication global rating scale shows a reliable one-factor structure within individual OSCE stations](cs-scale-reliable-within-osce-stations.md) — related
-- [Cronbach's alpha values for OSCE scores vary widely across studies, ranging from 0.43 to 0.93, with most studies not reaching good internal consistency](osce-cronbach-alpha-wide-variability.md) — related
+- [Cronbach's alpha values for OSCE scores vary widely, from 0.43 to 0.93, with 15 of 26 reported values below the 0.8 threshold for good internal consistency](osce-cronbach-alpha-wide-variability.md) — related
 - [The finalized 72-item scale shows excellent internal consistency and factorability (Cronbach's α = 0.928, KMO = 0.884)](scale-excellent-internal-consistency-0928.md) — a broader claim this one bears on

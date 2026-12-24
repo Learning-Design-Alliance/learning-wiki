@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Puzzle intervention groups achieve significantly higher quiz accuracy than control groups in antibiotic pharmacology
-description: Puzzle intervention groups achieve significantly higher quiz accuracy than control groups in antibiotic pharmacology
+title: "Nursing students who volunteered for a jigsaw-style peer-teaching activity on antibiotics scored higher on a quiz soon after than students in cohorts not offered it"
+description: "Nursing students who volunteered for a jigsaw-style peer-teaching activity on antibiotics scored higher on a quiz soon after than students in cohorts not offered it"
 id: puzzle-higher-quiz-accuracy-than-controls
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Puzzle intervention groups achieve significantly higher quiz accuracy than control groups in antibiotic pharmacology
+# Nursing students who volunteered for a jigsaw-style peer-teaching activity on antibiotics scored higher on a quiz soon after than students in cohorts not offered it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Intervention groups demonstrated significantly higher accuracy in the 11-question quiz (87.87 ± 11.39%) compared to control groups (71.27 ± 11.24%), t(32) = 4.01, p < 0.001. [→ Morén Constanza 2026](#moren-constanza-2026)
+`q2 i?` Puzzle participants had significantly higher accuracy in the 11-question quiz (87.87 ± 11.39%) than control cohorts (71.27 ± 11.24%), t(32) = 4.01, p < 0.001. [→ Morén Constanza 2026](#moren-constanza-2026)
 
 ## Evidence
 
@@ -37,15 +37,15 @@ Morén Constanza, Mariscal Emi Ruiz, Negredo Mónica, Preciado María, Martínez
 
 `q2 · i?` · `causal · r1`
 
-Educational intervention study with three intervention and two control groups among 330 second-year nursing students. Quiz administered within a two-week window in October 2024. Intervention groups showed "significantly higher accuracy percentages compared to the control groups".
+Educational intervention study with three intervention and two control groups among 330 second-year nursing students. The groups were existing teaching cohorts, not randomised, and joining the puzzle was voluntary (83 of 206 students took part), so more motivated students may account for some of the difference. Quiz administered within a two-week window in October 2024. Intervention groups showed "significantly higher accuracy percentages compared to the control groups".
 
 > "Overall, the average accuracy among the intervention groups was calculated at 87.87 ± 11.39%, while the control groups displayed a lower average accuracy of 71.27% ± 11.24%. The results revealed a significant difference (t(32) = 4.01, p < 0.001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several t-tests do not fit the printed means and SDs (Group A final exam: 89.86 +/- 46.64 vs 78.79 +/- 41.62 with t(58) = 4.73, although 72 students are listed and those SDs would give t near 1), so the SDs or the unit of analysis are unclear.
 
 ## Related Claims
-- [Puzzle intervention groups achieve significantly higher final exam accuracy than control groups](puzzle-higher-final-exam-accuracy-than-controls.md) — possibly the same claim (merge candidate)
+- [Nursing cohorts offered a voluntary jigsaw-style activity on antibiotics scored higher on antibiotic exam questions than cohorts not offered it, though most of their students did not take part](puzzle-higher-final-exam-accuracy-than-controls.md) — possibly the same claim (merge candidate)
 - [Puzzle intervention groups achieve significantly higher midterm exam accuracy than control groups](puzzle-higher-midterm-accuracy-than-controls.md) — related
 - [Accuracy differs significantly among the three intervention groups on the quiz, with graded values across groups](puzzle-intervention-groups-graded-quiz-accuracy.md) — related
 - [Puzzle participants outperform intra-group controls on midterm exam accuracy in two of three intervention groups](puzzle-participants-outperform-intragroup-midterm.md) — related

@@ -31,7 +31,7 @@ A UK programme bringing active-physics-researcher-mentored, open-ended research 
 - [All PRiSE support elements are rated positively and appear almost equally important](../claims/prise-support-elements-equally-important.md) [+M]
 - [Students report learning a lot, finding the content interesting, and enjoying working like researchers](../claims/prise-qualitative-experience-themes.md) [+M]
 - [After 6-month PRiSE projects, students' confidence in relevant scientific topics and methods substantially and statistically significantly increases](../claims/prise-student-confidence-increases.md) [+M]
-- [Students develop research-relevant skills through PRiSE projects, most commonly teamwork, research, data analysis, programming and presentation](../claims/prise-student-skills-development.md) [+M]
+- [Students and teachers report that PRiSE research projects developed student skills, most often teamwork, research, data analysis, programming and presentation](../claims/prise-student-skills-development.md) [+W]
 - [PRiSE participation moderately increases physics aspirations and confirms or maintains already-high STEM aspirations, with 80 ± 8% of students reporting positive influence](../claims/prise-aspirations-physics-stem.md) [+M]
 - [Teachers and schools are positively affected by PRiSE participation across eight areas, including knowledge, confidence, pedagogy, and university relationships](../claims/prise-teacher-school-impacts.md) [+M]
 - [PRiSE has served schools with significantly more disadvantaged students than comparable UK research-in-schools programmes IRIS and HiSPARC in free school meals and deprivation measures](../claims/prise-more-disadvantaged-schools-than-iris-hisparc.md) [+M]

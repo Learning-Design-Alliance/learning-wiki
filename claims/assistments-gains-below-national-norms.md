@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both treatment and comparison students scored below the 7th-grade national norm on average, and bottom-quartile treatment students remained below the national average despite relative gains
-description: Both treatment and comparison students scored below the 7th-grade national norm on average, and bottom-quartile treatment students remained below the national average despite relative gains
+title: "Students in the bottom two prior-achievement quartiles who used ASSISTments did better than matched comparison students but still ended the year below the 7th-grade national average"
+description: "Students in the bottom two prior-achievement quartiles who used ASSISTments did better than matched comparison students but still ended the year below the 7th-grade national average"
 id: assistments-gains-below-national-norms
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Both treatment and comparison students scored below the 7th-grade national norm on average, and bottom-quartile treatment students remained below the national average despite relative gains
+# Students in the bottom two prior-achievement quartiles who used ASSISTments did better than matched comparison students but still ended the year below the 7th-grade national average
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Students in the top 2 quartiles scored above the national average (226.73) while bottom-quartile treatment students, despite relative improvement, remained below it. [→ Feng 2025](#feng-2025)
+`q2 i?` Students in the top 2 quartiles scored above the national average (226.73) while treatment students in the bottom 2 quartiles, despite improving relative to matched comparison students, remained below it. [→ Feng 2025](#feng-2025)
 
 ## Evidence
 

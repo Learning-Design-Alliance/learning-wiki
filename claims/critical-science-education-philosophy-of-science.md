@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Critical science education requires explicit attention to philosophy of science and rival theories
-description: Critical science education requires explicit attention to philosophy of science and rival theories
+title: "Siegel argues that critical science education should teach philosophy of science and have students compare rival theories"
+description: "Siegel argues that critical science education should teach philosophy of science and have students compare rival theories"
 id: critical-science-education-philosophy-of-science
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Critical science education requires explicit attention to philosophy of science and rival theories
+# Siegel argues that critical science education should teach philosophy of science and have students compare rival theories
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`

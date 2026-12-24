@@ -45,7 +45,7 @@ Theoretical argument in the implications section: the article argues that "outco
 
 
 ## Related Claims
-- [The article reports observational patterns that AI assistance can improve short-term performance while reducing cognitive engagement and independent capability](ai-assistance-performance-without-internalization.md) — related
+- [A conceptual paper argues that AI assistance can improve short-term performance while reducing cognitive engagement, without matching gains in independent capability](ai-assistance-performance-without-internalization.md) — related
 - [The article proposes an empirical validation agenda: comparing perceived competence under LLM-assisted versus unaided conditions, with measurement frameworks and longitudinal designs](llm-fallacy-empirical-validation-agenda.md) — related
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related
 - [Generative AI weakens the evidentiary relation between assessment artifacts and learner capacity, so institutions must assess the learner's accountable relation to AI-mediated work](generative-ai-weakens-artifact-evidentiary-relation.md) — a narrower finding that bears on this claim

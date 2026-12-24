@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Bolding target words produced higher L2 vocabulary scores than underlining and capitalizing, and the bolding-versus-capitalizing difference was statistically significant
-description: Bolding target words produced higher L2 vocabulary scores than underlining and capitalizing, and the bolding-versus-capitalizing difference was statistically significant
+title: "L2 learners who read texts with target words in bold scored significantly higher on a vocabulary test than learners whose texts underlined or capitalized them"
+description: "L2 learners who read texts with target words in bold scored significantly higher on a vocabulary test than learners whose texts underlined or capitalized them"
 id: bolding-outperforms-other-enhancements
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Bolding target words produced higher L2 vocabulary scores than underlining and capitalizing, and the bolding-versus-capitalizing difference was statistically significant
+# L2 learners who read texts with target words in bold scored significantly higher on a vocabulary test than learners whose texts underlined or capitalized them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Post-hoc comparisons showed the bolding group outperformed both the capitalizing and the underlining groups, with the reported difference statistically significant (p=.000). [→ Motlagh 2015](#motlagh-2015)
+`q2 i?` Post-hoc comparisons showed the bolding group outperformed both the capitalizing and the underlining groups, with both differences statistically significant (p=.001 against underlining, p=.000 against capitalizing). [→ Motlagh 2015](#motlagh-2015)
 
 ## Evidence
 

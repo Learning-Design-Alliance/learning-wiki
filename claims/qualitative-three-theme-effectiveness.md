@@ -46,8 +46,8 @@ Qualitative content analysis (ATLAS.ti) of four focus group interviews with 24 p
 
 ## Related Claims
 - [Thematic analysis of open-ended responses identified four themes: enhanced skill development and safe learning environment, bridging theory with practice, barriers, and looking ahead](four-themes-sbl-oral-radiology-qualitative.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
-- [Interviews with intervention-group interns yield 9 core themes in four clusters about how situational simulation with CBL supported learning](qualitative-nine-themes-four-clusters-simulation-cbl.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
+- [Interns trained in CPR with simulation and case-based learning said that taking different team roles, correcting one another's errors and working in realistic scenarios helped them learn](qualitative-nine-themes-four-clusters-simulation-cbl.md) — related
 - [Focus groups identified five themes about riAniMO: realism, team strength, reduced training burden, facilitator feedback, and evaluation transparency](rianimo-focus-group-five-themes.md) — related
 - [Qualitative analysis of 492 participant quotes suggests the observed behavioral changes resulted from sense-making emerging from five themes about the training experience](vr-training-sense-making-five-themes.md) — related
 - [Students' learning experiences clustered into the theme 'a learner as a director in the learning process', with self-regulation and dynamic formation of applied knowledge categories](learner-as-director-theme.md) — related

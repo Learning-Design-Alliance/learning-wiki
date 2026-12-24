@@ -45,7 +45,7 @@ The review's publication-bias assessment found a relative "lack of small sample�
 
 
 ## Related Claims
-- [Sensitivity and publication-bias analyses indicate the pooled CBL effect is stable despite slight publication bias](cbl-meta-analysis-stability-publication-bias.md) — related
+- [The pooled benefit of case-based learning on psychology exam scores stayed significant in sensitivity analyses, but there were signs of slight publication bias](cbl-meta-analysis-stability-publication-bias.md) — related
 - [Pooled FC effects on theoretical scores are robust in sensitivity analysis with only minor publication bias](fc-pooled-effects-robust-sensitivity-minor-publication-bias.md) — related
 - [Publication bias and sensitivity checks do not overturn the positive effect of refutation text, though trim-and-fill lowers the estimate](refutation-text-publication-bias-minimal.md) — related
 - [Robust Bayesian meta-analysis finds weak evidence against a Montessori effect, model-averaged estimates near zero, and strong evidence of publication bias](robma-weak-effect-strong-bias-montessori.md) — reports the opposite

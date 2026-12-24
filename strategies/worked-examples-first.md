@@ -39,7 +39,7 @@ sources:
 # Worked Examples First
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 9 claims (7 for, 1 mixed, 1 against) · 20 studies (10 causal, 4 quant-synthesis, 3 review, 2 theoretical, 1 associational), `q2`–`q4` · 6 of 20 report an effect size · 1 claim rests on one study
+> **Evidence** · 9 claims (7 for, 1 mixed, 1 against) · 21 studies (11 causal, 4 quant-synthesis, 3 review, 2 theoretical, 1 associational), `q2`–`q4` · 6 of 21 report an effect size
 
 ## Description
 Worked Examples First is a sequencing strategy: before learners attempt problems on their own, they study one or more fully solved, step-annotated examples of the same problem type. The example substitutes for early problem solving, showing both the procedure and the reasoning behind each step, and is typically followed by a similar problem the learner solves independently.

@@ -52,7 +52,6 @@ Think-aloud protocols of two multistep word problems were scored with a systemat
 - [The VisA instrument and think-aloud measure converge moderately and each contributes unique predictive variance for word problem solving](visa-think-aloud-moderate-overlap-unique-variance.md) — related
 - [A general self-report metacognition questionnaire shows no relationship with word problem solving performance and no convergence with on-line metacognitive measures in grade 5](self-report-questionnaire-no-convergence-online-metacognition.md) — related
 - [Several sophisticated metacognitive regulation activities showed little to no variance among grade 5 students during think-aloud problem solving](grade5-metacognitive-activities-no-variance.md) — related
-- [The understand-solve-check cognitive model accounted for 71% of protocol subjects' verbalizations](cognitive-model-captures-71-percent-verbalizations.md) — related
 - [Stronger verbal convergent thinking is associated with better mathematical problem performance in Dutch 9–13-year-olds](verbal-ct-linked-math-performance-children.md) — related
 - [Controlling statistically for flexibility renders the training effect on word problem solving non-significant, suggesting flexibility explains the gains](flexibility-explains-word-problem-gains.md) — related
 - [Bimodal solution times and converging measures validate trial-by-trial strategy classifications on inversion problems](bimodal-solution-times-validate-strategy-classification.md) — related

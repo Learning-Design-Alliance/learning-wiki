@@ -64,7 +64,7 @@ Model comparison of partial versus full mediation using AIC-based assessment and
 
 
 ## Related Claims
-- [Active learning eliminates the performance gap between URM and non-URM students in course grades and knowledge-assessment gains](active-learning-closes-urm-performance-gap.md) — related
+- [The gap between URM and non-URM students in course grades and knowledge gains, present in a lecture semester, was absent the next year when the course was taught with active learning](active-learning-closes-urm-performance-gap.md) — related
 - [In a cross-sectional survey analysed with SEM, self-efficacy's direct path to learning engagement was non-significant, and its association with engagement ran indirectly through self-regulation, teaching presence and cognitive presence (statistical mediation, which cannot show cause)](self-efficacy-engagement-fully-mediated.md) — related
 - [Social belonging is not significantly related to either performance metric across semesters](social-belonging-not-related-to-performance.md) — related
 - [Classroom social belonging increases with active learning only for non-URM students](social-belonging-increases-only-non-urm.md) — related

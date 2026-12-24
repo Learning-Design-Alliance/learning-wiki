@@ -65,7 +65,7 @@ Survey item on current institutional infrastructure in the same sample: "Only 16
 
 ## Related Claims
 - [Institutional support and opportunities to teach were identified as key facilitators, while time constraints were the primary barrier to sustained skill application](facilitators-and-barriers-to-sustained-teaching-skills.md) — related
-- [Virtual endoscopy simulator training is superior to no-simulator control for independent procedure completion in gastroscopy training of novices (RR 1.25, 95% CI 1.13–1.39, P<0.0001)](simulator-training-improves-gastroscopy-independent-completion.md) — related
+- [In one small trial, novices trained on a virtual endoscopy simulator completed gastroscopy independently more often than controls (RR 1.25, 95% CI 1.13–1.39, P<0.0001)](simulator-training-improves-gastroscopy-independent-completion.md) — related
 - [Virtual endoscopy simulator training shows no statistically significant benefit for independent procedure completion in colonoscopy training (RR 1.10, 95% CI 0.88–1.37, P=0.41)](no-colonoscopy-completion-benefit.md) — related
 - [Virtual endoscopy simulator training shows no statistically significant difference in total procedure time for gastroscopy (SMD 0.01, 95% CI −0.61–0.59, P=0.98)](no-gastroscopy-procedure-time-difference.md) — related
 - [Virtual endoscopy simulator training shows no statistically significant difference in total procedure time for colonoscopy (SMD 0.00, 95% CI −0.99–0.99, P=1.00)](no-colonoscopy-procedure-time-difference.md) — related

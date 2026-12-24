@@ -50,7 +50,7 @@ Mann-Whitney U test on the Perceived Competence dimension after the 12-week inte
 ## Related Claims
 - [No significant difference between the models in perceived option or pressure/tension dimensions](sem-no-difference-perceived-option-pressure-tension.md) — reports the opposite
 - [The sports education model raises students' interest/enjoyment in physical education lessons more than the direct teaching model](sem-raises-interest-enjoyment-over-direct-teaching.md) — related
-- [The sports education model raises students' value/benefit and effort/importance attitudes more than the direct teaching model](sem-raises-value-benefit-and-effort-importance.md) — related
+- [Sixth graders taught with the sports education model rated value/benefit and effort/importance higher than seventh graders taught with the direct teaching model](sem-raises-value-benefit-and-effort-importance.md) — related
 - [The direct teaching group shows higher (more negative) work perception scores than the sports education group](sem-lower-work-perception-scores-than-direct-teaching.md) — related
 - [Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence and effort/importance, and a significant pressure/tension change that the authors read as decreased tension although the reported scores rose, while the traditional class did not improve and declined significantly in effort/importance and pressure/tension](se-motivation-gains-kuwaiti-students.md) — related
 - [The Sport Education Model group scored significantly higher than the control group on all three intrinsic motivation dimensions after the intervention](sem-intrinsic-motivation-posttest-advantage.md) — related

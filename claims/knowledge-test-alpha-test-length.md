@@ -43,7 +43,7 @@ Meta-analytic regression with log-transformed number of items (range 3–150, me
 > "there was a substantial relation between the number of items and Alpha, potentially with a moderate exponential or quadratic tail in the lower end of the distribution"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article disagrees with itself: the text calls the mathematics-science difference in alpha significant, but Table 2 gives p = .235.
 
 ## Related Claims
 - [Alpha is negatively related to sample mean age, and knowledge type shows no effect after controlling for test length](knowledge-test-alpha-age-and-type.md) — related

@@ -69,7 +69,7 @@ Episode from the “Making a puzzle” area activity (Table 4): with no instruct
 - [Five-year-old children reveal metacognitive knowledge of self, others, universal properties of cognition, and task-specific strategies during peer interactions in mathematical measurement activities](metacognitive-knowledge-expressions-peer-interactions-measurement-activities.md) — a broader claim this one bears on
 - [Peer interactions supported both children's metacognitive tasks and strategies, with children organizing performance using others' directions and evaluating others' performance](peer-interactions-support-metacognitive-tasks-strategies.md) — related
 - [Young children with limited vocabulary express metacognitive knowledge through behavioral and nonverbal expressions as well as verbalizations](nonverbal-behavioral-metacognitive-expressions.md) — related
-- [Students exemplified discovered clues when explaining their designs orally](students-exemplified-clues-orally.md) — related
+- [In an architecture studio that gave weekly clues from other disciplines, students were observed using the clues to explain their designs](students-exemplified-clues-orally.md) — related
 - [Children's statements about universal properties of cognition emerged only in weight and volume measurement activities, not in length or area activities](universal-cognition-statements-weight-volume-only.md) — related
-- [Peer review helped students notice their own mistakes through reviewing others' work](peer-review-reveals-own-mistakes.md) — related
+- [One student reported that reviewing other groups' work showed how groups miss mistakes in their own work that they notice in others'](peer-review-reveals-own-mistakes.md) — related
 - [Deliberate practice relies on learners identifying their own weaknesses, yet medical learners' self-assessment ability is limited.](self-assessment-limits-deliberate-practice.md) — related

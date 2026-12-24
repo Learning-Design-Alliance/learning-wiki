@@ -45,7 +45,7 @@ Group processing is defined as a crucial element of cooperative learning in whic
 
 - [Participants reported that group processing affected their broader university experience and their experiences after university](../claims/group-processing-affects-broader-university-and-post-university-experience.md) [+W]
 - [Participants reported significant improvement in their ability to deliver, receive, and implement feedback between the seminar and the time of survey](../claims/group-processing-improves-feedback-delivery-reception-implementation.md) [+W]
-- [Students' evaluation of group processing as a positive contribution to learning increased significantly from the beginning to the end of the course and again to the time of survey](../claims/group-processing-perceived-value-increases-over-time.md) [+W]
+- [Former students recalled group processing as more important to their learning at the end of an enquiry-based seminar than at its start](../claims/group-processing-perceived-value-increases-over-time.md) [+W]
 - [Students retrospectively evaluated group processing as time well spent and vividly remembered it years later](../claims/group-processing-retrospectively-valued-time-well-spent.md) [+W]
 - [Most former students reported using group processing after their seminar and rated it as transferable to other contexts](../claims/group-processing-skills-transferable-to-other-contexts.md) [+W]
 

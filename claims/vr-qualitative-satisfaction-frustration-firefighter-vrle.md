@@ -50,7 +50,7 @@ Qualitative component of the study: thematic analysis of post-intervention semi-
 ## Related Claims
 - [Thematic analysis of group interviews identifies usability of instructional content and easy engagement as key themes, with 70% positive on IBVR and 50% on TBVR](qualitative-themes-usability-engagement-vr-modules.md) — related
 - [Thematic analysis of open-ended feedback found students valued interactive 3D models, concise case presentation, and clinical context, while requesting labeled structures, step-by-step platform guidance, videos, technical fixes, and embedded quizzes](xr-cbl-feedback-thematic-analysis.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Learners strongly preferred VR training, citing hazard-free practice, repeatability, and embedded step-by-step guidance](learner-preference-vr-hazard-free-repeatable.md) — related
 - [Students experienced the escape room as knowledge reinforcement, emotional engagement, and realistic clinical role experience, while reporting dose-calculation difficulty and technical problems](toddmed-qualitative-four-themes.md) — related
 - [Three interviewed students credited 3D visualization, interactivity and structured guidance in STEM-AR/VR learning with helping them think critically](tap-themes-visualization-interactivity-gains.md) — related

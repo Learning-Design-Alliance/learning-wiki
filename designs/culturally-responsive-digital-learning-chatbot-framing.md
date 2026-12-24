@@ -37,7 +37,7 @@ The article frames chatbot-based affixation teaching within culturally responsiv
 - culturally responsive digital teaching of English morphology
 
 ### Claims
-- [Culturally Responsive Chatbot Affixation Approach](../claims/culturally-responsive-chatbot-affixation-approach.md) [+M]
+- [Culturally Responsive Chatbot Affixation Approach](../claims/culturally-responsive-chatbot-affixation-approach.md) [+W]
 
 ## Related Designs
 - 

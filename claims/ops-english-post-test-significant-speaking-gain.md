@@ -45,5 +45,5 @@ Independent-samples t-test comparing post-test speaking scores of the experiment
 
 
 ## Related Claims
-- [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
+- [Students taught through short stories scored higher on speaking and writing posttests than an untreated class that had also started lower](short-stories-posttest-mean-difference.md) — related
 - [The task-based cognitive-approach programme produced a significantly higher PET speaking post-test score than regular instruction, with a large effect size](task-based-cognitive-program-outperforms-regular-instruction-speaking.md) — related

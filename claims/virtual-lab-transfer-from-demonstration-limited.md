@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual labs showed a limitation in helping students transfer what they learned from teacher demonstration to new inquiry contexts
-description: Virtual labs showed a limitation in helping students transfer what they learned from teacher demonstration to new inquiry contexts
+title: "After a teacher demonstration, students tended to investigate hypotheses similar to the demonstrated one in a virtual lab, which the authors read as limited transfer to new inquiry contexts"
+description: "After a teacher demonstration, students tended to investigate hypotheses similar to the demonstrated one in a virtual lab, which the authors read as limited transfer to new inquiry contexts"
 id: virtual-lab-transfer-from-demonstration-limited
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Virtual labs showed a limitation in helping students transfer what they learned from teacher demonstration to new inquiry contexts
+# After a teacher demonstration, students tended to investigate hypotheses similar to the demonstrated one in a virtual lab, which the authors read as limited transfer to new inquiry contexts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The study found a limitation of virtual labs in helping students transfer learning from the teacher's demonstration to new inquiry contexts. [→ Liu 2022](#liu-2022)
+`q2 i?` In the demonstration class, 23 of 50 hypotheses investigated were the demonstrated one or one with a similar structure, against 16 of 48 in the critique class; the authors infer limited transfer to new inquiry contexts. [→ Liu 2022](#liu-2022)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Liu, C.-C., Wen, C.-T., Chang, H.-Y., Chang, M.-H., Lai, P.-H., Fan Chiang, S.-H
 
 `q2 · i?` · `causal · r?`
 
-Reported finding from the study of 50 middle school students: the authors state they found "a limitation of the use of virtual labs" for transfer from teacher demonstration to new inquiry contexts. No effect size or statistic for this transfer finding is printed in the supplied text.
+Two eighth-grade classes (50 students) did virtual-lab inquiry after a teacher demonstration or after critiquing flawed inquiry cases. The authors infer limited transfer from the hypotheses students chose to work on: the demonstration class concentrated on one that resembled the demonstrated example. Transfer was not measured with a test, and no statistic is printed for this difference.
 
 > "This study also found a limitation of the use of virtual labs in helping students transfer what they have learned from the teacher's demonstration to new inquiry contexts."
 
@@ -45,7 +45,7 @@ Reported finding from the study of 50 middle school students: the authors state 
 
 
 ## Related Claims
-- [Critiquing problematic inquiry cases before virtual-lab inquiry augments the effect of virtual labs on middle school students' scientific literacy more than teacher demonstration](critique-before-virtual-lab-inquiry-augments-scientific-literacy.md) — related
+- [Middle school students who critiqued flawed inquiry cases before virtual-lab inquiry scored higher on scientific literacy afterwards than a class that watched a teacher demonstration](critique-before-virtual-lab-inquiry-augments-scientific-literacy.md) — related
 - [In feedback on a guided-inquiry simulation lesson, one student comment called the worksheet insufficiently thought-provoking and another called the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — related
 - [Scientific literacy post-test scores, critiquing performance, and inquiry performance were closely related](posttest-critique-inquiry-performance-relation.md) — related
-- [Performance during the virtual pipetting lesson predicts real-life transfer test performance](in-lesson-performance-predicts-real-life-transfer.md) — related
+- [Students who made fewer errors in a virtual pipetting lesson scored somewhat higher on a real-life transfer test](in-lesson-performance-predicts-real-life-transfer.md) — related

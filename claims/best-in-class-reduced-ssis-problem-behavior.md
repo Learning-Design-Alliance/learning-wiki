@@ -52,4 +52,4 @@ Logistic regression on SSIS-RS Problem Behavior posttest status in the cluster-r
 - [PTR-YC reduces preschool children's problem behavior more than business-as-usual, as measured by the SSIS problem behavior subscale](ptr-yc-reduces-ssis-problem-behavior-vs-bau.md) — related
 - [PTR-YC reduces preschool children's directly observed challenging behavior more than business-as-usual](ptr-yc-reduces-observed-challenging-behavior-vs-bau.md) — related
 - [BEST in CLASS significantly increased teachers' observed use of rules, precorrection, opportunities to respond, behavior-specific praise, corrective feedback, and instructive feedback with focal children](best-in-class-increased-teacher-instructional-practices.md) — related
-- [SSIS-CIP produces small-to-medium positive effects on teacher-rated social skills in primary-grade classrooms](ssis-cip-teacher-rated-social-skills-effects.md) — related
+- [SSIS-CIP raised teacher-rated social skills by a small amount in primary classrooms, mainly in classes that started low, with no difference in independently observed social behavior](ssis-cip-teacher-rated-social-skills-effects.md) — related

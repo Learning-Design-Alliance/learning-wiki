@@ -56,9 +56,8 @@ Correlational study comparing AEEGS scores with those of 12 human raters, each m
 - [Out-of-the-box LLMs agree with human essay grades far less than human raters agree with each other](llm-essay-scoring-weak-human-agreement.md) — related
 - [AI-based assessment of therapeutic communication skills showed high reliability (ICC > 0.97) in a cited quasi-experimental nursing study](ai-communication-assessment-high-reliability.md) — related
 - [Expert panels and 31 experienced physics teachers rated the software favourably, with reliability of Cronbach's alpha .843 across 24 items](expert-evaluation-motion-vector-software-reliability.md) — related
-- [The Algebra Achievement Test showed acceptable internal consistency and inter-rater reliability in this study](aat-reliability-k21-interrater.md) — related
 - [AI scores demonstrated high consistency with expert ratings (ICC = 0.893)](ai-scoring-high-consistency-expert-ratings-icc-0893.md) — related
 - [AI showed moderate to high correlations with human evaluators for essay grading and thematic analysis](ai-moderate-high-correlation-human-essay-grading.md) — a broader claim this one bears on
-- [AI-generated OPTION-12 ratings agree strongly with human expert ratings of shared decision-making performance in AI-simulated consultations](ai-human-option12-agreement-feasibility.md) — a narrower finding that bears on this claim
+- [AI-generated OPTION-12 ratings of shared decision-making in AI-simulated consultations agree strongly with one human expert's ratings but run slightly higher](ai-human-option12-agreement-feasibility.md) — a narrower finding that bears on this claim
 - [Single-essay scores are unlikely to be reliable enough for admission decisions, while reader training and monitoring maintain high scoring reliability](essay-reliability-single-task-insufficient.md) — related
-- [Agreement between software-generated and expert-assigned performance scores was moderate to poor, limiting the system's concurrent validity](software-expert-score-agreement-poor.md) — related
+- [In a haptic dental implant simulator, software-generated scores agreed only moderately to poorly with scores from an expert's rubric, so automated scores need expert oversight](software-expert-score-agreement-poor.md) — related

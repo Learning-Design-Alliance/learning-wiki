@@ -11,10 +11,10 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: vanes-mešić-2017
-    resource: "https://portal.issn.org/resource/ISSN/1309-7202"
-    title: "Vanes Mešić, Sabaheta Mahmutović, Elvedin Hasović, Nataša Erceg. (2017). Free-Body Diagrams and Problem Solving in Mechanics: An Example of The Effectiveness of Self-Constructed Representations. European J of Physics Education, Volume 7 Issue 3. https://portal.issn.org/resource/ISSN/1309-7202"
+    resource: "https://eric.ed.gov/?id=EJ1174568"
+    title: "Vanes Mešić, Sabaheta Mahmutović, Elvedin Hasović, Nataša Erceg. (2017). Free-Body Diagrams and Problem Solving in Mechanics: An Example of The Effectiveness of Self-Constructed Representations. European J of Physics Education, Volume 7 Issue 3. https://eric.ed.gov/?id=EJ1174568"
     author: Vanes Mešić, Sabaheta Mahmutović, Elvedin Hasović, Nataša Erceg
-    q: 3
+    q: 2
     i: 3
     kind: causal
     rigour: 2
@@ -23,29 +23,27 @@ sources:
 # Among students not provided with diagrams, self-construction of free-body diagrams strongly and positively correlated with problem-solving performance and prior Mechanics achievement
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` The number of problems for which control-group students created free-body diagrams correlated significantly with their five-problem set score (r=0.7) and with their earlier Mechanics exam achievement (r=0.72). [→ Vanes Mešić 2017](#vanes-mesic-2017)
+`q2 i3` The number of problems for which control-group students created free-body diagrams correlated significantly with their five-problem set score (r=0.7) and with their earlier Mechanics exam achievement (r=0.72). [→ Vanes Mešić 2017](#vanes-mesic-2017)
 
 ## Evidence
 
 ### Vanes Mešić 2017
 
-Vanes Mešić, Sabaheta Mahmutović, Elvedin Hasović, Nataša Erceg. (2017). Free-Body Diagrams and Problem Solving in Mechanics: An Example of The Effectiveness of Self-Constructed Representations. European J of Physics Education, Volume 7 Issue 3. https://portal.issn.org/resource/ISSN/1309-7202
+Vanes Mešić, Sabaheta Mahmutović, Elvedin Hasović, Nataša Erceg. (2017). Free-Body Diagrams and Problem Solving in Mechanics: An Example of The Effectiveness of Self-Constructed Representations. European J of Physics Education, Volume 7 Issue 3. https://eric.ed.gov/?id=EJ1174568
 
-`q3 · i3` · `causal · r2`
+`q2 · i3` · `causal · r2`
 
 Correlational analysis within the 18-student control group: 13 of 18 students created FBDs for all five problems, averaging 4.2 of 5 problems; creation frequency correlated with problem-set score "(r=0.7, p= 0.001)" and with prior exam achievement (r=0.72, p=0.001).
 
 > "Correlational analyses showed that there was a statistically significant correlation between number of problems for which  free-body diagrams have been created and score on the five -problem set  (r=0.7, p= 0.001), as well as between number of problems for which free-body diagrams have been created and achievement on the Mechanics exam that had been conducted one week earlier (r=0.72, p=0.001)."
 
 ## Discussion
-
-
 ## Related Claims
-- [Self-constructed representations can be easier for students to use effectively than externally provided representations](self-constructed-beats-provided-representations.md) — related
+- [First-year physics students given mechanics problems without free-body diagrams, most of whom drew their own, outscored students given ready-made diagrams](self-constructed-beats-provided-representations.md) — related
 - [A student who guessed on an exam problem she could solve used free-body diagrams successfully once prompted, then earned straight A's — her error was epistemological framing, not missing knowledge](case-student-reframing-straight-as.md) — related
-- [Students build new meaning onto durable representations using evanescent representations during problem solving](students-build-meaning-on-durable-representations-with-evanescent.md) — related
+- [In one case study, an upper-division physics student used gestures and words to build new meaning onto his diagram while solving a problem](students-build-meaning-on-durable-representations-with-evanescent.md) — related
 - [Participants showed near-ceiling representational competence with the provided external representations before the learning unit](representational-competence-ceiling.md) — related

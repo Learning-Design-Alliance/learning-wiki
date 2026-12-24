@@ -46,6 +46,6 @@ Paired-sample t-test on SHOM Survey pre/post scores of 33 teacher candidates in 
 
 ## Related Claims
 - [Medium positive correlation between SHOM and argumentation skill levels](medium-positive-correlation-shom-argumentation.md) — related
-- [Suspension of belief was the only SHOM dimension enhanced by the argumentation process](suspension-of-belief-enhanced.md) — related
+- [Science teacher candidates' scientific habits of mind did not improve significantly after online argumentation, and their curiosity scores fell](suspension-of-belief-enhanced.md) — related
 - [VA strategy significantly improves teacher candidates' argumentation skills with large effect sizes](va-strategy-improves-argumentation-skills.md) — related
 - [In the class taught by inquiry with socio-scientific issues, self-rated scientific habits of mind were moderately higher after than before, with the largest rise in open-mindedness and a slight fall in objectivity](shom-prepost-gain-experimental-class.md) — reports the opposite

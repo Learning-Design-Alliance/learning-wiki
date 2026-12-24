@@ -66,5 +66,5 @@ Same Case 2 posttest data from the six-student evaluation: "four out of the six 
 ## Related Claims
 - [After the tutorial, average score on the Case 1 question rose from 37.5% on the pretest to 91.7% on the posttest](lia-tutorial-case1-prepost-score-gain.md) — related
 - [A research-based lock-in amplifier tutorial improved physics graduate students' performance from pretest to posttest across all cases discussed](lockin-tutorial-improves-prepost-scores-all-cases.md) — a broader claim this one bears on
-- [Tutorial use improved graduate students' ability to predict lock-in output signals, from under 40% on the pretest to over 85% on the posttest](lockin-tutorial-predicting-output-gains.md) — related
+- [Physics graduate students' average score on questions asking them to sketch the lock-in output signal rose from under 40% before a simulation-based tutorial to over 85% after it](lockin-tutorial-predicting-output-gains.md) — related
 - [Physics graduate students' pretest scores of roughly 40% on lock-in prediction questions improved to over 80% on corresponding posttest questions after the tutorial.](lockin-tutorial-pretest-posttest-improvement.md) — related

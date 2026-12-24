@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A mean-classification cut-score method outperformed a contrasting-groups-style mean method because it was more robust to outliers
-description: A mean-classification cut-score method outperformed a contrasting-groups-style mean method because it was more robust to outliers
+title: "In one alternate-assessment standard setting, cut scores from each portfolio's mean classification seemed less affected by outlying ratings than cut scores from category means"
+description: "In one alternate-assessment standard setting, cut scores from each portfolio's mean classification seemed less affected by outlying ratings than cut scores from category means"
 id: mean-classification-cut-score-method-robust
 status: review
 generated:
@@ -16,21 +16,21 @@ sources:
     resource: "https://eric.ed.gov/?id=ED472306"
     title: "Olson, B., Mead, R., & Payne, D. (2002). A report of a standard setting method for alternate assessments for students with significant disabilities (Synthesis Report 47). https://eric.ed.gov/?id=ED472306"
     author: "Olson, B., Mead, R., & Payne, D."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# A mean-classification cut-score method outperformed a contrasting-groups-style mean method because it was more robust to outliers
+# In one alternate-assessment standard setting, cut scores from each portfolio's mean classification seemed less affected by outlying ratings than cut scores from category means
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2002 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2005**: tool and model accuracy changes quickly
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Method two, based on mean classification per portfolio, performed better than the category-mean method because it was more robust to outliers. [→ Olson 2002](#olson-2002)
+`q1 i?` Method two, based on mean classification per portfolio, seemed to perform better in this application than the category-mean method because it was more robust to outliers. [→ Olson 2002](#olson-2002)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ sources:
 
 Olson, B., Mead, R., & Payne, D. (2002). A report of a standard setting method for alternate assessments for students with significant disabilities (Synthesis Report 47). https://eric.ed.gov/?id=ED472306
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Two cut-score computation methods were applied to panelist ratings of 15 portfolios per grade/content area. The report states "method two seemed to perform better in this application because it was more robust to outliers," while method one was heavily influenced by deviant ratings.
 

@@ -49,6 +49,6 @@ A theoretical derivation from Carroll's model as presented by the article: unifo
 
 ## Related Claims
 - [Home tutoring matched to the individual learner eliminated the aptitude-achievement relationship in one algebra course](home-tutoring-zero-aptitude-achievement-link.md) — a narrower finding that bears on this claim
-- [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — related
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — related
 - [Longitudinal within-student analysis of a mathematics mastery learning platform replicates positive effects on standardized math test scores](mastery-platform-longitudinal-positive-effects.md) — related
 - [Under mastery learning, aptitude and intelligence scores predict the time and help students need in early units but not in later units](aptitude-tests-stop-predicting-time-needed-under-mastery-learning.md) — related

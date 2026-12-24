@@ -40,7 +40,7 @@ Because the study found no strategy-by-style interaction, the authors draw a pra
 
 - [No interaction between learning strategy (PBL vs Direct Instruction) and cognitive style on problem-solving ability](../claims/no-interaction-learning-strategy-cognitive-style-problem-solving.md) [+W]
 - [Learning strategy shows a significant multivariate effect on problem-solving ability measures](../claims/learning-strategy-significant-multivariate-effect-problem-solving.md) [+W]
-- [Junior high students taught with Problem-Based Learning show higher problem-solving ability than students taught with Direct Instruction](../claims/pbl-higher-problem-solving-than-direct-instruction-social-studies.md) [+W]
+- [Seventh graders taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest](../claims/pbl-higher-problem-solving-than-direct-instruction-social-studies.md) [+W]
 - [Field-independent students show higher problem-solving ability than field-dependent students in junior high social studies](../claims/field-independent-higher-problem-solving-than-field-dependent.md) [+W]
 
 ## Related Strategies

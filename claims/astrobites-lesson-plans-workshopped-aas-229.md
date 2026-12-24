@@ -67,5 +67,5 @@ Same section, on the origin of the strategies: the authors state that many of th
 ## Related Claims
 - [Lasting pedagogical change is more likely when teachers try out strategies, receive feedback, and iteratively improve across multiple workshops](iterative-follow-up-supports-lasting-change.md) — a broader claim this one bears on
 - [Lesson-plan quality grows steadily across three iterative design rounds, but no product reaches the excellent grade](iterative-design-steady-growth-no-excellent.md) — related
-- [Claremont residents develop lesson planning skill through 5 weeks of iterative revision with instructor feedback before clinical placements](iterative-lesson-planning-before-clinical-placement.md) — related
+- [Claremont's teacher residency has residents spend 5 weeks revising one lesson plan with instructor feedback before clinical placements](iterative-lesson-planning-before-clinical-placement.md) — related
 - [Classroom use of Astrobites constitutes a form of peer-assisted learning because it is written by and for students and involves discussion and peer-teaching](astrobites-use-as-peer-assisted-learning.md) — related

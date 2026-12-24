@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Traditional teaching produced normalized gains of only 7–14% while the P&E method with new study materials reached 45%"
-description: "Traditional teaching produced normalized gains of only 7–14% while the P&E method with new study materials reached 45%"
+title: "Traditionally taught physics groups had normalized gains of 7–14% each year, against 45% for the 2012 group taught with the interactive P&E method and new study materials"
+description: "Traditionally taught physics groups had normalized gains of 7–14% each year, against 45% for the 2012 group taught with the interactive P&E method and new study materials"
 id: traditional-low-gain-versus-pe-45-percent
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Traditional teaching produced normalized gains of only 7–14% while the P&E method with new study materials reached 45%
+# Traditionally taught physics groups had normalized gains of 7–14% each year, against 45% for the 2012 group taught with the interactive P&E method and new study materials
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Average normalized gain stayed between 7% and 14% for the traditional method across the years shown, whereas the interactive P&E method with new study materials achieved 45%. [→ Krišťák 2014](#kristak-2014)
+`q2 i?` Average normalized gain stayed between 7% and 14% for the traditional method across the years shown, whereas the 2012 group taught with the interactive P&E method and new study materials reached 45%. [→ Krišťák 2014](#kristak-2014)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Krišťák, Ľ., Němec, M., Danihelová, Z. (2014). Interactive Methods of Teac
 
 `q2 · i?` · `causal · r1`
 
-Numerical comparison of average normalized gain gN (Hake, 1998) across 2007–2012 for control and experimental groups, shown in Fig. 3 and computed as (%posttest – %pretest)/(100% – %pretest); the quoted sentence states the printed gain values.
+Numerical comparison of average normalized gain gN (Hake, 1998) across 2007–2012 for control and experimental groups, shown in Fig. 3 and computed as (%posttest – %pretest)/(100% – %pretest); the quoted sentence states the printed gain values. In 2012 the traditional group's gain was 11%. The article does not say how students were placed in the groups.
 
 > "Fig. 3 implies that while in the case of traditional method the average normalised gain was in all three years approximately the same (between 7% and 14%) in the case of the interactive method P&E using new study materials the achieved gain was 45%."
 

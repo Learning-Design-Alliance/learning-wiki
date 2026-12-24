@@ -13,7 +13,7 @@ recheck_by: 2029
 sources:
   - id: h-chad-lane-2026
     resource: "https://doi.org/10.48550/arXiv.2607.05571"
-    title: "H. Chad Lane, Bryson Kageler. (2026). CSTutorBench: Benchmarking Small Language Models as Tutors for Block-Based Programming. SLM4ED'26: The 1st Workshop of Small Language Models for Education. https://github.com/InviteInstitute/CSTutorBench [doi:10.48550/arXiv.2607.05571](https://doi.org/10.48550/arXiv.2607.05571)"
+    title: "H. Chad Lane, Bryson Kageler. (2026). CSTutorBench: Benchmarking Small Language Models as Tutors for Block-Based Programming. SLM4ED'26: The 1st Workshop of Small Language Models for Education. https://doi.org/10.48550/arXiv.2607.05571 [doi:10.48550/arXiv.2607.05571](https://doi.org/10.48550/arXiv.2607.05571)"
     author: H. Chad Lane, Bryson Kageler
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### H. Chad Lane 2026
 
-H. Chad Lane, Bryson Kageler. (2026). CSTutorBench: Benchmarking Small Language Models as Tutors for Block-Based Programming. SLM4ED'26: The 1st Workshop of Small Language Models for Education. https://github.com/InviteInstitute/CSTutorBench [doi:10.48550/arXiv.2607.05571](https://doi.org/10.48550/arXiv.2607.05571)
+H. Chad Lane, Bryson Kageler. (2026). CSTutorBench: Benchmarking Small Language Models as Tutors for Block-Based Programming. SLM4ED'26: The 1st Workshop of Small Language Models for Education. https://doi.org/10.48550/arXiv.2607.05571 [doi:10.48550/arXiv.2607.05571](https://doi.org/10.48550/arXiv.2607.05571)
 
 `q2 · i?` · `design · r2`
 
@@ -46,5 +46,5 @@ Trial 2 per-criterion scoring of the 6 debugging_iterative questions, judged by 
 
 
 ## Related Claims
-- [Hint-not-solution is the most challenging rubric dimension, with scores ranging from 6% to 81% across models](hint-not-solution-most-challenging-dimension.md) — related
+- [Small language models varied widely in giving hints without giving away the solution, scoring from 6% to 81% across 11 models](hint-not-solution-most-challenging-dimension.md) — related
 - [Giving an AI tutor student mastery data slightly raised conversation turns or next-item correctness, depending on the data given; gains from attempt-history summaries were within the margin of error](student-context-personalization-improves-tutor-metrics.md) — related

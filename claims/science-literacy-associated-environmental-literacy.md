@@ -47,4 +47,4 @@ Problems in the article itself, found on checking this page against it: The revi
 ## Related Claims
 - [Teachers' perceptions of PIL-SMART are positively associated with teacher-rated environmental literacy (β = 0.266), though the discussion contradicts this direct path](pil-smart-perceptions-associated-environmental-literacy.md) — related
 - [Teachers' perceptions of PIL-SMART are positively associated with teacher-rated science literacy in early childhood education (β = 0.744)](pil-smart-perceptions-associated-science-literacy.md) — related
-- [Open inquiry enhances students' science literacy and related skills such as environmental literacy, argumentation, autonomy and reflection](open-inquiry-science-literacy-skills.md) — related
+- [Reviewed studies link open inquiry in science with more positive environmental values and with growing expressions of competence and autonomy](open-inquiry-science-literacy-skills.md) — related

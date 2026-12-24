@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An e-learning course on breast imaging improves senology knowledge of radiographers and radiology students in a stratified RCT
-description: An e-learning course on breast imaging improves senology knowledge of radiographers and radiology students in a stratified RCT
+title: "An e-learning course on breast imaging improved radiographers' knowledge test scores compared with no course in a randomized trial, while the gain among radiology students was unclear"
+description: "An e-learning course on breast imaging improved radiographers' knowledge test scores compared with no course in a randomized trial, while the gain among radiology students was unclear"
 id: elearning-breast-imaging-knowledge-gain
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# An e-learning course on breast imaging improves senology knowledge of radiographers and radiology students in a stratified RCT
+# An e-learning course on breast imaging improved radiographers' knowledge test scores compared with no course in a randomized trial, while the gain among radiology students was unclear
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Intention-to-treat analysis showed a 21 percentage-point improvement in the intervention group versus 4 in controls (P<.001). [→ Moreira IC 2015](#moreira-ic-2015)
+`q3 i?` Intention-to-treat analysis showed a 21 percentage-point improvement in the intervention group versus 4 in controls (P<.001); the difference was clear in radiographers (23 vs 4 points, P=.004) but not in students (18 vs 5 points, P=.098). [→ Moreira IC 2015](#moreira-ic-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Moreira IC, Ventura SR, Ramos I, Rodrigues PP. (2015). Development and Assessmen
 
 `q3 · i?` · `causal · r2`
 
-Stratified randomized controlled trial with 107 participants (46 intervention, 42 control analyzed) taking pre- and post-knowledge tests; the intervention group's knowledge evolution was "higher in the intervention group (21 pp vs 4 pp, P<.001)".
+Stratified randomized controlled trial with 107 participants (46 intervention, 42 control analyzed) taking pre- and post-knowledge tests. Controls received no course during the study; the intervention group's knowledge evolution was "higher in the intervention group (21 pp vs 4 pp, P<.001)".
 
 > "Participants had an overall positive evolution (μ=13 pp, 95% CI 8-18), which is higher in the intervention group (21 pp vs 4 pp, P<.001)"
 

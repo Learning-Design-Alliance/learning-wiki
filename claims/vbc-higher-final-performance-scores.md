@@ -47,8 +47,8 @@ Meta-analysis of nine RCTs reporting final performance scores, with 94 VBC and 8
 ## Related Claims
 - [VBC advantage over controls is largest against no-specific-feedback controls and non-significant against controls receiving supplementary training material](vbc-advantage-varies-by-control-feedback-type.md) — a narrower finding that bears on this claim
 - [VBC outperforms controls whether delivered in single or multiple sessions and in simulated or live surgery](vbc-effective-across-session-count-and-setting.md) — a narrower finding that bears on this claim
-- [Video-based coaching produces significantly larger improvement from baseline to final assessment than control feedback](vbc-larger-change-scores-baseline.md) — related
-- [Use of a previously validated coaching model yields significantly higher change scores but not significantly higher final performance scores](validated-coaching-model-change-scores-only.md) — related
+- [In surgical training, video-based coaching produces significantly larger improvement in technical skill from baseline to final assessment than control conditions](vbc-larger-change-scores-baseline.md) — related
+- [In surgical training trials using a previously validated coaching model, video-based coaching gave significantly higher change scores than control but not significantly higher final performance scores](validated-coaching-model-change-scores-only.md) — related
 - [The overwhelming majority of VBC participants across the studies found VBC a useful training tool](vbc-perceived-usefulness-positive.md) — related
 - [VBC session length of over 20 minutes is likely optimal, with shorter sessions more often failing to show significant benefit](vbc-session-length-over-20-minutes.md) — related
 - [AI-assisted surgical training outperforms passive or non-AI training conditions (SMD = 0.94, 95% CI 0.30 to 1.59), an exploratory finding](ai-vs-passive-non-ai-comparators-positive.md) — related

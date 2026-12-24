@@ -24,7 +24,7 @@ A web-delivered intelligent language tutoring system developed by Trude Heift fo
 ### Claims
 
 - [Longitudinal learner data reveal individual differences in grammar acquisition not apparent in aggregate data, calling for fine-grained student models](../claims/longitudinal-data-reveal-fine-grained-learner-variability.md) [+W]
-- [Most learners (85%) prefer to work through error correction on their own, with proficiency moderating help use](../claims/learners-prefer-own-error-correction-85-percent.md) [+W]
+- [In one study of computer-assisted language learning, most students (85%) worked through error correction on their own, while lower-proficiency learners made more use of system help](../claims/learners-prefer-own-error-correction-85-percent.md) [+W]
 
 ## Related Products and Programmes
 

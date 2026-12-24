@@ -48,5 +48,5 @@ A qualitative finding reported in the discussion as new: students showed "a posi
 - [Identity](../learner-variables/identity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Tutoring participation fostered tutors' metacognitive development, relational skills, empathy, and emerging professional identity](tutor-development-through-peer-tutoring.md) — related
+- [Senior medical students who tutored in a near-peer program described growth in metacognition, relational skills, empathy and professional identity](tutor-development-through-peer-tutoring.md) — related
 - [General self-reported WhatsApp use was positively associated with professional social capital, identity, lower isolation, job satisfaction, and perceived knowledge transfer](general-whatsapp-use-socio-professional-connections.md) — related

@@ -47,5 +47,4 @@ Authors' interpretive conclusion from the five cases, citing Brewer and Klein (2
 ## Related Claims
 - [External scripts targeted at too low a hierarchical level can impede knowledge acquisition (overscripting)](optimal-external-scripting-level-overscripting.md) — related
 - [Video-modeling of collaboration, especially with prompted reflection, produced more lasting learning about collaboration than scripted practice once script supports were withdrawn](modeling-outlasts-scripting-after-withdrawal.md) — related
-- [A regulation macro script structured collaboration to support socio-cognitive and socio-emotional monitoring among teacher-education students](regulation-macro-script-monitoring-support.md) — related
 - [Self-regulation skills are particularly needed when learning with minimally structured or adaptable collaboration scripts in CSCL](self-regulation-needed-minimally-structured-adaptable-scripts.md) — related

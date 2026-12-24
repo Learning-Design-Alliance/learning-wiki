@@ -64,10 +64,10 @@ Study 3 replicated the recall check with 27 students from the 2022–2023 cohort
 
 
 ## Related Claims
-- [After three training sessions, implicit- and explicit-group students performed equally well on bandaging retention and multitasking transfer tests](equal-retention-transfer-after-three-sessions.md) — related
+- [After three training sessions, implicit- and explicit-group nursing students did not differ significantly on bandaging retention and multitasking transfer tests](equal-retention-transfer-after-three-sessions.md) — related
 - [After three prior training sessions, implicit learning of sequences compatible in movement transitions (both Compatible and Incompatible groups) is faster than learning a completely new sequence in experiment 1.](implicit-msl-transition-compatible-facilitation.md) — related
 - [Implicitly taught students showed a more sustainable use of self-generated compensation strategies, which resisted the later introduction of standard algorithms](implicit-environment-sustainable-compensation-strategies.md) — related
 - [Explicit-protocol students spent more instruction-reading time during first practice attempts, with group-by-attempt interactions as reliance on instructions faded](explicit-protocol-more-reading-time-first-attempts.md) — related
-- [In Study 3, implicit-group students showed greater pressure consistency across tests and more often applied bandages within the 40–60 mmHg range during multitasking transfer](implicit-group-consistency-pressure-range-study3.md) — related
+- [Nursing students taught bandaging with minimal instructions kept more consistent pressure, and more often stayed within 40–60 mmHg while multitasking, than an earlier cohort taught with a detailed protocol](implicit-group-consistency-pressure-range-study3.md) — related
 - [During initial bandaging practice, novice students taught with minimal implicit instructions performed comparably to students taught with a detailed explicit protocol](implicit-instruction-comparable-practice-performance-bandaging.md) — related
 - [Children implicitly learn a finger movement sequence, with reaction times improving for repeated sequences but not random ones](children-implicit-finger-sequence-learning-srtt.md) — related

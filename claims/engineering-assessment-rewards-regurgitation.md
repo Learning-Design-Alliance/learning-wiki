@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Typical engineering assessment practices reward regurgitation and speed and designate conceptual reasoning as peripheral \"extra credit,\" in Michael's experience"
-description: "Typical engineering assessment practices reward regurgitation and speed and designate conceptual reasoning as peripheral \"extra credit,\" in Michael's experience"
+title: "One electrical engineering student felt that his programme's assessment rewarded regurgitation and speed and treated conceptual reasoning as peripheral \"extra credit\""
+description: "One electrical engineering student felt that his programme's assessment rewarded regurgitation and speed and treated conceptual reasoning as peripheral \"extra credit\""
 id: engineering-assessment-rewards-regurgitation
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1109/fie.2010.5673158"
     title: "Brian A. Danielak, Ayush Gupta, Andrew Elby. (2010). The Marginalized Identities of Sense-makers: Reframing Engineering Student Retention. 40th ASEE/IEEE Frontiers in Education Conference. [doi:10.1109/fie.2010.5673158](https://doi.org/10.1109/fie.2010.5673158)"
     author: Brian A. Danielak, Ayush Gupta, Andrew Elby
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1109/fie.2010.5673158"
     title: "Brian A. Danielak, Ayush Gupta, Andrew Elby. (2010). The Marginalized Identities of Sense-makers: Reframing Engineering Student Retention. 40th ASEE/IEEE Frontiers in Education Conference. [doi:10.1109/fie.2010.5673158](https://doi.org/10.1109/fie.2010.5673158)"
     author: Brian A. Danielak, Ayush Gupta, Andrew Elby
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Typical engineering assessment practices reward regurgitation and speed and designate conceptual reasoning as peripheral "extra credit," in Michael's experience
+# One electrical engineering student felt that his programme's assessment rewarded regurgitation and speed and treated conceptual reasoning as peripheral "extra credit"
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r3` · `q1`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Michael reports that the engineering education system rewards regurgitation and good memory rather than good learning, and that time-pressured wide-coverage exams reward "quick people, not deep people." [→ Brian A. Danielak 2010](#brian-a-danielak-2010)
-`q2 i?` On a circuits exam, conceptual questions requiring reasoning and argumentation were designated "extra credit," signaling they test the periphery, though for Michael they are the core. [→ Brian A. Danielak 2010 (2)](#brian-a-danielak-2010-2)
+`q1 i?` Michael, a sophomore in electrical engineering and mathematics, says that engineering education rewards regurgitation and good memory rather than good learning, and that timed exams covering a lot of surface reward quick people, not deep people. [→ Brian A. Danielak 2010](#brian-a-danielak-2010)
+`q1 i?` On one circuits exam, conceptual questions requiring reasoning and argumentation were designated "extra credit," which the authors read as signaling that they test the periphery, though for Michael they are the core. [→ Brian A. Danielak 2010 (2)](#brian-a-danielak-2010-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Brian A. Danielak, Ayush Gupta, Andrew Elby. (2010). The Marginalized Identities of Sense-makers: Reframing Engineering Student Retention. 40th ASEE/IEEE Frontiers in Education Conference. [doi:10.1109/fie.2010.5673158](https://doi.org/10.1109/fie.2010.5673158)
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 In the March 17, 2010 interview Michael states the engineering education system "doesn't reward good learning so much as it rewards regurgitation, and good memory," and asks why math and engineering departments cannot assign papers as English and History departments do.
 
@@ -54,7 +54,7 @@ In the March 17, 2010 interview Michael states the engineering education system 
 
 Brian A. Danielak, Ayush Gupta, Andrew Elby. (2010). The Marginalized Identities of Sense-makers: Reframing Engineering Student Retention. 40th ASEE/IEEE Frontiers in Education Conference. [doi:10.1109/fie.2010.5673158](https://doi.org/10.1109/fie.2010.5673158)
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 In the May 13, 2009 interview Michael describes a circuits exam on which he did particularly well on conceptual questions designated "extra credit," which "helped balance out for the things that I should have been able to just regurgitate."
 

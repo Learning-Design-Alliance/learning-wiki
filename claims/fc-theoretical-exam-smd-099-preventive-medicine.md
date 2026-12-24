@@ -93,7 +93,7 @@ Meta-analysis of 24 studies comparing theoretical exam scores between FC and LBL
 - [Flipped classroom benefits both undergraduate and 3-year junior-college pharmacy students](fc-benefits-undergraduate-and-junior-college-students.md) — related
 - [Flipped classroom improves experimental test scores over lecture-based learning in Chinese pharmacy education (MD = 6.62)](fc-improves-experimental-test-scores-chinese-pharmacy.md) — related
 - [Flipped classroom improves theoretical test scores over lecture-based learning in Chinese pharmacy education (SMD = 1.08)](fc-improves-theoretical-test-scores-chinese-pharmacy.md) — related
-- [Flipped classrooms improve knowledge acquisition in physiotherapy education compared to traditional classroom teaching](flipped-classroom-knowledge-acquisition-physiotherapy.md) — related
+- [Physiotherapy students in flipped classrooms scored higher on multiple-choice knowledge tests than those in traditional classes, across three non-randomised cohort studies](flipped-classroom-knowledge-acquisition-physiotherapy.md) — related
 - [Flipped classroom shows mixed effects on undergraduate nursing students' assessment performance, with several studies reporting improvement and others no influence](flipped-classroom-mixed-assessment-performance-nursing.md) — related
 - [Flipped classroom implementation improves grade 9 students' critical thinking skills relative to traditional instruction](fc-improves-grade9-critical-thinking.md) — related
 - [Flipped classroom significantly improves Chinese nursing students' theoretical knowledge scores compared to lecture-based learning](fc-improves-theoretical-knowledge-scores-china.md) — related

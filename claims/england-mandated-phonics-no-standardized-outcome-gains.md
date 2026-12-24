@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Over a decade of legally mandated synthetic phonics in England has not improved standardized reading outcomes (PIRLS, PISA, SATs)
-description: Over a decade of legally mandated synthetic phonics in England has not improved standardized reading outcomes (PIRLS, PISA, SATs)
+title: "A review author finds little or no evidence that over a decade of legally mandated synthetic phonics in England improved standardized reading outcomes (PIRLS, PISA, SATs)"
+description: "A review author finds little or no evidence that over a decade of legally mandated synthetic phonics in England improved standardized reading outcomes (PIRLS, PISA, SATs)"
 id: england-mandated-phonics-no-standardized-outcome-gains
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 3
 ---
 
-# Over a decade of legally mandated synthetic phonics in England has not improved standardized reading outcomes (PIRLS, PISA, SATs)
+# A review author finds little or no evidence that over a decade of legally mandated synthetic phonics in England improved standardized reading outcomes (PIRLS, PISA, SATs)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Since 2007 all English state schools must teach synthetic phonics, yet no improvement is evident on PIRLS, PISA, or national SATs; only the Phonics Screening Check itself improved. [→ Jeffrey S. Bowers 2021](#jeffrey-s-bowers-2021)
+`q2 i?` Since 2007 all English state schools must teach synthetic phonics, yet the author finds little or no evidence that this improved performance on PIRLS, PISA, or national SATs; only scores on the Phonics Screening Check itself rose. [→ Jeffrey S. Bowers 2021](#jeffrey-s-bowers-2021)
 `q2 i?` PSC mean scores improved only modestly, from 29.5/40 in 2012 to 33.8/40 in 2019, possibly reflecting teaching to the test. [→ Jeffrey S. Bowers 2021 (2)](#jeffrey-s-bowers-2021-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Jeffrey S. Bowers. (2021). Yes Children Need to Learn Their GPCs but There Reall
 
 `q2 · i?` · `review · r1`
 
-Natural-experiment evidence from England, where every state school has been legally required to teach synthetic phonics since 2007 and all children take the Year 1 Phonics Screening Check since 2012. No improvement on PIRLS, PISA, or SATs is reported.
+Natural-experiment evidence from England, where every state school has been legally required to teach synthetic phonics since 2007 and all children take the Year 1 Phonics Screening Check since 2012. The author reports little or no evidence of improvement on PIRLS, PISA, or SATs; there is no comparison group.
 
 > "However, as I detail in my review, there is little or no evidence that the introduction of phonics has improved performance on any of the standardized reading outcomes, namely, the international standardized tests of PIRLS, PISA, nor the national reading tests in England called SATs."
 

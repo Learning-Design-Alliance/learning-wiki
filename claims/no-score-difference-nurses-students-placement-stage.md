@@ -48,4 +48,4 @@ Mann–Whitney U comparisons in the cross-sectional study of 55 calls (37 by stu
 - [The CHAT achieves good reliability for assessing an individual handover call, with G = 0.73 using four assessors and G = 0.80 using six](chat-good-reliability-assessing-call.md) — related
 - [The checklist sub-total outperforms the global score for measuring individual call quality, while the global score outperforms the checklist for measuring caller ability](checklist-versus-global-score-differential-performance.md) — related
 - [Low-complexity handover cases received higher CHAT scores than medium-complexity cases, supporting construct validity](low-complexity-handovers-scored-higher.md) — related
-- [OSCE global scores show no statistically significant difference by accent, though a minor non-significant increase favouring unaccented videos was observed](nnea-no-significant-effect-osce-global-scores.md) — related
+- [OSCE global scores did not differ significantly between videos with and without a non-native (Indian) English accent, in a pilot too small to rule out a difference](nnea-no-significant-effect-osce-global-scores.md) — related

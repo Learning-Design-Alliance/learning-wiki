@@ -17,7 +17,7 @@ sources:
 # Evaluate CBCL implementations with objective outcomes, longitudinal follow-up, and controlled designs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends that future CBCL studies move beyond subjective perceptions: "Future studies using objective educational outcomes, longitudinal follow-up, and controlled or multicenter designs are needed to further investigate the educational impact and reproducibility of this approach." Its own evaluation plan had three levels — knowledge acquisition, immediate learner feedback, and later behavioral change — but only the feedback level was completed locally.
@@ -43,7 +43,6 @@ The article recommends that future CBCL studies move beyond subjective perceptio
 ## Claims
 
 - [CBCL cases designed for contextualized application of principles can function as triggers for a full clinical-radiological reasoning chain](../claims/cbcl-case-as-reasoning-chain-trigger.md) [+W]
-- [A CBCL session on spinal infection was feasible and well accepted in a Brazilian radiology residency program](../claims/cbcl-feasible-accepted-brazilian-radiology-residency.md) [+W]
 - [Participant feedback yielded four central themes: engagement, clinical reasoning development, collaborative learning, and professional relevance](../claims/cbcl-feedback-four-themes-radiology-residency.md) [+W]
 
 ## Related Strategies

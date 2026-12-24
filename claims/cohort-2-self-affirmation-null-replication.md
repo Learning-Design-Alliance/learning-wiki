@@ -46,7 +46,7 @@ This is the cohort 2 randomized trial of self-affirmation among 7th grade studen
 
 ## Related Claims
 - [In the first of two cohorts, African American and Hispanic students assigned to self-affirmation writing in grade 7 earned slightly higher grade 8 grades (d=0.152)](cohort-1-grade8-persistent-benefit.md) — related
-- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](self-affirmation-improves-outcomes.md) — related
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — related
 - [The article found no evidence of greater benefits for potentially threatened students or differential effectiveness by prior academic performance in cohort 2.](no-differential-benefit-threatened-or-prior-achievement.md) — a narrower finding that bears on this claim
 - [The null effects in cohort 2 were significantly different from the persistent benefits observed in cohort 1 in the same setting.](cohort-difference-significant.md) — related
 - [A policy report's narrative review states that values affirmation reduced stereotype-threat effects among middle-school students, with higher academic performance for Black students up to 7–9 years later](values-affirmation-long-term-benefits-black-students.md) — related

@@ -12,7 +12,7 @@ generated:
 # Signage and Displays
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 8 studies (7 causal, 1 quant-synthesis), `q2`–`q3` · 1 of 8 report an effect size
+> **Evidence** · 2 claims (1 for, 1 against) · 8 studies (7 causal, 1 quant-synthesis), `q2`–`q3` · 2 of 8 report an effect size
 
 ## Description
 Signage and displays are the persistent visual elements of a learning space: wall posters, anchor charts, rule lists, schedules, student work exhibits, and wayfinding signs. Effective displays orient learners to routines and content, signal belonging and shared norms, and make thinking visible — while avoiding the decorative overload that competes with instruction for attention.

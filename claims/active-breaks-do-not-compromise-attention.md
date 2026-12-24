@@ -47,6 +47,6 @@ Qualitative synthesis of the 16 included studies (3383 participants aged 6–13)
 ## Related Claims
 - [Classroom-based physical activity showed no statistically significant pooled effect on cognitive function in primary school children (SMD = 0.33, CI crossing zero)](classroom-physical-activity-no-effect-cognitive-function.md) — related
 - [Classroom-based physical activity breaks show favorable associations with cognitive functioning, academic behaviors, and/or academic achievement in eight of nine studies, with 40% of associations positive and none negative](classroom-activity-breaks-favorable-associations.md) — a broader claim this one bears on
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [Classroom physical activity breaks show strong evidence of improving sustained attention in university students](pa-breaks-sustained-attention-university-strong-evidence.md) — related
 - [Recess is associated with improvements in attention, concentration, and on-task classroom behavior, with 59% of measured outcomes positive and no negative relationships](recess-improves-attention-on-task-behavior.md) — related

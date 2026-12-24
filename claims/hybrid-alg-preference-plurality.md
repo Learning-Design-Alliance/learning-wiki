@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students preferred a hybrid ALG model (50.4%) over fully in-person (40.4%) or fully virtual (9.2%), with no significant difference across groups"
-description: "Students preferred a hybrid ALG model (50.4%) over fully in-person (40.4%) or fully virtual (9.2%), with no significant difference across groups"
+title: "Medical students who had experienced both virtual and in-person active learning groups (ALG) preferred a hybrid model (50.4%) over fully in-person (40.4%) or fully virtual (9.2%)"
+description: "Medical students who had experienced both virtual and in-person active learning groups (ALG) preferred a hybrid model (50.4%) over fully in-person (40.4%) or fully virtual (9.2%)"
 id: hybrid-alg-preference-plurality
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Students preferred a hybrid ALG model (50.4%) over fully in-person (40.4%) or fully virtual (9.2%), with no significant difference across groups
+# Medical students who had experienced both virtual and in-person active learning groups (ALG) preferred a hybrid model (50.4%) over fully in-person (40.4%) or fully virtual (9.2%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A plurality of students preferred a hybrid ALG format, and there was no significant difference in delivery-format preference across student groups (p = 0.2). [→ Malta Kiana 2025](#malta-kiana-2025)
+`q2 i?` Half of the students in the classes of 2023 and 2024, who had a year of virtual ALG, preferred a hybrid format, and there was no significant difference in delivery-format preference across student groups (p = 0.2). [→ Malta Kiana 2025](#malta-kiana-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Malta Kiana, Glickman Cynthia, Hunter Krystal, McBride Amanda. (2025). Comparing
 
 `q2 · i?` · `associational · r1`
 
-Survey preference question analyzed by chi-square across Classes 2023–2025 with alpha 0.05. Among hybrid-preferring students in Classes 2023–2024 (n = 55), "47.3% chose a 25% virtual hybrid ALG" and 40.0% chose 50% virtual (Fig. 2).
+Survey at one medical school. The preference percentages are for the classes of 2023 and 2024, who had a year of virtual ALG; chi-square tests (alpha 0.05) compared answers between classes, including the class of 2025, which had in-person ALG. Among hybrid-preferring students in Classes 2023–2024 (n = 55), "47.3% chose a 25% virtual hybrid ALG" and 40.0% chose 50% virtual (Fig. 2).
 
 > "while there was no significant difference across student groups regarding preference for a delivery method, 50.4% of students preferred a hybrid model versus 40.4% who wanted completely in person format, and a 9.2% minority of students were in favor of fully virtual ALG (p = 0.2)."
 

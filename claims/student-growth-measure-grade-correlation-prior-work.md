@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The student growth measure used as criterion is supported by a substantial correlation with course grades (r = .68) reported in prior work
-description: The student growth measure used as criterion is supported by a substantial correlation with course grades (r = .68) reported in prior work
+title: "In an earlier study, students' own reports of how much a teacher helped them grow correlated with their course grades at r = .68"
+description: "In an earlier study, students' own reports of how much a teacher helped them grow correlated with their course grades at r = .68"
 id: student-growth-measure-grade-correlation-prior-work
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# The student growth measure used as criterion is supported by a substantial correlation with course grades (r = .68) reported in prior work
+# In an earlier study, students' own reports of how much a teacher helped them grow correlated with their course grades at r = .68
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i3` The article reports, citing Cheon et al. (2024), that the student growth measure correlates with grade attained in the course at r = .68, p < .001. [→ Marsh 2026](#marsh-2026)
+`q2 i3` The article reports, citing Cheon et al. (2024), that the 12-item self-report student growth measure correlates with grade attained in the course at r = .68, p < .001. [→ Marsh 2026](#marsh-2026)
 
 ## Evidence
 

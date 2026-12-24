@@ -17,7 +17,7 @@ sources:
 # Workshop model for running the IDR methodology with the wider community
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 qualitative, 1 design), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article details how the IDR methodology is made applicable to the wider community 'through a workshop model, which has been run and iteratively refined at five major international conferences, involving over 200 participants'. The workshop model operationalises the participatory pattern-design process for practitioners beyond the original project team. It was refined iteratively across conference runs.
@@ -40,7 +40,7 @@ The article details how the IDR methodology is made applicable to the wider comm
 
 ## Claims
 
-- [Model usability testing across two rounds led to structural improvements including separated course and lesson level design and a central formative evaluation step](../claims/usability-testing-improved-model-structure.md) [+W]
+- [Usability testing of a flipped-learning design model with its design team led to separate course-level and lesson-level design and a central formative evaluation step](../claims/usability-testing-improved-model-structure.md) [+W]
 - [Lasting pedagogical change is more likely when teachers try out strategies, receive feedback, and iteratively improve across multiple workshops](../claims/iterative-follow-up-supports-lasting-change.md) [+W]
 
 ## Related Strategies

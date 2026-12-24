@@ -46,5 +46,5 @@ Welch t-test across the full sample of 120 students compared performance by nati
 
 ## Related Claims
 - [BSN track students achieve higher dosage calculation performance than second-degree BSN students](bsn-track-higher-dosage-calculation-performance.md) — related
-- [Images significantly improve both performance and EOL judgments among non-native language speakers](images-benefit-non-native-speakers-performance-eol.md) — related
+- [Adding photographs to a medication dosage calculation exam raised both test scores and confidence ratings (ease-of-learning judgments) among non-native language speakers](images-benefit-non-native-speakers-performance-eol.md) — related
 - [Embedding relevant medication images in a dosage calculation exam significantly improves nursing students' exam performance](medication-images-improve-dosage-exam-performance.md) — related

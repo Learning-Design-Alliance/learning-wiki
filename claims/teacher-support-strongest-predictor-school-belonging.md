@@ -102,7 +102,7 @@ In the Belonging and Collaboration in Practice section, the primer attributes th
 - [Gateway math faculty and students see social engagement as building confidence and deepening understanding, dependent on faculty fostering a supportive learning environment](social-engagement-builds-confidence-gateway-math.md) — a narrower finding that bears on this claim
 - [Schools where staff maintain strong relationships and collaborate frequently are more effective in supporting student learning and well-being, and collaboration and teacher leadership approaches contribute to staff retention](staff-collaboration-effectiveness-retention.md) — related
 - [Four factors explain students' sense of belonging in STEM, with interpersonal relationships the most commonly cited](four-factors-interpersonal-relationships-competence-interest-identity-explain-belonging.md) — related
-- [A sense of belonging can help promote and consolidate online learning](sob-promotes-consolidates-online-learning.md) — related
+- [Peacock and Cowan argue that a sense of belonging can help promote and consolidate online learning](sob-promotes-consolidates-online-learning.md) — related
 - [Academic emotions moderate the relationship between belonging and achievement](emotions-moderate-belonging-achievement.md) — related
 - [A sense of belonging is firmly linked with improved student attainment, increased learners' satisfaction and reduced attrition rates in campus-based learning](sob-linked-attainment-satisfaction-attrition.md) — related
 - [Students most often rated collaboration opportunities, content interest, and class belonging as worse online](collaboration-interest-belonging-worse-online.md) — related

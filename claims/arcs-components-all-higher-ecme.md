@@ -50,7 +50,7 @@ satisfaction 40.86±2.71 50.17±7.34 6.51 0.001"
 ## Related Claims
 - [AI-featured methods significantly increased motivation across all four ARCS categories for computational problem-solving activities](ai-scaffolding-computational-problems-increases-all-arcs-motivation.md) — related
 - [Lack of active involvement in problem-solving decreased participants' satisfaction with AI-generated essays](ai-essay-scaffolding-reduced-satisfaction-from-lack-involvement.md) — related
-- [OER-based blended learning with Quipper School raised relevance and confidence motivation significantly higher than face-to-face classroom learning](oer-blended-quipper-relevance-confidence.md) — related
+- [Grade XI physics students in an OER-based blended class with Quipper School reported higher relevance and confidence, but not satisfaction, than students in a face-to-face class](oer-blended-quipper-relevance-confidence.md) — related
 - [After using the game-based learning system, students report positive motivation, with about 80% satisfaction and 83% confidence](arcs-questionnaire-positive-motivation-satisfaction-confidence.md) — related
 - [Gamified educational robots increase all four learning-motivation dimensions (attention, relevance, self-confidence, satisfaction) in a STEM curriculum](gamified-robots-increase-stem-motivation.md) — a narrower finding that bears on this claim
 - [Learning-motivation subdimensions each positively predict creativity](motivation-subdimensions-predict-creativity.md) — related
@@ -65,13 +65,13 @@ satisfaction 40.86±2.71 50.17±7.34 6.51 0.001"
 - [The VRS intervention showed a significantly higher regression coefficient for learning confidence than traditional teaching in a generalized estimating equations model](vrs-greater-learning-confidence-growth.md) — related
 - [Treatment students rate the FA as more relevant than control students, while motivation, course satisfaction and perceived course relevance do not differ](relevant-fa-raises-perceived-fa-relevance-only.md) — related
 - [Participants rated a case-based antibiotic-prescribing e-learning module highly on the IMMS, with a median overall score of 71%](elearning-antibiotics-imms-ratings.md) — related
-- [Students are significantly more motivated overall by computer game-based instruction than by traditional instruction, with availability of learning materials as the driving dimension](cgbi-higher-motivation-availability.md) — related
+- [A class taught World History with a computer game rated its instruction slightly more motivating overall than a class taught without it, because of ease of use and graphics rather than appeal or educational value](cgbi-higher-motivation-availability.md) — related
 - [Most students reacted positively to the VR experience and felt it contributed to their learning](vr-positive-student-reactions.md) — related
 - [Achievement groups differ significantly in Attention, Relevance, and Confidence but not Satisfaction on the IMMS](anova-imms-achievement-groups.md) — reports the opposite
 - [Self-rated learning motivation scores across all four ARCS dimensions rose significantly from pre-test to post-test in one uncontrolled pre-post study of Code.org instruction](codeorg-imms-motivation-gains.md) — related
 - [Learning with AI-generated explanations raises sixth-graders' positive-activating emotions compared with textbook materials](ai-explanations-raise-positive-activating-emotions.md) — related
 - [Students in GBL and gamification conditions reported higher motivation than traditional teaching students across ARCS components](gbl-gamification-higher-motivation-arcs.md) — related
-- [Learning motivation increased significantly more for students taught reading with EBMA than for control students](ebma-increases-learning-motivation.md) — related
+- [Self-reported learning motivation rose more among eighth graders taught reading with an English-game mobile app than in a conventionally taught group](ebma-increases-learning-motivation.md) — related
 - [Satisfaction is the one IMMS dimension without a statistically significant difference between video and paper case formats](satisfaction-not-significantly-different-case-format.md) — related
 - [HMD-based VR does not improve total learning motivation but raises the attention and relevance sub-domains versus handout self-learning](hmd-vrp-motivation-attention-relevance.md) — related
 - [Satisfaction and confidence in using PPE differed significantly between blended and e-learning-only groups, with more blended-learning students feeling "very confident"](blended-higher-satisfaction-confidence-ppe.md) — related

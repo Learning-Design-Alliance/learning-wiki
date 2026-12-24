@@ -1,7 +1,7 @@
 ---
 type: claim
-title: MAB assignment overestimates effect sizes for normally distributed rewards, with greater overestimation for smaller true effects
-description: MAB assignment overestimates effect sizes for normally distributed rewards, with greater overestimation for smaller true effects
+title: "In simulations, multi-armed bandit assignment overestimated effect sizes for normally distributed rewards, proportionally more so for smaller true effects"
+description: "In simulations, multi-armed bandit assignment overestimated effect sizes for normally distributed rewards, proportionally more so for smaller true effects"
 id: mab-overestimates-effect-sizes
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# MAB assignment overestimates effect sizes for normally distributed rewards, with greater overestimation for smaller true effects
+# In simulations, multi-armed bandit assignment overestimated effect sizes for normally distributed rewards, proportionally more so for smaller true effects
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -39,7 +39,7 @@ Rafferty, A. N., Ying, H., & Williams, J. J. (2019). Statistical Consequences of
 
 `q2 · i?` · `causal · r2`
 
-Simulation measurement of effect sizes from MAB-collected data for normally distributed rewards. The article reports "an average effect size of 0.30" for a true 0.2 and 0.93 for a true 0.8, attributing overestimation to measurement errors in condition means from adaptive assignment rather than filtering of nonsignificant runs.
+Simulation measurement of effect sizes from data collected under multi-armed bandit (MAB) assignment for normally distributed rewards. The article reports "an average effect size of 0.30" for a true 0.2 and 0.93 for a true 0.8, attributing overestimation to measurement errors in condition means from adaptive assignment rather than filtering of nonsignificant runs.
 
 > "for small actual effect size of0.2, prior-between simula- tions found an average effect size of 0.30 with sample size m, while simulations with the large effect size of0.8 found average effect size0.93."
 

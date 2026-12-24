@@ -60,7 +60,7 @@ Gender MANOVA on standard score gains in the same trial (multivariate F(4, 307) 
 
 
 ## Related Claims
-- [Exploratory sub-group analyses suggested PAL worked better for girls than boys in literacy and numeracy, with small effects](pal-gender-subgroup-girls-benefit.md) — related
+- [Physically Active Lessons had no overall effect on attainment; an exploratory analysis suggested girls gained more than boys in literacy, but not significantly in numeracy](pal-gender-subgroup-girls-benefit.md) — related
 - [The knowledge test showed measurement invariance across gender and school grade, with girls and ninth-graders scoring better at small effect sizes](bls-test-measurement-invariance-gender-grade.md) — related
 - [Under authentic learning, girls outperformed boys at posttest although both genders improved](authentic-learning-girls-outperform-boys-posttest.md) — related
 - [Prior intervention studies of gender moderation conflict, with one trial finding greater academic gains for boys and another finding benefits only for girls](conflicting-gender-moderation-prior-studies.md) — related

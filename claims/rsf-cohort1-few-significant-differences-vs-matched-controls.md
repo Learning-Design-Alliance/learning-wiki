@@ -46,4 +46,4 @@ Propensity score matching on ethnicity, lunch status, ELL status, and prior perf
 
 ## Related Claims
 - [After one year, RSF Cohort 2 students generally performed at the same levels as matched comparison students, with only three statistically significant differences](rsf-cohort2-few-significant-differences-vs-matched-controls.md) — related
-- [ISAT scores are not comparable over time: students with identical earlier and later test scores earned different seventh-grade ISAT scores depending on the year tested](isat-scores-noncomparable-over-time.md) — related
+- [ISAT scores are not completely comparable over time: groups of students with nearly identical average fourth-grade scores and the same ninth-grade score had different average seventh-grade ISAT scores depending on the year tested](isat-scores-noncomparable-over-time.md) — related

@@ -46,7 +46,7 @@ Secondary validation experiment using the same randomized sample: blinded facult
 
 ## Related Claims
 - [Artifact-grounded agent responses are rated significantly higher than transcript-only responses on groundedness, analytical depth, helpfulness, relevance, and overall quality](artifact-grounded-responses-rated-higher.md) — related
-- [Disciplinary AI interaction competencies are observable in student response artifacts and scorable with rubrics grounded in student data and expert knowledge](ai-interaction-competencies-observable-scorable.md) — related
+- [Rubrics built for two introductory physics tasks show how students' skill in directing and critiquing GenAI could be scored from their prompts and critiques](ai-interaction-competencies-observable-scorable.md) — related
 - [Blind expert raters judged VeriForge passages as conveying stronger perceived authorial domain competence, with other quality dimensions showing uncorrected trends](veriforge-expert-domain-grounding-ratings.md) — related
 - [Protocol artifacts indicated the experimental curriculum initiated reflective abstraction through all four agents of change, while the traditional instructor initiated it through instructor alone](agents-of-change-protocol-evidence.md) — related
 - [Blinded expert evaluators rated the experimental group's final heritage design artifacts significantly higher on all three rubric dimensions](expert-evaluation-heritage-artifacts-higher-ai-group.md) — related

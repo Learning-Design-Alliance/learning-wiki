@@ -50,6 +50,6 @@ Theoretical argument in the satirical first commandment (§2.1), stated as an ir
 ## Related Claims
 - [Preparing for oral assessments changes student study habits toward understanding over memorization](oral-assessments-change-study-habits.md) — related
 - [Students' perceptions of physicists relate to their goal orientation (mastery versus performance)](physicist-perceptions-goal-orientation-relationship.md) — related
-- [Students' learning outcomes skew toward quantitative proficiency because assessment and practice prioritize equations even when teaching emphasizes concepts, and faculty agree assessment emphasis drives student focus](intent-versus-implementation-assessment-skew.md) — possibly the same claim (merge candidate)
+- [Physics students reported improving more in quantitative than conceptual skills when homework and exams prioritized equations, and faculty said students focus on what exams emphasize](intent-versus-implementation-assessment-skew.md) — possibly the same claim (merge candidate)
 - [Graduate physics core courses, particularly electricity and magnetism, were perceived to emphasize mathematical technique and rapid pacing at the expense of conceptual engagement](core-courses-math-focused-hinder-ltp.md) — related
 - [Traditional rote-memorization exams became infeasible during online teaching, and teachers moved toward practices resembling authentic assessment](rote-exams-infeasible-authentic-assessment-shift.md) — related

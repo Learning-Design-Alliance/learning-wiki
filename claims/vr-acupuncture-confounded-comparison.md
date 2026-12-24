@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Observed group differences likely reflect the combined influence of modality, self-directed structure, feedback format, and instructor involvement, not VR technology alone
-description: Observed group differences likely reflect the combined influence of modality, self-directed structure, feedback format, and instructor involvement, not VR technology alone
+title: "The advantage of VR acupuncture training over instructor-led teaching cannot be credited to VR alone, because self-direction, feedback and instructor involvement also differed"
+description: "The advantage of VR acupuncture training over instructor-led teaching cannot be credited to VR alone, because self-direction, feedback and instructor involvement also differed"
 id: vr-acupuncture-confounded-comparison
 status: review
 generated:
@@ -9,26 +9,25 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: wu-lingyi-2026
     resource: "https://doi.org/10.3389/fpubh.2026.1922688"
     title: "Wu Lingyi, Chellappa Vigneshkumar, Xie Qi, Mao Xuan, Luximon Yan, Yu Riji. (2026). Immersive virtual reality for acupuncture knowledge and practical skills: a comparative educational study. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2026.1922688"
     author: Wu Lingyi, Chellappa Vigneshkumar, Xie Qi, Mao Xuan, Luximon Yan, Yu Riji
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Observed group differences likely reflect the combined influence of modality, self-directed structure, feedback format, and instructor involvement, not VR technology alone
+# The advantage of VR acupuncture training over instructor-led teaching cannot be credited to VR alone, because self-direction, feedback and instructor involvement also differed
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r2` · `q3`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The groups differed in instructional structure and feedback source in addition to modality, so the comparison cannot isolate the effect of VR technology itself. [→ Wu Lingyi 2026](#wu-lingyi-2026)
+`q3 i?` The VR and instructor-led groups differed in instructional structure and feedback source in addition to modality, so the comparison cannot isolate the effect of VR technology itself. [→ Wu Lingyi 2026](#wu-lingyi-2026)
 
 ## Evidence
 
@@ -36,14 +35,14 @@ sources:
 
 Wu Lingyi, Chellappa Vigneshkumar, Xie Qi, Mao Xuan, Luximon Yan, Yu Riji. (2026). Immersive virtual reality for acupuncture knowledge and practical skills: a comparative educational study. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2026.1922688
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-In the limitations section, the authors state the comparison "compared two comprehensive instructional approaches rather than isolating the effect of VR technology alone", noting the VR group learned self-directed with automated feedback while controls received instructor-led teaching and verbal feedback.
+In the limitations section, the authors state the comparison "compared two comprehensive instructional approaches rather than isolating the effect of VR technology alone", noting the VR group learned self-directed with automated feedback while controls received instructor-led teaching and verbal feedback. The VR group also had about one extra hour of equipment orientation. Students were randomly assigned, after stratification, to the two groups of 30.
 
 > "this study compared two comprehensive instructional approaches rather than isolating the effect of VR technology alone. In addition to modality, the groups differed in instructional structure and feedback source."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Practical skills d = 0.90 [0.36, 1.43] is identical to the knowledge-test d, but means 32.52 (2.28) vs 28.62 (2.77) and t(58) = 5.947 with n = 30 per group imply d of about 1.54; likely a copying error in the article.
 
 ## Related Claims
 - [The instructor-led-first cohort showed greater first-phase changes than the VR-first cohort in self-perceived spill-kit knowledge and PPE donning ability, but modality was confounded with cohort](instructor-led-first-greater-first-phase-changes-q1-q3.md) — related

@@ -67,5 +67,5 @@ Aggregate unadjusted district-level differences (Fig. 3) show the intervention g
 - [A brief belonging reappraisal intervention raises sixth-grade GPAs and reduces failing grades during the middle school transition](belonging-reappraisal-improves-gpa-middle-school.md) — related
 - [Changes in student attitudes and behaviors mediate 80% of the intervention's effect on GPA](attitudes-behaviors-mediate-gpa-effect.md) — related
 - [SWPBIS reduces the odds of receiving an office discipline referral](swpbis-reduces-office-discipline-referrals.md) — related
-- [Students in MTSS-coached schools were significantly less likely to have at least one behavior incident](mtss-coaching-lower-likelihood-behavior-incident.md) — related
+- [Students in MTSS-coached schools were significantly less likely than matched students in uncoached schools to have at least one behavior incident](mtss-coaching-lower-likelihood-behavior-incident.md) — related
 - [SWPBIS reduced receipt of counseling for inappropriate behavior among at-risk and socially-emotionally skilled children](swpbis-reduces-counseling-services.md) — related

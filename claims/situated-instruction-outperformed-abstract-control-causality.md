@@ -49,4 +49,4 @@ A review the author describes as a systematic review of secondary qualitative da
 
 - [Chicago classrooms with high-quality authentic intellectual assignments showed greater one-year ITBS gains than classrooms with low-quality assignments](authentic-assignments-greater-itbs-gains.md) — the general claim this finding bears on, with the studies behind it
 - [In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — related
-- [Structured CAI with spaced practice and spaced review produced better recall and retention than unstructured CAI](structured-cai-spacing-improves-recall-and-retention.md) — related
+- [Undergraduates given a computer lesson with spaced practice and spaced review scored higher at once and a week later than those given the same content without them](structured-cai-spacing-improves-recall-and-retention.md) — related

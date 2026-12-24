@@ -46,7 +46,7 @@ One-group pretest-posttest quasi-experiment with 32 Thai first-year English majo
 
 
 ## Related Claims
-- [Three weeks of explicit language-focused strategy instruction produced no significant word-problem gain in this study](explicit-strategy-instruction-no-significant-gain.md) — related
+- [One fourth-grade class made no significant gain on word problems after three weeks of explicit, language-focused strategy instruction](explicit-strategy-instruction-no-significant-gain.md) — related
 - [A four-phase teaching process for congruent triangles significantly improves grade 8 students' test scores](four-phase-process-improves-congruent-triangle-scores.md) — related
 - [Both procedural and descriptive writing scores rose significantly from pre-test to post-test in one group with no comparison group after GBSRI](gbsri-improves-procedural-and-descriptive-genres.md) — a narrower finding that bears on this claim
 - [Students expressed positive overall opinions of GBSRI, rating Independent Practicing highest and Post-writing lowest](gbsri-positive-student-opinions-stage-ratings.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students rate video-based feedback favourably: most in the VBF group wanted it extended to other wards and most controls regretted not receiving personalized debriefing"
-description: "Students rate video-based feedback favourably: most in the VBF group wanted it extended to other wards and most controls regretted not receiving personalized debriefing"
+title: "Most medical students given video-based feedback wanted it extended to other wards, and most students without it regretted having no personalized debriefing"
+description: "Most medical students given video-based feedback wanted it extended to other wards, and most students without it regretted having no personalized debriefing"
 id: students-favour-vbf-perceptions
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1186/1472-6920-14-103"
     title: "Schmidt M, Freund Y, Alves M, Monsel A, Labbe V, Darnal E, Messika J, Bokobza J, Similowski T, Duguet A. (2014). Video-based feedback of oral clinical presentations reduces the anxiety of ICU medical students: a multicentre, prospective, randomized study. BMC Medical Education. https://doi.org/10.1186/1472-6920-14-103"
     author: Schmidt M, Freund Y, Alves M, Monsel A, Labbe V, Darnal E, Messika J, Bokobza J, Similowski T, Duguet A.
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Students rate video-based feedback favourably: most in the VBF group wanted it extended to other wards and most controls regretted not receiving personalized debriefing
+# Most medical students given video-based feedback wanted it extended to other wards, and most students without it regretted having no personalized debriefing
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` 77% of VBF-group students reported the teaching experience should be extended to internships in other wards, and 74% of control students regretted not having received personalized debriefing of their oral presentations. [→ Schmidt M 2014](#schmidt-m-2014)
+`q1 i?` 77% of VBF-group students reported the teaching experience should be extended to internships in other wards, and 74% of control students regretted not having received personalized debriefing of their oral presentations. [→ Schmidt M 2014](#schmidt-m-2014)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Schmidt M, Freund Y, Alves M, Monsel A, Labbe V, Darnal E, Messika J, Bokobza J, Similowski T, Duguet A. (2014). Video-based feedback of oral clinical presentations reduces the anxiety of ICU medical students: a multicentre, prospective, randomized study. BMC Medical Education. https://doi.org/10.1186/1472-6920-14-103
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Self-administered perception and satisfaction questionnaire administered to both randomized groups at the end of the 3-month internship (Table 2); the printed proportions are 77% (VBF group) and 74% (control group). Video recording itself was described by students as a stressful experience, but most reported a favourable memory.
+Self-administered perception and satisfaction questionnaire administered to both randomized groups at the end of the 3-month internship (Table 2); the printed proportions are 77% (VBF group) and 74% (control group). Each group answered different questions, so these are opinions within a group and not a comparison. In the video group 44% agreed or tended to agree that it was a stressful time, while 86% reported a fond memory of the internship.
 
 > "Seventy-seven percent of students in the video group reported that this “teaching experience” should be extended to internships in other wards. Similarly, 74% of students in the control group regretted not having re-ceived personalized debriefing of their oral presentations."
 

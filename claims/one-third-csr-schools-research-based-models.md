@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2010
 sources:
   - id: orland-2010
-    resource: "https://www.ed.gov/about/offices/list/opepd/ppss/reports.html#title"
-    title: "Orland, M., Hoffman, A., & Vaughn, III, E. S. (2010). Evaluation of the Comprehensive School Reform Program Implementation and Outcomes: Fifth-Year Report. U.S. Department of Education. https://www.ed.gov/about/offices/list/opepd/ppss/reports.html#title"
+    resource: "https://eric.ed.gov/?id=ED610218"
+    title: "Orland, M., Hoffman, A., & Vaughn, III, E. S. (2010). Evaluation of the Comprehensive School Reform Program Implementation and Outcomes: Fifth-Year Report. U.S. Department of Education. https://eric.ed.gov/?id=ED610218"
     author: "Orland, M., Hoffman, A., & Vaughn, III, E. S."
     q: 2
     i: "?"
@@ -28,13 +28,13 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Most CSR schools chose models that were not rated by the CSRQ Center as having a scientific research base. [→ Orland 2010](#orland-2010)
+`q2 i?` Only one-third of CSR schools chose models that the CSRQ Center later rated as having a scientific research base; most chose models the Center had not rated. [→ Orland 2010](#orland-2010)
 
 ## Evidence
 
 ### Orland 2010
 
-Orland, M., Hoffman, A., & Vaughn, III, E. S. (2010). Evaluation of the Comprehensive School Reform Program Implementation and Outcomes: Fifth-Year Report. U.S. Department of Education. https://www.ed.gov/about/offices/list/opepd/ppss/reports.html#title
+Orland, M., Hoffman, A., & Vaughn, III, E. S. (2010). Evaluation of the Comprehensive School Reform Program Implementation and Outcomes: Fifth-Year Report. U.S. Department of Education. https://eric.ed.gov/?id=ED610218
 
 `q2 · i?` · `associational · r2`
 

@@ -46,13 +46,13 @@ Expert repetitions on the SimNow platform showed four Knot Tying repetitions sco
 
 
 ## Related Claims
-- [Expert-derived time- and score-based training benchmarks discriminate between novice learners and expert surgeons on all six FRS VR tasks](frs-vr-benchmarks-discriminate-novice-expert.md) — related
+- [Novices' first attempts fell short of expert-derived time and score benchmarks on all six FRS VR tasks, although scores overlapped on some tasks](frs-vr-benchmarks-discriminate-novice-expert.md) — related
 - [Novice first-attempt completion times were significantly longer than expert times on all six FRS VR tasks](frs-vr-novice-times-longer-than-experts.md) — related
 - [Novice first-attempt total scores were significantly lower than expert median scores on all six FRS VR tasks](frs-vr-novice-scores-lower-than-experts.md) — related
 - [A Leap Motion Controller-based system discriminated expert from novice surgical knot-tying performance with 100% accuracy, supporting construct validity for objective dexterity assessment](lmc-construct-validity-dexterity-assessment.md) — related
-- [Digital effectiveness depends on the skill taught: virtual training matched face-to-face for suturing and knot-tying, but computer-based learning fell short for CPR](skill-type-moderates-digital-effectiveness-suturing-cpr.md) — related
+- [Live virtual classroom training matched face-to-face training for suturing and knot-tying, but computer-based learning fell short for suturing and CPR](skill-type-moderates-digital-effectiveness-suturing-cpr.md) — related
 - [Approximately 86.61% of trainees prioritize suturing and knot-tying practice as the most critical simulator training component](suturing-knot-tying-most-critical-component.md) — related
-- [High‐skill recognition is better for knot tying, whereas low‐skill recognition is better for the more demanding tasks (CS and IS)](task-dependent-skill-recognition-asymmetry.md) — related
+- [A deep-learning model reading hand motion recognised high-skill trainees better in knot tying and low-skill trainees better in the more demanding suturing tasks](task-dependent-skill-recognition-asymmetry.md) — related
 - [Difficulty varied significantly across Versius Trainer tasks, with endoscope control, suturing and knot-tying the hardest to pass](task-difficulty-varies-endoscope-suturing-knot-tying-hardest.md) — related
 - [Virtual simulation platform practice does not significantly improve simulator-based laparoscopic suturing and knot-tying performance](virtual-simulation-no-gain-suturing-knot-tying.md) — related
 - [Laparoscopic novices trained digitally complete the final assessment tasks significantly faster than in-person trained novices, with the suture-and-knot task the only individual task reaching significance](digital-training-faster-task-completion-laparoscopy.md) — related

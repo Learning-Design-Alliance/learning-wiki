@@ -66,5 +66,5 @@ Discussion synthesis citing Grace et al. (2015) and Rahman et al. (2015): 'teach
 ## Related Claims
 - [Desimone Five Elements Common Mandatory Pd](desimone-five-elements-common-mandatory-pd.md)
 - [Reviewed studies report mandatory PD participation improved teacher knowledge, practices, and affective skills](mandatory-pd-participation-reported-knowledge-affective-gains.md) — related
-- [A threefold staff development plan of immersion, peer monitoring and review, and manual contribution supported instructors' implementation of cooperative learning structures](threefold-cooperative-learning-staff-development-plan.md) — related
+- [A project report judged a threefold staff development plan of immersion, peer monitoring and review, and manual contribution essential for instructors to follow through with cooperative learning, without measuring implementation](threefold-cooperative-learning-staff-development-plan.md) — related
 - [Follow-up or post-implementation contact by change agents relates most strongly to adoption success; without it adoption falters](follow-up-contact-strongest-adoption-success-factor.md) — related

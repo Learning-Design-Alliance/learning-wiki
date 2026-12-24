@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "87% of TK classrooms were inclusive of students with disabilities, and most LEAs provided adaptations and additional staff, though rising special education needs strained resources"
-description: "87% of TK classrooms were inclusive of students with disabilities, and most LEAs provided adaptations and additional staff, though rising special education needs strained resources"
+title: "California districts reported that 87% of transitional kindergarten classrooms included students with disabilities, most adapted materials or added staff, and several said rising special education needs strained resources"
+description: "California districts reported that 87% of transitional kindergarten classrooms included students with disabilities, most adapted materials or added staff, and several said rising special education needs strained resources"
 id: tk-inclusion-students-with-disabilities
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# 87% of TK classrooms were inclusive of students with disabilities, and most LEAs provided adaptations and additional staff, though rising special education needs strained resources
+# California districts reported that 87% of transitional kindergarten classrooms included students with disabilities, most adapted materials or added staff, and several said rising special education needs strained resources
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Among 9,520 TK classrooms in 2023–24, LEAs reported 87% were inclusive of students with disabilities; 66% provided adaptations to instructional materials and 56% provided additional staff. [→ Wang 2025](#wang-2025)
+`q2 i?` Among 9,520 California transitional kindergarten (TK) classrooms in 2023–24, local education agencies (LEAs) reported that 87% were inclusive of students with disabilities; 66% of 1,415 LEAs provided adaptations to instructional materials and 56% provided additional staff. [→ Wang 2025](#wang-2025)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Wang, V., Melnick, H., Leung-Gagné, M., Parker, S., & Wechsler, M. (2025). Cali
 
 `q2 · i?` · `associational · r2`
 
-Statewide LEA survey reported in the Supporting Student Needs in TK section and Table 8. The report states most LEAs provided adaptations to instructional materials (66%) and more than half provided additional staff to support participation in instruction (56%).
+Statewide LEA survey reported in the Supporting Student Needs in TK section and Table 8. The report states most LEAs provided adaptations to instructional materials (66%) and more than half provided additional staff to support participation in instruction (56%). In open-ended responses, several LEAs described more young children qualifying for special education services, with assessments and interventions that strained existing resources.
 
 > "Among the 9,520 reported TK classrooms in the 2023–24 school year, LEAs reported that 87% were inclusive of students with disabilities."
 

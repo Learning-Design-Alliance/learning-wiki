@@ -17,7 +17,7 @@ sources:
 # Course-specific RAG as an intermediary layer between independent study and formal academic support
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article proposes that course-specific RAG systems occupy an intermediary space between independent study and formal academic support: rather than replacing educators, they offer "private,immediate,andcourse‐specificguidance" as a low-friction first point of support before students engage lecturers or tutors. The account holds that help-seeking barriers extend beyond availability of services to confidence, anxiety, fear of judgement, and perceptions of whether questions are appropriate, so an accessible private channel can lower the threshold for initiating help-seeking while preserving the pedagogical role of educators. This framing informed both Beacon's design objectives and the study's evaluation questions on trust, learning support, and help-seeking.
@@ -39,7 +39,7 @@ The article proposes that course-specific RAG systems occupy an intermediary spa
 - building confidence before engaging formal academic support
 
 ### Claims
-- [Students Avoid Help Seeking Despite Need](../claims/students-avoid-help-seeking-despite-need.md) [+M]
+- [Students Avoid Help Seeking Despite Need](../claims/students-avoid-help-seeking-despite-need.md) [+W]
 - [Students Prefer Independent Problem Solving First](../claims/students-prefer-independent-problem-solving-first.md) [+M]
 
 ## Sequence

@@ -53,4 +53,4 @@ Repeated-measures ANOVA comparing MVC reasoning on the predation pretest and tra
 - [Exploration-first students transfer MVC-strategy Efficiency better, with condition-by-Task-2 interactions for Efficiency and Quality](exploration-first-transfers-mvc-efficiency.md) — related
 - [No significant condition differences remain at posttest: both approaches converge on MVC strategy and reasoning after both phases](no-posttest-differences-mvc-convergence.md) — related
 - [Instruction before exploration shortened time spent in the first exploration task, but did not significantly improve the quantity, quality or efficiency of students' multivariable causality strategy](instruction-first-immediate-mvc-strategy-task1.md) — related
-- [Giftedness interacts significantly with instruction type on the learning and recall outcomes in the 2×2×2 study](giftedness-instruction-interaction-significant.md) — related
+- [Inventing before instruction led to better far transfer and calculation than studying an example first for gifted seventh graders, but not for non-gifted students](giftedness-instruction-interaction-significant.md) — related

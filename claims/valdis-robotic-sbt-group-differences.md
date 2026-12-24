@@ -47,7 +47,7 @@ Randomized controlled trial reported in the review: 40 surgical trainees with fe
 ## Related Claims
 - [In a 39-session simulation curriculum, first-year cardiothoracic residents improved their aortic valve replacement skill scores from the first to the final session](feins-39-session-sbt-avr-likert-gains.md) — related
 - [A 2-day endoscopic mitral annuloplasty course significantly improved operative speed, suture accuracy and theoretical knowledge](sardari-nia-endoscopic-mv-course-gains.md) — related
-- [Simulation-based training significantly improves surgical trainees' time to completion, technical errors, skills scores and theoretical knowledge in heart valve surgery](sbt-improves-valve-surgery-trainee-outcomes.md) — related
+- [The few studies that measured performance report better times, fewer errors and higher skill and knowledge scores among trainees after heart valve surgery simulation training](sbt-improves-valve-surgery-trainee-outcomes.md) — related
 - [Extended reality training shows no statistically significant difference in GEARS scores compared to dry lab training](xr-vs-dry-lab-gears-no-significant-difference.md) — related
 - [Extended reality training shows no statistically significant difference in time to complete compared to dry lab training](xr-vs-dry-lab-time-to-complete-no-significant-difference.md) — related
 - [Robotic novices trained with extended reality simulators complete tasks significantly faster than novices with no additional training](xr-training-faster-time-to-complete-than-no-training.md) — related

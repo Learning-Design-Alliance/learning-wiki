@@ -10,7 +10,7 @@ generated:
 sources:
   - id: gokhan-ugur-2012
     resource: "http://www.akademikplus.com/eujer/index.html"
-    title: "Gokhan Ugur, Refik Dilber, Yasemin Senpolat, Bahattin Duzgun. (2012). The Effects of Analogy on Students' Understanding of Direct Current Circuits and Attitudes towards Physics Lessons. European Journal of Educational Research, 1(3), 211-223. http://www.akademikplus.com/eujer/index.html"
+    title: "Gokhan Ugur, Refik Dilber, Yasemin Senpolat, Bahattin Duzgun. (2012). The Effects of Analogy on Students' Understanding of Direct Current Circuits and Attitudes towards Physics Lessons. European Journal of Educational Research, 1(3), 211-223. https://eric.ed.gov/?id=EJ1086344"
     author: Gokhan Ugur, Refik Dilber, Yasemin Senpolat, Bahattin Duzgun
 ---
 
@@ -39,7 +39,7 @@ The experimental treatment applied Glynn's Teaching-With-Analogy model step by s
 
 ## Claims
 
-- [Analogical instruction produced significantly higher electric concept achievement than traditional instruction in 11th-grade physics](../claims/analogical-instruction-higher-electric-concept-achievement.md) [+W]
+- [An 11th-grade physics class taught with analogies scored higher on an electric concept test than a class taught traditionally](../claims/analogical-instruction-higher-electric-concept-achievement.md) [+W]
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](../claims/analogy-strategy-improves-organic-chemistry-achievement.md) [+W]
 
 ## Related Patterns
@@ -56,4 +56,4 @@ The experimental treatment applied Glynn's Teaching-With-Analogy model step by s
 -
 
 ## Key Sources
-- Gokhan Ugur, Refik Dilber, Yasemin Senpolat, Bahattin Duzgun. (2012). The Effects of Analogy on Students' Understanding of Direct Current Circuits and Attitudes towards Physics Lessons. European Journal of Educational Research, 1(3), 211-223. http://www.akademikplus.com/eujer/index.html
+- Gokhan Ugur, Refik Dilber, Yasemin Senpolat, Bahattin Duzgun. (2012). The Effects of Analogy on Students' Understanding of Direct Current Circuits and Attitudes towards Physics Lessons. European Journal of Educational Research, 1(3), 211-223. https://eric.ed.gov/?id=EJ1086344

@@ -45,7 +45,7 @@ Mixed ANOVA on BRIEF-teacher metacognition index raw scores in the RCT of 103 ch
 
 
 ## Related Claims
-- [The intervention group showed significantly greater improvement in behavioral regulation (BRI) than controls, contrary to the authors' hypothesis](aol-greater-bri-improvement.md) — related
+- [Children in schools given an arts-based programme improved more in teacher-rated behavioural regulation than children in control schools, contrary to the authors' hypothesis](aol-greater-bri-improvement.md) — related
 - [Children receiving the Art of Learning intervention showed significantly greater improvement in global executive composite scores than controls over the study period](aol-greater-gec-improvement.md) — related
 - [No gender differences were found in executive function development across the study period](aol-no-gender-differences-ef.md) — related
 - [Self-reported SRL questionnaire scores rose over a five-week goal-setting intervention in all conditions, with no differences between conditions](srl-skills-increase-all-conditions.md) — related

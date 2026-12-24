@@ -51,7 +51,7 @@ Interview and log data across cases; teachers described the adaptive prompting s
 ## Related Claims
 - [In an AI-guided PD program, rural teachers engaged with mathematical creativity, content knowledge, and PCK as interconnected forms of reasoning rather than isolated domains](ai-guided-pd-integrated-mc-ck-pck-engagement.md) — related
 - [Over-reliance on AI scaffolding risks learned helplessness, so focus should shift to fostering self-regulated AI interaction](ai-scaffolding-fading-learned-helplessness.md) — related
-- [Human tutoring has a medium effect over no tutoring, and in one small study students learned as well when tutors only prompted them as when tutors also explained and gave feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — related
+- [Human tutoring has a medium effect over no tutoring, and one small study found no reliable difference in learning when tutors only prompted students instead of explaining and giving feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — related
 - [Emerging evidence indicates generative AI tutors currently struggle to accurately infer student knowledge at the outset of an interaction or as the activity progresses](genai-tutors-struggle-infer-student-knowledge.md) — related
 - [Language becomes an operational medium in AI-supported design, with risks of narrowing exploration](language-operational-medium-design-ai.md) — related
 - [SPED-adaptive prompting shifts tutor behavior toward We-Do scaffolding, naturalistic language support, and participation-affirming feedback across three codebooks](sped-adaptive-shifts-tutor-behavior-codebooks.md) — related
@@ -65,4 +65,4 @@ Interview and log data across cases; teachers described the adaptive prompting s
 - [The article reports that AR-supported experiments offer a safe way to run experiments teacher-guided or independently, addressing risks of hazardous materials and time/material constraints in classroom research](ar-safe-remote-experiments-physics.md) — related
 - [Groups with higher levels of psychological safety tend to have higher levels of trust, and psychologically safe environments encourage authenticity and risk-taking](psychological-safety-higher-group-trust.md) — a broader claim this one bears on
 - [Students report reduced language anxiety and higher confidence when practicing English with AI tools](ai-practice-reduced-language-anxiety-confidence.md) — related
-- [Feedback separated from ASSESSMENT, as in coaching clearly distinguished from evaluation, fosters psychological safety and openness about weaknesses](feedback-without-assessment-fosters-psychological-safety.md) — related
+- [In one coaching programme clearly separated from evaluation, clinical fellows saw feedback as developmental rather than judgmental and were more willing to discuss their weaknesses, a realist review reports](feedback-without-assessment-fosters-psychological-safety.md) — related

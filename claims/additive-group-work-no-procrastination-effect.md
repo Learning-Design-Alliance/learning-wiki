@@ -45,5 +45,5 @@ Preregistered OLS regression (Model 6) on task procrastination comparing additiv
 
 
 ## Related Claims
-- [Conjunctive group work shows mixed evidence of lower task procrastination than individual work among high trait-procrastinators](conjunctive-group-work-lower-procrastination.md) — related
+- [Conjunctive group work shows mixed evidence of lower self-rated task procrastination than individual work among high trait-procrastinators](conjunctive-group-work-lower-procrastination.md) — related
 - [No effect of conjunctive or additive group work on task performance among high trait-procrastinators](group-work-no-performance-effect.md) — related

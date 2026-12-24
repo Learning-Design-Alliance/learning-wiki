@@ -17,7 +17,7 @@ sources:
 # Think first, ChatGPT later: a three-phase approach for guided human–AI collaboration in creative problem-solving
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (3 causal), `q3`–`q4` · 2 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 A structured approach guiding learners to interact collaboratively with ChatGPT during creative problem-solving. In Phase 1, learners independently generate their own initial ideas. In Phase 2, they interact collaboratively with ChatGPT to "improve, develop, and evaluate" those ideas using sample prompts that scaffold creative and metacognitive processes. In Phase 3, they independently propose a single best solution. The approach was tested against free ChatGPT use and independent work.

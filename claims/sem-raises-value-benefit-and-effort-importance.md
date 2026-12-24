@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The sports education model raises students' value/benefit and effort/importance attitudes more than the direct teaching model"
-description: "The sports education model raises students' value/benefit and effort/importance attitudes more than the direct teaching model"
+title: "Sixth graders taught with the sports education model rated value/benefit and effort/importance higher than seventh graders taught with the direct teaching model"
+description: "Sixth graders taught with the sports education model rated value/benefit and effort/importance higher than seventh graders taught with the direct teaching model"
 id: sem-raises-value-benefit-and-effort-importance
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# The sports education model raises students' value/benefit and effort/importance attitudes more than the direct teaching model
+# Sixth graders taught with the sports education model rated value/benefit and effort/importance higher than seventh graders taught with the direct teaching model
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Value/benefit mean ranks favored the experiment group (19.36 vs 7.86; U=20.50, p=.001). [→ Bilgin and Dalkiran 2017](#bilgin-and-dalkiran-2017)
-`q2 i?` Effort/importance mean ranks favored the experiment group (19.33 vs 7.91; U=21.00, p=.001). [→ Bilgin and Dalkiran 2017 (2)](#bilgin-and-dalkiran-2017-2)
+`q2 i?` Self-rated value/benefit mean ranks were higher in the sports education group (19.36 vs 7.86; U=20.50, p=.001). [→ Bilgin and Dalkiran 2017](#bilgin-and-dalkiran-2017)
+`q2 i?` Self-rated effort/importance mean ranks were higher in the sports education group (19.33 vs 7.91; U=21.00, p=.001). [→ Bilgin and Dalkiran 2017 (2)](#bilgin-and-dalkiran-2017-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Nevruz Bilgin, Oğuzhan Dalkıran. (2017). Examining Attitudes of Students Regar
 
 `q2 · i?` · `causal · r1`
 
-Mann-Whitney U test on the Value/Benefit dimension after the 12-week intervention. Experiment mean rank 19.36, control 7.86; the article reports "a significant difference between the groups" (U=20.50; p<.05).
+Mann-Whitney U test on the Value/Benefit dimension after the 12-week intervention. The experiment group was 18 sixth graders and the control group 11 seventh graders; they were not randomly assigned and no pre-test is reported, so the difference may reflect grade or earlier attitudes. Experiment mean rank 19.36, control 7.86; the article reports "a significant difference between the groups" (U=20.50; p<.05).
 
 > "It is determined that there was a significant difference between the groups according to the value/benefit dimension attitudes of the experiment group and control group students towards the physical education lessons (U=20.50; p<.05)."
 

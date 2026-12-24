@@ -45,7 +45,7 @@ Structured questionnaire with closed and open-ended questions completed by all 4
 
 
 ## Related Claims
-- [In hidden-first participants ventilating a preterm manikin, visible RFM feedback significantly reduced breath-to-breath variability in tidal volume and mask leak](visible-rfm-feedback-reduces-ventilation-variability-preterm.md) — related
+- [Clinicians who first ventilated a preterm manikin without monitor feedback were steadier once the display became visible; no such change appeared with a term manikin](visible-rfm-feedback-reduces-ventilation-variability-preterm.md) — related
 - [In hidden-first participants ventilating a preterm manikin, visible RFM feedback significantly increased the proportion of breaths with leak≤30%](visible-rfm-feedback-increases-low-leak-breaths-preterm.md) — related
 - [In hidden-first participants ventilating a term manikin, visible RFM feedback significantly increased mean expired tidal volume](visible-rfm-feedback-increases-mean-vte-term-manikin.md) — related
 - [Most participants reported that cheat sheets boosted their confidence and efficiency during exams](cheatsheets-boost-confidence-efficiency.md) — related

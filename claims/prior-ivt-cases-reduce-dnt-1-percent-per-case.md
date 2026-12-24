@@ -46,5 +46,5 @@ Adjusted mixed effects linear regression on 148 patients treated before the qual
 
 ## Related Claims
 - [Patients treated by inexperienced registrars had longer door-to-needle times than patients treated by experienced registrars](inexperienced-registrars-longer-dnt.md) — related
-- [Clinical experience does not significantly moderate the benefit of team simulation training on door-to-needle time](no-experience-simulation-interaction-on-dnt.md) — related
+- [The association between team simulation training and shorter door-to-needle time did not differ significantly by registrars' clinical experience](no-experience-simulation-interaction-on-dnt.md) — related
 - [Simulation attendance is associated with a significant reduction in door-to-needle time across experience levels](simulation-attendance-reduces-dnt-21-8-percent.md) — related

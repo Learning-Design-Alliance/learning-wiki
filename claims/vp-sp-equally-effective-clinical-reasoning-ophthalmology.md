@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual patients and standardized patients are equally effective for acquiring clinical reasoning skills in ophthalmology residents, with both producing significant pretest-to-posttest gains
-description: Virtual patients and standardized patients are equally effective for acquiring clinical reasoning skills in ophthalmology residents, with both producing significant pretest-to-posttest gains
+title: "Ophthalmology residents randomised to virtual or standardized patients made similar pretest-to-posttest gains in clinical reasoning, with no significant difference between the groups"
+description: "Ophthalmology residents randomised to virtual or standardized patients made similar pretest-to-posttest gains in clinical reasoning, with no significant difference between the groups"
 id: vp-sp-equally-effective-clinical-reasoning-ophthalmology
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Virtual patients and standardized patients are equally effective for acquiring clinical reasoning skills in ophthalmology residents, with both producing significant pretest-to-posttest gains
+# Ophthalmology residents randomised to virtual or standardized patients made similar pretest-to-posttest gains in clinical reasoning, with no significant difference between the groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -55,7 +55,7 @@ Malik Tayyaba Gul, Mahboob Usman, Khan Rehan Ahmed, Alam Rabia. (2024). Virtual 
 
 `q3 · i?` · `causal · r2`
 
-Between-group comparison in the same randomized trial: the VP and SP groups did not differ statistically on clinical reasoning scores, per "not statistically significant (p = 0.896)". The authors interpret this as equal effectiveness.
+Between-group comparison in the same randomized trial: the VP and SP groups did not differ statistically on clinical reasoning scores, per "not statistically significant (p = 0.896)". The authors interpret this as equal effectiveness, but the trial did not test for equivalence and had no group without simulated patients.
 
 > "the difference between the VP and SP groups was not statistically significant (p = 0.896), indicating that both techniques were equally effective at acquiring clinical reasoning skills in ophthalmology residents."
 

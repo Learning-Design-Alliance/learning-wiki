@@ -46,6 +46,6 @@ Same quasi-experimental non-equivalent control group post hoc design (experiment
 
 ## Related Claims
 - [VR simulation practice produced significantly higher nursing skills confidence than control practice among second-year nursing students](vr-simulation-nursing-skills-confidence-increase.md) — related
-- [A Kolb-based VR simulation program produces significantly greater improvement in problem-solving ability than e-book-based case simulation among nursing students](vr-experiential-simulation-improves-dka-problem-solving.md) — related
+- [A Kolb-based VR simulation program raises nursing students' self-rated problem-solving ability more than e-book-based case simulation](vr-experiential-simulation-improves-dka-problem-solving.md) — related
 - [Virtual reality simulation training combined with skills training produces higher theoretical assessment scores than conventional emergency-response training in reserve nurses](vr-simulation-higher-theoretical-assessment-reserve-nurses.md) — related
 - [Web-based simulation significantly improved hospital nurses' clinical performance in managing deteriorating patients within the experimental group](web-simulation-improves-nurse-clinical-performance-within-group.md) — related

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/1472-6920-14-214"
     title: "Andersen Nina Bjerre, O'Neill Lotte, Gormsen Lise Kirstine, Hvidberg Line, Morcke Anne Mette. (2014). A validation study of the psychometric properties of the Groningen Reflection Ability Scale. BMC Medical Education. https://doi.org/10.1186/1472-6920-14-214"
     author: "Andersen Nina Bjerre, O'Neill Lotte, Gormsen Lise Kirstine, Hvidberg Line, Morcke Anne Mette"
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # The confirmatory factor analysis of GRAS-DK did not replicate the original three-factor model of personal reflection
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In a sample of 361 Danish medical students, CFA did not replicate the three-factor model (self-reflection, empathic reflection, reflective communication) proposed by Aukes and colleagues; only the RMSEA index showed good fit. [→ Andersen Nina Bjerre 2014](#andersen-nina-bjerre-2014)
+`q1 i?` In a sample of 361 Danish medical students, CFA did not replicate the three-factor model (self-reflection, empathic reflection, reflective communication) proposed by Aukes and colleagues; only the RMSEA index showed good fit. [→ Andersen Nina Bjerre 2014](#andersen-nina-bjerre-2014)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Andersen Nina Bjerre, O'Neill Lotte, Gormsen Lise Kirstine, Hvidberg Line, Morcke Anne Mette. (2014). A validation study of the psychometric properties of the Groningen Reflection Ability Scale. BMC Medical Education. https://doi.org/10.1186/1472-6920-14-214
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Confirmatory factor analysis on GRAS-DK responses from 361 medical students tested the proposed three-factor model using CFI, TLI, RMSEA and WRMR. The article reports that "the only index that showed a good fit was the RMSEA" (RMSEA = 0.076; CFI = 0.885, TLI = 0.872, WRMR = 1.330).
 

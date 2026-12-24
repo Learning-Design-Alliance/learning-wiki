@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Stakeholders preferred integrated case-study teaching of medical conditions over compartmentalised module-by-module content
-description: Stakeholders preferred integrated case-study teaching of medical conditions over compartmentalised module-by-module content
+title: "Stakeholders in UK clinical exercise physiology courses favoured integrated teaching of medical conditions over isolated module-by-module teaching"
+description: "Stakeholders in UK clinical exercise physiology courses favoured integrated teaching of medical conditions over isolated module-by-module teaching"
 id: integrated-case-study-module-design-cep
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Stakeholders preferred integrated case-study teaching of medical conditions over compartmentalised module-by-module content
+# Stakeholders in UK clinical exercise physiology courses favoured integrated teaching of medical conditions over isolated module-by-module teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` All stakeholders identified that an integrated, case-study approach to learning medical conditions, combining physiology, behaviour change and patient experience, would be beneficial over isolated module teaching. [→ Crozier Anthony 2025](#crozier-anthony-2025)
+`q2 i?` All stakeholder groups identified that an integrated approach to learning medical conditions would be more beneficial than isolated, module-by-module teaching; one academic described doing this through case studies that combine physiology, behaviour change and patient experience. [→ Crozier Anthony 2025](#crozier-anthony-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Crozier Anthony, Miller Gemma, Graves Lee, Dawson Ellen A, Osin Connor, Sadler I
 
 `q2 · i?` · `qualitative · r3`
 
-Focus group and interview data thematically analysed under the programme design theme; Academic 5 stated "having a case study approach where you're looking at the physiology and theory of one or a couple of conditions together helps student understanding". Qualitative finding; no effect size.
+Interviews with 16 students and focus groups with eight academics and five clinical exercise physiologists were thematically analysed under the programme design theme; Academic 5 stated "having a case study approach where you're looking at the physiology and theory of one or a couple of conditions together helps student understanding". Qualitative finding; no effect size.
 
 > "having a case study approach where you're looking at the physiology and theory of one or a couple of conditions together helps student understanding"
 

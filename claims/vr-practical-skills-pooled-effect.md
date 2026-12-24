@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "VR instruction shows a statistically significant difference in nursing students' practical skills versus traditional methods, though the pooled estimate is small (SMD = 0.15)"
-description: "VR instruction shows a statistically significant difference in nursing students' practical skills versus traditional methods, though the pooled estimate is small (SMD = 0.15)"
+title: "Pooled trials do not show a clear advantage of VR over traditional teaching for nursing students' practical skills (SMD = 0.15, 95% CI -0.21 to 0.51)"
+description: "Pooled trials do not show a clear advantage of VR over traditional teaching for nursing students' practical skills (SMD = 0.15, 95% CI -0.21 to 0.51)"
 id: vr-practical-skills-pooled-effect
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# VR instruction shows a statistically significant difference in nursing students' practical skills versus traditional methods, though the pooled estimate is small (SMD = 0.15)
+# Pooled trials do not show a clear advantage of VR over traditional teaching for nursing students' practical skills (SMD = 0.15, 95% CI -0.21 to 0.51)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i0` negligible
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i0` Meta-analysis of four RCTs reported a statistically significant difference in practical skills favouring VR, with a small pooled effect (SMD = 0.15, 95% CI [-0.21, 0.51], P < 0.001). [→ Liu Kai 2023](#liu-kai-2023)
+`q3 i0` Meta-analysis of four RCTs found a very small pooled difference in practical skills favouring VR, with a confidence interval that includes zero (SMD = 0.15, 95% CI [-0.21, 0.51]). [→ Liu Kai 2023](#liu-kai-2023)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Liu Kai, Zhang Weiwei, Li Wei, Wang Ting, Zheng Yanxue. (2023). Effectiveness of
 
 `q3 · i0` · `quant-synthesis · r2`
 
-Fixed-effects meta-analysis of four randomized controlled trials assessing VR for practical skills; heterogeneity was low (P = 0.34, I2 = 10%). The pooled "SMD = 0.15" is below d = 0.2 despite the reported P < 0.001.
+Fixed-effects meta-analysis of four randomized controlled trials assessing VR for practical skills; heterogeneity was low (P = 0.34, I2 = 10%). The pooled "SMD = 0.15" is below d = 0.2. The article calls the difference statistically significant (P < 0.001), but its own confidence interval includes zero, and its abstract gives a different figure for practical skills (SMD = 0.52, 95% CI [0.33, 1.46]).
 
 > "The combined results showed a statistically significant difference compared to other traditional nursing teaching methods (SMD = 0.15, 95% CI [-0.21, 0.51], P < 0.001, Fig. 6)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Practical-skills result cannot be right as printed: SMD 0.15, 95% CI [-0.21, 0.51] with P < 0.001 in the results; the abstract gives SMD 0.52, CI [0.33, 1.46], not centred on the estimate. Critical-thinking CI also differs (upper limit 1.64 in the abstract, 0.46 in the results).
 
 ## Related Claims
 - [VR instruction improves nursing students' theoretical knowledge more than traditional teaching methods (SMD = 0.97)](vr-improves-nursing-theoretical-knowledge.md) — related

@@ -48,4 +48,4 @@ Subspecialty-level secondary outcome across 18 urology topics mapped to the Join
 ## Related Claims
 - [ChatGPT-4o's subtopic-level accuracy on Chinese questions ranged from 90% (Nerve Disorders) down to 38% (Dentofacial Deformities)](chatgpt-4o-chinese-subtopic-accuracy-range.md) — related
 - [LLM accuracy on pediatric residency-level MCQs varies widely (38%–90%) across models when all questions are delivered simultaneously](all-at-once-llm-accuracy-38-90.md) — related
-- [LLM teaching effectiveness varies substantially across subject domains, strongest where knowledge points apply directly and weakest in physics and chemistry](llm-teaching-effectiveness-varies-by-domain.md) — a broader claim this one bears on
+- [When LLMs taught a simulated student (another LLM), its exam accuracy rose in mathematics, history and politics but fell in physics, chemistry, biology and geography](llm-teaching-effectiveness-varies-by-domain.md) — a broader claim this one bears on

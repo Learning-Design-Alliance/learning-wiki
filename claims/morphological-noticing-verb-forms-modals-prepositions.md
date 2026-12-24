@@ -49,10 +49,10 @@ Analysis of the twelve morphological LREs in Table 1 shows verb forms as broad f
 ## Related Claims
 
 - [Review-reported experiment found output performed noticing and hypothesis-testing functions but no apparent metalinguistic function in L2 writing](zhao-ping-output-functions-writing-experiment.md) — the general claim this finding bears on, with the studies behind it
-- [Advanced L2 learners taught the core senses of to, for and at with diagrams show pre- to post-test gains in knowing when to use them, in one uncontrolled study reported second-hand](cl-core-sense-preposition-instruction-improves-use.md) — related
+- [Advanced L2 learners taught the core senses of to, for and at with diagrams show pre- to post-test gains in understanding when to use them, in one study reported second-hand](cl-core-sense-preposition-instruction-improves-use.md) — related
 - [Syntactical noticing focuses mainly on sentence length and ways of connecting clauses](syntactical-noticing-sentence-length-connecting-clauses.md) — related
 - [Learners' grammar noticing centers more on syntax than morphology, with syntax issues encountered by all participants](syntax-outweighs-morphology-in-grammar-noticing.md) — related
-- [Monitoring lowers accuracy for unlearnable rules: preposition usage was significantly less accurate in the more monitored style](monitoring-lowers-preposition-accuracy.md) — related
+- [One Korean ESL student used prepositions significantly less accurately when editing his writing, the most monitored style](monitoring-lowers-preposition-accuracy.md) — related
 - [Lexical LREs dominate grammar-related LREs in young learners' L2 writing noticing](lexical-lres-dominate-grammar-lres-l2-writing.md) — related
 - [No differential effect of explicit instruction depending on the variable morphology/syntax](no-differential-explicit-instruction-effect-morphology-syntax.md) — related
 - [Incidental focus on form has no effect on the accuracy of prepositions](incidental-fof-no-effect-on-prepositions.md) — related

@@ -60,7 +60,7 @@ Meta-analysis of 14 studies (920 students) comparing PBL-CBL with LBL in orthope
 - [Sport science students' analytical thinking scores rose from pre-test to post-test after a Context Based Learning physics model, with a high-category N-gain of 0.78, in a single-group pre-post study](cbl-sport-context-improves-analytical-thinking-n-gain-078.md) — related
 - [The CBL group performed significantly better on the final exam than the non-CBL group](cbl-improves-final-exam-performance-biochemistry.md) — related
 - [MDT-CDIO integrated teaching yields higher theoretical assessment scores than traditional teaching in orthopedic clinical education](mdt-cdio-higher-theoretical-assessment-scores.md) — related
-- [Case review-based learning improves orthodontic examination scores compared with lecture-based learning](cbl-improves-orthodontic-exam-scores.md) — related
+- [Orthodontic students randomly assigned to case review-based learning scored higher on the course examination than those assigned to lecture-based learning](cbl-improves-orthodontic-exam-scores.md) — related
 - [PBL-FC students achieve higher ophthalmology theoretical examination scores than traditionally taught students](pbl-fc-higher-exam-scores.md) — a narrower finding that bears on this claim
 - [WeChat-based PBL students scored lower on memorization but higher on understanding and knowledge application than traditional-teaching peers in ophthalmology](wechat-pbl-exam-cognitive-levels-ophthalmology.md) — related
 - [CBL interventions significantly improve theoretical knowledge scores (pooled MD = 4.14)](cbl-improves-theoretical-scores.md) — related

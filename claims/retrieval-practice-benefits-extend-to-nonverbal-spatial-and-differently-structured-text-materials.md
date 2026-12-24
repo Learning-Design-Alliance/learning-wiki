@@ -9,6 +9,7 @@ generated:
   at: 2026-09-24
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-23
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2017 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Kang (2010), advantages of retrieval practice over restudy when subjects mentally visualized Chinese characters during retrieval. [→ Karpicke 2017](#karpicke-2017)
@@ -90,7 +91,7 @@ Problems in the article itself, found on checking this page against it: src_001.
 - [Existing theoretical accounts attributing the testing effect to enhanced semantic elaboration receive limited support](limited-support-semantic-elaboration-testing-accounts.md) — the general claim this finding bears on, with the studies behind it
 
 - [Test-enhanced learning generalizes across education levels, from elementary school (g = 0.328) through university/college (g = 0.486).](testing-effect-generalizes-education-levels.md) — the general claim this finding bears on, with the studies behind it
-- [A review chapter (Karpicke 2017) reports, second-hand, experiments in which retrieval practice produced more learning than concept mapping (Karpicke & Blunt 2011) and than imagery strategies such as the keyword mnemonic (Karpicke & Smith 2012)](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) — related
+- [Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no difference from concept mapping once concept mappers had equal time to memorise](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) — related
 - [Concept mapping improves learning over most comparison conditions by a moderate average amount, but not over time-matched retrieval practice](concept-mapping-improves-learning.md) — related
 - [Retrieval practice enhances performance on final inference and transfer questions relative to restudying, although a single-word fill-in-the-blank task did not](retrieval-practice-improves-final-inference-and-transfer-questions.md) — related
 - [The testing benefit for map learning holds under both quadrant-based and relative-position-based scoring, liberal and stringent](testing-benefit-all-four-scoring-procedures.md) — a narrower finding that bears on this claim

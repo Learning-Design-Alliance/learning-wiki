@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2008
 sources:
   - id: larwin-et-al-2008
-    resource: "https://eric.ed.gov/?q=Mnemonic+aids+during+tests+statistics+education"
-    title: "Karen H. Larwin, David A. Larwin, Jennifer Gorman. (2008). Mnemonic aids during tests: Worthless frivolity or effective tool in statistics education? Journal of Instructional Pedagogies. https://eric.ed.gov/?q=Mnemonic+aids+during+tests+statistics+education"
+    resource: "https://eric.ed.gov/?id=EJ1097106"
+    title: "Karen H. Larwin, David A. Larwin, Jennifer Gorman. (2008). Mnemonic aids during tests: Worthless frivolity or effective tool in statistics education? Journal of Instructional Pedagogies. https://eric.ed.gov/?id=EJ1097106"
     author: Karen H. Larwin, David A. Larwin, Jennifer Gorman
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Larwin et al. 2008
 
-Karen H. Larwin, David A. Larwin, Jennifer Gorman. (2008). Mnemonic aids during tests: Worthless frivolity or effective tool in statistics education? Journal of Instructional Pedagogies. https://eric.ed.gov/?q=Mnemonic+aids+during+tests+statistics+education
+Karen H. Larwin, David A. Larwin, Jennifer Gorman. (2008). Mnemonic aids during tests: Worthless frivolity or effective tool in statistics education? Journal of Instructional Pedagogies. https://eric.ed.gov/?id=EJ1097106
 
 `q2 · i?` · `causal · r1`
 

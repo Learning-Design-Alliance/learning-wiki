@@ -46,7 +46,7 @@ Narrative review enumerating challenges in its curriculum-integration section. T
 
 ## Related Claims
 - [Major barriers to PMSC training in Chinese GP residency programs include insufficient psychosomatic knowledge and skills, lack of training time, non-standardized curricula, limited faculty expertise, and low institutional awareness.](barriers-pmsc-training-knowledge-time-curricula-faculty.md) — related
-- [Teachers support interdisciplinary curriculum integration but identify resource limitations, not curricular constraints, as the main barrier](e-textile-steam-integration-attitudes-barriers.md) — related
+- [Science teachers who had attended an e-textile STEAM camp favoured interdisciplinary teaching and named limited resources, more than curriculum standards, as the barrier](e-textile-steam-integration-attitudes-barriers.md) — related
 - [Faculty reluctance and limited expertise are common challenges in implementing IPE, which can harm interprofessional relationships if poorly planned](faculty-reluctance-ipe-challenge.md) — related
 - [Programs cite lack of funding, limited simulation lab or equipment access, and lack of faculty expertise or availability as barriers to simulation implementation](simulation-barriers-funding-faculty-expertise.md) — related
 - [Faculty and students report that inadequate physical facilities and restricted human resources limit clinical learning in Iranian teaching hospitals.](limited-resources-clinical-education-iran.md) — related

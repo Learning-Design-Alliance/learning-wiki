@@ -49,7 +49,7 @@ The authors' stated motivation for the review and infographic: districts want bl
 - [Saga blended tutoring produced large positive impacts on algebra scores in one district and geometry scores in another, but no effects on two other standardized tests](saga-blended-tutoring-test-score-impacts-mixed.md) — a narrower finding that bears on this claim
 - [Saga blended tutoring improved student math grades across districts and tutoring models](saga-tutoring-improves-math-grades.md) — a narrower finding that bears on this claim
 - [Implementation analysis identified student engagement as a challenge for technology-driven tutoring programs](saga-implementation-engagement-challenges.md) — related
-- [Blended implementation models matched to learner skill level: high-touch blended for lowest-skilled learners, online courses for more advanced students](blended-high-touch-lowest-skilled-adults.md) — related
+- [A high-touch blended model is recommended for the lowest-skilled adult learners, and online courses are thought to suit more advanced students filling gaps](blended-high-touch-lowest-skilled-adults.md) — related
 - [K-12 officials increasingly attend to postsecondary outcomes but many are unsure how best to use the data](officials-unsure-how-to-use-postsecondary-data.md) — related
 - [Saga blended tutoring had a small negative impact on school attendance](saga-tutoring-small-negative-attendance-impact.md) — related
 - [Research has not yet identified blended learning implementation strategies that increase the likelihood of positive effects on students](no-identified-blended-learning-implementation-strategies.md) — possibly the same claim (merge candidate)

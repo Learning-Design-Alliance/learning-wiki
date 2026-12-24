@@ -17,7 +17,7 @@ sources:
 # Manage VR exposure with scheduled breaks, gradual acclimatisation, and ergonomic optimisation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (4 for, 4 against) · 8 studies (4 causal, 3 design, 1 qualitative), `q2`–`q3` · 0 of 8 report an effect size · 8 claims rest on one study
+> **Evidence** · 8 claims (4 for, 4 against) · 8 studies (4 causal, 3 design, 1 qualitative), `q1`–`q3` · 0 of 8 report an effect size · 8 claims rest on one study
 
 ## Description
 Because cybersickness symptoms were common though mostly mild, the article recommends "structured exposure management, including scheduled breaks, gradual acclimatisation, and ergonomic optimisation, particularly for first-time learners". It adds that these measures are best addressed at the curriculum-design level, for example by embedding structured exposure schedules and mandatory breaks as planned course components, rather than relying solely on technical optimisation of the VR hardware.
@@ -44,7 +44,7 @@ Because cybersickness symptoms were common though mostly mild, the article recom
 - [Physical symptoms such as dizziness and nausea are common during VR MCI training and can degrade training quality for some users](../claims/vr-mci-training-physical-symptoms.md) [+W]
 - [The mixed reality device was well tolerated, with most participants reporting no symptoms](../claims/mr-device-well-tolerated-few-adverse-events.md) [-W]
 - [Five of 20 midwives reported mild cybersickness after VR training, resolving within 5 minutes without any participant stopping the session](../claims/virgid-mild-cybersickness-five-midwives-transient.md) [+W]
-- [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](../claims/vr-immersion-no-cybersickness.md) [-W]
+- [Trainee teachers' simulator sickness scores did not change significantly after a first session in a virtual classroom](../claims/vr-immersion-no-cybersickness.md) [-W]
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](../claims/photon-fusion-minimal-vr-sickness-ssq.md) [-W]
 
 ## Related Strategies

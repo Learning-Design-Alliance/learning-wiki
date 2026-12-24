@@ -46,7 +46,7 @@ Authors' theoretical interpretation offered in the discussion, not a separately 
 
 ## Related Claims
 - [Collingwood's ideas about how historical knowledge is produced offer teachers sound reasons for using constructivist approaches in their classrooms](collingwood-supports-constructivist-history-teaching.md) — related
-- [The creative drama method has a large positive effect on students' skill development](creative-drama-large-effect-skills.md) — related
+- [Across 63 experimental studies, students taught with creative drama scored much higher on skill measures than students taught by other methods, with very uneven results between studies](creative-drama-large-effect-skills.md) — related
 - [In 14 studies of student views, students described benefits of creative drama for cognition, creative and critical thinking, the learning environment, and social-affective growth, along with drawbacks such as confusion and time cost](creative-drama-thematic-outcomes-domains.md) — related
 - [Creative drama-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.712)](creative-drama-large-effect-turkish.md) — related
 - [Using CMODS is argued to shift teaching from passive to active methods and activate students' learning activity](cmods-passive-to-active-shift.md) — related

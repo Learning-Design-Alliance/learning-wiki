@@ -46,4 +46,4 @@ Control-stage comparison of the intermediate (intermediate-level) experimental s
 
 ## Related Claims
 - [Advanced-level experimental and control groups showed no statistically significant difference in essay outcomes after the chatbot intervention](advanced-group-no-significant-chatbot-effect.md) — related
-- [In the first assessment stage, peer group and ChatGPT-4o feedback showed no significant difference in quality](stage1-no-significant-difference-peer-ai-feedback-quality.md) — related
+- [In the first assessment stage, students rated peer group and ChatGPT-4o feedback as similar in quality](stage1-no-significant-difference-peer-ai-feedback-quality.md) — related

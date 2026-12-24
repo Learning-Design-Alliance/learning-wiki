@@ -39,7 +39,7 @@ The author recommends cooperative learning as a more effective pedagogical techn
 ## Claims
 
 - [Cooperative learning raised expectancy-component motivation (control of learning beliefs, self-efficacy for learning and performance) more than lecture-based teaching](../claims/cooperative-learning-expectancy-components-motivation.md) [+W]
-- [Cooperative learning produced significantly higher overall learning motivation than lecture-based teaching in a nine-week Vietnamese higher education course](../claims/cooperative-learning-higher-motivation-vietnamese-higher-ed.md) [+W]
+- [Vietnamese higher education students in a class taught with cooperative learning reported higher motivation after nine weeks than a class taught by lecture](../claims/cooperative-learning-higher-motivation-vietnamese-higher-ed.md) [+W]
 - [Cooperative learning reduced test anxiety relative to lecture-based teaching](../claims/cooperative-learning-lower-test-anxiety.md) [+W]
 - [Cooperative learning raised value-component motivation (intrinsic goal orientation, extrinsic goal orientation, task value) more than lecture-based teaching](../claims/cooperative-learning-value-components-motivation.md) [+W]
 - [No significant pre-test differences existed between the cooperative learning and lecture-based groups on any motivational component](../claims/no-pretest-motivation-differences-groups.md) [+W]

@@ -45,6 +45,6 @@ Tukey test (Q count = 0.076 < Q table = 3.84) in the quasi-experiment found no s
 
 
 ## Related Claims
-- [Instructional model interacts with interpersonal intelligence in affecting social studies learning outcomes](instruction-model-interpersonal-intelligence-interaction.md) — a broader claim this one bears on
+- [The difference in social studies scores between reciprocal and direct instruction depended on students' interpersonal intelligence](instruction-model-interpersonal-intelligence-interaction.md) — a broader claim this one bears on
 - [Reciprocal instruction outperforms direct instruction for students with high interpersonal intelligence](reciprocal-better-for-high-interpersonal-intelligence.md) — related
 - [Reciprocal instruction produces higher social studies learning outcomes than direct instruction in primary-education undergraduates](reciprocal-instruction-higher-social-studies-outcomes-than-direct.md) — related

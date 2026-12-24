@@ -31,7 +31,7 @@ sources:
 # Assessment for Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 34 claims (18 for, 14 mixed, 2 against) · 41 studies (15 causal, 8 quant-synthesis, 6 review, 5 theoretical, 4 associational, 2 qualitative, 1 design), `q1`–`q4` · 9 of 41 report an effect size · 27 claims rest on one study
+> **Evidence** · 33 claims (17 for, 15 mixed, 1 against) · 52 studies (25 causal, 9 quant-synthesis, 6 review, 5 theoretical, 4 associational, 2 qualitative, 1 design), `q1`–`q4` · 14 of 52 report an effect size · 22 claims rest on one study
 
 ## Conditional relationship
 
@@ -99,8 +99,8 @@ Claims read against the model on 2026-10-15 and found not to bear on its relatio
 - [Immediate, informative test results enable teachers to differentiate instruction to individual needs](../claims/immediate-adaptive-test-results-enable-differentiation.md) [+W] — read 2026-10-15: an author's assertion with no reported data (Freeman 2014, q1); it restates the teacher-side loop modelled on the formative assessment page and tests nothing here.
 - [EFL students trained to use a rubric as an instructional tool outperformed control students on compare-and-contrast essay writing](../claims/rubric-instruction-improves-efl-writing-performance.md) [+W] — attached 2026-11-01 from Turgut et al. (2015), which proposed "Share and teach assessment criteria with students rather than keeping grading criteria private"; tests this page's relationship.
 - [Students largely rejected peer marks contributing to grades but accepted a small near-peer contribution](../claims/students-reject-peer-grades-accept-small-np-contribution.md) [+W] — attached 2026-11-09 from Fitzgerald K (2018), which proposed "Frame peer and near-peer assessment as an additional feedback source rather than a graded component".
-- [Students given explicit grade incentives to correct midterm exam mistakes significantly outperform comparison students on identical problems repeated on the final exam](../claims/grade-incentives-to-correct-mistakes-improve-final-exam-performance.md) [+M] — attached 2026-11-17 from Benjamin R. Brown et al. (2016), which proposed "Instructors should give students explicit grade incentives to correct their exam mistakes as a formative assessment tool"; tests this page's relationship.
-- [Self-assessment alone may not significantly impact academic performance; effects depend on integration into a broader formative framework](../claims/sa-alone-insufficient-for-performance.md) [~W] — attached 2026-12-02 from Zheng B et al. (2024), which proposed "Implement self-assessment with ample support, clear guidelines, and feedback-encouraging contexts to enhance learning outcomes".
+- [Quantum mechanics classes given grade incentives to correct midterm exam mistakes scored higher than classes without the incentive on the same problems repeated on the final exam](../claims/grade-incentives-to-correct-mistakes-improve-final-exam-performance.md) [+W] — attached 2026-11-17 from Benjamin R. Brown et al. (2016), which proposed "Instructors should give students explicit grade incentives to correct their exam mistakes as a formative assessment tool"; tests this page's relationship.
+- [A review of self-assessment in medical education found two studies with little association between self-assessment and academic performance, and advises combining it with feedback and reflection](../claims/sa-alone-insufficient-for-performance.md) [~W] — attached 2026-12-02 from Zheng B et al. (2024), which proposed "Implement self-assessment with ample support, clear guidelines, and feedback-encouraging contexts to enhance learning outcomes".
 - [Autonomy and competence gains under formative assessment were modest and non-significant at Time 3](../claims/fa-autonomy-competence-gains-non-significant.md) [~W] — attached 2026-12-12 from Zhang H et al. (2025), which proposed "Embed timely feedback, peer or self-assessment, and reflective opportunities into instruction".
 
 ## Objective and learner-valued goal
@@ -115,12 +115,11 @@ Revise it if comparable learners using criteria-based self-assessment with a rev
 
 ## Claims
 
-- [Immediate post-feedback improvement is near zero on average and does not differ significantly across feedback conditions](../claims/baseline-post-feedback-gains-near-zero-no-condition-differences.md) [-W]
+- [Pass-rate change right after feedback was near zero on average, and the chance of improving did not differ significantly between AI hints, AI test cases and no AI feedback](../claims/baseline-post-feedback-gains-near-zero-no-condition-differences.md) [~W]
 - [Teacher feedback as part of formative assessment has been shown by multiple studies to move student learning forward](../claims/teacher-feedback-moves-learning-forward.md) [+W]
 - [Three Type Competency Assessment Taxonomy](../theories/three-type-competency-assessment-taxonomy.md) [+M]
 - [Actionable and descriptive feedback moves student learning forward, and effective feedback differs from less-effective feedback on identifiable qualities](../claims/actionable-descriptive-feedback-moves-learning-forward.md) [~W]
 - [Descriptively, monitoring interventions with teacher feedback on entries and direct revision opportunities showed higher effects](../claims/teacher-feedback-and-revision-descriptive-advantage.md) [~W]
-- [Interviewed experimental students overwhelmingly reported liking formative evaluation and improved learning, and no longer feared tests](../claims/interviews-students-favor-formative-evaluation.md) [+W]
 - [Experts supported needs-based instruction informed by ongoing observation and assessment](../claims/experts-support-needs-based-instruction-ongoing-assessment.md) [+W]
 
 ## Related Principles
@@ -202,7 +201,7 @@ Assessment for learning works when evidence changes what happens next for the le
 # Embed formative assessment within explicit-reflective NOS instruction by having prospective teachers design activities and revise them from feedback
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 1 claim (1 against) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 This principle holds that explicit-reflective teaching of the nature of science becomes more effective and durable when formative assessment is embedded in it. In the study, after each NOS activity the experimental group designed their own activities, presented them, and received feedback: "the academician provided feedback on whether the activities reflected the nature of scien ce" and then "rearranged their activities according to this feedback." The article reports this combination "caused more positive changes in pre -school prospective teachers' thoughts about the NOS and SK than explicit -reflective teaching instruction."

@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Implementation integrity was excellent in both arms, which the authors interpret as the PAL program being feasible in daily school practice. [→ van den Berg V. 2019](#van-den-berg-v-2019)
+`q3 i?` Teachers delivered nearly all of the short lessons in both arms, which the authors interpret as the juggling-math program being feasible in daily school practice, though teachers received weekly e-mail updates that may have raised delivery. [→ van den Berg V. 2019](#van-den-berg-v-2019)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ van den Berg V., Singh A.S., Komen A., Hazelebach C., van Hilvoorde I., Chinapaw
 
 `q3 · i?` · `causal · r2`
 
-Implementation integrity was tracked with classroom posters marked with a sticker per finished lesson: "Teachers in the intervention classes implemented, on average, 98% of the juggling-math lessons"; control classes implemented 99%, which the authors read as feasibility.
+Implementation integrity was tracked with classroom posters marked with a sticker per finished lesson: "Teachers in the intervention classes implemented, on average, 98% of the juggling-math lessons"; control classes implemented 99%, which the authors read as feasibility. They note that reminders to teachers may have raised delivery and that how well individual children took part was not recorded.
 
 > "Teachers in the intervention classes implemented, on average, 98% of the juggling-math lessons. In the control classes, an average of 99% of the math lessons was implemented during the 5-week experimental period."
 

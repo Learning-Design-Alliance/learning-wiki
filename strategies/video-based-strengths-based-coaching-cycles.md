@@ -42,7 +42,7 @@ During implementation, "teachers participated in up to four video-based coaching
 
 ## Claims
 
-- [The intervention increased students' elaborated explanations and cumulative and exploratory talk](../claims/qt-increases-explanations-cumulative-exploratory-talk.md) [+M]
+- [After a year of a Quality Talk-based literary programme, primary students gave more elaborated explanations and engaged in more cumulative and exploratory talk than students in business-as-usual classes](../claims/qt-increases-explanations-cumulative-exploratory-talk.md) [+M]
 - [The intervention increased teachers' talk moves but decreased authentic teacher questions, contradicting the dialogic-practice hypothesis for questions](../claims/qt-increases-talk-moves-decreases-authentic-teacher-questions.md) [+M]
 
 ## Related Strategies

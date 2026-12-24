@@ -46,4 +46,4 @@ Item-level analysis of the 13-skill checklist (Table 4) in the randomized trial:
 
 ## Related Claims
 - [Flipped classroom residents more often recognize acute pulmonary embolism and provide circulatory support with heparin during crisis simulation, with no group differences on the other four checkpoints](fc-crisis-response-checkpoints-partial.md) — a narrower finding that bears on this claim
-- [Flipped classroom training significantly improved self-learning ability across self-management, learning motivation, learning-plan formulation and execution, and active learning relative to lecture-based learning](fc-improves-self-learning-ability-hemodialysis-nurses.md) — related
+- [Hemodialysis nurses trained with a flipped classroom rated their self-directed learning higher than nurses taught by lecture, on self-management, motivation, learning plans and active learning](fc-improves-self-learning-ability-hemodialysis-nurses.md) — related

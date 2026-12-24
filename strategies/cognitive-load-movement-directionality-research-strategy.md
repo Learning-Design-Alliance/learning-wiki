@@ -41,7 +41,7 @@ The article recommends that follow-up work move beyond cross-sectional correlati
 - [The authors propose working memory and attention links as possible mechanisms between complex movement and academic achievement](../claims/complex-movement-academics-mechanism-proposal.md) [+W]
 - [Complex movement test times (soda pop foot, soda pop hand, Illinois Agility) correlate with multiple academic outcomes in fourth-grade girls](../claims/complex-movement-tests-correlate-academics-girls.md) [+M]
 - [Simple fitness, body composition, and physical activity show little correlation with academic achievement in fourth graders](../claims/simple-fitness-body-composition-uncorrelated-academics.md) [+M]
-- [Placing heavier cognitive demands on learners can be counterproductive in mapping tasks](../claims/heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) [-W]
+- [The authors report that an earlier study suggests heavier cognitive demands in concept-mapping tasks can be counterproductive](../claims/heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) [-W]
 
 ## Related Strategies
 

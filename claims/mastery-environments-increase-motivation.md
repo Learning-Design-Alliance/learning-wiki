@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mastery-focused environments increase motivation to learn while performance-focused environments detract from it for all but the highest achievers
-description: Mastery-focused environments increase motivation to learn while performance-focused environments detract from it for all but the highest achievers
+title: "Mastery-focused environments are argued to raise motivation to learn, and performance-focused ones to lower it for all but the highest achievers, in a conceptual article citing a textbook"
+description: "Mastery-focused environments are argued to raise motivation to learn, and performance-focused ones to lower it for all but the highest achievers, in a conceptual article citing a textbook"
 id: mastery-environments-increase-motivation
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.5539/jel.v9n5p45"
     title: "Donald E Grant Jr. & Jerell B. Hill. (2020). Activating Culturally Empathic Motivation in Diverse Students. Journal of Education and Learning, 9(5). https://doi.org/10.5539/jel.v9n5p45"
     author: "Donald E Grant Jr. & Jerell B. Hill"
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 1
 ---
 
-# Mastery-focused environments increase motivation to learn while performance-focused environments detract from it for all but the highest achievers
+# Mastery-focused environments are argued to raise motivation to learn, and performance-focused ones to lower it for all but the highest achievers, in a conceptual article citing a textbook
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r1` · `q2`
+> **Evidence** · 1 study · theoretical `r1` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Mastery-focused environments increase student motivation to learn, whereas performance-focused environments can detract from motivation to learn for all but the highest achievers. [→ Donald E Grant Jr. & Jerell B. Hill 2020](#donald-e-grant-jr-jerell-b-hill-2020)
+`q1 i?` The authors state, citing a 2013 textbook and testing nothing themselves, that mastery-focused environments increase motivation to learn, whereas performance-focused environments can detract from it for all but the highest achievers. [→ Donald E Grant Jr. & Jerell B. Hill 2020](#donald-e-grant-jr-jerell-b-hill-2020)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Donald E Grant Jr. & Jerell B. Hill. (2020). Activating Culturally Empathic Motivation in Diverse Students. Journal of Education and Learning, 9(5). https://doi.org/10.5539/jel.v9n5p45
 
-`q2 · i?` · `theoretical · r1`
+`q1 · i?` · `theoretical · r1`
 
 The article states this contrast in its conclusion, citing Eggen & Kauchak (2013). It is a second-hand assertion with no effect size printed and no new data collected in this article.
 

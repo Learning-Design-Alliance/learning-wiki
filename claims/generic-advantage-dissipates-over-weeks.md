@@ -86,5 +86,5 @@ The authors' discussion summarizes the three-week outcome: "Performance in the c
 - [Generic Beats Concrete Immediate Transfer](generic-beats-concrete-immediate-transfer.md)
 - [Undergraduates who learned via concreteness fading exhibited the best transfer performance across immediate, one-week, and three-week tests](concreteness-fading-best-transfer-undergraduates.md) — related
 - [In a nonparametric analysis, the fading condition was more likely to achieve the maximum transfer score, and the concrete–generic difference was not significant at any time point](fading-max-score-logistic-regression.md) — reports the opposite
-- [The immediate knowledge advantage for vision over touch-only does not persist at three-week follow-up](knowledge-showroom1-no-followup-effect.md) — a broader claim this one bears on
+- [Visitors who could see exhibition objects scored higher on a knowledge test right after the visit than visitors who could only touch them; whether the advantage lasted three weeks is unclear](knowledge-showroom1-no-followup-effect.md) — a broader claim this one bears on
 - [Concreteness fading studies in mathematics show mixed transfer results, with some studies favoring fading and others favoring generic symbols or reversed sequences](math-concreteness-fading-mixed-transfer-results.md) — related

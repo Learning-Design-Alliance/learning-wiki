@@ -39,7 +39,7 @@ In the social and emotional learning classrooms, "students are provided with the
 
 ## Claims
 
-- [Students taught through the social and emotional learning (RULER) approach showed significantly higher post-test social-emotional competence than students taught through the traditional teaching approach](../claims/ruler-sel-improved-sec-quasi-experiment.md) [+W]
+- [Students taught with a social and emotional learning (RULER) approach rated their social-emotional competence higher at post-test than students taught traditionally](../claims/ruler-sel-improved-sec-quasi-experiment.md) [+W]
 
 ## Related Strategies
 

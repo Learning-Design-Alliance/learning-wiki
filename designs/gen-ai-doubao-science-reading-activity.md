@@ -40,7 +40,7 @@ A weekly one-hour science reading activity in which sixth-grade groups of 5–6 
 
 ### Claims
 - [Gen Ai Reading Significant Motivation Ancova](../claims/gen-ai-reading-significant-motivation-ancova.md) [+M]
-- [Gen Ai Reading Sdt Needs Mechanisms](../claims/gen-ai-reading-sdt-needs-mechanisms.md) [+M]
+- [Gen Ai Reading Sdt Needs Mechanisms](../claims/gen-ai-reading-sdt-needs-mechanisms.md) [+W]
 
 ## Related Designs
 - 

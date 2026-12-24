@@ -45,6 +45,6 @@ Item statistics in the N = 476 cohort: the authors say "participants maintained 
 Problems in the article itself, found on checking this page against it: The PEOU proxy numbers cannot all be right: the whole-sample mean goes from 2.93 to 3.11 (+0.18), but the two subgroups that make up the sample are given post-test means of 3.62 and 3.38 and changes of +0.47 and +0.66. The perceived usefulness and intention figures are consistent.
 
 ## Related Claims
-- [Practitioners near-universally reject AI as a replacement for instructor expertise while affirming its supportive, collaborative role](rejection-of-ai-replacing-instructor-expertise.md) — related
+- [Most higher education practitioners surveyed reject the idea that AI can replace instructor expertise, while nearly all agree that it can support instructors](rejection-of-ai-replacing-instructor-expertise.md) — related
 - [Students oppose preferring AI videos over instructor-recorded videos and distrust AI video information as much as human-presented information](students-oppose-ai-videos-replacing-instructors.md) — related
 - [Most ITS applications augment existing mathematics teaching practices rather than transform instruction, indicating technological sophistication does not independently determine pedagogical value](its-applications-augment-not-transform.md) — related

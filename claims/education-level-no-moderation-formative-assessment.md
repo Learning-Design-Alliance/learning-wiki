@@ -37,7 +37,7 @@ Pinar Karaman. (2021). The Effect of Formative Assessment Practices on Student L
 
 `q3 · i?` · `quant-synthesis · r3`
 
-Mixed-effects subgroup analysis across primary (k = 8), secondary (k = 28), and tertiary (k = 11) education levels. The article reports that "comparison of subgroups at different education levels did not make a significant contribution to the variance"; the highest mean effect was at primary level and the lowest at tertiary level, but the difference was untested as significant.
+Mixed-effects subgroup analysis across primary (k = 8), secondary (k = 28), and tertiary (k = 11) education levels. The article reports that "comparison of subgroups at different education levels did not make a significant contribution to the variance"; the highest mean effect was at primary level and the lowest at tertiary level, but the difference between levels was not statistically significant.
 
 > "The results of the heterogeneity test yielded that comparison of subgroups at different education levels did not make a significant contribution to the variance (Q=.66, df=2, p= .71)."
 

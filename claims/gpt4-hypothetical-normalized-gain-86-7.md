@@ -48,7 +48,7 @@ A computed comparison based on the two models' FCI scores, not a human experimen
 ## Related Claims
 - [Teacher's instruction yields about twice the normalized gain of peer instruction for a highly challenging pair of similar Lenz's law questions in the authors' protocol](ti-higher-normalized-gain-than-pi-similar-lenz-questions.md) — related
 - [Interactive engagement instruction yields significantly higher normalized learning gains than traditional lecture on both the FCI and FMCE](ie-higher-gains-than-lecture-physics-50k.md) — related
-- [Traditional teaching produced normalized gains of only 7–14% while the P&E method with new study materials reached 45%](traditional-low-gain-versus-pe-45-percent.md) — related
+- [Traditionally taught physics groups had normalized gains of 7–14% each year, against 45% for the 2012 group taught with the interactive P&E method and new study materials](traditional-low-gain-versus-pe-45-percent.md) — related
 - [A fixed raw or Hake gain corresponds to different proficiency progressions depending on students' initial pre-test score](fixed-gain-different-proficiency-progressions.md) — related
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — related
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — related

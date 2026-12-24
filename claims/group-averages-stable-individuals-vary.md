@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Group average memory span scores remain nearly identical across days while individual scores vary considerably
-description: Group average memory span scores remain nearly identical across days while individual scores vary considerably
+title: "Group average memory span scores stay similar across days while individual scores vary considerably"
+description: "Group average memory span scores stay similar across days while individual scores vary considerably"
 id: group-averages-stable-individuals-vary
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1037/h0072434"
     title: "Mitchell, David. (1918). Variability in Memory Span. The Journal of Educational Psychology. [doi:10.1037/h0072434](https://doi.org/10.1037/h0072434)"
     author: Mitchell, David
-    q: 3
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# Group average memory span scores remain nearly identical across days while individual scores vary considerably
+# Group average memory span scores stay similar across days while individual scores vary considerably
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 1918 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Group averages for memory span are approximately identical from day to day even though individual children's scores fluctuate substantially. [→ Mitchell 1918](#mitchell-1918)
+`q1 i?` Group averages for memory span are, in the author's words, approximately identical from day to day even though individual children's scores fluctuate substantially. [→ Mitchell 1918](#mitchell-1918)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Mitchell, David. (1918). Variability in Memory Span. The Journal of Educational Psychology. [doi:10.1037/h0072434](https://doi.org/10.1037/h0072434)
 
-`q3 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
-Comparison of daily group averages across the ten-day testing of 97 seventh-grade children and the two-day testing of 192 fifth graders. The article reports that "Group results are approximately identical from day to day but individual scores vary considerably."
+Comparison of daily group averages across the ten-day testing of 97 seventh-grade children and the two-day testing of 192 fifth graders. The fifth graders' averages differed by 0.1 between the two days; the seventh graders' daily averages ranged from 4.8 to 6.0 (Consecutive Series) and from 6.9 to 7.8 (Maximum Series). The article reports that "Group results are approximately identical from day to day but individual scores vary considerably."
 
 > "Group results are approximately identical from day to day but individual scores vary considerably."
 

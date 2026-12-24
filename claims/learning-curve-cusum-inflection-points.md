@@ -45,7 +45,7 @@ Learning curves were generated using the cumulative sum (CUSUM) method based on 
 
 
 ## Related Claims
-- [LC-CUSUM trajectories showed progressive skill acquisition in both groups, with descriptive trends toward earlier competency in the mikoto arm](mikoto-lc-cusum-learning-curves.md) — related
+- [Colonoscopy trainees with and without mikoto simulator training both progressed along their learning curves; the simulator arm appeared to progress earlier, but its post-training completion rate was not significantly higher](mikoto-lc-cusum-learning-curves.md) — related
 - [Surgeons achieved proficiency in Versius-assisted radical prostatectomy within 40 cases, with experienced surgeons reaching proficiency after 23 cases and novice surgeons after 37](versius-rp-proficiency-under-40-cases.md) — related
 - [Training modality preferences differ by proficiency level: juniors favor box-trainers and theory, intermediates perfused organs and box-trainers, seniors perfused and ex vivo organs](level-stratified-training-modality-preferences.md) — related
 - [The operative-time CUSUM identified a concordant proficiency point at case 26, suggesting technical efficiency and clinical outcomes mature in parallel](concordant-time-based-proficiency-case-26.md) — related
@@ -71,6 +71,6 @@ Learning curves were generated using the cumulative sum (CUSUM) method based on 
 - [Trainee learning curve for TLDG plateaus after five cases, though a gap with trainers remains](trainee-tldg-learning-curve-plateau-five-cases.md) — related
 - [Individual embryo transfer learning curves plateau after approximately 12 procedures, with competence acquisition varying between individuals](et-learning-curve-plateau-12-procedures.md) — related
 - [OCHRA can quantify proficiency–gain curves marking a trainee's attainment of the proficiency zone, and P-GCs are surgeon- and operation-specific](ochra-proficiency-gain-curves.md) — related
-- [In one group with no comparison group, all participants crossed the procedural proficiency threshold in simulated preterm airway endoscopy within 12 assessed trials, with most crossing by the second trial](lc-cusum-proficiency-preterm-airway-endoscopy-simulation.md) — related
+- [All 39 neonatologists and medical students crossed the procedural proficiency threshold in simulated preterm airway endoscopy across 12 assessed trials, most by the second trial](lc-cusum-proficiency-preterm-airway-endoscopy-simulation.md) — related
 - [Most VRT learning gains occur within the first ten sessions, with smaller improvements thereafter](vrt-gains-first-ten-sessions.md) — related
 - [Structured scoring systems show progressively higher checklist and procedure-specific scores across repeated simulation sessions](checklist-score-gains-repeated-simulation-sessions.md) — related

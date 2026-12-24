@@ -53,7 +53,7 @@ Structural equation modeling in AMOS 24 with a second-order GenAI dependence con
 - [GenAI-assisted education produces significantly higher higher-order thinking abilities than non-GenAI approaches (g = 0.72)](genai-higher-order-thinking-g072.md) — related
 - [Critical thinking and human–AI collaboration quality jointly form a significant serial indirect pathway from GenAI dependence to research creativity, larger for functional than existential dependence](serial-mediation-critical-thinking-collaboration-quality.md) — related
 - [Critical thinking is the dominant indirect pathway linking functional GenAI dependence with research creativity, accounting for approximately 85% of its total indirect effect](critical-thinking-dominant-indirect-pathway-functional-dependence.md) — related
-- [AI task scaffolding is positively associated with critical thinking and technical problem-solving among AI-using university students](ai-task-scaffolding-positive-higher-order-outcomes.md) — related
+- [AI task scaffolding is positively associated with self-rated critical thinking and technical problem-solving among AI-using university students](ai-task-scaffolding-positive-higher-order-outcomes.md) — related
 - [Perceived trust mediates the relationship between social influence and generative AI dependence](trust-mediation-social-influence-ai-dependence.md) — related
 - [Higher AI readiness is associated with greater, not lower, concern about GenAI reducing student creativity](ai-readiness-predicts-greater-creativity-concern.md) — reports the opposite
 - [GenAI use is positively associated with GenAI dependence among business students](genai-use-positive-dependence.md) — reports the opposite

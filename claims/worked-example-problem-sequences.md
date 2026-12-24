@@ -100,12 +100,14 @@ The totals for example–problem and problem–example pairs were 11.39 (SD 1.33
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should the example come before or after the practice problem?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should the example come before or after the practice problem?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [van Gog et al. 2011](https://doi.org/10.1016/j.cedpsych.2010.10.004) | q3 · causal · r? | i? | this claim; [Identical example–problem pairs showed an early order advantage but no detected final-test](identical-example-problem-order-advantage-not-detected-at-final-test.md) (qualifies) |
 | [Reisslein et al. 2006](https://doi.org/10.1016/j.learninstruc.2006.02.008) | q3 · causal · r2 | i? | this claim |
+| [Ganaiem & Roll 2025](https://doi.org/10.1007/s11251-025-09750-7) | q3 · causal · r2 | i0 · negligible, partial η2 = 0.003 for experimental design (0.016 for graphing) | [Identical example–problem pairs showed an early order advantage but no detected final-test](identical-example-problem-order-advantage-not-detected-at-final-test.md) (qualifies) |
+| [Große 2015](https://doi.org/10.30935/scimath/9444) | q3 · causal · r2 | i? | [Identical example–problem pairs showed an early order advantage but no detected final-test](identical-example-problem-order-advantage-not-detected-at-final-test.md) (qualifies) |
 | [Atkinson 2000](https://doi.org/10.3102/00346543070002181) | q2 · review · r3 | i? | [Alternating example-practice pairs produce faster and more accurate near-transfer solution](alternating-example-problem-pairs.md) (supports) |
 <!-- synthesis:end -->
 
@@ -141,7 +143,7 @@ Do not conflate example→problem pairs with completion problems: the latter omi
 
 - [Identical pairs qualify an example-first final-test advantage](identical-example-problem-order-advantage-not-detected-at-final-test.md)
 - [Fading and principle prompts in probability learning](fading-and-principle-prompts-improve-probability-transfer.md)
-- [PS-I fosters learning only if specific design features (contrasting cases or building instruction on student solutions) are implemented](ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) — reports the opposite
+- [Problem solving before instruction tends to help more when it uses contrasting cases or when the instruction builds on student solutions, but the evidence does not show that these features are required or enough](ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) — reports the opposite
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Worked examples reduce unnecessary search for novices.](worked-examples-reduce-novice-search.md)
 - [CLT-aligned e-learning modules improved cognitive load profiles and OSCE performance in simulation-based medical training (review-attributed to Gutierrez et al., 2023)](clt-aligned-e-learning-modules-improve-osce-performance.md) — related
@@ -154,13 +156,13 @@ Do not conflate example→problem pairs with completion problems: the latter omi
 - [Alternating example-practice pairs produce faster and more accurate near-transfer solutions than blocked presentation of examples followed by practice](alternating-example-problem-pairs.md) — related
 - [Example–problem pairs and examples-only are more effective than problem–example pairs for novices, with no significant difference between the first two](example-problem-ordering-novices.md) — possibly the same claim (merge candidate)
 - [Sequence of worked examples and problems had no significant effect on self-reported cognitive load, but higher prior knowledge was associated with lower load in experimental design](cognitive-load-no-sequence-effect.md) — related
-- [Task sequence effects on mental effort reverse between learning phase and transfer test](effort-reversal-learning-versus-transfer-phase.md) — related
-- [Example–problem pairs are more efficient than problem–example pairs for both gifted and nongifted primary school students](example-problem-pairs-more-efficient-both-gifted-nongifted.md) — a narrower finding that bears on this claim
+- [Example–problem pairs lowered self-rated effort during learning but raised it on near transfer problems, compared with problem–example pairs](effort-reversal-learning-versus-transfer-phase.md) — related
+- [Example–problem pairs led to similar test performance with less self-rated learning effort than problem–example pairs, for both gifted and nongifted primary school students](example-problem-pairs-more-efficient-both-gifted-nongifted.md) — a narrower finding that bears on this claim
 - [Order of worked examples and problem solving had no significant effect on application and transfer scores in experimental design or graphing](we-ps-sequence-no-effect-inquiry-competencies.md) — related
 - [The relationship between learners' prior knowledge and the optimal instructional sequence may not be straightforward](prior-knowledge-sequence-relationship-not-straightforward.md) — reports the opposite
 - [For introductory biology students with low topic-specific prior knowledge, problem-solving-first (PS-I) outperformed instruction-first (I-PS) on a near-transfer test](ps-i-beats-i-ps-near-transfer-low-prior-knowledge.md) — related
 - [Studying worked examples is more effective and more efficient than problem solving for novice learners (the worked example effect)](worked-example-effect-novices-review.md) — related
-- [Solving practice problems invested less mental effort than contrasting or erroneous examples, contrary to the worked-example-effect hypothesis](practice-problems-lower-mental-effort.md) — related
+- [Students who solved practice problems reported less mental effort than students who studied contrasting or erroneous examples, contrary to the worked-example effect](practice-problems-lower-mental-effort.md) — related
 - [Presenting primary knowledge first and then secondary knowledge was more efficient in both performance and motivation](primary-first-sequencing-benefits.md) — related
 - [Restudy of worked examples invested much less mental effort than testing after four examples, but this difference was not replicated with vocational students](restudy-effort-lower-after-four-examples.md) — related
 - [Completing steps in partially worked-out examples leads students to underestimate their test performance and report higher mental effort than studying fully worked examples](completion-problems-underestimation-higher-effort.md) — related

@@ -46,4 +46,4 @@ The review reports, citing Moeck 2014c, a null-hypothesis test that demonstrated
 
 ## Related Claims
 - [Prior study (as cited by the authors) found students using an integrated 3D-plus-2D-MRI approach achieved higher comprehension scores than separate engagement](integrated-3d-mri-approach-higher-comprehension-cited.md) — related
-- [Non-immersive classroom visualization shows no significant contemporaneous-gain advantage over no visualizations, and its Post-Pre advantage reverses relative to the control group](classroom-visualization-no-advantage.md) — related
+- [Visualizations on a flat classroom screen showed no significant advantage over no visualizations right after instruction, and weeks later the control classes had the larger gain](classroom-visualization-no-advantage.md) — related

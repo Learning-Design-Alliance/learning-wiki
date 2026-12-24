@@ -45,5 +45,4 @@ Authors' report on their implemented AR measurement workflow, in which air tappi
 
 
 ## Related Claims
-- [Magnetic field measured by a tablet magnetometer depends linearly on the coil current](tablet-magnetometer-linear-b-current-coil.md) — related
 - [The demonstration set yields a fair estimate of air permeability µair from coil data](tablet-demo-set-estimates-air-permeability.md) — related

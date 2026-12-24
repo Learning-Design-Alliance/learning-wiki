@@ -48,4 +48,4 @@ Naturalistic classroom observations by the classroom teacher and school counseli
 - [Humor and epistemic or affective distancing facilitate rather than derail group discussion](distancing-moves-facilitate-discussion.md) — related
 - [Staff observed increased student engagement, independence, and communication skills during the AI-supported project](staff-observed-increased-engagement-independence.md) — related
 - [Participants across ages reported VENOMventure as fun and helpful for learning, and nearly all observed groups completed the game.](venomventure-fun-learning-perceptions.md) — related
-- [About half of teams (89 of 185) completed the escape room within the time limit, with a mean completion time of 93.4 minutes, and the last puzzle was the hardest](escape-room-team-performance-completion.md) — related
+- [About half of teams (89 of 185) completed the two-hour database escape room, taking 93.4 minutes on average, and the last puzzle, which required writing application code, needed the most hints](escape-room-team-performance-completion.md) — related

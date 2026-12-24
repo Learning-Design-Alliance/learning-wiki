@@ -45,4 +45,4 @@ Separate paired-sample T-tests on 83 students in a compulsory simulation course 
 ## Related Claims
 - [Four configurations of five antecedent conditions (teacher participation, failure, participation, flow experience, operating performance) are sufficient for improving entrepreneurial attitude in BSGs](four-fsqca-configurations-attitude-promotion.md) — related
 - [No single antecedent condition is necessary for improving entrepreneurial attitude in BSGs; improvement results from combinations of conditions](no-necessary-condition-attitude-improvement.md) — related
-- [Scenario simulation game-based instruction produced significantly greater improvement in carbon footprint knowledge than e-textbook instruction in fifth graders](game-based-instruction-beats-etextbook-science-outcomes.md) — a broader claim this one bears on
+- [A fifth-grade class taught with a scenario simulation game gained more carbon footprint knowledge than a similar class using an e-textbook](game-based-instruction-beats-etextbook-science-outcomes.md) — a broader claim this one bears on

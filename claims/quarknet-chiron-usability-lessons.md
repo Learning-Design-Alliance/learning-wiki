@@ -48,4 +48,4 @@ Authors' report from implementing the QuarkNet/Grid portal: the interface for de
 ## Related Claims
 - [In the QuarkNet/Grid e-Lab case study, high school students gather and upload cosmic ray data, analyze it with grid techniques, and share results as online posters](quarknet-elab-authentic-research.md) — related
 - [Questionnaire ranking with 248 participants using a five-level Likert item and a mean-points formula identifies ease of use and user-friendly interface as top MCL requirements](likert-questionnaire-ranks-mcl-basic-requirements.md) — related
-- [Several teachers found the eBooks not user friendly, citing issues with images covering the text.](hero-elementary-ebooks-not-user-friendly-images-covering-text.md) — related
+- [Several teachers of second graders found a science programme's eBooks not user friendly because images covered the text](hero-elementary-ebooks-not-user-friendly-images-covering-text.md) — related

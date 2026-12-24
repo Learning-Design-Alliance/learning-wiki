@@ -49,7 +49,7 @@ Secondary GLMM analyses of the post-intervention questionnaire (n = 94) testing 
 
 ## Related Claims
 - [No statistically significant difference in overall proportion of correct answers on dental trauma cases between control, webinar-only, and combined webinar-plus-in-person intervention groups of general dentists](no-significant-overall-difference-dental-trauma-cpd-groups.md) — related
-- [The combined webinar-plus-in-person group answered significantly better than the control group on complicated crown fracture of the immature tooth and first-aid advice for avulsed teeth](combined-intervention-better-crown-fracture-avulsion-cases.md) — related
+- [Dentists offered webinars plus an in-person course answered better than controls on two dental trauma questions, immature-tooth crown fracture and phone advice for an avulsed tooth, but not overall](combined-intervention-better-crown-fracture-avulsion-cases.md) — related
 - [Attendance at a BLS/CPR workshop within the last 5 years predicts good knowledge among dentists (aOR = 4.91)](recent-bls-workshop-predicts-knowledge.md) — related
 - [Prior hypertension training (AOR = 2.6) and more than 10 years' experience (AOR = 1.8) independently predicted good knowledge among PHC workers](training-and-experience-predict-hypertension-knowledge.md) — related
 - [Demographics and prior tourniquet experience do not significantly impact post-training outcomes](prior-experience-no-effect-on-post-training-scores.md) — related

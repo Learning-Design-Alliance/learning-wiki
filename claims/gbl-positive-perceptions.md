@@ -48,7 +48,7 @@ Self-report perception survey of intervention-group participants in the pilot RC
 - [Teachers report high satisfaction and willingness to recommend We Have Skills!](whs-high-social-validity-satisfaction.md) — related
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — related
 - [In a recent survey, 100 percent of polled Academy graduates said they would recommend participation to a colleague](academy-graduates-recommend-survey.md) — related
-- [GBL and gamified approaches show comparable rates of quantifiable learning gains and affective outcomes in robotics education](comparable-outcomes-gbl-versus-gamified-robotics.md) — related
+- [Similar shares of game-based and gamified robotics studies report measured learning gains (about 30%) and affective outcomes (53–57%)](comparable-outcomes-gbl-versus-gamified-robotics.md) — related
 - [Teachers evaluated the e-learning resource's utility very positively, with 97% reporting they would recommend it to others](elearning-resource-utility-rated-positively.md) — related
 - [Medical students reported positive satisfaction with the competitive learning experience and most would recommend it](positive-satisfaction-competitive-learning-medical-students.md) — related
 - [After the course, 92% of participants said they would recommend it and 98% reported that the course would influence their practice](teolc-high-satisfaction-practice-influence.md) — related
@@ -64,5 +64,4 @@ Self-report perception survey of intervention-group participants in the pilot RC
 - [Participants rated the game-based simulation workshop positively, with 73% reporting it helped them acquire new knowledge](sonogames-participant-feedback-ratings.md) — related
 - [Medical students reported high satisfaction with the Chatprogress chatbot game and asked for more games and pedagogical comments](chatprogress-high-satisfaction-survey.md) — related
 - [Self-rated knowledge of GbL is low among instructors and students, yet willingness to adopt it is high](low-gbl-knowledge-high-willingness.md) — related
-- [76.2% of intervention students reported positive perceptions of the puzzle-based GBL experience](positive-perceptions-puzzle-gbl-cardiology.md) — related
 - Learners reported high satisfaction with the course activities, ranging from 92.4% to 95.3% — related

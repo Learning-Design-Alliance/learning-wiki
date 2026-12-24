@@ -65,6 +65,6 @@ Authors' experiential report (type e) on audience reactions to the 20 solar-mass
 
 ## Related Claims
 - [Design has not caught up with technology; creating for diverse audiences must be deliberate](design-has-not-caught-up-with-technology.md) — a broader claim this one bears on
-- [Musical culture shapes whether an educational sonification feels relatable and understandable to its audience](musical-culture-shapes-sonification-relatability.md) — a broader claim this one bears on
+- [An educational sonification that works for Western audiences may not feel relatable or understandable to audiences from other musical cultures, the authors of a design case study argue](musical-culture-shapes-sonification-relatability.md) — a broader claim this one bears on
 - [Audiences perceived the original AUTSS sonifications as enjoyable and useful irrespective of their level of vision](autss-sonifications-enjoyable-useful-irrespective-of-vision.md) — related
 - [Workshop experts reported that uneven music literacy among students makes sonification activities harder to run and potentially discriminatory](uneven-music-literacy-challenges-sonification-activities.md) — related

@@ -45,5 +45,5 @@ Regression of transition proportions on intervention status at the teacher level
 
 
 ## Related Claims
-- [Students receiving Enhanced Anchored Instruction outscored business-as-usual counterparts on the curriculum-based Fractions Computation test](eai-fractions-computation-posttest-advantage.md) — related
+- [Middle school students with maths disabilities in schools assigned to Enhanced Anchored Instruction outscored business-as-usual students on a researcher-made fractions computation test](eai-fractions-computation-posttest-advantage.md) — related
 - [27.4% of students moved from the low-ability to the high-ability student-level latent class between pre-test and post-test](lta-mixirtm-274-percent-transition.md) — related

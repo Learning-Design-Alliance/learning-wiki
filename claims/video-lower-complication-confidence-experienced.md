@@ -45,6 +45,6 @@ Self-evaluation questionnaire item on detecting complications among the 10 exper
 
 
 ## Related Claims
-- [No significant differences between video and presentation formats were found for the Simmons 2 and Headhunter catheters overall, or among experienced participants](no-format-difference-simmons-headhunter-experienced.md) — related
+- [Video and slide instruction did not differ significantly for the Simmons 2 and Headhunter catheters overall or among experienced participants, but novices had a slight advantage with video on the Headhunter](no-format-difference-simmons-headhunter-experienced.md) — related
 - [Long video-based modelling examples did not improve diagnostic strategy knowledge, skills, self-efficacy, or cognitive load relative to independently practising in a computer simulation](modelling-examples-no-effect-complex-diagnostic-strategy.md) — related
 - [Participants rated video-based instruction as significantly more helpful than presentation-based instruction](video-rated-more-helpful-than-presentation.md) — related

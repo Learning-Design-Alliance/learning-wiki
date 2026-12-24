@@ -45,9 +45,9 @@ Pre-/post-training objective assessment of 37 participants on standardized tasks
 
 
 ## Related Claims
-- [Simulation-based training significantly improves surgical trainees' time to completion, technical errors, skills scores and theoretical knowledge in heart valve surgery](sbt-improves-valve-surgery-trainee-outcomes.md) — a broader claim this one bears on
+- [The few studies that measured performance report better times, fewer errors and higher skill and knowledge scores among trainees after heart valve surgery simulation training](sbt-improves-valve-surgery-trainee-outcomes.md) — a broader claim this one bears on
 - [Simulation-based training improves suturing, cutting, and cautery skills](simulation-training-improves-suturing-cutting-cautery.md) — a broader claim this one bears on
-- [A 3-week high-fidelity mitral valve repair simulation program improved residents' scores on all 11 OSATS assessment points and reduced completion time](joyce-mvr-osats-improvement.md) — related
+- [Residents scored higher on all 11 points of a surgical skills assessment and worked faster after a 3-week mitral valve repair simulation program than before it](joyce-mvr-osats-improvement.md) — related
 - [A 2-day endoscopic mitral annuloplasty course significantly improved operative speed, suture accuracy and theoretical knowledge](sardari-nia-endoscopic-mv-course-gains.md) — related
 - [Trainees show significant post-training improvements in self-assessed laparoscopic skills including hand–eye coordination, bimanual dexterity, energy device use and suturing](post-training-self-assessed-laparoscopic-skill-improvements.md) — related
 - [Cumulative exposure (total simulation time and repetitions) shows no significant association with final suturing performance](exposure-not-associated-with-suturing-proficiency.md) — related
@@ -60,7 +60,7 @@ Pre-/post-training objective assessment of 37 participants on standardized tasks
 - [Medical students' task completion times on all four trained laparoscopic tasks decreased significantly from pre-test to post-test after a hands-on laparoscopic training workshop, in one uncontrolled pre-post study](laparoscopic-workshop-reduced-task-completion-times.md) — related
 - [Progressive simulation-based laparoscopic training raised residents' suture test performance from 29% to 43% to 88% across three test points with significant differences between all mean scores](simulation-training-raises-laparoscopic-performance-29-43-88.md) — related
 - [In one single-group pre-post study, residents' time to complete a laparoscopic stitching exercise in a simulation box fell from pre-test to post-test after a short-term theoretical-practical laparoscopic course](short-low-cost-laparoscopic-course-reduced-exercise-time.md) — related
-- [Suture time decreased significantly across the three simulator training stages](vats-simulator-suture-time-decrease.md) — related
+- [In a single group of surgeons, suture time decreased significantly across three consecutive simulator stages](vats-simulator-suture-time-decrease.md) — related
 - [Target times for completing Lübeck Toolbox exercises decrease significantly across seven training sessions](ltb-target-times-decrease-over-training.md) — related
 - [Laparoscopic suturing task performance rose significantly from pre-test to post-test after an intensive hands-on training course, in one uncontrolled pre-post study](suturing-scores-improve-after-training-course.md) — related
 - [Task time did not decrease after TaTME training, unlike in earlier conventional laparoscopic training studies](no-task-time-reduction-tatme-training.md) — reports the opposite

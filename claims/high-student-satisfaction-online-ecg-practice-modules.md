@@ -49,7 +49,6 @@ End-of-course survey of respondents among the 314 consenting students in the obs
 - [Participants reported high satisfaction with the PBL courses on relevance to practice, educational quality and perceived effectiveness](pbl-breastfeeding-course-satisfaction.md) — related
 - [First-year medical students voluntarily completed a mean of 59 ECG rhythm strip practice cases when a mandatory module and summative exam were in place, yielding 18,466 feedback instances across 314 students](mean-59-ecg-rhythm-strips-practiced-18466-feedback-instances.md) — related
 - [Experimental-group students rated the IAVSE course significantly higher than the control group rated traditional instruction across seven Likert-scale pedagogical dimensions](iavse-higher-likert-feedback.md) — related
-- [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](fc-questionnaire-high-acceptance-interns.md) — related
 - [Participants report strong future engagement intentions and high enjoyment of the e-textile STEAM PD program](e-textile-pd-future-engagement-satisfaction.md) — related
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — related
 - [Teachers evaluated the e-learning resource's utility very positively, with 97% reporting they would recommend it to others](elearning-resource-utility-rated-positively.md) — related

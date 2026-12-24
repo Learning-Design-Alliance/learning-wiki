@@ -45,5 +45,5 @@ Content analysis of experimental-group students' interview answers about what th
 
 
 ## Related Claims
-- [Students found argumentation-based activities fun and instructive, with experimenting the most-liked part](student-views-argumentation-activities-fun-instructive.md) — related
+- [Seventh graders in an argumentation-based science unit most often said they liked the experiments and disliked filling out worksheets](student-views-argumentation-activities-fun-instructive.md) — related
 - [TAIA students perceived more teacher support for hypothesis generation and argumentation and enjoyed inquiry more; perceived experiment-related support did not differ](taia-perceived-support-hypothesis-argumentation.md) — related

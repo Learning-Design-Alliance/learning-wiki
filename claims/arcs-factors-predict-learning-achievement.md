@@ -46,5 +46,5 @@ Hypothesis test reported in Table 2 from the quasi-experiment data: H5 was rejec
 
 ## Related Claims
 - [ARCS motivation did not significantly moderate any of the tested UTAUT3 acceptance pathways](arcs-moderation-effects-null.md) — related
-- [OER-based blended learning with Quipper School raised relevance and confidence motivation significantly higher than face-to-face classroom learning](oer-blended-quipper-relevance-confidence.md) — related
+- [Grade XI physics students in an OER-based blended class with Quipper School reported higher relevance and confidence, but not satisfaction, than students in a face-to-face class](oer-blended-quipper-relevance-confidence.md) — related
 - [Student–student and teacher–teacher dialogue formats elicited significantly higher ARCS motivation than the teacher–student format](ss-tt-higher-motivation-than-ts.md) — related

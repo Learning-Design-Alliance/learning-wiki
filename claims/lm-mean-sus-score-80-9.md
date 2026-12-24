@@ -53,7 +53,7 @@ Descriptive SUS survey of 30 of 70 invited clerkship students (42.8% response ra
 - [Students rated the HoloLens 2 above average on the System Usability Scale (mean 79.4)](hololens-sus-79-above-average-usability.md) — related
 - [The VR system received a mean System Usability Scale score of 76.68, indicating good usability](vr-als-system-sus-76-good-usability.md) — related
 - [Fourth-year medical students rated the interdisciplinary simulation system 'excellent' on a modified SUS (mean 80.77)](sus-80-77-interdisciplinary-simulation-system.md) — related
-- [The AR learning environment achieved excellent usability among secondary school students, with an average SUS score of 80.18 (SD: 12.06).](ar-lorentz-force-sus-80-excellent-usability.md) — related
+- [Secondary school students rated a hands-on Lorentz force experiment with augmented reality smartglasses as easy to use (mean System Usability Scale score 80.18, SD 12.06)](ar-lorentz-force-sus-80-excellent-usability.md) — related
 - [University students rated two learning management systems at a mean SUS score of 76, a benchmark for judging other systems](lms-perceived-usability-satisfactory-mean-sus-76-27.md) — related
 - [The System Usability Scale gives consistent scores for learning management systems, and samples of 6 to 14 students usually match the full-sample mean](sus-valid-reliable-robust-small-samples-lms.md) — related
 - [The IVR prototype achieved a high System Usability Scale score of 85.88, superior to over 96 percent of evaluated systems](ivr-prototype-sus-85-88.md) — related

@@ -12,7 +12,7 @@ generated:
 # Accessing Students’ Background Knowledge
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (2 for, 5 mixed) · 18 studies (8 review, 6 causal, 2 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 2 of 18 report an effect size · 2 claims rest on one study
+> **Evidence** · 7 claims (2 for, 5 mixed) · 22 studies (9 review, 8 causal, 3 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 4 of 22 report an effect size · 1 claim rests on one study
 
 ## Description
 This strategy involves intentionally eliciting and building on learners' existing knowledge, experiences, and cultural resources before and during instruction. Teachers research students' backgrounds, invite students to connect content to their lives (e.g., discussing a topic with peers in their home language, interviewing family members, sharing traditions), and use structured tools such as [Advance Organizers](../elements/advance-organizers.md) or [Analogies](../elements/analogies.md) to bridge the familiar and the new. The goal is to ensure that new material lands on prepared cognitive ground rather than being encoded in isolation.

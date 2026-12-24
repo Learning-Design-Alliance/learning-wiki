@@ -52,7 +52,7 @@ Simulation Sickness Questionnaire ratings collected at baseline, after trial 1 a
 - [Motion sickness after the iVR experience was negligible for most participants, but a minority felt significant discomfort](ivr-motion-sickness-negligible-minority-discomfort.md) — related
 - [Mild, transient cybersickness occurs in a minority of novices using 3D VR video acclimatisation](3d-vr-mild-transient-cybersickness.md) — related
 - [Simulator sickness was low (median SSQ 1.9) with no serious adverse events](ncpr-vr-low-simulator-sickness.md) — related
-- [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](vr-immersion-no-cybersickness.md) — related
+- [Trainee teachers' simulator sickness scores did not change significantly after a first session in a virtual classroom](vr-immersion-no-cybersickness.md) — related
 - [Immersive VR treadmill training shows no heart-rate increase, low simulator sickness, and high usability (SUS ≈ 83) in both groups](immersive-vr-low-side-effects-high-usability.md) — related
 - [Simulator motion cues at the tested levels induced minimal motion sickness, with 95% of participants scoring low on the MISC scale](minimal-motion-sickness-motion-cues.md) — related
 - [In a VR task that asked for workload and fatigue ratings after every trial, simulator sickness did not rise significantly and presence ratings stayed high](repeated-subjective-measures-vr-presence-intact.md) — related

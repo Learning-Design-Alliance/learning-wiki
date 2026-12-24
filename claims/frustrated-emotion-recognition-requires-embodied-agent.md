@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Recognizing a frustrated instructor's emotional tone required the embodied onscreen agent, contradicting the voice hypothesis for that emotion"
-description: "Recognizing a frustrated instructor's emotional tone required the embodied onscreen agent, contradicting the voice hypothesis for that emotion"
+title: "Viewers rated a frustrated instructor as more frustrated than happy or content only when the onscreen agent was visible, not from voice alone"
+description: "Viewers rated a frustrated instructor as more frustrated than happy or content only when the onscreen agent was visible, not from voice alone"
 id: frustrated-emotion-recognition-requires-embodied-agent
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Recognizing a frustrated instructor's emotional tone required the embodied onscreen agent, contradicting the voice hypothesis for that emotion
+# Viewers rated a frustrated instructor as more frustrated than happy or content only when the onscreen agent was visible, not from voice alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` For the frustrated instructor, agent presence interacted with emotion ratings, with the agent present condition better than the agent absent condition for recognizing frustration. [→ Lawson 2022](#lawson-2022)
+`q3 i?` For the frustrated instructor, agent presence interacted with emotion ratings, with viewers rating the instructor as more frustrated than happy or content when the agent was on screen, but giving similar ratings on all four emotions from voice alone. [→ Lawson 2022](#lawson-2022)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Lawson, A. P., & Mayer, R. E. (2022). The Power of Voice to Convey Emotion in Mu
 
 `q3 · i?` · `causal · r2`
 
-Repeated measures ANOVA on ratings of the frustrated instructor in the Mturk within-subjects experiment. The article reports a significant "interaction between agent presence and emotion" favoring the agent present condition; with voice only, frustrated ratings were similar across all emotion scales.
+Repeated measures ANOVA on ratings of the frustrated instructor in the Mturk within-subjects experiment. The article reports a significant "interaction between agent presence and emotion" favoring the agent present condition; with voice only, ratings were similar across all four emotion scales. Even with the agent on screen, frustrated and bored ratings did not differ significantly (p = 0.185).
 
 > "but there was an interaction between agent presence and emotion, F(3, 294) = 11.19, p < 0.001, in which the agent present condition appears to be better than the agent absent condition in recognizing the instructor's frustrated emotional tone."
 

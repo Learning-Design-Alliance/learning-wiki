@@ -45,5 +45,5 @@ Prospective interventional quality-improvement study in two Palestinian maternit
 
 
 ## Related Claims
-- [Blended learning (animated e-learning video plus structured face-to-face training) reduced OASIS incidence by 74% versus baseline and by 52% versus e-learning alone](blended-learning-reduced-oasis-74-percent.md) — related
+- [Obstetric anal sphincter injuries were 74% less frequent after birth attendants had blended training (animated video plus face-to-face) than at baseline, and 52% less frequent than after the video alone](blended-learning-reduced-oasis-74-percent.md) — related
 - [The e-learning video's effect on OASIS was significant only among parous women, whereas blended learning was significant for both primiparous and parous women](training-effect-moderated-by-parity.md) — related

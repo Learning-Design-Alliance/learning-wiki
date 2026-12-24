@@ -46,7 +46,7 @@ System evaluation in which participants were randomly assigned to the ELICIT ver
 
 ## Related Claims
 - [Human-tutoring transcript analysis informed BEETLE II tactics, including defaulting to the full answer after three unsuccessful elicitation attempts](tutor-tactics-three-attempt-bottom-out.md) — related
-- [Human tutoring has a medium effect over no tutoring, and in one small study students learned as well when tutors only prompted them as when tutors also explained and gave feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — related
+- [Human tutoring has a medium effect over no tutoring, and one small study found no reliable difference in learning when tutors only prompted students instead of explaining and giving feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — related
 - [Systematic prompting of an LLM can generate cognitively activating formative feedback aligned with research-based scaffold types (demonstrated, not yet empirically validated)](leap-prompt-design-generates-cognitively-activating-feedback.md) — related
 - [The BEETLE II curriculum produces large pre- to post-test learning gains relative to a no-training control group (effect size 1.72)](beetle-ii-large-learning-gains-vs-control.md) — related
 - [Students given scaffolding questions performed better than students given hints that told the same information on a set of 4 items, though the results were not always statistically significant](scaffolds-outperform-tell-hints-assistment.md) — related

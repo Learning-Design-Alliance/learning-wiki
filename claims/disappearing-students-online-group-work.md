@@ -14,7 +14,7 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1020037"
     title: "DePriter, T. (2012). An Investigation of Teaching Strategy in the Distance Learning Mathematics Classroom. Journal of Educators Online, 9(2). https://eric.ed.gov/?id=EJ1020037"
     author: DePriter, T.
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # Disappearing students complicated maintaining constructivist groups in the online course
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Student withdrawal during the first weeks of the online course made establishing and maintaining constructivist-based study groups difficult. [→ DePriter 2012](#depriter-2012)
+`q1 i?` Student withdrawal during the first weeks of the online course made establishing and maintaining constructivist-based study groups difficult. [→ DePriter 2012](#depriter-2012)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 DePriter, T. (2012). An Investigation of Teaching Strategy in the Distance Learning Mathematics Classroom. Journal of Educators Online, 9(2). https://eric.ed.gov/?id=EJ1020037
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-The researcher's observational account of the intervention reports that "disappearing" students, most notably in the constructivist-based group, complicated group formation because projects began during the second week of the term.
+The researcher's observational account of the intervention reports that "disappearing" students, most notably in the constructivist-based group, made groups hard to form and keep: students withdrew in the first few weeks, projects began in the second week of the term, and at least one student disappeared for an extended period.
 
 > "It is not uncommon in the online Math 009 course for students to withdraw during the first few weeks of class. This made establishing and maintaining groups difficult"
 

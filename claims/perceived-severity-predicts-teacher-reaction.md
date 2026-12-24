@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Teachers' perceived severity of bullying predicts their likelihood of reacting to incidents of aggression"
-description: "Teachers' perceived severity of bullying predicts their likelihood of reacting to incidents of aggression"
+title: "The more serious teachers judged bullying vignettes to be, the more likely they said they would respond"
+description: "The more serious teachers judged bullying vignettes to be, the more likely they said they would respond"
 id: perceived-severity-predicts-teacher-reaction
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Teachers' perceived severity of bullying predicts their likelihood of reacting to incidents of aggression
+# The more serious teachers judged bullying vignettes to be, the more likely they said they would respond
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Strong positive correlations were obtained between perceived severity and probability of reaction towards aggressors and victims in all three bullying types; for victims of relational aggression, r = .557. [→ Grădinariu 2021](#gradinariu-2021)
+`q2 i3` Strong positive correlations were obtained between perceived severity and self-rated likelihood of responding to aggressors and victims in vignettes of all three bullying types; for victims of relational aggression, r = .557. [→ Grădinariu 2021](#gradinariu-2021)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Grădinariu, T., & Assante, G. M. (2021). An Exploratory Factor Analysis and Rel
 
 `q2 · i3` · `associational · r1`
 
-Preliminary correlational analysis in the Results section of the teacher sample. The article reports that "In all three situations of aggression examined (physical, verbal and relational) we obtained strong correlations" between perceived severity and probability of reaction, with r = .557 for relational-aggression victims.
+Preliminary correlational analysis of 322 teachers' ratings of six bullying vignettes; actual responses to bullying were not measured. The article reports that "In all three situations of aggression examined (physical, verbal and relational) we obtained strong correlations" between perceived severity and probability of reaction, with r = .557 for relational-aggression victims.
 
 > "For example, there is a positive association between perceived severity and likelihood of reaction to victims of relational aggression (r = .557, p = .000 <0.005)."
 
@@ -47,7 +47,7 @@ Preliminary correlational analysis in the Results section of the teacher sample.
 ## Related Claims
 - [The 18-item PSRBVBQ yields a balanced three-factor structure (perceived severity, likelihood of responding to the bully, likelihood of responding to the victim) in Romanian middle school teachers](psrbvbq-three-factor-structure-romanian-teachers.md) — related
 - [The three PSRBVBQ scales show good internal consistency, with Cronbach's alphas of .732 (perceived severity), .841 (response to bully) and .897 (response to victim)](psrbvbq-scales-internal-consistency.md) — related
-- [More teachers rate verbal aggression as serious (38.6%) than rate relational aggression as very serious (23.8%)](verbal-rated-more-serious-than-relational-aggression.md) — related
+- [Teachers rated relational aggression as less serious than physical and verbal aggression in bullying vignettes](verbal-rated-more-serious-than-relational-aggression.md) — related
 - [RJ-based responses to bullying may help, but require trained adult facilitators and may leave victims uncomfortable facing bullies](rj-bullying-response-requires-trained-facilitators.md) — related
 - [Teachers' antibullying attitudes are positively associated with intervention likelihood in hypothetical bullying scenarios (r = 0.48)](antibullying-attitudes-intervention-likelihood-positive.md) — related
 - [The association between antibullying attitudes and intervention likelihood does not differ by form of bullying](no-moderation-form-of-bullying.md) — related

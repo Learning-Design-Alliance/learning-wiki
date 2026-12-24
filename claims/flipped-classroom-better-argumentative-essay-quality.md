@@ -49,6 +49,6 @@ Experimental study with a pre-test-treatment-posttest-delayed posttest design; 5
 
 ## Related Claims
 - [The flipped classroom's advantage in argumentative essay quality was maintained over time through the delayed posttest](flipped-advantage-maintained-delayed-posttest.md) — related
-- [Flipped instruction produces significantly higher grammatical competence posttest scores than non-flipped instruction among basic EFL users (very large effect).](flipped-vs-nonflipped-grammar-posttest.md) — related
-- [Paper-and-pencil concept mapping at the pre-writing stage significantly improved EFL students' argumentative essay performance across five writing aspects](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — related
+- [Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult beginners in English](flipped-vs-nonflipped-grammar-posttest.md) — related
+- [EFL students taught paper-and-pencil concept mapping before writing raised their argumentative essay scores significantly on five writing aspects, while the randomly assigned control group did not](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — related
 - [The flipped classroom group showed no significant long-run change in argumentative essay quality after the treatment](flipped-group-no-significant-long-run-change.md) — related

@@ -50,5 +50,5 @@ One-way ANOVA comparing learning gains across three prior-knowledge groups (top/
 ## Related Claims
 - [High prior knowledge students sent significantly more messages and generated denser multi-turn interaction with AI agents than low prior knowledge students](high-prior-knowledge-denser-interaction.md) — related
 - [Prior knowledge significantly predicted algebra posttest scores and learning gains, with high-prior-knowledge students scoring higher and low-prior-knowledge students gaining more](prior-knowledge-moderates-algebra-outcomes.md) — related
-- [Agent-condition learning gains trended higher (marginal), with Agent LPK students gaining significantly more than Non-Agent HPK students](agent-condition-learning-gains-trend-lpk.md) — related
+- [Motivational pedagogical agents did not significantly raise learning gains in an adaptive algebra system (p = .064), and students with low prior knowledge gained more than those with high prior knowledge](agent-condition-learning-gains-trend-lpk.md) — related
 - [Students with low prior knowledge show significantly higher proportional learning gains than students with high prior knowledge when learning with MetaTutor](lpk-higher-proportional-learning-gain-metatutor.md) — related

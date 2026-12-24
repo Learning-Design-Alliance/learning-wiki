@@ -207,7 +207,7 @@ actions:
         sessions
     evidence:
     - claim: computational-essay-openness-challenging-scaffolds-appreciated
-      marker: ~M
+      marker: ~W
       anchor: Fitting the design to a situation
       contrast: descriptive
       scope:
@@ -348,7 +348,7 @@ actions:
       quote: Negotiate next steps rather than supplying them, and agree in advance what advisors will and will not do.
     evidence:
     - claim: division-of-labor-collective-brainstorming-balance-ownership
-      marker: +M
+      marker: +W
       anchor: Sequence and conditional policy
       contrast: descriptive
       scope:

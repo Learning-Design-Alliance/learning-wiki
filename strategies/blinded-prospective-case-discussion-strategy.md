@@ -17,7 +17,7 @@ sources:
 # Blinded prospective case-based session with an unblinded facilitator, a think-aloud discussant, and prompted student engagement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 4 studies (3 causal, 1 associational), `q2`–`q3` · 3 of 4 report an effect size · 2 claims rest on one study
 
 ## Description
 Session-level recipe for prospective case-based teaching: an unblinded facilitator presents a real case sequentially to a blinded physician discussant and blinded students, and the discussant role-models think-aloud clinical reasoning spanning interpretation, management, and patient education. As printed: "A facilitator provided a blinded physician discussant and blinded students with case information during and not in advance of each session, allowing prospective case-based discussions."

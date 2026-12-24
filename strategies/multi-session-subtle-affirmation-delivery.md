@@ -17,7 +17,7 @@ sources:
 # Deliver self-affirmation as multi-session, subtly presented classroom writing exercises with trained teachers
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (1 causal, 1 review), `q1`–`q2` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 The review's implementation recommendations specify that effective delivery uses "Multi-session formats distributed across time" rather than single sessions, presents activities as standard classroom tasks rather than remedial programmes to avoid reactance or stigmatization, and relies on teachers trained in the underlying psychological principles. Sessions typically last 10-20 minutes and involve brief value-reflection writing; emotionally expressive writing predicts effect magnitude, so fostering authentic engagement matters more than mechanical participation.

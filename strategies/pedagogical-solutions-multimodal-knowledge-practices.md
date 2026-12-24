@@ -39,7 +39,7 @@ Because makerspace learning challenges are complex and knowledge practices are m
 ## Claims
 
 - [Cumulative, disputational, and exploratory talk types together mediated students' enactment of makerspace knowledge practices](../claims/talk-types-mediate-makerspace-knowledge-practices.md) [+W]
-- [Episodes of off-task play with maker materials caused temporal fragmentation of groups' joint attention on the learning challenge](../claims/temporal-fragmentation-joint-attention-makerspace.md) [~W]
+- [In one makerspace group, playing with laser pens briefly broke up joint work on the challenge, but the students returned to it and finished](../claims/temporal-fragmentation-joint-attention-makerspace.md) [~W]
 - [Students in a school-based makerspace enact four intertwined multimodal knowledge practices combining embodied action, talk, space and artifact use](../claims/four-multimodal-knowledge-practices-makerspace.md) [+W]
 - [An adjacent corridor served as an improvised spatial expansion of the makerspace mediating students' knowledge practices](../claims/corridor-improvised-spatial-expansion-makerspace.md) [~W]
 

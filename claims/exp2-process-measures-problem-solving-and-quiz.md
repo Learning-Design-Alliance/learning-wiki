@@ -64,7 +64,7 @@ Quade ANCOVA of embedded video-quiz scores in Experiment 2, controlling for prio
 
 
 ## Related Claims
-- [In Experiment 1, I-PS students solved the initial problem better but PS-I students learned more from the subsequent instructional video](exp1-process-measures-problem-solving-and-quiz.md) — related
+- [In Experiment 1, I-PS students solved the initial problem better, but PS-I students scored higher on the quizzes embedded in the instructional video](exp1-process-measures-problem-solving-and-quiz.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — a broader claim this one bears on
 - [Merely delaying instruction until after problem solving does not improve conceptual understanding when no additional measures trigger knowledge-gap awareness or deep-feature discovery](delaying-instruction-alone-no-conceptual-gain.md) — related
 - [For biochemistry students with relatively higher topic-specific prior knowledge, instruction-first (I-PS) outperformed problem-solving-first (PS-I) on a near-transfer test](i-ps-beats-ps-i-near-transfer-higher-prior-knowledge.md) — related

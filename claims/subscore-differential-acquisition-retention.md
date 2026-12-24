@@ -48,4 +48,4 @@ Piecewise mixed-model analysis of secondary subscore outcomes in the same cohort
 ## Related Claims
 - [Nurses score significantly lower than physicians on knowledge outcomes at all time points](nurses-score-lower-than-physicians-scl-ahit.md) — related
 - [Provider knowledge declines significantly in the months after SCL-aHIT training](knowledge-loss-after-scl-ahit.md) — a broader claim this one bears on
-- [IVR knowledge benefits appear immediately post-intervention but attenuate at later follow-up](ivr-knowledge-gains-attenuate-at-follow-up.md) — a broader claim this one bears on
+- [The knowledge benefit of IVR simulation was significant immediately after the intervention but not at later follow-up, though the two did not differ significantly](ivr-knowledge-gains-attenuate-at-follow-up.md) — a broader claim this one bears on

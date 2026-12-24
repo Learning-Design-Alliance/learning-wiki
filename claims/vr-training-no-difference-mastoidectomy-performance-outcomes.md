@@ -45,7 +45,7 @@ Non-weighted composite Z-score of the three main objective variables (time to co
 
 
 ## Related Claims
-- [Novices trained with VR anatomy materials request less assistance during their first mastoidectomy than novices trained with traditional materials](vr-anatomy-training-less-assistance-first-mastoidectomy.md) — related
+- [Novices trained with VR anatomy materials asked for less assistance during their first mastoidectomy than novices trained with traditional materials, but were no faster and did no better work](vr-anatomy-training-less-assistance-first-mastoidectomy.md) — related
 - [Complete novices rate VR-based mastoidectomy training higher than traditional book-based training, especially for 3D perception](vr-training-higher-satisfaction-mastoidectomy-novices.md) — related
 - [Longer operational time is associated with more assistance requests during novices' first mastoidectomy](operational-time-assistance-correlation-mastoidectomy.md) — related
 - [Novice trainees who trained on case-specific 3D-printed temporal bone models scored lower in subsequent cadaveric mastoidectomy than those who trained on generic-anatomy models](case-specific-3d-printed-training-lower-cadaver-transfer-novices.md) — related

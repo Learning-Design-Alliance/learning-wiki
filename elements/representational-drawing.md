@@ -32,7 +32,7 @@ Representational drawing is the element in which learners sketch, diagram, or dr
 - [Drawing to learn shows positive effects on learning performance compared with non-generative and text-focused learning strategies](../claims/drawing-beats-text-focused-strategies.md) [+W]
 - [Digital drawing shows mixed results relative to paper-based drawing, with a meta-analysis favoring traditional media for some assessment types](../claims/digital-vs-paper-drawing-mixed.md) [~M]
 - [Students rated the seminar highly and many reported transferring argument visualization to other coursework](../claims/seminar-student-ratings-transfer-reports.md) [+W]
-- [Instructors preferred the drawing-focused framing practice that was less effective than the control condition](../claims/instructors-prefer-less-effective-draw-framing.md) [-W]
+- [Four teaching assistants interviewed all recommended that students draw molecules on paper, although the drawing-focused prompt had yielded lower transfer gains than the control condition](../claims/instructors-prefer-less-effective-draw-framing.md) [-W]
 - [Model-focused framing prompts yield higher transfer learning gains than business-as-usual, while drawing-focused prompts yield lower gains than the control condition](../claims/model-framing-higher-transfer-gains-draw-lower.md) [-W]
 - [CAD integration at the synthesis stage increases idea generation and 2D-to-3D sketch changes and yields higher-rated synthesis products](../claims/cad-synthesis-stage-more-ideas-and-higher-products.md) [~W]
 - [The form of automatically generated model-based feedback did not influence the type of representation](../claims/feedback-form-did-not-influence-representation-type.md) [~W]

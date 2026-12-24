@@ -17,7 +17,7 @@ sources:
 # Combine varied teaching formats with regular knowledge-testing questions and direct feedback in flipped-classroom e-learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 When developing the e-learning used in the flipped classroom, "conscious attention was paid to combining different teaching formats such as texts, videos or case-presentations and regular questions to test knowledge with direct feedback for the learners". The authors attribute part of the flipped format's superiority to this design, contrasting it with classic classroom teaching where individual learning pace and varied learning activators were not taken into account. Feedback is described as enabling students to compare their current knowledge with the desired target state.
@@ -38,8 +38,8 @@ When developing the e-learning used in the flipped classroom, "conscious attenti
 
 ## Claims
 
-- [Medical students in an e-learning-based flipped classroom plus simulation training score significantly higher on a six-station emergency OSCE total score than students in classic classroom teaching with identical simulation training](../claims/flipped-classroom-higher-emergency-osce-total-score.md) [+W]
-- [Flipped classroom students outperform classic classroom students on nearly all OSCE item-group clusters, with non-significant differences in two clusters (BLS AED ABCDE and Stroke management)](../claims/flipped-classroom-osce-item-group-clusters.md) [+W]
+- [Medical students in an e-learning-based flipped classroom plus simulation training score significantly higher on all six stations of an emergency OSCE than students in classic classroom teaching with identical simulation training](../claims/flipped-classroom-higher-emergency-osce-total-score.md) [+W]
+- [Flipped classroom students score higher than classic classroom students on 19 of 22 OSCE item-group clusters, with no significant difference on two and a lower score on one (stroke basic measures)](../claims/flipped-classroom-osce-item-group-clusters.md) [+W]
 - [Media-rich videos combining text, pictures and voiceovers are rated more engaging than text-only videos](../claims/media-rich-videos-more-engaging-than-text-only.md) [+W]
 
 ## Related Patterns

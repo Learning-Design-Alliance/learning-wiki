@@ -46,5 +46,5 @@ Qualitative evaluation of group circuit diagrams from 11 pairs, with post-test d
 
 ## Related Claims
 - [A four-hour e-textile workshop significantly increased young novices' ability to draw a functional circuit, from 12 of 22 (55%) at pre-test to 19 of 22 (86%) at post-test](four-hour-etextile-workshop-functional-circuit-gain.md) — a broader claim this one bears on
-- [Diagram-comprehension scores were already high before the treatment and showed no significant pre-to-post increase](visigarp-diagram-prepost-null.md) — related
+- [Students' diagram-comprehension scores were already fairly high before they used VisiGarp and did not rise significantly afterwards](visigarp-diagram-prepost-null.md) — related
 - [In all ten multimedia conditions, post-test electricity scores were higher than pre-test scores (d = .34 to .86); no untaught comparison group was included](all-treatments-produced-significant-gains.md) — related

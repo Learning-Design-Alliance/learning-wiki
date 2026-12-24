@@ -75,7 +75,7 @@ Leave-one-out sensitivity analysis for theoretical knowledge: pooled effects sta
 - [School-based EdTech interventions show a moderate positive pooled effect on student attainment (d = 0.4), with high heterogeneity across studies](edtech-pooled-effect-attainment-d-0-4.md) — related
 - [Flipped classroom significantly improves practical exam scores over lecture-based learning (pooled SMD 0.50)](fc-practical-exam-smd-050.md) — related
 - [Flipped classroom improves teacher-student interaction (pooled RR 1.35), based on few studies](fc-teacher-student-interaction-rr-135.md) — related
-- [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80), with larger effects among residents and in theoretical-course settings](flipped-classroom-procedural-skills-medical-education.md) — related
+- [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80 across four studies), with very wide variation between studies](flipped-classroom-procedural-skills-medical-education.md) — related
 - [Evidence on AI-driven simulation in dental education shows moderate-to-high heterogeneity and limited certainty](ads-evidence-heterogeneity-limited-certainty.md) — related
 - [E‐learning produces a pooled normalized knowledge gain of 26.8% in undergraduate ENT education, classified as low gain](elearning-ent-pooled-normalized-gain-26-8.md) — related
 - [Flipped classroom instruction is associated with higher final knowledge scores than traditional instruction in medical education (SMD 0.90).](flipped-classroom-higher-knowledge-scores-medical-education.md) — related
@@ -102,7 +102,7 @@ Leave-one-out sensitivity analysis for theoretical knowledge: pooled effects sta
 - [ICM implementation in health professions courses is associated with significantly improved exam results and high satisfaction compared with traditionally instructed prior semesters](icm-improved-exam-results-health-professions.md) — a narrower finding that bears on this claim
 - [Effects of flipped language classrooms are heterogeneous across studies, with substantial between-study variability](flipped-language-classroom-effect-heterogeneity.md) — related
 - [Flipped classroom improves theoretical test scores over lecture-based learning in Chinese pharmacy education (SMD = 1.08)](fc-improves-theoretical-test-scores-chinese-pharmacy.md) — a narrower finding that bears on this claim
-- [Flipped classrooms improve knowledge acquisition in physiotherapy education compared to traditional classroom teaching](flipped-classroom-knowledge-acquisition-physiotherapy.md) — related
+- [Physiotherapy students in flipped classrooms scored higher on multiple-choice knowledge tests than those in traditional classes, across three non-randomised cohort studies](flipped-classroom-knowledge-acquisition-physiotherapy.md) — related
 - [Flipped learning shows a small overall advantage over traditional instruction (g = 0.37) with very large heterogeneity across studies](flipped-learning-overall-effect-heterogeneity.md) — related
 - [The flipped classroom intervention remained a significant predictor of final test scores in multiple linear regression controlling for prior performance and GPA](fc-regression-predicts-final-scores.md) — a narrower finding that bears on this claim
 - [Flipped classroom significantly improves Chinese nursing students' skill scores compared to lecture-based learning](fc-improves-skill-scores-china.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Effects of ICT-based teaching persisted at retest, with results similar to the post-test stage
-description: Effects of ICT-based teaching persisted at retest, with results similar to the post-test stage
+title: "Tourism students taught with ICT tools still scored higher than traditionally taught classes when the same tests were repeated later"
+description: "Tourism students taught with ICT tools still scored higher than traditionally taught classes when the same tests were repeated later"
 id: ict-tourism-retest-durability
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Effects of ICT-based teaching persisted at retest, with results similar to the post-test stage
+# Tourism students taught with ICT tools still scored higher than traditionally taught classes when the same tests were repeated later
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the retest stage, identical evaluation tests produced results similar to the post-test phase, indicating durability of the experimental effects over time. [→ Mocanu (Dedu) Elena Mădălina 2017](#mocanu-dedu-elena-madalina-2017)
+`q2 i?` When the post-test was repeated at a later retest, results were similar to the post-test, and the authors report that the ICT classes' average was still above the control classes'. [→ Mocanu (Dedu) Elena Mădălina 2017](#mocanu-dedu-elena-madalina-2017)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Mocanu (Dedu) Elena Mădălina, Deaconu Alecxandrina. (2017). The use of Informa
 
 `q2 · i?` · `causal · r1`
 
-Retest stage of the psychopedagogical experiment, applying the same evaluation tests as the post-test phase. The article reports results "being similar to those of the previous stage"; no statistics or effect size are printed for this stage.
+Retest stage of the psychopedagogical experiment, applying the same evaluation tests as the post-test phase. The article reports results "being similar to those of the previous stage"; no scores, statistics or effect size are printed for this stage, and the interval before the retest is not stated. The two samples were formed from classes with similar pretest results, not by random assignment.
 
 > "At this stage, identical evaluation tests were applied to those in the post-test phase, the results obtained by the students being similar to those of the previous stage."
 

@@ -47,5 +47,5 @@ Post-hoc Scheffe tests following the significant omnibus ANOVA on the proctored 
 ## Related Claims
 - [U-Pace instruction produced greater learning on a proctored cumulative exam than concept mastery, amplified assistance, and face-to-face instruction in an RCT](u-pace-greater-learning-proctored-cumulative-exam.md) — related
 - [At-risk students earned fewer A or B grades and lower cumulative exam scores than students not at risk, but at-risk U-Pace students outperformed at-risk students in all other conditions](at-risk-students-lower-outcomes-u-pace-benefits.md) — related
-- [U-Pace instruction produced greater academic success in final course grades of A or B than face-to-face instruction](u-pace-greater-final-grades-ab-than-face-to-face.md) — related
+- [Students randomly assigned to U-Pace instruction were more likely to earn a final grade of A or B than face-to-face students, though grades were calculated differently in the two conditions](u-pace-greater-final-grades-ab-than-face-to-face.md) — related
 - [Final grades of A or B did not differ between U-Pace and either single-component condition (concept mastery or amplified assistance)](u-pace-grades-no-difference-single-components.md) — related

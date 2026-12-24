@@ -39,7 +39,7 @@ Because students in the study rarely questioned or critically evaluated AI-gener
 ## Claims
 
 - [GAI-supported fifth-grade groups show more social CPS behaviors (participation, conflict management) but fewer overt cognitive behaviors (task planning, solution reasoning) than control groups](../claims/gai-shifts-cps-toward-social-behaviors.md) [+W]
-- [Distributed epistemic agency emerges as learners attribute authority to AI outputs and shift responsibility for knowledge validation, though some engage dialogically](../claims/distributed-epistemic-agency-machine-authority.md) [~W]
+- [In one observed lower secondary class, students tended to treat AI outputs as reliable authority, though some used them as a tool for inquiry](../claims/distributed-epistemic-agency-machine-authority.md) [~W]
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](../claims/ai-math-risks-overreliance-errors-uncritical-trust.md) [+W]
 - [A perspective article warns that students risk overreliance on LMFM outputs and that overuse may impede critical thinking, research skills, and independent problem-solving](../claims/lmfm-overreliance-impedes-critical-thinking.md) [+W]
 

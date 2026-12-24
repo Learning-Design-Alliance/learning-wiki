@@ -51,5 +51,5 @@ Problems in the article itself, found on checking this page against it: The pair
 - [Students reported the training broadened their view of IPV and corrected the misconception that IPV only appears as physical violence](ipv-training-broadened-view-beyond-physical-violence.md) — related
 - [House officers attribute the effectiveness of psychiatric emergency simulation to realistic immersive scenarios, equipment practice, and peer learning in a safe environment](qualitative-realism-immersion-peer-learning-feedback.md) — related
 - [First-year residents describe VR simulation as a safe and flexible learning tool for training in emergency care](residents-perceive-vr-safe-flexible-emergency-care.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Students reported that MAES© decreases the anxiety inherent in simulation, allowing them to work more relaxed](maes-reduces-simulation-anxiety.md) — related

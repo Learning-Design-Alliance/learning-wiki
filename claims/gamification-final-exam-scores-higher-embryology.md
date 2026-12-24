@@ -42,7 +42,7 @@ Learning-level comparison in the quasi-experiment: independent-samples t-test of
 > "Gamification 122 17.32 0.99 8.79 < 0.001 Traditional 143 15.68. 1.02 Minimum passing score = 12"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4's t = 8.79 does not follow from its own means, SDs and group sizes (17.32, 0.99, n=122 against 15.68, 1.02, n=143 give t of about 13.2). The direction and significance do not change.
 
 ## Related Claims
 - [At the behavior level, most enrolled students engaged with the gamification platform, and more extensive platform use with higher game scores was associated with better final exam scores](platform-usage-associated-with-final-exam-scores.md) — related

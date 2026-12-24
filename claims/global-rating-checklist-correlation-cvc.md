@@ -48,8 +48,8 @@ Secondary correlational analysis across all pre-training assessments in the tria
 ## Related Claims
 - [Rater reliability was good for the adapted checklist, and objective and subjective scores correlated strongly](adapted-checklist-irr-and-score-coherence.md) — related
 - [Checklist and GRS scores correlate very strongly in a high-stakes undergraduate OSCE](checklist-grs-strong-correlation-osce.md) — related
-- [Self-assessment and expert evaluation scores correlate strongly on a suture exercise](sa-ee-strong-correlation-suture.md) — related
-- [Pre-class videos raise pre-training checklist scores in ultrasound-guided CVC, with the POV group highest](pre-class-video-higher-pre-training-checklist-cvc.md) — related
+- [First-year surgical trainees' self-assessment and expert scores correlate strongly on a suture exercise, though trainees score themselves about 2 points lower on average](sa-ee-strong-correlation-suture.md) — related
+- [Pre-class videos, whether filmed from a first-person or side view, raise pre-training checklist scores in ultrasound-guided CVC compared with no video](pre-class-video-higher-pre-training-checklist-cvc.md) — related
 - [Self-reported internal assessment scores show high concordance with verified academic records](self-reported-scores-concordance-transcripts-ghana.md) — related
 - [Optical flow and suture counts from video correlate with OSATS GRS and can supplement it as assessment measures](optical-flow-correlates-with-grs.md) — related
 - [OSAUS scores correlate strongly with a Global Rating Scale (r = 0.970) for ultrasound HMD performance](osaus-grs-convergent-validity-r-0970.md) — related

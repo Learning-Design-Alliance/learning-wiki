@@ -48,4 +48,4 @@ Qualitative counterstory analysis from the three-year critical ethnography. Marg
 - [Community-based mathematical investigations gave students confidence to use mathematics for social change](community-based-math-social-change.md) — related
 - [Urban Latina/o students largely defined mathematics narrowly as numbers and success via external measures](latino-students-narrow-math-conceptions.md) — reports the opposite
 - [Students exercise ethical agency in GenAI use through human-AI collaboration strategies, personal ethical frameworks, strategic calibration of use, and resistance to over-reliance](student-ethical-agency-genai-use.md) — related
-- [Students critiqued the broad grain size of teacher-in-the-loop personalization and personalization itself met resistance](students-critique-grain-size-personalization-resistance.md) — related
+- [A few students (9 of 422 response sets) critiqued how teacher-in-the-loop personalization was implemented, including some who objected to personalization itself](students-critique-grain-size-personalization-resistance.md) — related

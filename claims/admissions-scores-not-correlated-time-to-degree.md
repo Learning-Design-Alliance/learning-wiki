@@ -48,5 +48,5 @@ Retrospective Pearson correlation analysis of 286 doctoral records (2007–2012)
 - [Quantitative GRE percentiles negatively correlate with PhD time to degree for all students, females, and international students](gre-quant-percentiles-correlated-ttd.md) — related
 - [Graduate GPA is not correlated with PhD time to degree](grad-gpa-not-correlated-ttd.md) — related
 - [GRE scores and undergraduate GPA do not predict PhD candidacy exam outcomes](gre-scores-gpa-no-candidacy-prediction.md) — related
-- [GRE scores correlate with time to degree in opposite directions for international and URM students](gre-scores-ttd-demographic-specific.md) — related
+- [Among biomedical doctoral students, higher quantitative GRE scores went with shorter time to degree for international students, while higher verbal scores went with longer time to degree for URM students](gre-scores-ttd-demographic-specific.md) — related
 - [GRE score gaps by race, gender, and citizenship, combined with cutoff use, select against underrepresented groups in physics admissions](gre-cutoffs-select-against-underrepresented-groups.md) — related

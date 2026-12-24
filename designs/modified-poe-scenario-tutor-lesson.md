@@ -22,7 +22,7 @@ sources:
 # Modified predict-observe-explain cycle for scenario-based tutor lessons with pretest/posttest transfer scenarios
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 3 studies (3 causal), `q3` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 3 studies (3 causal), `q1`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 A lesson-level design in which tutors work through authentic scenarios following a modified predict-observe-explain (POE) structure: they predict the best response via an open-ended question and an MCQ, explain their prediction, observe the research-recommended approach with feedback, then complete a transfer scenario (posttest) in the same pattern. The article states these scenarios "follow a modified predict-observe-explain (POE) approach, theoretically connected to Gibbs' Reflective Cycle." Pretest and posttest each carry a maximum of four points, and learning gains are computed by subtracting pretest from posttest score.

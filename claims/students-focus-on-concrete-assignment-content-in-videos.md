@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Within videos, students concentrated access and pauses on concrete, assignment-required content (actions, formulas, problem-solving techniques) and engaged less with conceptual or epistemological sections
-description: Within videos, students concentrated access and pauses on concrete, assignment-required content (actions, formulas, problem-solving techniques) and engaged less with conceptual or epistemological sections
+title: "In two physics course videos, students paused most at concrete, assignment-relevant content (actions, formulas, problem-solving techniques) and engaged less with conceptual or epistemological sections"
+description: "In two physics course videos, students paused most at concrete, assignment-relevant content (actions, formulas, problem-solving techniques) and engaged less with conceptual or epistemological sections"
 id: students-focus-on-concrete-assignment-content-in-videos
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Within videos, students concentrated access and pauses on concrete, assignment-required content (actions, formulas, problem-solving techniques) and engaged less with conceptual or epistemological sections
+# In two physics course videos, students paused most at concrete, assignment-relevant content (actions, formulas, problem-solving techniques) and engaged less with conceptual or epistemological sections
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` In the most-accessed lab video, student access increased at points where actions required for completing the lab were demonstrated, and students also paused heavily there. [→ Shih-Yin Lin 2016](#shih-yin-lin-2016)
-`q2 i?` In the most-accessed lecture video, access and pauses rose at formula- and technique-related sections but not at conceptual or epistemological discussions of Newton's 2nd law. [→ Shih-Yin Lin 2016 (2)](#shih-yin-lin-2016-2)
+`q2 i?` In the most-accessed lecture video, pauses peaked at formula- and technique-related sections, with no strong peak in accesses, and students accessed and paused less at conceptual and epistemological discussions of Newton's second law. [→ Shih-Yin Lin 2016 (2)](#shih-yin-lin-2016-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Shih-Yin Lin, John M. Aiken, Daniel T. Seaton, Scott S. Douglas, Edwin F. Greco,
 
 `q2 · i?` · `associational · r2`
 
-Clickstream analysis of video 11 ("Newton's 2nd Law") (Figure 10). Accesses rose slightly at displayed equations and paused peaks fell at mathematical-manipulation sections, but "students accessed and paused less at these sections" where epistemology was discussed.
+Clickstream analysis of video 11 ("Newton's 2nd Law") (Figure 10). Accesses showed no strong peak, and the highest pause peak came at a mathematical-manipulation section (dimensional analysis), but "students accessed and paused less at these sections" where epistemology was discussed.
 
 > "students accessed and paused less at these sections, suggesting that students may not focus as much in such type of information that is typically less explicitly  manifested in a problem solving process"
 

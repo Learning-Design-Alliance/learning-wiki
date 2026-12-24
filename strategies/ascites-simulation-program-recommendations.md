@@ -41,7 +41,7 @@ Based on its limitations, the study recommends implementing standardized simulat
 - [At 3 months, mastery of only preparing equipment and wearing sterile gloves was statistically significantly higher than at the initial assessment among the ten checklist steps, in one single-group pre-post study](../claims/ascites-checklist-two-items-significant-at-three-months.md) [+W]
 - [Learners report high satisfaction with the ascites puncture simulation session, with 82.5% rating overall quality very satisfactory](../claims/ascites-simulation-high-learner-satisfaction.md) [+W]
 - [Third-year medical students' theoretical knowledge scores rose from pre-test to post-test after procedural simulation training of ascites puncture, in one uncontrolled pre-test/post-test study](../claims/simulation-ascites-puncture-improves-theoretical-knowledge.md) [+W]
-- [Technical skill in ascites puncture is maintained or improved at 3 months after simulation training, with median grid scores rising from 7 to 8 out of 10](../claims/simulation-ascites-puncture-three-month-skill-retention.md) [+W]
+- [Medical students' ascites puncture checklist scores were slightly higher three months after a simulation session than at its end (median 8 against 7 out of 10), with no comparison group](../claims/simulation-ascites-puncture-three-month-skill-retention.md) [+W]
 
 ## Related Strategies
 

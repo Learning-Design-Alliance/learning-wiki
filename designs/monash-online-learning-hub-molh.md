@@ -17,7 +17,7 @@ sources:
 # Monash Online Learning Hub (MOLH)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The Monash Online Learning Hub (MOLH) is a university-wide online orientation resource for students studying in online, blended, off-campus, distance, and flexible modes. Built in Articulate Rise 360 and embedded within the existing on-campus orientation platform (Monash Essentials), it comprises eight sections, including six content sections: Welcome to MOLH, Start Here, Learn Online, Study Effectively, Stay Well & Connected, and Graduation & Beyond. The site aims to consolidate existing resources, reduce duplication, and support student induction, belonging, and well-being.
@@ -41,7 +41,6 @@ The Monash Online Learning Hub (MOLH) is a university-wide online orientation re
 
 ### Claims
 
-- [Formative evaluation by staff and students rated the MOLH positively on usability, content, and engagement.](../claims/molh-formative-evaluation-positive-ratings.md) [+W]
 - [A baseline survey of online course stakeholders found widespread duplication of orientation resources across courses, reflecting siloed development.](../claims/molh-baseline-survey-duplicated-orientation-resources.md) [+W]
 
 ## Related Designs

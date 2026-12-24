@@ -46,7 +46,7 @@ The article recommends integrating an anonymous smartphone audience response sys
 - [Students evaluate the audience response system eduVote very positively, reporting stronger engagement and motivation](../claims/ars-eduvote-positive-student-perception.md) [+W]
 - [Students tend to ask more questions in seminars without an audience response system than with one](../claims/ars-fewer-student-questions.md) [-W]
 - [Male and female students differ in reported technical difficulties with eduVote and in tendency to join the majority when a teacher asks a question](../claims/ars-gender-differences-technical-difficulties.md) [~W]
-- [Wireless keypads with immediate-response questions convert a passive lecture audience into active learners by providing rapid feedback](../claims/wireless-keypads-convert-passive-audience-to-active-learners.md) [+W]
+- [Two physics instructors argue that frequent keypad questions requiring immediate responses turn a passive lecture audience into active learners and give the teacher rapid feedback](../claims/wireless-keypads-convert-passive-audience-to-active-learners.md) [+W]
 
 ## Related Strategies
 

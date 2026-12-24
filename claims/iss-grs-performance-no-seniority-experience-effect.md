@@ -45,4 +45,3 @@ Retrospective analysis of 84 twice-monthly ISS sessions in an acute care ward, s
 
 
 ## Related Claims
-- [Ottawa GRS scores rated both leaders within the competent range while TEAM scores differentiated the expert and novice leaders more clearly](ottawa-grs-versus-team-score-differentiation.md) — related

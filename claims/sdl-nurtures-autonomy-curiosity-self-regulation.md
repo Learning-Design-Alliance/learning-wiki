@@ -49,4 +49,4 @@ Authors' interpretive statement in the Conclusion section: "SDL nurtures qualiti
 
 ## Related Claims
 - [Most SDL-labeled interventions lack authentic learner autonomy in resource selection and self-assessment](sdl-implementation-gap-learner-autonomy.md) — related
-- [Self-directed learning yields higher mean exam scores than traditional didactic learning in undergraduate medical education](sdl-outperforms-tdl-exam-scores-medical-education.md) — related
+- [In a meta-analysis of 14 studies, medical students taught with self-directed learning had slightly higher mean exam scores than those taught didactically, with results varying widely between studies](sdl-outperforms-tdl-exam-scores-medical-education.md) — related

@@ -47,6 +47,6 @@ Post-intervention interview findings from the same 10-student qualitative study:
 
 ## Related Claims
 - [EFL students who received metacognitive-strategy writing training report positive attitudes because the strategies improve their writing and cultivate learning autonomy](efl-students-positive-attitudes-metacognitive-writing-strategies.md) — related
-- [Some SRSD students, particularly those with poor working memory, struggled to implement the planning strategies they were taught](poor-working-memory-hinders-srsd-planning-implementation.md) — related
+- [SRSD raised planning time less for students with poor working memory, whom the authors judged less likely to master the planning strategies](poor-working-memory-hinders-srsd-planning-implementation.md) — related
 - [Intervention students poorly utilized brainstorming and need more training in it, while underlining the main idea was a planning technique they found helpful](poor-brainstorming-use-underlining-planning-efl-writers.md) — a narrower finding that bears on this claim
 - [EFL students interviewed after metacognitive strategy training said they had become more self-reliant in monitoring their writing processes and progress](metacognitive-training-increases-writing-self-monitoring.md) — related

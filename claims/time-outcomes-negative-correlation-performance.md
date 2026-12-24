@@ -46,4 +46,4 @@ Pearson correlation analysis linking time metrics to checklist total scores in t
 
 ## Related Claims
 - [Repeated exposure to an identical VR anaphylaxis scenario yields higher guideline-based checklist performance in the common assessment scenario than first-time exposure](repeated-identical-vr-exposure-higher-checklist-score.md) — related
-- [Repeated VR exposure shortens time to correct working diagnosis and time to first IM epinephrine administration in the assessment scenario](repeated-vr-exposure-faster-diagnosis-and-epinephrine.md) — related
+- [Repeated exposure to an identical VR anaphylaxis scenario shortens time to correct working diagnosis and to first IM epinephrine when the same scenario is repeated](repeated-vr-exposure-faster-diagnosis-and-epinephrine.md) — related

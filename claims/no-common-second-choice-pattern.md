@@ -46,7 +46,7 @@ Second-choice analysis conditional on first choice from the same ranking data; t
 
 
 ## Related Claims
-- [Students overwhelmingly prefer AI feedback generated from structured prompts, ranking feedback from the prompt combining prompt engineering with effective-feedback principles first and self-crafted-prompt feedback last](students-prefer-structured-prompt-feedback.md) — related
+- [Physics students ranked AI feedback from a prompt combining prompt engineering with effective-feedback principles as most useful, and feedback from their own prompts as least useful](students-prefer-structured-prompt-feedback.md) — related
 - [Students in this study ranked feedback elements highest, diverging from prior findings that students preferred praise over constructive behavior-orientated feedback](students-ranked-constructive-feedback-high-diverging-boehler.md) — related
 - [The most popular feedback (C) also elicited stronger, polarized preferences, being either liked or disliked](popular-feedback-elicits-polarized-preferences.md) — related
 - [Feedback generated from students' self-crafted prompts is the least preferred choice](self-crafted-prompt-feedback-least-preferred.md) — related

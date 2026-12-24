@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Video review of resident performance in clinical PGME settings shows positive learning effects, with 8 of 11 studies reporting significant results
-description: Video review of resident performance in clinical PGME settings shows positive learning effects, with 8 of 11 studies reporting significant results
+title: "Video review of resident performance in clinical postgraduate settings is associated with positive learning effects, with 8 of 11 studies reporting significant results"
+description: "Video review of resident performance in clinical postgraduate settings is associated with positive learning effects, with 8 of 11 studies reporting significant results"
 id: video-review-positive-learning-effect-pgme
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Video review of resident performance in clinical PGME settings shows positive learning effects, with 8 of 11 studies reporting significant results
+# Video review of resident performance in clinical postgraduate settings is associated with positive learning effects, with 8 of 11 studies reporting significant results
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`

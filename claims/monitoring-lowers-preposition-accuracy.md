@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Monitoring lowers accuracy for unlearnable rules: preposition usage was significantly less accurate in the more monitored style"
-description: "Monitoring lowers accuracy for unlearnable rules: preposition usage was significantly less accurate in the more monitored style"
+title: "One Korean ESL student used prepositions significantly less accurately when editing his writing, the most monitored style"
+description: "One Korean ESL student used prepositions significantly less accurately when editing his writing, the most monitored style"
 id: monitoring-lowers-preposition-accuracy
 status: review
 generated:
@@ -15,21 +15,21 @@ sources:
     resource: "https://eric.ed.gov/?id=ED242194"
     title: "Adamson, Douglas. (1983). Monitoring and the Monitor Model: Labov Versus Krashen. WATESOL Working Papers. https://eric.ed.gov/?id=ED242194"
     author: Adamson, Douglas
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 3
 ---
 
-# Monitoring lowers accuracy for unlearnable rules: preposition usage was significantly less accurate in the more monitored style
+# One Korean ESL student used prepositions significantly less accurately when editing his writing, the most monitored style
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r3` · `q2`
+> **Evidence** · 1 study · theoretical `r3` · `q1`
 > **Currency** · newest study 1983 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` In the same pilot study, preposition accuracy was significantly lower in the more monitored (edited) style (p < .05). [→ Adamson 1983](#adamson-1983)
+`q1 i?` In a pilot study of one Korean ESL student, preposition accuracy was significantly lower in the more monitored (edited) style (p < .05). [→ Adamson 1983](#adamson-1983)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Adamson, Douglas. (1983). Monitoring and the Monitor Model: Labov Versus Krashen. WATESOL Working Papers. https://eric.ed.gov/?id=ED242194
 
-`q2 · i?` · `theoretical · r3`
+`q1 · i?` · `theoretical · r3`
 
 In Ciske's four-style elicitation from one Korean student, the edited written style showed significantly lower preposition accuracy than less monitored styles. The author explains this via Krashen's claim that preposition rules cannot be learned and must be acquired; no effect size is printed.
 
@@ -51,8 +51,8 @@ In Ciske's four-style elicitation from one Korean student, the edited written st
 ## Related Claims
 
 - [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](comprehensible-input-insufficient-grammar-acquisition.md) — the general claim this finding bears on, with the studies behind it
-- [Each language entails a conceptually different world, so exact translation of conceptual structure between languages is impossible](language-entails-conceptually-different-world.md) — related
-- [Monitoring significantly improves a second language learner's accuracy on learnable rules (subject-verb agreement, regular past tense) in the most monitored style](monitoring-improves-learnable-rule-accuracy.md) — related
+- [Von Glasersfeld argues that each language entails a conceptually different world, so a translation cannot keep an identical conceptual structure](language-entails-conceptually-different-world.md) — related
+- [One Korean ESL student was significantly more accurate on subject-verb agreement and regular past tense when editing his writing, the most monitored style](monitoring-improves-learnable-rule-accuracy.md) — related
 - [Morphological noticing focuses mainly on verb forms, especially modals, and on preposition choice](morphological-noticing-verb-forms-modals-prepositions.md) — related
 - [A minority of item judgments show downregulation of confidence after pre-monitoring, suggesting differentiated evaluation can sometimes trigger more accurate monitoring](confidence-downregulation-after-pre-monitoring.md) — related
 - [X-Word Grammar students improved significantly more on subject-verb agreement, borderline on tense, and not significantly on aspect/verb forms](xword-significant-subject-verb-agreement-gain.md) — related

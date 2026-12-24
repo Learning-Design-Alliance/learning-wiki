@@ -45,5 +45,5 @@ Observational analysis of log files recorded during the evaluation study, summar
 
 
 ## Related Claims
-- [Explicit tutorial interventions successfully stimulated self-explanation in the SE-Coach evaluation](se-coach-interventions-stimulate-self-explanation.md) — related
+- [Log data from the SE-Coach evaluation suggested that explicit tutorial interventions were quite successful at prompting self-explanation](se-coach-interventions-stimulate-self-explanation.md) — related
 - [Pilot evaluations found that one-at-a-time SE-Coach hints rarely triggered additional self-explanations beyond the hinted item](one-at-a-time-hints-pilot-failure.md) — related

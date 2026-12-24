@@ -46,7 +46,7 @@ Correlational analysis of VA scores across domains and time in the same 151-scho
 
 
 ## Related Claims
-- [Only about one third of primary schools kept a stable VA rank quartile over two years](only-one-third-schools-stable-va-quartile.md) — related
+- [Only about a third of primary schools kept the same value-added quartile in mathematics over two years, and about four in ten did in language](only-one-third-schools-stable-va-quartile.md) — related
 - [School VA language scores show only moderate stability over two years (r = .37)](va-language-school-scores-moderate-two-year-stability.md) — possibly the same claim (merge candidate)
 - [School VA mathematics scores show only moderate stability over two years in primary school (r = .34)](va-math-school-scores-moderate-two-year-stability.md) — possibly the same claim (merge candidate)
 - [School effectiveness estimates from fall-to-spring versus spring-to-spring growth correlate only moderately to strongly (.399 to .705), below the .90 threshold at which rank orderings diverge in accountability](within-between-year-effectiveness-correlations-below-090.md) — related

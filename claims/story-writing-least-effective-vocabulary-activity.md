@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Story/narrative writing yielded only a slight significant pre-to-post difference and did not meet the researchers' expectations, performing least effectively"
-description: "Story/narrative writing yielded only a slight significant pre-to-post difference and did not meet the researchers' expectations, performing least effectively"
+title: "Elementary EFL classes given story writing as vocabulary practice had the lowest scores of four activities, but gains from pre- to post-test did not differ significantly between activities"
+description: "Elementary EFL classes given story writing as vocabulary practice had the lowest scores of four activities, but gains from pre- to post-test did not differ significantly between activities"
 id: story-writing-least-effective-vocabulary-activity
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Story/narrative writing yielded only a slight significant pre-to-post difference and did not meet the researchers' expectations, performing least effectively
+# Elementary EFL classes given story writing as vocabulary practice had the lowest scores of four activities, but gains from pre- to post-test did not differ significantly between activities
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The story group showed the smallest gains and the lowest mean (M=15.35) among activity groups. [→ Karim Sadeghi & Faranak Sharifi 2013](#karim-sadeghi-faranak-sharifi-2013)
+`q2 i?` The story group had the lowest mean over pre- and post-test combined (M=15.35) and the smallest rise (14.96 to 15.75), but it also started lowest, and gains did not differ significantly by activity (activity by time, p = .914). [→ Karim Sadeghi & Faranak Sharifi 2013](#karim-sadeghi-faranak-sharifi-2013)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Karim Sadeghi & Faranak Sharifi. (2013). The Effect of Post-Teaching Activity Ty
 
 `q2 · i?` · `causal · r2`
 
-The study's discussion of the story-writing treatment group: the findings "did not meet the researchers' early expectations", yet "there is still a slight significant difference between the results of the pre- and post-test scores". No effect size is reported for this finding.
+The study's discussion of the story-writing treatment group: the findings "did not meet the researchers' early expectations", yet "there is still a slight significant difference between the results of the pre- and post-test scores". No separate test of the story group's gain is printed. Averaged over both tests, the story group scored below the role-play group (p = .001) and the game group (p = .049), but not the speaking group (p = .652).
 
 > "Although the findings of the current study with regards to the implementation of story or narrative writing on vocabulary gain of EFL learners did not meet the researchers' early expectations, there is still a slight significant difference between the results of the pre- and post-test scores."
 

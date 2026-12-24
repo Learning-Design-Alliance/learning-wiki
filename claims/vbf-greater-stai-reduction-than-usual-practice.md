@@ -46,7 +46,7 @@ Multicentre prospective randomized controlled study in six ICU/ED departments in
 
 ## Related Claims
 - [Oral case presentations are a major source of anxiety for medical students, with baseline state anxiety comparable to that of burn-injury and pre-surgical patients](oral-presentation-major-anxiety-source.md) — related
-- [Students rate video-based feedback favourably: most in the VBF group wanted it extended to other wards and most controls regretted not receiving personalized debriefing](students-favour-vbf-perceptions.md) — related
+- [Most medical students given video-based feedback wanted it extended to other wards, and most students without it regretted having no personalized debriefing](students-favour-vbf-perceptions.md) — related
 - [Repeated clinical exposure reduces fear and develops professional self-efficacy in nursing students managing delirium](repeated-exposure-builds-delirium-self-efficacy.md) — related
 - [Personalized video feedback does not produce a significant difference in BCLS knowledge scores compared with in-person feedback alone](pvf-no-significant-bcls-knowledge-difference.md) — related
 - [SVVR training produces a larger immediate increase in nurses' confidence in delirium management than noninteractive video, but the between-group difference is not sustained at 1-month follow-up](svvr-immediate-confidence-gain-not-sustained.md) — related

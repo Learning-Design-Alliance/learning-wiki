@@ -50,7 +50,7 @@ Multiple linear regression models on post-responses (Table 5) predicting sense o
 ## Related Claims
 - [Self-efficacy of physics majors is predicted by perceived recognition and sense of belonging, with belonging becoming the best predictor in years 3 and 4](self-efficacy-predicted-by-belonging-recognition.md) — related
 - [Sense of belonging is the largest predictor of post-course physics self-efficacy, and belonging uniquely explains substantial variance in self-efficacy](belonging-largest-predictor-post-self-efficacy.md) — related
-- [End-of-physics-2 self-efficacy is directly predicted by prior self-efficacy (b = 0.41), belonging (b = 0.35), peer interaction (b = 0.21) and perceived recognition (b = 0.16)](self-efficacy-predicted-belonging-peer-interaction-recognition.md) — related
+- [Students' self-efficacy at the end of physics 2 was associated with their earlier self-efficacy (b = 0.41), sense of belonging (b = 0.35), peer interaction (b = 0.21) and perceived recognition (b = 0.16)](self-efficacy-predicted-belonging-peer-interaction-recognition.md) — related
 - [Perceived recognition, peer interaction, and belonging each predict end-of-course physics self-efficacy and interest after controlling for pre-course self-efficacy and interest](learning-environment-predicts-post-motivational-beliefs.md) — related
 - [Teacher support is among the strongest predictors of school belonging](teacher-support-strongest-predictor-school-belonging.md) — related
 - [Peer interaction and sense of belonging reach a minimum in year 2, when majors adjust to classes consisting primarily of physics majors](year-2-dip-peer-interaction-belonging.md) — related

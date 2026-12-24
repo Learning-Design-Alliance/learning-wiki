@@ -47,7 +47,7 @@ Randomized trial of 135 fourth-year medical students allocated to HF (n=67) or L
 ## Related Claims
 - [Prior trials cited by the authors report equivalent HF and LF outcomes, with one exception favoring HF practical performance in interns](mixed-prior-evidence-on-fidelity.md) — a broader claim this one bears on
 - [HF simulation improves ALS knowledge at course conclusion more than LF simulation or traditional training (pooled SMD = 0.38)](hf-simulation-improves-als-knowledge-course-conclusion.md) — reports the opposite
-- [High-fidelity simulation training produced larger immediate MCQ knowledge gains than interactive video-case training for acute asthma management in final-year medical students](hfs-larger-mcq-gains-than-ivc-acute-asthma.md) — related
+- [Final-year medical students' immediate MCQ scores on acute asthma were close after high-fidelity simulation and interactive video-case training (14.5 vs 13.9 out of 20)](hfs-larger-mcq-gains-than-ivc-acute-asthma.md) — related
 - [HF simulation improves ALS skill performance at course conclusion versus LF simulation and traditional training (pooled SMD = 0.63) with high heterogeneity](hf-simulation-improves-als-skill-course-conclusion.md) — related
 - [HF simulation's knowledge benefit was significant among residents and third/fourth-year students but not first-year students, and its skill benefit only among residents](participant-seniority-moderates-hf-benefit.md) — related
 - [HF simulation shows no significant benefit for satisfaction, confidence, or teamwork behaviors, and no long-term knowledge retention benefit](hf-simulation-null-secondary-outcomes.md) — related

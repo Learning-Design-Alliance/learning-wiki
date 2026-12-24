@@ -42,7 +42,7 @@ Descriptive statistics (Table 2) for post-test scores of the two groups, N = 60 
 > "the mean achievement score of students who were exposed to the cooperative learning approach (M = 67.87, SD = 3.239) was significantly better than the mean achievement score of students who were exposed to the conventional approach (M = 48.13, SD = 4.264)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The result is implausibly large: post-test means 67.87 and 48.13 with SDs 3.24 and 4.26 are a d of about 5.2 (partial eta squared .929) after four weeks. The pre-test p of .255 does not match its t(118) = 1.221 (about .22). Teachers were assigned to six schools, and clustering was not analysed.
 
 ## Related Claims
 - [SSII students taught trigonometry with concept mapping or cooperative learning achieved significantly higher post-test scores than students taught with conventional methods](concept-mapping-cooperative-learning-beat-conventional-trigonometry.md) — possibly the same claim (merge candidate)

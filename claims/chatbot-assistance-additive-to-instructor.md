@@ -46,6 +46,6 @@ The review's literature-review section cites a meta-analysis attributed to refer
 
 ## Related Claims
 - [Digital tools show a larger effect when used in addition to other instruction methods rather than as a substitute (descriptive)](supplemental-use-larger-effect-descriptive.md) — a broader claim this one bears on
-- [Student attitudes toward VOLTA were positive when it supplemented TA help but mixed when it replaced TA assistance](volta-attitudes-positive-with-ta-mixed-without.md) — a narrower finding that bears on this claim
+- [Student attitudes toward the VOLTA virtual teaching assistant were positive when it supplemented a human TA but mixed when the TA's help was reduced](volta-attitudes-positive-with-ta-mixed-without.md) — a narrower finding that bears on this claim
 - [Teachers envisioned chatbots as extending teacher capacity and availability by providing additional access to support and redistributing planning workload](teachers-envision-chatbots-extending-capacity-availability.md) — related
 - [Non-users cite lack of training, distrust of responses, preference for teaching staff, academic-integrity fear and lack of interest as reasons for not using chatbots](non-user-reasons-training-trust-integrity.md) — related

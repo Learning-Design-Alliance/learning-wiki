@@ -53,6 +53,6 @@ Regression analyses of subjective ECL ratings after learning and after testing i
 - [In a pre-registered direct replication (N = 96), the disfluency × WMC interaction did not significantly predict retention, failing to replicate Lehmann et al. (2016)](replication-null-wmc-disfluency-interaction-retention.md) — related
 - [Working memory capacity predicts comprehension performance only in the disfluency condition, with higher WMC yielding better comprehension](wmc-predicts-comprehension-only-disfluency-condition.md) — related
 - [Neither disfluency nor distinctiveness affected memory across three experiments with alien-list stimuli](disfluency-distinctiveness-null-rummer.md) — related
-- [Mediation hypotheses via extraneous cognitive load and mental effort are unsupported](humour-mediation-cognitive-load-unsupported.md) — related
+- [Extraneous cognitive load did not explain the lower transfer caused by irrelevant humour, and relevant humour did not raise learning through mental effort](humour-mediation-cognitive-load-unsupported.md) — related
 - [Presentation framerate did not affect detection accuracy despite 28 images/s being judged too fast](framerate-no-accuracy-effect.md) — related
 - [Study condition showed no significant overall effect on extraneous or germane cognitive load](no-ecl-gcl-condition-effect.md) — related

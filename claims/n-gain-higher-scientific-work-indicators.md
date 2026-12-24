@@ -65,4 +65,4 @@ For the formulating-the-problem indicator "the experimental class obtained 67%, 
 ## Related Claims
 - [Creative problem-solving learning through open-ended experiments improved vocational students' understanding of separation of mixtures more than conventional learning](cps-open-ended-experiment-improved-understanding.md) — related
 - [More experimental-class students reached the very good category for scientific work (72%) than control-class students (53%)](scientific-work-very-good-72-versus-53.md) — related
-- [The combined model's advantage appears at every problem-solving stage, with the largest gains for focusing the problem, planning, and implementing the plan](stage-level-n-gain-inquiry-ao.md) — related
+- [A class taught by inquiry with an advance organizer gained more than an inquiry-only class at every problem-solving stage, with the widest gap in evaluating solutions](stage-level-n-gain-inquiry-ao.md) — related

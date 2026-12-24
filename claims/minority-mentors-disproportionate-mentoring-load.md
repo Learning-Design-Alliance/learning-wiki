@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mentors from marginalised groups are asked to perform disproportionally more mentoring than scholars from privileged backgrounds
-description: Mentors from marginalised groups are asked to perform disproportionally more mentoring than scholars from privileged backgrounds
+title: "Scholars from marginalised groups may be asked to do more mentoring than colleagues from privileged backgrounds, a commentary argues from individual accounts"
+description: "Scholars from marginalised groups may be asked to do more mentoring than colleagues from privileged backgrounds, a commentary argues from individual accounts"
 id: minority-mentors-disproportionate-mentoring-load
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s10648-023-09727-3"
     title: "Kucirkova, N. (2023). Commentary on Highly Successful Female Educational Psychologists: Equity and Intersectionality in Success Definitions. Educational Psychology Review. https://doi.org/10.1007/s10648-023-09727-3"
     author: Kucirkova, N.
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
 ---
 
-# Mentors from marginalised groups are asked to perform disproportionally more mentoring than scholars from privileged backgrounds
+# Scholars from marginalised groups may be asked to do more mentoring than colleagues from privileged backgrounds, a commentary argues from individual accounts
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Being the only mentor from a disadvantaged group means being frequently asked to perform disproportionally more mentoring, negatively impacting minority scholars in higher positions. [→ Kucirkova 2023](#kucirkova-2023)
+`q1 i?` The commentary argues that being the only mentor from a disadvantaged group means being frequently asked to perform disproportionally more mentoring, to the detriment of minority scholars in higher positions. [→ Kucirkova 2023](#kucirkova-2023)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Kucirkova, N. (2023). Commentary on Highly Successful Female Educational Psychologists: Equity and Intersectionality in Success Definitions. Educational Psychology Review. https://doi.org/10.1007/s10648-023-09727-3
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
-The commentary argues, from its intersectionality analysis and interviewee accounts, that "being the only mentor from a disadvantaged group means being frequently asked to perform disproportionally more mentoring than scholars from privileged backgrounds". It cites Dr Raychelle Burks on the burden of representing all Black people.
+The commentary argues, from an intersectionality perspective and one interviewee's account, that "being the only mentor from a disadvantaged group means being frequently asked to perform disproportionally more mentoring than scholars from privileged backgrounds". It cites Dr Raychelle Burks on being expected to speak for all Black people. The amount of mentoring was not measured.
 
 > "being the only mentor from a disadvantaged group means being frequently asked to perform disproportionally more mentoring than scholars from privileged backgrounds"
 

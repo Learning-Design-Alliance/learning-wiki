@@ -48,5 +48,5 @@ Questionnaire means for the chatbot group only, start and end: speaking anxiety 
 ## Related Claims
 - [Staged Chatbot Speaking Practice Added To Class Raises Efl Speaking Scores Undergraduates](staged-chatbot-speaking-practice-added-to-class-raises-efl-speaking-scores-undergraduates.md)
 - [AI reduces foreign language anxiety and strengthens self-efficacy and self-confidence, supporting the Affective Foundation Pathway](ai-reduces-fl-anxiety-private-practice.md) — a broader claim this one bears on
-- [Fear of making mistakes is the most significant cause of foreign language speaking anxiety among Iranian EFL learners (81%)](fear-of-mistakes-top-speaking-anxiety-iranian-efl.md) — related
+- [Iranian EFL learners report fear of making mistakes more often than any other source of speaking anxiety (81%)](fear-of-mistakes-top-speaking-anxiety-iranian-efl.md) — related
 - [Fear of negative evaluation and limited vocabulary knowledge rank second and third as sources of speaking anxiety (78% and 72%)](negative-evaluation-vocabulary-anxiety-ranks.md) — related

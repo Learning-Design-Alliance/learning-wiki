@@ -66,5 +66,5 @@ Same differentiated-instruction dimension of the questionnaire. The highest agre
 ## Related Claims
 - [Teacher efficacy underpins the ability to differentiate instruction effectively, with efficacy dependent on pedagogical content knowledge](teacher-efficacy-pck-underpin-differentiation.md) — a broader claim this one bears on
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
-- [The review reports that insufficient prep time, curriculum-alignment difficulty, and low teacher confidence with new technologies are barriers to implementing simulations in K-12](teacher-time-confidence-barriers-simulation-implementation.md) — related
+- [The review reports that insufficient prep time, curriculum-alignment difficulty, and low teacher confidence with new technologies are barriers to game-based implementations in K-12](teacher-time-confidence-barriers-simulation-implementation.md) — related
 - [Teachers show strong consensus on the urgency of developing an integrated DIF-PBL model, the highest-rated dimension of the needs assessment](teacher-consensus-dif-pbl-urgency.md) — related

@@ -54,7 +54,7 @@ Descriptive survey results from an 18-item modified scale (Cronbach's α = 0.86)
 - [Students hold generally positive attitudes toward Gen AI-assisted problem posing, with a minority mixed or negative](generally-positive-attitudes-gen-ai-problem-posing.md) — related
 - [Post-study attitudes and self-reports align with annotated behavior patterns: limited-engagement users show rising overreliance concern and less selective AI use](self-reports-align-with-ai-behavior-patterns.md) — related
 - [Irûmi increased second-graders' positive attitudes toward technology by 0.228 SD](irumi-student-technology-attitudes.md) — related
-- [Wary Thinkers share over-reliance and privacy concerns with Pessimists but acknowledge ChatGPT's time-saving benefits](wary-thinkers-overreliance-privacy-time-saving.md) — related
+- [One group of instructional designers ("Wary Thinkers") worries about over-reliance on ChatGPT, privacy and copyright but acknowledges that it saves time](wary-thinkers-overreliance-privacy-time-saving.md) — related
 - [VLI learners held more positive attitudes toward the learning situation than TCI learners](vli-more-positive-attitudes-than-tci.md) — related
 - [Students' attitudes toward AI shaped distinct preferences for how their AI interaction should be represented in usage reports](ai-attitudes-shape-report-preferences.md) — related
 - [More than 60% of ChatGPT-feedback students reported positive behavioral engagement in English academic writing](chatgpt-positive-behavioral-engagement-efl-writing.md) — related

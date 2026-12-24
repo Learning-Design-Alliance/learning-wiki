@@ -12,7 +12,7 @@ generated:
 # Simulations
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 8 studies (3 causal, 2 quant-synthesis, 1 review, 1 associational, 1 theoretical), `q2`–`q4` · 1 of 8 report an effect size · 2 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 11 studies (5 causal, 3 quant-synthesis, 1 review, 1 associational, 1 theoretical), `q2`–`q4` · 2 of 11 report an effect size
 
 ## Description
 Simulations use electronic or software-based activities to model a real-world situation to which a learner must react — operating equipment, managing a patient, negotiating with a customer, or responding to a system failure. Learners practice skills, make decisions, and experience the consequences of mistakes in a safe environment. Long established in aviation and healthcare, simulation-based training is spreading across industries as AI and VR lower the cost of realistic scenario generation.

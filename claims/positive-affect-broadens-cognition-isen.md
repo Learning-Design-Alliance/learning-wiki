@@ -46,4 +46,4 @@ The article reviews Isen's experimental work as foundational indirect evidence f
 
 ## Related Claims
 - [Induced positive emotions broaden thought-action repertoires while induced negative emotions narrow them](positive-emotions-broaden-thought-action-repertoires.md) — possibly the same claim (merge candidate)
-- [A 50-minute metacognitive strategy instruction produced positive effects on secondary students' fluency, flexibility and originality of ideas in both cohorts](strategy-instruction-improves-divergent-thinking.md) — related
+- [A 50-minute metacognitive strategy lesson raised secondary students' fluency, flexibility and originality of ideas more than a regular brainstorm lesson in both cohorts](strategy-instruction-improves-divergent-thinking.md) — related

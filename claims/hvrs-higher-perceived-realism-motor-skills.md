@@ -66,7 +66,7 @@ Descriptive comparison of SP6 (fine motor skills) responses between HVRS and LAB
 ## Related Claims
 - [Tactile feedback is the simulator's primary area for improvement, with gingival detachment realism rated lowest (mean 3.17)](tactile-feedback-primary-limitation-lowest-rated.md) — related
 - [IVR application shows face validity for realism of anatomy and equipment, but tissue-interaction realism is rated low due to suboptimal haptic feedback](ivr-face-validity-haptic-limitation.md) — related
-- [VR neurosurgical simulators show favourable visual realism but low haptic fidelity, with only 12% of participants in one study agreeing haptics were realistic](vr-neurosurgical-simulators-low-haptic-fidelity.md) — related
+- [Users rate VR neurosurgical simulators favourably for visual realism but often low for haptic realism, with only 12% in one study agreeing the haptics matched real surgery](vr-neurosurgical-simulators-low-haptic-fidelity.md) — related
 - [Neurosurgical simulation models across 18 included studies received favourable face validity ratings for visual realism, but haptic realism was a key limitation](neurosurgical-simulation-face-validity-visual-favourable-haptic-limited.md) — related
 - [Medical students experienced strong immersion in VR simulation due to realistic environments, but reduced interactivity constrained authenticity](vr-immersion-strong-but-interactivity-limited.md) — related
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](vr-enhances-practical-skill-acquisition-with-barriers.md) — a broader claim this one bears on
@@ -76,5 +76,4 @@ Descriptive comparison of SP6 (fine motor skills) responses between HVRS and LAB
 - [Students reported that HVRS training improved their psychomotor skills and confidence, and cited unlimited repetitions and better visualization as main benefits](hvrs-perceived-skill-confidence-benefits.md) — related
 - [The null performance effect of HVRS augmentation is bounded by the pilot's small sample, single procedure, and participants' prior experience with both simulators](hvrs-pilot-study-limitations.md) — related
 - [Students rated HVRS visual realism favourably but found its tactile feedback unrealistic, with 79% reporting deroofing felt different between the two simulation environments](hvrs-tactile-realism-perceptions.md) — reports the opposite
-- [Participants perceive mannequins as poor at mimicking reality, with a minority reporting the training built basic technique or confidence](mannequin-low-fidelity-participant-feedback-lma.md) — related
 - [A visual-only simulation without haptic feedback produced a 10% quiz-score increase over the reading-and-video group](visual-only-simulation-10-percent-quiz-gain.md) — related

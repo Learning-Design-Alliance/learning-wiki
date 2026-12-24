@@ -45,4 +45,4 @@ Within-batch ANOVA comparison of pre-COPT and post-COPT essay scores (out of 50)
 
 
 ## Related Claims
-- [Experimental batches trained with COPT outperformed the control batch on post-block clinically oriented essay exams.](copt-experimental-outperformed-control.md) — related
+- [Medical students taught physiology with added clinical cases and critical-thinking questions did not consistently outscore a batch taught without them on end-of-block essay exams](copt-experimental-outperformed-control.md) — related

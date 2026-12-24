@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Feedback separated from ASSESSMENT, as in coaching clearly distinguished from evaluation, fosters psychological safety and openness about weaknesses
-description: Feedback separated from ASSESSMENT, as in coaching clearly distinguished from evaluation, fosters psychological safety and openness about weaknesses
+title: "In one coaching programme clearly separated from evaluation, clinical fellows saw feedback as developmental rather than judgmental and were more willing to discuss their weaknesses, a realist review reports"
+description: "In one coaching programme clearly separated from evaluation, clinical fellows saw feedback as developmental rather than judgmental and were more willing to discuss their weaknesses, a realist review reports"
 id: feedback-without-assessment-fosters-psychological-safety
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Feedback separated from ASSESSMENT, as in coaching clearly distinguished from evaluation, fosters psychological safety and openness about weaknesses
+# In one coaching programme clearly separated from evaluation, clinical fellows saw feedback as developmental rather than judgmental and were more willing to discuss their weaknesses, a realist review reports
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` When coaching was clearly separated from evaluation, clinical fellows interpreted feedback as developmental rather than judgmental, reducing perceived career risk and fostering psychological safety and openness about areas of weakness. [→ Patocka C 2026](#patocka-c-2026)
+`q2 i?` When coaching was clearly separated from evaluation, clinical fellows in one qualitative study interpreted feedback as developmental rather than judgmental; the review links this to lower perceived career risk, psychological safety and more openness about areas of weakness. [→ Patocka C 2026](#patocka-c-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Patocka C, Cooke L, Ma IWY, Ellaway RH. (2026). How feedback works in practice: 
 
 `q2 · i?` · `review · r2`
 
-The review's synthesis of a longitudinal coaching programme for clinical fellows found that when "coaching was clearly separated from evaluation", feedback was interpreted as developmental rather than judgmental, which "reduced perceived career risk and fostered psychological safety".
+The review's synthesis of a longitudinal coaching programme for clinical fellows found that when "coaching was clearly separated from evaluation", feedback was interpreted as developmental rather than judgmental, which "reduced perceived career risk and fostered psychological safety". This rests on one qualitative study among the 41 articles reviewed, with no comparison group described.
 
 > "For instance, when coaching was clearly separated from evaluation, a group of clinical fellows interpreted feedback as developmental rather than judgmental, which reduced perceived career risk and fostered psychological safety, increasing learners' willingness to engage openly with areas of weakness."
 

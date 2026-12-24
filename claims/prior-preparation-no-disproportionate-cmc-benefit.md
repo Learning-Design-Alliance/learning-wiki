@@ -67,7 +67,7 @@ Descriptive analysis by ACT score quartile bands (Figure 4) plus a regression mo
 - [The CMC performance gap is not explained by CMC questions being conceptual rather than numerical](cmc-gap-not-explained-by-conceptual-content.md) — related
 - [CMC questions offer no practical differentiation benefit over non-CMC questions for identifying top-performing students](cmc-no-differentiation-benefit-top-performers.md) — related
 - [Students perform about 8 percentage points worse on complex multiple-choice questions than on non-CMC questions in introductory physics](cmc-questions-8-points-harder-than-non-cmc.md) — related
-- [CMC questions disproportionately harm female, low-income, and domestic students relative to their peers](cmc-questions-disproportionately-harm-marginalized-groups.md) — related
+- [Female students had a wider accuracy gap on complex multiple-choice physics questions than male students, while evidence for other groups is limited and depends on the model](cmc-questions-disproportionately-harm-marginalized-groups.md) — related
 - [Prior GPA correlates significantly with study volume (r = 0.132±0.013) while math test score does not, so a GPAO baseline washes out over half of the measurable study benefit (0.28±0.07 vs 0.77 grade points)](gpao-correlates-with-study-washes-out-gains.md) — related
 - [Most individual students answer a higher fraction of non-CMC than CMC questions correctly](individual-students-perform-better-on-non-cmc.md) — related
 - [Re-quizzing benefits differ by question type: significant for closed-response items regardless of preparation, and for free-response items mainly among lower prior performers](question-type-moderation-requizzing.md) — related

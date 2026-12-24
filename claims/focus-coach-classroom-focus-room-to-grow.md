@@ -66,4 +66,4 @@ Study 2 replicated the classroom-focus increase in the room-to-grow subset (67.9
 
 ## Related Claims
 - [Focus during independent work improves, with the largest gains among students who complete the most sessions](focus-coach-independent-work-focus-gain-dose.md) — related
-- [The intervention improves focus-related mindsets, self-efficacy, and (in Study 1) emotion regulation](focus-coach-mindset-self-efficacy-emotion-regulation-gains.md) — related
+- [After an attention course and focus tool, students reported higher growth mindset about focus, self-efficacy, and (in Study 1) emotion regulation than before, with no comparison group](focus-coach-mindset-self-efficacy-emotion-regulation-gains.md) — related

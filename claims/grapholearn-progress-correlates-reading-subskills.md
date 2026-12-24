@@ -48,6 +48,6 @@ Exploratory correlational analysis within the GL group (n = 28) linked in-game p
 - [Grapholearn No Transfer Oral Paper Measures](grapholearn-no-transfer-oral-paper-measures.md)
 - [Both the GraphoLearn-Rime and math-control groups improved significantly over time on oral- and paper-based English literacy measures during the 7-week intervention](both-groups-gains-oral-paper-literacy-india.md) — related
 - [Grade 2 students playing GraphoLearn-Rime alongside classroom phonics instruction outperformed math-game controls on in-game literacy measures with large effect sizes](grapholearn-rime-in-game-gains-grade2-india.md) — related
-- [Higher adult-observed cognitive engagement during GL play was related to larger gains in word reading and reading fluency](observed-cognitive-engagement-predicts-gains.md) — related
+- [Among 16 struggling second-grade readers playing GraphoLearn, higher adult-observed cognitive engagement was related to larger gains in word reading and reading fluency](observed-cognitive-engagement-predicts-gains.md) — related
 - [Progression through GG Rime correlates with post-test phonic decoding and spelling outcomes, but not with the NGRT reading measure](progression-correlates-with-decoding-spelling-not-ngrt.md) — related
 - [In-game progress mediated the effects of attendance at teacher-led phonics instruction and pre-test emergent literacy and word reading skills on post-intervention outcomes](in-game-progress-mediation-learning-transfer.md) — related

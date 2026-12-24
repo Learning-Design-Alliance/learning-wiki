@@ -50,7 +50,7 @@ The researchers created seven audio vocabulary lessons covering homes-and-apartm
 ## Claims
 
 - [The SVAS group outperformed the comparison group across oral comprehension and vocabulary rubrics, with the largest gaps in answering questions and translating from Ukrainian](../claims/svas-advantage-across-test-rubrics.md) [+W]
-- [ESL students using a spaced L2 vocabulary acquisition strategy with monthly incidental listening outperformed comparison students on the End-of-Experiment test](../claims/svas-spaced-listening-outperforms-comparison-end-of-experiment.md) [+W]
+- [ESL students who replayed audio vocabulary lessons once a month scored higher on an end-of-experiment vocabulary test than students who rarely met the words again](../claims/svas-spaced-listening-outperforms-comparison-end-of-experiment.md) [+W]
 - [Audio lessons training vocabulary from L1 to L2 yield better L1-to-L2 translation than traditional L2-to-L1 training](../claims/l1-to-l2-audio-training-improves-translation.md) [+W]
 - [Listening to vocabulary lessons while physically active improves End-of-Unit exam performance over traditional intentional learning alone](../claims/lwpa-outperforms-traditional-vocabulary-learning.md) [+W]
 

@@ -39,7 +39,7 @@ The survey defines "learner variability" as a construct covering the abilities s
 ### Claims
 
 - [Learner Variability Perceived Widespread](../claims/learner-variability-perceived-widespread.md) [+M]
-- [Vast majorities prefer tailored instruction over whole group instruction, but only a minority think schools currently do a good job supporting learner variability](../claims/tailored-instruction-preferred-schools-fall-short.md) [+W]
+- [Large majorities prefer tailored instruction over whole group instruction, but only 35 percent of the public, 42 percent of parents and 53 percent of teachers think schools do a good job supporting learner variability](../claims/tailored-instruction-preferred-schools-fall-short.md) [+W]
 
 ## Related Theories
 

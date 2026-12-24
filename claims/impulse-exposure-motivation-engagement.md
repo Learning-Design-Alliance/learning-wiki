@@ -66,5 +66,4 @@ Same evaluation of learning strategy; 80% of the greater-exposure group versus 5
 ## Related Claims
 - [First-semester medical students reported greater perceived preparedness regarding their biological knowledge after a biology curriculum enriched with clinical impulse lectures](clinical-impulses-increased-perceived-preparedness.md) — related
 - [Clinical impulse-related MCQ scores did not differ significantly between exposure groups](clinical-mcq-difference-not-significant.md) — related
-- [First-semester students were highly satisfied with the clinical impulses and most supported maintaining and extending the concept](high-student-support-clinical-impulses.md) — related
 - [Self-assessed biology and clinical impulse-related knowledge did not differ significantly between the two clinical-impulse exposure groups](self-assessed-knowledge-no-exposure-group-difference.md) — related

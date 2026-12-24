@@ -65,4 +65,4 @@ Second multivariate analysis for 4-week retention scores in the same cohort; tea
 
 ## Related Claims
 - [Hand dexterity measures from a laparoscopic drill correlate with catheterisation scores at index examination](laparoscopic-dexterity-correlates-catheter-scores.md) — related
-- [Hands-on simulator practice (interactive teaching) yields higher urinary catheterisation scores at index examination than observation-only or lecture-only teaching](hands-on-simulator-practice-higher-index-catheter-scores.md) — a narrower finding that bears on this claim
+- [Medical students who practised on a simulator scored higher on urinary catheterisation straight after teaching than those who only observed or only had a lecture](hands-on-simulator-practice-higher-index-catheter-scores.md) — a narrower finding that bears on this claim

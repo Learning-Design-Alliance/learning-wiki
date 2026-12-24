@@ -17,7 +17,7 @@ sources:
 # Teachers develop their own curriculum-aligned multimedia vocabulary programs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends that Thai English teachers develop and implement multimedia programs specifically designed for the vocabulary materials of a given semester, since commercial programs often fail to match curriculum objectives. The author argues the program "should align with English learning objectives set out in the curriculum, as well as that the prog ram was constructed based on pedagogical principles", and demonstrates that a simple computer program suffices for teacher-built multimedia.
@@ -38,7 +38,7 @@ The article recommends that Thai English teachers develop and implement multimed
 
 ## Claims
 
-- [Multimedia learning delivered in an integrated text, picture, and sound mode improved third-grade Thai pupils' achievement in size of vocabulary knowledge](../claims/multimedia-improves-size-vocabulary-thai-third-grade.md) [+W]
+- [Third-grade Thai pupils scored higher on picture vocabulary tests after multimedia lessons than before them, in one group with no comparison](../claims/multimedia-improves-size-vocabulary-thai-third-grade.md) [+W]
 
 ## Related Strategies
 

@@ -17,7 +17,7 @@ sources:
 # Four recommended foci for new academic success definitions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Drawing on feminist literature, the commentary recommends supplementing existing success recommendations with four foci: "(1) personal dispositions, (2) diverse mentorship models, (3) workload and wellbeing strategies, and (4) failure narratives". Personal dispositions such as confidence and self-efficacy should be prioritised in future professional development of female academics; mentorship models should be informed by diverse experiences and embedded in evidence-based institutional policies; extreme workload should be challenged rather than promoted; and institutional support is needed when failures occur, especially for marginalised groups.
@@ -46,7 +46,7 @@ Drawing on feminist literature, the commentary recommends supplementing existing
 
 ## Claims
 
-- [Mentors from marginalised groups are asked to perform disproportionally more mentoring than scholars from privileged backgrounds](../claims/minority-mentors-disproportionate-mentoring-load.md) [+W]
+- [Scholars from marginalised groups may be asked to do more mentoring than colleagues from privileged backgrounds, a commentary argues from individual accounts](../claims/minority-mentors-disproportionate-mentoring-load.md) [+W]
 - [Interviewed academic women defined success in terms of collegiality, institutions pursuing public good, and mentoring growth rather than productivity indicators](../claims/womens-own-success-definitions-collegiality-mentoring.md) [+W]
 
 ## Related Strategies

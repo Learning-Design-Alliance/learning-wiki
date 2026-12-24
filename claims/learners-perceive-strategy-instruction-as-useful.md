@@ -1,7 +1,7 @@
 ---
 type: claim
-title: EFL learners rated explicit strategy instruction favorably and reported increased confidence and efficiency in learning.
-description: EFL learners rated explicit strategy instruction favorably and reported increased confidence and efficiency in learning.
+title: "Adult EFL learners rated six weeks of explicit strategy instruction as useful, but their English self-efficacy did not differ from a control group’s afterward"
+description: "Adult EFL learners rated six weeks of explicit strategy instruction as useful, but their English self-efficacy did not differ from a control group’s afterward"
 id: learners-perceive-strategy-instruction-as-useful
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# EFL learners rated explicit strategy instruction favorably and reported increased confidence and efficiency in learning.
+# Adult EFL learners rated six weeks of explicit strategy instruction as useful, but their English self-efficacy did not differ from a control group’s afterward
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Learners' overall perceptions of the instruction were satisfactory, with the highest-rated items on clarity of explanation and perceived usefulness. [→ Yang 2015](#yang-2015)
+`q2 i?` Learners rated the instruction favorably, highest on clarity of explanation and usefulness, but the two groups did not differ significantly after it in English self-efficacy (F(1,75) = .147, p = .703) or in reported strategy use, except for memory strategies (p = .007). [→ Yang 2015](#yang-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Yang, P.-L., & Wang, A.-L. (2015). Investigating the relationship among language
 
 `q2 · i?` · `causal · r2`
 
-Descriptive analysis of the learner perception questionnaire (Cronbach Alpha = .929) administered to the 44 experimental-group participants. Ratings are descriptive means without inferential tests.
+Quasi-experiment with 78 evening-class college students in Taiwan in two groups, one randomly chosen to receive six weeks of strategy instruction. Self-efficacy and strategy use were self-reported before and after and compared with ANCOVA. The 44 experimental-group participants also completed a perception questionnaire (Cronbach Alpha = .929), reported as descriptive means; the lowest-rated item was confidence in English writing (M = 3.51).
 
 > "Overall, their perceptions of the explicit strategy instruction were satisfactory ( M > 3.5). Among the ten questions ( see Appendix A), Part A1 ( M = 4.27) and Part B1 ( M = 4.27) gained the highest score."
 

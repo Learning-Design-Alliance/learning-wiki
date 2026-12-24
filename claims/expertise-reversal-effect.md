@@ -57,17 +57,43 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: sweller-2019
+    resource: "https://doi.org/10.1007/s10648-019-09465-5"
+    title: "Sweller, J., van Merriënboer, J. J. G., & Paas, F. (2019). Cognitive Architecture and Instructional Design: 20 Years Later. Educational Psychology Review, 31, 261–292. https://doi.org/10.1007/s10648-019-09465-5"
+    author: "Sweller, J., van Merriënboer, J. J. G., & Paas, F."
+    q: 2
+    i: "?"
+    kind: review
+    rigour: 2
+  - id: tetzlaff-et-al-2025
+    resource: "https://doi.org/10.1016/j.learninstruc.2025.102142"
+    title: "Tetzlaff, L., Simonsmeier, B., Peters, T., & Brod, G. (2025). A cornerstone of adaptivity – A meta-analysis of the expertise reversal effect. *Learning and Instruction, 98*, 102142. [https://doi.org/10.1016/j.learninstruc.2025.102142](https://doi.org/10.1016/j.learninstruc.2025.102142)"
+    author: "Tetzlaff, L., Simonsmeier, B., Peters, T., & Brod, G."
+    q: 4
+    i: 3
+    n: 5924 participants in 60 studies
+    kind: quant-synthesis
+    rigour: 3
+  - id: bichler-et-al-2022
+    resource: "https://doi.org/10.1007/s11251-022-09579-4"
+    title: "Bichler, S., Stadler, M., Bühner, M., Greiff, S., & Fischer, F. (2022). Learning to solve ill-defined statistics problems: does self-explanation quality mediate the worked example effect? *Instructional Science, 50*(3), 335–359. [https://doi.org/10.1007/s11251-022-09579-4](https://doi.org/10.1007/s11251-022-09579-4)"
+    author: "Bichler, S., Stadler, M., Bühner, M., Greiff, S., & Fischer, F."
+    q: 3
+    i: "?"
+    n: 74 university students
+    kind: causal
+    rigour: 2
 id: expertise-reversal-effect
-aliases: [expertise-reversal-guidance-hurts-experts, expertise-reversal-effect-redundant-support-harms-experts, multimedia-principles-benefit-novices, expertise-reversal-effect-dynamic-aptitudes, expertise-reversal-effect-definition]
+aliases: [expertise-reversal-guidance-hurts-experts, expertise-reversal-effect-redundant-support-harms-experts, multimedia-principles-benefit-novices, expertise-reversal-effect-dynamic-aptitudes, expertise-reversal-effect-definition, expertise-reversal-effect-compound]
 evidence_strength: moderate
-newest_evidence: 2021
+newest_evidence: 2025
 ---
 
 # Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 6 studies · 3 review `r2`, 2 causal `r2`, 1 theoretical `r2` · `q1`–`q3`
-> **Currency** · newest study 2021 · 2 of 6 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 9 studies · 4 review `r2`, 3 causal `r2`, 1 quant-synthesis `r3`, 1 theoretical `r2` · `q1`–`q4` · `i3` large
+> **Currency** · newest study 2025 · 2 of 9 entries checked against their sources (automated) · not reviewed by a person
 
 The expertise reversal effect describes a recurring pattern in instructional research: scaffolds, explanations, and worked examples that reduce cognitive load for novices lose value once learners have already internalized the underlying schema.
 
@@ -89,6 +115,12 @@ The expertise reversal effect describes a recurring pattern in instructional res
 `q2 i?` Instructional methods that benefit novices can become unnecessary or detrimental for advanced learners, as a full or partial reversal. [→ Slava Kalyuga 2010](#slava-kalyuga-2010)
 
 `q2 i?` A special case of ATI in which an instructional parameter increases learning gains in novices but decreases them in experts, highlighting the need for dynamic conceptualization of aptitudes. [→ Leonard Tetzlaff 2021](#leonard-tetzlaff-2021)
+
+`q2 i?` Instructional procedures benefiting novices processing high element interactivity information become counterproductive with increasing expertise as elements become embedded in long-term memory structures. [→ Sweller 2019](#sweller-2019)
+
+`q4 i3` Across 60 experiments, more assistance helped learners with low prior knowledge and hurt learners with high prior knowledge, with a larger benefit for novices than cost for experts. [→ Tetzlaff et al. 2025](#tetzlaff-et-al-2025)
+
+`q3 i?` In one small experiment with ill-defined statistics problems, the effect of worked examples did not depend on university students' prior knowledge. [→ Bichler et al. 2022](#bichler-et-al-2022)
 
 ## Evidence
 
@@ -172,25 +204,60 @@ The review describes the expertise reversal effect (Kalyuga 2007) as evidence th
 
 > "The expertise reversal effect is present if a certain instructional parameter leads to increased learning gain in novices, but decreased learning gains in experts."
 
+### Sweller 2019
+
+Sweller, J., van Merriënboer, J. J. G., & Paas, F. (2019). Cognitive Architecture and Instructional Design: 20 Years Later. Educational Psychology Review, 31, 261–292. https://doi.org/10.1007/s10648-019-09465-5
+
+`q2 · i?` · `review · r2`
+
+This narrative review attributes the expertise reversal effect to Kalyuga et al. (2003, 2012): pre-1998 CLT effects obtained with novices shrink, vanish, or reverse as expertise rises because element interactivity falls via the environmental organising and linking principle.
+
+> "As a consequence, with increasing expertise, the above effects first decrease in size, then disappear, and can eventually reverse (Kalyuga et al. 2003, 2012)."
+
+### Tetzlaff et al. 2025
+
+Tetzlaff, L., Simonsmeier, B., Peters, T., & Brod, G. (2025). A cornerstone of adaptivity – A meta-analysis of the expertise reversal effect. *Learning and Instruction, 98*, 102142. [https://doi.org/10.1016/j.learninstruc.2025.102142](https://doi.org/10.1016/j.learninstruc.2025.102142)
+
+`q4 · meta-analysis of 60 experimental studies` · `i3 · large interaction effect, d = 0.971` · `n=5924 participants in 60 studies` · `quant-synthesis · r3`
+
+This meta-analysis pooled 60 experimental studies that gave learners with low and high prior knowledge more or less instructional assistance and then measured learning. Learners with low prior knowledge learned more with high assistance (d = 0.505, 95% CI 0.260 to 0.750), and learners with high prior knowledge learned less with it (d = -0.428, 95% CI -0.647 to -0.209). The difference between the two was d = 0.971 (95% CI 0.631 to 1.312). Results varied widely between studies, the estimate for primary education rested on two studies and showed no reliable benefit for novices (-0.29, 95% CI -0.84 to 0.27), and the benefit for novices was larger than the cost for experts. The page's study is a narrative review with no data of its own, so it is not in the pool. The meta-analysis builds on the same literature, cites work by Kalyuga and Sweller, and probably pools some experiments from that research group; the text fetched does not list the included studies, so the share could not be counted.
+
+> "the Expertise Reversal Effect in general as a strong effect (d =0.971, 95 % CI [0.631, 1.312], k =88, j =60)"
+
+### Bichler et al. 2022
+
+Bichler, S., Stadler, M., Bühner, M., Greiff, S., & Fischer, F. (2022). Learning to solve ill-defined statistics problems: does self-explanation quality mediate the worked example effect? *Instructional Science, 50*(3), 335–359. [https://doi.org/10.1007/s11251-022-09579-4](https://doi.org/10.1007/s11251-022-09579-4)
+
+`q3 · randomised experiment (reanalysis of Schwaighofer et al. 2016 data)` · `i? · no effect size reported` · `n=74 university students` · `causal · r2`
+
+Seventy-four university students were randomly assigned to study worked examples (36) or solve the same problems (38) on choosing statistical methods, a task with no fixed solution procedure, and took a test straight after a 60-minute learning phase. The advantage of worked examples on the test did not depend on prior knowledge (b = −0.02, one-tailed p = .473, 95% CI −0.62 to 0.43). The study was small for detecting an interaction and used university students rather than comparing novices with experts, so it does not show that prior knowledge makes no difference.
+
+> "direct effect of worked examples on post-test knowledge was not moderated by prior"
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How long should full explanation and guidance continue as learners gain expertise?* This table gathers the studies behind this claim and the 39 narrower claims that bear on it: **34 distinct studies** (13 causal, 10 review, 6 theoretical, 5 quant-synthesis), `q1`–`q4`, 4 of 34 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do the cues still help learners who already know the material, or do they add load?* This table gathers the studies behind this claim and the 38 narrower claims that bear on it: **40 distinct studies** (18 causal, 10 review, 6 theoretical, 6 quant-synthesis), `q1`–`q4`, 8 of 40 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Kalyuga et al. 2003](https://doi.org/10.1207/s15326985ep3801_4) | q2 / q3 · review · r2 | i? | this claim; [Reviews report that the split-attention benefit for novices reverses into a redundancy eff](expertise-reversal-split-attention-redundancy-review.md) (supports); [The review reports that the modality effect reverses with expertise: audio-visual presenta](expertise-reversal-modality-effect-review.md) (supports); [The review reports that the isolated-elements mixed instructional method benefits novices ](expertise-reversal-isolated-elements-and-imagination-review.md) (supports); [Worked-example guidance becomes less effective as learner expertise increases.](worked-examples-less-effective-with-expertise.md) (supports); [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (supports); [The review reports that worked examples benefit inexperienced learners but become redundan](expertise-reversal-worked-examples-review.md) (supports) |
+| [Kalyuga et al. 2003](https://doi.org/10.1207/s15326985ep3801_4) | q2 / q3 · review · r2 | i? | this claim; [Reviews report that the split-attention benefit for novices reverses into a redundancy eff](expertise-reversal-split-attention-redundancy-review.md) (supports); [The review reports that the modality effect reverses with expertise: audio-visual presenta](expertise-reversal-modality-effect-review.md) (supports); [The review reports that the isolated-elements mixed instructional method benefits novices ](expertise-reversal-isolated-elements-and-imagination-review.md) (supports); [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (supports); [Worked-example guidance becomes less effective as learner expertise increases.](worked-examples-less-effective-with-expertise.md) (supports); [The review reports that worked examples benefit inexperienced learners but become redundan](expertise-reversal-worked-examples-review.md) (supports) |
 | [Kalyuga et al. 1998](https://doi.org/10.1518/001872098779480587) | q3 · causal · r? | i? | this claim; [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (supports) |
 | [Reisslein et al. 2007](https://doi.org/10.1002/j.2168-9830.2007.tb00914.x) | q3 · causal · r2 | i? | this claim; [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (supports) |
 | Obikwelu 2013 | q1 · theoretical · r2 | i? | this claim; [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (supports) |
 | [Slava Kalyuga 2010](https://doi.org/10.1007/s11251-009-9102-0) | q2 / q3 · review · r2 | i? | this claim; [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (supports); [Embedded explanatory notes improved Shakespearean text comprehension for novice readers bu](expertise-reversal-shakespearean-explanatory-notes.md) (supports); [Iconic visual scaffolds in chemistry visualizations helped low-prior-knowledge high-school](expertise-reversal-iconic-scaffolds-development.md) (supports); [Adaptive fading of worked examples based on current skill level produced better learning o](adaptive-fading-worked-examples-benefits.md) (supports); [Cognitive and metacognitive prompts in learning journals helped early in a term but became](expertise-reversal-writing-journal-prompts-fading.md) (supports) |
 | [Leonard Tetzlaff 2021](https://doi.org/10.1007/s10648-020-09570-w) | q2 · review · r2 | i? | this claim; [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (supports) |
-| [Clinton 2017](https://doi.org/10.4018/978-1-5225-1005-5.ch010) | q3 · causal · r? | i? | [Revised visuals reduce cognitive processing of lesson text for low prior knowledge student](revised-visuals-processing-text-prior-knowledge-interaction.md) (qualifies); [Revised visuals reduce cognitive load while reading lesson text for low prior knowledge st](revised-visuals-cognitive-load-text-prior-knowledge-interaction.md) (qualifies); [Revised visuals reduce cognitive processing of math-relevant visuals for low prior knowled](revised-visuals-processing-math-visuals-interaction.md) (qualifies); [In one eye-tracking experiment, revising math-relevant visuals changes fixation length on ](revised-visuals-cognitive-load-math-visuals-interaction.md) (qualifies); [Revisions to visuals had no effect on post-lesson test scores, though prior knowledge pred](revised-visuals-no-learning-effect.md) (qualifies); [Revisions made no reliable difference to total time spent with the lesson](revisions-no-effect-time-with-lesson.md) (qualifies) |
+| [Sweller 2019](https://doi.org/10.1007/s10648-019-09465-5) | q2 · review · r2 | i? | this claim; [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (supports) |
+| [Tetzlaff et al. 2025](https://doi.org/10.1016/j.learninstruc.2025.102142) | q4 · quant-synthesis · r3 | i3 · large interaction effect, d = 0.971; i3 · large interaction, d = 0.971 | this claim; [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (supports); [The advantage of guidance begins to recede only when learners have sufficiently high prior](guidance-advantage-recedes-with-high-prior-knowledge.md) (supports) |
+| [Bichler et al. 2022](https://doi.org/10.1007/s11251-022-09579-4) | q3 · causal · r2 | i? | this claim; [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (supports) |
+| [Clinton 2017](https://doi.org/10.4018/978-1-5225-1005-5.ch010) | q3 · causal · r? | i? | [Revised visuals reduce cognitive processing of lesson text for low prior knowledge student](revised-visuals-processing-text-prior-knowledge-interaction.md) (qualifies); [Revised visuals reduce cognitive load while reading lesson text for low prior knowledge st](revised-visuals-cognitive-load-text-prior-knowledge-interaction.md) (qualifies); [Revised visuals reduce cognitive processing of math-relevant visuals for low prior knowled](revised-visuals-processing-math-visuals-interaction.md) (qualifies); [In one eye-tracking experiment, revising math-relevant visuals changes fixation length on ](revised-visuals-cognitive-load-math-visuals-interaction.md) (qualifies); [Revising the visuals in an algebra lesson on several design principles made no statistical](revised-visuals-no-learning-effect.md) (qualifies); [Revisions made no reliable difference to total time spent with the lesson](revisions-no-effect-time-with-lesson.md) (qualifies) |
+| [Eng et al. 2020](https://doi.org/10.1038/s41539-020-00073-5) | q3 · causal · r2 | i3 · large effect, d = 1.05 | [Revising the visuals in an algebra lesson on several design principles made no statistical](revised-visuals-no-learning-effect.md) (qualifies) |
+| [Scharinger 2024](https://doi.org/10.1007/s00426-024-01939-8) | q3 · causal · r2 | i1 · small effect, partial eta squared = 0.05 (immediate test, four picture conditions, not significant) | [Revising the visuals in an algebra lesson on several design principles made no statistical](revised-visuals-no-learning-effect.md) (qualifies) |
 | [Ginns 2006](https://doi.org/10.1016/j.learninstruc.2006.10.001) | q2 · quant-synthesis · r2 | i? | [Reviews report that the split-attention benefit for novices reverses into a redundancy eff](expertise-reversal-split-attention-redundancy-review.md) (supports) |
 | [Kalyuga 2007](https://doi.org/10.1007/s10648-007-9054-3) | q2 · review · r? | i? | [The effectiveness of instructional techniques and procedures interacts with levels of lear](expertise-reversal-prior-knowledge-interaction.md) (supports); [Empirical patterns of the expertise reversal effect fit those found in Aptitude Treatment ](expertise-reversal-fits-ati-patterns.md) (supports) |
 | [Reisslein et al. 2006](https://doi.org/10.1016/j.learninstruc.2006.02.008) | q3 · causal · r2 | i? | [The effectiveness of instructional techniques and procedures interacts with levels of lear](expertise-reversal-prior-knowledge-interaction.md) (supports); [Example-first conditions outperformed problem-first conditions on an immediate circuit tes](worked-example-problem-sequences.md) (supports) |
-| [Sweller 2019](https://doi.org/10.1007/s10648-019-09465-5) | q2 · review · r2 | i? | [Expertise reversal: cognitive load effects for novices decrease, disappear, and can revers](expertise-reversal-effect-compound.md) (supports) |
 | [Kirschner 2006](https://doi.org/10.1207/s15326985ep4102_1) | q2 · review · r? | i? | [The advantage of guidance begins to recede only when learners have sufficiently high prior](guidance-advantage-recedes-with-high-prior-knowledge.md) (supports); [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) (supports) |
+| [He et al. 2025](https://doi.org/10.1007/s10648-025-09993-3) | q3 · causal · r2 | i1 · small effects, partial η2 = .019 and .033 | [The advantage of guidance begins to recede only when learners have sufficiently high prior](guidance-advantage-recedes-with-high-prior-knowledge.md) (supports) |
 | [Renkl & Atkinson 2003](https://doi.org/10.1207/s15326985ep3801_3) | q3 · theoretical · r? | i? | [Worked-example guidance becomes less effective as learner expertise increases.](worked-examples-less-effective-with-expertise.md) (supports) |
 | [van de Pol et al. 2010](https://doi.org/10.1007/s10648-010-9127-6) | q3 · review · r2 | i? | [Fading support promotes the transfer of responsibility from instructor to learner.](fading-support-promotes-transfer-of-responsibility.md) (supports) |
 | [Renkl et al. 2002](https://doi.org/10.1080/00220970209599510) | q3 · causal · r? | i? | [Fading support promotes the transfer of responsibility from instructor to learner.](fading-support-promotes-transfer-of-responsibility.md) (supports) |
@@ -203,10 +270,12 @@ The review describes the expertise reversal effect (Kalyuga 2007) as evidence th
 | [Spanjers 2010](https://doi.org/10.1007/s10648-010-9135-6) | q3 · review · r2 | i? | [Segmentation Benefits Shrink With Expertise](segmentation-benefits-shrink-with-expertise.md) (supports) |
 | [Dunlosky 2013](https://doi.org/10.1177/1529100612453266) | q2 · review · r2 | i? | [Elaborative interrogation benefits increase as learners' prior knowledge increases](elaborative-interrogation-prior-knowledge-moderator.md) (qualifies) |
 | [Gupta 2020](https://doi.org/10.20897/ejsteme/9252) | q3 · causal · r2 | i? | [On difficult algebra tasks, lower-prior-knowledge learners scored higher on a posttest aft](lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples.md) (supports); [Prior knowledge and worked-example type (full vs completion) interact significantly on sel](prior-knowledge-by-worked-example-type-interaction-on-germane-load.md) (supports); [No significant interaction between prior knowledge and task difficulty was observed in a w](no-prior-knowledge-by-task-difficulty-interaction-in-algebra-worked-examples.md) (qualifies) |
+| [Tithi et al. 2026](https://doi.org/10.1145/3772318.3791631) | q3 · causal · r2 | i? | [On difficult algebra tasks, lower-prior-knowledge learners scored higher on a posttest aft](lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples.md) (supports); [BKT scaffolding significantly benefits low prior knowledge students, who outperformed low ](bkt-benefits-low-prior-knowledge-students.md) (supports); [DRL scaffolding significantly benefits high prior knowledge students while BKT does not, a](drl-benefits-high-prior-knowledge-students.md) (qualifies) |
+| [Paas 1992](https://doi.org/10.1037/0022-0663.84.4.429) | q3 · causal · r2 | i? | [On difficult algebra tasks, lower-prior-knowledge learners scored higher on a posttest aft](lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples.md) (supports) |
 | [Alfieri et al. 2011](https://doi.org/10.1037/a0021017) | q4 · quant-synthesis · r? | i1 · small effect, d=0.38 favouring explicit instruction over unassisted discovery | [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) (supports) |
 | [Klahr & Nigam 2004](https://doi.org/10.1111/j.0956-7976.2004.00737.x) | q3 · causal · r? | i? | [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) (supports) |
 | [Tithi 2026](https://doi.org/10.48550/arxiv.2602.07308) | q3 · causal · r2 | i? | [BKT scaffolding significantly benefits low prior knowledge students, who outperformed low ](bkt-benefits-low-prior-knowledge-students.md) (supports); [DRL scaffolding significantly benefits high prior knowledge students while BKT does not, a](drl-benefits-high-prior-knowledge-students.md) (qualifies) |
-| [Markos Stamatakis 2026](https://doi.org/10.48550/arxiv.2606.15919) | q2 · causal · r2 | i? | [Descriptive user-study patterns that the authors read as GPT output possibly scaffolding I](gpt-output-effect-depends-on-prior-knowledge-and-domain.md) (supports) |
+| [Markos Stamatakis 2026](https://doi.org/10.48550/arxiv.2606.15919) | q2 · causal · r2 | i? | [In a small randomised study in two master's courses, showing students GPT-4o's answers to multiple-choice questions had no significant effect on their scores](gpt-output-effect-depends-on-prior-knowledge-and-domain.md) (supports) |
 | [Christian Hartmann 2021](https://doi.org/10.1007/s11251-020-09528-z) | q3 · causal · r2 | i?; i3 | [Prior knowledge moderated the VF-process advantage over PF: the benefit of observing the p](prior-knowledge-moderates-vf-process-vs-pf.md) (qualifies) |
 | [Koedinger and Julie L.; Klahr 2013](https://doi.org/10.1126/science.1238056) | q1 · theoretical · r3 | i? | [The review reports that worked examples benefit inexperienced learners but become redundan](expertise-reversal-worked-examples-review.md) (supports) |
 | [Tamara van Gog & Nikol Rummel 2010](https://doi.org/10.1007/s10648-010-9134-7) | q2 · review · r3 | i? | [The review reports that worked examples benefit inexperienced learners but become redundan](expertise-reversal-worked-examples-review.md) (supports) |
@@ -238,6 +307,8 @@ Open questions include how finely expertise must be measured (domain-specific vs
 
 **Open questions.** Evidence entries are still needed to quantify how large the novice advantage is for each individual principle, and whether the moderator pattern holds for newer media (interactive simulations, video) as it does for classic text-and-graphics materials.
 
+*Merged from “Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases” (expertise-reversal-effect-compound):* The meta-analysis tests the claim directly, by comparing how assistance affects learners with low and high prior knowledge, and finds the reversal on average. The effect is uneven: it varies widely between studies, evidence from primary school is thin, and novices gain more from help than experts lose. One small experiment with ill-defined statistics problems found that the effect of worked examples did not depend on prior knowledge, but its students differed little in expertise and it was not large enough to rule an interaction out. Other studies on this question were found but could not be read in full, so they are not weighed here: Rey & Buchwald (2011); Richter et al. (2021).
+
 ## Learner Variables
 
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it
@@ -264,8 +335,7 @@ Open questions include how finely expertise must be measured (domain-specific vs
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](redundancy-hurts-learning.md) — related
 - [Expert performers counteract automaticity by building increasingly complex mental representations, unlike everyday skill learning](experts-counteract-automaticity-mental-representations.md) — related
 - [Repeating a diagram's frequency information in the lesson text made no statistically significant difference to posttest accuracy or difficulty ratings](redundant-text-no-effect-posterior-probability-lesson.md) — related
-- [Current serious games give all learners the same unregulated scaffolding, which the authors argue contradicts the notion of scaffolding](blanket-scaffolding-in-serious-games-contradicts-scaffolding-notion.md) — a narrower finding that bears on this claim
-- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect-compound.md) — a broader claim this one bears on
+- [Serious games used in classrooms tend to give every learner the same scaffolding; a 2013 conceptual paper argues that this contradicts the notion of scaffolding and that support should fade to fit each learner](blanket-scaffolding-in-serious-games-contradicts-scaffolding-notion.md) — a narrower finding that bears on this claim
 - [The advantage of guidance begins to recede only when learners have sufficiently high prior knowledge to provide internal guidance](guidance-advantage-recedes-with-high-prior-knowledge.md) — possibly the same claim (merge candidate)
 - [Cognitive load effects including integration benefits may reverse for more experienced learners, whose schemas make integrated additional information redundant](expertise-reversal-split-attention-redundancy-review.md) — a narrower finding that bears on this claim
 - [Coherence principle: irrelevant material hurts learning](coherence-principle-irrelevant-material-hurts-learning.md) — one of the core multimedia principles whose benefit is strongest for novices
@@ -351,3 +421,21 @@ Open questions include how finely expertise must be measured (domain-specific vs
 - [In an IVR laboratory, signaling and prior knowledge interact on self-rated cognitive load: with signals, low-prior-knowledge learners rated their load lower and high-prior-knowledge learners rated it higher](ivr-signaling-prior-knowledge-cognitive-load-interaction.md) — a narrower finding that bears on this claim
 - [With worked examples, primary students with low prior knowledge gained more in evidence skills than those with high prior knowledge, but not in claim or reasoning skills](worked-examples-advantage-low-prior-knowledge-students.md) — a narrower finding that bears on this claim
 - [The article proposes cognitive load theory as an explanation for lower knowledge uptake among less-educated CHWs under standardized text-heavy curricula](cognitive-load-account-low-literacy-chw.md) — related
+- [In one meta-regression, the PS-I fidelity benefit tended to shrink for interventions spanning only a few hours, a marginal interaction (p = .055)](psi-fidelity-time-span-interaction.md) — related
+- [The article analyzes the consequences of explaining the various cognitive load effects in terms of element interactivity](cognitive-load-effects-reexplained-via-element-interactivity.md) — related
+- [Split-attention and redundancy effects occur for high element interactivity material but disappear for low element interactivity material](load-effects-vanish-low-element-interactivity.md) — related
+- [The element interactivity effect relies on changes in element interactivity due to changes in the type of material being learned](element-interactivity-changes-from-material-type.md) — related
+- [On the delayed test, guidance, element interactivity and expertise interacted significantly: for novices, generation beat worked examples on low element interactivity material, while the worked example advantage on high element interactivity material fell just short of significance](delayed-test-three-way-interaction-element-interactivity-guidance-expertise.md) — a narrower finding that bears on this claim
+- [CLT-based instructional design is applied to very high element interactivity material (per Pollock, Chandler, & Sweller)](clt-design-very-high-element-interactivity.md) — related
+- [Cognitive load eliminated instruction-induced reversal of specific PIT in prior cited work, suggesting reversal instruction use is resource-dependent](cognitive-load-eliminates-reversal-pit-cited.md) — related
+- [Expertise reversal effect: benefits of two modalities and worked examples diminish or reverse as learner expertise increases](expertise-reversal-modality-worked-examples.md) — a narrower finding that bears on this claim
+- [Experts show superior recall of realistic circuit diagrams, but the advantage diminishes or disappears with randomly arranged elements (chunking)](expert-chunking-realistic-circuits.md) — a narrower finding that bears on this claim
+- [The article attributes problem-solving first advantages in the literature to relatively low element interactivity of conceptual tasks](literature-explained-by-low-element-interactivity.md) — a narrower finding that bears on this claim
+- [Functional alignment and cognitive-load displacement are key boundary conditions for embodied learning](functional-alignment-boundary-condition-embodied.md) — related
+- [In Experiment 2, the reversal of the imagination effect was moderated by element interactivity, with a significant three-way interaction among instruction, phase, and element interactivity.](exp2-three-way-interaction-element-interactivity.md) — a narrower finding that bears on this claim
+- [Learning elements first in isolation and then as interacting elements can facilitate learning of very high element interactivity material](isolated-interacting-elements-effect.md) — a narrower finding that bears on this claim
+- [Instructional support effective for low prior knowledge learners can be less effective or detrimental for high prior knowledge learners (expertise reversal)](expertise-reversal-prior-knowledge-simulation-support.md) — a broader claim this one bears on
+- [The expertise reversal effect is a strong overall interaction effect (d = 0.971)](expertise-reversal-strong-interaction-effect.md) — the meta-analytic size of the same interaction (Tetzlaff et al. 2025)
+- [Prior knowledge and working memory capacity did not moderate the worked example effect](no-prior-knowledge-wmc-moderation-worked-examples.md) — the null result from Bichler et al. 2022
+- [Propositional knowledge showed a prior knowledge main effect but no instructional method × prior knowledge interaction](no-expertise-reversal-propositional-knowledge.md) — a null result on propositional knowledge, from Maastricht, so not independent of this page's review
+- [Pretest scores strongly predicted posttest performance and there was no expertise-reversal effect of context](no-expertise-reversal-context.md) — a null result for context, from Maastricht, so not independent of this page's review

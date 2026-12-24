@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Blended learning remains more cost-effective to operate only up to staffing levels 20% higher than face-to-face delivery"
-description: "Blended learning remains more cost-effective to operate only up to staffing levels 20% higher than face-to-face delivery"
+title: "In a cost model of an evidence-based medicine course, blended learning stayed more cost-effective to run than face-to-face teaching with 20% more staff time but not with 50% more, and only if the trial's slightly higher blended scores hold"
+description: "In a cost model of an evidence-based medicine course, blended learning stayed more cost-effective to run than face-to-face teaching with 20% more staff time but not with 50% more, and only if the trial's slightly higher blended scores hold"
 id: bl-cost-effective-up-to-20-percent-higher-staffing
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Blended learning remains more cost-effective to operate only up to staffing levels 20% higher than face-to-face delivery
+# In a cost model of an evidence-based medicine course, blended learning stayed more cost-effective to run than face-to-face teaching with 20% more staff time but not with 50% more, and only if the trial's slightly higher blended scores hold
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In multivariate sensitivity scenarios varying BL staffing time and mean Berlin score, the blended format stays more cost-effective to operate up to staffing levels 20% higher than F2F using the RCT mean Berlin score, and loses this advantage at 50% higher staffing. [→ Maloney S 2015](#maloney-s-2015)
+`q2 i?` In multivariate sensitivity scenarios varying BL staffing time and mean Berlin score, the blended format stays more cost-effective to operate up to staffing levels 20% higher than F2F using the RCT mean Berlin score, and loses this advantage at 50% higher staffing. If the two formats are assumed equally effective, blended learning is already 9% less cost-effective at 20% higher staffing and only breaks even when staff time is equal. [→ Maloney S 2015](#maloney-s-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Maloney S, Nicklen P, Rivers G, Foo J, Ooi YY, Reeves S, Walsh K, Ilic D. (2015)
 
 `q2 · i?` · `causal · r2`
 
-Multivariate sensitivity analysis (Table 4) constructing scenarios around increased BL staffing requirements and two effectiveness levels, with results reported as percentage differences in independent F2F and BL ICER values. The analysis shows BL "more cost-effective to operate up to staffing levels 20% higher than F2F"; at 50% higher the value is negative.
+Multivariate sensitivity analysis (Table 4) constructing scenarios around increased BL staffing requirements and two effectiveness levels, with results reported as percentage differences in independent F2F and BL ICER values. The analysis shows BL "more cost-effective to operate up to staffing levels 20% higher than F2F"; the difference is 8% in its favor at 20% higher staffing and -4% at 50% higher. With equal test scores assumed, the figures are -9% and -23%. No level between 20% and 50% was modelled.
 
 > "The results show the BL format is more cost-effective to operate up to staffing levels 20% higher than F2F, using the RCT mean Berlin score."
 

@@ -47,7 +47,7 @@ Three-level meta-analysis of 49 standardized mean-change effect sizes from 28 ra
 ## Related Claims
 - [Older and younger Chinese children benefit comparably from reading interventions](intervention-timing-not-moderator-chinese-children.md) — a narrower finding that bears on this claim
 - [Working memory, orthographic, phonological, and morphological training each show significant medium effects on Chinese children's literacy](medium-effects-wm-ortho-phono-morph-training.md) — a narrower finding that bears on this claim
-- [Fluency training shows the largest intervention effect (g = 1.78) among intervention methods](fluency-training-largest-effect-chinese-children.md) — a narrower finding that bears on this claim
+- [Fluency training had the largest pooled effect (g = 1.78) of the reading intervention methods tested with Chinese children, but the estimate rests on only two studies](fluency-training-largest-effect-chinese-children.md) — a narrower finding that bears on this claim
 - [Children with dyslexia benefit more from reading interventions than typically developing children (g = 0.87 vs 0.49)](dyslexia-benefit-more-than-typical-children.md) — related
 - [Reading interventions improve word spelling (g = 0.93) more than word reading (g = 0.63)](spelling-gains-exceed-reading-gains.md) — related
 - [Children gain more from interventions administered by researchers or combined implementers than by parents](implementer-moderates-intervention-effect.md) — related

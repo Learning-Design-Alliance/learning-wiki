@@ -1,7 +1,7 @@
 ---
 type: claim
-title: GenAI training leaves total cognitive load comparable while marginally raising intrinsic cognitive load
-description: GenAI training leaves total cognitive load comparable while marginally raising intrinsic cognitive load
+title: "GenAI scaffolding training did not significantly change students' cognitive load during AI-assisted problem solving"
+description: "GenAI scaffolding training did not significantly change students' cognitive load during AI-assisted problem solving"
 id: genai-training-comparable-load-marginal-intrinsic-increase
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# GenAI training leaves total cognitive load comparable while marginally raising intrinsic cognitive load
+# GenAI scaffolding training did not significantly change students' cognitive load during AI-assisted problem solving
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` There was no statistically significant difference in total cognitive load between groups; intrinsic load was marginally greater in the experimental group (p = 0.079, d = 0.365). [→ Huang 2026](#huang-2026)
+`q3 i?` There was no statistically significant difference in total cognitive load between groups; intrinsic load was higher in the experimental group, but not significantly so (p = 0.079, d = 0.365). [→ Huang 2026](#huang-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Huang, B., Xie, L., Liu, Y., Liu, X., Tang, H., Feng, X., Qiao, C., Guo, Q., Wu,
 
 `q3 · i?` · `causal · r2`
 
-Cognitive load measured with Klepsch et al.'s 8-item instrument after the collaborative phase in the RCT. There was "no statistically significant differ - ence in total cognitive load between the two groups" (d = 0.168); a separate test showed intrinsic load marginally greater in the experimental group (p = 0.079, d = 0.365), with no significant differences in germane or extraneous load.
+Cognitive load measured with Klepsch et al.'s 8-item instrument after the collaborative phase in the RCT. There was "no statistically significant differ - ence in total cognitive load between the two groups" (d = 0.168); a separate test showed higher intrinsic load in the experimental group that did not reach significance (p = 0.079, d = 0.365), with no significant differences in germane or extraneous load.
 
 > "For the cognitive dimension, there was no statistically significant differ - ence in total cognitive load between the two groups [ t (93) = 0.821, p = 0.414, d = 0.168]"
 

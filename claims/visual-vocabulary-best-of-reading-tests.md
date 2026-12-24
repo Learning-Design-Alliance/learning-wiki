@@ -48,7 +48,7 @@ Grade VIII reading study conclusion: Visual Vocabulary correlated +0.62 ± 0.07 
 ## Related Claims
 - [Monroe's Rate of Silent Reading shows almost no correlation with either criterion of reading ability](reading-rate-test-almost-no-correlation-with-reading-criteria.md) — a narrower finding that bears on this claim
 - [Teachers' judgments of pupils' reading ability correlate more highly with a general mental ability test than with any of the so-called reading tests](teachers-reading-estimates-correlate-more-with-mental-ability-test.md) — related
-- [Rate tests that mechanically control comprehension yield more reliable results than uncontrolled rate tests](comprehension-controlled-rate-tests-more-reliable.md) — related
+- [Gates judged reading-rate tests that mechanically control comprehension to be best, although all the rate tests agreed about equally well with his rate criterion](comprehension-controlled-rate-tests-more-reliable.md) — related
 - [Monroe's silent reading test permits substantial chance success, inflating comprehension scores](monroe-test-chance-success-defect.md) — related
 - [Case evidence suggests the Thorndike-McCall diagnoses comprehension power unaffected by reading mechanics, as in a slow reader of above-125 IQ scoring at grade level](thorndike-mccall-diagnostic-case-slow-reader.md) — related
 - [The Thorndike-McCall correlates about 0.50 with other single comprehension tests and 0.69 with a composite of group intelligence tests](thorndike-mccall-correlations-comprehension-intelligence.md) — related

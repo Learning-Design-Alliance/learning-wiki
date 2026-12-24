@@ -47,6 +47,5 @@ Pre-post questionnaire study of first-semester medical students at one German me
 ## Related Claims
 - [Students attending 4–6 clinical impulses achieved higher biology MCQ scores than students attending 0–3 impulses](biology-mcq-higher-with-greater-impulse-exposure.md) — related
 - [Self-assessed biology and clinical impulse-related knowledge improved significantly over the semester in first-semester medical students](self-assessed-knowledge-improved-after-clinical-impulses.md) — related
-- [First-semester students were highly satisfied with the clinical impulses and most supported maintaining and extending the concept](high-student-support-clinical-impulses.md) — related
 - [Greater exposure to clinical impulses was associated with more frequent agreement that the impulses motivated learning and deepened engagement with scientific foundations](impulse-exposure-motivation-engagement.md) — related
 - [Clinical impulse-related MCQ scores did not differ significantly between exposure groups](clinical-mcq-difference-not-significant.md) — related

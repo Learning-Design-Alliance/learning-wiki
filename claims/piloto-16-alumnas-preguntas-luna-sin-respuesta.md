@@ -45,7 +45,7 @@ Prueba piloto del cuestionario con 16 alumnas de los profesorados de enseñanza 
 
 
 ## Related Claims
-- [Para el ciclo día-noche el modelo más frecuente coincide con el científico aceptado, aunque algunas alumnas apelaron a un modelo geocéntrico](ciclo-dia-noche-modelo-cientifico-frecuente.md) — related
+- [En una prueba piloto con 16 futuras docentes, el modelo más frecuente para explicar el ciclo día-noche coincidió con el científico, aunque algunas apelaron a un modelo geocéntrico](ciclo-dia-noche-modelo-cientifico-frecuente.md) — related
 - [Los estudiantes de secundaria tienen dificultades persistentes para reconocer los cambios observables en el movimiento aparente del Sol y los momentos singulares del año](students-difficulties-solar-movement-observable-changes.md) — related
 - [Respuestas muy variadas sobre definiciones astronómicas corrientes y terminología cotidiana](terminologia-cotidiana-respuestas-variadas.md) — related
 - [Los futuros docentes muestran notoria dificultad con la Luna: solo un 12% recuerda sus movimientos de rotación y traslación, y casi un tercio atribuye ver siempre la misma cara a la falta de rotación](dificultad-movimientos-luna-futuros-docentes.md) — related

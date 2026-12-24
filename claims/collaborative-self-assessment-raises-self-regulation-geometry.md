@@ -49,5 +49,5 @@ Quasi-experiment with 75 female 11th-grade students in three groups of 25 (tradi
 
 ## Related Claims
 - [Collaborative learning with self-assessment improves geometry achievement at low and high cognitive levels relative to traditional teaching](collaborative-self-assessment-improves-geometry-achievement.md) — related
-- [The teaching-method effect on self-regulation differed across the three groups, with a significant group-by-test interaction](self-regulation-group-test-interaction-significant.md) — related
+- [Self-reported self-regulation in geometry changed differently across traditional, cooperative, and cooperative-plus-self-assessment classes, and was highest afterwards with self-assessment added](self-regulation-group-test-interaction-significant.md) — related
 - [Cooperative learning and self-assessment produced posttest changes in self-motivation with a significant main effect of teaching method](teaching-method-main-effect-self-motivation.md) — a narrower finding that bears on this claim

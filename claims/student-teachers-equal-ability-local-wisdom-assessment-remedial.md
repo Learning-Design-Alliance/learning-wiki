@@ -45,6 +45,6 @@ Quasi-experimental study of biology student teachers at Pasundan University; two
 
 
 ## Related Claims
-- [Student teachers' local-wisdom-based assessment development reaches the Good category while remedial development reaches only Sufficient](assessment-good-remedial-sufficient-local-wisdom.md) — reports the opposite
+- [Biology student teachers scored about the same on designing assessments and remedial teaching based on local wisdom, though the two were rated Good and Sufficient against different cut-offs](assessment-good-remedial-sufficient-local-wisdom.md) — reports the opposite
 - [In local-wisdom-based remedial development, implementation scores highest (71.54%) and originality lowest](remedial-aspects-implementation-highest-originality-lowest.md) — related
 - [In local-wisdom-based assessment development, integration of local wisdom values scores highest (71.92%) and validity lowest (56.92%)](assessment-aspects-integration-highest-validity-lowest.md) — related

@@ -50,4 +50,4 @@ Randomized controlled trial of 124 fifth-year interns (CBL only n = 60; CBL + SD
 - [SDH-integrated CBL raises self-assessed core competencies on six dimensions (r = 0.48–0.67) versus CBL alone](sdh-cbl-raises-self-assessed-competencies.md) — related
 - [Students rate SDH-integrated CBL higher on content relevance, thinking training, and competence relevance, and lower perceived artificial integration](sdh-cbl-satisfaction-organic-integration.md) — related
 - [SDH-integrated CBL improves history taking and medical record writing versus CBL alone (d = 0.54–0.60)](sdh-integrated-cbl-improves-history-taking-documentation.md) — related
-- [SDH integration does not compromise theoretical knowledge, physical examination, or diagnostic analysis versus CBL alone](sdh-integration-preserves-core-clinical-knowledge.md) — related
+- [Adding social determinants of health to CBL made no significant difference to theoretical knowledge, physical examination or diagnostic analysis versus CBL alone](sdh-integration-preserves-core-clinical-knowledge.md) — related

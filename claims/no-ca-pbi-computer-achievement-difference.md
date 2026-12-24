@@ -45,7 +45,7 @@ Independent samples t-test of computer course achievement posttest scores betwee
 
 
 ## Related Claims
-- [Computer assisted project-based instruction produced significantly higher portfolio assessment scores than traditional project-based instruction](ca-pbi-higher-portfolio-scores.md) — related
+- [Seventh graders in computer assisted project-based instruction received higher portfolio scores than those in traditional project-based instruction, but each group was scored on a different form](ca-pbi-higher-portfolio-scores.md) — related
 - [Computer assisted project-based instruction produced significantly higher science achievement than traditional project-based instruction in seventh-grade science](ca-pbi-higher-science-achievement.md) — related
 - [PBL produced no statistically significant post-test achievement difference compared with traditional instruction on the structure and properties of matter in seventh grade](pbl-no-significant-achievement-effect-structure-properties-matter.md) — related
 - [Computer-assisted mathematics instruction through a computer algebra system at the transformation level produces higher parabola achievement than traditional teaching with ICT at the replacement level](cami-cas-transformation-beats-replacement-parabola-achievement.md) — related

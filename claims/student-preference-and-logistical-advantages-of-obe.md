@@ -48,7 +48,7 @@ Discussion-section assertion of the review, attributed to prior literature (Stow
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Narrative synthesis: three studies found no significant exam-score difference between OBEs and CBEs, with differences emerging only under specific conditions](narrative-mixed-results-three-studies-no-difference.md) — related
+- [Three of eight reviewed studies found no significant exam-score difference between open-book and closed-book exams, although the pooled result favored open-book exams](narrative-mixed-results-three-studies-no-difference.md) — related
 - [Students taking online and proctored online exams report higher test anxiety than students taking on-campus exams and non-proctored online exams](proctored-online-exams-increase-test-anxiety.md) — related
 - [Moving oral assessments online reduced required support staff hours from almost 8 days to 3 days](online-oral-assessments-reduced-staff-hours.md) — related
 - [Proctoring effects on exam performance are mixed, and technical difficulties and cheating were reported in open-book online exams](proctoring-technical-cheating-mixed-findings.md) — related

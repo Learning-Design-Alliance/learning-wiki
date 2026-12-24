@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The full survey's test-retest reliability coefficient is 0.79, considered acceptable bordering on good"
-description: "The full survey's test-retest reliability coefficient is 0.79, considered acceptable bordering on good"
+title: "A survey of students' computing career intentions has acceptable test-retest reliability, 0.79 for the full version and 0.75 for the 12-item version"
+description: "A survey of students' computing career intentions has acceptable test-retest reliability, 0.79 for the full version and 0.75 for the 12-item version"
 id: test-retest-reliability-079-full-survey
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# The full survey's test-retest reliability coefficient is 0.79, considered acceptable bordering on good
+# A survey of students' computing career intentions has acceptable test-retest reliability, 0.79 for the full version and 0.75 for the 12-item version
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2026: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` In a test-retest study with 112 analyzed responses collected 1 to 2 months after the initial survey, the full survey's reliability coefficient was 0.79. [→ Kao 2023](#kao-2023)
+`q2 i?` In a test-retest study with 112 analyzed responses collected 1 to 2 months after the initial survey, the full 32-item survey's reliability coefficient was 0.79; the 12-item short version's was 0.75. [→ Kao 2023](#kao-2023)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Kao, Y., Murphy, D., Hubbard Cheuoua, A., Kannan, P., Tsan, J., Jennings, K. E.,
 
 `q2 · i?` · `design · r3`
 
-The test-retest study re-administered the survey to a stratified subsample 1 to 2 months after initial response; 112 responses remained after data cleaning. The article reports a coefficient of 0.79, "considered acceptable bordering on good"; no effect size is printed.
+The test-retest study re-administered the survey to a stratified subsample 1 to 2 months after initial response; 112 responses remained after data cleaning. The article reports a coefficient of 0.79, "considered acceptable bordering on good", and 0.75 for the 12-item short survey, whose coefficient alpha is 0.85.
 
 > "The correlation between the participants’ scores from both survey administrations is used as the estimate of test–retest reliability. A correlation coefficient greater than 0.9 represents excellent reliability, between 0.9 and 0.8 represents good reliability, and between 0.8 and 0.7 represents acceptable reliability. The full survey test–retest reliability coefficient is 0.79, which is considered acceptable bordering on good."
 
@@ -51,4 +51,3 @@ The test-retest study re-administered the survey to a stratified subsample 1 to 
 - [Self-efficacy measures show high reliability and domain-specific validity](self-efficacy-measures-reliable-domain-specific.md) — a broader claim this one bears on
 - [CMS shows acceptable test-retest reliability and internal consistency](cms-reliability-icc-alpha.md) — related
 - [The tendency to follow advice shows good test-retest reliability across two sessions (~0.73), behaving as a stable trait-like bias](advice-following-test-retest-reliability.md) — related
-- [The study's self-developed achievement test was judged reliable with a printed correlation coefficient of 0.69](self-developed-test-reliability-069.md) — related

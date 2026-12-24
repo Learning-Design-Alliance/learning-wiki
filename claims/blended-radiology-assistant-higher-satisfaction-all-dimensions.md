@@ -42,7 +42,7 @@ Secondary outcome: structured 5-point Likert satisfaction questionnaire pilot-te
 > "the blended learning group reported significantly higher satisfaction scores across all five evaluated dimensions than the traditional group"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 p values (0.001 to 0.003) do not fit its t values (4.87 to 5.34 with 30 per group, which give p < 0.0001); the direction and significance are unaffected.
 
 ## Related Claims
 - [Blended learning achieves higher student satisfaction than traditional lectures in practical immunohematology training](blended-learning-higher-satisfaction-immunohematology.md) — related

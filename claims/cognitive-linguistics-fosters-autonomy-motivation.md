@@ -45,8 +45,8 @@ Author's discussion-section interpretation citing Dornyei (2014); autonomy was n
 
 
 ## Related Claims
-- [Cognitive-linguistic instruction transfers to unexposed phrasal verbs with the same particles](cognitive-linguistics-transfer-unexposed-pvs.md) — related
-- [Cognitive-linguistic instruction of phrasal verbs outperforms translation for exposed phrasal verbs among intermediate Iranian EFL learners](cognitive-linguistics-outperforms-translation-exposed-pvs.md) — related
+- [Students taught phrasal verbs through cognitive-linguistic explanation scored higher than a translation group on untaught verbs with the same particles](cognitive-linguistics-transfer-unexposed-pvs.md) — related
+- [Intermediate Iranian EFL students taught phrasal verbs through cognitive-linguistic explanation scored higher on the taught verbs than a translation group](cognitive-linguistics-outperforms-translation-exposed-pvs.md) — related
 - [Explicit instruction is reported as more effective than implicit instruction for L2 grammar features](explicit-l2-grammar-instruction-superior-to-implicit.md) — related
 - [Selecting less-frequent versus most-productive particles made no meaningful difference to cognitive-linguistic treatment outcomes](particle-selection-no-meaningful-difference.md) — related
 - [First-year engineering students who practised with chatbots daily outside class ended with higher phrasal-verb skills than classmates who had lessons only](daily-chatbot-practice-higher-phrasal-verb-skills-engineering.md) — related

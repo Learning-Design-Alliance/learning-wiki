@@ -50,6 +50,6 @@ Qualitative case analysis of four exemplar threads selected from 50 coded thread
 - [Students' informal SNS discourse resembled professional design talk, bridging learning and design practice](student-proto-professional-role-transition.md) — related
 - [Student-created Facebook groups support self-directed design learning and sharing of expertise outside the formal curriculum](sns-groups-support-informal-design-learning.md) — related
 - [Student-generated Facebook groups constitute a hidden curriculum that supports learning outside the formal design studio](student-generated-hidden-curriculum-sns.md) — a broader claim this one bears on
-- [Students exemplified discovered clues when explaining their designs orally](students-exemplified-clues-orally.md) — related
+- [In an architecture studio that gave weekly clues from other disciplines, students were observed using the clues to explain their designs](students-exemplified-clues-orally.md) — related
 - [Longer Facebook threads with more interlocutors show distinct structural characteristics compared to the broader corpus](thread-structure-designerly-talk-corpus.md) — related
 - [Facebook is used in myriad ways as an educational instrument for learning and teaching in higher education](facebook-myriad-educational-uses-higher-education.md) — a broader claim this one bears on

@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2024 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` CLT's theoretical framework hardly considers motivational processes, yet instructional-design interventions framed by CLT (e.g., fostering retrieval practice or elaboration) implicitly assume learners are sufficiently motivated, and CLT is not well-suited to explain such intervention effects. [→ Axel Grund 2024](#axel-grund-2024)
+`q2 i?` CLT's theoretical framework hardly considers motivational processes, yet studies framed by CLT often implicitly assume that learners are sufficiently motivated. Interventions that foster effortful strategies such as retrieval practice or elaboration work on learners' willingness to invest effort, so CLT is not well-suited to explain their effects. [→ Axel Grund 2024](#axel-grund-2024)
 
 ## Evidence
 

@@ -43,7 +43,7 @@ This is a learner-centered activity sequence in which students receive target le
 - [For advanced (Level I) learners, conventional instruction was slightly more suitable than corpus-based instruction, though the difference was not statistically significant.](../claims/wikipedia-corpus-advanced-learners-no-significant-difference.md) [+W]
 - [Low-level (Level III) learners performed significantly better under conventional lexical instruction than under corpus-based instruction with the Wikipedia Corpus.](../claims/wikipedia-corpus-low-level-learners-disadvantaged.md) [~W]
 - [Corpus-based lexical instruction using the Wikipedia Corpus produced significantly higher lexical gains than conventional instruction for medium-level (Level II) learners.](../claims/wikipedia-corpus-medium-level-learners-significant-gains.md) [+W]
-- [Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction](../claims/corpus-based-activities-improve-verb-noun-collocation-learning.md) [+W]
+- [EFL students taught verb-noun collocations with COCA concordance lines scored higher on a collocation recognition test than students taught with dictionary meanings and coursebook exercises](../claims/corpus-based-activities-improve-verb-noun-collocation-learning.md) [+W]
 
 ## Related Strategies
 

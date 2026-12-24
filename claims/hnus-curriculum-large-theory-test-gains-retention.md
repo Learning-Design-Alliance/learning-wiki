@@ -64,7 +64,7 @@ Follow-up analysis of the 21 students completing T3 three months post-course fou
 
 
 ## Related Claims
-- [Knowledge gains from a one-day simulation curriculum persist at three months among pre-health students who completed follow-up.](simulation-knowledge-retention-three-months.md) — a broader claim this one bears on
+- [Pre-health students' knowledge test scores were still higher three months after a one-day lecture and simulation course than before it, in a study with no comparison group](simulation-knowledge-retention-three-months.md) — a broader claim this one bears on
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — a broader claim this one bears on
 - [Knowledge gains from the CMV eLearning course decline by three months but remain significantly above pre-course levels](cmv-elearning-knowledge-retained-three-months.md) — a broader claim this one bears on
 - [EEG total score gains declined by the 3-month retention test but remained above pretest levels](poceeg-skill-retention-declines-but-persists-3-months.md) — a broader claim this one bears on

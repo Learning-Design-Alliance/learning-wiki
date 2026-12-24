@@ -61,7 +61,7 @@ The review reports van der Kleij et al.'s study of first-year commercial economi
 > "there was no difference in summative assessment performance for either students who had immediate corrective and elaborate feedback, delayed corrective and elaborate feedback or only a delayed grade with no corrective feedback; rather, the primary predictor of performance is student characteristics"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review prints d = 0.48 with 95% CI [−0.09 ‐ ‐1.06], an interval that excludes its own estimate (probably a sign misprint).
 
 ## Related Claims
 - [ManyClasses study found no effect of delayed versus immediate feedback or study incentives across 38 classrooms](manyclasses-no-feedback-timing-incentive-effect.md) — a narrower finding that bears on this claim

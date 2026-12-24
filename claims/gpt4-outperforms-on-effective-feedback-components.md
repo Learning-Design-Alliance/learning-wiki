@@ -66,4 +66,4 @@ Same annotation study: self-level information absent from all GPT-generated feed
 
 ## Related Claims
 - [A human assessor agreed with the majority of GPT-generated feedback comments on assessment aspects that instructors had not commented on](human-assessor-agrees-with-gpt-feedback-on-uncommented-aspects.md) — related
-- [Students receiving instructor feedback showed significantly greater improvements in lab assignment scores than students receiving AI-generated feedback, after controlling for initial knowledge](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — related
+- [In one small programming course, instructor feedback improved lab scores more than AI feedback; trials in other subjects find a teacher advantage on some outcomes and equivalence on others](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — related

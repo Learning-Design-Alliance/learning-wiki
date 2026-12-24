@@ -43,21 +43,21 @@ Two equivalent-group quasi-experiment with 20 students per group matched on pre-
 > "It is inferred from the Table 1 that there is a significant difference between control and experimental group students in their gain scores. That is, the experimental group students are better than the control group students in their gain scores."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several printed t values do not follow from the printed means and SDs (gain scores: 3.58 printed, about 4.4 recomputed; application objective: 2.23 printed, about 1.7 recomputed, not significant). The overall gain difference is significant either way.
 
 ## Related Claims
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Form two physics students taught through intensive practical activities significantly outperformed students taught by conventional lecture-based methods on a post-test of chosen topics](intensive-practical-work-beats-conventional-physics-teaching.md) — related
 - [Students taught with the Learning Together technique retained significantly more psychology knowledge on a delayed test than lecture-taught students](learning-together-greater-knowledge-retention.md) — related
 - [Students taught with the Learning Together technique achieved significantly higher psychology posttest scores than students taught by lecture-based teaching](learning-together-higher-achievement-posttest.md) — related
-- [Cooperative learning produced significantly higher overall learning motivation than lecture-based teaching in a nine-week Vietnamese higher education course](cooperative-learning-higher-motivation-vietnamese-higher-ed.md) — related
+- [Vietnamese higher education students in a class taught with cooperative learning reported higher motivation after nine weeks than a class taught by lecture](cooperative-learning-higher-motivation-vietnamese-higher-ed.md) — related
 - [Cooperative learning reduced test anxiety relative to lecture-based teaching](cooperative-learning-lower-test-anxiety.md) — related
 - [Students taught with the reform-based instructional method retained significantly more mathematics knowledge than those taught with the traditional method](reform-based-method-better-math-retention.md) — related
 - [Instruction through the situated learning model significantly reduces mathematics anxiety of seventh-grade students compared with traditional teaching](situated-learning-reduces-mathematics-anxiety.md) — related
 - [Cooperative learning produced higher General Science posttest achievement than traditional teaching among 9th-grade students](cooperative-learning-higher-general-science-achievement.md) — related
 - [Cooperative learning improves course exam achievement more than lecture teaching in college Comprehensive English classes](cooperative-learning-improves-course-exam-achievement-college.md) — related
 - [Students engage more and retain greater knowledge through active participation than lecture-based teaching, per trials the article cites](active-participation-beats-didactic-bedside.md) — related
-- [Knowledge retention measured 4 weeks after instruction is higher for topics learned through self-directed learning than for topics learned through didactic lecture](sdl-four-week-retention-exceeds-didactic-lecture.md) — related
+- [Four weeks after instruction, medical students taught by self-directed learning scored higher on retention MCQs than students taught by didactic lecture](sdl-four-week-retention-exceeds-didactic-lecture.md) — related
 - [Eighth graders perceived the realistic-context material as lifelike and easier to comprehend and valued the cooperative group work](8th-graders-perceived-realistic-context-material-lifelike-easier.md) — related
 - [Jigsaw cooperative learning produces higher post-test achievement than lecture-based teaching among Vietnamese university students](jigsaw-higher-achievement-vietnam-mae.md) — related
 - [Fourth-grade students taught with cooperative learning strategies scored significantly higher on a vocabulary post-test than control-group students](cooperative-learning-higher-vocabulary-posttest-fourth-grade.md) — related

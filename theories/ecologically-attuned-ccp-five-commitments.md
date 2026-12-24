@@ -41,7 +41,7 @@ The article proposes an approach to critical communication pedagogy contextualiz
 
 ### Claims
 
-- [Collectively mourning extinct or near-extinct more-than-human entities facilitates recognition of the more-than-human as co-participants in shared reality](../claims/species-eulogy-fosters-more-than-human-recognition.md) [+W]
+- [One instructor reports that having students eulogize extinct or near-extinct species, places or ways of life helps them recognize the more-than-human as co-participants in shared reality](../claims/species-eulogy-fosters-more-than-human-recognition.md) [+W]
 
 ## Related Theories
 

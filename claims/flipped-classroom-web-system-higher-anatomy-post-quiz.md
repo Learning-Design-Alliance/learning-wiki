@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped classroom combined with a human anatomy web-based learning system produced higher post-quiz anatomy scores than traditional classroom teaching in medical freshmen
-description: Flipped classroom combined with a human anatomy web-based learning system produced higher post-quiz anatomy scores than traditional classroom teaching in medical freshmen
+title: "Medical freshmen in a flipped class that used a web-based anatomy learning system scored higher on end-of-course anatomy exams than a class taught traditionally"
+description: "Medical freshmen in a flipped class that used a web-based anatomy learning system scored higher on end-of-course anatomy exams than a class taught traditionally"
 id: flipped-classroom-web-system-higher-anatomy-post-quiz
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Flipped classroom combined with a human anatomy web-based learning system produced higher post-quiz anatomy scores than traditional classroom teaching in medical freshmen
+# Medical freshmen in a flipped class that used a web-based anatomy learning system scored higher on end-of-course anatomy exams than a class taught traditionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Yang C 2020: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-08)
 
 ## Subclaims
-`q2 i?` Medical freshmen taught with flipped classroom plus the web-based learning system achieved significantly higher mean post-quiz scores than peers in traditional classroom teaching (91.44 ± 6.25 vs 86.13 ± 11.67, P < .05). [→ Yang C 2020](#yang-c-2020)
+`q2 i?` A class of medical freshmen taught with flipped classroom plus the web-based learning system achieved significantly higher mean post-quiz scores than a class in traditional classroom teaching (91.44 ± 6.25 vs 86.13 ± 11.67, P < .05). [→ Yang C 2020](#yang-c-2020)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Yang C, Yang X, Yang H, Fan Y. (2020). Flipped classroom combined with human ana
 
 `q2 · i?` · `causal · r2`
 
-Randomized allocation of 89 freshmen into experimental (n=45) and control (n=44) classes over one semester; the experimental class used flipped classroom with the web-based system. Post-quiz means were "91.44 ± 6.25 and 86.13 ± 11.67, respectively, with a statistically significant difference (P < .05". No effect size is printed.
+Comparison of two classes of freshmen (n=45 and n=44) over one semester; one class used the flipped classroom with the web-based system. The abstract says students were randomly allocated, but the methods describe one whole class per condition, and the authors name differences in teaching style as a possible explanation. Pre-quiz scores were similar. Post-quiz means were "91.44 ± 6.25 and 86.13 ± 11.67, respectively, with a statistically significant difference (P < .05". No effect size is printed.
 
 > "After anatomy course education, the mean exam scores (post-quiz score) of experimental and control group were 91.44 ± 6.25 and 86.13 ± 11.67, respectively, with a statistically significant difference (P < .05, Table 2)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract says students were randomly allocated; the methods describe one existing class per condition, and the limitations call for randomised trials.
 
 ## Related Claims
 - [All three components of the anatomy post-quiz (school work, specimen examination, final exam) favored the flipped classroom plus web-system group](anatomy-exam-components-all-favor-flipped-group.md) — related

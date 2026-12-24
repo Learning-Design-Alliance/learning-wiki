@@ -63,6 +63,6 @@ Random-effects meta-analysis of 92 peer-reviewed primary studies (2000–2018) w
 
 ## Related Claims
 
-- [Inquiry-based teaching interventions produce a statistically significant, medium-sized increase in secondary students' interest in school science and technology compared with control classes](inquiry-interventions-increase-school-science-interest.md) — related
+- [Secondary students' self-reported interest in school science held steady in classes with inquiry-based units while it fell in their teachers' other classes, a medium-sized difference](inquiry-interventions-increase-school-science-interest.md) — related
 - [AI-enabled personalized STEM education yields a statistically significant overall effect of g = 0.455, which its authors class as small, compared with traditional non-AI instruction in K-12 schools](ai-personalized-stem-overall-effect-g0455.md) — related
 - [Digital tool use shows predominantly positive effects on student attitudes toward the subject](digital-tools-positive-attitude-effects.md) — related

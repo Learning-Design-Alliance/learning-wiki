@@ -47,6 +47,6 @@ Pilot randomized controlled trial of 32 novice undergraduate medical students ra
 ## Related Claims
 - [Multivariate logistic regression showed the 360° VR video module was independently and positively associated with a 10th-minute reaction time of ≥3.6 seconds and a Milestone level of ≥3, but prolonged reaction time was not related to the higher Milestone level](vr-module-regression-milestone-reaction-time.md) — related
 - [VR and 2-D videos have similar effects on short-term retention, with VR providing no extra retention performance](vr-2d-video-similar-short-term-retention.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [Participants in the 360° VR video condition report higher interest and enjoyment than those learning via traditional video or posters](360-vr-higher-interest-enjoyment.md) — related
 - [Passive 360° video via HMD does not confer a significant physical-exam performance advantage over 2D computer displays in a randomized pilot study of 19 students](360-hmd-no-advantage-over-2d-physical-exam.md) — possibly the same claim (merge candidate)

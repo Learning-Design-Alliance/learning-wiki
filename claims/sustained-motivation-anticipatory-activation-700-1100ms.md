@@ -45,7 +45,7 @@ Exploratory statistical cluster-plot analysis (point-wise paired t-tests, alpha 
 
 
 ## Related Claims
-- [Motivation modulates anticipatory attentional processing: high-interest stimuli produced larger LDAP-period amplitude over right parieto-occipital cortex](motivation-modulates-ldap-right-parieto-occipital.md) — related
+- [Adolescent boys detected targets more accurately with high-interest than low-interest pictures, and brain activity over right parieto-occipital cortex while they waited for the picture was larger](motivation-modulates-ldap-right-parieto-occipital.md) — related
 - [Adolescent anticipatory alpha-band activity lacks the adult-like lateralized suppression pattern, instead showing higher right-parieto-occipital alpha and stronger modulation for cue-left than cue-right](adolescent-alpha-no-lateralized-suppression.md) — related
 - [Adolescents show adult-like anticipatory broadband ERP attention components (ADAN, LDAP, BRN) contralateral to the attended location](adolescent-anticipatory-erp-components-adult-like.md) — related
 - [Adolescents show higher target-detection sensitivity (d-prime) for high-interest than low-interest stimuli, with better performance in the right hemifield](interest-boosts-adolescent-detection-sensitivity.md) — related

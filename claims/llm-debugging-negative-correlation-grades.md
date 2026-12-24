@@ -48,7 +48,7 @@ Spearman correlation analysis from the same experiment; the entirely negative bo
 
 - [Higher average LLM use across all tasks is significantly negatively correlated with final grades in undergraduate programming education](average-llm-use-negative-correlation-final-grades.md) — a broader claim this one bears on
 - [LLM use for code generation is significantly negatively correlated with student final grades](llm-code-generation-negative-correlation-grades.md) — related
-- [LLM use for seeking additional explanations does not significantly impact final grades](llm-explanations-no-significant-grade-impact.md) — related
+- [Students' reported use of LLMs for additional explanations was not significantly correlated with their final grades in a small programming course study](llm-explanations-no-significant-grade-impact.md) — related
 - [A downward trend in final grades is observed with increased average LLM use across all task types](downward-grade-trend-increased-average-llm-use.md)
 - [By the final survey wave, using LLMs for debugging and understanding concepts was nearly universal among surveyed students](debugging-and-concept-llm-use-nearly-universal-by-term-end.md)
 - [Students score significantly lower on correcting LLM-generated code than on instructor-designed exam tasks in later terms](students-underperform-llm-debugging-exam-tasks.md) — related

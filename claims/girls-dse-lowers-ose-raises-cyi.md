@@ -68,7 +68,7 @@ Multiple-group SEM results for the male group (n = 265 male students per Table 3
 
 ## Related Claims
 - [Cognitive-emotional regulation during suspension is positively associated with online learning self-efficacy for both sexes, and protects boys from cyberbullying involvement](cer-boosts-ose-protects-boys-cyi.md) — related
-- [Improvement in parent-child relationships during suspension is associated with girls' greater emotional regulation and self-efficacy and less digital entertainment use, but shows no significant associations for boys](pcr-protects-girls-not-boys.md) — related
+- [Improvement in parent-child relationships during school suspension is associated with girls' greater emotional regulation and online learning self-efficacy and less leisure digital activity, but shows no significant associations for boys](pcr-protects-girls-not-boys.md) — related
 - [Cyberbullying involvement during suspension is positively associated with later worries for boys but not for girls](cyberbullying-worries-boys-only.md) — related
 - [Indirect effects from emotional regulation and parent-child relationship to later worries through online learning self-efficacy are significantly stronger for girls than boys](indirect-effects-stronger-girls.md) — related
 - [Adolescents' online learning self-efficacy during school suspension is negatively associated with their perceived worries after school resumption, for both girls and boys](ose-negative-worries-both-sexes.md) — related

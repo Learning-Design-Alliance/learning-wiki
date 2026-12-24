@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Kindergarten triads sharing one computer with three mice and interdependent roles enhanced social skills
-description: Kindergarten triads sharing one computer with three mice and interdependent roles enhanced social skills
+title: "Sharing one computer with three mice and interdependent roles is reported to have enhanced the social skills of kindergarten triads"
+description: "Sharing one computer with three mice and interdependent roles is reported to have enhanced the social skills of kindergarten triads"
 id: kindergarten-triads-shared-computer-social-skills
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: "?"
 ---
 
-# Kindergarten triads sharing one computer with three mice and interdependent roles enhanced social skills
+# Sharing one computer with three mice and interdependent roles is reported to have enhanced the social skills of kindergarten triads
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
@@ -38,7 +38,7 @@ Gerry Stahl. (2013). Transactive discourse in CSCL. Computer-Supported Collabora
 
 `q2 · i?` · `causal · r?`
 
-Editorial summary of Gómez, Nussbaum, Weitz, Lopez, Mena and Torres's experiment in which kindergarten triads shared one computer with three mice and three screen areas. The editorial reports effectiveness for social skills without printing effect sizes.
+Editorial summary of Gómez, Nussbaum, Weitz, Lopez, Mena and Torres's experiment in which kindergarten triads shared one computer with three mice and three screen areas. The editorial reports effectiveness for social skills without giving the comparison, how children were assigned or any effect sizes.
 
 > "Experimental results show that this combination of indiv idual roles and group interaction — typical of transactivity— are effective in enhancing the social skills of the young children, as measured individually by standardized psychological tests."
 
@@ -46,7 +46,7 @@ Editorial summary of Gómez, Nussbaum, Weitz, Lopez, Mena and Torres's experimen
 
 
 ## Related Claims
-- [Sharing a projected display with multiple mice produced significant collaborative-learning gains for a whole classroom](multiple-mice-shared-display-collaborative-gains.md) — related
+- [An editorial reports significant collaborative-learning gains when a whole class shared one projected display with multiple mice and worked together silently](multiple-mice-shared-display-collaborative-gains.md) — related
 - [Type of interdependence shifts the nature of interactions: no-structure groups show the most cognitive interactions, role groups the most group processing, and reward groups the most off-task behavior](interdependence-type-shifts-interaction-nature.md) — related
 - [Structuring positive interdependence (role, reward, or both) did not affect posttest achievement for undergraduate business majors in asynchronous online small group work](interdependence-type-no-achievement-effect-asynchronous.md) — related
 - [In one experiment with undergraduate business majors in asynchronous online small groups, reward interdependence raised agreement that group work was beneficial and generated better ideas](reward-interdependence-benefit-attitudes.md) — related

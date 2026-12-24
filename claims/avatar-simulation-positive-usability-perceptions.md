@@ -45,6 +45,4 @@ Questionnaire review of the EHC interactive clinical avatar by a purposive sampl
 
 
 ## Related Claims
-- [Users of the interactive clinical avatar perceived clinical reasoning skill development to a greater extent than problem-solving or decision-making skill development](avatar-clinical-reasoning-over-lower-skills.md) — related
-- [Newly qualified pharmacists were more undecided than preregistration trainees about whether the avatar simulation developed practice skills and allowed theory application](newly-qualified-pharmacists-less-agreeable-avatars.md) — related
 - [The adapted 20-item evaluation questionnaire showed high internal consistency with Cronbach alpha = .95](avatar-evaluation-questionnaire-cronbach-95.md) — related

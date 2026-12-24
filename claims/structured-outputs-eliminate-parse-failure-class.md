@@ -48,4 +48,4 @@ Functional validation of the prototype through iterative testing with sample ess
 
 ## Related Claims
 
-- [The deterministic reflection gate reliably distinguished low-effort defenses from substantive ones during validation, coaching filler answers rather than unlocking](reflection-gate-distinguishes-low-effort-defenses.md)
+- [In the developers' own testing with sample essays, a rule-based reflection gate coached filler answers and unlocked guidance only for reasoned defenses](reflection-gate-distinguishes-low-effort-defenses.md)

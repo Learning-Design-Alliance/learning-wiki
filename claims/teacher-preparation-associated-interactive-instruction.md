@@ -46,4 +46,4 @@ HLM analysis of teacher survey data controlling for teacher demographics and cla
 
 ## Related Claims
 - [Frequency, content, and quality of professional development are each positively related to elementary teachers' use of interactive instruction](pd-elements-related-interactive-instruction.md) — related
-- [Double-dose algebra substantially increased interactive pedagogy for low-skill students (.55 SD, p<.001), unexplained by classroom compositional changes](double-dose-increased-interactive-pedagogy-low-skill.md) — related
+- [After the double-dose algebra policy, low-skill students reported much more interactive teaching (0.55 SD), and class composition did not explain it](double-dose-increased-interactive-pedagogy-low-skill.md) — related

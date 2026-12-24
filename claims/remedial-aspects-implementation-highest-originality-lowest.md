@@ -46,5 +46,5 @@ Percent-converted analysis of remedial report aspects shown in Figure 1(B), from
 
 ## Related Claims
 - [In local-wisdom-based assessment development, integration of local wisdom values scores highest (71.92%) and validity lowest (56.92%)](assessment-aspects-integration-highest-validity-lowest.md) — related
-- [Student teachers' local-wisdom-based assessment development reaches the Good category while remedial development reaches only Sufficient](assessment-good-remedial-sufficient-local-wisdom.md) — related
+- [Biology student teachers scored about the same on designing assessments and remedial teaching based on local wisdom, though the two were rated Good and Sufficient against different cut-offs](assessment-good-remedial-sufficient-local-wisdom.md) — related
 - [Student teachers show no significant difference in ability to develop local-wisdom-based assessment versus remedial designs](student-teachers-equal-ability-local-wisdom-assessment-remedial.md) — related

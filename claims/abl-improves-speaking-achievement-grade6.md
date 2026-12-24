@@ -46,4 +46,4 @@ Pretest-posttest equivalent group experiment: 50 male students randomly selected
 
 ## Related Claims
 - [High achievers taught through activity based learning significantly outscored high achievers taught traditionally on the speaking post-test](abl-high-achievers-speaking-posttest.md) — a narrower finding that bears on this claim
-- [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
+- [Students taught through short stories scored higher on speaking and writing posttests than an untreated class that had also started lower](short-stories-posttest-mean-difference.md) — related

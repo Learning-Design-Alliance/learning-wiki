@@ -17,7 +17,7 @@ sources:
 # Pilot eight-station simulation-based assessment of operative competence for higher specialist general surgery trainees
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A time-limited eight-station OSCE-style assessment built on the OSATS examination format, using bio-hybrid models (e.g. ileostomy reversal, emergency laparotomy) and LapSim virtual-reality stations (laparoscopic appendicectomy, cholecystectomy, right hemi-colectomy vessel ligation). Procedures were selected via a modified CAMES needs-assessment Delphi process. Performance was scored with an equally weighted modified Procedure-Based Assessment checklist plus OSATS tool, with a 30-min briefing and modified Angoff pre-assessment standard setting.
@@ -41,7 +41,7 @@ A time-limited eight-station OSCE-style assessment built on the OSATS examinatio
 
 ### Claims
 - [Sim Assessment Junior Senior Score Difference](../claims/sim-assessment-junior-senior-score-difference.md) [+M]
-- [Sim Assessment Reliability Alpha Icc Generalizability](../claims/sim-assessment-reliability-alpha-icc-generalizability.md) [+M]
+- [Sim Assessment Reliability Alpha Icc Generalizability](../claims/sim-assessment-reliability-alpha-icc-generalizability.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

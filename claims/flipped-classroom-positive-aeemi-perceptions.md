@@ -47,6 +47,6 @@ AEEMI domain comparisons between flipped and control groups using parametric tes
 ## Related Claims
 - [Flipped classroom students achieve significantly higher post-test knowledge scores than lecture-based students in practical gastrointestinal anatomy (Cohen's d = 0.87)](flipped-classroom-higher-posttest-gi-anatomy.md) — related
 - [Instructional group allocation is the sole independent predictor of overall AEEMI scores (β = 0.816, p < 0.001)](instructional-group-sole-predictor-aeemi.md) — related
-- [MANOVA on the seven CUCEI subscales yielded a significant multivariate effect favoring the flipped classroom (Pillai's Trace = 0.93)](flipped-rct-cucei-manova-omnibus.md) — related
+- [Nursing students randomised to a flipped classroom rated their classroom environment more favourably overall than students taught by lecture (Pillai's Trace = 0.93)](flipped-rct-cucei-manova-omnibus.md) — related
 - [Flipped classrooms are associated with higher learner satisfaction in medical education (pooled SMD = 0.69), with residents showing larger improvement than undergraduates (SMD 1.69 vs 0.37)](flipped-classroom-learner-satisfaction-residents.md) — related
 - [Dental students in a flipped classroom report significantly higher satisfaction with training than students in a face-to-face classroom](flipped-classroom-higher-satisfaction-wirebending.md) — related

@@ -42,7 +42,7 @@ The redesigned course gave students six weeks to complete an experimental projec
 
 ## Claims
 
-- [Fewer than half of students reflected on modeling despite instructor emphasis, suggesting insufficient support for modeling skills](../claims/modeling-reflections-shallow.md) [-W]
+- [In a project-based physics lab, fewer than half of students wrote about modeling in their final reflections, although the instructor had stressed it and the prompt asked about it](../claims/modeling-reflections-shallow.md) [-W]
 - [Students reported learning ways of thinking, learning by doing projects, and requirements for success from the experimental project](../claims/project-lab-described-learning.md) [+W]
 - [Most students in a redesigned project-based physics lab reported satisfaction with their team's project achievements](../claims/project-lab-majority-satisfaction.md) [+W]
 - [Students in project-based lab teams most often described functional team dynamics, though self-formed friend teams were not always functional](../claims/project-team-dynamics-functional.md) [~W]

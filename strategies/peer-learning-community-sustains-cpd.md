@@ -39,7 +39,7 @@ Continuing professional development should establish a supportive peer network t
 ## Claims
 
 - [Communities of practice emerged as vital to sustaining GHD capacity, with peer learning, mentorship, and tacit knowledge-sharing complementing formal training](../claims/communities-of-practice-sustain-ghd-capacity.md) [+W]
-- [Ongoing professional development and mentorship are critical to coaches' growth and confidence in their coaching skills](../claims/ongoing-pd-mentorship-critical-coach-growth.md) [+W]
+- [Ongoing professional development is described as critical to coaches' growth and confidence in their coaching skills, and coaches also benefit from mentorship](../claims/ongoing-pd-mentorship-critical-coach-growth.md) [+W]
 
 ## Related Strategies
 

@@ -48,7 +48,7 @@ The article recommends that "PoBL strat egy as a pedagogical approach should be 
 
 - [Pairwise comparisons show significant self-directed learning gains from pre-test to both post-tests, but no significant change between post-test one and post-test two](../claims/pairwise-gains-pre-to-posttests-not-between-posttests.md) [+W]
 - [The increase in self-directed learning depends on treatment group, with a greater rate of increase for the PoBL group (group × measurement interaction)](../claims/pobl-by-measurement-interaction-self-directed-learning.md) [+W]
-- [Educational technology students taught with project-based learning show significantly higher self-directed learning than students taught with conventional teaching](../claims/pobl-improves-self-directed-learning-versus-conventional-teaching.md) [+W]
+- [Educational technology students taught with project-based learning score significantly higher on a self-directed learning readiness questionnaire than students taught conventionally](../claims/pobl-improves-self-directed-learning-versus-conventional-teaching.md) [+W]
 - [Self-directed learning scores increase significantly across the three measurements over the semester](../claims/self-directed-learning-increases-across-three-measurements.md) [+W]
 
 ## Related Strategies

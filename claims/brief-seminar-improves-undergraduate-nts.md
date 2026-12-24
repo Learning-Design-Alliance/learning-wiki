@@ -46,6 +46,6 @@ Background literature attributed to Hagemann et al.: the review-level statement 
 
 ## Related Claims
 - [A single didactic NTS seminar significantly improved medical students' teamwork, situational awareness and error handling, but decision making and patient outcomes did not differ from control](didactic-seminar-improves-teamwork-situational-awareness.md) — a narrower finding that bears on this claim
-- [Only two studies evaluated learning outcomes, with small improvements and very low to moderate certainty](nts-training-icu-learning-outcomes-limited.md) — related
+- [Only two studies of non-technical skills training in intensive care measured learning: one found a slight rise in scores and the other no significant change](nts-training-icu-learning-outcomes-limited.md) — related
 - [AS-NTS is rated feasible and practical, whereas the ANTS system is too complex for undergraduates and first-two-year residents](as-nts-feasible-ants-too-complex-undergraduates.md) — related
 - [Teamwork safety-relevant attitudes largely unchanged after the NTS seminar; handling errors improved but the teamwork attitude decreased in the NTS group](nts-seminar-attitude-changes-mixed.md) — related

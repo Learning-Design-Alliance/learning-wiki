@@ -45,7 +45,7 @@ Per-case analysis of the stab wound case (Table 1: OR 5.0, 95% CI 1.31-19.07, p 
 
 
 ## Related Claims
-- [Final-year medical students trained with computer-based simulation performed more correct medical approaches across five emergency cases than traditionally trained students](cb-simulation-more-correct-approaches-emergency-cases.md) — related
+- [Final-year medical students given computer-based simulation on top of traditional teaching handled more of five simulated emergency cases correctly than students given traditional teaching only](cb-simulation-more-correct-approaches-emergency-cases.md) — related
 - [Simulation-trained students were significantly more successful in diagnosing and treating organic phosphate insecticide poisoning, a multi-step case](simulation-success-organic-phosphate-poisoning-case.md) — related
 - [Simulation-based training on a vessel phantom improved first attempt success rate for ultrasound-guided radial artery cannulation in real patients](simulation-phantom-training-improves-first-attempt-success.md) — related
 - [No statistically significant difference between simulation-trained and traditionally trained students on the deep vein thrombosis, drug allergy, or gastric perforation cases](no-significant-difference-dvt-allergy-gastric-cases.md) — related

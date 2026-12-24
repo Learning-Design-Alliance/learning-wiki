@@ -13,7 +13,7 @@ generated:
 # Concrete-Representational-Abstract (CRA)
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (4 for, 2 mixed, 1 against) · 25 studies (12 causal, 7 review, 5 quant-synthesis, 1 theoretical), `q1`–`q4` · 5 of 25 report an effect size
+> **Evidence** · 7 claims (4 for, 2 mixed, 1 against) · 28 studies (13 causal, 8 review, 6 quant-synthesis, 1 theoretical), `q1`–`q4` · 7 of 28 report an effect size
 
 ## Description
 CRA is an instructional approach that uses concrete materials, visual representations, and abstract symbols to teach math concepts. Learners first manipulate concrete objects to understand a concept, then draw pictures representing the objects, and finally use abstract numbers and symbols. As instructors move through the sequence, abstract symbols should be used *in conjunction with* concrete materials and drawings — not after them — to promote association between symbolic notation and the underlying quantities. The approach descends from Bruner's enactive–iconic–symbolic sequence and is a staple of special education mathematics instruction.
@@ -176,7 +176,7 @@ CRA manages intrinsic cognitive load by giving abstract notation a referent lear
 # Concrete Representational Abstract
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 10 studies (4 causal, 4 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 1 of 10 report an effect size
+> **Evidence** · 2 claims (2 for) · 4 studies (2 quant-synthesis, 2 review), `q3`–`q4` · 1 of 4 report an effect size · 1 claim rests on one study
 
 ## Description
 Concrete Representational Abstract (CRA) is an instructional sequence — rooted in Bruner's enactive–iconic–symbolic progression — in which learners first explore a concept with physical manipulatives, then with drawings or diagrams, and finally with abstract notation. Each phase builds on the previous one, with explicit links made between representations so the abstract symbols inherit meaning from the concrete and pictorial stages.
@@ -246,7 +246,7 @@ CRA manages the transition from embodied, situated understanding to symbolic flu
 # Concrete Representational Abstract Sequence
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (2 for, 2 mixed, 1 against) · 14 studies (7 causal, 3 quant-synthesis, 3 review, 1 theoretical), `q1`–`q4` · 3 of 14 report an effect size
+> **Evidence** · 2 claims (2 for) · 4 studies (2 quant-synthesis, 2 review), `q3`–`q4` · 1 of 4 report an effect size · 1 claim rests on one study
 
 ## Description
 The Concrete Representational Abstract (CRA) sequence teaches a concept first with physical manipulatives (concrete), then with pictures or diagrams (representational), and finally with abstract symbols such as numerals and operators (abstract). Each phase is explicitly linked to the previous one so that symbolic notation inherits meaning from the earlier embodiments. The sequence descends from Bruner's enactive–iconic–symbolic stages and is a staple of mathematics special education and elementary instruction.
@@ -369,7 +369,7 @@ CRA manages the transition from embodied understanding to symbolic fluency, redu
 # Concrete Representational Abstract Sequencing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (2 for, 2 mixed, 1 against) · 12 studies (6 causal, 3 quant-synthesis, 2 review, 1 theoretical), `q1`–`q4` · 3 of 12 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (2 for) · 4 studies (2 quant-synthesis, 2 review), `q3`–`q4` · 1 of 4 report an effect size · 1 claim rests on one study
 
 ## Description
 Concrete Representational Abstract (CRA) sequencing teaches a new concept in three stages: first with concrete objects learners can manipulate (counters, base-ten blocks, fraction tiles), then with drawn or diagrammatic representations of the same structure, and finally with abstract notation (symbols, equations, algorithms). Each stage is explicitly connected to the previous one — the same problem is shown in all three forms — so the abstract symbols inherit meaning from the concrete and pictorial experiences rather than being memorized as arbitrary marks.

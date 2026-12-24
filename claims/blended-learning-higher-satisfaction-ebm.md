@@ -45,7 +45,7 @@ Comparative study using a 14-item, 5-point satisfaction questionnaire developed 
 
 
 ## Related Claims
-- [Blended MOOC-virtual simulation teaching produces higher Structured Clinical Skills Assessment scores than traditional teaching](mooc-virtual-simulation-higher-clinical-skills-assessment-scores.md) — related
+- [Students taught with a blended MOOC-virtual simulation model scored higher on a Structured Clinical Skills Assessment than students taught traditionally, in a non-randomised comparison](mooc-virtual-simulation-higher-clinical-skills-assessment-scores.md) — related
 - [Blended learning produced higher knowledge gain than traditional lecture in an evidence-based medicine course for medical postgraduates](blended-learning-higher-knowledge-gain-ebm-course.md) — related
 - [Blended learning produced higher post-test knowledge scores than traditional lecture in the evidence-based medicine course](blended-learning-higher-post-test-ebm.md) — related
 - [Flipped classroom significantly improves theoretical exam scores over lecture-based learning in Chinese undergraduate preventive medicine courses (pooled SMD 0.99)](fc-theoretical-exam-smd-099-preventive-medicine.md) — related

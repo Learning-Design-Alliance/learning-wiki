@@ -64,6 +64,6 @@ In the same think-aloud interview series (first study), formal math questions ca
 
 
 ## Related Claims
-- [When prompted, most students reflect on derived expressions superficially and fail to connect terms to the relevant physics](superficial-reflection-on-derived-expressions.md) — related
+- [In think-aloud interviews with eight physics students, only one connected the terms of a derived expression to the relevant physics when prompted to reflect](superficial-reflection-on-derived-expressions.md) — related
 - [Students execute formal Taylor series definitions correctly but rarely use optimized expansion-template mapping](taylor-execution-template-mapping-rare.md) — related
 - [About half of upper-division statistical mechanics students can correctly interpret the terms of a truncated Taylor series from a graph before instruction](half-stat-mech-students-interpret-taylor-series-graphically.md) — related

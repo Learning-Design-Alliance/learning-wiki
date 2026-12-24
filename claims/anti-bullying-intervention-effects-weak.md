@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Anti-bullying intervention effects are weak, and RCT designs show even smaller effects than earlier meta-analyses suggested
-description: Anti-bullying intervention effects are weak, and RCT designs show even smaller effects than earlier meta-analyses suggested
+title: "Anti-bullying interventions have weak effects on average, and randomized trials show even smaller effects than the intervention studies as a whole"
+description: "Anti-bullying interventions have weak effects on average, and randomized trials show even smaller effects than the intervention studies as a whole"
 id: anti-bullying-intervention-effects-weak
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     title: "Herbert W. Marsh, Jiesi Guo, Philip D. Parker, Reinhard Pekrun, Geetanjali Basarkod, Theresa Dicke, et al. (2023). Peer Victimization: an Integrative Review and Cross-National Test of a Tripartite Model. Educational Psychology Review. https://doi.org/10.1007/s10648-023-09765-x"
     author: Herbert W. Marsh, Jiesi Guo, Philip D. Parker, Reinhard Pekrun, Geetanjali Basarkod, Theresa Dicke, et al
     q: 2
-    i: 1
+    i: 0
     kind: associational
     rigour: 2
   - id: herbert-w-marsh-2023-2
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Anti-bullying intervention effects are weak, and RCT designs show even smaller effects than earlier meta-analyses suggested
+# Anti-bullying interventions have weak effects on average, and randomized trials show even smaller effects than the intervention studies as a whole
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2` · `q2` · `i1` small
+> **Evidence** · 1 study (2 entries) · associational `r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i1` An updated meta-analysis found weak intervention effects (mean odds ratio = 1.22, CI = 1.09–1.38), marginally worse than in 2009. [→ Herbert W. Marsh 2023](#herbert-w-marsh-2023)
+`q2 i0` An updated meta-analysis found weak intervention effects (mean odds ratio = 1.22, CI = 1.09–1.38), marginally worse than in 2009. [→ Herbert W. Marsh 2023](#herbert-w-marsh-2023)
 `q2 i?` A 2022 meta-analysis concluded intervention effects were very small to small and marginally effective. [→ Herbert W. Marsh 2023 (2)](#herbert-w-marsh-2023-2)
 
 ## Evidence
@@ -44,9 +44,9 @@ sources:
 
 Herbert W. Marsh, Jiesi Guo, Philip D. Parker, Reinhard Pekrun, Geetanjali Basarkod, Theresa Dicke, et al. (2023). Peer Victimization: an Integrative Review and Cross-National Test of a Tripartite Model. Educational Psychology Review. https://doi.org/10.1007/s10648-023-09765-x
 
-`q2 · i1` · `associational · r2`
+`q2 · i0` · `associational · r2`
 
-The review reports that the updated Farrington meta-analysis "found weak effects (mean odds ratio = 1.22, CI = 1.09–1.38) marginally worse in 2019 than in 2009", indicating post-2009 studies were not stronger than earlier ones.
+The review reports that the updated Farrington meta-analysis "found weak effects (mean odds ratio = 1.22, CI = 1.09–1.38) marginally worse in 2019 than in 2009", indicating post-2009 studies were not stronger than earlier ones. It adds that only a minority of the intervention studies were randomized controlled trials, and that these had even smaller effects.
 
 > "However, in updating their classic meta-analysis, Farrington and colleagues (Gaffney, Ttofi, & Farrington, 2019) found weak effects (mean odds ratio = 1.22, CI = 1.09–1.38) marginally worse in 2019 than in 2009."
 

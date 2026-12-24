@@ -46,7 +46,7 @@ Grounded theory analysis of six focus groups (46 students, Years 2 and 4 at one 
 
 ## Related Claims
 - [Students perceive the VP as a motivating, easy-to-use tool that permits error-making without consequences and supports structured reasoning](vp-perceived-motivating-safe-for-errors.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
-- [Trainees valued VP cases for safe practice without consequences, cognitive interactivity, repetitive practice, and learning customized to their actions](vp-case-valued-safe-practice-interactivity-customization.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
+- [Trainees valued virtual patient cases as a safe place to practice without consequences for patients, and liked their interactivity](vp-case-valued-safe-practice-interactivity-customization.md) — related
 - [Focus group interviews identified four user-experience themes: individualized learning, clinical reasoning engagement, educational applicability, and areas for improvement](vega-focus-group-four-themes.md) — related
 - [Constructing virtual patient cases yields no better skills transfer than solving VP cases in novice medical students](vp-construction-no-superior-transfer-rime.md) — related

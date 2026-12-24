@@ -17,7 +17,7 @@ sources:
 # Informal learning through guided astronomy project work in place of lectures
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The IAYC's core instructional pattern replaces timetabled teaching with three-week, participant-driven research projects culminating in a written report. As the article puts it, "instead of offering lectures or timetabled classes like other science camps, the IAYC encourages informal learning through guided, astronomy-related, project work", which the authors liken to project-based or cooperative learning. The goal is not novel science but bridging cultural barriers while fostering curiosity and intuition for how research is carried out, and letting participants experience failure as part of the scientific method.

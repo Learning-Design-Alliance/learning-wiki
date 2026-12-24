@@ -27,7 +27,7 @@ The paper organizes its analysis into distinct types of teacher intervention dur
 - [During collaborative learning with computers, teachers' concerns of classroom management and pedagogy are typically intertwined](../claims/teacher-management-pedagogy-intertwined.md) [+M]
 - [Tensions between teachers' and pupils' perspectives during collaborative learning do not take the form of antagonistic struggles](../claims/teacher-pupil-tensions-not-antagonistic.md) [+M]
 - [When correcting pupil work, the teacher revoices rather than dismisses pupils' solutions, challenging them toward more sophisticated ones](../claims/teacher-revoicing-pupil-solutions.md) [+W]
-- [Making rounds minimizes off-task behaviour because pupils monitor for the teacher's approach and adjust their behaviour](../claims/rounds-surveillance-minimizes-off-task.md) [+W]
+- [Analysis of one teacher's computer lessons suggests that making rounds helps limit off-task behaviour, because pupils watch for the teacher's approach and adjust](../claims/rounds-surveillance-minimizes-off-task.md) [+W]
 
 ## Related Research Methods
 

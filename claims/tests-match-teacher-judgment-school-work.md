@@ -46,4 +46,4 @@ This is the author's stated conclusion from the mass-testing results, offered as
 
 
 ## Related Claims
-- [The Binet-Simon scale accurately graded fairly minute individual differences in mental ability within same-age groups, as validated against teacher and principal judgments](binet-simon-grades-individual-differences.md) — related
+- [In 194 children under twelve, average Binet-Simon results fell in step with teachers' ratings from very bright to very dull](binet-simon-grades-individual-differences.md) — related

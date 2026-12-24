@@ -45,7 +45,6 @@ Quasi-experimental in-class administration of scaffolded pretest and posttest ac
 
 
 ## Related Claims
-- [Tutorial and comparison groups performed comparably on the pre-test after traditional lecture-based instruction (p = 0.6)](superposition-tutorial-groups-comparable-pretest.md) — related
 - [A guided inquiry-based tutorial on Laplace's equation improved upper-level E&M students' ability to recognize when the equation applies and to solve such problems after lecture-based instruction](laplace-tutorial-improves-recognition-and-solving.md) — possibly the same claim (merge candidate)
 - [In a controlled study, introductory students taught with tutorials performed significantly better on post-tests than traditionally taught students, who showed no significant improvement from pre-test to post-test](tutorials-improve-conductor-insulator-posttest-performance.md) — a broader claim this one bears on
 - [After traditional lecture-based instruction, upper-level undergraduate QM students performed poorly on all pretest questions about the free electron gas](poor-pretest-performance-free-electron-gas-traditional-instruction.md) — related

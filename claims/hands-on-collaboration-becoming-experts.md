@@ -48,7 +48,7 @@ The authors' interpretive report from their cyberlearning design experience, exp
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Persistence of inscriptions in the VMT environment supported students explaining postings and establishing collaborative activity](persistence-affordance-supports-collaborative-explanation.md) — related
+- [In a case study of one small group, the persistence of text and drawings in the VMT environment helped students explain postings and establish collaborative activity](persistence-affordance-supports-collaborative-explanation.md) — related
 - [Embodied hands-on practices remain important learning activities in AI-era design education](embodied-hands-on-remains-present.md) — related
 - [Role rotation created opportunities for perspective-taking and collaborative accountability, but also produced difficulty adapting to unfamiliar roles and uneven participation](role-rotation-perspective-taking-and-challenges.md) — related
 - [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) — a broader claim this one bears on

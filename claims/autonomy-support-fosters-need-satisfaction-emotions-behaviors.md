@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The autonomy-supportive physics unit fostered need satisfaction, positive achievement emotions, and learning behaviors, and reduced negative emotions
-description: The autonomy-supportive physics unit fostered need satisfaction, positive achievement emotions, and learning behaviors, and reduced negative emotions
+title: "Ninth graders taught an autonomy-supportive physics unit reported more need satisfaction, joy, interest and effort, and less boredom and anger, than classes taught in the regular style"
+description: "Ninth graders taught an autonomy-supportive physics unit reported more need satisfaction, joy, interest and effort, and less boredom and anger, than classes taught in the regular style"
 id: autonomy-support-fosters-need-satisfaction-emotions-behaviors
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     title: "Flunger, B., Mayer, A., & Umbach, N. (2019). Beneficial for Some or for Everyone? Exploring the Effects of an Autonomy-Supportive Intervention in the Real-Life Classroom. Journal of Educational Psychology, vol. 111, no. 2, pp. 210-234. https://doi.org/10.1037/edu0000284"
     author: "Flunger, B., Mayer, A., & Umbach, N."
     q: 3
-    i: "?"
+    i: 2
     kind: causal
     rigour: 2
 ---
 
-# The autonomy-supportive physics unit fostered need satisfaction, positive achievement emotions, and learning behaviors, and reduced negative emotions
+# Ninth graders taught an autonomy-supportive physics unit reported more need satisfaction, joy, interest and effort, and less boredom and anger, than classes taught in the regular style
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The intervention fostered need satisfaction, positive achievement emotions, and learning behaviors. [→ Flunger 2019](#flunger-2019)
-`q3 i?` The intervention reduced negative achievement emotions. [→ Flunger 2019](#flunger-2019)
+`q3 i2` Students in the autonomy-supportive classes reported higher need satisfaction (ES = 0.29 to 1.36), joy (0.96), interest (0.76), monitoring (0.36) and effort (0.56), and less distractibility (-0.44). [→ Flunger 2019](#flunger-2019)
+`q3 i2` They also reported less boredom (ES = -0.51) and less anger (ES = -0.33). [→ Flunger 2019](#flunger-2019)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Flunger, B., Mayer, A., & Umbach, N. (2019). Beneficial for Some or for Everyone? Exploring the Effects of an Autonomy-Supportive Intervention in the Real-Life Classroom. Journal of Educational Psychology, vol. 111, no. 2, pp. 210-234. https://doi.org/10.1037/edu0000284
 
-`q3 · i?` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
-In the same randomized classroom experiment, the article reports the intervention "fostered need satisfaction, positive achievement emotions, and learning behaviors and reduced negative emotions" relative to the regular teaching style; no effect sizes are printed.
+Seventeen 9th-grade physics classes (345 students) were randomly assigned to a heat-transfer unit taught with autonomy support (choices, rationales, informational language) or in the regular teaching style. All outcomes were students' own ratings on a short questionnaire about 45 minutes into the unit. Effects, in control-group standard deviations, ranged from 0.29 (relatedness with the teacher) to 1.36 (perceived choices) for need satisfaction, and were 0.96 for joy, 0.76 for interest, -0.51 for boredom, -0.33 for anger, 0.36 for monitoring, 0.56 for effort and -0.44 for distractibility.
 
 > "The intervention fostered need satisfaction, positive achievement emotions, and learning behaviors and reduced negative emotions."
 

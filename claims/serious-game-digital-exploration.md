@@ -48,4 +48,4 @@ OSATS key-step result from the direct rating in the same RCT; "the digital explo
 - [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — a broader claim this one bears on
 - [Blinded video-based raters also scored the serious-game group significantly higher, and combined direct-plus-video ratings confirmed the difference](serious-game-osats-video-ratings.md) — related
 - [Medical students who trained with the Touch Surgery chest tube insertion module scored significantly higher on directly observed OSATS performance than students trained with an irrelevant module](serious-game-osats-direct-performance.md) — related
-- [Serious-game training improved economy of time and motion and reduced the help needed from the supervising surgeon](serious-game-economy-and-independence.md) — related
+- [Training with a chest-tube serious-game app improved ratings of economy of time and motion and reduced the help students needed, compared with an unrelated app module](serious-game-economy-and-independence.md) — related

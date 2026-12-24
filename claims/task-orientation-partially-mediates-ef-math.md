@@ -50,7 +50,7 @@ Longitudinal mediation analysis in the study of 467 preschoolers found that grow
 
 ## Related Claims
 
-- [Executive function performance significantly predicts semantic fluency in preschool children](ef-significant-effect-semantic-fluency-preschool.md) — the general claim this finding bears on, with the studies behind it
+- [Preschool children who pass an executive function card-sorting test score higher on semantic fluency than children who fail it](ef-significant-effect-semantic-fluency-preschool.md) — the general claim this finding bears on, with the studies behind it
 - [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](ef-predicts-preschool-math-growth.md) — related
 - [No statistically significant sex differences in the direct associations among EF, task orientation, and mathematics or in the mediating effect of task orientation](no-sex-differences-ef-task-orientation-math-pathways.md) — related
 - [Girls show significantly higher task orientation than boys in preschool](girls-higher-task-orientation-preschool.md) — related

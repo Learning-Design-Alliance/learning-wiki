@@ -46,4 +46,4 @@ The review reports prior research on physics group problem-solving: "groups of t
 
 ## Related Claims
 - [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](collaborative-situations-often-fail-productive.md) — a broader claim this one bears on
-- [Students using explicit strategies in mixed-ability collaborative groups of three with rotating roles benefit more in problem-solving than when working alone](cooperative-groups-three-benefit-more-than-alone.md) — related
+- [Students who solve physics problems with explicit strategies in mixed-ability groups are reported to benefit more than when working alone, and groups of three with rotating roles are recommended](cooperative-groups-three-benefit-more-than-alone.md) — related

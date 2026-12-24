@@ -1,7 +1,7 @@
 ---
 type: claim
-title: School-setting studies show no overall significant difference between active and classroom lessons, but subgroup effects emerge
-description: School-setting studies show no overall significant difference between active and classroom lessons, but subgroup effects emerge
+title: "School studies show no overall difference in attention between active and classroom lessons, though single studies found gains for ages 9–10 and for coordinative exercise"
+description: "School studies show no overall difference in attention between active and classroom lessons, though single studies found gains for ages 9–10 and for coordinative exercise"
 id: school-setting-acute-pa-attention-subgroups
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# School-setting studies show no overall significant difference between active and classroom lessons, but subgroup effects emerge
+# School studies show no overall difference in attention between active and classroom lessons, though single studies found gains for ages 9–10 and for coordinative exercise
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` School-setting studies found no overall significant difference in attention after active vs classroom lessons, though subgroup analyses showed significant results for ages 9–10 and coordinative exercises. [→ Janssen M 2014](#janssen-m-2014)
+`q2 i?` School-setting studies found no overall significant difference in attention after active vs classroom lessons, though one study found a significant effect only for ages 9–10 and another favoured coordinative exercises over a normal physical education lesson. [→ Janssen M 2014](#janssen-m-2014)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Janssen M, Toussaint HM, van Mechelen W, Verhagen EALM. (2014). Effects of acute
 
 `q2 · i?` · `review · r3`
 
-Review's synthesis of six school-setting studies (D2-test, on-task observation, Woodcock-Johnson, CAS measures). Reports "no overall significant difference in attention after an active lesson and a classroom lesson" with subgroup effects.
+Review's synthesis of six school-setting studies (D2-test, on-task observation, Woodcock-Johnson, CAS measures). Reports "no overall significant difference in attention after an active lesson and a classroom lesson" with subgroup effects: Caterino and Polak (1999) for ages 9–10 only, and Budde et al. (2008) for coordinative exercises compared with a normal physical education lesson of the same intensity.
 
 > "Regarding the studies in a school setting, there was no overall significant difference in attention after an active lesson and a classroom lesson. However, analyses of sub- groups showed significant results."
 

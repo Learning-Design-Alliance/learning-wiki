@@ -17,7 +17,7 @@ sources:
 # Deploy the demonstration as a Predict–Observe–Explain sequence in which students commit to predictions before confronting the counterintuitive impedance surge
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 theoretical), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends integrating the demonstration into lecture via a Predict–Observe–Explain (POE) sequence, since passive observation is often ineffective. Before the measurement, the instructor prompts students to predict the relative AC impedance of both materials compared to their DC baseline, "requiring them to commit to a choice via live polling or immediate written notes". The subsequent measurement confronts them with a counterintuitive result that induces a cognitive conflict, which is then resolved by introducing skin depth as a permeability-dependent length scale.
@@ -41,7 +41,7 @@ The article recommends integrating the demonstration into lecture via a Predict�
 ## Claims
 
 - [Making predictions in predict-observe-explain demonstrations is associated with more accurate outcome reporting and better retention, but causality is unisolated](../claims/poe-prediction-associated-better-reporting-retention.md) [+W]
-- [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations require active prediction to be effective](../claims/passive-observation-demonstrations-no-learning-gain.md) [+W]
+- [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations need to engage students actively, for instance by having them predict the outcome](../claims/passive-observation-demonstrations-no-learning-gain.md) [+W]
 
 ## Related Patterns
 - [Predict–Observe–Explain (POE) Cycle](../patterns/predict-observe-explain-cycle.md): carries out the whole pattern

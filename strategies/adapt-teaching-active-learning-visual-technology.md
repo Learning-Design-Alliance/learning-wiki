@@ -17,7 +17,7 @@ sources:
 # Clinical teachers adapt teaching to include more active learning activities and visual technology, assessed with STRICT
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends that clinical teachers and educators use STRICT feedback to adjust their teaching. The conclusion states "clinical teachers might adapt their teaching practices to include more active learning activities and utilize visual technology to facilitate clinical learning efficacy". Clinical educators may apply the scale to assess how these practices are implemented in current clinical settings.
@@ -38,7 +38,7 @@ The article recommends that clinical teachers and educators use STRICT feedback 
 
 ## Claims
 
-- [Confirmatory factor analysis supports STRICT's construct validity with acceptable fit indices](../claims/strict-cfa-acceptable-fit.md) [+W]
+- [STRICT, an 18-item student questionnaire on how often clinical teachers use four kinds of teaching practice, showed acceptable model fit at one Australian medical school](../claims/strict-cfa-acceptable-fit.md) [+W]
 
 ## Related Strategies
 - 

@@ -45,7 +45,7 @@ Global χ² and ordinal logistic trend test over skill tiers (none/basic/interme
 
 
 ## Related Claims
-- [GBL and gamified approaches show comparable rates of quantifiable learning gains and affective outcomes in robotics education](comparable-outcomes-gbl-versus-gamified-robotics.md) — related
+- [Similar shares of game-based and gamified robotics studies report measured learning gains (about 30%) and affective outcomes (53–57%)](comparable-outcomes-gbl-versus-gamified-robotics.md) — related
 - [Robotics systems skill levels do not differ between GBL and gamified studies](robotics-systems-skill-levels-no-approach-difference.md) — related
 - [GBL approaches are more prevalent in informal settings while gamification dominates formal classrooms in robotics education](gbl-informal-gamification-formal-robotics-coupling.md) — related
 - [Gamified robotics studies favor project-based learning while GBL studies favor constructivist pedagogy](gamification-pbl-gbl-constructivist-robotics.md) — related

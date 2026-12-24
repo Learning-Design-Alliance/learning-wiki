@@ -9,13 +9,12 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: bahammam-fahad-bds-2026
     resource: "https://doi.org/10.2196/91021"
     title: "BaHammam Fahad BDS, MClinDent, PhD. (2026). Feasibility of Large Language Model–Based Standardized Virtual Patients to Support Clinical Decision-Making Training in Operative Dentistry: Mixed Methods Study. JMIR Formative Research. https://doi.org/10.2196/91021"
     author: BaHammam Fahad BDS, MClinDent, PhD
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -24,12 +23,12 @@ sources:
 # Iterative prompt refinement and expert pilot-testing may partly explain favorable LLM virtual patient output quality
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · design `r2` · `q1`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The favorable performance of the SVPs may be partly attributable to system prompts developed through iterative prompt-refinement and validated by 3 independent experts. [→ BaHammam Fahad BDS 2026](#bahammam-fahad-bds-2026)
-`q2 i?` Adjustments were made to prevent SVPs from deviating from designated roles and to add personalized emotional depth for realism. [→ BaHammam Fahad BDS 2026](#bahammam-fahad-bds-2026)
+`q1 i?` The favorable performance of the SVPs may be partly attributable to system prompts developed through iterative prompt-refinement and validated by 3 independent experts. [→ BaHammam Fahad BDS 2026](#bahammam-fahad-bds-2026)
+`q1 i?` Adjustments were made to prevent SVPs from deviating from designated roles and to add personalized emotional depth for realism. [→ BaHammam Fahad BDS 2026](#bahammam-fahad-bds-2026)
 
 ## Evidence
 
@@ -37,9 +36,9 @@ sources:
 
 BaHammam Fahad BDS, MClinDent, PhD. (2026). Feasibility of Large Language Model–Based Standardized Virtual Patients to Support Clinical Decision-Making Training in Operative Dentistry: Mixed Methods Study. JMIR Formative Research. https://doi.org/10.2196/91021
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Author interpretation from the discussion section, supported by other studies showing these approaches improve large language model output quality.
+Author interpretation from the discussion section, which cites earlier work showing that these approaches improve large language model output quality. The study did not compare refined with unrefined prompts.
 
 > "The favorable performance of the standardized virtual patients in this study may be partly attributable to the optimization of the system prompts, which were developed through an iterative prompt-refinement process and then validated and pilot-tested by 3 independent experts"
 

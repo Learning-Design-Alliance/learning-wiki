@@ -44,7 +44,7 @@ The article's implementable training recipe consists of two 60-minute sessions w
 - [Mirror training using Mirrosistant improves dental students' SIMODONT mirror-operation scores compared with control training](../claims/mirrosistant-training-improves-simodont-mirror-scores.md) [+W]
 - [Within the Experimental group, SIMODONT mirror-operation scores rose significantly from the 1st to the 2nd examination in a within-group pre-test–post-test comparison](../claims/mirrosistant-within-group-score-gain.md) [+W]
 - [Dental students report positive perceptions of Mirrosistant training, especially improved direction and distance perception](../claims/student-positive-perceptions-mirrosistant.md) [+W]
-- [3D vision increases difficulty focusing only in the first training session, with no other visual or physical side effects](../claims/3d-difficulty-focusing-first-session-only.md) [+W]
+- [Novices training with 3D vision reported more difficulty focusing than a 2D group after the first session, while other discomfort ratings did not differ significantly](../claims/3d-difficulty-focusing-first-session-only.md) [+W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice

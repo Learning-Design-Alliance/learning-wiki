@@ -46,5 +46,5 @@ The author's interpretive discussion of the low correlation: possible factors na
 
 
 ## Related Claims
-- [Alpha predicts academic standing better in Agriculture (r = .54) than in Arts or Engineering, and subtest patterns vary by college](alpha-correlation-varies-by-college.md) — related
+- [Alpha scores correlated with grades more strongly in Agriculture than in Arts or Engineering, but the gap over Arts nearly closed when all seniors were tested (.39 against .35)](alpha-correlation-varies-by-college.md) — related
 - [Army Alpha point scores correlate about +0.36 with academic grades among nearly 6000 college students, with correlations varying across sub-tests](army-alpha-grades-correlation-036-college.md) — related

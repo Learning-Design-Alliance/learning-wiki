@@ -50,7 +50,7 @@ A mixed treatment comparison meta-analysis of 21 studies (22,622 examinees) pool
 - [The Angoff method produced lower cut-off scores and higher pass rates than Cohen and Hofstee methods in dental written assessments, especially in early and middle years](angoff-lower-cutoffs-higher-pass-rates.md) — related
 - [Percentage rating format in the Modified Angoff method yields higher reliability than the Yes/No format, with ICCs of 0.48–0.65 versus a maximum of 0.41](percentage-format-more-reliable-than-yes-no-angoff.md) — related
 - [The Borderline Regression method produced higher OSCE pass rates than Angoff methods (97.5% vs 86.6%) and discrepancies raise concerns for small cohorts](borderline-regression-higher-pass-rates-than-angoff-osce.md) — related
-- [Contextual factors (learner level, discipline, format) moderate Angoff outcomes](angoff-contextual-moderators.md) — related
+- [Angoff standards tend to be more lenient for undergraduates and OSCEs, and stricter for postgraduates and in dentistry](angoff-contextual-moderators.md) — related
 - [Mastery Angoff produces the highest cut scores and lowest pass rates among Angoff variants](mastery-angoff-highest-cut-scores.md) — related
 - [Number of judges positively influences cut scores, while test length influences pass rates](angoff-moderators-judges-items.md)
 - [No students failed the virtual OSCE or their clerkship, with cut-scores set by the Borderline Regression Method and an Angoff process](virtual-osce-no-failures-brm-angoff.md) — related

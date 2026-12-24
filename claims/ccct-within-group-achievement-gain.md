@@ -66,8 +66,8 @@ Paired samples t-test within the lecture-based control group (n = 36), pre-test 
 
 ## Related Claims
 - [CCCT participation improved prospective teachers' co-regulation situations (g = 0.512)](ccct-improved-co-regulation.md) — related
-- [CCCT participation improved prospective teachers' attitudes towards cooperativeness (g = 0.751)](ccct-improved-cooperativeness-attitudes.md) — related
-- [Prospective teachers taught with CCCT outperformed a lecture-based control group on academic achievement (g = 0.839)](ccct-outperformed-lecture-achievement.md) — a broader claim this one bears on
+- [Prospective teachers' self-reported attitudes towards cooperativeness were more positive after two weeks of CCCT than before (one group, g = 0.751)](ccct-improved-cooperativeness-attitudes.md) — related
+- [Prospective teachers in a department taught with CCCT scored higher on a curriculum-development test than those in another department taught by lecture (g = 0.839)](ccct-outperformed-lecture-achievement.md) — a broader claim this one bears on
 - [Prospective teachers' qualitative feedback credited CCCT with communication, teamwork and engagement gains but noted unequal participation and time constraints](ccct-qualitative-strengths-challenges.md) — related
 - [Mobile-supported collaborative learning produced higher maths-test gains than no-treatment control](mobile-math-higher-gains-than-control.md) — related
 - [Prior Turkish research overwhelmingly reports positive achievement effects of cooperative learning techniques, in contrast to this study's null result](turkish-cooperative-learning-studies-93-percent-positive.md) — related

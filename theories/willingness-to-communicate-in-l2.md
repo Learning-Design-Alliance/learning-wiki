@@ -13,7 +13,7 @@ generated:
 # Willingness to Communicate in a Second Language
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 12 claims (10 for, 2 mixed) · 9 studies (4 associational, 2 causal, 1 review, 1 qualitative, 1 design), `q2`–`q3` · 2 of 9 report an effect size · 10 claims rest on one study
+> **Evidence** · 12 claims (10 for, 2 mixed) · 9 studies (4 associational, 2 causal, 1 review, 1 qualitative, 1 design), `q1`–`q3` · 2 of 9 report an effect size · 10 claims rest on one study
 <!-- Hub page (2026-09-30). The Description is compiled from the fetched articles that discuss this
 theory: eric-ej1080097, eric-ej1080228, eric-ej1208383 (eric-ed537603 and eric-ej1288838 were also read; neither discusses the model, and eric-ej1288838 only cites a WTC study in its references). The primary works in Key Sources were verified against Crossref but not read. -->
 
@@ -42,8 +42,8 @@ The articles call the model heuristic. They report that different studies find d
 
 - [Motivation correlates positively and significantly with L2 willingness to communicate among Turkish EFL preparatory students](../claims/motivation-correlates-with-l2-wtc-turkish-efl.md) [+M]
 - [WTC differs significantly across class sizes in Iranian EFL classes, with the smallest class showing the highest WTC](../claims/class-size-significant-wtc-difference-iranian-efl.md) [+M]
-- [WTC decreases as class size increases on both talk-time and turns of talk](../claims/wtc-decreases-as-class-size-increases.md) [+M]
-- [Participation in interpersonal audio discussions produced no statistically significant changes in overall willingness to communicate, though most students reported unchanged or increased WTC](../claims/audio-discussions-no-significant-wtc-change.md) [~M]
+- [In three EFL classes observed for six weeks, students in the class of 5 talked longer and took more turns than students in the classes of 10 and 15](../claims/wtc-decreases-as-class-size-increases.md) [+M]
+- [Introductory French students' overall willingness to communicate did not change significantly over three interpersonal audio discussions, and most reported it unchanged or increased](../claims/audio-discussions-no-significant-wtc-change.md) [~W]
 - [Studies directly measuring WTC consistently report positive effects of AI on EFL learners' WTC across tool types, contexts, and age groups](../claims/ai-directly-enhances-efl-wtc.md) [+W] — attached 2026-10-12 from Zhang S et al. (2026), which proposed "Integrated multi-pathway framework of AI's impacts on EFL learners' WTC, extending MacIntyre et al.'s pyramid model".
 - [GenAI feedback perceptions, pronunciation self-efficacy, and WTC are all positively intercorrelated, and learners report positive feedback perceptions and moderate self-efficacy and WTC](../claims/genai-epse-wtc-positive-correlations-descriptives.md) [+M]
 - [English pronunciation self-efficacy partially mediates the association between GenAI-based pronunciation feedback perceptions and willingness to communicate, with the indirect effect accounting for 69.9% of the total effect](../claims/epse-partially-mediate-genai-feedback-wtc.md) [+M]

@@ -42,12 +42,11 @@ Meta-analysis of studies grouped by duration (<10 min vs >=10 min) across all st
 > "the cumulative Cronbach's alpha for both groups indicated not reaching good internal consistency (0.73 and 0.77, respectively)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 prints a pooled alpha of 0.88 (95% CI 0.86-1.00) for three studies whose alphas are 0.65 (n=123), 0.69 (n=626) and 0.88 (n=69). That cannot be right: the article's own weighting formula gives about 0.73, and the same formula reproduces its other 5-10 station (0.83), under-5 station (0.75) and 10-minutes-or-more (0.64) figures. The article's headline recommendation of under 10 minutes per station rests on this figure.
 
 ## Related Claims
-- [OSCE designs with 5-10 stations achieve good internal consistency (Cronbach's alpha = 0.83), outperforming designs with fewer than 5 or more than 10 stations](osce-5-10-stations-optimal-reliability.md) — related
-- [Cronbach's alpha values for OSCE scores vary widely across studies, ranging from 0.43 to 0.93, with most studies not reaching good internal consistency](osce-cronbach-alpha-wide-variability.md) — related
-- [When OSCEs have 5-10 stations, duration per station under 10 minutes yields significantly better internal consistency (alpha = 0.88) than 10 or more minutes (alpha = 0.64)](osce-station-duration-under-10-minutes-better-reliability.md) — related
+- [Pooled Cronbach's alpha was higher for OSCEs with 5-10 stations (0.83) than for those with fewer than 5 (0.75) or more than 10 (0.77), with very high variation between studies](osce-5-10-stations-optimal-reliability.md) — related
+- [Cronbach's alpha values for OSCE scores vary widely, from 0.43 to 0.93, with 15 of 26 reported values below the 0.8 threshold for good internal consistency](osce-cronbach-alpha-wide-variability.md) — related
 - [A six-station sport medicine OSCE showed high reliability and construct validity, with senior residents outscoring junior residents](dwyer-sem-osce-reliability-validity.md) — related
 - [OSCE appears to be an appropriate examination format little influenced by external factors such as examiner background or time of day](osce-appropriate-format-little-influenced-by-external-factors.md) — related
 - [The 10-minute two-station four-domain modified OSCE is more sensitive than the end-of-rotation comprehensive score in detecting key competency differences from pathway-driven training.](modified-osce-more-sensitive-than-comprehensive-score.md) — related

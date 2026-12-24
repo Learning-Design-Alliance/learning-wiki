@@ -46,5 +46,5 @@ Domain-level results (Table 1) of the two-university quasi-experiment: communica
 
 ## Related Claims
 - [Beginner nursing students report significantly higher satisfaction with medium-fidelity simulation than with high-fidelity simulation across most SSHF domains](mfs-higher-satisfaction-than-hfs-beginners.md) — related
-- [The relationship-between-theory-and-practice domain is the sole SSHF domain in which the HFS group outscored the MFS group](hfs-higher-theory-practice-domain.md) — related
+- [Nursing students using high-fidelity simulation rated the link between theory and practice higher than students using medium-fidelity simulation at another university, who rated every other satisfaction domain higher](hfs-higher-theory-practice-domain.md) — related
 - [Satisfaction differences between MFS and HFS are non-significant for several individual SSHF items, including cases recreating real situations and communication with the family](null-items-mfs-hfs-satisfaction.md) — related

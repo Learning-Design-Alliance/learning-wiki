@@ -17,7 +17,7 @@ sources:
 # Analyze terminal behavior and objectives before manipulating teaching methods in instructional design
 
 > **Design Process** · [All design processes](index.md)
-> **Evidence** · 27 claims (17 for, 9 mixed, 1 against) · 28 studies (16 causal, 8 associational, 2 theoretical, 1 review, 1 design), `q1`–`q3` · 3 of 28 report an effect size · 26 claims rest on one study
+> **Evidence** · 26 claims (17 for, 8 mixed, 1 against) · 27 studies (15 causal, 8 associational, 2 theoretical, 1 review, 1 design), `q1`–`q3` · 3 of 27 report an effect size · 25 claims rest on one study
 
 ## Description
 Glaser's design orientation sets a task sequence: specify the terminal performance standard, determine student entry characteristics and prerequisites, construct procedures and materials to move the learner from one state to the other with provisions for motivation, and assess achieved competence against criteria. He argues analysis of behavior has been neglected yet has been the most influential element in recent instructional improvements, more so than manipulations of teaching method.
@@ -54,8 +54,7 @@ Glaser's design orientation sets a task sequence: specify the terminal performan
 - [Latent profile analysis of pre-service teachers' CT skills identifies three profiles (Novice, Developing, Proficient), revealing heterogeneous, non-linear skill acquisition](../claims/three-ct-profiles-preservice-teachers-lpa.md) [+W]
 - [Advanced-placement students outperformed vocational-school students on most learner characteristics, with large effect sizes except interest](../claims/school-track-differences-learner-characteristics.md) [~W]
 - [Baseline reading and untaught Grade 2 vocabulary scores correlated moderately with near-, mid-, and far-transfer comprehension outcomes](../claims/baseline-reading-and-untaught-vocabulary-correlations-transfer.md) [~W]
-- [Prior mathematical ability moderates tablet-DGBL gains, with mixed direction across studies](../claims/prior-math-ability-mixed-moderator.md) [~W]
-- [The three study groups differed significantly in prior knowledge of electrochemical cells before instruction, with the CLMG group starting highest](../claims/pretest-differences-electrochemical-groups.md) [~W]
+- [Evidence on whether children's prior mathematical ability changes how much they gain from tablet maths games is mixed](../claims/prior-math-ability-mixed-moderator.md) [~W]
 - [Students' mathematical prior knowledge strongly influences MLTA: the higher the MPK, the higher the MLTA and its N-gain in both teaching approaches](../claims/mpk-influences-mlta.md) [+W]
 - [Pre-intervention math skill does not moderate first-grade arithmetic intervention effects on any outcome for either contrast](../claims/pre-intervention-math-skill-no-moderation-first-grade-intervention.md) [-W]
 - [Before teaching, the two departments showed equivalent mathematical performance on a written pre-test](../claims/pre-test-equivalent-departments.md) [+W]

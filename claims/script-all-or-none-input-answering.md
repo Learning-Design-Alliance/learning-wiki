@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Scripted students tended to answer either all or none of a discussion's input questions, and the structured interface strengthened this all-or-none pattern"
-description: "Scripted students tended to answer either all or none of a discussion's input questions, and the structured interface strengthened this all-or-none pattern"
+title: "Scripted students tended to answer either all or none of a discussion's input questions, more so with the structured interface than with written instructions alone"
+description: "Scripted students tended to answer either all or none of a discussion's input questions, more so with the structured interface than with written instructions alone"
 id: script-all-or-none-input-answering
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Scripted students tended to answer either all or none of a discussion's input questions, and the structured interface strengthened this all-or-none pattern
+# Scripted students tended to answer either all or none of a discussion's input questions, more so with the structured interface than with written instructions alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` More students in scripted conditions filled in either all or none of the inputs belonging to one discussion (d=1.5), with a similar difference between the two scripted groups (d=0.9). [→ Judith Schoonenboom 2008](#judith-schoonenboom-2008)
+`q2 i3` More students in scripted conditions filled in either all or none of the inputs belonging to one discussion (d=1.5), with a similar difference between the script-only and script+interface groups (d=0.9). [→ Judith Schoonenboom 2008](#judith-schoonenboom-2008)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Judith Schoonenboom. (2008). The effect of a script and a structured interface i
 
 `q2 · i3` · `causal · r1`
 
-ANOVA on student-level scores (N=42), coding 1 for answering all or none of a discussion's questions and 0 for answering some. The article reports "more students in the scripted conditions filled in either all or none of the inputs" with the printed statistics.
+ANOVA on student-level scores (N=42), coding 1 for answering all or none of a discussion's questions and 0 for answering some. The article reports "more students in the scripted conditions filled in either all or none of the inputs" with the printed statistics. The article does not say that groups were assigned at random, and only three of the ten groups were unscripted.
 
 > "An ANOV A showed that more students in the scripted conditions filled in either all or none of the inputs belonging to one of the discussions (p=0.000, Cohen 's d=1.5); a similar difference was found between the two scripted groups ( p=0.000, Cohen 's d=0.9)."
 
@@ -48,4 +48,4 @@ ANOVA on student-level scores (N=42), coding 1 for answering all or none of a di
 
 - [Scripted conditions more often produced a discussion phase on differences between group members, but no quality differences in those discussions were detected](script-increases-discussion-on-differences.md)
 - [A three-phased collaboration script leads distance students to provide more and longer input in grounding discussions, with the structured interface further increasing input length](script-increases-grounding-input-amount-length.md)
-- [The script improved adherence to the prescribed order of grounding discussions before group activities, with an additional effect of the structured interface](script-improves-adherence-activity-order.md) — related
+- [Scripted groups kept more closely than unscripted groups to the prescribed order of grounding discussions before group activities, most closely with the structured interface](script-improves-adherence-activity-order.md) — related

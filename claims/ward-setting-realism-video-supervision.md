@@ -46,7 +46,7 @@ Qualitative interview theme 'Realism of the situation' (42 quotations) from the 
 
 ## Related Claims
 - [Patients accepted being filmed during on-ward student supervision, reporting no discomfort and willingness to participate again](patient-acceptance-filmed-bedside-teaching.md) — related
-- [Informants valued realistic scenarios and repetitive practice as learning features that changed clinical PPH behaviour](realism-repetition-valued-pph-simulation.md) — related
+- [Informants valued realistic scenarios and repetitive practice, which they said changed how they handled postpartum haemorrhage in the clinic](realism-repetition-valued-pph-simulation.md) — related
 - [Stakeholders desire open-skills simulators with high fidelity, haptic feedback, realistic tissue behaviour and complex inbuilt scenarios](desired-open-skills-simulator-features-fidelity-haptics.md) — related
 - [Qualitative responses indicated all participants had positive experiences, perceiving the simulation as realistic, and several reported feeling present in the scenario.](360-video-realism-presence-qualitative.md) — related
 - [Nursing students perceive simulation-based BLS scenarios as realistic and clinically relevant, which enhances their understanding of BLS procedures and readiness for emergencies](simulation-bls-perceived-realism-clinical-relevance.md) — related

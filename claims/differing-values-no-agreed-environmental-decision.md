@@ -48,4 +48,4 @@ Ethnographic analysis of the Cooper's Hawk problem-posing space (Findings). Mack
 ## Related Claims
 - [Global change instruction poses a distinctive challenge: learners must view global change holistically while analysing individual issues at local and regional levels](global-change-holistic-and-local-analysis-challenge.md) — related
 - [Dietitians' barriers and enablers to pro-environmental action fall into three themes: personal, social and professional, and contextual and environmental factors](three-themes-barriers-enablers-pro-environmental-dietitians.md) — related
-- [Reflexive noticing shifts teacher discourse from stabilization to possibility, while surprises alone often re-stabilize it](reflexive-noticing-shifts-stabilization-to-possibility-discourse.md) — related
+- [In one school's year-long intervention, teachers' talk about students opened up through reflexive noticing, while surprises alone were often explained away as exceptions](reflexive-noticing-shifts-stabilization-to-possibility-discourse.md) — related

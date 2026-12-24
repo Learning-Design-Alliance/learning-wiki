@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Peer review helped students notice their own mistakes through reviewing others' work"
-description: "Peer review helped students notice their own mistakes through reviewing others' work"
+title: "One student reported that reviewing other groups' work showed how groups miss mistakes in their own work that they notice in others'"
+description: "One student reported that reviewing other groups' work showed how groups miss mistakes in their own work that they notice in others'"
 id: peer-review-reveals-own-mistakes
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Peer review helped students notice their own mistakes through reviewing others' work
+# One student reported that reviewing other groups' work showed how groups miss mistakes in their own work that they notice in others'
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Students reported that reviewing other groups' work helped them spot mistakes they themselves had made but not noticed. [→ van den Berg 2024](#van-den-berg-2024)
+`q1 i?` One student, quoted by the authors as a positive outcome of peer review, said that groups spotted what other groups had done wrong while not noticing the same fault in their own assignments. [→ van den Berg 2024](#van-den-berg-2024)
 
 ## Evidence
 
@@ -55,7 +55,7 @@ Student quote from iteration 2 qualitative data on peer review and online feedba
 - [Peer observation and structured debriefing are perceived by students as key opportunities for reflection and learning during simulation](debriefing-peer-observation-reflection.md) — related
 - [Students perceived reflective “what-if” discussions and peer dialogue around VP feedback as supporting abstraction of underlying principles](what-if-peer-dialogue-abstraction-perceptions.md) — related
 - [Participants reported markedly improved feedback skills as the most tangible improvement from the program.](pedagogical-internship-track-feedback-skills.md) — related
-- [In Critical Care simulation sessions, knowledge-based mistakes and lapses (Reason) and communication breakdown and poor team performance (Round) were the most commonly observed errors, while violations and sloths were least frequent](simulation-error-frequency-reason-round.md) — related
+- [After Critical Care simulation sessions, participants and tutors most often reported knowledge-based mistakes and lapses (Reason) and frequent communication breakdown and poor team performance (Round), and least often violations and sloths](simulation-error-frequency-reason-round.md) — related
 - [Peer assessment functions as a learning activity: evaluating peers helps students review their own knowledge and clinical skills](peer-assessment-as-learning-activity.md) — possibly the same claim (merge candidate)
 - [Observing peer videos benefited students regardless of whether the peer performance was better or worse than their own](peer-videos-benefit-regardless-of-performance-level.md) — related
 - [Video-based self-reflection helped some medical students identify mistakes in communication and technical skills of which they were previously unaware](video-self-reflection-reveals-unnoticed-mistakes.md) — related

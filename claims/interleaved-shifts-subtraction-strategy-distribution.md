@@ -66,4 +66,4 @@ Nemeth L, Werker K, Arend J, Vogel S and Lipowsky F (2019). Interleaved Learning
 ## Related Claims
 - [Students fall into four adaptivity profiles differing in strategy-specific adaptive use](four-adaptivity-clusters-subtraction-strategies.md) — related
 - [Interleaved students used the standard written algorithm more adaptively than blocked students](interleaved-improves-standard-algorithm-adaptivity.md) — related
-- [The strategy intervention improved third graders' adaptive use of strategies relative to untreated classmates](intervention-improved-adaptive-use-versus-classmates.md) — related
+- [Third graders who took a one-week strategy course gained more in adaptive use of strategies over three months than classmates who did not take it](intervention-improved-adaptive-use-versus-classmates.md) — related

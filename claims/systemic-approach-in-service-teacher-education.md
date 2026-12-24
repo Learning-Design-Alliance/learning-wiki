@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Systemic approach in in-service teacher education promotes holistic thinking but short, fragmented training hinders it (review reports Khisty, 1997)
-description: Systemic approach in in-service teacher education promotes holistic thinking but short, fragmented training hinders it (review reports Khisty, 1997)
+title: "Khisty (1997), as reported in a review, suggests that a systemic approach to in-service teacher education promotes holistic thinking, while short, fragmented training hinders it"
+description: "Khisty (1997), as reported in a review, suggests that a systemic approach to in-service teacher education promotes holistic thinking, while short, fragmented training hinders it"
 id: systemic-approach-in-service-teacher-education
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Systemic approach in in-service teacher education promotes holistic thinking but short, fragmented training hinders it (review reports Khisty, 1997)
+# Khisty (1997), as reported in a review, suggests that a systemic approach to in-service teacher education promotes holistic thinking, while short, fragmented training hinders it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`

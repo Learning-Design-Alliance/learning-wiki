@@ -65,6 +65,6 @@ The review's own interpretation (Discussion): comparator groups also differed in
 
 ## Related Claims
 - [Immersive VR simulation of a clinical exam reduced state anxiety in OT students at the time point one week before the OSCE compared to controls](vr-reduces-state-anxiety-before-osce.md) — a narrower finding that bears on this claim
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](ir-dental-equivalence-mixed-findings.md) — related
 - [Nursing students who spent 10–15 minutes in a VR game or relaxation app before clinical practice reported lower state anxiety than those with usual preparation, though their own anxiety did not fall significantly](ivr-lowers-state-anxiety-nursing-students.md) — related

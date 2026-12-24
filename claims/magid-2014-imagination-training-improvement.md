@@ -45,7 +45,7 @@ Open-ended post-workshop questionnaire responses from both groups, which receive
 
 
 ## Related Claims
-- [Modeling training improved imaginative play in disadvantaged kindergartners, with gains in imaginativeness, verbal communication, spontaneity, and attention span persisting two months](modeling-training-improves-imaginative-play.md) — related
+- [Disadvantaged kindergartners given eight make-believe modeling sessions played more imaginatively afterwards, while a control group did not change, and still did so two months later](modeling-training-improves-imaginative-play.md) — related
 - [Imagining the Ideal L2 self evoked pride and other positive emotions that participants reported as motivating their study of English](magid-2014-pride-ideal-l2-self-motivation.md) — related
 - [Both information-only and imagined-contact-only interventions were tested against a control for improving attitudes toward peers with disabilities](information-and-imagined-contact-interventions-tested-separately.md) — related
 - [A short imagination pre-training does not significantly change how clearly learners feel they picture a virtual environment](imagination-pretraining-no-significant-subjective-spatial-model.md) — related

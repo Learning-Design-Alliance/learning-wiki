@@ -55,12 +55,12 @@ Libor Klubal, Katerina Kostolanyova and Vojtěch Gybas. (2017). Using Tablet and
 
 `q2 · i?` · `causal · r1`
 
-Observational account of the parallel frontal lesson. The worksheet task ran to 42 minutes, and with "only 3 minutes left" the teacher skipped the following activity; the game was only handed out at the end.
+Observational account of the parallel frontal lesson. The first students finished the worksheet at 42 minutes, and with "only 3 minutes left" the teacher skipped the following activity. The lesson plan had the game at the end of the class, but the authors state that these students could not play it.
 
 > "The first students finished the tasks 42 minutes into the class. As there were only 3 minutes left, the teacher decided not to proceed to the following activity."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself: section 2.3 says the control class played the game at the end; sections 2.4 and 3 say there was no time for it.
 
 ## Related Claims
 - [The experimental group answered achievement tests faster (6.18 minutes) than the control group (7.51 minutes)](cft-hypertext-design-faster-test-completion.md) — related

@@ -47,4 +47,4 @@ Semester-wise comparison of the eight checklist items (Table 2) in the 61-studen
 ## Related Claims
 - [Group, time, and group-by-time interaction all significantly influenced normal vaginal birth skill scores over three semesters](gee-group-time-interaction-birth-skills.md) — a broader claim this one bears on
 - [The skill advantage from pre-clinical simulation training persisted across three academic semesters](simulation-effect-long-lasting-three-semesters.md) — a broader claim this one bears on
-- [Far more simulation-trained students reached good or excellent skill levels than controls](simulation-group-good-excellent-skill-levels.md) — related
+- [More simulation-trained midwifery students than controls were rated good or excellent at vaginal birth skills, with the widest gap in the first semester assessed](simulation-group-good-excellent-skill-levels.md) — related

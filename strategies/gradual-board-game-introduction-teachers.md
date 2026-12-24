@@ -40,8 +40,8 @@ The article recommends a set of good practices for introducing modern board-game
 ## Claims
 
 - [The board-game group showed greater pre-post improvement than controls in reading fluency, maths fluency and calculus in grades two to six](../claims/board-games-improve-reading-maths.md) [+W]
-- [Playing modern board games in class produced greater pre-post improvement in working-memory updating than regular classes, in both first-grade and second-to-sixth-grade samples](../claims/board-games-improve-updating-primary.md) [+W]
-- [Classroom board-game play improved inhibition in first grade but not in grades two to six, where inhibition and flexibility improved in both groups](../claims/board-games-inhibition-grade-dependent.md) [~W]
+- [Playing modern board games in class produced greater gains in working-memory updating than regular classes in grades two to six; in first grade the gain appeared only on the hardest block of the task](../claims/board-games-improve-updating-primary.md) [+W]
+- [Classroom board-game play improved inhibition reaction time, but not errors or efficiency, in first grade; in grades two to six, inhibition reaction time and flexibility efficiency improved in both groups](../claims/board-games-inhibition-grade-dependent.md) [~W]
 
 ## Related Strategies
 

@@ -64,4 +64,4 @@ The review's narrative synthesis of application studies: "в подавляющ�
 
 
 ## Related Claims
-- [4C/ID shifts instruction from fragmented teaching toward integrated, holistic learning of complex professional skills](4cid-integrated-holistic-complex-skill-teaching.md) — related
+- [A review names as the main advantage of 4C/ID the possibility of moving from fragmented teaching toward integrated, holistic learning of complex professional skills](4cid-integrated-holistic-complex-skill-teaching.md) — related

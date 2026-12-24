@@ -65,4 +65,4 @@ Same experiment: a MANOVA on unique and duplicated experiment counts showed no s
 
 ## Related Claims
 - [Hypothesis specificity differed by task type: intermediate participants stated fewer partially-specified hypotheses than abstract participants, but more fully-specified hypotheses than concrete participants](hypothesis-specificity-varies-by-task-type.md) — reports the opposite
-- [Concrete-task participants conducted a significantly lower percentage of exploratory experiments than intermediate-task participants, whose exploratory percentage matched the abstract condition](concrete-task-lower-exploratory-experiments.md) — related
+- [Students given a simulation with familiar, inferable relations ran a significantly lower percentage of exploratory experiments than students given familiar variables without inferable relations, who did not differ significantly from students given unfamiliar variables](concrete-task-lower-exploratory-experiments.md) — related

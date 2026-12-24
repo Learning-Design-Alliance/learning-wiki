@@ -49,4 +49,4 @@ Random-effects regression with controls (Table 3 Panel B) on the self-designed c
 - [Prosodiya training significantly improves standardized spelling scores (DRT) in primary school children](prosodiya-improves-standardized-spelling.md) — related
 - [Prosodiya training significantly improves children's syllable stress awareness in a randomized controlled field trial](prosodiya-improves-syllable-stress-awareness.md) — related
 - [Prosodiya training significantly reduces spelling mistakes in vowel length marking (DRT)](prosodiya-reduces-vowel-length-errors-drt.md) — related
-- [Transfer to untrained words occurs for spelling but not for reading outcomes](morphology-transfer-untrained-words-spelling-not-reading.md) — related
+- [Morphology instruction shows a significant effect on spelling untrained words, but the effect on reading untrained words is not statistically reliable](morphology-transfer-untrained-words-spelling-not-reading.md) — related

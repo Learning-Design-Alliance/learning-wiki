@@ -45,7 +45,7 @@ Theoretical exposition of Cummins' developmental interdependence hypothesis with
 
 
 ## Related Claims
-- [L1 and L2 academic proficiencies are developmentally interdependent, so instruction in either language can build underlying academic ability](l1-l2-academic-interdependence-transfer.md) — a broader claim this one bears on
+- [Cummins' interdependence hypothesis holds that first- and second-language academic proficiency develop interdependently, so instruction in either language could build a shared academic proficiency](l1-l2-academic-interdependence-transfer.md) — a broader claim this one bears on
 - [L1 and L2 CALP are interdependent: strong promotion of L1 literacy in the early grades entails no adverse consequences for English](l1-l2-calp-interdependence-no-adverse-consequences.md) — a broader claim this one bears on
 - [Small-scale studies suggest age 15-16 with intermediate English proficiency (reading GE 5) is a good immigration age](arrival-age-15-16-ge5-good-immigration-age.md) — related
 - [Preservation of the mother tongue predicts second-language achievement among migrant children](mother-tongue-preservation-predicts-l2-achievement.md) — related

@@ -47,6 +47,6 @@ Moderator analysis of focus of CAI use across 219 effect sizes (Table 2 within-g
 ## Related Claims
 - [CAI effects are largest when used across several class meetings rather than an entire semester](cai-duration-several-classes-largest-effect.md) — related
 - [Face-to-face course delivery with CAI outperforms online delivery of CAI in statistics education](cai-face-to-face-outperforms-online-delivery.md) — a narrower finding that bears on this claim
-- [For material students have prior knowledge of (work-energy theorem), tutorial effectiveness depends significantly on teaching quality, with the ideal Socratic implementation best](instructor-quality-matters-with-prior-knowledge.md) — related
-- [A computer-based implementation of the tutorial yields the lowest post-test scores, statistically lower on momentum than every other style in the same study and the prior study's ideal implementation](computer-based-tutorial-implementation-lowest-posttest.md) — related
+- [On a topic students had already met (work-energy theorem), groups led by a highly skilled Socratic teaching assistant scored higher than most other tutorial versions; on a new topic (momentum) the versions did not differ](instructor-quality-matters-with-prior-knowledge.md) — related
+- [Students who worked through a physics tutorial alone on a computer scored lower on the momentum post-test than students in every cooperative-group version of the same study](computer-based-tutorial-implementation-lowest-posttest.md) — related
 - [CAI has a moderate positive effect on student achievement in postsecondary statistics education (d = 0.566)](cai-moderate-positive-effect-postsecondary-statistics.md) — a broader claim this one bears on

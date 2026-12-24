@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Concrete-task participants conducted a significantly lower percentage of exploratory experiments than intermediate-task participants, whose exploratory percentage matched the abstract condition
-description: Concrete-task participants conducted a significantly lower percentage of exploratory experiments than intermediate-task participants, whose exploratory percentage matched the abstract condition
+title: "Students given a simulation with familiar, inferable relations ran a significantly lower percentage of exploratory experiments than students given familiar variables without inferable relations, who did not differ significantly from students given unfamiliar variables"
+description: "Students given a simulation with familiar, inferable relations ran a significantly lower percentage of exploratory experiments than students given familiar variables without inferable relations, who did not differ significantly from students given unfamiliar variables"
 id: concrete-task-lower-exploratory-experiments
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Concrete-task participants conducted a significantly lower percentage of exploratory experiments than intermediate-task participants, whose exploratory percentage matched the abstract condition
+# Students given a simulation with familiar, inferable relations ran a significantly lower percentage of exploratory experiments than students given familiar variables without inferable relations, who did not differ significantly from students given unfamiliar variables
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -37,7 +37,7 @@ Ard W. Lazonder, Pascal Wilhelm, Emiel van Lieburg. (2009). Unraveling the influ
 
 `q3 · i3` · `causal · r2`
 
-In the randomized three-task experiment, ANOVA showed a significant difference in exploratory experiments (F(2,53) = 11.28, p < .01); the concrete condition (M = 12.27%) was lower than the intermediate condition (M = 46.58%), "t(53) = 4.45, p\ .01, r = .52".
+In the randomized three-task experiment, ANOVA showed a significant difference in exploratory experiments (F(2,53) = 11.28, p < .01); the concrete condition (M = 12.27%) was lower than the intermediate condition (M = 46.58%), "t(53) = 4.45, p\ .01, r = .52". The intermediate and abstract (M = 40.86%) conditions did not differ significantly (p = .46).
 
 > "Planned contrasts revealed that participants in the concrete condition had a signiﬁcantly lower percentage of exploratory experiments than participants from the intermediate condition ( t(53) = 4.45, p\ .01, r = .52)."
 

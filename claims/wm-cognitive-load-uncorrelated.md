@@ -47,5 +47,5 @@ Correlational analysis reported in the discussion (correlation table in Appendix
 ## Related Claims
 - [Invested mental effort and perceived task difficulty are strongly correlated yet relate differently to relative task difficulty, indicating the two ratings measure different aspects of overall cognitive load](mental-effort-and-task-difficulty-ratings-differ.md) — related
 - [Exploratory correlations showed moderate to strong descriptive associations between selected user experience and cognitive load dimensions](incarne-ux-cognitive-load-correlations.md) — related
-- [Invested mental effort and perceived task difficulty are significantly positively correlated at all measurement points except MP2.5, with correlations increasing as material complexity rises](effort-difficulty-positively-correlated-except-mp25.md) — related
+- [Pupils' ratings of mental effort and task difficulty correlated positively at 20 of 21 points in three worked examples, more strongly as the material became more complex](effort-difficulty-positively-correlated-except-mp25.md) — related
 - [Working memory did not significantly moderate the effect of fading on posttest math performance](wm-does-not-moderate-fading.md) — related

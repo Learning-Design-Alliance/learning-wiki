@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Guided learning at workstations (G2) produced significantly higher post- and retention-test knowledge than conventional workstations (G1) and teacher-centered instruction (G3) in low achievers
-description: Guided learning at workstations (G2) produced significantly higher post- and retention-test knowledge than conventional workstations (G1) and teacher-centered instruction (G3) in low achievers
+title: "Low-achieving eighth graders taught with guided workstations scored higher on post- and retention knowledge tests than those taught with conventional workstations or teacher-centered lessons"
+description: "Low-achieving eighth graders taught with guided workstations scored higher on post- and retention knowledge tests than those taught with conventional workstations or teacher-centered lessons"
 id: guided-workstations-best-cognitive-outcome-low-achievers
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Guided learning at workstations (G2) produced significantly higher post- and retention-test knowledge than conventional workstations (G1) and teacher-centered instruction (G3) in low achievers
+# Low-achieving eighth graders taught with guided workstations scored higher on post- and retention knowledge tests than those taught with conventional workstations or teacher-centered lessons
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a quasi-experiment with low-achieving 8th graders, the student-centered guided workstation group scored significantly higher in post- and retention tests than both the conventional workstation group and the teacher-centered group. [→ Heyne 2012](#heyne-2012)
+`q2 i?` In a quasi-experiment with low-achieving 8th graders, the student-centered guided workstation group scored significantly higher in post- and retention tests than both the conventional workstation group and the teacher-centered group; among the higher-level students alone, guided workstations and teacher-centered lessons did not differ. [→ Heyne 2012](#heyne-2012)
 `q2 i?` All three instruction groups showed significant pre-to-post and pre-to-retention gains and significant forgetting, irrespective of teaching method. [→ Heyne 2012 (2)](#heyne-2012-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Heyne, T., & Bogner, F. X. (2012). Guided Learning at Workstations about Drug Pr
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental comparison of 16 Bavarian classes (G1 n=72, G2 n=93, G3 n=84) taught cannabis-prevention content; Kruskal-Wallis tests differed at posttest and retention (Chi-Square(T-2) = 31.94; Chi-Square(T-3) = 18.43), and the article reports "significantly higher achievement scores for student-centered guided lessons (G2)". No effect size printed.
+Quasi-experimental comparison of 13 Bavarian classes (G1 n=72, G2 n=93, G3 n=84) taught cannabis-prevention content, with an untaught control group (n=52) that took only the pretest and retention test; Kruskal-Wallis tests differed at posttest and retention (Chi-Square(T-2) = 31.94; Chi-Square(T-3) = 18.43), and the article reports "significantly higher achievement scores for student-centered guided lessons (G2)". No effect size printed.
 
 > "Subsequent pair-wise analyses of the three instruction groups (Mann-Whitney-U-Test) identified significantly higher achievement scores for student-centered guided lessons (G2) in post- and retention tests compared to G1 (student-centered) and G3 (teacher-centered)."
 

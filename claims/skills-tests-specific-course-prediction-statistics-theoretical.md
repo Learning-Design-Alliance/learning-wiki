@@ -46,7 +46,7 @@ Specific-course analyses in Study 1 correlating admission tests with statistics-
 
 
 ## Related Claims
-- [A literature-based curriculum-sampling admission test shows high, cohort-consistent operational predictive validity for first-year GPA (rc = .56) in undergraduate psychology applicants](curriculum-sampling-test-high-predictive-validity-fygpa.md) — related
+- [A literature-based curriculum-sampling admission test shows high, cohort-consistent operational predictive validity for first-year GPA (rc = .56) in an undergraduate psychology program](curriculum-sampling-test-high-predictive-validity-fygpa.md) — related
 - [Scaffolding level provides no consistent additional predictive information about subsequent exam performance beyond prior achievement and observed dialogue behavior](scaffolding-little-incremental-exam-prediction.md) — related
 - [AI-context variables and personality traits add incremental variance to self-directed learning beyond covariates, but personality-trait × AI-dimension interactions add only a substantively small increment](hierarchical-regression-incremental-variance-sdl.md) — related
 - [SEB skills add incremental validity over Big Five traits in predicting ACT scores, and traits add a smaller increment over skills](seb-skills-incremental-validity-over-traits-act.md) — related

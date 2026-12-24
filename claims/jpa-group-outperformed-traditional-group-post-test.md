@@ -37,12 +37,12 @@ Hanna Onyi Yusuf. (2013). Impact Of Using Joint Productive Activity Approach On 
 
 `q2 · i?` · `causal · r1`
 
-Between-group comparison from the study's post-test results (Tables 2–4): the experimental JPA group at GJSS Doka scored higher than the control group at GJSS Makera on both post-tests. The article reports the difference as significant but prints no effect size.
+Quasi-experiment without randomisation, 20 students in each of two schools, taught for six weeks. In the post-test results (Table 2), the experimental JPA group at GJSS Doka scored higher than the control group at GJSS Makera on both post-tests. The article calls the difference significant, but its printed t-tests compare pre-test with post-test within each group, not the two groups, and no effect size is given.
 
 > "One can thus conclude that the JPA is relatively more effective in teaching second language learners reading comprehension. Since this group of students performed significantly better than those taught using the traditional method in the two reading comprehension tests."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 prints t = 2.350 and 2.360 against a critical value of 1.960 yet calls them not significant, and those t values do not follow from the printed means and SDs (about 1.4 for 38 df).
 
 ## Related Claims
 - [Six weeks of Joint Productive Activity instruction significantly improved Nigerian Junior Secondary II students' reading comprehension performance from pre-test to post-test](jpa-improves-reading-comprehension-pre-post.md) — related

@@ -45,6 +45,6 @@ Final catalogue of the two-round modified Delphi process; the article states the
 
 
 ## Related Claims
-- [Most catalog competencies were classified as perform independently (n=274), followed by perform under supervision (n=55) and master the technique (n=34)](competence-level-distribution-perform-independently-dominant.md) — related
+- [Brazilian specialists agreed that graduating medical students should be able to perform most of 363 listed surgical and anesthesiology skills independently](competence-level-distribution-perform-independently-dominant.md) — related
 - [A two-round modified Delphi process achieved consensus on 273 of 343 preliminary psychomotor competency statements (79.6%) for Brazilian medical graduates](delphi-consensus-273-of-343-preliminary-competencies.md) — related
 - [Participants proposed 103 additional competencies in round one, of which 90 (87.4%) achieved consensus in round two](delphi-90-of-103-participant-suggested-competencies-achieved-consensus.md) — related

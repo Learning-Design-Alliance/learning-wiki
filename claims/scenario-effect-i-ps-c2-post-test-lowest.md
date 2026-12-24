@@ -45,5 +45,5 @@ Post-hoc pairwise comparisons within the I-PS group in the PharmaSim experiment 
 
 
 ## Related Claims
-- [PS-I outperforms I-PS on the interpersonal-relationship strategy in the near-transfer scenario (Client B)](ps-i-better-interpersonal-strategy-near-transfer.md) — related
-- [Problem-solving before instruction (PS-I) maintains diagnostic performance in a complex far-transfer scenario where instruction-first (I-PS) students decline](ps-i-maintains-far-transfer-diagnostic-performance.md) — related
+- [Problem-solving before instruction, with examples from students' own attempt, led to higher interpersonal-relationship strategy scores than instruction first in the near-transfer scenario (Client B), the only significant group difference found](ps-i-better-interpersonal-strategy-near-transfer.md) — related
+- [Instruction-first (I-PS) students scored lower on the hardest far-transfer client than on other clients while problem-solving-first (PS-I) students showed no such drop, but the two groups did not differ significantly on that client](ps-i-maintains-far-transfer-diagnostic-performance.md) — related

@@ -46,5 +46,5 @@ Cross-sectional questionnaire survey of the ABCS3 course: 176 of 230 attendees a
 
 ## Related Claims
 - [PBL is associated with higher student ratings of the medical educational environment (DREEM) than LBL across six Chinese trials, three of them not properly randomised](pbl-higher-dreem-than-lbl.md) — related
-- [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — related
+- [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](simulation-higher-osce-scores-zhang.md) — related
 - [PGY-I residents in the simulation group rate their competence higher after each scenario than lecture-group residents](simulation-group-higher-self-evaluated-competence.md) — related

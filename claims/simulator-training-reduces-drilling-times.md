@@ -48,4 +48,4 @@ Repeated-measure comparison over eight trials for the 20 simulator-trained stude
 - [Proportion of learners completing intubation in under 120 seconds rose from pre-test to post-test in one uncontrolled pre-post study](rcdp-simulation-increases-under-120-seconds-proportion.md) — related
 - [Post-training objective assessments show significantly reduced operation time in pattern cutting and suturing tasks and improved suturing quality](objective-task-time-reduction-suturing-quality-gain.md) — related
 - [VR training on the SimNow platform significantly improved performance on all VR task metrics from pretest to posttest for the whole cohort and for each PGY class](simnow-vr-training-effectiveness.md) — related
-- [Virtual haptic drilling training achieved outcomes similar to conventional practice in less time in restorative dentistry](ir-shortens-dental-training-duration.md) — related
+- [In one restorative dentistry trial, practice on a haptic virtual simulator took less drilling time than practice on plastic teeth, with similar outcomes reported](ir-shortens-dental-training-duration.md) — related

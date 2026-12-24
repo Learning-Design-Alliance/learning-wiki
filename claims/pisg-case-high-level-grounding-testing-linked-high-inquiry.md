@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1007/s11251-018-9460-6"
     title: "Esther Tan (2018). Effects of two differently sequenced classroom scripts on common ground in collaborative inquiry learning. Instructional Science. https://doi.org/10.1007/s11251-018-9460-6"
     author: Esther Tan
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -31,12 +31,12 @@ sources:
 # In the PISG case study, occurrences of high-level grounding and high-level testing co-occurred with more occurrences of high-level inquiry processes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q1`–`q2`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Graphical coding analysis of one PISG small group's full discourse showed that occurrences of high-level grounding (GH) and high-level testing (TH) led to occurrences of high-level generation of evidence, evaluation of evidence and drawing of conclusions. [→ Esther Tan 2018](#esther-tan-2018)
-`q2 i?` The authors' overarching case-study conclusion was that high-level grounding and testing led to more high-level inquiry processes in the PISG script condition. [→ Esther Tan 2018 (2)](#esther-tan-2018-2)
+`q1 i?` Graphical coding analysis of one PISG small group's full discourse showed that occurrences of high-level grounding (GH) and high-level testing (TH) were followed by occurrences of high-level generation of evidence, evaluation of evidence and drawing of conclusions. [→ Esther Tan 2018](#esther-tan-2018)
+`q1 i?` The author concluded from one case-study group per condition that high-level grounding and testing led to more high-level inquiry processes in the PISG script condition. [→ Esther Tan 2018 (2)](#esther-tan-2018-2)
 
 ## Evidence
 
@@ -54,7 +54,7 @@ Graphical coding analysis (Keefer et al.) of one PISG group's complete discourse
 
 Esther Tan (2018). Effects of two differently sequenced classroom scripts on common ground in collaborative inquiry learning. Instructional Science. https://doi.org/10.1007/s11251-018-9460-6
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 The article's own summary of its in-depth discourse analysis: "Case studies of the two groups’ discourse in each experimental condition showed that occurrences of high-level grounding and high-level testing processes led to more occurrences of high-level inquiry processes in the PISG script condition."
 

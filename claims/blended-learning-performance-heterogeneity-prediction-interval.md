@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: The rest
 
 ## Related Claims
 - [Effects of the 5E model on science outcomes are highly heterogeneous, with a 95% prediction interval spanning −0.38 to 1.92](5e-science-effect-heterogeneity.md) — a broader claim this one bears on
-- [The positive GenAI writing effect is robust across dependence-aware, sensitivity, and risk-of-bias specifications, but the wide prediction interval spans near-zero to large effects](genai-writing-effect-robustness-checks.md) — a broader claim this one bears on
+- [The average effect of GenAI support on writing stays positive across alternative analyses (g = 0.55 to 0.80), but the 95% prediction interval runs from -0.59 to 2.19, so some settings may see no benefit or harm](genai-writing-effect-robustness-checks.md) — a broader claim this one bears on
 - [Effect estimates for non-cognitive skill interventions are highly heterogeneous, with 95% prediction intervals spanning negative, null and positive effects](noncognitive-effects-heterogeneous-prediction-intervals.md) — a broader claim this one bears on
 - [Effect sizes across studies show substantial heterogeneity, with wide prediction intervals spanning large negative to large positive true effects](heterogeneity-math-interventions-co-occurring.md) — a broader claim this one bears on
 - [Effects of game-based learning in STEM education vary substantially across studies, with prediction intervals spanning trivial-to-negative through very strong effects](games-stem-substantial-heterogeneity-prediction-intervals.md) — a broader claim this one bears on

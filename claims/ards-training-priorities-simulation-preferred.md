@@ -52,4 +52,4 @@ Single-choice preferred-format item and up to three selected training priorities
 - [Staff interviews identified preference for face-to-face training and lack of protected time during work hours as barriers to uptake of the online modules](barriers-protected-time-face-to-face-preference.md) — related
 - [Prenatal clinicians identify lack of protected time and competing priorities as barriers to TIC training](tic-training-barriers-time-prenatal.md) — related
 - [Procedural simulation workshop training is associated with better advanced communication performance than high-fidelity simulation training](procedural-workshop-better-advanced-communication-ecmo.md) — related
-- [The catheterization domain score is significantly higher after procedural workshop training than after high-fidelity simulation training](catheterization-domain-higher-procedural-workshop-ecmo.md) — related
+- [Residents scored higher on the catheterization domain after a procedural workshop than after high-fidelity simulation, mainly because of better communication; cannulation time and total quality score did not differ](catheterization-domain-higher-procedural-workshop-ecmo.md) — related

@@ -46,5 +46,5 @@ Review reports the Tsai et al. (2017) study comparing VR and tablet-based basket
 
 ## Related Claims
 - [Slow video presentation speed yields higher game performance scores for medium and high complexity basketball tactical content, but not for low complexity content](slow-speed-improves-game-performance-complex-content.md) — related
-- [Slow video presentation speed reduces invested mental effort for medium and high complexity basketball tactical content, but not for low complexity content](slow-speed-reduces-mental-effort-medium-high-complexity.md) — related
+- [Slow video presentation speed reduces self-rated mental effort for medium and high complexity basketball tactical content, with no significant difference for low complexity content](slow-speed-reduces-mental-effort-medium-high-complexity.md) — related
 - [Total number of tactical actions in small-sided games did not differ significantly across groups over time](total-tactical-actions-no-significant-difference.md) — related

@@ -66,5 +66,5 @@ Spotlight interview finding: Birch's coaching roles existed but were limited by 
 ## Related Claims
 - [District leaders use learning walks and ongoing professional learning to reinforce clear, consistent expectations for curriculum use over time](clear-expectations-learning-walks-reinforce-hqim-use.md) — related
 - [Districts use multiple forms of data—learning walks, state assessment items, dashboards, and diagnostics—to give teachers feedback and refine IM implementation over time](data-use-supports-ongoing-hqim-implementation.md) — related
-- [District leaders must take an active role in removing barriers and fostering a supportive culture for coaching programs to succeed](district-leaders-active-role-coaching-success.md) — related
+- [District leaders need to take an active role in removing barriers and fostering a supportive culture to get the most from a coaching program, a Digital Promise brief concludes](district-leaders-active-role-coaching-success.md) — related
 - [Organizational support, clear protocols, and ongoing reinforcement are associated with the most impactful CPD interventions](cpd-organizational-support-protocols-reinforcement.md) — related

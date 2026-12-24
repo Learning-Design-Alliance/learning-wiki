@@ -46,6 +46,6 @@ Baseline comparison in the randomized study (Table 2): overall pre-test objectiv
 
 ## Related Claims
 - [Groups were equivalent on baseline acute asthma knowledge before training, with no statistically significant pre-test difference](no-pretest-difference-hfs-ivc.md) — related
-- [Flipped classroom residents achieve higher post-training theoretical test scores, with equivalent pre-training baseline scores](fc-higher-post-training-theoretical-scores.md) — related
+- [Flipped classroom residents scored higher on a post-training theory test than lecture-taught residents, after similar pre-training scores](fc-higher-post-training-theoretical-scores.md) — related
 - [Score gains from before to after the seminar did not differ significantly between the scene and video groups](no-significant-gain-difference-between-scene-and-video-groups.md) — related
 - [HFS raises students' self-rated knowledge perception and makes more students revise their prior knowledge self-assessment](hfs-raises-knowledge-perception-and-recalibration.md) — related

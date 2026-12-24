@@ -47,6 +47,6 @@ Repeated measures ANOVA of substance use knowledge across baseline, 3 months, an
 ## Related Claims
 - [High-scoring PlayForward players showed significantly higher substance use knowledge than low-scoring players at both 3- and 6-month follow-ups](playforward-high-scorers-higher-substance-use-knowledge.md) — possibly the same claim (merge candidate)
 - [No interaction effects between nutrition groups were found for academic performance over time](no-interaction-effects-nutrition-groups-academic.md) — related
-- [Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores](time-by-group-interaction-problem-solving-plan.md) — related
+- [In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second](time-by-group-interaction-problem-solving-plan.md) — related
 - [The combined Climate and Preventure (CAP) trial showed no significant difference in cannabis use or cannabis-related harms between groups at any follow-up, despite greater cannabis-knowledge gains](cap-climate-preventure-no-cannabis-use-effect.md) — related
 - [Communication self-confidence improved significantly over time in both groups, with a significant group-by-time interaction favoring the experimental group](communication-confidence-time-effect-and-interaction.md) — related

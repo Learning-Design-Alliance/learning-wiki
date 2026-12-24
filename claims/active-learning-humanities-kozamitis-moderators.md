@@ -66,5 +66,5 @@ Moderator results of the same meta-analysis as reported by the article: benefits
 ## Related Claims
 - [In one synthesis, mastery learning effects were smaller in science than in mathematics, social studies and language arts, contrary to theory, which the authors think may be due mainly to the higher grade levels of the science studies](mastery-science-smaller-effects.md) — related
 - [Achievement effects of group-based mastery learning are larger for elementary students than for high school or college students](mastery-effects-larger-elementary.md) — related
-- [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — related
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — related
 - [Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group](mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) — related

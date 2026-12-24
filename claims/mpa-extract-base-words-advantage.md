@@ -9,14 +9,13 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-22
 sources:
   - id: susan-h-gray-2018
     resource: "https://doi.org/10.1007/s11145-017-9774-9"
     title: "Susan H. Gray, Linnea C. Ehri, John L. Locke. (2018). Morpho-phonemic analysis boosts word reading for adult struggling readers. Read Writ 31:75–98. https://doi.org/10.1007/s11145-017-9774-9"
     author: Susan H. Gray, Linnea C. Ehri, John L. Locke
     q: 3
-    i: 3
+    i: "?"
     kind: causal
     rigour: 2
   - id: susan-h-gray-2018-2
@@ -32,11 +31,11 @@ sources:
 # Both instruction groups made comparable large gains on target word reading, spelling, vocabulary and sentence completion, but morpho-phonemic analysis produced much larger gains in extracting base words
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2018 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Currency** · newest study 2018 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
-`q3 i3` On the Extract Base Words task, SM-MPA gains (d = 2.67) far exceeded SM-WWS gains (d = 0.25), p < .001. [→ Susan H. Gray 2018](#susan-h-gray-2018)
+`q3 i?` On the Extract Base Words task, the morpho-phonemic analysis group gained 10.06 points of 40 and the whole word study group 1.89, p < .001 (pretest-to-posttest d = 2.67 and 0.25 within each group). [→ Susan H. Gray 2018](#susan-h-gray-2018)
 `q3 i?` Both groups made large gains on Read Words, Spell Words, Match Definitions and Complete Sentences with no significant group differences. [→ Susan H. Gray 2018 (2)](#susan-h-gray-2018-2)
 
 ## Evidence
@@ -45,9 +44,9 @@ sources:
 
 Susan H. Gray, Linnea C. Ehri, John L. Locke. (2018). Morpho-phonemic analysis boosts word reading for adult struggling readers. Read Writ 31:75–98. https://doi.org/10.1007/s11145-017-9774-9
 
-`q3 · i3` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-ANOVA of gain scores on the informal Extract Base Words assessment (max = 40) in the randomized control trial. The article attributes the difference to intervention emphasis: only the SM-MPA group was explicitly taught to circle base words in word sums and morphological relatives.
+ANOVA of gain scores on the informal Extract Base Words assessment (max = 40) in the randomized control trial of 34 adults, 17 in each group. The printed d values are each group's own gain divided by its pretest standard deviation; no effect size is printed for the difference between groups. The article attributes the difference to intervention emphasis: only the SM-MPA group was explicitly taught to circle base words in word sums and morphological relatives.
 
 > "gain score differences were highly signiﬁcant ( p C .001) with those who received SM-MPA instruction making much larger gains (d = 2.67) than those who received SM-WWS ( d = 0.25)."
 
@@ -62,8 +61,6 @@ ANOVA of gain scores on four informal target-word assessments in the same trial;
 > "Both groups made large gains on outcome measures of Read Words, Spell Words, Match Deﬁnitions, and Complete Sentences, with no signiﬁcant differences between the groups."
 
 ## Discussion
-
-
 ## Learner Variables
 - [Decoding](../learner-variables/decoding.md) — outcome: measured as an outcome of the instruction studied
 

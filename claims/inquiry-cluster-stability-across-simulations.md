@@ -64,7 +64,7 @@ Analysis of cluster transfer between activity 1 and activity 2 (Fig. 8) showed a
 
 
 ## Related Claims
-- [Activity order influences strategy adoption: starting with the easier Beer's Law Lab doubles the rate of moving to a systematic strategy on the second simulation](activity-order-influences-strategy-adoption.md) — related
+- [Among learners who began with free exploration, 51% moved to a systematic strategy when the easier Beer's Law Lab came first, against 26% when the harder Capacitor Lab came first](activity-order-influences-strategy-adoption.md) — related
 - [In two minimally-guided PhET simulation activities, spectral clustering consistently identifies a larger systematic-inquiry cluster and a smaller free-exploration cluster across all three feature paradigms](systematic-free-inquiry-clusters-simulations.md) — related
 - [Student-AI interaction patterns shift dynamically between the input and output stages of CACI, with Fast Scanners most stable and Traditionalists least stable](caci-cross-stage-pattern-shifts.md) — related
 - [Most groups maintain stable deliberation patterns across triggering events and fail to adapt to emerging regulatory needs](groups-stable-deliberation-patterns-fail-adapt.md) — related

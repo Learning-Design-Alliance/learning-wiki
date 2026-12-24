@@ -46,7 +46,7 @@ Wilcoxon signed-ranks tests on the immersion group (N=7) across one academic yea
 
 ## Related Claims
 - [Written-complexity, accuracy, and fluency measures show non-significant changes after one year of EMI, with descriptive shifts toward more subordinate clauses and longer sentences](emi-caf-writing-non-significant.md) — a narrower finding that bears on this claim
-- [Statistically significant linguistic gains after one year of EMI were detected in the semi-immersion group only, despite the immersion group's larger mean gains](emi-gains-semi-immersion-only.md) — a broader claim this one bears on
+- [After one year of English-medium instruction, only the semi-immersion group showed a statistically significant gain, on the grammar task alone, although the full-immersion group's mean gains were similar or larger](emi-gains-semi-immersion-only.md) — a broader claim this one bears on
 - [Listening comprehension does not improve after one year of EMI in either group, with slightly lower scores at post-test](emi-listening-no-improvement.md) — related
 - [Semi-immersion EMI students show a statistically significant gain in grammar over one academic year, while their cloze and listening gains are not significant](semi-immersion-emi-significant-grammar-gain.md) — related
 - [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](comprehensible-input-insufficient-grammar-acquisition.md) — related

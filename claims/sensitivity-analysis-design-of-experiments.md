@@ -47,4 +47,4 @@ The article's abstract states that a sensitivity analysis of the simulator's per
 
 ## Related Claims
 - [Segmentation boundary choices differentially affect statistics computed on epistemic-game process data](segmentation-boundaries-differentially-affect-statistics.md) — related
-- [The chi-square significance test for NC-DIF is overly sensitive at large sample sizes, requiring an empirical cutoff value](nc-dif-chi-square-overly-sensitive-large-samples.md) — related
+- [Earlier work found the chi-square test for NC-DIF overly sensitive at large sample sizes, so an empirically set cutoff is suggested instead](nc-dif-chi-square-overly-sensitive-large-samples.md) — related

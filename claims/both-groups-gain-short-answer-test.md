@@ -45,5 +45,5 @@ Paired sample t-tests on the short-answer test: experimental group rose from 5.8
 
 
 ## Related Claims
-- [Computer-assisted Roundhouse Diagrams produced higher posttest scores than the Context-Based Learning curriculum alone on a 9th-grade Force and Motion multiple-choice achievement test](roundhouse-diagrams-higher-achievement-test-posttest.md) — related
+- [A 9th-grade class that also made computer-assisted Roundhouse Diagrams scored higher on a Force and Motion multiple-choice test than a class taught with Context-Based Learning alone](roundhouse-diagrams-higher-achievement-test-posttest.md) — related
 - [Students show significant short-term knowledge gains in integrated laboratory classes covering liver function tests and adrenal function](ilc-significant-pre-posttest-gains.md) — a narrower finding that bears on this claim

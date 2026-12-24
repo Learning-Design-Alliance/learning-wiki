@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Number of simulated fluoroscopic images declined significantly for insertion and alignment across training runs
-description: Number of simulated fluoroscopic images declined significantly for insertion and alignment across training runs
+title: "The number of simulated fluoroscopic images fell significantly across three training runs for nail insertion and alignment, but was no longer significantly below the first run at retention"
+description: "The number of simulated fluoroscopic images fell significantly across three training runs for nail insertion and alignment, but was no longer significantly below the first run at retention"
 id: ar-simulator-fluoroscopic-image-count-decline
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11548-026-03646-8"
     title: "Stauffer Tobias, Gutiez Blanca, Babst Reto, Lohmeyer Quentin, Meboldt Mirko. (2026). Augmented reality enhanced physical simulation for femoral nailing training. International Journal of Computer Assisted Radiology and Surgery. https://doi.org/10.1007/s11548-026-03646-8"
     author: Stauffer Tobias, Gutiez Blanca, Babst Reto, Lohmeyer Quentin, Meboldt Mirko
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Number of simulated fluoroscopic images declined significantly for insertion and alignment across training runs
+# The number of simulated fluoroscopic images fell significantly across three training runs for nail insertion and alignment, but was no longer significantly below the first run at retention
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Insertion images fell from 4.6 to 2.5 (p = 0.0059); alignment images fell from 6.3 to 3.2 (p = 0.0046). [→ Stauffer Tobias 2026](#stauffer-tobias-2026)
+`q1 i?` Insertion images fell from 4.6 to 2.5 (p = 0.0059); alignment images fell from 6.3 to 3.2 (p = 0.0046); at retention neither count differed significantly from the first run. [→ Stauffer Tobias 2026](#stauffer-tobias-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Stauffer Tobias, Gutiez Blanca, Babst Reto, Lohmeyer Quentin, Meboldt Mirko. (2026). Augmented reality enhanced physical simulation for femoral nailing training. International Journal of Computer Assisted Radiology and Surgery. https://doi.org/10.1007/s11548-026-03646-8
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 In the same cohort, insertion X-ray counts "decreased significantly" from 4.6 to 2.5 (p = 0.0059). For alignment, counts fell from 6.3 to 3.2 (p = 0.0046), though retention differences were no longer significant (p = 0.059 insertion; p = 0.442 alignment).
 

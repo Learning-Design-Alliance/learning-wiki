@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Gain-effective time constant product is slightly superior to forcing function amplitude as an adaptive variable
-description: Gain-effective time constant product is slightly superior to forcing function amplitude as an adaptive variable
+title: "Adapting difficulty by gain-effective time constant product gave significant transfer under both manual and automatic adjustment, while adapting forcing function amplitude did so only under manual adjustment"
+description: "Adapting difficulty by gain-effective time constant product gave significant transfer under both manual and automatic adjustment, while adapting forcing function amplitude did so only under manual adjustment"
 id: gain-time-constant-product-superior-forcing-function-amplitude
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Gain-effective time constant product is slightly superior to forcing function amplitude as an adaptive variable
+# Adapting difficulty by gain-effective time constant product gave significant transfer under both manual and automatic adjustment, while adapting forcing function amplitude did so only under manual adjustment
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 1972 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Gain-effective time constant product outperformed forcing function amplitude as an adaptive variable for trainee performance. [→ Norman 1972](#norman-1972)
+`q2 i?` Trainees whose task difficulty was adapted by gain-effective time constant product needed significantly fewer transfer trials than an untrained control group under both manual and automatic adjustment; with forcing function amplitude (turbulence) this held only under manual adjustment. [→ Norman 1972](#norman-1972)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Norman, D. A.; And Others. (1972). Adaptive Training of Manual Control: 1. Compa
 
 `q2 · i?` · `causal · r1`
 
-Comparison of adaptive variables across experimental training groups in a transfer-of-training paradigm. The report states "Gain-effective time constant product is slightly superior to forcing function amplitude as an adaptive variable."
+Trainees were randomly assigned, eight to each of eight conditions, and 40 who failed to finish were replaced. The two variables were not tested against each other: the authors judge from which groups beat the untrained control on trials to criterion, and the manual forcing function group had the highest transfer of all (68.8%). The report states "Gain-effective time constant product is slightly superior to forcing function amplitude as an adaptive variable."
 
 > "Gain-effective time constant product is slightly superior to forcing function amplitude as an adaptive variable."
 
@@ -46,7 +46,7 @@ Comparison of adaptive variables across experimental training groups in a transf
 
 
 ## Related Claims
-- [Manual adaptation is slightly superior to automatic adaptation in adaptive training of manual control](manual-adaptation-slightly-superior-automatic-adaptive-training.md) — related
+- [Manual adaptation is judged slightly superior to automatic adaptation in training manual control because two of the three conditions with significant transfer were manual, but the two were not compared directly](manual-adaptation-slightly-superior-automatic-adaptive-training.md) — related
 - [K-12 educators value product-improvement research more, and individual-adaptation research less, than higher education educators](k12-product-functionality-goal-difference.md) — related
 - [Transfer task performance is the critical measure of what adaptive training accomplishes](transfer-task-measures-adaptive-training-effectiveness.md) — related
 - [System compensation as implemented is not a satisfactory adaptive variable](system-compensation-unsatisfactory-adaptive-variable.md) — related

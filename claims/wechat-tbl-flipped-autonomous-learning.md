@@ -46,7 +46,7 @@ Theme 2 of the same interview study: teachers 'assign relevant preview tasks bef
 
 ## Related Claims
 - Biochemical New World Wechat Platform
-- [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](blended-boppps-favorable-subjective-outcomes.md) — a broader claim this one bears on
+- [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](blended-boppps-favorable-subjective-outcomes.md) — a broader claim this one bears on
 - [Students in the micro-video flipped classroom reported significantly higher satisfaction, learning interest, efficiency, and autonomous learning and problem-solving abilities than traditional-class students](micro-video-flipped-classroom-higher-student-satisfaction.md) — related
 - [Online learning and preview test activities were the strongest contributors to student satisfaction in flipped physical classroom blended learning](online-learning-main-driver-satisfaction.md) — related
 - [No statistically significant difference between groups in understanding of teaching objectives, satisfaction with the preview method, or satisfaction with the curriculum](flipped-classroom-null-objectives-preview-curriculum-satisfaction.md) — related

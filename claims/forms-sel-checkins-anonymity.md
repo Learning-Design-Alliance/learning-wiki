@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teachers used Forms to support social-emotional learning through daily well-being check-ins and anonymous voice
-description: Teachers used Forms to support social-emotional learning through daily well-being check-ins and anonymous voice
+title: "Individual teachers described using online forms for social-emotional support, through a daily well-being question and a survey that showed which students no classmate chose to work with"
+description: "Individual teachers described using online forms for social-emotional support, through a daily well-being question and a survey that showed which students no classmate chose to work with"
 id: forms-sel-checkins-anonymity
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Teachers used Forms to support social-emotional learning through daily well-being check-ins and anonymous voice
+# Individual teachers described using online forms for social-emotional support, through a daily well-being question and a survey that showed which students no classmate chose to work with
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`

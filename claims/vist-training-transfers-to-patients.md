@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1016/j.jss.2022.05.009"
     title: "Haiser Alexander, Aydin Abdullatif, Kunduzi Basir, Ahmed Kamran, Dasgupta Prokar. (2022). A Systematic Review of Simulation-Based Training in Vascular Surgery. The Journal of Surgical Research. https://doi.org/10.1016/j.jss.2022.05.009"
     author: Haiser Alexander, Aydin Abdullatif, Kunduzi Basir, Ahmed Kamran, Dasgupta Prokar
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # VIST endovascular simulator training transferred to real-world performance, with improved technical skill metrics on real patients (LoE 3/5)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The Vascular Intervention System Trainer (VIST), validated by 15 studies, showed transfer to clinical practice: practicing iliofemoral and superficial femoral angioplasty on VIST improved technical skill metrics and translated to real-world performance (LoE 3/5). [→ Haiser Alexander 2022](#haiser-alexander-2022)
+`q3 i?` The Vascular Intervention System Trainer (VIST), validated by 15 studies, showed transfer to clinical practice: practicing iliofemoral and superficial femoral angioplasty on VIST improved technical skill metrics and translated to real-world performance (LoE 3/5). [→ Haiser Alexander 2022](#haiser-alexander-2022)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Haiser Alexander, Aydin Abdullatif, Kunduzi Basir, Ahmed Kamran, Dasgupta Prokar. (2022). A Systematic Review of Simulation-Based Training in Vascular Surgery. The Journal of Surgical Research. https://doi.org/10.1016/j.jss.2022.05.009
 
-`q2 · i?` · `review · r2`
+`q3 · i?` · `review · r2`
 
 Review narrative of VIST validation studies. Chaer et al. was a randomized, controlled study per the reference list, and Hseino et al. found practicing superior femoral angioplasty on VIST "translated to real-world performance". Most VIST studies scored LoE 1-2/5.
 

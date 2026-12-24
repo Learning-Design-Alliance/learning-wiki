@@ -39,7 +39,7 @@ The article organizes its study around the convergence of scientific thinking (S
 - evidence-based reasoning
 
 ### Claims
-- [Sct Crt Positive Correlation School Grades](../claims/sct-crt-positive-correlation-school-grades.md) [+M]
+- [Sct Crt Positive Correlation School Grades](../claims/sct-crt-positive-correlation-school-grades.md) [+W]
 
 ## Related Designs
 - 

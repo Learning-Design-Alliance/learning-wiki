@@ -46,4 +46,4 @@ Multilevel analysis of post-test scores of 90 students nested in 32 triads, corr
 
 ## Related Claims
 - [Condition effects on complex learning-task performance appeared for suitability, justification and correctness but not for elaboration, continuity or final answer quality](task-performance-subdimension-effects.md) — related
-- [Representational scripting produced no individual learning gains: overall post-test scores did not exceed pre-test scores](no-individual-learning-gains.md) — related
+- [Across four versions of representational scripting, students' overall knowledge post-test scores did not exceed their pre-test scores](no-individual-learning-gains.md) — related

@@ -47,5 +47,5 @@ Case 1 versus Case 3 comparison in which the correct pathway parameter was score
 ## Related Claims
 - [In one uncontrolled pre-post study, the proportion of third-year medical students selecting the correct therapeutic concept for esophageal cancer cases rose from pre-test to post-test after using the ALICE immersive patient simulator](alice-improved-correct-therapy-selection.md) — related
 - [Across 20 virtual patient cases with automated feedback, students' diagnostic justification, test ordering, cognitive errors and misdiagnosis rates improved with case sequence without plateau, in a non-randomised observational study](deliberate-practice-improves-cr-no-plateau.md) — reports the opposite
-- [Virtual simulation teaching enhances learning outcomes and deepens professional cognition through repeated practice, trial-and-error, and error-correction feedback](vs-advantages-learning-outcomes.md) — related
+- [Nursing students report that virtual simulation helps them learn and deepens their understanding of nursing through repeated practice, safe trial and error, and corrective feedback](vs-advantages-learning-outcomes.md) — related
 - [Correct diagnoses are associated with higher diagnostic justification and test-ordering scores and fewer cognitive errors in pre-clerkship virtual patient cases](correct-diagnoses-higher-dxj-fewer-cognitive-errors.md) — related

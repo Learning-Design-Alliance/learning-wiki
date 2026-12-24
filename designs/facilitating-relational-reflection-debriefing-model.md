@@ -17,7 +17,7 @@ sources:
 # Facilitating relational reflection: a three-phase debriefing model keeping interprofessional team learning focused on daily clinical practice
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article identifies a debriefing model it calls "a model of facilitating relational reflection adopted seems to provide ways of keeping the collaboration and learning in the interprofessional team clearly focused". In phase one each team member is invited in sequence to describe actions and interactions, building a collective narrative; in phase two the instructor acknowledges what each member did well, building confidence; in phase three members spontaneously state insights for everyday practice. Instructors use observation notes and probing questions, and reflection is repeatedly related to clinical practice at the delivery unit.
@@ -39,7 +39,7 @@ The article identifies a debriefing model it calls "a model of facilitating rela
 - Transfer of simulated scenario learning to daily clinical practice
 
 ### Claims
-- [Probe Training Brachial Plexus Injury Decrease](../claims/probe-training-brachial-plexus-injury-decrease.md) [~M]
+- [Probe Training Brachial Plexus Injury Decrease](../claims/probe-training-brachial-plexus-injury-decrease.md) [~W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

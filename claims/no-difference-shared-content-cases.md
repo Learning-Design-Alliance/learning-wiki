@@ -37,7 +37,7 @@ Middeke Angélina, Anders Sven, Schuelper Madita, Raupach Tobias, Schuelper Niko
 
 `q2 · i?` · `causal · r1`
 
-Case-by-case analysis of the formative key feature examination in the same prospective self-selected cohort. The article reports "no significant difference in performance levels" for the four remaining cases, including the two shared-content cases; the authors read this as non-inferiority of EMERGE despite eightfold lower case depth.
+Case-by-case analysis of the formative key feature examination in the same prospective self-selected cohort. The article reports "no significant difference in performance levels" for the four remaining cases, including the two shared-content cases; the authors read this as non-inferiority of EMERGE, although the PBL group had spent two full sessions on each of its cases while the EMERGE group worked through more than 40 cases in the same time.
 
 > "There was no significant difference in performance levels between the EMERGE group and the PBL group in the other four cases. This includes the cases ‘sarcoidosis’ and ‘Hodgkin lymphoma’ which had been discussed in both instructional formats during the training phase."
 

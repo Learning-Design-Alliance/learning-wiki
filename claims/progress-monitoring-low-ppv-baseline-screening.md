@@ -46,7 +46,7 @@ Density-function simulation of screening accuracy (Results, Research question 2;
 
 
 ## Related Claims
-- [Adding PGS as an either-cutoff screener alongside progress monitoring raises negative predictive value (fewer false negatives) at all effectiveness levels, while generally lowering PPV](either-cutoff-pgs-reduces-false-negatives.md) — related
+- [In a simulation, adding a polygenic score as an either-cutoff screener alongside progress monitoring raised negative predictive value (fewer missed students) by 0.3 to 3.4 percentage points, while generally lowering positive predictive value](either-cutoff-pgs-reduces-false-negatives.md) — related
 - [Simulation evidence cited in the article indicates PSW methods have consistently low positive predictive values despite high negative predictive values](psw-methods-low-ppv-simulation-evidence.md) — possibly the same claim (merge candidate)
 - [Teachers struggle to use learning progressions with assessment data, judging students as having attained or not attained a level](teachers-struggle-learning-progressions-assessment-data.md) — related
 - [One-time brief universal screening shows unacceptably high false-positive rates, especially in the early grades](universal-screening-high-false-positives.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Both clock-model and manikin training improve bronchoscopic performance, with posttraining success rates near 100% in both airway tests"
-description: "Both clock-model and manikin training improve bronchoscopic performance, with posttraining success rates near 100% in both airway tests"
+title: "After 60 minutes of practice on either a clock model or an airway manikin, anesthesia residents reached the carina of a normal-airway manikin faster than before training"
+description: "After 60 minutes of practice on either a clock model or an airway manikin, anesthesia residents reached the carina of a normal-airway manikin faster than before training"
 id: both-training-models-improve-bronchoscopic-performance
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1097/MD.0000000000038510"
     title: "Zhou Z, Zhang K, Zhao X, Hu Y, He Y, Wan L, Yao W. (2024). Evaluation of a 12-hole clock model for improving bronchoscopic skills in simulated normal and difficult airways among anesthesia residents: A randomized controlled study. Medicine. https://doi.org/10.1097/MD.0000000000038510"
     author: Zhou Z, Zhang K, Zhao X, Hu Y, He Y, Wan L, Yao W.
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Both clock-model and manikin training improve bronchoscopic performance, with posttraining success rates near 100% in both airway tests
+# After 60 minutes of practice on either a clock model or an airway manikin, anesthesia residents reached the carina of a normal-airway manikin faster than before training
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Posttraining times for visualization of the carina were significantly shorter than pretraining times in both groups, and posttraining success rates reached 100% in normal airways and 99.2–100% in difficult airways. [→ Zhou Z 2024](#zhou-z-2024)
+`q1 i?` In the simulated normal airway, median times for visualization of the carina fell from 53 to 14 seconds in the manikin group and from 62 to 22 seconds in the clock-model group; success rates rose from 86.4% and 79.4% to 100%. [→ Zhou Z 2024](#zhou-z-2024)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Zhou Z, Zhang K, Zhao X, Hu Y, He Y, Wan L, Yao W. (2024). Evaluation of a 12-hole clock model for improving bronchoscopic skills in simulated normal and difficult airways among anesthesia residents: A randomized controlled study. Medicine. https://doi.org/10.1097/MD.0000000000038510
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Within both RCT groups, posttraining carina-visualization times were significantly shorter than pretraining times (P < .0001 per table footnote); success rates were 100% posttraining in normal airways and 99.2% (control) and 100% (intervention) in difficult airways.
+Within both RCT groups, posttraining carina-visualization times were significantly shorter than pretraining times (P < .0001 per table footnote); success rates were 100% posttraining in normal airways and 99.2% (control) and 100% (intervention) in difficult airways, which were not tested before training. No group went untrained, so these before-after gains are not a test against no training. Between the randomized groups, the manikin group was faster in the normal airway (14 vs 22 s, P < .0001) and the clock-model group in the difficult one (24 vs 27 s, P = .0425).
 
 > "the posttraining times for visualization of the carina with FOB were significantly shorter than the pretraining times in both groups."
 

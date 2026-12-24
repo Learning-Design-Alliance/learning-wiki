@@ -38,7 +38,7 @@ The framework-development process produced six instructional design features, ea
 - Confidence and agency in design-based science tasks
 
 ### Claims
-- [Six Stakeholder Identified Needs Edp Mcbl](../claims/six-stakeholder-identified-needs-edp-mcbl.md) [+M]
+- [Six Stakeholder Identified Needs Edp Mcbl](../claims/six-stakeholder-identified-needs-edp-mcbl.md) [+W]
 
 ## Related Designs
 - 

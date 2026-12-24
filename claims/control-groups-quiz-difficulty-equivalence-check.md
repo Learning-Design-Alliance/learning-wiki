@@ -46,4 +46,4 @@ In the randomized pilot trial, the two 1.0×-speed control groups' percent-corre
 
 ## Related Claims
 - [Watching a novel lecture at 1.5× speed showed no significant difference in immediate quiz performance compared with 1.0× speed for the transducers video](one-point-five-speed-no-significant-difference-transducers-quiz.md) — related
-- [Watching a novel lecture at 1.5× speed significantly reduced immediate quiz performance compared with 1.0× speed for the artifacts video](one-point-five-speed-significant-detriment-artifacts-quiz.md) — related
+- [Watching a novel lecture at 1.5× speed significantly reduced immediate quiz performance compared with 1.0× speed for one of two videos tested (ultrasound artifacts), but not significantly for the other](one-point-five-speed-significant-detriment-artifacts-quiz.md) — related

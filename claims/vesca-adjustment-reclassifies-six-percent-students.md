@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1111/medu.13783"
     title: "Yeates P, Cope N, Hawarden A, Bradshaw H, McCray G, Homer M. (2019). Developing a video‐based method to compare and adjust examiner effects in fully nested OSCEs. Medical Education, 53(3), 250–263. https://doi.org/10.1111/medu.13783"
     author: Yeates P, Cope N, Hawarden A, Bradshaw H, McCray G, Homer M.
-    q: 3
+    q: 2
     i: "?"
     kind: design
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1111/medu.13783"
     title: "Yeates P, Cope N, Hawarden A, Bradshaw H, McCray G, Homer M. (2019). Developing a video‐based method to compare and adjust examiner effects in fully nested OSCEs. Medical Education, 53(3), 250–263. https://doi.org/10.1111/medu.13783"
     author: Yeates P, Cope N, Hawarden A, Bradshaw H, McCray G, Homer M.
-    q: 3
+    q: 2
     i: "?"
     kind: design
     rigour: 2
@@ -31,12 +31,12 @@ sources:
 # Adjusting OSCE scores for examiner-cohort effects changed the pass/fail classification of 6.0% of students on both global and total percentage scores around the study's cut-scores
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Comparing model-adjusted with raw global scores against a cut-score of 4.0/7.0 reclassified 6.0% of students (2.6% fail-to-pass, 3.4% pass-to-fail). [→ Yeates P 2019](#yeates-p-2019)
-`q3 i?` Against an artificial borderline-regression cut-score of 67.4%, adjusted total percentage scores reclassified 6.0% of students (0.8% fail-to-pass, 5.2% pass-to-fail). [→ Yeates P 2019 (2)](#yeates-p-2019-2)
+`q2 i?` Comparing model-adjusted with raw global scores against a cut-score of 4.0/7.0 reclassified 6.0% of students (2.6% fail-to-pass, 3.4% pass-to-fail). [→ Yeates P 2019](#yeates-p-2019)
+`q2 i?` Against an artificial borderline-regression cut-score of 67.4%, adjusted total percentage scores reclassified 6.0% of students (0.8% fail-to-pass, 5.2% pass-to-fail). [→ Yeates P 2019 (2)](#yeates-p-2019-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Yeates P, Cope N, Hawarden A, Bradshaw H, McCray G, Homer M. (2019). Developing a video‐based method to compare and adjust examiner effects in fully nested OSCEs. Medical Education, 53(3), 250–263. https://doi.org/10.1111/medu.13783
 
-`q3 · i?` · `design · r2`
+`q2 · i?` · `design · r2`
 
 Post hoc classification analysis of 116 students' MFRM-adjusted global scores against an artificial cut-score interpolated within 0.5 scale points of the real standard. "8.6%" of students' scores changed by at least ±0.24 (d of 0.5); reclassified students mostly showed good model fit.
 
@@ -54,7 +54,7 @@ Post hoc classification analysis of 116 students' MFRM-adjusted global scores ag
 
 Yeates P, Cope N, Hawarden A, Bradshaw H, McCray G, Homer M. (2019). Developing a video‐based method to compare and adjust examiner effects in fully nested OSCEs. Medical Education, 53(3), 250–263. https://doi.org/10.1111/medu.13783
 
-`q3 · i?` · `design · r2`
+`q2 · i?` · `design · r2`
 
 Classification analysis of LMM-adjusted total percentage scores for 116 students against an artificial borderline-regression cut-score; "9.5%" of students' scores changed by at least 2.7% (d of 0.5). The article notes results depend on where the cut-score falls in the ability distribution.
 

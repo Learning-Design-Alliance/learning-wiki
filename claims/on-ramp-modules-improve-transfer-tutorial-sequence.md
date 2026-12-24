@@ -1,7 +1,7 @@
 ---
 type: claim
-title: After tutorial or worked-example instruction students solve the identical problem well but transfer poorly to a similar-context problem; adding an on-ramp module improves pre-instruction transfer
-description: After tutorial or worked-example instruction students solve the identical problem well but transfer poorly to a similar-context problem; adding an on-ramp module improves pre-instruction transfer
+title: "After a tutorial most students solve the identical problem but few solve a similar one; first attempts were better in the semester that added an on-ramp module"
+description: "After a tutorial most students solve the identical problem but few solve a similar one; first attempts were better in the semester that added an on-ramp module"
 id: on-ramp-modules-improve-transfer-tutorial-sequence
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# After tutorial or worked-example instruction students solve the identical problem well but transfer poorly to a similar-context problem; adding an on-ramp module improves pre-instruction transfer
+# After a tutorial most students solve the identical problem but few solve a similar one; first attempts were better in the semester that added an on-ramp module
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r1`–`r2` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Students showed high post-instruction accuracy on the identical problem but correct rates dropped to 20–30% on a somewhat different problem, indicating limited transfer. [→ Chen 2025](#chen-2025)
-`q2 i?` After adding an on-ramp module and a second example module, performance improved on Tutorial Pre, Example 1 Pre, and Example 1 Post, with the largest improvement on Example 1 Pre. [→ Chen 2025 (2)](#chen-2025-2)
+`q2 i?` In the next semester, when an on-ramp module and a second example module had been added, performance was higher than in the first semester on Tutorial Pre, Example 1 Pre, and Example 1 Post, with the largest difference on Example 1 Pre. [→ Chen 2025 (2)](#chen-2025-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Chen, Z.; Singh, C. (2025). Opportunities and Challenges in Harnessing Digital T
 
 `q2 · i?` · `review · r1`
 
-The next semester the tutorial sequence gained an on-ramp module with simpler problems and an Example 2 practice module. Student performance on the updated sequence is plotted in red in Figure 3B; the article reports 'signiﬁcant performance improvements' on Tutorial Pre, Example 1 Pre, and Example 1 Post, with the largest gain on Example 1 Pre, suggesting that on-ramp preparation of basic skills increased transfer to similar new problems.
+The next semester the tutorial sequence gained an on-ramp module with simpler problems and an Example 2 practice module. Student performance on the updated sequence is plotted in red in Figure 3B; the article reports 'signiﬁcant performance improvements' on Tutorial Pre, Example 1 Pre, and Example 1 Post, with the largest gain on Example 1 Pre. The authors take this to indicate that on-ramp preparation of basic skills makes transfer to similar new problems more likely. The comparison is between two semesters' students, who were not randomly assigned.
 
 > "As seen in the ﬁgure, signiﬁcant performance improvements are observed for “Tutorial Pre”, “Example 1 Pre”, and “Example 1 Post”. Notably, the largest improvement was observed for the “Example 1 Pre” attempt"
 

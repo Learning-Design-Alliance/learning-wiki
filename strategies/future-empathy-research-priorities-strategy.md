@@ -39,7 +39,7 @@ The review's discussion sets out four research priorities for the field: longitu
 
 ## Claims
 
-- [Effects are consistent across intervention types: clinical simulation (SMD 0.46), VR (SMD 0.47), and AR/MR (SMD 0.44) with no statistically significant subgroup differences](../claims/empathy-effect-consistent-across-modalities.md) [+W]
+- [Clinical simulation (SMD 0.46), VR (SMD 0.47) and AR/MR (SMD 0.44) show similar pooled effects on mostly self-reported empathy in health care education, with no significant subgroup differences](../claims/empathy-effect-consistent-across-modalities.md) [+W]
 - [Qualitative syntheses identify embodied perspective-taking, emotional engagement, disruption of clinical detachment, narrative power, and transfer difficulty as key themes](../claims/qualitative-themes-immersive-empathy-training.md) [+W]
 - [Simulation and immersive technology interventions show a moderate, statistically significant positive effect on self-reported empathy in healthcare learners (pooled SMD = 0.43)](../claims/simulation-immersive-tech-moderate-empathy-effect.md) [+W]
 

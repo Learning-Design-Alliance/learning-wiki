@@ -49,5 +49,5 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [Grade 5 students taught circle geometry with AI-enhanced cultural storytelling rated themselves significantly higher than a traditionally taught class on all five affective and engagement constructs, most of all Cultural Preservation Awareness (d = 3.17)](ai-sbl-five-constructs-large-effects.md) — related
-- [Mastery learning approach significantly improves senior school students' achievement in circle geometry compared with conventional teaching](mastery-learning-improves-circle-geometry-achievement.md) — related
+- [Senior school classes taught circle geometry with mastery learning scored much higher on the posttest than classes taught conventionally](mastery-learning-improves-circle-geometry-achievement.md) — related
 - [Geometry achievement and retention showed no significant gender differences in either the GSP or the traditional teaching group](no-gender-difference-geometry-achievement-retention.md) — related

@@ -41,7 +41,7 @@ The article's experimental strategy compares three educational product types —
 - [Interactive VR teaching yields higher course concentration and knowledge mastery than non-interactive VR and traditional video](../claims/interactive-vr-higher-concentration-knowledge-mastery.md) [+W]
 - [Interactive immersive VR teaching outperforms no-interaction VR and traditional video on students' sense of experience and emotion (immersion, empathy, presence)](../claims/interactive-vr-outperforms-video-on-experience-emotion.md) [+W]
 - [Prior single-exposure IVR studies show mixed cognitive outcomes: affective gains without cognitive benefits (Parong & Mayer) and short-lived retention gains (Christopoulos)](../claims/ivr-single-exposure-mixed-cognitive-outcomes.md) [~W]
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](../claims/immersion-principle-no-vr-benefit.md) [-W]
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](../claims/immersion-principle-no-vr-benefit.md) [-W]
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](../claims/immersive-lessons-small-advantage-presence-not-sufficient.md) [~W]
 
 ## Related Strategies

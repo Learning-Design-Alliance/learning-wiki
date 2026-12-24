@@ -64,7 +64,7 @@ Same 120-patient two-group study; mastery time favored the simulation group, wit
 
 
 ## Related Claims
-- [Simulation-tool training yields higher injection skill scores at first injection, pre-discharge, and one month after discharge](simulation-training-higher-injection-skill-scores.md) — related
+- [Diabetic patients trained with a simulation tool scored higher on insulin injection skills than traditionally trained patients at first injection, before discharge and one month after discharge](simulation-training-higher-injection-skill-scores.md) — related
 - [Programmed instruction produced a large improvement in insulin injection skill standardisation (Cohen's d = 1.02) over traditional teaching](programmed-instruction-insulin-injection-skill.md) — related
 - [First subcutaneous injection success rate is higher with simulation-tool training (73.33%) than traditional training (46.67%)](simulation-training-first-injection-success-rate.md) — related
 - [Subcutaneous fat hyperplasia incidence is lower with simulation-tool training (3.3%) than traditional training (15.0%)](simulation-training-lower-fat-hyperplasia.md) — related

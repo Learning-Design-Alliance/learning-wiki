@@ -64,14 +64,16 @@ Sanders, M. R., Markie-Dadds, C., Tully, L. A., & Bor, W. (2000). The triple P-p
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should the adults be coached through rehearsal and feedback, or is information enough?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **4 distinct studies** (1 quant-synthesis, 1 causal, 1 review, 1 design), `q2`–`q4`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should the adults be coached through rehearsal and feedback, or is information enough?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **6 distinct studies** (3 causal, 1 quant-synthesis, 1 review, 1 design), `q2`–`q4`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Kaminski et al. 2008](https://doi.org/10.1007/s10802-007-9201-9) | q4 · quant-synthesis · r? | i? | this claim |
 | [Sanders et al. 2000](https://doi.org/10.1037/0022-006x.68.4.624) | q3 · causal · r? | i? | this claim |
 | Carmouche 2018 | q2 · review · r2 | i? | [Supervisory teacher coaching shows mixed effects, with six of sixteen reviewed studies rep](supervisory-coaching-mixed-teacher-student-outcomes.md) (qualifies) |
-| Tingey 2023 | q2 · design · r2 | i? | [SRAE facilitators rated their own knowledge of self-regulation higher after an initial training than before it](srae-co-regulation-training-increases-self-regulation-knowledge.md) (qualifies) |
+| [Ertesvåg et al. 2026](https://doi.org/10.1037/edu0000986) | q3 · causal · r2 | i1 · small effect on classroom interaction, 0.22 to 0.24 | [Supervisory teacher coaching shows mixed effects, with six of sixteen reviewed studies rep](supervisory-coaching-mixed-teacher-student-outcomes.md) (qualifies) |
+| Clark et al. 2022 | q4 · causal · r3 | i0 · below 0.2 on student tests, 0.08 for five cycles | [Supervisory teacher coaching shows mixed effects, with six of sixteen reviewed studies rep](supervisory-coaching-mixed-teacher-student-outcomes.md) (qualifies) |
+| Tingey 2023 | q2 · design · r2 | i? | [SRAE facilitators rated their own knowledge of self-regulation higher after an initial tra](srae-co-regulation-training-increases-self-regulation-knowledge.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

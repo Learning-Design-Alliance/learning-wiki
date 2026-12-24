@@ -50,6 +50,6 @@ Interaction Analysis case study of Group 10's video-recorded session in the Brit
 - [Teachers drawing Black- and Indian-accented agents predominantly depicted them as human, while British-accented agents were drawn as technology](accent-shapes-drawn-agent-form-human-vs-technology.md) — related
 - [An Indian-accented agent was integrated as a trustworthy conversational peer through repeated, contextually useful contributions](indian-accent-agent-integrated-as-trusted-peer.md) — related
 - [Agent accent condition showed no statistically significant differences in teachers' ratings of the agent's proficiency, etiquette, or personality](no-significant-accent-differences-casux-subscales.md) — related
-- [Role ambiguity for a Black-accented agent destabilized trust, culminating in breakdown after the agent inaccurately tracked group decisions](role-ambiguity-black-accent-trust-breakdown.md) — related
+- [In one group of teachers, shifting views of a Black-accented AI agent's role were followed by a breakdown of trust when it kept tracking the group's ranking wrongly](role-ambiguity-black-accent-trust-breakdown.md) — related
 - [Human and AI discourse differ functionally: students lead invitations, connection, and regulation moves, while AI leads reasoning, coordination, and agreement](human-ai-discourse-functional-differences.md) — related
 - [Personalized, friend-like communication calling children by name invited even shy children to participate](friend-like-personalized-communication-invites-participation.md) — related

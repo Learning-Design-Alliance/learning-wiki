@@ -45,7 +45,6 @@ Cross-sectional SEM analysis of 842 Chinese vocational college nursing students 
 
 
 ## Related Claims
-- [Nursing students report moderate scores for PI, educator competence perception, and willingness to engage in geriatric nursing](descriptive-scores-pi-gents-weans.md) — related
 - [Educator competence perception partially mediates the association between professional identity and willingness to engage in geriatric nursing](educator-competence-perception-partial-mediation.md) — related
-- [PI, educator competence perception, and willingness to engage in geriatric nursing are pairwise positively correlated](pairwise-correlations-pi-competence-willingness.md) — a broader claim this one bears on
+- [Nursing students' professional identity (PI), perception of educator competence, and willingness to engage in geriatric nursing are pairwise positively correlated](pairwise-correlations-pi-competence-willingness.md) — a broader claim this one bears on
 - [The three measurement instruments show acceptable reliability and validity in this sample](measurement-model-cfa-reliability-validity.md) — related

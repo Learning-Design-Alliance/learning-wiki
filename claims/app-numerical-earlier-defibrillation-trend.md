@@ -46,12 +46,12 @@ Ventricular fibrillation scenario with 10 teams per arm. "Time to first defibril
 
 ## Related Claims
 - [Computer, mannequin, and combined simulation all significantly improve ACLS technical skills (megacode scores, CPR initiation time, defibrillation time) with no significant between-group differences](three-simulation-modes-equal-technical-acls-gains.md) — related
-- [E-learning improves nurses' skills in continuing education, but effects are mixed, with worse defibrillation performance under long-distance learning and lower first-attempt cannulation success with computer-based simulation](e-learning-nurse-skills-mixed-effects.md) — related
+- [Reviews of e-learning for practising nurses report mixed effects on skills: nine of 22 found gains, two found worse performance and two found no effect](e-learning-nurse-skills-mixed-effects.md) — related
 - [Earlier chest compression initiation in the control group during ventricular fibrillation is the only notable ALS performance difference](control-earlier-chest-compressions-vf.md) — related
 - [A cross-sectional study of junior doctors found confidence was high for basic CPR tasks and lower for advanced interventions such as defibrillation and administration of resuscitation drugs.](junior-doctors-confidence-basic-cpr-higher-than-advanced.md) — related
 - [Secondary task times (e.g., time to defibrillation) improved then decayed, with no between-group differences; compression quality showed no group differences](secondary-outcomes-no-group-differences.md) — related
 - [Facilitators observed improved communication, teamwork, role delegation, and defibrillator use among residents after RCDP-based ACLS simulation](rcdp-acls-facilitator-observations.md) — related
-- [App-guided laypersons significantly delayed the call for help and first chest compression compared with unassisted controls in a simulated cardiac arrest](app-use-delays-call-and-first-compression.md) — related
+- [In a simulated cardiac arrest, pupils allowed or required to use a CPR app called for help and began chest compressions later than pupils without the app](app-use-delays-call-and-first-compression.md) — related
 - [In the pilot simulation study, median time to first epinephrine administration was significantly longer for teams using the PediAppRREST app than for control teams](pediaprrrest-longer-epinephrine-time.md) — related
 - [Intervention teams initiated cardiac compressions 41 seconds faster than Control teams at the end of the first simulation week](cleims-resuscitation-compressions-year3.md) — related
 - [Medical students with access to an online computer-based ACLS simulator defibrillated ventricular fibrillation significantly faster in a Mega Code assessment than students without access](online-acls-simulator-faster-defibrillation.md) — reports the opposite

@@ -52,7 +52,7 @@ Descriptive statistics from Table 1 of the pretest-posttest-delayed posttest stu
 - [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
 - [Clicker vote patterns show no significant effect on homework explanation quality, though correct-correct students tended to explain best](clicker-vote-patterns-null-on-homework-explanations.md) — related
 - [Clicker participation and homework completion each significantly predict performance on isomorphic exam questions, with no synergistic interaction](clicker-participation-and-homework-completion-predict-exam-performance.md) — related
-- [Both groups declined in vocabulary scores on the delayed posttest, possibly because rare off-list words were encountered too few times](delayed-posttest-vocabulary-decline-off-list-words.md) — related
+- [With or without clickers, students recalled fewer new vocabulary words one month later than right after instruction, possibly because the rare words were met too few times](delayed-posttest-vocabulary-decline-off-list-words.md) — related
 - [Individual differences produced highly variable vocabulary gains among PàN players, with some participants benefiting far more than others](pan-individual-differences-vocabulary-gains.md) — a narrower finding that bears on this claim
 - [Students who scored below average on the ICT showed greater increases in performance from ICT to GCT after peer interaction, though some students' performance did not increase, in one uncontrolled pre-post study](qm-clicker-low-ict-students-benefited-most.md) — related
 - [Students preferred a participation-only clicker grade over grades crediting correctness](participation-only-clicker-grading-preferred.md) — related

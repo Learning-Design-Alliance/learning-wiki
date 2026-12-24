@@ -47,5 +47,5 @@ Paired-samples t test on pretest/posttest scores for the 20 students in Group 2 
 ## Related Claims
 - [Human-aided instruction alone produced greater pronunciation improvement than instructional software alone](human-instruction-beats-software-alone.md) — related
 - [Guided ASR practice improves overall pronunciation accuracy of Korean EFL learners more than ordinary classroom pronunciation practice alone](asr-guided-practice-improves-overall-pronunciation-accuracy.md) — related
-- [Self-correction improves EFL learners' pronunciation significantly over a semester of narrative tasks](self-correction-improves-efl-pronunciation.md) — related
+- [EFL learners who corrected their own pronunciation errors from the teacher's notes improved over a semester and ended ahead of peer- and teacher-corrected learners](self-correction-improves-efl-pronunciation.md) — related
 - [Fourteen weeks of lecture-based pronunciation teaching was followed by no significant change in Chinese undergraduates' pronunciation scores](lecture-based-pronunciation-teaching-no-significant-change-non-english-majors.md) — related

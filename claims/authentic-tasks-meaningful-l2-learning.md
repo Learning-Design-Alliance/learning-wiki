@@ -49,7 +49,7 @@ Theme 6 of the study's ten synthesized themes from qualitative analysis of SLA t
 
 ## Related Claims
 
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](whole-task-performance-improves-transfer.md) — the general claim this finding bears on, with the studies behind it
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](whole-task-performance-improves-transfer.md) — the general claim this finding bears on, with the studies behind it
 
 - [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Student-centered writing environments are argued to lower anxiety, increase confidence, and provide natural language contexts](student-centered-environments-lower-anxiety-increase-confidence.md) — related
@@ -57,6 +57,6 @@ Theme 6 of the study's ten synthesized themes from qualitative analysis of SLA t
 - [Authentic Audiences Improve Student Work](authentic-audiences-improve-student-work.md) — related
 - [Learners of Italian report ideal-self motivation rather than instrumental motivation, while their teachers assume the reverse.](italian-l2-motivation-is-ideal-self-not-instrumental.md) — related
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
-- [Second language learners' private speech is associated with L2 development and motivation to learn the language](private-speech-associated-l2-development-motivation.md) — related
+- [University language students who were interested in learning the language reported frequent private speech in it, while those meeting a requirement reported little](private-speech-associated-l2-development-motivation.md) — related
 - [Learner-centeredness is a universal theme across SLA theories and language teaching methods](learner-centeredness-universal-theme-sla.md) — related
 - [Content analysis of students' Best Authentic Self narratives found relationships to be the key theme in authenticity development](relationships-key-authenticity-development.md) — related

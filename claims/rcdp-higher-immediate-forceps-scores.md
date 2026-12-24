@@ -45,6 +45,6 @@ Randomized controlled simulation study of 60 second-year G&O residents randomize
 
 
 ## Related Claims
-- [The RCDP group exhibits significantly greater skill decay over one year than the traditional teaching group](rcdp-greater-skill-decay-than-ttm.md) — related
+- [Residents trained with rapid cycle deliberate practice scored higher right after training but lost more skill over one year than traditionally taught residents, ending at the same level](rcdp-greater-skill-decay-than-ttm.md) — related
 - [RCDP and traditional teaching show no significant difference in forceps skill scores one year after training](rcdp-no-one-year-retention-advantage.md) — related
 - [First-year OB-GYN residents taught with the refined Peyton four-step method score higher on basic skill operation assessments than residents taught with traditional simulation-based instruction](refined-peyton-higher-skill-operation-scores.md) — related

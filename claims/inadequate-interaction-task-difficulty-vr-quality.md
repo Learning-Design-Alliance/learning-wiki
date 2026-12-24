@@ -46,6 +46,6 @@ System-centric synthesis across the review's 45 studies; the authors report that
 
 
 ## Related Claims
-- [User experience challenges include poor matching, inadequate scaffolding, and suboptimal interface design](user-experience-challenges-srl-recommenders.md) — possibly the same claim (merge candidate)
+- [Recommender systems meant to support self-regulated learning face user experience challenges: poor matching, inadequate scaffolding and weak interface design](user-experience-challenges-srl-recommenders.md) — possibly the same claim (merge candidate)
 - [Qualitative analysis identifies realism, usability, technical performance, social presence, and engagement as key experience themes with the VP system](qualitative-vp-experience-themes.md) — related
 - [Newly developed object-snapping features (snap-to-grid, snap-to-position, snap-to-angle) increased users' abilities to complete VR assemblage tasks](snap-features-improve-assemblage-completion.md) — reports the opposite

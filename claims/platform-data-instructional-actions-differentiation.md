@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teachers used platform data mainly to understand learning processes and derived differentiation, individualization, and whole-class instructional actions
-description: Teachers used platform data mainly to understand learning processes and derived differentiation, individualization, and whole-class instructional actions
+title: "In all 11 reviewed studies teachers used platform data to understand learning processes, among other reasons, and they derived differentiation, individualization, and whole-class instructional actions"
+description: "In all 11 reviewed studies teachers used platform data to understand learning processes, among other reasons, and they derived differentiation, individualization, and whole-class instructional actions"
 id: platform-data-instructional-actions-differentiation
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Teachers used platform data mainly to understand learning processes and derived differentiation, individualization, and whole-class instructional actions
+# In all 11 reviewed studies teachers used platform data to understand learning processes, among other reasons, and they derived differentiation, individualization, and whole-class instructional actions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1038/s41539-025-00394-3"
     title: "Cetron, J.S., Hillis, M.E., Diamond, S.G., May, V.V. & Kraemer, D.J.M. (2026). Neural patterns reflect conceptual grasp of novice students following first class learning in physics. npj Science of Learning. https://doi.org/10.1038/s41539-025-00394-3"
     author: "Cetron, J.S., Hillis, M.E., Diamond, S.G., May, V.V. & Kraemer, D.J.M."
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # Novice quiz performance rises after a one-hour static mechanics lesson and then declines over subsequent weeks, following a quadratic learning curve
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Quiz scores improved after the learning session and later declined, with a significant positive linear and significant negative quadratic effect of timepoint in a mixed-effects polynomial regression. [→ Cetron 2026](#cetron-2026)
+`q1 i?` Quiz scores improved after the learning session and later declined, with a significant positive linear and significant negative quadratic effect of timepoint in a mixed-effects polynomial regression. [→ Cetron 2026](#cetron-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Cetron, J.S., Hillis, M.E., Diamond, S.G., May, V.V. & Kraemer, D.J.M. (2026). Neural patterns reflect conceptual grasp of novice students following first class learning in physics. npj Science of Learning. https://doi.org/10.1038/s41539-025-00394-3
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Results analysis of two written fact-retrieval quizzes (linear forces and moments) administered at four timepoints to 50 novices, using a mixed-effects polynomial regression with random intercepts by participant ID. The article reports "a significant positive linear effect" and a "significant negative quadratic effect" as printed; no effect size is reported, so no magnitude is asserted.
+Results analysis of two written fact-retrieval quizzes (linear forces and moments) administered to 50 novices before the lesson, right after it, within a week and about a month later (26 of the 50 completed the last one), using a mixed-effects polynomial regression with random intercepts by participant ID. The article reports "a significant positive linear effect" and a "significant negative quadratic effect" as printed; mean overall scores were 55%, 73%, 71% and 66% at the four timepoints. The lab and textbook lesson groups did not differ and were pooled; there was no group without a lesson, and no standardised effect size is reported.
 
 > "On average, there was a significant positive linear effect of experimental timepoint (𝛽 = 0.36, SE = 0.13, p = 0.006), coupled with a significant negative quadratic effect (𝛽 = -0.82, SE = 0.12, p = 1.08x10-10)."
 

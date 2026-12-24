@@ -45,5 +45,5 @@ Independent samples t-test on total CoI scale scores in the quasi-experiment: ex
 
 
 ## Related Claims
-- [CoI-based online instruction produced significantly higher teaching presence perceptions than direct instruction](coi-instruction-higher-teaching-presence.md) — a narrower finding that bears on this claim
-- [CoI-based online instruction did not significantly change social presence perceptions compared with direct instruction](coi-instruction-no-social-presence-difference.md) — related
+- [Students taught online with community-of-inquiry activities reported higher teaching presence than students in another department taught by direct instruction](coi-instruction-higher-teaching-presence.md) — a narrower finding that bears on this claim
+- [Social presence ratings did not differ significantly between students taught online with community-of-inquiry activities and students taught by direct instruction](coi-instruction-no-social-presence-difference.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The vast majority of EFL learners perceive debate instruction as effective for developing critical thinking skills
-description: The vast majority of EFL learners perceive debate instruction as effective for developing critical thinking skills
+title: "Most EFL learners taught through debate said it helped them increase their critical thinking skills"
+description: "Most EFL learners taught through debate said it helped them increase their critical thinking skills"
 id: students-perceive-debate-effective-for-ct
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.14434/josotl.v15i4.13191"
     title: "Danaye Tous, M., Tahriri, A., and Haghighi, S. (2015). The Effect of Instructing Critical Thinking through Debate on Male and Female EFL Learners' Reading Comprehension. Journal of the Scholarship of Teaching and Learning, Vol. 15, No. 4. https://doi.org/10.14434/josotl.v15i4.13191"
     author: Danaye Tous, M., Tahriri, A., and Haghighi, S.
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# The vast majority of EFL learners perceive debate instruction as effective for developing critical thinking skills
+# Most EFL learners taught through debate said it helped them increase their critical thinking skills
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` 93.18% of students indicated that the debate technique helped them increase their CT skills, and 90.90% commented on debate as a good tool for active engagement. [→ Tous et al. 2015](#tous-et-al-2015)
+`q1 i?` 93.18% of the 44 students taught through debate indicated that the debate technique helped them increase their CT skills, and 90.90% commented on debate as a good tool for active engagement. [→ Tous et al. 2015](#tous-et-al-2015)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Danaye Tous, M., Tahriri, A., and Haghighi, S. (2015). The Effect of Instructing Critical Thinking through Debate on Male and Female EFL Learners' Reading Comprehension. Journal of the Scholarship of Teaching and Learning, Vol. 15, No. 4. https://doi.org/10.14434/josotl.v15i4.13191
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Descriptive analysis of open-ended questionnaire responses showed 93.18% of experimental group students reported debate increased their CT skills, and 90.90% found it a good tool for active engagement.
+Descriptive analysis of open-ended questionnaire responses from the debate group only: 41 of 44 students (93.18%) reported that debate increased their CT skills, and 40 of 44 (90.90%) found it a good tool for active engagement. These are students' own opinions, with no comparison group for this question.
 
 > "With respect to the first question, nearly all of the students (93.18%) indicated that the debate technique helped them increase their CT skills. They thought that debate provided them with a new opportunity to analy ze the data and evaluate the arguments."
 

@@ -49,7 +49,7 @@ The article reports (Introduction) Hake's large multi-course survey as backgroun
 
 ## Related Claims
 
-- [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a broader claim this one bears on
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — a narrower finding that bears on this claim
 - [When the γ-process (associative interaction of correct and incorrect knowledge) is considered, the normalized gain correlates positively with pretest score](gamma-process-positive-gain-pretest-correlation.md) — related
@@ -67,8 +67,8 @@ The article reports (Introduction) Hake's large multi-course survey as backgroun
 - [Large randomized evaluations of project-based learning programs show advantages over traditional science teaching of about 0.2 standard deviations](project-based-learning-rct-advantage-traditional-instruction.md) — related
 - [Students using the Genetics Tutor gained about 18 percentage points on average from pretest to posttest across 45 single-unit evaluations](genetics-tutor-18-percentage-point-gains.md) — related
 - [Normalized conceptual-understanding gains favoured the ISIA group at every achievement level](isia-normalized-gain-advantage.md) — related
-- [Traditional teaching produced normalized gains of only 7–14% while the P&E method with new study materials reached 45%](traditional-low-gain-versus-pe-45-percent.md) — a narrower finding that bears on this claim
-- [The non-MLM group using TIP and JiTT pedagogies had an average normalized gain below the national average for courses not utilizing active engagement pedagogies](non-mlm-group-below-national-average-gain.md) — related
+- [Traditionally taught physics groups had normalized gains of 7–14% each year, against 45% for the 2012 group taught with the interactive P&E method and new study materials](traditional-low-gain-versus-pe-45-percent.md) — a narrower finding that bears on this claim
+- [Physics classes that prepared for in-class tutorials with textbook reading and lecture gained less than the national average for traditional courses, while classes that prepared with multimedia modules gained about twice as much](non-mlm-group-below-national-average-gain.md) — related
 - [Active student engagement during class significantly improves conceptual understanding and problem solving over traditional passive lectures](active-engagement-beats-passive-lecture-hake.md) — possibly the same claim (merge candidate)
 - [Active learning improved mean course performance by 9% (g = 0.48) across five physics and astronomy courses in a MENA university](active-learning-mena-mean-gain-g048.md) — a narrower finding that bears on this claim
 - [Lawson scores correlate weakly with FCI and BEMA scores, while FCI and BEMA scores correlate strongly (r = 0.70 in the Chinese class)](lawson-content-score-correlations-small-fci-bema-large.md) — related

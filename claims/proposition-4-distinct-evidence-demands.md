@@ -51,12 +51,12 @@ A theoretical proposition from the validation agenda of this conceptual article,
 |---|---|---|---|
 | William J. Rothwell 2026 | q1 · theoretical · r2 | i? | this claim |
 | Sally Atkins-Burnett 2007 | q1 · theoretical · r1 | i? | [A multimethod approach provides a richer portrayal of young children's performance than an](multimethod-approach-richer-portrayal-child-performance.md) (supports); [Traditional on-demand standardized tests pose problems when used to assess the achievement](standardized-tests-problematic-young-children-outcomes.md) (supports) |
-| [Jasper Roe 2026](https://doi.org/10.37074/jalt.2026.9.2.3) | q1 · theoretical · r2 | i? | [The article argues that pairing GenAI-vulnerable assessment formats as twins mitigates val](assessment-twins-triangulate-evidence-mitigate-threats.md) (supports) |
+| [Jasper Roe 2026](https://doi.org/10.37074/jalt.2026.9.2.3) | q1 · theoretical · r2 | i? | [The article argues that pairing a GenAI-vulnerable assessment with a less vulnerable twin on the same outcomes mitigates validity threats by triangulating evidence](assessment-twins-triangulate-evidence-mitigate-threats.md) (supports) |
 | Shavelson 1986 | q1 / q2 · review · r2 | i? | [Typical verbal achievement tests may underestimate students' subject-matter knowledge beca](verbal-achievement-tests-may-underestimate-via-symbolic-mismatch.md) (supports); [People acquire different knowledge from different media, the closest indirect evidence for](different-media-yield-different-knowledge-encoding.md) (supports) |
 | [Fenton 2025](https://doi.org/10.3102/0013189x251333638) | q2 · review · r2 | i? | [Students performed better on oral measures than written measures in comparison studies](students-perform-better-oral-than-written.md) (supports) |
 | Seng 1997 | q1 · theoretical · r2 | i? | [Static individual assessment misses developing functions; ZPD-based assessment reveals pot](static-assessment-misses-emerging-functions.md) (supports) |
 | [Randall et al. 2025](https://doi.org/10.1080/10508406.2025.2574311) | q2 · design · r2 | i? | [Assessment tasks built on family-identified funds of knowledge elicited computational thin](funds-of-knowledge-tasks-reveal-computational-thinking.md) (supports) |
-| Kirova 2002 | q2 · qualitative · r2 | i? | [Preschool children demonstrate behavioral knowledge of classification, one-to-one correspo](free-play-reveals-behavioral-math-knowledge.md) (supports) |
+| Kirova 2002 | q2 · qualitative · r2 | i? | [In one free-play episode, two preschool children showed behavioral knowledge of classification, one-to-one correspondence, and seriation with everyday materials](free-play-reveals-behavioral-math-knowledge.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -66,7 +66,7 @@ A theoretical proposition from the validation agenda of this conceptual article,
 - [GenAI undermines evidence rules by making work products ambiguous between student competence and AI capability, with substitution capacity depending on task cognitive demands](genai-disrupts-evidence-rules-asymmetrically.md) — related
 - [Generative AI weakens the evidentiary relation between assessment artifacts and learner capacity, so institutions must assess the learner's accountable relation to AI-mediated work](generative-ai-weakens-artifact-evidentiary-relation.md) — related
 - [The EDIT uses a multimethod approach gathering evidence with checklists, ratings, and rubrics](edit-multimethod-checklists-ratings-rubrics.md) — a narrower finding that bears on this claim
-- [The article argues that pairing GenAI-vulnerable assessment formats as twins mitigates validity threats by triangulating evidence](assessment-twins-triangulate-evidence-mitigate-threats.md) — a narrower finding that bears on this claim
+- [The article argues that pairing a GenAI-vulnerable assessment with a less vulnerable twin on the same outcomes mitigates validity threats by triangulating evidence](assessment-twins-triangulate-evidence-mitigate-threats.md) — a narrower finding that bears on this claim
 - [A multimethod approach provides a richer portrayal of young children's performance than any single measure.](multimethod-approach-richer-portrayal-child-performance.md) — related
 - [Static individual assessment misses developing functions; ZPD-based assessment reveals potential competencies](static-assessment-misses-emerging-functions.md) — related
 - [Structural assessment measures domain understanding differently from verbal assessment](structural-assessment-differs-from-verbal-assessment.md) — a narrower finding that bears on this claim

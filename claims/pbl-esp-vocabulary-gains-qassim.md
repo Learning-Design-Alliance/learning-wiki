@@ -85,7 +85,7 @@ Eta Square computed from the t value for differences between means; the reported
 
 ## Related Claims
 - [Project-based instruction enhances ESP teaching and learning by promoting self-directed, independent, cooperative and out-of-classroom study habits](pbl-esp-study-habits-qassim.md) — related
-- [Kindergarten students taught English vocabulary through authentic childhood games achieve significantly higher post-test scores than students taught through traditional methods](authentic-childhood-games-improve-english-vocabulary-success.md) — related
+- [Kindergarten students taught English vocabulary through authentic childhood games scored significantly higher on the post-test than students taught through traditional methods](authentic-childhood-games-improve-english-vocabulary-success.md) — related
 - [Grade 5 EFL students doing hierarchy vocabulary exercises scored significantly higher than students doing copying exercises on an immediate vocabulary post-test](hierarchy-exercises-beat-copying-immediate-vocabulary.md) — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related
 - [Task-based teaching of technical vocabulary produces significantly better post-test performance than traditional translation-based teaching in Iranian ESP courses](tblt-beats-traditional-esp-vocabulary.md) — related

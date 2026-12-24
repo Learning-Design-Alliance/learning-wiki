@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A network of three mutually overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) stabilizes students' initial thinking"
-description: "A network of three mutually overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) stabilizes students' initial thinking"
+title: "In one group of four physics students, three overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) helped sustain a mistaken first interpretation of motion"
+description: "In one group of four physics students, three overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) helped sustain a mistaken first interpretation of motion"
 id: network-of-intuitive-ideas-stabilizes-thinking
 status: review
 generated:
@@ -11,32 +11,32 @@ evidence_strength: weak
 newest_evidence: 2009
 sources:
   - id: frank-2009
-    resource: "https://eric.ed.gov"
-    title: "Frank, B. W. (2009). Multiple Conceptual Coherences in the Speed Tutorial: Micro-processes of Local Stability. https://eric.ed.gov"
+    resource: "https://doi.org/10.48550/arXiv.1008.3258"
+    title: "Frank, B. W. (2009). Multiple Conceptual Coherences in the Speed Tutorial: Micro-processes of Local Stability. https://doi.org/10.48550/arXiv.1008.3258"
     author: Frank, B. W.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# A network of three mutually overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) stabilizes students' initial thinking
+# In one group of four physics students, three overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) helped sustain a mistaken first interpretation of motion
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Three intuitive knowledge elements connected through linguistic and conceptual overlap formed a network whose mutual relationships made the students' initial understanding self-sustaining. [→ Frank 2009](#frank-2009)
+`q1 i?` Three intuitive knowledge elements connected through linguistic and conceptual overlap formed a network whose mutual relationships made the students' initial understanding self-sustaining. [→ Frank 2009](#frank-2009)
 
 ## Evidence
 
 ### Frank 2009
 
-Frank, B. W. (2009). Multiple Conceptual Coherences in the Speed Tutorial: Micro-processes of Local Stability. https://eric.ed.gov
+Frank, B. W. (2009). Multiple Conceptual Coherences in the Speed Tutorial: Micro-processes of Local Stability. https://doi.org/10.48550/arXiv.1008.3258
 
-`q2 · i? · the article prints no effect size for this finding` · `qualitative · r2`
+`q1 · i? · the article prints no effect size for this finding` · `qualitative · r2`
 
 Qualitative analysis of transcript episodes in which students described shorter strips as faster and reasoned that faster implies less time. The author argues "This network of ideas can be understood to exhibit stability through the mutual relationships among its parts," with words like shorter and faster carrying overlapping distance, time, and speed meanings.
 
@@ -51,10 +51,10 @@ Qualitative analysis of transcript episodes in which students described shorter 
 - [The physical stability of material artifacts such as stacked tickertape strips and worksheets stabilizes students' attention, action, and knowledge use](material-artifact-stability-stabilizes-thinking.md) — related
 - [Precisely coordinated transitions among spatial-orientational behavioral clusters help stabilize local patterns of student thinking](behavioral-clusters-stabilize-thinking.md) — related
 - [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](misconceptions-interfere-with-new-learning.md) — related
-- [Material arrangement of artifacts (strips centered and ordered by length, worksheets held close) affords and stabilizes the initial pattern of activity; later decentralization enables new patterns](material-arrangement-affords-stability.md) — related
+- [In one group of four physics students, keeping paper strips ordered at the table center helped sustain their first way of reasoning, and separating the strips later opened new ways of working together](material-arrangement-affords-stability.md) — related
 - [Coordinating attention between whole-strip length and dot spacing does not disrupt and may stabilize the idea that shorter strips take less time](part-whole-coordination-preserves-initial-idea.md) — related
 - [Linguistic coherence predicts productive collaboration, strengthened by joint visual attention data](linguistic-coherence-predicts-productive-collaboration.md) — related
-- [Reflexive noticing shifts teacher discourse from stabilization to possibility, while surprises alone often re-stabilize it](reflexive-noticing-shifts-stabilization-to-possibility-discourse.md) — related
+- [In one school's year-long intervention, teachers' talk about students opened up through reflexive noticing, while surprises alone were often explained away as exceptions](reflexive-noticing-shifts-stabilization-to-possibility-discourse.md) — related
 - [Students using more coherent physics conceptions showed greater lOFC-V5/MT+ activity, while less coherent reasoners showed greater primary visual and salience network activity](conceptual-coherence-brain-network-differences.md) — related
 - [Teacher-centered thinking may persist among candidates despite constructivist curriculum](teacher-centered-thinking-persists-candidates.md) — related
 - [The Ohm's p-prim can be modeled as emerging within the wavepulse context rather than being activated as a pre-existing idea](ohm-p-prim-emerges-from-blend.md) — related

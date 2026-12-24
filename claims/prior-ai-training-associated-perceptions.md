@@ -50,4 +50,4 @@ Independent-samples t-tests by prior AI training status in the quantitative phas
 - [Earlier and mid-career teachers report more positive AI perceptions than teachers with 21 or more years of experience, except in personal experiences](professional-experience-ai-perception-differences.md) — related
 - [Participants with prior communication-training experience achieved higher overall 3E scores than those without](prior-training-higher-3e-scores.md) — related
 - [Teachers evaluate digital professional development positively overall, though often with criticism or suggestions for improvement](otpd-positive-teacher-evaluations.md) — related
-- [Provision of teacher training on digital tool use significantly moderates the effect of digital tools on learning](teacher-training-moderates-digital-tool-effect.md) — related
+- [Digital tools show larger effects on secondary mathematics and science learning in studies where teachers were trained to use them (g = 0.84) than in studies without reported training (g = 0.56)](teacher-training-moderates-digital-tool-effect.md) — related

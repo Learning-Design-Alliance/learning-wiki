@@ -45,5 +45,5 @@ Analysis of individual tutor mean ratings (T1-T18) in the same 14-group PBL coho
 
 
 ## Related Claims
-- [Lenient tutors significantly increase and stringent tutors significantly decrease group mean scores in the highest- and lowest-rated PBL groups](leniency-stringency-dilute-pbl-group-scores.md) — related
+- [PBL tutors rating the same student group gave significantly different scores in both the highest- and the lowest-rated group, which the authors attribute to lenient and stringent tutors](leniency-stringency-dilute-pbl-group-scores.md) — related
 - [Inter-rater agreement among PBL tutors is low for most groups, with only three groups reaching moderate agreement](low-icc-agreement-pbl-tutor-ratings.md) — related

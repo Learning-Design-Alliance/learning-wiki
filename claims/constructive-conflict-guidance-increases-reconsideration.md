@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both stepwise constructive-conflict guidance and the antagonistic agent led novice designers to reconsider what makes a design effective more than unsupported self-reflection
-description: Both stepwise constructive-conflict guidance and the antagonistic agent led novice designers to reconsider what makes a design effective more than unsupported self-reflection
+title: "Novice designers given stepwise constructive-conflict guidance or an antagonistic AI agent reported reconsidering what makes a design effective more than those who self-reflected without support"
+description: "Novice designers given stepwise constructive-conflict guidance or an antagonistic AI agent reported reconsidering what makes a design effective more than those who self-reflected without support"
 id: constructive-conflict-guidance-increases-reconsideration
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Both stepwise constructive-conflict guidance and the antagonistic agent led novice designers to reconsider what makes a design effective more than unsupported self-reflection
+# Novice designers given stepwise constructive-conflict guidance or an antagonistic AI agent reported reconsidering what makes a design effective more than those who self-reflected without support
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` On the reconsideration item, both the Stepwise Guidance and Interactive Engagement groups scored significantly higher than Self Reflection, with a large omnibus effect (ε² = .19). [→ Howard Ziyu Han 2026 (2)](#howard-ziyu-han-2026-2)
+`q3 i3` On the self-rated reconsideration survey item, both the Stepwise Guidance and Interactive Engagement groups scored significantly higher than Self Reflection, with a large omnibus effect (ε² = .19). [→ Howard Ziyu Han 2026 (2)](#howard-ziyu-han-2026-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ Howard Ziyu Han, Nikolas Martelaro. (2026). Enacting Constructive Conflicts with
 
 `q3 · i3` · `causal · r2`
 
-Between-subjects experiment with 45 design students in three conditions; Kruskal–Wallis on the post-survey item showed "significant group differences" with the printed omnibus effect size ε² = .19, a large effect.
+Between-subjects experiment with 45 design students randomly assigned to three conditions; Kruskal–Wallis on one self-rated 7-point post-survey item showed "significant group differences" with the printed omnibus effect size ε² = .19, a large effect.
 
 > "On the critical thinking item“To what extent do you reconsider what makes a design effective in this challenge?”, significant group differences were found (𝐻( 2)= 8.30, 𝑝=. 016,𝜀2 =. 19, large effect)."
 
@@ -69,7 +69,7 @@ Post-hoc pairwise contrasts from the same experiment: both guided groups scored 
 - [Only the interactive antagonistic agent, not stepwise guidance, significantly shifted novice designers' design thinking relative to self-reflection](agent-enacted-conflict-shifts-design-thinking.md) — related
 - [Both constructive-conflict conditions produced substantially more idea editing between design iterations than unsupported self-reflection](constructive-conflict-increases-idea-editing.md) — related
 - [Novice designers deleted ideas only when confronted with stakeholder friction; unsupported self-reflection produced no deletions](idea-deletion-requires-stakeholder-friction.md) — related
-- [Stepwise constructive-conflict guidance reduced new idea generation, while the antagonistic agent played a more balanced role](stepwise-conflict-guidance-reduces-idea-addition.md) — related
+- [Designers given stepwise constructive-conflict guidance added fewer new ideas than those who self-reflected, while those working with an antagonistic AI agent differed significantly from neither group](stepwise-conflict-guidance-reduces-idea-addition.md) — related
 - [Participants valued the AI as a relational buffer that softened interpersonal pressure when disagreement required concession, without expecting it to resolve conflict](ai-relational-buffer-eases-concession.md) — related
 - [The antagonistic agent surfaced a broader set of stakeholder concerns than novice designers reached on their own](antagonistic-agent-broadens-stakeholder-coverage.md) — related
 - [Cognitive conflict from differing group opinions motivates students to revise their ideas in ILSC learning](cognitive-conflict-drives-idea-revision-ilsc.md) — related

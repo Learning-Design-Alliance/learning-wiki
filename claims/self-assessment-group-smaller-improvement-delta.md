@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The self-assessment group showed a smaller improvement delta in time, distance or composite score than the other groups for most suturing tasks
-description: The self-assessment group showed a smaller improvement delta in time, distance or composite score than the other groups for most suturing tasks
+title: "Medical students who studied a self-assessment form before suturing scored better at the pre-test on most tasks but not at the after-test, so they gained less than the other groups"
+description: "Medical students who studied a self-assessment form before suturing scored better at the pre-test on most tasks but not at the after-test, so they gained less than the other groups"
 id: self-assessment-group-smaller-improvement-delta
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The self-assessment group showed a smaller improvement delta in time, distance or composite score than the other groups for most suturing tasks
+# Medical students who studied a self-assessment form before suturing scored better at the pre-test on most tasks but not at the after-test, so they gained less than the other groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The self-assessment group had a smaller delta of time (transcutaneous suture, p = 0.013), distance (Donati suture and intracutaneous suture, 0.005 ≤ p ≤ 0.009) or composite score (all tasks except knot tying by hand, 0.007 ≤ p ≤ 0.061) than the other two groups. [→ Hillemans Vera 2024](#hillemans-vera-2024)
+`q3 i?` The self-assessment group had a smaller delta of time (transcutaneous suture, p = 0.013), distance (Donati suture and intracutaneous suture, 0.005 ≤ p ≤ 0.009) or composite score (all tasks except knot tying by hand, 0.007 ≤ p ≤ 0.061) than the other two groups, because it had already scored better at the pre-test, before which it had studied the self-assessment form. [→ Hillemans Vera 2024](#hillemans-vera-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Hillemans Vera, Buyne Otmar, de Blaauw Ivo, Botden Sanne M.B.I., Verhoeven Bas H
 
 `q3 · i?` · `causal · r2`
 
-Delta-score comparisons between the three groups (Wilcoxon S-R within groups, Kruskal Wallis between groups) across the four tracked suturing tasks. For Donati composite score the delta was "clinical exposure group: 22.7 vs. continuous training group: 16.4 vs. self-assessment group: 10.1, p = 0.007".
+Delta-score comparisons between the three groups (Wilcoxon S-R within groups, Kruskal Wallis between groups) across the four tracked suturing tasks. For Donati composite score the delta was "clinical exposure group: 22.7 vs. continuous training group: 16.4 vs. self-assessment group: 10.1, p = 0.007". The self-assessment group started higher on that task (pre-test 75.3 against 64.2 in both other groups, p = 0.004) and ended level with them (p = 0.818). After-test composite scores also did not differ for the transcutaneous and intracutaneous sutures.
 
 > "This resulted in a smaller delta of time (‘transcutaneous suture', p = 0.013), distance (‘Donati suture' and ‘intracutaneous suture', 0.005 ≤ p ≤ 0.009) or composite score (all tasks, except for knot tying by hand, 0.007 ≤ p ≤ 0.061) in the self-assessment group."
 

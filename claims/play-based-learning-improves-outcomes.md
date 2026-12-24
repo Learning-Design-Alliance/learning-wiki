@@ -29,7 +29,7 @@ sources:
 > **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- title before 2026-10-15: Play Based Learning Improves Outcomes -->
 
-Guided play and structured play-based approaches can improve academic, social, and self-regulation outcomes relative to didactic instruction, though the strength of the effect depends heavily on how much adult scaffolding is built into the play.
+Compared with direct instruction, guided play had an advantage on early maths skills, shape knowledge and task switching, but not on literacy, socioemotional outcomes, behaviour regulation or inhibitory control.
 
 ## Subclaims
 

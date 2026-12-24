@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students ranked lectures with storytelling among the most helpful learning resources and mentioned the story positively in evaluations
-description: Students ranked lectures with storytelling among the most helpful learning resources and mentioned the story positively in evaluations
+title: "Lectures with storytelling tied for the learning resource students most often named as helpful, and every course-evaluation mention of the story was positive"
+description: "Lectures with storytelling tied for the learning resource students most often named as helpful, and every course-evaluation mention of the story was positive"
 id: storytelling-ranked-top-learning-resource
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1002/bmb.21869"
     title: "McKinlay JB, Kearns K. (2025). Improving the learning experience in an undergraduate course on microbial metabolism by using an illustrated story. Biochem Mol Biol Educ. https://doi.org/10.1002/bmb.21869"
     author: McKinlay JB, Kearns K.
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1002/bmb.21869"
     title: "McKinlay JB, Kearns K. (2025). Improving the learning experience in an undergraduate course on microbial metabolism by using an illustrated story. Biochem Mol Biol Educ. https://doi.org/10.1002/bmb.21869"
     author: McKinlay JB, Kearns K.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Students ranked lectures with storytelling among the most helpful learning resources and mentioned the story positively in evaluations
+# Lectures with storytelling tied for the learning resource students most often named as helpful, and every course-evaluation mention of the story was positive
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` When asked which resources helped them learn, lectures with storytelling tied for #1 by week-16 mentions, and course-evaluation mentions of the story were positive only. [→ McKinlay JB 2025](#mckinlay-jb-2025)
-`q2 i?` Positive course-evaluation mentions of the story ranged from 13% of respondents in 2019 to 35% in 2022, with no negative mentions. [→ McKinlay JB 2025 (2)](#mckinlay-jb-2025-2)
+`q1 i?` When asked which resources helped them learn, lectures with storytelling tied for #1 by week-16 mentions, and course-evaluation mentions of the story were positive only. [→ McKinlay JB 2025](#mckinlay-jb-2025)
+`q1 i?` Positive course-evaluation mentions of the story ranged from 13% of respondents in 2019 to 35% in 2022, with no negative mentions. [→ McKinlay JB 2025 (2)](#mckinlay-jb-2025-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 McKinlay JB, Kearns K. (2025). Improving the learning experience in an undergraduate course on microbial metabolism by using an illustrated story. Biochem Mol Biol Educ. https://doi.org/10.1002/bmb.21869
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Pooled resource-reflection responses across four years ranked by week-16 mentions; "lectures (both online and in person) with storytelling tied for #1 among items". The authors call the ranking likely conservative because undescribed 'lectures' mentions were assumed to exclude storytelling.
 
@@ -54,7 +54,7 @@ Pooled resource-reflection responses across four years ranked by week-16 mention
 
 McKinlay JB, Kearns K. (2025). Improving the learning experience in an undergraduate course on microbial metabolism by using an illustrated story. Biochem Mol Biol Educ. https://doi.org/10.1002/bmb.21869
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 University-mandated course evaluations were scanned for story mentions across the four study semesters; positive mentions "ranged from 13% of respondents in 2019 to 35% in 2022" and "There were no negative mentions."
 

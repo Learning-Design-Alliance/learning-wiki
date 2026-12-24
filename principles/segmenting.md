@@ -50,7 +50,7 @@ sources:
 # Segmenting Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (15 for, 13 mixed) · 26 studies (8 causal, 8 review, 6 quant-synthesis, 1 associational, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 6 of 26 report an effect size · 23 claims rest on one study
+> **Evidence** · 26 claims (14 for, 12 mixed) · 39 studies (17 causal, 8 review, 7 quant-synthesis, 4 associational, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 13 of 39 report an effect size · 14 claims rest on one study
 
 ## Conditional relationship
 
@@ -145,10 +145,9 @@ Each question links a general claim that gathers the studies behind it and the n
 
 - [Segmenting multimedia instruction into learner-paced segments improves retention and transfer performance with small-to-medium effects](../claims/segmenting-improves-multimedia-learning.md) [+M]: the same Rey et al. (2019) finding as the claim cited above; a fold candidate.
 - [Cognitive Load Management](../claims/cognitive-load-management.md) [+M]: carries the Rey et al. meta-analysis beside a worked-examples meta-analysis.
-- [Multimedia principles benefit novices](../claims/expertise-reversal-effect.md) [~M]: the expertise reversal argument for multimedia supports in general, with no segmenting study.
-- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse](../claims/expertise-reversal-effect-compound.md) [~M]: the general prediction Rey et al.'s retention moderator runs against.
+- [Multimedia principles benefit novices](../claims/expertise-reversal-effect.md) [~M]: the expertise reversal argument for multimedia supports in general, with no segmenting study.; the general prediction Rey et al.'s retention moderator runs against.
 - [Animations appear to pacify learners](../claims/animations-pacify-learners-navigation-imbalance.md) [~M]: navigation counts by format in one small study.
-- [Students pause the video after a few sequences to consult a segment menu](../claims/students-pause-video-to-view-segment-menu.md) [~W]: a classroom design report; learners judged workload by the number of segments.
+- [Most students using a segmented-video language tool paused after three or four segments to see the segment menu and gauge the work ahead, its developer reports](../claims/students-pause-video-to-view-segment-menu.md) [~W]: a classroom design report; learners judged workload by the number of segments.
 - [Guo et al.: short videos, talking heads and Khan-style drawing were more engaging](../claims/guo-video-style-engagement-findings.md) [+W]: engagement, as reported in a review, not learning.
 - [Pretraining principle](../claims/pretraining-principle-mayer-2008.md) [+M]: the companion move that front-loads component names before a segmented or continuous lesson.
 - [Students learning venipuncture with a segmented-interactive video scored significantly higher on the technical component than students using a continuous video](../claims/segmented-interactive-video-technical-component-significant.md) [+W] — attached 2026-11-04 from Hamzah Nurul Rimadhayanti et al. (2026), which proposed "Design procedural-skill videos as segmented-interactive experiences rather than continuous videos"; tests this page's relationship.
@@ -166,7 +165,6 @@ The expectation should weaken if comparisons with comparable learners and materi
 
 - [A tracing strategy combining segmentation and prediction produced more efficient learning than a non-interactive instructional condition](../claims/tracing-strategy-segmentation-prediction-efficiency.md) [+W]
 - [Learner-controlled pacing of a video model was heavily used and associated with better understanding of underlying processes and less practice time, especially as task difficulty increased](../claims/pacing-control-video-model-understanding.md) [+W]
-- [Segmentation of instructional videos enhances learning outcomes](../claims/segmentation-enhances-video-learning.md) [+W]
 
 ## Related Principles
 - [Modality Principle](modality.md)

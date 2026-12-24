@@ -47,7 +47,7 @@ In this single-center parallel-group RCT, 20 medical interns were randomized 1:1
 ## Related Claims
 - [By week 3 the VR group caught up with the control group with no significant difference in thoracentesis scores](vr-catches-up-by-week-3.md) — related
 - [VR simulation training produces higher DOPS procedural skill scores than real-patient or mannequin training for ECG lead placement](vr-training-higher-dops-ecg-lead-placement.md) — related
-- [Training intensity was not equivalent between groups, confounding the comparison of VR versus mannequin-based training](vr-training-intensity-confound.md) — related
+- [Interns trained in VR outscored mannequin-trained interns on thoracentesis, but the VR group's unlimited individual practice may explain the difference rather than VR itself](vr-training-intensity-confound.md) — related
 - [80% of the VR group achieved excellent final scores (≥270 points) compared to 10% of the control group](vr-excellent-competency-proportion.md) — a narrower finding that bears on this claim
 - [Students trained via VR report significantly greater satisfaction than students trained on real patients or a mannequin](vr-training-greater-satisfaction-ecg-training.md) — related
 - [The VR group scored significantly lower than controls at week 2, reflecting an initial learning curve with the VR system](vr-initial-learning-curve-week-2.md) — related

@@ -48,7 +48,7 @@ Qualitative content analysis of student reflections; students without prior comp
 - [Collaboration](../learner-variables/collaboration.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [A computer-based simulation game helped students apply theoretical team-role knowledge to identify team roles in practice and evaluate their own performance in a role](simulation-game-team-role-self-reflection.md) — related
+- [After a computer-based teamwork game, students used team-role theory in their written reflections to identify roles in their team and evaluate their own performance in a role](simulation-game-team-role-self-reflection.md) — related
 - [Students predominantly evaluated team success as fast gameplay, equating efficiency and victory with good teamwork despite prior instructions](students-equate-team-success-with-speed.md) — related
 - [Role-based information asymmetry with infrared beaming encourages cross-team information exchange and collaborative discussion](role-asymmetry-beaming-promotes-cross-team-exchange.md) — related
 - [Deeper co-leadership emerges when staff support lets partners progressively take on responsibility, but recedes when staff carry the process](calibrated-support-co-leadership.md) — related

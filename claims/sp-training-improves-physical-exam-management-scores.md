@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "SP training significantly improved emergency residents' physical examination, management and treatment, and total checklist scores for acute chest pain"
-description: "SP training significantly improved emergency residents' physical examination, management and treatment, and total checklist scores for acute chest pain"
+title: "Emergency residents trained with standardized patients scored higher on physical examination, management and treatment, and total checklist score for acute chest pain than the previous year's lecture-trained residents"
+description: "Emergency residents trained with standardized patients scored higher on physical examination, management and treatment, and total checklist score for acute chest pain than the previous year's lecture-trained residents"
 id: sp-training-improves-physical-exam-management-scores
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# SP training significantly improved emergency residents' physical examination, management and treatment, and total checklist scores for acute chest pain
+# Emergency residents trained with standardized patients scored higher on physical examination, management and treatment, and total checklist score for acute chest pain than the previous year's lecture-trained residents
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After SP training, residents scored significantly higher on physical exam (p = 0.036), management and treatment (p = 0.002), and total score (p = 0.016) than the lecture-trained control cohort. [→ Lu Fan 2025](#lu-fan-2025)
+`q2 i?` Residents in the 2023 standardized-patient (SP) cohort scored significantly higher on physical exam (p = 0.036), management and treatment (p = 0.002), and total score (p = 0.016) than the 2022 lecture-trained cohort; history-taking, differential diagnosis, laboratory tests and diagnosis did not differ. [→ Lu Fan 2025](#lu-fan-2025)
 `q2 i?` The study analyzed 216 resident physicians who completed ED rotations from January 2022 to December 2023. [→ Lu Fan 2025 (2)](#lu-fan-2025-2)
 
 ## Evidence
@@ -61,10 +61,10 @@ Population characteristics section reports the analyzed sample: "a total of 216 
 > "from January 2022 to December 2023, a total of 216 resident physicians completed their rotations in the emergency department."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 has impossible entries: time to diagnosis in 2023 is 6.189 with quartiles (2, 3), and time for the intervention conversation in 2022 is 12.63 with quartiles (6, 10). The text says diagnosis became faster while the table prints 3 in 2022 and 6.189 in 2023.
 
 ## Related Claims
 - [Fewer acute myocardial infarction patients failed to complete intervention within 90 minutes in the SP-training year (10 versus 27)](fewer-delayed-interventions-after-sp-training.md) — related
-- [After SP training, residents completed POCT cTnI, diagnosis, and catheterization room activation significantly faster](sp-training-reduces-key-treatment-time-nodes.md) — related
+- [Emergency residents trained with standardized patients completed cTnI testing and activated the catheterization room faster than the previous year's lecture-trained residents](sp-training-reduces-key-treatment-time-nodes.md) — related
 - [SP training produced no significant differences in history-taking, differential diagnosis, laboratory tests, or diagnosis scores](sp-training-no-gain-history-diagnosis-scores.md) — related
 - [Time nodes for beginning treatment, bedside ECG, interventional-surgery conversation, and first balloon dilation showed no significant change after SP training](sp-training-no-change-other-time-nodes.md) — related

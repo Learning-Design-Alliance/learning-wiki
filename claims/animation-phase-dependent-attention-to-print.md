@@ -48,7 +48,7 @@ Study 1 phase analysis of the enhanced English condition: English text retained 
 
 ## Related Claims
 
-- [Relevancy of emphasized text directs attention and influences test performance](relevancy-of-emphasis-directs-attention.md) — the general claim this finding bears on, with the studies behind it
+- [Test scores follow whether relevant or irrelevant text is underlined, though in one of two experiments irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md) — the general claim this finding bears on, with the studies behind it
 - [Audio narration with finger-tracking animation directs bilingual preschoolers' attention to the target-language print in dual-language e-books, including the nondominant language](enhancing-features-direct-attention-dual-language-e-books.md) — related
 - [Preschoolers looked longer at pages of single-language e-books with narration and finger-tracking animation than at silent ones, in both English and Mandarin](enhancing-features-increase-attention-single-language-e-books.md) — related
 - [Multimedia features did not significantly change story comprehension: a marginal upward trend in dual-language e-books (p = .060) and no effect in single-language e-books](comprehension-benefit-dual-language-only.md) — related

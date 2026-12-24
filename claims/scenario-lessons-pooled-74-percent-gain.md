@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2606.18617"
     title: "Thomas, D. R., Kamikazi, M. C. A., Brandt, C., Borchers, C., & Koedinger, K. R. (2026). AI-Driven Assessment of Human Tutors: Linking Training Performance to Real-Life Practice. https://arxiv.org/abs/2606.18617 [doi:10.48550/arxiv.2606.18617](https://doi.org/10.48550/arxiv.2606.18617)"
     author: "Thomas, D. R., Kamikazi, M. C. A., Brandt, C., Borchers, C., & Koedinger, K. R."
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2606.18617"
     title: "Thomas, D. R., Kamikazi, M. C. A., Brandt, C., Borchers, C., & Koedinger, K. R. (2026). AI-Driven Assessment of Human Tutors: Linking Training Performance to Real-Life Practice. https://arxiv.org/abs/2606.18617. [doi:10.48550/arxiv.2606.18617](https://doi.org/10.48550/arxiv.2606.18617)"
     author: "Thomas, D. R., Kamikazi, M. C. A., Brandt, C., Borchers, C., & Koedinger, K. R."
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -31,12 +31,12 @@ sources:
 # In one single-group pretest-posttest study with no comparison group, tutors' pooled scores rose by a significant 7.4% after scenario-based tutor lessons; three lessons with established construct validity showed gains, while three newer lessons showed no significant gains
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Pooled across all lessons, tutors showed a statistically significant 7.4% pretest-to-posttest learning gain (F=27.50, p<.001). [→ Thomas 2026](#thomas-2026)
-`q3 i?` REACT_ERRORS gained 25.2% (F=30.10, p<.001), DETERMINE_KNOW 14.2% (p=.006), and GIVE_PRAISE 8.1% (p=.009), while AFFIRM_CORRECT, GUIDE_THINKING, and PROMPT_EXPLAIN showed non-significant gains of 1.4% to 2.1% (all p>.05), attributed to a ceiling effect. [→ Thomas 2026 (2)](#thomas-2026-2)
+`q1 i?` Pooled across all lessons, tutors showed a statistically significant 7.4% pretest-to-posttest learning gain (F=27.50, p<.001). [→ Thomas 2026](#thomas-2026)
+`q1 i?` REACT_ERRORS gained 25.2% (F=30.10, p<.001), DETERMINE_KNOW 14.2% (p=.006), and GIVE_PRAISE 8.1% (p=.009), while AFFIRM_CORRECT, GUIDE_THINKING, and PROMPT_EXPLAIN showed non-significant gains of 1.4% to 2.1% (all p>.05), attributed to a ceiling effect. [→ Thomas 2026 (2)](#thomas-2026-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Thomas, D. R., Kamikazi, M. C. A., Brandt, C., Borchers, C., & Koedinger, K. R. (2026). AI-Driven Assessment of Human Tutors: Linking Training Performance to Real-Life Practice. https://arxiv.org/abs/2606.18617 [doi:10.48550/arxiv.2606.18617](https://doi.org/10.48550/arxiv.2606.18617)
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Univariate ANOVAs on pretest-posttest lesson scores across 433 pooled lesson completions by 86 tutors. The article reports "a statistically significant learning gain of 7.4% (F=27.50,p<.001)"; no effect size is printed.
 
@@ -54,7 +54,7 @@ Univariate ANOVAs on pretest-posttest lesson scores across 433 pooled lesson com
 
 Thomas, D. R., Kamikazi, M. C. A., Brandt, C., Borchers, C., & Koedinger, K. R. (2026). AI-Driven Assessment of Human Tutors: Linking Training Performance to Real-Life Practice. https://arxiv.org/abs/2606.18617. [doi:10.48550/arxiv.2606.18617](https://doi.org/10.48550/arxiv.2606.18617)
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Per-lesson ANOVAs with time as factor (post vs. pre) on tutors' pretest-posttest scores; Table 4 prints per-lesson means and F-statistics. The three newer lessons had pretest scores already ranging from 0.92 to 0.98 out of 1.0, which the authors attribute to a ceiling effect.
 
@@ -64,7 +64,7 @@ Per-lesson ANOVAs with time as factor (post vs. pre) on tutors' pretest-posttest
 
 ## Related Claims
 
-- [Problem-based learning shows null or negative effects on basic knowledge acquisition but positive effects on conceptual understanding and transfer relative to direct instruction](pbl-null-basic-knowledge-positive-transfer.md) — the general claim this finding bears on, with the studies behind it
+- [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](pbl-null-basic-knowledge-positive-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — a broader claim this one bears on
 - [High-dosage tutoring, frequent teacher feedback and coaching, and data-driven instructional practices show moderately strong evidence of association with charter-school achievement impacts](tutoring-coaching-data-use-charter-impacts.md) — a broader claim this one bears on
 - [Assignment to BookNook tutoring produces a small but statistically significant increase in reading growth on the NWEA MAP for grade 1-4 students](booknook-small-positive-map-reading-growth.md) — related

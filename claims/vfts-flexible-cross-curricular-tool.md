@@ -47,4 +47,4 @@ Thematic analysis of all 12 teacher interviews found teachers suggested VFTs as 
 ## Related Claims
 - [Teachers identify lack of teaching time within a packed curriculum as the main barrier to delivering physically active VFTs](teachers-time-barrier-active-vfts.md) — related
 - [Teachers view physically active VFTs as inclusive lessons accommodating visual and kinaesthetic learners and pupils with attention disorders](vfts-inclusive-learning-teachers.md) — related
-- [Demanding curriculum characteristics including overload, mandated flexibility constraints, and lack of time hinder implementation](macro-demanding-curriculum-hinders-implementation.md) — related
+- [Foreign-language teachers report that an overloaded curriculum, a mandate that leaves little room to adapt, and lack of time get in the way of putting a new curriculum into practice](macro-demanding-curriculum-hinders-implementation.md) — related

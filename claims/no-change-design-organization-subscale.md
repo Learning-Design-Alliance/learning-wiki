@@ -46,4 +46,4 @@ One of the 10 COI sub-scales showed no significant pre-post change among the 55 
 
 ## Related Claims
 - [Sense of teaching presence increases significantly among lower-performing students but not among higher-performing students in flipped classrooms](teaching-presence-gain-lower-performers-only.md) — related
-- [Student sense of community of inquiry in flipped classrooms increases significantly in teaching, social, and cognitive presence](flipped-classroom-coi-all-three-presences-increase.md) — reports the opposite
+- [Medical students' ratings of teaching, social and cognitive presence rose from the first to the last week of one flipped course with no comparison group](flipped-classroom-coi-all-three-presences-increase.md) — reports the opposite

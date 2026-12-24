@@ -26,7 +26,7 @@ A content-analysis taxonomy for narrative comments on preclerkship clinical skil
 - [Preclerkship narrative comments on clinical skills most often addressed attitude (47.8% of units) and only rarely addressed clinical reasoning (10.8%)](../claims/preclerkship-narrative-comment-content-distribution.md) [+M]
 - [Negative narrative comments were nearly absent in knowledge, cognitive processes, and general comments, with similar percentages for attitude and clinical reasoning](../claims/negative-narrative-comments-nearly-absent-knowledge-general.md) [+W]
 - [Preclerkship narrative comments on clinical skills were overwhelmingly positive, with 90.6% of analysis units positive](../claims/preclerkship-narrative-comments-overwhelmingly-positive.md) [+W]
-- [Only 6.4% of preclerkship narrative comments offered guidance on how to improve](../claims/preclerkship-narrative-comments-rarely-suggest-improvement.md) [+W]
+- [Only about 6% of the coded units in preclerkship narrative comments offered guidance on how to improve](../claims/preclerkship-narrative-comments-rarely-suggest-improvement.md) [+W]
 - [The authors report that preclerkship narrative comments resemble those written by clinical teachers at later training stages](../claims/preclerkship-comments-resemble-later-stage-narrative-assessments.md) [+W]
 
 ## Related Research Methods

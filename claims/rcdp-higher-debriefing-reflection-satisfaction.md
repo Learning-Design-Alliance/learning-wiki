@@ -61,7 +61,7 @@ Visual Assessment Simulation (VAS) 0–100 self-rated confidence measure collect
 > "Confidence levels in independent operations were comparable between RCDP and TTM groups (80.00 [range: 76.50–84.00]) vs. [80.0 (77.75–84.25)], z = 0.223; p = 8.24)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article prints p = 8.24 for confidence and a debrief median of 41.00 below its own lower quartile (41.50); its abstract also calls the z = 3.49 decay result a "performance improvement".
 
 ## Related Claims
 - [Neither RCDP nor TRD is meaningfully better than the other for improving teamwork knowledge or team performance in interprofessional pediatric emergency department simulation training](rcdp-vs-trd-no-meaningful-difference.md) — related

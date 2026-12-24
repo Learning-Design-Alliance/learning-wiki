@@ -46,5 +46,5 @@ Quasi-experiment with intact classes of advanced EFL learners in Tehran institut
 
 
 ## Related Claims
-- [Portfolio-based writing assessment produced higher final examination writing scores than traditional non-portfolio assessment in an EFL composition course](portfolio-assessment-higher-efl-writing-exam-scores.md) — related
+- [EFL students whose writing was assessed by portfolio, with feedback and revision, scored higher on a final writing test than students graded essay by essay](portfolio-assessment-higher-efl-writing-exam-scores.md) — related
 - [Genre-based instruction produces significantly better post-test writing performance than traditional instruction for Iranian EFL learners](genre-based-instruction-improves-efl-writing-posttest.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In the pig transport role play, students only recognise the performative impact of their own behaviour when observers report it back to them
-description: In the pig transport role play, students only recognise the performative impact of their own behaviour when observers report it back to them
+title: "In the pig transport role play, instructors observed that students were often unaware of the impact of their own behaviour until peer observers reported it back to them"
+description: "In the pig transport role play, instructors observed that students were often unaware of the impact of their own behaviour until peer observers reported it back to them"
 id: observer-feedback-reveals-performative-impact
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11948-011-9335-6"
     title: "Doorn Neelke N., Kroesen J. Otto. (2011). Using and Developing Role Plays in Teaching Aimed at Preparing for Social Responsibility. Science and Engineering Ethics. https://doi.org/10.1007/s11948-011-9335-6"
     author: Doorn Neelke N., Kroesen J. Otto
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# In the pig transport role play, students only recognise the performative impact of their own behaviour when observers report it back to them
+# In the pig transport role play, instructors observed that students were often unaware of the impact of their own behaviour until peer observers reported it back to them
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Statements with performative effects, such as attempts to intimidate opponents, are only recognized as such when reported back by observers. [→ Doorn Neelke N. 2011](#doorn-neelke-n-2011)
+`q1 i?` Instructors observed that statements that came across as attempts to intimidate opponents were recognised as such only when observers reported them back. [→ Doorn Neelke N. 2011](#doorn-neelke-n-2011)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Doorn Neelke N., Kroesen J. Otto. (2011). Using and Developing Role Plays in Teaching Aimed at Preparing for Social Responsibility. Science and Engineering Ethics. https://doi.org/10.1007/s11948-011-9335-6
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Exploratory qualitative observation from the Discussion section on enactments of the pig transport role play. Students were often completely unaware of their performative behaviour until peer observers reported it; the discovery "often prompts much laughter, since the students look at themselves in a new light".
+The authors' own observations, with no systematic measurement, from enactments of the pig transport role play. Students were often completely unaware of their performative behaviour until peer observers reported it; the discovery "often prompts much laughter, since the students look at themselves in a new light".
 
 > "are only recognized as having a performative effect at the moment they are reported back by the observers as showing a lack of openness and as attempts to intimidate the opponent."
 

@@ -65,4 +65,4 @@ For the alternatives dimension, Study 2 planned comparisons showed "no significa
 
 ## Related Claims
 - [Substituting open-ended performance tasks alone produced no significant quantitative-reasoning gains in Study 1](study1-performance-tasks-alone-no-qr-gains.md) — related
-- [In Study 2, the performance-task section showed significant pre/post improvement in total quantitative-reasoning scores while the No PT section did not](study2-pt-section-total-score-gains.md) — related
+- [Quantitative-reasoning scores rose significantly in a course section using performance tasks and rubric practice and not in a comparison section, but the difference in gains was not significant](study2-pt-section-total-score-gains.md) — related

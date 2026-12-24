@@ -24,7 +24,7 @@ MentorChat is a domain-independent conversational-agent-supported group-learning
 - **MentorChat system**: MentorChat is a cloud-based, web-technology application (MySQL, PHP, AJAX, HTML5, CSS3) available in English and Greek for synchronous text-based collaborative activities. Students discuss open-ended domain questions in phases and submit joint answers, while an animated two-dimensional avatar agent with Text-To-Speech tracks dialogue and delivers teacher-defined prompts. Teacher panels cover user management, activity structure, domain modeling, and real-time monitoring with interaction analysis indicators. (Tegos et al. (2013))
 
 ### Claims
-- [Conversational-agent prompts improve student dialogue outcomes at both individual and dyad levels](../claims/conversational-agent-prompts-improve-individual-and-dyad-outcomes.md) [+W]
+- [Conversational-agent prompts during peer dialogue improved computer science students' outcomes at both the individual and the dyad level, according to an editorial summary of one experiment](../claims/conversational-agent-prompts-improve-individual-and-dyad-outcomes.md) [+W]
 - [Weak-directed agent interventions elicit more explicit reasoning in peer dialogue than undirected interventions](../claims/weak-directed-agent-interventions-more-explicit-reasoning.md) [+M]
 - [Students reported positive usability and acceptance of MentorChat](../claims/mentorchat-positive-usability-acceptance.md) [+M]
 

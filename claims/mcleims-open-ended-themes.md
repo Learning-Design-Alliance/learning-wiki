@@ -65,8 +65,8 @@ Thematic analysis of open-ended responses from 97 students (response rate 89.8%)
 - [Free-text trainee comments yielded three additional learning-need themes: procedural skills, dealing with difficult colleagues, and acute care](trainee-free-text-three-themes.md) — related
 - [Qualitative responses indicated all participants had positive experiences, perceiving the simulation as realistic, and several reported feeling present in the scenario.](360-video-realism-presence-qualitative.md) — related
 - [Free-text feedback: most students found the OSS realistic, while SPs mainly raised practical issues such as heat and clothing](oss-free-text-advantages-challenges.md) — related
-- [Informants valued realistic scenarios and repetitive practice as learning features that changed clinical PPH behaviour](realism-repetition-valued-pph-simulation.md) — related
-- [Qualitative analysis of 1375 participant comments generated seven themes, with the largest theme (46.0% of comments) reflecting positive experiences of working with the virtual patient](vp-mooc-seven-themes-positive-experience.md) — related
+- [Informants valued realistic scenarios and repetitive practice, which they said changed how they handled postpartum haemorrhage in the clinic](realism-repetition-valued-pph-simulation.md) — related
+- [Learners in a behavioural medicine MOOC valued trying different responses with a virtual patient, seeing the results, and being told why some choices were poor](vp-mooc-seven-themes-positive-experience.md) — related
 - [Students found the real-patient ward setting highly realistic, with filming itself only a minor behavioural confounder](ward-setting-realism-video-supervision.md) — related
 - [All pedagogical strategies cited by respondents in free text could be classified within Calvani's taxonomy, supporting its validity for nursing education](calvani-taxonomy-valid-for-nursing.md) — related
 - [Thematic analysis of open-ended responses identifies communication, leadership and teamwork as the most valued learning outcomes, especially in IP courses](simulation-debrief-themes-communication-leadership-teamwork.md) — related

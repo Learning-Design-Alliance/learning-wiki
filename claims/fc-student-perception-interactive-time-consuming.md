@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students perceived the flipped classroom as more interactive and thought-provoking but rated teachers as less helpful and called preparation time-consuming
-description: Students perceived the flipped classroom as more interactive and thought-provoking but rated teachers as less helpful and called preparation time-consuming
+title: "Students rated flipped pharmacology seminars as more interactive and thought-provoking than conventional ones, but found them time-consuming"
+description: "Students rated flipped pharmacology seminars as more interactive and thought-provoking than conventional ones, but found them time-consuming"
 id: fc-student-perception-interactive-time-consuming
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# Students perceived the flipped classroom as more interactive and thought-provoking but rated teachers as less helpful and called preparation time-consuming
+# Students rated flipped pharmacology seminars as more interactive and thought-provoking than conventional ones, but found them time-consuming
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Flipped students rated interactivity and problem-orientation higher than conventional students, but gave teachers significantly lower helpfulness grades in one topic. [→ Onódi Zsófia 2025](#onodi-zsofia-2025)
+`q2 i?` Flipped students rated interactivity and problem-orientation higher than conventional students, but gave teachers significantly lower helpfulness grades in one of the four topics. [→ Onódi Zsófia 2025](#onodi-zsofia-2025)
 `q2 i?` In open-ended feedback, students most frequently cited time consumption (14 mentions) as a disadvantage and interactivity among the advantages. [→ Onódi Zsófia 2025 (2)](#onodi-zsofia-2025-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Onódi Zsófia, Riba Pál, Ferdinandy Péter, Görbe Anikó, Varga Zoltán V. (2
 
 `q2 · i?` · `causal · r1`
 
-10-question Likert questionnaire completed immediately after each seminar by both groups (Mann-Whitney, n = 31–56); the study found "better interactivity and problem-oriented approach" in flipped classes and "a significant decrease" in teacher-helpfulness grades for one topic.
+10-question Likert questionnaire completed immediately after each seminar by both groups (Mann-Whitney, n = 31–56); the study found "better interactivity and problem-oriented approach" in flipped classes and "a significant decrease" in teacher-helpfulness grades for one topic, with no difference in the other three. Groups followed their teachers' preferred method and were not randomised.
 
 > "students learning in flipped class perceived better interactivity and problem-oriented approach during seminar compared to students learning in the conventional class. Surprisingly, flipped classroom students may perceive their teachers less helpful as we observed a significant decrease in the grades they gave"
 

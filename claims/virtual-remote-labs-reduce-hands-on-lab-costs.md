@@ -46,4 +46,4 @@ The review's abstract states this cost-reduction claim as motivation for the bib
 
 ## Related Claims
 - [Virtual and remote labs provide additional benefits: distance learning support, accessibility for handicapped people, and safety for dangerous experimentation](virtual-remote-labs-additional-benefits.md) — related
-- [Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs](phase-appropriate-guidance-benefits-inquiry-labs.md) — related
+- [A commentary on a review of virtual and remote science labs holds that guidance benefits student inquiry when its type is matched to the phase of inquiry](phase-appropriate-guidance-benefits-inquiry-labs.md) — related

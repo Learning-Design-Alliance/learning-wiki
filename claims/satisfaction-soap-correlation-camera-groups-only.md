@@ -46,5 +46,5 @@ Correlation analysis within the FCM and TA groups found no significant associati
 
 ## Related Claims
 - [The Combined Group reported significantly higher overall course satisfaction than the FCM-only and traditional groups](combined-fcm-mfcs-higher-satisfaction.md) — related
-- [Objective (O) section SOAP skill scores were significantly higher in the Combined and MFCS groups than in the FCM and traditional groups](mfcs-groups-higher-o-soap-scores.md) — related
+- [Students taught with a multi-camera system, with or without a flipped classroom, rated their mastery of objective-examination (O) skills higher than students in flipped-only or traditional classes](mfcs-groups-higher-o-soap-scores.md) — related
 - [Students taught with combined FCM and MFCS scored significantly higher on practical assessments, theoretical exams, and overall course scores than FCM-only and traditional-taught students](combined-fcm-mfcs-higher-course-scores.md) — related

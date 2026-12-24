@@ -46,5 +46,5 @@ Within-group planned comparison for the BEST in CLASS group (N = 59) at maintena
 
 ## Related Claims
 - [Children whose teachers received BEST in CLASS showed increased engagement and decreased disruptive, aggressive, and defiant behavior relative to control children](best-in-class-child-engagement-problem-behavior.md) — related
-- [Within the intervention group, teacher practices, child engagement, and problem behaviors improved from baseline to post-test and were maintained at four weeks](best-in-class-within-group-maintenance.md) — a broader claim this one bears on
+- [In BEST in CLASS classrooms, most teacher practices, child engagement and problem behavior were better than at baseline at post-test and four weeks later, but gains in opportunities to respond were not maintained](best-in-class-within-group-maintenance.md) — a broader claim this one bears on
 - [BEST in CLASS significantly increased teachers' observed use of rules, precorrection, opportunities to respond, behavior-specific praise, corrective feedback, and instructive feedback with focal children](best-in-class-increased-teacher-instructional-practices.md) — related

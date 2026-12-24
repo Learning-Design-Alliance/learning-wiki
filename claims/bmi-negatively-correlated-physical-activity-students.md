@@ -46,7 +46,7 @@ Cross-sectional observational analysis of 401 students using IPAQ-SF and measure
 
 ## Related Claims
 - [Physical activity and sleep quality independently predict GPA after adjusting for age and BMI, whereas BMI does not](pa-sleep-independent-gpa-predictors-regression.md) — related
-- [Physical activity is positively correlated with self-regulation in Chilean children aged 8–12](physical-activity-positively-correlated-self-regulation-children.md) — related
+- [Self-reported physical activity is positively correlated with self-reported self-regulation in Chilean children aged 8–12](physical-activity-positively-correlated-self-regulation-children.md) — related
 - [Physical activity level is negatively correlated with absenteeism and with academic warnings](physical-activity-negative-correlation-absenteeism-warnings.md) — related
 - [Intervention groups differed significantly in age and BMI at post-test, with the PA+MMNS group oldest and highest in BMI](kazifya-group-differences-age-bmi-t3.md) — related
 - [Higher BMI and extensive physical activity (2 h or more per day) are independently negatively associated with academic achievement](bmi-and-extensive-physical-activity-negative-factors-gpa.md) — related

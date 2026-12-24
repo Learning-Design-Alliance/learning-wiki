@@ -48,7 +48,7 @@ The review reports Barik and Swain's (1976) longitudinal analysis of Ottawa and 
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Promoting minority children's L1 raises L1 achievement at no cost to L2 achievement](l1-maintenance-supports-l2-without-cost.md) — related
+- [In two studies Cummins cites, more use of minority children's first language at school or at home went with stronger first-language skills at no cost to English](l1-maintenance-supports-l2-without-cost.md) — related
 - [Immersion and submersion programs differ socioculturally, communicating success versus failure to children](immersion-submersion-sociocultural-contrast.md) — related
 - [Dual language programs are associated with higher achievement and with EB/non-EB achievement gap closure by seventh grade](dual-language-programs-gap-closure-longitudinal.md) — related
 - [High performance in old age is associated with higher education, foreign language use and IQ, but not physical activity or personality](high-performance-linked-education-language-iq.md) — related

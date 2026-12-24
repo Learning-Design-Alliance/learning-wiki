@@ -40,7 +40,7 @@ The article's demonstrated teaching strategy asks students first to derive the r
 
 ## Claims
 
-- [Ancillary boilerplate code in notebooks dilutes students' focus and repetitive rerun actions hinder learning in computational experiments](../claims/boilerplate-code-dilutes-student-focus.md) [+W]
+- [Developers of a notebook widget library argue that boilerplate code dilutes students' focus and that repeated rerun steps hinder learning in computational experiments](../claims/boilerplate-code-dilutes-student-focus.md) [+W]
 
 ## Related Strategies
 - Scicode Widgets Python Package

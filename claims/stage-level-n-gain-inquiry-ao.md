@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The combined model's advantage appears at every problem-solving stage, with the largest gains for focusing the problem, planning, and implementing the plan"
-description: "The combined model's advantage appears at every problem-solving stage, with the largest gains for focusing the problem, planning, and implementing the plan"
+title: "A class taught by inquiry with an advance organizer gained more than an inquiry-only class at every problem-solving stage, with the widest gap in evaluating solutions"
+description: "A class taught by inquiry with an advance organizer gained more than an inquiry-only class at every problem-solving stage, with the widest gap in evaluating solutions"
 id: stage-level-n-gain-inquiry-ao
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 1
 ---
 
-# The combined model's advantage appears at every problem-solving stage, with the largest gains for focusing the problem, planning, and implementing the plan
+# A class taught by inquiry with an advance organizer gained more than an inquiry-only class at every problem-solving stage, with the widest gap in evaluating solutions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
@@ -55,7 +55,7 @@ Gunawan, G., Harjono, A., Nisyah, M., Kusdiastuti, M., & Herayanti, L. (2020). I
 
 `q2 · i?` · `causal · r1`
 
-Per-stage N-gain analysis (Table 6) of the two-class trial: the focus-the-problem indicator reached 0.86 in the experimental class versus 0.50 in the control class; planning (0.87 vs 0.54) and implementing (0.77 vs 0.55) also favoured the experimental group. No effect size is printed for these stage-level contrasts.
+Per-stage N-gain analysis (Table 6) of the two-class trial: the focus-the-problem indicator reached 0.86 in the experimental class versus 0.50 in the control class; planning (0.87 vs 0.54) and implementing (0.77 vs 0.55) also favoured the experimental group. The gap between classes was widest for evaluating solutions (0.41) and narrowest for implementing the plan (0.22). One class of 22 and one of 25 were compared, and no effect size or significance test is printed for these stage-level contrasts.
 
 > "The N-Gain score obtained by the students of the experimental class in this indicator reached 0.86 with a high category of improvement, while students in the control class only gained an increase of 0.50 with the medium category."
 

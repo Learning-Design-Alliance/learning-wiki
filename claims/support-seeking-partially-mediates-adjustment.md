@@ -47,7 +47,7 @@ Indirect-effects test within the same path analysis of 306 undergraduates; the a
 ## Related Claims
 - [Avoidant coping fully mediates the relationship between resilience resources and somatic health symptoms](avoidant-coping-fully-mediates-somatic-symptoms.md) — related
 - [Cognitive load partially mediates the relationship between AI-based educational technology use and critical thinking](cognitive-load-partially-mediates-ai-critical-thinking.md) — related
-- [Self-directed learning ability and autonomous motivation each significantly and partially mediate the effect of flipped classroom on physical activity.](sdl-and-am-partially-mediate-fc-pa.md) — related
+- [Self-directed learning ability and autonomous motivation each statistically accounted for part of the flipped classroom's association with self-reported physical activity](sdl-and-am-partially-mediate-fc-pa.md) — related
 - [Attitude partially mediates the relationship between knowledge and practice in structural equation modelling](attitude-partially-mediates-knowledge-practice.md) — related
 - [Emotion regulation partially mediates the negative association between AI anxiety and academic motivation](emotion-regulation-partially-mediates-ai-anxiety-motivation.md) — related
 - [Homework management skills partially mediate the relationship between teacher homework involvement and homework behavior](homework-management-partially-mediates-teacher-involvement-behavior.md) — related

@@ -12,7 +12,7 @@ generated:
 # Enrichment Through Art and Music
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 against) · 17 studies (12 causal, 4 quant-synthesis, 1 review), `q2`–`q4` · 3 of 17 report an effect size
+> **Evidence** · 5 claims (4 for, 1 against) · 17 studies (12 causal, 4 quant-synthesis, 1 review), `q2`–`q4` · 5 of 17 report an effect size
 
 ## Description
 Teachers integrate art and music from diverse cultures into their lessons to enrich learning, engage students, and promote cultural understanding. Artworks and musical selections serve as entry points, analogies, and evidence for academic content, while students are encouraged to share their own cultural art and music, fostering a sense of inclusion and connection.

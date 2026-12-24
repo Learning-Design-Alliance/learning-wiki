@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students' learning outcomes skew toward quantitative proficiency because assessment and practice prioritize equations even when teaching emphasizes concepts, and faculty agree assessment emphasis drives student focus"
-description: "Students' learning outcomes skew toward quantitative proficiency because assessment and practice prioritize equations even when teaching emphasizes concepts, and faculty agree assessment emphasis drives student focus"
+title: "Physics students reported improving more in quantitative than conceptual skills when homework and exams prioritized equations, and faculty said students focus on what exams emphasize"
+description: "Physics students reported improving more in quantitative than conceptual skills when homework and exams prioritized equations, and faculty said students focus on what exams emphasize"
 id: intent-versus-implementation-assessment-skew
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Students' learning outcomes skew toward quantitative proficiency because assessment and practice prioritize equations even when teaching emphasizes concepts, and faculty agree assessment emphasis drives student focus
+# Physics students reported improving more in quantitative than conceptual skills when homework and exams prioritized equations, and faculty said students focus on what exams emphasize
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Open-ended student responses indicate the gap between instructor intent and student experience arises because assessment and practice prioritize equations and calculations. [→ Ghimire 2025](#ghimire-2025)
+`q2 i?` Open-ended student responses suggest a gap between instructor intent and student experience, which the authors attribute to the way assessment and practice prioritized equations and calculations. [→ Ghimire 2025](#ghimire-2025)
 `q2 i?` Interviewed faculty state that students orient toward what exams emphasize, so quantitative-heavy assessment leads students toward quantitative focus. [→ Ghimire 2025 (2)](#ghimire-2025-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Ghimire, A. and Singh, C. (2025). Perspectives of Women and Men Students and Fac
 
 `q2 · i?` · `associational · r2`
 
-Qualitative analysis of open-ended survey explanations; students reported instructors emphasized the why behind things, yet homework and exams were heavily quantitative, e.g., "the homework and recitations are heavily based on math problems".
+Qualitative analysis of open-ended survey explanations; students reported instructors emphasized the why behind things, yet homework and exams were heavily quantitative, e.g., "the homework and recitations are heavily based on math problems". Skill improvement was self-reported, not tested.
 
 > "The difference lies in intent versus implementation: the teaching emphasized concep ts, but assessment and practice prioritized equations and calculations."
 

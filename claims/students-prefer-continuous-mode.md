@@ -50,7 +50,7 @@ Behavioral observation and qualitative interviews during the three-month MAIC pi
 ## Related Claims
 
 - [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) — related
-- [In-class chat engagement significantly predicts higher test scores in MAIC courses](chat-engagement-predicts-test-scores.md) — related
+- [Students who sent more and longer in-class chat messages scored higher on module tests in a MAIC course](chat-engagement-predicts-test-scores.md) — related
 - [Students' technology acceptance increased significantly after taking a MAIC course](technology-acceptance-increased-maic.md)
 - [Pilot participants perceived AmicoMio and AmicoTuo as complementary modes serving different educational purposes rather than alternatives](amico-dual-modes-perceived-complementary.md) — related
 - [Students overwhelmingly believed active learning outperforms lecture but thought having ideas explained first would be more effective](students-predict-explanation-first-most-effective.md) — related

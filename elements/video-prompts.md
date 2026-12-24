@@ -13,7 +13,7 @@ generated:
 # Video Prompts
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 4 studies (2 causal, 1 review, 1 associational), `q2`–`q3` · 0 of 4 report an effect size · 1 claim rests on one study
 
 ## Description
 Video prompts are short video clips used to launch attention, curiosity, discussion, or analysis. They are useful when a brief visual or narrative stimulus can focus learners on a question, problem, or phenomenon.

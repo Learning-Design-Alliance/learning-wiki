@@ -1,7 +1,7 @@
 ---
 type: claim
-title: No significant difference in case presentation scores when video use is summed across the entire rotation
-description: No significant difference in case presentation scores when video use is summed across the entire rotation
+title: "Watching a short video before seeing a patient did not significantly raise medical students' case presentation scores across all encounters in a rotation"
+description: "Watching a short video before seeing a patient did not significantly raise medical students' case presentation scores across all encounters in a rotation"
 id: no-rotation-long-benefit-of-mobile-videos
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# No significant difference in case presentation scores when video use is summed across the entire rotation
+# Watching a short video before seeing a patient did not significantly raise medical students' case presentation scores across all encounters in a rotation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` When all 67 presentations were summed, scores were higher with videos but the difference was not statistically significant (p=.226 overall; abstract reports p=0.671 for summed rotation). [→ Tews Matthew 2011](#tews-matthew-2011)
+`q3 i?` When all 67 presentations were summed, scores were higher with videos but the difference was not statistically significant (p=.226). [→ Tews Matthew 2011](#tews-matthew-2011)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Tews Matthew, Brennan Kimberly, Begaz Tomer, Treat Robert. (2011). Medical stude
 
 `q3 · i?` · `causal · r2`
 
-Analysis of all 67 encounters across the rotation compared video versus no-video presentations; the summed comparison showed higher scores with videos but no statistically significant difference (p=.226). Equivalence was not tested.
+Analysis of all 67 encounters across the rotation compared video versus no-video presentations; the summed comparison showed higher scores with videos but no statistically significant difference (p=.226). The abstract gives p=0.671 for this result, but in the article's table that value belongs to a comparison of early and late encounters. At first use of the videos, scores were significantly higher (p=.032). Equivalence was not tested.
 
 > "When student scores from all three chief complaints were summed, there were higher scores when students used the videos, but the difference was not statistically significant (p=.226)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article is inconsistent: the abstract gives p=0.671 for the summed video comparison, while the results text gives p=.226 and Table 2 assigns .671 to early versus late encounters.
 
 ## Related Claims
 - [First-time use of just-in-time iPod touch videos before patient encounters improves medical students' faculty-rated case presentations](first-time-mobile-video-improves-case-presentations.md) — related

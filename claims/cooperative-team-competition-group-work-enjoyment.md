@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Cooperative team-based competition in a gamified course was associated with high reported enjoyment of group work, in contrast to studies using solely competitive elements
-description: Cooperative team-based competition in a gamified course was associated with high reported enjoyment of group work, in contrast to studies using solely competitive elements
+title: "Most students in two gamified courses built on cooperative team competition said they enjoyed group work, though no comparison course was surveyed"
+description: "Most students in two gamified courses built on cooperative team competition said they enjoyed group work, though no comparison course was surveyed"
 id: cooperative-team-competition-group-work-enjoyment
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1135365"
     title: "Robert Bajko, Jaigris Hodson, Katie Seaborn, Pamela Livingstone, Deborah Fels. (2016). Edugamifying Media Studies: Student Engagement, Enjoyment, and Interest in Two Multimedia and Social Media Undergraduate Classrooms. Information Systems Education Journal 14(6). https://eric.ed.gov/?id=EJ1135365"
     author: Robert Bajko, Jaigris Hodson, Katie Seaborn, Pamela Livingstone, Deborah Fels
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -29,15 +29,15 @@ sources:
     rigour: 2
 ---
 
-# Cooperative team-based competition in a gamified course was associated with high reported enjoyment of group work, in contrast to studies using solely competitive elements
+# Most students in two gamified courses built on cooperative team competition said they enjoyed group work, though no comparison course was surveyed
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q1`–`q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2016 · checked against its sources 2026-11-06 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 88% of students at term end disagreed or strongly disagreed that they did not enjoy working in groups. [→ Bajko et al. 2016](#bajko-et-al-2016)
-`q1 i?` The authors suggest the blend of cooperative team-based competition, rather than strict competition alone, may be one reason students enjoyed game-based learning. [→ Bajko et al. 2016 (2)](#bajko-et-al-2016-2)
+`q1 i?` At the end of term, 88% of responding students in two gamified courses disagreed or strongly disagreed that they did not enjoy working in groups. [→ Bajko et al. 2016](#bajko-et-al-2016)
+`q1 i?` The authors suggest the blend of cooperative team-based competition, rather than strict competition alone, may be one reason students enjoyed game-based learning; the study did not test this. [→ Bajko et al. 2016 (2)](#bajko-et-al-2016-2)
 
 ## Evidence
 
@@ -45,9 +45,9 @@ sources:
 
 Robert Bajko, Jaigris Hodson, Katie Seaborn, Pamela Livingstone, Deborah Fels. (2016). Edugamifying Media Studies: Student Engagement, Enjoyment, and Interest in Two Multimedia and Social Media Undergraduate Classrooms. Information Systems Education Journal 14(6). https://eric.ed.gov/?id=EJ1135365
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-End-of-term descriptive survey item in the gamified CMN 450 and ITM 445 courses: "88% reported at the end of the term that they disagreed or strongly disagreed" that they did not enjoy working in groups; no effect size printed.
+End-of-term descriptive survey item in the gamified CMN 450 and ITM 445 courses: "88% reported at the end of the term that they disagreed or strongly disagreed" that they did not enjoy working in groups. Seventy students completed the end-of-term survey, and there was no comparison group.
 
 > "88% reported at the end of the term that they disagreed or strongly disagreed that they did not enjoy working in groups."
 

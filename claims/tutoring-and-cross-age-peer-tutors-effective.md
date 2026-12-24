@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Tutoring is highly effective, and hiring older peers as tutors supports learning gains for both older and younger students
-description: Tutoring is highly effective, and hiring older peers as tutors supports learning gains for both older and younger students
+title: "Tutoring can be highly effective, and hiring older peers as tutors supports learning gains for both older and younger students"
+description: "Tutoring can be highly effective, and hiring older peers as tutors supports learning gains for both older and younger students"
 id: tutoring-and-cross-age-peer-tutors-effective
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Tutoring is highly effective, and hiring older peers as tutors supports learning gains for both older and younger students
+# Tutoring can be highly effective, and hiring older peers as tutors supports learning gains for both older and younger students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -38,7 +38,7 @@ Summer Learning and Beyond: Opportunities for Creating Equity. (2021). Spencer F
 
 `q2 · i?` · `review · r2`
 
-Design Principle 5 section, a narrative synthesis, states that "tutoring can be highly effective" and that cross-age peer tutoring benefits both tutors and tutees. No specific studies, samples, or effect sizes are printed.
+Design Principle 5 section, a narrative synthesis, states that "tutoring can be highly effective" and that cross-age peer tutoring benefits both tutors and tutees. No study is cited beside the statement and no sample or effect size is printed; the reference list for this principle includes a meta-analysis of peer tutoring.
 
 > "Research has demonstrated not only that tutoring can be highly effective but that hiring older peers as tutors, mentors, and coaches supports learning gains for both older and younger students."
 
@@ -49,7 +49,7 @@ Design Principle 5 section, a narrative synthesis, states that "tutoring can be 
 - [Tutoring benefits both tutors and tutees](peer-tutoring-improves-achievement.md) — a broader claim this one bears on
 - [Peer-assisted learning interventions improve achievement for elementary students](peer-assisted-learning-improves-achievement.md) — related
 - [Structured Peer Tutoring Outperforms Unstructured](structured-peer-tutoring-outperforms-unstructured.md) — related
-- [Human tutoring has a medium effect over no tutoring, and in one small study students learned as well when tutors only prompted them as when tutors also explained and gave feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — related
+- [Human tutoring has a medium effect over no tutoring, and one small study found no reliable difference in learning when tutors only prompted students instead of explaining and giving feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — related
 - [The review reports that college tutors who espoused a malleable view of intelligence to their tutees improved their own academic performance, with benefits for tutees as well](tutor-espousing-malleable-intelligence-gains.md) — related
 - [Cross-age tutoring produces a small-to-moderate positive effect on academic outcomes for both tutors and tutees](cross-age-tutoring-positive-academic-effects-both-roles.md) — a narrower finding that bears on this claim
 - [Cross-age tutoring effects on tutees do not significantly differ by number of sessions, tutor type, tutee risk type, or subject area](cross-age-tutoring-tutee-moderators-null.md) — related

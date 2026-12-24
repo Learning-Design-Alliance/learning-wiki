@@ -64,7 +64,7 @@ Table 2 mean 3D-perception ratings from the same evaluation forms: VRT scored hi
 
 
 ## Related Claims
-- [Novices trained with VR anatomy materials request less assistance during their first mastoidectomy than novices trained with traditional materials](vr-anatomy-training-less-assistance-first-mastoidectomy.md) — related
+- [Novices trained with VR anatomy materials asked for less assistance during their first mastoidectomy than novices trained with traditional materials, but were no faster and did no better work](vr-anatomy-training-less-assistance-first-mastoidectomy.md) — related
 - [VR anatomy training produces no significant differences from traditional training in operational time, self-assessment, expert-rated surgical outcome, or injuries in novices' first mastoidectomy](vr-training-no-difference-mastoidectomy-performance-outcomes.md) — related
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [Scenario-based 3D simulator training produced statistically significant pre-to-post improvements across all evaluated perception domains in first-year medical students](scenario-3d-ica-significant-gains-all-domains.md) — related

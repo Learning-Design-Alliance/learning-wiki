@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Retention declines with interval (time-dependent forgetting) across images, details, and details-per-image measures
-description: Retention declines with interval (time-dependent forgetting) across images, details, and details-per-image measures
+title: "People recalled fewer images and details 9 or 28 days after viewing than after 1 hour, but only image recall fell significantly further between 9 and 28 days"
+description: "People recalled fewer images and details 9 or 28 days after viewing than after 1 hour, but only image recall fell significantly further between 9 and 28 days"
 id: time-dependent-forgetting-across-intervals
 status: review
 generated:
@@ -22,14 +22,14 @@ sources:
     rigour: 2
 ---
 
-# Retention declines with interval (time-dependent forgetting) across images, details, and details-per-image measures
+# People recalled fewer images and details 9 or 28 days after viewing than after 1 hour, but only image recall fell significantly further between 9 and 28 days
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2018 · checked against its sources 2026-10-26 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
 
 ## Subclaims
-`q3 i?` Participants in the 28-day and 9-day conditions recalled fewer images than those in the 1-h condition, showing a typical time-dependent forgetting curve. [→ MacLeod 2018](#macleod-2018)
+`q3 i?` Participants in the 28-day and 9-day conditions recalled fewer images than those in the 1-h condition, showing a typical time-dependent forgetting curve. Details recalled, and details per image, were also lower at 9 and 28 days than at 1 h, but did not differ significantly between 9 and 28 days. [→ MacLeod 2018](#macleod-2018)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ MacLeod, S., Reynolds, M. G. & Lehmann, H. (2018). The mitigating effect of repe
 
 `q3 · i?` · `causal · r2`
 
-The image-recall ANOVA showed a significant interval main effect, F(2, 155) = 108.72, p < 0.001, with LSD pairwise comparisons showing ordered forgetting from 1 h to 9 days to 28 days.
+The image-recall ANOVA showed a significant interval main effect, F(2, 155) = 108.72, p < 0.001, with LSD pairwise comparisons showing ordered forgetting from 1 h to 9 days to 28 days. For total details (p = 0.09) and details per image (p = 0.82), the 28-day and 9-day conditions did not differ significantly.
 
 > "the participants in the 28-day condition remembered signi ﬁcantly fewer images than the participants in the 9-day condition ( p < 0.01), and the 1-h condition ( p < 0.001). The participants in the 9-day condition also remembered signi ﬁcantly fewer images than the participants in the 1-h condition ( p < 0.001)."
 

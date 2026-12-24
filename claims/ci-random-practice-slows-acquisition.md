@@ -69,5 +69,5 @@ One-way ANOVA on error data pooled across trials, task, and sex during acquisiti
 - [Low (blocked) and high (random/serial) contextual interference practice do not differ significantly in acute skill gains (Δ pre-post) in PE and sports contexts](ci-no-acquisition-advantage-difference.md) — related
 - [Age moderates both CI effects and female proportion moderates the acute CI effect, while other tested variables do not](ci-moderators-age-and-female-proportion.md) — related
 - [Random practice versus blocked practice shows no statistically significant difference on procedural performance tests](random-vs-blocked-practice-no-significant-difference.md) — related
-- [High and low CI practice do not differ significantly in overall relatively permanent gains (Δ pre-retention)](ci-no-long-term-gain-difference.md) — related
+- [High and low contextual interference (CI) practice do not differ significantly in overall relatively permanent gains (Δ pre-retention) in PE and sports skills](ci-no-long-term-gain-difference.md) — related
 - [Block (low-interference) practice produced the best volleyball serve performance in the skill formation stage](blocked-practice-best-formation-stage-volleyball-serve.md) — related

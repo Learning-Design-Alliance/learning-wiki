@@ -47,6 +47,6 @@ Post-intervention focus group interviews on the professional writer’s impact o
 - [Facilitators and youth reported that co-regulation strategies helped them build warm, trusting relationships](co-regulation-builds-warm-trusting-relationships.md) — related
 - [Trusting teacher-evaluator relationships lessened evaluation anxiety and encouraged teachers to welcome and use REACH feedback](trusting-teacher-evaluator-relationships-reduce-anxiety.md) — related
 - [IDs use GenAI to brainstorm ideas and overcome creative blocks when drafting content](genai-brainstorm-ideas-creative-blocks.md) — related
-- [Synchronous AI suggestions shape subsequent writing, offering new ideas but risking influence over the writer's voice and argument](synchronous-suggestions-shape-subsequent-writing.md) — related
+- [Writers reported that suggestions from a synchronous AI agent shaped what they wrote next, giving new ideas but risking their own voice and argument](synchronous-suggestions-shape-subsequent-writing.md) — related
 - [Educators emphasize leveraging non-physicists' existing expertise and welcoming them into QIST rather than requiring physics quantum mechanics coursework](leverage-existing-expertise-non-physicists.md) — related
 - [Facilitators reported that co-regulation strategies strengthened their facilitation and made their interactions with youth more intentional](co-regulation-strategies-strengthen-facilitation-intentionality.md) — related

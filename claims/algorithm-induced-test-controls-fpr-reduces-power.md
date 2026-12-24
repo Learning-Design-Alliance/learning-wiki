@@ -46,4 +46,4 @@ Evaluation of the Algorithm-Induced Test, the second of two methods for incorpor
 
 ## Related Claims
 - [The FPR inflation and Power reduction from Thompson Sampling persist across Welch's t-test and Bayes factor analyses](bandit-inference-issues-persist-across-tests.md) — related
-- [MAB assignment overestimates effect sizes for normally distributed rewards, with greater overestimation for smaller true effects](mab-overestimates-effect-sizes.md) — related
+- [In simulations, multi-armed bandit assignment overestimated effect sizes for normally distributed rewards, proportionally more so for smaller true effects](mab-overestimates-effect-sizes.md) — related

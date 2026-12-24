@@ -48,6 +48,6 @@ Randomized controlled parallel-group study with 70 II MBBS students assigned to 
 - [Compliance with the crossword activity was 100% and the average crossword completion index was 92.86%](crossword-completion-index-92-86.md) — related
 - [Both intervention and control groups improved significantly from pre-test to post-test, with larger absolute and relative gains in the crossword group](crossword-group-larger-learning-gain.md) — possibly the same claim (merge candidate)
 - [Students rated crossword puzzles highly: 82.86% strongly agreed they were enjoyable and 85.71% strongly felt they enhanced learning through recreation](students-rate-crosswords-useful-enjoyable.md) — related
-- [Puzzle intervention groups achieve significantly higher final exam accuracy than control groups](puzzle-higher-final-exam-accuracy-than-controls.md) — related
-- [Puzzle intervention groups achieve significantly higher quiz accuracy than control groups in antibiotic pharmacology](puzzle-higher-quiz-accuracy-than-controls.md) — related
+- [Nursing cohorts offered a voluntary jigsaw-style activity on antibiotics scored higher on antibiotic exam questions than cohorts not offered it, though most of their students did not take part](puzzle-higher-final-exam-accuracy-than-controls.md) — related
+- [Nursing students who volunteered for a jigsaw-style peer-teaching activity on antibiotics scored higher on a quiz soon after than students in cohorts not offered it](puzzle-higher-quiz-accuracy-than-controls.md) — related
 - [An interactive E-learning module in pharmacology significantly improved post-test scores, with a cumulative class-average normalized gain of 0.4542 among the 16 students who completed all three units](elearning-module-pharmacology-cognitive-gain.md) — related

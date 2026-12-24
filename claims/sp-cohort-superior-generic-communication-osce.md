@@ -46,5 +46,5 @@ T-test comparison of domain totals between the 2014 RP cohort (N=182) and 2016 S
 
 ## Related Claims
 - [The SP-trained cohort outperformed the roleplay cohort in the clinical communication (history-taking) OSCE domain](sp-cohort-superior-clinical-communication-osce.md) — related
-- [Volunteer simulated patient communication skills training produced higher total OSCE scores than student roleplay training among second-year medical students](volunteer-sp-cst-higher-osce-total-than-roleplay.md) — related
+- [A cohort of second-year medical students trained in communication with volunteer simulated patients had higher total OSCE scores than an earlier cohort trained with student roleplay](volunteer-sp-cst-higher-osce-total-than-roleplay.md) — related
 - [The SP-trained cohort unexpectedly outperformed the roleplay cohort in physical examination/procedural skills, which the authors attribute to patient compliance facilitated by good communication](sp-cohort-superior-physical-examination-osce.md) — related

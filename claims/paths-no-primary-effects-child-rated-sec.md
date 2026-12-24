@@ -48,7 +48,7 @@ ITT hierarchical linear modeling of the cluster RCT found "No statistically sign
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [SSIS-CIP produces small-to-medium positive effects on teacher-rated social skills in primary-grade classrooms](ssis-cip-teacher-rated-social-skills-effects.md) — related
+- [SSIS-CIP raised teacher-rated social skills by a small amount in primary classrooms, mainly in classes that started low, with no difference in independently observed social behavior](ssis-cip-teacher-rated-social-skills-effects.md) — related
 - [The karate intervention produced no significant benefits on total psychosocial difficulties or most SDQ subscales](karate-intervention-no-psychosocial-benefits.md) — related
 - [PATHS produced a primary effect increasing teacher-rated change in children's social–emotional competence (d = 0.47)](paths-primary-effect-teacher-rated-secchi.md) — related
 - [Usual school provision outperformed PATHS on the primary outcomes of teacher-rated peer problems and emotional symptoms](paths-primary-effects-favoring-usual-provision.md) — reports the opposite

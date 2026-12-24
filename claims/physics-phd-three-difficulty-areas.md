@@ -49,7 +49,7 @@ Qualitative analysis of responses to the open question asking which difficulties
 - [Women Ph.D. students report difficulty meeting professional expectations more often than men, with health-related problems cited far more often](women-phd-health-related-difficulty-gap.md) — related
 - [One in five female physics Ph.D. students (21%) reported experiencing sexual harassment during their studies, versus 2% of men](sexual-harassment-female-physics-phd-israel.md) — related
 - [Free-text trainee comments yielded three additional learning-need themes: procedural skills, dealing with difficult colleagues, and acute care](trainee-free-text-three-themes.md) — related
-- [Finding another job (29.1%) and low apprenticeship pay (13.9%) are the largest barriers to completing the LC101 apprenticeship phase](job-and-pay-largest-apprenticeship-barriers.md) — related
+- [Finding another job (29.1%) and low apprenticeship pay (13.9%) were the reasons most often given for not completing the LC101 apprenticeship phase](job-and-pay-largest-apprenticeship-barriers.md) — related
 - [Students value the UOC online model's flexibility for combining study with professional and personal life](flexibility-combine-study-work-life.md) — related
 - [Female Ph.D. students bear main responsibility for childcare and household chores far more often than male students, and no woman reported a spouse as main caregiver](childcare-chores-burden-female-phd-students.md) — related
 - [Most female physics Ph.D. students (67%) report experiencing discrimination during their studies, versus 19% of men, mainly on grounds of gender and pregnancy/parenthood](gender-discrimination-israeli-physics-phd.md) — related

@@ -38,7 +38,7 @@ The article compiles seventeen guidelines for formative assessment with analytic
 
 ## Claims
 
-- [Formative assessment with validated analytic rubrics in the Viewbrics tool produced higher oral presentation performance than conventional rating-scale rubrics in Dutch secondary education](../claims/analytic-rubrics-outperform-conventional-rubrics-oral-presentation.md) [+M]
+- [Dutch secondary classes using validated analytic rubrics in the Viewbrics tool scored higher on oral presentations than classes using conventional rating-scale rubrics, but only the conventional-rubric classes improved significantly between presentations](../claims/analytic-rubrics-outperform-conventional-rubrics-oral-presentation.md) [+M]
 - [Oral presentation performance improved significantly over time, but only control-group students showed statistically significant growth between the two presentations](../claims/performance-growth-over-time-only-control-significant.md) [-M]
 - [Video-enhanced analytic rubrics did not significantly outperform text-based analytic rubrics on oral presentation performance, though a marginal trend favored video-enhanced rubrics](../claims/video-enhanced-no-significant-advantage-over-text-rubrics.md) [~M]
 - [Text-based rubrics alone provide insufficient contextual, dynamic and procedural information to support rich mental model development of complex skills](../claims/text-rubrics-lack-contextual-dynamic-procedural-information.md) [~W]

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The authors' findings add to evidence that expanding-interval schedules are not more effective than fixed-interval schedules of practice"
-description: "The authors' findings add to evidence that expanding-interval schedules are not more effective than fixed-interval schedules of practice"
+title: "An expanding retrieval schedule (1-5-9) gave no better final recall of word pairs than a fixed schedule (5-5-5) with the same number of trials"
+description: "An expanding retrieval schedule (1-5-9) gave no better final recall of word pairs than a fixed schedule (5-5-5) with the same number of trials"
 id: expanding-not-better-than-fixed-interval
 status: review
 generated:
@@ -9,26 +9,25 @@ generated:
   at: 2026-10-16
 evidence_strength: weak
 newest_evidence: 2007
-source_checked: 2026-12-05
 sources:
   - id: pyc-2007
     resource: "https://link.springer.com/article/10.3758/BF03192925"
     title: "Pyc, M. A., & Rawson, K. A. (2007). Examining the efficiency of schedules of distributed retrieval practice. Memory & Cognition, 35(8), 1917-1927. https://link.springer.com/article/10.3758/BF03192925"
     author: "Pyc, M. A., & Rawson, K. A."
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# The authors' findings add to evidence that expanding-interval schedules are not more effective than fixed-interval schedules of practice
+# An expanding retrieval schedule (1-5-9) gave no better final recall of word pairs than a fixed schedule (5-5-5) with the same number of trials
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2007 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r2` · `q3`
+> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Comparison of the 1-5-9 expanding and 5-5-5 fixed conventional schedules in Experiment 1 showed no advantage for the expanding schedule. [→ Pyc 2007](#pyc-2007)
+`q3 i?` Comparison of the 1-5-9 expanding and 5-5-5 fixed conventional schedules in Experiment 1 showed no advantage for the expanding schedule. [→ Pyc 2007](#pyc-2007)
 
 ## Evidence
 
@@ -36,9 +35,9 @@ sources:
 
 Pyc, M. A., & Rawson, K. A. (2007). Examining the efficiency of schedules of distributed retrieval practice. Memory & Cognition, 35(8), 1917-1927. https://link.springer.com/article/10.3758/BF03192925
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Authors' interpretation in the General Discussion, drawing on Experiment 1's inclusion of both an expanding (1-5-9) and a fixed (5-5-5) interval conventional schedule, which performed similarly. They suggest future comparisons of conventional with variable schedules need only include a fixed-interval schedule.
+Authors' interpretation in the General Discussion, drawing on Experiment 1's inclusion of both an expanding (1-5-9) and a fixed (5-5-5) interval conventional schedule, which used the same 72 trials and had similar mean recall per trial (.80 and .79). No statistical test comparing these two schedules is printed. They suggest future comparisons of conventional with variable schedules need only include a fixed-interval schedule.
 
 > "Our findings add to the growing body of literature suggesting that expanding-interval schedules are not more effective than fixed-interval schedules."
 
@@ -51,5 +50,5 @@ Authors' interpretation in the General Discussion, drawing on Experiment 1's inc
 - [Expanding interstudy intervals led to better recall than fixed intervals, but conclusions are tentative](expanding-isis-better-than-fixed-tentative.md) — reports the opposite
 - [The dropout schedule was particularly effective for initially incorrect items, an advantage not attributable to initial ISI length and, the authors judge, unlikely to be due to item difficulty in Experiment 2](dropout-benefits-initially-incorrect-items.md) — related
 - [A 23-item-ISI dropout schedule achieved final cued-recall performance similar to conventional schedules while using significantly fewer test-restudy trials in two experiments](dropout-long-isi-similar-performance-fewer-trials.md) — related
-- [The effectiveness of dropout schedules depends critically on the length of the interval between presentations of an item](dropout-effectiveness-depends-on-interval.md) — related
+- [The effectiveness of dropout retrieval schedules may depend on the interval between presentations of an item: a 23-item initial interval matched conventional recall in fewer trials, a 5-item interval lowered recall](dropout-effectiveness-depends-on-interval.md) — related
 - [Expanding inter-study intervals tend to produce better retention than fixed intervals, but conclusions are tentative due to large between-study variability](expanding-versus-fixed-isi-tentative-benefit.md) — reports the opposite

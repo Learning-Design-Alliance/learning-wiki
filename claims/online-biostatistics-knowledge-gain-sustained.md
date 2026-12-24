@@ -50,4 +50,4 @@ Randomized trial arm (Arm 2, n = 29) receiving a 3.5-week on-line Biostatistics 
 - [On-site and on-line Research Ethics courses both significantly increase knowledge, with similar 3-month gains (17% vs 13%)](ethics-both-formats-knowledge-gain-similar.md) — related
 - [Self-rated knowledge, skills, and confidence improved across all domains and were sustained at 3 months](pr-training-self-rated-gains-sustained-3-months.md) — related
 - [A blended research methodology/biostatistics course improved subjective but not objective numeracy three months later](methodology-course-improves-subjective-not-objective-numeracy.md) — related
-- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
+- [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — related

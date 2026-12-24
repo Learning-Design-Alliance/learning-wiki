@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Per-participant implementation costs fall substantially in leaner implementation models without a warm-up year or local coach
-description: Per-participant implementation costs fall substantially in leaner implementation models without a warm-up year or local coach
+title: "The estimated cost per student of ASSISTments falls substantially in projected implementations without a warm-up year or local coach"
+description: "The estimated cost per student of ASSISTments falls substantially in projected implementations without a warm-up year or local coach"
 id: assistments-sensitivity-lower-cost-scenarios
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Per-participant implementation costs fall substantially in leaner implementation models without a warm-up year or local coach
+# The estimated cost per student of ASSISTments falls substantially in projected implementations without a warm-up year or local coach
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -38,7 +38,7 @@ Feng, M., Weiser, G., & Collins, K. (2024). Cost and cost effectiveness of ASSIS
 
 `q2 · i?` · `causal · r2`
 
-Sensitivity analysis (Table 2) varying length of professional development, availability of a local coach, and necessity of a warm-up year; the developer expected satisfactory implementation might be achieved with only one year of professional development.
+Sensitivity analysis (Table 2) varying length of professional development, availability of a local coach, and necessity of a warm-up year; the developer expected satisfactory implementation might be achieved with only one year of professional development. The leaner scenarios are cost projections; the study did not test whether they would produce the same mathematics gains. Costs are in 2021 dollars and above business-as-usual instruction.
 
 > "The primary costs in Table 1 reflect that costs during both years of implementation were the essential ingredients for producing the observed differences during the study in math outcomes between students in the classrooms of intervention teachers and the students in the classrooms of comparison teachers."
 

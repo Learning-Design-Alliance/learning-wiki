@@ -39,7 +39,7 @@ The authors recommend that improving student-driven adaptation "will require bot
 
 ## Claims
 
-- [Live feedback tags provided only modest adaptability gains under a five-tag turn-end schema](../claims/live-feedback-tags-modest-gains.md) [+W]
+- [Adding end-of-turn feedback tags to a personalised AI tutor gave less adaptable replies than onboarding personalisation alone, and users rarely used the tags](../claims/live-feedback-tags-modest-gains.md) [+W]
 
 ## Related Strategies
 - 

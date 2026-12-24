@@ -48,7 +48,7 @@ Review reports a CRCT (N = 1275, Nepal) of a two-year school gardening program w
 
 - [Cooking, taste-testing, games, role-playing, and gardening had the greatest effects on nutrition outcomes in primary school children](cooking-taste-testing-games-role-playing-gardening-effective-primary-school.md)
 - [Successful interventions combined multiple experiential strategies, involved parents, used theory, and were shorter but more intense](successful-intervention-features-multiple-strategies-parents-intensity.md)
-- [Taste-testing showed large effects on behavioral outcomes but was usually combined with other experiential strategies](taste-testing-large-behavioral-effects-usually-combined.md)
+- [Most programmes that included taste-testing had small effects on children's eating behaviour, and the one with a large effect also involved gardening](taste-testing-large-behavioral-effects-usually-combined.md)
 - [Sensory evaluation, games, storybooks, role-modelling, and creative art activities tended to have large effects on food behaviours and attitudes in preschool children](sensory-evaluation-games-storybooks-effective-preschool.md)
 - [Evidence for effective experiential learning approaches is weaker for preschool children than for primary school children](weaker-evidence-preschool-versus-primary-school.md)
 - [A review concludes that experiential learning is a useful strategy for children's healthy-eating knowledge, attitudes, and behaviors, though results across its trials are mixed](experiential-learning-improves-children-healthy-eating-outcomes.md) — a broader claim this one bears on

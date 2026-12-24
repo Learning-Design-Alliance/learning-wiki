@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Prior epistemic thinking frameworks were insufficient for addressing educational problems because they described epistemic thinking as broad beliefs or perspectives rather than situated practices
-description: Prior epistemic thinking frameworks were insufficient for addressing educational problems because they described epistemic thinking as broad beliefs or perspectives rather than situated practices
+title: "Barzilai and Chinn argue that earlier epistemic thinking frameworks were insufficient for educational problems because they described broad beliefs or perspectives rather than situated practices"
+description: "Barzilai and Chinn argue that earlier epistemic thinking frameworks were insufficient for educational problems because they described broad beliefs or perspectives rather than situated practices"
 id: prior-epistemic-frameworks-insufficient-situated-practices
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s10648-024-09927-5"
     title: "Sarit Barzilai & Clark A. Chinn. (2024). The AIR and Apt-AIR Frameworks of Epistemic Performance and Growth: Reflections on Educational Theory Development. Educational Psychology Review. https://doi.org/10.1007/s10648-024-09927-5"
     author: "Sarit Barzilai & Clark A. Chinn"
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 3
 ---
 
-# Prior epistemic thinking frameworks were insufficient for addressing educational problems because they described epistemic thinking as broad beliefs or perspectives rather than situated practices
+# Barzilai and Chinn argue that earlier epistemic thinking frameworks were insufficient for educational problems because they described broad beliefs or perspectives rather than situated practices
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r3` · `q2`
+> **Evidence** · 1 study · theoretical `r3` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Developmental and epistemic beliefs frameworks did not adequately capture the practical and situated aspects of epistemic thinking, including which particular criteria or strategies learners use during inquiry. [→ Sarit Barzilai & Clark A. Chinn 2024](#sarit-barzilai-clark-a-chinn-2024)
+`q1 i?` In the authors' view, developmental and epistemic beliefs frameworks did not adequately capture the practical and situated aspects of epistemic thinking, including which particular criteria or strategies learners use during inquiry. [→ Sarit Barzilai & Clark A. Chinn 2024](#sarit-barzilai-clark-a-chinn-2024)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Sarit Barzilai & Clark A. Chinn. (2024). The AIR and Apt-AIR Frameworks of Epistemic Performance and Growth: Reflections on Educational Theory Development. Educational Psychology Review. https://doi.org/10.1007/s10648-024-09927-5
 
-`q2 · i?` · `theoretical · r3`
+`q1 · i?` · `theoretical · r3`
 
 The authors' interpretive analysis of two prevalent psychological approaches to epistemic thinking—the developmental approach and the epistemic beliefs approach—argues they fell short of explaining learners' performance in their studies. They report that "it also mattered which particular criteria or strategies learners were using as they engaged in inquiry and how well these were adapted to their tasks."
 

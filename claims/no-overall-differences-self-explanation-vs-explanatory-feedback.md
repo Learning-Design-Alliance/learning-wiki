@@ -47,6 +47,6 @@ Repeated-measures ANOVA comparing self-explanation (collapsed across partial and
 
 ## Related Claims
 - [Students across all conditions demonstrated significant pre-post learning gains on near-transfer physics questions, but not on far-transfer questions](significant-near-transfer-learning-gains-all-conditions.md) — related
-- [Lower inhibitory control scores predicted significantly higher post-test scores specifically for the self-explanation game, with a Johnson-Neyman threshold of 46.72ms](inhibitory-control-threshold-self-explanation-benefit.md) — related
+- [Students with better inhibitory control (attention-test executive scores below 46.72 ms) were predicted to score higher on the post-test after the self-explanation game than after the explanatory feedback game](inhibitory-control-threshold-self-explanation-benefit.md) — related
 - [After controlling for highest level completed, students in the self-explanation condition scored higher on near-transfer post-test items than students in the explanatory feedback condition](self-explanation-advantage-near-transfer-controlling-levels.md) — related
 - [Providing access to explanations of adaptive hints does not significantly change percentage learning gains overall (d = .12)](acsp-explanations-no-overall-learning-gain.md) — related

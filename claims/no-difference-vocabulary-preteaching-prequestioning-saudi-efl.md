@@ -66,5 +66,5 @@ Descriptive means from the same quasi-experiment (Table 3): vocabulary pre-teach
 ## Related Claims
 - [The review reports vocabulary pre-teaching was less effective than pictorial context and pre-questioning in prior EFL studies](vocabulary-preteaching-less-effective-than-other-prereading-strategies-prior-studies.md) — reports the opposite
 - [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
-- [Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students](strategy-instruction-significant-prepost-gain-efl.md) — related
+- [Ethiopian EFL university students taught reading strategies gained significantly from pre-test to post-test but did not significantly outscore a class taught conventionally](strategy-instruction-significant-prepost-gain-efl.md) — related
 - [Training Saudi EFL college students in the 3-2-1 reading strategy for six weeks significantly improves their reading comprehension compared with no strategy training](3-2-1-strategy-improves-efl-reading-comprehension.md) — related

@@ -47,4 +47,4 @@ Methods description of the instrument-development study: a systematic literature
 
 ## Related Claims
 - [The PK OSCAR was validated for face and content validity by an international panel of eight cornea specialists through iterative consensus](oscar-pk-expert-panel-validity.md) — related
-- [Iterative revision of EPAs based on feedback was undertaken in two included studies.](iterative-revision-of-epas-from-feedback.md) — related
+- [Two dietetics education studies used feedback to revise their entrustable professional activities, and both ended with fewer of them](iterative-revision-of-epas-from-feedback.md) — related

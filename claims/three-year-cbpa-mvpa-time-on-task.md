@@ -47,6 +47,6 @@ Three-year intervention study with a control group, as reported in the review (S
 ## Related Claims
 - [CB-PA interventions show no significant improvement in attention or on-task behavior in two of the twenty reviewed studies](cbpa-null-results-two-studies.md) — reports the opposite
 - [In two studies in one review, any attention benefit of classroom-based physical activity depended on other variables, such as cognitive engagement or timing](cbpa-effects-moderated-cognitive-engagement-timing.md) — related
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — a broader claim this one bears on
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — a broader claim this one bears on
 - [In the highest-quality reviewed study, classroom MVPA was negatively associated with students being off task or inattentive (β = −0.17; p = 0.042)](mvpa-negatively-associated-off-task-carlson.md) — related
 - [Learning to Lead student Leaders spent significantly more time on-task in observed classroom lessons (d = 0.14)](l2l-leader-time-on-task-improved.md) — related

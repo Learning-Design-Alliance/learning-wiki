@@ -15,7 +15,7 @@ sources:
     title: "What Works Clearinghouse, Institute of Education Sciences, U.S. Department of Education. (2023). Reading Apprenticeship®. https://ies.ed.gov/ncee/wwc/InterventionReport/727"
     author: What Works Clearinghouse, Institute of Education Sciences, U.S. Department of Education
     q: 3
-    i: "?"
+    i: 0
     kind: quant-synthesis
     rigour: 1
 ---
@@ -23,11 +23,11 @@ sources:
 # Reading Apprenticeship® shows uncertain effects on social studies achievement in one study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r1` · `q3`
+> **Evidence** · 1 study · quant-synthesis `r1` · `q3` · `i0` negligible
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The effect of Reading Apprenticeship® on social studies achievement was not statistically significant (effect size 0.15, improvement index +6, p=0.09), yielding uncertain effects based on one study. [→ What Works Clearinghouse 2023](#what-works-clearinghouse-2023)
+`q3 i0` The effect of Reading Apprenticeship® on social studies achievement was not statistically significant (effect size 0.15, improvement index +6, p=0.09), yielding uncertain effects based on one study. [→ What Works Clearinghouse 2023](#what-works-clearinghouse-2023)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 What Works Clearinghouse, Institute of Education Sciences, U.S. Department of Education. (2023). Reading Apprenticeship®. https://ies.ed.gov/ncee/wwc/InterventionReport/727
 
-`q3 · i?` · `quant-synthesis · r1`
+`q3 · i0` · `quant-synthesis · r1`
 
 WWC synthesis of 1 study meeting standards (Somers et al., 2010; 447 grade 9 students in 17 schools using the RAAL package) on state social studies assessments; the printed summary is 0.15, +6, not significant (p=0.09).
 

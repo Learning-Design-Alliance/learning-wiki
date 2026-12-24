@@ -48,6 +48,6 @@ Subgroup meta-analysis by prior SEM experience. Students without SEM experience 
 - [SEM produces a moderate positive overall effect on students' physical education learning outcomes](sem-moderate-overall-effect-pe-learning.md) — related
 - [SEM effectiveness is greatest in small class sizes and non-significant in large classes](sem-class-size-moderator.md) — related
 - [SEM sessions of at least 60 minutes are most effective; shorter sessions show smaller effects](sem-session-duration-moderator.md) — related
-- [SEM intervention frequency of two lessons per week is optimal; no significant effect above two lessons per week](sem-frequency-moderator.md) — related
+- [In a meta-analysis, the Sport Education Model had its largest pooled effect at two lessons per week and no significant effect above two lessons per week](sem-frequency-moderator.md) — related
 - [SEM intervention periods of no more than 18 sessions are effective; periods of 18 or more sessions show no significant effect](sem-period-moderator.md) — related
 - [SEM effectiveness is largest for secondary students, non-significant for elementary students](sem-learning-stage-moderator.md) — related

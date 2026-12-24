@@ -96,8 +96,8 @@ A Best Evidence Medical Education review of case-based learning in prequalificat
 - [Activation improves learning.](activation-improves-learning.md) — effective case analysis depends on learners activating relevant prior knowledge before and during case work
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — related
 - [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — related
-- [In one NVCC summer bridge cohort, 100 percent of students continued to the next semester, described as much higher than normal retention rates](nvcc-bridge-program-full-retention.md) — related
+- [In one NVCC summer bridge cohort, 100 percent of students who completed the program were reported to continue to the next semester, described as much higher than normal retention](nvcc-bridge-program-full-retention.md) — related
 - [A flexible hypertext course group averaged 76% on achievement tests against 59% for a direct-design group that studied different software, so the contrast confounds design with content](cft-hypertext-design-higher-achievement-scores.md) — related
 - [For introductory biology students with low topic-specific prior knowledge, problem-solving-first (PS-I) outperformed instruction-first (I-PS) on a near-transfer test](ps-i-beats-i-ps-near-transfer-low-prior-knowledge.md) — related
 - [Elaborative interrogation improved true/false test performance in an introductory biology course context](elaborative-interrogation-biology-course-context.md) — related
-- [Case comparisons produced significantly higher learning gains than single cases for organic chemistry students with low prior knowledge (attributed to Kranz et al., under review)](case-comparisons-higher-learning-gain-low-prior-knowledge.md) — related
+- [An unpublished study (Kranz et al., under review) is reported to have found higher learning gains with case comparisons than with single cases for organic chemistry students with low prior knowledge](case-comparisons-higher-learning-gain-low-prior-knowledge.md) — related

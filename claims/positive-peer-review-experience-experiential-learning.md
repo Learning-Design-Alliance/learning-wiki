@@ -46,8 +46,7 @@ Histogram analysis of learning outcomes mentioned in student self-reflections (F
 
 ## Related Claims
 - [Instructors perceive that experiential learning cultivates enjoyment, satisfaction, and self-confidence through peer and community engagement (beauty)](instructors-enjoyment-peer-community-engagement.md) — a broader claim this one bears on
-- [Students respond positively to e-mail exchanges, guest speaker interviews, and video projects aimed at cross-cultural awareness](positive-student-response-cross-cultural-activities.md) — related
 - [Experiential learning in authentic clinical environments (community engagement, home visits, outreach rotations) was reported to produce the greatest positive impact on student attitudes, confidence, and perceived competence, but is the most resource-intensive](experiential-learning-greatest-impact-geriatric-dentistry.md) — a broader claim this one bears on
 - [Students perceive that interacting with others in experiential learning fosters empathy and a sense of community by enhancing perspective-taking (beauty)](students-interaction-empathy-perspective-taking.md) — a broader claim this one bears on
-- [Video quality improves from the first to the second submission, suggesting an iterative process with peer review contributes to learning](iterative-peer-review-improves-video-quality.md) — related
+- [Students' second video submissions, made after peer review, were graded higher than their first, in a physics course with no comparison group](iterative-peer-review-improves-video-quality.md) — related
 - [Students perceive that applying knowledge gained through new meaningful experiences creates lasting personal growth (gain)](students-lasting-personal-growth-experiences.md) — a broader claim this one bears on

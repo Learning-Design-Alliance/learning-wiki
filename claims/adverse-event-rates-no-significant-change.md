@@ -45,7 +45,7 @@ GEE comparison of adverse event rates across periods, with 15, 236, and 135 obse
 
 
 ## Related Claims
-- [Condensed TeamSTEPPS training coupled with simulation exercises reduced weighted adverse outcome scores, whereas training alone did not](simulation-plus-teamtraining-reduced-adverse-outcomes.md) — reports the opposite
+- [In one study, weighted adverse outcome scores fell in the group given condensed TeamSTEPPS training plus simulation exercises, but not in the training-only group](simulation-plus-teamtraining-reduced-adverse-outcomes.md) — reports the opposite
 - [No statistically significant differences in adverse maternal or neonatal outcomes between pre- and post-intervention periods](no-significant-change-adverse-outcomes-twin-birth-training.md) — related
 - [A train-the-trainer, mono-professional simulation-based obstetric training program did not change the combined maternal and perinatal mortality rate in a low-resource referral hospital](mono-professional-obstetric-simulation-no-combined-mortality-change.md) — related
 - [The training program did not change vacuum extraction rates, cesarean section rates, or Weighted Adverse Outcome Scores](no-change-secondary-obstetric-outcomes.md) — related

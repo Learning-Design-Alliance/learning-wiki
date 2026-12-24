@@ -53,5 +53,5 @@ In the same embedded-design study, motivation was measured with a motivation sca
 - [Learning cycle approach-based teaching did not significantly change attitudes towards science course compared with teacher-centered teaching](learning-cycle-no-attitude-difference.md) — related
 - [The web-assisted virtual material produced no statistically significant change in students' attitudes toward science and technology lesson](virtual-material-no-attitude-effect.md) — related
 - [The 5E intervention produced no significant differences on any of the three attitude-scale subfactors](5e-attitude-scale-no-significant-differences.md) — related
-- [The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change](animation-5e-attitude-change-experimental-only.md) — related
+- [Seventh graders' attitudes toward Turkish lessons changed significantly over a unit taught with animation-supported 5E lessons but not over a unit taught with the usual programme](animation-5e-attitude-change-experimental-only.md) — related
 - [Prospective science teachers taught through problem-based learning reported more positive attitudes towards chemistry than a traditionally taught class](pbl-significant-difference-attitudes-toward-chemistry.md) — reports the opposite

@@ -49,4 +49,4 @@ Quasi-experimental pretest-posttest control group study; the study drew on 108 s
 - [Intelligent tutoring systems show generally positive effects on learning, whereas naive chatbots delivering pre-digested answers limit reflection and critical engagement](pedagogically-aligned-ai-enhances-outcomes.md) — a broader claim this one bears on
 - [Fifth graders using NAFA chatbot-assisted blended learning rose from 53.44 to 86.88, while the control class rose from 47.74 to 71.61](nafa-experimental-class-gain-53-86.md) — related
 - [A vocational class taught wireframing with project-based blended learning scored higher than a conventionally taught class, but it already had higher wireframe scores beforehand](pjbl-improves-wireframe-learning-outcomes.md) — related
-- [Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
+- [In one non-randomised comparison, a university class using ChatGPT averaged 81.81 on the final test and a conventionally taught class averaged 70.45](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related

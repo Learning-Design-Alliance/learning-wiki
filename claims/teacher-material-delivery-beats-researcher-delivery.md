@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Interventions delivered by teachers or task materials are more effective than researcher-delivered interventions for two self-regulated learning outcomes
-description: Interventions delivered by teachers or task materials are more effective than researcher-delivered interventions for two self-regulated learning outcomes
+title: "Across studies of metacognition interventions for young children, effects on metacognition and learning strategies were larger when teachers or task materials delivered the intervention than when researchers did"
+description: "Across studies of metacognition interventions for young children, effects on metacognition and learning strategies were larger when teachers or task materials delivered the intervention than when researchers did"
 id: teacher-material-delivery-beats-researcher-delivery
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Interventions delivered by teachers or task materials are more effective than researcher-delivered interventions for two self-regulated learning outcomes
+# Across studies of metacognition interventions for young children, effects on metacognition and learning strategies were larger when teachers or task materials delivered the intervention than when researchers did
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q4`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q4 i?` Delivery mode moderates effectiveness: teacher- or task-material-delivered interventions outperform researcher-delivered ones for two SRL-related outcomes. [→ Janina Eberhart 2024](#janina-eberhart-2024)
+`q4 i?` Delivery mode moderated effects on metacognition (task materials g = 1.22, teachers g = 0.91, researchers g = -0.12) and on learning strategies (g = 0.91, 0.36 and -0.06), but not on any academic outcome. [→ Janina Eberhart 2024](#janina-eberhart-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Janina Eberhart, Franziska Ingendahl, Donna Bryce. (2024). Are metacognition int
 
 `q4 · i?` · `quant-synthesis · r?`
 
-Moderator analysis of delivery mode (teacher, researcher, task materials, or teacher plus task materials) across the 67-study dataset. The article reports teachers or task materials "were more effective than interventions that were delivered by researchers" for two SRL outcomes; no effect size is printed in the available text.
+Moderator analyses of delivery mode (teacher, researcher, or task materials with or without a teacher) within a meta-analysis of 67 studies. The article reports teachers or task materials "were more effective than interventions that were delivered by researchers" for two outcomes. For metacognition, Q(2) = 16.49, p < .001, with 6 studies using task materials, 17 teachers and 11 researchers. For learning strategies, Q(2) = 6.59, p = .037, with only 1, 6 and 2 studies, and the teacher effect alone was not significant (p = .051). The comparison is between studies, not a random assignment to who delivers, and the authors note that it contrasts with earlier meta-analyses that favoured researchers.
 
 > "One notable finding was that interventions that were delivered by teachers or task materials were more effective than interventions that were delivered by researchers for two outcomes related to self-regulated learning."
 

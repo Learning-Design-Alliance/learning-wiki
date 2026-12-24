@@ -39,7 +39,7 @@ The report presents Mead's three-part cultural taxonomy for characterizing how k
 
 ### Claims
 
-- [Mead observed that rapid change makes yesterday's knowledge useless, requiring education to teach coping with change rather than fixed content](../claims/mead-rapid-change-obsoletes-knowledge.md) [+W]
+- [Mead argued that because technological and scientific change makes yesterday's knowledge useless, the major problem in education is how to teach young people to cope with rapid change](../claims/mead-rapid-change-obsoletes-knowledge.md) [+W]
 - [Mead argued education functions as a mechanism of social and cultural change, not only cultural transmission](../claims/mead-education-as-mechanism-of-social-change.md) [+W]
 - [Mead holds that the process of acquiring changes the thing acquired, making change of subject matter the rule](../claims/acquiring-changes-the-thing-acquired.md) [+W]
 

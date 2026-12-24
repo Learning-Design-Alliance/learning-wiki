@@ -13,7 +13,7 @@ generated:
 # Prediction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 10 claims (6 for, 4 mixed) · 11 studies (6 causal, 2 review, 1 quant-synthesis, 1 associational, 1 qualitative), `q2`–`q3` · 3 of 11 report an effect size · 8 claims rest on one study
+> **Evidence** · 10 claims (6 for, 4 mixed) · 14 studies (8 causal, 2 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q2`–`q4` · 5 of 14 report an effect size · 5 claims rest on one study
 
 ## Description
 A prediction asks learners to commit to an answer, outcome, or explanation *before* receiving instruction — guessing the result of an experiment, the next step in a demonstration, or the answer to a question about material not yet taught. The act of committing, even incorrectly, prepares learners to encode the corrective information that follows.

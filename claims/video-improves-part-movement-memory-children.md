@@ -47,5 +47,5 @@ Part-movement task analyzed with linear regression across the three conditions (
 ## Related Claims
 - [Children abstracted synchronicity from the video, and older children retained that abstraction a week later](children-abstract-synchronicity-from-video.md) — related
 - [Older, but not younger, children abstracted decentralized control from the video, and that abstraction did not persist a week later](older-children-abstract-decentralized-control.md) — related
-- [Watching the video improved children's ability to detect real car-engine experts, with the advantage widening with age](video-improves-expert-detection-age-interaction.md) — related
+- [Children who watched a video on how car engines work were better at picking out real car-engine experts than children who had not, with the advantage widening with age](video-improves-expert-detection-age-interaction.md) — related
 - [Children who watched the car-engine video remembered engine-part names better than controls, with immediate-test slightly better than delayed-test](video-improves-part-name-memory-children.md) — related

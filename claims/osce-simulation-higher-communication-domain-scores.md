@@ -65,7 +65,7 @@ Between-group comparison of summative OSCE total scores across six stations; the
 Problems in the article itself, found on checking this page against it: Table 2 is inconsistent: the simulation group's five domain means add up to 89.3 but the printed total is 84.2 (the traditional group's do add up to 77.5). The total's p = 0.018 does not follow from 84.2 ± 8.1 vs 77.5 ± 9.3 with 12 per group (about p = .07), and the post-test MCQ means give d of about 0.95, not 0.84.
 
 ## Related Claims
-- [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — a broader claim this one bears on
+- [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](simulation-higher-osce-scores-zhang.md) — a broader claim this one bears on
 - [AI-assisted PBL-CBL combined teaching yields higher Mini-CEX scores than lecture-based teaching in interviewing, physical examination, clinical judgment and communication, with no statistically significant difference in humanistic qualities/professionalism or organization/efficiency](ai-pbl-cbl-improves-mini-cex-clinical-reasoning-domains.md) — related
 - [Candidates receiving additional musculoskeletal training (lectures, workshops, video, spaced education, or SCIM) scored higher or similar on OSCEs compared with controls](additional-msk-training-osce-higher-or-similar.md) — related
 - [BOPPPS-plus-scenario-simulation teaching was associated with significantly higher summative assessment and total scores than traditional lecture-based instruction](boppps-simulation-higher-summative-total-scores.md) — related

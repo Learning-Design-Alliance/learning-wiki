@@ -13,7 +13,7 @@ generated:
 # Prebriefing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 15 claims (11 for, 2 mixed, 2 against) · 15 studies (5 causal, 4 review, 3 design, 2 qualitative), `q1`–`q3` · 2 of 15 report an effect size · 14 claims rest on one study
+> **Evidence** · 15 claims (11 for, 2 mixed, 2 against) · 17 studies (7 causal, 4 review, 3 design, 2 qualitative), `q1`–`q3` · 3 of 17 report an effect size · 13 claims rest on one study
 
 ## Description
 
@@ -42,7 +42,7 @@ Two patterns in this wiki use it as their first phase. In the prebrief-enact-deb
 
 ### Target Learners
 
-- Learners new to simulation. Those with no prior experience struggled at first, and an explicit orientation on roles, verbalizing orders and closed-end communication preceded improved independence in later cases ([presimulation orientation for novices](../claims/presimulation-orientation-novel-learners.md) [+M]).
+- Learners new to simulation. Those with no prior experience struggled at first, and an explicit orientation on roles, verbalizing orders and closed-end communication preceded improved independence in later cases ([presimulation orientation for novices](../claims/presimulation-orientation-novel-learners.md) [+W]).
 - Novice nursing students. Review authors interpret structured pre-briefing as supporting novices' metacognition and clinical judgment ([structured pre-briefing and clinical judgment](../claims/structured-pre-briefing-supports-clinical-judgment.md) [+W]).
 - Resident doctors in VR-based simulation training. In focus groups, they considered prebriefing activities such as lectures and advance reading useful ([prebriefing, safe atmosphere and experienced facilitators](../claims/pedagogical-principles-prebriefing-safe-atmosphere-crucial-vr-simi.md) [+M]).
 - Community health worker trainees in simulation-based motivational interviewing training. They reported that pre-briefing, clear expectations and psychologically safe environments encouraged engagement and learning ([CHW trainees value structured preparation](../claims/chws-value-structure-preparation-and-feedback-in-mi-simulation-training.md) [+M]).
@@ -66,7 +66,7 @@ Two patterns in this wiki use it as their first phase. In the prebrief-enact-deb
 ### Claims
 
 - [Prebriefing tied to objectives, safe atmosphere, experienced facilitators](../claims/pedagogical-principles-prebriefing-safe-atmosphere-crucial-vr-simi.md) [+M]: in focus groups of resident doctors, prebriefing activities were considered useful, and the prebrief was said to strengthen learning as long as it is relevant to the objectives.
-- [Presimulation orientation for novices](../claims/presimulation-orientation-novel-learners.md) [+M]: setting expectations on roles and communication in an orientation accompanied better independence in later cases (authors' observational account).
+- [Presimulation orientation for novices](../claims/presimulation-orientation-novel-learners.md) [+W]: setting expectations on roles and communication in an orientation accompanied better independence in later cases (authors' observational account).
 - [Preparation crucial to clinical teaching](../claims/preparation-crucial-clinical-teaching.md) [+M]: a graded review statement names setting clear expectations and priming the learner as parts of adequate preparation.
 - [CHW trainees value structured preparation](../claims/chws-value-structure-preparation-and-feedback-in-mi-simulation-training.md) [+M]: trainees reported that pre-briefing, clear expectations and psychologically safe settings encouraged engagement and learning.
 - [Session structuring practices](../claims/sbl-session-structuring-practices.md) [+M]: trainers reported structuring simulation sessions by setting clear goals, forming small groups with clear roles and using a whiteboard. The study did not examine prebriefing, so treating goals and roles as prebrief content is a proposal.

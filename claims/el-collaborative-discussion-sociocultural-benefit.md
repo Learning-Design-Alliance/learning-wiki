@@ -12,8 +12,8 @@ newest_evidence: 2024
 source_checked: 2026-10-20
 sources:
   - id: barbara-jones-2024
-    resource: "https://csaa.wested.org/resource/introduction-to-the-extended-thinking-through-discourse-continuum/"
-    title: "Barbara Jones, Molly Faulkner-Bond, and Jennifer Blitz. (2024). Accelerate English Learner Success: Students Participate in Collaborative Discussions. Region 15 Comprehensive Center, WestEd. https://csaa.wested.org/resource/introduction-to-the-extended-thinking-through-discourse-continuum/"
+    resource: "https://eric.ed.gov/?id=ED673603"
+    title: "Barbara Jones, Molly Faulkner-Bond, and Jennifer Blitz. (2024). Accelerate English Learner Success: Students Participate in Collaborative Discussions. Region 15 Comprehensive Center, WestEd. https://eric.ed.gov/?id=ED673603"
     author: Barbara Jones, Molly Faulkner-Bond, and Jennifer Blitz
     q: 1
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Barbara Jones 2024
 
-Barbara Jones, Molly Faulkner-Bond, and Jennifer Blitz. (2024). Accelerate English Learner Success: Students Participate in Collaborative Discussions. Region 15 Comprehensive Center, WestEd. https://csaa.wested.org/resource/introduction-to-the-extended-thinking-through-discourse-continuum/
+Barbara Jones, Molly Faulkner-Bond, and Jennifer Blitz. (2024). Accelerate English Learner Success: Students Participate in Collaborative Discussions. Region 15 Comprehensive Center, WestEd. https://eric.ed.gov/?id=ED673603
 
 `q1 · i?` · `theoretical · r2`
 
@@ -58,4 +58,4 @@ Theoretical argument in the brief's introduction, citing Vygotsky. The brief ass
 - [American Indian and Alaska Native students often do not willingly participate in the question-answer activity that constitutes most classroom discussions, because direct questioning in front of peers contradicts community norms](ai-an-students-question-answer-participation.md) — related
 - [The Good Language Learner metanarrative persists in sociocultural accounts by equating success with access to community conversations](gll-metanarrative-persists-sociocultural-theory.md) — related
 - [Included studies grounded their learning environments in diverse learning theories, and the review argues no single theory suffices](diverse-learning-theories-complementary-use.md) — a broader claim this one bears on
-- [Tutoring participation fostered tutors' metacognitive development, relational skills, empathy, and emerging professional identity](tutor-development-through-peer-tutoring.md) — a narrower finding that bears on this claim
+- [Senior medical students who tutored in a near-peer program described growth in metacognition, relational skills, empathy and professional identity](tutor-development-through-peer-tutoring.md) — a narrower finding that bears on this claim

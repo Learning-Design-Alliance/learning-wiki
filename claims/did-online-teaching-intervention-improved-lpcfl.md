@@ -69,6 +69,6 @@ Difference-in-difference regression with student and time fixed effects controll
 - [Learning input and learning support mediated the online teaching intervention's effect on LPCFL](mediation-learning-input-support-lpcfl.md) — related
 - [Placebo testing indicates the intervention's positive effect on LPCFL is not driven by missing variables or endogeneity](placebo-test-endogeneity-robust-lpcfl.md) — related
 - [Overconfidence in self-assessment is especially concerning in online learning environments where limited external feedback widens gaps between perceived and actual performance](online-learning-exacerbates-calibration-discrepancy.md) — related
-- [The performance gap between blended-teaching and control groups widens significantly over the course of the intervention](rg-uclass-performance-gap-widens-over-time.md) — related
+- [The test-score gap between a class taught with a blended platform and a conventionally taught class was larger at the end of the course than at the first test](rg-uclass-performance-gap-widens-over-time.md) — related
 - [Students in flipped active-learning sections score significantly higher on common exam questions in general biology, with the gap widening across the semester](flipped-sections-higher-common-exam-questions.md) — related
 - [Knowledge transferred from trained managerial employees to non-managerial employees was insufficient, and the managerial–non-managerial knowledge gap widened after training](trainer-transfer-knowledge-gap-widened.md) — related

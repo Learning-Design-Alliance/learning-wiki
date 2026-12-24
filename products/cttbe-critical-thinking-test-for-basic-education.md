@@ -13,7 +13,7 @@ generated:
 # CTTBE: Critical Thinking Test for Basic Education
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 3 studies (3 causal), `q2` · 2 of 3 report an effect size · 2 claims rest on one study
 
 ## Description
 A 48-item visual- and text-based test developed by Silva et al. to assess Portuguese 4th-grade students' observation, interpretation, analysis, and argumentation skills.

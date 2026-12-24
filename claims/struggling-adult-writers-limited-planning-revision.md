@@ -50,5 +50,5 @@ Case study triangulating observation of collaborative writing, text analysis, an
 - [Struggling adult writers have relatively extensive knowledge about themselves as writers, distinguishing them from younger writers](struggling-adult-writers-extensive-self-knowledge.md) — related
 - [Combining collaborative-writing observation, text analysis, and retrospective-prospective interviews provides productive tools to assess writing processes and knowledge of struggling adult writers](triangulated-assessment-writing-processes-adults.md) — related
 - [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — related
-- [Skilled EFL writers apply procedural planning strategies of brainstorming, organizing, and outlining before writing, and revising strategies of pause-to-think, reviewing, and local plus global revision.](skilled-writers-planning-revising-strategies.md) — related
+- [Skilled EFL writers report brainstorming, organizing, and outlining before writing, and pausing, rereading, and revising for logic as well as grammar afterwards](skilled-writers-planning-revising-strategies.md) — related
 - [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — related

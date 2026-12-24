@@ -12,7 +12,7 @@ newest_evidence: 1987
 sources:
   - id: mento-1987
     resource: "https://doi.org/10.1016/0749-5978(87)90045-8"
-    title: "Mento, A. J., Steel, R. P., & Karren, R. J. (1987). A Meta-Analytic Study of the Effects of Goal Setting on Task Performance: 1966-1984. Organizational Behavior and Human Decision Processes, 39, 52-83. https://doi.org/10.1016/0749-5978(87)90045-8)90022-8"
+    title: "Mento, A. J., Steel, R. P., & Karren, R. J. (1987). A Meta-Analytic Study of the Effects of Goal Setting on Task Performance: 1966-1984. Organizational Behavior and Human Decision Processes, 39, 52-83. https://doi.org/10.1016/0749-5978(87)90045-8"
     author: "Mento, A. J., Steel, R. P., & Karren, R. J."
     q: 2
     i: 3
@@ -33,7 +33,7 @@ sources:
 
 ### Mento 1987
 
-Mento, A. J., Steel, R. P., & Karren, R. J. (1987). A Meta-Analytic Study of the Effects of Goal Setting on Task Performance: 1966-1984. Organizational Behavior and Human Decision Processes, 39, 52-83. https://doi.org/10.1016/0749-5978(87)90045-8)90022-8
+Mento, A. J., Steel, R. P., & Karren, R. J. (1987). A Meta-Analytic Study of the Effects of Goal Setting on Task Performance: 1966-1984. Organizational Behavior and Human Decision Processes, 39, 52-83. https://doi.org/10.1016/0749-5978(87)90045-8
 
 `q2 · i3` · `quant-synthesis · r1`
 
@@ -46,4 +46,4 @@ Supplemental meta-analysis of three experimental studies (one field, two laborat
 
 ## Related Claims
 - [Specific hard goals produce higher task performance than general goals, with a corrected effect size of d = 0.4441 across 49 studies](goal-specificity-difficulty-performance-d-0-4441.md) — related
-- [Formative testing with feedback alone yields higher mathematics achievement than testing without feedback](feedback-only-outperforms-test-only-control-math-jss.md) — related
+- [Junior secondary students given feedback on formative tests scored higher in mathematics than students at a school given the tests without feedback](feedback-only-outperforms-test-only-control-math-jss.md) — related

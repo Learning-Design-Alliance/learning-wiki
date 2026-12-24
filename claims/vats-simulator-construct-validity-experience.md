@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Surgeons with previous video-suture experience and those with more than 50 VATS lobectomies had significantly shorter suture times than less experienced peers. [→ Martins Francisco Neto et al 2021](#martins-francisco-neto-et-al-2021)
+`q2 i?` Surgeons with previous video-suture experience had significantly shorter suture times than those without; surgeons with more than 50 VATS lobectomies also had shorter times, with a significant difference at the third stage only. [→ Martins Francisco Neto et al 2021](#martins-francisco-neto-et-al-2021)
 
 ## Evidence
 
@@ -49,7 +49,6 @@ Comparison within the same 25-participant experiment; the article also reports "
 - [LapSim VATS lobectomy metrics (time, blood loss, total instrument path length) discriminate experienced surgeons from novices](lapsim-metrics-discriminate-novice-expert-vats.md) — a broader claim this one bears on
 - [A porcine heart-lung tissue-block trainer shows construct validity, with completion rates differing by experience level](tissue-block-trainer-construct-validity-completion.md) — related
 - [Recent microsurgical suture volume and prior robotic exposure shaped the learning curve: more microscope sutures predicted faster mean time, more loupe sutures predicted larger improvement, and prior robotic experience predicted a less steep improvement](suture-volume-and-robotic-exposure-shape-learning-curve.md) — related
-- [Suture time decreased significantly across the three simulator training stages](vats-simulator-suture-time-decrease.md) — related
-- [Surgeons rated the VATS simulator's design, ergonomics and triangulation as very good or excellent, supporting face validity](vats-simulator-face-validity-ratings.md) — related
+- [In a single group of surgeons, suture time decreased significantly across three consecutive simulator stages](vats-simulator-suture-time-decrease.md) — related
 - [Ten general thoracic surgeons found the pediatric VATS simulator very difficult but unanimously agreed it was worth using for rehearsal training](ten-surgeons-rehearsal-training-consensus.md) — related
 - [Experienced VATS surgeons complete simulated lobectomies faster, with shorter and less variable gestures, than novices and intermediates](sga-time-metrics-differentiate-experience.md) — related

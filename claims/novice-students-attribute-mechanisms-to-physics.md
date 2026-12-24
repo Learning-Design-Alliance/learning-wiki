@@ -45,7 +45,7 @@ This is interview data from Miles, a first-generation biochemistry major in his 
 
 
 ## Related Claims
-- [Concurrent enrollment in a disciplinary course alongside physics amplified a life-science major's sense of physics relevance through mesosystem connections](mesosystem-cross-course-connections-amplify-relevance-maria.md) — related
+- [A microbiology major taking physiology alongside physics described the overlap between the two courses as helping her see physics as relevant](mesosystem-cross-course-connections-amplify-relevance-maria.md) — related
 - [Novices and experts differ in problem representation: novices segment the problem and use surface analogies, while experts apply general underlying principles](novices-segment-experts-generalize-problem-representation.md) — related
 - [About half of the analyzed questions used mathematics and physics for biologically authentic sense-making of organisms, a use differing from typical physics-course uses of the same tools](biologically-authentic-sense-making-prevalent.md) — related
 - [External empirical evidence can refute a computational model of particle interactions when the model's own simulation cannot](external-evidence-can-refute-computational-models-of-particle-interactions.md) — related

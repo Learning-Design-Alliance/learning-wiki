@@ -1,7 +1,7 @@
 ---
 type: claim
-title: 3D vision yields lower learning plateaus than 2D for both performance time and errors in laparoscopic box-trainer tasks
-description: 3D vision yields lower learning plateaus than 2D for both performance time and errors in laparoscopic box-trainer tasks
+title: "Laparoscopy novices training under 3D vision were faster and had lower fitted time plateaus than those under 2D, while error counts did not differ significantly"
+description: "Laparoscopy novices training under 3D vision were faster and had lower fitted time plateaus than those under 2D, while error counts did not differ significantly"
 id: 3d-lower-learning-plateaus-than-2d-laparoscopic-box-trainer
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# 3D vision yields lower learning plateaus than 2D for both performance time and errors in laparoscopic box-trainer tasks
+# Laparoscopy novices training under 3D vision were faster and had lower fitted time plateaus than those under 2D, while error counts did not differ significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` For both tasks, all learning plateaus (time and error) were lower under 3D vision than under 2D vision. [→ Kunert W 2020](#kunert-w-2020)
+`q3 i?` For both tasks, all learning plateaus (time and error) were lower under 3D vision than under 2D vision, but only performance time, not error count, differed significantly during training. [→ Kunert W 2020](#kunert-w-2020)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Kunert W, Storz P, Dietz N, Axt S, Falch C, Kirschniak A, Wilhelm P. (2020). Lea
 
 `q3 · i?` · `causal · r2`
 
-Randomised comparative study of 40 laparoscopy novices assigned to 2D or 3D vision in a standardised box trainer; exponential decay regression fitted to median performance times and error numbers across repetitions. The article reports "all learning plateaus were lower (better) under 3D vision" with the printed plateau values for both tasks.
+Randomised comparative study of 40 laparoscopy novices assigned to 2D or 3D vision in a standardised box trainer; exponential decay regression fitted to median performance times and error numbers across repetitions. The article reports "all learning plateaus were lower (better) under 3D vision" with the printed plateau values for both tasks. The plateaus are values from fitted curves and were not tested for significance; during training the 3D group was significantly faster (Task 1 p < 0.001, Task 2 p < 0.05), with no significant difference in error count.
 
 > "For both tasks all learning plateaus were lower (better) under 3D vision (Task 1: ttot = 28.25 s, etot = 1.34; Task 2: ttot = 78.34 s, etot = 0.39) than under 2D vision (Task 1: ttot = 40.72 s, etot = 1.66; Task 2: ttot = 123.47 s, etot = 1.15)."
 

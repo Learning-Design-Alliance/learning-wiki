@@ -46,7 +46,7 @@ Reflexive narrative quote from Sally in the deconstructing theory subsection, ac
 
 ## Related Claims
 - [Learners construct theoretical understanding through varied approaches including deconstructing theory, distinguishing terminology, integrating with previous knowledge, openness to perspectives, personalizing, and application](sensemaking-approaches-varied.md) — a broader claim this one bears on
-- [Merely adding an expert example concept map does not add to the value of students creating their own concept maps for this population](expert-example-alone-no-learning-gain-concept-mapping.md) — related
+- [Adding an expert example map to students' own concept maps did not significantly raise learning gains for technical vocational students](expert-example-alone-no-learning-gain-concept-mapping.md) — related
 - [Individually processed reflection prompts alone were insufficient to foster knowledge acquisition in secondary vocational students](individual-reflection-prompts-insufficient-vocational-students.md) — related
 - [Deep understanding is characterized by coherent, interconnected mental schemas that make knowledge transferable](understanding-as-connected-coherent-schemas.md) — a broader claim this one bears on
 - [ID learners' initial theoretical understanding is basic, perfunctory, and reliant on expert sources](initial-theoretical-understanding-basic-perfunctory.md) — related

@@ -17,7 +17,7 @@ sources:
 # Run the simulation-debrief-revise cycle with five key components: in situ setting, real clinical team makeup, meaningful scenario, expert-plus-management debriefing, and repetition to saturation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article prescribes an implementable recipe for simulation aimed at systems improvement rather than education alone. It states the key components of simulation are: "1) simulation should take place in situ (within the real workplace with normally available equipment and drugs) to re-create the work environment accurately", with working healthcare workers as participants, a meaningful clinical event as the scenario, structured debriefing by simulation experts and senior management, and repetition until further useful system observations cease. Each cycle ends with instituted guideline and workflow changes tested in the next simulation.

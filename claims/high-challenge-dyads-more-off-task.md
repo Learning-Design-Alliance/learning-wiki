@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11409-019-09204-9"
     title: "Cindy Paans & Erdem Onan & Inge Molenaar & Ludo Verhoeven & Eliane Segers. (2019). How social challenges affect children's regulation and assignment quality in hypermedia: a process mining study. Metacognition and Learning. https://doi.org/10.1007/s11409-019-09204-9"
     author: "Cindy Paans & Erdem Onan & Inge Molenaar & Ludo Verhoeven & Eliane Segers"
-    q: 3
+    q: 2
     i: 3
     kind: associational
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # High social challenge dyads show more off-task activities than low social challenge dyads
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3` · `i3` large
+> **Evidence** · 1 study · associational `r1` · `q2` · `i3` large
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Off-task activities were more frequent for high challenge dyads than for low challenge dyads. [→ Cindy Paans & Erdem Onan & Inge Molenaar & Ludo Verhoeven & Eliane Segers 2019](#cindy-paans-erdem-onan-inge-molenaar-ludo-verhoeven-eliane-segers-2019)
+`q2 i3` Off-task activities were more frequent for high challenge dyads than for low challenge dyads. [→ Cindy Paans & Erdem Onan & Inge Molenaar & Ludo Verhoeven & Eliane Segers 2019](#cindy-paans-erdem-onan-inge-molenaar-ludo-verhoeven-eliane-segers-2019)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Cindy Paans & Erdem Onan & Inge Molenaar & Ludo Verhoeven & Eliane Segers. (2019). How social challenges affect children's regulation and assignment quality in hypermedia: a process mining study. Metacognition and Learning. https://doi.org/10.1007/s11409-019-09204-9
 
-`q3 · i3` · `associational · r1`
+`q2 · i3` · `associational · r1`
 
-Mann-Whitney U test on relative frequencies of off-task verbal turns for the 18 low- and 12 high-challenge dyads. Medians "Mdn = 09.12" versus "Mdn = 2.71", r = .61.
+Mann-Whitney U test on relative frequencies of off-task verbal turns for the 18 low- and 12 high-challenge dyads, grouped afterwards by how often social challenges occurred in their talk. Medians "Mdn = 09.12" versus "Mdn = 2.71", r = .61.
 
 > "off-task activities were more frequent for high challenge dyads (Mdn = 09.12) than for low challenge dyads ( Mdn = 2.71), U =2 9,Z= 3.34,p = .001, r =. 6 1 ."
 

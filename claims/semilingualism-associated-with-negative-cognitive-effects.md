@@ -50,5 +50,5 @@ The review cites Skutnabb-Kangas and Toukomaa (1976) on semilingualism among min
 
 - [Reviews and clinical guidance recommend supporting a bilingual student's heritage language alongside English; no study cited here tests whether doing so aids English acquisition](heritage-language-preservation-supports-english-acquisition.md) — the general claim this finding bears on, with the studies behind it
 - [Preservation of the mother tongue predicts second-language achievement among migrant children](mother-tongue-preservation-predicts-l2-achievement.md) — related
-- [Promoting minority children's L1 raises L1 achievement at no cost to L2 achievement](l1-maintenance-supports-l2-without-cost.md) — reports the opposite
-- [Failure to use mother tongue as the medium of instruction during at least the fundamental years has lasting detrimental impacts on students](mother-tongue-fundamental-years-detrimental-impact.md) — related
+- [In two studies Cummins cites, more use of minority children's first language at school or at home went with stronger first-language skills at no cost to English](l1-maintenance-supports-l2-without-cost.md) — reports the opposite
+- [A literature review states, citing Dutcher (2004), that not teaching in the mother tongue in the fundamental years does lasting harm to students' cognitive competence and emotional stability](mother-tongue-fundamental-years-detrimental-impact.md) — related

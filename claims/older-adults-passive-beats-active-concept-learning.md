@@ -49,7 +49,7 @@ Pre-registered mixed-design experiment (2 learner age × 2 learning approach, 27
 - [Concept-map generation requires age-appropriate instructional support: younger learners profit from high-coherence, pre-structured maps](concept-mapping-support-age-interaction.md) — related
 - [ENA reveals different utterance co-occurrence structures by age: older adults show a stronger active–interactive connection while younger adults' constructive–interactive connection is not statistically confirmed](ena-network-structure-age-differences-icap.md) — related
 - [When relevant knowledge can be drawn upon, age trends in performance can reverse, with older adults outperforming younger adults on crossword puzzles](knowledge-relevance-reverses-age-trends.md) — a broader claim this one bears on
-- [No age difference in the strength of active–constructive connections in collaborative discourse networks](no-age-difference-active-constructive-connection.md) — related
+- [Older and younger adults did not differ significantly in the strength of active–constructive connections in their collaborative talk](no-age-difference-active-constructive-connection.md) — related
 - [Passive learning elicits greater instructor-learner frontopolar INS in older learners, and frontopolar INS correlates with their learning outcomes](frontopolar-ins-passive-learning-older-adults.md) — related
 - [Older adults take longer to complete active than passive learning, and passive learning yields focal frontopolar activation](active-learning-cognitive-load-time-older-adults.md) — related
 - [Older learners perform better and show greater prefrontal INS with younger than older instructors (intergenerational advantage)](intergenerational-instruction-advantage-older-learners.md) — related

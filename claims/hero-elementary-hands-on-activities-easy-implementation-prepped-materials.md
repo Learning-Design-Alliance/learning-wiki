@@ -12,8 +12,8 @@ newest_evidence: 2020
 source_checked: 2026-11-06
 sources:
   - id: li-2020
-    resource: "https://www.cde.ca.gov/ds/dd/index.asp"
-    title: "Li, L., Luttgen, K., Huang, K., Weiser, G., Cornfield, O., Hess, H., Chow, E., & Schneider, M. (2020). Hero Elementary Playlist RCT Study in Formal School and Distance Learning Contexts. WestEd. https://www.cde.ca.gov/ds/dd/index.asp"
+    resource: "https://eric.ed.gov/?id=ED618170"
+    title: "Li, L., Luttgen, K., Huang, K., Weiser, G., Cornfield, O., Hess, H., Chow, E., & Schneider, M. (2020). Hero Elementary Playlist RCT Study in Formal School and Distance Learning Contexts. WestEd. https://eric.ed.gov/?id=ED618170"
     author: "Li, L., Luttgen, K., Huang, K., Weiser, G., Cornfield, O., Hess, H., Chow, E., & Schneider, M."
     q: 2
     i: "?"
@@ -35,7 +35,7 @@ sources:
 
 ### Li 2020
 
-Li, L., Luttgen, K., Huang, K., Weiser, G., Cornfield, O., Hess, H., Chow, E., & Schneider, M. (2020). Hero Elementary Playlist RCT Study in Formal School and Distance Learning Contexts. WestEd. https://www.cde.ca.gov/ds/dd/index.asp
+Li, L., Luttgen, K., Huang, K., Weiser, G., Cornfield, O., Hess, H., Chow, E., & Schneider, M. (2020). Hero Elementary Playlist RCT Study in Formal School and Distance Learning Contexts. WestEd. https://eric.ed.gov/?id=ED618170
 
 `q2 · i?` · `causal · r2`
 
@@ -47,8 +47,8 @@ Teacher interview report from the in-school implementation section of a qualitat
 
 
 ## Related Claims
-- [Teachers found the animated videos the easiest Hero Elementary component to implement virtually and fun and engaging for students, and described them as an equal, shared platform for students with IEPs and English learners](animated-videos-easiest-engaging-virtual-component.md) — related
-- [Educators' adaptations of the modified Hero Elementary resources, including accommodations and modifications, provided students with greater access to the virtual learning content](educator-adaptations-greater-access-virtual-content.md) — related
+- [Teachers found the animated videos the easiest Hero Elementary component to implement virtually and reported that students found them fun and engaging; one called them "a great equalizer" for students with IEPs and English learners](animated-videos-easiest-engaging-virtual-component.md) — related
+- [Educators running a virtual science programme adapted its activities to their students' capacities, which the authors suggest gave students greater access to the content](educator-adaptations-greater-access-virtual-content.md) — related
 - [Teachers valued interactive discussion-based training but identified unfamiliarity with online resources as a challenge when transitioning to distance learning.](hero-elementary-training-discussion-facilitation-online-resources-challenge.md) — related
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
 - [The Hero Elementary playlist intervention showed no statistically significant effect on K-2 students' science knowledge (effect size 0.10, p ~ 0.38)](hero-elementary-playlists-no-significant-science-knowledge-effect.md) — related

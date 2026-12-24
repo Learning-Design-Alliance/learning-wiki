@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students pause the video after a few sequences to consult a segment menu and judge workload by segment count
-description: Students pause the video after a few sequences to consult a segment menu and judge workload by segment count
+title: "Most students using a segmented-video language tool paused after three or four segments to see the segment menu and gauge the work ahead, its developer reports"
+description: "Most students using a segmented-video language tool paused after three or four segments to see the segment menu and gauge the work ahead, its developer reports"
 id: students-pause-video-to-view-segment-menu
 status: review
 generated:
@@ -15,21 +15,21 @@ sources:
     resource: "https://eric.ed.gov/?id=ED444508"
     title: "Toma, Tony. (2000). Real-Time Courseware Design: The LAVAC Video Sequencer. https://eric.ed.gov/?id=ED444508"
     author: Toma, Tony
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Students pause the video after a few sequences to consult a segment menu and judge workload by segment count
+# Most students using a segmented-video language tool paused after three or four segments to see the segment menu and gauge the work ahead, its developer reports
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2000 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Most students stopped the video after three or four sequences to see the menu of their work, wanting to know the average length of each segment. [→ Toma 2000](#toma-2000)
+`q1 i?` Most students stopped the video after three or four sequences to see the menu of their work, wanting to know the average length of each segment. [→ Toma 2000](#toma-2000)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Toma, Tony. (2000). Real-Time Courseware Design: The LAVAC Video Sequencer. https://eric.ed.gov/?id=ED444508
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Observational report from classroom use of the video sequencer interface, in the Results section. Each segment is numbered and shown as a colored square on a line; the author notes "60 segments for a 3-minute video will be much easier to listen than 10" as the students' perceived workload cue.
+The developer's own observation from classroom use of the video sequencer interface, in the Results section, with no count of students. Each segment is numbered and shown as a colored square on a line; the author notes "60 segments for a 3-minute video will be much easier to listen than 10" as the students' perceived workload cue.
 
 > "Unexpectedly, most students stop the video after three or four sequences have been played, just to see the "menu" of their work."
 
@@ -47,7 +47,7 @@ Observational report from classroom use of the video sequencer interface, in the
 
 
 ## Related Claims
-- [Students are more attentive to the teacher's model track when they hear their own recording first](student-recording-first-increases-attention-to-model.md) — related
+- [The developer of a language-lab video tool reports that students attended more to the teacher's model when they heard their own recording first](student-recording-first-increases-attention-to-model.md) — related
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — related
 - [Segmenting Improves Multimedia Learning](segmenting-improves-multimedia-learning.md) — related
 - [Segmenting video into short pieces or click-forward pauses supports student engagement and learning from video](segmenting-supports-video-engagement-learning.md) — related

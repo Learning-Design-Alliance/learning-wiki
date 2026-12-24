@@ -47,5 +47,5 @@ Exploratory item-level analysis reported in the abstract of this randomised trai
 ## Related Claims
 - [Pilot word-card training produced a large trained-over-untrained advantage (d = .74) after ten short sessions](pilot-word-card-training-d74.md) — related
 - [Decoding training produced a significantly greater improvement in phonological awareness (sound isolation) over time](dec-training-greater-sound-isolation-improvement.md) — related
-- [Transfer to untrained words occurs for spelling but not for reading outcomes](morphology-transfer-untrained-words-spelling-not-reading.md) — related
+- [Morphology instruction shows a significant effect on spelling untrained words, but the effect on reading untrained words is not statistically reliable](morphology-transfer-untrained-words-spelling-not-reading.md) — related
 - [Type of additional training (PA, LSK, or decoding) had no effect on post-test dynamic reading scores in struggling beginner readers](training-condition-no-effect-dynamic-decoding.md) — related

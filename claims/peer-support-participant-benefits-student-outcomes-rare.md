@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Peer support strategies yield participant benefits including reduced isolation, improved teaching behaviours, and unexpected learning for observers, but student learning outcomes are rarely reported
-description: Peer support strategies yield participant benefits including reduced isolation, improved teaching behaviours, and unexpected learning for observers, but student learning outcomes are rarely reported
+title: "Papers on peer support for clinical teachers report reduced isolation, changes in teaching behaviour and unexpected learning for observers, but rarely report student learning outcomes"
+description: "Papers on peer support for clinical teachers report reduced isolation, changes in teaching behaviour and unexpected learning for observers, but rarely report student learning outcomes"
 id: peer-support-participant-benefits-student-outcomes-rare
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Peer support strategies yield participant benefits including reduced isolation, improved teaching behaviours, and unexpected learning for observers, but student learning outcomes are rarely reported
+# Papers on peer support for clinical teachers report reduced isolation, changes in teaching behaviour and unexpected learning for observers, but rarely report student learning outcomes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`

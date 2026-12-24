@@ -248,7 +248,7 @@ actions:
       quote: Ask for reasons for the opposite, not for open-mindedness
     evidence:
     - claim: considering-the-opposite-reduces-bias
-      marker: +M
+      marker: +W
       anchor: Default design, while the relationship is untested
       contrast: descriptive
       scope:

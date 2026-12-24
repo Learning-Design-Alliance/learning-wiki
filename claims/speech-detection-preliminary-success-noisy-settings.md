@@ -53,7 +53,7 @@ Cohort technical findings on speech detection, reported in Table 5. Projects suc
 - [CoBi's speech-based pipeline is technically feasible in noisy middle school classrooms, with visualizations updating in 10-second intervals](cobi-technical-feasibility-classrooms.md) — related
 - [In offline validation, the HMM timing model detected children's attention moments more accurately than fixed-interval and dwell-time triggers](hmm-timing-outperforms-fixed-and-dwell-triggers.md)
 - [Across 28 K-12 AI pilot projects, AI demonstrated success at categorizing and coding datasets, translating language, and triangulating qualitative findings with quantitative data](ai-success-coding-datasets-translation-triangulation.md) — related
-- [Automated speech recognition tutoring supports early reading in three areas: word identification, attention to meaning, and motivation](asr-tutoring-supports-word-identification-attention-motivation.md) — reports the opposite
+- [A 2024 vendor white paper describes three ways speech-recognition reading tutors may help early readers: word identification, attention to meaning, and motivation](asr-tutoring-supports-word-identification-attention-motivation.md) — reports the opposite
 - [Crowdsourced videos exhibit significant diversity in presentation format, language style, and pedagogical approach](crowdsourced-video-multidimensional-diversity.md) — related
 - [The voice recognition system in the VR module was highly accurate, with incorrect NLP interpretations affecting under 2% of scoring modifications](vr-voice-recognition-high-accuracy.md) — related
 - [AI-based speech recognition correction of oral tests is feasible, showing a small score gap versus teacher grading](ai-sr-oral-correction-feasible.md) — related

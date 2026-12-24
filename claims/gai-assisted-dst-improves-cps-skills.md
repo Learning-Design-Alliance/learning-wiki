@@ -10,13 +10,12 @@ generated:
   at: 2026-10-15
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-22
 sources:
   - id: wei-2025
     resource: "https://doi.org/10.1186/s41239-025-00526-0"
     title: "Wei, X., Wang, L., Lee, L.-K., & Liu, R. (2025). The effects of generative AI on collaborative problem-solving and team creativity performance in digital story creation: an experimental study. International Journal of Educational Technology in Higher Education, 22:23. https://doi.org/10.1186/s41239-025-00526-0"
     author: "Wei, X., Wang, L., Lee, L.-K., & Liu, R."
-    q: 3
+    q: 2
     i: 3
     kind: causal
     rigour: 2
@@ -25,15 +24,15 @@ sources:
 # University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than students who created digital stories with traditional digital tools
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Wei 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
 
-`q3 i3` Students who employed GAI tools for DST creation achieved higher overall CPS scores than those using traditional digital tools (Photoshop, After Effects, Premiere Pro) in the same programme and teacher, with a large effect size (η² = 0.16). [→ Wei 2025](#wei-2025)
+`q2 i3` Students who employed GAI tools for DST creation gave themselves higher overall CPS scores on a questionnaire than those using traditional digital tools (Photoshop, After Effects, Premiere Pro) in the same programme and teacher, with a large effect size (η² = 0.16). [→ Wei 2025](#wei-2025)
 
-`q3 i2` The experimental group showed a strong within-group CPS improvement (Cohen's d = 1.18) while the control group showed a moderate improvement (Cohen's d = 0.64). [→ Wei 2025](#wei-2025)
+`q2 i2` The experimental group showed a strong within-group rise in self-rated CPS (Cohen's d = 1.18) while the control group showed a moderate rise (Cohen's d = 0.64). [→ Wei 2025](#wei-2025)
 
 ## Evidence
 
@@ -41,9 +40,9 @@ sources:
 
 Wei, X., Wang, L., Lee, L.-K., & Liu, R. (2025). The effects of generative AI on collaborative problem-solving and team creativity performance in digital story creation: an experimental study. International Journal of Educational Technology in Higher Education, 22:23. https://doi.org/10.1186/s41239-025-00526-0
 
-`q3 · i3` · `causal · r2`
+`q2 · i3` · `causal · r2`
 
-ANCOVA with pretest CPS as covariate compared 30 experimental (GAI tools) vs 30 control (traditional tools) students in a 20-week randomized design. The article reports "a significant difference between the two groups in students' overall CPS scores (F = 10.69, p < 0.01) with a large effect size (η2 = 0.16)."
+ANCOVA with pretest CPS as covariate compared 30 experimental (GAI tools) vs 30 control (traditional tools) students over 20 weeks; two intact classes were assigned at random, one to each condition, and CPS was a 17-item self-report questionnaire. The article reports "a significant difference between the two groups in students' overall CPS scores (F = 10.69, p < 0.01) with a large effect size (η2 = 0.16)."
 
 > "there was a significant difference between the two groups in students' overall CPS scores (F = 10.69, p < 0.01) with a large effect size (η2 = 0.16)"
 
@@ -94,7 +93,6 @@ Paired sample t-tests on pre/post CPS scores for both groups (n = 30 each). The 
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
 - [The Delegated Reasoning group significantly outperformed the Concerted Interpretation group on collaborative problem-solving task performance](dr-outperforms-ci-task-performance.md) — related
 - [Cluster analysis of student-AI dialogue identifies three distinct collaboration profiles: Delegated Reasoning, Concerted Interpretation, and Delegated Elaboration](three-human-ai-cps-profiles-dr-ci-de.md) — related
-- [Students taught with the animation model significantly outperformed traditionally taught control students on the ATP generation post-test](animation-outperformed-traditional-instruction-atp-achievement.md) — related
 - [Groups using MIRACLE produce significantly higher-quality collaborative artifacts than groups using a general GPT assistant](miracle-higher-quality-collaborative-artifacts.md) — related
 - [Generative AI story-creation platforms raised undergraduate narrative intelligence overall compared with conventional platforms](genai-platforms-narrative-intelligence-overall-gain.md) — related
 - [PhD students who developed a research proposal in dialogue with a generative AI chatbot wrote higher-rated proposals than those who discussed it with a peer](gai-chatbot-interaction-enhanced-cps-practical-performance.md) — related

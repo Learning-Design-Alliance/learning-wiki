@@ -10,7 +10,7 @@ generated:
 sources:
   - id: thomas-1975
     resource: "https://eric.ed.gov/?id=ED108039"
-    title: "Thomas, Mollie B. (1975). Underlying Constructs of Locus of Control of Reinforcement. https://eric.ed.gov/?id=ED108039"
+    title: "Thomas, Hollis B. (1975). Underlying Constructs of Locus of Control of Reinforcement. https://eric.ed.gov/?id=ED108039"
     author: Thomas, Mollie B
 ---
 
@@ -46,4 +46,4 @@ The article argues that Rotter's (1966) locus of control of reinforcement, origi
 -
 
 ## Key Sources
-- Thomas, Mollie B. (1975). Underlying Constructs of Locus of Control of Reinforcement. https://eric.ed.gov/?id=ED108039
+- Thomas, Hollis B. (1975). Underlying Constructs of Locus of Control of Reinforcement. https://eric.ed.gov/?id=ED108039

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-022-03841-6"
     title: "Tjønnås Maria Suong, Guzmán-García Carmen, Sánchez-González Patricia, Gómez Enrique Javier, Oropesa Ignacio, Våpenstad Cecilie. (2022). Stress in surgical educational environments: a systematic review. BMC Medical Education. https://doi.org/10.1186/s12909-022-03841-6"
     author: Tjønnås Maria Suong, Guzmán-García Carmen, Sánchez-González Patricia, Gómez Enrique Javier, Oropesa Ignacio, Våpenstad Cecilie
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: 3
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-022-03841-6"
     title: "Tjønnås Maria Suong, Guzmán-García Carmen, Sánchez-González Patricia, Gómez Enrique Javier, Oropesa Ignacio, Våpenstad Cecilie. (2022). Stress in surgical educational environments: a systematic review. BMC Medical Education. https://doi.org/10.1186/s12909-022-03841-6"
     author: Tjønnås Maria Suong, Guzmán-García Carmen, Sánchez-González Patricia, Gómez Enrique Javier, Oropesa Ignacio, Våpenstad Cecilie
-    q: 2
+    q: 3
     i: "?"
     kind: quant-synthesis
     rigour: 2
@@ -31,12 +31,12 @@ sources:
 # Mental training methods for surgical stress management show positive effects on stress experience and technical performance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Mental training methods (coaching, mental practice, mental skills curricula, stress coping strategies, meditation and relaxation) reduced cognitive stress and improved technical performance in reviewed studies. [→ Tjønnås Maria Suong 2022](#tjnnas-maria-suong-2022)
-`q2 i?` The effect of mental training was not always reflected in physiological stress measurements, although participants reported positive experiences regardless of statistical significance. [→ Tjønnås Maria Suong 2022 (2)](#tjnnas-maria-suong-2022-2)
+`q3 i?` Mental training methods (coaching, mental practice, mental skills curricula, stress coping strategies, meditation and relaxation) reduced cognitive stress and improved technical performance in reviewed studies. [→ Tjønnås Maria Suong 2022](#tjnnas-maria-suong-2022)
+`q3 i?` The effect of mental training was not always reflected in physiological stress measurements, although participants reported positive experiences regardless of statistical significance. [→ Tjønnås Maria Suong 2022 (2)](#tjnnas-maria-suong-2022-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Tjønnås Maria Suong, Guzmán-García Carmen, Sánchez-González Patricia, Gómez Enrique Javier, Oropesa Ignacio, Våpenstad Cecilie. (2022). Stress in surgical educational environments: a systematic review. BMC Medical Education. https://doi.org/10.1186/s12909-022-03841-6
 
-`q2 · i?` · `review · r3`
+`q3 · i?` · `review · r3`
 
 Review synthesis of 13 articles investigating mental training methods for stress management in surgical environments. The review reports the methods "demonstrated to have positive effects on participants’ stress experience" and improved technical performance.
 
@@ -54,7 +54,7 @@ Review synthesis of 13 articles investigating mental training methods for stress
 
 Tjønnås Maria Suong, Guzmán-García Carmen, Sánchez-González Patricia, Gómez Enrique Javier, Oropesa Ignacio, Våpenstad Cecilie. (2022). Stress in surgical educational environments: a systematic review. BMC Medical Education. https://doi.org/10.1186/s12909-022-03841-6
 
-`q2 · i?` · `quant-synthesis · r2`
+`q3 · i?` · `quant-synthesis · r2`
 
 Review synthesis noting a dissociation between subjective and physiological outcomes: "the effect of mental training was not always reflected in physiological stress measurements in participants". Most methods were initiated weeks ahead of the intervention.
 
@@ -79,7 +79,7 @@ Review synthesis noting a dissociation between subjective and physiological outc
 - [The iCare Stress Management e-Training Program significantly reduced perceived stress in the iCare condition but not the education-only condition](icare-stress-training-reduced-caregiver-stress.md) — related
 - [Mental practice improves surgical technical and non-technical performance in the majority of primary studies synthesised in systematic reviews](mp-improves-surgical-performance-majority.md) — related
 - [Students describe EI as a mechanism for managing academic stress through time management and mastery-oriented cognitive reframing](ei-stress-management-time-mastery-reframing.md) — related
-- [Students describe acquiring evidence-based stress management skills whose adoption was grounded in psychoeducation about stress physiology and the autonomic nervous system](stress-skills-psychoeducation-grounding.md) — a narrower finding that bears on this claim
-- [Trauma care training on the job is suboptimal for 3 stated reasons: variable trainee experience, unmanaged stress exposure, and inadequate leadership training](on-the-job-trauma-training-suboptimal.md) — related
+- [Undergraduates in wellness courses reported learning stress management techniques, and several said that understanding how stress works in the brain and nervous system changed how they saw anxiety](stress-skills-psychoeducation-grounding.md) — a narrower finding that bears on this claim
+- [Developers of a virtual reality trauma course argue that on-the-job trauma training falls short in three ways: uneven experience, unmanaged stress and too little leadership training](on-the-job-trauma-training-suboptimal.md) — related
 - [Releasing unnecessary muscle tension while performing everyday actions can foster a more relaxed, open mind that supports learning](releasing-muscle-tension-relaxed-mind-learning.md) — related
 - [Mindfulness meditation improves performance-relevant outcomes and psychological state in athletes, but not subjective wellbeing](mindfulness-meditation-improves-performance-relevant-outcomes-athletes.md) — a narrower finding that bears on this claim

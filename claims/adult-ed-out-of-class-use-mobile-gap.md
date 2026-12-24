@@ -37,7 +37,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` In the study's survey, 65% of students reported doing work in the software outside of class, though products did not work on mobile devices and wifi for personal devices and device loan programs were largely absent. [→ Constantakis 2016](#constantakis-2016)
+`q2 i?` In the study's survey, 65% of students reported doing work in the software outside of class, though products did not work on mobile devices and wifi for personal devices was largely unavailable, and no site lent devices. [→ Constantakis 2016](#constantakis-2016)
 `q2 i?` Adult learner device ownership skews toward smartphones, with between 55% and 75% of adult learners owning smartphones per Tyton Partners as cited in the report. [→ Constantakis 2016 (2)](#constantakis-2016-2)
 
 ## Evidence

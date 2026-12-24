@@ -46,6 +46,6 @@ Systematic review following Cochrane guidelines of 21 peer-reviewed articles on 
 
 ## Related Claims
 - [Behaviourism and cognitivism are the predominant pedagogical strategies among medical-game developers](behaviourism-cognitivism-predominant-game-pedagogy.md) — related
-- [Game implementations were mostly single-institution and single-setting, limiting evidence quality and diffusion](single-institution-single-setting-implementations.md) — related
+- [Most serious-game projects in medical education were implemented at only one institution, which lowered the rated quality of their evidence](single-institution-single-setting-implementations.md) — related
 - [Knowledge assessments are associated with higher study quality than perception or other assessment types](knowledge-assessments-higher-quality.md) — related
 

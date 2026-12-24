@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI supporting SRL aims at end outcomes beyond SRL itself, most frequently improved academic performance
-description: AI supporting SRL aims at end outcomes beyond SRL itself, most frequently improved academic performance
+title: "In 84 reviewed studies of AI support for self-regulated learning, improved academic performance was the most often reported end outcome (40 studies)"
+description: "In 84 reviewed studies of AI support for self-regulated learning, improved academic performance was the most often reported end outcome (40 studies)"
 id: ai-srl-end-outcomes-academic-performance-most-frequent
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# AI supporting SRL aims at end outcomes beyond SRL itself, most frequently improved academic performance
+# In 84 reviewed studies of AI support for self-regulated learning, improved academic performance was the most often reported end outcome (40 studies)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The most frequently reported end outcome of AI-supported SRL was improved academic performance (48%, N = 40), followed by motivation (14%, N = 12), engagement (12%, N = 10), emotional states (11%, N = 9), and collaborative learning (8%, N = 7). [→ Banihashem 2025](#banihashem-2025)
+`q3 i?` Counting the studies that reported each end outcome of AI-supported SRL, improved academic performance came first (48%, N = 40), followed by motivation (14%, N = 12), engagement (12%, N = 10), emotional states (11%, N = 9), and collaborative learning (8%, N = 7). [→ Banihashem 2025](#banihashem-2025)
 
 ## Evidence
 
@@ -51,4 +51,4 @@ The review's end-outcome categorization found "The most frequently reported outc
 - [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — related
 - [Self-regulated learning is associated with increased academic achievement and improved learning outcomes for students](srl-associated-with-achievement.md) — related
 - [Adaptive learning systems report academic performance gains of 15–25% and engagement increases of up to 40%](adaptive-learning-gains-15-25-percent.md) — related
-- [A systematic review of AI in problem-based learning reports, as a dominant theme of its 50 studies, that AI tools support adaptive, personalized learning linked to better engagement and problem-solving](ai-pbl-adaptive-personalized-engagement.md) — related
+- [A systematic review of AI in problem-based learning states that AI tools support adaptive, personalized learning that improves engagement and problem-solving, but reports no outcome data](ai-pbl-adaptive-personalized-engagement.md) — related

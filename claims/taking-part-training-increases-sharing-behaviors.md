@@ -11,20 +11,20 @@ evidence_strength: moderate
 newest_evidence: 2013
 source_checked: 2026-10-18
 sources:
-  - id: social-skills-training-2013
+  - id: what-works-clearinghouse-2013
     resource: "https://ies.ed.gov/ncee/wwc/InterventionReport/578"
-    title: "Social Skills Training. (2013). What Works Clearinghouse Intervention Report: Early Childhood Education Interventions for Children with Disabilities. U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/578"
-    author: Social Skills Training
+    title: "What Works Clearinghouse. (2013). Social Skills Training. WWC Intervention Report: Early Childhood Education Interventions for Children with Disabilities. U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/578"
+    author: What Works Clearinghouse
     q: 3
     i: 3
     kind: causal
     rigour: 2
-  - id: social-skills-training-2013-2
+  - id: what-works-clearinghouse-2013-2
     resource: "https://ies.ed.gov/ncee/wwc/InterventionReport/578"
-    title: "Social Skills Training. (2013). What Works Clearinghouse Intervention Report: Early Childhood Education Interventions for Children with Disabilities. U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/578"
-    author: Social Skills Training
+    title: "What Works Clearinghouse. (2013). Social Skills Training. WWC Intervention Report: Early Childhood Education Interventions for Children with Disabilities. U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/578"
+    author: What Works Clearinghouse
     q: 3
-    i: "?"
+    i: 1
     kind: causal
     rigour: 2
 ---
@@ -32,19 +32,19 @@ sources:
 # In Guglielmo and Tryon (2001), social skills training plus reinforcement increased sharing behaviors significantly more than reinforcement alone, while effects on being in a group were positive but not significant
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1`–`i3`
 > **Currency** · newest study 2013 · checked against its sources 2026-10-18 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Social Skills Training 2013 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i3` Frequency of sharing behaviors was significantly higher for the social skills training group than the reinforcement-only group (effect size 1.12, improvement index +37, p < 0.05). [→ Social Skills Training 2013](#social-skills-training-2013)
-`q3 i?` Frequency of being in a group favored the training group but was not statistically significant (effect size 0.28, improvement index +11, p > 0.05). [→ Social Skills Training 2013 (2)](#social-skills-training-2013-2)
+`q3 i3` Frequency of sharing behaviors was significantly higher for the social skills training group than the reinforcement-only group (effect size 1.12, improvement index +37, p < 0.05). [→ What Works Clearinghouse 2013](#what-works-clearinghouse-2013)
+`q3 i1` Frequency of being in a group favored the training group but was not statistically significant (effect size 0.28, improvement index +11, p > 0.05). [→ What Works Clearinghouse 2013 (2)](#what-works-clearinghouse-2013-2)
 
 ## Evidence
 
-### Social Skills Training 2013
+### What Works Clearinghouse 2013
 
-Social Skills Training. (2013). What Works Clearinghouse Intervention Report: Early Childhood Education Interventions for Children with Disabilities. U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/578
+What Works Clearinghouse. (2013). Social Skills Training. WWC Intervention Report: Early Childhood Education Interventions for Children with Disabilities. U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/578
 
 `q3 · i3` · `causal · r2`
 
@@ -52,11 +52,11 @@ Randomized comparison of three classrooms receiving the Taking Part curriculum p
 
 > "Frequency of "sharing" behaviors Preschoolers 6 classrooms/ 38 children 5.69 (2.55) 2.76 (2.55) 2.93 1.12 +37 < 0.05"
 
-### Social Skills Training 2013 (2)
+### What Works Clearinghouse 2013 (2)
 
-Social Skills Training. (2013). What Works Clearinghouse Intervention Report: Early Childhood Education Interventions for Children with Disabilities. U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/578
+What Works Clearinghouse. (2013). Social Skills Training. WWC Intervention Report: Early Childhood Education Interventions for Children with Disabilities. U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/578
 
-`q3 · i?` · `causal · r2`
+`q3 · i1` · `causal · r2`
 
 Same randomized trial, second outcome measured by direct observation in three 20-minute periods; printed means 10.65 versus 9.58, effect size 0.28, improvement index +11, p > 0.05 — positive but not statistically significant.
 

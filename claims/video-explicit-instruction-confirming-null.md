@@ -47,7 +47,7 @@ The same quasi-experimental ANCOVA (N = 331) showed no significant condition dif
 
 ## Related Claims
 - [Storified and non-storified explicit video-based instruction improved online credibility evaluation skills similarly, with no added benefit from storification](storified-non-storified-equally-effective.md) — related
-- [Explicit video-based instruction improved sixth graders' skills to question the credibility of less credible online texts relative to control, with a large condition-level effect](video-explicit-instruction-questioning-credibility.md) — related
+- [Sixth graders in classes given explicit video-based instruction questioned less credible online texts better than control classes, with a large condition-level difference](video-explicit-instruction-questioning-credibility.md) — related
 - [Basic reading skills were associated with change in confirming credibility but not with change in questioning or justifying credibility](reading-skills-rci-group-association.md) — related
 - [At the individual level, most students showed no reliable change in credibility evaluation skills, while 9–18% showed reliable positive change depending on the skill](individual-level-rci-credibility-change.md) — related
-- [Explicit video-based instruction nearly doubled students' relevant justifications of overall credibility evaluations relative to control](video-explicit-instruction-justifying-credibility.md) — related
+- [Sixth graders in classes given explicit video-based instruction gave nearly twice as many relevant justifications of credibility as control classes](video-explicit-instruction-justifying-credibility.md) — related

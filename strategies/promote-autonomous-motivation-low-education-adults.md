@@ -45,7 +45,7 @@ The article proposes concrete practices for educators working with adults of low
 ## Claims
 
 - [Autonomous regulation correlates positively with self-efficacy, learning strategies, and behavioral engagement, while controlled regulation shows no significant linear relations with these outcomes](../claims/autonomous-regulation-correlations-outcomes.md) [+W]
-- [Adult learners' motivational profiles differ significantly in self-efficacy, learning strategies and behavioral engagement: the good-quality motivation group scores higher on all three, the high-quantity group on strategies and engagement only](../claims/profiles-predict-self-efficacy-strategies-engagement.md) [+W]
+- [Adult learners' self-reported self-efficacy, learning strategies and engagement differ by motivational profile: the good-quality group outscores both low-autonomy groups on all three, the high-quantity group on strategies and engagement only](../claims/profiles-predict-self-efficacy-strategies-engagement.md) [+W]
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]
 
 ## Related Patterns

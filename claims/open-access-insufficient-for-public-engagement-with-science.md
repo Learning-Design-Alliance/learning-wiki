@@ -45,7 +45,7 @@ Theoretical argument in the discussion section, grounded in Pickering's account 
 
 
 ## Related Claims
-- [Students who learn about scientists who got wrong answers come to see scientific answers as elusive rather than found in the back of a book](wrong-answer-scientists-teach-answers-are-elusive.md) — related
+- [A physics teacher argues that teaching about scientists who got wrong answers can show students that scientific answers are elusive rather than found in the back of a book](wrong-answer-scientists-teach-answers-are-elusive.md) — related
 - [Working with statistically messy authentic data in citizen science gave middle school students a window into scientists' world and intense experience with scientific reasoning](messy-radon-data-window-into-scientists-world.md) — related
 - [The authors report that visitors to public computation spaces, many strangers to science, can engage creatively and authentically with scientific work](public-computation-visitors-engage-creatively-and-authentically.md) — related
 - [Data infrastructure, accessible data, and a culture of data use are necessary but not sufficient for data-driven decision making in education agencies](data-infrastructure-alone-insufficient-for-data-driven-decisions.md) — related

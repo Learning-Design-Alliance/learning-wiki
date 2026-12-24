@@ -45,5 +45,5 @@ Meta-analysis of six direct-correction effect sizes from seven focused feedback 
 
 
 ## Related Claims
-- [Focused feedback targeted at a specified error type has a large beneficial effect on long-term learning, contrary to Truscott's conclusion](focused-feedback-large-beneficial-long-term-effect.md) — a broader claim this one bears on
+- [Written feedback focused on two uses of English articles has a large positive effect on second-language writers' article accuracy about a month later](focused-feedback-large-beneficial-long-term-effect.md) — a broader claim this one bears on
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — a broader claim this one bears on

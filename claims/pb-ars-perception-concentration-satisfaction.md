@@ -49,4 +49,4 @@ Post-lecture perception questionnaires (9 items for CG, 13 for PB-ARS, 0–10 sc
 - [PB-ARS as a lecture adjunct shows no statistically significant effect on short-term retention of orthodontic knowledge in male undergraduate dental students](pb-ars-no-significant-short-term-retention.md) — related
 - [RCDP trainees report higher satisfaction with debriefing and reflection, driving a higher overall SSE score, while confidence in independent operation does not differ](rcdp-higher-debriefing-reflection-satisfaction.md) — related
 - [VR module matched a textbook on anatomy knowledge at pre-, post- and retention testing while being rated more engaging and motivating (Stepan et al.)](stepan-vr-equal-knowledge-higher-motivation.md) — related
-- [CBE-MDT teaching yields higher trainee satisfaction than traditional teaching](cbe-mdt-higher-satisfaction-radiation-oncology.md) — related
+- [A 2024 radiation oncology cohort taught with CBE-MDT reported higher satisfaction than a 2023 cohort taught traditionally](cbe-mdt-higher-satisfaction-radiation-oncology.md) — related

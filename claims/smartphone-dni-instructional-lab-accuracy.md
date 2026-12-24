@@ -45,4 +45,4 @@ Application of both calibration curves to the smartphone measurements of Novembe
 
 
 ## Related Claims
-- [When light is well distributed and diffuse with no extremes of surface brightness, the eye is practically independent of illumination intensity within ordinary lighting ranges](good-distribution-eye-independent-of-intensity.md) — related
+- [In laboratory tests published in 1917, when light was well distributed and diffuse with no extremes of surface brightness, the power to sustain clear seeing was practically independent of illumination intensity within ordinary lighting ranges](good-distribution-eye-independent-of-intensity.md) — related

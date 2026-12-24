@@ -65,7 +65,7 @@ Final-trial comparisons in the same experiment: the ATV group was descriptively 
 
 ## Related Claims
 - [The augmented-cues VR group made significantly fewer real-task error penalties than the conventional-cues VR group](atv-fewer-error-penalties-than-nc.md) — related
-- [A learning-curve offset method estimates augmented-cues VR training as equivalent to 0.93 real tyre-change sessions versus 0.37 for conventional VR training](equivalent-training-sessions-learning-curve-offset.md) — related
+- [A learning-curve offset method credits augmented-cues VR training with 0.93 and conventional VR training with 0.37 of a real tyre-change session, though overall completion times did not differ significantly between groups](equivalent-training-sessions-learning-curve-offset.md) — related
 - [VR-trained groups reported significantly higher real-task workload than the real-only control group, with no significant difference between the two VR groups](vr-trained-groups-higher-real-task-workload.md) — related
 - [Simulator sickness decreased over virtual training relative to baseline for the conventional-cues group, with no increase for either VR group](ssq-discomfort-decreased-over-vr-training.md) — related
 - [The augmented-cues group reported significantly higher presence at the end of virtual training, driven primarily by the sensory subscale](atv-higher-presence-sensory-subscale.md) — related

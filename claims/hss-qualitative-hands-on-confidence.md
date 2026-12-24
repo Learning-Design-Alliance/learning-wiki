@@ -47,7 +47,7 @@ Thematic analysis of 4 free-response questions administered to the test group (n
 ## Related Claims
 - [Among students with prior live screening experience, confidence changes were mixed, with a negative change in combined hearing screening scores for the control group](hss-prior-experience-subgroup-mixed.md) — related
 - [Thematic analysis of open-ended responses identified four themes: enhanced skill development and safe learning environment, bridging theory with practice, barriers, and looking ahead](four-themes-sbl-oral-radiology-qualitative.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Speech-language pathology students who used the hearing screening simulator showed greater confidence than controls in explaining screening procedures to a child and in judging otoscopy results normal or abnormal](hss-simulator-confidence-gains-significant-items.md) — related
 - [Students identified hands-on learning, debriefing and facilitator continuity as the key beneficial features of the pre-foundation simulation course](simulation-course-features-hands-on-debriefing-continuity.md) — related
 - [Open-ended feedback themes highlighted course quality, instructor teaching, hands-on experience, and requests for advanced and refresher sessions](pocus-course-feedback-themes.md) — related

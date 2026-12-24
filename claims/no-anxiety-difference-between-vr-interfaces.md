@@ -46,5 +46,5 @@ ANOVA on a 20-item anxiety questionnaire (Cronbach's alpha 0.90) for both groups
 
 ## Related Claims
 - [Both HMD VR and desktop VR significantly improve learning achievement about the Taipei tree frog](both-vr-interfaces-improve-achievement.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Several studies found no significant difference between I-VR and desktop VR, video, textbook or lecture comparisons](ivr-null-comparisons-no-difference.md) — related

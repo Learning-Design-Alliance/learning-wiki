@@ -37,7 +37,7 @@ Jacob, R. T., Stone, S., & Roderick, M. (2004). Ending Social Promotion: The Res
 
 `q2 · i?` · `associational · r2`
 
-1999 survey of CPS educators on curriculum narrowing under the promotion policy. Interviewed teachers expressed varying opinions: some believed reading and math should always dominate, while "between one-quarter and one-third of the teachers with whom we spoke expressed concern about the instructional cost of de-emphasizing other con- tent areas."
+Survey of CPS elementary teachers and principals on curriculum narrowing under the promotion policy; time spent is self-reported. The 43 teachers interviewed in five schools expressed varying opinions: some believed reading and math should always dominate, while "between one-quarter and one-third of the teachers with whom we spoke expressed concern about the instructional cost of de-emphasizing other con- tent areas."
 
 > "Approximately 40 per- cent of teachers and principals agreed that, as a result of the promotion policy, they were spending less time on social studies and science than they used to."
 

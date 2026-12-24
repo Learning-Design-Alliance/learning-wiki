@@ -46,5 +46,5 @@ The review reports Klingenberg et al. (2020), a 2×2 mixed-methods experiment wi
 
 ## Related Claims
 - [Pre-training improves retention, transfer, and self-efficacy in IVR but not video, indicating a media-by-method interaction](media-method-interaction-pre-training-ivr.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — a broader claim this one bears on

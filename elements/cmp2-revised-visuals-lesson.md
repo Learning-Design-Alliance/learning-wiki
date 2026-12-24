@@ -17,7 +17,7 @@ sources:
 # Revised CMP2 mathematics lesson visuals based on signaling, contiguity, and coherence principles
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 6 claims (4 for, 1 mixed, 1 against) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (4 for, 1 mixed, 1 against) · 3 studies (3 causal), `q3` · 2 of 3 report an effect size · 5 claims rest on one study
 
 ## Description
 The revised lesson was derived from Connected Mathematics 2 (CMP2) and covered graphing independent and dependent variables, set in a story about planning a long-distance bike trip. It consisted of nine pages with identical text in both conditions but revised visuals on eight pages: "additional signaling was added; contiguity of visuals and related text was increased, and math-irrelevant visuals were removed." Revisions included color coding, labels, and call-out boxes on math-relevant tables and graphs, and deletion of decorative features.
@@ -40,7 +40,7 @@ The revised lesson was derived from Connected Mathematics 2 (CMP2) and covered g
 
 - [In one eye-tracking experiment, revising math-relevant visuals changes fixation length on them differently by prior knowledge group, with shorter fixations under the revised visuals for low prior knowledge students](../claims/revised-visuals-cognitive-load-math-visuals-interaction.md) [+W]
 - [Revised visuals reduce cognitive load while reading lesson text for low prior knowledge students but increase it for middle prior knowledge students](../claims/revised-visuals-cognitive-load-text-prior-knowledge-interaction.md) [+W]
-- [Revisions to visuals had no effect on post-lesson test scores, though prior knowledge predicted performance](../claims/revised-visuals-no-learning-effect.md) [-W]
+- [Revising the visuals in an algebra lesson on several design principles made no statistically significant difference to middle-school students’ post-lesson test scores, though prior knowledge predicted performance](../claims/revised-visuals-no-learning-effect.md) [-W]
 - [Revised visuals reduce cognitive processing of math-relevant visuals for low prior knowledge students but increase it for middle prior knowledge students](../claims/revised-visuals-processing-math-visuals-interaction.md) [+W]
 - [Revised visuals reduce cognitive processing of lesson text for low prior knowledge students but increase it for middle prior knowledge students](../claims/revised-visuals-processing-text-prior-knowledge-interaction.md) [+W]
 - [Revisions made no reliable difference to total time spent with the lesson](../claims/revisions-no-effect-time-with-lesson.md) [~W]

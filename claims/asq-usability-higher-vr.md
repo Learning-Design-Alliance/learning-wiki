@@ -45,6 +45,6 @@ Paired t-test of the three-item After-Scenario Questionnaire completed by the sa
 
 
 ## Related Claims
-- [Students report no usability issues with the formative assessment tool (ASQ means 5.2–5.5)](students-report-no-usability-issues-asq.md) — related
+- [Students using an automated grading tool for formative practice rated its usability 5.2 to 5.5 out of 7, but most asked for feedback that better explains their mistakes](students-report-no-usability-issues-asq.md) — related
 - [The VR education system scores statistically significantly higher on the System Usability Scale than traditional paper-based education, though the total is only average](vr-system-usability-scale-superior-but-average.md) — related
 - [New nurses report statistically higher satisfaction after giving VR-based preoperative education than after traditional verbal education](vr-preoperative-education-higher-nurse-satisfaction.md) — related

@@ -48,4 +48,4 @@ Mann-Whitney tests compared median OSCE percentages (end of 2010/11) between stu
 - [Qualification year shows no association with basic life support or physical examination station performance in either group](no-qualification-year-effect-bls-physical-exam.md) — related
 - [Engagement with clinical skills SDL declined year on year among pre-clinical graduate-entry medical students](sdl-engagement-declined-year-on-year.md) — related
 - [More SDL sessions attended was associated with higher OSCE performance only for first-year basic life support and second-year phlebotomy](sdl-session-count-correlations-bls-phlebotomy.md) — related
-- [First-year medical students score higher on immediate post-session MCQs after a self-directed learning session than after a didactic lecture on the same clinical anatomy topics](sdl-posttest-scores-exceed-didactic-lecture-clinical-anatomy.md) — related
+- [First-year medical students scored higher on an immediate MCQ after self-directed learning than after a lecture on radial nerve injury, with a much smaller difference on median nerve injury](sdl-posttest-scores-exceed-didactic-lecture-clinical-anatomy.md) — related

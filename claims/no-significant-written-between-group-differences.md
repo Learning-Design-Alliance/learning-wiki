@@ -65,7 +65,7 @@ Independent-samples t tests on the written thematic structure test. All between-
 
 ## Related Claims
 - [Both instructional options fostered use of the target structures in controlled and spontaneous performance with large within-group gains](both-instruction-options-effective-voices.md) — related
-- [CG-based grammar instruction produces significant short- and long-term learning gains in use of the English active and passive voice](cg-based-voice-instruction-significant-gains.md) — related
+- [Students taught the English active and passive voice with cognitive grammar explanations scored higher after the lessons and a week later, as did students taught standard rules](cg-based-voice-instruction-significant-gains.md) — related
 - [Instructional gains were larger on the form-focused measure than on the meaning/use-focused thematic structure measure](gains-larger-form-than-meaning-use-measure.md) — related
-- [Traditional instruction was more successful than CG-based instruction on the more spontaneous oral test](traditional-instruction-superior-oral-spontaneous.md) — related
+- [Students taught the English passive voice with standard rules scored higher on a timed oral test than students taught with cognitive grammar explanations](traditional-instruction-superior-oral-spontaneous.md) — related
 - [CG-based form-focused instruction is at least moderately effective in fostering mostly explicit grammatical knowledge of the English present tense/progressive](cg-instruction-effective-explicit-grammar-knowledge.md) — a broader claim this one bears on

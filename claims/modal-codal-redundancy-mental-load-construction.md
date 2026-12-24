@@ -67,5 +67,5 @@ In the same MANOVA on construction-task mental load, "codal redundancy increased
 - [Codal redundancy significantly increased perceived task difficulty for both construction and recall tasks](codal-redundancy-increases-perceived-task-difficulty.md) — related
 - [Modal and codal redundancy interacted on construction learning, with modal redundancy mitigating codal redundancy's negative effect](modal-codal-redundancy-interaction-construction-learning.md) — related
 - [Modal and codal redundancy interacted on construction-task mental load, with modal redundancy alleviating codal redundancy's increase](modal-codal-redundancy-interaction-mental-load.md) — related
-- [When content is identical, modal redundancy enhances and codal redundancy impairs construction-task learning](modal-codal-redundancy-opposing-effects-construction-learning.md) — related
+- [Narration with identical on-screen text lowered scores on logic-pattern construction tasks, and adding images offset the loss; recall scores did not differ significantly](modal-codal-redundancy-opposing-effects-construction-learning.md) — related
 - [Neither modal nor codal redundancy significantly affected recall task learning](no-redundancy-effects-recall-learning.md) — related

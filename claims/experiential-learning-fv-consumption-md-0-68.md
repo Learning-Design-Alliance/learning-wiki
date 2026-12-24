@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Experiential learning approaches improve fruit and vegetable consumption or preference (Md = 0.68), within the Zone of Desired Effects
-description: Experiential learning approaches improve fruit and vegetable consumption or preference (Md = 0.68), within the Zone of Desired Effects
+title: "School healthy-eating programmes using experiential learning, such as gardening and cooking, had a mean effect of d = 0.68 on fruit and vegetable consumption or preference, though over half of the effect sizes were minimal"
+description: "School healthy-eating programmes using experiential learning, such as gardening and cooking, had a mean effect of d = 0.68 on fruit and vegetable consumption or preference, though over half of the effect sizes were minimal"
 id: experiential-learning-fv-consumption-md-0-68
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Dudley, D. A., Cotton, W. G., & Peralta, L. R. (2015). Teaching approaches and strategies that promote healthy eating in primary school children: a systematic review and meta-analysis. International Journal of Behavioral Nutrition and Physical Activity, 12, 28. https://doi.org/10.1186/s12966-015-0182-8"
     author: "Dudley, D. A., Cotton, W. G., & Peralta, L. R."
     q: 2
-    i: "?"
+    i: 2
     kind: quant-synthesis
     rigour: 2
 ---
 
-# Experiential learning approaches improve fruit and vegetable consumption or preference (Md = 0.68), within the Zone of Desired Effects
+# School healthy-eating programmes using experiential learning, such as gardening and cooking, had a mean effect of d = 0.68 on fruit and vegetable consumption or preference, though over half of the effect sizes were minimal
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q2`
+> **Evidence** · 1 study · quant-synthesis `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Experiential learning approaches improved FV consumption or preference with a mean effect size of Md = 0.68; 75% of such studies yielded statistical significance at p < .05 or better. [→ Dudley 2015](#dudley-2015)
+`q2 i2` Experiential learning approaches had a mean effect size of Md = 0.68 on fruit and vegetable (FV) consumption or preference, with 55% of the effect sizes minimal; 75% of such studies yielded statistical significance at p < .05 or better. [→ Dudley 2015](#dudley-2015)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Dudley, D. A., Cotton, W. G., & Peralta, L. R. (2015). Teaching approaches and strategies that promote healthy eating in primary school children: a systematic review and meta-analysis. International Journal of Behavioral Nutrition and Physical Activity, 12, 28. https://doi.org/10.1186/s12966-015-0182-8
 
-`q2 · i?` · `quant-synthesis · r2`
+`q2 · i2` · `quant-synthesis · r2`
 
-Meta-analysis of eight experiential-learning studies on FV consumption or preference; of 11 calculated effect sizes, 45% were large and 55% minimal. The review reports a mean Cohen's d of Md = 0.68 within the Zone of Desired Effects.
+Meta-analysis of eight experiential-learning studies on FV consumption or preference; of 11 calculated effect sizes, 45% were large and 55% minimal. The review reports a mean Cohen's d of Md = 0.68, above the d = 0.40 it takes as worthwhile. Of the 49 studies in the whole review, only one was a randomised controlled trial, 13 were quasi-experimental and 35 were cluster-controlled, and the authors caution that high heterogeneity prevents firm conclusions.
 
 > "However, the mean effect size for experiential-learning approaches that included school/community gardens, cooking skills, or food preparation was Md = 0.68, indicating experiential-learning approaches were within the Zone of Desired Effects [11] for improving FV consumption or preference in primary school children."
 

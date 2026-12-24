@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students taught through the social and emotional learning (RULER) approach showed significantly higher post-test social-emotional competence than students taught through the traditional teaching approach
-description: Students taught through the social and emotional learning (RULER) approach showed significantly higher post-test social-emotional competence than students taught through the traditional teaching approach
+title: "Students taught with a social and emotional learning (RULER) approach rated their social-emotional competence higher at post-test than students taught traditionally"
+description: "Students taught with a social and emotional learning (RULER) approach rated their social-emotional competence higher at post-test than students taught traditionally"
 id: ruler-sel-improved-sec-quasi-experiment
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# Students taught through the social and emotional learning (RULER) approach showed significantly higher post-test social-emotional competence than students taught through the traditional teaching approach
+# Students taught with a social and emotional learning (RULER) approach rated their social-emotional competence higher at post-test than students taught traditionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students taught through the social and emotional learning (RULER) approach showed significantly higher post-test social-emotional competence than students taught through the traditional teaching approach, controlling for pre-test scores. [→ Ahmed 2020](#ahmed-2020)
-`q2 i?` Descriptive post-test means for social-emotional competence were higher in the experimental group (3.543) than in the control group (3.420). [→ Ahmed 2020 (2)](#ahmed-2020-2)
+`q2 i?` Students taught through the social and emotional learning (RULER) approach had significantly higher post-test self-ratings of social-emotional competence than students taught through the traditional teaching approach, controlling for pre-test scores. [→ Ahmed 2020](#ahmed-2020)
+`q2 i?` Post-test mean self-ratings of social-emotional competence on a five-point scale were slightly higher in the experimental group (3.543) than in the control group (3.420). [→ Ahmed 2020 (2)](#ahmed-2020-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Ahmed, I., Hamzah, A. B., & Abdullah, M. N. L. Y. B. (2020). Effect of Social an
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental pre-test post-test non-equivalent group study of 207 Nigerian form 3 students in two intact classes; ANCOVA controlling the pre-test covariate found a significant post-test difference, "with an F value of = 6.457; p -value = 0.012".
+Quasi-experimental pre-test post-test non-equivalent group study of 207 Nigerian form 3 students in two intact classes from two schools, who rated themselves on a 25-item questionnaire; ANCOVA controlling the pre-test covariate found a significant post-test difference, "with an F value of = 6.457; p -value = 0.012".
 
 > "It indicated that there is a significant difference in the post -test scores between the experimental and control group on the social -emotional competence with an F value of = 6.457; p -value = 0.012 < α)."
 

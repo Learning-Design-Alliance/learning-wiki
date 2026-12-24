@@ -66,7 +66,7 @@ For the 95 participants who practiced and were tested on terms, covert retrieval
 ## Related Claims
 - [Both overt and covert retrieval practice outperform restudy when practice and test match (the testing effect)](both-retrieval-formats-beat-restudy.md) — related
 - [Overt retrieval practice produces higher delayed recall of definitions than covert retrieval practice for learners studying declarative concepts](overt-beats-covert-retrieval-definitions.md) — related
-- [Transfer across response formats is incomplete: practicing terms benefited definition recall, but practicing definitions showed no overt-over-covert advantage on a term test](transfer-across-term-definition-formats-mixed.md) — related
+- [Retrieval practice transfers weakly across formats: practicing definitions gave no overt-over-covert advantage on a term test, and practicing terms did not raise definition recall above restudy](transfer-across-term-definition-formats-mixed.md) — related
 - [Overt retrieval also outperforms covert retrieval for key terms, but with a smaller advantage than for definitions](overt-beats-covert-retrieval-key-terms-smaller.md) — related
 - [The overt-retrieval advantage does not significantly differ by definition complexity (number of idea units), contrary to a retrieval-dynamics prediction](overt-advantage-not-moderated-by-idea-units.md) — related
 - [Standard active-retrieval practice produces larger absolute learning gains than brief reactivations, though at far greater practice time](standard-practice-larger-gains-than-reactivations.md) — related

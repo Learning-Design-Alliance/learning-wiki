@@ -17,7 +17,7 @@ sources:
 # Broadly sampled assessment system with algorithm-derived final clerkship grades
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 An assessment system implemented at Erasmus MC in 2012 in which six clinically relevant CanMeds competencies are "formally evaluated in five different assessments by at least two assessors on multiple occasions", including a computer-based knowledge assessment. Partial grades are integrated by an algorithm into a final clerkship grade, though supervisors may deviate by a maximum of one full grade point on the 1–10 scale.

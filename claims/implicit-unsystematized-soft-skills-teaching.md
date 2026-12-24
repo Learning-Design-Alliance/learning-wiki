@@ -49,4 +49,4 @@ Authors' synthesis of interview findings across three analytical categories from
 - [Barriers to soft skills integration: time constraints, systemic obstacles, learner emotional strain, and adapting to new modalities](soft-skills-curricular-barriers-medical-education.md) — related
 - [Student-centered innovative strategies (PBL, EBL, simulation, TBL, blended and online learning) showed positive effects in pharmaceutical care learning](innovative-strategies-positive-effects-pharmaceutical-care.md) — related
 - [Students' preference for hard skills and limited receptivity to soft-skill activities hinder soft skills teaching in nursing education](student-preference-hard-skills-barrier.md) — related
-- [Simulation-based teaching significantly reduces test times and improves skill development in medical trainees across 26 randomized trials](simulation-improves-skill-scores-rct-review.md) — related
+- [In a review of 26 randomized trials of medical simulation, most reported significant gains in skill or time, and six found little or no benefit](simulation-improves-skill-scores-rct-review.md) — related

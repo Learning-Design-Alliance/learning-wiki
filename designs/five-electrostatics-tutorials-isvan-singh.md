@@ -17,7 +17,7 @@ sources:
 # Five research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A set of five tutorials for calculus-based introductory physics: the first two cover Coulomb's law, superposition and symmetry for discrete and continuous charge distributions; the third targets distinguishing electric flux from field; the fourth and fifth address symmetry and Gauss's law and revisit superposition. The tutorials "guided students to understand the vector nature of the electric field, learn the superposition principle and recognize the symmetry of the charge distribution," with common misconceptions explicitly elicited via paired student discussions.
@@ -37,7 +37,7 @@ A set of five tutorials for calculus-based introductory physics: the first two c
 - functional understanding of Coulomb's law, superposition, symmetry, electric field vs. flux, and Gauss's law
 
 ### Claims
-- [Electrostatics Tutorials Pre Post Gains](../claims/electrostatics-tutorials-pre-post-gains.md) [+M]
+- [Electrostatics Tutorials Pre Post Gains](../claims/electrostatics-tutorials-pre-post-gains.md) [+W]
 
 ## Related Designs
 - 

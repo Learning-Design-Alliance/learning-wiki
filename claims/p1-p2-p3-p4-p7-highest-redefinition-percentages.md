@@ -46,9 +46,9 @@ Percentage analysis of the same questionnaire; the article reports that "practic
 
 ## Related Claims
 - [Of the 116 teachers, 66.4% registered a free-text experience in which ICTs redefined their teaching practice](66-percent-registered-redefinition-experience.md) — related
-- [Scaffolded ill-structured tasks elicit a higher proportion of solution-evaluation (P4) turns and a lower proportion of problem-solving (P3) turns than non-scaffolded tasks](scaffolds-shift-cps-turn-proportions-p3-p4.md) — related
+- [Engineering groups devoted a larger share of talk to evaluating solutions, and a smaller share to solving, on a scaffolded ill-structured task than on a later non-scaffolded one](scaffolds-shift-cps-turn-proportions-p3-p4.md) — related
 - [Explicit scaffolding prompts elicited P1 (exploring) and P2 (planning) engagement at task start that groups did not show on the non-scaffolded task](scaffolds-prompt-p1-p2-engagement-at-start.md) — related
 - [Video-graph analysis shows scaffolded tasks produced more diverse process episodes, more fluent transitions between processes, and more P3–P4 oscillation than non-scaffolded tasks](scaffolds-video-graph-episode-diversity-transitions.md) — related
-- [Groups' distribution of the four problem-solving processes deviated less from the ideal distribution (lower Gini coefficients) on scaffolded than non-scaffolded tasks](scaffolds-lower-gini-cps-process-distribution.md) — related
+- [Engineering groups' talk was spread across four problem-solving processes closer to a predetermined ideal on a scaffolded ill-structured task than on a later non-scaffolded one](scaffolds-lower-gini-cps-process-distribution.md) — related
 - [Practices P10–P14 received the highest percentages at the Substitution level, indicating ICTs did not contribute significantly to their development](p10-p14-highest-substitution-percentages.md) — related
 - [Teachers in a Brazilian public institution reported ICT integration concentrated at the Augmentation and Modification levels of the SAMR model during emergency remote teaching](teachers-report-ict-integration-at-augmentation-modification-samr.md) — related

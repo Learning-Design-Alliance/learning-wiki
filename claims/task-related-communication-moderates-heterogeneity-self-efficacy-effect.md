@@ -65,7 +65,7 @@ Same moderation analysis; the H × G interaction was not significant (Table 2 re
 
 ## Related Claims
 - [First-language heterogeneity in CSCL groups lowered online interaction self-efficacy gains, moderated by early task-related communication time](first-language-heterogeneity-lowered-self-efficacy-gains.md) — a broader claim this one bears on
-- [First-language heterogeneity in CSCL groups reduces students' precourse–postcourse gains in online interaction self-efficacy, independent of students' own language status](first-language-heterogeneity-reduces-online-interaction-self-efficacy-gains.md) — related
+- [Students in online groups that mixed native and non-native speakers gained slightly less online interaction self-efficacy than students in groups of native speakers only](first-language-heterogeneity-reduces-online-interaction-self-efficacy-gains.md) — related
 - [Time spent getting to know each other paradoxically amplifies perceived group heterogeneity in first-language heterogeneous CSCL groups](getting-to-know-time-increases-perceived-heterogeneity.md) — related
 - [Groups spent far more time getting to know each other than on task-related communication during the initial collaboration phase](groups-prioritize-getting-to-know-over-task-communication-initially.md) — related
 - [First-language heterogeneity is negatively related to time spent getting to know each other and positively related to time spent on task-related communication](heterogeneity-correlates-with-initial-activity-time-patterns.md) — related

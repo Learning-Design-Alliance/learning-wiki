@@ -45,7 +45,7 @@ ANOVA with between-subject factor Group (HFF vs. LFF) and within-subject factor 
 
 
 ## Related Claims
-- [Repetitive deliberate practice with intermittent feedback significantly improves early procedural skill performance regardless of feedback frequency](repetitive-practice-intermittent-feedback-improves-procedural-skills.md) — a broader claim this one bears on
+- [Students' nasogastric tube checklist scores rose from the first to the sixth practice repetition under both high- and low-frequency feedback](repetitive-practice-intermittent-feedback-improves-procedural-skills.md) — a broader claim this one bears on
 - [During practice sessions, concurrent feedback produced significantly higher CPR performance than terminal feedback, but this advantage did not carry over to retention tests](concurrent-feedback-superior-during-practice-only.md) — related
 - [Learners self-rated trainers' feedback as more valuable after repeated practice than after the first independent performance, in pre-post assessments within each group](feedback-valued-more-after-repeated-practice.md) — related
 - [Skill-specific self-efficacy improves substantially over training with no difference between feedback-frequency groups](self-efficacy-improves-regardless-of-feedback-frequency.md) — related

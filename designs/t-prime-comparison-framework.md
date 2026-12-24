@@ -39,7 +39,7 @@ The t' paradigm is the article's organizing framework for physics lab measuremen
 - iterative experimental improvement
 
 ### Claims
-- [T Prime Above Three Top Heavy Longer](../claims/t-prime-above-three-top-heavy-longer.md) [+M]
+- [T Prime Above Three Top Heavy Longer](../claims/t-prime-above-three-top-heavy-longer.md) [+W]
 
 ## Patterns Used
 - [Generate-Compare-Revise Cycles](../patterns/generate-compare-revise-cycles.md): running its lab-improvement cycle: students first produce their own measurement results, then juxtapose them with an external candidate (a theoretical prediction or another set of measurements), adjudicate agreement quantitatively via t', and use the verdict to critique and upgrade the experiment before re-running it

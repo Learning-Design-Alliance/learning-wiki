@@ -46,5 +46,5 @@ Discussion section of the observational cross-sectional study of 224 second-year
 
 
 ## Related Claims
-- [Students who passed to the contest's second phase scored markedly higher on general capacity than those who did not (median 8.8 vs 2.3, p < 0.001)](contest-phase-two-score-gap-groups.md) — related
+- [Second-year nursing students scored low on a paediatric medication test, with a median of 3 out of 30 points, and 8.8 among those who qualified for the contest's next round](contest-phase-two-score-gap-groups.md) — related
 - [Mathematical competence is the main predictor of general medication calculation ability, explaining R² = 0.609 of the final score](mathematical-competence-predicts-medication-calculation.md) — related

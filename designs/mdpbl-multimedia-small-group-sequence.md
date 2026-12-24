@@ -17,7 +17,7 @@ sources:
 # mDPBL lesson sequence combining multimedia presentation with small-group problem-based work
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The mDPBL pattern organises a unit around multimedia-supported content plus small-group problem-based activity. "Students divided into small groups which consist of four to six members. The topics presented using multimedia learning. The groups presents the work report." The sequence ran three weeks: introduction to the multimedia learning and group design, content explanation and group task, and group presentation.
@@ -39,7 +39,6 @@ The mDPBL pattern organises a unit around multimedia-supported content plus smal
 - Understanding abstract networking concepts, teamwork and communication
 
 ### Claims
-- [Dpbl Improves Knowledge Creative Thinking Teamwork](../claims/dpbl-improves-knowledge-creative-thinking-teamwork.md) [+M]
 
 ## Patterns Used
 - [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): structuring the three-week sequence so explicit content explanation precedes and supports small-group problem work, followed by group presentation as evaluation

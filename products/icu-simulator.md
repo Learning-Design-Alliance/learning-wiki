@@ -13,7 +13,7 @@ generated:
 # ICU Simulator
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 ICU Simulator is a browser-based, client-side educational simulation platform developed by İnan Onur and Akyüz Ali for practicing biomedical-device operation and troubleshooting.
@@ -26,7 +26,7 @@ ICU Simulator is a browser-based, client-side educational simulation platform de
 
 - [Ventilator waveform patterns distinguish resistive from elastic load faults](../claims/ventilator-waveform-resistive-elastic-distinction.md) [+W]
 - [Pilot students began shifting from output-oriented toward mechanism-based explanations](../claims/pilot-shift-toward-mechanism-based-explanations.md) [+W]
-- [AI-supported module used mainly as a reflective comparison tool rather than an answer provider](../claims/ai-module-reflective-scaffold-use.md) [+W]
+- [In a supervised 40-minute pilot, students mostly consulted an AI feedback module after forming their own fault hypothesis](../claims/ai-module-reflective-scaffold-use.md) [+W]
 
 ## Related Products and Programmes
 -

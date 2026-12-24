@@ -13,7 +13,7 @@ generated:
 # Performance Support
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 16 claims (10 for, 5 mixed, 1 against) · 27 studies (10 causal, 9 review, 4 theoretical, 2 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 2 of 27 report an effect size · 11 claims rest on one study
+> **Evidence** · 16 claims (10 for, 5 mixed, 1 against) · 30 studies (11 causal, 10 review, 4 theoretical, 3 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 3 of 30 report an effect size · 11 claims rest on one study
 
 ## Description
 Performance support delivers just-in-time, task-specific guidance — job aids, checklists, embedded wizards, tooltips, decision trees — at the moment a learner attempts a task, rather than requiring the task to be recalled from memory. It functions as externalized knowledge: the system or artifact carries procedural detail so the performer can act competently before full mastery is achieved.
@@ -57,7 +57,7 @@ Performance support shifts the instructional goal from "train everything in adva
 - [Most students used cheat sheets as an occasional backup or continuous aid rather than a one-time reference](../claims/cheatsheet-continuous-reference-dominant-usage.md) [+W]
 - [AR guidance improves objective technical accuracy in surgical trainees, most strongly in tasks with high visuospatial demands](../claims/ar-improves-technical-accuracy-visuospatial-tasks.md) [+W]
 - [Use of a surgical safety checklist alongside team training was associated with the lowest adverse event rate compared with a historical control and team training without a checklist](../claims/surgical-checklist-lowest-adverse-events.md) [+W]
-- [Immediate feedback on incorrect operations and surgical step prompts are the most valued learning resources](../claims/cataract-vsim-feedback-prompts-most-valued.md) [+W]
+- [Medical students using a cataract surgery simulation most often named immediate feedback on errors and surgical step prompts as useful learning resources](../claims/cataract-vsim-feedback-prompts-most-valued.md) [+W]
 - [Real-time AI guidance improved novices' acquisition of the Apical-4-chamber and Apical-5-chamber views after a short cardiac ultrasound course](../claims/ai-guidance-improved-a4c-a5c-views.md) [+W] — attached 2026-11-07 from Karni Ofri et al. (2025), which proposed "UltraSight real-time AI guidance software for cardiac ultrasound probe navigation and image quality"; tests this page's relationship.
 - [Novices trained with real-time AI guidance completed the cardiac ultrasound proficiency exam more slowly than non-AI peers](../claims/ai-guidance-slower-exam-completion.md) [~W] — attached 2026-11-07 from Karni Ofri et al. (2025), which proposed "UltraSight real-time AI guidance software for cardiac ultrasound probe navigation and image quality"; tests this page's relationship.
 - [Trained residents communicated results at the CT scanner in a mean of 11.1 min, far faster than preliminary report issuance times of 24.4 and 16.3 min](../claims/scanner-results-communication-11-minutes.md) [+M] — attached 2026-11-07 from Yang AY et al. (2022), which proposed "Joint radiology–trauma surgery paper panscan checklist for wet reads at the CT scanner".

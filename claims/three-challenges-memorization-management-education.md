@@ -47,7 +47,7 @@ The article's abstract states this three-part diagnosis of traditional managemen
 
 
 ## Related Claims
-- [Basic speech textbooks have not incorporated contemporary rhetorical theory, remaining nearly unchanged across decades](basic-speech-texts-unchanged.md) — related
+- [A 1996 essay argues that basic speech textbooks do not reflect contemporary rhetorical theory, based on the author's comparison of an old and a new textbook](basic-speech-texts-unchanged.md) — related
 - [LLMs help bridge the gap between theoretical curricula and real-world skills by creating simulated scenarios, cases and problem contexts that are hard to reproduce in traditional classrooms](llm-simulations-bridge-theory-practice-gap.md) — related
 - [Belonging-related theories are underutilized in educational practice, partly because translating theoretical concepts into implementable strategies is difficult](belonging-theory-practice-gap.md) — related
 - [The simulation-versus-real closed-loop communication gap suggests a Hawthorne effect, and real-life CLC may differ from textbook CLC](hawthorne-effect-clc-simulation-gap.md) — related

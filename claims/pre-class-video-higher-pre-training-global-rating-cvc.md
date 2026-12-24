@@ -46,4 +46,4 @@ Randomized trial of 70 PGY physicians at Taipei Veterans General Hospital; pre-t
 
 ## Related Claims
 - [Pre-training assessment completion time does not differ significantly among groups in the intention-to-treat analysis; the as-treated analysis shows POV faster than control](pov-faster-completion-time-as-treated-cvc.md) — related
-- [Pre-class videos raise pre-training checklist scores in ultrasound-guided CVC, with the POV group highest](pre-class-video-higher-pre-training-checklist-cvc.md) — related
+- [Pre-class videos, whether filmed from a first-person or side view, raise pre-training checklist scores in ultrasound-guided CVC compared with no video](pre-class-video-higher-pre-training-checklist-cvc.md) — related

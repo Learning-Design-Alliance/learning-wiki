@@ -28,7 +28,7 @@ The OSAUS scale is a structured performance-assessment instrument for evaluating
 - [OSAUS scale shows strong internal consistency (Cronbach's alpha 0.916) when used to assess ultrasound HMD measurement competence](../claims/osaus-hmd-internal-consistency-alpha-0916.md) [+M]
 - [OSAUS scale shows strong inter-rater reliability (ICC 0.720) for assessing ultrasound HMD competence](../claims/osaus-hmd-inter-rater-reliability-icc-0720.md) [+M]
 - [OSAUS scores correlate strongly with a Global Rating Scale (r = 0.970) for ultrasound HMD performance](../claims/osaus-grs-convergent-validity-r-0970.md) [+M]
-- [US residents trained with PBL combined with LBL scored significantly higher on the proctored practical ultrasound examination than residents trained with LBL alone](../claims/pbl-lbl-higher-practical-score-ultrasound-residents.md) [+M]
+- [Ultrasound residents trained with PBL combined with LBL scored significantly higher on the proctored practical ultrasound examination than residents trained with LBL alone](../claims/pbl-lbl-higher-practical-score-ultrasound-residents.md) [+M]
 
 ## Related Products and Programmes
 -

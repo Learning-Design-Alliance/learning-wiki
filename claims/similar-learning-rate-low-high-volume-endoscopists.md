@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Low-volume and high-volume endoscopists learned at a similar rate, with low-volume endoscopists' early-case outcomes equivalent to high-volume endoscopists' over the first eight cases"
-description: "Low-volume and high-volume endoscopists learned at a similar rate, with low-volume endoscopists' early-case outcomes equivalent to high-volume endoscopists' over the first eight cases"
+title: "Patient mortality followed similar curves over the first eight procedures of low- and high-volume endoscopists, though low-volume endoscopists had higher mortality overall in cancer cases"
+description: "Patient mortality followed similar curves over the first eight procedures of low- and high-volume endoscopists, though low-volume endoscopists had higher mortality overall in cancer cases"
 id: similar-learning-rate-low-high-volume-endoscopists
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Low-volume and high-volume endoscopists learned at a similar rate, with low-volume endoscopists' early-case outcomes equivalent to high-volume endoscopists' over the first eight cases
+# Patient mortality followed similar curves over the first eight procedures of low- and high-volume endoscopists, though low-volume endoscopists had higher mortality overall in cancer cases
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Cumulative moving average mortality curves for the first eight cases were equivalent between low- and high-volume endoscopists, suggesting low-volume endoscopists would reach similar proficiency over time. [→ Markar Sheraz R 2016](#markar-sheraz-r-2016)
+`q2 i?` Average patient mortality curves over the first eight cases looked equivalent for low- and high-volume endoscopists, from which the authors infer that low-volume endoscopists would reach similar proficiency with more cases. [→ Markar Sheraz R 2016](#markar-sheraz-r-2016)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Markar Sheraz R, Mackenzie Hugh, Ni Melody, Huddy Jeremy R, Askari Alan, Faiz Om
 
 `q2 · i?` · `associational · r3`
 
-Cumulative moving average analysis of 30-day and 90-day mortality curves for low- versus high-volume endoscopists over the first eight cases, in the national EMR dataset. The study reports the curves "are equivalent" over the initial eight cases; no standardised effect size is printed.
+Cumulative moving average analysis of 30-day and 90-day mortality curves for low- versus high-volume endoscopists over the first eight cases, in the national EMR dataset. The study reports the curves "are equivalent" over the initial eight cases, without a statistical test. In cancer cases, 30-day mortality was 6.1% for endoscopists doing two or fewer procedures a year and 0.4% for those doing more; the authors attribute this to low-volume endoscopists not having progressed as far along the learning curve.
 
 > "The curves for low volume endoscopists over the initial eight cases are equivalent to high volume endoscopists, suggesting that over time they would reach a similar level of proficiency (figure 2)."
 

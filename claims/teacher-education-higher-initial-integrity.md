@@ -64,6 +64,6 @@ Structural regression of the competence status latent variable in the same 92-te
 
 
 ## Related Claims
-- [Higher initial Emotional Support predicted higher initial competence and greater growth in both adherence and competence](emotional-support-predicts-integrity-growth.md) — related
+- [Teachers with higher initial Emotional Support started with higher competence in delivering BEST in CLASS and showed greater growth in both adherence and competence](emotional-support-predicts-integrity-growth.md) — related
 - [Experienced teachers and teachers with a master's degree are highly effective overall but much less effective for Black than non-Black students](experienced-masters-teachers-less-effective-black-students.md) — related
 - [Teacher self-efficacy did not predict adherence, and higher Student Engagement self-efficacy predicted lower growth in competence](self-efficacy-not-predicting-integrity.md) — related

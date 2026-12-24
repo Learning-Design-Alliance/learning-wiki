@@ -47,7 +47,7 @@ Principal components analysis with Varimax rotation of survey items; the first t
 ## Related Claims
 - [Reliance, trust, and dependency are distinct constructs requiring separate measurement from AI-literacy totals](reliance-trust-dependency-separate-constructs.md) — related
 - [Available AI-dependence and attachment instruments follow three non-interchangeable measurement logics and do not converge on one stable construct](ai-dependence-scales-three-non-interchangeable-logics.md) — related
-- [Exploratory Graph Analysis identified three distinct communities fully consistent with the theoretical three-factor model, supporting the structural validity and multidimensional nature of the CRCDCS.](crcdc-ega-network-structure.md) — related
+- [In a survey of Iranian ICU nurses, a scale of critical reflection in delirium care separated into three dimensions: analytical–evaluative, person-centred ethical, and risk-oriented preventive reflection](crcdc-ega-network-structure.md) — related
 - [Women display larger gains than men on applied calculus questions across a calculus-emphasized introductory physics semester](women-larger-applied-calculus-gains-em-physics.md) — related
 - [Factor analysis of GLBCC implementation identified four factors from ten retained variables](glbcc-four-implementation-factors.md) — related
 - [Applying a learning theory is associated with validated instruments and statistically significant primary outcomes](learning-theory-associated-with-validated-instruments-and-significant-outcomes.md) — related

@@ -46,5 +46,5 @@ Authors' interpretation of the rating-versus-difficulty comparison in the Discus
 
 ## Related Claims
 - [Panel ratings track item difficulty strongly in five dental disciplines but weakly in prosthodontics and moderately in orofacial medicine](angoff-rating-item-difficulty-discipline-variation.md) — related
-- [Contextual factors (learner level, discipline, format) moderate Angoff outcomes](angoff-contextual-moderators.md) — related
+- [Angoff standards tend to be more lenient for undergraduates and OSCEs, and stricter for postgraduates and in dentistry](angoff-contextual-moderators.md) — related
 - [Angoff-derived cut-off scores exceeded the arbitrary 60% fixed passing mark, with one study reporting a 74.31% cut-off that would have produced a 41% failure rate](angoff-cutoffs-exceed-fixed-60-benchmark.md) — related

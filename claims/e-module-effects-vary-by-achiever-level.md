@@ -46,4 +46,4 @@ Subgroup analysis in the randomized controlled study (N=690) reports domain-spec
 
 ## Related Claims
 - [E-module benefits were largest among medium academic achievers, who improved significantly across all assessed domains](e-modules-largest-gains-medium-achievers.md) — related
-- [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — a broader claim this one bears on
+- [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — a broader claim this one bears on

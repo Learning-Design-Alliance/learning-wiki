@@ -45,7 +45,7 @@ Chi-square tests comparing joint distributions of prompt types and attributes be
 
 
 ## Related Claims
-- [Higher proportion of student-generated text in prompts is marginally associated with learning gains, and the structured interface increased self-written input only while in use](self-generated-prompt-input-marginal-learning-association.md) — related
+- [Students who wrote more of their prompts themselves tended to gain more, but not significantly, and a structured interface increased self-written input only while in use](self-generated-prompt-input-marginal-learning-association.md) — related
 - [A structured prompting interface produced no significant differences in learning or performance compared with free ChatGPT use in graduate robotics labs](structured-prompting-interface-no-learning-performance-difference.md) — related
 - [Within prompt–response AI interfaces, students without guidance rarely move beyond prompt tuning, yielding interactions of limited educational value and increased reliance on outputs](prompt-response-interface-limits-learning-value.md) — a broader claim this one bears on
 - [Most intervention students preferred exclusive ChatGPT use over the structured interface, citing habit and perceived lack of added value](students-preferred-chatgpt-over-structured-interface.md) — related

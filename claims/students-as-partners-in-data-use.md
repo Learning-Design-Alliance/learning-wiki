@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Engaging students as partners in analyzing and discussing student experience data creates authentic engagement and signals responsiveness to students
-description: Engaging students as partners in analyzing and discussing student experience data creates authentic engagement and signals responsiveness to students
+title: "District staff and external partners report that engaging students in analyzing and discussing student experience data creates authentic engagement and shows responsiveness"
+description: "District staff and external partners report that engaging students in analyzing and discussing student experience data creates authentic engagement and shows responsiveness"
 id: students-as-partners-in-data-use
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Engaging students as partners in analyzing and discussing student experience data creates authentic engagement and signals responsiveness to students
+# District staff and external partners report that engaging students in analyzing and discussing student experience data creates authentic engagement and shows responsiveness
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Educators who share, discuss, and analyze survey data with students, and collect follow-up data from them, create authentic engaging experiences and demonstrate responsiveness. [→ Faye Kroshinsky 2026](#faye-kroshinsky-2026)
+`q2 i?` District staff and external partners reported that educators who share, discuss, and analyze survey data with students, and collect follow-up data from them, create authentic engaging experiences and demonstrate responsiveness. [→ Faye Kroshinsky 2026](#faye-kroshinsky-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Faye Kroshinsky, Mary Ann Pitcher, Jackson Overton-Clark, Shanette Porter. (2026
 
 `q2 · i?` · `qualitative · r2`
 
-Interview-based field scan; participants described schools transparent with students and engaged in ongoing dialogue, with teachers going back to collect more data from young people about their experiences.
+Interview-based field scan with 27 Chicago Public Schools staff and external partners chosen for their expertise in student experience data; no students were interviewed and engagement was not measured. Participants described schools transparent with students and engaged in ongoing dialogue, with teachers going back to collect more data from young people about their experiences.
 
 > "Participants reported that educators who share, discuss, and analyze survey data with their students created authentic engaging experiences for students and demonstrated to students that they were responsive."
 

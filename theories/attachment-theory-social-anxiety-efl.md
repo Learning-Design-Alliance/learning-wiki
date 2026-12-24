@@ -38,7 +38,7 @@ In its recommendations, the article invokes Attachment Theory (citing Erozkan, 2
 
 ### Claims
 
-- [Fear of making mistakes is the most significant cause of foreign language speaking anxiety among Iranian EFL learners (81%)](../claims/fear-of-mistakes-top-speaking-anxiety-iranian-efl.md) [+W]
+- [Iranian EFL learners report fear of making mistakes more often than any other source of speaking anxiety (81%)](../claims/fear-of-mistakes-top-speaking-anxiety-iranian-efl.md) [+W]
 - [Fear of negative evaluation and limited vocabulary knowledge rank second and third as sources of speaking anxiety (78% and 72%)](../claims/negative-evaluation-vocabulary-anxiety-ranks.md) [+W]
 
 ## Related Theories

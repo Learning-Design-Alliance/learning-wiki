@@ -51,7 +51,7 @@ Single-group intervention–control study (Blasche et al., n = 66) comparing 6 m
 - [Low-intensity exercise during university class significantly increases students' vigour during the lesson](classroom-exercise-increases-vigour.md) — possibly the same claim (merge candidate)
 - [Low-intensity exercise during class significantly decreases students' fatigue](classroom-exercise-decreases-fatigue.md) — possibly the same claim (merge candidate)
 - [PAL reduces self-reported mental fatigue and anxiety and improves wellbeing in university students](pal-reduces-fatigue-improves-wellbeing.md) — related
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [Dose-response evidence suggests 10-minute active breaks, moderate intensity, and twice-daily frequency favour academic-related outcomes](active-break-dose-response-academic-outcomes.md) — related
 - [Item-level gains concentrated on neurotransmitter and receptor questions that could be physically acted out](dramatization-item-gains-neurotransmitter-receptor-questions.md) — related
 - [Concentration levels increased in all three in-class break intervention groups (BALANCE, CARDIO and MENTAL) after 5 weeks of daily 15-min sessions in primary school children](in-class-breaks-increase-concentration-all-formats.md) — a narrower finding that bears on this claim

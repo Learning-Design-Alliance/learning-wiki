@@ -64,7 +64,7 @@ Authors' interpretation in the discussion of the qualitative findings: breathing
 
 
 ## Related Claims
-- [Students report peer support and distraction as effective coping, rarely self-regulation or professional help-seeking](students-prefer-peer-support-diversion-over-professional-help.md) — related
+- [Asked what helps in distress, vocational students most often named emotional support and distraction; 12.7% of answers named professional help and 5.3% self-regulation](students-prefer-peer-support-diversion-over-professional-help.md) — related
 - [Compass Care participants reported increased student self-advocacy and confidence in asking for help](compass-care-student-self-advocacy.md) — related
 - [Students employ specific coping strategies for reconciling differing presentations of the same topics in math and physics classes, most commonly using online resources](student-coping-strategies-math-physics-differences.md) — related
 - [Students in grades 5-9 reported generally positive experiences with Brain Agents, citing improvements in self-awareness, focus, and emotional regulation](brain-agents-positive-student-experience.md) — related

@@ -50,7 +50,7 @@ Strongly agree	26 (86.7)	26 (86.7)	450.00	1.000"
 ## Related Claims
 - [A minority of students in both groups reported technical difficulties during learning, mainly with needle holders, with no significant group difference](learning-difficulties-similar-groups.md) — related
 - [Overall skill lab experience was rated excellent by most students in both groups, with no significant difference](overall-experience-excellent-both-groups.md) — possibly the same claim (merge candidate)
-- [Peer tutors using Peyton's four-step method taught basic suturing skills to undergraduates as effectively as faculty, with no significant OSCE score difference between PAL and FAL groups](pal-fal-equivalent-suturing-osce.md) — related
+- [Undergraduates taught basic suturing with Peyton's four-step method by peer tutors or by faculty did not differ significantly in OSCE scores](pal-fal-equivalent-suturing-osce.md) — related
 - [Both groups rated learning at the skill lab as a better alternative to bedside learning, with no significant group difference](skill-lab-better-than-bedside-both-groups.md) — related
 - [Students trained by peer tutors reported significantly higher confidence in performing suturing in the skill lab and on real patients than faculty-trained students](pal-higher-confidence-suturing.md) — related
 - [Peer-assisted learning by trained student tutors is equivalent to faculty-led skills lab training and is used in about 90% of surveyed German skills labs](peer-assisted-learning-equivalent-faculty.md) — related

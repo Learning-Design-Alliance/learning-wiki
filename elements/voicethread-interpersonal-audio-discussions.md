@@ -10,14 +10,14 @@ generated:
 sources:
   - id: lepore-2014
     resource: "http://www.voicethread.com"
-    title: "Lepore, C. E. (2014). Influencing Students' Pronunciation and Willingness to Communicate through Interpersonal Audio Discussions. Dimension 2014. http://www.voicethread.com"
+    title: "Lepore, C. E. (2014). Influencing Students' Pronunciation and Willingness to Communicate through Interpersonal Audio Discussions. Dimension 2014. https://eric.ed.gov/?id=EJ1080228"
     author: Lepore, C. E
 ---
 
 # VoiceThread interpersonal audio discussion activities for L2 pronunciation practice
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 VoiceThread is a web-based multimedia tool used in this study to deliver three collaborative interpersonal audio discussion activities in introductory French. Creators upload content as images, text, or video that operates as a point of departure for asynchronous discussions where users add their own content or comment on the existing conversation. Activities followed three phases (brainstorming, initial participation, interaction with classmates) and were paired with instructor pronunciation feedback and student self-assessment forms. The tool was selected for its multimedia criteria and its ability to accommodate communicatively based activities.
@@ -41,8 +41,8 @@ VoiceThread is a web-based multimedia tool used in this study to deliver three c
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Students reported significantly less difficulty with comprehensibility and accuracy of pronunciation between the first and final audio discussion activity](../claims/decreased-perceived-pronunciation-difficulty.md) [+W]
-- [Interpersonal audio discussions with feedback and self-assessment elicit a statistically significant increase in introductory L2 learners' perceived pronunciation ability](../claims/audio-discussions-increase-perceived-pronunciation-ability.md) [+W]
-- [Participation in interpersonal audio discussions produced no statistically significant changes in overall willingness to communicate, though most students reported unchanged or increased WTC](../claims/audio-discussions-no-significant-wtc-change.md) [+W]
+- [Introductory French students rated their pronunciation higher relative to peers after a semester of interpersonal audio discussions with feedback and self-assessment](../claims/audio-discussions-increase-perceived-pronunciation-ability.md) [+W]
+- [Introductory French students' overall willingness to communicate did not change significantly over three interpersonal audio discussions, and most reported it unchanged or increased](../claims/audio-discussions-no-significant-wtc-change.md) [+W]
 
 ## Related Elements
 - 
@@ -52,4 +52,4 @@ VoiceThread is a web-based multimedia tool used in this study to deliver three c
 - [Asynchronous Voice](../strategies/asynchronous_voice.md)
 
 ## Key Sources
-- Lepore, C. E. (2014). Influencing Students' Pronunciation and Willingness to Communicate through Interpersonal Audio Discussions. Dimension 2014. http://www.voicethread.com
+- Lepore, C. E. (2014). Influencing Students' Pronunciation and Willingness to Communicate through Interpersonal Audio Discussions. Dimension 2014. https://eric.ed.gov/?id=EJ1080228

@@ -67,6 +67,6 @@ Step 2 regression coefficients for the two MTSI scales predicting intertextual c
 
 - [Self-reported multiple-text strategies did not predict intratextual comprehension, where prior knowledge was the unique predictor](strategies-not-predict-intratextual-comprehension.md)
 - [External validity of the special-issue strategy measures was mixed: low-to-moderate comprehension correlations for Bräten and Strømsø and Magliano et al., indeterminate for Schellings and Winne and Muis](external-validity-mixed-across-new-strategy-instruments.md)
-- [Accumulation and cross-text elaboration are uncorrelated and show opposite-sign correlations with intertextual comprehension](strategy-dimensions-uncorrelated-opposite-correlations.md) — related
+- [Self-reported accumulation and cross-text elaboration are uncorrelated and show opposite-sign correlations with intertextual comprehension](strategy-dimensions-uncorrelated-opposite-correlations.md) — related
 - [Reading comprehension measured with open questions uniquely predicts integration while cloze-measured comprehension does not](open-questions-comprehension-unique-predictor-integration.md) — related
 - [Metacognition and comprehension strategy use are weakly to moderately associated with intertextual integration among K-12 students](metacognition-strategy-use-correlates-intertextual-integration.md) — related

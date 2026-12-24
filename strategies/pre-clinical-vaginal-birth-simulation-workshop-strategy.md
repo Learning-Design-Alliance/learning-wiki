@@ -41,7 +41,7 @@ The article describes a three-day workshop in which students practice cephalic b
 
 - [Group, time, and group-by-time interaction all significantly influenced normal vaginal birth skill scores over three semesters](../claims/gee-group-time-interaction-birth-skills.md) [+W]
 - [The skill advantage from pre-clinical simulation training persisted across three academic semesters](../claims/simulation-effect-long-lasting-three-semesters.md) [+W]
-- [Far more simulation-trained students reached good or excellent skill levels than controls](../claims/simulation-group-good-excellent-skill-levels.md) [+W]
+- [More simulation-trained midwifery students than controls were rated good or excellent at vaginal birth skills, with the widest gap in the first semester assessed](../claims/simulation-group-good-excellent-skill-levels.md) [+W]
 - [In the fourth semester the simulation advantage appeared in only three of eight skills, with no significant difference in the others](../claims/fourth-semester-partial-skill-differences.md) [~W]
 
 ## Related Strategies

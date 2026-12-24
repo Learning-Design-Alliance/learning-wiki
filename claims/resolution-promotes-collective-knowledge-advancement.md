@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students' resolution of both direct and soft disagreements promoted collective knowledge advancement while maintaining a positive socio-emotional climate"
-description: "Students' resolution of both direct and soft disagreements promoted collective knowledge advancement while maintaining a positive socio-emotional climate"
+title: "In an online science club, fifth graders who resolved direct and soft disagreements during peer critique went on to correct misunderstandings and improve their group models"
+description: "In an online science club, fifth graders who resolved direct and soft disagreements during peer critique went on to correct misunderstandings and improve their group models"
 id: resolution-promotes-collective-knowledge-advancement
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Students' resolution of both direct and soft disagreements promoted collective knowledge advancement while maintaining a positive socio-emotional climate
+# In an online science club, fifth graders who resolved direct and soft disagreements during peer critique went on to correct misunderstandings and improve their group models
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Resolving both direct and soft disagreements advanced the groups' inquiry, including building shared scientific understanding and improving models. [→ Zhou 2025](#zhou-2025)
+`q1 i?` In three small groups of fifth graders, episodes in which direct or soft disagreements were resolved were followed by shared understanding, constructive comments and model revisions; disagreements dropped before consensus did not always lead to such progress. [→ Zhou 2025](#zhou-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Zhou, J., Hmelo-Silver, C. E., Ryan, Z., Stiso, C., Murphy, D., Danish, J., Chin
 
 `q1 · i?` · `qualitative · r2`
 
-The article's summary finding, stated by the authors as their overall conclusion from the conversation-analytic case analysis of the gallery walk episodes. Examples include corrections exchanged after direct negation about the bubbler-oxygen relationship, which built "a shared understanding of the bubbler-oxygen relationship."
+Conversation analysis of about 300 minutes of video from 11 fifth graders in three groups critiquing each other's models in an online after-school science club; there was no comparison group and no learning test. Examples include corrections exchanged after direct negation about the bubbler-oxygen relationship, which built "a shared understanding of the bubbler-oxygen relationship."
 
 > "Students' resolution of both direct and soft disagreements effectively promoted their collective knowledge advancement, including building shared scientific understanding and improving their models, while maintaining a positive socio-emotional climate."
 

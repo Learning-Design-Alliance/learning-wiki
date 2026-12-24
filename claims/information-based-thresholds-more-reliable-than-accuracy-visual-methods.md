@@ -48,7 +48,7 @@ Peer-reviewed journal study comparing threshold methods for rapid-guessing ident
 
 ## Related Claims
 - [Response-time threshold-setting methods for detecting noneffortful item responses were compared using reading scores from over 728,923 US students in 2,056 schools](threshold-methods-compared-large-scale-reading-data.md) — related
-- [Threshold-setting methods are compared using reading scores from over 728,923 students on a computer-adaptive test of nearly 12,000 items](large-scale-cat-threshold-method-comparison.md) — related
+- [On a large computer-adaptive reading test, response-time methods for flagging low effort disagreed: the cumulative-proportion method often set no threshold, while the 30% normative and mixture methods flagged many responses that were correct well above chance](large-scale-cat-threshold-method-comparison.md) — related
 - [Detecting noneffortful responses requires setting response time thresholds that separate effortful from noneffortful responses](rt-thresholds-separate-noneffortful-responses.md) — a broader claim this one bears on
 - [Prior threshold-method comparison studies typically used simulated or small-scale data, or non-CAT large-scale data with few items](prior-threshold-studies-limited-scale.md) — related
 - [RTRA thresholds identified the largest proportion of RG responses among threshold types, though based on few studies](rtra-largest-rg-identification.md) — related

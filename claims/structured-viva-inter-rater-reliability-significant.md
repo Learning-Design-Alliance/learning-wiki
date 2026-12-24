@@ -47,7 +47,6 @@ Narrative review of inter-rater reliability findings from included studies. The 
 
 ## Related Claims
 - [Structured oral examinations show higher reliability than traditional formats, with median Cronbach's alpha of 0.75 across studies](soe-outperform-traditional-reliability.md) — a broader claim this one bears on
-- [Human inter-rater agreement for FRISCO essay scoring was reliable, with mean kappa 0.78–0.84 and percentage of agreement above 75% in all six dimensions](frisco-rater-agreement-reliable.md) — related
 - [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](expert-triad-high-inter-rater-reliability-bash-grading.md) — related
 - [The final indicator system shows good reliability (ICC = 0.86) and content validity (S-CVI = 0.92; I-CVI 0.85–1.00)](icc-and-cvi-reliability-validity-tb-educator-indicator-system.md) — related
 - [Structured viva shows positive significant correlations with standard assessment tools (MCQs, OSCE, structured theory exam) while traditional viva does not correlate significantly with the structured theory exam](structured-viva-validity-correlations-standard-tools.md) — related

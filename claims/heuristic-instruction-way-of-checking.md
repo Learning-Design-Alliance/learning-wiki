@@ -48,4 +48,4 @@ Chi-square analysis of the way-of-checking task in the same quasi-experiment. "T
 - [Heuristic-methodological instruction increases pupils' checking of answer correctness](heuristic-instruction-checking-answer-correctness.md) — related
 - [Heuristic-methodological instruction increases fourth-grade pupils' reported connecting of previously acquired knowledge with new content](heuristic-instruction-connecting-previous-knowledge.md) — related
 - [Heuristic-methodological instruction shows no significant effect on pupils' reported learning planning](heuristic-instruction-no-effect-learning-planning.md) — related
-- [Heuristic-methodological instruction increases pupils' reported strategies for overcoming work difficulties](heuristic-instruction-overcoming-difficulties.md) — related
+- [Fourth graders taught with heuristic instruction more often named ways to overcome difficulties than pupils taught as usual](heuristic-instruction-overcoming-difficulties.md) — related

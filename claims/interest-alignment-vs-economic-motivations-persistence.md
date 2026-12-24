@@ -44,6 +44,7 @@ ANOVA tests of survey-rated motivations across the three persistence groups (524
 > "we consider the importance of finding a job that better aligns with personal interests, which was rated highest among course completers (4.08), followed by non-completers (4.01) and apprenticeship completers (3.82)"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The article words the reason percentages as shares of 524 participants, but its own figures count 188 (coursework) and 223 (apprenticeship) responses.
 
 ## Learner Variables
 - [Motivation](../learner-variables/motivation.md) — predictor: learners who differ on it differ in outcomes
@@ -52,10 +53,10 @@ ANOVA tests of survey-rated motivations across the three persistence groups (524
 ## Related Claims
 
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — the general claim this finding bears on, with the studies behind it
-- [Finding another job (29.1%) and low apprenticeship pay (13.9%) are the largest barriers to completing the LC101 apprenticeship phase](job-and-pay-largest-apprenticeship-barriers.md) — related
+- [Finding another job (29.1%) and low apprenticeship pay (13.9%) were the reasons most often given for not completing the LC101 apprenticeship phase](job-and-pay-largest-apprenticeship-barriers.md) — related
 - [Students in interdisciplinary design studio courses reported high authentic motivation stemming from the problems rather than grades](studio-authentic-motivation-beyond-grades.md) — related
 - [An adult-education market report asserts, quoting earlier research it does not detail, that adult training yields better results the more closely it relates to a real job or occupation](employer-relevant-training-improves-adult-outcomes.md) — related
 - [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — related
-- [Time constraints (47.3%) and course difficulty (27.7%) are the two largest barriers to completing the LC101 coursework phase](time-and-difficulty-largest-coursework-barriers.md) — related
+- [Time constraints (47.3%) and course difficulty (27.7%) were the reasons non-completers gave most often for not finishing the LC101 coursework phase](time-and-difficulty-largest-coursework-barriers.md) — related
 - [Accrual accounting and health economics were the least relevant courses and gained among the lowest post-test scores](accrual-accounting-health-economics-least-relevant-lowest-scores.md) — related
 - [Non-personalized materials produce deepening disengagement over time, while interest-aligned engagement persists, though topic-level alignment can mismatch learner expectations](personalization-disengagement-mismatch-qualitative.md) — related

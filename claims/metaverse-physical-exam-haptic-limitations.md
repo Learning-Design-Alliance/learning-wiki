@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.3946/kjme.2025.151"
     title: "Huh Yeon-Ju, Shin Joon Sung, Yoon Narae, Kim Ju Whi, Kim Do Hoon, Kim Chanwoong, Jeong Seoi, Yoon Yejin, Shin Soyeon, Kong Hyoun-Joong, Myung Sun Jung. (2026). Metaverse-based objective structured clinical examinations: an exploratory approach to advancing clinical competency assessment. Korean Journal of Medical Education. https://doi.org/10.3946/kjme.2025.151"
     author: Huh Yeon-Ju, Shin Joon Sung, Yoon Narae, Kim Ju Whi, Kim Do Hoon, Kim Chanwoong, Jeong Seoi, Yoon Yejin, Shin Soyeon, Kong Hyoun-Joong, Myung Sun Jung
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Physical examination modules in the metaverse face technical limitations in replicating procedures requiring tactile or haptic feedback
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Physical examination modules faced technical limitations, particularly in replicating procedures requiring tactile or haptic feedback such as palpation and percussion. [→ Huh Yeon-Ju 2026](#huh-yeon-ju-2026)
+`q1 i?` Physical examination modules faced technical limitations, particularly in replicating procedures requiring tactile or haptic feedback such as palpation and percussion. [→ Huh Yeon-Ju 2026](#huh-yeon-ju-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Huh Yeon-Ju, Shin Joon Sung, Yoon Narae, Kim Ju Whi, Kim Do Hoon, Kim Chanwoong, Jeong Seoi, Yoon Yejin, Shin Soyeon, Kong Hyoun-Joong, Myung Sun Jung. (2026). Metaverse-based objective structured clinical examinations: an exploratory approach to advancing clinical competency assessment. Korean Journal of Medical Education. https://doi.org/10.3946/kjme.2025.151
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Prototype development and expert evaluation of the metaverse platform. The article reports that the lack of haptic feedback prevented full replication of tactile aspects of physical examination, with image-based cues serving as partial substitutes for tactile information.
 

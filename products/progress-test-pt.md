@@ -13,7 +13,7 @@ generated:
 # Progress test (PT)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 3 studies (1 causal, 1 associational, 1 design), `q2` · 1 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 3 studies (1 causal, 1 associational, 1 design), `q1`–`q2` · 1 of 3 report an effect size · 5 claims rest on one study
 
 ## Description
 A longitudinal medical-education assessment developed at Maastricht University that repeatedly samples broad functional knowledge across academic years to measure student achievement and progression.
@@ -27,7 +27,7 @@ A longitudinal medical-education assessment developed at Maastricht University t
 
 ### Claims
 - [cGPA is a strongly significant positive predictor of progress test performance](../claims/cgpa-strongly-predicts-progress-test.md) [+M]
-- [Trained students generated 207 reviewed MCQs covering 118 of 144 blueprint items, with shortfalls in Scientific Skills and partly Communication Skills competency areas](../claims/students-cover-118-of-144-blueprint-items.md) [+M]
+- [Trained students generated 207 reviewed MCQs covering 118 of 144 blueprint items, with shortfalls in Scientific Skills and partly Communication Skills competency areas](../claims/students-cover-118-of-144-blueprint-items.md) [+W]
 - [The 140-item competency-based formative progress test shows very high internal consistency (Cronbach's α = 0.954)](../claims/competency-progress-test-high-reliability.md) [+M]
 - [Progress testing produced no significant changes in medical students' deep or surface approaches to learning compared with traditional assessments](../claims/pt-no-effect-approaches-learning.md) [~M]
 - [Perceived stress increased significantly across the year for the traditional assessment cohort but not for the progress testing cohort](../claims/pt-reduced-stress-traditional-increase.md) [+M]

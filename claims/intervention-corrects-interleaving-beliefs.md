@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The intervention corrects erroneous strategy beliefs: perceived effectiveness of blocked practice falls and interleaved practice rises in the intervention condition"
-description: "The intervention corrects erroneous strategy beliefs: perceived effectiveness of blocked practice falls and interleaved practice rises in the intervention condition"
+title: "The intervention shifts strategy beliefs: students rate blocked practice as less effective and interleaved practice as more effective, though the between-group difference for interleaving is not significant after a delay"
+description: "The intervention shifts strategy beliefs: students rate blocked practice as less effective and interleaved practice as more effective, though the between-group difference for interleaving is not significant after a delay"
 id: intervention-corrects-interleaving-beliefs
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     title: "Erdem Onan, Felicitas Biwer, Roman Abel, Wisnu Wiradhany & Anique de Bruin. (2024). Optimizing self-organized study orders: combining refutations and metacognitive prompts improves the use of interleaved practice. npj Science of Learning 9:33. https://doi.org/10.1038/s41539-024-00245-7"
     author: "Erdem Onan, Felicitas Biwer, Roman Abel, Wisnu Wiradhany & Anique de Bruin"
     q: 3
-    i: 0
+    i: 1
     kind: causal
     rigour: 2
   - id: erdem-onan-2024-2
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# The intervention corrects erroneous strategy beliefs: perceived effectiveness of blocked practice falls and interleaved practice rises in the intervention condition
+# The intervention shifts strategy beliefs: students rate blocked practice as less effective and interleaved practice as more effective, though the between-group difference for interleaving is not significant after a delay
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i0` negligible
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i0` Perceived effectiveness of interleaved practice significantly increased in the intervention condition (η²g = 0.115) with no change in the control condition. [→ Erdem Onan 2024](#erdem-onan-2024)
+`q3 i1` Perceived effectiveness of interleaved practice significantly increased in the intervention condition (η²g = 0.115 for the change within that group) with no change in the control condition (Time × Condition interaction η²g = 0.022); the between-group difference was significant after the intervention but not after the delay (p = 0.080). [→ Erdem Onan 2024](#erdem-onan-2024)
 `q3 i?` After the intervention, perceived effectiveness of blocked practice was significantly higher in the control condition (M = 3.91) than in the intervention condition (M = 3.43), and this difference persisted after the delay. [→ Erdem Onan 2024 (2)](#erdem-onan-2024-2)
 
 ## Evidence
@@ -44,7 +44,7 @@ sources:
 
 Erdem Onan, Felicitas Biwer, Roman Abel, Wisnu Wiradhany & Anique de Bruin. (2024). Optimizing self-organized study orders: combining refutations and metacognitive prompts improves the use of interleaved practice. npj Science of Learning 9:33. https://doi.org/10.1038/s41539-024-00245-7
 
-`q3 · i0` · `causal · r2`
+`q3 · i1` · `causal · r2`
 
 Mixed ANOVA decomposition on perceived effectiveness ratings (1–6 Likert) in the pre-registered experiment; the control condition showed no change over time (p = 0.954). The post-intervention between-condition difference (M = 4.80 vs 4.04) was significant, but not after the delay (p = 0.080).
 

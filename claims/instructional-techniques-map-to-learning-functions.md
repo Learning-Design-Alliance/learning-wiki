@@ -47,5 +47,4 @@ The article's synthesis of instructional research associates design dimensions w
 ## Related Claims
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — a broader claim this one bears on
 - [Co-occurrence patterns link prompt functions with presentation formats, such as self-explanation prompts with response format and adaptive presentation labels](function-presentation-co-occurrence-patterns.md) — related
-- [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-outperforms-restudy.md) — a broader claim this one bears on
 - [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](comparing-contrasting-cases-improves-learning.md) — related

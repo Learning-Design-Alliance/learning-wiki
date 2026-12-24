@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The replication successfully reproduced the original study's execution of contingent instruction, with tutors applying the contingency rule in 68.9% of interventions versus 70% in 1978"
-description: "The replication successfully reproduced the original study's execution of contingent instruction, with tutors applying the contingency rule in 68.9% of interventions versus 70% in 1978"
+title: "Trained tutors following a contingent-help rule applied it correctly in 68.9% of interventions, close to the 70% reported for the original 1978 tutor"
+description: "Trained tutors following a contingent-help rule applied it correctly in 68.9% of interventions, close to the 70% reported for the original 1978 tutor"
 id: tutor-adherence-contingency-rule-replicated
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1037/edu0000965"
     title: "Smit, N., de Kleijn, R., Wicherts, J. M., & van de Pol, J. (2025). What it takes to tutor—A preregistered direct replication of the scaffolding experimental study by D. Wood et al. (1978). Journal of Educational Psychology. Advance online publication. https://doi.org/10.1037/edu0000965"
     author: "Smit, N., de Kleijn, R., Wicherts, J. M., & van de Pol, J."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 3
 ---
 
-# The replication successfully reproduced the original study's execution of contingent instruction, with tutors applying the contingency rule in 68.9% of interventions versus 70% in 1978
+# Trained tutors following a contingent-help rule applied it correctly in 68.9% of interventions, close to the 70% reported for the original 1978 tutor
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q3`
+> **Evidence** · 1 study · causal `r3` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Tutor accuracy and the distribution of error types closely matched the original study. [→ Smit 2025](#smit-2025)
+`q2 i?` Four trained tutors broke the contingency rule in about three of every ten interventions, most often by staying at the same level of help when they should have changed it; accuracy and error types closely matched the original study. [→ Smit 2025](#smit-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Smit, N., de Kleijn, R., Wicherts, J. M., & van de Pol, J. (2025). What it takes to tutor—A preregistered direct replication of the scaffolding experimental study by D. Wood et al. (1978). Journal of Educational Psychology. Advance online publication. https://doi.org/10.1037/edu0000965
 
-`q3 · i?` · `causal · r3`
+`q2 · i?` · `causal · r3`
 
 Analysis of coded contingent-condition instruction videos (n = 69 children, four tutors); 398 of 1,278 interventions violated the contingency rule, yielding 68.9% correct versus 70% in 1978. Error-type distributions were very similar, χ2(2) = 3.92, p = .140, BF01 = 32.7 favoring no difference from the original.
 

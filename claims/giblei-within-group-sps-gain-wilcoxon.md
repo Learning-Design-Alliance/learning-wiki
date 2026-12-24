@@ -47,7 +47,7 @@ Wilcoxon signed-rank test within the experimental group (N=46), applied because 
 
 ## Related Claims
 - [ANCOVA controlling for pretest scores confirmed a significant intervention effect of GIBLEI on science process skills post-test scores](ancova-confirms-giblei-effect-on-sps.md) — related
-- [Grade 10 biology students taught with the GIBLEI guided-inquiry laboratory approach scored significantly higher on science process skills post-tests than students taught with traditional laboratory instruction](giblei-higher-sps-posttest-than-traditional-labs.md) — related
+- [A Grade 10 biology class taught with guided-inquiry laboratory activities scored higher on a science process skills post-test than a class at another school taught with traditional laboratory instruction](giblei-higher-sps-posttest-than-traditional-labs.md) — related
 - [Pre-service science teachers' scientific process skills rose significantly from pretest to post-test within the experimental group during inquiry-based instruction in a university biology laboratory](inquiry-instruction-improved-preservice-spst-pre-post.md) — related
 - [The control group taught with the traditional approach also improved significantly on scientific process skills from pretest to post-test](control-group-spst-also-improved.md) — related
 - [The experimental group's science process skills improved significantly from pre-test to post-test after four weeks of place-based teaching](place-based-group-significant-pre-post-gain.md) — related

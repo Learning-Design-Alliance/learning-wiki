@@ -49,6 +49,6 @@ Paired samples t-test on the 20-student Direct Method group; Table 3 reports pre
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: instruction changes it
 
 ## Related Claims
-- [TPR instruction significantly improves EFL young learners' L2 vocabulary knowledge from pretest to posttest](tpr-improves-iranian-efl-childrens-vocabulary.md) — related
+- [Iranian EFL children's vocabulary scores rose from pretest to posttest over 12 weeks of TPR instruction, and by more than under the direct method](tpr-improves-iranian-efl-childrens-vocabulary.md) — related
 - [TPR leads to significantly better L2 vocabulary learning than the Direct Method in young EFL learners after adjusting for pretest scores](tpr-outperforms-direct-method-vocabulary-ancova.md) — related
 - [Synectics-based vocabulary teaching produces significantly higher learning of targeted vocabulary than the direct method in English preparatory classes](synectics-improves-targeted-vocabulary-learning.md) — related

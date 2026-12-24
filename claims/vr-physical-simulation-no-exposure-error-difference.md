@@ -48,6 +48,6 @@ Statistical comparison of the two matched cohorts on the exposure criterion, whi
 - [VR-trained radiography students made significantly fewer patient positioning errors than physical-simulation-trained students](vr-simulation-fewer-positioning-errors.md) — related
 - [VR-trained radiography students made significantly fewer incorrect X-ray equipment movements than physical-simulation-trained students](vr-simulation-fewer-incorrect-movements.md) — related
 - [VR-trained radiography students made significantly fewer total X-ray tube movements than physical-simulation-trained students](vr-simulation-fewer-tube-movements.md) — related
-- [VR training produced more efficient radiography students with fewer errors and faster diagnostic imaging than traditional simulation training](vr-training-more-efficient-fewer-errors-radiography.md) — related
+- [An editorial reports a comparison study in which radiography students trained with VR made fewer errors and produced a diagnostic image faster than students trained with traditional simulation](vr-training-more-efficient-fewer-errors-radiography.md) — related
 - [Simulations improved the efficiency of practical work, being quick to set up, operate, repeat and pack away compared with hands-on equipment](simulation-efficiency-advantage-practical-work.md) — related
 - [VR and physical cockpit training produce equivalent error rates and equivalent Raw TLX subscales except frustration](vrfs-pfs-equivalent-error-workload.md) — related

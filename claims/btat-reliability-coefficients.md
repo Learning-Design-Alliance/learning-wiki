@@ -47,11 +47,7 @@ The BTAT, a researcher-developed instrument of 25 multiple-choice objective test
 
 
 ## Related Claims
-- [The Chemistry Achievement Test used showed a KR-20 reliability of 0.78](cat-instrument-kr20-0-78.md) — related
-- [The Algebra Achievement Test showed acceptable internal consistency and inter-rater reliability in this study](aat-reliability-k21-interrater.md) — related
-- [The 60-item grammar post-test showed KR-21 reliability of 0.94 and a moderate criterion-related validity correlation of 0.41 with the Nelson grammar total](posttest-reliability-validity-kr21-nelson-correlation.md) — related
 - [The researcher-built two-stage Mixtures Achievement Test showed high reliability in the pilot and research groups](mixtures-achievement-test-reliability.md) — related
-- [The study's teacher-made tests showed high reliability and criterion validity against NELSON](teacher-made-grammar-tests-reliability-validity.md) — related
 - [The 16-item CT–PCK Survey shows internal consistency reliability around .71–.72 and person separation reliability of .69](ct-pck-reliability-internal-consistency.md) — related
 - [The objective-based AI literacy assessment demonstrates psychometric stability with high reliability (KR-20 = 0.862) and approximate unidimensionality](ob-ai-literacy-assessment-psychometrically-stable.md) — related
 - [Students taught isometric and orthographic projection with interactive whiteboard significantly outperformed chalkboard-taught students on psychomotor skills achievement](iwb-outperforms-chalkboard-technical-drawing.md) — related

@@ -41,7 +41,7 @@ The article's experimental treatment combined an approximately 80-minute documen
 
 ## Claims
 
-- [Instruction with visual materials rectified more global warming misconceptions than traditional instruction (about 40% versus about 12% success)](../claims/visual-materials-rectify-global-warming-misconceptions.md) [+W]
+- [Preservice teachers taught with visual materials and workshop activities corrected more of their misconceptions and knowledge gaps about global warming than a lecture-taught group (about 40% versus about 12%)](../claims/visual-materials-rectify-global-warming-misconceptions.md) [+W]
 
 ## Related Strategies
 - 

@@ -49,6 +49,6 @@ The review reports the authors' own comparative study of students working on an 
 
 ## Related Claims
 - [Teacher-guided whole-class discussions show more contextualization, explanatory questions, and abstract concepts than student dyad discussions](whole-class-more-contextualization-than-dyads.md) — related
-- [Students collaborating on a semiempty concept map engage more in causal explanation and argumentation, while summary-writing dyads engage more in contextualization](semiempty-concept-mapping-more-causal-explanation-argumentation.md) — related
+- [Dyads completing a semiempty concept map talk more in causal explanations, while summary-writing dyads talk more to set context; argumentation is rare in both](semiempty-concept-mapping-more-causal-explanation-argumentation.md) — related
 - [Interaction during semiempty concept mapping shows higher transactivity: less elicitation and more externalization and integration than summary writing](concept-mapping-higher-transactivity-integration.md) — related
 - [Rubric dimensions were revised in 2023 to sharpen argumentation, contextualization, and Level 1 descriptions](rubric-2023-revisions-argumentation-contextualization.md) — related

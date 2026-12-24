@@ -38,7 +38,7 @@ Symbiosis theory frames human-GAI collaboration as a mutually beneficial partner
 - optimized human-AI collaboration
 
 ### Claims
-- [Role Design Enhances Collaborative Knowledge Construction Quality](../claims/role-design-enhances-collaborative-knowledge-construction-quality.md) [+M]
+- [Role Design Enhances Collaborative Knowledge Construction Quality](../claims/role-design-enhances-collaborative-knowledge-construction-quality.md) [+W]
 - [Role Design Improves Gai Perceptions Raises Cognitive Load](../claims/role-design-improves-gai-perceptions-raises-cognitive-load.md) [+M]
 
 ## Related Designs

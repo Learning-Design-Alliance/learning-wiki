@@ -39,7 +39,7 @@ The authors propose concrete uses for the competency list. In undergraduate cour
 
 ## Claims
 
-- [A four-round Delphi panel of infection-control experts in Brazil reached consensus on 4 core, 14 generic and 17 specific competencies for HCRI prevention and control](../claims/delphi-consent-hcri-competencies-brazil.md) [+W]
+- [A four-round Delphi panel in Brazil agreed on infection prevention and control competencies for nurses: 4 core, 14 generic ones for every generalist nurse at graduation and 17 specific ones for infection-control specialists](../claims/delphi-consent-hcri-competencies-brazil.md) [+W]
 - [The consensus core competencies align with competencies emphasized in prior national and international studies](../claims/core-competencies-align-prior-studies.md) [+W]
 
 ## Related Strategies

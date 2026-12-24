@@ -19,7 +19,7 @@ sources:
 # Attitudes Toward Trafficked Women and Sex Trafficking Scale (ATTS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The ATTS is a modified 29-item attitude scale developed by Litam in collaboration with the original APPS developers to measure counselors' views of trafficked women and sex trafficking using person-first language.

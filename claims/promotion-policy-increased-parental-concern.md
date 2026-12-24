@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2004 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Almost 90 percent of principals and 75 percent of teachers agreed or strongly agreed that the policy had made parents more concerned about their child's progress. [→ Jacob 2004](#jacob-2004)
+`q2 i?` Almost 90 percent of principals and 75 percent of teachers (down from 83 percent in 1999) agreed or strongly agreed that the policy had made parents more concerned about their child's progress. [→ Jacob 2004](#jacob-2004)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Jacob, R. T., Stone, S., & Roderick, M. (2004). Ending Social Promotion: The Res
 
 `q2 · i?` · `associational · r2`
 
-1999 survey of CPS educators on the promotion policy's effect on parental involvement. The report states "Almost 90 percent of principals and 75 percent of teachers sur- veyed agreed or strongly agreed" that parents became more concerned.
+Surveys of CPS educators in 1999 and 2001 on the promotion policy's effect on parental involvement; parents themselves were not asked. Teacher agreement fell from 83 percent in 1999 to 75 percent in 2001. The report states "Almost 90 percent of principals and 75 percent of teachers sur- veyed agreed or strongly agreed" that parents became more concerned.
 
 > "Almost 90 percent of principals and 75 percent of teachers sur- veyed agreed or strongly agreed that the policy had made parents more concerned about their child’s progress."
 

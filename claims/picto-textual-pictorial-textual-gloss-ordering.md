@@ -85,4 +85,4 @@ Results-section contrast naming both sides: the pictorial-gloss and picto-textua
 ## Related Claims
 - [Post-test reading comprehension differed significantly across the three multimedia-gloss groups](gloss-type-post-test-anova-significant.md) — a broader claim this one bears on
 - [Multimedia glosses of all three types improved EFL learners' reading comprehension from pre-test to post-test](multimedia-glosses-improve-efl-reading-comprehension.md) — related
-- [Video annotations outperform picture and text-only annotations for learning difficult vocabulary words](video-annotations-outperform-pictures-for-difficult-words.md) — related
+- [Seventh-graders who read with video annotations scored higher on difficult English words than classes given picture or text-only annotations](video-annotations-outperform-pictures-for-difficult-words.md) — related

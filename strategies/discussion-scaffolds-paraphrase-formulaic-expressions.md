@@ -9,8 +9,8 @@ generated:
   at: 2026-10-09
 sources:
   - id: barbara-jones-2024
-    resource: "https://csaa.wested.org/resource/introduction-to-the-extended-thinking-through-discourse-continuum/"
-    title: "Barbara Jones, Molly Faulkner-Bond, and Jennifer Blitz. (2024). Accelerate English Learner Success: Students Participate in Collaborative Discussions. Region 15 Comprehensive Center, WestEd. https://csaa.wested.org/resource/introduction-to-the-extended-thinking-through-discourse-continuum/"
+    resource: "https://eric.ed.gov/?id=ED673603"
+    title: "Barbara Jones, Molly Faulkner-Bond, and Jennifer Blitz. (2024). Accelerate English Learner Success: Students Participate in Collaborative Discussions. Region 15 Comprehensive Center, WestEd. https://eric.ed.gov/?id=ED673603"
     author: Barbara Jones, Molly Faulkner-Bond, and Jennifer Blitz
 ---
 
@@ -48,4 +48,4 @@ In the math warm-up vignette, the teacher supports English learners to express m
 -
 
 ## Key Sources
-- Barbara Jones, Molly Faulkner-Bond, and Jennifer Blitz. (2024). Accelerate English Learner Success: Students Participate in Collaborative Discussions. Region 15 Comprehensive Center, WestEd. https://csaa.wested.org/resource/introduction-to-the-extended-thinking-through-discourse-continuum/
+- Barbara Jones, Molly Faulkner-Bond, and Jennifer Blitz. (2024). Accelerate English Learner Success: Students Participate in Collaborative Discussions. Region 15 Comprehensive Center, WestEd. https://eric.ed.gov/?id=ED673603

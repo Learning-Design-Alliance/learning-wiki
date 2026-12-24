@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Junior pediatric surgeons who received SPS plus online CBL had significantly lower SAS scores than the control group at 1 month after on-call initiation
-description: Junior pediatric surgeons who received SPS plus online CBL had significantly lower SAS scores than the control group at 1 month after on-call initiation
+title: "Junior pediatric surgeons who had standardized patient simulation plus online case-based learning rated their anxiety lower than earlier trainees 1 month after starting on-call work, but not significantly so at 3 or 6 months"
+description: "Junior pediatric surgeons who had standardized patient simulation plus online case-based learning rated their anxiety lower than earlier trainees 1 month after starting on-call work, but not significantly so at 3 or 6 months"
 id: sps-cbl-lower-sas-one-month
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Junior pediatric surgeons who received SPS plus online CBL had significantly lower SAS scores than the control group at 1 month after on-call initiation
+# Junior pediatric surgeons who had standardized patient simulation plus online case-based learning rated their anxiety lower than earlier trainees 1 month after starting on-call work, but not significantly so at 3 or 6 months
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` At 1 month, the intervention group's SAS scores were significantly lower than the control group's (58.00 ± 6.80 vs. 64.10 ± 5.56, P = 0.025). [→ Li Yang 2026](#li-yang-2026)
+`q2 i?` At 1 month, the intervention group's Self-Rating Anxiety Scale (SAS) scores were significantly lower than the control group's (58.00 ± 6.80 vs. 64.10 ± 5.56, P = 0.025); the differences at 3 months (P = 0.137) and 6 months (P = 0.120) were not significant. [→ Li Yang 2026](#li-yang-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Li Yang, Wang Pengxiang, Chen Junfei, Jin Shaobin, Zhang Shengling. (2026). Effe
 
 `q2 · i?` · `causal · r1`
 
-Retrospective controlled study of 25 junior pediatric surgeons (intervention n = 14, control n = 11) assigned by departmental teaching arrangements; at 1 month the intervention group showed "significantly lower SAS scores than the control group". No effect size printed.
+Retrospective controlled study of 25 junior pediatric surgeons (intervention n = 14, control n = 11) grouped by training period: those trained before July 2023 were the control group and those trained after it had the new programme; at 1 month the intervention group showed "significantly lower SAS scores than the control group". No effect size printed.
 
 > "The intervention group demonstrated significantly lower SAS scores than the control group (58.00 ± 6.80 vs. 64.10 ± 5.56, P = 0.025)."
 

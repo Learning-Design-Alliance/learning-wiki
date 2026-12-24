@@ -9,7 +9,6 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-12-10
 sources:
   - id: ning-wang-2012
     resource: "https://doi.org/10.53761/1.9.2.8"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a quasi-experimental comparison, students who participated in the social and emotional learning seminars showed growth in social and emotional competence relative to students enrolled in other freshman seminars, which the authors hedge with may contribute. [→ Ning Wang 2012](#ning-wang-2012)
@@ -50,7 +49,7 @@ Quasi-experimental comparison of the growth in social and emotional competence o
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Students exposed to the social and emotional learning curriculum had higher grades than other students across the four semesters following the completion of the seminar](sel-seminar-higher-gpa-four-semesters.md) — related
+- [Students who chose freshman seminars with a social and emotional learning curriculum had higher grades than students in other freshman seminars across the four semesters after the seminar](sel-seminar-higher-gpa-four-semesters.md) — related
 - [The authors posit a potential relationship between social and emotional competence and academic success](sel-competence-academic-success-potential-relationship.md) — related
 - [Educator social-emotional competency and wellbeing contribute to warm student-teacher relationships and to trusted adults who model stress management for students](educator-wellbeing-supports-student-relationships.md) — related
-- [A simulation-based group showed stronger emotional and clinical preparedness and knowledge-to-practice conversion than a seminar-based comparison group](sble-group-stronger-than-seminar-eol-preparedness.md) — related
+- [In interviews after clinical placement, nursing students trained by simulation came across as better prepared for end-of-life care than students trained by seminar](sble-group-stronger-than-seminar-eol-preparedness.md) — related

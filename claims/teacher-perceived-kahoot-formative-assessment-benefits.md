@@ -46,6 +46,6 @@ Semi-structured teacher interview (n = 1) coded by a single researcher using Bar
 
 ## Related Claims
 - [Kahoot-based formative assessment was associated with nominally significant post-intervention differences in motivation, satisfaction, and self-reported perceived knowledge retention](kahoot-motivation-satisfaction-perceived-retention.md) — related
-- [Team-based Kahoot® quizzes yield significantly higher quiz scores than individual play in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related
+- [Teams scored higher than individual players on in-class Kahoot® quizzes in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related
 - [Teachers of the involved classes reported student enjoyment and stated they would reuse the course materials and Kahoot! with their pupils](teachers-reuse-intent-kahoot-materials.md) — related
 - [Teachers judged the Quarked! programs valuable from both a curriculum and affective perspective](teachers-judge-quarked-programs-valuable.md) — related

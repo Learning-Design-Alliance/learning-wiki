@@ -37,7 +37,7 @@ Antila Asta Kristiina, Lindblom Sari, Louhiala Pekka, Pyörälä Eeva. (2024). C
 
 `q2 · i?` · `qualitative · r3`
 
-Content analysis of the same 208 reflections; the critical theme included categories such as lack of authenticity (19 quotations), criticism that medical knowledge should not be judged, heavy experience, and nothing new (6 quotations each per Table 1).
+Content analysis of the same 208 reflections; the critical theme included categories such as lack of authenticity (19 quotations), criticism of concentrating on medicine or judging medical knowledge (7), heavy experience (6), and nothing new (6), per Table 1. The article's text also mentions criticism in the other direction, of an emphasis on communication skills rather than medical content.
 
 > "Students expressed critical perspectives regarding simulations, perceiving the practices as unrealistic and artificial."
 

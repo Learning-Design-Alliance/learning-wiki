@@ -46,7 +46,7 @@ Mann–Whitney U comparison of final exam scores (Rating = Hits × 0.25, identic
 
 
 ## Related Claims
-- [Students using the badge-equipped gamified response system RB-G-SIDRA obtained higher final exam grades than students using the non-gamified SIDRA and the ranking-only R-G-SIDRA.](badges-gamified-crs-higher-final-exam-grades.md) — related
+- [Across three academic-year cohorts, students using the gamified response system with badges (RB-G-SIDRA) obtained higher final exam grades than those using non-gamified SIDRA or the gamified R-G-SIDRA without badges](badges-gamified-crs-higher-final-exam-grades.md) — related
 - [In authentic undergraduate courses, taking more voluntary practice tests predicts higher final-exam performance, with and without corrective feedback](practice-test-frequency-predicts-exam-performance.md) — related
 - [Access to voluntary multiple-choice questions accompanying lectures improves medical students' final examination grades and points](voluntary-mcq-access-improves-final-exam-performance.md) — related
 - [A course section that reviewed with Kahoot no-stakes quizzes differed significantly in high-stakes multiple-choice exam scores from a section that reviewed with a study guide and lecture, a difference the authors report as improvement without printing group means](kahoot-testing-effect-higher-exam-scores.md) — related

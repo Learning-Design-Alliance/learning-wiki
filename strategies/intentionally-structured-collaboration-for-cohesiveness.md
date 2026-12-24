@@ -38,7 +38,7 @@ The article found no cohesiveness advantage and reasons that "it is plausible th
 
 ## Claims
 
-- [Flipped classroom group scored significantly higher on Satisfaction, Involvement, Task Orientation, and Innovation, but not on Personalization, Student Cohesiveness, or Individualization](../claims/flipped-rct-cucei-four-of-seven-subscales.md) [-W]
+- [Nursing students in a flipped classroom rated Satisfaction, Involvement, Task Orientation and Innovation higher than lecture students did, but not Personalization, Student Cohesiveness or Individualization](../claims/flipped-rct-cucei-four-of-seven-subscales.md) [-W]
 
 ## Related Strategies
 

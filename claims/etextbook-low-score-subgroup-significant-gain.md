@@ -45,6 +45,6 @@ Within the 30-student control group, 9 low-score students averaged 73.33 pre and
 
 
 ## Related Claims
-- [Low-scoring students (pre-test 60–79) improved more than average/high-scoring students under game-based instruction](low-score-group-gains-game-based-instruction.md) — related
-- [Scenario simulation game-based instruction produced significantly greater improvement in carbon footprint knowledge than e-textbook instruction in fifth graders](game-based-instruction-beats-etextbook-science-outcomes.md) — related
+- [Low-scoring students (pre-test 60–79) gained more points than higher-scoring students under game-based instruction, and to a smaller extent under an e-textbook](low-score-group-gains-game-based-instruction.md) — related
+- [A fifth-grade class taught with a scenario simulation game gained more carbon footprint knowledge than a similar class using an e-textbook](game-based-instruction-beats-etextbook-science-outcomes.md) — related
 - [In the e-textbook control group, neither gender showed a significant pre-to-post improvement and post-test scores did not differ by gender](etextbook-gender-differences-non-significant.md) — related

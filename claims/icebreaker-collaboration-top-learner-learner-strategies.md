@@ -38,7 +38,7 @@ Martin, F., & Bolliger, D. U. (2018). Engagement Matters: Student Perceptions on
 
 `q2 · i?` · `associational · r?`
 
-Student ratings from the 155-respondent survey identified the top learner-to-learner strategies: "Icebreaker/introduction discussions and working collaboratively using online communication tools." No effect size or ranking statistics are printed in the available text.
+Student ratings from the 155-respondent survey identified the top learner-to-learner strategies: "Icebreaker/introduction discussions and working collaboratively using online communication tools." On the 1 to 5 importance scale, icebreaker discussions had the highest mean (4.08), followed by working collaboratively with online communication tools (3.94).
 
 > "Icebreaker/introduction discussions and working collaboratively using online communication tools was rated the most beneficial engagement strategy in the learner-to-learner category"
 

@@ -45,7 +45,7 @@ Self-evaluation questionnaire administered three to six months after the simulat
 
 
 ## Related Claims
-- [All participants reported satisfaction and perceived gains in knowledge and skills, and 78% judged the simulator effective at replicating anatomical structures](oasis-simulator-satisfaction-and-anatomical-fidelity.md) — related
+- [After practising on a low-cost sphincter-repair simulator, 65% of participants said they felt ready to do the repair, compared with 17% before, and 78% judged the model effective at replicating the anatomy](oasis-simulator-satisfaction-and-anatomical-fidelity.md) — related
 - [At least seven participants later attended severe lacerations in practice and reported the simulation improved their confidence and surgical performance](oasis-simulator-transfer-to-clinical-cases.md) — related
 - [Self-reported preparedness and familiarity rose by an average of 75% from before to after peer-led SMA clinical outcome assessment workshops among 79 Canadian clinical evaluators, in an uncontrolled pre-post survey](sma-coa-workshops-75-percent-preparedness-increase.md) — related
 - [In an uncontrolled pre–post study, both lecture and simulation cohorts had statistically significantly higher self-reported knowledge, competence, and comfort with breaking bad news after training than before (p < 0.001)](bbn-both-modalities-significant-prepost-gains.md) — related

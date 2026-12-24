@@ -45,6 +45,6 @@ Quasi-experimental comparison of intact classes taught with demonstration versus
 
 
 ## Related Claims
-- [Scheffe multiple comparisons rank the four strategies: demonstration highest, then inquiry, then discussion, with lecture lowest](scheffe-strategy-ordering-electrical-installation.md) — related
+- [Among four technical college classes taught electrical installation, the demonstration class scored highest and the lecture class lowest, with no significant difference between the inquiry and discussion classes](scheffe-strategy-ordering-electrical-installation.md) — related
 - [Demonstration strategy has the most significant effect on students’ academic performance in Electrical Installation among the four strategies compared](demonstration-most-effective-strategy-electrical-installation.md) — possibly the same claim (merge candidate)
-- [Inquiry-based integrated thematic instruction produces significantly higher character education scores than thematic instruction in primary school students](inquiry-integrated-thematic-beats-thematic-character-education.md) — related
+- [Primary students taught with inquiry-based integrated thematic instruction scored higher on a character-values questionnaire than students taught with thematic instruction](inquiry-integrated-thematic-beats-thematic-character-education.md) — related

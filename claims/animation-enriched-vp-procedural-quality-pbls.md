@@ -49,5 +49,5 @@ Secondary outcome: procedural quality of PBLS steps scored by two group-blinded 
 - [Animation-enriched virtual patients produce more overall 'competent' PBLS ratings than video instruction, which outperforms static-media VP](animation-enriched-vp-more-competent-ratings-pbls.md) — related
 - [Animation produces a small overall learning advantage over static graphics in multimedia instruction](animation-small-overall-advantage-over-static-graphics.md) — a broader claim this one bears on
 - [Animations can be superior to static graphics for learning tasks involving human motor movement](human-movement-effect-animations-motor-tasks.md) — a broader claim this one bears on
-- [Animations often do not produce more effective learning than static visualizations, partly because their transience creates high working memory load](animations-transience-working-memory-load.md) — reports the opposite
+- [Animations often teach no better than static pictures, partly because they are transient and load working memory, though they can help with human movements](animations-transience-working-memory-load.md) — reports the opposite
 - [No significant difference between video, animation-enriched VP, and static VP groups in adherence to the correct PBLS algorithm](no-group-difference-pbls-algorithm-adherence.md) — related

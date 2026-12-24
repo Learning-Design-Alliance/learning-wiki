@@ -64,4 +64,4 @@ Descriptive results on the third lecture exam, which covered more chapters: two 
 
 
 ## Related Claims
-- [First-year engineering students taught integration through group work achieved higher average exam performance ratios than a comparable class taught traditionally](group-work-higher-integration-performance-ratio.md) — related
+- [First-year engineering students taught integration through group work did better on integration relative to the rest of the exam than a traditionally taught class, but the difference was not statistically reliable](group-work-higher-integration-performance-ratio.md) — related

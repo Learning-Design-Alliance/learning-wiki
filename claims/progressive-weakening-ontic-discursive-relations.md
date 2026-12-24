@@ -46,4 +46,4 @@ Qualitative exemplar analysis of assessment questions at each level: first-year 
 
 ## Related Claims
 - [LLM coders replicate many human discursive moves but lack questioning, adaptive responsiveness, and emotional expressiveness](claim-llms-replicate-discursive-moves-lack-questioning.md) — related
-- [The field moved toward step-based problem solving and increased support for collaboration, while focusing on domain-level knowledge](aied-step-based-domain-focus-collaboration-growth.md) — related
+- [Papers in the International Journal of Artificial Intelligence in Education moved toward step-based problem solving and supported collaboration between 1994 and 2014, while still targeting domain knowledge](aied-step-based-domain-focus-collaboration-growth.md) — related

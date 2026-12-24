@@ -53,5 +53,5 @@ Contribution-rate analysis of logged code submissions across five projects in th
 - [System-initiated role switching produced more role switches than free collaboration in DPP](structured-dpp-more-role-switches.md) — related
 - [Both conditions improved Java knowledge from pre- to post-test, with no difference in learning outcomes between structured and free collaboration](dpp-pre-post-knowledge-gains.md) — related
 - [In individual dialogue patterns, the dominant speaker learns more than the listening partner, potentially explaining null collaboration findings](individual-dialogue-dominant-speaker-learns-more.md) — related
-- [Structured collaboration did not influence assignment completion time compared to free collaboration](structured-dpp-no-completion-time-effect.md) — related
+- [Pairs with system-assigned role switches took no longer on programming assignments than freely collaborating pairs, and were significantly faster in only one of five projects](structured-dpp-no-completion-time-effect.md) — related
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — related

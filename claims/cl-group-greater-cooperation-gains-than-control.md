@@ -65,6 +65,6 @@ Pairwise group comparisons at each time point showed no significant baseline dif
 
 ## Related Claims
 - [Cooperative behaviour increased significantly from Time 1 to Time 2 across all students, while the main effect of group and the age effects were non-significant.](cooperation-increased-over-school-year-both-groups.md) — related
-- [When delivered with the intended intensity, the intervention improved cooperation skills, significantly among girls](together-at-school-dosage-cooperation-girls.md) — related
+- [In classes where teachers delivered Together at School at the intended intensity, teacher-rated cooperation rose more than in control classes, significantly among girls but not boys](together-at-school-dosage-cooperation-girls.md) — related
 - [Cooperative learning significantly reduced victimization among marginalized middle school students](cooperative-learning-reduces-victimization-marginalized.md) — related
 - [A structured, tech-supported Cooperative Learning intervention produced greater improvement in observed cooperative behaviour than business-as-usual instruction (significant time × group interaction).](tech-supported-cl-increases-observed-cooperative-behaviour.md) — possibly the same claim (merge candidate)

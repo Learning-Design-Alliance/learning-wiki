@@ -86,7 +86,7 @@ Simple t-test between-group comparisons of transcultural self-efficacy in the RC
 ## Related Claims
 - [Self-reported cultural safety intentions and transcultural self-efficacy rose similarly from pre-test to post-test within the game jam and lecture plus interactive workshop groups](both-training-forms-improved-cultural-safety-outcomes.md) — related
 - [Probabilistic transitive closure of the CASCADA results chain showed good progression to the final Discussion outcome with no blocks in both trial arms](cascada-chain-progression-no-blocks.md) — related
-- [IVR knowledge benefits appear immediately post-intervention but attenuate at later follow-up](ivr-knowledge-gains-attenuate-at-follow-up.md) — related
+- [The knowledge benefit of IVR simulation was significant immediately after the intervention but not at later follow-up, though the two did not differ significantly](ivr-knowledge-gains-attenuate-at-follow-up.md) — related
 - [The experiential learning program improves patient health engagement at the immediate posttest, but the difference is no longer significant 3 months later](elt-ehealth-program-patient-engagement-mixed.md) — related
 - [PFA training improves community nurses' self-reported PFA skills immediately after training, but the skills advantage is not retained at 2 months](pfa-training-improves-skills-not-retained.md) — related
 - [Game jam participation was not superior to a lecture plus interactive workshop in changing medical students' intended culturally safe behaviour, the trial's primary outcome](game-jam-not-superior-cultural-safety-intentions.md) — related

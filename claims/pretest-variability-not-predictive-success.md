@@ -45,4 +45,4 @@ Logistic regression with pretest variability measures (total strategies, mismatc
 
 
 ## Related Claims
-- [Children's ability to discriminate between correct and incorrect answers did not change over training regardless of group](discrimination-unchanged-after-training.md) — related
+- [Feedback training on monitoring did not change kindergarteners' ability to tell their correct from their incorrect answers between pretest and posttest](discrimination-unchanged-after-training.md) — related

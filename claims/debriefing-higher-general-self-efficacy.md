@@ -45,7 +45,7 @@ Self-controlled before-and-after study of 340 nursing students using GSES. Paire
 
 
 ## Related Claims
-- [Personalised video-assisted feedback in simulation significantly increases student satisfaction and self-confidence compared to structured self-debriefing](personalised-video-feedback-raises-satisfaction-self-confidence.md) — related
+- [Personalised video-assisted feedback after simulation raises students' self-confidence in learning, but not their satisfaction, compared with structured self-debriefing](personalised-video-feedback-raises-satisfaction-self-confidence.md) — related
 - [Difficulties with ITEM debriefing-domain questions may reflect limited contextual applicability rather than wording alone, because participants had not undergone a formal PEARLS-based structured debrief](item-debriefing-domain-contextual-applicability.md) — related
 - [Structured PEARLS debriefing is associated with higher theoretical exam scores in surgical nursing simulation education](debriefing-higher-theoretical-exam-scores-surgical-nursing.md) — related
 - [Structured PEARLS debriefing is associated with higher critical thinking disposition across all seven CTDI-CV dimensions](debriefing-higher-critical-thinking-disposition.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Prolonged reading failure leads students to attribute failure to fixed low ability and define reading as a failure situation
-description: Prolonged reading failure leads students to attribute failure to fixed low ability and define reading as a failure situation
+title: "Fifth-grade poor readers credited success to luck or task ease more, and to ability less, than better readers did; Walker argues that repeated failure teaches them that reading ability is fixed"
+description: "Fifth-grade poor readers credited success to luck or task ease more, and to ability less, than better readers did; Walker argues that repeated failure teaches them that reading ability is fixed"
 id: reading-failure-fixed-ability-attribution
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Prolonged reading failure leads students to attribute failure to fixed low ability and define reading as a failure situation
+# Fifth-grade poor readers credited success to luck or task ease more, and to ability less, than better readers did; Walker argues that repeated failure teaches them that reading ability is fixed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Poor readers attribute failure to lack of a fixed ability and success to luck or task ease, eroding motivation and reducing effort across literacy events. [→ Walker 1989](#walker-1989)
+`q2 i?` In one cited study, fifth-grade poor readers were less likely than better readers to attribute success to ability and more likely to attribute it to luck or task ease; Walker argues that repeated failure leads such readers to see ability as fixed and to put in less effort. [→ Walker 1989](#walker-1989)
 
 ## Evidence
 

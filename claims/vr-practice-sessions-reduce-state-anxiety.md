@@ -48,7 +48,7 @@ This evidence comes from the study's first reported finding, a within-condition 
 ## Related Claims
 - [The SpeakApp-Kids! condition showed a larger decrease in general public speaking anxiety from the first practice session until one week after the actual presentation compared to control.](vr-condition-larger-decrease-general-public-speaking-anxiety.md) — related
 - [Pupils in the SpeakApp-Kids! condition reported lower state anxiety during the actual presentation than the control condition.](vr-condition-lower-state-anxiety-actual-presentation.md) — related
-- [Immediate task repetition benefits oral performance, including fluency, self-correction and reduced anxiety](immediate-repetition-benefits-oral-performance.md) — a broader claim this one bears on
+- [Studies of task repetition in second-language speaking report better fluency, and repeating a task may prompt self-correction and ease anxiety](immediate-repetition-benefits-oral-performance.md) — a broader claim this one bears on
 - [State math anxiety decreases across repeated measurement points during the arithmetic task, consistent with habituation](state-math-anxiety-decreases-during-task.md) — a broader claim this one bears on
 - [Second-year medical students scored better on their second run-through of each MPathic-VR communication scenario than on their first, after personalised feedback, with no comparison group repeating the scenarios](mpathic-vr-repeat-runthrough-improvement.md) — related
 - [All four preparation modalities reduced self-reported MRI anxiety, with no significant difference between conditions](all-modalities-reduce-mri-anxiety.md) — related

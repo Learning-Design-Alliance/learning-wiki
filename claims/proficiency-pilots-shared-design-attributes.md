@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The three pilots shared online technology for mastery pathways, credit for demonstrated mastery, anytime/anywhere learning, and improved data management
-description: The three pilots shared online technology for mastery pathways, credit for demonstrated mastery, anytime/anywhere learning, and improved data management
+title: "Three proficiency-based education pilots differed in approach but shared online technology for mastery pathways, credit for demonstrated mastery, anytime/anywhere learning, and work on better data management"
+description: "Three proficiency-based education pilots differed in approach but shared online technology for mastery pathways, credit for demonstrated mastery, anytime/anywhere learning, and work on better data management"
 id: proficiency-pilots-shared-design-attributes
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://eric.ed.gov/?id=ED564063"
     title: "Lewis, M., Steele, J. L., Santibañez, L., Stecher, B. M., Hamilton, L., Faxon-Mills, S., & Rudnick, M. (2013). Proficiency-Based Pathways in Three Pilot Programs: Examining Implementation and Outcomes. SREE Fall 2013 Conference. https://eric.ed.gov/?id=ED564063"
     author: "Lewis, M., Steele, J. L., Santibañez, L., Stecher, B. M., Hamilton, L., Faxon-Mills, S., & Rudnick, M."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# The three pilots shared online technology for mastery pathways, credit for demonstrated mastery, anytime/anywhere learning, and improved data management
+# Three proficiency-based education pilots differed in approach but shared online technology for mastery pathways, credit for demonstrated mastery, anytime/anywhere learning, and work on better data management
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2016**: local conditions change quickly
 
 ## Subclaims
-`q2 i?` Despite differing by site, the interventions shared use of online technology enabling progress toward mastery along defined pathways, credit for demonstrated mastery, anytime/anywhere access, and online data management systems for awarding credit. [→ Lewis 2013](#lewis-2013)
+`q1 i?` Despite differing by site, the interventions shared use of online technology enabling progress toward mastery along defined pathways, credit for demonstrated mastery, anytime/anywhere access, and development of online data management systems for awarding credit. [→ Lewis 2013](#lewis-2013)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Lewis, M., Steele, J. L., Santibañez, L., Stecher, B. M., Hamilton, L., Faxon-Mills, S., & Rudnick, M. (2013). Proficiency-Based Pathways in Three Pilot Programs: Examining Implementation and Outcomes. SREE Fall 2013 Conference. https://eric.ed.gov/?id=ED564063
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Description of the common design of the three Gates-funded pilot interventions, which also included development of online systems helping teachers award credit for mastery. The shared attributes map onto the grant program's design principles of pathways to mastery, credit for mastery, and anytime/anywhere learning.
+Description of the common design of the three Gates-funded pilot interventions, which also included development of online systems helping teachers award credit for mastery. The improved learning management systems were not rolled out to all sites during the pilot years. The shared attributes map onto the grant program's design principles of pathways to mastery, credit for mastery, and anytime/anywhere learning.
 
 > "The interventions differed across sites and schools but had in common the use of online technology to allow students to progress toward mastery along defined pathways, to receive credit for demonstrated mastery, and to have access to rich online learning experiences accessible anytime/anywhere."
 

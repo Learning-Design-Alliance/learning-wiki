@@ -47,7 +47,7 @@ Random-effects meta-analysis of six studies (eleven groups) comparing time to co
 ## Related Claims
 - [Junior and non-cardiothoracic residents show larger time improvements from coronary anastomosis simulation than senior residents](junior-residents-gain-more-time-from-simulation.md) — a narrower finding that bears on this claim
 - [The coronary anastomosis learning curve on a simulator stabilizes after about 30 anastomoses](learning-curve-stabilizes-after-30-anastomoses.md) — related
-- [Simulation improves trainee scores on individual technical subtasks of coronary anastomosis](simulation-improves-anastomosis-subtask-scores.md) — related
+- [Trainees' scores on individual technical subtasks of coronary anastomosis were higher after simulation training than before it](simulation-improves-anastomosis-subtask-scores.md) — related
 - [Coronary anastomosis simulation training is associated with higher objective skill scores than no formal simulation training](simulation-improves-coronary-anastomosis-skill-score.md) — related
 - [Surgeons trained on the dVSS tubes task were significantly faster at creating vesicourethral anastomosis than untrained controls, with no other differences](wang-dvss-training-faster-anastomosis.md) — a narrower finding that bears on this claim
 - [Mean anastomosis completion time decreased significantly after training, with significant reductions among second- and third-year residents](anastomosis-completion-time-reduction-pgy2-3.md) — a narrower finding that bears on this claim

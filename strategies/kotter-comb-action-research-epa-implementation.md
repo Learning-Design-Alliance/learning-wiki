@@ -38,7 +38,7 @@ The article used Kotter's 8-Step Change Management Model and the COM-B model to 
 
 ## Claims
 
-- [Iterative revision of EPAs based on feedback was undertaken in two included studies.](../claims/iterative-revision-of-epas-from-feedback.md) [+W]
+- [Two dietetics education studies used feedback to revise their entrustable professional activities, and both ended with fewer of them](../claims/iterative-revision-of-epas-from-feedback.md) [+W]
 - [EPA development and review processes require key stakeholder engagement in nutrition and dietetics education.](../claims/epa-development-requires-key-stakeholder-engagement.md) [+W]
 
 ## Related Strategies

@@ -46,12 +46,12 @@ Multi-group two-level MSEMs (known-classes function, MLR estimation) comparing g
 
 
 ## Related Claims
-- [Self-Awareness and Self-Management remain significantly and positively associated with Year 7 reading and numeracy after controlling for Year 5 achievement and sociodemographic covariates](sel-competencies-predict-attainment-covariate-adjusted.md) — related
+- [Self-reported Self-Awareness and Self-Management in Year 6 remain significantly and positively associated with Year 7 reading and numeracy after controlling for Year 5 achievement and sociodemographic covariates](sel-competencies-predict-attainment-covariate-adjusted.md) — related
 - [Gender moderates the link between educational processes and children's social–emotional competence, with stronger associations for girls than boys](gender-moderates-educational-processes-to-social-emotional-competence-link.md) — related
 - [The cross-lagged model holds equally for intervention and control groups and for boys and girls](model-invariance-gender-and-intervention-groups.md) — related
-- [Exploratory sub-group analyses suggested PAL worked better for girls than boys in literacy and numeracy, with small effects](pal-gender-subgroup-girls-benefit.md) — related
+- [Physically Active Lessons had no overall effect on attainment; an exploratory analysis suggested girls gained more than boys in literacy, but not significantly in numeracy](pal-gender-subgroup-girls-benefit.md) — related
 - [Year 6 Self-Management is significantly and meaningfully associated with Year 7 reading and numeracy achievement in bivariate multi-level models](self-management-predicts-year7-reading-numeracy-bivariate.md) — related
-- [Social Awareness, Relationship Skills and Responsible Decision-Making show no practically meaningful association with Year 7 reading or numeracy](interpersonal-sel-competencies-no-meaningful-association.md) — related
+- [Students' self-reported Social Awareness, Relationship Skills and Responsible Decision-Making in Year 6 show no practically meaningful association with Year 7 reading or numeracy](interpersonal-sel-competencies-no-meaningful-association.md) — related
 - [Self-Awareness and Self-Management explain largely shared (overlapping) variance in Year 7 reading and numeracy](self-awareness-self-management-shared-variance.md) — related
 - [The association between school ethos and student outcomes does not differ between boys and girls](no-gender-moderation-ethos-outcomes.md) — related
 - [The knowledge test showed measurement invariance across gender and school grade, with girls and ninth-graders scoring better at small effect sizes](bls-test-measurement-invariance-gender-grade.md) — related

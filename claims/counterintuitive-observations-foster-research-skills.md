@@ -45,6 +45,6 @@ The authors' argument in the section on gaining a feeling for sciences: students
 
 
 ## Related Claims
-- [With a sphere magnet, both upper-lower and internal-external surfaces have lost their functions, and the inquiry begins with the question of how to find the poles of a magnet.](sphere-magnet-creates-cognitive-engagement.md) — a narrower finding that bears on this claim
+- [After inquiry activities on magnetic poles, more pre-service teachers correctly said a sphere magnet has two poles (58 of 65 three months later, against 28 of 65 before)](sphere-magnet-creates-cognitive-engagement.md) — a narrower finding that bears on this claim
 - [In one uncontrolled pre-post study, participant use of misconceptions associated with the magnetic pole fell from pre-test to post-test, and concepts used were oriented towards the basic concepts of magnetism after sequential inquiry-based science activities with challenging questions](sequential-inquiry-reduces-magnetic-pole-misconceptions.md) — related
 - [Participants commonly view a magnetic pole as located at the ends, a view associated with upper-lower or internal-external surfaces for a ring magnet.](poles-viewed-as-located-at-ends.md) — related

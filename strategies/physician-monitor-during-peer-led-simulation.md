@@ -17,7 +17,7 @@ sources:
 # Have a physician present during peer-led simulation to monitor accuracy and correct mistakes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 2 studies (1 causal, 1 qualitative), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 2 studies (1 causal, 1 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 During student-led sessions, one physician remains present to safeguard learning quality while peer teachers lead. The article states "a physician was present during the student-led simulations to answer questions, monitor what was being taught, correct mistakes, and to provide additional explanations." This monitoring role is credited with ensuring standardized delivery of basic instructional components and addressing the risk that peer teachers provide incomplete information, at one-third the physician time of fully physician-led sessions.
@@ -39,10 +39,10 @@ During student-led sessions, one physician remains present to safeguard learning
 
 ## Claims
 
-- [Peer-taught simulation leads to equivalent knowledge acquisition compared with physician-taught simulation in an emergency medicine clerkship](../claims/peer-taught-simulation-equivalent-knowledge-acquisition.md) [+W]
+- [Emergency medicine clerkship students taught simulation cases by peers, with one physician on hand, scored the same on a knowledge post-test as students taught by physicians (75% each)](../claims/peer-taught-simulation-equivalent-knowledge-acquisition.md) [+W]
 - [Students rated physician-taught simulation more favorably than peer-taught simulation across attitude measures](../claims/peer-taught-simulation-lower-satisfaction.md) [-W]
 - [Peer-taught simulation reduced required physician time from nine hours to three hours per month](../claims/peer-taught-simulation-reduced-physician-time.md) [+W]
-- [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](../claims/simulation-bls-facilitator-debriefing-quality.md) [+W]
+- [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](../claims/simulation-bls-facilitator-debriefing-quality.md) [+W]
 
 ## Related Strategies
 - 

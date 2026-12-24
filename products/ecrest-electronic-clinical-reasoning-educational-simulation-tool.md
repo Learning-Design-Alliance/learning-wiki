@@ -13,7 +13,7 @@ generated:
 # eCREST (electronic Clinical Reasoning Educational Simulation Tool)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 associational), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 associational), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 eCREST is an online patient-simulation software tool developed by its authors for clinical-reasoning training in medical and physician-assistant education.
@@ -27,7 +27,7 @@ eCREST is an online patient-simulation software tool developed by its authors fo
 ### Claims
 - [Both PA and medical students improve diagnostic accuracy during eCREST cases, with PAs starting higher and medical students improving more steeply](../claims/both-groups-improve-diagnostic-accuracy-ecrest.md) [+M]
 - [eCREST improved final-year medical students' ability to gather essential information from patients compared with teaching as usual](../claims/ecrest-improved-essential-information-gathering.md) [+M]
-- [eCREST was highly acceptable to students, with acceptability higher in the integrated cohort](../claims/ecrest-high-student-acceptability.md) [+M]
+- [Most final-year medical students who used eCREST said it helped them learn clinical reasoning, and more agreed in the cohort where it was integrated into a module and offered before final exams](../claims/ecrest-high-student-acceptability.md) [+M]
 
 ## Related Products and Programmes
 -

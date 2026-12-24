@@ -5,11 +5,10 @@ description: "Human embodiment in video: perceived social presence benefits lear
 id: human-embodiment-video-presence-effects
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-09-26
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: mixed
-newest_evidence: 2018
-source_checked: 2026-12-23
+newest_evidence: 2024
 sources:
   - id: chorianopoulos-2018
     resource: "https://doi.org/10.19173/irrodl.v19i1.2920"
@@ -35,19 +34,49 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: kühl-et-al-2024
+    resource: "https://doi.org/10.1007/s11423-024-10435-0"
+    title: "Kühl, T., Teske, F., Merkt, M., & Sondermann, C. (2024). Temporary instructor presence in lecture slides does not enhance online learning. *Educational Technology Research and Development, 73*(2), 717-739. [https://doi.org/10.1007/s11423-024-10435-0](https://doi.org/10.1007/s11423-024-10435-0)"
+    author: "Kühl, T., Teske, F., Merkt, M., & Sondermann, C."
+    q: 3
+    i: 0
+    n: 126 students and 219 adults
+    kind: causal
+    rigour: 3
+  - id: heidig-et-al-2024
+    resource: "https://doi.org/10.1007/s11423-024-10391-9"
+    title: "Heidig, S., Beege, M., Rey, G. D., & Schneider, S. (2024). Instructor presence in instructional videos in higher education: three field experiments in university courses. *Educational Technology Research and Development, 72*(6), 3047-3074. [https://doi.org/10.1007/s11423-024-10391-9](https://doi.org/10.1007/s11423-024-10391-9)"
+    author: "Heidig, S., Beege, M., Rey, G. D., & Schneider, S."
+    q: 2
+    i: 1
+    n: 18, 53 and 38 students in three studies
+    kind: causal
+    rigour: 1
+  - id: gu-et-al-2024
+    resource: "https://doi.org/10.1073/pnas.2309054121"
+    title: "Gu, C., Peng, Y., Nastase, S. A., Mayer, R. E., & Li, P. (2024). Onscreen presence of instructors in video lectures affects learners’ neural synchrony and visual attention during multimedia learning. *Proceedings of the National Academy of Sciences, 121*(12), e2309054121. [https://doi.org/10.1073/pnas.2309054121](https://doi.org/10.1073/pnas.2309054121)"
+    author: "Gu, C., Peng, Y., Nastase, S. A., Mayer, R. E., & Li, P."
+    q: 3
+    i: 2
+    n: 57 students in the instructor comparison (73 in all)
+    kind: causal
+    rigour: 2
 ---
 
 # Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · review `r2` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
-> **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 7 design pages cite it; treat it as a lead to check, not an established finding.
+> **Evidence** · 4 studies (6 entries) · 3 causal `r1`–`r3`, 1 review `r2` · `q2`–`q3` · `i0`–`i2`
+> **Currency** · newest study 2024 · 3 of 6 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q2 i?` The review reports, citing Lyons, Reysen, and Pierce (2012), that students considered the instructor's social presence in video lectures to offer more learning. [→ Chorianopoulos 2018](#chorianopoulos-2018)
 `q2 i?` The review reports, citing Kizilcec, Bailenson, and Gomez (2015), no significant differences in learning performance between constant and moderate talking-head presence, though some students prefer the instructor's face. [→ Chorianopoulos 2018 (2)](#chorianopoulos-2018-2)
 `q2 i?` The review reports, citing Li et al. (2016), that learners preferred real or animated human presenters to real or animated robots, while recall rates were mixed across conditions and genders. [→ Chorianopoulos 2018 (3)](#chorianopoulos-2018-3)
+`q3 i0` In two pre-registered experiments, showing the instructor throughout, at times or never made no reliable difference to retention, and always showing the instructor was no different from never showing them on transfer. [→ Kühl et al. 2024](#kuhl-et-al-2024)
+`q2 i1` In three small field experiments, a visible instructor made no reliable difference to learning and raised social presence in only one of them. [→ Heidig et al. 2024](#heidig-et-al-2024)
+`q3 i2` In one small laboratory study with very short lectures, students who saw an instructor on screen learned more than those who did not, and human and animated instructors did equally well. [→ Gu et al. 2024](#gu-et-al-2024)
 
 ## Evidence
 
@@ -81,7 +110,39 @@ Narrative review attributing to Li, Kizilcec, Bailenson, and Ju (2016) an examin
 
 > "They found that learners preferred the real or animated human condition to the real or animated robot, but the recall rates were mixed across conditions and genders"
 
+### Kühl et al. 2024
+
+Kühl, T., Teske, F., Merkt, M., & Sondermann, C. (2024). Temporary instructor presence in lecture slides does not enhance online learning. *Educational Technology Research and Development, 73*(2), 717-739. [https://doi.org/10.1007/s11423-024-10435-0](https://doi.org/10.1007/s11423-024-10435-0)
+
+`q3 · two pre-registered randomised experiments` · `i0 · negligible, partial η² < 0.003 in the larger experiment` · `n=126 students and 219 adults` · `causal · r3`
+
+In two pre-registered online experiments, 126 university students and 219 adults watched lecture slides with the instructor shown throughout, shown only at times, or never shown. Tests came at the end of the session. In the first experiment retention did not differ and the always-shown and never-shown groups did not differ on transfer (p = 0.995). In the larger second experiment neither retention nor transfer differed. Ratings of social presence did not differ in either experiment.
+
+> "Learning outcomes Concerning retention as well as transfer, one-factorial ANOVAs showed no differences between conditions, both Fs < 1, both ps > 0.729, both η2 p < 0.003."
+
+### Heidig et al. 2024
+
+Heidig, S., Beege, M., Rey, G. D., & Schneider, S. (2024). Instructor presence in instructional videos in higher education: three field experiments in university courses. *Educational Technology Research and Development, 72*(6), 3047-3074. [https://doi.org/10.1007/s11423-024-10391-9](https://doi.org/10.1007/s11423-024-10391-9)
+
+`q2 · three small field experiments` · `i1 · small and not reliable, partial η² = 0.04 for retention in Study 2` · `n=18, 53 and 38 students in three studies` · `causal · r1`
+
+Three field experiments in German university courses compared the same slide lecture with and without a video of the instructor (18, 53 and 38 students). Retention did not differ reliably in any study, and transfer did not differ in the two studies that tested it. Students felt more social presence with a visible instructor in the first study (d = 0.85) but not in the other two. Tests followed the video, and the samples are too small to rule out modest effects.
+
+> "They also show no effects on extraneous processing or learning outcomes (Studies 1–3)."
+
+### Gu et al. 2024
+
+Gu, C., Peng, Y., Nastase, S. A., Mayer, R. E., & Li, P. (2024). Onscreen presence of instructors in video lectures affects learners’ neural synchrony and visual attention during multimedia learning. *Proceedings of the National Academy of Sciences, 121*(12), e2309054121. [https://doi.org/10.1073/pnas.2309054121](https://doi.org/10.1073/pnas.2309054121)
+
+`q3 · between-group laboratory experiment` · `i2 · medium to large, partial η² = 0.27 comprehension, 0.09 recall, 0.12 transfer` · `n=57 students in the instructor comparison (73 in all)` · `causal · r2`
+
+College students in Hong Kong watched four short video lectures in a brain scanner, either with an instructor on screen (38 students) or without (19). The groups that saw an instructor scored higher on comprehension (ηp2 = 0.27), recall (ηp2 = 0.09) and transfer (ηp2 = 0.12) soon after. A human instructor and an animated one led to similar scores. Each lecture lasted about 150 s, far shorter than a normal lecture.
+
+> "learners under the instructor-present condition obtained significantly higher comprehension (F1,50 = 18.78, P < 0.001, ηp2 = 0.27), recall (F1,50 = 4.99, P = 0.030, ηp2 = 0.09), and transfer scores"
+
 ## Discussion
+
+The studies compare different things. The review reports a comparison of a face shown all the time or some of the time; the newer studies compare an instructor shown or not shown. Two sets of experiments, one of them pre-registered, found no reliable learning difference, which is not proof that the two are equal. One small study with lectures of about 150 s found higher scores with an instructor on screen. The preference for human over robot presenters still rests on one study, reported second-hand.
 
 ## Related Claims
 
@@ -107,12 +168,12 @@ Narrative review attributing to Li, Kizilcec, Bailenson, and Ju (2016) an examin
 - [People preferred interacting with a humanoid robot over a comparable on-screen agent and showed less socially undesirable behaviour](robot-preferred-over-screen-agent-less-undesirable-behavior.md) — related
 - [Borup et al. (2015) found video feedback more convenient for student support and text-based feedback more convenient for exploratory feedback](borup-2015-video-affective-text-efficiency.md) — related
 - [Lack of instructor embodiment in tutorials may limit effectiveness for DHH students](dhh-embodiment-limits-effectiveness.md) — related
-- [Asynchronous video communication and feedback enhance social presence and helped sustain engagement and connections between socially isolated faculty and students during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — a narrower finding that bears on this claim
+- [Asynchronous video is reported to enhance social presence and to have helped keep isolated faculty and students connected during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — a narrower finding that bears on this claim
 - [Instructor presence did not raise self-reported social presence or perceived learning, contrary to a recent meta-analytic finding](instructor-presence-no-social-presence-effect.md) — related
 - [Research has shown that video feedback can help increase conversational and affective communication](video-feedback-increases-conversational-affective-communication.md) — related
 - [Prior research suggests student-student interaction treatments affect online learning more than student-teacher interactions, while oral versus text presentation of information shows no difference](interaction-type-and-presentation-background-claims.md) — related
 - [Online instructors perceived facilitators who communicated frequently as their best facilitators.](instructors-rate-frequent-communicators-best.md) — related
-- [Students preferred face-to-face delivery over virtual delivery for both CBL and GBL](face-to-face-preferred-over-virtual.md) — related
+- [After a fully virtual flipped course, pharmacy students in both the CBL and GBL groups said they would prefer face-to-face contact](face-to-face-preferred-over-virtual.md) — related
 - [The vast majority of tools (79%) used virtual patients with the appearance of a real person, and 95% of these responded with a voice](tools-use-human-like-voiced-virtual-patients.md) — related
 - [Students preferred flexible recorded online sessions over face-to-face teaching after completing SATMAS](satmas-online-preference.md) — related
 - [A conversational, first-person script style increases engagement and attention compared with a formal presentation style](conversational-script-style-engagement.md) — related
@@ -127,3 +188,7 @@ Narrative review attributing to Li, Kizilcec, Bailenson, and Ju (2016) an examin
 - [Participants who saw the instructor reported strongly positive affective responses, with 87% rating instructor presence as helpful, useful, or engaging](instructor-presence-positive-affective-response.md) — related
 - [With a social communication style, a humanoid virtual teacher was rated higher for learning satisfaction than a cartoon one; with a task-oriented style the two did not differ significantly](humanoid-social-communication-satisfaction-advantage.md) — related
 - [Perceived social presence statistically accounted for the higher satisfaction with a humanoid virtual teacher when it used a social style, but not a task-oriented one](social-presence-mediation-fidelity-communication-satisfaction.md) — a narrower finding that bears on this claim
+- [No effects of visible instructor on learning outcomes across three field studies](no-visible-instructor-learning-effects.md) — the Heidig et al. field studies on learning
+- [Temporary instructor presence on lecture slides did not enhance retention or transfer learning outcomes across two preregistered experiments](temporary-instructor-presence-no-learning-benefit.md) — the Kühl et al. experiments
+- [Showing the instructor's face in a foreign-language vocabulary video produced no statistically significant difference in vocabulary retention](instructor-presence-no-retention-effect-vocabulary-video.md) — another independent null result, in vocabulary learning
+- [A visible instructor increased social presence in an exploratory field study (d = 0.85)](visible-instructor-social-presence-study1.md) — social presence rose in one small study only

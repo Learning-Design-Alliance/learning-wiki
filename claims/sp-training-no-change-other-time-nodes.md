@@ -46,5 +46,5 @@ Table 3 rows for the first two time nodes in the 2022 versus 2023 case-record co
 
 ## Related Claims
 - [Fewer acute myocardial infarction patients failed to complete intervention within 90 minutes in the SP-training year (10 versus 27)](fewer-delayed-interventions-after-sp-training.md) — reports the opposite
-- [SP training significantly improved emergency residents' physical examination, management and treatment, and total checklist scores for acute chest pain](sp-training-improves-physical-exam-management-scores.md) — related
-- [After SP training, residents completed POCT cTnI, diagnosis, and catheterization room activation significantly faster](sp-training-reduces-key-treatment-time-nodes.md) — reports the opposite
+- [Emergency residents trained with standardized patients scored higher on physical examination, management and treatment, and total checklist score for acute chest pain than the previous year's lecture-trained residents](sp-training-improves-physical-exam-management-scores.md) — related
+- [Emergency residents trained with standardized patients completed cTnI testing and activated the catheterization room faster than the previous year's lecture-trained residents](sp-training-reduces-key-treatment-time-nodes.md) — reports the opposite

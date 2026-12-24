@@ -49,7 +49,6 @@ Qualitative analysis of teacher/researcher journals kept in every session of the
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Folk-tales were used in every session, with photos (78%), videos (74%), songs (67%), classical tales (70%) and crafts (55%) as multimodal materials](folktale-program-material-frequencies-multimodal.md) — related
 - [Children exhibited creative and communicative ways of thinking and working in collaborative tasks](preschoolers-creative-communicative-collaborative-tasks.md) — related
 - [Portfolio analysis revealed children were critically and creatively engaged in the learning procedures](portfolio-analysis-critical-creative-engagement.md) — related
 - [Conversation/discussion (62%) and brainstorming (61%) were the most frequent teaching techniques in the program](folktale-program-technique-frequencies-discussion-brainstorming.md) — related

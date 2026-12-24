@@ -46,4 +46,3 @@ Two-level MPlus analysis of the randomized MTP-S trial (86 teachers, 1195 studen
 
 ## Related Claims
 - [Participation in MTP-S eliminates the negative association between student disruptive behavior and teacher attainment projections](mtp-s-eliminates-disruptive-behavior-projection-link.md) — related
-- [Teachers' Fall and Spring projections of the same student are strongly correlated within students](fall-spring-projection-correlation.md) — related

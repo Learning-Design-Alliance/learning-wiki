@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Repeated mental imagery based on a cognitive aid improves the non-technical skills of novice anesthesia residents in simulated cardiopulmonary resuscitation at 6 months
-description: Repeated mental imagery based on a cognitive aid improves the non-technical skills of novice anesthesia residents in simulated cardiopulmonary resuscitation at 6 months
+title: "Novice anesthesia residents who were assigned repeated mental imagery of a cognitive aid scored higher on non-technical skills, but not technical skills, in simulated resuscitation at 6 months than a non-randomised control group"
+description: "Novice anesthesia residents who were assigned repeated mental imagery of a cognitive aid scored higher on non-technical skills, but not technical skills, in simulated resuscitation at 6 months than a non-randomised control group"
 id: mental-imagery-cognitive-aid-improves-nontechnical-skills-cpr-simulation
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Repeated mental imagery based on a cognitive aid improves the non-technical skills of novice anesthesia residents in simulated cardiopulmonary resuscitation at 6 months
+# Novice anesthesia residents who were assigned repeated mental imagery of a cognitive aid scored higher on non-technical skills, but not technical skills, in simulated resuscitation at 6 months than a non-randomised control group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Novice anesthesia residents who performed guided mental imagery of a cognitive aid with spaced repetitions scored higher on non-technical skills (BARS) than control residents in a 6-month simulated cardiopulmonary resuscitation assessment. [→ Levy Manon 2025](#levy-manon-2025)
+`q2 i?` Novice anesthesia residents who performed guided mental imagery of a cognitive aid with spaced repetitions scored higher on non-technical skills (BARS) than control residents in a simulated cardiopulmonary resuscitation assessment at 6 months (median 26.5 vs. 19.5 of 36, p = 0.039); the groups were not randomised. [→ Levy Manon 2025](#levy-manon-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Levy Manon, Dopff Cécile, Audibert Gerard, Bouquet Antoine, Gurda Thomas, Sy Mo
 
 `q2 · i?` · `causal · r1`
 
-Prospective comparative study in two French university hospitals: 24 first-year anesthesia residents, 12 per group, assessed individually in high-fidelity simulation 6 months after initial training; BARS scored by two blinded raters on video, with an intra-class coefficient of concordance of 0.69. The article reports a significant difference in non-technical clinical performance "in favor of mental imagery".
+Prospective comparative study in two French university hospitals: 24 first-year anesthesia residents, 12 per group, assessed individually in high-fidelity simulation 6 months after initial training; BARS scored by two blinded raters on video, with an intra-class coefficient of concordance of 0.69. The article reports a significant difference in non-technical clinical performance "in favor of mental imagery" and no significant difference in technical skills (15 vs. 12 of 20, p = 0.1). The authors list the lack of randomisation, the lack of a performance test before the intervention, and no check that residents did the repetitions as limitations.
 
 > "Our results suggest that repeating mental imagery based on a cognitive aid at a fixed interval over 6 months leads to improved non-technical skills in simulated cardiopulmonary resuscitation. We found a significant difference in the non-technical clinical performance in favor of mental imagery."
 

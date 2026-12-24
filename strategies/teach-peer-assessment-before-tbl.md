@@ -17,7 +17,7 @@ sources:
 # Introduce and teach peer assessment before implementing team-based learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Because satisfaction with peer evaluation was the lowest-rated attitude dimension and did not improve after TBL, the article recommends that "peer assessment should be introduced and taught prior to implementing TBL", with thorough training to help students understand the feedback process. The authors argue peer assessment is a key TBL component for fair grading and feedback-giving skills in healthcare practice.
@@ -40,7 +40,6 @@ Because satisfaction with peer evaluation was the lowest-rated attitude dimensio
 ## Claims
 
 - [Students' self-rated attitudes toward team-based learning rose significantly from pre-test to post-test after a TBL course, except satisfaction with group member evaluation, in one uncontrolled pre-post study](../claims/tbl-improves-teamwork-attitudes-except-peer-assessment.md) [+W]
-- [Students report positive accountability, preference for TBL over lectures, and satisfaction on the TBL-SAI after the course](../claims/tbl-sai-positive-student-assessment.md) [+W]
 
 ## Related Strategies
 

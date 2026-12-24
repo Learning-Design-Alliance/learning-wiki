@@ -64,6 +64,6 @@ Randomized comparison within the Cloning LBL: half of students in each section i
 
 
 ## Related Claims
-- [Learn-before-lecture assignments combined with in-class active learning significantly increase performance on matched exam questions in large introductory biology](lbl-increases-matched-exam-performance.md) — related
+- [Introductory biology students given learn-before-lecture assignments with in-class active learning answered matched exam questions correctly more often than earlier cohorts without them](lbl-increases-matched-exam-performance.md) — related
 - [Among group-work subtypes, only the presence of worksheets showed a clear effect on learning gains; clicker questions showed a very weak effect](worksheets-clear-effect-clickers-weak.md) — related
 - [The hybrid CBL-SST-simulator model shows no significant difference from lecture-based learning in theoretical knowledge scores](hybrid-cbl-sst-no-difference-theoretical-knowledge.md) — related

@@ -46,5 +46,5 @@ Descriptive statement of observed typical reliability levels in the section on i
 
 
 ## Related Claims
-- [Classroom multiple-choice tests average 62 items with a mean test score of 65% and a length-adjusted reliability of 0.77, establishing a baseline for as-deployed classroom MCT psychometrics.](classroom-mct-baseline-psychometrics.md) — reports the opposite
+- [At one Canadian university, 182 classroom multiple-choice tests averaged 62 items, a mean score of 65% and a reliability of 0.77 when adjusted to 50 items](classroom-mct-baseline-psychometrics.md) — reports the opposite
 - [Meta-analytic average Cronbach's Alpha of domain-specific knowledge tests is 0.85 with expected item intercorrelation of 0.22](meta-analytic-alpha-knowledge-tests-085.md) — related

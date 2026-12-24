@@ -50,4 +50,4 @@ In the same quasi-experimental two-group post-test comparison of the blended and
 - [CAI is not better than face-to-face teaching for acquiring ECG competence overall, with high heterogeneity among studies](cai-no-overall-advantage-ecg-competence.md) — a broader claim this one bears on
 - [Evidence on CAI for longer-term retention of ECG competence is inconclusive, resting on one study with 14% response rate](cai-retention-inconclusive-one-study.md) — related
 - [CoI-based blended learning did not significantly improve overall SPD management knowledge scores compared with face-to-face teaching](coi-blended-learning-no-knowledge-total-gain.md) — related
-- [Blended ALS training with e-learning produced knowledge post-test scores statistically equivalent to traditional face-to-face training](blended-als-knowledge-posttest-equivalent.md) — related
+- [Blended ALS training with e-learning and traditional face-to-face training led to knowledge post-test scores that did not differ significantly](blended-als-knowledge-posttest-equivalent.md) — related

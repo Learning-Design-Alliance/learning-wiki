@@ -49,7 +49,7 @@ A free recall experiment with 24 Loyola University students; items presented onc
 ## Related Claims
 - [Learners accurately judge that twice-presented items are more likely to be recalled than once-presented items](accurate-jol-repetition-benefit.md) — related
 - [First-grade children show the typical spacing effect in free recall with the same picture procedures](first-graders-spacing-effect-free-recall.md) — a narrower finding that bears on this claim
-- [Learners judge massed-presented items as more likely to be recalled than distributed-presented items, although their recall is worse](judgments-overconfidence-massed-items.md) — related
+- [Learners' predictions of recall miss the benefit of spacing: they rated massed items no lower than distributed items, although they recalled massed items worse](judgments-overconfidence-massed-items.md) — related
 - [Items rated for recall likelihood are recalled at a higher overall level than nonrated items, though extra effective study time confounds this](rating-boosts-recall-overall-level.md) — related
 - [With incidental orienting tasks that focus processing on individual words and give no incentive to form associations, distributed presentations produce better free recall than massed presentations](contextual-spacing-effect-survives-orienting-tasks.md) — related
 - [In Experiment 1, the type-of-recall by varied-constant by distribution interaction was significant, with a massed-distributed effect only in constant cued recall and a distribution effect in both free-recall conditions](cued-free-recall-interaction-varied-constant-distribution.md) — related

@@ -17,7 +17,7 @@ sources:
 # Use short, gamified low-cost simulation tasks as an introductory pre-clinical training method before real laparoscopic exposure
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends that students unfamiliar with laparoscopy first train on simple, playful, gamified tasks in a controlled environment before any real surgical situation. The gamified approach "makes the learners the protagonists of their own learning", with goals to accomplish each time, which the authors say motivated students and avoided pressure, stress, or anxiety. All 51 participants agreed the simulator should be used before the real situation.
@@ -44,7 +44,6 @@ The article recommends that students unfamiliar with laparoscopy first train on 
 
 ## Claims
 
-- [All 51 students agreed the simulator trained motor coordination and 2D perception, improved understanding, consolidated learning, and should be used before real surgery](../claims/unanimous-student-endorsement-of-simulator-skills-training.md) [+M]
 - [After using the low-cost laparoscopy simulator, 76.4% of medical students reported acquired confidence in performing video-surgical procedures, up from 2% initially feeling safe (p<0.0001)](../claims/low-cost-laparoscopy-simulator-increased-student-confidence.md) [+M]
 
 ## Related Patterns

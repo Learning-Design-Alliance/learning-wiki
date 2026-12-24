@@ -45,9 +45,9 @@ Same quasi-experiment, measured with the 31-item Attitude towards Science Scale 
 
 
 ## Related Claims
-- [WebQuest instruction improves 7th-graders' attitudes towards web supported education more than classical teaching](webquest-improves-attitude-web-supported-education.md) — related
-- [WebQuest-based instruction improves 7th-grade science achievement more than classical curriculum-based teaching](webquest-improves-science-achievement-grade-7.md) — related
+- [Seventh graders in a class taught with WebQuests reported more positive attitudes towards web supported education than a class taught by the usual methods](webquest-improves-attitude-web-supported-education.md) — related
+- [Seventh graders in a class taught with WebQuests scored higher on a science achievement test than a class taught by the usual methods](webquest-improves-science-achievement-grade-7.md) — related
 - [WebQuest instruction shows no significant immediate effect on ninth-grade mathematics achievement at posttest](webquests-no-immediate-achievement-effect.md) — related
 - [Sixth graders' self-rated attitudes toward science rose from pre-test to post-test after a 12-week newspapers-in-science-teaching program, in one uncontrolled pre-post study](newspapers-in-education-improved-attitude-toward-science.md) — related
 - [In one uncontrolled pre-post study, sixth graders' self-reported attitudes toward science reading rose significantly from pre-test to post-test during a 12-week newspapers-in-science-teaching program](newspapers-in-education-improved-science-reading-attitude.md) — related
-- [Using a WebQuest significantly enhances 4th graders' spiritual intelligence in favor of the experimental group](webquest-enhances-spiritual-intelligence-experimental.md) — related
+- [4th graders who used a WebQuest rated themselves higher on a spiritual intelligence scale than an untreated control group](webquest-enhances-spiritual-intelligence-experimental.md) — related

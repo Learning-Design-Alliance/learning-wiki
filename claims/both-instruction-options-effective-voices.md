@@ -45,7 +45,7 @@ Within-group paired t tests on the written form and meaning/use test in the quas
 
 
 ## Related Claims
-- [Traditional instruction was more successful than CG-based instruction on the more spontaneous oral test](traditional-instruction-superior-oral-spontaneous.md) — related
+- [Students taught the English passive voice with standard rules scored higher on a timed oral test than students taught with cognitive grammar explanations](traditional-instruction-superior-oral-spontaneous.md) — related
 - [Instructional gains were larger on the form-focused measure than on the meaning/use-focused thematic structure measure](gains-larger-form-than-meaning-use-measure.md) — related
 - [No significant differences between STAN and COG on the two written tests](no-significant-written-between-group-differences.md) — related
-- [CG-based grammar instruction produces significant short- and long-term learning gains in use of the English active and passive voice](cg-based-voice-instruction-significant-gains.md) — related
+- [Students taught the English active and passive voice with cognitive grammar explanations scored higher after the lessons and a week later, as did students taught standard rules](cg-based-voice-instruction-significant-gains.md) — related

@@ -61,7 +61,7 @@ Wilcoxon pre-post tests within each intervention group on centered unit vector i
 > "However, for the items concerning centered unit vectors, only the “multirepresentational” group (z = 2.204, p < 0.05) showed a significant improvement, whereas no significant improvement was identified in the “unirepresentational” group (z = -1.248, p > 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics disagree: p is given as "< 0.5" for Z = -2.282 (which is about .02), and r = -0.29 does not follow from that Z with 124 students (about -0.20; the article's other r uses N = 124). The effect code still holds either way.
 
 ## Related Claims
 - [Both multirepresentational and unirepresentational exercises significantly improve interpretation of conventional unit vector representations, with no significant between-group difference](both-exercises-improve-conventional-vector-interpretation.md) — related

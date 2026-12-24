@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Supported digital interventions are more effective than unsupported ones, though the difference is not necessarily great
-description: Supported digital interventions are more effective than unsupported ones, though the difference is not necessarily great
+title: "Supported digital treatments for mental health problems are more effective than unsupported ones, though the difference is not necessarily great"
+description: "Supported digital treatments for mental health problems are more effective than unsupported ones, though the difference is not necessarily great"
 id: supported-digital-interventions-more-effective-than-unsupported
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Supported digital interventions are more effective than unsupported ones, though the difference is not necessarily great
+# Supported digital treatments for mental health problems are more effective than unsupported ones, though the difference is not necessarily great
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Adding human support to a digital intervention improves outcomes relative to the unsupported version, although the size of the difference varies by context and intervention. [→ Fairburn Christopher G. 2017](#fairburn-christopher-g-2017)
+`q2 i?` Adding human support to a digital psychological treatment improves outcomes relative to the unsupported version, although the size of the difference varies by context and intervention. [→ Fairburn Christopher G. 2017](#fairburn-christopher-g-2017)
 
 ## Evidence
 
@@ -45,5 +45,5 @@ The article's summary of research on digital treatment (Section 5) states this a
 
 
 ## Related Claims
-- [Completion rates of direct-to-user digital interventions are low when there is no accompanying support](low-completion-unsupported-digital-interventions.md) — a narrower finding that bears on this claim
+- [Completion rates of direct-to-user digital treatments for mental health problems are low when there is no accompanying support](low-completion-unsupported-digital-interventions.md) — a narrower finding that bears on this claim
 - [Practical exam scores are higher for anatomical regions with online image support than for unsupported regions within the same intervention groups](intra-group-image-supported-blocks-score-higher.md) — a narrower finding that bears on this claim

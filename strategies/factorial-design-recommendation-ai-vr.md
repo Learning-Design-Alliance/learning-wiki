@@ -17,7 +17,7 @@ sources:
 # Evaluate AI and VR as separate factors via factorial designs before attributing effects to either technology alone
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 mixed) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 mixed) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Because the study's experimental condition packaged AI feedback and VR contextualisation together, its findings speak only to the combined AI–VR package. The article recommends that "future research employ factorial designs to isolate the independent effects of the two technologies", so that researchers and designers can determine whether AI-supported feedback, VR-supported contextualisation, or their coordination drives observed gains in achievement, motivation, and self-regulation.
@@ -39,7 +39,7 @@ Because the study's experimental condition packaged AI feedback and VR contextua
 ## Claims
 
 - [An AI–VR enhanced flipped classroom improves English achievement in primary EFL learners more than a traditional video-based flipped classroom](../claims/ai-vr-flipped-classroom-achievement-gains.md) [~W]
-- [Observed group differences likely reflect the combined influence of modality, self-directed structure, feedback format, and instructor involvement, not VR technology alone](../claims/vr-acupuncture-confounded-comparison.md) [~W]
+- [The advantage of VR acupuncture training over instructor-led teaching cannot be credited to VR alone, because self-direction, feedback and instructor involvement also differed](../claims/vr-acupuncture-confounded-comparison.md) [~W]
 
 ## Related Strategies
 

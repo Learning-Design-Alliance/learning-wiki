@@ -48,5 +48,5 @@ Narrative review, attributed to Molnar-Main (2014) drawing on limited evidence: 
 - [Safety](../learner-variables/safety.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Teachers' perceived severity of bullying predicts their likelihood of reacting to incidents of aggression](perceived-severity-predicts-teacher-reaction.md) — related
+- [The more serious teachers judged bullying vignettes to be, the more likely they said they would respond](perceived-severity-predicts-teacher-reaction.md) — related
 - [Work with peers in anti-bullying programs is associated with an increase in victimization](peer-work-associated-with-increased-victimization.md) — related

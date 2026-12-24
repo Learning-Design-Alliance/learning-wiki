@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Expert sensitivity review attributed most DIF-flagged items to poor item writing or unclear images
-description: Expert sensitivity review attributed most DIF-flagged items to poor item writing or unclear images
+title: "Expert review found that most exam items flagged for differential functioning by sex or race were poorly written or had unclear images"
+description: "Expert review found that most exam items flagged for differential functioning by sex or race were poorly written or had unclear images"
 id: sensitivity-review-item-flaws-unclear-images
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Expert sensitivity review attributed most DIF-flagged items to poor item writing or unclear images
+# Expert review found that most exam items flagged for differential functioning by sex or race were poorly written or had unclear images
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
@@ -45,6 +45,6 @@ Qualitative sensitivity review of statistically flagged items, reported in the R
 
 
 ## Related Claims
-- [Statistically significant DIF appears in 20%, 15%, and 11% of items on anatomy, histology, and physiology preclinical exams respectively](dif-prevalence-three-preclinical-courses.md) — related
+- [At one medical school, 20% of anatomy, 15% of histology and 11% of physiology exam items functioned differently by sex or race](dif-prevalence-three-preclinical-courses.md) — related
 - [The overall CT–PCK Survey functioned similarly across teacher characteristic groups, though some items showed raw differential item functioning above 0.64 logits](ct-pck-dif-dtf-findings.md) — related
 - [A blinded ten-member expert panel could identify no plausible explanation for any of the eight notable DIF questions](blinded-panel-no-explanation-notable-dif.md) — related

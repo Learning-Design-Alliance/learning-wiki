@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Blended ALS training with e-learning produced knowledge post-test scores statistically equivalent to traditional face-to-face training
-description: Blended ALS training with e-learning produced knowledge post-test scores statistically equivalent to traditional face-to-face training
+title: "Blended ALS training with e-learning and traditional face-to-face training led to knowledge post-test scores that did not differ significantly"
+description: "Blended ALS training with e-learning and traditional face-to-face training led to knowledge post-test scores that did not differ significantly"
 id: blended-als-knowledge-posttest-equivalent
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Blended ALS training with e-learning produced knowledge post-test scores statistically equivalent to traditional face-to-face training
+# Blended ALS training with e-learning and traditional face-to-face training led to knowledge post-test scores that did not differ significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After training, first-year resident physicians taught with mixed methodology including e-learning scored the same on a 25-question ALS knowledge test as those taught traditionally (21.84 vs 21.94 correct questions, p = 0.787). [→ Chaves Juan 2020](#chaves-juan-2020)
+`q2 i?` After training, first-year resident physicians taught with mixed methodology including e-learning did not differ significantly on a 25-question ALS knowledge test from those taught traditionally (21.84 vs 21.94 correct questions, p = 0.787). [→ Chaves Juan 2020](#chaves-juan-2020)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Chaves Juan, Lorca-Marín Antonio A., Delgado-Algarra Emilio José. (2020). Meth
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental pre-test–post-test study with non-equivalent control group; 52 control and 58 experimental first-year resident physicians completed the courses. The blended group scored "21.84 (SD = 2.016)" versus 21.94 in the traditional group, with no significant difference.
+Quasi-experimental pre-test–post-test study with non-equivalent control group; 52 control and 58 experimental first-year resident physicians completed the courses. The blended group scored "21.84 (SD = 2.016)" versus 21.94 in the traditional group, with no significant difference. Equivalence was not formally tested; the authors report 80% power to detect a difference of one question.
 
 > "After training, group T obtained an average of 21.94 correct questions in the knowledge post-test (SD = 1.720) compared to 21.84 (SD = 2.016) (p = 0.787)."
 

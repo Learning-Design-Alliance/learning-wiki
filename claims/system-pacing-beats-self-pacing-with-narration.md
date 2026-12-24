@@ -1,7 +1,7 @@
 ---
 type: claim
-title: System-paced multimedia learning environments with spoken narration yield higher learning outcomes than self-paced ones
-description: System-paced multimedia learning environments with spoken narration yield higher learning outcomes than self-paced ones
+title: "Biology students learned slightly more from system-paced than from self-paced narrated visualizations, a small difference significant only on a one-tailed test"
+description: "Biology students learned slightly more from system-paced than from self-paced narrated visualizations, a small difference significant only on a one-tailed test"
 id: system-pacing-beats-self-pacing-with-narration
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Marta M. Koć-Januchta, Tim N. Höffler, Helmut Prechtl, Detlev Leutner. (2020). Is too much help an obstacle? Effects of interactivity and cognitive style on learning with dynamic versus non-dynamic visualizations with narrative explanations. Education Tech Research Dev. https://doi.org/10.1007/s11423-020-09822-0"
     author: Marta M. Koć-Januchta, Tim N. Höffler, Helmut Prechtl, Detlev Leutner
     q: 3
-    i: "?"
+    i: 1
     kind: causal
     rigour: 2
 ---
 
-# System-paced multimedia learning environments with spoken narration yield higher learning outcomes than self-paced ones
+# Biology students learned slightly more from system-paced than from self-paced narrated visualizations, a small difference significant only on a one-tailed test
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Participants obtained better learning outcomes in the system-paced condition than in the self-paced condition (one-tailed p = .049). [→ Marta M. Koć-Januchta 2020](#marta-m-koc-januchta-2020)
+`q3 i1` Participants scored slightly higher in the system-paced condition than in the self-paced condition (ηp² = .012; one-tailed p = .049, two-tailed p = .098). [→ Marta M. Koć-Januchta 2020](#marta-m-koc-januchta-2020)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Marta M. Koć-Januchta, Tim N. Höffler, Helmut Prechtl, Detlev Leutner. (2020). Is too much help an obstacle? Effects of interactivity and cognitive style on learning with dynamic versus non-dynamic visualizations with narrative explanations. Education Tech Research Dev. https://doi.org/10.1007/s11423-020-09822-0
 
-`q3 · i?` · `causal · r2`
+`q3 · i1` · `causal · r2`
 
-Randomized 2×2 experiment with 235 biology students learning about photosynthesis from animation or static pictures with spoken narration. The GLM analysis with visual cognitive style as covariate found the pacing main effect, with means of "Mself-paced = 29.32" versus "Msystem-paced = 31.19"; no standardised effect size beyond the printed ηp² was interpreted, so impact is coded i? (no magnitude reported; not a null effect).
+Randomized 2×2 experiment with 235 biology students learning about photosynthesis from animation or static pictures with spoken narration. The GLM analysis with visual cognitive style as covariate found the pacing main effect, with means of "Mself-paced = 29.32" versus "Msystem-paced = 31.19"; the printed effect size is small (ηp² = .012), and the two-tailed p is .098. The effect was not significant in the parallel analysis with verbal cognitive style as covariate.
 
 > "The expected main effect of type of pacing, F(1,227) = 2.76, p (one-tailed, 1-df-test) = .098/2 = .049, η p 2 = .012; Mself-paced = 29.32; SDself-paced = 9.17; Msystem-paced = 31.19; SDsystem-paced = 9.09."
 

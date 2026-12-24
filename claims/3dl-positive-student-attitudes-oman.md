@@ -47,6 +47,5 @@ The study's results section reports that "students' attitudes are positive towar
 ## Related Claims
 - [Omani students taught with the 3D-lab improved in achievement from pretest to posttest, as did control-group students; no between-group achievement test is reported](3dl-achievement-favors-experimental-group-oman.md) — related
 - [Improvements in logical and visual thinking are observed with 3D-lab use](3dl-logical-visual-thinking-improvements.md) — possibly the same claim (merge candidate)
-- [Students expressed highly positive feedback toward the game-based learning approach across knowledge, attitude, habit, and viewpoint aspects](positive-student-feedback-game-based-nutrition.md) — related
 - [Students in the Omani active-learning sections enjoyed the courses more and ended with more positive views of the subjects](active-learning-improves-student-attitudes-mena.md) — related
 - [Students hold highly positive attitudes toward visualisation strategies for spelling.](positive-student-attitudes-toward-visualisation-strategies.md) — related

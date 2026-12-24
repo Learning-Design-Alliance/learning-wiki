@@ -44,13 +44,13 @@ Moderator analysis of the pooled studies on game characteristics. The review rep
 
 ## Related Claims
 - [Intervention duration significantly moderates Gen-AI's effect on HOT, with the strongest effects at 8–16 weeks (ES = 0.759) and weaker effects for shorter (0.494) and longer (0.372) interventions](genai-intervention-duration-moderator.md) — related
-- [Simulations shorter than 800 minutes show larger effects than simulations of 800 minutes or more](simulation-duration-under-800-minutes-larger-effects.md) — reports the opposite
+- [Disability simulations shorter than 800 minutes had a larger average effect on elementary students than longer ones, though the confidence intervals overlap](simulation-duration-under-800-minutes-larger-effects.md) — reports the opposite
 - [Shorter interventions (15 hours or less) show significantly larger mean effects than interventions of 26 hours or more](shorter-interventions-larger-effects.md) — reports the opposite
 - [Monitoring tool effects were larger in shorter interventions, contrary to the duration hypothesis](monitoring-effects-larger-shorter-interventions.md) — reports the opposite
 - [VBC session length of over 20 minutes is likely optimal, with shorter sessions more often failing to show significant benefit](vbc-session-length-over-20-minutes.md) — related
 - [Shorter flipped interventions (1–10 weeks) yield larger effects than longer interventions (over 10 weeks)](shorter-flipped-intervention-larger-effect.md) — reports the opposite
 - [Interventions longer than one month showed the largest effect size for robot-assisted STEM learning, though duration was not a significant moderator overall](duration-over-one-month-largest-robotics-effect.md) — related
-- [Virtual simulation sessions longer than 30 minutes show greater skills demonstration effects than shorter sessions](virtual-simulation-duration-over-30-minutes-skills.md) — related
+- [Trials of virtual simulation longer than 30 minutes showed larger skills effects than trials of shorter simulation, but the longer trials were also the nonimmersive ones](virtual-simulation-duration-over-30-minutes-skills.md) — related
 - [Estimated effects of game-based learning on motivation and engagement are sensitive to study duration and sample size](motivation-engagement-effects-sensitive-study-characteristics.md) — related
 - [Courses shorter than one semester show larger synchronous learning effects than semester-long or longer courses](course-duration-moderates-sol-effects.md) — related
 - [Mean SAT performance increased with longer total test sessions, contradicting the expectation that longer tests impair performance](ackerman-kanfer-sat-performance-increased-longer-sessions.md) — related

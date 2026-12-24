@@ -48,5 +48,5 @@ Paired comparison of post-coaching and evaluation scores (median 21 months, IQR 
 - [Median simulated clinical skills scores rose from 20% to 95% in the Breathing Baby scenario and from 63% to 86% in the Non-Breathing Baby scenario after EENC coaching, in one uncontrolled pre-post study](eenc-coaching-improved-simulated-skills-both-scenarios.md) — related
 - [Healthcare workers' written knowledge scores rose from 44% to 89% immediately after EENC coaching in Solomon Islands hospitals, in one uncontrolled pre-post study](eenc-coaching-increased-written-knowledge-scores.md) — related
 - [Quarterly follow-up training does not sustain providers' HBB knowledge at 9 months](quarterly-followup-insufficient-knowledge-retention.md) — related
-- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
+- [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Extremity tourniquet skill and self-confidence decline significantly at two months while remaining above baseline](extremity-tourniquet-skill-decay-two-months.md) — related

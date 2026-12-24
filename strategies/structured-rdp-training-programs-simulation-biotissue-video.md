@@ -48,7 +48,7 @@ The authors advocate structured training programs such as the University of Pitt
 - [During LEARNBOT biotissue simulation training, surgeons' OSATS scores improved significantly and reconstruction duration decreased with consecutive attempts](../claims/learnbot-osats-improvement-biotissue-training.md) [+W]
 - [Surgeons' previous experience and participation in structured training programmes are associated with shorter robot-assisted learning curves](../claims/experience-and-training-programmes-shorten-learning-curves.md) [+W]
 - [Simulation-based training can significantly shorten learning curves for technical skills compared to traditional clinical training alone](../claims/simulation-shortens-learning-curves.md) [+W]
-- [Repeated simulator attempts improve VRS performance, with expert groups showing no further improvement](../claims/vrs-simulator-performance-curves-improve.md) [+W]
+- [Novices' and residents' scores on vitreoretinal surgery simulators rose over repeated attempts, while experienced surgeons' scores did not improve in two small studies](../claims/vrs-simulator-performance-curves-improve.md) [+W]
 - [Competency, proficiency, and mastery in robotic distal pancreatectomy are reached after 46, 63, and 73 procedures respectively at international expert centers](../claims/rdp-learning-curve-competency-proficiency-mastery-46-63-73.md) [+W]
 - [Major complications decrease after reaching proficiency at 63 RDP procedures](../claims/rdp-major-complications-decrease-after-proficiency.md) [+W]
 - [Operative time decreases significantly after reaching competency at 46 RDP procedures](../claims/rdp-operative-time-decrease-after-competency.md) [+W]

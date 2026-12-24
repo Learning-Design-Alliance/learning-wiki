@@ -9,13 +9,12 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: kenneth-silseth-2026
     resource: "https://doi.org/10.1007/s11251-026-09820-4"
     title: "Kenneth Silseth, Marthe Fundingsrud, Anniken Furberg. (2026). Infusing students' everyday experiences in classrooms: a case study of classroom conversations in life skills education. Instructional Science. https://doi.org/10.1007/s11251-026-09820-4"
     author: Kenneth Silseth, Marthe Fundingsrud, Anniken Furberg
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -23,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1007/s11251-026-09820-4"
     title: "Kenneth Silseth, Marthe Fundingsrud, Anniken Furberg. (2026). Infusing students' everyday experiences in classrooms: a case study of classroom conversations in life skills education. Instructional Science. https://doi.org/10.1007/s11251-026-09820-4"
     author: Kenneth Silseth, Marthe Fundingsrud, Anniken Furberg
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -32,12 +31,12 @@ sources:
 # Teachers faced challenges integrating students' everyday experiences with conceptual knowledge, and conversations sometimes remained at an experience-based level without reaching academic perspectives.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a whole-class conversation about the concept of role, the conversation remained at an experience-based level without linking the student's everyday experiences to academic perspectives. [→ Kenneth Silseth 2026](#kenneth-silseth-2026)
-`q2 i?` The teachers struggled to identify the relevance of the student's contribution because of different orientations to the focal concept. [→ Kenneth Silseth 2026 (2)](#kenneth-silseth-2026-2)
+`q1 i?` In a whole-class conversation about the concept of role, the conversation remained at an experience-based level without linking the student's everyday experiences to academic perspectives. [→ Kenneth Silseth 2026](#kenneth-silseth-2026)
+`q1 i?` The teachers struggled to identify the relevance of the student's contribution because of different orientations to the focal concept. [→ Kenneth Silseth 2026 (2)](#kenneth-silseth-2026-2)
 
 ## Evidence
 
@@ -45,7 +44,7 @@ sources:
 
 Kenneth Silseth, Marthe Fundingsrud, Anniken Furberg. (2026). Infusing students' everyday experiences in classrooms: a case study of classroom conversations in life skills education. Instructional Science. https://doi.org/10.1007/s11251-026-09820-4
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Interaction analysis of Sequence 3: after a student gave an advanced account of moderating his personality across contexts, Teacher B simplified his contribution as being good at acting, and the discussion did not reach academic conceptualisations.
 
@@ -55,7 +54,7 @@ Interaction analysis of Sequence 3: after a student gave an advanced account of 
 
 Kenneth Silseth, Marthe Fundingsrud, Anniken Furberg. (2026). Infusing students' everyday experiences in classrooms: a case study of classroom conversations in life skills education. Instructional Science. https://doi.org/10.1007/s11251-026-09820-4
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Analytical summary of Sequence 3: the teachers understood role from an acting perspective while the student understood it as dynamic and context-dependent, so the teachers' revoicing attempts did not match his understanding.
 

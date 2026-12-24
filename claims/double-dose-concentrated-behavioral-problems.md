@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Tracking intensified concentration of behavioral and absentee problems in double-dose algebra classes, explained by declines in peer ability
-description: Tracking intensified concentration of behavioral and absentee problems in double-dose algebra classes, explained by declines in peer ability
+title: "After Chicago's double-dose algebra policy, low-skill students had classmates with more absences and discipline problems, explained by lower peer ability"
+description: "After Chicago's double-dose algebra policy, low-skill students had classmates with more absences and discipline problems, explained by lower peer ability"
 id: double-dose-concentrated-behavioral-problems
 status: review
 generated:
@@ -15,21 +15,21 @@ sources:
     resource: "https://consortium.uchicago.edu/publications/effects-tracking-supports-instructional-climate-and-student-outcomes-high-school"
     title: "Takako Nomi, Elaine M. Allensworth. (2010). The Effects of Tracking with Supports on Instructional Climate and Student Outcomes in High School Algebra. Consortium on Chicago School Research, University of Chicago. https://consortium.uchicago.edu/publications/effects-tracking-supports-instructional-climate-and-student-outcomes-high-school"
     author: Takako Nomi, Elaine M. Allensworth
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Tracking intensified concentration of behavioral and absentee problems in double-dose algebra classes, explained by declines in peer ability
+# After Chicago's double-dose algebra policy, low-skill students had classmates with more absences and discipline problems, explained by lower peer ability
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2010 · checked against its sources 2026-10-18 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Takako Nomi 2010: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i?` Peers in double-dose algebra were more likely to be absent by one day and have disciplinary problems by 0.07 SD than classmates in pre-policy algebra classes. [→ Takako Nomi 2010](#takako-nomi-2010)
+`q2 i?` Classmates in double-dose algebra were absent about one day more per semester, and had disciplinary problems 0.07 SD higher, than classmates in algebra classes before the policy. [→ Takako Nomi 2010](#takako-nomi-2010)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Takako Nomi, Elaine M. Allensworth. (2010). The Effects of Tracking with Supports on Instructional Climate and Student Outcomes in High School Algebra. Consortium on Chicago School Research, University of Chicago. https://consortium.uchicago.edu/publications/effects-tracking-supports-instructional-climate-and-student-outcomes-high-school
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
 Cross-cohort discontinuity analysis of classroom disciplinary and absentee measures built from student surveys corroborated with CPS discipline records. Declines in peer ability levels explained these post-policy increases, consistent with prior tracking studies.
 

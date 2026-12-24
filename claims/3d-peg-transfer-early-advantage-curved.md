@@ -47,6 +47,6 @@ In the 2D vs. 3D comparison with curved instruments, "subjects in the 3D group t
 ## Related Claims
 - [With complex curved instruments, 3D visualization gives novices an advantage over 2D in Intracorporeal Suture performance](3d-advantage-curved-instruments-intracorporeal-suture.md) — related
 - [In the transfer task with curved instruments, the 3D group showed better performance and significantly fewer errors than the 2D group](3d-transfer-task-better-performance-fewer-errors.md) — reports the opposite
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [3D monitors show no overall advantage over 2D on error metrics in robotic simulation, except wire collisions in one exercise](3d-no-advantage-error-metrics-except-wire-collisions.md) — related
 - [No significant Mindfulness + Reflection advantage on Peg Tapping or the MEFS at any time point](no-condition-advantage-peg-tapping-mefs.md) — related

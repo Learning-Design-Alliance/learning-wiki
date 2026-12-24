@@ -51,5 +51,5 @@ Authors' interpretation in the Discussion, not a tested comparison in this study
 - [All 32 participants expressed favorable thoughts, feelings, and attitudes toward learning MCI triage via telesimulation](telesimulation-learner-favorability.md) — related
 - [VR communication training faces challenges of scenario realism, lack of clinical urgency in virtual characters, and language barriers](vr-communication-training-challenges-realism-urgency-language.md) — related
 - [Qualitative findings indicate SVVR immersion enhanced engagement, concentration, perceived realism, patient assessment, clinical decision-making, and interdisciplinary collaboration](qualitative-immersion-enhanced-engagement-realism.md) — related
-- [Most participants (69%) did not feel immersed in the simulation, yet the authors argue immersion is not required for specific surgical-skill training](oasis-simulator-low-immersion-acceptable.md) — related
+- [Most participants (69%) did not feel immersed in a low-cost classroom simulation of sphincter repair, and the authors suggest immersion matters less when the goal is a specific surgical skill](oasis-simulator-low-immersion-acceptable.md) — related
 - [An intercontinental MCI triage course can be successfully implemented via telesimulation with wearable/mobile technology](telesimulation-mci-course-feasible.md) — related

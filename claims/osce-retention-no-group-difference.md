@@ -46,6 +46,6 @@ An in-person OSCE modeled on the Step 2 Clinical Skills Exam format, performed a
 
 ## Related Claims
 - [Flipped classroom and online-only instruction produce no statistically significant difference in knowledge outcomes (NBME shelf and clinical reasoning exam) in a neurology clerkship](flipped-vs-online-only-no-knowledge-difference.md) — related
-- [Medical students in an e-learning-based flipped classroom plus simulation training score significantly higher on a six-station emergency OSCE total score than students in classic classroom teaching with identical simulation training](flipped-classroom-higher-emergency-osce-total-score.md) — related
+- [Medical students in an e-learning-based flipped classroom plus simulation training score significantly higher on all six stations of an emergency OSCE than students in classic classroom teaching with identical simulation training](flipped-classroom-higher-emergency-osce-total-score.md) — related
 - [AI-assisted peer teaching improves OSCE performance, with the largest effect on clinical reasoning](ai-assisted-peer-teaching-osce-clinical-reasoning.md) — related
 - [AI-assisted CBL+FC residents achieve higher OSCE total scores than lecture controls, driven by history collection and physical examination stations](ai-assisted-cbl-fc-osce-total-scores.md) — related

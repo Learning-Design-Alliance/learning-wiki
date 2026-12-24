@@ -67,5 +67,5 @@ Same ANCOVA, autonomous-motivation result: η² = 0.27, which the authors read a
 ## Related Claims
 - [AI-integrated instruction yields moderate-to-large gains in undergraduate EAP students’ metacognitive strategy use compared with conventional instruction](ai-integrated-instruction-metacognitive-strategy-gains.md) — related
 - [Learning with a ChatGPT-based flipped learning guiding approach significantly improves students’ performance, self-efficacy, learning attitudes, intrinsic motivation and creative thinking in a courseware project](chatgpt-flga-improves-performance-and-perceptions.md) — related
-- [Intrinsic value shows the most consistent associations with engagement, predicting behavioral, emotional, social, and agentic engagement but not cognitive engagement](intrinsic-value-predicts-four-engagement-dimensions.md) — related
+- [Intrinsic value shows the most consistent associations with self-reported engagement: behavioral, emotional, agentic and, less reliably, social, but not cognitive engagement](intrinsic-value-predicts-four-engagement-dimensions.md) — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — a broader claim this one bears on

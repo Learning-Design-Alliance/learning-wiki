@@ -13,7 +13,7 @@ generated:
 # Enhance retention and transfer
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 17 claims (13 for, 3 mixed, 1 against) · 27 studies (9 causal, 7 quant-synthesis, 7 review, 2 theoretical, 1 associational, 1 qualitative), `q2`–`q4` · 10 of 27 report an effect size · 12 claims rest on one study
+> **Evidence** · 17 claims (13 for, 3 mixed, 1 against) · 28 studies (9 causal, 8 quant-synthesis, 7 review, 2 theoretical, 1 associational, 1 qualitative), `q2`–`q4` · 11 of 28 report an effect size · 11 claims rest on one study
 
 ## Description
 "Enhance retention and transfer" is the culminating phase of instruction (Gagné's final event; Merrill's Integration principle) in which learners consolidate what they have learned and apply it to novel contexts. Rather than ending a lesson at recall, this element deliberately designs activities — reflection, extension problems, far-transfer tasks — that require learners to restructure and redeploy knowledge beyond the conditions in which it was acquired.
@@ -24,7 +24,7 @@ Transfer does not happen spontaneously; it must be prompted by tasks that differ
 
 ### Context
 #### Requirements
-- Novel problems or scenarios that share deep structure with, but differ in surface features from, instruction [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+W]
+- Novel problems or scenarios that share deep structure with, but differ in surface features from, instruction [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]
 - Structured reflection prompts (e.g., "Where else does this apply?") rather than unguided "think about it" instructions
 - Sufficient initial learning; transfer activities amplify gaps rather than repair absent knowledge
 - Feedback on transfer attempts, since learners cannot reliably judge the appropriateness of their own generalizations

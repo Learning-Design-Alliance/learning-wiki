@@ -23,7 +23,7 @@ SSIS-CIP is a 10-week universal classroom intervention within the Social Skills 
 
 ### Claims
 
-- [SSIS-CIP produces small-to-medium positive effects on teacher-rated social skills in primary-grade classrooms](../claims/ssis-cip-teacher-rated-social-skills-effects.md) [+M]
+- [SSIS-CIP raised teacher-rated social skills by a small amount in primary classrooms, mainly in classes that started low, with no difference in independently observed social behavior](../claims/ssis-cip-teacher-rated-social-skills-effects.md) [+M]
 
 ## Related Products and Programmes
 -

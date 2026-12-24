@@ -17,7 +17,7 @@ sources:
 # The Collaborative Project-Based Teaching Model for culturally relevant physics learning through Gudeg
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A five-phase instructional model that uses the Gudeg-making process as the context for physics learning. The phases run from "initialization and contextualization" through exploration and experimentation, analysis and conceptualization, collaborative presentation, and reflection and evaluation. It assigns a "triple learning roles between teachers, students, and Gudeg producers" — the teacher as technical director, the student as consultant learner, and the practitioner as subject matter expert validating that findings match traditional standards. The model rests on Vygotskian socio-cultural theory and treats Gudeg producers as "definitive stakeholders" linked to educational output.
@@ -43,8 +43,7 @@ A five-phase instructional model that uses the Gudeg-making process as the conte
 
 - Jackfruit Section Density Archimedes Experiment [+M]
 - Wet Dry Gudeg Heat Transfer Cold Point [+M]
-- [The Indonesian national curriculum's Phase E/F structure creates room for project-based cultural-context learning in physics](../claims/indonesian-curriculum-phase-e-f-project-room.md) [+W]
-- [The authors report that empirical effectiveness data for the Gudeg-based model are not yet available](../claims/gudeg-model-effectiveness-data-missing.md) [~W]
+- [Indonesia's Grades 11-12 physics curriculum (Phase F) covers fewer core topics to leave time for project-based activities, according to the authors of a culture-based physics unit](../claims/indonesian-curriculum-phase-e-f-project-room.md) [+W]
 
 ## Patterns Used
 - [Context-Based Learning](../patterns/context-based-learning.md): structures the physics sequence around the Gudeg-making cultural context: contextualizing concepts in the local practice, exploring them through hands-on experiments within it (density, heat transfer), and co-constructing and presenting explanations collaboratively before reflection

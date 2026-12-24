@@ -9,7 +9,6 @@ id: activation-improves-learning
 aliases: [activation]
 evidence_strength:
 newest_evidence: 2025
-source_checked: 2026-12-04
 sources:
   - id: luiten-et-al-1980
     resource: "https://doi.org/10.3102/00028312017002211"
@@ -44,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r?` · `q3` · `i0` negligible
-> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Activation Improves Learning -->
 
 <!-- deprecated (2026-10-05, overstated its evidence): Activating learners' relevant prior knowledge before or during instruction improves comprehension and retention of new material. The claim covers deliberate pre-instructional activities — pre-questions, brainstorming, analogies, advance organizers — that surface what learners already know so new material can be connected to it. -->
@@ -81,21 +80,23 @@ Eighty-eight primary-school students were randomly assigned to four conditions t
 
 Brand, C., Loibl, K., & Rummel, N. (2025). Prior knowledge activation as preparation prior to instruction: does the coverage of relevant prior knowledge affect learning? *Instructional Science, 53*(6), 1633–1661. [doi:10.1007/s11251-025-09727-6](https://doi.org/10.1007/s11251-025-09727-6)
 
-`q3 · experiment, two conditions` · `i0 · no significant difference, ηp²=0.014 (cleaned sample), 0.004 (full sample)` · `n=165 students` · `causal · r2`
+`q3 · randomised experiment, two conditions compared` · `i0 · no significant difference, ηp²=0.014 (cleaned sample), 0.004 (full sample)` · `n=165 students` · `causal · r2`
 
-Secondary-school students studied worked solution attempts on mean absolute deviation before explicit instruction, in a vicarious-failure design. The solution attempts covered either a high or a low share of the concept's components. After controlling for prior knowledge, mathematical ability and self-concept, the two conditions did not differ in conceptual knowledge. A Bayes factor weakly favoured no difference (BF01 = 2.36 for the cleaned sample, 4.26 for the full sample). In exploratory analyses, the knowledge students activated showed up in an intermediate test, and that intermediate knowledge was positively related to learning after instruction. The authors conclude that activating some relevant knowledge can be enough to prepare students. The study compares two amounts of activation and has no no-activation control, so it speaks to how much to activate, not to whether activation helps.
+Secondary-school students were randomly assigned to conditions and, before explicit instruction, watched videos of erroneous or incomplete solution attempts on mean absolute deviation, in a vicarious-failure design. The solution attempts covered either a high or a low share of the concept's components. After controlling for prior knowledge, mathematical ability and self-concept, the two conditions did not differ in conceptual knowledge. A Bayes factor weakly favoured no difference (BF01 = 2.36 for the cleaned sample, 4.26 for the full sample). In exploratory analyses, the knowledge students activated showed up in an intermediate test, and that intermediate knowledge was weakly but positively related to conceptual knowledge after instruction (r = 0.23 for both links). The authors conclude that activating some relevant knowledge can be enough to prepare students. The study compares two amounts of activation and has no no-activation control, so it speaks to how much to activate, not to whether activation helps.
 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does an activity that surfaces prior knowledge before instruction improve learning compared with starting directly?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **5 distinct studies** (3 causal, 1 quant-synthesis, 1 qualitative), `q2`–`q3`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does an activity that surfaces prior knowledge before instruction improve learning compared with starting directly?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **7 distinct studies** (5 causal, 1 quant-synthesis, 1 qualitative), `q2`–`q3`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Luiten et al. 1980](https://doi.org/10.3102/00028312017002211) | q3 · quant-synthesis · r? | i? | this claim |
 | [Kostons and van der Werf 2015](https://doi.org/10.1111/bjep.12069) | q3 · causal · r? | i? | this claim |
 | [Brand et al. 2025](https://doi.org/10.1007/s11251-025-09727-6) | q3 · causal · r2 | i0 · no significant difference, ηp²=0.014 (cleaned sample), 0.004 (full sample) | this claim |
-| Woloshyn 1992 | q3 · causal · r2 | i0 | [Prior-knowledge activation instructions before study had little effect on retention in Exp](prior-knowledge-activation-little-effect-on-retention.md) (counts against) |
+| Woloshyn 1992 | q3 · causal · r2 | i? | [Prior-knowledge activation instructions before study had little effect on retention in Exp](prior-knowledge-activation-little-effect-on-retention.md) (counts against) |
+| [Storck et al. 2026](https://doi.org/10.1016/j.jsurg.2026.103915) | q3 · causal · r2 | i? | [Prior-knowledge activation instructions before study had little effect on retention in Exp](prior-knowledge-activation-little-effect-on-retention.md) (counts against) |
+| Schmidt & Patel 1987 | q3 · causal · r2 | i? | [Prior-knowledge activation instructions before study had little effect on retention in Exp](prior-knowledge-activation-little-effect-on-retention.md) (counts against) |
 | [Jinhee Kim 2026](https://doi.org/10.1007/s11423-026-10655-6) | q2 · qualitative · r? | i? | [Adult learners perceive AI-generated warm-up activities as activating prior knowledge for ](ai-warmups-activate-prior-knowledge-solution-generation.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -123,9 +124,9 @@ Open questions include how much guidance activation prompts need (open recall vs
 - [Analogical reasoning improves transfer](comparing-contrasting-cases-improves-learning.md) — analogies activate source knowledge to support new learning.
 - [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — activation can surface misconceptions, creating the disequilibrium needed to revise them.
 - [Pretesting enhances learning](pretesting-enhances-learning.md) — pre-questions and pretests are a well-studied activation format with errorful-generation benefits.
-- [Prior knowledge determines new learning](prior-knowledge-determines-new-learning.md) — the schema-theoretic foundation for why activation matters.
+- [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — the schema-theoretic foundation for why activation matters.
 - [Chunking reduces working memory load](chunking-reduces-working-memory-load.md) — activated schemas free working-memory capacity for new learning
-- [Inquiry-first teaching stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — related
+- [A teacher educator reports from experience that asking about students' existing ideas on language first stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — related
 - [Prior-knowledge activation instructions before study had little effect on retention in Experiment 2](prior-knowledge-activation-little-effect-on-retention.md) — related
 - [The prior knowledge of the intended audience determines a text's information density, rate of new information, and accompanying background](audience-prior-knowledge-determines-information-density.md) — related
 - [Helping students make connections between prior knowledge and the texts they read is among the practices most consistently related to student growth](prior-knowledge-text-connections-related-to-growth.md) — related
@@ -136,4 +137,4 @@ Open questions include how much guidance activation prompts need (open recall vs
 - [Across 88 investigated techniques, prior knowledge activation showed positive comprehension outcomes in 51 instances, negative in 15, neutral in 8, and mixed in 8](activation-techniques-outcome-distribution-88-instances.md) — related
 - [The relevance and level of students' knowledge moderates activation effectiveness: mobilizing irrelevant information impaired comprehension, while open-ended mobilization benefited students with lower topic knowledge more](knowledge-relevance-and-level-moderate-activation-effects.md) — related
 - [Available prior knowledge affects learning only when it is activated before the task](activation-required-prior-knowledge-effects.md) — related
-- [Teaching reading comprehension with prior knowledge questions improves primary pupils' reading comprehension performance](prior-knowledge-questions-improve-reading-comprehension.md) — related
+- [Primary pupils taught reading comprehension with prior knowledge questions scored higher on a comprehension post-test than pupils at another school given their usual lessons](prior-knowledge-questions-improve-reading-comprehension.md) — related

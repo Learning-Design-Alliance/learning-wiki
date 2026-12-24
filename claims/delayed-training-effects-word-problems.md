@@ -51,6 +51,6 @@ The authors' summary of the pre-to-post contrasts for both outcomes, which were 
 ## Related Claims
 - [Training restructuring strategies improves grade-2 students' word problem solving skills at four-week follow-up relative to a control group](restructuring-training-improves-word-problem-solving.md) — related
 - [Descriptively, the experimental group's strongest word problem solving gains from pretest to follow-up appeared for compare problems](strongest-descriptive-gains-compare-problems.md) — related
-- [Three weeks of explicit language-focused strategy instruction produced no significant word-problem gain in this study](explicit-strategy-instruction-no-significant-gain.md) — related
+- [One fourth-grade class made no significant gain on word problems after three weeks of explicit, language-focused strategy instruction](explicit-strategy-instruction-no-significant-gain.md) — related
 - [Interleaved practice yields lasting learning effects at delayed posttests in spelling and second-language grammar](interleaving-lasting-learning-delayed-posttests.md) — a broader claim this one bears on
 - [Training restructuring strategies fosters grade-2 students' flexibility in dealing with additive situations relative to a control group, with stronger growth at follow-up](restructuring-training-fosters-additive-flexibility.md) — related

@@ -48,7 +48,7 @@ Randomized controlled trial of 22 novice ORL residents randomized 1:1 to case-sp
 ## Related Claims
 - [Trainees rated both case-specific and generic-anatomy 3D-printed models highly for realism, planning, and preparedness despite objective transfer differences](high-perceived-realism-both-model-types.md) — related
 - [The case-specific model group outperformed the generic-anatomy group on the first 3D-printed training procedure, but scores were similar on the second procedure](first-training-procedure-advantage-case-specific-models.md) — related
-- [Correlation between training performance and cadaveric performance was non-significant and moderate in the case-specific group but very strong in the generic-anatomy group](training-cadaver-correlation-weaker-case-specific.md) — related
+- [Training scores tracked later cadaver performance very strongly for residents who trained on generic models, but not significantly for those on case-specific models](training-cadaver-correlation-weaker-case-specific.md) — related
 - [A significant group–cadaver interaction indicates the effect of case-specific training varied across cadaver specimens](group-cadaver-interaction-anatomy-moderation.md) — related
 - [Groups using 3DPAMs achieved significantly better test results than groups using dry bones, with one mixed result on MCQs](3dpam-better-test-results-than-dry-bones.md) — related
 - [Meta-analyses report better post-test results for 3DPAM instruction, especially for complex anatomical structures and medical students](meta-analyses-favour-3dpam-post-test-results.md) — related

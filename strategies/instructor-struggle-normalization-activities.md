@@ -45,7 +45,7 @@ The article reports, citing prior research, that short instructor-led activities
 - [Female students report significantly lower physics self-efficacy and interest than male students at the start and end of introductory physics, with gaps widening over the semester](../claims/gender-gaps-self-efficacy-interest-widen-intro-physics.md) [+W]
 - [Interactive engagement teaching methods show both increases and decreases in the gender gap from pre- to posttest, so they do not reliably reduce it](../claims/interactive-engagement-not-reliably-reduce-gap.md) [-W]
 - [Matched-samples studies find no post-test performance difference between men and women in introductory physics when matched on prior measures](../claims/matched-samples-no-gender-posttest-difference.md) [+W]
-- [The flipped classroom significantly reduced, but did not eliminate, the gender gap in introductory physics performance](../claims/flipped-classroom-reduced-gender-gap.md) [+W]
+- [The gender gap in introductory physics scores was generally smaller in flipped than in traditional classes by the same instructors, except in mechanics, and it remained in every flipped course](../claims/flipped-classroom-reduced-gender-gap.md) [+W]
 - [Large gender differences on FCI and CSEM appear on both pretest and post-test in introductory physics courses, with FCI gaps of 10%–20%](../claims/gender-gap-fci-csem-pre-post.md) [+W]
 
 ## Related Patterns

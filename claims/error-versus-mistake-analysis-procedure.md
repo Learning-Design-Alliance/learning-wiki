@@ -50,4 +50,4 @@ Definitional/theoretical statement in §3, attributed to Brown (2000). The artic
 - [Learner errors arise from interlingual transfer, intralingual overgeneralization, cultural interference, and communicative strategies](error-sources-interlingual-intralingual-cultural.md) — related
 - [Errors serve as valuable feedback for teachers and learners, but unhandled errors risk fossilization](errors-as-feedback-fossilization-risk.md) — related
 - [Awareness of how learners' conceptual representations deviate from native-speaker preferences can help teachers decide where to focus classroom attention, promoting conceptual fluency](conceptual-deviation-awareness-guides-teacher-attention.md) — related
-- [Preselection of grammar points in proactive FOF reduced learners' repetition and fossilization of erroneous forms](proactive-fof-reduces-error-fossilization.md) — related
+- [Teaching preselected grammar points may keep learners from picking up each other's errors: in one study the teacher saw fewer repeated peer errors than in classes corrected reactively](proactive-fof-reduces-error-fossilization.md) — related

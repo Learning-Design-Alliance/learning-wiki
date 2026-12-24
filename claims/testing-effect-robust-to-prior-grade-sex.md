@@ -64,6 +64,6 @@ Same mixed-design ANOVA: prior course grade had a significant effect (F 1,78 = 1
 
 
 ## Related Claims
-- [Regular low-stakes post-lecture testing produces higher final exam scores on tested than on non-tested material in undergraduate endodontics](testing-effect-endodontics-final-exam.md) — related
+- [Dental students scored higher on final exam questions about lectures followed by a low-stakes test than about lectures without one](testing-effect-endodontics-final-exam.md) — related
 - [The teaching quality advantage remained significant after covariate adjustment, intention-to-treat, and mixed-effects sensitivity analyses](patient-in-classroom-sensitivity-analyses.md) — related
 - [The posttest advantage of the experimental section remained significant when posttest scores were covaried against pretest scores](ancova-posttest-section-type-significant.md) — related

@@ -48,4 +48,4 @@ The review reports observational and survey studies by Moulaert et al. and Duviv
 - [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — a broader claim this one bears on
 - [DP-informed simulation-based surgical training is associated with improved psychomotor skill acquisition in laparoscopic surgery](dp-informed-sbst-improves-laparoscopic-psychomotor-skills.md) — related
 - [Systematic review shows strong evidence for simulation with repetitive practice, mastery learning, and deliberate practice in teaching procedural skills](simulation-competency-based-strong-evidence.md) — a broader claim this one bears on
-- [DP adherence varied widely across studies, with the most structured programs yielding the greatest benefits](dp-adherence-variability-influences-outcomes.md) — related
+- [Laparoscopic simulation programs varied widely in how fully they used deliberate practice, and skill gains did not track the number of its elements used](dp-adherence-variability-influences-outcomes.md) — related

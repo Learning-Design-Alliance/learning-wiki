@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Coherence principle: people learn better when extraneous material is excluded rather than included (d = 0.86 across 19 tests)"
-description: "Coherence principle: people learn better when extraneous material is excluded rather than included (d = 0.86 across 19 tests)"
+title: "Coherence principle: people learn better when extraneous material is excluded rather than included (effect size 0.86 across 19 tests)"
+description: "Coherence principle: people learn better when extraneous material is excluded rather than included (effect size 0.86 across 19 tests)"
 id: coherence-principle-extraneous-material-effect
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-21
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-06
 sources:
   - id: richard-e-mayer-2024
     resource: "https://doi.org/10.1007/s10648-023-09842-1"
@@ -21,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Coherence principle: people learn better when extraneous material is excluded rather than included (d = 0.86 across 19 tests)
+# Coherence principle: people learn better when extraneous material is excluded rather than included (effect size 0.86 across 19 tests)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q3` · `i3` large
-> **Currency** · newest study 2024 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Across 19 experimental tests, excluding extraneous material from multimedia lessons improved learning with a mean effect size of 0.86. [→ Richard E. Mayer 2024](#richard-e-mayer-2024)
+`q3 i3` Across 19 experimental tests, excluding extraneous material from multimedia lessons improved learning with a listed effect size of 0.86. [→ Richard E. Mayer 2024](#richard-e-mayer-2024)
 
 ## Evidence
 

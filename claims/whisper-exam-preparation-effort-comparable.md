@@ -47,4 +47,4 @@ Descriptive survey finding from the same post-exam questionnaire; the printed co
 ## Related Claims
 - [The collaborative case-based ‘whisper exam’ is feasible to implement as summative assessment in undergraduate medical education, with a 93.1% pass rate among 350 third-year students](whisper-exam-feasible-summative-collaborative-assessment.md) — related
 - [Most students reported lower pre-exam anxiety before the collaborative whisper exam compared to traditional individual written examinations](whisper-exam-lower-perceived-stress.md) — related
-- [Cooperative team-based competition in a gamified course was associated with high reported enjoyment of group work, in contrast to studies using solely competitive elements](cooperative-team-competition-group-work-enjoyment.md) — related
+- [Most students in two gamified courses built on cooperative team competition said they enjoyed group work, though no comparison course was surveyed](cooperative-team-competition-group-work-enjoyment.md) — related

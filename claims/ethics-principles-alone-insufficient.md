@@ -45,6 +45,6 @@ Background review section: the article reports, citing Whittaker et al. (2018), 
 
 
 ## Related Claims
-- [A university-wide Deliberative Democracy process enabled higher education stakeholders to integrate situated knowledge through structured dialogue to co-produce AAI-EdTech ethical principles](dd-co-production-situated-knowledge.md) — related
+- [Students, educators and leaders interviewed after a university deliberative democracy consultation described it as a structured dialogue that drew on their situated knowledge to co-produce ethical principles for AI and analytics in educational technology](dd-co-production-situated-knowledge.md) — related
 - [The article argues that formal rules and enforcement mechanisms alone are insufficient to shape student AI-use behaviour in practice](rules-and-enforcement-insufficient-for-ai-behaviour.md) — related
 - [AI adoption in higher education appears to progress faster than institutional policies, ethical frameworks, and governance structures, creating a policy–practice gap](ai-adoption-outpaces-governance-policy-practice-gap.md) — related

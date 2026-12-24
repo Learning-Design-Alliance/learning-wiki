@@ -46,7 +46,7 @@ Review synthesis of 21 articles reporting participant reactions, mostly assessed
 
 ## Related Claims
 
-- [Digital learning resources increase prescribing-related knowledge test scores compared with preintervention testing or no education](dlrs-increase-prescribing-knowledge-test-scores.md)
+- [Learners scored higher on prescribing knowledge tests after digital learning than before it or with no education, but not consistently higher than with traditional teaching](dlrs-increase-prescribing-knowledge-test-scores.md)
 - [Comparisons of digital microscopy and light microscopy show mixed results: students rated light microscopy higher for satisfaction while digital microscopy showed higher examination averages in one study, and several studies found no significant performance differences](digital-versus-light-microscopy-mixed-performance.md)
 - [Head-to-head comparisons of digital learning with traditional teaching show mixed results, with no overall advantage for either](dlr-versus-traditional-teaching-mixed.md) — related
 - [Digital learning resources show no between-group difference compared with clinical practice guidelines in most studies](dlr-versus-guidelines-no-difference.md) — related

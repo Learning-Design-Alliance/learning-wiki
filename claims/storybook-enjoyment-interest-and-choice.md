@@ -48,7 +48,7 @@ Thematic analysis of the open-ended questionnaire items on enjoyment. Students' 
 - [Interest](../learner-variables/interest.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Free choice of book motivated students to read more and gain more enjoyment](rsa-free-book-choice-motivates.md) — related
+- [Students said that choosing their own book motivated them to read more and enjoy it more](rsa-free-book-choice-motivates.md) — related
 - [Autonomy, meaningful purpose, and interest improve intrinsic motivation and deeper processing](interest-autonomy-purpose-boost-motivation.md) — a broader claim this one bears on
 - [When choosing Layered Curriculum activities, students prioritized enjoyable activities and activities they believed they could do](students-choose-enjoyable-feasible-activities.md) — related
 - [Freedom of instruction added remarkably to the interest and happiness of children in the Bruckner experiment](bruckner-freedom-increased-interest-happiness.md) — related

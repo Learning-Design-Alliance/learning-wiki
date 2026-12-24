@@ -18,7 +18,7 @@ sources:
 # Least restrictive environment defined by two components: proximity to the regular educational environment and opportunity to interact with non-handicapped children
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The report defines the LRE concept from P.L. 94-142 and its regulations as having two central components. It states that "the dual com- ponents central to the concept of "least restrictive environment" are (1) the proximity of an educational program to the regular educational environment; and (2) the degree of opportunity for handicapped children to interact with non-handicapped children." This framework underlies all the state and local policies the report analyzes, and it grounds the report's argument that placement decisions must weigh both physical setting and social contact.
@@ -39,8 +39,8 @@ The report defines the LRE concept from P.L. 94-142 and its regulations as havin
 
 ### Claims
 
-- [Colorado's financial incentives for community alternatives and an interagency agreement were followed by a decline in residential institutional placements](../claims/colorado-deinstitutionalization-incentives-declined-placements.md) [+W]
-- [Tacoma's progressive inclusion program pervaded district operations and limited out-of-district placements to two over twenty years](../claims/progressive-inclusion-limited-out-of-district-placements.md) [+W]
+- [After Colorado introduced financial incentives for community alternatives and an interagency agreement, residential placements fell by 7% in 1981 and 1982, then rose slightly in 1983](../claims/colorado-deinstitutionalization-incentives-declined-placements.md) [+W]
+- [Tacoma, which moved special programs from a separate school into regular schools, reported only two out-of-district placements in twenty years](../claims/progressive-inclusion-limited-out-of-district-placements.md) [+W]
 
 ## Related Theories
 

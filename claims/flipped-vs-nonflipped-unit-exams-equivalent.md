@@ -47,6 +47,6 @@ Quasi-experimental comparison of two sections of a nonmajors biology course (n =
 ## Related Claims
 - [Flipped and nonflipped active classrooms perform equally on a comprehensive final exam, on both low-level and high-level items](flipped-vs-nonflipped-final-exam-equivalent.md) — possibly the same claim (merge candidate)
 - [The highly structured active-learning conditions outperformed the less-structured original format only on low-level recall items](structured-active-learning-outperformed-original-low-level-only.md) — related
-- [Learning gains in flipped classrooms are most likely attributable to active learning rather than the order of instructor facilitation](active-learning-not-flipping-drives-gains.md) — a broader claim this one bears on
+- [When both versions of a biology course use active learning, a flipped class gives no higher learning gains than a nonflipped one](active-learning-not-flipping-drives-gains.md) — a broader claim this one bears on
 - [Scientific reasoning gains (LCTSR) are equal between flipped and nonflipped active classrooms and significant within both](lctsr-reasoning-gains-equal-flipped-nonflipped.md) — related
 - [Students in both conditions rank in-class instructor-facilitated activities as more influential to learning than at-home work, regardless of phase](in-class-activities-ranked-more-influential-both-conditions.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The number of search blocks impacts search quality: fewer blocks yield higher sensitivity and lower precision"
-description: "The number of search blocks impacts search quality: fewer blocks yield higher sensitivity and lower precision"
+title: "Literature searches built from fewer search blocks tend to have higher sensitivity and lower precision, on limited evidence"
+description: "Literature searches built from fewer search blocks tend to have higher sensitivity and lower precision, on limited evidence"
 id: search-block-count-impacts-sensitivity-precision
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# The number of search blocks impacts search quality: fewer blocks yield higher sensitivity and lower precision
+# Literature searches built from fewer search blocks tend to have higher sensitivity and lower precision, on limited evidence
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across the included studies, search strategies with fewer search blocks retrieved more hits, showing higher sensitivity and lower precision, suggesting block count drives the sensitivity-precision trade-off. [→ Mette Brandt Eriksen 2018](#mette-brandt-eriksen-2018)
+`q2 i?` In two of the three included studies, search strategies with fewer search blocks showed higher sensitivity and lower precision when the full search output was counted, suggesting that the number of blocks affects both. [→ Mette Brandt Eriksen 2018](#mette-brandt-eriksen-2018)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Mette Brandt Eriksen, PhD; Tove Faber Frandsen, PhD. (2018). The impact of patie
 
 `q2 · i?` · `review · r3`
 
-The review's cross-study synthesis of the PIC-versus-PICO and PICO-versus-PICOS/SPIDER comparisons: the three-block PIC strategy showed higher sensitivity and lower precision than four-block PICO, matching the pattern where PICO (three blocks) outperformed four-block PICOS and six-block SPIDER on sensitivity. The review also notes "the more search blocks that are included, the more restricted the search output will be."
+The review's cross-study synthesis of the PIC-versus-PICO and PICO-versus-PICOS/SPIDER comparisons: the three-block PIC strategy showed higher sensitivity and lower precision than four-block PICO, matching the pattern where PICO (three blocks) outperformed four-block PICOS and six-block SPIDER on sensitivity. In the PIC-versus-PICO study this held only for the full search output; on the first 40 records PICO did better on both measures. The authors call the data on PICOS and SPIDER extremely limited. The review also notes "the more search blocks that are included, the more restricted the search output will be."
 
 > "Taken together, these results suggest that the number of search blocks impacts the quality of the search output as quantified by sensitivity and precision."
 

@@ -47,5 +47,5 @@ Secondary subgroup analysis of the anonymous questionnaire (n = 114) comparing m
 ## Related Claims
 - [Using the audience response system eduVote during seminars does not affect students' summative assessment performance in a controlled crossover study](ars-eduvote-no-summative-assessment-effect.md) — related
 - [Students evaluate the audience response system eduVote very positively, reporting stronger engagement and motivation](ars-eduvote-positive-student-perception.md) — related
-- [Model-observer gender combination affects mental effort invested during example study: male students invest less effort with a male model, female students more effort with a male model](gender-interaction-mental-effort-example-study.md) — related
+- [Male students reported less mental effort studying a video example with a male model than with a female model, and less than female students reported with the male model](gender-interaction-mental-effort-example-study.md) — related
 - [Students who feel uncomfortable answering questions in front of others especially profit from an anonymous audience response system](ars-benefits-uncomfortable-students.md) — related

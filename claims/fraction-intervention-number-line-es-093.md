@@ -10,11 +10,10 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-05
 sources:
   - id: fuchs-2015
-    resource: "https://www.researchgate.net/publication/Fraction-Intervention-for-Students-with-Mathematics-Difficulties"
-    title: "Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A. (2015). Fraction Intervention for Students with Mathematics Difficulties: Lessons Learned from Five Randomized Control Trials. Vanderbilt University. https://www.researchgate.net/publication/Fraction-Intervention-for-Students-with-Mathematics-Difficulties"
+    resource: "https://eric.ed.gov/?id=ED569131"
+    title: "Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A. (2015). Fraction Intervention for Students with Mathematics Difficulties: Lessons Learned from Five Randomized Control Trials. Vanderbilt University. https://eric.ed.gov/?id=ED569131"
     author: "Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A."
     q: 3
     i: 3
@@ -34,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
@@ -46,7 +45,7 @@ sources:
 
 ### Fuchs 2015
 
-Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A. (2015). Fraction Intervention for Students with Mathematics Difficulties: Lessons Learned from Five Randomized Control Trials. Vanderbilt University. https://www.researchgate.net/publication/Fraction-Intervention-for-Students-with-Mathematics-Difficulties
+Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A. (2015). Fraction Intervention for Students with Mathematics Difficulties: Lessons Learned from Five Randomized Control Trials. Vanderbilt University. https://eric.ed.gov/?id=ED569131
 
 `q3 · i3` · `causal · r2`
 

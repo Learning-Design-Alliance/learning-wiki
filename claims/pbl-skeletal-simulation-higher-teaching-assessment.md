@@ -43,7 +43,7 @@ In the same randomized trial, independent-samples t-test on the 100-point teachi
 > "The results showed that the difference in teaching assessment scores between the two groups was highly statistically significant (t = 4.0990, P = 0.0002). The teaching assessment score of the PBL combined group was significantly higher than that of the PBL group"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article says it used an independent-samples t-test, but the printed means and SDs with 40 per group give t of about 3.24, not 4.0990, and the printed p values fit 39 degrees of freedom. Baseline comparisons used paired tests (McNemar, Wilcoxon signed-rank, paired t) on independent groups, and the gender test is printed as chi-square = 11.0 with P = 1.0. The difference stays significant when recomputed.
 
 ## Related Claims
 - [PBL combined with skeletal simulation training yields higher teaching evaluation (satisfaction) scores than conventional PBL among orthopedic interns](pbl-skeletal-simulation-higher-teaching-evaluation.md) — related

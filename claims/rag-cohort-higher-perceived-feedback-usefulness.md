@@ -48,4 +48,4 @@ Same non-equivalent cohort quasi-experiment (Fall 2023, n = 96; Spring 2024, n =
 - [Students in the RAG-enhanced cohort perceived AI-generated feedback as higher quality than the pre-RAG cohort](rag-cohort-higher-perceived-feedback-quality.md) — related
 - [Students in the RAG-enhanced cohort did not differ significantly from the pre-RAG cohort in how actionable they perceived AI feedback to be](rag-no-gain-perceived-actionability.md) — related
 - [Students rate LLM-generated response-level feedback favourably, with clarity and perceived accuracy highest and actionability and usefulness lowest](llm-response-feedback-clarity-accuracy-highest-actionability-usefulness-lowest.md) — related
-- [Students rated faculty-reviewed AI-generated pharmacology feedback favourably, with median scores of 4 out of 5 across clarity, actionability, confidence and usefulness](students-rate-moderated-ai-feedback-median-4-of-5.md) — related
+- [Students rated faculty-reviewed AI-generated pharmacology feedback 4 out of 5, but 8 of 20 AI feedback files needed faculty amendment before release](students-rate-moderated-ai-feedback-median-4-of-5.md) — related

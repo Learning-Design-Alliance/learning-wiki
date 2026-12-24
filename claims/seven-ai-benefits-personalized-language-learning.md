@@ -48,5 +48,5 @@ The article reports this second-hand from Chen et al.'s review of 220 research a
 - [AI-powered corrective feedback and repeated practice enhance oral language skills (Communicative Capacity Pathway)](ai-improves-speaking-proficiency-feedback-practice.md) — related
 - [AI chatbots support skills development in writing, problem-solving, and group discussion facilitation](chatbot-skills-development.md) — related
 - [AI reduces foreign language anxiety and strengthens self-efficacy and self-confidence, supporting the Affective Foundation Pathway](ai-reduces-fl-anxiety-private-practice.md) — related
-- [AI chatbots provide students detailed feedback, step-by-step homework solutions, and self-quizzing support](chatbot-homework-study-assistance.md) — related
+- [Reviewed papers name detailed feedback, step-by-step homework solutions and self-quizzing as main ways AI chatbots can support students](chatbot-homework-study-assistance.md) — related
 - [Language gains from chatbot practice show limited transfer to real-world communication, and collaborative chatbots are hard to extend beyond structured subjects, a review reports](chatbot-gains-limited-transfer-beyond-structured-domains-review.md) — reports the opposite

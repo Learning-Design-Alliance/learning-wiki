@@ -55,4 +55,4 @@ The report's own abstract states that it "details second-year results from Mathe
 - [Chicago TAP increased the amount of mentoring, promotion opportunities, and compensation in participating schools relative to non-TAP schools](chicago-tap-increased-mentoring-promotion-compensation.md) — related
 - [Educators were largely receptive to evaluation and compensation strategies, with 65 to 84 percent satisfied with feedback and pay-for-performance improving some job satisfaction](educators-receptive-to-feedback-and-compensation-strategies.md) — related
 - [Over two decades, Chicago teachers reported increasing program coherence and higher trust in their principals](teacher-reports-coherence-trust-increased.md) — related
-- [No additional benefit identified for the 49 schools that self-funded a second year](ctg-no-additional-benefit-second-year.md) — related
+- [Challenge the Gap showed no overall attainment benefit in the 49 schools that paid for a second year, compared with matched schools](ctg-no-additional-benefit-second-year.md) — related

@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-04
 recheck_by: 2028
 sources:
   - id: mclachlan-jc-2025
@@ -26,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Studies linking earlier assessment scores to later workplace outcomes found positive relationships for written tests, OSCEs and SJTs, including inverse relationships with subsequent disciplinary action. [→ McLachlan JC 2025](#mclachlan-jc-2025)
@@ -39,7 +38,7 @@ McLachlan JC, Auta A, Ajiboye A. (2025). Assessment and evaluation of prescribin
 
 `q2 · i?` · `review · r2`
 
-The review's narrative synthesis of predictive validity studies (peer ratings, prescribing indicators, supervisor ratings, disciplinary outcomes) concludes that "written tests of declarative knowledge, practical tests such as OSCEs, and Situational Judgement Tests all have predictive validity for later clinical practice."
+Some of the studies behind this conclusion measured clinical skills other than prescribing, and none of the 54 articles on prescribing assessments in the systematic review reported predictive validity. The review's narrative synthesis of predictive validity studies (peer ratings, prescribing indicators, supervisor ratings, disciplinary outcomes) concludes that "written tests of declarative knowledge, practical tests such as OSCEs, and Situational Judgement Tests all have predictive validity for later clinical practice."
 
 > "The unequivocal conclusion that can be drawn is that written tests of declarative knowledge, practical tests such as OSCEs, and Situational Judgement Tests all have predictive validity for later clinical practice."
 

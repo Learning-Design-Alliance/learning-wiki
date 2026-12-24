@@ -60,7 +60,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 5 studies · 3 quant-synthesis `r2`, 1 causal `r1`, 1 review `r2` · `q1`–`q3`
-> **Currency** · newest study 2022 · 4 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2022 · 3 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 
@@ -126,7 +126,7 @@ A quasi-experiment with Iranian intermediate EFL learners compared two ways of t
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*In second-language grammar, does explicit instruction about a form help more than leaving it to implicit exposure?* This table gathers the studies behind this claim and the 22 narrower claims that bear on it: **20 distinct studies** (6 review, 6 causal, 4 quant-synthesis, 4 theoretical), `q1`–`q3`, 0 of 20 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*In second-language grammar, does explicit instruction about a form help more than leaving it to implicit exposure?* This table gathers the studies behind this claim and the 22 narrower claims that bear on it: **23 distinct studies** (9 causal, 6 review, 4 quant-synthesis, 4 theoretical), `q1`–`q3`, 1 of 23 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -139,16 +139,19 @@ A quasi-experiment with Iranian intermediate EFL learners compared two ways of t
 | Calderon 1982 | q2 · theoretical · r1 | i? | [A 1982 bilingual-education teacher-training packet asserts, citing Krashen, that repetitiv](drill-and-grammar-focus-ineffective-for-l2-acquisition.md) (counts against) |
 | [Bill VanPatten 2010](https://doi.org/10.6018/ijes/2010/1/113951) | q1 / q2 · theoretical · r3 | i? | [Mental representation is not amenable to direct explicit instruction because UG and parser](mental-representation-not-directly-instructable.md) (counts against); [Learners acquired untaught syntactic properties but failed to show sensitivity to agreemen](untaught-syntax-acquired-taught-agreement-not.md) (counts against); [Applying skill theory to grammar conflates constructs: pedagogical rules are not what exis](grammar-as-skill-is-a-conflation.md) (counts against) |
 | [Stahl Fairbanks 1986](https://doi.org/10.3102/00346543056001072) | q3 · quant-synthesis · r? | i? | [Pairing Contextual Encounters With Explicit Instruction Produces Stronger Vocabulary Outco](pairing-contextual-encounters-with-explicit-instruction-produces-stronger-vocabulary-outcomes-than-either-alone.md) (qualifies) |
+| [Sok & Han 2020](https://doi.org/10.35869/vial.v0i17.1467) | q3 · causal · r2 | i? | [Pairing Contextual Encounters With Explicit Instruction Produces Stronger Vocabulary Outco](pairing-contextual-encounters-with-explicit-instruction-produces-stronger-vocabulary-outcomes-than-either-alone.md) (qualifies) |
+| [Le-Thi et al. 2017](https://doi.org/10.18806/tesl.v34i3.1276) | q3 · causal · r2 | i3 · large effects of adding explicit teaching to the coursebook, partial eta squared = .443 to .679 | [Pairing Contextual Encounters With Explicit Instruction Produces Stronger Vocabulary Outco](pairing-contextual-encounters-with-explicit-instruction-produces-stronger-vocabulary-outcomes-than-either-alone.md) (qualifies) |
+| [Antia et al. 2021](https://doi.org/10.1093/deafed/enab002) | q2 · causal · r2 | i? | [Pairing Contextual Encounters With Explicit Instruction Produces Stronger Vocabulary Outco](pairing-contextual-encounters-with-explicit-instruction-produces-stronger-vocabulary-outcomes-than-either-alone.md) (qualifies) |
 | [Üstündağ-Algın 2025](https://doi.org/10.61871/mj.v49n4-2) | q2 · causal · r1 | i? | [EFL preparatory students explicitly taught four reading comprehension strategies with shor](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) (supports) |
 | Ellis 1991 | q2 · review · r2 | i? | [Comprehensible input alone is insufficient for acquisition of high levels of grammatical p](comprehensible-input-insufficient-grammar-acquisition.md) (supports) |
 | [Yingli Wang 2008](https://doi.org/10.5539/elt.v1n1p83) | q2 · review · r2 | i? | [Unpressured within-task planning improves accuracy only when attention is guided to form](unpressured-within-task-planning-form-focused-accuracy.md) (supports) |
-| Barnawi 2010 | q2 · theoretical · r3 | i? | [Review reports that asking students to notice particular errors decreased errors in a subs](noticing-errors-decreases-errors-preserves-quality.md) (supports) |
+| Barnawi 2010 | q2 · theoretical · r3 | i? | [When students were asked to notice particular errors in their writing, errors fell in the next draft without lower overall quality, in one study (Chandler, 2003) as reported by Barnawi](noticing-errors-decreases-errors-preserves-quality.md) (supports) |
 | [Naeimeh Bakshiri 2011](https://doi.org/10.26634/jelt.1.2.1457) | q2 · causal · r1 | i? | [Proactive FOF improved grammar more than reactive FOF at both beginner and upper-intermedi](proactive-fof-advantage-both-proficiency-levels.md) (supports) |
 | [Rick de Graaff 1997](https://doi.org/10.1017/s0272263197002064) | q3 · causal · r1 | i? | [Explicit instruction facilitates the acquisition of L2 grammar](explicit-instruction-facilitates-l2-grammar-acquisition.md) (supports) |
 | [Roy Lyster 2004](https://doi.org/10.1017/s0272263104263021) | q3 · causal · r2 | i? | [Form-focused instruction on noun endings significantly increases French immersion students](ffi-noun-endings-improves-gender-attribution.md) (supports) |
 | [Rod Ellis 2002](https://doi.org/10.1017/s0272263102002073) | q2 · review · r? | i? | [Form-focused instruction can contribute to the acquisition of second language implicit kno](ffi-contributes-to-implicit-l2-knowledge.md) (supports); [The success of form-focused instruction in building implicit knowledge depends on the choi](ffi-success-moderators-structure-and-extent.md) (qualifies) |
 | [Darcy 2018](https://doi.org/10.5070/b5.35963) | q1 · theoretical · r2 | i? | [Learners receiving both form- and meaning-focused instruction improved more than a form-fo](form-and-meaning-focus-beats-form-only.md) (qualifies) |
-| Young-Scholten 1999 | q2 · review · r1 | i? | [Successes of form-focused manipulation of input in adult L2 are illusory with respect to l](form-focused-input-manipulation-illusory-for-competence.md) (counts against); [A 1999 conference paper reports, citing White (1991) and Schwartz and Gubala-Ryzak (1992),](white-adverb-placement-negative-evidence-failed.md) (counts against) |
+| Young-Scholten 1999 | q2 · review · r1 | i? | [A 1999 conference paper argues that gains from form-focused manipulation of input in adult L2 learning change performance but not underlying linguistic competence](form-focused-input-manipulation-illusory-for-competence.md) (counts against); [A 1999 conference paper reports, citing White (1991) and Schwartz and Gubala-Ryzak (1992),](white-adverb-placement-negative-evidence-failed.md) (counts against) |
 | [Susanne Carroll 1992](https://doi.org/10.1017/s0142716400005555) | q3 · causal · r? | i? | [Explicit correction did not produce evidence of learned morphological generalizations to n](correction-no-learned-generalizations-novel-stimuli.md) (counts against) |
 <!-- synthesis:end -->
 
@@ -190,5 +193,5 @@ A quasi-experiment with Iranian intermediate EFL learners compared two ways of t
 - [Explicit metalinguistic feedback outperforms recasts on the delayed oral imitation posttest measuring implicit knowledge](metalinguistic-feedback-beats-recasts-delayed-oral-imitation.md) — related
 - [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](comprehensible-input-insufficient-grammar-acquisition.md) — related
 - [Metalinguistic feedback produced system learning, generalizing to verbs not included in the treatment](metalinguistic-feedback-generalizes-new-items.md) — related
-- [Explicit and task-based genre instruction lead EFL students to outperform implicit and self-study instruction on lexical and discourse features of classified ads.](explicit-task-based-outperform-implicit-self-study-classified-ads.md) — a narrower finding that bears on this claim
+- [EFL students given explicit or task-based genre instruction made fewer lexical and discourse errors in classified ads than students given implicit or self-study instruction](explicit-task-based-outperform-implicit-self-study-classified-ads.md) — a narrower finding that bears on this claim
 - [Passive, exposure-based training before test boosts learning of both simple and complex grammatical rules relative to test-only performance](exposure-training-boosts-grammar-learning.md) — related

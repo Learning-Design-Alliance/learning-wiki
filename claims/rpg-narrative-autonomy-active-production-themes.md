@@ -47,7 +47,7 @@ Thematic analysis of experimental-group participants' open-ended survey response
 ## Related Claims
 - [The RPG group reported more positive engagement and perceived effectiveness than the control group across all survey measures](rpg-higher-engagement-survey-ratings.md) — a broader claim this one bears on
 - [Students' open-ended feedback centered on teamwork, freedom and autonomy, the link between theory and reality, time constraints, low-cost tools, and the pleasure of being in the forest](student-feedback-themes-forest-physics.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Only the most highly engaged RPG participants spontaneously transferred game-fiction elements into post-test sentences, while most learners used daily-routine contexts](story-transfer-only-highly-engaged-learners.md) — related
 - [Focus group participants reported the virtual tour felt game-like and immersive and helped them understand the manufacturing process](vt-focus-group-motivation-immersion-comprehension.md) — related
 - [Participants perceived the biomimetic model as helpful for understanding abstract concepts and associated co-design with greater autonomy and active participation](hercules-vr-qualitative-biomimicry-codesign-perceptions.md) — related

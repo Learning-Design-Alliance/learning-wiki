@@ -49,4 +49,4 @@ Czech path model: PSS negatively predicted coping with study demands (B = -0.26 
 
 ## Related Claims
 - [Extraversion, Agreeableness, and Conscientiousness are positively associated with non-performance and performance components of academic achievement](personality-traits-academic-achievement-paths.md) — related
-- [Teacher psychological control positively predicts academic stress while autonomy support negatively predicts it in university students](teacher-psychological-control-positively-predicts-academic-stress.md) — related
+- [University students who perceive more psychological control from teachers report more academic stress, and those who perceive more autonomy support report slightly less](teacher-psychological-control-positively-predicts-academic-stress.md) — related

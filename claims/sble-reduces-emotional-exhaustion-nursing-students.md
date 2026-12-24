@@ -49,7 +49,7 @@ Paired t-test in the intervention group (n = 133) of the experimental study, com
 - [SBLE significantly increases perceived efficacy among nursing students](sble-increases-perceived-efficacy-nursing-students.md) — related
 - [SBLE significantly reduces cynicism among nursing students](sble-reduces-cynicism-nursing-students.md) — related
 - [Within the traditional classroom instruction group, burnout dimensions did not change significantly from pre-test to post-test](control-group-no-burnout-changes.md) — related
-- [A simulation-based group showed stronger emotional and clinical preparedness and knowledge-to-practice conversion than a seminar-based comparison group](sble-group-stronger-than-seminar-eol-preparedness.md) — related
+- [In interviews after clinical placement, nursing students trained by simulation came across as better prepared for end-of-life care than students trained by seminar](sble-group-stronger-than-seminar-eol-preparedness.md) — related
 - [Emotional exhaustion and depersonalization show no significant bivariate correlation with patient safety competency](burnout-dimensions-null-bivariate-psc.md) — related
 - [Pre-post evaluations in reviewed SBLE studies report significant gains in EOL knowledge and attitudes, but not uniformly across studies](pre-post-sble-gains-mixed.md) — related
 - [Interventions to reduce burnout are effective in reducing total burnout in students (g+ = 0.90)](interventions-reduce-total-student-burnout.md) — a broader claim this one bears on

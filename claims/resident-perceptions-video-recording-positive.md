@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Residents report positive perceptions of being recorded and of video review, with discomfort typically fading
-description: Residents report positive perceptions of being recorded and of video review, with discomfort typically fading
+title: "In four studies residents tolerated being recorded or found video review useful for learning, and in one of them initial discomfort disappeared"
+description: "In four studies residents tolerated being recorded or found video review useful for learning, and in one of them initial discomfort disappeared"
 id: resident-perceptions-video-recording-positive
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-024-06515-7"
     title: "Robbrecht M, Van Winckel M, Mulder A, Embo M. (2025). What is the learning effect of video review in postgraduate medical education: a systematic review. BMC Medical Education. https://doi.org/10.1186/s12909-024-06515-7"
     author: Robbrecht M, Van Winckel M, Mulder A, Embo M.
-    q: 2
+    q: 3
     i: "?"
     kind: quant-synthesis
     rigour: 2
 ---
 
-# Residents report positive perceptions of being recorded and of video review, with discomfort typically fading
+# In four studies residents tolerated being recorded or found video review useful for learning, and in one of them initial discomfort disappeared
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q2`
+> **Evidence** · 1 study · quant-synthesis `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Four studies addressed perceptions of being recorded; residents were conscious of recording but not hindered, initial discomfort disappeared, and some favoured video review over verbal feedback. [→ Robbrecht M 2025](#robbrecht-m-2025)
+`q3 i?` Four studies addressed perceptions of being recorded; residents were conscious of recording but not hindered, in one study initial discomfort disappeared, and in another residents favoured video review over verbal feedback. [→ Robbrecht M 2025](#robbrecht-m-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Robbrecht M, Van Winckel M, Mulder A, Embo M. (2025). What is the learning effect of video review in postgraduate medical education: a systematic review. BMC Medical Education. https://doi.org/10.1186/s12909-024-06515-7
 
-`q2 · i?` · `quant-synthesis · r2`
+`q3 · i?` · `quant-synthesis · r2`
 
 The review reports four studies on perceptions of being recorded: Parker et al. found residents were conscious of being recorded but not hindered; Birnbach et al. found initial discomfort disappeared by the end and reviewing motivated improvement; two studies found residents found video review beneficial for learning.
 

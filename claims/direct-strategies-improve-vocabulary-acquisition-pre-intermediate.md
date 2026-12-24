@@ -55,6 +55,6 @@ Quasi-experimental pre-test/post-test study of 30 Iranian EFL university student
 - [Teaching medical vocabulary through collocations produced higher posttest scores than traditional techniques in Iranian EFL medical students](collocation-instruction-outperforms-traditional-medical-vocabulary-teaching.md) — related
 - [Multimedia glosses improve EFL students' immediate vocabulary acquisition relative to reading the same texts without glosses](multimedia-glosses-improve-efl-vocabulary-acquisition.md) — related
 - [Computer assisted vocabulary instruction produces a statistically significant vocabulary gain in preschool EFL children](cavi-significant-vocabulary-gain-preschool.md) — related
-- [Demonstration technique significantly improves the vocabulary and grammar element of speaking in EFL learners](demonstration-technique-improves-vocabulary-grammar-efl-speaking.md) — related
+- [EFL students taught speaking with a demonstration technique scored higher on vocabulary and grammar after the teaching than before it](demonstration-technique-improves-vocabulary-grammar-efl-speaking.md) — related
 - [Low-proficiency Chinese EFL students use direct vocabulary learning strategies more frequently than indirect strategies (p<0.001).](efl-direct-strategies-more-frequent-than-indirect.md) — related
 - [Direct and indirect arts vocabulary teaching showed no significant post-test difference at any English proficiency level from elementary to upper-intermediate](direct-indirect-vocabulary-no-difference-by-cefr-level-arts-students.md) — related

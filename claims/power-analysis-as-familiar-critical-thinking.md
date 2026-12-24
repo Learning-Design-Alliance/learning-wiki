@@ -45,7 +45,7 @@ The authors' argumentative claim in the abstract, offered to reassure readers he
 
 
 ## Related Claims
-- [Ambiguous tasks with a revision step help students recognize the role of assumptions in mathematical activity](ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions.md) — related
+- [In two Japanese lessons, students given ambiguous tasks and then asked to make the answer unique came to recognise the role of assumptions](ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions.md) — related
 - [Community projects need conceptual framing to avoid narrowing the learning object](community-projects-need-conceptual-framing-to-avoid-narrowing-the-learning-object.md) — related
 - [Multimodal, culturally grounded formative assessment supports engagement and agency](multimodal-culturally-grounded-assessment-supports-engagement-and-agency.md) — related
 - [A guided posthumanist writing experiment showed a student internalizing a posthumanist ontology, yet her evaluative criteria remained human-centric](asuka-posthumanist-experiment-human-centric-evaluation.md) — related

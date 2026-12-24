@@ -25,7 +25,7 @@ A PHP/MySQL-based dynamic WebQuest platform developed by Gülbahar et al. that l
 
 - [In a heuristic walkthrough usability test, both the student and academic participant groups completed the scenario tasks with approximately 75% success.](../claims/web-macerasi-usability-75-percent-success.md) [+M]
 - [Gender and group interact significantly in the WebQuest effect on spiritual intelligence](../claims/gender-group-interaction-webquest-spiritual-intelligence.md) [+W]
-- [Using a WebQuest significantly enhances 4th graders' spiritual intelligence in favor of the experimental group](../claims/webquest-enhances-spiritual-intelligence-experimental.md) [+W]
+- [4th graders who used a WebQuest rated themselves higher on a spiritual intelligence scale than an untreated control group](../claims/webquest-enhances-spiritual-intelligence-experimental.md) [+W]
 
 ## Related Products and Programmes
 -

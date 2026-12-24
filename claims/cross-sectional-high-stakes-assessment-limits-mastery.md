@@ -45,4 +45,4 @@ Argument in the eighth commandment (§2.8), phrased ironically against cross-sec
 
 
 ## Related Claims
-- [GRS identifies station-level failures that checklist scores do not capture in a high-stakes OSCE](grs-discriminates-station-failures-checklists-miss.md) — related
+- [In one 15-station OSCE, examiners' global ratings recorded six station failures where checklist scores recorded none, although global ratings were higher overall](grs-discriminates-station-failures-checklists-miss.md) — related

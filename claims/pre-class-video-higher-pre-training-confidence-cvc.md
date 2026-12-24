@@ -47,6 +47,6 @@ Pre-session questionnaire confidence ratings (1–10) in the randomized trial. T
 ## Related Claims
 - [Control-group trainees show the largest checklist and confidence gains after hands-on training, consistent with a ceiling effect](control-group-largest-post-training-gains-cvc.md) — related
 - [Pre-training assessment completion time does not differ significantly among groups in the intention-to-treat analysis; the as-treated analysis shows POV faster than control](pov-faster-completion-time-as-treated-cvc.md) — related
-- [Pre-class videos raise pre-training checklist scores in ultrasound-guided CVC, with the POV group highest](pre-class-video-higher-pre-training-checklist-cvc.md) — related
+- [Pre-class videos, whether filmed from a first-person or side view, raise pre-training checklist scores in ultrasound-guided CVC compared with no video](pre-class-video-higher-pre-training-checklist-cvc.md) — related
 - [In an RCT of ICU nurses summarised by a scoping review, the simulation-based education group improved within-group in knowledge, confidence and competence but did not differ from the video-only control at 6 weeks](sbe-icu-within-group-gains-no-between-group.md) — related
 - [Integrated instructional videos increased first-year medical students' self-reported confidence performing spine/gait examinations compared with standard preparation materials](integrated-video-confidence-spine-gait-examination.md) — related

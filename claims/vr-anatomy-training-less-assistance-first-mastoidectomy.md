@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Novices trained with VR anatomy materials request less assistance during their first mastoidectomy than novices trained with traditional materials
-description: Novices trained with VR anatomy materials request less assistance during their first mastoidectomy than novices trained with traditional materials
+title: "Novices trained with VR anatomy materials asked for less assistance during their first mastoidectomy than novices trained with traditional materials, but were no faster and did no better work"
+description: "Novices trained with VR anatomy materials asked for less assistance during their first mastoidectomy than novices trained with traditional materials, but were no faster and did no better work"
 id: vr-anatomy-training-less-assistance-first-mastoidectomy
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Novices trained with VR anatomy materials request less assistance during their first mastoidectomy than novices trained with traditional materials
+# Novices trained with VR anatomy materials asked for less assistance during their first mastoidectomy than novices trained with traditional materials, but were no faster and did no better work
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In a randomised study of 30 medical students, the VR-trained group requested assistance significantly fewer times during mastoidectomy on a 3D-printed temporal bone than the traditionally trained group. [→ Tapiala Jesse 2023](#tapiala-jesse-2023)
+`q3 i?` In a randomised study of 30 medical students, the VR-trained group requested assistance significantly fewer times during mastoidectomy on a 3D-printed temporal bone than the traditionally trained group, but the groups did not differ in operating time, surgical outcome or the composite performance score. [→ Tapiala Jesse 2023](#tapiala-jesse-2023)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Tapiala Jesse, Iso-Mustajärvi Matti, Timonen Tomi, Vrzáková Hana, Dietz Aarno
 
 `q3 · i?` · `causal · r2`
 
-Prospective randomised study of 30 medical students randomised to VR (n = 16) or traditional training (n = 14). Assistance requests were logged with custom software during drilling on 3D-printed temporal bones: "The difference was statistically significant (p = 0.022)".
+Prospective randomised study of 30 medical students randomised to VR (n = 16) or traditional training (n = 14). Assistance requests were logged with custom software during drilling on 3D-printed temporal bones: "The difference was statistically significant (p = 0.022)". Operating time (p = 0.498), the total Welling score for surgical outcome (p = 0.142) and the composite score (p = 0.984) did not differ significantly.
 
 > "On average, participants in the VRT group required assistance 10.7 times (SD 5.63) while the control group did so 15.5 times (SD 7.06). The difference was statistically significant (p = 0.022)."
 

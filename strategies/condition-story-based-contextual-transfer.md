@@ -41,7 +41,7 @@ The authors recommend going beyond implicit transfer: "explicitly condition stud
 
 - [Overall cumulative final exam scores showed no significant difference before versus after implementing the story](../claims/final-exam-overall-no-significant-difference.md) [~W]
 - [Scores on two functional-knowledge final exam questions were significantly higher after the story, but a multipart ATP question showed no significant change](../claims/functional-knowledge-exam-questions-mixed.md) [~W]
-- [Students ranked lectures with storytelling among the most helpful learning resources and mentioned the story positively in evaluations](../claims/storytelling-ranked-top-learning-resource.md) [+W]
+- [Lectures with storytelling tied for the learning resource students most often named as helpful, and every course-evaluation mention of the story was positive](../claims/storytelling-ranked-top-learning-resource.md) [+W]
 
 ## Related Patterns
 - [Context-Based Learning](../patterns/context-based-learning.md): carries out Apply

@@ -45,5 +45,5 @@ Split-plot ANOVA interaction term from the same 91-PST analysis; the between-sub
 
 
 ## Related Claims
-- [Asynchronous video communication and feedback enhance social presence and helped sustain engagement and connections between socially isolated faculty and students during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — related
+- [Asynchronous video is reported to enhance social presence and to have helped keep isolated faculty and students connected during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — related
 - [Presence in the Minecraft.edu 360 video is strongly negatively correlated with field-of-view twitches, a proxy for visual attention](presence-negatively-correlated-twitches.md) — related

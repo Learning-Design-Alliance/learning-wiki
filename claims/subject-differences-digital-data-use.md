@@ -47,6 +47,6 @@ Post hoc comparisons following the multilevel regression in the same survey (N =
 
 
 ## Related Claims
-- [Alpha of knowledge tests is higher for language and mathematics than for science and social sciences/humanities](knowledge-test-alpha-domain-differences.md) — related
-- [Subject domain moderates the adaptive teaching effect: benefits in languages, none in STEM or humanities](domain-moderates-adaptive-teaching-effect.md) — related
+- [Alpha of knowledge tests is higher for language than for science, and higher for language and mathematics than for social sciences and humanities](knowledge-test-alpha-domain-differences.md) — related
+- [Classes taught with technology-supported adaptive units outperformed parallel classes in languages, but not in STEM or humanities](domain-moderates-adaptive-teaching-effect.md) — related
 - [TEDDICS differs across main subjects — humanities teachers emphasize digital skills more — but not across gender groups](teddics-subject-differences-no-gender-differences.md) — related

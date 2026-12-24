@@ -46,5 +46,5 @@ Final-evaluation questionnaire data from all 26 pilot-study students, with self-
 
 ## Related Claims
 - [In a bedside clinical examination course, an app-based blended-learning group improved significantly more on multiple-choice tests than a control group using paper course notes](app-blended-learning-higher-mc-improvement-pilot.md) — related
-- [SDH integration does not compromise theoretical knowledge, physical examination, or diagnostic analysis versus CBL alone](sdh-integration-preserves-core-clinical-knowledge.md) — related
+- [Adding social determinants of health to CBL made no significant difference to theoretical knowledge, physical examination or diagnostic analysis versus CBL alone](sdh-integration-preserves-core-clinical-knowledge.md) — related
 - [No statistically significant treatment–contrast differences emerged when students were compared within similar initial CEFR ability sub-groups](no-subgroup-differences-cefr-levels.md) — related

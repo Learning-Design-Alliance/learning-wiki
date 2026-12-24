@@ -38,7 +38,7 @@ A learning management model for secondary mathematics designed to improve creati
 - Mathematics learning achievement in probability and statistics
 
 ### Claims
-- [Model Pretest Posttest Gains Creative Thinking Achievement](../claims/model-pretest-posttest-gains-creative-thinking-achievement.md) [+M]
+- [Model Pretest Posttest Gains Creative Thinking Achievement](../claims/model-pretest-posttest-gains-creative-thinking-achievement.md) [+W]
 - [Experimental Higher Creative Thinking Than Control](../claims/experimental-higher-creative-thinking-than-control.md) [+M]
 - [Model Efficiency Index Achievement Creative Thinking](../claims/model-efficiency-index-achievement-creative-thinking.md) [+M]
 

@@ -42,7 +42,7 @@ Because fellow error appeared most attributable to Doppler technique rather than
 - [Fellow measurement error appears most attributable to Doppler measurement technique pitfalls rather than image quality or systematic bias](../claims/fellow-error-doppler-technique-pitfalls.md) [+W]
 - [Fellow VTI error showed an unexpected weak positive correlation with the number of previous exams performed (r = 0.37, P = 0.042)](../claims/fellow-error-increases-with-sequential-exams.md) [~W]
 - [After a brief mastery learning intervention, critical care fellows' LVOT VTI measurements correlate strongly with cardiologist-reported values (r = 0.73)](../claims/fellow-lvot-vti-strong-correlation-cardiologist.md) [+W]
-- [Fellows required an average of 4.5 training sessions (about 90 minutes of individualized bedside instruction) to reach the mastery learning standard, and 7 of 11 recruited fellows met it](../claims/mastery-learning-sessions-to-mps-echocardiography.md) [+W]
+- [Seven of 11 critical care fellows met a mastery standard for bedside echocardiographic measurement, after an average of 4.5 individual training sessions (about 90 minutes)](../claims/mastery-learning-sessions-to-mps-echocardiography.md) [+W]
 
 ## Related Strategies
 - 

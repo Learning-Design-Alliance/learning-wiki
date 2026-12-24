@@ -46,4 +46,4 @@ Data snapshot of pre- and posttest content-knowledge scores for 18 participants,
 
 ## Related Claims
 - [Sattaa Interest Understanding Trends](sattaa-interest-understanding-trends.md)
-- [Students learned chemistry content from the game-based learning session, with significant pretest-to-posttest gains](learning-occurred-cosmiclean-session.md) — related
+- [Secondary students' chemistry knowledge scores rose from pretest to posttest around a single game-based session, with no group that did not play for comparison](learning-occurred-cosmiclean-session.md) — related

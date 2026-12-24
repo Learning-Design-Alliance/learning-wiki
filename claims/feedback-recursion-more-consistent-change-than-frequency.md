@@ -66,5 +66,5 @@ Synthesising recursive and frequency-oriented studies across the included interv
 ## Related Claims
 - [Students who liked writing more and held stronger recursive process beliefs perceived MI Write as more useable, useful, and desirable](liking-writing-recursive-beliefs-positive-predictors.md) — related
 - [Because iCPR performance is highly repeatable over a week, performance changes after training can be attributed to true skill decay rather than inconsistent performance](icpr-skill-decay-not-natural-variation.md) — related
-- [Extensive reading improves vocabulary acquisition and spelling through repeated meaningful exposure](extensive-reading-improves-vocabulary-and-spelling.md) — a broader claim this one bears on
+- [Extensive reading is reported to build vocabulary through repeated exposure to words in context, and is strongly related to better spelling](extensive-reading-improves-vocabulary-and-spelling.md) — a broader claim this one bears on
 - [Simulated infant CPR performance shows a high degree of within-day reliability, with excellent ICCs for chest compression rate, depth, residual leaning and duty cycle](icpr-within-day-reliability-excellent.md) — related

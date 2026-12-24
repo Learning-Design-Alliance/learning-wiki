@@ -17,7 +17,7 @@ sources:
 # Seasonal four-part scaffold: structuring a show as one step outward into the cosmos per Earth season
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The show was divided into four parts aligned to Earth's seasons, each simultaneously tracing a step outward from Earth into the Universe while staying anchored to Appalachian farming rhythms: Summer covered the celestial sphere and zodiac, Fall the Moon, Winter stars and planets, and Spring the Milky Way. The authors report that "the choice of scaffold is foundational to the progression of the story," helping them deconstruct a big topic into achievable goals and providing a metric for evaluating new material.
@@ -41,7 +41,7 @@ The show was divided into four parts aligned to Earth's seasons, each simultaneo
 ### Claims
 
 - [Roughly a third of school students in synchronous online sessions show misconceptions about seasons, polar day/night, and the zenith position of the Sun](../claims/school-students-astronomy-misconceptions-online-sessions.md) [+W]
-- [A non-negligible share of the general public holds misconceptions about the seasons, the poles, and the Sun's zenith position](../claims/general-public-astronomy-misconceptions-kahoot-2020.md) [+W]
+- [Among about 40 viewers who joined a live astronomy quiz, 23% thought summer comes from the Sun being closer and 25% put the polar day and night down to Earth's rotation](../claims/general-public-astronomy-misconceptions-kahoot-2020.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

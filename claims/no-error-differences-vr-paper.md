@@ -46,4 +46,4 @@ Null result from the repeated-measures ANOVA on errors (incorrect selection of n
 
 ## Related Claims
 - [No significant effect of condition, diagnosis or apathy on additional time played after the experiment](no-additional-time-differences.md) — related
-- [Increased motivation eliminated ADHD–TD differences on most attention measures but differences persisted in complex multitasking and commission errors](motivation-reduces-but-not-eliminates-adhd-deficits.md) — related
+- [With rewards and competition added, children with ADHD no longer differed significantly from typically developing children on most attention measures, but gaps remained in multitasking and commission errors](motivation-reduces-but-not-eliminates-adhd-deficits.md) — related

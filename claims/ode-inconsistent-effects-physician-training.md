@@ -46,9 +46,9 @@ Systematic review of 93 studies (N=16,895) comparing ODE and blended learning wi
 
 ## Related Claims
 - [Blended learning was significantly more effective than self-directed learning for improving physicians' knowledge in two studies](blended-learning-more-effective-knowledge.md) — a narrower finding that bears on this claim
-- [Blended ALS training with e-learning produced knowledge post-test scores statistically equivalent to traditional face-to-face training](blended-als-knowledge-posttest-equivalent.md) — a narrower finding that bears on this claim
+- [Blended ALS training with e-learning and traditional face-to-face training led to knowledge post-test scores that did not differ significantly](blended-als-knowledge-posttest-equivalent.md) — a narrower finding that bears on this claim
 - [No significant differences between online and face-to-face students on the written assignment, electronic test, or examination](no-mode-differences-identical-assessments.md) — a narrower finding that bears on this claim
 - [General course satisfaction was significantly higher in the traditional face-to-face group than in the blended e-learning group](als-satisfaction-higher-face-to-face.md) — a narrower finding that bears on this claim
-- [A blended learning program did not differ in effectiveness from face-to-face lessons for nurses' fever management learning, but produced higher satisfaction](blended-vs-face-to-face-fever-education-no-effectiveness-difference.md) — a narrower finding that bears on this claim
+- [In one quasi-experimental study of 59 paediatric nurses, a blended fever-management programme was as effective as face-to-face lessons, and nurses were more satisfied with it](blended-vs-face-to-face-fever-education-no-effectiveness-difference.md) — a narrower finding that bears on this claim
 - [Student ratings of self-efficacy, attitudes, and behaviors show a significant preference for the blended learning model](bl-significant-preference-self-efficacy-attitudes-behavior.md) — a narrower finding that bears on this claim
 - [Measured effects of student-facing reporting systems are mixed: 16% of articles examined behavior, 15% achievement, and 3% skills effects](measured-effects-mixed-behavior-achievement-skills.md) — related

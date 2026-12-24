@@ -17,7 +17,7 @@ sources:
 # The STEM education concept as an integrated meta-discipline using problem-driven, student-centred methods on interdisciplinary, authentic and contextualized problems
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article treats STEM education as having "evolved into a meta‐discipline, an integrated effort that removes the traditional barriers across subjects", relying on problem‐driven and student‐centred teaching methods bound by interdisciplinary, authentic and contextualized problems. In this study the concept was operationalized through case-based learning with multidisciplinary nursing content to train undergraduate nursing students' clinical thinking, critical thinking and problem-solving.

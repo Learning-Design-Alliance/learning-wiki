@@ -49,7 +49,7 @@ Regression analysis of 2011-13 cohorts taking fall tenth-grade PLAN, using the s
 - [Ninth-grade on-track status predicts graduation more strongly than prior achievement, with a 55 percentage point gap after controls](ontrack-predicts-graduation-beyond-prior-achievement.md) — related
 - [Students with higher eighth-grade achievement saw larger core GPA declines across the transition to high school](higher-achievers-larger-gpa-declines-transition.md) — related
 - [CPS students make smaller improvements on sequential EPAS tests from grade to grade than students nationally with the same prior scores](cps-epas-gains-below-national-median.md) — related
-- [ISAT scores are not comparable over time: students with identical earlier and later test scores earned different seventh-grade ISAT scores depending on the year tested](isat-scores-noncomparable-over-time.md) — related
+- [ISAT scores are not completely comparable over time: groups of students with nearly identical average fourth-grade scores and the same ninth-grade score had different average seventh-grade ISAT scores depending on the year tested](isat-scores-noncomparable-over-time.md) — related
 - [The ACT does not distinguish well among low-achieving students, while WorkKeys differentiates achievement levels among these students](act-weak-at-low-end-workkeys-differentiates.md) — related
 - [Teachers' persistent grade effects predict students' long-term outcomes](persistent-grade-effects-predict-long-term-outcomes.md) — related
 - [A high class rank at age 11 has a large robust effect on secondary school achievement at age 14](class-rank-effect-secondary-achievement.md) — related

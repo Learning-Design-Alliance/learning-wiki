@@ -46,6 +46,6 @@ Narrative review discussion citing prior studies of SBAR fidelity. The review re
 
 
 ## Related Claims
-- [SBAR-based simulation programs produce significant improvements in communication clarity for nursing students in six of twelve reviewed studies](sbar-simulation-improves-communication-clarity-nursing-students.md) — related
+- [In a review of twelve mostly quasi-experimental studies, six found significantly clearer communication among nursing students given SBAR-based simulation](sbar-simulation-improves-communication-clarity-nursing-students.md) — related
 - [Structured communication tools such as SBAR incorporated into simulation are associated with improved team coordination and information transfer](sbar-structured-communication-in-simulation.md) — related
 - [Simulation-based training is associated with improved patient safety-related skills and knowledge in undergraduate nursing students](simulation-improves-nursing-patient-safety-skills.md) — related

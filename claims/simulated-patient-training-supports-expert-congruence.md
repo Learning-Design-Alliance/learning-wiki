@@ -46,5 +46,5 @@ This is the authors' interpretation in the Discussion, not a tested result. They
 
 ## Related Claims
 - [Simulated-patient evaluations during formative interviews predict later OSCE performance in medical students](simulated-patient-evaluations-predict-osce-performance.md) — related
-- [Expert evaluation found the virtual patient realistic and immediate ACT feedback increased therapists' awareness of intervention choices](expert-evaluation-realism-and-feedback-awareness.md) — related
+- [Two psychologists rated an AI virtual patient as realistic and said its immediate ACT feedback made them more aware of their intervention choices](expert-evaluation-realism-and-feedback-awareness.md) — related
 - [Clearest LLM-teaching signals appear in settings with clearly defined tasks, immediate feedback, and repeated practice, such as simulated patients and structured feedback](llm-teaching-benefits-task-defined-feedback-settings.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Repeated 5-minute reversed-classroom workshops produced significantly greater ECG interpretation score gains than a single 2-hour lecture course over 5 weeks
-description: Repeated 5-minute reversed-classroom workshops produced significantly greater ECG interpretation score gains than a single 2-hour lecture course over 5 weeks
+title: "Students at a hospital using repeated 5-minute reversed-classroom ECG workshops gained more in ECG interpretation scores over 5 weeks than students at two hospitals giving a single 2-hour lecture course"
+description: "Students at a hospital using repeated 5-minute reversed-classroom ECG workshops gained more in ECG interpretation scores over 5 weeks than students at two hospitals giving a single 2-hour lecture course"
 id: reversed-classroom-workshops-beat-lecture-ecg
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Repeated 5-minute reversed-classroom workshops produced significantly greater ECG interpretation score gains than a single 2-hour lecture course over 5 weeks
+# Students at a hospital using repeated 5-minute reversed-classroom ECG workshops gained more in ECG interpretation scores over 5 weeks than students at two hospitals giving a single 2-hour lecture course
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`

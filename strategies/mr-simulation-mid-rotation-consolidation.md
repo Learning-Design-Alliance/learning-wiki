@@ -17,7 +17,7 @@ sources:
 # Integrate a mixed reality simulation session as a mid-rotation consolidation supplement to clinical teaching
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article presents EyelearnMR as a mid-rotation consolidation session that can be integrated into an existing rotation timetable without displacing core teaching: the 2-hour session and assessment were scheduled on days 8 and 9 of a 2-week posting. Because the hybrid curriculum was noninferior to traditional teaching with less clinical exposure, the authors conclude it "is an effective supplementary teaching tool in ophthalmic education and may confer additional learning benefits."
@@ -40,7 +40,7 @@ The article presents EyelearnMR as a mid-rotation consolidation session that can
 ## Claims
 
 - [Medical students using EyelearnMR plus traditional teaching scored significantly higher on a video-based ocular motility assessment than students receiving traditional teaching alone, despite less clinical exposure time](../claims/eyelearnmr-higher-video-assessment-scores.md) [+W]
-- [All EyelearnMR students achieved full marks on the examination-technique portion of the assessment compared with 70.8% of control students](../claims/eyelearnmr-full-marks-technique-portion.md) [+W]
+- [All EyelearnMR students achieved full marks on the examination-technique questions of a video-based test compared with 70.8% of control students](../claims/eyelearnmr-full-marks-technique-portion.md) [+W]
 - [No statistically significant difference between EyelearnMR and control groups on the examination-signs and pathology portions of the assessment](../claims/eyelearnmr-no-difference-examination-pathology.md) [~W]
 
 ## Related Patterns

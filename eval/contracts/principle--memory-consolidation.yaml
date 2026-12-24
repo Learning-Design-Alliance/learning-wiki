@@ -232,7 +232,7 @@ actions:
       quote: After a gap, measure before re-teaching.
     evidence:
     - claim: l2-fluency-gains-persist-weeks-without-practice
-      marker: ~M
+      marker: ~W
       anchor: Default design, while the relationship is untested
       contrast: descriptive
       scope:

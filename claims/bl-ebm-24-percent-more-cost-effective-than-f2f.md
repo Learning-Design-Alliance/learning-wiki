@@ -45,7 +45,7 @@ Cost-effectiveness analysis nested in a randomized trial at Monash University, c
 
 
 ## Related Claims
-- [Blended learning remains more cost-effective to operate only up to staffing levels 20% higher than face-to-face delivery](bl-cost-effective-up-to-20-percent-higher-staffing.md) — related
+- [In a cost model of an evidence-based medicine course, blended learning stayed more cost-effective to run than face-to-face teaching with 20% more staff time but not with 50% more, and only if the trial's slightly higher blended scores hold](bl-cost-effective-up-to-20-percent-higher-staffing.md) — related
 - [The sunk cost of transitioning to blended learning is recovered by lower running costs in the third program iteration, with growing present-value savings thereafter](bl-transition-cost-recovered-third-year.md) — related
 - [EBM competency does not differ significantly between medical students taught via blended learning versus face-to-face delivery](bl-f2f-no-significant-ebm-competency-difference.md) — related
 - [OTPD participation increases teachers' self-efficacy in many studies, but the proportion varies and one f2f-versus-BL comparison found higher increases in the f2f format](otpd-self-efficacy-gains-vary-by-format.md) — related

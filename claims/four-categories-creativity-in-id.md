@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Six ID and design experts' ways of experiencing creativity in instructional design resolve into four distinct categories of description"
-description: "Six ID and design experts' ways of experiencing creativity in instructional design resolve into four distinct categories of description"
+title: "Six instructional design experts experienced creativity in four ways: as a skill needing intention, as fundamental but unacknowledged in the field, as part of the designer's character, and as a challenge to teach"
+description: "Six instructional design experts experienced creativity in four ways: as a skill needing intention, as fundamental but unacknowledged in the field, as part of the designer's character, and as a challenge to teach"
 id: four-categories-creativity-in-id
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11423-025-10560-4"
     title: "Carolina Cuesta-Hincapie. (2025). Exploring expert perceptions of creativity in instructional design: a phenomenographic study. Education Tech Research Dev. https://doi.org/10.1007/s11423-025-10560-4"
     author: Carolina Cuesta-Hincapie
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Six ID and design experts' ways of experiencing creativity in instructional design resolve into four distinct categories of description
+# Six instructional design experts experienced creativity in four ways: as a skill needing intention, as fundamental but unacknowledged in the field, as part of the designer's character, and as a challenge to teach
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Phenomenographic analysis of expert interviews and questionnaire responses identified four qualitatively distinct categories of description for experiencing creativity in ID. [→ Carolina Cuesta-Hincapie 2025](#carolina-cuesta-hincapie-2025)
+`q1 i?` Phenomenographic analysis of expert interviews and questionnaire responses identified four qualitatively distinct categories of description: creativity as a skill that requires intentionality, as a fundamental but unacknowledged element of ID, as related to the designer's character, and as a pedagogical challenge in ID education. [→ Carolina Cuesta-Hincapie 2025](#carolina-cuesta-hincapie-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Carolina Cuesta-Hincapie. (2025). Exploring expert perceptions of creativity in instructional design: a phenomenographic study. Education Tech Research Dev. https://doi.org/10.1007/s11423-025-10560-4
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Phenomenographic analysis of 2019 unstructured Zoom interviews and 2023 open-ended questionnaire responses from six academic experts, iterated through Marton's analysis process, produced the categories. The article reports "four distinct ways of experiencing creativity and creativity in instructional design".
 
@@ -47,4 +47,4 @@ Phenomenographic analysis of 2019 unstructured Zoom interviews and 2023 open-end
 ## Related Claims
 - [Experts experience creativity as vital to instructional design practice but unacknowledged in the field and its curricula](creativity-unacknowledged-in-id.md) — related
 - [Experts describe reliance on linear, systematic ID process models as a risk that can suppress rather than foster creative thinking](linear-id-models-suppress-creativity.md) — a narrower finding that bears on this claim
-- [Phenomenographic analysis revealed qualitatively different levels of student understanding, from descriptive recall to causal interpretation to abstract inference](phenomenographic-levels-analogical-reasoning.md) — related
+- [In a black-box activity modelling Rutherford's experiment, 15 students' worksheets ranged from descriptive recall to causal interpretation to abstract inference about hidden structure](phenomenographic-levels-analogical-reasoning.md) — related

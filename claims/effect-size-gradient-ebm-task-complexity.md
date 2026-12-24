@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Advantage of game-based blended learning increases with cognitive complexity of EBM tasks, with no significant difference for question formulation
-description: Advantage of game-based blended learning increases with cognitive complexity of EBM tasks, with no significant difference for question formulation
+title: "Medical students taught evidence-based medicine with puzzle-based blended learning outscored lecture students on searching, appraising and applying evidence, but not on formulating questions"
+description: "Medical students taught evidence-based medicine with puzzle-based blended learning outscored lecture students on searching, appraising and applying evidence, but not on formulating questions"
 id: effect-size-gradient-ebm-task-complexity
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Advantage of game-based blended learning increases with cognitive complexity of EBM tasks, with no significant difference for question formulation
+# Medical students taught evidence-based medicine with puzzle-based blended learning outscored lecture students on searching, appraising and applying evidence, but not on formulating questions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` There was no significant difference between groups in the question formulation domain (1.77 vs 1.67, p = 0.542), while significant differences favored the intervention group in literature search, evidence appraisal, and application of evidence. [→ Zand Vahid 2026](#zand-vahid-2026)
+`q2 i?` There was no significant difference between groups in the question formulation domain (1.77 vs 1.67, p = 0.542), while the game-based blended group scored significantly higher in literature search, evidence appraisal, and application of evidence. [→ Zand Vahid 2026](#zand-vahid-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Zand Vahid, Bazi Ramin, Keshmiri Fatemeh. (2026). Game-based blended learning ve
 
 `q2 · i?` · `causal · r2`
 
-Independent t-tests across four ACE domains showed the intervention group scored notably higher in literature search (1.92 vs 1.64; p = 0.031), evidence appraisal (6.07 vs 4.54; p < 0.001), and application of evidence (3.33 vs 2.25; p < 0.001), but "no significant difference between the two groups in the 'question formulation' domain".
+Independent t-tests across four ACE domains showed the intervention group scored notably higher in literature search (1.92 vs 1.64; p = 0.031), evidence appraisal (6.07 vs 4.54; p < 0.001), and application of evidence (3.33 vs 2.25; p < 0.001), but "no significant difference between the two groups in the 'question formulation' domain". Groups were two consecutive monthly clerkship rotations (27 game-based, 31 lecture), not randomised. The authors read the pattern as an advantage that grows with task complexity, but they did not test this, and they print no effect size for the separate domains.
 
 > "there was no significant difference between the two groups in the 'question formulation' domain, with scores of 1.77 for the intervention group and 1.67 for the control group (p = 0.542)"
 

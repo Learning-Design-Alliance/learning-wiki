@@ -47,7 +47,6 @@ Phase 2 quality examination of the tentative model by seven experts in a focus g
 
 ## Related Claims
 - [Experts rate the model's individual elements as appropriate at the highest level overall (Mean = 4.65, S.D. = 0.27), with learning achievement output rated High](cilm-individual-elements-assessment.md) — related
-- [Experts rate the constructionism imagineering learning process via metaverse as appropriate at the highest level (Mean = 4.82, S.D. = 0.40)](cilm-process-expert-assessment-highest.md) — related
 - [Experts rate the constructionism imagineering learning model via metaverse as appropriate at the highest level (Mean = 4.74, S.D. = 0.05)](cilm-metaverse-expert-assessment-highest.md) — related
 - [Experts rate the implemented constructionism imagineering learning model via metaverse as appropriate at the highest level overall (Mean = 4.67, S.D. = 0.08)](cilm-implemented-assessment-highest.md) — related
 - [Teachers rated current student critical thinking as moderate and need for the model as highest](teacher-needs-survey-critical-thinking.md) — related

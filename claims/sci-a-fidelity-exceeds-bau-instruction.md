@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` SCI-A implementers more frequently delivered specific social concepts (e.g., speaker skills, emotional range) and instructional techniques (specific verbal feedback, modeling, practice opportunities) than BAU teachers, with all instructional components differing significantly. [→ Stichter 2018](#stichter-2018)
+`q3 i?` SCI-A implementers more frequently delivered specific social concepts (e.g., speaker skills, emotional range) and instructional techniques (specific verbal feedback, modeling, practice opportunities) than BAU teachers. All instructional components differed significantly, though BAU teachers more often discussed manners or friendship (M = 0.102 vs 0.057). [→ Stichter 2018](#stichter-2018)
 `q3 i?` BAU teachers were more frequently engaged in nonsocial/undefined instructional time (M = 0.797 vs 0.070 for SCI-A). [→ Stichter 2018](#stichter-2018)
 
 ## Evidence
@@ -38,7 +38,7 @@ Stichter, J. P., Herzog, M. J., Kilgus, S. P., & Schoemann, A. M. (2018). Explor
 
 `q3 · i?` · `causal · r2`
 
-Direct-observation fidelity-of-core-components coding (partial interval, minimum ten 15-min observations per setting; interobserver agreement 93.3%–99.3%) compared SCI-A and BAU instruction. All components differed significantly; e.g., specific verbal feedback t(1,036) = 19.88, p < .001, and BAU nonsocial time M = 0.797 vs 0.070.
+Direct-observation fidelity-of-core-components coding (partial interval, minimum ten 15-min observations per setting; interobserver agreement 93.3%–99.3%) compared SCI-A and BAU instruction. Observers knew which condition they were watching. All components differed significantly; e.g., specific verbal feedback t(1,036) = 19.88, p < .001, and BAU nonsocial time M = 0.797 vs 0.070.
 
 > "SCI-A teachers utilized more specific verbal feedback about students’ social knowledge and performance (SCI-A: M = 0.096, BAU: M = 0.008), t(1,036) = 19.88, p < .001."
 

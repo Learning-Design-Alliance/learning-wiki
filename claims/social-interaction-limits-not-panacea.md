@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The benefits of social interaction during online classes have limits: more is not always better, quality matters, and some students may find interactive courses burdensome"
-description: "The benefits of social interaction during online classes have limits: more is not always better, quality matters, and some students may find interactive courses burdensome"
+title: "More social interaction in online classes may not always be better: the authors of a survey study caution that quality matters and that some students may find interactive courses burdensome"
+description: "More social interaction in online classes may not always be better: the authors of a survey study caution that quality matters and that some students may find interactive courses burdensome"
 id: social-interaction-limits-not-panacea
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The benefits of social interaction during online classes have limits: more is not always better, quality matters, and some students may find interactive courses burdensome
+# More social interaction in online classes may not always be better: the authors of a survey study caution that quality matters and that some students may find interactive courses burdensome
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q1`

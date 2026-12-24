@@ -46,7 +46,7 @@ The author reports findings from her own small-scale studies, hedged with "seem 
 ## Related Claims
 
 - [Immigrant children acquire peer-appropriate conversational fluency in English within about 2 years but require considerably longer (5-10 years) to catch up academically in English](bics-acquired-faster-than-calc-immigrant-children.md) — the general claim this finding bears on, with the studies behind it
-- [L1 and L2 academic proficiencies are developmentally interdependent, so instruction in either language can build underlying academic ability](l1-l2-academic-interdependence-transfer.md) — a broader claim this one bears on
+- [Cummins' interdependence hypothesis holds that first- and second-language academic proficiency develop interdependently, so instruction in either language could build a shared academic proficiency](l1-l2-academic-interdependence-transfer.md) — a broader claim this one bears on
 - [Older-arriving ESL learners transfer L1 knowledge efficiently, but learning slows once they outgrow their L1](l1-transfer-efficient-until-outgrown.md) — related
 - [Reviews and clinical guidance recommend supporting a bilingual student's heritage language alongside English; no study cited here tests whether doing so aids English acquisition](heritage-language-preservation-supports-english-acquisition.md) — related
 - [L1 and L2 CALP are interdependent: strong promotion of L1 literacy in the early grades entails no adverse consequences for English](l1-l2-calp-interdependence-no-adverse-consequences.md) — a broader claim this one bears on

@@ -47,4 +47,4 @@ Two-way between-subjects ANOVA on learning efficiency in the 120-participant exp
 ## Related Claims
 - [Slow video presentation speed yields higher game performance scores for medium and high complexity basketball tactical content, but not for low complexity content](slow-speed-improves-game-performance-complex-content.md) — related
 - [Slow video presentation speed produces more efficient learning (game performance per unit mental effort) for medium and high complexity content, with no difference for low complexity content](slow-speed-learning-efficiency-complexity-interaction.md) — related
-- [Slow video presentation speed reduces invested mental effort for medium and high complexity basketball tactical content, but not for low complexity content](slow-speed-reduces-mental-effort-medium-high-complexity.md) — a narrower finding that bears on this claim
+- [Slow video presentation speed reduces self-rated mental effort for medium and high complexity basketball tactical content, with no significant difference for low complexity content](slow-speed-reduces-mental-effort-medium-high-complexity.md) — a narrower finding that bears on this claim

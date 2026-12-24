@@ -67,5 +67,4 @@ Same trial, observed red flags: "teachers in the intervention group decreased th
 ## Related Claims
 - [Preschool teachers receiving coaching and communities of practice report faster growth in classroom management self-efficacy than waitlist teachers](pyramid-model-coaching-teacher-self-reported-efficacy-growth.md) — related
 - [Adding coaching and communities of practice to Pyramid Model training shows no significant effects on Head Start children's behavior problems, self-regulation or approaches to learning](pyramid-model-teacher-supports-no-significant-child-outcomes.md) — related
-- [Teachers rated the coaching process positively and agreed they would continue using the Pyramid Model practices](teachers-rate-pyramid-coaching-positively.md) — related
-- [Teachers maintained Pyramid Model practices after coaching ended, with two of three teachers needing only brief reminders](pyramid-practice-maintenance-after-coaching-ends.md) — related
+- [Three preschool teachers kept using Pyramid Model practices after coaching on them ended, two of them with brief reminders](pyramid-practice-maintenance-after-coaching-ends.md) — related

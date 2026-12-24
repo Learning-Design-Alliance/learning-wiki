@@ -46,7 +46,7 @@ One-Way ANOVA on two open-ended essay-question scores (maximum 5 points) across 
 
 ## Related Claims
 - [Live demonstration produces higher manual construction scores than video-recorded demonstration in orthodontic wire bending](live-demonstration-higher-bcr-construction-scores-than-video.md) — related
-- [Live lectures and videos produce similar learning outcomes in dental ergonomics, with no statistically significant difference between formats](live-lectures-videos-similar-ergonomics-outcomes.md) — related
+- [Live lectures and videos produced similar knowledge test scores in dental ergonomics, with no statistically significant difference between formats](live-lectures-videos-similar-ergonomics-outcomes.md) — related
 - [Student perceptions of the two demonstration methods do not differ significantly, though the video group tended to prefer its assigned method](no-perception-differences-ld-vd-survey.md) — related
 - [All three teaching methods (live, flipped video, interactive flipped) produced statistically significant pre-to-post knowledge gains in a single dental lecture](three-methods-significant-pre-post-gains-dental-lecture.md) — related
 - [Meta-analysis of three trials finds knowledge scores significantly improved following video demonstrations compared to live demonstrations (Cohen's d = 0.28), with heterogeneity attributable to one study](video-demonstration-knowledge-scores-dental-meta-analysis.md) — reports the opposite

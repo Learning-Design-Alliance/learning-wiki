@@ -48,9 +48,9 @@ ANOVA on team scores (percentage correct assignments) across the three condition
 ## Related Claims
 - [Adding integrated need support did not further improve scores on the research skills test beyond the baseline 4C/ID environment](need-support-no-lrst-effect.md) — related
 - [Practice retrieval performance did not differ significantly between the three retrieval strategy conditions](practice-retrieval-scores-no-condition-differences.md) — related
-- [Provided support does not influence task regulation between conditions](support-does-not-influence-task-regulation.md) — related
+- [Tenth-grade pairs given collaboration instruction or a hypothesis tool did not differ significantly in task regulation from unsupported pairs](support-does-not-influence-task-regulation.md) — related
 - [RIDE communication instruction and RIDE plus CHT both increase team regulation relative to no support](support-increases-team-regulation.md) — related
-- [Team regulation correlates positively with learning results only in the CHT condition](team-regulation-learning-results-correlation-cht.md) — related
+- [Team regulation correlated positively with learning results only among pairs given both collaboration instruction and a hypothesis tool](team-regulation-learning-results-correlation-cht.md) — related
 - [Instruction combining communication rules (RIDE) and a hypothesis tool (CHT) increases team regulation in computer-supported collaborative inquiry, and team regulation relates to learning outcomes only in that combined condition](ride-cht-instruction-increases-team-regulation-cscl.md) — related
 - [RIDE instruction shows no direct effect on discovery learning results (SWLE or domain knowledge posttest)](ride-instruction-no-direct-effect-learning-results.md) — related
 - [In Study 1, the three conditions did not differ significantly on the immediate post-test of conceptual knowledge](chattutor-immediate-posttest-null-study1.md) — related

@@ -67,5 +67,5 @@ Qualitative observation across the eight CPA meetings indicated students' repres
 - [Proportional Reasoning](../learner-variables/proportional-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The CPA strategy significantly improves third-grade students' mathematical conceptual understanding and mathematical representation on fractions compared with conventional instruction](cpa-improves-mcu-mr-fractions-grade3.md) — related
+- [Third graders in a class taught fractions with the Concrete-Pictorial-Abstract (CPA) strategy scored higher on conceptual understanding and representation than a control class in another school](cpa-improves-mcu-mr-fractions-grade3.md) — related
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — a broader claim this one bears on

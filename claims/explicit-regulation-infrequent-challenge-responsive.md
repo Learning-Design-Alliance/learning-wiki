@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2026 · checked against its sources 2026-10-28 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Explicit group regulation occurred rarely and was triggered by challenges, questions, or disagreements, frequently with teacher coregulation. [→ Mohammed Saqr 2026](#mohammed-saqr-2026)
+`q2 i?` Explicit group regulation was rare and temporary; where it was more common, it was connected with disagreements, questions, and teacher regulation. [→ Mohammed Saqr 2026](#mohammed-saqr-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Mohammed Saqr, Sonsoles López-Pernas, Tiina Törmänen. (2026). A temporal netw
 
 `q2 · i?` · `associational · r2`
 
-The article reports this pattern of regulatory occurrence from its temporal network analysis of coded forum interactions in 118 PBL discussion groups. The supplied text carries this finding in the article's summary; the full results narrative was truncated.
+The article reports this pattern of regulatory occurrence from its temporal network analysis of coded forum interactions in 118 PBL discussion groups. Group regulation averaged 2.0 messages per weekly group discussion, against 23.6 for sharing. In the regulated constructive pattern, where it was more common, it was connected with disagreements, questions and teacher regulation; the link is an observed association.
 
 > "Explicit group regulation was infrequent and emerged in response to challenges, questions, or disagreements, often with teacher support."
 

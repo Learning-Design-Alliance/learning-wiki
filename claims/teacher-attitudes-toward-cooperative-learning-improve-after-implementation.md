@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Teachers' initially negative attitudes toward pre-school cooperative group work changed positively after implementation"
-description: "Teachers' initially negative attitudes toward pre-school cooperative group work changed positively after implementation"
+title: "Two pre-school teachers who had doubted group work for young children spoke positively of it after an eight-week cooperative learning programme"
+description: "Two pre-school teachers who had doubted group work for young children spoke positively of it after an eight-week cooperative learning programme"
 id: teacher-attitudes-toward-cooperative-learning-improve-after-implementation
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.12738/estp.2016.1.0086"
     title: "Kamuran Tarım. (2015). Effects of Cooperative Group Work Activities on Pre-school Children’s Pattern Recognition Skills. Educational Sciences: Theory & Practice. https://doi.org/10.12738/estp.2016.1.0086"
     author: Kamuran Tarım
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Teachers' initially negative attitudes toward pre-school cooperative group work changed positively after implementation
+# Two pre-school teachers who had doubted group work for young children spoke positively of it after an eight-week cooperative learning programme
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teachers who initially expressed reservations about group work for preschoolers reported significant positive changes in their attitudes after the implementation. [→ Tarım 2015](#tarm-2015)
+`q1 i?` Two teachers who first expressed reservations about group work for preschoolers gave more positive opinions of it in interviews after the implementation. [→ Tarım 2015](#tarm-2015)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Kamuran Tarım. (2015). Effects of Cooperative Group Work Activities on Pre-school Children’s Pattern Recognition Skills. Educational Sciences: Theory & Practice. https://doi.org/10.12738/estp.2016.1.0086
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Semi-structured interviews with the two experimental-group teachers before and after the 8-week program. Initially teachers felt group work was unsuitable for the age group; afterwards T1 said "the children can work effectively in groups based on cooperation in this age group". No effect size reported.
 
@@ -45,7 +45,7 @@ Semi-structured interviews with the two experimental-group teachers before and a
 
 
 ## Related Claims
-- [Cooperative group work activities improve pre-school children's pattern recognition skills more than individual instruction](cooperative-group-work-improves-preschool-pattern-recognition.md) — related
+- [Pre-school children taught patterns through cooperative group work scored higher on a pattern recognition test than children taught individually at another school](cooperative-group-work-improves-preschool-pattern-recognition.md) — related
 - [Preschool teachers with no coding background shifted from initial CS-related resistance to voluntary ownership of coding instruction after brief PD and curriculum implementation](teachers-shifted-resistance-to-ownership.md) — related
 - [Professional learning experiences shift teachers' beliefs away from traditional views toward practice-based science and increase implementation confidence, with gains leveling off after initial workshops](openscied-pd-shifts-teacher-beliefs-confidence.md) — related
 - [Most students in the CL class held positive attitudes toward cooperative learning, including perceived listening gains](cl-questionnaire-positive-attitudes.md) — related

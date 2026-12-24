@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A blended/hybrid flipped calculus course with an FC Orientation module improved student learning performance and perceptions significantly over the traditional lecture format
-description: A blended/hybrid flipped calculus course with an FC Orientation module improved student learning performance and perceptions significantly over the traditional lecture format
+title: "Students in a blended/hybrid flipped calculus course with a flipped-classroom orientation module performed better and had more favourable perceptions than in the traditional lecture format"
+description: "Students in a blended/hybrid flipped calculus course with a flipped-classroom orientation module performed better and had more favourable perceptions than in the traditional lecture format"
 id: spencer-2022-hybrid-fc-improved-performance
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-11
 sources:
   - id: yan-shen-2025
     resource: "https://doi.org/10.1007/s11423-025-10485-y"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# A blended/hybrid flipped calculus course with an FC Orientation module improved student learning performance and perceptions significantly over the traditional lecture format
+# Students in a blended/hybrid flipped calculus course with a flipped-classroom orientation module performed better and had more favourable perceptions than in the traditional lecture format
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In Spencer et al.'s (2022) college calculus course, student learning performances and perceptions in the FC format improved significantly from the traditional lecture format. [→ Yan Shen 2025](#yan-shen-2025)
+`q2 i?` In Spencer et al.'s (2022) college calculus course, student learning performance and perceptions were significantly better in the FC format than in the traditional lecture format; how students came to be in each format is not stated in this account. [→ Yan Shen 2025](#yan-shen-2025)
 
 ## Evidence
 
@@ -46,9 +45,9 @@ Review's account of Spencer et al.'s (2022) blended/hybrid FC implementation in 
 
 
 ## Related Claims
-- [Meta-analyses indicate the flipped classroom approach has a small effect on learning outcomes, which the authors attribute partly to varying design quality](fc-meta-analyses-small-effect-size.md) — related
-- [Better online learning outcomes in a flipped course tend to produce better in-class readiness, which further leads to better after-class performance and exam grades](spencer-2022-accumulative-fc-achievements.md) — related
-- [A First Principles of Instruction-based flipped approach produced greater student achievement in three of four high school subject areas](lo-2018-fpi-fc-greater-achievement.md) — a broader claim this one bears on
+- [Meta-analyses indicate the flipped classroom approach has a small effect on learning outcomes, which the authors argue may be partly due to varying design quality](fc-meta-analyses-small-effect-size.md) — related
+- [In a flipped calculus course, students with better online learning outcomes tended to be better prepared in class and to do better after class and on exams](spencer-2022-accumulative-fc-achievements.md) — related
+- [High school courses flipped with a First Principles of Instruction approach showed greater student achievement in three of four subject areas](lo-2018-fpi-fc-greater-achievement.md) — a broader claim this one bears on
 - [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — a broader claim this one bears on
 - [Peer-teaching flipped classroom students show higher calculus conceptual understanding than conventional flipped classroom students after controlling for pretest](ptfc-beats-cfc-conceptual-understanding.md) — related
 - [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — a broader claim this one bears on

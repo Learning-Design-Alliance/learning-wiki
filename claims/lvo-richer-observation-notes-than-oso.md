@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students conducting live video observations produce richer scientific observation notes than students conducting onsite observations
-description: Students conducting live video observations produce richer scientific observation notes than students conducting onsite observations
+title: "A course section observing children by live video wrote more behaviour descriptions and interpretations, and longer ones, than a section observing onsite"
+description: "A course section observing children by live video wrote more behaviour descriptions and interpretations, and longer ones, than a section observing onsite"
 id: lvo-richer-observation-notes-than-oso
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Students conducting live video observations produce richer scientific observation notes than students conducting onsite observations
+# A course section observing children by live video wrote more behaviour descriptions and interpretations, and longer ones, than a section observing onsite
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -38,7 +38,7 @@ Pickering, L. E., & Walsh, E. J. (2011). Using Videoconferencing Technology to E
 
 `q2 · i?` · `causal · r1`
 
-Content analysis in a quasi-experiment comparing two sections of a child development course (Wave 1: OSO-only section n = 20; LVO-only section n = 21), counting OBDs, interpretations, and words as proxies for observational richness. Table 1 reports, e.g., Quantity of OBDs t = -4.08, p = .000, favoring LVO.
+Content analysis in a quasi-experiment comparing two sections of a child development course (Wave 1: OSO-only section n = 20; LVO-only section n = 21), counting observational behaviour descriptions (OBDs), interpretations, and words as proxies for observational richness; the quality of the notes was not rated. Students were not randomly assigned, and the tests count each submitted assignment, not each student, as a case. Table 1 reports, e.g., Quantity of OBDs t = -4.08, p = .000, favoring LVO.
 
 > "LVO students produced significantly more OBDs and developmental interpretations than OSO students. In addition, LVO students were found to provide fuller descriptions and interpretations of their observations than OSO students, as they used significantly more words in both."
 

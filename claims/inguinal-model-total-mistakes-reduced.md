@@ -47,4 +47,4 @@ First interim analysis of the randomized trial's first block of 22 medical stude
 ## Related Claims
 - [Medical students who built a low-cost 3D inguinal canal model committed fewer mistakes on a multiple choice test than students receiving a frontal lecture](inguinal-model-builders-fewer-test-mistakes.md) — possibly the same claim (merge candidate)
 - [All students in the experimental group succeeded in building the 3D inguinal canal model under teacher supervision in less than 15 minutes](inguinal-model-built-under-15-minutes.md) — related
-- [Mean number of errors per student was lower in the model-building group (0.09) than the lecture group (1.5)](inguinal-model-mean-errors-lower.md) — related
+- [Medical students who built a low-cost inguinal canal model made fewer errors on an immediate multiple-choice test than students given a slide lecture (mean 0.09 versus 1.5)](inguinal-model-mean-errors-lower.md) — related

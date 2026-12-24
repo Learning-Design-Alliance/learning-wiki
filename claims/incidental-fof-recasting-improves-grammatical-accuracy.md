@@ -48,7 +48,7 @@ A quasi-experimental pre-test/post-test control group study of 80 female EFL lea
 - [Incidental focus on form has a greater effect on the accuracy of articles than on pronouns and tenses](incidental-fof-greatest-effect-on-articles.md) — a narrower finding that bears on this claim
 - [Incidental focus on form improves accuracy of pronouns and tenses](incidental-fof-improves-pronoun-tense-accuracy.md) — a narrower finding that bears on this claim
 - [Incidental focus on form has no effect on the accuracy of prepositions](incidental-fof-no-effect-on-prepositions.md) — a narrower finding that bears on this claim
-- [Purely meaning-focused activity without form-focused treatment did not lead learners to improve oral accuracy](meaning-focused-only-no-accuracy-gain.md) — related
+- [Learners who retold stories without corrective feedback were less accurate in the simple past by the sixth session than classes given feedback](meaning-focused-only-no-accuracy-gain.md) — related
 - [Iranian EFL classes given metalinguistic feedback or recasts scored higher than a control class on an immediate wh-question grammaticality test, while a class given clarification requests did not](metalinguistic-recasts-effective-immediate-wh-questions.md) — related
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — a broader claim this one bears on
 - [Prompts were overall more effective than recasts as corrective feedback for L2 grammar learning](prompts-more-effective-than-recasts-overall.md) — related

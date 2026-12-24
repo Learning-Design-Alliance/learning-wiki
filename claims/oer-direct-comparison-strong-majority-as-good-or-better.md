@@ -53,6 +53,6 @@ The synthesis's aggregate finding across the direct-comparison perceptions studi
 - [Substituting OER for traditional textbooks does not appear to decrease student learning outcomes in higher education.](oer-no-decrease-student-learning.md) — related
 - [Students and faculty are generally positive regarding OER across a variety of settings.](students-faculty-generally-positive-oer.md) — a broader claim this one bears on
 - [Concerns about whether OER decrease the effectiveness of student learning remain unsolved](oer-effectiveness-concerns-unsolved.md) — related
-- [No included study reported worse results for simulation education: all 42 studies reported good or better results for simulation](no-study-worse-for-simulation.md) — related
+- [A review of 42 nursing studies judged simulation as good as or better than its comparison in every study, although some individual measures favoured less simulation](no-study-worse-for-simulation.md) — related
 - [Students rate the commercial textbook excerpt higher than the open textbook excerpt on relevant and well-placed photographs, visual appeal, and engaging and clear writing](commercial-textbook-rated-higher-visuals-writing.md) — related
 - [Students rate the open textbook excerpt higher than the commercial textbook excerpt on how well research findings explain the material and how recent the research findings are](open-textbook-rated-higher-research-findings.md) — a narrower finding that bears on this claim

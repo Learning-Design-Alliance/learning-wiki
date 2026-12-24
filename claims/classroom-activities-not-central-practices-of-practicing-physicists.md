@@ -45,4 +45,4 @@ Authors' interpretation in Section V, applying the communities of practice frame
 
 
 ## Related Claims
-- [Experiencing authentic research shifts the perceived threshold from doing research to doing independent research](authentic-research-shifts-threshold-to-independent-research.md) — a narrower finding that bears on this claim
+- [Physics majors already doing undergraduate research tended to see independent research, not just research, as what makes someone a physicist](authentic-research-shifts-threshold-to-independent-research.md) — a narrower finding that bears on this claim

@@ -70,6 +70,6 @@ Participants did two-column addition alone or with a letter-recall secondary tas
 - [Verbal working memory directly and positively predicts math performance in grades 3 and 4](verbal-wm-predicts-math-grades-3-4.md) — related
 - [Lower-than-average math ability, low working memory capacity, susceptibility to public embarrassment, and a nonsupportive teacher are proposed risk factors for developing math anxiety](risk-factors-for-developing-math-anxiety.md) — related
 - [In a cross-sectional model, working memory fully mediated the associations of math anxiety and attention with children's non-verbal Numerical Operations](wm-fully-mediates-anxiety-attention-numerical-operations.md) — related
-- [Assessment methods unintentionally impose differing working-memory demands that confound measurement of the target construct (test impurity), biasing results along a gradient of students' WM capacity](assessment-test-impurity-working-memory-confound.md) — related
+- [Assessment methods may unintentionally impose different working-memory demands, so that tests of the same skill also partly measure students' working-memory capacity](assessment-test-impurity-working-memory-confound.md) — related
 - [Probabilistic task elements significantly increase an operator's memory workload](probabilistic-tasks-increase-operator-memory-workload.md) — related
 - [Errors on carrying additions under heavy memory load rise most in the highest math-anxious group, the review reports](math-anxiety-errors-rise-under-memory-load-carrying.md) — related

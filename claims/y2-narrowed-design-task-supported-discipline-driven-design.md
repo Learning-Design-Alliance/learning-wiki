@@ -46,7 +46,7 @@ Case study of a Y2 focal group (pangolin) in a rural enrichment block: the narro
 
 
 ## Related Claims
-- [A focused design task supported by explicit and targeted disciplinary supports led to a student technology design process driven by disciplinary understanding](focused-task-disciplinary-understanding-drives-design.md) — a broader claim this one bears on
+- [In three yearly case groups, students' robot designs drew more on disciplinary understanding as the design task was narrowed and targeted supports were added](focused-task-disciplinary-understanding-drives-design.md) — a broader claim this one bears on
 - [In Year 1, an open-ended biomimetic robot design task led to a wide range of implementation outcomes, with some groups not completing the task or not integrating biology](y1-open-ended-design-task-wide-range-outcomes.md) — related
 - [The Y2 curriculum supported students in enacting the CT practices of decomposition and abstraction in biology and engineering work](y2-curriculum-supported-decomposition-abstraction.md) — related
 - [Y2 students did not always extend their animal structure–function understanding to the choice or use of building materials](y2-materials-choice-gap.md) — related

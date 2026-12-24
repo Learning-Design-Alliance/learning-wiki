@@ -386,7 +386,7 @@ actions:
         the course structure fixed
     evidence:
     - claim: instructor-quality-matters-with-prior-knowledge
-      marker: ~M
+      marker: ~W
       anchor: Fitting the design to a situation
       contrast: causal
       scope:

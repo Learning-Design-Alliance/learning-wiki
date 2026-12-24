@@ -46,7 +46,7 @@ Focus group interview 2 (six months after SBTT). Participants reported mixed tra
 
 ## Related Claims
 - [Anaesthesia personnel experience interprofessional in situ SBTT as a contributor to enhancing anaesthesia practice and transfer of learning](in-situ-sbtt-contributor-enhance-anaesthesia-practice.md) — related
-- [SBTT increases awareness of teamwork through role clarification and precise communication, including a defined team leader](sbtt-awareness-teamwork-roles-communication.md) — related
+- [Anaesthesia personnel report that in situ simulation-based team training made them more aware of teamwork through role clarification and precise communication, including a defined team leader](sbtt-awareness-teamwork-roles-communication.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — a broader claim this one bears on
 - [Team training programs in hospitals produce sustained improvements in teamwork knowledge, skills, attitudes, and behaviors on the job, up to 12 months after training](team-training-sustained-ksa-transfer-hospitals.md) — reports the opposite
 - [Evidence on SBL retention of knowledge and skills is mixed and limited to two-to-five-month follow-ups](sbl-retention-mixed-limited-followup.md) — related

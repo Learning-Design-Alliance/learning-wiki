@@ -36,7 +36,7 @@ sources:
 > **Currency** · newest study 2024 · checked against its sources 2026-10-21 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Twelve studies examined metacognition; comprehension monitoring, strategy knowledge, and multiple-text strategy use correlated between r = 0.05 and r = 0.36 with intertextual integration. [→ Daniel R. Espinas 2024](#daniel-r-espinas-2024)
+`q3 i?` In the six studies that measured comprehension monitoring, metacognitive awareness, or knowledge or use of comprehension strategies, these correlated between r = 0.05 and r = 0.36 with intertextual integration; the weakest correlations (0.05 to 0.11, in two small studies) were not significant. [→ Daniel R. Espinas 2024](#daniel-r-espinas-2024)
 
 ## Evidence
 
@@ -68,7 +68,7 @@ The same review summarises a US sixth-grade study (Braasch et al., 2022, n = 54)
 - [External validity of the special-issue strategy measures was mixed: low-to-moderate comprehension correlations for Bräten and Strømsø and Magliano et al., indeterminate for Schellings and Winne and Muis](external-validity-mixed-across-new-strategy-instruments.md) — related
 - [Self-reported multiple-text strategies did not predict intratextual comprehension, where prior knowledge was the unique predictor](strategies-not-predict-intratextual-comprehension.md) — related
 - [Self-reported accumulation negatively predicts intertextual comprehension while cross-text elaboration positively predicts it, after controlling for prior knowledge](strategies-predict-intertextual-comprehension.md) — related
-- [Accumulation and cross-text elaboration are uncorrelated and show opposite-sign correlations with intertextual comprehension](strategy-dimensions-uncorrelated-opposite-correlations.md) — related
+- [Self-reported accumulation and cross-text elaboration are uncorrelated and show opposite-sign correlations with intertextual comprehension](strategy-dimensions-uncorrelated-opposite-correlations.md) — related
 - [Single-document comprehension is the most studied literacy correlate of K-12 intertextual integration, with correlations ranging from near zero to moderate-strong](single-document-comprehension-correlates-intertextual-integration.md) — related
 - [Metacognitive strategy use correlates with comprehension non-monotonically across grades, which the model attributes to unconscious self-regulation in experienced learners](metacognitive-strategy-correlation-nonmonotonic-grades.md) — related
 - [Metacognitive awareness is weakly correlated with intelligence and independently predicts performance (review-reported)](metacognitive-awareness-independently-predicts-performance.md) — related

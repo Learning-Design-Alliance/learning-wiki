@@ -50,5 +50,5 @@ Problems in the article itself, found on checking this page against it: Some pri
 - [Pre-service teachers who reviewed lessons with ChatGPT on mobile devices scored higher on a course test than a class that reviewed with the teacher](chatgpt-mobile-review-achievement-gain.md) — related
 - [Pre-service teachers who reviewed lessons with ChatGPT on mobile devices rated their motivation, perceived learning and trust higher than a class that reviewed with the teacher](chatgpt-mobile-review-motivation-trust.md) — related
 - [Tablet-PC-supported video analysis reduces intervention-induced extraneous cognitive load compared with traditional experimental tools in regular physics lessons](video-analysis-reduces-extraneous-cognitive-load.md) — related
-- [The teachable agent reduced mental effort but not mental load: the groups did not differ significantly on mental load](chat-melody-mental-effort-not-mental-load.md) — related
+- [Students who worked with the teachable agent reported lower mental effort than students who worked alone, while the difference in reported mental load was not significant](chat-melody-mental-effort-not-mental-load.md) — related
 - [ChatGPT-supported personalized adaptive learning improves learning efficiency compared with traditional teaching in undergraduate political science](chatgpt-pal-learning-efficiency-gain.md) — related

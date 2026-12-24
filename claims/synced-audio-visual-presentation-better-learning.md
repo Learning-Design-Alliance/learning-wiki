@@ -43,14 +43,14 @@ The review reports, citing Mayer and colleagues (2019), a series of studies on m
 > "For example, in a series of studies, Mayer and colleagues (2019) found that narrated PowerPoints in which auditory and visual information were synced were more meaningful for immediate and future learning outcomes than when just auditory or visual information was given."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article cites Mayer and colleagues (2019) for synced narration, but its reference list gives that work as a study of learner-controlled pacing of a slideshow, so the source of the synced-narration finding may be miscited in the article.
 
 ## Related Claims
 - [Matching modality by conveying complementary information through auditory and visual channels increases retention, transfer, and engagement](modality-matching-complementary-channels-video.md) — related
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — related
 - [Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text](voice-media-outperform-picture-text-overall.md) — related
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](redundancy-hurts-learning.md) — related
-- [Redundant on-screen text impairs learning when it competes with a visualization, though written text duplicating narration alone can help](redundancy-principle.md) — related
+- [Adding on-screen text that repeats the narration of a visualization can impair learning, though results are mixed, while written text added to narration alone helped in most studies](redundancy-principle.md) — related
 - [Concrete visual presentation can convey only concrete, simple meanings; abstract and general meanings are conveyed by language](visual-presentation-limited-to-concrete-meanings.md) — related
 - [Redundancy effect: auditory content redundant to visual material deteriorates learning performance, especially with high complexity](redundancy-effect-two-modalities.md) — related
 - [HCPs prefer e-learning content presented as written information combined with graphic presentations over spoken formats](written-graphic-presentation-preferred-pro-course.md) — reports the opposite

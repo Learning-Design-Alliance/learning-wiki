@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The authors conclude ABSI is one of the practices aiming to increase students' success and motivate participation in in-class dialogues"
-description: "The authors conclude ABSI is one of the practices aiming to increase students' success and motivate participation in in-class dialogues"
+title: "In classes taught with argument-based inquiry students took 71% of the talk turns, against 14% in the class taught as usual, though post-test achievement did not differ"
+description: "In classes taught with argument-based inquiry students took 71% of the talk turns, against 14% in the class taught as usual, though post-test achievement did not differ"
 id: absi-conclusion-success-practice
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.13189/ujer.2018.061037"
     title: "Eda Pınar Tüccaroğlu, Yeter Şimşekli. (2018). Effects of Argument-based Science Inquiry (ABSI) Approach Used in the Unit of \"Reproduction Growth Development in Living Beings\" on the Success Levels of Students. Universal Journal of Educational Research 6(10): 2379-2383. https://doi.org/10.13189/ujer.2018.061037"
     author: Eda Pınar Tüccaroğlu, Yeter Şimşekli
-    q: 1
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# The authors conclude ABSI is one of the practices aiming to increase students' success and motivate participation in in-class dialogues
+# In classes taught with argument-based inquiry students took 71% of the talk turns, against 14% in the class taught as usual, though post-test achievement did not differ
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q1`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The authors infer from their results that ABSI aims both to motivate students to participate in dialogues and to increase achievement levels. [→ Eda Pınar Tüccaroğlu 2018](#eda-pnar-tuccaroglu-2018)
+`q2 i?` In recorded lessons, students took 71% of the turns in the ABSI classes and 14% in the control class; the authors conclude that ABSI both motivates participation in dialogue and raises achievement, though post-test scores did not differ between groups. [→ Eda Pınar Tüccaroğlu 2018](#eda-pnar-tuccaroglu-2018)
 
 ## Evidence
 
@@ -35,18 +35,18 @@ sources:
 
 Eda Pınar Tüccaroğlu, Yeter Şimşekli. (2018). Effects of Argument-based Science Inquiry (ABSI) Approach Used in the Unit of "Reproduction Growth Development in Living Beings" on the Success Levels of Students. Universal Journal of Educational Research 6(10): 2379-2383. https://doi.org/10.13189/ujer.2018.061037
 
-`q1 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Authors' interpretation in the conclusion; this is an inference from the mixed results (significant within-group gain but no between-group post-test difference), not a directly tested comparison.
+Lessons in two ABSI classes and one control class were tape-recorded and the turns counted: teachers took 29% of turns in the ABSI classes and 86% in the control class. No significance test is reported for this difference. The authors' conclusion about achievement is an inference from a significant gain within the ABSI group; the groups did not differ on the post-test.
 
 > "it can be inferred from the results of this study that the ABSI approach is one of the practices aiming not only to motivate students to participate in in -class dialogues but also increase their achievement levels."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The statistics cannot all be right: Tables 1 and 2 print the same t (-1.46) with different p values (.894 and .149), and the text prints p values as t. From the printed means and SDs, t = -1.46 with p about .15 fits the pre-test and the post-test t would be near 0.2, so the two p values may be swapped. Neither difference is significant either way.
 
 ## Related Claims
 - [In ABSI-taught lessons, student turn-taking frequency is high (71%) while in conventionally taught lessons it is low (14%), with the teacher dominant in the control group](absi-raises-student-dialogue-share.md) — related
-- [Experimental (ABSI) group's achievement scores increased significantly from pre-test to post-test, while the control group's did not](absi-within-group-gain-significant.md) — related
+- [The classes taught with argument-based inquiry gained significantly from pre-test to post-test and the control class did not, but their post-test scores did not differ](absi-within-group-gain-significant.md) — related
 - [No significant difference in achievement between ABSI and control groups on pre-test or post-test scores](absi-control-posttest-no-difference.md) — reports the opposite
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — related
 - [Group-level scaffolding training increases teacher process support and student participation](group-level-scaffolding-training-increases-teacher-process-support-and-student-participation.md) — related

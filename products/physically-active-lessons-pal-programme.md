@@ -13,7 +13,7 @@ generated:
 # Physically Active Lessons (PAL) programme
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (5 for, 2 against) · 3 studies (2 qualitative, 1 causal), `q2` · 0 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (5 for, 2 against) · 3 studies (2 qualitative, 1 causal), `q1`–`q2` · 0 of 3 report an effect size · 7 claims rest on one study
 
 ## Description
 A University of Bristol-developed primary-school programme that integrates short bouts of physical activity with literacy and numeracy instruction for UK pupils.
@@ -27,7 +27,7 @@ A University of Bristol-developed primary-school programme that integrates short
 - **ERGUER activity repertoires: supplementary Portuguese, mathematics, and break activity collections**: The project team produced three activity repertoires released as supplementary materials: a Portuguese repertoire (Supplementary Material II) and a mathematics repertoire (Supplementary Material III) for PAL, "each with over one hundred activities, including descriptions of the activities, materials, comments, skills", and alignment with the Brazilian National Common Core Curriculum (BNCC), plus a PAB repertoire (Supplementary Material IV) developed based on ACTI-BREAK in Australia and the ABC for Fitness program in the United States, with images and explanations of movements to guide teachers. (Gandarela Larissa et al. (2026))
 
 ### Claims
-- [Teachers perceive that combining movement with academic content consolidates learning, particularly for practice-friendly concepts such as multiplication tables](../claims/pal-movement-academic-consolidates-learning-perceived.md) [+M]
+- [Teachers perceive that combining movement with academic content consolidates learning, particularly for practice-friendly concepts such as multiplication tables](../claims/pal-movement-academic-consolidates-learning-perceived.md) [+W]
 - [Teachers perceive that the PAL program improves student attention and focus immediately after sessions, an effect that faded over the course of the day](../claims/pal-temporary-attention-focus-benefit.md) [+M]
 - [Lack of teacher confidence and competence is a central barrier to PAL implementation](../claims/pal-teacher-confidence-competence-barrier.md) [+M]
 - [PAL delivery environments should extend beyond the traditional classroom to halls, playgrounds, and green space](../claims/pal-delivery-environments-beyond-classroom.md) [+M]

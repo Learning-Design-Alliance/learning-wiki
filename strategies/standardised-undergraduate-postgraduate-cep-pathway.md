@@ -40,7 +40,7 @@ Stakeholders identified that variation in undergraduate taught content produced 
 ## Claims
 
 - [Clinical placements are identified as the most important source of knowledge and skill attainment for student clinical exercise physiologists](../claims/clinical-placements-optimal-cep-competency.md) [+W]
-- [Stakeholders preferred integrated case-study teaching of medical conditions over compartmentalised module-by-module content](../claims/integrated-case-study-module-design-cep.md) [+W]
+- [Stakeholders in UK clinical exercise physiology courses favoured integrated teaching of medical conditions over isolated module-by-module teaching](../claims/integrated-case-study-module-design-cep.md) [+W]
 
 ## Related Strategies
 

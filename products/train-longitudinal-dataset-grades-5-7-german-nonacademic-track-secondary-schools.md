@@ -13,7 +13,7 @@ generated:
 # TRAIN longitudinal dataset (Grades 5-7, German nonacademic-track secondary schools)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 associational), `q3` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 associational), `q2`–`q3` · 1 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 A longitudinal dataset from the Transition and Innovation (TRAIN) study containing standardized mathematics and German achievement, subject interest, differentiated-instruction, and academic-orientation measures for students in German nonacademic-track secondary schools.
@@ -24,7 +24,7 @@ A longitudinal dataset from the Transition and Innovation (TRAIN) study containi
 ### Claims
 
 - [Academic orientation mediated the effect of class mean interest on subsequent individual interest in German](../claims/academic-orientation-mediates-interest-composition-german.md) [+W]
-- [Within-class heterogeneity in achievement or interest did not directly predict outcomes, but differentiated instruction was particularly advantageous in more heterogeneous German classes](../claims/heterogeneity-null-differentiated-instruction-german-interaction.md) [+W]
+- [Within-class heterogeneity in achievement or interest did not predict later outcomes, but differentiated instruction was more strongly associated with achievement and interest in more heterogeneous German classes, not in mathematics](../claims/heterogeneity-null-differentiated-instruction-german-interaction.md) [+W]
 - [Negative boredom–interest factor correlations grew stronger over the four waves, indicating increasing divergence during secondary school](../claims/boredom-interest-correlations-increase-over-waves.md) [+W]
 
 ## Related Products and Programmes

@@ -46,5 +46,5 @@ Validity analysis in City C comparing the group scale against rankings collected
 
 
 ## Related Claims
-- [The Binet-Simon scale accurately graded fairly minute individual differences in mental ability within same-age groups, as validated against teacher and principal judgments](binet-simon-grades-individual-differences.md) — related
+- [In 194 children under twelve, average Binet-Simon results fell in step with teachers' ratings from very bright to very dull](binet-simon-grades-individual-differences.md) — related
 - [Teachers' judgments of pupils' reading ability correlate more highly with a general mental ability test than with any of the so-called reading tests](teachers-reading-estimates-correlate-more-with-mental-ability-test.md) — related

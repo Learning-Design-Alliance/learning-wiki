@@ -46,5 +46,5 @@ Pre- and post-session cybersickness screening of all pilot participants, motivat
 
 ## Related Claims
 - [Cybersickness during short VR bellringer testing was minimal and unrelated to VR or total exam performance](cybersickness-minimal-unrelated-br-performance.md) — related
-- [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](vr-immersion-no-cybersickness.md) — related
+- [Trainee teachers' simulator sickness scores did not change significantly after a first session in a virtual classroom](vr-immersion-no-cybersickness.md) — related
 - [Continuous online class screen exposure caused frequent health complaints, most commonly eyestrain (56.1%) and headache (31.1%)](screen-exposure-health-complaints-eyestrain.md) — related

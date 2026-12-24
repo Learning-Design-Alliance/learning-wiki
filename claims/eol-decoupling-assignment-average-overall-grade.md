@@ -46,6 +46,6 @@ Graphical comparison (Fig. 8) of assignments completed and assignment average ve
 
 ## Related Claims
 - [Students in the end-of-lecture assignment group scored higher on midterm, final and overall grades than the weekly assignment group in second-year linear algebra](eol-assignments-higher-marks-than-weekly.md) — related
-- [Most surveyed EoL-assignment students reported the frequent assignments helped them keep up, learn, and prepare, with reported gains in confidence and reduced anxiety](eol-assignments-student-feedback-confidence-anxiety.md) — related
+- [Most surveyed students said short assignments after every lecture helped them keep up, learn and prepare, but only 37% said they reduced midterm test anxiety](eol-assignments-student-feedback-confidence-anxiety.md) — related
 - [Mastery learning shifted the post-test score distribution upward: 69.08% of mastery students scored 80% and above versus 17.53% of control students](mastery-learning-score-distribution-shift-chemistry.md) — related
 - [Two-way ANOVA shows a statistically significant interaction between assignment-schedule group and evaluation type in the linear algebra comparison](two-way-anova-interaction-assignment-schedule.md) — related

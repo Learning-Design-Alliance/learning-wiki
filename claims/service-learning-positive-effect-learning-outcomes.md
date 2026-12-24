@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Service-learning has a statistically significant positive effect on student learning outcomes (d = .332)
-description: Service-learning has a statistically significant positive effect on student learning outcomes (d = .332)
+title: "Undergraduates in service-learning courses had better learning outcomes than comparison students across 11 quasi-experimental studies (d = .332)"
+description: "Undergraduates in service-learning courses had better learning outcomes than comparison students across 11 quasi-experimental studies (d = .332)"
 id: service-learning-positive-effect-learning-outcomes
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Service-learning has a statistically significant positive effect on student learning outcomes (d = .332)
+# Undergraduates in service-learning courses had better learning outcomes than comparison students across 11 quasi-experimental studies (d = .332)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i1` small
@@ -37,7 +37,7 @@ Jami L. Warren. (2012). Does Service-Learning Increase Student Learning?: A Meta
 
 `q3 · i1` · `quant-synthesis · r2`
 
-Fixed-effects meta-analysis of 11 studies (cumulative N = 2129) comparing service-learning and non-service-learning undergraduates, published or written 1993-2008. The pooled effect was "d = .332" with a 95% CI of .246 to .419, which the author reports as statistically significant and positive.
+Fixed-effects meta-analysis of 11 studies (cumulative N = 2129) comparing service-learning and non-service-learning undergraduates, published or written 1993-2008. The pooled effect was "d = .332" with a 95% CI of .246 to .419, which the author reports as statistically significant and positive. The pool mixes self-reported learning (d = .365) with exams and assignments (d = .311), and the studies varied significantly (Q = 24.550, p = .017). None of the studies randomised students.
 
 > "All 11 studies reported learning outcomes, and the sample size-weighted mean effect size was d = .332 (95% CI = .246, .419; Z = 7.562; p = .000; N= 2129)."
 

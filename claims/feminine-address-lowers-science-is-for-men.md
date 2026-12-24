@@ -65,7 +65,7 @@ A null result: the gender-science Implicit Association Test did not differ by ad
 
 ## Related Claims
 - [On a relatively gender-neutral word association task, women perform better when addressed in the feminine than the masculine](feminine-address-helps-women-gender-neutral-task.md) — related
-- [Addressing women in the feminine rather than the masculine in Hebrew improves their maths test scores and reduces the maths gender gap](feminine-address-improves-women-maths-scores.md) — related
+- [Women addressed in the feminine in Hebrew scored about 5 points higher on a maths test than women addressed in the masculine, a difference just short of significance, and the gender gap was smaller](feminine-address-improves-women-maths-scores.md) — related
 - [Addressing women in the masculine reduces the time they spend on a maths test relative to men and to feminine address](masculine-address-reduces-women-test-effort.md) — related
 - [On a task stereotypically associated with women's strengths (empathy reading comprehension), women perform better when addressed in the masculine](masculine-address-helps-women-on-female-stereotyped-task.md) — related
 - [The effect of feminine address on women's maths scores is stronger among those who acquired Hebrew early in childhood](hebrew-acquisition-age-moderates-address-effect.md) — related

@@ -69,7 +69,7 @@ The review reports, citing Skulmowski & Rey (2021), that "the benefits of realis
 - [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](seductive-details-effect.md) — related
 - [Realism effects on learning depend on knowledge type: advantages for surface learning, disadvantages for abstract content](knowledge-type-moderates-realism-effects.md) — related
 - [Realism can serve as signaling when a drastic contrast in shading and rendering highlights relevant parts](realism-signaling-drastic-contrast.md) — related
-- [Test type determines realism benefits: realistic detail aids retention as retrieval cues, schematic visuals aid transfer](test-type-moderates-realism-benefits.md) — related
+- [The type of test may decide whether realistic visuals help: realistic detail can aid retention as a retrieval cue, while schematic visuals suit transfer](test-type-moderates-realism-benefits.md) — related
 - [The main disadvantages of AR in physics teaching are software and hardware shortcomings (e.g., camera freeze, visualization delay) and extraneous cognitive load from attending to secondary details](ar-physics-disadvantages-technical-and-extraneous-load.md) — related
 - [Drawing and haptic-visual observation activities helped students visualize and notice anatomical details, though some found household objects insufficiently contextualized](exploring-3d-anatomy-compartmental-conceptual-cognition.md) — related
 - [Realistic virtual environments advance motivational and attitudinal objectives but have not yet proven to enhance conceptual understanding of SRT](realistic-virtual-environments-motivational.md) — related

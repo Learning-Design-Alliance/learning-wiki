@@ -65,7 +65,7 @@ Scheffe post-hoc comparisons on reading-comprehension gains; "female participant
 
 ## Related Claims
 - [Flipped BBCALL participants significantly outperformed non-flipped participants in vocabulary learning (d = 0.80)](cl-flipped-bbcall-vocabulary-outperformance.md) — related
-- [Collaborative joint reading through a teacher's blog produces significantly larger reading comprehension gains than individual reading of the same stories on paper](blog-joint-reading-improves-reading-comprehension-gains.md) — related
+- [EFL students who discussed stories with peers on a teacher's blog had larger reading comprehension gains than students who read the same stories alone on paper](blog-joint-reading-improves-reading-comprehension-gains.md) — related
 - [Post-treatment gain-score differences were concentrated between male control students and blog-group students, while within-condition gender contrasts were not significant](scheffe-gain-pairwise-blog-reading.md) — a narrower finding that bears on this claim
 - [Experimental-group females significantly outperformed both control-group subgroups in post-hoc comparisons](experimental-females-outperformed-control-subgroups.md) — a narrower finding that bears on this claim
 - [Vocabulary gains differed across course-gender groups, with flipped-course males improving most while within-group gender differences were not significant](cl-voc-gender-course-interaction.md) — related

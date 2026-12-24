@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI simulated-patient practice improved Mini-CEX medical interviewing and organization/efficiency scores, with no significant difference detected in professionalism, clinical judgment, counseling, or overall competence
-description: AI simulated-patient practice improved Mini-CEX medical interviewing and organization/efficiency scores, with no significant difference detected in professionalism, clinical judgment, counseling, or overall competence
+title: "Students who practised with an AI simulated patient scored higher than those who practised with an instructor-played patient on Mini-CEX interviewing and organization, with no significant difference detected in the other domains"
+description: "Students who practised with an AI simulated patient scored higher than those who practised with an instructor-played patient on Mini-CEX interviewing and organization, with no significant difference detected in the other domains"
 id: ai-simulated-patient-minicex-domains-gynecology
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: gao-lingling-2026
     resource: "https://doi.org/10.1186/s12909-026-09219-2"
@@ -29,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# AI simulated-patient practice improved Mini-CEX medical interviewing and organization/efficiency scores, with no significant difference detected in professionalism, clinical judgment, counseling, or overall competence
+# Students who practised with an AI simulated patient scored higher than those who practised with an instructor-played patient on Mini-CEX interviewing and organization, with no significant difference detected in the other domains
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` AI-group students scored higher on medical interviewing skills (7.70 vs 7.25, d = 0.69) and organization/efficiency (7.60 vs 7.10, d = 0.88). [→ Gao Lingling 2026](#gao-lingling-2026)
+`q3 i2` AI-group students scored higher than students who practised with an instructor acting as the patient on medical interviewing skills (7.70 vs 7.25, d = 0.69) and organization/efficiency (7.60 vs 7.10, d = 0.88). [→ Gao Lingling 2026](#gao-lingling-2026)
 `q3 i?` No statistically significant differences were observed in professionalism, clinical judgment, counseling skills, or overall clinical competence; this does not show the AI practice had no effect on them, and the study notes it may have been underpowered to detect differences. [→ Gao Lingling 2026 (2)](#gao-lingling-2026-2)
 
 ## Evidence
@@ -47,7 +46,7 @@ Gao Lingling, Zhang Li, Zhang Yanxin, Wu Min, Xu Jianbo, Lu Dan. (2026). Utilizi
 
 `q3 · i2` · `causal · r2`
 
-Gynecology-specific Mini-CEX on a 9-point scale, graded by two independent faculty examiners in the RCT. The trial reports higher interviewing skills with d = 0.69 and organization/efficiency 7.60 vs 7.10 (p = 0.0092, d = 0.88).
+Gynecology-specific Mini-CEX on a 9-point scale, graded by two independent faculty examiners, who knew the group assignments, in an RCT of 40 students whose control group practised with an instructor acting as a standardized patient. The trial reports higher interviewing skills with d = 0.69 and organization/efficiency 7.60 vs 7.10 (p = 0.0092, d = 0.88).
 
 > "Students in the AI group achieved significantly higher scores in medical interviewing skills compared with the control group (7.70 ± 0.66 vs. 7.25 ± 0.64, p = 0.0342, Cohen’s d = 0.69)."
 
@@ -82,7 +81,7 @@ Null Mini-CEX domains in the same RCT: the trial reports "No statistically signi
 - [The PBL-ChatGPT group scored significantly higher than the traditional teaching group on the Mini-CEX medical interviewing skills domain](pbl-chatgpt-higher-mini-cex-medical-interviewing-skills.md) — related
 - [CBL combined with BOPPPS improved four of five modified Mini-CEX clinical-thinking dimensions; for medical history writing the article's text reports no significant difference but its table prints p = 0.002](cbl-boppps-mini-cex-clinical-thinking-dimensions.md) — related
 - [Peer role-play did not significantly improve mini-CEX history-taking, communication, professionalism, or management scores](peer-roleplay-null-domains-mini-cex.md) — related
-- [Peer role-playing simulation improves mini-CEX-rated physical examination and clinical reasoning performance in real MSK outpatient encounters](peer-roleplay-improves-msk-mini-cex-scores.md) — related
+- [Medical students who did a supervised peer role-play the day before were rated higher on physical examination and clinical reasoning with real MSK outpatients than students whose schedule left it out](peer-roleplay-improves-msk-mini-cex-scores.md) — related
 - [The segmented and traditional teaching groups did not differ significantly in Mini-CEX clinical judgment scores](segmented-teaching-no-mini-cex-clinical-judgment-difference.md) — related
 - [Two further trials' skill outcomes, which could not be pooled, both favoured AI assistance](unpooled-skill-outcomes-favour-ai.md) — related
 - [In the group taught with the flipped classroom and Mini-CEX, Mini-CEX ratings rose from first to final encounter on every dimension except humanistic qualities and professionalism, where the rise was not significant](mini-cex-dimension-gains-humanistic-null.md) — related

@@ -41,7 +41,7 @@ The Active Learning Framework (ALF) is the delivery pattern that operationalises
 
 ### Claims
 
-- [Reviewed studies report experiential learning benefits for engagement, skills, confidence and outcomes in human services education](../claims/experiential-learning-engagement-skills-ethical-reasoning.md) [+M]
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](../claims/experiential-learning-engagement-skills-ethical-reasoning.md) [+M]
 - [An internal program review found absence of a consistent pedagogical framework and need for active case-based materials](../claims/program-review-five-design-findings.md) [+W]
 
 ## Patterns Used

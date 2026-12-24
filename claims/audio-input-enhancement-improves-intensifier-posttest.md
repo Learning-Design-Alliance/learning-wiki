@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Audio input enhancement produces a significant short-term advantage over conventional instruction in EFL learners' knowledge of English intensifiers"
-description: "Audio input enhancement produces a significant short-term advantage over conventional instruction in EFL learners' knowledge of English intensifiers"
+title: "EFL students who heard English intensifiers in amplified audio before reading them scored higher on an immediate test than a class that only read them"
+description: "EFL students who heard English intensifiers in amplified audio before reading them scored higher on an immediate test than a class that only read them"
 id: audio-input-enhancement-improves-intensifier-posttest
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.12973/iji.2018.1119a"
     title: "Negari, G. M., Azizi, A., & Arani, D. K. (2018). Investigating the Effectiveness of Audio Input Enhancement on EFL Learners’ Retention of Intensifiers. International Journal of Instruction, 11(1), 123-138. https://doi.org/10.12973/iji.2018.1119a"
     author: "Negari, G. M., Azizi, A., & Arani, D. K."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Audio input enhancement produces a significant short-term advantage over conventional instruction in EFL learners' knowledge of English intensifiers
+# EFL students who heard English intensifiers in amplified audio before reading them scored higher on an immediate test than a class that only read them
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` After two months of instruction, the audio input enhancement group significantly outperformed the control group on the immediate post-test of English intensifiers. [→ Negari 2018](#negari-2018)
+`q2 i?` After two months of instruction, the audio input enhancement group significantly outperformed the control group on the immediate post-test of English intensifiers. [→ Negari 2018](#negari-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Negari, G. M., Azizi, A., & Arani, D. K. (2018). Investigating the Effectiveness of Audio Input Enhancement on EFL Learners’ Retention of Intensifiers. International Journal of Instruction, 11(1), 123-138. https://doi.org/10.12973/iji.2018.1119a
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Pretest-posttest control group quasi-experiment with 43 male sophomore students (experimental n=23, control n=20) taught intensifiers over two months. The independent samples t-test showed a significant post-test difference, "t (41) = 2.32, p <  .05"; the article reports the effect size as medium per Cohen (1988).
+Pretest-posttest control group quasi-experiment with 43 male sophomore students in two intact classes (experimental n=23, control n=20) taught intensifiers over two months. The experimental class heard them in recordings with the volume raised before seeing them in print; the control class received only the printed text and no audio. The independent samples t-test showed a significant post-test difference, "t (41) = 2.32, p <  .05"; the article calls the effect medium. Only the experimental class took the delayed test three weeks later, so the study does not show whether the advantage lasted.
 
 > "Based on the given information in Tables 3 and 4, there is a significant difference in the performance of the experimental group (M=9.57, SD= 2.59) and the control group (M=7.85, SD= 2.18) regarding their post –test on English intensifiers, t (41) = 2.32, p <  .05."
 

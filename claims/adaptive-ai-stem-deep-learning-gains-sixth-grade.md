@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An adaptive AI-based STEM instructional program produced statistically significant differences favoring the experimental group across all deep learning dimensions in sixth-grade science
-description: An adaptive AI-based STEM instructional program produced statistically significant differences favoring the experimental group across all deep learning dimensions in sixth-grade science
+title: "Sixth-grade girls in one class using an adaptive AI-based STEM program scored higher on a deep learning test than a class taught traditionally, though with one class per condition the program cannot be separated from class differences"
+description: "Sixth-grade girls in one class using an adaptive AI-based STEM program scored higher on a deep learning test than a class taught traditionally, though with one class per condition the program cannot be separated from class differences"
 id: adaptive-ai-stem-deep-learning-gains-sixth-grade
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     title: "Bin Bakheet, T., Alamri, H., & Alshaya, F. (2026). Developing deep learning in science through an adaptive AI-based STEM instructional program: evidence from sixth-grade classrooms. International Journal of STEM Education. https://doi.org/10.1186/s40594-026-00630-1"
     author: "Bin Bakheet, T., Alamri, H., & Alshaya, F."
     q: 2
-    i: "?"
+    i: 3
     kind: causal
     rigour: 1
 ---
 
-# An adaptive AI-based STEM instructional program produced statistically significant differences favoring the experimental group across all deep learning dimensions in sixth-grade science
+# Sixth-grade girls in one class using an adaptive AI-based STEM program scored higher on a deep learning test than a class taught traditionally, though with one class per condition the program cannot be separated from class differences
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Bin Bakheet 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` Median (IQR) summaries and Mann–Whitney U tests showed statistically significant differences favoring the experimental group on explanation, interpretation, application, and idea generation. [→ Bin Bakheet 2026](#bin-bakheet-2026)
+`q2 i3` Median (IQR) summaries and Mann–Whitney U tests showed statistically significant differences favoring the experimental group on explanation, interpretation, application, and idea generation (η² = .308 to .586; total score η² = .756). [→ Bin Bakheet 2026](#bin-bakheet-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Bin Bakheet, T., Alamri, H., & Alshaya, F. (2026). Developing deep learning in science through an adaptive AI-based STEM instructional program: evidence from sixth-grade classrooms. International Journal of STEM Education. https://doi.org/10.1186/s40594-026-00630-1
 
-`q2 · i?` · `causal · r1`
+`q2 · i3` · `causal · r1`
 
-Cluster-assigned posttest-only experiment with 30 sixth-grade girls (15 per condition, one classroom each) in a private Riyadh school over eight weeks. The article reports "statistically significant differences" favoring the experimental group on all four deep learning dimensions via Mann–Whitney U tests; no effect size value is printed.
+Cluster-assigned posttest-only experiment with 30 sixth-grade girls (15 per condition, one classroom each) in a private Riyadh school over eight weeks. The article reports "statistically significant differences" favoring the experimental group on all four deep learning dimensions via Mann–Whitney U tests, with η² of .586 for explanation, .316 for interpretation, .308 for application, .524 for idea generation and .756 for the total score. There was no pretest and clustering was not modelled; the authors state that causal inference is not supported with one class per condition.
 
 > "Quantitative results revealed statistically significant differences, based on median (IQR) summaries and Mann–Whitney U tests, favoring the experimental group across all deep learning dimensions, including explanation, interpretation, application, and idea generation."
 
@@ -47,7 +47,7 @@ Cluster-assigned posttest-only experiment with 30 sixth-grade girls (15 per cond
 ## Related Claims
 
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
-- [LMS process indicators documented adaptive engagement during the eight-week intervention, with most experimental students reaching mastery by unit end](lms-process-indicators-pilot.md) — related
+- [In an adaptive sixth-grade science unit with an 80% mastery threshold, students needed 2–4 remediation cycles each; 60% reached mastery without repeated remediation and all reached it by the end of the unit](lms-process-indicators-pilot.md) — related
 - [Interviews with three science teachers corroborated the quantitative results, reporting perceived improvements in analytical reasoning, conceptual integration, inquiry-based exploration, and creative scientific thinking](teacher-interviews-corroborate-deep-learning-gains.md) — related
 - [Embedding computational thinking in a sixth-grade mathematics classroom significantly increased students' understanding of mathematical processes versus control](ct-embedded-sixth-grade-math-increased-understanding.md) — related
 - [Teachers reported that simulations, adaptive feedback, and hands-on STEM activities supported students' conceptual understanding and engagement with scientific problem solving](simulations-adaptive-feedback-support-engagement.md) — related

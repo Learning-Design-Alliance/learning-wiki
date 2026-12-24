@@ -50,4 +50,4 @@ Logistic mixed-effects contrasts within the ITS condition of a 9-week repeated-m
 - [Both the ITS and human tutoring conditions outperformed classroom-only instruction on immediate and delayed tests](tutoring-beats-classroom-biology.md) — related
 - [The ITS and human tutor conditions did not differ significantly at immediate or delayed post-test](guru-no-difference-human-tutors.md) — related
 - [The Guru tutor's collaborative lecturing strategy produced approximately 0.72 σ biology learning gains over classroom instruction only](guru-collaborative-lecturing-gains.md) — related
-- [GURU, a tutor embodying expert-teacher behaviour, produced learning gains similar to small-group human teaching and better than classroom teaching alone](guru-evaluation-similar-gains-to-human-augmentation.md) — related
+- [Classroom teaching plus sessions with GURU, a tutor modelled on expert teachers, gave learning gains similar to classroom teaching plus small-group human teaching, and better than classroom teaching alone](guru-evaluation-similar-gains-to-human-augmentation.md) — related

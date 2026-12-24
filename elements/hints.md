@@ -22,7 +22,7 @@ sources:
 # Hints
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 37 claims (18 for, 17 mixed, 2 against) · 25 studies (11 causal, 6 design, 2 review, 2 associational, 2 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 4 of 25 report an effect size · 36 claims rest on one study
+> **Evidence** · 37 claims (18 for, 17 mixed, 2 against) · 27 studies (13 causal, 6 design, 2 review, 2 associational, 2 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 5 of 27 report an effect size · 35 claims rest on one study
 
 ## Description
 Hints are partial prompts or cues that help learners continue a task without fully giving away the answer. They are useful when the design goal is to preserve productive struggle while reducing the chance of stuckness, confusion, or abandonment.
@@ -81,7 +81,7 @@ Hints are partial prompts or cues that help learners continue a task without ful
 - [Hints in multiple-try feedback do not significantly improve performance on the immediate test taken directly after the learning phase](../claims/hints-no-significant-immediate-testing-effect.md) [~W]
 - [Most interviewed students did not use NNG 4's tutorial and hint options, and preferred harder game difficulty](../claims/nng4-tutorial-hint-largely-unused-preferred-difficulty.md) [~W]
 - [Teachers and students expect PAs to scaffold self-regulated learning by providing hints and questions rather than directly giving solutions](../claims/pa-scaffolding-hints-not-solutions.md) [+W]
-- [On-demand ITS features (worked-out examples, on-demand hints) show significant effects, suggesting student choice enhances learning](../claims/its-on-demand-features-significant-effects.md) [+W]
+- [In one meta-analysis of U.S. K-12 studies, tutoring systems that offer worked examples or on-demand hints outperform classroom instruction](../claims/its-on-demand-features-significant-effects.md) [+W]
 - [Students gave positive feedback on DPP and rated guided problem solving highly, but hints, chat, and participation-rate display were rated less useful](../claims/student-feedback-dpp-sceppsys.md) [-W]
 - [University students rated GPT-generated programming hints positively, though a minority found them not useful](../claims/gpt-hints-rated-useful-programming.md) [+W] — attached 2026-11-19 from Maciej Pankiewicz et al. (2023), which proposed "RunCode automated assessment platform extended with GPT-3.5 hint generation via API".
 - [On tasks with GPT hints enabled, the experimental group scored higher on successful submissions averaged across attempts, with statistically parallel improvement slopes](../claims/gpt-hints-higher-successful-submissions.md) [+W] — attached 2026-11-19 from Maciej Pankiewicz et al. (2023), which proposed "RunCode automated assessment platform extended with GPT-3.5 hint generation via API"; tests this page's relationship.

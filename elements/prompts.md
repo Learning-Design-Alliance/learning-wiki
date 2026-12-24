@@ -13,7 +13,7 @@ generated:
 # Prompts
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 49 claims (16 for, 28 mixed, 5 against) · 53 studies (29 causal, 9 review, 6 quant-synthesis, 4 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 11 of 53 report an effect size · 40 claims rest on one study
+> **Evidence** · 49 claims (16 for, 28 mixed, 5 against) · 56 studies (30 causal, 10 review, 7 quant-synthesis, 4 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 13 of 56 report an effect size · 39 claims rest on one study
 
 ## Description
 A prompt is a cue, question, or instruction embedded in a learning task that directs learner attention, elicits a response, or scaffolds a cognitive process at the moment it is needed. Prompts range from simple procedural reminders ("check your units") to elaborative questions ("why does this solution work?") to metacognitive self-questioning stems ("what strategy am I using, and is it working?").
@@ -73,7 +73,7 @@ Prompts work by triggering self-explanations and strategic processing that learn
 - [Framing reminders as losses reduces, but does not eliminate or reverse, the reminder bias in both between- and within-participants designs](../claims/loss-framing-reduces-reminder-bias.md) [~W]
 - [Prompting metacognitive strategies before cognitive strategies improves strategy quality and conceptual knowledge](../claims/metacognitive-first-prompt-sequence.md) [~W]
 - [Correlations between the number of prompt mistakes and number of messages sent were non-significant or weak, giving little evidence that mistake count influenced prompting effort](../claims/mistake-count-message-count-weak-correlation.md) [~W]
-- [Metacognitive prompts during collaboration improve communication of knowledge and its underlying assumptions](../claims/metacognitive-prompts-improve-collaborative-communication.md) [+W]
+- [Metacognitive prompts during collaboration were reported to improve how well people communicate their knowledge and its assumptions (Wiltshire et al., 2014)](../claims/metacognitive-prompts-improve-collaborative-communication.md) [+W]
 - [Navigation features and self-explanation prompts do not interact in their effect on video learning](../claims/no-interaction-navigation-prompts-learning.md) [~W]
 - [Task accuracy is far higher with reminders than internal memory and is unaffected by reminder framing](../claims/reminder-accuracy-unaffected-by-framing.md) [+W]
 - [Explicit training in constraint-seeking questions showed only moderate, non-generalizing benefits, whereas prompting explanation supports better question asking](../claims/question-asking-interventions-mixed-success.md) [~W]
@@ -87,7 +87,7 @@ Prompts work by triggering self-explanations and strategic processing that learn
 - [On days without reminders, reminded students were significantly less likely to study vocabulary than control students, suggesting overreliance on reminders](../claims/reminder-overreliance-on-no-reminder-days.md) [-W]
 - [Question-asking practice changes children's response to a pedagogical exploration cue: the listening group opened more cued envelopes in the first minute of play](../claims/exploration-cue-response-shifts-after-question-asking.md) [~W]
 - [Visual recognition of the sequence benefits from intentional instruction only when anticipatory cues are given, and from cues only under incidental instruction](../claims/recognition-cues-instruction-interactions.md) [~W]
-- [Self-explanation prompts placed before instruction are more effective than those embedded during or placed after instruction](../claims/self-explanation-prompts-before-instruction-most-effective.md) [~W]
+- [One review reports, second-hand from a meta-analysis, that self-explanation prompts work best when placed before instruction](../claims/self-explanation-prompts-before-instruction-most-effective.md) [~W]
 - [Framing prompts showed no effect on reproduction of chemistry knowledge](../claims/no-framing-effect-reproduction-test.md) [-W]
 - [Relatively slight differences in framing prompts drastically changed the technology's effectiveness, with the same technology used in both experimental conditions](../claims/slight-framing-differences-drastic-effects.md) [~W]
 - [Experimental-group test-takers agree that embedded questions helped them complete the tasks](../claims/embedded-questions-perceived-helpfulness.md) [~W]

@@ -37,16 +37,16 @@ Achraf Ammar, Khaled Trabelsi, Mohamed Ali Boujelbane, Atef Salem, Omar Boukhris
 
 `q4 · i0` · `quant-synthesis · r3`
 
-Multilevel (three-level) meta-analysis of 36 included studies pooling 183 performance outcomes from healthy participants (total 1135; low CI n = 572, high CI n = 563). The pooled acute gain comparison showed "No statistically significant overall difference" with ES = 0.1, p = 0.35; mean gains were 28.9 ± 59.5% (low) vs 27.9 ± 52.8% (high).
+Multilevel (three-level) meta-analysis; the review included 36 studies of healthy participants (total 1135; low CI n = 572, high CI n = 563), and the acute-gain comparison pooled 101 effect sizes from 35 of them after outliers were removed. The pooled acute gain comparison showed "No statistically significant overall difference" with ES = 0.1, p = 0.35; mean gains were 28.9 ± 59.5% (low) vs 27.9 ± 52.8% (high).
 
 > "No statistically significant overall difference was detected for “Δ pre-post” between low (blocked) (28.9 ± 59.5%) and high (random/serial) (27.9 ± 52.8%) CI (effect size (ES) = 0.1, p = 0.35)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article is inconsistent: the abstract gives pre-retention gains of 24.56 ± 4.4% (high CI) and 21.9 ± 9.8% (low CI), the discussion 24.40 ± 93.91% and 23.09 ± 60.46%; pre-post means also differ slightly (28.9/27.9 against 28.32/28.08). The pooled effect sizes and p values agree.
 
 ## Related Claims
 - [Age moderates both CI effects and female proportion moderates the acute CI effect, while other tested variables do not](ci-moderators-age-and-female-proportion.md) — related
-- [High and low CI practice do not differ significantly in overall relatively permanent gains (Δ pre-retention)](ci-no-long-term-gain-difference.md) — related
+- [High and low contextual interference (CI) practice do not differ significantly in overall relatively permanent gains (Δ pre-retention) in PE and sports skills](ci-no-long-term-gain-difference.md) — related
 - [Only 20% of pooled performance outcomes agree with the paradoxical contextual interference effects](ci-paradox-supported-in-20-percent-outcomes.md) — related
 - [High CI practice shows a statistically significant but small advantage in Δ post-retention change favoring high CI](ci-small-post-retention-advantage.md) — related
 - [Random practice versus blocked practice shows no statistically significant difference on procedural performance tests](random-vs-blocked-practice-no-significant-difference.md) — a narrower finding that bears on this claim

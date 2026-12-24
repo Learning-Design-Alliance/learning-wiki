@@ -44,7 +44,7 @@ The article proposes a unified digital teaching and learning process in which "m
 
 ### Claims
 - [Integrated Digital Process Higher Academic Performance](../claims/integrated-digital-process-higher-academic-performance.md) [+M]
-- [Qualitative Themes Novel Process Experience](../claims/qualitative-themes-novel-process-experience.md) [+M]
+- [Qualitative Themes Novel Process Experience](../claims/qualitative-themes-novel-process-experience.md) [+W]
 
 ## Related Designs
 - 

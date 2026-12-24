@@ -46,4 +46,4 @@ Phase I curriculum-mapping analysis of the five CSC sessions against the 2022 RC
 
 ## Related Claims
 - [Royal College Entrustable Professional Activities de-emphasize ECG compared with PoCUS, with one ECG milestone versus nine for PoCUS](ecg-deemphasized-in-epas-versus-pocus.md) — related
-- [Residents rated the Calgary Simulation Curriculum highly on educational value, teaching quality, and preparatory materials across three annual iterations](csc-face-validity-high-ratings.md) — related
+- [Residents rated a surgical simulation curriculum highly, and rated its teaching materials higher once every session had preparatory materials and learning objectives](csc-face-validity-high-ratings.md) — related

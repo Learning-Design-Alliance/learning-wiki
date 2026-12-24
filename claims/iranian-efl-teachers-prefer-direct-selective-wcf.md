@@ -47,5 +47,5 @@ Analysis of 1500 corrected student assignments collected from 100 Iranian EFL un
 ## Related Claims
 - [Belief-practice misalignment lies in comprehensive feedback and error codes, not in overall direct/selective strategy](belief-practice-misalignment-comprehensive-codes.md) — related
 - [No significant relationship between student gender and teachers' WCF strategy use](no-gender-bias-in-wcf-strategies.md) — related
-- [Most Omani EFL students report receiving and preferring direct written corrective feedback over indirect](students-prefer-direct-wcf.md) — related
+- [More Omani EFL students in one class found direct written corrective feedback effective (68%) than indirect (28%)](students-prefer-direct-wcf.md) — related
 - [Iranian EFL teachers' WCF practices are shaped more by experiential knowledge than formal training](wcf-experience-over-formal-training.md) — related

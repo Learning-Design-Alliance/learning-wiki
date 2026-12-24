@@ -46,6 +46,6 @@ Repeated measures ANOVA across pre-test, three post-tests and a 4-week retention
 
 ## Related Claims
 - [Novice performance on the PoLaRS simulator showed significant decreases in time, path length and collisions across trials within the test group from pre-test to post-test](polars-training-improves-performance-parameters.md) — related
-- [Task errors (drops, collisions, collision duration) decrease significantly over teleoperation training and are retained](teleoperation-error-metrics-decrease-over-training.md) — related
+- [Task errors (drops, collisions, collision duration) were lower after teleoperation practice than in the first training block, on a retention test given immediately after training](teleoperation-error-metrics-decrease-over-training.md) — related
 - [PW simulator training significantly reduces the number of collisions in the virtual environment, retained two days later](pw-simulator-training-reduces-ve-collisions.md) — related
 - [PW simulator training significantly improves virtual-environment task completion time, retained two days later](pw-simulator-training-improves-ve-completion-time.md) — related

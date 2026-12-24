@@ -13,7 +13,7 @@ generated:
 # Long's interaction hypothesis
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 41 claims (15 for, 26 mixed) · 17 studies (9 causal, 3 quant-synthesis, 2 review, 2 associational, 1 qualitative), `q2`–`q3` · 3 of 17 report an effect size · 39 claims rest on one study
+> **Evidence** · 41 claims (15 for, 26 mixed) · 17 studies (9 causal, 3 quant-synthesis, 2 review, 2 associational, 1 qualitative), `q1`–`q3` · 3 of 17 report an effect size · 39 claims rest on one study
 
 <!-- Hub page (2026-09-30). The Description is compiled from the fetched articles that discuss this theory: eric-ed338037, eric-ed367161, eric-ej1080713, eric-ej1435677, eric-ej1071042, eric-ej1208383, eric-ej1269664, eric-ej1348282, eric-ej1361438. The primary works in Key Sources were verified against Crossref but not read. -->
 
@@ -45,7 +45,7 @@ The articles disagree about how far interaction explains acquisition. Ellis foun
 - [Interactionally modified input aids comprehension but shows no advantage for retention among beginner learners](../claims/interactionally-modified-input-aids-comprehension-not-retention.md) [~M]
 - [Interactionally adjusted and premodified input yield statistically comparable comprehension overall, with negotiation benefiting lower-ability learners](../claims/negotiation-benefit-limited-lower-ability-learners.md) [~M]
 - [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](../claims/comprehensible-input-insufficient-grammar-acquisition.md) [~M]
-- [Child EFL learners receiving recasts in task-based lessons improve their production of third person singular -s from pretest to posttest, in a study with no no-recast comparison group](../claims/recasts-facilitate-child-efl-third-person-s-development.md) [+M]
+- [Child EFL learners receiving recasts in task-based lessons improve their production of third person singular -s from pretest to posttest, in a study with no no-recast comparison group](../claims/recasts-facilitate-child-efl-third-person-s-development.md) [+W]
 - [Metalinguistic feedback's gains on wh-question performance decline over a ten-day delay while recast gains hold, leaving the two no different](../claims/recasts-more-enduring-than-metalinguistic-feedback.md) [+M]
 - [In a study of four intact EFL classes, the class given metalinguistic feedback outscored the class given recasts on an immediate wh-question grammaticality test, but not significantly on the delayed test](../claims/metalinguistic-beats-recasts-immediate-not-delayed.md) [~M]
 - [Iranian EFL classes given metalinguistic feedback or recasts scored higher than a control class on an immediate wh-question grammaticality test, while a class given clarification requests did not](../claims/metalinguistic-recasts-effective-immediate-wh-questions.md) [~M]

@@ -48,4 +48,4 @@ ANCOVA on post-SLAS scores covarying pre-SLAS showed a significant group effect 
 - [All three methods created positive attitudes toward science among students](all-three-methods-positive-attitudes.md) — related
 - [Jigsaw II and animations improved epistemological beliefs more than reading-writing-presentation](jigsaw-ii-animations-improve-epistemological-beliefs.md) — related
 - [Jigsaw II students achieved significantly higher academic achievement than animation students in the Light unit](jigsaw-ii-higher-achievement-than-animations-light-unit.md) — related
-- [Jigsaw II produced significantly higher retention of knowledge than both reading-writing-presentation and animations](jigsaw-ii-highest-knowledge-retention.md) — related
+- [Seventh graders taught the Light unit with Jigsaw II scored higher on a knowledge test two months later than those taught with reading-writing-presentation or animations](jigsaw-ii-highest-knowledge-retention.md) — related

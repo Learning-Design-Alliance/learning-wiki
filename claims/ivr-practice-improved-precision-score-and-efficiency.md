@@ -45,7 +45,7 @@ Descriptive simulator metrics from the case's iVR sessions, not a controlled com
 
 
 ## Related Claims
-- [Number of simulated fluoroscopic images declined significantly for insertion and alignment across training runs](ar-simulator-fluoroscopic-image-count-decline.md) — a broader claim this one bears on
+- [The number of simulated fluoroscopic images fell significantly across three training runs for nail insertion and alignment, but was no longer significantly below the first run at retention](ar-simulator-fluoroscopic-image-count-decline.md) — a broader claim this one bears on
 - [Short-term skill retention after AR-guided training was stable for time and imaging metrics at a minimum one-day follow-up](ar-simulator-short-term-retention-stable.md) — related
 - [The iVR-prepared revision surgery used approximately 7.6 times less cumulative fluoroscopic radiation than the index procedure](ivr-prepared-revision-reduced-radiation-dose.md) — related
 - [iVR training immediately preceded successful real-operative SCFE revision by a PGY-5 trainee, the first reported direct patient care after iVR](ivr-to-or-immediate-skill-transfer-case.md) — related

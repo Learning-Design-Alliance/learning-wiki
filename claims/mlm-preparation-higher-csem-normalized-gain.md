@@ -47,7 +47,7 @@ Quasi-experiment with non-equivalent groups (non-MLM n = 44, MLM n = 33) in a ca
 
 ## Related Claims
 - [CSEM scores rose from pre-test to post-test in both MLM and non-MLM groups using reformed pedagogies; the observed standardized gains were very large, with the MLM group's close to 'huge' (pre-post measurements with no comparison group)](mlm-and-non-mlm-large-csem-effect-sizes.md) — related
-- [The non-MLM group using TIP and JiTT pedagogies had an average normalized gain below the national average for courses not utilizing active engagement pedagogies](non-mlm-group-below-national-average-gain.md) — related
+- [Physics classes that prepared for in-class tutorials with textbook reading and lecture gained less than the national average for traditional courses, while classes that prepared with multimedia modules gained about twice as much](non-mlm-group-below-national-average-gain.md) — related
 - [Students completing multimedia learning modules score between 8 and 9% higher on mid-term examinations covering electrostatics and electromagnetism than non-MLM students](mlm-preparation-higher-exam-scores.md) — related
 - [The multimedia learning module advantage over the textbook persists on a retention test administered two weeks after the lessons](mlm-retention-advantage-two-weeks.md) — related
 - [The video-group advantage grew to almost 8 points on a retention assessment taken two weeks later](multimedia-prelectures-higher-retention-two-weeks.md) — related

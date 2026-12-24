@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A personal utility prompt in journal writing improves learning motivation and comprehension
-description: A personal utility prompt in journal writing improves learning motivation and comprehension
+title: "A personal utility prompt in journal writing raises motivation for the content, but its effect on comprehension is mixed"
+description: "A personal utility prompt in journal writing raises motivation for the content, but its effect on comprehension is mixed"
 id: personal-utility-prompt-motivation-comprehension
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# A personal utility prompt in journal writing improves learning motivation and comprehension
+# A personal utility prompt in journal writing raises motivation for the content, but its effect on comprehension is mixed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2020 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Schmidt et al. (2012) found that prompting high school students to write about the personal utility of learning contents improved learning motivation and comprehension. [→ Nückles 2020](#nuckles-2020)
+`q2 i?` Schmidt et al. (2012) found that prompting high school students to write about the personal utility of learning contents improved content-related motivation and comprehension; a later field study with tenth graders (Wäschle et al., 2015, Exp. 2) repeated the motivation gain but found no comprehension gain. [→ Nückles 2020](#nuckles-2020)
 
 ## Evidence
 

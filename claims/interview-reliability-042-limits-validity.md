@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Traditional unstructured/semi-structured admission interviews have low-to-moderate reliability (weighted average ra = .42), which limits their maximum attainable validity to rx'y' = .65"
-description: "Traditional unstructured/semi-structured admission interviews have low-to-moderate reliability (weighted average ra = .42), which limits their maximum attainable validity to rx'y' = .65"
+title: "Traditional unstructured and semi-structured selection interviews have low-to-moderate reliability (weighted average ra = .42, mostly from employment studies), which limits their maximum attainable validity to rx'y' = .65"
+description: "Traditional unstructured and semi-structured selection interviews have low-to-moderate reliability (weighted average ra = .42, mostly from employment studies), which limits their maximum attainable validity to rx'y' = .65"
 id: interview-reliability-042-limits-validity
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Traditional unstructured/semi-structured admission interviews have low-to-moderate reliability (weighted average ra = .42), which limits their maximum attainable validity to rx'y' = .65
+# Traditional unstructured and semi-structured selection interviews have low-to-moderate reliability (weighted average ra = .42, mostly from employment studies), which limits their maximum attainable validity to rx'y' = .65
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Across 33 studies of interview reliability covering 2325 applicants, the weighted average reliability of unstructured and semi-structured interviews is ra = .42, implying an upper limit on attainable validity of .65. [→ Kreiter Clare 2018](#kreiter-clare-2018)
+`q2 i?` Across 33 studies of interview reliability covering 2325 applicants (28 of them from employment selection and 5 from medical school admission), the weighted average reliability of unstructured and semi-structured interviews is ra = .42, implying an upper limit on attainable validity of .65. [→ Kreiter Clare 2018](#kreiter-clare-2018)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Kreiter Clare, O'Shea Marie, Bruen Catherine, Murphy Paul, Pawlikowska Teresa. (
 
 `q2 · i?` · `quant-synthesis · r2`
 
-Meta-analytic summary in Table 1 combining one employment meta-analysis (Huffcutt, r = .44) with four medical education G-study and alpha-coefficient studies; the weighted average reliability is ra = .42 and the calculated upper limit on validity is rx'y' = .65. Only coefficients incorporating comprehensive error sources were included.
+Meta-analytic summary in Table 1 combining one employment meta-analysis (Huffcutt, 28 studies, r = .44) with four medical education G-study and alpha-coefficient papers (r = .23 to .46); the weighted average reliability is ra = .42 and the calculated upper limit on validity is rx'y' = .65. Only coefficients incorporating comprehensive error sources were included.
 
 > "These 5 papers include a total of 33 studies of interview reliability and provide an estimate of the average reproducibility of unstructured and semi-structured interviews across 2325 applicants."
 

@@ -74,7 +74,7 @@ Simple main effects analysis of 6-back gamma power showed no group effect at Pos
 - [Reaction times decreased with working memory training but were not additionally affected by tDCS](wmt-rt-decreases-unaffected-by-tdcs.md) — related
 - [Validation analyses find no generally reduced neural activity after mnemonic training, with increased alpha power uncorrelated with memory gains](no-processing-efficiency-neural-evidence.md) — reports the opposite
 - [After mnemonic training, children show increased left anterior frontal theta power for even- versus odd-position digits during encoding](theta-odd-even-pattern-post-mnemonic-training.md) — related
-- [Fifty minutes of adaptive n-back training produced small but significant accuracy gains and response-time decreases with large individual differences](fifty-minute-nback-training-improves-accuracy-and-response-time.md) — related
+- [Adults were slightly more accurate and faster on an n-back task after fifty minutes of adaptive n-back training, with large individual differences and no control group](fifty-minute-nback-training-improves-accuracy-and-response-time.md) — related
 - [VR-trained group shows higher beta and low-gamma EEG power than controls during simulator tasks](dvss-vr-training-higher-beta-low-gamma-psd.md) — related
 - [Six weeks of method-of-loci training improves 20-minute free recall more than active and passive control conditions](mnemonic-training-improves-20min-recall.md) — related
 - [Frontal theta activity differed significantly between easy and hard VR shooting difficulty levels in trained police officers](frontal-theta-easy-hard-difficulty-vr-shooting.md) — related

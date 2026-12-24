@@ -46,7 +46,7 @@ Prospective cohort study (Davoudi et al., n = 22) in which two independent evalu
 
 
 ## Related Claims
-- [Force-based parameters distinguish novices, intermediates and experts on a robotic suturing task, establishing construct validity](force-parameters-distinguish-robotic-surgery-experience-groups.md) — reports the opposite
+- [On a robotic suturing task, completion time, mean force, maximum impulse and force volume differed between novices, intermediates and experts, supporting their use in assessing tissue handling](force-parameters-distinguish-robotic-surgery-experience-groups.md) — reports the opposite
 - [A VR simulation-based TTE test distinguishes novice from experienced physicians on all parameters, and novice from intermediate on most parameters](vr-tte-test-distinguishes-experience-levels.md) — reports the opposite
 - [The EyeSi Surgical Simulator can differentiate VRS novices from experts, providing construct validity evidence](eyesi-differentiates-novices-from-experts-vrs.md) — related
 - [The review reports construct validity evidence that experts perform significantly better than intermediates and beginners on a neonatal echocardiography simulator](neonatal-echo-simulator-construct-validity.md) — reports the opposite

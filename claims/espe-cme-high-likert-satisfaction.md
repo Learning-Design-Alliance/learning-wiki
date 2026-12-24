@@ -66,7 +66,6 @@ Descriptive analysis of 5-point Likert responses from the mandatory postcourse s
 - [Facilitator preparation was the best-rated item in the survey (M = 9.02), with the teacher's role seen as crucial for initial motivation rather than knowledge transmission](maes-facilitators-best-rated-item.md) — a narrower finding that bears on this claim
 - [Participants rated the course modules very highly, with mean overall satisfaction 9.6–9.8 on a 0–10 scale](high-satisfaction-obstetric-simulation-modules.md) — related
 - [Participants rated a case-based antibiotic-prescribing e-learning module highly on the IMMS, with a median overall score of 71%](elearning-antibiotics-imms-ratings.md) — a narrower finding that bears on this claim
-- [Students evaluated the online EBP modules positively, reporting new learning and future practice relevance](positive-student-evaluations-ebp-modules.md) — related
 - [Participants rated the one-day workshop highly, with overall satisfaction averaging 4.78 out of 5](pa-workshop-satisfaction-478-of-5.md) — related
 - [Residents rate the prognosis curriculum highly acceptable and relevant (mean 4.5 on a 5-point scale)](prognosis-curriculum-high-acceptability-ratings.md) — related
 - [Participants were highly satisfied with the online oncogenetics module, with satisfaction item scores of at least 4.1 and a global score of 7.9](high-satisfaction-online-genetics-cpd-module.md) — a narrower finding that bears on this claim

@@ -15,7 +15,7 @@ sources:
     title: "Öztürk, B. (2023). The Effect of Cooperative Learning Models on Learning Outcomes: A Second-Order Meta-Analysis. Educational Policy Analysis and Strategic Research, V18, N3. https://doi.org/10.29329/epasr.2023.600.13"
     author: Öztürk, B.
     q: 3
-    i: 2
+    i: "?"
     kind: quant-synthesis
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # The effect of cooperative learning differs by the location of the meta-analysis studies, with single-country studies showing higher effects than mixed-country studies
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · quant-synthesis `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Location significantly moderated the effect (Q(3)=24.18, p<.01): China ES=2.03, Türkiye ES=.93, other countries ES=.80, mixed ES=.61. [→ Öztürk 2023](#ozturk-2023)
+`q3 i?` Location significantly moderated the effect (Q(3)=24.18, p<.01): China ES=2.03, Türkiye ES=.93, other countries ES=.80, mixed ES=.61. [→ Öztürk 2023](#ozturk-2023)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Öztürk, B. (2023). The Effect of Cooperative Learning Models on Learning Outcomes: A Second-Order Meta-Analysis. Educational Policy Analysis and Strategic Research, V18, N3. https://doi.org/10.29329/epasr.2023.600.13
 
-`q3 · i2` · `quant-synthesis · r2`
+`q3 · i?` · `quant-synthesis · r2`
 
-Moderator analysis grouping the 23 meta-analyses by research location. The between-groups test was significant, "Q (3) = 24.18 p<.01"; mixed-country meta-analyses averaged ES=.61, lower than single-country studies.
+Moderator analysis grouping the 23 meta-analyses by research location. The between-groups test was significant, "Q (3) = 24.18 p<.01"; mixed-country meta-analyses (k=16) averaged ES=.61, lower than single-country ones. The single-country groups are small (China k=3, Türkiye k=2, other k=2), and all three Chinese meta-analyses were in medical education, so location and subject are not separated.
 
 > "The effect of cooperative learning on students’ learning outcomes differs according to the locations of meta-analysis studies (Q (3) = 24.18 p<.01). The average effect sizes of the meta-analysis studies with Chine locus were relatively high (ES=2.03). The average effect sizes of meta-analysis studies covering Türkiye and other countries (Indonesia and Iran) are high (ES=.93 ES=.80, respectively)."
 

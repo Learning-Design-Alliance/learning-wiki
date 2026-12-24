@@ -24,7 +24,7 @@ A hierarchical, task-specific performance-assessment instrument that scores tech
 ### Claims
 - [Experienced participants scored significantly higher than novices on both OSATS and TSMs in simulated crural repair](../claims/experienced-outperform-novices-osats-tsm.md) [+M]
 - [TSM and OSATS scores strongly positively correlated (Spearman's ρ = 0.88)](../claims/tsm-osats-strong-correlation.md) [+M]
-- [Task-specific metrics show excellent inter-rater reliability for simulated laparoscopic crural repair assessment](../claims/tsm-excellent-inter-rater-reliability-crural-repair.md) [+M]
+- [Three trained graders agreed well when scoring simulated laparoscopic crural repair with task-specific metrics (ICC = 0.85)](../claims/tsm-excellent-inter-rater-reliability-crural-repair.md) [+W]
 
 ## Related Products and Programmes
 -

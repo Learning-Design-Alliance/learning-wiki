@@ -9,14 +9,13 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-05
 sources:
   - id: şenel-elaldı-2016
     resource: "http://dx.doi.org/10.11114/jets.v4i1.1097"
     title: "Şenel Elaldı, Veli Batdı. (2016). The Effects of Different Applications on Creativity Regarding Academic Achievement: A Meta-Analysis. Journal of Education and Training Studies. http://dx.doi.org/10.11114/jets.v4i1.1097"
     author: Şenel Elaldı, Veli Batdı
     q: 3
-    i: 2
+    i: 3
     kind: quant-synthesis
     rigour: 2
 ---
@@ -24,11 +23,11 @@ sources:
 # Problem-based learning shows a large positive pooled effect on academic achievement (REM ES = 1.560), with heterogeneous study effects
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i3` large
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Across five PBL studies, the random-effects pooled effect size on academic achievement was 1.560, which the authors interpret as showing PBL has a more positive effect than traditional method; the study distribution was heterogeneous under FEM. [→ Şenel Elaldı 2016](#senel-elald-2016)
+`q3 i3` Across five PBL studies, the random-effects pooled effect size on academic achievement was 1.560, which the authors interpret as showing PBL has a more positive effect than traditional method; the study distribution was heterogeneous under FEM. [→ Şenel Elaldı 2016](#senel-elald-2016)
 
 ## Evidence
 
@@ -36,17 +35,18 @@ sources:
 
 Şenel Elaldı, Veli Batdı. (2016). The Effects of Different Applications on Creativity Regarding Academic Achievement: A Meta-Analysis. Journal of Education and Training Studies. http://dx.doi.org/10.11114/jets.v4i1.1097
 
-`q3 · i2` · `quant-synthesis · r2`
+`q3 · i3` · `quant-synthesis · r2`
 
-Random-effects meta-analysis of five PBL studies; pooled ES 1.560 (95% CI 0.768–2.353). The FEM Q of 36.793 exceeded the critical value, so the distribution was heterogeneous and REM was applied. The article reports the z-test as not statistically significant (z=3.859; p>.05).
+Random-effects meta-analysis of five PBL studies; pooled ES 1.560 (95% CI 0.768–2.353). The FEM Q of 36.793 exceeded the critical value, so the distribution was heterogeneous and REM was applied. The article calls the z-test not statistically significant (z=3.859; p>.05), but a z of 3.859 corresponds to p<.001 and the confidence interval excludes zero, so the printed p value is probably an error.
 
 > "as a result of the analysis carried out with REM, the standard error was 0.404 and the upper limit for 95% of the confidence interval was 2.35 3 while the lower limit was 0.768 and the effect size was 1.560. This indicates that the use of PBL has a more positive effect on students’ academic achievement than traditional method."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Prints statistics that cannot be right: p>.05 beside z=6.876 (creativity-based learning) and z=3.859 (problem-based learning), and 0.729 as both effect size and standard error for differentiated instruction, whose three study effects were -3.86, 2.65 and 3.39.
 
 ## Related Claims
 
-- [Problem-based learning shows null or negative effects on basic knowledge acquisition but positive effects on conceptual understanding and transfer relative to direct instruction](pbl-null-basic-knowledge-positive-transfer.md) — the general claim this finding bears on, with the studies behind it
+- [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](pbl-null-basic-knowledge-positive-transfer.md) — the general claim this finding bears on, with the studies behind it
 
 - [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [A meta-analysis of three differentiated-instruction studies reports a pooled effect of 0.729 on academic achievement whose 95% confidence interval (−3.66 to 5.12) spans zero](di-medium-positive-effect-academic-achievement.md) — related

@@ -50,4 +50,4 @@ Review synthesis of a single observational study in doctor of physical therapy s
 ## Related Claims
 - [Evidence for emotional competence improving clinical performance outside emergency and surgical contexts remains inconsistent, and empathy does not predict technical examination quality](ec-effects-uncertain-outside-emergency-contexts.md) — reports the opposite
 - [Students perceive that interacting with others in experiential learning fosters empathy and a sense of community by enhancing perspective-taking (beauty)](students-interaction-empathy-perspective-taking.md) — related
-- [Rubrics enhance grading consistency and inter-rater reliability in dental education assessment](rubrics-enhance-grading-consistency-dental-education.md) — related
+- [Rubric-based grading in dental education mostly showed high inter-rater reliability, especially among faculty](rubrics-enhance-grading-consistency-dental-education.md) — related

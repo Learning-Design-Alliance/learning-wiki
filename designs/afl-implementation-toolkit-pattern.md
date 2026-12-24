@@ -17,7 +17,7 @@ sources:
 # Assessment-for-learning implementation pattern: portfolios, observations, grade-free notebooks, and unit quizzes
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 In the experimental condition the article implemented assessment for learning through a concrete toolkit: "learning portfolios, classroom observations, after class exercises and quizzes, and learning notebooks". Learning notebooks were handed in weekly containing a study summary, a plan for the next week and suggestions to the teacher, and were returned with marking that involved no grades. The instructor recorded progress and problems during observations and communicated with students in time to solve them, with group work particularly encouraged.
@@ -40,7 +40,6 @@ In the experimental condition the article implemented assessment for learning th
 
 ### Claims
 - [Afl Improves Esp Achievement Premedical](../claims/afl-improves-esp-achievement-premedical.md) [+M]
-- [Afl Positive Student Attitudes Esp](../claims/afl-positive-student-attitudes-esp.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

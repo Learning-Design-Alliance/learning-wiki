@@ -45,9 +45,9 @@ Umbrella review of 44 systematic reviews and meta-analyses, synthesized descript
 
 
 ## Related Claims
-- [Positive feedback from experienced surgeons during XR-based surgical training enhances learning (social influence)](xr-social-influence-surgeon-feedback.md) — related
+- [An umbrella review suggests that encouragement from experienced surgeons can raise trainees' acceptance of XR surgical training](xr-social-influence-surgeon-feedback.md) — related
 - [XR-enriched simulations were the most prevalent technology in the reviewed studies (37%, n=65), with reported effectiveness in surgical, anatomical, and procedural skills development](xr-most-prevalent-technology-review.md) — a broader claim this one bears on
-- [User-friendly XR systems are accessible to trainees with various levels of expertise (effort expectancy)](xr-effort-expectancy-user-friendly-systems.md) — related
+- [Reviews of XR surgical training describe VR and AR interfaces as intuitive for users with different levels of technical expertise](xr-effort-expectancy-user-friendly-systems.md) — related
 - [Resource availability and addressing technical and financial limitations are emphasized as facilitating conditions for XR in surgical training](xr-facilitating-conditions-resources-costs.md) — related
 - [Haptic simulator trials more frequently show superior accuracy outcomes when force-feedback and structured guidance are included](haptic-simulator-force-feedback-accuracy-gains.md) — a narrower finding that bears on this claim
 - [Evidence for transfer of simulation training to operating-room outcomes was sparse in neuro-oncological simulation research](sparse-transfer-evidence-simulation-to-or.md) — related

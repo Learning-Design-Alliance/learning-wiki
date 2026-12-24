@@ -43,7 +43,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Nearly one-third of selected papers (n = 61; 46%) described an evaluation of a cultural safety training intervention, with varied objectives including learner experiences (31%), learning outcomes and barriers (26%), and new skills/behaviours (25%). [→ MacLean Tammy L. 2023](#maclean-tammy-l-2023)
+`q3 i?` Just under half of the selected papers (n = 61; 46%) described an evaluation of a cultural safety training intervention, with varied objectives including learner experiences (31%), learning outcomes and barriers (26%), and new skills/behaviours (25%). [→ MacLean Tammy L. 2023](#maclean-tammy-l-2023)
 `q3 i?` Just over half of evaluation articles used both qualitative and quantitative methodologies (n = 32; 52%), and post-surveys were the most common data collection method, mentioned by two-thirds of relevant articles. [→ MacLean Tammy L. 2023 (2)](#maclean-tammy-l-2023-2)
 `q3 i?` Only approximately half of the papers describing a training intervention presented the limitations of the chosen evaluation methods (n = 33; 54%). [→ MacLean Tammy L. 2023 (3)](#maclean-tammy-l-2023-3)
 

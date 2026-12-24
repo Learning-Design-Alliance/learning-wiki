@@ -45,7 +45,7 @@ Between-condition analysis of 130 preschool-aged children (66 treatment, 64 comp
 
 
 ## Related Claims
-- [Within the intervention group, teacher practices, child engagement, and problem behaviors improved from baseline to post-test and were maintained at four weeks](best-in-class-within-group-maintenance.md) — possibly the same claim (merge candidate)
+- [In BEST in CLASS classrooms, most teacher practices, child engagement and problem behavior were better than at baseline at post-test and four weeks later, but gains in opportunities to respond were not maintained](best-in-class-within-group-maintenance.md) — possibly the same claim (merge candidate)
 - [Teachers' increased use of opportunities to respond was not maintained from baseline to maintenance](otr-not-maintained-best-in-class.md) — related
 - [Positive teacher–child interactions increased and negative interactions decreased in the intervention group relative to controls](best-in-class-teacher-child-interactions.md) — related
 - [In a one-group pre-test/post-test study, CBCL scores for children’s withdrawn, social, attention, rule-breaking and aggressive behaviour problems decreased significantly from baseline to six months after a 24-week support group intervention](support-group-intervention-decreases-cbcl-behaviour-problems.md) — related

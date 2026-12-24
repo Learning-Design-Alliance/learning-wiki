@@ -52,8 +52,8 @@ Survey of the same 30 gamer-group students; the statements compared the game for
 - [A large majority of students perceived the gamified review activities as useful, motivating, and enjoyable](students-perceive-gamification-useful-motivating-enjoyable.md) — related
 - [Most surveyed medical students preferred pre-class online videos with in-class case discussion over traditional lecture](students-prefer-flipped-video-case-format.md) — related
 - [A majority of students reported better learning, a better learning climate, and preferred PBL 2.0 over the old format](pbl2-0-majority-preferred-new-format.md) — related
-- [Typical engineering assessment practices reward regurgitation and speed and designate conceptual reasoning as peripheral \"extra credit,\" in Michael's experience](engineering-assessment-rewards-regurgitation.md) — related
-- [Students perceive some aspects of game-based learning (overall opinion, learning effectiveness, fun, future use, preference) more favorably in face-to-face than online format](face-to-face-more-favorable-perceptions-gbl.md) — related
+- [One electrical engineering student felt that his programme's assessment rewarded regurgitation and speed and treated conceptual reasoning as peripheral "extra credit"](engineering-assessment-rewards-regurgitation.md) — related
+- [A face-to-face cohort rated an educational game more favorably than an online cohort did on overall opinion, perceived learning, fun, future use and preference over traditional materials](face-to-face-more-favorable-perceptions-gbl.md) — related
 - [Students reported that COPT and its critical thinking questions motivated learning and were preferred over didactic lectures.](copt-student-feedback-preferred-over-lectures.md) — related
 - [Australian GPs surveyed preferred face-to-face lectures over online learning](gps-prefer-face-to-face-lectures-online.md) — reports the opposite
 - [Gaming and gamified approaches in vocational and computer-supported learning show potential for promoting motivation, engagement, and performance](gamification-motivation-engagement-performance-potential.md) — a broader claim this one bears on

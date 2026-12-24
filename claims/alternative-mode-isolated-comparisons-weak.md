@@ -66,5 +66,5 @@ Wilcoxon rank-sum tests comparing schemes 1+3 (non-human trilobites) with scheme
 ## Related Claims
 - [The four schemes of work showed replicable significant heterogeneity in effectiveness, with the predicted-least-effective teacher-centred/non-human scheme among the most effective](sow-heterogeneity-unexpected-rank-order.md) — related
 - [Serially taught lesson combinations produce replicable positive interaction effects, with the two most effective schemes showing positive interaction terms](replicable-interaction-effects-serial-lessons.md) — related
-- [The evolution teaching interventions significantly improved student understanding with effect sizes above the 0.40 implementation threshold in both tranches](evolution-sow-improve-understanding-large-effect.md) — a broader claim this one bears on
+- [Primary and middle school students scored higher on an evolution test after four lessons than before, with effect sizes above 0.40 in both tranches and no untaught comparison group](evolution-sow-improve-understanding-large-effect.md) — a broader claim this one bears on
 - [Each of the four schemes of work individually produced significant pre-post improvement, with all effect sizes above the 0.4 threshold except SoW 1 in tranche 2](each-individual-sow-significantly-improves.md) — related

@@ -30,7 +30,7 @@ grain_size: unit
 # Mastery Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 39 claims (17 for, 20 mixed, 2 against) · 33 studies (13 causal, 8 quant-synthesis, 3 review, 3 theoretical, 2 associational, 2 qualitative, 2 design), `q1`–`q4` · 9 of 33 report an effect size · 35 claims rest on one study
+> **Evidence** · 38 claims (17 for, 19 mixed, 2 against) · 45 studies (24 causal, 9 quant-synthesis, 3 review, 3 theoretical, 2 associational, 2 qualitative, 2 design), `q1`–`q4` · 11 of 45 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -84,7 +84,7 @@ Ask for four facts when the brief omits them: **the unit criterion and how it is
 
 | If the brief says… | Then change… | Basis |
 |---|---|---|
-| A course of cumulative units, with the course examination as the outcome | Use the full loop: unit check, corrective work, parallel recheck, then advance | [Mastery learning improves outcomes](../claims/mastery-learning-improves-outcomes.md) [+M]; [Group-based mastery positive in every included study](../claims/group-mastery-positive-achievement-all-studies.md) [+M] |
+| A course of cumulative units, with the course examination as the outcome | Use the full loop: unit check, corrective work, parallel recheck, then advance | [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]; [Group-based mastery positive in every included study](../claims/group-mastery-positive-achievement-all-studies.md) [+M] |
 | Choosing the cut score | Set a high standard for each unit; record it and tell learners | [Effects vary with standard, pacing and test type](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M] |
 | College course, self-paced (`online-self-paced` or Keller-style) | Add deadlines or pacing checkpoints, because self-paced mastery courses lose more students | [Self-paced mastery programmes reduce course completion](../claims/self-paced-mastery-programs-reduce-college-course-completion.md) [-M] |
 | Group-paced class with a teacher | Keep the class together and run correction and enrichment in a shared loop; attrition was lower in group-based mastery classes | [Mastery improves engagement and lowers attrition](../claims/mastery-improves-engagement-attrition.md) [+W] |
@@ -97,9 +97,9 @@ Ask for four facts when the brief omits them: **the unit criterion and how it is
 
 ## The evidence by question
 
-- *Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing?* [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [+M]
+- *Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing?* [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]
 - *Which variant: how high a criterion, group-paced or self-paced, and measured how?* [Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M]
-- *What does it cost in time and coverage, and what happens when learners do not reach the criterion?* [Teachers trained in mastery learning reported covering as much material as in prior years, contradicting the Robin Hood contention](../claims/mastery-learning-did-not-slow-pace-or-scope.md) [~M]
+- *What does it cost in time and coverage, and what happens when learners do not reach the criterion?* [Teachers trained in mastery learning reported covering as much material as in prior years, though other studies found mastery classes took longer or spent more days on tests](../claims/mastery-learning-did-not-slow-pace-or-scope.md) [~M]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -117,8 +117,7 @@ Ask for four facts when the brief omits them: **the unit criterion and how it is
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.
 
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [+M] — not settled: the text available could not confirm the entries (abstract)
-- [Mastery and control groups show no significant differences in entry knowledge, academic self-concept, or affect toward education](../claims/mastery-control-no-entry-differences.md) [~W]
-- [Female students show stronger academic self-confidence, more positive attitudes, higher achievement, and fewer absences, but this advantage diminishes almost completely under mastery learning](../claims/sex-advantage-diminishes-under-mastery-learning.md) [~W]
+- [In an undergraduate education course, being female was related to higher final test scores in traditionally taught sections but hardly at all in mastery learning sections](../claims/sex-advantage-diminishes-under-mastery-learning.md) [~W]
 - [Mastery learning instruction produced significantly higher post-test achievement in quantitative chemistry than conventional teaching among Senior Secondary 2 students](../claims/mastery-learning-higher-quantitative-chemistry-posttest.md) [+M] — attached 2026-11-01 from Telimoye Leesi Mitee et al. (2015), which proposed "Mastery learning instructional cycle of units, formative tests, and corrective instruction"; tests this page's relationship.
 - [In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing performance scores rose from pre-test to post-test after simulation-based mastery learning, reaching mastery in a simulated clinical environment.](../claims/sbml-improves-medical-student-ppe-donning-doffing.md) [+W] — attached 2026-11-07 from Miller Danielle T. MD et al. (2022), which proposed "Medical schools should adopt SBML for PPE training before clinical experiences because standard video-based training leaves students unproficient"; tests this page's relationship.
 - [The mastery-homework advantage in trial one was significant on nearer-transfer questions but not on farther-transfer questions](../claims/mastery-benefit-near-transfer-only.md) [+W] — attached 2026-11-17 from William R. Evans et al. (2016), which proposed "Use mastery-style homework where students are less familiar with the material and the assessment is near transfer to the study materials"; tests this page's relationship.
@@ -143,21 +142,21 @@ This pattern is scoped to cumulative units with a definable check. Performances 
 - [Teachers viewed district pacing calendars and standardized assessments as impediments when they pressured rushing through material regardless of mastery](../claims/pacing-calendars-standardized-assessments-impediments.md) [~W]
 - [Successful use of mastery learning has powerful but mixed effects on teacher variables, including more positive attitudes, altered attributions, and reduced teaching confidence](../claims/mastery-mixed-teacher-variable-effects.md) [~W]
 - [Achievement effects of group-based mastery learning are larger for elementary students than for high school or college students](../claims/mastery-effects-larger-elementary.md) [~M]
-- [LMS process indicators documented adaptive engagement during the eight-week intervention, with most experimental students reaching mastery by unit end](../claims/lms-process-indicators-pilot.md) [+W]
+- [In an adaptive sixth-grade science unit with an 80% mastery threshold, students needed 2–4 remediation cycles each; 60% reached mastery without repeated remediation and all reached it by the end of the unit](../claims/lms-process-indicators-pilot.md) [+W]
 - [Mastery learning has overall positive effects on student affect, with the exception of slightly lower grade expectations](../claims/mastery-positive-affective-effects.md) [+W]
 - [Group-based mastery learning improves retention of learned material, with an average effect size of .62 across four studies](../claims/mastery-improves-retention.md) [+W]
 - [Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M]
 - [Mastery learning gains persist at follow-up examinations about eight weeks after instruction](../claims/mastery-learning-gains-persist-at-follow-up.md) [+M]
-- [Mastery learning effects are larger for lower-aptitude students, narrowing the spread of achievement in a class](../claims/mastery-learning-effects-larger-for-lower-aptitude-students.md) [~M]
+- [Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes](../claims/mastery-learning-effects-larger-for-lower-aptitude-students.md) [~M]
 - [Self-paced mastery programs (PSI) reduce college course completion, though not by enough to explain their examination advantage](../claims/self-paced-mastery-programs-reduce-college-course-completion.md) [-M]
 - [Mastery learning improves students' attitudes toward the instruction and toward the subject](../claims/mastery-learning-improves-attitudes-toward-instruction.md) [+M]
 - [Recorded natural-language feedback was associated with lower odds of subsequent persistent failure than no feedback in the randomized course subset](../claims/natural-language-feedback-lower-persistent-failure-odds.md) [~W]
 - [Mastery learning implementation causes a mastery attrition bias that confounds learning curves, and it cannot be addressed universally](../claims/mastery-attrition-bias-confounds-learning-curves.md) [~W]
 - [A feedback loop between rapid guessing and the mastery-criteria algorithm drove rapid guessing to nearly half of all attempts on some knowledge components, blocking mastery](../claims/rapid-guessing-mastery-feedback-loop.md) [-W]
-- [Formative evaluation was associated with increased interest, confidence and study time among adult ESL students](../claims/formative-evaluation-increases-adult-interest-confidence.md) [~W]
+- [Adult ESL students reported more interest, confidence and willingness to study after a semester of formative evaluation, with no comparison group for these ratings](../claims/formative-evaluation-increases-adult-interest-confidence.md) [~W]
 - [Quantile regression estimates show little evidence of heterogeneous Mathematics Mastery treatment effects across the post-test score distribution](../claims/mathematics-mastery-quantile-regression-little-heterogeneity.md) [~W]
 - [Gender did not significantly influence the achievement of Nigerian SS1 students taught the mole concept with mastery learning instructional strategy.](../claims/mastery-learning-gender-no-significant-effect-mole-concept.md) [~W]
-- [Mastery learning shows an effect size of ES = 0.58, with effects of .94 in elementary, .72 in high school, and .65 in college](../claims/mastery-learning-effect-size-levels.md) [+W]
+- [Mastery learning has an effect of ES = 0.58 across nine meta-analyses in Hattie (2009); an earlier synthesis reported .94 in elementary school, .72 in high school, and .65 in college](../claims/mastery-learning-effect-size-levels.md) [+W]
 
 ## Related Patterns
 - [Game-Based Mastery Learning (e.g., Duolingo Pattern)](game-based-mastery-learning.md)
@@ -244,7 +243,7 @@ Mastery Learning is a pattern in which instruction is organized around clear cri
 # Mastery learning cycle of formative tests, correctives, and relearning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (2 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A lesson-level instructional pattern in which "Students take frequent \"formative tests\" to measure their learning progress" and these are "followed by correc-"tions and opportunities to relearn material not yet understood before new content is introduced. The City Colleges of Chicago implemented this pattern system-wide for over a decade: "What began as an experimental project on one campus developed into an" institution-wide approach. The pattern pairs assessment with corrective action rather than using tests only for grading.
@@ -309,8 +308,7 @@ The article recommends the teacher-paced, group-based mastery model for postseco
 ### Claims
 
 - Mastery Learning Higher Achievement Grades Attendance Undergraduate [+M]
-- [Mastery and control groups show no significant differences in entry knowledge, academic self-concept, or affect toward education](../claims/mastery-control-no-entry-differences.md) [~W]
-- [Female students show stronger academic self-confidence, more positive attitudes, higher achievement, and fewer absences, but this advantage diminishes almost completely under mastery learning](../claims/sex-advantage-diminishes-under-mastery-learning.md) [~W]
+- [In an undergraduate education course, being female was related to higher final test scores in traditionally taught sections but hardly at all in mastery learning sections](../claims/sex-advantage-diminishes-under-mastery-learning.md) [~W]
 
 ## Related Principles
 - 

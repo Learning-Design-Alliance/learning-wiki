@@ -45,6 +45,6 @@ Systematic review of four databases (CINAHL, ERIC, Medline, Web of Science) iden
 
 
 ## Related Claims
-- [Most studies (60.7%) of arthroscopic skills training combined objective metrics with subjective assessment scales](combined-objective-subjective-assessment-majority-studies.md) — related
+- [In a review of 28 studies of arthroscopic training, about half combined objective metrics with subjective rating scales, and none compared the two](combined-objective-subjective-assessment-majority-studies.md) — related
 - [Test refinement methods in HFPS performance assessment were applied inconsistently: multiple scenarios in 40%, rater training in 28%, scenario piloting in 14%, and all methods combined in only 7% of studies](hfps-test-refinement-methods-inconsistent.md) — related
 - [Completion time is the most common objective metric in arthroscopic skills training assessment, reported in 21 of 28 reviewed studies](completion-time-most-common-arthroscopic-objective-metric.md) — related

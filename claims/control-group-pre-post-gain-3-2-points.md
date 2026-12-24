@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The control group's mean score rose 3.2 points from pre-test (3.2) to post-test (6.4) under traditional teaching"
-description: "The control group's mean score rose 3.2 points from pre-test (3.2) to post-test (6.4) under traditional teaching"
+title: "A fifth-grade class taught a social science topic traditionally gained less from pre-test to post-test (3.2 to 6.4) than a class taught it with augmented reality (3.4 to 7.9)"
+description: "A fifth-grade class taught a social science topic traditionally gained less from pre-test to post-test (3.2 to 6.4) than a class taught it with augmented reality (3.4 to 7.9)"
 id: control-group-pre-post-gain-3-2-points
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# The control group's mean score rose 3.2 points from pre-test (3.2) to post-test (6.4) under traditional teaching
+# A fifth-grade class taught a social science topic traditionally gained less from pre-test to post-test (3.2 to 6.4) than a class taught it with augmented reality (3.4 to 7.9)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Students taught traditionally improved from a pre-test mean of 3.2 to a post-test mean of 6.4, a smaller gain than the AR group's, and 21.5% of control students failed the post-test. [→ Purificacion Toledo-Morales & Jose Manuel Sanchez-Garcia 2018](#purificacion-toledo-morales-jose-manuel-sanchez-garcia-2018)
+`q2 i?` The class taught traditionally went from a pre-test mean of 3.2 to a post-test mean of 6.4, against 3.4 to 7.9 in the augmented reality class; 21.5% of the traditional class and none of the augmented reality class failed the post-test. [→ Purificacion Toledo-Morales & Jose Manuel Sanchez-Garcia 2018](#purificacion-toledo-morales-jose-manuel-sanchez-garcia-2018)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Purificacion Toledo-Morales & Jose Manuel Sanchez-Garcia. (2018). Use of Augment
 
 `q2 · i?` · `causal · r1`
 
-Within-group pre/post comparison of the control group (5th B, 24 students) taught by traditional method. The article reports the 3.2-point gain and the post-test grade distribution, including "21.5% of suspended students"; no effect size is printed.
+Pre-test and post-test comparison of two intact classes: 5th B (24 students), taught by the traditional method, and 5th A (25 students), taught with augmented reality. The traditional class gained 3.2 points and the augmented reality class 4.5, and the article reports "21.5% of suspended students" (failing grades) in the traditional class. Classes were not randomly assigned, and no effect size is printed.
 
 > "Applying test t-student to the pre-test and post-test of the group control is obtained ratings a little higher after the explanations of the topic following a traditional method but the difference between the average is a little lower, 3.2, in the pre-test the average rating was 3.2 and the post-test 6.4"
 

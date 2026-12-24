@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Live teaching produced the highest levels of concentration, anticipation, liking and desire to reuse compared with Live-stream, Vodcast and Podcast
-description: Live teaching produced the highest levels of concentration, anticipation, liking and desire to reuse compared with Live-stream, Vodcast and Podcast
+title: "Students taught live were the most likely to report high concentration, belief that they had learned, liking and desire to reuse the method, compared with Live-stream, Vodcast and Podcast groups"
+description: "Students taught live were the most likely to report high concentration, belief that they had learned, liking and desire to reuse the method, compared with Live-stream, Vodcast and Podcast groups"
 id: live-teaching-highest-promoting-factors
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-11
 sources:
   - id: tolonen-m-2024
     resource: "https://doi.org/10.1186/s12909-024-05864-7"
@@ -29,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Live teaching produced the highest levels of concentration, anticipation, liking and desire to reuse compared with Live-stream, Vodcast and Podcast
+# Students taught live were the most likely to report high concentration, belief that they had learned, liking and desire to reuse the method, compared with Live-stream, Vodcast and Podcast groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` 97.2% of Live-group students reported high concentration versus 54.7% (Live-stream), 73.6% (Vodcast) and 45.6% (Podcast), P < 0.01. [→ Tolonen M 2024](#tolonen-m-2024)
-`q3 i?` Live teaching significantly excelled in fostering Concentration, Anticipation, Liking and Desire to reuse (all chi-square P < 0.001), with Vodcast second-best. [→ Tolonen M 2024 (2)](#tolonen-m-2024-2)
+`q3 i?` The Live group had the largest share of students giving high self-ratings for Concentration, Anticipation (belief that the method produced learning), Liking and Desire to reuse (all chi-square P < 0.001), with Vodcast second. [→ Tolonen M 2024 (2)](#tolonen-m-2024-2)
 
 ## Evidence
 
@@ -47,7 +46,7 @@ Tolonen M, Arvonen M, Renko M, Paakkonen H, Piippo-Savolainen E. (2024). The eff
 
 `q3 · i?` · `causal · r2`
 
-Chi-square comparison of high-concentration proportions across the four randomized delivery-mode groups in the experience survey. The article reports "70/72 (97.2%)" in Live versus "36/79 (45.6%)" in Podcast with "P < 0.01"; no effect size is printed.
+Chi-square comparison of high-concentration proportions across the four randomized delivery-mode groups in the experience survey, where high meant a self-rating of 8 or more out of 10. The article reports "70/72 (97.2%)" in Live versus "36/79 (45.6%)" in Podcast with "P < 0.01"; no effect size is printed.
 
 > "High concentration was experienced by 70/72 (97.2%) students in the Live, 41/75 (54.7%) students in the Live-stream, 53/72 (73.6%) students in the Vodcast and 36/79 (45.6%) students in the Podcast teaching groups (P < 0.01)."
 
@@ -57,7 +56,7 @@ Tolonen M, Arvonen M, Renko M, Paakkonen H, Piippo-Savolainen E. (2024). The eff
 
 `q3 · i?` · `causal · r2`
 
-Cross-tabulation of all four promoting factors by teaching group (Table 3), each with chi-square P < 0.001. The article states Live "significantly excelled" and Vodcast was "better realised compared to the Live-stream and Podcast groups"; no effect sizes are printed.
+Cross-tabulation of students' self-ratings of all four promoting factors by teaching group (Table 3), each with chi-square P < 0.001. The article states Live "significantly excelled" and Vodcast was "better realised compared to the Live-stream and Podcast groups"; no effect sizes are printed.
 
 > "The Live teaching method significantly excelled in fostering Concentration, Anticipation, Liking and Desire to reuse among learners. In the Vodcast group, all the promoting factors were also better realised compared to the Live-stream and Podcast groups, although they were not comparable to the results in the Live group."
 

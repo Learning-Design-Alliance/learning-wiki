@@ -49,7 +49,7 @@ In the randomized controlled experiment with 47 university students, perceived m
 - [Students using interactive 3D history content showed higher engagement than students using text-based materials](interactive-3d-higher-learner-engagement.md) — related
 - [Students using interactive 3D history content reported higher self-efficacy and satisfaction than the text-based control group](interactive-3d-higher-self-efficacy-satisfaction.md) — related
 - [IVR-based social studies lessons lowered both Mental Load and Mental Effort dimensions of cognitive load relative to conventional teaching](ivr-lower-mental-load-and-effort.md) — related
-- [The teachable agent reduced mental effort but not mental load: the groups did not differ significantly on mental load](chat-melody-mental-effort-not-mental-load.md) — related
+- [Students who worked with the teachable agent reported lower mental effort than students who worked alone, while the difference in reported mental load was not significant](chat-melody-mental-effort-not-mental-load.md) — related
 - [Students learning Japanese history with interactive 3D content reported more positive attitudes toward Japanese history than students using text-based materials](interactive-3d-more-positive-history-attitudes.md) — related
 - [Students using interactive 3D history content reported stronger motivation for further cultural exploration than students using text-based materials](interactive-3d-stronger-motivation-cultural-exploration.md) — related
 - [Personalized paths reduced self-reported cognitive load on all six adapted NASA-TLX dimensions with large effect sizes](personalized-paths-lower-cognitive-load.md) — related

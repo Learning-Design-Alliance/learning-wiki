@@ -45,7 +45,7 @@ Table 2 reports title-and-legend identification for five echocardiographic views
 
 
 ## Related Claims
-- [All mannequin-based practical parameters of echocardiographic view acquisition improved significantly after training, with median view-obtaining time at or under 10 seconds](mannequin-practice-parameters-improved-after-sim-training.md) — related
+- [Residents obtained echocardiographic views on a mannequin faster and with higher ratings after a theory and simulator course than before it, in a single group with no comparison](mannequin-practice-parameters-improved-after-sim-training.md) — related
 - [Residents' mannequin-based identification of severe hypovolemia, ventricular failure and pericardial effusion/tamponade was significantly higher at post-test than pre-test in a single-group pre-post study](cardiac-abnormality-identification-mannequin-improved.md) — related
 - [Tutored residents obtain higher-quality echocardiographic images and more interpretable cardiac findings, with no significant difference for lung ultrasound](tutoring-improves-echocardiography-image-quality-not-lung.md) — related
 - [Tissue-type identification scores rose from pre-test to post-test after simulation, in one uncontrolled pre-post study, with slough identification rising from Kappa 0.21 to 0.91, though difficulty persisted](tissue-identification-kappa-improvement.md) — related

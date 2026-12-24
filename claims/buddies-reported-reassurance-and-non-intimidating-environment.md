@@ -45,5 +45,4 @@ Qualitative analysis of open-ended evaluation responses from Buddies, who cited 
 
 
 ## Related Claims
-- [Buddies and Buddy Leaders evaluated the SBS scheme very positively, with all 28 survey respondents agreeing sessions were an effective way to learn in a non-threatening environment](sbs-evaluation-survey-overwhelmingly-positive.md) — related
 - [Students perceive the breakout space as more democratic than the teacher-owned lecture theatre, feeling freer to direct questions and take learning risks](breakout-space-democratic-ownership-agentic-tension.md) — related

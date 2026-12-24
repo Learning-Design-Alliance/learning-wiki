@@ -31,7 +31,7 @@ Body Interact™ is a computer- and interactive-table-based virtual patient simu
 - [Students judged the virtual patient platform realistic for clinical assessment, diagnostic activity and treatment management](../claims/virtual-platform-realism-ratings.md) [+M]
 - [Virtual patient simulation sessions significantly increase medical students' clinical reasoning scores without lecturer supervision](../claims/vps-increases-clinical-reasoning-scores.md) [+M]
 - [Clinical reasoning item correct-answer rates rose significantly more than knowledge item correct-answer rates from pre-test to post-test in one uncontrolled pre-post study of VPS](../claims/cr-items-improve-more-than-k-items.md) [+M]
-- [Clinical virtual simulation improves nursing students' knowledge retention and clinical reasoning immediately after a lesson and 2 months later](../claims/cvs-improves-knowledge-retention-nursing.md) [+M]
+- [Clinical virtual simulation improves nursing students' scores on a knowledge and clinical reasoning test more than low-fidelity simulation, immediately after a lesson and 2 months later](../claims/cvs-improves-knowledge-retention-nursing.md) [+M]
 
 ## Related Products and Programmes
 -

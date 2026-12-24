@@ -17,7 +17,7 @@ sources:
 # Future spaced-learning research should examine interval duration and number and the retention measurement gap
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 4 studies (2 causal, 1 quant-synthesis, 1 review), `q1`–`q4` · 1 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 6 studies (4 causal, 1 quant-synthesis, 1 review), `q1`–`q4` · 2 of 6 report an effect size · 3 claims rest on one study
 
 ## Description
 The article sets an agenda for future spaced-learning research: "Future studies focusing on spaced learning should specifically examine the impact of duration and number of intervals, as well as the time gap between training and measurement of learning retention." It also suggests that researchers can explore combining spaced learning with other effective strategies to further enhance knowledge acquisition and retention.

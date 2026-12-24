@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Surgical residents rate laparoscopic procedures on Fix4Life cadavers as Good or Very Good for face validity
-description: Surgical residents rate laparoscopic procedures on Fix4Life cadavers as Good or Very Good for face validity
+title: "Junior residents rated Fix4Life embalmed cadavers good or very good for realism in laparoscopic training; surgeons mostly agreed but rated lifelike organ handling only sufficient in two of three procedures"
+description: "Junior residents rated Fix4Life embalmed cadavers good or very good for realism in laparoscopic training; surgeons mostly agreed but rated lifelike organ handling only sufficient in two of three procedures"
 id: residents-rate-fix4life-good-face-validity
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s00464-025-12550-2"
     title: "Rahimi A. Masie, van Emden Michael, Hardon Sem F., Simons Maarten, Bonjer H. Jaap, Horeman Tim, Daams Freek. (2026). Assessing the realism and face validity of Fix For Life: an embalmed human cadaver model for high-fidelity laparoscopic training. Surgical Endoscopy. https://doi.org/10.1007/s00464-025-12550-2"
     author: Rahimi A. Masie, van Emden Michael, Hardon Sem F., Simons Maarten, Bonjer H. Jaap, Horeman Tim, Daams Freek
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Surgical residents rate laparoscopic procedures on Fix4Life cadavers as Good or Very Good for face validity
+# Junior residents rated Fix4Life embalmed cadavers good or very good for realism in laparoscopic training; surgeons mostly agreed but rated lifelike organ handling only sufficient in two of three procedures
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Thirty surgical residents rated the laparoscopic appendectomy and cholecystectomy as Good on all assessment points and the TEP mostly Very Good on a five-point face validation form. [→ Rahimi A. Masie 2026](#rahimi-a-masie-2026)
+`q1 i?` Thirty junior surgical residents rated the laparoscopic appendectomy and cholecystectomy as Good on all assessment points and the hernia repair (TEP) as Good or Very Good on a five-point form; ten surgeons rated most points Good but lifelike organ handling only Sufficient (median 3) in the appendectomy and cholecystectomy. [→ Rahimi A. Masie 2026](#rahimi-a-masie-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Rahimi A. Masie, van Emden Michael, Hardon Sem F., Simons Maarten, Bonjer H. Jaap, Horeman Tim, Daams Freek. (2026). Assessing the realism and face validity of Fix For Life: an embalmed human cadaver model for high-fidelity laparoscopic training. Surgical Endoscopy. https://doi.org/10.1007/s00464-025-12550-2
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Face validation survey of 30 junior surgical residents after a hands-on laparoscopy course on Fix4Life cadavers, using a five-point Likert form. The appendectomy scored "higher than 4, equaling to a rating of “Good”" on all points (e.g., laparoscopic view 4.30, SD 0.53).
+Face validation survey of 30 junior surgical residents after a hands-on laparoscopy course on Fix4Life cadavers, using a five-point Likert form. The appendectomy scored "higher than 4, equaling to a rating of “Good”" on all points (e.g., laparoscopic view 4.30, SD 0.53). Ten supervising surgeons also rated the model, and residents' scores were significantly higher than theirs on some points, including organ handling and comparability to reality in the appendectomy. No other training model was compared.
 
 > "The residents scored the laparoscopic appendectomy higher than 4, equaling to a rating of “Good” for all assessment points: laparoscopic view (4.30 Mean, SD 0.53), organ color (4.27 Mean, SD 0.74)"
 

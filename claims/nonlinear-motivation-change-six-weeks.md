@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Changes in motivation outcomes were non-linear over six weeks, with TeachQuest sustaining interest and RJP maintaining self-efficacy
-description: Changes in motivation outcomes were non-linear over six weeks, with TeachQuest sustaining interest and RJP maintaining self-efficacy
+title: "Undergraduates' motivation to teach changed non-linearly over six weeks: a realistic job preview held its gains in interest and self-efficacy, while a persuasive game's gain in interest slipped slightly"
+description: "Undergraduates' motivation to teach changed non-linearly over six weeks: a realistic job preview held its gains in interest and self-efficacy, while a persuasive game's gain in interest slipped slightly"
 id: nonlinear-motivation-change-six-weeks
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Changes in motivation outcomes were non-linear over six weeks, with TeachQuest sustaining interest and RJP maintaining self-efficacy
+# Undergraduates' motivation to teach changed non-linearly over six weeks: a realistic job preview held its gains in interest and self-efficacy, while a persuasive game's gain in interest slipped slightly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The linear change model fit poorly in Phase 2, indicating constructs did not increase at a consistent rate; motivation outcomes remained higher than pre-test but changed non-linearly. [→ Klassen 2025](#klassen-2025)
+`q3 i?` The linear change model fit poorly in Phase 2, indicating constructs did not increase at a consistent rate; interest and perceived fit rose straight after both interventions and then levelled off or slipped slightly. Self-efficacy rose and held only in the realistic job preview group; in the game group it was back at its starting level. [→ Klassen 2025](#klassen-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Klassen, Robert Mark, Wang, Hui, Cutting, Joe, Thompson-Lee, Sophie, Snell, Rebe
 
 `q3 · i?` · `causal · r2`
 
-Phase 2 latent change analysis with a delayed post-test six weeks later (N = 572) found the linear change model fit poorly, so a quadratic model was used to capture non-linear change in interest, self-efficacy, and fit.
+Phase 2 latent change analysis with a delayed post-test six weeks later (N = 572) found the linear change model fit poorly, so a quadratic model was used to capture non-linear change in self-reported interest, self-efficacy, and fit. Undergraduates had been randomly assigned to a persuasive game (TeachQuest), a realistic job preview (RJP), or a control game. The game group's interest declined slightly by six weeks but stayed above pre-test, and the control group's interest had by then risen to a level comparable to the game group's. Of the 957 who started, 572 took the delayed post-test.
 
 > "The linear change model demonstrated a poor fit to the data, indicating that the constructs did not increase at a consistent rate over time."
 

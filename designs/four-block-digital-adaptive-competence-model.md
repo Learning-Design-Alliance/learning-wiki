@@ -38,9 +38,9 @@ The article proposes and validates a training model whose "professional competen
 - Professional competence for integrating digital adaptive technologies into language instruction
 
 ### Claims
-- [Adaptive Learning Model Cognitive Gain](../claims/adaptive-learning-model-cognitive-gain.md) [+S]
-- [Adaptive Learning Model Performance Gain](../claims/adaptive-learning-model-performance-gain.md) [+S]
-- [Adaptive Learning Model Motivation Gain](../claims/adaptive-learning-model-motivation-gain.md) [+S]
+- [Adaptive Learning Model Cognitive Gain](../claims/adaptive-learning-model-cognitive-gain.md) [+M]
+- [Adaptive Learning Model Performance Gain](../claims/adaptive-learning-model-performance-gain.md) [+M]
+- [Adaptive Learning Model Motivation Gain](../claims/adaptive-learning-model-motivation-gain.md) [+M]
 
 ## Related Designs
 - 

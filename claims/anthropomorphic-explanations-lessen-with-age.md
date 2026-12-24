@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Anthropomorphic explanations appear in older children but less frequently, with only a minority of 14-year-olds' fuse explanations anthropomorphic"
-description: "Anthropomorphic explanations appear in older children but less frequently, with only a minority of 14-year-olds' fuse explanations anthropomorphic"
+title: "Anthropomorphic explanations appear in older children but less frequently; one of four quoted explanations of fuses by 14-year-olds was anthropomorphic"
+description: "Anthropomorphic explanations appear in older children but less frequently; one of four quoted explanations of fuses by 14-year-olds was anthropomorphic"
 id: anthropomorphic-explanations-lessen-with-age
 status: review
 generated:
@@ -15,21 +15,21 @@ sources:
     resource: "https://eric.ed.gov/?id=ED336269"
     title: "Watts, Mike; Bentley, Di. (1991). An Instructional 'Mali-Trap': Anthropomorphic and Animistic Thought in Constructivist Science Education. https://eric.ed.gov/?id=ED336269"
     author: Watts, Mike; Bentley, Di
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
 ---
 
-# Anthropomorphic explanations appear in older children but less frequently, with only a minority of 14-year-olds' fuse explanations anthropomorphic
+# Anthropomorphic explanations appear in older children but less frequently; one of four quoted explanations of fuses by 14-year-olds was anthropomorphic
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 1991 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1996**: baselines and conditions change
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Anthropomorphic explanations were present in older children but less frequently; of the 14-year-olds' fuse explanations quoted, only Kim's was anthropomorphic. [→ Watts 1991](#watts-1991)
+`q1 i?` Anthropomorphic explanations were present in older children but less frequently; of the 14-year-olds' fuse explanations quoted, only Kim's was anthropomorphic. [→ Watts 1991](#watts-1991)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Watts, Mike; Bentley, Di. (1991). An Instructional 'Mali-Trap': Anthropomorphic and Animistic Thought in Constructivist Science Education. https://eric.ed.gov/?id=ED336269
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
-In the authors' classroom data, 14-year-olds learning about fuses gave mostly mechanistic explanations (hot wires melting, electricity scorching), with only Kim's 'excited' electricity anthropomorphic. The authors state anthropomorphic explanations were "present in older children, butless frequently".
+In the authors' classroom data, the four quoted explanations from 14-year-olds learning about fuses, which the authors call typical of the group, were mostly mechanistic (hot wires melting, electricity scorching), with only Kim's 'excited' electricity anthropomorphic. No frequencies are printed. The authors state anthropomorphic explanations were "present in older children, butless frequently".
 
 > "Likeotherstudies,wealsofoundthat 151 6 anthropomorphicexpl:Inationswerepresent in older children, butless frequently."
 

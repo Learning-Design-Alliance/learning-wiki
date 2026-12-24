@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11251-016-9394-9"
     title: "Hans van der Meij, Jan van der Meij. (2016). Demonstration-based training (DBT) in the design of a video tutorial for software training. Instr Sci 44:527–542. https://doi.org/10.1007/s11251-016-9394-9"
     author: Hans van der Meij, Jan van der Meij
-    q: 3
+    q: 1
     i: 3
     kind: causal
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Procedural knowledge gained during video training declines significantly from practice to the post-tests
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q1` · `i3` large
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Scores decreased significantly from practice to immediate post-test (d = 1.02) and then remained the same across the two post-tests. [→ Hans van der Meij 2016](#hans-van-der-meij-2016)
+`q1 i3` Scores decreased significantly from practice to immediate post-test (d = 1.02) and then remained the same across the two post-tests. [→ Hans van der Meij 2016](#hans-van-der-meij-2016)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Hans van der Meij, Jan van der Meij. (2016). Demonstration-based training (DBT) in the design of a video tutorial for software training. Instr Sci 44:527–542. https://doi.org/10.1007/s11251-016-9394-9
 
-`q3 · i3` · `causal · r2`
+`q1 · i3` · `causal · r2`
 
-Pairwise comparisons within the repeated measures ANOVA on test scores in the quasi-experiment with 55 students. The article states "a considerable part of what was learned was also quickly forgotten."
+Pairwise comparisons within the repeated measures ANOVA on test scores of 55 students, pooled over both video conditions. The article states "a considerable part of what was learned was also quickly forgotten."
 
 > "there was a signiﬁcant decrease from practice to immediate post-test ( F(1, 53) = 38.37, p \ 0.001, d = 1.02), and that scores remained the same for the two post-tests ( F \ 1)."
 
@@ -45,7 +45,7 @@ Pairwise comparisons within the repeated measures ANOVA on test scores in the qu
 
 
 ## Related Claims
-- [DBT-based video tutorials significantly improve procedural knowledge for software tasks from pre-test to practice and post-tests](dbt-video-tutorials-improve-procedural-knowledge.md) — related
+- [Students scored higher on software formatting tasks after demonstration-based video tutorials than before them, both during practice and two weeks later](dbt-video-tutorials-improve-procedural-knowledge.md) — related
 - [The demonstration-with-review tutorial outperformed the demonstration-only control on practice, immediate post-test and delayed post-test](review-tutorial-outperforms-demonstration-only.md) — related
 - [DBT-based video tutorials significantly raise both task relevance and self-efficacy from before to after training](dbt-tutorials-raise-task-relevance-self-efficacy.md) — related
 - [Video tutorials produced large learning gains from pre-test to training test, with significant decline at later post-tests and no condition effect](video-tutorials-learning-gains-decline-no-condition-effect.md) — possibly the same claim (merge candidate)

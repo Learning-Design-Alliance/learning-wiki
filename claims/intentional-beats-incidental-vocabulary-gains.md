@@ -5,11 +5,10 @@ description: Intentional vocabulary learning yields higher, faster gains and bet
 id: intentional-beats-incidental-vocabulary-gains
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-09-27
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2019
-source_checked: 2026-12-05
+newest_evidence: 2020
 sources:
   - id: zou-2019
     resource: "https://doi.org/10.5539/elt.v12n12p39"
@@ -19,16 +18,46 @@ sources:
     i: "?"
     kind: review
     rigour: "?"
+  - id: snoder-2017
+    resource: "https://doi.org/10.18806/tesl.v34i3.1277"
+    title: "Snoder, P. (2017). Improving English Learners’ Productive Collocation Knowledge: The Effects of Involvement Load, Spacing, and Intentionality. *TESL Canada Journal, 34*(3), 140–164. [https://doi.org/10.18806/tesl.v34i3.1277](https://doi.org/10.18806/tesl.v34i3.1277)"
+    author: Snoder, P.
+    q: 3
+    i: 2
+    n: 45 upper-secondary students
+    kind: causal
+    rigour: 2
+  - id: zandieh-jafarigohar-2012
+    resource: "https://doi.org/10.5539/elt.v5n6p60"
+    title: "Zandieh, Z., & Jafarigohar, M. (2012). The Effects of Hypertext Gloss on Comprehension and Vocabulary Retention under Incidental and Intentional Learning Conditions. *English Language Teaching, 5*(6), 60. [https://doi.org/10.5539/elt.v5n6p60](https://doi.org/10.5539/elt.v5n6p60)"
+    author: "Zandieh, Z., & Jafarigohar, M."
+    q: 2
+    i: "?"
+    n: 184 learners of English
+    kind: causal
+    rigour: 2
+  - id: sok-han-2020
+    resource: "https://doi.org/10.35869/vial.v0i17.1467"
+    title: "Sok, S., & Han, Z. (2020). A study of L2 vocabulary acquisition under incidental and intentional conditions. *Vigo International Journal of Applied Linguistics*, (17), 113–140. [https://doi.org/10.35869/vial.v0i17.1467](https://doi.org/10.35869/vial.v0i17.1467)"
+    author: "Sok, S., & Han, Z."
+    q: 3
+    i: "?"
+    n: 30 adult learners of English
+    kind: causal
+    rigour: 2
 ---
 
 # Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r?` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 3 causal `r2`, 1 review `r?` · `q2`–`q3` · `i2` medium
+> **Currency** · newest study 2020 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Direct comparisons reviewed in the article indicate incidental vocabulary acquisition is less effective than intentional vocabulary learning, producing less and slower gains and worse retention. [→ Zou 2019](#zou-2019)
+`q3 i2` Deliberate study of word combinations at the third meeting beat another incidental meeting, and the advantage lasted three weeks. [→ Snoder 2017](#snoder-2017)
+`q2 i?` Telling readers about a vocabulary test raised immediate scores but gave no advantage four weeks later. [→ Zandieh & Jafarigohar 2012](#zandieh-jafarigohar-2012)
+`q3 i?` Studying a word list and meeting words in a graded reader gave similar gains nine days later in a small study of adults. [→ Sok & Han 2020](#sok-han-2020)
 
 ## Evidence
 
@@ -42,7 +71,39 @@ The review reports, citing Peters et al. (2009), a direct comparison showing inc
 
 > "However, Peters et al. (2009) have made a direct compa rison in his research and argued  that incidental vocabulary acquisition is less effective than intentional vocabulary learning, usually leading to less and slower gains and even worse retention."
 
+### Snoder 2017
+
+Snoder, P. (2017). Improving English Learners’ Productive Collocation Knowledge: The Effects of Involvement Load, Spacing, and Intentionality. *TESL Canada Journal, 34*(3), 140–164. [https://doi.org/10.18806/tesl.v34i3.1277](https://doi.org/10.18806/tesl.v34i3.1277)
+
+`q3 · within-subject classroom experiment` · `i2 · moderate effect at three weeks, 0.7` · `n=45 upper-secondary students` · `causal · r2`
+
+In this Swedish classroom experiment, 45 sixteen-year-old learners of English met 28 word combinations three times. For 14 of them all three meetings were incidental, through reading and writing tasks; for the other 14 the third meeting was deliberate study of a list for a test. Three weeks later, students produced more of the deliberately studied items (9.62 against 6.89 out of 14, p < 0.001, effect size 0.7). The comparison concerns only the third meeting, after two incidental ones, and the deliberate study was closer in time to the first test.
+
+> "This indicates that the 2INC+INT condition was more effective in promoting lasting learning effects of target collocations than the 3INC condition."
+
+### Zandieh & Jafarigohar 2012
+
+Zandieh, Z., & Jafarigohar, M. (2012). The Effects of Hypertext Gloss on Comprehension and Vocabulary Retention under Incidental and Intentional Learning Conditions. *English Language Teaching, 5*(6), 60. [https://doi.org/10.5539/elt.v5n6p60](https://doi.org/10.5539/elt.v5n6p60)
+
+`q2 · randomised experiment, posttests only` · `i? · no effect size reported` · `n=184 learners of English` · `causal · r2`
+
+In this experiment, 184 Iranian learners of English were randomly assigned to read the same computer text with glosses for 38 words. One group was told that vocabulary tests would follow; the other was not. The forewarned group scored higher straight after reading (25.89 against 22.87 out of 38, p < .05). Four weeks later the advantage was gone: the means differed by 0.15 points, slightly in favour of the incidental group, and the difference was not significant. Both groups learned by reading with glosses, so this tests the intention to learn, not separate word study.
+
+> "the incidental group ultimately caught up with the intentionl group, nullifying the early slight difference between their mean scores"
+
+### Sok & Han 2020
+
+Sok, S., & Han, Z. (2020). A study of L2 vocabulary acquisition under incidental and intentional conditions. *Vigo International Journal of Applied Linguistics*, (17), 113–140. [https://doi.org/10.35869/vial.v0i17.1467](https://doi.org/10.35869/vial.v0i17.1467)
+
+`q3 · within-subject experiment` · `i? · no effect size reported` · `n=30 adult learners of English` · `causal · r2`
+
+Thirty adult learners of English in New York each learned 30 words, ten in each of three ways: studying a word list, meeting the words while reading a graded reader, or studying the list and then reading. Nine days after learning, on a test of word knowledge, the gain was 10.7% for the word list and 11.3% for reading, with no significant difference. With 30 learners and ten words in each condition, the study could have missed a modest difference. There was no later test.
+
+> "There were no significant differences between the IT and IC conditions."
+
 ## Discussion
+
+The studies do not agree. Deliberate study of a list kept its advantage for three weeks in one experiment, but it was measured only as a third meeting after two incidental ones. Telling readers that a test would follow helped at once and not after four weeks. A word list and a graded reader gave similar gains in a third, very small study. “Intentional” means different things here, a study list or only a warning about a test, and that may explain part of the difference.
 
 ## Related Claims
 
@@ -53,16 +114,16 @@ The review reports, citing Peters et al. (2009), a direct comparison showing inc
 - [Tasks with higher involvement load, involving search and evaluation, are conducive to better word retention, with marginal glosses efficient for incidental learning](involvement-load-tasks-improve-word-retention.md) — related
 - [Reading and listening yield similar proportions of incidental vocabulary learning, with reading ahead only on some immediate posttests](reading-versus-listening-incidental-vocabulary-gains.md) — related
 - [Adding reciprocal peer tutoring with audio prompting to incidental exposure produced stronger vocabulary gains than incidental exposure alone for fourth-grade struggling readers](peer-tutoring-audio-prompting-vocabulary-gains.md) — related
-- [Incidental vocabulary acquisition through comprehensible input is more powerful than intentional vocabulary learning](incidental-vocabulary-acquisition-more-powerful-than-intentional.md) — reports the opposite
-- [ESL students using a spaced L2 vocabulary acquisition strategy with monthly incidental listening outperformed comparison students on the End-of-Experiment test](svas-spaced-listening-outperforms-comparison-end-of-experiment.md) — related
-- [Adult ESL students who read a short story could use incidentally acquired words in sentences, while students who learned word meanings in isolation could not](incidental-reading-enables-productive-word-use.md) — related
+- [One narrative review argues that vocabulary picked up from comprehensible input is learned more efficiently and lasts better than words studied intentionally, although studies it cites found larger gains from intentional study](incidental-vocabulary-acquisition-more-powerful-than-intentional.md) — reports the opposite
+- [ESL students who replayed audio vocabulary lessons once a month scored higher on an end-of-experiment vocabulary test than students who rarely met the words again](svas-spaced-listening-outperforms-comparison-end-of-experiment.md) — related
+- [Adult ESL students who read a short story gained in using its words in sentences, while students who studied dictionary meanings of the words did not gain significantly](incidental-reading-enables-productive-word-use.md) — related
 - [Highly informative contexts produce higher retention of word meaning, with context affecting knowledge of meaning rather than form](informative-contexts-produce-higher-word-meaning-retention.md) — related
 - [In one 30-student study of high-school English learners (Lu 2008, reported in a review), vocabulary learned by mobile phone showed greater gains than vocabulary learned from print](sms-vocabulary-learning-beats-paper-materials.md) — related
 - [Explicit spelling instruction improves spelling skills more than incidental instruction (Hedges' g = 0.43) and more than no instruction (g = 0.54)](explicit-spelling-instruction-beats-incidental.md) — related
-- [The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group](intentional-group-greater-loss-delayed-retention.md) — reports the opposite
-- [Intentional learning produced lasting retention of collocations at delayed posttest with moderate effect size 0.7](intentional-learning-retention-collocations.md) — a narrower finding that bears on this claim
-- [Intentional learning outperformed incidental learning on durability of initially learned collocations](intentional-learning-durability-collocations.md) — a narrower finding that bears on this claim
-- [Intentional learning enabled learning of collocations not learned after first exposure](intentional-learning-new-collocations.md) — a narrower finding that bears on this claim
+- [The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group, so the two groups scored about the same at the delayed test](intentional-group-greater-loss-delayed-retention.md) — reports the opposite
+- [Collocations studied for an announced test were recalled better three weeks later than collocations met a third time incidentally (effect size 0.7)](intentional-learning-retention-collocations.md) — a narrower finding that bears on this claim
+- [Students kept more of the collocations they already knew when they studied them for an announced test than when they met them a third time incidentally](intentional-learning-durability-collocations.md) — a narrower finding that bears on this claim
+- [Students learned more of the collocations they had missed at first when they studied them for an announced test than when they met them a third time incidentally](intentional-learning-new-collocations.md) — a narrower finding that bears on this claim
 - [A teacher's word choices in demonstrations affect students' word-specific learning efficiency: masking words from demonstrations slows their acquisition](teacher-word-choices-affect-student-acquisition.md) — related
 - [Mode of reading has a significant effect on incidental collocation learning from meaningful input](reading-mode-affects-incidental-collocation-learning.md) — related
 - [VR, AR, and ALT implementations consistently improve English vocabulary acquisition in ESL education](vr-ar-alt-improve-esl-vocabulary-acquisition.md) — related

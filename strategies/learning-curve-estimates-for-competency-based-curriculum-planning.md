@@ -17,7 +17,7 @@ sources:
 # Use fitted learning curves to set competency standards and estimate required practice volume and time when planning a skills curriculum
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article proposes choosing a competency standard of diagnostic accuracy first and then using fitted learning curves to estimate how much deliberate practice students need. A two-stage model maps a target accuracy to a required number of modules via the Gompertz curve, then to practice time via the Michaelis-Menten curve; table 3 lists requirements for scores from 70 to 85%. The authors state this "can help inform a competency-based approach to curriculum development".

@@ -64,7 +64,7 @@ The review's analysis of reported quantitative results (Table 4) found that "Onl
 
 
 ## Related Claims
-- [Gamification of education/learning was the most common study context, with mostly positive learning outcomes but noted negative outcomes such as increased competition](gamification-education-most-common-context-mixed-outcomes.md) — related
+- [In a review of 24 gamification studies, education was the most common context, and its studies reported mostly positive outcomes such as motivation, engagement and enjoyment, alongside problems such as increased competition](gamification-education-most-common-context-mixed-outcomes.md) — related
 - [Most of the 45 reviewed studies report positive gamification effects on motivation and engagement in mathematics; only four report negative effects](gamification-mathematics-mostly-positive-four-negative.md) — related
 - [Two major challenges undermine gamification's effect on intrinsic motivation: students' lack of perceived competence and lack of perceived autonomy](gamification-challenges-competence-autonomy.md) — related
 - [Gamification research in SLA higher education predominantly reports positive results for motivation and engagement](gamification-sla-motivation-predominantly-positive.md) — related

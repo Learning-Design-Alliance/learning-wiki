@@ -48,6 +48,6 @@ Exploratory post hoc analysis grouping students into performance tertiles by fin
 - [Curriculum-aligned custom GPT preparation yields higher faculty-assessed small group discussion scores than traditional preparation, with a sequence effect favoring the prostate cancer case](custom-gpt-higher-sgd-scores.md) — related
 - [Interaction between group assignment and baseline scores is not statistically significant, though high-baseline students show a trend of larger gains](baseline-heterogeneity-nonsignificant-interaction-trend.md) — reports the opposite
 - [AI Interaction Competence, not GPA or prior knowledge, is the decisive moderator of LLM-assisted learning gains](aic-moderates-llm-learning-gains.md) — related
-- [Final-exam benefit of ideas-first sequencing was concentrated above the lowest FCI pretest tertile](treatment-effect-absent-lowest-fci-tertile.md) — related
+- [The final-exam advantage of an ideas-first physics section was concentrated among students above the lowest concept-pretest tertile](treatment-effect-absent-lowest-fci-tertile.md) — related
 - [Delayed knowledge retention did not differ significantly between custom GPT and traditional preparation](custom-gpt-delayed-retention-null.md) — related
 - [Students using the custom GPT report larger gains in disease understanding and pathophysiological reasoning than students using traditional resources](custom-gpt-self-reported-gains.md) — related

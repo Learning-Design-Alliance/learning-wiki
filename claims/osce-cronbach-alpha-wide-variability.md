@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Cronbach's alpha values for OSCE scores vary widely across studies, ranging from 0.43 to 0.93, with most studies not reaching good internal consistency"
-description: "Cronbach's alpha values for OSCE scores vary widely across studies, ranging from 0.43 to 0.93, with most studies not reaching good internal consistency"
+title: "Cronbach's alpha values for OSCE scores vary widely, from 0.43 to 0.93, with 15 of 26 reported values below the 0.8 threshold for good internal consistency"
+description: "Cronbach's alpha values for OSCE scores vary widely, from 0.43 to 0.93, with 15 of 26 reported values below the 0.8 threshold for good internal consistency"
 id: osce-cronbach-alpha-wide-variability
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Cronbach's alpha values for OSCE scores vary widely across studies, ranging from 0.43 to 0.93, with most studies not reaching good internal consistency
+# Cronbach's alpha values for OSCE scores vary widely, from 0.43 to 0.93, with 15 of 26 reported values below the 0.8 threshold for good internal consistency
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Among 23 included studies, Cronbach's alpha ranged from 0.43 to 0.93; 11 studies achieved good internal consistency (alpha >= 0.8) while 15 did not (alpha 0.43-0.79). [→ Peng Qiyun 2025](#peng-qiyun-2025)
+`q3 i?` Across 26 alpha values from 23 included studies, Cronbach's alpha ranged from 0.43 to 0.93; 11 values reached good internal consistency (alpha >= 0.8) while 15 did not (alpha 0.43-0.79). [→ Peng Qiyun 2025](#peng-qiyun-2025)
 
 ## Evidence
 
@@ -38,15 +38,15 @@ Peng Qiyun, Luo Jiani, Wang Chunyan, Chen Lei, Tan Shenglan. (2025). Impact of s
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Descriptive synthesis of all 26 alpha values from 23 studies. The wide range (0.43-0.93) and the finding that 15 of 23 studies fell below the good-reliability threshold motivated the subgroup analyses by station number and duration.
+Descriptive synthesis of all 26 alpha values from 23 studies. The wide range (0.43-0.93) and the finding that 15 of the 26 values fell below the good-reliability threshold motivated the subgroup analyses by station number and duration.
 
 > "Among the 23 studies analyzed, Cronbach's alpha values ranged from 0.43 to 0.93 (Fig. 2). 11 studies demonstrated good internal consistency (Cronbach's alpha >= 0.8), while 15 studies did not reach the good standard (Cronbach's alpha falling between 0.43 and 0.79)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 prints a pooled alpha of 0.88 (95% CI 0.86-1.00) for three studies whose alphas are 0.65 (n=123), 0.69 (n=626) and 0.88 (n=69). That cannot be right: the article's own weighting formula gives about 0.73, and the same formula reproduces its other 5-10 station (0.83), under-5 station (0.75) and 10-minutes-or-more (0.64) figures. The article's headline recommendation of under 10 minutes per station rests on this figure.
 
 ## Related Claims
-- [OSCE designs with 5-10 stations achieve good internal consistency (Cronbach's alpha = 0.83), outperforming designs with fewer than 5 or more than 10 stations](osce-5-10-stations-optimal-reliability.md) — related
+- [Pooled Cronbach's alpha was higher for OSCEs with 5-10 stations (0.83) than for those with fewer than 5 (0.75) or more than 10 (0.77), with very high variation between studies](osce-5-10-stations-optimal-reliability.md) — related
 - [When station number varies widely, duration time per station is not a major factor affecting OSCE internal consistency](osce-duration-not-major-factor-when-station-number-varies.md) — related
 - [A six-station sport medicine OSCE showed high reliability and construct validity, with senior residents outscoring junior residents](dwyer-sem-osce-reliability-validity.md) — a narrower finding that bears on this claim
 - [OSCEs used with physical therapy students show moderate internal consistency, with a pooled Cronbach's alpha of 0.55, slightly below the acceptable range](pt-osce-pooled-cronbach-alpha-weak.md) — a narrower finding that bears on this claim

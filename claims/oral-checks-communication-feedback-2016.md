@@ -49,5 +49,5 @@ Descriptive results from the 2016 course evaluation (80 respondents, 53 question
 
 ## Related Claims
 - [Average waiting time from demonstration request to grade entry was 53 minutes in 2016, and queuing is the most common complaint about oral checks](demonstration-waiting-time-2016.md) — related
-- [Instructors favored delayed over immediate oral corrective feedback, believing immediate correction intimidates students](teachers-favor-delayed-ocf-over-immediate.md) — reports the opposite
+- [In a case study of six university EFL teachers, five said they delay oral corrective feedback rather than interrupt students, believing interruption could intimidate them](teachers-favor-delayed-ocf-over-immediate.md) — reports the opposite
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — related

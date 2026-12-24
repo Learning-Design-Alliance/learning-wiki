@@ -57,6 +57,6 @@ Retrospective matched-sample analysis of first-year college math students, match
 - [Boys received more process praise and scored higher in 4th grade math than girls in this sample](gender-differences-process-praise-and-fourth-grade-math.md) — related
 - [Gender differences in global performance judgments follow domain stereotypes: men higher in mathematics, women higher in reading, with no gender differences in bias](gender-stereotyped-performance-judgments-adults.md) — related
 - [Women score lower than men in high-stakes final exams across advanced undergraduate STEM courses, with mean differences of 2.5 to ~7 points on a 100-point scale](gender-gap-high-stakes-exams-advanced-stem.md) — related
-- [Addressing women in the feminine rather than the masculine in Hebrew improves their maths test scores and reduces the maths gender gap](feminine-address-improves-women-maths-scores.md) — related
+- [Women addressed in the feminine in Hebrew scored about 5 points higher on a maths test than women addressed in the masculine, a difference just short of significance, and the gender gap was smaller](feminine-address-improves-women-maths-scores.md) — related
 - [Course final scores correlate strongly with students' sessional grade point average (R2 = 0.647)](biophysics-course-scores-correlate-with-sessional-gpa.md) — related
 - [Performance under high-stakes archival SAT conditions exceeded laboratory study performance by 52.09 points on average](lab-sat-performance-below-high-stakes-records.md) — related

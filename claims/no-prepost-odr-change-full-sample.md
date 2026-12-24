@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.17105/SPR-2017-0119.V47-2"
     title: "Bradshaw, C. P., Pas, E. T., Bottiani, J. H., Debnam, K. J., Reinke, W. M., Herman, K. C., & Rosenberg, M. S. (2018). Promoting Cultural Responsivity and Student Engagement Through Double Check Coaching of Classroom Teachers: An Efficacy Study. School Psychology Review. https://doi.org/10.17105/SPR-2017-0119.V47-2"
     author: "Bradshaw, C. P., Pas, E. T., Bottiani, J. H., Debnam, K. J., Reinke, W. M., Herman, K. C., & Rosenberg, M. S."
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # No significant pre–post changes in office discipline referrals occurred in the full sample following school-wide professional development
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Nonexperimental pre–post comparisons showed no significant differences in total, Black students', or White students' office discipline referrals. [→ Bradshaw 2018](#bradshaw-2018)
+`q1 i?` Nonexperimental pre–post comparisons showed no significant differences in total, Black students', or White students' office discipline referrals. [→ Bradshaw 2018](#bradshaw-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Bradshaw, C. P., Pas, E. T., Bottiani, J. H., Debnam, K. J., Reinke, W. M., Herman, K. C., & Rosenberg, M. S. (2018). Promoting Cultural Responsivity and Student Engagement Through Double Check Coaching of Classroom Teachers: An Efficacy Study. School Psychology Review. https://doi.org/10.17105/SPR-2017-0119.V47-2
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Three-level repeated-measures HLM of SWIS referral counts for the full sample (N = 158) from fall to spring, without regard to coaching exposure. No effect sizes were printed for these null time effects.
+Three-level repeated-measures HLM of SWIS referral counts for the full sample (N = 158) from fall to spring, without regard to coaching exposure. The incident rate ratios for time were 1.00 for all referrals, 0.99 for Black students and 0.87 for White students, none statistically significant. In the separate randomised comparison, coached teachers made fewer referrals of Black students than teachers who were not coached.
 
 > "No significant differences were identified in the nonexperimental pre–post comparisons for ODRs (see Table 3)."
 

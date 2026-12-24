@@ -10,7 +10,7 @@ generated:
 sources:
   - id: obikwelu-2013
     resource: "https://www.ejel.org"
-    title: "Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://www.ejel.org"
+    title: "Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://eric.ed.gov/?id=EJ1012872"
     author: Obikwelu, C, Read, J, and Sim, G
 ---
 
@@ -51,4 +51,4 @@ The learner log is a proposed component of the FTS implementation that should co
 -
 
 ## Key Sources
-- Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://www.ejel.org
+- Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://eric.ed.gov/?id=EJ1012872

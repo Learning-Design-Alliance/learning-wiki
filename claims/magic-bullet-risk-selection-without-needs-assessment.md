@@ -53,7 +53,7 @@ Authors' interpretive argument in the framework section, not a tested result: th
 | Luke 2016 | q2 · design · r2 | i? | [Educator involvement in choosing a pilot tool is associated with higher engagement and imp](educator-buy-in-engagement-fidelity-edtech-pilots.md) (supports) |
 | Hall 1978 | q2 · theoretical · r2 | i? | [Follow-up or post-implementation contact by change agents relates most strongly to adoptio](follow-up-contact-strongest-adoption-success-factor.md) (supports) |
 | Moira McCullough 2016 | q2 · qualitative · r? | i? | [Compact collaboration activities did not yield systemic change within the grant period but](compact-activities-small-scale-improvements-not-systemic-change.md) (qualifies) |
-| Valdez 2020 | q2 · qualitative · r? | i? | [Continuous improvement can fall short when it becomes a compliance-based checklist activit](ci-compliance-activity-undermines-equity.md) (qualifies) |
+| Valdez 2020 | q2 · qualitative · r? | i? | [Education leaders warn that continuous improvement falls short on equity when it becomes a compliance checklist detached from its purpose](ci-compliance-activity-undermines-equity.md) (qualifies) |
 | [Bradshaw 2009](https://doi.org/10.1007/s11121-008-0114-9) | q3 · causal · r? | i? | [Later-implementing PBIS schools showed the greatest organizational health improvements, wh](pbis-later-implementers-greatest-gains.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -67,7 +67,7 @@ Authors' interpretive argument in the framework section, not a tested result: th
 - [Fraction Face-Off! shows potentially positive effects on number and operations outcomes, with a WWC-calculated average effect size of 0.89 and improvement index of +31](fraction-face-off-potentially-positive-number-operations.md) — a narrower finding that bears on this claim
 - [Holding a strong goal intention alone does not guarantee goal achievement](goal-intention-alone-insufficient-for-achievement.md) — a narrower finding that bears on this claim
 - [Follow-up or post-implementation contact by change agents relates most strongly to adoption success; without it adoption falters](follow-up-contact-strongest-adoption-success-factor.md) — related
-- [Continuous improvement can fall short when it becomes a compliance-based checklist activity detached from purpose and equity](ci-compliance-activity-undermines-equity.md) — related
+- [Education leaders warn that continuous improvement falls short on equity when it becomes a compliance checklist detached from its purpose](ci-compliance-activity-undermines-equity.md) — related
 - [Practitioners recommended replacing quiz-style comprehension checks with interactive follow-up activities and separate behavior tracking](comprehension-separate-from-behavior-tracking.md) — related
 - [Screening alone does not improve depression outcomes without organizational changes](screening-alone-no-outcome-improvement.md) — a narrower finding that bears on this claim
 - [Success rate in the data set must be interpreted with care because the adaptive system actively targets a predetermined success rate](slepemapy-success-rate-complicates-interpretation.md) — related

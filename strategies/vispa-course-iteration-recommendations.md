@@ -17,7 +17,7 @@ sources:
 # For computer-based physics exercises with broadly distributed abilities, keep the task level as baseline, add flexibility, and retain a text-based completion option
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 associational), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 associational, 1 qualitative), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Drawing on the survey finding that acceptance, working style and time needs varied with students' backgrounds, the authors recommend for future courses keeping the current exercise level "as the base line", designing "an enhanced flexibility to cover a wide range of students' abilities", and retaining "the option of successfully completing the course with text-based exercises exclusively". This lets each student choose among data-analysis and purely text-based routes to the same exercise-points threshold.
@@ -39,7 +39,7 @@ Drawing on the survey finding that acceptance, working style and time needs vari
 ## Claims
 
 - [Students with substantial programming experience tended to work individually and spend less time on the exercises, while less experienced students tended to work in teams](../claims/programming-experience-individual-versus-team-work.md) [+W]
-- [Qualitative findings: ease of use supports engagement and confidence, but challenge must be tailored to ability and content must be culturally relatable](../claims/koku-qualitative-acceptability-themes.md) [+W]
+- [In interviews, older adults said a digital falls-prevention programme's ease of use supported their engagement and confidence and asked for challenge matched to ability, while care staff asked for cultural adaptation](../claims/koku-qualitative-acceptability-themes.md) [+W]
 
 ## Related Strategies
 

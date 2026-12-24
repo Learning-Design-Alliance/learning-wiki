@@ -45,4 +45,4 @@ Mann–Whitney U-tests comparing behavior proportions across the two conditions 
 
 
 ## Related Claims
-- [A higher proportion of dysfunctional behaviors during micro-failures is significantly negatively correlated with posttest scores, while the proportion of functional behaviors shows a non-significant positive correlation](dysfunctional-behaviors-negative-posttest-correlation.md) — related
+- [Across 20 dyads, a higher share of dysfunctional behaviors during micro-failures went with lower posttest scores (one-tailed), but no single behavior correlated significantly with scores](dysfunctional-behaviors-negative-posttest-correlation.md) — related

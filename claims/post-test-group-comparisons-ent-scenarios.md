@@ -85,4 +85,4 @@ One-way ANOVA of post-test nasogastric tube care scores across the three groups 
 ## Related Claims
 - [Interns' knowledge and confidence questionnaire scores rose from pre-test to post-test in all three ENT scenarios regardless of training method, in one uncontrolled pre-post study](ent-post-test-improvement-all-groups.md) — related
 - [Simulation assessment improvements in nasal packing and tracheostomy care were confined to the hands-on-trained groups](simulation-gain-limited-to-trained-scenario.md) — related
-- [Interns hands-on trained on a scenario outperform other groups in simulated assessment of that scenario](simulation-trained-outperform-on-scenario-assessment.md) — related
+- [Interns trained hands-on in nasal packing outscored both other groups on that skill, but training in tracheostomy care or nasogastric tube insertion beat only one of the two other groups](simulation-trained-outperform-on-scenario-assessment.md) — related

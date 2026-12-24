@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Training effects vary across specific SRL strategies, ranging from .23 (rehearsal) to .61 (attention and concentration)
-description: Training effects vary across specific SRL strategies, ranging from .23 (rehearsal) to .61 (attention and concentration)
+title: "Average SRL training effects on specific strategies ranged from .23 (rehearsal) to .61 (attention and concentration), but the differences within strategy categories were not significant"
+description: "Average SRL training effects on specific strategies ranged from .23 (rehearsal) to .61 (attention and concentration), but the differences within strategy categories were not significant"
 id: srl-strategy-specific-effects-range
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Training effects vary across specific SRL strategies, ranging from .23 (rehearsal) to .61 (attention and concentration)
+# Average SRL training effects on specific strategies ranged from .23 (rehearsal) to .61 (attention and concentration), but the differences within strategy categories were not significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q4` · `i2` medium
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q4 i2` Effects for specific SRL strategies ranged between .23 (rehearsal) and .61 (attention and concentration). [→ Theobald 2021](#theobald-2021)
+`q4 i2` Average effects for specific, mostly self-reported SRL strategies ranged between .23 (rehearsal) and .61 (attention and concentration); differences between strategies within a category were not significant. [→ Theobald 2021](#theobald-2021)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Theobald, M. (2021). Self-Regulated Learning Training Programs Enhance Universit
 
 `q4 · i2` · `quant-synthesis · r2`
 
-Strategy-level moderator analysis within the meta-analysis: effects "ranged between .23 (rehearsal) and .61 (attention and concentration)". The printed upper endpoint g = .61 is a medium-to-large effect size.
+Average effects by specific strategy within the meta-analysis: "ranged between .23 (rehearsal) and .61 (attention and concentration)". The article reports that although the average effects of subcategories within a category differed in absolute size, those differences were not significant. Strategy use was measured mostly by self-report questionnaires. The upper endpoint, g = .61, is a medium effect size.
 
 > "Training effects varied for specific self-regulated learning strategies and ranged between .23 (rehearsal) and .61 (attention and concentration)."
 
@@ -45,5 +45,5 @@ Strategy-level moderator analysis within the meta-analysis: effects "ranged betw
 
 
 ## Related Claims
-- [Extended SRL training programs enhance university students' academic performance, SRL strategies, and motivation (overall g = .38)](srl-training-university-students-overall-g38.md) — related
+- [Extended SRL training programs enhance university students' academic performance, self-reported SRL strategies, and motivation (overall g = .38)](srl-training-university-students-overall-g38.md) — related
 - [SRL training effects vary by outcome category, largest for metacognitive strategies (g = .40) and smallest for cognitive strategies (g = .32)](srl-training-effects-by-outcome-category.md) — related

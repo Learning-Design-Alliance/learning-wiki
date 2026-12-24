@@ -46,5 +46,5 @@ Authors' interpretation of their own design choice in the Discussion: students d
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — a broader claim this one bears on
 - [Students report distraction from learning objectives when exploring VR museums without guidance](vr-uncontrolled-exploration-distracts-from-objectives.md) — related
 - [A difficulty is desirable only if the learner has the prior knowledge or skills to respond to it successfully; optimal difficulty varies with prior learning](desirable-difficulties-depend-on-prior-learning.md) — a broader claim this one bears on
-- [Authors attribute the integrated component's limited efficacy to cognitive load from transcribing between notations for at-risk learners](cognitive-load-transcribing-limits-integrated-benefit.md) — related
+- [Authors suggest, without testing it, that switching between fraction and decimal notations overloads at-risk fourth graders and may explain why integrated teaching had no clear advantage over fractions-only teaching](cognitive-load-transcribing-limits-integrated-benefit.md) — related
 - [Worked examples reduce unnecessary search for novices.](worked-examples-reduce-novice-search.md) — related

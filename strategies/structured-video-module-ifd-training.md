@@ -39,7 +39,7 @@ The article describes a video training course comprising "eight structured sessi
 
 ## Claims
 
-- [Video training produces greater post-training total questionnaire score improvements than PDF training in physicians' invasive fungal disease knowledge](../claims/video-training-superior-ifd-knowledge-gains.md) [+W]
+- [Video training with PDF links raises physicians' invasive fungal disease knowledge scores more than the same content as PDFs alone](../claims/video-training-superior-ifd-knowledge-gains.md) [+W]
 - [Video training yields greater score improvements than PDF training for invasive candidiasis and invasive aspergillosis knowledge](../claims/video-training-ic-ia-score-gains.md) [+W]
 - [A larger proportion of video-trained physicians improved their total scores post-training compared with PDF-trained physicians](../claims/video-training-higher-proportion-improved.md) [+W]
 - [Attending physicians in the video group showed greater invasive candidiasis score improvements than those in the PDF group](../claims/attending-physician-ic-video-advantage.md) [+W]

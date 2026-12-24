@@ -49,5 +49,5 @@ Randomized controlled parallel simulation study of 30 medical-college volunteers
 - [Smartwatch feedback produces significantly deeper infant chest compressions than no feedback](smartwatch-feedback-deeper-compression-depth.md) — related
 - [Smartwatch feedback does not significantly improve chest compression rate or full decompression in infant CPR simulation](smartwatch-feedback-no-effect-rate-decompression.md) — related
 - [Real-time feedback device use increases chest compression depth by trainee doctors in simulated CPR](truecpr-feedback-increases-compression-depth.md) — a broader claim this one bears on
-- [Real-time feedback training improves the compression target and depth control in 30:2 CPR cycles](real-time-feedback-improves-compression-30-2-cycles.md) — a broader claim this one bears on
-- [Real-time feedback training improves compression depth control within the recommended 5–6 cm range in hands-only CPR](real-time-feedback-improves-compression-depth-hands-only.md) — a broader claim this one bears on
+- [In 30:2 CPR cycles, medical students who trained and were tested with real-time feedback met the compression target more often and controlled depth better than students without feedback](real-time-feedback-improves-compression-30-2-cycles.md) — a broader claim this one bears on
+- [Medical students who trained and were tested with real-time feedback kept hands-only compression depth within 5–6 cm better than students without feedback](real-time-feedback-improves-compression-depth-hands-only.md) — a broader claim this one bears on

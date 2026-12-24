@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Hybrid models combining SDVT with real-time feedback may enhance learner autonomy while maintaining instructional oversight
-description: Hybrid models combining SDVT with real-time feedback may enhance learner autonomy while maintaining instructional oversight
+title: "Some surgical training studies propose that combining self-directed virtual teaching with live remote teaching could increase learner autonomy while keeping instructor oversight"
+description: "Some surgical training studies propose that combining self-directed virtual teaching with live remote teaching could increase learner autonomy while keeping instructor oversight"
 id: hybrid-sdvt-rt-feedback-benefits
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Hybrid models combining SDVT with real-time feedback may enhance learner autonomy while maintaining instructional oversight
+# Some surgical training studies propose that combining self-directed virtual teaching with live remote teaching could increase learner autonomy while keeping instructor oversight
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The review reports hybrid instructional designs combining SDVT and RT may improve learner autonomy while maintaining instructional oversight. [→ Morsund Lars Andreas Lars 2026](#morsund-lars-andreas-lars-2026)
+`q2 i?` The review notes that some studies proposed that combining self-directed virtual teaching (SDVT) with remote teaching (RT) may improve learner autonomy while maintaining instructional oversight; it pools no result for such hybrids. [→ Morsund Lars Andreas Lars 2026](#morsund-lars-andreas-lars-2026)
 
 ## Evidence
 

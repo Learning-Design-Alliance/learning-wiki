@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students found argumentation-based activities fun and instructive, with experimenting the most-liked part
-description: Students found argumentation-based activities fun and instructive, with experimenting the most-liked part
+title: "Seventh graders in an argumentation-based science unit most often said they liked the experiments and disliked filling out worksheets"
+description: "Seventh graders in an argumentation-based science unit most often said they liked the experiments and disliked filling out worksheets"
 id: student-views-argumentation-activities-fun-instructive
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Students found argumentation-based activities fun and instructive, with experimenting the most-liked part
+# Seventh graders in an argumentation-based science unit most often said they liked the experiments and disliked filling out worksheets
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Nearly half of student opinions described the activities as fun/beautiful (47.1%) and 23.5% as instructive/formative; liking experimenting was the most frequent response (50.0%). [→ Mehmet Erkol & Mehmet Tamer Kaya; Tuğba Yurdakul (Kül) 2023](#mehmet-erkol-mehmet-tamer-kaya-tugba-yurdakul-kul-2023)
+`q1 i?` Asked what they liked, 18 students most often named experimenting (50.0% of coded opinions), while 29.4% of opinions were dislike of filling out worksheets; nearly half of opinions on the activities overall called them fun or beautiful (47.1%). [→ Mehmet Erkol & Mehmet Tamer Kaya; Tuğba Yurdakul (Kül) 2023](#mehmet-erkol-mehmet-tamer-kaya-tugba-yurdakul-kul-2023)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Mehmet Erkol & Mehmet Tamer Kaya; Tuğba Yurdakul (Kül). (2023). The Effect of 
 
 `q1 · i?` · `qualitative · r2`
 
-Content analysis of semi-structured interviews with the 18 experimental-group students. Themes with frequencies: fun/beautiful 16 (47.1%), instructive/formative 8 (23.5%), hard 5 (14.7%). Half of liked opinions concerned experimenting (50.0%); about 30% disliked filling out worksheets.
+Content analysis of semi-structured interviews with the 18 experimental-group students. Themes with frequencies: fun/beautiful 16 (47.1%), instructive/formative 8 (23.5%), hard 5 (14.7%). Of opinions on what they liked or disliked, half were liking for experimenting (50.0%) and about 30% were dislike of filling out worksheets. Worksheets and making an argument were the most often named difficulties (35.0% each), and the most common suggestion was not to use worksheets (36.4%). Percentages are of coded opinions, not of students.
 
 > "Nearly half of the students’ opinions are that the activities are fun/beautiful. The frequency distribution and percentage values of the opinions are shown in Table 6."
 

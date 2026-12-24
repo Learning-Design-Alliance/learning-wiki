@@ -49,7 +49,7 @@ One-way ANCOVA on parallel PET reading comprehension pre- and post-tests for the
 
 ## Related Claims
 - [Reciprocal teaching improves reading comprehension of intermediate Iranian EFL learners more than conventional reading instruction](rtp-improves-reading-comprehension-iranian-efl.md) — related
-- [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
+- [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - [Iranian intermediate EFL learners taught through dynamic assessment outperformed a non-dynamically taught control group on a reading comprehension post-test](da-outperformed-nda-reading-comprehension-posttest.md) — related
 - [Participants in the experimental group held positive attitudes toward contemplative and transformative L2 instruction](positive-attitudes-contemplative-instruction.md) — related
 - [Formative assessment instruction improved grade 11 students' proportional reasoning achievement compared with conventional teaching after controlling for pretest scores](formative-assessment-improves-proportional-reasoning-achievement.md) — related

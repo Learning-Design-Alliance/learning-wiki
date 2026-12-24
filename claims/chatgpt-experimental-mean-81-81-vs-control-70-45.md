@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class
-description: Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class
+title: "In one non-randomised comparison, a university class using ChatGPT averaged 81.81 on the final test and a conventionally taught class averaged 70.45"
+description: "In one non-randomised comparison, a university class using ChatGPT averaged 81.81 on the final test and a conventionally taught class averaged 70.45"
 id: chatgpt-experimental-mean-81-81-vs-control-70-45
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class
+# In one non-randomised comparison, a university class using ChatGPT averaged 81.81 on the final test and a conventionally taught class averaged 70.45
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Hakiki 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` The experimental class mean (81.81) exceeded the control class mean (70.45) on the final test. [→ Hakiki 2023](#hakiki-2023)
+`q2 i?` The experimental class mean (81.81) exceeded the control class mean (70.45) on the final test (t = 5.424, df = 60); the classes were not randomised. [→ Hakiki 2023](#hakiki-2023)
 
 ## Evidence
 
@@ -38,16 +38,15 @@ Hakiki, M., Fadli, R., Samala, A. D., Fricticarani, A., Dayurni, P., Rahmadani, 
 
 `q2 · i?` · `causal · r1`
 
-Descriptive comparison of final-test means from the results section, with 31 respondents per class. The article states "the average value obtained between the experimental and control classes has a large difference". Printed standard deviations were 6.353 (experimental, Table 2) and 9.277 (control).
+Descriptive comparison of final-test means from the results section, with 31 respondents per class. The article states "the average value obtained between the experimental and control classes has a large difference". The design was quasi-experimental and no pre-test scores are reported. Printed standard deviations were 6.353 (experimental) and 9.277 (control) in Table 2, but Table 5 gives 9.604 for the second class and swaps the class labels.
 
 > "the average value of the experimental class learning outcomes (81.81) and the average value of the control class learning outcomes (70.45), where the average value obtained between the experimental and control classes has a large difference."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed statistics are inconsistent: control variance 8.606 with SD 9.277; experimental SD 3.353 in the text and 6.353 in Table 2; Table 5 swaps the class labels and gives SD 9.604; the control mean 70.45 and median 80 differ by more than the SD of 9.277, which is not possible. A pre-test is described but its scores are not reported.
 
 ## Related Claims
 - [Using ChatGPT during technology learning produces significantly higher post-test learning outcomes than conventional learning in a quasi-experiment of two classes of 31 students](chatgpt-technology-learning-higher-outcomes.md) — possibly the same claim (merge candidate)
-- [Final-test score distributions concentrated differently by group: the ChatGPT class peaked at interval 79-83 (32.26% of students) while the control class peaked at 56-61 (25.81%)](frequency-distribution-experimental-79-83-control-56-61.md) — a narrower finding that bears on this claim
 - [ChatGPT-integrated instruction produced significantly higher post-test writing motivation scores than conventional instruction among EFL learners, with a medium effect size](chatgpt-instruction-enhanced-efl-writing-motivation.md) — related
 - [In a 16-week quasi-experiment, A-Level STEM students receiving high-frequency automated marking scored 16.8 percentage points higher on a blind-graded final mock exam than control students with human marking](automated-marking-16-point-mock-gain-a-level-stem.md) — related
 - [Studies report experiment classes using JAS achieve higher average study results than control classes](jas-experiment-class-higher-than-control.md) — related

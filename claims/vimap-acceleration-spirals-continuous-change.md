@@ -45,7 +45,7 @@ Qualitative observation across the two studies of Activity 1.2, in which student
 
 
 ## Related Claims
-- [A three-theme spiral (Fourier transforms, diffusion, molecular simulations) made a broad biophysics territory teachable in ten weeks](three-theme-spiral-ten-week-biophysics.md) — related
+- [A ten-week interdisciplinary biophysics course was organised around three recurring themes (Fourier transforms, diffusion, molecular simulations) so that students could build on what they had learned](three-theme-spiral-ten-week-biophysics.md) — related
 - [Constant-speed shape-drawing activities in ViMAP develop agent-based thinking and debugging in elementary and high school novices](vimap-constant-speed-shapes-agent-thinking-debugging.md) — related
 - [Elementary students using ViMAP agent-based programming with graphing can begin to understand motion as continuous change](vimap-agent-programming-continuous-change.md) — a broader claim this one bears on
 - [Dual-mode visual/text programming (ViMAP plus NetLogo) supported 8th-graders' transition to text-based programming](visual-to-text-programming-transition.md) — related

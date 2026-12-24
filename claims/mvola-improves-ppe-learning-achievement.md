@@ -48,6 +48,6 @@ Quasi-experimental pre/post study of 47 nurses (experimental n = 23, control n =
 - [Nursing staff taught with mobile video online learning reported higher critical thinking than those taught by lecture (d = 0.38)](mvola-improves-critical-thinking.md) — related
 - [Mobile video online learning improved nursing staff's learning self-efficacy more than lecture-based teaching (d = 0.57)](mvola-improves-learning-self-efficacy.md) — related
 - [Mobile video online learning reduced nursing staff's PPE-related learning anxiety more than lecture-based teaching (d = 0.60)](mvola-reduces-ppe-learning-anxiety.md) — related
-- [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
-- [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — a broader claim this one bears on
+- [EFL student teachers taught a course with YouTube videos, discussion and slides scored higher on a content test than a group taught by lecture](youtube-integration-higher-efl-posttest-scores.md) — related
+- [Undergraduates taught with tablets and mobile access to course materials scored higher on a course achievement test than those taught by lectures with computer access to the materials](mobile-learning-improves-achievement-quasi-experiment.md) — a broader claim this one bears on
 - [Physicians learning via the model-based e-learning program scored significantly higher on the posttest than physicians receiving lecture-based teaching](ecme-posttest-higher-than-lecture.md) — related

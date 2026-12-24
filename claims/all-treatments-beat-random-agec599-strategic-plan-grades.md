@@ -46,6 +46,6 @@ Linear regression of AGEC599 Strategic Plan (Project Part 2) group grades found 
 
 ## Related Claims
 - [For the first AGEC599 strategic analysis project, only GPA-based group formation significantly outperformed random assignment](gpa-based-only-significant-agec599-strategic-analysis.md) — related
-- [Self-selected and randomly formed small groups show larger achievement effects than ability-based grouping, and groups of three to five students outperform pairs](group-formation-and-size-moderate-small-group-effects.md) — a broader claim this one bears on
+- [In engineering and technology courses, small-group learning showed larger average gains over lecture in studies with self-selected or random groups than in those with ability groups, and with groups of three to five than with pairs](group-formation-and-size-moderate-small-group-effects.md) — a broader claim this one bears on
 - [On the AGEC501 regression project, math-ability-based and self-selected groups outperformed GPA-based groups, and self-selection outperformed math-ability-based formation](math-ability-self-selection-beat-gpa-groups-regression-project.md) — related
 - [Math ability-based and self-selection group formation yielded statistically significant higher grades than random assignment on the AGEC501 LP term project](math-ability-self-selection-higher-lp-project-grades.md) — related

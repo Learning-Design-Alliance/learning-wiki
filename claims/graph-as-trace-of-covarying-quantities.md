@@ -45,6 +45,6 @@ Analysis of the students' dialogue on the third screen: after describing the gra
 
 
 ## Related Claims
-- [Comparing a quadratic height-time graph with a linear graph shifted two middle school students' covariational reasoning from gross coordination of values to chunky continuous covariation](comparison-linear-quadratic-graphs-fostered-chunky-continuous-covariation.md) — related
+- [Two ninth-graders' covariational reasoning moved from gross coordination of values to chunky continuous covariation as they compared a curved height-time graph with a linear one](comparison-linear-quadratic-graphs-fostered-chunky-continuous-covariation.md) — related
 - [Students developed a meaning for the projectile height-time relationship in which the ball's height changed by progressively smaller amounts as time increased uniformly](quadratic-height-time-meaning-progressively-smaller-height-change.md) — related
 - [Physics experts' covariational reasoning in modeling tasks is not fully described by the mathematics mental-actions framework](physics-expert-covariation-beyond-math-framework.md) — related

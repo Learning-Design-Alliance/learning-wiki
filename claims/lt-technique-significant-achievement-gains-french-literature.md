@@ -48,5 +48,5 @@ Quasi-experimental study of twelve junior French majors taught 12 topics with th
 ## Related Claims
 - [Students taught with the Learning Together technique achieved significantly higher psychology posttest scores than students taught by lecture-based teaching](learning-together-higher-achievement-posttest.md) — related
 - [Students taught with the Learning Together technique retained significantly more psychology knowledge on a delayed test than lecture-taught students](learning-together-greater-knowledge-retention.md) — related
-- [Among applications for retention of pre-service teachers, the Learning Together Technique had the highest effect size (d=2,0606, huge) and the Jigsaw Technique the lowest (d=0,5461, medium)](learning-together-highest-retention-jigsaw-lowest-meta-analysis.md) — related
+- [Among nine single studies of retention in pre-service teachers, Learning Together had the largest effect size (d=2.06) and Jigsaw the smallest (d=0.55)](learning-together-highest-retention-jigsaw-lowest-meta-analysis.md) — related
 - [Students were satisfied with Learning Together at high to highest levels and ranked it the most suitable instruction method for the course](lt-student-satisfaction-high-french-literature.md) — related

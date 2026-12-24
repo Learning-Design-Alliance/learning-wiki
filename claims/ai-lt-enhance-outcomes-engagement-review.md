@@ -44,6 +44,6 @@ Thematic synthesis of 45 peer-reviewed studies (2020–2025) located via PRISMA 
 
 ## Related Claims
 - [ChatGPT use in STEAM IBL is reported to enhance learner outcomes including motivation, critical thinking, engagement, and problem-solving](chatgpt-steam-ibl-learner-advantages.md) — a narrower finding that bears on this claim
-- [A systematic review of AI in problem-based learning reports, as a dominant theme of its 50 studies, that AI tools support adaptive, personalized learning linked to better engagement and problem-solving](ai-pbl-adaptive-personalized-engagement.md) — a narrower finding that bears on this claim
+- [A systematic review of AI in problem-based learning states that AI tools support adaptive, personalized learning that improves engagement and problem-solving, but reports no outcome data](ai-pbl-adaptive-personalized-engagement.md) — a narrower finding that bears on this claim
 - [A 2025 systematic review reports that AI tools raising social presence and emotional engagement may improve AI-supported collaborative learning outcomes](emotional-engagement-social-presence-ai-collaborative-learning.md) — related
 - [Reviewed literature identifies personalisation, adaptive support, rapid feedback, and teacher-facing automation as recurring pedagogical opportunities of AI in mathematics education](ai-math-pedagogical-opportunities-personalisation-feedback.md) — related

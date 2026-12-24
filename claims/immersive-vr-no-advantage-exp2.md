@@ -47,7 +47,7 @@ Between-subjects campus-recruited experiment with 34 participants (17 per condit
 ## Related Claims
 - [Across both experiments, richer-format groups reported elevated judgments of learning versus static diagrams, but memory did not differ among any of the four groups](cross-experiment-jol-elevated-memory-null.md) — related
 - [Prior single-exposure IVR studies show mixed cognitive outcomes: affective gains without cognitive benefits (Parong & Mayer) and short-lived retention gains (Christopoulos)](ivr-single-exposure-mixed-cognitive-outcomes.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — related
 - [Video assembly instructions raise judgments of learning relative to static diagrams without improving recognition performance (Experiment 1)](video-instructions-raise-jol-not-learning-exp1.md) — related
 - [Immersive VR conditions outperform 2D video on knowledge retention, and Game-VR yields the highest overall preparedness](game-vr-highest-preparedness.md) — reports the opposite

@@ -48,7 +48,6 @@ End-of-semester anonymous student evaluations in the 2009-2010 LA-supported clas
 ## Related Claims
 - [After the LA-supported class experience, four students were interested in declaring a middle school science specialty, and LAs' role modeling helped recruit the next LA cohort](la-experience-supports-stem-teaching-recruitment.md) — related
 - [Learning Assistants showed positive change on 4 of 23 STEBI items over the semester](la-stebi-positive-change.md) — related
-- [Buddies and Buddy Leaders evaluated the SBS scheme very positively, with all 28 survey respondents agreeing sessions were an effective way to learn in a non-threatening environment](sbs-evaluation-survey-overwhelmingly-positive.md) — related
 - [All six Practitioner Advisory Board members reported that engaging with Merlyn Mind was a valuable use of their time and that their feedback was taken seriously](pab-engagement-mutually-valued.md) — related
 - [After training, 85%–92% of nurses self-reported agreeing or strongly agreeing that the VR materials achieved their purpose and that they would recommend them](nurses-positive-responses-vr-materials-85-92-percent.md) — related
 - [Most students in a hybrid PA programme agreed that live online classes, questions, and breakout rooms encouraged engagement, but only half felt connected to other class members](hybrid-pa-survey-connection-engagement.md) — related

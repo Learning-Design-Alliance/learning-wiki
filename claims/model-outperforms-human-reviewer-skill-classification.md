@@ -50,4 +50,4 @@ Direct comparison between the best model and the second reviewer's labels on the
 - [The inter‐hand cross‐attention configuration outperforms the intra‐hand configuration](inter-hand-outperforms-intra-hand-attention.md) — a broader claim this one bears on
 - [The inter‐hand xAtt‐Trans model achieves the best binary skill classification accuracy across all three open surgery tasks](inter-hand-xatt-trans-best-skill-classification.md) — related
 - [Transformer‐based models consistently outperform BiLSTM‐based models for surgical skill classification from hand kinematics](transformer-outperforms-bilstm-skill-classification.md) — a broader claim this one bears on
-- [Classification accuracy declines near the median score threshold due to overlap between low‐ and high‐skill feature distributions](accuracy-declines-near-median-threshold.md) — related
+- [A deep-learning classifier of surgical skill is less accurate for scores near the median that separates low from high skill, probably because the two groups overlap there](accuracy-declines-near-median-threshold.md) — related

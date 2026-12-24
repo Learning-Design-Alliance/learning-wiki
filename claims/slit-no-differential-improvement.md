@@ -47,4 +47,4 @@ In the same computerized subsample of 54 children, single-letter identification 
 ## Related Claims
 - [Training improved spelling accuracy, spelling fluency and letter-speech sound identification fluency relative to waiting-list controls](lss-training-spelling-and-identification-fluency-gains.md) — related
 - [For first-grade nonresponders, PALS showed no statistically significant effects on seven alphabetics outcomes compared with adult tutoring](pals-first-grade-alphabetics-indeterminate-versus-adult-tutoring.md) — related
-- [Combined letter name and sound instruction produced greater letter sound gains than number instruction, with a trend over letter sound only instruction](combined-lnls-letter-sound-gains-over-control.md) — related
+- [Combined letter name and sound instruction produced greater letter sound gains than number instruction, with a non-significant trend over letter sound only instruction](combined-lnls-letter-sound-gains-over-control.md) — related

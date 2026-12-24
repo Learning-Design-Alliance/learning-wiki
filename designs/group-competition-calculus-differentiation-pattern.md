@@ -17,7 +17,7 @@ sources:
 # Group competition as the core differentiated-instruction activity in a calculus course
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 quant-synthesis), `q1`–`q4` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 4 studies (3 quant-synthesis, 1 causal), `q1`–`q4` · 3 of 4 report an effect size · 3 claims rest on one study
 
 ## Description
 The experimental treatment organized the differentiated calculus course around recurring group competitions: students were classified into six small groups of five, teachers drew random numbers to set competition order, and teams solved problems at the blackboard within time limits, with the teacher awarding scores (100 for the winner, 90 for the loser) and advancing winners to later rounds. The article states "The winning group earned 100 and the loser received 90 points." This pattern aims to raise interest and motivation through team-based problem solving.

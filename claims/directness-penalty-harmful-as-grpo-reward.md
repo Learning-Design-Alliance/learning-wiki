@@ -65,7 +65,7 @@ Comparison against the prompt-engineering reference track on the same 30-questio
 
 
 ## Related Claims
-- [GRPO alignment without the directness reward raises Socratic scaffolding effectiveness from 0.300 to 0.633 and cuts keyword leakage from 30.0% to 13.3% against the prompt-only base on held-out questions](grpo-without-directness-raises-socratic-scaffolding-effectiveness.md) — related
-- [Gradient-based GRPO alignment of a 7B model outperforms prompt engineering on scaffolding effectiveness (0.633 vs 0.400) despite the smaller backbone](grpo-parameter-training-beats-prompt-engineering-socratic.md) — related
+- [Supervised fine-tuning followed by GRPO without a directness penalty raised a tutor model's Socratic scaffolding effectiveness with simulated students from 0.300 to 0.633 and cut keyword leakage from 30.0% to 13.3%](grpo-without-directness-raises-socratic-scaffolding-effectiveness.md) — related
+- [A 7B tutor model fine-tuned with GRPO guided simulated students to the concept more often than a prompt-engineered larger model (0.633 vs 0.400), but leaked key terms more often (13.3% vs 6.7%)](grpo-parameter-training-beats-prompt-engineering-socratic.md) — related
 - [The best GRPO variant also achieves the highest Conversation Depth (0.722), suggesting stronger scaffolding accompanies deeper semantic progression](grpo-without-directness-highest-conversation-depth.md) — related
 - [Responsiveness and helpfulness trade off: always-answer adapters score lowest on helpfulness while withholding adapters score highest](educlaw-bench-responsiveness-helpfulness-tradeoff.md) — related

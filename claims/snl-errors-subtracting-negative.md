@@ -45,6 +45,6 @@ Observational error tally from the same 15-student pilot, reported in the Result
 
 
 ## Related Claims
-- [Students who got stuck on the desk-scale number line proactively returned to the body-scale number line to validate their answers, achieving perspectival mutuality](returning-to-bnl-perspectival-mutuality.md) — related
-- [Walking the body-scale number line disrupted students' prior misconceptions and erroneous rules, which resurfaced when they returned to the desk-scale number line](walking-disrupts-misconceptions-which-resurface.md) — related
+- [Some students who got stuck on a desk-scale number line used the walking number line, or their memory of it, to work out or check their answers](returning-to-bnl-perspectival-mutuality.md) — related
+- [Some students who solved integer problems correctly on a walking number line fell back on earlier rules and misconceptions when they moved to a desk-scale number line](walking-disrupts-misconceptions-which-resurface.md) — related
 - [Students' initial correct answers can mask reasoning based on a subtraction strategy not previously reported for integer order comparisons](nicole-subtraction-strategy-order-relation.md) — related

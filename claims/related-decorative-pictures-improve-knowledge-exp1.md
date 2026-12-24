@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Reading a text with related decorative pictures yields more correct answers to knowledge items than reading the text without pictures (Experiment 1, university students)
-description: Reading a text with related decorative pictures yields more correct answers to knowledge items than reading the text without pictures (Experiment 1, university students)
+title: "University students answered more knowledge items correctly after reading a text with related decorative pictures than without; eighth-graders in a second experiment did not"
+description: "University students answered more knowledge items correctly after reading a text with related decorative pictures than without; eighth-graders in a second experiment did not"
 id: related-decorative-pictures-improve-knowledge-exp1
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Reading a text with related decorative pictures yields more correct answers to knowledge items than reading the text without pictures (Experiment 1, university students)
+# University students answered more knowledge items correctly after reading a text with related decorative pictures than without; eighth-graders in a second experiment did not
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
@@ -37,7 +37,7 @@ Demian Scherer, Annika Verkühlen, Stephan Dutke. (2023). Effects of related dec
 
 `q3 · i2` · `causal · r2`
 
-Randomized two-condition experiment in teacher education seminars (n = 36 with pictures, n = 35 without). ANCOVA on percentage of correct knowledge responses showed the pictures condition scored "significantly more correct answers", ηp2 = .075; the effect held in a sensitivity analysis with continuous prior knowledge covariate.
+Randomized two-condition experiment in teacher education seminars (n = 36 with pictures, n = 35 without). ANCOVA on percentage of correct knowledge responses showed the pictures condition scored "significantly more correct answers", ηp2 = .075; the effect held in a sensitivity analysis with continuous prior knowledge covariate (one-tailed). In Experiment 2, with 56 eighth-graders, knowledge scores did not differ between conditions (p = .605, d = 0.14).
 
 > "An ANCOVA with the factor presence vs. absence of related decorative pictures and prior knowledge as a covariate revealed that participants in the condition with related decorative pictures gave significantly more correct answers (M = 83.40, SD = 11.90) compared to the control condition (M = 77.40, SD = 13.62), F(1, 68) = 5.51, p = .022, ηp2 =.075."
 
@@ -46,7 +46,7 @@ Randomized two-condition experiment in teacher education seminars (n = 36 with p
 
 ## Related Claims
 - [Related decorative pictures do not increase triggered or maintained situational interest; in Experiment 2 they reduced maintained interest](related-pictures-no-interest-increase.md) — related
-- [Related decorative pictures improve metacognitive monitoring accuracy for knowledge items in eighth-graders (Experiment 2), but not for transfer items](related-pictures-improve-metacognitive-monitoring-exp2.md) — related
+- [Related decorative pictures improved the accuracy of eighth-graders' confidence judgments for knowledge items but not transfer items (Experiment 2); university students showed no such gain (Experiment 1)](related-pictures-improve-metacognitive-monitoring-exp2.md) — related
 - [Related decorative pictures do not enhance transfer performance in either experiment (null results for correctness and metacognitive monitoring)](related-decorative-pictures-no-transfer-effect.md) — related
 - [About 80 percent of verbal test items were answered correctly by trainees who heard the best commentary without seeing the pictures](audio-only-commentary-80-percent-verbal-items.md) — related
 - [Decorated classroom environments consume children's working memory resources and lower test scores](decorated-classroom-consumes-wm-lowers-scores.md) — reports the opposite

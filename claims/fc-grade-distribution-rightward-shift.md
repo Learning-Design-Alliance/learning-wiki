@@ -42,7 +42,7 @@ Frequency-distribution analysis of exam grades from the retrospective cohort com
 > "A rightward shift in the fitted bell curve is seen for the FC exam grades (Figure 3a) as evident from the higher percentile grade values (25th percentile grade value of 48.75, median percentile grade value of 60, and 75th percentile grade value of 70) in FC compared to lower percentile grade values (25th percentile grade value of 40, median percentile grade value of 50, and 75th percentile grade value of 60) in the TC distribution (Figure 3b)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed "mean ± SD" grades (59.38 ± 1.62 and 51.70 ± 1.45) cannot be standard deviations: the quartiles (48.75 to 70 and 40 to 60) imply about 15 points, so these are standard errors.
 
 ## Related Claims
 - [A higher proportion of flipped classroom students passed the pharmacology exam (75% vs 60% above 50%)](fc-higher-pass-rate-dental-pharmacology.md) — related

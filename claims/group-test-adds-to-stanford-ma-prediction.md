@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adding the verbal group test to Stanford MA raises the multiple correlation with achievement from 0.54 to 0.605
-description: Adding the verbal group test to Stanford MA raises the multiple correlation with achievement from 0.54 to 0.605
+title: "Adding a verbal group test to Stanford mental age raises the multiple correlation with achievement from 0.54 to 0.605 in grades IV to VI"
+description: "Adding a verbal group test to Stanford mental age raises the multiple correlation with achievement from 0.54 to 0.605 in grades IV to VI"
 id: group-test-adds-to-stanford-ma-prediction
 status: review
 generated:
@@ -16,20 +16,20 @@ sources:
     resource: "https://doi.org/10.1037/h0066477"
     title: "Arthur I. Gates. (1923). The Correlations of Achievement in School Subjects with Intelligence Tests and Other Variables (Concluded). The Journal of Educational Psychology. https://doi.org/10.1037/h0066477"
     author: Arthur I. Gates
-    q: 3
-    i: 3
+    q: 2
+    i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Adding the verbal group test to Stanford MA raises the multiple correlation with achievement from 0.54 to 0.605
+# Adding a verbal group test to Stanford mental age raises the multiple correlation with achievement from 0.54 to 0.605 in grades IV to VI
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 1923 · checked against its sources 2026-10-25 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 1926**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i3` The independent contribution of a verbal group test beyond Stanford MA is not very great but probably important. [→ Arthur I. Gates 1923](#arthur-i-gates-1923)
+`q2 i?` In grades IV to VI of one school, a verbal group test added a little to what Stanford mental age (MA) predicted about achievement (r = 0.54 to multiple r = 0.605), a contribution the author calls not very great but probably important. [→ Arthur I. Gates 1923](#arthur-i-gates-1923)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Arthur I. Gates. (1923). The Correlations of Achievement in School Subjects with Intelligence Tests and Other Variables (Concluded). The Journal of Educational Psychology. https://doi.org/10.1037/h0066477
 
-`q3 · i3` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Regression and multiple correlation analysis for grades IV-VI. The printed effect sizes are r = 0.54 rising to multiple r = 0.605: "the multiple r becomes 0.605" when the mean verbal group test is added to Stanford MA.
+Regression and multiple correlation analysis for grades IV-VI. The correlation of 0.54 rises to a multiple r of 0.605, and no effect size is printed for the increase itself: "the multiple r becomes 0.605" when the mean verbal group test is added to Stanford MA.
 
 > "In Grades IV, V, VI, taking mean results, the Stanford MA gives a correlation with achievement of 0.54. Adding the independent elements of the mean verbal group test, the multiple r becomes 0.605."
 

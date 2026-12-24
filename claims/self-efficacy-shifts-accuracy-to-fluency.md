@@ -47,5 +47,5 @@ The commentary quotes Bernacki et al. (2015), who explored how learners' self-ef
 ## Related Claims
 - [Fluent Illusions Mislead Self Assessment](fluent-illusions-mislead-self-assessment.md) — related
 - [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) — related
-- [During inquiry-informed learning, students' interest, self-efficacy, and belonging were increasingly coordinated over time](interest-self-efficacy-belonging-coordinated-over-time.md) — related
+- [In a small pilot of an inquiry science workshop, students' interest, self-efficacy and belonging became more closely related over time](interest-self-efficacy-belonging-coordinated-over-time.md) — related
 - [Judgments of learning add no new self-assessment information beyond performance estimates for single tasks](jols-redundant-with-performance-estimates.md) — related

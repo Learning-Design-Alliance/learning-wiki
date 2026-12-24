@@ -43,7 +43,7 @@ Randomized comparison of 118 undergraduates (experimental n = 60, control n = 58
 > "the experimental group scored significantly higher than the control group in Clinical Skills (94.20 ± 0.10 vs 89.16 ± 0.41, 95% confidence interval [CI] 4.19–5.89), Internal Medicine I (83.38 ± 1.25 vs 77.49 ± 1.62, 95% CI: 1.85–9.93)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article calls itself an 'observational study' yet says students were 'randomly allocated', with no method given; the experimental group also had the PBL courses on top of the lectures the controls took.
 
 ## Related Claims
 - [Baseline characteristics of the integrated PBL + LBC and LBC groups did not differ significantly in gender, nationality, or age](baseline-equivalence-integrated-pbl-groups.md) — related

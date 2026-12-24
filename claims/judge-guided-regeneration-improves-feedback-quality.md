@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Feedback quality rubric criteria showed significant pre-test-to-post-test gains across models after a single judge-guided regeneration step, with self-regulated next steps showing the largest gain, in one single-group pre-post study.
-description: Feedback quality rubric criteria showed significant pre-test-to-post-test gains across models after a single judge-guided regeneration step, with self-regulated next steps showing the largest gain, in one single-group pre-post study.
+title: "After one judge-guided regeneration, LLM-written feedback was rated significantly better on self-regulated next steps in all three models tested, while most other rubric criteria changed little"
+description: "After one judge-guided regeneration, LLM-written feedback was rated significantly better on self-regulated next steps in all three models tested, while most other rubric criteria changed little"
 id: judge-guided-regeneration-improves-feedback-quality
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/978-3-032-29744-0_27"
     title: "Fares Fawzi, Seyed Parsa Neshaei, Marta Knezevic, Tanya Nazaretsky, and Tanja Käser. (2026). REFINE: Real-world Exploration of Interactive Feedback and Student Behaviour. arXiv. [doi:10.1007/978-3-032-29744-0_27](https://doi.org/10.1007/978-3-032-29744-0_27)"
     author: Fares Fawzi, Seyed Parsa Neshaei, Marta Knezevic, Tanya Nazaretsky, and Tanja Käser
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Feedback quality rubric criteria showed significant pre-test-to-post-test gains across models after a single judge-guided regeneration step, with self-regulated next steps showing the largest gain, in one single-group pre-post study.
+# After one judge-guided regeneration, LLM-written feedback was rated significantly better on self-regulated next steps in all three models tested, while most other rubric criteria changed little
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Feedback quality rubric criteria showed significant pre-test-to-post-test gains across models after a single judge-guided refinement step, with self-regulated next steps showing the largest gain, in one single-group pre-post study. [→ Fares Fawzi 2026](#fares-fawzi-2026)
+`q1 i?` After one judge-guided refinement step, an LLM judge rated self-regulated next steps significantly better for all three models; current-state correctness improved significantly for two of the three, and other criteria showed smaller or non-significant changes. [→ Fares Fawzi 2026](#fares-fawzi-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Fares Fawzi, Seyed Parsa Neshaei, Marta Knezevic, Tanya Nazaretsky, and Tanja Käser. (2026). REFINE: Real-world Exploration of Interactive Feedback and Student Behaviour. arXiv. [doi:10.1007/978-3-032-29744-0_27](https://doi.org/10.1007/978-3-032-29744-0_27)
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Offline evaluation on an existing dataset of 177 student solutions to a discrete mathematics proof task, comparing three models before and after one judge-guided refinement step. The article reports "significant gains" for all three models with no effect size printed.
+Offline evaluation on an existing dataset of 177 student solutions to a discrete mathematics proof task, comparing three models before and after one judge-guided refinement step. Quality was scored by an LLM judge. Self-regulated next steps improved significantly for all three models and current-state correctness for the two Qwen models; clarity and praise were already at ceiling. No effect size is printed.
 
 > "Across models, self-regulated next steps improved most. Paired McNemar exact tests (t=0 vs. t=1, Benjamini–Hochberg corrected) confirmed significant gains for GPT-5, Qwen3-30B-Thinking, and Qwen3-8B-REFINE (p < .001)."
 

@@ -42,7 +42,7 @@ The article argues that "personalized learning requiring feedback at different p
 
 - [Borup et al. (2015) found video feedback more convenient for student support and text-based feedback more convenient for exploratory feedback](../claims/borup-2015-video-affective-text-efficiency.md) [+W]
 - [A large meta-analysis found that feedback channel per se is non-significant](../claims/feedback-channel-non-significant-moderator.md) [~W]
-- [Learning analytics research most often supports the 'where the learner is now' stage of formative assessment (51% of studies) and rarely the 'how to get there' stage (2%)](../claims/la-support-concentrated-where-learner-is-now.md) [~W]
+- [Learning analytics studies of formative assessment mostly address 'where the learner is now' (51% address only that stage) and rarely 'how to get there' (2% address only that stage)](../claims/la-support-concentrated-where-learner-is-now.md) [~W]
 
 ## Related Strategies
 

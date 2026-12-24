@@ -65,5 +65,5 @@ Problems in the article itself, found on checking this page against it: Table an
 
 ## Related Claims
 - [Adding physical activity to competitive academic lessons yields a further benefit for time on task beyond the sedentary competitive game](physical-activity-benefit-beyond-enjoyable-break.md) — possibly the same claim (merge candidate)
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — a broader claim this one bears on
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — a broader claim this one bears on
 - [Situational interest ratings differed across lesson conditions, but interest did not moderate the TOT outcome](situational-interest-no-moderation-of-tot.md) — related

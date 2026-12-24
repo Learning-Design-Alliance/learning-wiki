@@ -46,7 +46,7 @@ Intraclass coefficients from intercept-only multilevel models on the 511 lesson-
 
 
 ## Related Claims
-- [Most variance in students' momentary classroom emotions lies at the within-person level, yet person-aggregated state measures are fairly reliable (ICC(2) from 0.735 to 0.901)](aggregated-state-emotions-reliable-icc2.md) — related
+- [Most variance in students' momentary classroom emotions lies within students, yet averaging about 22 reports per student gives a fairly reliable person-level measure (ICC(2) 0.735 to 0.901)](aggregated-state-emotions-reliable-icc2.md) — related
 - [Teacher technology-related motivation varies substantially across lessons, with 60-70% of variance attributed to instructional context](teacher-tech-motivation-varies-across-lessons.md) — related
 - [Most variance in students' epistemic emotions was situational (within-person) fluctuation, with 18–37% due to between-person variability.](within-person-fluctuation-dominates-epistemic-emotions.md) — related
 - [Student teachers experience enjoyment as the predominant emotion during practicum lessons, with intense anxiety in about 14% of lessons](student-teachers-enjoyment-predominant-anxiety-14-percent.md) — related

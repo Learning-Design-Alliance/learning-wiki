@@ -66,7 +66,6 @@ Spearman's Rho computed on the same definition-of-elements variables; the printe
 
 ## Related Claims
 - [Doctoral-level teachers show the highest advanced-level percentage in each of the four OER competency modules](doctoral-teachers-highest-advanced-oer-competence.md) — a narrower finding that bears on this claim
-- [MOOC participants self-assess predominantly at the advanced competency level, with very similar level distributions across all four OER competency modules](mooc-oer-competencies-mostly-advanced-similar-across-modules.md) — related
 - [Most teachers report precise identification of OER sources plus at least two diffusion improvements when implementing a diffusion strategy](oer-diffusion-strategy-implementation-self-reports.md) — related
 - [Cluster membership is significantly associated with grade level but not gender](cluster-membership-grade-association.md) — related
 - [Reported RT competency deficiencies differ significantly by country, experience level, and educational qualification](rt-gap-reporting-varies-country-experience-qualification.md) — related

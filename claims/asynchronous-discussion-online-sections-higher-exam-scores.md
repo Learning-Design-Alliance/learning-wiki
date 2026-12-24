@@ -45,5 +45,5 @@ Quasi-experimental in situ comparison of one classroom section (n = 35) and two 
 
 
 ## Related Claims
-- [Regular classroom use of mobile devices with 3G was associated with higher total course achievement scores than the lecture-only section](mobile-3g-use-higher-achievement-scores.md) — related
+- [A course section using 3G mobile devices averaged higher total course scores (84 against 78) than a parallel section without them](mobile-3g-use-higher-achievement-scores.md) — related
 - [In the online sections, exam scores correlated moderately with both online discussion participation points (r = 0.36) and other learning activities (r = 0.37)](exam-correlations-discussion-and-other-activities.md) — related

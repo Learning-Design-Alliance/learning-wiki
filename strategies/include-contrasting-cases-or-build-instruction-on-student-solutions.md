@@ -17,7 +17,7 @@ sources:
 # When implementing PS-I, include contrasting cases or build the instruction phase on student solutions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 4 studies (2 causal, 1 quant-synthesis, 1 review), `q3`–`q4` · 3 of 4 report an effect size
 
 ## Description
 Based on its synthesis, the review supports implementing PS-I with one of two specific design features: contrasting cases, or instruction that builds on the solutions students produced during the problem-solving phase. The article's conclusion — that "PS-I fosters learning only if specific design features (namely contrasting cases or building instruction on student solutions) are implemented" — makes these features the actionable design levers for practitioners adopting PS-I. Approaches lacking these features are not supported as effective by the review.
@@ -38,7 +38,7 @@ Based on its synthesis, the review supports implementing PS-I with one of two sp
 
 ## Claims
 
-- [PS-I fosters learning only if specific design features (contrasting cases or building instruction on student solutions) are implemented](../claims/ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) [+W]
+- [Problem solving before instruction tends to help more when it uses contrasting cases or when the instruction builds on student solutions, but the evidence does not show that these features are required or enough](../claims/ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) [+W]
 
 ## Related Strategies
 

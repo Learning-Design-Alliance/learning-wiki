@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Sociocultural factors, learner motivation, self-efficacy and perceptions of the classroom environment influence FLCA learning outcomes and oral performance
-description: Sociocultural factors, learner motivation, self-efficacy and perceptions of the classroom environment influence FLCA learning outcomes and oral performance
+title: "In a case study of two Japanese learners, accounts of classroom anxiety pointed to sociocultural factors, motivation, self-efficacy and perceptions of the classroom as influences on oral performance"
+description: "In a case study of two Japanese learners, accounts of classroom anxiety pointed to sociocultural factors, motivation, self-efficacy and perceptions of the classroom as influences on oral performance"
 id: flca-influences-outcomes-four-factors
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Sociocultural factors, learner motivation, self-efficacy and perceptions of the classroom environment influence FLCA learning outcomes and oral performance
+# In a case study of two Japanese learners, accounts of classroom anxiety pointed to sociocultural factors, motivation, self-efficacy and perceptions of the classroom as influences on oral performance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` The study's findings indicated that sociocultural factors, learner motivation, self-efficacy and learners' perceptions of their classroom learning environments influence learning outcomes and oral performance. [→ Andrew Leichsenring 2010](#andrew-leichsenring-2010)
+`q1 i?` From two learners' journals and interviews, the author concluded that sociocultural factors, motivation, self-efficacy and perceptions of the classroom influence learning outcomes and oral performance. [→ Andrew Leichsenring 2010](#andrew-leichsenring-2010)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Andrew Leichsenring. (2010). The experiences of anxiety of Japanese EFL learners
 
 `q1 · i?` · `qualitative · r2`
 
-Findings from this qualitative case study of two Japanese EFL learners indicated that "sociocultural factors; learner motivation; self-efficacy; and the perceptions that learners have of their classroom learning environments" influenced outcomes and oral performance. No effect sizes are reported; the finding is interpretive.
+Findings from this qualitative case study of two Japanese EFL learners indicated that "sociocultural factors; learner motivation; self-efficacy; and the perceptions that learners have of their classroom learning environments" influenced outcomes and oral performance. No learning outcome or oral performance was measured; the finding is the author's interpretation of what the learners said.
 
 > "sociocultural factors; learner motivation; self-efficacy; and the perceptions that learners have of their classroom learning environments influence learning outcomes and oral performance in the classroom."
 
@@ -52,8 +52,8 @@ Findings from this qualitative case study of two Japanese EFL learners indicated
 ## Related Claims
 
 - [L2 anxiety is negatively correlated with L2 achievement, with a mean correlation of r = −.36 across 216 effect sizes](l2-anxiety-negative-correlation-achievement-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
-- [Speaking practice opportunities and teacher support reduced classroom anxiety and increased self-efficacy for one learner](speaking-practice-reduced-flca-increased-self-efficacy.md) — a narrower finding that bears on this claim
-- [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](flca-linked-with-oral-performance-japanese-efl.md) — a narrower finding that bears on this claim
+- [One Japanese learner's account linked years in an English speaking club and a teacher's encouragement to less classroom anxiety and more confidence](speaking-practice-reduced-flca-increased-self-efficacy.md) — a narrower finding that bears on this claim
+- [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](flca-linked-with-oral-performance-japanese-efl.md) — a narrower finding that bears on this claim
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — a broader claim this one bears on
 - [Strengthening the student-educator relationship can contribute positively to marginalised students' self-efficacy and sense of belonging in higher education](student-educator-relationship-builds-self-efficacy-and-belonging.md) — related
 - [Classroom environment is positively associated with students' self-reported motivation and other noncognitive factors within students](classroom-environment-relates-to-noncognitive-factors.md) — related

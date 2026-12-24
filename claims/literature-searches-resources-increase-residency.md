@@ -47,4 +47,4 @@ Self-reported survey data across residency years showed median searches rising "
 
 ## Related Claims
 - [Medical students who received multifaceted EBM training and searched PubMed or Medline more than three times per week increased from 9.7% to 31.7% (P<0.001)](search-frequency-increased-after-ebm-training.md) — related
-- [Workshop participants used the Cochrane Database of Systematic Reviews more frequently than controls at PGY-2, but groups did not differ on other resources or at PGY-3](workshop-increased-cdsr-use-pgy2.md) — related
+- [Workshop participants reported using the Cochrane Database of Systematic Reviews more frequently than controls at PGY-2, but groups did not differ on other resources or at PGY-3](workshop-increased-cdsr-use-pgy2.md) — related

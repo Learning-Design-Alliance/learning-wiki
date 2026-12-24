@@ -67,4 +67,4 @@ Instrument-specific pooled reliability estimates from the systematic review (Tab
 ## Related Claims
 - [Academic resilience scales show high pooled internal consistency (α/ω = 0.89) with substantial heterogeneity](pooled-internal-consistency-resilience-scales.md) — a broader claim this one bears on
 - [Spanish Math and Reading scores show high marginal reliability and moderate-to-strong test-retest stability, lowest for fall–spring and kindergarten](spanish-reliability-marginal-test-retest.md) — related
-- [Alpha of knowledge tests is higher for language and mathematics than for science and social sciences/humanities](knowledge-test-alpha-domain-differences.md) — related
+- [Alpha of knowledge tests is higher for language than for science, and higher for language and mathematics than for social sciences and humanities](knowledge-test-alpha-domain-differences.md) — related

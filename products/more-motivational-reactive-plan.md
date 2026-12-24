@@ -13,7 +13,7 @@ generated:
 # MORE (Motivational Reactive Plan)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A research-developed Prolog-debugging intelligent tutoring system that combines domain planning, motivational-state reasoning, and arbitration to sequence instruction and maintain learner motivation.
@@ -22,7 +22,7 @@ A research-developed Prolog-debugging intelligent tutoring system that combines 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [A tutoring system can adjust its behaviour in response to a dynamically modelled motivational state, though some motivational rules are not appreciated by learners](../claims/more-system-adjusted-behavior-to-motivational-state.md) [+M]
+- [A tutoring system can adjust its behaviour in response to a dynamically modelled motivational state, though some motivational rules are not appreciated by learners](../claims/more-system-adjusted-behavior-to-motivational-state.md) [+W]
 
 ## Related Products and Programmes
 -

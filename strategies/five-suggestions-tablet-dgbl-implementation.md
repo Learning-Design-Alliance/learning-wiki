@@ -17,7 +17,7 @@ sources:
 # Five implementation suggestions for tablet-based DGBL in preschools
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 quant-synthesis), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 quant-synthesis), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 Based on the review findings, the author proposes five suggestions for practitioners: "Select self-adaptive games with extensible content and adjustable difficulty levels", evaluate interaction design to avoid cognitive overload, adopt long duration (more than 10 weeks) with low daily dosage (less than 20 min a day), use tablet games and hands-on activities complementarily, and provide sufficient pre-service training and sustained in-service support for teachers. These translate the four-level factor analysis into implementable practice.

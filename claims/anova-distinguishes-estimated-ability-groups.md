@@ -67,7 +67,7 @@ Post hoc analysis within the same experimental group: 'a Bonfe r roni p ost hoc 
 - [Reading and Language](../learner-variables/reading-and-language.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
+- [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - [ANOVA showed a significant difference in reading comprehension posttest performance among the three strategy groups](anova-significant-posttest-difference-three-groups.md) — related
 - [A one-way ANOVA on the same data verified the t-test finding that the experimental group outperformed the control group on total marks](anova-verifies-prw-total-score-advantage.md) — related
 - [Posttest scores differed significantly (.01 level) across six instructional-sequence groups and two uninstructed control groups, but post hoc tests separated only the EGL group from the controls, not one sequence from another](instructional-sequence-significant-posttest-effect.md) — a narrower finding that bears on this claim

@@ -13,7 +13,7 @@ generated:
 # Establish Group Roles
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 6 studies (3 review, 2 quant-synthesis, 1 causal), `q2`–`q4` · 3 of 6 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 8 studies (4 quant-synthesis, 3 review, 1 causal), `q2`–`q4` · 5 of 8 report an effect size
 
 ## Description
 Establishing group roles means assigning each member of a collaborative group a distinct, named responsibility — such as facilitator, recorder, timekeeper, or skeptic — that structures how the group works. Roles create positive interdependence: the group cannot succeed unless each member performs their function. Roles may be assigned by the instructor, negotiated by the group, or rotated across sessions so every learner practices each function.

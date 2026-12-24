@@ -48,7 +48,7 @@ Descriptive analysis of 3109 participating students across 16 schools. The artic
 ## Related Claims
 - [Students at schools with a final CPT examination in the curriculum score higher on the European Prescribing Exam](final-cpt-examination-higher-exam-scores.md) — related
 - [Student performance varies by topic, with weakest knowledge on anticoagulants and weakest prescribing skills for pulmonary drugs](prescribing-scores-vary-by-drug-topic.md) — a narrower finding that bears on this claim
-- [Students in problem-based learning curricula outperform students in traditional curricula on the European Prescribing Exam](pbl-curriculum-higher-prescribing-exam-scores.md) — a narrower finding that bears on this claim
+- [Across 16 European medical schools, students in problem-based curricula scored higher on a prescribing exam than students in traditional curricula, a difference the study could not separate from other school differences](pbl-curriculum-higher-prescribing-exam-scores.md) — a narrower finding that bears on this claim
 - [The European Prescribing Exam demonstrates adequate reliability and content validity in pilot administration](european-prescribing-exam-psychometric-quality.md) — related
 - [Final-year students report low confidence in prescription writing and feel underprepared for prescribing](students-underprepared-prescription-writing-confidence.md) — related
 - [PBL students reported greater prescribing confidence and preparedness and completed more drug prescriptions during training, but confidence did not correlate with assessed skill](pbl-confidence-preparedness.md) — related

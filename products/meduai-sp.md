@@ -13,7 +13,7 @@ generated:
 # MeduAI-SP
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 3 studies (3 causal), `q3`–`q4` · 1 of 3 report an effect size · 1 claim rests on one study
 
 ## Description
 MeduAI-SP is a web-based multi-agent LLM standardized-patient training platform developed by Yang et al. for medical students to practise clinical interviewing, reasoning, and empathic communication through simulated encounters and automated tutoring and evaluation.

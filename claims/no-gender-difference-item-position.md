@@ -50,4 +50,4 @@ Latin-square sequencing of isomorphic ACORNS items allowed examination of gender
 ## Related Claims
 - [No significant gender effects emerged when comparing MC (CINS) and CR (ACORNS) mean performance, though pairwise comparisons suggested females were more frequently ranked higher on CR items](mc-cr-format-gender-comparison.md) — related
 - [Males and females show no significant difference in mean key-concept scores on constructed-response natural selection items or item strands](no-gender-difference-mean-kc-scores-cr-items.md) — related
-- [The vast majority of ACORNS items showed no differential item functioning by gender; only the Prosimian and Penguin items showed KC performance differences](dif-limited-to-prosimian-penguin-items.md) — related
+- [Most ACORNS items showed no differential functioning by gender; males had slightly more difficulty using key concepts on only two items (Prosimian and Penguin)](dif-limited-to-prosimian-penguin-items.md) — related

@@ -46,7 +46,7 @@ The article describes how flexibility in uptake was a responsive feature added b
 
 ## Related Claims
 - [Interview data show students valued progress tracking and freedom, while a minority missed grades and found the procedures demanding](afl-interview-qualitative-responses.md) — related
-- [Demanding curriculum characteristics including overload, mandated flexibility constraints, and lack of time hinder implementation](macro-demanding-curriculum-hinders-implementation.md) — related
+- [Foreign-language teachers report that an overloaded curriculum, a mandate that leaves little room to adapt, and lack of time get in the way of putting a new curriculum into practice](macro-demanding-curriculum-hinders-implementation.md) — related
 - [In Statistics for Business, digital tools enabled uninvigilated assessment, flexible pacing, and a personalised mastery approach with AI-provided immediate feedback](stats-business-digital-mastery-shift.md) — related
 - [Authors report that flexibility in sim access supports student agency while students tend to explore in a productive sequence](flexibility-supports-agency-productive-sequence.md) — a broader claim this one bears on
 - [Flexible time allocation and repeatability were the main reasons students chose the online format](flexibility-repeatability-drive-online-choice.md) — related

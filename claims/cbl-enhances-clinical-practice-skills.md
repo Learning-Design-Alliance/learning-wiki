@@ -46,7 +46,7 @@ Meta-analysis of two of six questionnaire-survey studies (659 students assessed 
 
 ## Related Claims
 - [CBL significantly enhances communication and collaboration skills compared with LBL (RR = 2.49)](cbl-enhances-communication-collaboration-skills.md) — related
-- [CBL significantly improves problem-solving abilities compared with LBL (RR = 2.19)](cbl-improves-problem-solving-abilities.md) — related
+- [Pharmacy students taught with case-based learning were about twice as likely as lecture-taught students to report improved problem-solving abilities (RR = 2.19, two trials)](cbl-improves-problem-solving-abilities.md) — related
 - [CBL produces significantly higher exam scores than LBL in pharmacy education (SMD = 0.58)](cbl-higher-exam-scores-than-lbl-pharmacy.md) — related
 - [Compared to lecture-based learning, PACS-CBL produced the greatest improvement in practical skills exam scores, with 3D-PBL and PBL-CBL next at high evidence quality](pacs-cbl-greatest-skills-exam-gains.md) — related
 - [SP+CBL pedagogy significantly improves clinical practice performance compared with LBL in Chinese clinical education.](sp-cbl-improves-clinical-practice-performance.md) — related

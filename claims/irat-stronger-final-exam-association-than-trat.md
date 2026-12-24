@@ -48,7 +48,7 @@ Scatterplot displays (Figures 1 and 2) of mean IRAT and mean TRAT scores versus 
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Bell 2022](https://doi.org/10.29333/iji.2022.15142a) | q2 · associational · r1 | i? | this claim; [IRAT scores correlate low-to-moderately and significantly with pharmacy calculations lectu](irat-low-moderate-correlation-lecture-assessments.md) (supports); [TRAT scores correlate only very low-to-low with lecture assessment scores, with significan](trat-weak-correlation-lecture-assessments.md) (supports); [Neither IRAT nor TRAT distinguishes itself in correlation with module high scores, with is](rat-module-high-scores-no-distinction.md) (qualifies) |
+| [Bell 2022](https://doi.org/10.29333/iji.2022.15142a) | q2 · associational · r1 | i? | this claim; [IRAT scores correlate low-to-moderately and significantly with pharmacy calculations lectu](irat-low-moderate-correlation-lecture-assessments.md) (supports); [TRAT scores mostly correlate weakly with lecture assessment scores, with significant correlations for only two of the eight topics](trat-weak-correlation-lecture-assessments.md) (supports); [Neither IRAT nor TRAT distinguishes itself in correlation with module high scores, with is](rat-module-high-scores-no-distinction.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -56,7 +56,7 @@ Scatterplot displays (Figures 1 and 2) of mean IRAT and mean TRAT scores versus 
 
 ## Related Claims
 - [IRAT scores correlate low-to-moderately and significantly with pharmacy calculations lecture assessment scores](irat-low-moderate-correlation-lecture-assessments.md) — related
-- [TRAT scores correlate only very low-to-low with lecture assessment scores, with significance limited to a few topics](trat-weak-correlation-lecture-assessments.md) — related
+- [TRAT scores mostly correlate weakly with lecture assessment scores, with significant correlations for only two of the eight topics](trat-weak-correlation-lecture-assessments.md) — related
 - [Neither IRAT nor TRAT distinguishes itself in correlation with module high scores, with isolated significant correlations on difficult topics](rat-module-high-scores-no-distinction.md) — related
 - [iRAT scores vary significantly between curriculum themes, indicating that readiness data can function as a real-time curriculum signal for content difficulty and alignment.](tbl-irat-theme-variation-curriculum-signal.md) — related
-- [Preclass preparation, measured as average iRAT performance, was the only significant predictor of exam performance in each course unit.](irat-preparation-predicts-exam-performance.md) — related
+- [In a team-based biochemistry course, average iRAT score, used as a proxy for preclass preparation, predicted performance on every unit exam, while gender, historically marginalized status and generational status did not](irat-preparation-predicts-exam-performance.md) — related

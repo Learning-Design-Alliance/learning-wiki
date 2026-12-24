@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` ANCOVA comparisons between male and female students on all three outcome measures were non-significant, suggesting the approach helped both genders. [→ Jui-Mei Yien 2011](#jui-mei-yien-2011)
+`q2 i?` ANCOVA comparisons between male and female students on all three outcome measures in the game class (17 boys, 16 girls) were non-significant. [→ Jui-Mei Yien 2011](#jui-mei-yien-2011)
 
 ## Evidence
 
@@ -42,12 +42,11 @@ Post-hoc ANCOVA on posttest scores of 17 males and 16 females (experimental grou
 > "It was found that there is no significant difference between genders in terms of the three aspects, implying that the game-based learning approach is helpful to both genders in improving their learning achievements and learning attitudes."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Participants section gives 18 boys and 15 girls per class; Table 5 gives 17 and 16.
 
 ## Related Claims
-- [Game-based instruction significantly improved students' food and drink habits relative to PowerPoint instruction](game-based-instruction-improves-food-drink-habits.md) — related
+- [Third graders taught nutrition with computer games rated their food and drink habits slightly higher than a class taught with PowerPoint](game-based-instruction-improves-food-drink-habits.md) — related
 - [Cooking, taste-testing, games, role-playing, and gardening had the greatest effects on nutrition outcomes in primary school children](cooking-taste-testing-games-role-playing-gardening-effective-primary-school.md) — related
-- [Students expressed highly positive feedback toward the game-based learning approach across knowledge, attitude, habit, and viewpoint aspects](positive-student-feedback-game-based-nutrition.md) — related
 - [A review concludes that experiential learning is a useful strategy for children's healthy-eating knowledge, attitudes, and behaviors, though results across its trials are mixed](experiential-learning-improves-children-healthy-eating-outcomes.md) — related
 - [Educational games significantly improve self-help for eating food in 8-12-year-old educable mentally retarded girls](educational-games-improve-self-help-eating.md) — related
 - [Gender had no significant effect on learning outcomes under game-based instruction after adjusting for prior knowledge](gender-no-significant-effect-game-based-outcomes.md) — a broader claim this one bears on

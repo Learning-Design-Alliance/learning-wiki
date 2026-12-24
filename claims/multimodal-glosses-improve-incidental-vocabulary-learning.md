@@ -59,5 +59,5 @@ Shahrokni's (2009) empirical study assigned 90 Iranian EFL learners to three gro
 - [Digital storytelling projects can promote incidental vocabulary acquisition when learners create multimedia resources illustrating vocabulary use](dst-incidental-vocabulary-acquisition.md) — related
 - [PBL, including PBL combined with VR, improves EFL vocabulary acquisition](pbl-improves-efl-vocabulary-acquisition.md) — related
 - [No statistically significant difference was found between planar still images and animated stereo images as visual glosses for learning preposition senses](no-difference-planar-animated-visual-glosses.md) — related
-- [Multimedia learning delivered in an integrated text, picture, and sound mode improved third-grade Thai pupils' achievement in size of vocabulary knowledge](multimedia-improves-size-vocabulary-thai-third-grade.md) — related
-- [Video annotations outperform picture and text-only annotations for learning difficult vocabulary words](video-annotations-outperform-pictures-for-difficult-words.md) — related
+- [Third-grade Thai pupils scored higher on picture vocabulary tests after multimedia lessons than before them, in one group with no comparison](multimedia-improves-size-vocabulary-thai-third-grade.md) — related
+- [Seventh-graders who read with video annotations scored higher on difficult English words than classes given picture or text-only annotations](video-annotations-outperform-pictures-for-difficult-words.md) — related

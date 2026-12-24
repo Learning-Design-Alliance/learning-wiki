@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Active training improved problem-solving performance, while traditional and heuristic methods did not differ from each other
-description: Active training improved problem-solving performance, while traditional and heuristic methods did not differ from each other
+title: "Students taught with a hands-on active method scored higher on problem solving than classes taught with traditional or heuristic methods, which did not differ from each other, in a three-class quasi-experiment"
+description: "Students taught with a hands-on active method scored higher on problem solving than classes taught with traditional or heuristic methods, which did not differ from each other, in a three-class quasi-experiment"
 id: active-training-best-for-problem-solving
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# Active training improved problem-solving performance, while traditional and heuristic methods did not differ from each other
+# Students taught with a hands-on active method scored higher on problem solving than classes taught with traditional or heuristic methods, which did not differ from each other, in a three-class quasi-experiment
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` ANOVA showed mean problem-solving ability differed significantly by training method (p = 0.000). [→ Robabeh Puran 2017](#robabeh-puran-2017)
-`q2 i?` Tukey's test showed the active method resulted in better performance than the traditional and heuristic methods, which performed similarly. [→ Robabeh Puran 2017 (2)](#robabeh-puran-2017-2)
+`q2 i?` Mean problem-solving scores differed between the three classes taught with different methods (reported p = 0.000). [→ Robabeh Puran 2017](#robabeh-puran-2017)
+`q2 i?` The class taught with the active method scored higher (13.8) than the traditional (11.9) and heuristic (9.5) classes, which did not differ significantly on Tukey's test. [→ Robabeh Puran 2017 (2)](#robabeh-puran-2017-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Robabeh Puran, Mohamad Hasan Behzadi, Ahmad Shahvarani, Farhad Hosseinzadeh Lotf
 
 `q2 · i?` · `causal · r1`
 
-ANOVA (Hypothesis 4) on 81 students from three second-grade classes assigned to traditional, active, or heuristic training in combinational mathematics; between-groups p = 0.000, so mean problem-solving ability differed by training type.
+ANOVA (Hypothesis 4) on 81 students from three second-grade classes taught by one method each: combinatorics by presentation, combinatorics with teaching aids such as coloured balls, or problem-solving heuristics. The reported between-groups p was 0.000, but the printed ANOVA table has degrees of freedom (439 and 450) that do not fit 81 students.
 
 > "The results of table 7 show that the p-value (0.000) was less than 0.05; therefore, the mean problem-solving ability of students receiving various types of training were different."
 
@@ -61,7 +61,7 @@ Tukey's post-hoc test (Table 8, Fig. 1): active group mean 13.8 (n = 34), tradit
 > "Based on results of table 8 and the p-value, there was a clear difference between the acti ve, traditional and heuristic teaching methods. The active method resulted in better performance than the other two methods, which had similar performances."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 7 (ANOVA) cannot be right as printed: degrees of freedom 439 and 450 for 81 students in three groups, and F = 4.76 does not equal its mean squares ratio (324.043/13.982 = 23.2).
 
 ## Related Claims
 - [Cognitive apprenticeship instruction produced no significant differences from traditional instruction on post-treatment problem-solving, final, and standardized mathematics exams in community college technical mathematics](cognitive-apprenticeship-no-significant-exam-differences-technical-math.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learning tactics shaped by instructional cues are embedded in different units of study in the MOOC
-description: Learning tactics shaped by instructional cues are embedded in different units of study in the MOOC
+title: "MOOC learners' dominant learning tactics differed between course units in line with each unit's learning design"
+description: "MOOC learners' dominant learning tactics differed between course units in line with each unit's learning design"
 id: instructional-cues-embed-tactics-units
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Learning tactics shaped by instructional cues are embedded in different units of study in the MOOC
+# MOOC learners' dominant learning tactics differed between course units in line with each unit's learning design
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Learning tactics shaped by instructional cues were embedded in different units of study in the MOOC, linking learning design to tactic use. [→ Yizhou Fan 2021](#yizhou-fan-2021)
+`q2 i?` Learners mainly used content-oriented tactics in lecture-based units, combined content and assessment tactics in case-based or problem-based units, and content-oriented plus assessment-oriented tactics in the project-based unit. [→ Yizhou Fan 2021](#yizhou-fan-2021)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Yizhou Fan, Wannisa Matcha, Nora’ayu Ahmad Uzir, Qiong Wang, Dragan Gašević.
 
 `q2 · i?` · `associational · r2`
 
-ENA of co-occurrences between detected learning tactics and the corresponding MOOC units, with learning sessions as the unit of analysis and learners in each MOOC offering as the stanza. The study showed that "learning tactics shaped by instructional cues were embedded in different units of study in MOOC".
+ENA of co-occurrences between detected learning tactics and the corresponding MOOC units, with learning sessions as the unit of analysis and learners in each MOOC offering as the stanza. The dominant tactic was content oriented in units 0, 1, 3 and 6, and content and assessment oriented in units 2, 4 and 5. The low-performance group showed no significant adjustment of tactics across units. No unit design was varied experimentally, so the match between design and tactic is an association in log data.
 
 > "The study also showed that learning tactics shaped by instructional cues were embedded in different units of study in MOOC."
 
@@ -49,4 +49,4 @@ ENA of co-occurrences between detected learning tactics and the corresponding MO
 - [High-performance learners show stronger alignment of learning tactic choices with the tasks provided in the learning design](high-performance-alignment-tactics-design.md) — related
 - [Learners from different performance groups differ in priorities of learning tactic usage across learning sessions](performance-groups-differ-tactic-usage.md) — related
 - [The four detected learning tactics differ significantly across all nine learning actions (MANOVA)](manova-significant-tactic-differences.md) — related
-- [The MOOC's structured modules and clinical cases supported students' learning about structured, prioritized data collection and cue catching](mooc-structured-data-collection.md) — related
+- [Nursing students in co-design workshops said an online course's cases helped them learn to collect patient data in a structured way and to catch important cues](mooc-structured-data-collection.md) — related

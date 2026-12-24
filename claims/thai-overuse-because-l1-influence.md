@@ -37,7 +37,7 @@ Hu, C., & Li, Y. (2015). Discourse Connectives in L1 and L2 Argumentative Writin
 
 `q2 · i? · the article prints no effect size for this finding` · `associational · r2`
 
-Corpus analysis of causal DCs (Section 4.2.4, Table 8), where because occurs 314 times in THA_B1_2 versus 163 in ENS1, 108 in SIN and 96 in HKG. The article attributes the Thai overuse to L1 influence, noting Thai students learning Chinese also overuse Yinwei, the Chinese equivalent of because.
+Corpus analysis of causal DCs (Section 4.2.4, Table 8), where because occurs 314 times per 50,000 words in the Thai essays versus 163 in the L1 essays, 108 in the Singaporean and 96 in the Hong Kong essays. The article attributes the Thai overuse to L1 influence, noting Thai students learning Chinese also overuse Yinwei, the Chinese equivalent of because.
 
 > "The most frequently used causal device is because which is overwhelmingly frequent in Thai students’ essays. It actually ranks No. 1 in the list of top ten most frequent DCs used by Thai students (cf. Table 4). Hong Kong and Singaporean students, however, underuse this device compared to their L1 counterparts who in turn employ significantly less than Thai students."
 
@@ -47,6 +47,6 @@ Corpus analysis of causal DCs (Section 4.2.4, Table 8), where because occurs 314
 ## Related Claims
 - [Hong Kong and Singaporean students are more formal in tone than L1 and Thai students when using adversative and resultive connectives](hk-sin-formal-tone-adversative-resultive.md) — related
 - [Hong Kong and Singaporean L2 students underuse discourse connectives overall compared with L1 writers, while Thai students do not differ significantly](hk-sin-l2-underuse-dcs-overall.md) — related
-- [L2 writers tend to overuse more discourse connectives than they underuse, and both L1 and L2 students have a limited range of DCs at their disposal](l2-overuse-tendency-limited-dc-range.md) — related
+- [L2 writers overuse more kinds of discourse connectives than they underuse, though Hong Kong and Singaporean students use fewer in total, and all groups draw on a limited range](l2-overuse-tendency-limited-dc-range.md) — related
 - [L1 and L2 writers share a core set of high-frequency connectives but with strikingly different frequencies, and is nearly three times more frequent in L1 essays](shared-top-dcs-different-frequencies.md) — related
 - [Learners' overuse and misuse of discourse markers is attributed to first-language translation, and uninstructed learners may overuse DMs believing this makes text more cohesive](dm-misuse-from-l1-translation-and-overuse.md) — a broader claim this one bears on

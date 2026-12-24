@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "College students' attributions of motivation problems to lack of value and interest strongly predict lower intention to take additional classes in the field"
-description: "College students' attributions of motivation problems to lack of value and interest strongly predict lower intention to take additional classes in the field"
+title: "College students who put a motivation problem down to lack of value and interest report lower intention to take more classes in the field"
+description: "College students who put a motivation problem down to lack of value and interest report lower intention to take more classes in the field"
 id: value-interest-attributions-predict-attrition-intention
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# College students' attributions of motivation problems to lack of value and interest strongly predict lower intention to take additional classes in the field
+# College students who put a motivation problem down to lack of value and interest report lower intention to take more classes in the field
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -47,7 +47,7 @@ Narrative review reporting Norman et al. (2024): college students rated possible
 ## Related Claims
 - [Utility-value interventions enhance perceived utility value, engagement, performance, and persistence in introductory college science courses](uvi-improve-engagement-performance-persistence.md) — related
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
-- [Self-efficacy and motivation positively predict self-directed learning, with motivation the strongest direct predictor](se-mov-positive-predict-sdl.md) — related
+- [In a cross-sectional survey of undergraduates, self-reported self-efficacy and motivation are positively associated with self-reported self-directed learning, motivation most strongly](se-mov-positive-predict-sdl.md) — related
 - [Students' expectancies for success are the strongest direct predictor of subsequent math performance, while the importance attached to math is the strongest direct predictor of intentions to continue taking math](expectancies-predict-performance-values-predict-intentions.md) — related
 - [End-of-course interest in biology and introductory biology grades each predicted lower likelihood of leaving biomedical fields](end-of-course-interest-and-grades-predict-biomedical-attrition.md) — related
 - [Interest formation differs between astrophysics and biomedical physics: astrophysics interest arises from popular culture and coursework, biomedical physics interest from research and practical experiences](astrophysics-versus-biomedical-interest-formation-differences.md) — related

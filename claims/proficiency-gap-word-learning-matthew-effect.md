@@ -47,5 +47,5 @@ Between-group comparisons in the quasi-experiment using a median YLE split: high
 ## Related Claims
 - [EFL children learned approximately half of the target word meanings by the fourth read-aloud](efl-children-half-target-words-fourth-read-aloud.md) — related
 - [The frequency effect was significant for the picture identification test but not for the L1 meaning-matching test](frequency-effect-picture-identification-only.md) — related
-- [Proficiency moderates gloss effects: vocabulary benefits appear at Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related
+- [In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related
 - [Increasing the frequency of teachers' story read-aloud with word-meaning explanations yields greater word-learning gains for EFL fourth graders, but gains stagnate after the third session](read-aloud-frequency-word-learning-gains-efl.md) — related

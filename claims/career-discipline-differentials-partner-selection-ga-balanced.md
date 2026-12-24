@@ -66,6 +66,6 @@ The editorial reports that in the Eberle et al. study "a group awareness interve
 ## Related Claims
 
 - [Transitivity, reciprocity and contact duration are relevant for researchers' identification of new potential collaboration partners at face-to-face events, as the editorial reports of Eberle et al.](transitivity-reciprocity-contact-duration-collaboration-partners.md)
-- [Longer face-to-face contact during a scientific event increases the likelihood that a researcher selects the other as a new potential collaboration partner](contact-duration-predicts-new-collaboration-partner-selection.md) — related
+- [Longer face-to-face contact at a scientific event is associated with a higher likelihood that a researcher names the other as a new potential collaboration partner](contact-duration-predicts-new-collaboration-partner-selection.md) — related
 - [Transitivity predicts the initiation of new potential collaborations at scientific events](transitivity-predicts-new-collaboration-initiation.md) — related
 - [Il confronto fra laureati di aree disciplinari differenti si è rivelato utile per l'acquisizione di competenze relazionali](confronto-discipline-competenze-relazionali.md) — related

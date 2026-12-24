@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Contrary to program guidelines, English acquisition was given priority over Spanish acquisition in practice
-description: Contrary to program guidelines, English acquisition was given priority over Spanish acquisition in practice
+title: "In one dual-language program, an observer found signs that English was favoured over Spanish, contrary to the program's guidelines"
+description: "In one dual-language program, an observer found signs that English was favoured over Spanish, contrary to the program's guidelines"
 id: english-priority-over-spanish-in-practice
 status: review
 generated:
@@ -22,7 +22,7 @@ sources:
     rigour: 3
 ---
 
-# Contrary to program guidelines, English acquisition was given priority over Spanish acquisition in practice
+# In one dual-language program, an observer found signs that English was favoured over Spanish, contrary to the program's guidelines
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
@@ -30,7 +30,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Despite guidelines requiring equal representation of both languages, the program prioritized English acquisition, and an English teacher's remarks revealed English as her instructional priority. [→ Amrein 2000](#amrein-2000)
+`q2 i?` Despite guidelines calling for equal representation of both languages, most library and resource-room materials were in English, and the author read one English-speaking teacher's remark as a sign that English was her priority. [→ Amrein 2000](#amrein-2000)
 
 ## Evidence
 
@@ -40,7 +40,7 @@ Amrein, Audrey. (2000). Dual Language Asymmetry: Symbolic Inequalities. Paper pr
 
 `q2 · i?` · `qualitative · r3`
 
-Observation and informal interview with an English-speaking teacher during a mixed language science class. The author interprets the teacher's comment as implying her objective emphasized English acquisition over Spanish acquisition, contrary to the program's equal-representation goal.
+Observation and informal interview with an English-speaking teacher during a mixed language science class. The author interprets the teacher's comment as implying that her objective may have been to emphasize English acquisition over Spanish acquisition, contrary to the program's equal-representation goal. The study observed six classrooms in one program, where Spanish materials took up less than 20% of the library shelving.
 
 > "she had never seen kids at this grade level learn "English" faster. From a discourse analysis perspective, her response spoke directly to her perceptions regarding dual-language instruction. Her statement implied that English was her priority."
 
@@ -48,7 +48,7 @@ Observation and informal interview with an English-speaking teacher during a mix
 
 
 ## Related Claims
-- [Promoting minority children's L1 raises L1 achievement at no cost to L2 achievement](l1-maintenance-supports-l2-without-cost.md) — related
+- [In two studies Cummins cites, more use of minority children's first language at school or at home went with stronger first-language skills at no cost to English](l1-maintenance-supports-l2-without-cost.md) — related
 - [Early-exit transitional bilingual programs that provide minimal early-grade English literacy and then transition students to all-English classrooms with no support are inappropriate](early-exit-transitional-transition-unsupported-inappropriate.md) — related
 - [Students segregated into language cliques whenever allowed to choose peer interactions, despite the 50-50 enrollment design](language-clique-segregation-peer-choice.md) — related
 - [Competing priorities for instructional time (environmental context) was the most salient barrier to teachers' implementation of a supplemental language curriculum](competing-time-priorities-dominant-barrier-language-curriculum.md) — related

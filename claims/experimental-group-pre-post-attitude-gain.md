@@ -42,7 +42,7 @@ Within-group paired comparison of the 30-student experimental group's pre- and p
 > "the arithmetic means of the post“attitude scores of the experimental group is quite high when we compared it to the arithmetic means of the pre“ attitude scores. This difference between the arithmetic means of the pre“attitude and post“ attitude scores of the experimental group is statis tically significant ( t(29) =8.790; p<.01)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1 prints t(58) = 1.138 with p = .891 for means 66.63 and 67.53 (SDs 24.49 and 25.98); those means give t of about 0.14, which fits the p value, so the printed t is an error.
 
 ## Related Claims
-- [Case-study-based teaching in 6th-grade social studies produces higher post-test environmental attitudes than existing-curriculum teaching](case-study-teaching-higher-environmental-attitudes.md) — related
+- [A 6th-grade class taught social studies with case studies had higher post-test environmental attitude scores than a class taught with the existing curriculum](case-study-teaching-higher-environmental-attitudes.md) — related

@@ -43,7 +43,7 @@ A concrete preparation activity: baccalaureate schools offer coordinated practic
 - [Coordinated practice trials with original tasks in Fribourg baccalaureate schools reduced the mean score gap between French-speaking Fribourg candidates and German-speaking candidates from 0.39 to 0.05](../claims/practice-trials-reduced-fribourg-gap.md) [+W]
 - [French-speaking candidates from outside Fribourg benefited less from the school-based practice trials than Fribourg candidates, with their gap to German speakers shrinking only from 0.48 to 0.39](../claims/outside-fribourg-smaller-benefit-practice-trials.md) [~W]
 - [The first intervention improved both French-speaking groups, with Fribourg candidates benefiting more than other French speakers, and after the second intervention the two French-speaking groups no longer differed reliably](../claims/differential-benefits-across-french-groups.md) [+W]
-- [Free additional original tasks of the type 'concentrated and careful work' in all languages further reduced the gap between German-speaking candidates and French-speaking candidates from outside Fribourg to 0.24](../claims/free-original-tasks-reduced-outside-fribourg-gap.md) [+W]
+- [After free additional original practice tasks were released in all test languages, the aptitude-test gap between German-speaking candidates and French-speaking candidates from outside Fribourg narrowed from 0.39 to 0.24](../claims/free-original-tasks-reduced-outside-fribourg-gap.md) [+W]
 
 ## Related Strategies
 - 

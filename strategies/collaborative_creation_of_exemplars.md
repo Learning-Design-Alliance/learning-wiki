@@ -12,7 +12,7 @@ generated:
 # Collaborative Creation of Exemplars
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 15 studies (7 causal, 5 quant-synthesis, 1 review, 1 associational, 1 theoretical), `q2`–`q4` · 6 of 15 report an effect size · 1 claim rests on one study
+> **Evidence** · 6 claims (6 for) · 16 studies (8 causal, 5 quant-synthesis, 1 review, 1 associational, 1 theoretical), `q2`–`q4` · 6 of 16 report an effect size
 
 ## Description
 After completing collaborative problem-solving tasks, learners examine leveled exemplars of responses and identify the characteristics that distinguish each level. They then create posters or anchor charts — often using their own work — that illustrate the differences between levels. The activity converts assessment criteria from teacher-held secrets into shared, learner-articulated standards, promoting metacognition, self-assessment, and a common understanding of quality work.

@@ -46,5 +46,5 @@ Qualitative analysis of artifacts, field notes and video interviews from a six-s
 
 ## Related Claims
 - [Machines controlling translational and vertical displacement via sensor readings supported learning of the Cartesian coordinate system](claim-cartesian-coordinate-designs.md) — related
-- [Leadership moves are distributed among members of children's collaborative learning groups rather than concentrated in a single leader](leadership-moves-distributed-among-group-members.md) — related
+- [Leadership moves are spread across members in most of children's collaborative learning groups, though many groups have one main leader](leadership-moves-distributed-among-group-members.md) — related
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — related

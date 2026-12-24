@@ -50,5 +50,5 @@ Problems in the article itself, found on checking this page against it: Two prin
 - [A sixth-grade class given explicit multilingual morphological instruction gained more in morphological awareness in Basque, Spanish, and English than two comparison classes, with large effect sizes](morphological-instruction-gains-across-three-languages.md) — related
 - [Out-of-school exposure to Basque is positively associated with reading comprehension and morphological awareness in Basque](basque-exposure-correlates-with-literacy-skills.md) — related
 - [Morphological awareness and reading comprehension are strongly correlated in Basque](ma-reading-comprehension-correlation-basque.md) — related
-- [Explicit morphology instruction raises EFL secondary students' reading comprehension more than regular EFL instruction alone](emi-raises-efl-reading-comprehension.md) — reports the opposite
-- [Explicit morphology instruction raises EFL secondary students' morphological awareness more than regular EFL instruction alone](emi-raises-efl-morphological-awareness.md) — related
+- [A class of EFL secondary students given explicit morphology instruction outscored a class given regular EFL instruction alone on a reading comprehension post-test](emi-raises-efl-reading-comprehension.md) — reports the opposite
+- [A class of EFL secondary students given explicit morphology instruction outscored a class given regular EFL instruction alone on a morphological awareness post-test](emi-raises-efl-morphological-awareness.md) — related

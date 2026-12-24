@@ -18,7 +18,7 @@ sources:
 # Multiple-choice retrieval practice questions with competitive alternatives
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 13 claims (4 for, 5 mixed, 4 against) · 13 studies (5 causal, 3 review, 2 quant-synthesis, 2 associational, 1 theoretical), `q2`–`q4` · 4 of 13 report an effect size · 12 claims rest on one study
+> **Evidence** · 13 claims (4 for, 5 mixed, 4 against) · 16 studies (8 causal, 3 review, 2 quant-synthesis, 2 associational, 1 theoretical), `q2`–`q4` · 7 of 16 report an effect size · 11 claims rest on one study
 
 ## Description
 A recognition-format retrieval practice item: a multiple-choice question whose incorrect options are competitive alternatives, intended to make recognition practice demand retrieval comparable to short-answer production. The study built its MCQs this way, "by including competitive alternatives in the MCQs to ensure that the MCQs cannot be attributed to being relatively easier than short-answer questions", scoring one point per correct response.

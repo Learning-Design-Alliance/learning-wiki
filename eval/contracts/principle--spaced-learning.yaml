@@ -290,7 +290,7 @@ actions:
         slot: practice_amount
         in:
         - same-total
-    - claim: spaced-retrieval-outperforms-restudy
+    - claim: spaced-retrieval-improves-retention
       marker: ~M
       anchor: Fitting the design to a situation
       contrast: descriptive

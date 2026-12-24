@@ -26,7 +26,7 @@ The editor argues, quoting Wainer, that replicability is the principal epistemol
 
 ### Claims
 - [A brief online empathic-discipline exercise for teachers halved suspensions in one randomized field experiment, while its preregistered replication found a small, marginal overall effect but narrowed group disparities](../claims/brief-intervention-empathic-discipline-cuts-suspensions.md) [+S]
-- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](../claims/self-affirmation-improves-outcomes.md) [+M]
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](../claims/self-affirmation-improves-outcomes.md) [+M]
 - [Education research has had negligible impact on educational practice, a pattern confirmed across multiple reviews](../claims/negligible-impact-education-research-practice.md) [+M]
 
 ## Related Research Methods

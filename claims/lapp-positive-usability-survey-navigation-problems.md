@@ -46,7 +46,7 @@ User experience survey administered online through Lapp at the end of training; 
 
 
 ## Related Claims
-- [In an exploratory pilot (n=8), students rated LEA's usability, Chat Mode, Quiz Mode, learning outcomes, and trust mostly positively, with Chat Mode the strongest performer](lea-pilot-positive-usability-chat-quiz-trust.md) — related
+- [In an exploratory pilot (n=8), students rated an AI tutor's course-grounded Chat Mode and Quiz Mode more favourably than its Socratic Tutor Mode](lea-pilot-positive-usability-chat-quiz-trust.md) — related
 - [Students reported positive usability and acceptance of MentorChat](mentorchat-positive-usability-acceptance.md) — related
 - [Students rated the virtual simulation system highly across learning effectiveness, usability, instructional value, and satisfaction (means above 4.2/5; Cronbach's α > 0.80)](vs-irrigation-questionnaire-high-acceptability.md) — related
 - [Remote asynchronous feedback through Lapp produces no significant differences in competency levels compared with in-person synchronous feedback](lapp-remote-asynchronous-feedback-no-competency-difference.md) — related

@@ -17,7 +17,7 @@ sources:
 # Design introductory educational technology courses around the four sources of self-efficacy, prioritizing mastery experiences
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 3 studies (2 review, 1 associational), `q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 against) · 4 studies (2 review, 1 causal, 1 associational), `q2`–`q3` · 0 of 4 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends that educational technology instructors design courses to build preservice teachers' self-efficacy by structuring hands-on successively more difficult assignments, instructor modeling and peer observation, realistic positive feedback, and support that diminishes negative emotional arousal. The article states instructors "should design course work to avoid immediate failure and provide successively more difficult assignments to sustain the likelihood of success", and that "the main attention should be given to" mastery experiences.

@@ -45,7 +45,7 @@ Moderator analysis classifying the 34 studies into randomized experiments (N=9) 
 
 
 ## Related Claims
-- [Learning context (ESL vs EFL) does not significantly moderate the gloss effect, though EFL contexts showed a nominally larger effect](learning-context-not-significant-gloss-moderator.md) — related
+- [The advantage of text-plus-visual glosses over text-only glosses does not differ significantly between ESL and EFL contexts, though it was nominally larger in EFL](learning-context-not-significant-gloss-moderator.md) — related
 - [Sample size does not significantly moderate the gloss effect: large studies (ES = 0.88) versus small studies (ES = 0.72) do not differ significantly](sample-size-not-significant-gloss-moderator.md) — related
 - [Program intensity is a significant moderator: high-duration gloss interventions yield larger effects (ES = 1.48) than low-duration ones (ES = 0.57)](program-intensity-moderates-gloss-effect.md) — related
 - [L2 proficiency level is a significant moderator: multiple glosses benefit intermediate and advanced learners more than elementary learners](proficiency-level-moderates-gloss-effect.md) — related

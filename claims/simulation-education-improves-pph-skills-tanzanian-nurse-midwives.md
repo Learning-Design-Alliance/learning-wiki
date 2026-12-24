@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12884-025-07590-4"
     title: "Faustine Rose, Tjoflåt Ingrid, Risa Eva Christina Furskog, Rogathi Jane, Mahande Michael Johnson. (2025). Improving Tanzanian student nurse-midwives’ knowledge, skills and attitude in postpartum hemorrhage prevention through simulation-based education: a pre-post quasi experimental study. BMC Pregnancy and Childbirth. https://doi.org/10.1186/s12884-025-07590-4"
     author: Faustine Rose, Tjoflåt Ingrid, Risa Eva Christina Furskog, Rogathi Jane, Mahande Michael Johnson
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # Student nurse-midwives' skills scores in postpartum hemorrhage prevention and management rose from baseline to endline after simulation-based education, in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Skills scores were significantly higher at endline than baseline (p < 0.001). [→ Faustine Rose 2025](#faustine-rose-2025)
+`q1 i?` Skills scores were significantly higher at endline than baseline (p < 0.001). [→ Faustine Rose 2025](#faustine-rose-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Faustine Rose, Tjoflåt Ingrid, Risa Eva Christina Furskog, Rogathi Jane, Mahande Michael Johnson. (2025). Improving Tanzanian student nurse-midwives’ knowledge, skills and attitude in postpartum hemorrhage prevention through simulation-based education: a pre-post quasi experimental study. BMC Pregnancy and Childbirth. https://doi.org/10.1186/s12884-025-07590-4
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Same pre-post quasi-experiment (N = 55): paired comparison of skills checklist scores (max 22) between baseline and endline using a T-test, reported in Table 3 with t = 21.53, p < 0.001; no standardized effect size printed.
+Same pre-post quasi-experiment (N = 55): comparison of skills checklist scores (max 22) between baseline and endline, two weeks after the simulation, using a T-test that treated the two occasions as independent samples (df = 108), reported in Table 3 with t = 21.53, p < 0.001; no standardized effect size printed.
 
 > "and 20.6 compared to 6.5 (t = 21.53, p = 0.001), respectively (Table 3)."
 

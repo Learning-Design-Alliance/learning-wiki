@@ -27,7 +27,7 @@ The article uses the Consolidated Framework for Implementation Research as an an
 - [A climate of mistrust, blame and lack of management understanding undermines midwives' motivation despite their commitment to patient survival](../claims/mistrust-blame-undermine-midwife-motivation.md) [+M]
 - [Knowledge gaps in perinatal care persist despite HBB training, and midwives report a need for recurrent and more comprehensive training](../claims/knowledge-gaps-persist-despite-hbb-training.md) [+M]
 - [Stakeholders at a Ugandan medical school perceive interprofessional collaboration, mutual learning, and preparation for future teamwork as key facilitators of simulation-enhanced IPE](../claims/sim-ipe-significance-facilitator-uganda.md) [+M]
-- [Lack of curriculum integration and unharmonized timetables are key structural barriers to implementing Sim-IPE](../claims/sim-ipe-curriculum-scheduling-barriers.md) [+M]
+- [Staff and students at a Ugandan medical school saw missing curriculum integration and unharmonized timetables as key barriers to interprofessional simulation (Sim-IPE)](../claims/sim-ipe-curriculum-scheduling-barriers.md) [+M]
 
 ## Related Research Methods
 

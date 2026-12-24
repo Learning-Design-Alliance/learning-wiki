@@ -47,5 +47,5 @@ Problems in the article itself, found on checking this page against it: Table 2 
 ## Related Claims
 - [Students perceived OSCE-based dispute-prevention training as more realistic and confidence-building, and the single group interview precluded group-by-group attribution](osce-perceived-realism-confidence-themes.md) — related
 - [In resource-limited settings, learners use simulation as guided rehearsal of competence under constraint, valuing orientation and readiness over high-fidelity realism](guided-rehearsal-competence-under-constraint.md) — related
-- [Informants valued realistic scenarios and repetitive practice as learning features that changed clinical PPH behaviour](realism-repetition-valued-pph-simulation.md) — related
+- [Informants valued realistic scenarios and repetitive practice, which they said changed how they handled postpartum haemorrhage in the clinic](realism-repetition-valued-pph-simulation.md) — related
 - [The red-flags station (S1) elicited the highest stress response: HRmean was significantly greater in S1 than in most later scenarios](osce-s1-red-flags-most-stressful-hrmean.md) — related

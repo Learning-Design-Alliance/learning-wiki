@@ -12,7 +12,7 @@ generated:
 # Genre Study
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 8 studies (5 causal, 2 quant-synthesis, 1 review), `q2`–`q4` · 3 of 8 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (4 for) · 11 studies (6 causal, 4 quant-synthesis, 1 review), `q2`–`q4` · 5 of 11 report an effect size
 
 ## Description
 Genre study is an approach to teaching literature and composition in which learners read multiple texts within a specific genre, discuss and chart the elements that define it (structure, voice, conventions, audience expectations), and typically write their own pieces in that style. By treating genres as socially evolved patterns rather than arbitrary categories, the approach builds both comprehension — readers can anticipate a text's moves — and writing transfer, since knowledge of a genre's conventions directly supports producing text in it.

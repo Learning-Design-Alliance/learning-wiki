@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s10648-023-09731-7"
     title: "Emhardt, S. N., Kok, E., van Gog, T., Brandt-Gruwel, S., van Marlen, T., & Jarodzka, H. (2023). Visualizing a Task Performer's Gaze to Foster Observers' Performance and Learning—a Systematic Literature Review on Eye Movement Modeling Examples. Educational Psychology Review. https://doi.org/10.1007/s10648-023-09731-7"
     author: "Emhardt, S. N., Kok, E., van Gog, T., Brandt-Gruwel, S., van Marlen, T., & Jarodzka, H."
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: 3
@@ -23,11 +23,11 @@ sources:
 # Most EMME experiments that measured immediate learning scores reported at least one positive effect of gaze visualization on immediate learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q2`
+> **Evidence** · 1 study · review `r3` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Of experiments measuring immediate learning scores, 41 (52.56%) reported a positive effect of EMME, 4 (5.13%) a negative effect, and 13 (16.67%) no effect. [→ Emhardt 2023](#emhardt-2023)
+`q3 i?` Of the 58 experiments that measured immediate learning scores, 41 reported a positive effect of EMME, 4 a negative effect, and 13 no effect. [→ Emhardt 2023](#emhardt-2023)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Emhardt, S. N., Kok, E., van Gog, T., Brandt-Gruwel, S., van Marlen, T., & Jarodzka, H. (2023). Visualizing a Task Performer's Gaze to Foster Observers' Performance and Learning—a Systematic Literature Review on Eye Movement Modeling Examples. Educational Psychology Review. https://doi.org/10.1007/s10648-023-09731-7
 
-`q2 · i?` · `review · r3`
+`q3 · i?` · `review · r3`
 
-Systematic review synthesis of 78 experiments coded by the authors; Table 5 reports that for immediate learning score, 41 experiments (52.56%) found a positive effect, 4 (5.13%) negative, and 13 (16.67%) no effect, with "20 (25.64%)" not investigating this outcome.
+Systematic review synthesis of 78 experiments coded by the authors; Table 5 reports that for immediate learning score, 41 experiments (52.56%) found a positive effect, 4 (5.13%) negative, and 13 (16.67%) no effect, with "20 (25.64%)" not investigating this outcome. The percentages are of all 78 experiments, and experiments with mixed effects were counted as positive.
 
 > "Immediate learning score 41 (52.56%) 4 (5.13%) 13 (16.67%) 20 (25.64%)"
 

@@ -65,7 +65,7 @@ Narrative synthesis finding attributed in the review's Results to studies using 
 
 ## Related Claims
 - [Simulation type–outcome alignment: high-fidelity formats favour judgment and decision-making, VR and games favour empathy and reflection](simulation-type-outcome-alignment.md) — related
-- [High-fidelity simulation improves team collaboration, communication and leadership in pediatric emergency scenarios](hfs-teamwork-communication-narrative-synthesis.md) — related
+- [High-fidelity simulation was associated with better team collaboration, communication and leadership in pediatric emergency scenarios, on low-certainty evidence from non-randomised and mixed-methods studies](hfs-teamwork-communication-narrative-synthesis.md) — related
 - [HMD-based VR training can foster empathy and increase surgical self-confidence](hmd-attitude-empathy-self-confidence.md) — related
 - [Innovative andragogical strategies — simulation, narrative medicine, reflective writing — enhance empathy, compassion, and communication skills in medical students](innovative-teaching-practices-soft-skills-medical-students.md) — a broader claim this one bears on
 - [In one uncontrolled pre-post study, nursing students' awareness, knowledge, skills, attitudes, and self-efficacy scores rose and perceived barriers fell from pre-test to post-test after simulation-based telenursing training, with moderate to high effect sizes](telenursing-simulation-training-improves-all-outcomes.md) — related

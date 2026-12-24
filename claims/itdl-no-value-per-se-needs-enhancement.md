@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The simple use of IT-DL is not an additional value per se; it should have an enhancement effect or overcome limits of face-to-face activities
-description: The simple use of IT-DL is not an additional value per se; it should have an enhancement effect or overcome limits of face-to-face activities
+title: "Using online distance learning in undergraduate palliative care education adds no value by itself; it should enhance face-to-face teaching or overcome its limits"
+description: "Using online distance learning in undergraduate palliative care education adds no value by itself; it should enhance face-to-face teaching or overcome its limits"
 id: itdl-no-value-per-se-needs-enhancement
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The simple use of IT-DL is not an additional value per se; it should have an enhancement effect or overcome limits of face-to-face activities
+# Using online distance learning in undergraduate palliative care education adds no value by itself; it should enhance face-to-face teaching or overcome its limits
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The review's synthesis suggests technology use in undergraduate PC education adds value only when it overcomes objective limits of face-to-face activities, such as scarce resources or a limited number of teachers. [→ Martucci et al. 2023](#martucci-et-al-2023)
+`q2 i?` The review's synthesis suggests that simply using IT-based distance learning (IT-DL) in undergraduate palliative care education adds no value by itself; it should enhance face-to-face activities or overcome their objective limits, such as scarce resources or a limited number of teachers. [→ Martucci et al. 2023](#martucci-et-al-2023)
 
 ## Evidence
 

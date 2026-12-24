@@ -48,4 +48,4 @@ Maintenance probe administered 5 weeks after instruction without strategy review
 - [EDIT Strategy gains at posttest appear for spelling, punctuation, and substance errors but not capitalization or overall appearance](edit-strategy-error-type-posttest-pattern.md) — related
 - [EDIT Strategy instruction significantly improves total editing errors corrected by college students with IDD at posttest](edit-strategy-improves-total-editing-errors-posttest.md) — related
 - [EDIT Strategy effects persist at 12 weeks for total, spelling, and punctuation errors, with a non-significant substance difference](edit-strategy-maintenance-12-weeks.md) — related
-- [Access to spell check and editing tools without explicit instruction did not improve, and may have reduced, control students' error correction](tool-access-alone-insufficient-editing.md) — related
+- [College students with intellectual and developmental disabilities who had spell check and editing tools but no explicit editing instruction corrected no more errors at posttest than at pretest](tool-access-alone-insufficient-editing.md) — related

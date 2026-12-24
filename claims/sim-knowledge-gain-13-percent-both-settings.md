@@ -46,5 +46,5 @@ Post hoc analysis of the randomised trial's MCQ primary outcome; the gains in "t
 
 ## Related Claims
 - [In situ and off-site simulation produce no significant difference in post-training MCQ knowledge scores among multiprofessional obstetric anaesthesia teams](iss-oss-no-knowledge-difference.md) — related
-- [Stress responses during simulation (salivary cortisol, STAI, cognitive appraisal) do not differ between in situ and off-site settings, though simulation itself raised cortisol and STAI in both](iss-oss-stress-no-difference.md) — related
+- [Stress responses during simulation (salivary cortisol, STAI, cognitive appraisal) do not differ between in situ and off-site settings, though cortisol and STAI rose from baseline to peak in both](iss-oss-stress-no-difference.md) — related
 - [In situ and off-site simulation-based obstetric anesthesia training produced similar individual and team outcomes, with greater fidelity reported for in situ training](in-situ-versus-off-site-simulation-similar-outcomes.md) — a broader claim this one bears on

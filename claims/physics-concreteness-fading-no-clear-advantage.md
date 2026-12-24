@@ -37,7 +37,7 @@ Tommi Kokkonen & Lennart Schalk. (2021). One Instructional Sequence Fits all? A 
 
 `q2 · i?` · `theoretical · r3`
 
-Narrative review of Johnson et al.'s study of students' procedural learning of electrical circuit problems. The review reports the concreteness introduction advantage in near transfer, better far transfer than concrete-only, and no difference relative to the idealized-only condition.
+Narrative review of Johnson et al.'s study of students' procedural learning of electrical circuit problems. The review reports the concreteness introduction advantage in near transfer, much better transfer than concrete-only, and no difference relative to the idealized-only condition. It also reports Jaakkola and Veermans' study of direct-current circuits, in which fifth graders did better on a post-test after concrete-only simulations than after concreteness fading, with no significant differences in fourth or sixth grade or on transfer tasks.
 
 > "Johnson and colleagues report that presenting conventional circuit diagrams before contextualized ones (i.e., concreteness introduction) produces better near transfer than does the reverse order (i.e., concreteness fading) or when only the concrete representations are presented."
 

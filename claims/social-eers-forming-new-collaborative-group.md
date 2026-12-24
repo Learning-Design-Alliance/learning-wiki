@@ -50,4 +50,4 @@ Qualitative video case study of one four-student group on Day 4 of the 2015 IMPR
 - [A combined motivation and behavior EER re-engaged distracted group members and adjusted the thermometer unit](motivation-behavior-eer-reengagement-thermometer.md) — related
 - [Productive interactions in long-term small-group collaboration take different forms, with discourse-based and object-oriented patterns the most relevant](productive-interactions-discourse-and-object-oriented-forms.md) — a broader claim this one bears on
 - [Collaboration was sustained after both direct and soft disagreements, with no rude behaviors observed](collaboration-sustained-after-disagreements.md) — related
-- [Students' resolution of both direct and soft disagreements promoted collective knowledge advancement while maintaining a positive socio-emotional climate](resolution-promotes-collective-knowledge-advancement.md) — related
+- [In an online science club, fifth graders who resolved direct and soft disagreements during peer critique went on to correct misunderstandings and improve their group models](resolution-promotes-collective-knowledge-advancement.md) — related

@@ -30,7 +30,7 @@ An online learning environment developed by the article's authors that combines 
 - [In the collaborative MIT App Inventor study, significant interaction patterns signified coordination of behavior between team participants, and no lower self-efficacy emerged for non-CS-background participants](../claims/coordination-patterns-app-inventor-collaboration.md) [+M]
 - [Student-AI interaction in a multi-agent learning environment is organized into two significant engagement patterns: co-construction of knowledge and co-regulation](../claims/multi-agent-two-engagement-patterns-co-construction-co-regulation.md) [+M]
 - [In an RCT, students taught by an AI instructional agent reported significantly higher perceived learner control than students taught by a human teacher or a MOOC with chatbot](../claims/ai-agent-higher-perceived-learner-control-rct.md) [+M]
-- [Students taught by the AI instructional agent achieved significantly higher post-test scores than the human teacher and MOOC groups](../claims/ai-agent-higher-posttest-scores-rct.md) [+M]
+- [Students randomly assigned to an AI instructional agent scored higher on an immediate post-test than students taught in person by a human teacher](../claims/ai-agent-higher-posttest-scores-rct.md) [+M]
 
 ## Related Products and Programmes
 

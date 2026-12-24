@@ -67,4 +67,4 @@ Results-section coding of the six non-stereotypical episodes, with Table 1 listi
 - [Stereotypical attributions to struggle reproduce dominant discourse that excludes minoritized populations from computer science](attributions-reinforce-exclusionary-cs-stereotypes.md) — a broader claim this one bears on
 - [Negative dispositional attributions persisted even after successful task completion](dispositional-attributions-persist-after-success.md) — related
 - [Preservice teachers' attributions to struggle with computational thinking were predominantly stereotypical and negative](stereotypical-attributions-prevalence-ct-struggle.md) — possibly the same claim (merge candidate)
-- [Prolonged reading failure leads students to attribute failure to fixed low ability and define reading as a failure situation](reading-failure-fixed-ability-attribution.md) — related
+- [Fifth-grade poor readers credited success to luck or task ease more, and to ability less, than better readers did; Walker argues that repeated failure teaches them that reading ability is fixed](reading-failure-fixed-ability-attribution.md) — related

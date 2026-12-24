@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Effects of ITSs are mitigated when compared to non-intelligent tutoring systems: three of four comparisons found no significant difference in learning gains"
-description: "Effects of ITSs are mitigated when compared to non-intelligent tutoring systems: three of four comparisons found no significant difference in learning gains"
+title: "Intelligent tutoring systems show mixed results against non-intelligent tutoring systems: of five K-12 studies one review describes, two favoured the intelligent system and three found no significant difference"
+description: "Intelligent tutoring systems show mixed results against non-intelligent tutoring systems: of five K-12 studies one review describes, two favoured the intelligent system and three found no significant difference"
 id: its-vs-non-intelligent-ts-mitigated
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Effects of ITSs are mitigated when compared to non-intelligent tutoring systems: three of four comparisons found no significant difference in learning gains
+# Intelligent tutoring systems show mixed results against non-intelligent tutoring systems: of five K-12 studies one review describes, two favoured the intelligent system and three found no significant difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` When ITSs were compared to non-intelligent digital tutoring systems, only one study reported positive learning gains while three found no significant difference in learning gains. [→ Létourneau 2025](#letourneau-2025)
+`q2 i?` When ITSs were compared to non-intelligent digital tutoring systems, the five studies the review describes were split: two reported significantly higher post-test scores or learning gains with the ITS, and three found no significant difference. [→ Létourneau 2025](#letourneau-2025)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Létourneau, A., Martineau, M. D., Charland, P., Karran, J. A., Boasen, J. & Lé
 
 `q2 · i?` · `review · r3`
 
-The review's synthesis of the ITS-vs-non-intelligent-TS category, all conducted in high school physics classes, found results were contradictory: only Ingkavara et al. showed significantly higher learning gains for the ITS group. Equivalence was not tested.
+The review calls the results of this category contradictory. Its summary counts one positive study (Ingkavara et al., 292 students) and three with no significant difference, but the studies it describes number five: Uriarte-Portillo et al. (106 students, geometry) also scored significantly higher with the ITS (7.47 vs 6.83, p = 0.032), while Jordan et al., Albacete et al. and Tang et al. found no significant difference. Three studies were in physics and two in mathematics. Equivalence was not tested.
 
 > "One study reported positive learning gains with the ITS 37, while the other three reported no signiﬁcant difference in learning gains between the ITS and the non-intelligent tutoring system 32,36,41,48."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself: its summary says four studies in physics with one positive result, but its table and descriptions give five studies (three physics, two mathematics) with two significant results.
 
 ## Related Claims
 - [Pedagogical augmentations of ITSs show inconsistent effects: self-assessment helped in some studies but not others, while personalization and matched test-practice format showed benefits](its-modified-its-mixed-pedagogical-effects.md) — related

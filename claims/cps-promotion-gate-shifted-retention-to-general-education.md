@@ -51,4 +51,4 @@ Retention trend analysis of eighth graders with and without disabilities, 1993�
 ## Related Claims
 - [Eighth-grade retention rates surged from under 2 percent prepolicy to 8.3 percent in the first policy year, peaking at 11.1 percent](chicago-gate-retention-surge.md) — related
 - [The eighth-grade promotion gate had the largest impact on ninth-grade enrollment, with almost 2,900 fewer students advancing in fall 1998](promotion-gate-largest-impact-ninth-grade-enrollment.md) — related
-- [Eleven struggling neighborhood high schools saw special education entry rise from 16 to 30 percent, and learning-disabled ninth graders were increasingly separated in English classrooms](cps-eleven-high-change-schools-concentration-and-separation.md) — related
+- [Eleven struggling Chicago neighborhood high schools saw special education entry rise from 16 to 30 percent, while across the city's high schools ninth graders with learning disabilities were increasingly taught English in separate classrooms](cps-eleven-high-change-schools-concentration-and-separation.md) — related

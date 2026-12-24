@@ -47,5 +47,5 @@ Analysis of the post-questionnaire (27 statements, three-point Likert scale) com
 ## Related Claims
 - [Memory and cognitive strategies training produce no significant difference in vocabulary learning among intermediate EFL learners](memory-cognitive-strategy-training-no-vocabulary-difference.md) — related
 - [SRL training effects vary by outcome category, largest for metacognitive strategies (g = .40) and smallest for cognitive strategies (g = .32)](srl-training-effects-by-outcome-category.md) — related
-- [Cooperative learning arrangements predict larger SRL training effects for cognitive and metacognitive strategies](cooperative-learning-moderates-srl-training-effects.md) — related
+- [Cooperative learning arrangements predict larger SRL training effects on self-reported cognitive and metacognitive strategy use](cooperative-learning-moderates-srl-training-effects.md) — related
 - [Neither training type significantly changes social strategy use, and the memory-trained group shows no significant metacognitive-strategy-use difference](strategy-training-no-social-metacognitive-effect.md) — related

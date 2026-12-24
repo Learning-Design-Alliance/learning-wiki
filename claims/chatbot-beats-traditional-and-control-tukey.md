@@ -47,5 +47,5 @@ Tukey HSD post hoc contrasts from the same 120-student quasi-experiment. Table 6
 
 ## Related Claims
 - [Post hoc comparisons showed the experimental group outperformed the traditional group, and the control group outperformed the traditional group](tukey-experimental-beats-traditional-control-beats-traditional.md) — related
-- [Blended problem-based learning produced significantly higher posttest academic achievement than PBL and traditional lecture instruction](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
+- [Nursing students in a blended problem-based learning class scored significantly higher on the course exam than those in problem-based or lecture classes](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
 - [In an RCT, students taught by an AI instructional agent reported significantly higher perceived learner control than students taught by a human teacher or a MOOC with chatbot](ai-agent-higher-perceived-learner-control-rct.md) — related

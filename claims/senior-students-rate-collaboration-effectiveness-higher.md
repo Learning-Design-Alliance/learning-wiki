@@ -45,7 +45,7 @@ Questionnaire Likert-item comparison across cohorts using medians with interquar
 
 
 ## Related Claims
-- [Collaborative annotation of whole slide images significantly improves quiz performance over individual annotation for senior medical students, with a large effect size](collaborative-wsi-annotation-superior-senior-students.md) — related
+- [Twelve senior medical students scored higher on quiz items about slides they had annotated collaboratively than about slides they had annotated individually, while 119 junior students showed no difference](collaborative-wsi-annotation-superior-senior-students.md) — related
 - [Students' perceived understanding of microscopic morphology rose from before to after annotation activities in one uncontrolled pre-post study, in both junior and senior cohorts](annotation-activities-improve-perceived-understanding.md) — related
 - [In one uncontrolled pre-post study, LapSim scores rose from pre-test to post-test after instructor feedback among senior residents performing complex laparoscopic procedures and junior residents performing basic tasks, with a larger rise for seniors](senior-residents-gain-more-from-feedback.md) — related
 - [Median procedure time fell from before to after instructor feedback in one uncontrolled pre-post study; senior residents' time fell by nearly 40%, while junior residents' time was similar before and after](procedure-time-drops-after-feedback-seniors.md) — related

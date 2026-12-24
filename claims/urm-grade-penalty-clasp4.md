@@ -46,8 +46,8 @@ HLM analysis of N = 16,621 students in 73 classes fits equation 2 and reports an
 
 
 ## Related Claims
-- [The percent grade scale amplifies the racial/ethnic grade gap by over 30% beyond the 4-point-scale base level.](percent-scale-amplifies-grade-gap.md) — related
-- [Students from underrepresented groups are 83% more likely than their peers to be shifted from a passing grade under 4-point grading to a failing grade under percent grading.](urm-disproportionate-failing-under-percent.md) — related
+- [The racial/ethnic grade gap in introductory physics was over 30% larger in percent-graded classes than in classes graded on a 4-point scale](percent-scale-amplifies-grade-gap.md) — related
+- [Underrepresented physics students were an estimated 83% more likely than their peers to be moved from a pass under 4-point grading to a fail under percent grading](urm-disproportionate-failing-under-percent.md) — related
 - [The extra percent-scale grade penalty for underrepresented students is independent of the students' understanding of physics as proxied by fraction of A-grades.](extra-penalty-independent-of-understanding.md) — related
 - [Systematic racial, ethnic and gender differences in grades persist among students with the same test scores, attendance, courses and teachers](race-gender-grade-differences-persist.md) — related
 - [In STEM courses taught by instructors with more fixed mindsets, underrepresented minority students' grade gaps are larger than in growth-mindset instructors' courses](fixed-mindset-instructors-larger-racial-grade-gaps.md) — related

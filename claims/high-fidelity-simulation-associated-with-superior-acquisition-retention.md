@@ -1,7 +1,7 @@
 ---
 type: claim
-title: High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings
-description: High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings
+title: "In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite"
+description: "In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite"
 id: high-fidelity-simulation-associated-with-superior-acquisition-retention
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: mixed
 newest_evidence: 2025
-source_checked: 2026-12-04
 sources:
   - id: wang-lw-2025
     resource: "https://doi.org/10.1111/medu.15751"
@@ -29,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings
+# In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Advanced methodologies such as simulators, three-dimensional models, or cadaver-based practice were associated with superior Acquisition retention compared to traditional hands-on approaches. [→ Wang L‐W 2025](#wang-lw-2025)
-`q2 i?` Several studies found the opposite: e.g., simulator-based TEE training decayed more (−17.3%) than video-based instruction (−8.2%), and supplementary simulator training showed greater decline (−8.1%) than standard training (−3.6%). [→ Wang L‐W 2025 (2)](#wang-lw-2025-2)
+`q2 i?` Advanced methodologies such as simulators, three-dimensional models, or cadaver-based practice were associated with better retention of image acquisition skill than traditional hands-on approaches. [→ Wang L‐W 2025](#wang-lw-2025)
+`q2 i?` Several studies found the opposite: skill in interpreting transesophageal echocardiography (TEE) images decayed more after simulator-based training (−17.3%) than after video-based instruction (−8.2%), and supplementary simulator training showed greater decline (−8.1%) than standard training (−3.6%). [→ Wang L‐W 2025 (2)](#wang-lw-2025-2)
 
 ## Evidence
 
@@ -57,7 +56,7 @@ Wang L‐W, Liu C‐H, Li W‐Y, Chiang W‐C, Chiu Y‐L, Ma M H‐M, Chen H‐
 
 `q2 · i?` · `quant-synthesis · r2`
 
-The review reports contradictory individual findings: Zhao et al (2021), Ochoa et al (2019) (−35.6% vs −24.3%), Thomas et al (2013) (−19.1%), and Edrich et al (2014) (−8.1% vs −3.6%) all found simulation or 3D-model approaches did not improve retention.
+The review reports contradictory individual findings: Zhao et al (2021), Ochoa et al (2019) (−35.6% vs −24.3%), Thomas et al (2013) (−19.1%), and Edrich et al (2014) (−8.1% vs −3.6%) are cited as cases where simulation or 3D models did not improve retention. Zhao and Ochoa measured interpretation of images, not acquisition, and Thomas followed a single group with no comparison.
 
 > "Zhao et al (2021) found that simulator‐based training for TEE interpretations led to greater skill decay (−17.3%) compared to video‐based instruction (−8.2%) at the 1‐month follow‐up"
 
@@ -67,7 +66,7 @@ The review reports contradictory individual findings: Zhao et al (2021), Ochoa e
 ## Related Claims
 - [Hands-on practice integration is associated with better retention in Indication and Medical decision-making domains, with a less pronounced difference in Interpretation](hands-on-practice-improves-indication-and-decision-making-retention.md) — related
 - [The review reports that high-fidelity simulation outperformed case-based discussion for clinical reasoning and leadership in paediatric emergencies](hfs-superior-case-based-discussion-reasoning.md) — related
-- [Virtual reality was particularly effective for procedural skill development and knowledge retention in paediatric undergraduate training](vr-effective-procedural-skills-retention.md) — related
+- [A scoping review reports virtual reality as effective for procedural skill development and knowledge in paediatric undergraduate training, without pooling results](vr-effective-procedural-skills-retention.md) — related
 - [High-fidelity simulation training improves knowledge acquisition among practising registered nurses (moderate pooled effect)](hfs-knowledge-acquisition-practising-nurses.md) — related
 - [Validation quality does not consistently correlate with simulator fidelity, and high-fidelity VR simulators' superiority over simpler models for fibreoptic intubation has not been demonstrated](simulator-fidelity-does-not-track-validation-quality.md) — reports the opposite
 - [High-fidelity simulation improved pharmacology learning and retention compared to low-fidelity and sham groups](high-fidelity-simulation-improves-pharmacology-retention.md) — a narrower finding that bears on this claim
@@ -89,7 +88,7 @@ The review reports contradictory individual findings: Zhao et al (2021), Ochoa e
 - [Residents trained on the 3D-printed lung model reported greater confidence performing thoracoscopic wedge resection than FLS-trained residents](lung-model-greater-trainee-confidence.md) — related
 - [Lung-model-trained residents outperformed FLS-trained residents on overall OSATS technical skill in live animal thoracoscopic wedge resection, with advantages in four of five domains but comparable stapling scores](lung-model-higher-osats-live-animal-transfer.md) — a narrower finding that bears on this claim
 - [Simulation-based training helps reduce and mitigate surgical skill decay, but its role is not yet fully investigated](simulation-mitigates-surgical-skill-decay.md) — related
-- [High-fidelity simulation improves skill acquisition and retention compared with traditional training methods](high-fidelity-sim-improves-skill-acquisition.md) — a narrower finding that bears on this claim
+- [A narrative review states that high-fidelity simulation improves skill acquisition and retention compared with traditional training, without reporting the studies' results](high-fidelity-sim-improves-skill-acquisition.md) — a narrower finding that bears on this claim
 - [Simulated cadaver practice does not significantly improve observed injection technique scores over lecture and video alone](no-technique-score-difference-simulation.md) — related
 - [Educator-guided D-Box simulator training enabled novices to perform acceptable wedge resection, though the educator's score advantage was not significant](educator-guided-dbox-training-novice-wedge-resection.md) — a narrower finding that bears on this claim
 - [Simulation effectiveness depends on the teaching method and role: higher fidelity alone does not outperform lower fidelity, but simulator plus standardized patients outperforms standardized patients alone](simulation-fidelity-and-combination-effects.md) — reports the opposite

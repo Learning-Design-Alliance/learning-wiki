@@ -45,7 +45,7 @@ Findings from video analysis and evaluator coding of recorded SP scenario perfor
 
 
 ## Related Claims
-- [Video-assisted debriefing enhances precision but risks psychological safety and narrows reflection to individual performance](video-debriefing-precision-safety-tradeoffs.md) — related
+- [In mountain rescue training, video-assisted debriefing added precision but brought potential risks to psychological safety and a tendency to focus on individual rather than team performance](video-debriefing-precision-safety-tradeoffs.md) — related
 - [The outside perspective of video-assisted debriefing helped participants observe teammates and see how individual actions related to team performance, though most participants focused mainly on themselves](vad-outside-view-observational-learning.md) — related
 - [SP scenarios with video reflection improve empathy and caring behaviors, but gaps persist between students' intended and observed behaviors](sp-empathy-caring-intent-observation-gap.md) — related
 - [In the Reflective Observation stage, digital simulation should stimulate reflection in and on actions, both individually and collaboratively with peers](ds-reflective-observation-reflection-in-on-action.md) — a broader claim this one bears on

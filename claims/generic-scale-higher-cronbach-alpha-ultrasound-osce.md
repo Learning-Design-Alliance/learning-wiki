@@ -56,7 +56,7 @@ Schneider Simon, Stricker Daniel, Berendonk Christoph, Baron-Stefaniak Joanna, W
 
 `q3 · i?` · `causal · r2`
 
-Per-station analysis across the OSCE stations showed the extended scale's Cronbach's α ranging from "0.50 to 0.83" while the generic scale's ranged 0.74–0.87, indicating the generic scale was more consistent at every station.
+Per-station analysis across the OSCE stations showed the extended scale's Cronbach's α ranging from "0.50 to 0.83" while the generic scale's ranged 0.74–0.87. The two ranges overlap, so they do not show that the generic scale was more consistent at every station.
 
 > "Across stations, Cronbach's α ranged from 0.50 to 0.83 for the extended and 0.74–0.87 for the generic scale (Appendix 4)."
 
@@ -67,7 +67,7 @@ Per-station analysis across the OSCE stations showed the extended scale's Cronba
 - [More OSCE stations are needed to reach a target reliability with the extended scale than with the generic scale](decision-study-stations-to-target-reliability.md) — related
 - [The generic rating scale attributes significantly lower performance scores than the extended scale in abdominal ultrasound OSCEs](generic-scale-lower-scores-ultrasound-osce.md) — related
 - [Rating-scale format differences in ultrasound OSCE scores are concentrated in anatomically complex stations (retroperitoneum, hepatic veins), with series interaction non-significant](scale-difference-station-specific-ultrasound-osce.md) — related
-- [The generic scale shows higher generalisability than the extended scale, indicating greater performance-related variance](generic-scale-higher-phi-ultrasound-osce.md) — related
+- [In a basic abdominal ultrasound OSCE, a generic rating scale had a higher generalisability coefficient than an extended task-specific scale, with no significance test reported for the difference](generic-scale-higher-phi-ultrasound-osce.md) — related
 - [The four quantitative measures of the resection task showed good internal consistency (Cronbach's alpha 0.803)](cronbach-alpha-0803-four-measures.md) — related
 - [First impression ratings formed a moderately internally consistent scale across MMI stations (α = 0.71), about equal to the internal consistency of MMI performance ratings (α = 0.69)](fir-internal-consistency-alpha-071.md) — related
 - [VSAQs showed higher reliability than parallel MCQs in formative exams in both courses](vsaq-higher-reliability-than-mcq.md) — related

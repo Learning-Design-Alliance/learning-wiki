@@ -50,5 +50,5 @@ Qualitative analysis using Grounded Theory's color coding of semi-structured int
 ## Related Claims
 - [After PCR instruction, apology WDCT scores improved significantly on some criteria but not on politeness in either scenario](pcr-apology-gains-mixed-by-criterion.md) — related
 - [Twelve sessions of PCR instruction significantly improved Thai engineering students' WDCT performance on complaints across all four criteria in both scenarios](pcr-improves-complaint-wdct-scores.md) — related
-- [Participants raised three concerns about the PCR class: low confidence to use learned expressions in real communication, insufficient grammar development, and doubts about roleplay tests](pcr-participant-concerns-three-aspects.md) — related
+- [Some participants raised three concerns about a pragmatic consciousness-raising class: low confidence to use learned expressions in real communication, too little grammar, and doubts about roleplay tests](pcr-participant-concerns-three-aspects.md) — related
 - [Students in the situated learning environment reported mostly positive perceptions, including improved communication, pronunciation, learning, and motivation](positive-student-perceptions-situated-learning-vocational-english.md) — related

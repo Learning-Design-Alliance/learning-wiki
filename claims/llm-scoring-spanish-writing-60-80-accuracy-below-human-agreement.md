@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` In a large-scale national exam, AI model accuracy per rubric item ranges between 60% and 80%, falling slightly below average human inter-rater agreement (gap ~5% for most items, never exceeding 15%). [→ Curi 2026](#curi-2026)
+`q2 i?` On 50 calibration texts from a large-scale national exam, AI model accuracy per rubric item ranges between 60% and 80%, falling slightly below average human inter-rater agreement (gap of about 5% for more than half of the items, never exceeding 15%). [→ Curi 2026](#curi-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Curi, M. E., Capdehourat, G., Amigo, I., Romano, M., Serra, R., Silveira, A., Pe
 
 `q2 · i?` · `design · r2`
 
-Analysis of the 2024 calibration phase (50 texts, each scored 10 times by the AI model) comparing mean AI accuracy to average human inter-rater agreement per rubric item (Fig. 3). The article reports "AI model accuracy ranges between 60% and 80%" with gaps of about 5% for most items.
+Analysis of the 2024 calibration phase (50 texts, each scored 10 times by the AI model) comparing mean AI accuracy to average human inter-rater agreement per rubric item (Fig. 3). The article reports "AI model accuracy ranges between 60% and 80%" with gaps of about 5% for more than half of the items. The prompts had been adjusted on these same texts. In random samples of 1,000 texts each from the 2024 and 2025 exams, accuracy against a single human score stayed between 60% and 80% for most items.
 
 > "As expected, the model's results fall slightly below the agreement observed between human raters. However, for more than half of the rubric items, this difference is approximately 5%, and for the remaining items, it never exceeds 15%. In absolute terms, AI model accuracy ranges between 60% and 80%."
 

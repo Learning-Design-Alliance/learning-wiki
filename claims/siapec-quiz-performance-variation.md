@@ -45,7 +45,7 @@ Descriptive analysis of participant responses during the 2024 SIAPeC Quiz. The a
 
 
 ## Related Claims
-- [The 2024 SIAPeC Quiz achieved its dual objectives of educational value and participant engagement](siapec-quiz-achieved-educational-and-engagement-objectives.md) — related
+- [Organisers of a live 27-question pathology quiz report that many junior pathologists said they learned at least one new concept](siapec-quiz-achieved-educational-and-engagement-objectives.md) — related
 - [The SIAPeC Quiz revealed a gap in digital resource literacy among trainees](siapec-quiz-digital-resource-literacy-gap.md) — related
 - [Phishing email difficulty varies widely (15–85% correct) while mean confidence varies little (80–90%), leaving some victims unaware they were fooled](phishing-difficulty-variance-confidence-invariance.md) — related
 - [LLM-generated retrieval practice was practical to deploy and well received, but high correctness rates (about 70% of items at p=1.0) restricted score variance](llm-generated-retrieval-practice-deployable-but-high-accuracy-limits-variance.md) — reports the opposite

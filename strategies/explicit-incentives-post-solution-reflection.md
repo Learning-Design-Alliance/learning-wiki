@@ -17,7 +17,7 @@ sources:
 # Give students explicit incentives to reflect after solving physics problems
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 2 studies (1 associational, 1 design), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 against) · 2 studies (1 associational, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 Because the survey showed a general lack of reflection after problem solving in every group, the article recommends that "instructors should consider giving students explicit incentive to reflect after they solve physics problems". Reflection is framed as essential for learning from problem solving, including asking what was learned, why one principle worked and another did not, and how to recognize when the same principle applies to a new situation. The article also recommends including both quantitative and conceptual questions to motivate reflection and help students develop intuition about the equations underlying problems.
@@ -42,7 +42,7 @@ Because the survey showed a general lack of reflection after problem solving in 
 
 - [Only about 25% of introductory students report reflecting on and learning from solved homework problems, and reflection is limited in every surveyed group](../claims/intro-students-lack-post-solution-reflection.md) [+W]
 - [Students and faculty alike report a general lack of reflection after solving physics problems](../claims/lack-of-reflection-after-problem-solving.md) [+W]
-- [Most students engaged only superficially with the reflective homework reports, and report quality and practice quantity did not correlate with grades or problem-solving proficiency.](../claims/superficial-reflection-no-correlation-with-grades.md) [-W]
+- [In one physics section of 24 students, most reflected only superficially in homework reports, and neither report quality nor amount of reported practice correlated with grades](../claims/superficial-reflection-no-correlation-with-grades.md) [-W]
 
 ## Related Strategies
 

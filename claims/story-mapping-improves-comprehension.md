@@ -83,6 +83,6 @@ Open questions include how much fading the scaffold requires over time, whether 
 - [Graphic Organizers Support Novice Comprehension](graphic-organizers-support-novice-comprehension.md) — related
 - [Homogeneous grouping for reading instruction and heterogeneous grouping for discussion groups each serve distinct purposes](mixed-homogeneous-heterogeneous-grouping.md) — related
 - [Narrative memory is superior when content follows stereotypical story grammar structure, and goal information is critical to comprehension](story-grammar-structure-aids-narrative-memory.md) — related
-- [Experimental-group students with learning disabilities scored higher on a reading comprehension test after the group story-mapping intervention than control-group students](group-story-mapping-higher-comprehension-scores.md) — related
+- [In a four-student study, the two students with learning disabilities taught with group story-mapping scored higher on a reading comprehension test than the two who were not](group-story-mapping-higher-comprehension-scores.md) — related
 - [Review evidence cited in the article indicates filling in a story map after reading a text is more effective than providing it before reading](story-map-after-reading-more-effective.md) — related
 - [Single-subject comprehension studies report comprehension scores that rose from baseline to post-intervention after strategy instruction, but no unprompted transfer to general education settings, in one-group studies with no comparison group](single-subject-comprehension-limited-transfer.md) — related

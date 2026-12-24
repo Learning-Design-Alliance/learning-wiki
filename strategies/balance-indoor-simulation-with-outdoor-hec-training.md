@@ -42,7 +42,7 @@ The authors recommend finding "the ideal balance between indoor simulation and r
 
 - [Shifting nighttime HEC training indoors could reduce CO2 emissions by more than 35 tons per year for the service](../claims/indoor-hec-training-co2-reduction-35-tons.md) [+M]
 - [Indoor simulated HEC training costs about 21€ per cycle versus 138€ per outdoor cycle, roughly a 6.5-fold cost reduction](../claims/indoor-hec-training-cost-per-cycle-lower.md) [+M]
-- [Trainees' self-rated non-technical skills and textbook knowledge for nighttime HEC missions improved after indoor simulation training](../claims/indoor-night-hec-simulation-self-rated-skill-gains.md) [+M]
+- [Trainees' self-rated non-technical skills and textbook knowledge for nighttime HEC missions improved after indoor simulation training](../claims/indoor-night-hec-simulation-self-rated-skill-gains.md) [+W]
 - [Indoor simulation training provides far more winch cycles per person than usual outdoor HEC training](../claims/indoor-simulation-more-winch-cycles-than-outdoor.md) [+M]
 
 ## Related Strategies

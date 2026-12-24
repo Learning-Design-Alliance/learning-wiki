@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Supervised resident training reduced operative time after 30–50 cases, approximating senior benchmarks
-description: Supervised resident training reduced operative time after 30–50 cases, approximating senior benchmarks
+title: "In one two-centre cohort, residents' operative time for thyroidectomy fell after 30–50 supervised cases, approaching that of senior surgeons"
+description: "In one two-centre cohort, residents' operative time for thyroidectomy fell after 30–50 supervised cases, approaching that of senior surgeons"
 id: supervised-resident-training-reduces-operative-time-30-50-cases
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Supervised resident training reduced operative time after 30–50 cases, approximating senior benchmarks
+# In one two-centre cohort, residents' operative time for thyroidectomy fell after 30–50 supervised cases, approaching that of senior surgeons
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Supervised resident training reduced operative time after 30–50 cases, approximating senior benchmarks. [→ Zhang Daqi 2026](#zhang-daqi-2026)
+`q3 i?` In a prospective cohort of 400 thyroidectomies at two centres (Tarallo et al., 2021, as reported by the review), residents' operative time fell after 30–50 supervised procedures and approached senior surgeons' times, with similar complication rates. [→ Zhang Daqi 2026](#zhang-daqi-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Zhang Daqi, Brucchi Francesco, Barbieri Diego, Kim Hoon Yub, Colombo Carla, Dona
 
 `q3 · i?` · `review · r2`
 
-The review reports that "Supervised resident training reduced operative time after 30–50 cases, approximating senior benchmarks" based on learning-curve studies included in the synthesis.
+The review reports that "Supervised resident training reduced operative time after 30–50 cases, approximating senior benchmarks" and rests this on one study, Tarallo et al. (2021), a prospective cohort of 400 thyroidectomies at two centres. Its results table puts the point at which residents approached senior operative times at about 30 cases. Residents were followed as they gained experience, with senior surgeons as the comparator and no group trained without stepwise supervision.
 
 > "Supervised resident training reduced operative time after 30–50 cases, approximating senior benchmarks."
 

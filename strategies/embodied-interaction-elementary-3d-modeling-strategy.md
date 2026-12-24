@@ -48,7 +48,7 @@ The article recommends teaching 3D modeling to elementary students through immer
 - [Users judge interaction with Oculus Touch controllers in VR significantly more natural than mouse-and-keyboard interaction on desktop](../claims/vr-interaction-more-natural-than-desktop.md) [+M]
 - [Users complete 3d molecular manipulation tasks faster in a co-located interactive VR environment than with mouse or touchscreen interfaces](../claims/vr-faster-3d-molecular-manipulation-tasks.md) [+M]
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](../claims/immersion-cost-benefit-transfer-motivation.md) [~M]
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](../claims/immersion-principle-no-vr-benefit.md) [~M]
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](../claims/immersion-principle-no-vr-benefit.md) [~M]
 
 ## Related Strategies
 

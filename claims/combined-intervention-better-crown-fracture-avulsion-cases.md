@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The combined webinar-plus-in-person group answered significantly better than the control group on complicated crown fracture of the immature tooth and first-aid advice for avulsed teeth
-description: The combined webinar-plus-in-person group answered significantly better than the control group on complicated crown fracture of the immature tooth and first-aid advice for avulsed teeth
+title: "Dentists offered webinars plus an in-person course answered better than controls on two dental trauma questions, immature-tooth crown fracture and phone advice for an avulsed tooth, but not overall"
+description: "Dentists offered webinars plus an in-person course answered better than controls on two dental trauma questions, immature-tooth crown fracture and phone advice for an avulsed tooth, but not overall"
 id: combined-intervention-better-crown-fracture-avulsion-cases
 status: review
 generated:
@@ -9,26 +9,25 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: cvijic-andjelka-2025
     resource: "https://doi.org/10.1111/edt.13061"
     title: "Cvijic Andjelka, Jensen Knut Helge Midtbø, Åstrøm Anne, Kvernenes Monika, Tsilingaridis Georgios, Bletsa Athanasia. (2025). The Effect of an Educational Intervention in Dental Traumatology on General Dentists' Knowledge: A Study in the Public Dental Service of Western Norway. Dental Traumatology. https://doi.org/10.1111/edt.13061"
     author: Cvijic Andjelka, Jensen Knut Helge Midtbø, Åstrøm Anne, Kvernenes Monika, Tsilingaridis Georgios, Bletsa Athanasia
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# The combined webinar-plus-in-person group answered significantly better than the control group on complicated crown fracture of the immature tooth and first-aid advice for avulsed teeth
+# Dentists offered webinars plus an in-person course answered better than controls on two dental trauma questions, immature-tooth crown fracture and phone advice for an avulsed tooth, but not overall
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r1` · `q2`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In individual-case GLMM analyses, the IC2 group had a statistically significantly higher proportion of correct answers than the CC group on complicated crown fracture of the immature tooth (p = 0.02) and on best phone advice for an avulsed tooth (p = 0.02). [→ Cvijic Andjelka 2025](#cvijic-andjelka-2025)
+`q2 i?` In individual-case GLMM analyses, the IC2 group had a statistically significantly higher proportion of correct answers than the CC group on complicated crown fracture of the immature tooth (p = 0.02) and on best phone advice for an avulsed tooth (p = 0.02). [→ Cvijic Andjelka 2025](#cvijic-andjelka-2025)
 
 ## Evidence
 
@@ -36,9 +35,9 @@ sources:
 
 Cvijic Andjelka, Jensen Knut Helge Midtbø, Åstrøm Anne, Kvernenes Monika, Tsilingaridis Georgios, Bletsa Athanasia. (2025). The Effect of an Educational Intervention in Dental Traumatology on General Dentists' Knowledge: A Study in the Public Dental Service of Western Norway. Dental Traumatology. https://doi.org/10.1111/edt.13061
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Case-by-case GLMM analyses with binary responses and Tukey HSD multiple comparisons on answers from 94 dentists in the post-intervention questionnaire. IC2 outperformed CC on two named cases with the printed p-values of 0.02; no effect size was reported.
+Case-by-case GLMM analyses with binary responses and Tukey HSD multiple comparisons on answers from 94 dentists in the post-intervention questionnaire. IC2 outperformed CC on two named cases with the printed p-values of 0.02; no effect size was reported. Clinics were purposively assigned rather than randomised, 21 questions were analysed, and the groups did not differ significantly in overall score.
 
 > "Statistically significant differences were found in the following clinical cases: complicated crown fracture in immature tooth (p = 0.02) and the best advice on the phone for an avulsed tooth (p = 0.02) with dentists in the IC2 group answering better compared with the CC group"
 

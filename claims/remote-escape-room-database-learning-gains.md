@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A remote educational escape room for databases produced a statistically significant pre-to-post knowledge increase with a large effect size (r=0.69)
-description: A remote educational escape room for databases produced a statistically significant pre-to-post knowledge increase with a large effect size (r=0.69)
+title: "Students scored higher on a database test right after a remote educational escape room than right before it (r=0.69), in a study with no comparison group"
+description: "Students scored higher on a database test right after a remote educational escape room than right before it (r=0.69), in a study with no comparison group"
 id: remote-escape-room-database-learning-gains
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1109/MIC.2023.3333199"
     title: "Enrique Barra, Sonsoles López-Pernas, Aldo Gordillo, Alejandro Pozo, Andres Muñoz-Arcentales, Javier Conde. (2023). Empowering Database Learning through Remote Educational Escape Rooms. IEEE Internet Computing. https://doi.org/10.1109/MIC.2023.3333199"
     author: Enrique Barra, Sonsoles López-Pernas, Aldo Gordillo, Alejandro Pozo, Andres Muñoz-Arcentales, Javier Conde
-    q: 2
+    q: 1
     i: 3
     kind: design
     rigour: 2
 ---
 
-# A remote educational escape room for databases produced a statistically significant pre-to-post knowledge increase with a large effect size (r=0.69)
+# Students scored higher on a database test right after a remote educational escape room than right before it (r=0.69), in a study with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2` · `i3` large
+> **Evidence** · 1 study · design `r2` · `q1` · `i3` large
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Students' post-test scores were significantly higher than pre-test scores after the remote database escape room, with a large effect size (r=0.69). [→ Enrique Barra 2023](#enrique-barra-2023)
+`q1 i3` Students' post-test scores were significantly higher than pre-test scores after the remote database escape room, with a large effect size (r=0.69). [→ Enrique Barra 2023](#enrique-barra-2023)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Enrique Barra, Sonsoles López-Pernas, Aldo Gordillo, Alejandro Pozo, Andres Muñoz-Arcentales, Javier Conde. (2023). Empowering Database Learning through Remote Educational Escape Rooms. IEEE Internet Computing. https://doi.org/10.1109/MIC.2023.3333199
 
-`q2 · i3` · `design · r2`
+`q1 · i3` · `design · r2`
 
-Pre/post-test evaluation of the escape room across four higher education courses in two academic years (299 participants). The average pre-test score was 5.8 (SD = 2.1) and the average post-test score was 7.24 (SD = 2.0), with "a large effect size (p-value < 0.001; r=0.69)" on the Wilcoxon Signed-Ranks Test.
+Pre/post-test evaluation of the escape room across four higher education courses in two academic years (299 participants). The average pre-test score was 5.8 (SD = 2.1) and the average post-test score was 7.24 (SD = 2.0), with "a large effect size (p-value < 0.001; r=0.69)" on the Wilcoxon Signed-Ranks Test. The same 10 questions were used both times and there was no comparison group.
 
 > "According to the results obtained in the Wilcoxon test, the difference between the post -test and pre -test scores was statistically significant with a large effect size (p-value < 0.001; r=0.69)."
 

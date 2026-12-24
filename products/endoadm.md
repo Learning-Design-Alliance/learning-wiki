@@ -26,7 +26,7 @@ Endo.Adm is a Python-based deep-learning quality-control and audit-and-feedback 
 - [Weekly automated Endo.Adm quality feedback doubled endoscopists' adenoma detection rate while control endoscopists' ADR stayed unchanged](../claims/endo-adm-feedback-doubled-adr.md) [+M]
 - [Endo.Adm feedback raised gastroscopy detection of gastric precancerous conditions from 3% to 7% while the control group declined](../claims/endo-adm-feedback-gpc-detection.md) [+M]
 - [Endo.Adm computed endoscopy quality indicators with high accuracy in an independent case test set](../claims/endo-adm-accuracy-case-validation.md) [+M]
-- [Endo.Adm feedback increased colonoscopy withdrawal time but did not significantly improve cecal intubation rate](../claims/endo-adm-feedback-withdrawal-time-not-cir.md) [~W]
+- [Among endoscopists given weekly Endo.Adm feedback, colonoscopy withdrawal time rose from baseline but cecal intubation rate did not change significantly](../claims/endo-adm-feedback-withdrawal-time-not-cir.md) [~W]
 - [Endo.Adm feedback also improved advanced adenoma detection and polyp detection rate in the feedback group only](../claims/endo-adm-feedback-advanced-adr-pdr.md) [+W]
 - [Photodocumentation completeness improved in both feedback and control groups, but gastroscopic inspection time did not improve in either](../claims/endo-adm-photodoc-improved-inspection-time-not.md) [~W]
 

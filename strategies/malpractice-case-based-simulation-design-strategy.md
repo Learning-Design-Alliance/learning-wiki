@@ -40,7 +40,7 @@ The article proposes that emergency medicine simulation content be selected by f
 
 ## Claims
 
-- [Final-year medical students trained with computer-based simulation performed more correct medical approaches across five emergency cases than traditionally trained students](../claims/cb-simulation-more-correct-approaches-emergency-cases.md) [+W]
+- [Final-year medical students given computer-based simulation on top of traditional teaching handled more of five simulated emergency cases correctly than students given traditional teaching only](../claims/cb-simulation-more-correct-approaches-emergency-cases.md) [+W]
 - [No statistically significant difference between simulation-trained and traditionally trained students on the deep vein thrombosis, drug allergy, or gastric perforation cases](../claims/no-significant-difference-dvt-allergy-gastric-cases.md) [~W]
 - [Simulation-trained students were significantly more successful in diagnosing and treating organic phosphate insecticide poisoning, a multi-step case](../claims/simulation-success-organic-phosphate-poisoning-case.md) [+W]
 - [Simulation-trained students were significantly more successful in approaching stab wound injury and potential great vessel injury complications](../claims/simulation-success-stab-wound-great-vessel-case.md) [+W]

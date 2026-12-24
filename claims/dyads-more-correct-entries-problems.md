@@ -66,6 +66,6 @@ In the Discussion, the authors summarize the session outcome: "the dyads were ab
 ## Related Claims
 - [Dyads show shorter correct-entry latencies than individuals during tutored physics problem solving](dyads-shorter-correct-entry-latencies.md) — related
 - [Dyads requested fewer overall hints and fewer bottom-out hints per correct entry than individuals](dyads-fewer-hint-requests.md) — related
-- [Dyads requested nearly half as many total on-demand hints as individual self-explainers while solving Andes physics problems](joint-explanation-fewer-on-demand-hints.md) — related
+- [Dyads requested about half as many on-demand hints as individual self-explainers while solving Andes physics problems](joint-explanation-fewer-on-demand-hints.md) — related
 - [Dyads showed only a non-significant trend toward a lower error rate than individuals](dyads-error-rate-trend-not-significant.md) — related
 - [Correct solutions on the transfer case increased from control to tutored training, but instructed training dyads solved the case least often and the overall difference was not statistically significant](solution-correctness-rose-with-training-except-instructed.md) — related

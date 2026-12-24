@@ -13,7 +13,7 @@ generated:
 # Auto-Multiple-Choice (AMC)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 qualitative), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 5 studies (3 causal, 1 review, 1 qualitative), `q2`–`q3` · 1 of 5 report an effect size · 1 claim rests on one study
 
 ## Description
 Auto-Multiple-Choice is free assessment software used by instructors to prepare, scan, and automatically grade paper-based multiple-choice tests and homework.

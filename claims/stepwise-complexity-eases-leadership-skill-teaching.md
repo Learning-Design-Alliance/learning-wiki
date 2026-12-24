@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The stepwise ramp let critical team skills be taught and reinforced in a manageable way, with leadership skills easier in smaller team structures before commanding larger teams in later cycles.
-description: The stepwise ramp let critical team skills be taught and reinforced in a manageable way, with leadership skills easier in smaller team structures before commanding larger teams in later cycles.
+title: "The authors of a stepwise trauma simulation programme judged that leadership skills were easier to teach in small teams first, before learners commanded larger teams in later cycles"
+description: "The authors of a stepwise trauma simulation programme judged that leadership skills were easier to teach in small teams first, before learners commanded larger teams in later cycles"
 id: stepwise-complexity-eases-leadership-skill-teaching
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.5811/westjem.2022.12.57735"
     title: "Meshel Alexander MD, Iavicoli Laura MD, Dilos Barbara DO, Agriantonis George MD, Kessler Stuart MD, Fairweather Phillip MD, Nazarian Devorah MD, Lugassy Daniel MD, Bentley Suzanne MD, MPH. (2023). Strategic Educational Expansion of Trauma Simulation Initiative via a Plan-Do-Study-Act Ramp. Western Journal of Emergency Medicine. https://doi.org/10.5811/westjem.2022.12.57735"
     author: Meshel Alexander MD, Iavicoli Laura MD, Dilos Barbara DO, Agriantonis George MD, Kessler Stuart MD, Fairweather Phillip MD, Nazarian Devorah MD, Lugassy Daniel MD, Bentley Suzanne MD, MPH
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# The stepwise ramp let critical team skills be taught and reinforced in a manageable way, with leadership skills easier in smaller team structures before commanding larger teams in later cycles.
+# The authors of a stepwise trauma simulation programme judged that leadership skills were easier to teach in small teams first, before learners commanded larger teams in later cycles
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Critical team skills were taught and reinforced in a manageable and streamlined manner, with leadership skills easier with smaller team structure and learners working up to commanding a much larger team in later cycles. [→ Meshel Alexander MD 2023](#meshel-alexander-md-2023)
+`q1 i?` The authors report that critical team skills could be taught and reinforced in a manageable way, with leadership skills easier in a smaller team before learners worked up to commanding a much larger one; they did not measure this. [→ Meshel Alexander MD 2023](#meshel-alexander-md-2023)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Meshel Alexander MD, Iavicoli Laura MD, Dilos Barbara DO, Agriantonis George MD, Kessler Stuart MD, Fairweather Phillip MD, Nazarian Devorah MD, Lugassy Daniel MD, Bentley Suzanne MD, MPH. (2023). Strategic Educational Expansion of Trauma Simulation Initiative via a Plan-Do-Study-Act Ramp. Western Journal of Emergency Medicine. https://doi.org/10.5811/westjem.2022.12.57735
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
 Authors' report on the initiative's 45 simulations over 24 months: they state "leadership skills easier with smaller team structure, working up to commanding a much larger team in later cycles"; this is an unquantified programmatic observation with no effect size.
 

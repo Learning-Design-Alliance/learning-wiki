@@ -49,7 +49,7 @@ Pretest-posttest experimental study with a control group in two fourth-year clas
 
 ## Related Claims
 - [Posttest creativity scores differed between the experimental and control groups in favor of the experimental group, though the text and Table 6 print conflicting statistics](ayturk-posttest-group-difference.md) — related
-- [Twenty-three 5th graders' creativity scores rise after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (effect size .71)](creact-improves-creative-thinking-drawing-arts.md) — related
-- [Experimental-group students' learning achievement and creative thinking posttest scores were significantly higher than their pretest scores after learning with the model](model-pretest-posttest-gains-creative-thinking-achievement.md) — related
+- [Twenty-three 5th graders' creativity scores rose after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (eta squared .71)](creact-improves-creative-thinking-drawing-arts.md) — related
+- [Ninth-graders' mathematics achievement and creative thinking scores were higher after 30 hours with a creative-thinking teaching model than before, in one group without a comparison for the gain](model-pretest-posttest-gains-creative-thinking-achievement.md) — related
 - [Elementary students' perceived science ability significantly increased after the Dark Skies, Bright Kids astronomy program, while creativity and science aspirations did not change significantly](dsbk-science-confidence-increased.md) — related
 - [Creativity test scores did not change significantly over a school year in high-ability students with or without an online enrichment program](enrichment-program-high-ability-no-significant-creativity-change.md) — related

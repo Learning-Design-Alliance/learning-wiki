@@ -64,7 +64,7 @@ Heterogeneity assessment using I², Cochrane's Q and Tau statistics (REML) acros
 
 
 ## Related Claims
-- [Narrative synthesis: three studies found no significant exam-score difference between OBEs and CBEs, with differences emerging only under specific conditions](narrative-mixed-results-three-studies-no-difference.md) — reports the opposite
+- [Three of eight reviewed studies found no significant exam-score difference between open-book and closed-book exams, although the pooled result favored open-book exams](narrative-mixed-results-three-studies-no-difference.md) — reports the opposite
 - [Cheat sheet type was not significantly associated with exam performance on either exam, though a moderate non-significant trend favoured self-created sheets on the final](cheatsheet-type-no-significant-performance-difference.md) — related
 - [Sub-group analysis: observational studies show a larger OBE advantage (MD 6.89) than quasi-experimental studies (MD 3.79), with no statistically significant difference between designs](obe-subgroup-observational-versus-quasi-experimental.md) — related
 - [Students prefer open-book exams, citing reduced stress and less intrusive oversight, and OBEs offer institutions logistical advantages](student-preference-and-logistical-advantages-of-obe.md) — related

@@ -46,4 +46,3 @@ Descriptive reporting of YouTube visualization counts for the Gravitas online se
 
 
 ## Related Claims
-- [Students rate digital simulated-person communication seminars highly, with 63% giving a very good and 37% a good overall grade](digital-sp-seminars-high-student-acceptance.md) — related

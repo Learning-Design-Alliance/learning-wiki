@@ -39,7 +39,7 @@ CyberAGENTS integrates the AISecKG cybersecurity ontology, which "defines valid 
 
 ### Claims
 
-- [Ablating expert-informed structural components lowered LLM-judge scores on all dimensions, with largest drops in challenge quality, intent alignment, and domain grounding](../claims/ablation-structural-components-lower-judge-scores.md) [+W]
+- [Transcripts from a tutoring-agent system without its competency map and ontology constraints scored lower with an LLM judge than transcripts from the full system, most of all on challenge quality, intent alignment and domain grounding](../claims/ablation-structural-components-lower-judge-scores.md) [+W]
 
 ## Related Designs
 

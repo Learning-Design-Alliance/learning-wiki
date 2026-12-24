@@ -68,6 +68,6 @@ Year 1 Wave 2 analysis; the article reports "accuracy scores were statistically 
 - [Strategy instruction effects on word problem solving in children with math difficulties are moderated by working memory capacity, favoring high-WMC levels](wmc-moderates-strategy-instruction-md-word-problems.md) — related
 - [At high WMC, children with math difficulties performed significantly better under visual-only strategy conditions relative to other conditions at Wave 4](visual-only-strategy-advantage-high-wmc-md.md) — related
 - [At high WMC, children without math difficulties performed better under verbal + visual conditions compared to control](verbal-visual-advantage-high-wmc-nmd.md) — related
-- [At low WMC, the visual-only condition was a significant disadvantage for children with math difficulties](visual-only-disadvantage-low-wmc-md.md) — related
+- [At low WMC, children with math difficulties scored lower with visual-only strategies than in other conditions after the first year, but not after the second](visual-only-disadvantage-low-wmc-md.md) — related
 - [Verbal and verbal+visual strategy conditions improve calculation accuracy for both ability groups](verbal-strategies-improve-calculation-transfer.md) — related
 - [Strategy training outcomes on word problem accuracy interact with working memory capacity, favoring children with higher WMC](wmc-by-treatment-interaction-cmat-solution-accuracy.md) — related

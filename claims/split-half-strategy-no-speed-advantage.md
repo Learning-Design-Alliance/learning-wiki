@@ -46,5 +46,5 @@ Observational coding of Split-Half Strategy use (filled circles in Fig. 6) acros
 
 
 ## Related Claims
-- [Model Construction enables Prediction, which in turn facilitates the Split-Half troubleshooting strategy](model-construction-enables-prediction-and-split-half.md) — related
-- [Students engage in model-based reasoning throughout the troubleshooting process, with EMF phases interacting within a troubleshooting cycle](students-model-based-reasoning-throughout-troubleshooting.md) — related
+- [For one pair of physics students, constructing a model of the circuit enabled a prediction, which facilitated the Split-Half troubleshooting strategy](model-construction-enables-prediction-and-split-half.md) — related
+- [In an analysed excerpt, one pair of physics students used model-based reasoning throughout troubleshooting, moving between model construction, prediction, comparison and proposal](students-model-based-reasoning-throughout-troubleshooting.md) — related

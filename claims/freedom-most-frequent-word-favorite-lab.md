@@ -46,4 +46,4 @@ Word-cloud analysis (Fig. 2) of students' open-ended post-survey responses about
 
 ## Related Claims
 - [Students most frequently preferred the highest-agency Project Lab unit, with freedom the most common stated reason](project-lab-most-preferred-freedom-reason.md) — possibly the same claim (merge candidate)
-- [Students found argumentation-based activities fun and instructive, with experimenting the most-liked part](student-views-argumentation-activities-fun-instructive.md) — related
+- [Seventh graders in an argumentation-based science unit most often said they liked the experiments and disliked filling out worksheets](student-views-argumentation-activities-fun-instructive.md) — related

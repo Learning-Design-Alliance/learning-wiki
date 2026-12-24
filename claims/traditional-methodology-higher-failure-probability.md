@@ -76,7 +76,7 @@ Meta-analysis of 45 samples reporting pass/fail or DFW rates. The article report
 - [No significant difference in distinction grades by teaching methodology](no-methodology-difference-distinction-grades.md) — related
 - [Teaching methodology has no effect on student withdrawal from the exam](no-methodology-effect-exam-withdrawal.md) — related
 - [Probability of a passing grade (5–7) is higher under traditional methodology](traditional-methodology-higher-pass-band-probability.md) — related
-- [Flip teaching in laboratory sessions produces significantly higher laboratory grades than traditional methodology in Physics and Electricity courses.](flipped-lab-teaching-higher-lab-grades.md) — related
+- [Engineering cohorts taught laboratory sessions with flip teaching earned higher laboratory grades than earlier cohorts taught traditionally, in both Physics and Electricity](flipped-lab-teaching-higher-lab-grades.md) — related
 - [Students in traditional lecture STEM courses are 1.5 times more likely to fail than students in active-learning courses](lecturing-increases-stem-failure-rates.md) — related
 - [MetaLight calculates multiple effect size types from continuous or binary two-group data](metalight-effect-size-calculations.md) — related
 - [Nursing students evaluated the flipped classroom positively, with the highest scores for lecturer performance and materials/organisation and the lowest for comparison with traditional methodology](flas-dimension-means-positive-evaluation.md) — related

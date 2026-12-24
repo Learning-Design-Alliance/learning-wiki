@@ -47,7 +47,7 @@ Regression analysis of three semesters of TBL course data (N = 134 per printed t
 ## Related Claims
 - [Selected demographic factors did not significantly explain course grades, and models poorly explained BCI normalized change scores.](demographics-not-explain-grades-bci.md) — related
 - [No evidence of cumulative or over-time demographic performance effects emerged across the semester of TBL.](no-cumulative-performance-effects-over-semester.md) — related
-- [Preclass preparation, measured as average iRAT performance, was the only significant predictor of exam performance in each course unit.](irat-preparation-predicts-exam-performance.md) — related
+- [In a team-based biochemistry course, average iRAT score, used as a proxy for preclass preparation, predicted performance on every unit exam, while gender, historically marginalized status and generational status did not](irat-preparation-predicts-exam-performance.md) — related
 - [The exam playbook intervention showed no statistically significant treatment-effect differences by gender, race, class standing, or prior performance](exam-playbook-no-subgroup-treatment-differences.md) — related
 - [Natural uptake of the freely available Exam Playbook differed by gender and race but not academic ability or first-generation status](exam-playbook-natural-uptake-demographics.md) — related
 - [Exam Playbook benefits were larger for female users and for first-generation students, reducing achievement gaps](exam-playbook-moderation-demographic-benefits.md) — related

@@ -13,7 +13,7 @@ generated:
 # Text-to-Speech (TTS) Software
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 6 studies (3 review, 2 causal, 1 theoretical), `q1`–`q3` · 0 of 6 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 8 studies (4 causal, 3 review, 1 theoretical), `q1`–`q3` · 1 of 8 report an effect size
 
 ## Description
 Text-to-speech (TTS) software converts written text into synthesized spoken audio, allowing learners to listen to digital or scanned text rather than — or alongside — reading it. Modern implementations offer adjustable reading rate, voice selection, word-level highlighting that synchronizes audio with text, and integration with browsers, documents, and dedicated reading platforms. TTS is both an [accommodation](../elements/accommodations.md) for learners with reading difficulties and a universal design feature that benefits a broad range of learners.

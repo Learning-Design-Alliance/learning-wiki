@@ -41,7 +41,7 @@ In the conclusion the article recommends implementing mandatory CPD programs in 
 
 ## Claims
 
-- [The combined webinar-plus-in-person group answered significantly better than the control group on complicated crown fracture of the immature tooth and first-aid advice for avulsed teeth](../claims/combined-intervention-better-crown-fracture-avulsion-cases.md) [+M]
+- [Dentists offered webinars plus an in-person course answered better than controls on two dental trauma questions, immature-tooth crown fracture and phone advice for an avulsed tooth, but not overall](../claims/combined-intervention-better-crown-fracture-avulsion-cases.md) [+M]
 - [None of five background predictors (gender, age, years since education, self-assessed knowledge, continuing education) significantly predicted dentists' overall proportion of correct answers](../claims/no-predictor-significant-overall-correct-answers.md) [-M]
 - [There was no statistically significant difference between intervention groups in self-assessed knowledge and perceived questionnaire difficulty, though both intervention groups trended higher than control](../claims/no-significant-group-difference-self-assessed-knowledge-difficulty.md) [~M]
 - [No statistically significant difference in overall proportion of correct answers on dental trauma cases between control, webinar-only, and combined webinar-plus-in-person intervention groups of general dentists](../claims/no-significant-overall-difference-dental-trauma-cpd-groups.md) [-M]

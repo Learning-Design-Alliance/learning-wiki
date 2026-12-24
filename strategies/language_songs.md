@@ -12,7 +12,7 @@ generated:
 # Language Songs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 6 studies (3 review, 2 causal, 1 theoretical), `q1`–`q3` · 0 of 6 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (3 for) · 8 studies (4 causal, 3 review, 1 theoretical), `q1`–`q3` · 1 of 8 report an effect size
 
 ## Description
 Language songs embed target vocabulary, grammar structures, or phonological patterns in melody and rhythm so that linguistic content is rehearsed through singing rather than isolated drill. The strategy exploits the mnemonic properties of music — prosodic grouping, melody as a retrieval cue, and repeated pleasurable exposure — to increase the number of meaningful encounters learners have with target language forms.

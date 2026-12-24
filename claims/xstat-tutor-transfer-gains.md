@@ -47,5 +47,5 @@ Randomized comparison in the xSTAT Web xPST statistics tutor study: 24 students 
 ## Related Claims
 - [Students tutored by xSTAT reported higher satisfaction than untutored students](xstat-tutor-satisfaction-higher.md) — related
 - [Five non-programmers authoring with final Web xPST produced 74 effective statistics tutors in a month, with coding a small share of total authoring time](web-xpst-authoring-productivity-study.md) — related
-- [Ten non-programmer graduate students quickly learned early Web xPST and produced mostly high-quality tutors, with authoring time dropping across successive tasks](web-xpst-nonprogrammers-author-successfully.md) — related
+- [Ten non-programmer graduate students using an early Web xPST produced 26 tutors, most rated above the minimum needed, with average authoring time falling from 5.1 to 1.7 hours across three tasks](web-xpst-nonprogrammers-author-successfully.md) — related
 - [In a head-to-head comparison, xPST and CTAT both let non-programmers create high-caliber tutors, with no significant time differences by the third problem](xpst-ctat-comparable-authoring-outcomes.md) — related

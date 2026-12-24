@@ -49,4 +49,4 @@ Review synthesis of head-to-head comparisons against clinical practice guideline
 - [Digital education on clinical practice guidelines is at least as effective as traditional learning for knowledge (pooled SMD 0.23, non-significant)](digital-education-guidelines-knowledge-vs-traditional.md) — related
 - [Head-to-head comparisons of digital learning with traditional teaching show mixed results, with no overall advantage for either](dlr-versus-traditional-teaching-mixed.md) — related
 - [Healthcare professionals report higher satisfaction with digital education than with traditional learning for guideline training](digital-education-guidelines-satisfaction.md) — related
-- [Digital learning resources increase prescribing-related knowledge test scores compared with preintervention testing or no education](dlrs-increase-prescribing-knowledge-test-scores.md) — related
+- [Learners scored higher on prescribing knowledge tests after digital learning than before it or with no education, but not consistently higher than with traditional teaching](dlrs-increase-prescribing-knowledge-test-scores.md) — related

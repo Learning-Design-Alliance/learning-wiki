@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Paired and grouped collaborative activities in blended learning promoted authorial production and reflective meta-analysis in the studied dyad
-description: Paired and grouped collaborative activities in blended learning promoted authorial production and reflective meta-analysis in the studied dyad
+title: "In a case study, a pair of secondary students working on blended collaborative tasks produced their own positions and reflected on them by comparing their views with those of classmates"
+description: "In a case study, a pair of secondary students working on blended collaborative tasks produced their own positions and reflected on them by comparing their views with those of classmates"
 id: blended-collaborative-activities-promote-authorial-production
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Paired and grouped collaborative activities in blended learning promoted authorial production and reflective meta-analysis in the studied dyad
+# In a case study, a pair of secondary students working on blended collaborative tasks produced their own positions and reflected on them by comparing their views with those of classmates
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The paired and grouped collaborative activities in blended learning promoted authorial production, with the dyad achieving reflective meta-analysis by comparing their viewpoints with colleagues' perspectives using justifications and explanations grounded in their own production. [→ Beraldo et al. 2022](#beraldo-et-al-2022)
+`q1 i?` During paired and grouped blended activities, the one pair analysed developed its own positions and reached what the authors call reflective meta-analysis, comparing its viewpoints with colleagues' perspectives through justifications and explanations grounded in its own production. [→ Beraldo et al. 2022](#beraldo-et-al-2022)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Rossana Beraldo, Silviane Barbato, M. Beatrice Ligorio. (2022). Dialogic approac
 
 `q1 · i?` · `qualitative · r2`
 
-Qualitative case study of one dyad (Agnes and Deca, two female students aged 17 and 18) in a Brazilian third-year state secondary school, analysed within a larger set of 14 dyads. The article reports that "the paired and grouped collaborative activities in blended learning promoted authorial production" and that the dyad achieved reflective meta-analysis through comparison with colleagues' perspectives.
+Qualitative case study of one dyad (Agnes and Deca, two female students aged 17 and 18) in a Brazilian third-year state secondary school, analysed within a larger set of 14 dyads. There was no comparison condition. The authors conclude that "the paired and grouped collaborative activities in blended learning promoted authorial production" and that the dyad achieved reflective meta-analysis through comparison with colleagues' perspectives.
 
 > "Altogether, the paired and grouped collaborative activities in blended learning promoted authorial production. Our dyad achieved reflective meta-analysis when they compared their viewpoints with the perspective of their colleagues by using justifications and explanations grounded in their production, generating reflexivity and agency in dialogue."
 

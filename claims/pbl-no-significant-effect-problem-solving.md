@@ -45,7 +45,7 @@ Meta-analysis of 5 studies (6 effect values) on problem solving, random-effects 
 
 
 ## Related Claims
-- [PBL significantly improves nursing students' critical thinking compared with traditional lectures, with a small pooled effect size (ES=0.29).](pbl-improves-nursing-critical-thinking-small-effect.md) — related
+- [Nursing students taught with problem-based learning scored slightly higher in critical thinking than students taught by lecture in a pooled analysis of mostly non-equivalent control-group studies (ES=0.29)](pbl-improves-nursing-critical-thinking-small-effect.md) — related
 - [PBL shows no statistically significant effect on nursing students' self-directed learning compared with traditional lectures (ES=0.35, p=.23).](pbl-no-significant-effect-self-directed-learning.md) — related
 - [Problem-based learning shows a large positive pooled effect on academic achievement (REM ES = 1.560), with heterogeneous study effects](pbl-large-positive-effect-academic-achievement.md) — related
 - [PBL shows significant advantages in critical thinking compared with traditional education or team-based learning in nursing and clinical student populations](pbl-improves-critical-thinking-versus-traditional-teaching.md) — related

@@ -48,7 +48,7 @@ Experiment 2, a 2x2 repeated-measures ANOVA on recall score with Session (Post-t
 - [Without reactivations, numeric fact memory deteriorates significantly between test and retest](control-group-numeric-memory-deterioration.md) — related
 - [Brief passive reactivations induce significant learning gains in numeric fact recall at retest 8 days after encoding](reactivations-induce-numeric-fact-learning-gains.md) — related
 - [Brief reactivations significantly reduce recall reaction times, while controls show no RT change](reactivations-reduce-recall-reaction-times.md) — related
-- [Retention declines with interval (time-dependent forgetting) across images, details, and details-per-image measures](time-dependent-forgetting-across-intervals.md) — related
+- [People recalled fewer images and details 9 or 28 days after viewing than after 1 hour, but only image recall fell significantly further between 9 and 28 days](time-dependent-forgetting-across-intervals.md) — related
 - [At the 28-day retention interval, both descriptive and component reactivations outperform both controls, with relative gains of 58.8–67.2% for images and over 100% for details](reactivation-benefits-largest-at-28-days.md) — related
 - [Descriptive reactivations significantly improve free recall of images compared with distractor and no-reactivation controls](descriptive-reactivation-mitigates-forgetting-images.md) — related
 - [Only descriptive reactivation improves memory precision (correct details per recalled image)](descriptive-reactivation-improves-memory-precision.md) — related

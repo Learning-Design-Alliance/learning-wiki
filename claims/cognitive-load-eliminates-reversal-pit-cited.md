@@ -45,7 +45,7 @@ Narrative review section of this article attributing the finding to Seabrooke an
 
 
 ## Related Claims
-- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect-compound.md) — related
+- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect.md) — related
 - [Element interactivity and expertise reversal effects: cognitive load effects diminish and may reverse as expertise increases because known elements chunk into single elements](expertise-reversal-effect-element-interactivity.md) — related
 - [High threat reduces the outcome-specific PIT effect under standard instructions but not under reversal instructions](high-threat-reduces-specific-pit-standard-instructions.md) — related
 - [Post-training reversal instructions reverse the outcome-specific PIT effect in fight-or-flight decisions](reversal-instructions-reverse-specific-pit.md) — related

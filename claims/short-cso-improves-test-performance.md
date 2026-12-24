@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Short chunking study outlines produce higher test performance than long chunking study outlines
-description: Short chunking study outlines produce higher test performance than long chunking study outlines
+title: "Psychology students scored higher on chapter tests after studying with short chunking outlines than with long ones"
+description: "Psychology students scored higher on chapter tests after studying with short chunking outlines than with long ones"
 id: short-cso-improves-test-performance
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     title: "Furukawa, J. M., Sumpter, K., & Cohen, N. (1978). Chunking Method of Teaching and Studying: II. Paper presented at a meeting of the American Psychological Association, Toronto. https://eric.ed.gov/?id=ED165097"
     author: "Furukawa, J. M., Sumpter, K., & Cohen, N."
     q: 2
-    i: 1
+    i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Short chunking study outlines produce higher test performance than long chunking study outlines
+# Psychology students scored higher on chapter tests after studying with short chunking outlines than with long ones
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i1` small
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 1978 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i1` Students using short CSOs scored significantly higher on 40-item multiple-choice posttests than students using long CSOs, with means separated by 1.50 points. [→ Furukawa 1978](#furukawa-1978)
+`q2 i?` Students using short CSOs scored significantly higher on 40-item multiple-choice posttests than students using long CSOs, with means separated by 1.50 points. [→ Furukawa 1978](#furukawa-1978)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Furukawa, J. M., Sumpter, K., & Cohen, N. (1978). Chunking Method of Teaching and Studying: II. Paper presented at a meeting of the American Psychological Association, Toronto. https://eric.ed.gov/?id=ED165097
 
-`q2 · i1` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
 Quasi-experimental comparison across two general psychology classes given short versus long CSOs for three chapters each, with counterbalanced order and a 40-item multiple-choice immediate posttest. The article reports a statistically significant difference favoring the short CSO, with mean scores "separated by 1.50 pointé".
 

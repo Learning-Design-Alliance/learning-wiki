@@ -92,7 +92,7 @@ Within-group comparison across later clinical cases; "From Case 4 onward, studen
 - [Random probe movements for ante/retroflexion fell from Test 1 to Test 2, while probe rotation showed a non-significant trend overall and fell in selected views, in one single-group pre-post study](tee-simulator-training-reduces-random-probe-movements.md) — related
 - [Hands-on time per trainee decreased sharply with increasing group size and correlated negatively with group size](hands-on-time-decreases-group-size.md) — related
 - [Ocular POCUS scan time decreased with scan sequence within a single session for both training groups](scan-time-reduced-with-sequence.md) — a narrower finding that bears on this claim
-- [Suture time decreased significantly across the three simulator training stages](vats-simulator-suture-time-decrease.md) — related
+- [In a single group of surgeons, suture time decreased significantly across three consecutive simulator stages](vats-simulator-suture-time-decrease.md) — related
 - [Target times for completing Lübeck Toolbox exercises decrease significantly across seven training sessions](ltb-target-times-decrease-over-training.md) — related
 - [Task time did not decrease after TaTME training, unlike in earlier conventional laparoscopic training studies](no-task-time-reduction-tatme-training.md) — reports the opposite
 - [Small discretization errors in measured distance differences were not problematic for students in the simulation exercises](small-discretization-errors-not-problematic.md) — related

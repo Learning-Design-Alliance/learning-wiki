@@ -65,6 +65,6 @@ Theme structure from the same constant comparative analysis of 68 reflective res
 
 ## Related Claims
 - [An inhibiting organizational culture, with unsupportive leadership, inadequate patient time, bureaucratic pressures, and non-facilitative practice structures, impedes humanistic practice.](organizational-barriers-to-humanistic-practice.md) — related
-- [Addressing organizational factors is at least equally important as individual-level interventions for sustaining humanistic practice and countering physician burnout.](organizational-change-as-important-as-individual-humanism-interventions.md) — related
+- [Medical faculty describe organizational culture, leadership, time and practice structures as helping or hindering humanistic practice, and the study's authors judge organizational change at least as important as work with individuals](organizational-change-as-important-as-individual-humanism-interventions.md) — related
 - [Organizational culture, communication and motivational efforts are identified as organizational behaviour factors in department chair performance improvement](dc-organizational-culture-communication-motivation.md) — related
 - [Faculty identify their own role modeling of humanistic qualities for learners as an effective way to foster humanistic practice.](role-modeling-fosters-humanistic-practice.md) — related

@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s11423-026-10602-5"
     title: "Gretchen Geng · Junyu Chen. (2026). An empirical longitudinal study of AI integration in transforming teachers' pedagogical content knowledge: insights from language educators in rural China. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10602-5"
     author: Gretchen Geng · Junyu Chen
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
@@ -24,11 +24,11 @@ sources:
 # Teaching practice was the most prominent PCK element discussed at both the beginning and end of the study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: local conditions change quickly
 
 ## Subclaims
-`q2 i?` Frequency tracking of meeting discussions showed teaching practice and scaffolding was most prominent at the beginning and end, with early focus on technological capabilities shifting toward holistic scaffolding strategies. [→ Gretchen Geng · Junyu Chen 2026](#gretchen-geng-junyu-chen-2026)
+`q1 i?` Frequency tracking of meeting discussions showed teaching practice and scaffolding was most prominent at the beginning and end, with early focus on technological capabilities shifting toward holistic scaffolding strategies. [→ Gretchen Geng · Junyu Chen 2026](#gretchen-geng-junyu-chen-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Gretchen Geng · Junyu Chen. (2026). An empirical longitudinal study of AI integration in transforming teachers' pedagogical content knowledge: insights from language educators in rural China. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10602-5
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Quantitative tracking of discussion frequencies across the five PCK elements over 18 weekly meetings (Table 5, Fig. 3). The data show "teaching practice was most prominent at both the beginning and end of the study".
 

@@ -45,5 +45,5 @@ Standardised SELT questionnaires with 7 Likert-scale domains were analysed by Kr
 
 
 ## Related Claims
-- [EVS use increased higher-order lecturer-student interactions for one lecturer and reduced them for the other, and interaction occurred only while EVS questions were posed](evs-interaction-only-when-questions-posed.md) — related
+- [In one pair of lectures per lecturer, an electronic voting system went with more higher-order interactions for one lecturer and fewer for the other, and in the voting-system lectures students took part very little except when voting questions were posed](evs-interaction-only-when-questions-posed.md) — related
 - [Using an electronic voting system in large group lectures produces no difference in topic-related MCQ scores compared with traditional lectures](no-mcq-difference-evs-vs-traditional-lectures.md) — related

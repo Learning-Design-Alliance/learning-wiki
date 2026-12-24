@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Interactive learning yields a higher post-test knowledge gain than reproductive learning for participants with weak prior knowledge, but not for those with strong prior knowledge
-description: Interactive learning yields a higher post-test knowledge gain than reproductive learning for participants with weak prior knowledge, but not for those with strong prior knowledge
+title: "Among learners with weak prior knowledge, those who worked out anatomy tasks themselves scored higher on a post-test than those who read the solutions; learners with strong prior knowledge showed no significant difference"
+description: "Among learners with weak prior knowledge, those who worked out anatomy tasks themselves scored higher on a post-test than those who read the solutions; learners with strong prior knowledge showed no significant difference"
 id: interactive-beats-reproductive-low-prior-knowledge-anatomy
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.3205/zma000769"
     title: "Löffler Sabine, Feja Christine, Widmann Jan, Claus Ilona, von Lindeman Katharina, Eisnach Kristina. (2011). Interactive versus Reproductive Learning, a Comparison of Medical School Graduates with Participants of a Postgraduate CPD Session. GMS Zeitschrift für Medizinische Ausbildung. [doi:10.3205/zma000769](https://doi.org/10.3205/zma000769)"
     author: Löffler Sabine, Feja Christine, Widmann Jan, Claus Ilona, von Lindeman Katharina, Eisnach Kristina
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.3205/zma000769"
     title: "Löffler Sabine, Feja Christine, Widmann Jan, Claus Ilona, von Lindeman Katharina, Eisnach Kristina. (2011). Interactive versus Reproductive Learning, a Comparison of Medical School Graduates with Participants of a Postgraduate CPD Session. GMS Zeitschrift für Medizinische Ausbildung. [doi:10.3205/zma000769](https://doi.org/10.3205/zma000769)"
     author: Löffler Sabine, Feja Christine, Widmann Jan, Claus Ilona, von Lindeman Katharina, Eisnach Kristina
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Interactive learning yields a higher post-test knowledge gain than reproductive learning for participants with weak prior knowledge, but not for those with strong prior knowledge
+# Among learners with weak prior knowledge, those who worked out anatomy tasks themselves scored higher on a post-test than those who read the solutions; learners with strong prior knowledge showed no significant difference
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` For participants with pre-test results </=15 points, the interactive group significantly outperformed the reproductive group (22.8 vs 20 points, p=0.003). [→ Löffler Sabine 2011](#loffler-sabine-2011)
-`q3 i?` For participants with pre-test results >15 points, the difference between interactive (24.6) and reproductive (25.6) groups was small and non-significant. [→ Löffler Sabine 2011 (2)](#loffler-sabine-2011-2)
+`q2 i?` For participants with pre-test results </=15 points, the interactive group scored significantly higher than the reproductive group (22.8 vs 20 points, p=0.003). [→ Löffler Sabine 2011](#loffler-sabine-2011)
+`q2 i?` For participants with pre-test results >15 points, the difference between interactive (24.6) and reproductive (25.6) groups was small and non-significant. [→ Löffler Sabine 2011 (2)](#loffler-sabine-2011-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Löffler Sabine, Feja Christine, Widmann Jan, Claus Ilona, von Lindeman Katharina, Eisnach Kristina. (2011). Interactive versus Reproductive Learning, a Comparison of Medical School Graduates with Participants of a Postgraduate CPD Session. GMS Zeitschrift für Medizinische Ausbildung. [doi:10.3205/zma000769](https://doi.org/10.3205/zma000769)
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Univariate trifactorial ANOVA of the quasi-experimental pre-test/intervention/post-test study on post-test scores, comparing interactive vs reproductive intervention groups by pre-test level. For pre-test </=15 points "a significant difference (p=0.003)" favoured interactive (22.8 vs 20 points).
+Univariate trifactorial ANOVA of the quasi-experimental pre-test/intervention/post-test study on post-test scores, comparing interactive vs reproductive intervention groups by pre-test level. For pre-test </=15 points "a significant difference (p=0.003)" favoured interactive (22.8 vs 20 points out of 36). Vocational classes were kept whole rather than mixed, and the authors note that the post-test favoured skills the interactive group had practised.
 
 > "When summarizing the results of the pre-test, a significant difference (p=0.003) between the intervention groups (22.8 (interactive) vs 20 points (reproductive)) is found for one pre-test result </=15 points."
 
@@ -54,7 +54,7 @@ Univariate trifactorial ANOVA of the quasi-experimental pre-test/intervention/po
 
 Löffler Sabine, Feja Christine, Widmann Jan, Claus Ilona, von Lindeman Katharina, Eisnach Kristina. (2011). Interactive versus Reproductive Learning, a Comparison of Medical School Graduates with Participants of a Postgraduate CPD Session. GMS Zeitschrift für Medizinische Ausbildung. [doi:10.3205/zma000769](https://doi.org/10.3205/zma000769)
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
 Same ANOVA analysis of the two intervention groups for participants with pre-test results >15 points: the article reports "a small, non-significant difference" with 24.6 (interactive) vs 25.6 points (reproductive); equivalence was not tested.
 

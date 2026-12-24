@@ -22,7 +22,7 @@ sources:
 # Pre-reading Questioning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 19 claims (8 for, 9 mixed, 2 against) · 28 studies (11 causal, 8 review, 7 quant-synthesis, 1 associational, 1 theoretical), `q2`–`q4` · 10 of 28 report an effect size · 10 claims rest on one study
+> **Evidence** · 19 claims (8 for, 9 mixed, 2 against) · 36 studies (18 causal, 8 quant-synthesis, 8 review, 1 associational, 1 theoretical), `q2`–`q4` · 14 of 36 report an effect size · 6 claims rest on one study
 
 ## Conditional relationship
 
@@ -125,9 +125,9 @@ Claims this page cited before it was rewritten as a conditional model, and claim
 - [Reciprocal Teaching Improves Reading Comprehension](../claims/reciprocal-teaching-improves-reading-comprehension.md) [+M] — 16 studies, median d = .32 on standardized tests and .88 on experimenter tests; predicting and questioning are two of its four strategies, taught over many sessions.
 - [Reading Strategy Instruction Improves Comprehension](../claims/reading-strategy-instruction-improves-comprehension.md) [+M] — two meta-analyses of multi-strategy programmes; qualifies any single strategy's classroom effect (whole-classroom d = .186 on standardized tests).
 - [Prior-knowledge activation instructions before study had little effect on retention in Experiment 2](../claims/prior-knowledge-activation-little-effect-on-retention.md) [-M] — open talk about headings before study; bears against open brainstorming as a pre-reading step, not against specific questions.
-- [Predicting, using contextual analysis, and rereading were the most frequently used metacognitive behaviors …](../claims/predicting-contextual-analysis-rereading-most-frequent.md) [~W] — counts of coded behaviours among 1,570 students; descriptive, does not test whether predicting helps.
-- [Upper-level students most often reported contextual analysis, setting the purpose for reading, monitoring comprehension, and rereading](../claims/secondary-students-top-metacognitive-behaviors.md) [~W] — counts among 488 grade 7–12 students; shows purpose-setting is reported, not that it helps.
-- [Anticipatory reading guides significantly improve reading comprehension scores for third-grade struggling readers compared to traditional instruction.](../claims/anticipatory-reading-guides-improve-third-grade-comprehension.md) [+M] — attached 2026-11-03 from Ortlieb (2013), which proposed "Teach struggling readers to preview questions before reading to direct attention and set a purpose."; tests this page's relationship.
+- [Asked what they do when reading, students in grades 2 to 12 most often described predicting, using contextual analysis and rereading, and rarely mentioned deciding when to stop or time for independent reading](../claims/predicting-contextual-analysis-rereading-most-frequent.md) [~W] — counts of coded behaviours among 1,570 students; descriptive, does not test whether predicting helps.
+- [After their teachers were trained in reading strategies, students in grades 7-12 most often named contextual analysis, setting a purpose for reading, monitoring comprehension and rereading](../claims/secondary-students-top-metacognitive-behaviors.md) [~W] — counts among 488 grade 7–12 students; shows purpose-setting is reported, not that it helps.
+- [Third-grade struggling readers taught with anticipatory reading guides scored higher on a reading comprehension test than a non-randomised group taught traditionally](../claims/anticipatory-reading-guides-improve-third-grade-comprehension.md) [+W] — attached 2026-11-03 from Ortlieb (2013), which proposed "Teach struggling readers to preview questions before reading to direct attention and set a purpose."; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

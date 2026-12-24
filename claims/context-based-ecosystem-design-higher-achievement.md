@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled
-description: The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled
+title: "Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness"
+description: "Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness"
 id: context-based-ecosystem-design-higher-achievement
 aliases: [experimental-group-higher-posttest-at-means]
 status: review
@@ -19,7 +19,7 @@ sources:
     i: "?"
 ---
 
-# The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled
+# Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · `q2` quasi-experiment
@@ -29,7 +29,7 @@ sources:
 
 `q2 i?` ANCOVA on post-test AT scores, covarying readiness-test scores, showed a significant difference favoring the experimental groups over the control groups. [→ Elif Ozata Yucel 2015](#elif-ozata-yucel-2015)
 
-`q2 i?` Post-test AT adjusted means favored the experimental group taught with the developed design over the control group taught with the existing design. [→ Elif Ozata Yucel 2015](#elif-ozata-yucel-2015)
+`q2 i?` Post-test AT means in the follow-up Bonferroni comparison were 62.47 for the group taught with the developed design and 48.08 for the group taught with the existing design. [→ Elif Ozata Yucel 2015](#elif-ozata-yucel-2015)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Elif Ozata Yucel, Muhlis Ozkan. (2015). Development and Implementation of an Ins
 
 `q2 · i?`
 
-Quasi-experimental non-equivalent control group study with four experimental (N = 82) and four control (N = 83) seventh-grade groups. ANCOVA with RT as covariate found "a significant difference between the average scores achieved by the experimental group and the control group students in the post-test AT (F(1-162) = 27.78; p = .00 < .05)".
+Quasi-experimental non-equivalent control group study with four experimental (N = 82) and four control (N = 83) seventh-grade groups, one of each from four schools. The researcher taught three of the four experimental groups. ANCOVA with RT as covariate found "a significant difference between the average scores achieved by the experimental group and the control group students in the post-test AT (F(1-162) = 27.78; p = .00 < .05)".
 
 > "ANCOV A results (Table 7) showed that there was a significant difference between the average scores achieved by the experimental group and the control group students in the post-test AT (F(1-162) = 27.78; p = .00 < .05)."
 
@@ -62,16 +62,16 @@ Post-hoc comparison following the ANCOVA on post-test AT scores in the quasi-exp
 ## Related Claims
 
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — related
-- [A cooperative learning program produced significantly higher mathematics achievement than traditional teaching in fourth-grade students](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
+- [Fourth graders in a cooperative learning class scored higher in mathematics than those in a traditionally taught class](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
 - [The post-test advantage of generative AI-supported instruction persists after controlling for pre-test performance (ANCOVA)](genai-geometry-ancova-group-effect.md) — related
-- [ANCOVA on final test scores showed a significant difference favoring the simulation-based group, with a printed effect size of 0.90](ancova-final-test-simulation-advantage.md) — related
+- [Prospective mathematics teachers taught probability with computer simulations scored higher on a final probability test than a group taught with paper and pen](ancova-final-test-simulation-advantage.md) — related
 - [A four-week intervention using active methods and local environmental problems raised the percentage of first-year middle school students reaching the average on an environmental knowledge test from 1.64% to 98%](local-environmental-intervention-improves-environmental-knowledge.md) — related
-- [An outdoor education program produced higher post-test environmental attitudes, uses and concern than traditional lecturing among pre-service classroom teachers](outdoor-education-posttest-advantage-attitudes-uses-concern.md) — related
+- [Pre-service classroom teachers in an outdoor environmental education course reported stronger environmental attitudes, uses and concern afterward than those in a lecture course on another campus](outdoor-education-posttest-advantage-attitudes-uses-concern.md) — related
 - [A brain-based learning teaching-learning program produced statistically significantly higher chemistry achievement than traditional teaching for 9th-grade female students](bbl-program-improves-chemistry-achievement-grade9.md) — related
 - [After a 27-week performance-focused intervention, 9th-grade students in the experimental group scored significantly higher on the posttest performance measure than control-group students](performance-activities-posttest-favor-experimental.md) — related
 - [Differentiated instruction strategies produced a statistically significant post-test difference in overall English achievement favoring the experimental group over the one-size-fits-all control group](di-significant-posttest-difference-jordan-grade8.md) — related
 - [Problem solving performance of Grade 10 learners rose significantly from pre-test to post-test after CBPSI, in one uncontrolled pre-post study](cbpsi-improves-problem-solving-performance-grade-10.md) — related
-- [ANCOVA adjusting for pre-test scores showed a significant group effect favouring the peer instruction group on post-test comprehension](ancova-group-effect-peer-instruction-posttest.md) — related
+- [Peer instruction students scored higher than lecture students on post-test comprehension after adjusting for pre-test scores](ancova-group-effect-peer-instruction-posttest.md) — related
 - [CoBl students showed greater learning achievement than traditional-instruction control students (p = .001)](cobl-beats-traditional-achievement.md) — a narrower finding that bears on this claim
 - [Video-production experiential teaching raises theoretical knowledge scores more than lecture-based instruction in dental preventive medicine students](video-production-experiential-teaching-improves-theoretical-knowledge.md) — related
 - [The iHEC cohort showed higher post-rotation self-directed learning readiness than the conventional cohort (Cohen's d = 0.78)](ihec-higher-sdl-readiness.md) — related

@@ -13,7 +13,7 @@ generated:
 # Learner Choice
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 4 studies (1 quant-synthesis, 1 associational, 1 qualitative, 1 theoretical), `q2` · 0 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 4 studies (1 quant-synthesis, 1 associational, 1 qualitative, 1 theoretical), `q2`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 Learner choice is the element in which learners are given meaningful options about task, process, product, or pathway.

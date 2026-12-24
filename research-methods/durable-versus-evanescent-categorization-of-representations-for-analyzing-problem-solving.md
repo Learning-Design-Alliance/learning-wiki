@@ -22,7 +22,7 @@ The article proposes categorizing representations by persistence rather than by 
 - **Durable versus evanescent categorization of representations for analyzing problem solving**: The article proposes categorizing representations by persistence rather than by symbol type. Durable representations, such as diagrams, graphs, written text and written equations, "stay in place and can be easily returned to", while evanescent representations are "temporary and disappear when not in use", such as verbal and facial expressions and gestures. The authors use this scheme to describe the flow of representations during problem solving and how students come to stand fast on a representation. (Nandana Weliweriya et al. (2017))
 
 ### Claims
-- [Students build new meaning onto durable representations using evanescent representations during problem solving](../claims/students-build-meaning-on-durable-representations-with-evanescent.md) [+W]
+- [In one case study, an upper-division physics student used gestures and words to build new meaning onto his diagram while solving a problem](../claims/students-build-meaning-on-durable-representations-with-evanescent.md) [+W]
 
 ## Related Research Methods
 -

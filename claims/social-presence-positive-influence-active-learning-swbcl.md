@@ -46,7 +46,7 @@ PLS-SEM hypothesis test with 416 students in blended business courses; the path 
 
 ## Related Claims
 - [Emotional engagement positively influences active learning and mediates the effects of interactions and social presence](emotional-engagement-mediation-active-learning.md) — related
-- [Social presence influences how social interaction unfolds in online group learning, which in turn affects learning outcomes](social-presence-shapes-online-group-interaction-and-outcomes.md) — related
+- [Social presence is held to shape how social interaction unfolds in online group learning, and through it learning outcomes](social-presence-shapes-online-group-interaction-and-outcomes.md) — related
 - [Teacher-student interaction positively influences active learning directly and via emotional engagement](teacher-student-interaction-active-learning.md) — related
 - [In a path model of VR anatomy learning, rated interactivity predicts physical presence and agency, presence predicts intrinsic motivation and engagement, and engagement weakly predicts knowledge scores](sem-paths-presence-motivation-engagement.md) — related
 - [In an exploratory path model, students' self-reported presence predicted all six training-process ratings, while agency did not show the expected positive links](presence-predicts-self-reported-training-process-mocap-agency-does-not.md) — a broader claim this one bears on

@@ -37,7 +37,7 @@ grain_size: unit
 # 4C/ID (Four-Component Instructional Design)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (15 for, 12 mixed, 1 against) · 31 studies (13 causal, 5 review, 5 theoretical, 4 design, 2 qualitative, 1 quant-synthesis, 1 associational), `q1`–`q4` · 3 of 31 report an effect size · 24 claims rest on one study
+> **Evidence** · 28 claims (15 for, 13 mixed) · 36 studies (17 causal, 5 review, 5 theoretical, 4 design, 2 quant-synthesis, 2 qualitative, 1 associational), `q1`–`q4` · 4 of 36 report an effect size · 21 claims rest on one study
 
 ## Description and scope
 
@@ -76,7 +76,7 @@ A request to "use 4C/ID" or to "teach the skill" does not supply these inputs. A
 - **Whole tasks as the organising unit.** [Whole-task practice for transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+W] rests on one design argument, not an experiment: it holds that the load-reducing methods suited to retention (low variability, full guidance) hinder transfer, and proposes high variability and limited guidance, with intrinsic load lowered early for novices. Use it as the pattern's rationale, not as evidence of an effect; judge-checked against its abstract.
 - **Isolating interacting elements first.** For novices on high-element-interactivity tasks, [isolated parts before the integrated whole](../claims/part-task-practice-reduces-load-for-novices.md) [+M] improved performance in one experiment (sample, outcome and horizon not reported on the claim page; not yet checked against its sources). It supports pre-teaching or part-task practice as an entry step; it does not test part-task practice for automating routines inside a whole-task sequence, which is 4C/ID's use.
 - **Fading within a task class.** [Fading from complete to incomplete examples to problems](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M] favoured near transfer over static example–problem arrangements in three experiments (20 ninth graders; 54 and 45 college students), and removing the last steps first was more favourable. It does not establish a fading rate or far transfer; not settled against its sources.
-- **Adjusting support to the response.** [Contingent scaffolding](../claims/contingent-scaffolding-improves-learning.md) [+M]: one-to-one long-division tutoring for fourth and fifth graders (N=8 per condition) found fully contingent support ahead of fixed, moderate or no support at immediate and one-month tests; contingent tutoring matched non-interactive tutoring immediately but improved transfer in a second study (11 pairs); a meta-analysis ranked scaffolding above coaching but below explicit strategy training. Small samples, mostly one-to-one; not settled against its sources.
+- **Adjusting support to the response.** [Contingent scaffolding](../claims/contingent-scaffolding-improves-learning.md) [+M]: one-to-one long-division tutoring for fourth and fifth graders (N=8 per condition) found fully contingent support ahead of fixed, moderate or no support at immediate and one-month tests; in a second study, eighth graders whose tutors were told to prompt did not score reliably differently, on any question type, transfer included, from different eighth graders taught in the tutors' usual style (11 per style, not randomised); a meta-analysis ranked scaffolding above coaching but below explicit strategy training. Small samples, mostly one-to-one; not settled against its sources.
 - **Removing support as expertise grows.** [Worked-example guidance becomes less effective as expertise increases](../claims/worked-examples-less-effective-with-expertise.md) [~M]: two reviews, abstract only and not settled, argue that full guidance becomes redundant and should be faded toward independent problem solving. It qualifies keeping high support across task classes; it gives no threshold.
 
 Do not combine these into a predicted effect for the whole pattern. They differ in learners (children, secondary and college students, trainees), task, comparator and outcome, and none measured delayed whole-task performance in a workplace.
@@ -99,7 +99,7 @@ Ask for four facts when the brief omits them: **the simplest whole task a learne
 
 ## The evidence by question
 
-- *Does organising training around whole tasks (4C/ID) produce better learning and transfer than lectures or part- and topic-centred instruction?* [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+W]
+- *Does organising training around whole tasks (4C/ID) produce better learning and transfer than lectures or part- and topic-centred instruction?* [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]
 - *Should support be withdrawn, and in what order?* [Fading support promotes the transfer of responsibility from instructor to learner.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M]
 
 ## Phases and elements
@@ -117,11 +117,11 @@ Every claim this page cited before the rewrite has been read against the model a
 - [In one trial, task-centered Entrepreneur course students analyzed a new business as well as completed business majors](../claims/entrepreneur-course-trial-matches-business-majors.md) [+W]
 - [Learning varied tasks of the same type enables transfer to unencountered tasks of that type](../claims/task-variety-enables-transfer-same-task-type.md) [+W]
 - [Example–problem sequences reduce cognitive load and improve learning outcomes](../claims/worked-example-problem-sequences.md) [+M]
-- [Theory-based agents significantly outperform non-theory agents on Problem-centered design (d = 0.28) and Activation (d = 0.29), but non-theory agents score higher on Demonstration (d = -0.23)](../claims/theory-agents-problem-centered-activation-advantage.md) [~W]
+- [In ratings by GPT-4o-mini, LLM instructional design agents built on design theory scored slightly higher than non-theory agents on problem-centered design (d = 0.28) and activation (d = 0.29) but lower on demonstration (d = -0.23)](../claims/theory-agents-problem-centered-activation-advantage.md) [~W]
 - [Four interrelated components are essential in blueprints for complex learning](../claims/four-components-essential-complex-learning-blueprints.md) [+W] — attached 2026-10-15 from van Merriënboer et al. (2002), which proposed "Training blueprint structure for complex learning with associated instructional methods".
 - [Real-life complex tasks carry high intrinsic cognitive load, requiring new load-management methods](../claims/real-life-tasks-high-intrinsic-load-need-management.md) [+W] — attached 2026-10-15 from van Merriënboer et al. (2005), which proposed "Use real-life tasks as the driving force for complex learning".
-- [The stepwise ramp let critical team skills be taught and reinforced in a manageable way, with leadership skills easier in smaller team structures before commanding larger teams in later cycles.](../claims/stepwise-complexity-eases-leadership-skill-teaching.md) [+W] — attached 2026-11-07 from Meshel Alexander MD et al. (2023), which proposed "Escalating-complexity layering pattern: each simulation cycle adds team members and resources on top of the previous level".
-- [4C/ID shifts instruction from fragmented teaching toward integrated, holistic learning of complex professional skills](../claims/4cid-integrated-holistic-complex-skill-teaching.md) [+W] — attached 2026-12-01 from Drugova et al. (2023), which proposed "Authentic tasks as the core, grouped into task classes sequenced simple-to-complex with decreasing support"; tests this page's relationship.
+- [The authors of a stepwise trauma simulation programme judged that leadership skills were easier to teach in small teams first, before learners commanded larger teams in later cycles](../claims/stepwise-complexity-eases-leadership-skill-teaching.md) [+W] — attached 2026-11-07 from Meshel Alexander MD et al. (2023), which proposed "Escalating-complexity layering pattern: each simulation cycle adds team members and resources on top of the previous level".
+- [A review names as the main advantage of 4C/ID the possibility of moving from fragmented teaching toward integrated, holistic learning of complex professional skills](../claims/4cid-integrated-holistic-complex-skill-teaching.md) [+W] — attached 2026-12-01 from Drugova et al. (2023), which proposed "Authentic tasks as the core, grouped into task classes sequenced simple-to-complex with decreasing support"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 
@@ -139,7 +139,7 @@ This pattern is scoped to complex skills where whole-task transfer is the object
 
 - [As high-school novices moved through a scaffolded task progression, their observed reasoning shifted from local completion toward diagnosis and systematic debugging](../claims/scaffolded-task-progression-diagnostic-shift.md) [~W]
 - [Four reviewed CAs explicitly integrate pedagogical theories, including the Vygotskian perspective, the 4C/ID model, scaffolding, and gamification](../claims/four-cas-integrate-pedagogical-theories.md) [+W]
-- [Ramp task levels are ordered by difficulty: performance declines as the number of variables to set increases](../claims/cvs-level-difficulty-ordering.md) [+W]
+- [Kindergartners designed fewer correct ramp experiments as the number of variables to set rose from one to three, with no significant further drop at four](../claims/cvs-level-difficulty-ordering.md) [+W]
 - [Students in simulator training encounter a progression from simplified low-fidelity tasks to more complex higher-fidelity tasks as a deliberate instructional logic.](../claims/simulator-task-progression-low-to-high-fidelity.md) [+W]
 - [Students mostly start at the lowest complexity level and move to higher levels, but many still choose level 1 tasks in the second half of learning](../claims/lowest-level-first-then-increasing-complexity.md) [~W]
 - [Drawing support increased rather than decreased perceived difficulty, which the authors read as a hint of cognitive overload](../claims/drawing-support-increased-perceived-difficulty.md) [~W]
@@ -148,7 +148,7 @@ This pattern is scoped to complex skills where whole-task transfer is the object
 - [For rats, whole and pure part maze learning show no difference in trials, but the whole method saves time and errors](../claims/rats-whole-method-time-errors-advantage.md) [~W]
 - [The motor habit for a maze section shows practically no disintegration over the intervals between part-learning trials](../claims/negligible-motor-disintegration-over-interval.md) [~W]
 - [Design guidelines from motivational and complex-skill theories (4C/ID, ARCS, CLT) contradict multimedia learning guidelines (CTML), producing seven specific design dilemmas](../claims/seven-design-dilemmas-multimedia-vs-complex-skill-guidelines.md) [~W]
-- [After the Alice/4C-ID treatment, logical reasoning (ECDL) improved significantly in the control group but not in the experimental group](../claims/ecdl-logical-reasoning-change-mixed-groups.md) [-W]
+- [After an Alice and 4C-ID programming course, logical reasoning scores rose significantly in one class but not in a smaller class of very low socioeconomic status](../claims/ecdl-logical-reasoning-change-mixed-groups.md) [~W]
 
 ## Related Patterns
 - [Problem-Based Learning (PBL)](problem-based-learning.md)
@@ -273,7 +273,7 @@ The pattern is strongest when learners need transfer to authentic performance. I
 # Task-centered strategy pattern: tell/show/do distributed across whole tasks rather than taught topic by topic
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Whereas traditional instruction implements tell, show, recall, and apply for each topic in turn, in a task-centered strategy "this strategy is distributed across the several whole tasks in the progression": components are presented and demonstrated in early whole tasks and applied in subsequent ones. The instruction starts by demonstrating the least complex whole task, which forms a comprehensible objective for learners, and components may need additional demonstrations, information, or extra examples in later tasks depending on difficulty.
@@ -313,7 +313,7 @@ Whereas traditional instruction implements tell, show, recall, and apply for eac
 # Task progression pattern: complete whole tasks of increasing complexity with limited new components
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The pattern sequences a series of complete worked-example tasks rather than topic-by-topic instruction. "In a good progression each succeeding task is more complex than the preceding task", and "To manage cognitive load it is advisable to introduce only a limited number of new components or revised components for each succeeding task." Tasks should be as divergent as possible while remaining of the same type, and all component skills required by the final tasks must appear across the progression.
@@ -356,7 +356,7 @@ The pattern sequences a series of complete worked-example tasks rather than topi
 # Merrill's First Principles of Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 6 claims (3 for, 3 mixed) · 11 studies (4 causal, 3 theoretical, 2 review, 1 quant-synthesis, 1 qualitative), `q1`–`q4` · 1 of 11 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Merrill's First Principles of Instruction is a task-centered pattern that organizes learning around five recurring moves: problem-centered work, activation of prior knowledge, demonstration, application, and integration. Rather than prescribing a rigid lesson script, it identifies a set of instructional conditions that tend to support effective learning across many settings. The pattern is strongest when learners are working toward meaningful performance, not just isolated recall.
@@ -408,13 +408,13 @@ Its practical strength is that it balances authenticity with structured support.
 
 ### Claims
 #### Supporting
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+M]
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M]
 - [Example–problem sequences reduce cognitive load and improve learning outcomes](../claims/worked-example-problem-sequences.md) [+M]
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
 #### Contradicting
 
 - [Worked examples can become redundant or counterproductive for advanced learners.](../claims/worked-examples-less-effective-with-expertise.md) [~M]
-- [Theory-based agents significantly outperform non-theory agents on Problem-centered design (d = 0.28) and Activation (d = 0.29), but non-theory agents score higher on Demonstration (d = -0.23)](../claims/theory-agents-problem-centered-activation-advantage.md) [~W]
+- [In ratings by GPT-4o-mini, LLM instructional design agents built on design theory scored slightly higher than non-theory agents on problem-centered design (d = 0.28) and activation (d = 0.29) but lower on demonstration (d = -0.23)](../claims/theory-agents-problem-centered-activation-advantage.md) [~W]
 
 ## Design
 
@@ -470,7 +470,7 @@ Its practical strength is that it balances authenticity with structured support.
 # Merrill's First Principles
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Merrill's First Principles is the short-form canonical target for task-centered instruction organized around problem-centered work, activation, demonstration, application, and integration.

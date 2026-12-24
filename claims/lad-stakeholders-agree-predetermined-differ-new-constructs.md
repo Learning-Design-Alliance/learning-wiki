@@ -66,4 +66,4 @@ In the same focus groups, students suggested topics such as mental health and pe
 ## Related Claims
 - [The LAD was mostly perceived to support student appraisal of study behaviour by providing new insights or awareness](thermos-lad-supported-appraisal-phase.md) — related
 - [The LAD did not support the preparatory phase because most participants did not use the actionable feedback despite perceiving it as potentially useful](thermos-lad-preparatory-phase-not-supported.md) — related
-- [After design adjustments, the LAD achieved good–excellent usability (SUS M = 4.13, equal to 78.25%)](thermos-lad-sus-good-excellent-usability.md) — related
+- [Students rated a study-behaviour dashboard good to excellent on usability but were neutral on average about wanting to use it frequently](thermos-lad-sus-good-excellent-usability.md) — related

@@ -17,7 +17,7 @@ sources:
 # Hybrid learning platform augmenting video lectures with a real-time conversational AI tutor
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A hybrid learning platform that integrates a real-time conversational AI tutor alongside a video player rather than replacing the video. The tutor implements proactive intervention at pre-programmed timestamps, adaptive formative assessment with difficulty adjustment, conversational scaffolding, and misconception detection. It is powered by the Gemini 1.5 Flash model via the Multimodal Live API, using a "Timeline-Augmented Retrieval-Augmented Generation (RAG) architecture" that retrieves segment-level context matching the current video timestamp, with temperature 0.3 and a 512-token output limit for a "concise, Socratic tutoring style".
@@ -38,7 +38,7 @@ A hybrid learning platform that integrates a real-time conversational AI tutor a
 
 ### Claims
 - [Ai Augmented Video Higher Immediate Post Test Pilot](../claims/ai-augmented-video-higher-immediate-post-test-pilot.md) [+M]
-- [Ai Tutor Increased Engagement Duration 71 Percent](../claims/ai-tutor-increased-engagement-duration-71-percent.md) [+M]
+- [Ai Tutor Increased Engagement Duration 71 Percent](../claims/ai-tutor-increased-engagement-duration-71-percent.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

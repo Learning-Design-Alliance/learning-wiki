@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Additional mannequin simulation training beyond a brief session does not improve medical students' LMA placement success ratings in real patients"
-description: "Additional mannequin simulation training beyond a brief session does not improve medical students' LMA placement success ratings in real patients"
+title: "About 20 minutes of additional mannequin training beyond a brief session did not significantly improve medical students' LMA placement ratings in real patients"
+description: "About 20 minutes of additional mannequin training beyond a brief session did not significantly improve medical students' LMA placement ratings in real patients"
 id: additional-mannequin-training-no-lma-placement-benefit
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Additional mannequin simulation training beyond a brief session does not improve medical students' LMA placement success ratings in real patients
+# About 20 minutes of additional mannequin training beyond a brief session did not significantly improve medical students' LMA placement ratings in real patients
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -37,7 +37,7 @@ Laiou Elpiniki, Clutton-Brock Thomas H, Lilford Richard J, Taylor Celia A. (2011
 
 `q3 · i?` · `causal · r2`
 
-Randomised controlled trial in which 78 completing Year 4 medical students were assessed by blinded clinical instructors on their first real-patient LMA placement; the primary outcome was the instructors' 5-point overall success rating. The trial reports "no difference in the percentage of participants achieving a rating of > 3".
+Randomised controlled trial in which 126 Year 4 medical students were randomised and 78 completed; blinded clinical instructors rated first real-patient LMA placements for 35 intervention and 29 control students, fewer than the 46 per group planned; the primary outcome was the instructors' 5-point overall success rating. The trial reports "no difference in the percentage of participants achieving a rating of > 3".
 
 > "There was no difference in the percentage of participants achieving a rating of > 3 between the intervention and control groups (37% Vs. 48%, X2 = 0.81, p = 0.37)."
 

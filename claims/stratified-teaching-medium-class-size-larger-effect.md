@@ -47,4 +47,4 @@ Class-size moderator analysis of the included studies (Table 4): 15 large-class 
 - [Stratified teaching's effect does not differ significantly between middle school and high school students](stratified-teaching-effect-similar-middle-high-school.md) — related
 - [Stratified teaching improves performance across short, medium, and long experiment periods, with the largest single-period effect in short experiments (SMD = 0.82)](stratified-teaching-experiment-period-short-largest-effect.md) — related
 - [Stratified teaching has a moderate positive effect on Chinese middle and high school students' academic performance (SMD = 0.53)](stratified-teaching-positive-moderate-effect-chinese-secondary.md) — related
-- [Flipped classroom shows significant positive effects across class sizes, with the largest reported effect for medium-sized classes](flipped-classroom-class-size-moderation.md) — related
+- [Flipped classrooms improved college students' performance in small, medium and large classes, with no significant difference between class sizes](flipped-classroom-class-size-moderation.md) — related

@@ -50,7 +50,6 @@ Two-way ANCOVA on mathematics posttest scores with pretest as covariate found "g
 
 ## Related Claims
 - [Gender did not significantly influence metacognitive awareness posttest scores, and gender did not interact with teaching approach](no-gender-effect-metacognitive-awareness.md) — related
-- [Gender did not significantly interact with concept mapping to affect achievement, but a significant interaction of group and method emerged for cooperative learning](gender-method-interaction-effects-trigonometry.md) — related
 - [The three-way interaction of gender, socio-economic status, and treatment is statistically significant for mathematics achievement](gender-ses-treatment-three-way-interaction-significant-math-jss.md) — related
 - [Gender has no significant effect on junior secondary mathematics achievement when controlling for pretest](gender-no-significant-effect-math-achievement-jss.md) — a narrower finding that bears on this claim
 - [Gender does not significantly moderate the effect of AI-supported PBL on computational thinking or academic achievement](gender-does-not-moderate-ai-pbl-effects.md) — related

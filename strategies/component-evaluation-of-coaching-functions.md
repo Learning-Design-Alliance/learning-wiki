@@ -17,7 +17,7 @@ sources:
 # Test specific coaching functions and delivery conditions with larger, longer component evaluations before allocating coaching selectively
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 quant-synthesis), `q2`–`q3` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 4 studies (2 causal, 2 quant-synthesis), `q2`–`q3` · 2 of 4 report an effect size · 2 claims rest on one study
 
 ## Description
 For teacher education providers, the article recommends testing which coaching functions add benefit to an established instructional platform rather than assuming uniform coaching effects. Feedback, modeling and rehearsal are named as plausible supports for translating curriculum guidance into instruction. The article states "Future component evaluations could combine a larger number of schools with repeated item-level observations, documented feedback episodes and longer follow-up" to test instructional pathways and variation in response.

@@ -17,7 +17,7 @@ sources:
 # Dual anticipation of start and stop as an intermediate stage in constructing the multiplicative Double Counting scheme
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article postulates that constructing the first multiplicative scheme, multiplicative Double Counting (mDC), requires a dual anticipation: anticipating where to shift each count of a composite unit (unit rate, first anticipation) and where to stop the count for the compilation of composite units (second anticipation). The authors state that "It is this dual anticipation that makes operating on harder numbers, for example, when CUs and/or 1s exceed the number of fingers on one hand, a challenging feat to overcome." They present Devin's case as illustrating a possible intermediate stage in SLDs' development of mDC, analogous to start/stop anticipation in additive counting on.
@@ -38,8 +38,8 @@ The article postulates that constructing the first multiplicative scheme, multip
 - coordinating composite units and unit rates in multiplication
 
 ### Claims
-- [Sld Anticipates Start But Not Stop In Mdc Hard Numbers](../claims/sld-anticipates-start-but-not-stop-in-mdc-hard-numbers.md) [+M]
-- [Mdc Stop Anticipation Remains Prompt Dependent](../claims/mdc-stop-anticipation-remains-prompt-dependent.md) [+M]
+- [Sld Anticipates Start But Not Stop In Mdc Hard Numbers](../claims/sld-anticipates-start-but-not-stop-in-mdc-hard-numbers.md) [+W]
+- [Mdc Stop Anticipation Remains Prompt Dependent](../claims/mdc-stop-anticipation-remains-prompt-dependent.md) [+W]
 
 ## Related Theories
 - 

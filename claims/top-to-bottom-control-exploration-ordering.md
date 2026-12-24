@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-17
 evidence_strength: weak
-newest_evidence: 2013
+newest_evidence: 2014
 sources:
-  - id: antje-kohnle-2013
-    resource: "https://doi.org/10.1088/0143-0807/35/1/015001"
-    title: "Antje Kohnle, Charles Baily, Christopher Hooley and Bruce Torrance. (2013). Optimization of Simulations and Activities for a New Introductory Quantum Mechanics Curriculum. [doi:10.1088/0143-0807/35/1/015001](https://doi.org/10.1088/0143-0807/35/1/015001)"
+  - id: antje-kohnle-2014
+    resource: "https://doi.org/10.1119/perc.2013.pr.040"
+    title: "Antje Kohnle, Charles Baily, Christopher Hooley and Bruce Torrance. (2014). Optimization of Simulations and Activities for a New Introductory Quantum Mechanics Curriculum. 2013 Physics Education Research Conference Proceedings. https://doi.org/10.1119/perc.2013.pr.040"
     author: Antje Kohnle, Charles Baily, Christopher Hooley and Bruce Torrance
     q: 2
     i: "?"
@@ -24,16 +24,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In observation sessions most students explored controls top to bottom, starting with single fire mode, supporting the layout ordering that has students make sense of a few data points before fast forwarding. [→ Antje Kohnle 2013](#antje-kohnle-2013)
+`q2 i?` In observation sessions most students explored controls top to bottom, starting with single fire mode, supporting the layout ordering that has students make sense of a few data points before fast forwarding. [→ Antje Kohnle 2014](#antje-kohnle-2014)
 
 ## Evidence
 
-### Antje Kohnle 2013
+### Antje Kohnle 2014
 
-Antje Kohnle, Charles Baily, Christopher Hooley and Bruce Torrance. (2013). Optimization of Simulations and Activities for a New Introductory Quantum Mechanics Curriculum. [doi:10.1088/0143-0807/35/1/015001](https://doi.org/10.1088/0143-0807/35/1/015001)
+Antje Kohnle, Charles Baily, Christopher Hooley and Bruce Torrance. (2014). Optimization of Simulations and Activities for a New Introductory Quantum Mechanics Curriculum. 2013 Physics Education Research Conference Proceedings. https://doi.org/10.1119/perc.2013.pr.040
 
 `q2 · i?` · `design · r3`
 

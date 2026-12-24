@@ -17,7 +17,7 @@ sources:
 # Integrated framework linking causal attributions, self-regulation, and achievement motivation as dynamically interconnected processes
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article integrates Weiner's causal attribution theory, Zimmerman's self-regulated learning theory, and expectancy-value theory into one intervention model. It conceptualizes the constructs as "dynamically interconnected processes in which attributional beliefs shape motivational expectancies, in turn, expectancies guide self-regulatory engagement, and sustained regulation reinforces academic performance". This grounds the study's synergistic intervention targeting all three mechanisms simultaneously rather than in isolation.
@@ -39,7 +39,7 @@ The article integrates Weiner's causal attribution theory, Zimmerman's self-regu
 - Achievement motivation and academic performance
 
 ### Claims
-- [Intervention Improves Attributions Self Regulation Motivation](../claims/intervention-improves-attributions-self-regulation-motivation.md) [+M]
+- [Intervention Improves Attributions Self Regulation Motivation](../claims/intervention-improves-attributions-self-regulation-motivation.md) [+W]
 - [Intervention Improves English Performance Large Effect](../claims/intervention-improves-english-performance-large-effect.md) [+M]
 
 ## Related Designs

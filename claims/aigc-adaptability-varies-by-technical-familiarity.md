@@ -44,5 +44,5 @@ Subgroup adaptability analysis (Figure 7) of the experimental cohort. Students "
 
 ## Related Claims
 - [Aigc Implementation Challenges Content Emotion Dependence](aigc-implementation-challenges-content-emotion-dependence.md)
-- [Qualitative findings: ease of use supports engagement and confidence, but challenge must be tailored to ability and content must be culturally relatable](koku-qualitative-acceptability-themes.md) — related
+- [In interviews, older adults said a digital falls-prevention programme's ease of use supported their engagement and confidence and asked for challenge matched to ability, while care staff asked for cultural adaptation](koku-qualitative-acceptability-themes.md) — related
 - [Students' basic ICT skills pose little barrier in classroom settings but major hurdles for individual and mobile use, mitigated by peer support and initial device setup](basic-ict-skills-setting-dependent-barrier.md) — related

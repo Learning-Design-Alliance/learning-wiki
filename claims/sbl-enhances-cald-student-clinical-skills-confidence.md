@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SBL enhances clinical skills and confidence in health professions students from CALD backgrounds
-description: SBL enhances clinical skills and confidence in health professions students from CALD backgrounds
+title: "Health professions students from culturally and linguistically diverse backgrounds report gains in clinical skills and confidence from simulation-based learning"
+description: "Health professions students from culturally and linguistically diverse backgrounds report gains in clinical skills and confidence from simulation-based learning"
 id: sbl-enhances-cald-student-clinical-skills-confidence
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# SBL enhances clinical skills and confidence in health professions students from CALD backgrounds
+# Health professions students from culturally and linguistically diverse backgrounds report gains in clinical skills and confidence from simulation-based learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`

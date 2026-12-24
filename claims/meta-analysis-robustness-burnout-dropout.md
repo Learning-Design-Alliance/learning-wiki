@@ -48,7 +48,6 @@ Sensitivity analyses of the multilevel meta-analysis: four effects flagged by Co
 - [Student burnout is positively associated with dropout intentions, with a pooled meta-analytic correlation of r+ = .46](burnout-dropout-intentions-pooled-r46.md) — related
 - [The burnout–dropout intentions association is moderated by level of study, being higher for postgraduate students](level-of-study-moderates-burnout-dropout.md) — related
 - [Sensitivity reanalyses (outlier removal and sample-standardized age) confirmed that PGS is significantly associated with WM change (all p < 0.01) with no PGS × group interaction.](sensitivity-analyses-confirm-pgs-wm-change-association.md) — a narrower finding that bears on this claim
-- [Publication bias tests indicate the pooled flipped classroom effect is unlikely to be inflated by publication bias](flipped-classroom-meta-analysis-publication-bias-robust.md) — related
 - [The pooled PSU–achievement estimate is robust to outlier removal and shows no evidence of publication bias](psu-estimate-robust-no-publication-bias.md) — related
 - [No evidence for publication bias in the expertise reversal literature (Egger's tests non-significant)](no-publication-bias-expertise-reversal.md) — related
 - [The narrative advantage is robust to leave-one-out sensitivity analyses at the effect-size and study levels](narrative-advantage-robust-sensitivity-analyses.md) — related

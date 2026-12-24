@@ -83,12 +83,12 @@ A meta-analysis of 36 elementary-school peer-assisted-learning studies examined 
 - [Active learning improves exam performance.](active-learning-improves-exam-performance.md) — peer tutoring is one active-learning structure whose benefits depend on how interaction is organized
 - [Cognitive Load Theory](../theories/cognitive-load-theory.md) — explains why novice tutors need scaffolds and protocols to avoid overload
 - [Expertise reversal effect](../theories/expertise-reversal-effect.md) — the amount of structure that helps novice tutors may need to fade as tutors gain competence
-- [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — related
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — related
 - [Peer-assisted learning interventions improve achievement for elementary students](peer-assisted-learning-improves-achievement.md) — related
 - [A descriptive report defines peer assisted learning and asserts, without a tested result, that it promotes knowledge construction, collaboration ability and interpersonal interaction](peer-assisted-learning-improves-learning-outcomes.md) — a broader claim this one bears on
 - [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — related
 - [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — related
-- [Tutoring is highly effective, and hiring older peers as tutors supports learning gains for both older and younger students](tutoring-and-cross-age-peer-tutors-effective.md) — related
+- [Tutoring can be highly effective, and hiring older peers as tutors supports learning gains for both older and younger students](tutoring-and-cross-age-peer-tutors-effective.md) — related
 - [Unstructured expert interviews miss up to 70% of the subtasks needed to describe a cognitive task](expert-interviews-miss-up-to-70-percent-subtasks.md) — related
 - [Turn-taking test review makes each member's expertise visible, enabling peers to locate and draw on community knowledge](test-review-brings-expertise-to-open.md) — related
 - [Structured criteria in peer assessment are not shown to improve its effect on academic performance over freeform review](peer-assessment-structured-criteria-improve-learning.md) — reports the opposite

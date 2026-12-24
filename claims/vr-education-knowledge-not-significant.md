@@ -45,7 +45,7 @@ Random effects meta-analysis of seven RCTs (238 subjects) with high-moderate het
 
 
 ## Related Claims
-- [Less-immersive VR is more effective than fully immersive VR for knowledge outcomes (g = 0.87 vs −0.13)](less-immersive-vr-better-for-knowledge.md) — related
+- [In subgroups of randomised trials with health personnel, less-immersive VR raised knowledge scores (g = 0.87) while fully immersive VR did not (g = −0.13)](less-immersive-vr-better-for-knowledge.md) — related
 - [VR medical education reduces anxiety but not statistically significantly (g = 0.35, ns)](vr-education-anxiety-not-significant.md) — related
 - [VR medical education significantly improves skills of current and prospective health personnel (g = 0.72)](vr-education-improves-health-personnel-skills.md) — related
 - [VR medical education does not significantly improve self-efficacy (g = 0.46, ns)](vr-education-self-efficacy-not-significant.md) — related

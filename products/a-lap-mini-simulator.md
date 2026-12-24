@@ -13,7 +13,7 @@ generated:
 # A-LAP mini simulator
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 associational), `q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 associational), `q1`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 A box-trainer simulator with a removable suturing sheet, made by Kyoto Kagaku Co., Ltd., for training and objectively assessing open or laparoscopic suturing skills.

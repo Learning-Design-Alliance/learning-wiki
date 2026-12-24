@@ -1,7 +1,7 @@
 ---
 type: claim
-title: State accountability systems that rank schools on FAFSA completion are perceived to penalize schools whose students pursue non-college pathways
-description: State accountability systems that rank schools on FAFSA completion are perceived to penalize schools whose students pursue non-college pathways
+title: "Some school staff say that state systems ranking schools on FAFSA completion penalize schools whose students pursue non-college pathways"
+description: "Some school staff say that state systems ranking schools on FAFSA completion penalize schools whose students pursue non-college pathways"
 id: fafsa-ranking-penalizes-noncollege-pathways
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# State accountability systems that rank schools on FAFSA completion are perceived to penalize schools whose students pursue non-college pathways
+# Some school staff say that state systems ranking schools on FAFSA completion penalize schools whose students pursue non-college pathways
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` School staff argued that FAFSA completion ranking systems, such as Illinois' tiered bronze-to-platinum designations, lower school ratings when students legitimately opt out for military or other non-college pathways. [→ Victoria Jackson 2026](#victoria-jackson-2026)
+`q2 i?` Some school staff argued that FAFSA completion ranking systems, such as Illinois' tiered bronze-to-platinum designations, lower school ratings when students legitimately opt out for military or other non-college pathways. [→ Victoria Jackson 2026](#victoria-jackson-2026)
 
 ## Evidence
 

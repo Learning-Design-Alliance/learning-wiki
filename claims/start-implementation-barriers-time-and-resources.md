@@ -65,7 +65,7 @@ Interview theme on set-up time: "6 months after the training session, very few h
 
 ## Related Claims
 - [Admiral nurses, who do not usually supervise other staff, were unable to cascade START and found it fitted their service model less well](admiral-nurses-unable-to-cascade-start.md) — related
-- [Train-the-trainer workshops reached 134 clinical psychologists and 39 admiral nurses, and survey respondents cascaded START to 75 staff and 136 carers](start-train-the-trainer-cascade-reach.md) — related
+- [After train-the-trainer workshops in START for 173 clinicians, 40 answered the one-year follow-up survey and 16 of them had trained colleagues](start-train-the-trainer-cascade-reach.md) — related
 - [The major implementation barriers were located in collective action: high caseloads, competing priorities and financial incentives pushed carer support below measurable service-user targets](collective-action-barriers-caseloads-priorities.md) — related
 - [Qualitative interviews identified team buy-in, colleagues' existing skills, policy drivers and free resources as facilitators of START implementation](start-implementation-facilitators-qualitative-themes.md) — related
 - [Competing organisational priorities, timing conflicts and intervention design features were the main barriers to staff participation in the training](impetus-d-barriers-staff-participation-cfir.md) — related

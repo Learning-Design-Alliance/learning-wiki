@@ -68,5 +68,5 @@ Independent-samples t-test comparing both groups (25 each) on the recognition po
 
 ## Related Claims
 - [Explicit reduced-forms instruction improves Iranian EFL learners' overall listening comprehension more than regular listening instruction alone](reduced-forms-instruction-improves-listening-comprehension.md) — a broader claim this one bears on
-- [Explicit reduced-forms instruction increases EFL learners' ability to produce reduced forms in their own speech, while regular instruction alone does not](reduced-forms-instruction-improves-production.md) — related
+- [Explicit reduced-forms instruction increases the number of reduced forms EFL learners produce in a short recorded speaking task, while regular instruction alone does not](reduced-forms-instruction-improves-production.md) — related
 - [Both instructed and regular listening classes produce significant within-group gains in general listening comprehension over a 10-week course](both-groups-gain-listening-over-course.md) — related

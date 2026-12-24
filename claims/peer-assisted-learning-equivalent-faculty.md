@@ -64,7 +64,7 @@ The review attributes to an inventory study by Blohm et al. that PAL is used in 
 
 
 ## Related Claims
-- [Peer tutors using Peyton's four-step method taught basic suturing skills to undergraduates as effectively as faculty, with no significant OSCE score difference between PAL and FAL groups](pal-fal-equivalent-suturing-osce.md) — possibly the same claim (merge candidate)
+- [Undergraduates taught basic suturing with Peyton's four-step method by peer tutors or by faculty did not differ significantly in OSCE scores](pal-fal-equivalent-suturing-osce.md) — possibly the same claim (merge candidate)
 - [Peer-to-peer ultrasound teaching achieves learning outcomes comparable to faculty-led instruction when students have pre-existing anatomical knowledge](peer-tutors-comparable-outcomes-ultrasound.md) — a narrower finding that bears on this claim
 - [Overall skill lab experience was rated excellent by most students in both groups, with no significant difference](overall-experience-excellent-both-groups.md) — related
 - [Both PAL and FAL groups reported high satisfaction with skill lab training, with no significant difference between groups](pal-fal-similar-satisfaction.md) — related

@@ -9,7 +9,6 @@ generated:
   at: 2026-10-23
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-10
 sources:
   - id: gaspard-2021
     resource: "https://dx.doi.org/10.1037/edu0000663"
@@ -25,10 +24,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Compared with the waitlist control, both the master's-student and teacher conditions showed positive effects on utility value 3 months after the intervention, even though students' self-reported utility value declined on average. [→ Gaspard 2021](#gaspard-2021)
+`q3 i?` Compared with the waitlist control, both the master's-student and teacher conditions showed positive effects on self-reported utility value 3 months after the intervention, smaller than at 4 weeks and significant only in the preregistered one-tailed tests; utility value declined on average. [→ Gaspard 2021](#gaspard-2021)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Gaspard, H., Parrisius, C., Piesch, H., Kleinhansl, M., Wille, E., Nagengast, B.
 
 `q3 · i?` · `causal · r3`
 
-Cluster-randomized trial with 78 classrooms (N = 1,744 ninth-graders) randomly assigned within schools to master's-student delivery, teacher delivery, or waitlist control; outcomes measured 4 weeks and 3 months post-intervention controlling for pretest. The summary statement reports "higher utility value 3 months after the intervention compared with the control group" in both intervention groups.
+Cluster-randomized trial with 78 classrooms (N = 1,744 ninth-graders) randomly assigned within schools to master's-student delivery, teacher delivery, or waitlist control; outcomes measured 4 weeks and 3 months post-intervention controlling for pretest. The summary statement reports "higher utility value 3 months after the intervention compared with the control group" in both intervention groups. Students in both intervention groups also reported higher perceived cost than the control group at both time points.
 
 > "Although students reported a decline in their self-reported utility value on average, the intervention groups reported higher utility value 3 months after the intervention compared with the control group."
 

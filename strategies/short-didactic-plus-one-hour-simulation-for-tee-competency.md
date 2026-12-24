@@ -43,7 +43,7 @@ The article recommends integrating simulation training as a component of pediatr
 - [Simulation training outperforms apprenticeship on imaging angle, image clarity, and anatomical structure dimensions of live TEE performance](../claims/simulation-better-tee-score-dimensions-angle-clarity-structures.md) [+W]
 - [Simulation-trained residents achieve significantly higher total live pediatric TEE performance scores than apprenticeship-trained residents one week after training](../claims/simulation-training-higher-live-tee-total-scores.md) [+W]
 - [Simulation-trained residents complete the 11-view pediatric TEE protocol significantly faster than apprenticeship-trained residents](../claims/simulation-training-shorter-tee-examination-duration.md) [+W]
-- [Students with more prior ultrasound experience show larger confidence gains from TEE simulator training](../claims/prior-ultrasound-experience-moderates-tee-confidence-gains.md) [~W]
+- [Fourth-year medical students reported larger confidence gains than second-year students after transesophageal echocardiography simulator training, but the difference was not tested](../claims/prior-ultrasound-experience-moderates-tee-confidence-gains.md) [~W]
 - [Simulator-based TEE training significantly increases medical students' confidence across all measured categories](../claims/simulator-tee-training-increases-student-confidence.md) [+W]
 
 ## Related Strategies

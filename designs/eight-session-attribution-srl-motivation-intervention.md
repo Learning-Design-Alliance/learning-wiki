@@ -17,7 +17,7 @@ sources:
 # Eight-session (16-hour) psychological intervention program for grade 10 students
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A structured training program of "eight sessions (16 h), one session per week" targeting causal attributions, self-regulation, and achievement motivation. Sessions used mini-lectures, case analyses, scenario-based discussions, skill-building workshops on goal setting, time management, and distraction control, and seminars on expectancy–value theory. Training material was adapted from recognized sources, expert-reviewed, and given to each student after pre-testing.
@@ -40,7 +40,7 @@ A structured training program of "eight sessions (16 h), one session per week" t
 - Achievement motivation
 
 ### Claims
-- [Intervention Improves Attributions Self Regulation Motivation](../claims/intervention-improves-attributions-self-regulation-motivation.md) [+M]
+- [Intervention Improves Attributions Self Regulation Motivation](../claims/intervention-improves-attributions-self-regulation-motivation.md) [+W]
 - [Intervention Improves English Performance Large Effect](../claims/intervention-improves-english-performance-large-effect.md) [+M]
 
 ## Sequence

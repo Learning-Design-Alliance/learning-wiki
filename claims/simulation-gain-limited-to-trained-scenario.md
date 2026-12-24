@@ -46,7 +46,7 @@ Day-15 simulation assessment finding showing the practical-skill advantage is sc
 
 ## Related Claims
 - [Between-group post-test knowledge differences favour the simulation-trained group for epistaxis and tracheostomy care but not nasogastric tube care](post-test-group-comparisons-ent-scenarios.md) — related
-- [Interns hands-on trained on a scenario outperform other groups in simulated assessment of that scenario](simulation-trained-outperform-on-scenario-assessment.md) — possibly the same claim (merge candidate)
+- [Interns trained hands-on in nasal packing outscored both other groups on that skill, but training in tracheostomy care or nasogastric tube insertion beat only one of the two other groups](simulation-trained-outperform-on-scenario-assessment.md) — possibly the same claim (merge candidate)
 - [Interns' knowledge and confidence questionnaire scores rose from pre-test to post-test in all three ENT scenarios regardless of training method, in one uncontrolled pre-post study](ent-post-test-improvement-all-groups.md) — related
 - [No significant performance difference between VR and small group fellows on any of the 4 individual tracheostomy emergency cases](vr-small-group-no-case-level-difference.md) — related
 - [VR-trained and small-group-trained fellows show no significant difference in post-training checklist scores for tracheostomy emergencies](vr-noninferior-tracheostomy-emergency-checklist.md) — related

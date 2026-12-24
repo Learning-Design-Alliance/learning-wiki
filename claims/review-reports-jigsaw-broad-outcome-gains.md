@@ -49,5 +49,5 @@ Narrative discussion in the present article attributing this finding to Özkan a
 
 ## Related Claims
 - [Seventh graders taught with jigsaw scored higher on a retention test after 11 weeks than a traditionally taught class](jigsaw-better-retention-eleven-weeks.md) — related
-- [Integrating jigsaw teaching into SRL cycle instruction improves nursing students' total self-regulated learning ability more than traditional lecture teaching](jigsaw-srl-instruction-raises-srl-ability-nursing.md) — related
+- [Nursing students taught with jigsaw teaching built into a self-regulated learning cycle rated their self-regulated learning ability higher than students taught by traditional lectures](jigsaw-srl-instruction-raises-srl-ability-nursing.md) — related
 - [Group discussion (case-oriented small group discussion and Jigsaw) improves perceptions and retention versus lectures in dental materials science](group-discussion-jigsaw-dental-materials.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Combining video-based feedback with verbal feedback enhanced both skill acquisition and knowledge retention
-description: Combining video-based feedback with verbal feedback enhanced both skill acquisition and knowledge retention
+title: "Adding video to verbal debriefing gave mixed results in resuscitation training: faster skills in one study, no added benefit in another, and better knowledge retention with verbal debriefing alone"
+description: "Adding video to verbal debriefing gave mixed results in resuscitation training: faster skills in one study, no added benefit in another, and better knowledge retention with verbal debriefing alone"
 id: video-plus-verbal-feedback-enhances-retention
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Combining video-based feedback with verbal feedback enhanced both skill acquisition and knowledge retention
+# Adding video to verbal debriefing gave mixed results in resuscitation training: faster skills in one study, no added benefit in another, and better knowledge retention with verbal debriefing alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The combination of verbal and video-based feedback enhanced both skill acquisition and knowledge retention relative to the approaches it was compared with in the included studies. [→ Sabery Mahdieh 2026](#sabery-mahdieh-2026)
+`q2 i?` A scoping review states that combining verbal and video-based feedback enhanced both skill acquisition and knowledge retention, but its own table of studies shows a mixed picture: one study found faster skills with video, one found no difference from verbal feedback alone, and knowledge retention favoured verbal debriefing alone. [→ Sabery Mahdieh 2026](#sabery-mahdieh-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Sabery Mahdieh, Batooli Zahra, Sabbarifard Ebrahim, Ghaffari Faezeh. (2026). Sim
 
 `q2 · i?` · `review · r2`
 
-Narrative synthesis citing Savoldelli et al. (2006), Chronister et al. (2012) and Lin et al. (2020). Chronister et al. found video-assisted plus verbal debriefing positively affected nursing skills and response times, while verbal-only debriefing more positively affected knowledge retention.
+Narrative synthesis citing three studies. As the review's table reports them, Savoldelli et al. (2006) found no difference in anesthesia residents' improvement in nontechnical skills between oral and video-assisted oral feedback, though both beat no debriefing. Chronister et al. (2012) found video-assisted plus verbal debriefing positively affected nursing skills and response times, while verbal-only debriefing more positively affected knowledge retention. A 2019 study of medical students found that video-assisted debriefing before training gave better basic life support skills scores than traditional training.
 
 > "In addition, combining verbal feedback with video-based feedback enhanced both skill acquisition and knowledge retention [12, 14, 34]."
 

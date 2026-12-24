@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Vicarious failure with high solution diversity is as effective as engaging in Productive Failure oneself for conceptual knowledge acquisition
-description: Vicarious failure with high solution diversity is as effective as engaging in Productive Failure oneself for conceptual knowledge acquisition
+title: "Conceptual knowledge did not differ significantly between students who observed diverse failed solution attempts and students who made failed attempts themselves before instruction"
+description: "Conceptual knowledge did not differ significantly between students who observed diverse failed solution attempts and students who made failed attempts themselves before instruction"
 id: vf-high-as-effective-as-pf
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Vicarious failure with high solution diversity is as effective as engaging in Productive Failure oneself for conceptual knowledge acquisition
+# Conceptual knowledge did not differ significantly between students who observed diverse failed solution attempts and students who made failed attempts themselves before instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` VF-high did not differ significantly from PF on conceptual knowledge posttest scores (p =.193), with VF-high descriptively even outperforming PF. [→ Thomas C. Braas 2025](#thomas-c-braas-2025)
+`q3 i?` VF-high did not differ significantly from PF on conceptual knowledge posttest scores (p =.193), with VF-high scoring slightly higher descriptively; equivalence was not tested. [→ Thomas C. Braas 2025](#thomas-c-braas-2025)
 
 ## Evidence
 
@@ -37,17 +37,17 @@ Thomas C. Braas, Christian Hartmann, Vincent Hoogerheide, Nikol Rummel, Tamara v
 
 `q3 · i?` · `causal · r2`
 
-In the same randomized four-condition experiment, Bonferroni-corrected post-hoc comparison of VF-high versus PF on conceptual knowledge was non-significant; the article reports "did not differ significantly from students who engaged in PF themselves" with d = 0.292 favoring VF-high descriptively.
+In the same randomized four-condition experiment, Bonferroni-corrected post-hoc comparison of VF-high versus PF on conceptual knowledge was non-significant; the article reports "did not differ significantly from students who engaged in PF themselves" with d = 0.292 favoring VF-high descriptively. Equivalence was not tested, and the conceptual posttest had very low internal consistency (α = −0.001), so the authors advise caution.
 
 > "students in the VF-high condition, who were presented with a high-diversity modeling example of the PF-generation process, did not differ significantly from students who engaged in PF themselves (p =.193, 95% CI [-0.79, 0.17], Cohen’s d = 0.292), and even outperformed PF in descriptive terms."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Post-hoc p values of .014 and .010 are called significant against a stated corrected alpha of .008; the conceptual posttest has Cronbach alpha of -0.001 (reported by the authors as a limitation).
 
 ## Related Claims
 - [Generating solutions before instruction beat studying peers' failed solutions on conceptual understanding and transfer, while studying them beat instruction first on conceptual understanding only](generating-solutions-beats-studying-peer-failures.md) — reports the opposite, with a different vicarious condition
 - [No significant differences among PF, VF-high, VF-low, and DI conditions on procedural knowledge acquisition](no-condition-effect-procedural-knowledge.md) — related
-- [Students observing high-diversity vicarious failure (VF-high) significantly outperform students in VF-low and DI conditions on conceptual knowledge](vf-high-outperforms-vf-low-and-di-conceptual.md) — related
+- [Students who observed diverse failed solution attempts before instruction scored higher on conceptual knowledge than students who observed low-diversity attempts or received instruction first](vf-high-outperforms-vf-low-and-di-conceptual.md) — related
 - [Observing the complete problem-solving-and-failing process (VF-process) was more effective for conceptual knowledge acquisition than generating one's own failed solutions (PF) prior to instruction](vf-process-outperforms-pf-conceptual-knowledge.md) — related
 - [Prior knowledge moderated the VF-process advantage over PF: the benefit of observing the process grew with prior knowledge, while in the PF condition prior knowledge showed only a small, non-significant correlation with post-test performance](prior-knowledge-moderates-vf-process-vs-pf.md) — related
 - [Students who generated their own solutions or observed the full process did not significantly outperform students who only viewed the outcomes of failed solution attempts on conceptual knowledge](pf-vf-process-not-superior-to-vf-outcome.md) — related

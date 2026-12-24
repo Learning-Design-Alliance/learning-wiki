@@ -46,5 +46,5 @@ Analysis of grade IV and VI mean scores across five successively administered fo
 
 
 ## Related Claims
-- [A single Thorndike-McCall administration deviates about 0.31 of a school year from the five-test composite; measuring monthly progress requires composites of 3 or 4 tests](single-test-deviation-composite-three-four-tests-monthly-progress.md) — related
+- [In grade IV, a class mean from one Thorndike-McCall test deviates about 0.31 of a school year from the five-test composite; the author concludes that measuring monthly progress takes composites of 3 or 4 tests](single-test-deviation-composite-three-four-tests-monthly-progress.md) — related
 - [Correlations of reading tests with Stanford mental age rise steeply from grade III to grade VI](mental-age-reading-correlation-rises-with-grade.md) — related

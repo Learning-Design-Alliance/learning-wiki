@@ -47,6 +47,6 @@ Retrospective hospital-database comparison of medication error reports over 3-mo
 ## Related Claims
 - [In the real ED workplace, interprofessional performance scores showed a small but significant rise from pre-test to post-test 10 days to 2 months after ER-VIPE in one single-group pre-post study, with communication showing the greatest gain](er-vipe-ed-workplace-mtpot-gain.md) — related
 - [ER-VIPE with co-debriefing significantly increased DSSQ-engagement relative to computer-based SIMBIE without debriefing at 1-month follow-up](ervipe-engagement-increase-versus-control.md) — related
-- [ER-VIPE with co-debriefing significantly lowered burnout relative to computer-based SIMBIE without debriefing, while the VR-based ER-VIPE arm showed no significant burnout differences](ervipe-burnout-reduction-versus-control.md) — related
+- [Health professions students who had a film, an online course and computer simulation with co-debriefing reported lower burnout at follow-up than those who had the simulation alone, while the virtual reality version did not differ from the simulation alone](ervipe-burnout-reduction-versus-control.md) — related
 - [Interprofessional TeamSTEPPS performance rose by +2.00 mTPOT points from pre-test to post-test after co-debriefed virtual SIMBIE simulation in one uncontrolled pre-post study, most for physicians](er-vipe-simulation-mtpot-gain.md) — related
 - [DSSQ-worry and DSSQ-distress decreased nonsignificantly across all three study groups](dssq-worry-distress-nonsignificant-decreases.md) — related

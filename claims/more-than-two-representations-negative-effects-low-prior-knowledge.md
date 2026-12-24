@@ -37,7 +37,7 @@ Rexigel, E., Kuhn, J., Becker, S., & Malone, S. (2024). The More the Better? A S
 
 `q2 · i?` · `quant-synthesis · r?`
 
-The article's narrative synthesis of prior empirical studies reports that "some studies presenting more than two representations have even found a negative impact on learning and problem-solving," attributed in the article to studies such as Gerjets et al. and Zheng et al. No effect size is printed for this pattern.
+The article's introduction says that "some studies presenting more than two representations have even found a negative impact on learning and problem-solving," citing Zheng et al. (2022) as an example; it cites Gerjets et al. (2009) for finding no improvement. This is background to the review, not one of its pooled results, and no effect size is printed for learners with low prior knowledge.
 
 > "Therefore, some studies presenting more than two representations have even found a negative impact on learning and problem-solving, especially for students with low prior knowledge of the context"
 
@@ -47,4 +47,4 @@ The article's narrative synthesis of prior empirical studies reports that "some 
 ## Related Claims
 - [Informative pictures relate to poorer word problem-solving performance, with negative effects from g = −1.08 to −0.08](informative-pictures-negative-effects.md) — related
 - [Contrasting problems show a graph can help on one problem and harm on another: verbal data reveal both more active graph use and more shallow, confident confirmation when graphs were present](graph-helpful-harmful-contrasting-cases.md) — related
-- [Learning with more than two external representations shows no notable differences in learning time compared to learning with two representations.](more-than-two-representations-no-learning-time-difference.md) — related
+- [Learning time did not differ significantly between more than two and exactly two external representations, on only five effects](more-than-two-representations-no-learning-time-difference.md) — related

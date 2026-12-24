@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Cognitive-purpose agents concentrate on simulate-and-experience intents and face-to-face delivery
-description: Cognitive-purpose agents concentrate on simulate-and-experience intents and face-to-face delivery
+title: "Half of the cognitive-purpose conversational agents in higher education target simulate-and-experience intents, and all of those are used face to face"
+description: "Half of the cognitive-purpose conversational agents in higher education target simulate-and-experience intents, and all of those are used face to face"
 id: cognitive-agents-simulate-experience-face-to-face
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Cognitive-purpose agents concentrate on simulate-and-experience intents and face-to-face delivery
+# Half of the cognitive-purpose conversational agents in higher education target simulate-and-experience intents, and all of those are used face to face
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Among the 14 cognitive agents, the majority target simulate-and-experience intents, all used in face-to-face programmes to provide context for education. [→ Habeeb Yusuf 2025](#habeeb-yusuf-2025)
+`q2 i?` Of the 14 cognitive agents, 7 target simulate-and-experience intents, and all 7 are used in face-to-face programmes to provide context for education; the agents for communication or reflection are mostly used in distance education. [→ Habeeb Yusuf 2025](#habeeb-yusuf-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Habeeb Yusuf, Arthur Money, Damon Daylamani-Zad. (2025). Pedagogical AI conversa
 
 `q2 · i?` · `review · r2`
 
-Review's analysis of cognitive agents (Table 5, n = 14). The article states that within this label "all the conversational agents are used for face-to-face educational programmes, with the aim of providing context to education for an improved student experience".
+Review's analysis of cognitive agents (Table 5, n = 14): 7 target simulate-and-experience, 4 reflective skills and 3 communication; 8 are used face to face and 6 in distance education. The article states that within this label "all the conversational agents are used for face-to-face educational programmes, with the aim of providing context to education for an improved student experience".
 
 > "the majority agents tend to have intents focused on the simulate and experience category"
 

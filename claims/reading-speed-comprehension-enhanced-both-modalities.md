@@ -51,6 +51,5 @@ Authors' implication drawn in the abstract from the quasi-experimental finding t
 
 ## Related Claims
 - [Experimental And Control Groups Boosted Reading Speed And Comprehension](experimental-and-control-groups-boosted-reading-speed-and-comprehension.md)
-- [The article concludes that reading comprehension in general is enhanced through collaboration and interaction](comprehension-enhanced-through-collaboration-interpretation.md) — related
 - [Enhanced letter spacing improved reading accuracy and speed in dyslexic children, but reading speed remained below typical readers in a subsequent study](enhanced-letter-spacing-improves-reading-speed-lag-persists.md) — related
 - [SMS use improved both vocabulary retention and reading comprehension among Iranian EFL learners relative to a control group](sms-vocabulary-retention-reading-comprehension-efl.md) — related

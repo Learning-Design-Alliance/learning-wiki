@@ -1,7 +1,7 @@
 ---
 type: claim
-title: External Mandate shows no significant direct relationship with Deep Revision Engagement
-description: External Mandate shows no significant direct relationship with Deep Revision Engagement
+title: "A teacher's requirement to use AI shows no significant direct relationship with university EFL students' self-reported deep revision engagement"
+description: "A teacher's requirement to use AI shows no significant direct relationship with university EFL students' self-reported deep revision engagement"
 id: external-mandate-no-direct-effect-deep-revision
 status: review
 generated:
@@ -9,26 +9,25 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-06
 sources:
   - id: li-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1871022"
     title: "Li, H. and Zhang, W. (2026). Empowerment over enforcement: unpacking the psychological drivers of AI-assisted deep revision in EFL writing. Front. Psychol. 17:1871022. https://doi.org/10.3389/fpsyg.2026.1871022"
     author: Li, H. and Zhang, W.
-    q: 3
-    i: "?"
+    q: 2
+    i: 0
     kind: associational
     rigour: 2
 ---
 
-# External Mandate shows no significant direct relationship with Deep Revision Engagement
+# A teacher's requirement to use AI shows no significant direct relationship with university EFL students' self-reported deep revision engagement
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · associational `r2` · `q2` · `i0` negligible
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The direct path from External Mandate to Deep Revision Engagement was non-significant (β = −0.013, p = 0.869). [→ Li 2026](#li-2026)
+`q2 i0` The direct path from External Mandate (being required by the instructor to use AI) to self-reported Deep Revision Engagement was non-significant (β = −0.013, p = 0.869). [→ Li 2026](#li-2026)
 
 ## Evidence
 
@@ -36,9 +35,9 @@ sources:
 
 Li, H. and Zhang, W. (2026). Empowerment over enforcement: unpacking the psychological drivers of AI-assisted deep revision in EFL writing. Front. Psychol. 17:1871022. https://doi.org/10.3389/fpsyg.2026.1871022
 
-`q3 · i?` · `associational · r2`
+`q2 · i0` · `associational · r2`
 
-Hypothesis test in the PLS-SEM structural model of 327 valid survey responses; the EM direct effect size was negligible (f² = 0.000). Equivalence was not tested; the study only failed to detect an effect.
+Hypothesis test in the PLS-SEM structural model of 327 valid responses to a cross-sectional self-report survey of Chinese university students; the EM direct effect size was negligible (f² = 0.000). Equivalence was not tested; the study only failed to detect an effect.
 
 > "In contrast, no significant relationship was found between External Mandate (EM) and Deep Revision Engagement (β = −0.013, t = 0.165, p = 0.869), since the 95% CI encompasses zero, hence not supporting H7."
 

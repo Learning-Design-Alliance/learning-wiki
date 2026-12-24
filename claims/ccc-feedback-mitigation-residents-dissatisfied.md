@@ -47,4 +47,4 @@ Open-ended resident questionnaires after each meeting (response rates 75%, 18 of
 ## Related Claims
 - [The CCC did not evaluate whether residents had addressed feedback provided after the previous meeting, leaving the feedback loop open](ccc-did-not-close-feedback-loop.md) — related
 - [Repeated PD mitigation of a resident-raised issue subverts an apparently dialogic exchange into a pseudo-dialogue dominated by the PD agenda](repeated-mitigation-subverts-dialogue-into-pseudo-dialogue.md) — related
-- [Structured CCC discussions based on multiple assessment data and perspectives identify problematic and excellent resident performance that individual members would not have recognized](ccc-group-discussion-identifies-problematic-excellent-performance.md) — related
+- [Members of a paediatric clinical competency committee said that structured group discussion revealed problematic and excellent resident performance they would not have recognised alone](ccc-group-discussion-identifies-problematic-excellent-performance.md) — related

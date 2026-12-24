@@ -45,7 +45,7 @@ Randomized comparison of 60 medical students without prior LLETZ experience assi
 
 
 ## Related Claims
-- [LEEP scores improved over five attempts on both simulators, but only the in-house simulator retained statistically significant pairwise gains after correction](leep-learning-progression-in-house-only-significant-pairwise.md) — related
+- [Novices' excision scores improved steadily over five attempts on an in-house 3D-printed simulator, while early gains on a commercial simulator were not sustained](leep-learning-progression-in-house-only-significant-pairwise.md) — related
 - [Blinded expert video assessment showed significantly higher checklist, GRS, and overall scores for the in-house simulator from the third attempt onward](blinded-video-assessment-favors-in-house-simulator.md) — related
 - [Student feedback showed high satisfaction with both simulators, with only one statistically significant questionnaire difference between groups](student-satisfaction-both-simulators-high.md) — related
 - [R0 resection rates were higher with the in-house simulator in the third and fourth attempts, but the difference did not reach statistical significance](r0-resection-rates-higher-in-house-not-significant.md) — related

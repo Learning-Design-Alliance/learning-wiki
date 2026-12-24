@@ -48,7 +48,7 @@ Descriptive trend reported from one-way ANOVA results displayed in Figure 1 and 
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Both CI and SI groups significantly outperformed the control group on recognizing English request hedges, with no significant difference between the two treatments](both-treatments-beat-control-ajt.md) — related
+- [Two input-based ways of teaching English request hedges both beat no pragmatics teaching at judging which requests are acceptable, with no significant difference between them](both-treatments-beat-control-ajt.md) — related
 - [Combined pragmalinguistics- and sociopragmatics-focused input-based instruction (CI) produced significantly better written production of English request hedges than sociopragmatics-focused instruction alone (SI) and a control group](ci-beats-si-control-dct-request-hedges.md) — related
 - [Cognitive training gains are maintained or further enhanced at two-month follow-up](act-cognitive-gains-sustained-follow-up.md) — related
 - [Both groups lost a statistically significant number of learnt words between the immediate post-test and the delayed test ten days later](vocabulary-loss-delayed-post-test-both-groups.md) — related

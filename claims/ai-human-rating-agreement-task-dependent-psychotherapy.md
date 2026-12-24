@@ -65,4 +65,3 @@ The review reports an automated assessment study of therapy transcripts in which
 
 
 ## Related Claims
-- [SP ratings and blinded third-party rater consensus show moderate-to-strong agreement](sp-tp-rater-agreement-moderate-strong.md) — related

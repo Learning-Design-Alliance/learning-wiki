@@ -47,4 +47,4 @@ Non-randomised comparison with a participatory lecture group: "a medium effect s
 
 ## Related Claims
 - [Embodied Modeling Group Higher Astronomy Explanations](embodied-modeling-group-higher-astronomy-explanations.md)
-- [Post-interviews with props and embodiment revealed understanding of macro–micro particle changes that the multiple-choice post-test did not capture.](step-interview-surfaces-micro-micro-understanding.md) — related
+- [First- and second-graders showed understanding of particle behavior in interviews with props and gestures that the two hardest multiple-choice items did not capture](step-interview-surfaces-micro-micro-understanding.md) — related

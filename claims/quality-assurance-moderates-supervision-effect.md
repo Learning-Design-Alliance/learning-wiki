@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Supervision alone is positively associated with clinical quality only in facilities with quality assurance activities
-description: Supervision alone is positively associated with clinical quality only in facilities with quality assurance activities
+title: "Supervision alone is associated with better clinical quality in facilities with quality assurance activities, but not in facilities without them"
+description: "Supervision alone is associated with better clinical quality in facilities with quality assurance activities, but not in facilities without them"
 id: quality-assurance-moderates-supervision-effect
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Supervision alone is positively associated with clinical quality only in facilities with quality assurance activities
+# Supervision alone is associated with better clinical quality in facilities with quality assurance activities, but not in facilities without them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In facilities lacking quality assurance activities, supervision alone was not significantly related to quality of care; in facilities implementing them, it was. [→ Li Mengyao 2026](#li-mengyao-2026)
+`q2 i?` In facilities lacking quality assurance activities, supervision alone was not significantly related to quality of care; in facilities implementing them, it was positively associated (coefficient = 0.290). [→ Li Mengyao 2026](#li-mengyao-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Li Mengyao, Zhou Zhongliang, Mitchell Rebecca, Wang Dan, Boyle Brendan, Wang Wen
 
 `q2 · i?` · `associational · r3`
 
-Subgroup multilevel regression comparing facilities that implemented quality assurance activities (n = 8764) with those that did not (n = 10315). The non-implemented subgroup showed a non-significant coefficient of −0.097, so the effect holds only in one subgroup.
+Subgroup multilevel regression comparing facilities that implemented quality assurance activities (n = 8764) with those that did not (n = 10315). The non-implemented subgroup showed a non-significant coefficient of −0.097, while the subgroup with these activities showed a positive one. The same pattern appeared for facilities with a data collection system (0.130, against a non-significant −0.166 without one).
 
 > "However, in health facilities implementing quality assurance activities, supervision alone was positively associated with quality of care (coefficient = 0.290; 95% CI = 0.14, 0.44)."
 

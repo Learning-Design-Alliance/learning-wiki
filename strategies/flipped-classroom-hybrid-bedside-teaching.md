@@ -40,7 +40,7 @@ The authors propose that "flipped-classroom concepts, in which theoretical knowl
 
 ## Claims
 
-- [A blended/hybrid flipped calculus course with an FC Orientation module improved student learning performance and perceptions significantly over the traditional lecture format](../claims/spencer-2022-hybrid-fc-improved-performance.md) [+W]
+- [Students in a blended/hybrid flipped calculus course with a flipped-classroom orientation module performed better and had more favourable perceptions than in the traditional lecture format](../claims/spencer-2022-hybrid-fc-improved-performance.md) [+W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Learn

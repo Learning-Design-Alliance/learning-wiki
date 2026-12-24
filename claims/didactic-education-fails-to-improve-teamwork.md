@@ -51,7 +51,7 @@ Moderator analysis (Table 3) of training method in the teamwork pool: workshop d
 ## Related Claims
 - [HF simulation shows no significant benefit for satisfaction, confidence, or teamwork behaviors, and no long-term knowledge retention benefit](hf-simulation-null-secondary-outcomes.md) — reports the opposite
 - [Comparative ISBTT studies suggest simulation added to training improves collaborative behaviors, with mixed results for modality and interprofessional versus uniprofessional comparisons](isbtt-comparative-studies-mixed-results.md) — related
-- [Condensed TeamSTEPPS training coupled with simulation exercises reduced weighted adverse outcome scores, whereas training alone did not](simulation-plus-teamtraining-reduced-adverse-outcomes.md) — related
+- [In one study, weighted adverse outcome scores fell in the group given condensed TeamSTEPPS training plus simulation exercises, but not in the training-only group](simulation-plus-teamtraining-reduced-adverse-outcomes.md) — related
 - [Adding simulation to online patient-safety training improved nursing students' patient safety competency, but adding classroom teaching to clinical simulation did not further improve teamwork attitudes](blended-simulation-versus-simulation-alone-mixed.md) — related
 - [NTS training programs in ICUs are associated with improved teamwork, situational awareness, leadership and communication behaviors, with varying evidence certainty](nts-training-icu-improves-teamwork-behaviors.md) — related
 - [Teamwork training interventions produce significant positive effects on team performance in controlled studies](teamwork-training-improves-team-performance.md) — a broader claim this one bears on

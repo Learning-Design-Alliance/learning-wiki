@@ -17,7 +17,7 @@ sources:
 # Allocate PD resources to high-cost but effective coaching programs for teachers most in need, rather than lower-cost programs for all teachers
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (1 quant-synthesis, 1 qualitative), `q2` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 6 studies (3 causal, 2 quant-synthesis, 1 qualitative), `q2`–`q4` · 4 of 6 report an effect size · 2 claims rest on one study
 
 ## Description
 In the policy discussion, the authors recommend that given the tens of billions spent annually on PD with limited results, administrators judge whether current expenditures could be used more effectively. They propose "to allocate resources to high-cost but effective PD programs for teachers most in need of support, such as coaching, rather than to lower-cost but less-effective programs for all teachers." They also recommend exploring ways to minimize costs while maintaining efficacy, including virtual coaching.

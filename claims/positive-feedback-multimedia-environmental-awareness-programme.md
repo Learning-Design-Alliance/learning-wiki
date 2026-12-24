@@ -45,4 +45,4 @@ Descriptive analysis of the Part I yes/no feedback questionnaire completed by 20
 
 
 ## Related Claims
-- [Usability evaluations of e-learning interventions in undergraduate clinical medicine uniformly reported positive feedback, with simple intuitive interactive design identified as key](elearning-usability-evaluations-all-positive.md) — a broader claim this one bears on
+- [All twelve usability evaluations in a review of e-learning for undergraduate clinical medicine were positive, but only one used a formal tool; that study called for simple, intuitive, interactive and enjoyable design](elearning-usability-evaluations-all-positive.md) — a broader claim this one bears on

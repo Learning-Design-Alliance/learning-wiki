@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Integrated teaching raises satisfaction with the teaching approach on learning interest, disease comprehension, and clinical reasoning, but not on research awareness or communication
-description: Integrated teaching raises satisfaction with the teaching approach on learning interest, disease comprehension, and clinical reasoning, but not on research awareness or communication
+title: "Residents taught with integrated clinical pathways and cases rated the teaching higher for learning interest, disease comprehension and clinical reasoning, but not for research awareness or communication"
+description: "Residents taught with integrated clinical pathways and cases rated the teaching higher for learning interest, disease comprehension and clinical reasoning, but not for research awareness or communication"
 id: integrated-teaching-approach-survey-mixed
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Integrated teaching raises satisfaction with the teaching approach on learning interest, disease comprehension, and clinical reasoning, but not on research awareness or communication
+# Residents taught with integrated clinical pathways and cases rated the teaching higher for learning interest, disease comprehension and clinical reasoning, but not for research awareness or communication
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The integrated approach significantly enhanced learning engagement (4.54 ± 0.09 vs. 3.81 ± 0.13, p = 0.000), comprehension and management of diseases (4.43 ± 0.10 vs. 4.07 ± 0.14, p = 0.040), and clinical reasoning skills (4.61 ± 0.07 vs. 4.12 ± 0.13, p = 0.001). [→ Chen Xiaolin 2026](#chen-xiaolin-2026)
-`q3 i?` No statistically significant differences were found for awareness of emerging technologies and scientific research advancements, or for communication and interpersonal skills. [→ Chen Xiaolin 2026 (2)](#chen-xiaolin-2026-2)
+`q3 i?` On a five-point survey, residents in the integrated group rated the teaching higher for raising learning interest (4.54 ± 0.09 vs. 3.81 ± 0.13, p = 0.000), helping them understand and manage diseases (4.43 ± 0.10 vs. 4.07 ± 0.14, p = 0.040), and developing clinical reasoning (4.61 ± 0.07 vs. 4.12 ± 0.13, p = 0.001). [→ Chen Xiaolin 2026](#chen-xiaolin-2026)
+`q3 i?` Ratings did not differ significantly for awareness of emerging technologies and scientific research advancements, or for communication and interpersonal skills. [→ Chen Xiaolin 2026 (2)](#chen-xiaolin-2026-2)
 
 ## Evidence
 
@@ -61,7 +61,7 @@ The same survey found no significant group differences on two of its five dimens
 > "However, no statistically significant differences were observed between the two groups of residents in terms of improvements in awareness of emerging technologies and scientific research advancements, or in communication and interpersonal skills."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The methods say residents were assigned by a random number table, but the ethics statement says the teaching method was "voluntarily chosen by participating students". Table 2 also prints t = 0.07 for pre-training Mini-CEX means of 14.9 ± 0.5 and 15.9 ± 0.4 (SEM), which does not fit those figures.
 
 ## Related Claims
 - [Integrated clinical pathway and case-based teaching yields higher post-training theoretical examination scores than traditional teaching in endocrinology residency](clinical-pathway-cbt-higher-theoretical-scores.md) — related

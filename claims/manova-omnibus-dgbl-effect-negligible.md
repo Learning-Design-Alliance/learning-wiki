@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The omnibus multivariate effect of the digital game delivery method on the two achievement outcomes was non-significant with a small printed effect size (Partial η² = .04)
-description: The omnibus multivariate effect of the digital game delivery method on the two achievement outcomes was non-significant with a small printed effect size (Partial η² = .04)
+title: "A 10-day digital game on swine diseases gave no significant difference from lecture and discussion in students' animal science or mathematics scores"
+description: "A 10-day digital game on swine diseases gave no significant difference from lecture and discussion in students' animal science or mathematics scores"
 id: manova-omnibus-dgbl-effect-negligible
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Bunch, J. C., Robinson, J. S., Edwards, M. C., & Antonenko, P. D. (2014). How a Serious Digital Game Affected Students' Animal Science and Mathematical Competence in Agricultural Education. Journal of Agricultural Education, 55(3), 57-71. https://doi.org/10.5032/jae.2014.03057"
     author: "Bunch, J. C., Robinson, J. S., Edwards, M. C., & Antonenko, P. D."
     q: 3
-    i: 2
+    i: 1
     kind: causal
     rigour: 2
 ---
 
-# The omnibus multivariate effect of the digital game delivery method on the two achievement outcomes was non-significant with a small printed effect size (Partial η² = .04)
+# A 10-day digital game on swine diseases gave no significant difference from lecture and discussion in students' animal science or mathematics scores
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Pillai's trace did not reveal statistically significant between-group differences on the combined SHME and SME outcomes (p > .05), with a printed partial eta squared of .04 that the authors characterized as negligible. [→ Bunch 2014](#bunch-2014)
+`q3 i1` Pillai's trace did not reveal statistically significant between-group differences on the combined SHME and SME outcomes (p > .05), with a printed partial eta squared of .04 that the authors characterized as negligible. [→ Bunch 2014](#bunch-2014)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Bunch, J. C., Robinson, J. S., Edwards, M. C., & Antonenko, P. D. (2014). How a Serious Digital Game Affected Students' Animal Science and Mathematical Competence in Agricultural Education. Journal of Agricultural Education, 55(3), 57-71. https://doi.org/10.5032/jae.2014.03057
 
-`q3 · i2` · `causal · r2`
+`q3 · i1` · `causal · r2`
 
-MANOVA on the two dependent variables (SHME and SME scores) in the quasi-experimental study; the quote reports "V = 0.04, F(2, 94) = 1.84, p > .05". The article separately reports the treatment effect size as a "negligible (Thalheimer & Cook, 2002) effect (Partial η 2 = .04)".
+MANOVA on the two dependent variables (SHME and SME scores) in a study the authors call quasi-experimental, in which nine volunteer teachers and their classes were randomly assigned to the game or to lecture and discussion; the quote reports "V = 0.04, F(2, 94) = 1.84, p > .05". The article separately reports the treatment effect size as a "negligible (Thalheimer & Cook, 2002) effect (Partial η 2 = .04)".
 
 > "The multivariate test statistic, Pillai's trace, did not reveal statistically significant between-group differences as a result of the treatment ( V = 0.04, F(2, 94) = 1.84, p > .05)"
 

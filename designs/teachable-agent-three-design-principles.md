@@ -17,7 +17,7 @@ sources:
 # Three design principles for teachable agents: visible thinking, independent performance with recursive feedback, and student responsibility for the agent
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article organizes teachable agent (TA) design around three principles drawn from the learning sciences: the TA "makes its thought processes visible"; it "exhibits independent performance to produce recursive feedback," grounded in Premack's recursive thought and the prote´ge´ effect; and it engenders social responsibility toward the agent (naming, customization, game rewards). The authors stress the main value is that the principles "bring these positive learning mechanisms together into a single learning technology," instantiated in Betty's Brain.

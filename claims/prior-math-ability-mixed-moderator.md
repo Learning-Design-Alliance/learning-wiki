@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Prior mathematical ability moderates tablet-DGBL gains, with mixed direction across studies
-description: Prior mathematical ability moderates tablet-DGBL gains, with mixed direction across studies
+title: "Evidence on whether children's prior mathematical ability changes how much they gain from tablet maths games is mixed"
+description: "Evidence on whether children's prior mathematical ability changes how much they gain from tablet maths games is mixed"
 id: prior-math-ability-mixed-moderator
 status: review
 generated:
@@ -9,26 +9,25 @@ generated:
   at: 2026-10-28
 evidence_strength: mixed
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: jing-chen-2026
     resource: "https://doi.org/10.1007/s11423-026-10626-x"
     title: "Jing Chen. (2026). A systematic review of using tablet games to promote early math learning in preschool settings: effectiveness and influencing factors. Educational technology research and development. https://doi.org/10.1007/s11423-026-10626-x"
     author: Jing Chen
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: 3
 ---
 
-# Prior mathematical ability moderates tablet-DGBL gains, with mixed direction across studies
+# Evidence on whether children's prior mathematical ability changes how much they gain from tablet maths games is mixed
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · review `r3` · `q3`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Evidence on prior mathematical ability as a moderator is mixed: some studies found lower-prior-ability children progressed best, others found high- or medium-ability children improved more, and others found similar effects regardless of baseline. [→ Jing Chen 2026](#jing-chen-2026)
+`q3 i?` Evidence on prior mathematical ability as a moderator is mixed: some studies found lower-prior-ability children progressed best, others found high- or medium-ability children improved more, and others found similar effects regardless of baseline. [→ Jing Chen 2026](#jing-chen-2026)
 
 ## Evidence
 
@@ -36,7 +35,7 @@ sources:
 
 Jing Chen. (2026). A systematic review of using tablet games to promote early math learning in preschool settings: effectiveness and influencing factors. Educational technology research and development. https://doi.org/10.1007/s11423-026-10626-x
 
-`q2 · i?` · `review · r3`
+`q3 · i?` · `review · r3`
 
 Narrative review synthesis of 16 articles coding prior math ability: some found lower-ability children gained most, others found high-level (DePascale et al., 2024; Schacter et al., 2016) or medium-level (Thai et al., 2022) prior ability children improved more, and others found effects similar regardless of baseline.
 

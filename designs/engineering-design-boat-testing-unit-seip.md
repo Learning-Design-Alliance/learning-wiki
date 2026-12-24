@@ -17,7 +17,7 @@ sources:
 # Engineering Design boat-testing unit in a first-grade SEIP classroom
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 An instructional unit developed by the teacher Krysta and the first author, part of a unit on Engineering Design whose goals were developing appreciation for iterative design and understanding physical variables affecting designs. Students read a fictional story, agreed to help a mouse cross a deep river, and groups built boats or bridges, drawing, building, testing, identifying improvements, and retesting in 75-minute sessions. Data came from videotaping each of the five sessions; the analyzed third session used a water-filled vat and toy mouse.
@@ -38,7 +38,7 @@ An instructional unit developed by the teacher Krysta and the first author, part
 - understanding physical variables affecting floating and stability
 
 ### Claims
-- [Shared Tangible Phenomena Foster Ell Discourse Contributions](../claims/shared-tangible-phenomena-foster-ell-discourse-contributions.md) [+M]
+- [Shared Tangible Phenomena Foster Ell Discourse Contributions](../claims/shared-tangible-phenomena-foster-ell-discourse-contributions.md) [+W]
 
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): the unit's core sequence runs the iterative design cycle—launching an authentic challenge (help a toy mouse cross a river), building boat/bridge prototypes, testing them in a water vat, identifying improvements, and retesting across sessions

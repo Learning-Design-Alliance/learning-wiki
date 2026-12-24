@@ -47,6 +47,6 @@ Pre/post CLASS comparison for the combined full-contact cohorts (N = 70, academi
 ## Related Claims
 - [The limited contact teaching group scored lower in pre-survey favorable answers than the full contact teaching group, and its gains did not close the gap](remote-high-school-lower-entry-expert-like-thinking.md) — related
 - [Limited contact teaching produced moderate positive gains in expert-like thinking, concentrated in the same statements most harmed by remote learning](limited-contact-teaching-positive-attitude-gains.md) — related
-- [Ordinary physics courses produce negative or zero shifts in students' expert-like beliefs, while model-building and explicit belief-development courses produce positive shifts](physics-instruction-belief-shifts-meta-analysis.md) — a broader claim this one bears on
+- [Students' expert-like beliefs about physics fell on average in ordinary physics courses and rose in courses focused on model-building or on developing beliefs](physics-instruction-belief-shifts-meta-analysis.md) — a broader claim this one bears on
 - [A year of fully remote learning systematically decreased expert-like thinking in first-year physics majors, with no category showing positive gains](remote-year-decreased-expert-like-thinking.md) — related
 - [CLASP students' expert-like epistemologies (MPEX-II) were statistically unchanged over the quarter, unlike the declines reported for most standard and many reformed physics classes](clasp-mpex-epistemologies-unchanged.md) — related

@@ -47,5 +47,4 @@ Student validation using think-aloud interviews with four students; the intervie
 ## Related Claims
 - [Cognitive interviewing informed differentiated item-level decisions for ITEM: 11 questions received proposed wording or contextual revisions, 2 presentation-only modifications, and 6 were retained unchanged, with no items removed](item-item-level-decision-distribution.md) — related
 - [Native Arabic-speaking medical students identified comprehension or response-process problems in 47.5% (19/40) of ITEM questions, occurring across all 5 domains and most frequent in immersion and usability](item-cognitive-interview-19-of-40-problematic.md) — related
-- [The understand-solve-check cognitive model accounted for 71% of protocol subjects' verbalizations](cognitive-model-captures-71-percent-verbalizations.md) — related
 - [The strength of the relationship between metacognitive measures and academic achievement depends on the operationalisation, with think-aloud protocols correlating highly and self-report questionnaires weakly](protocol-type-moderates-metacognition-achievement-link.md) — related

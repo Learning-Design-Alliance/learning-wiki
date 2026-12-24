@@ -45,7 +45,7 @@ Whole-sample t-test on LÆS literate-test pass rates in May 2023: 58% of girls (
 ## Related Claims
 - [READ-approach advantage on literacy held for both girls and boys separately](read-approach-advantage-both-genders.md) — related
 - [In SPELL+HOME, boys benefited more than girls on second-grade text comprehension](spell-gender-moderation-spell-home-text-comprehension.md) — related
-- [Exploratory sub-group analyses suggested PAL worked better for girls than boys in literacy and numeracy, with small effects](pal-gender-subgroup-girls-benefit.md) — related
+- [Physically Active Lessons had no overall effect on attainment; an exploratory analysis suggested girls gained more than boys in literacy, but not significantly in numeracy](pal-gender-subgroup-girls-benefit.md) — related
 - [Girls scored lower than boys on fifth grade Numerical Operations, with the gap smaller in earlier grades, but no sex difference in fifth grade word reading](sex-difference-fifth-grade-numerical-operations.md) — related
 - [Comics use showed significant interaction effects with class and gender on interest in reading, with gains among fourth-grade boys and fifth-grade pupils of both genders](comics-subgroup-interest-gains.md) — related
 - [Second-graders following the READ approach in Vestmannaeyjar outperformed peers in standard-curriculum Icelandic schools on the LÆS literacy test](read-approach-higher-literacy-rates.md) — related

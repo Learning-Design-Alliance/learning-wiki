@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Medical students using spaced study followed by quizzing achieved significantly higher recall accuracy than quiz-only students in sessions s1 and s2
-description: Medical students using spaced study followed by quizzing achieved significantly higher recall accuracy than quiz-only students in sessions s1 and s2
+title: "Medical students who studied the material before quizzing themselves rated their own recall higher than quiz-only students, with 20 more minutes per session"
+description: "Medical students who studied the material before quizzing themselves rated their own recall higher than quiz-only students, with 20 more minutes per session"
 id: study-quiz-group-higher-recall-accuracy
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-10
 sources:
   - id: taveira-gomes-t-2015
     resource: "https://doi.org/10.1186/s12909-014-0275-0"
@@ -29,16 +28,16 @@ sources:
     rigour: 2
 ---
 
-# Medical students using spaced study followed by quizzing achieved significantly higher recall accuracy than quiz-only students in sessions s1 and s2
+# Medical students who studied the material before quizzing themselves rated their own recall higher than quiz-only students, with 20 more minutes per session
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2015 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Taveira-Gomes T 2015: the intervention came bundled with another change · Taveira-Gomes T 2015 (2): the intervention came bundled with another change (an additional 20-minute study task and greater total time-on-task in the study-quiz group) (read from the study by two models, 2026-11-09)
 
 ## Subclaims
-`q3 i3` The study-quiz group achieved a sharper increase in recall accuracy than the quiz group, with statistically significant between-group differences in s1 and s2. [→ Taveira-Gomes T 2015](#taveira-gomes-t-2015)
-`q3 i3` The repeated-measures ANOVA showed a large session effect (eta-squared 0.32) and group effect (eta-squared 0.27); the interactions explained very little variance. [→ Taveira-Gomes T 2015](#taveira-gomes-t-2015)
+`q3 i3` Self-graded recall rose from 27% to 73% to 82% over three weekly sessions in the study-quiz group and from 24% to 33% to 42% in the quiz-only group, with significant group differences in the second and third sessions; the study-quiz group also had 20 more minutes with the material in each of those sessions. [→ Taveira-Gomes T 2015](#taveira-gomes-t-2015)
+`q3 i3` The repeated-measures ANOVA on self-graded recall showed a large session effect (eta-squared 0.32) and group effect (eta-squared 0.27); the interactions explained very little variance. [→ Taveira-Gomes T 2015](#taveira-gomes-t-2015)
 
 ## Evidence
 
@@ -48,7 +47,7 @@ Taveira-Gomes T, Prado-Costa R, Severo M, Ferreira MA. (2015). Characterization 
 
 `q3 · i3` · `causal · r2`
 
-Randomized laboratory experiment with 96 medical students (94 completed s0; 47 per group at end) split by simple randomization into quiz and study-quiz groups across three weekly sessions. The study-quiz group "achieved a sharper increase in recall accuracy than the quiz group"; the printed eta-squared values were 0.32 (session) and 0.27 (group).
+Randomized laboratory experiment with 96 medical students (94 completed s0; 47 per group at end) split by simple randomization into quiz and study-quiz groups across three weekly sessions. Students answered open questions in their heads and graded their own recall on a four-point scale, so no knowledge test was scored. In the second and third sessions the study-quiz group studied for 20 minutes and then took the same 15-minute quiz as the quiz group, and the authors think the extra time on task is the most likely explanation. The study-quiz group "achieved a sharper increase in recall accuracy than the quiz group"; the printed eta-squared values were 0.32 (session) and 0.27 (group).
 
 > "In the study-quiz group, recall accuracy increased from 27% at s0 to 73% at s1 (p <0.001) to 82% at s2 (p <0.001). At session s0, there were no differences in recall accuracy between groups. During s1 and s2, recall accuracy differences between groups were statistically significant (p <0.001)."
 

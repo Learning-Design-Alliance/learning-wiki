@@ -45,5 +45,5 @@ Wald-test DIF results for race (white vs. non-white, N = 497) in histology, repo
 
 
 ## Related Claims
-- [Statistically significant DIF appears in 20%, 15%, and 11% of items on anatomy, histology, and physiology preclinical exams respectively](dif-prevalence-three-preclinical-courses.md) — a broader claim this one bears on
+- [At one medical school, 20% of anatomy, 15% of histology and 11% of physiology exam items functioned differently by sex or race](dif-prevalence-three-preclinical-courses.md) — a broader claim this one bears on
 - [Sex-related DIF favoring male students was found in all three courses, most frequently in anatomy (14% of items)](sex-dif-favoring-males-preclinical.md) — related

@@ -17,7 +17,7 @@ sources:
 # Integrate VR with traditional training methods and validate with large-scale multicenter trials before wide promotion
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 9 claims (4 for, 5 mixed) · 4 studies (2 review, 1 causal, 1 quant-synthesis), `q2`–`q3` · 2 of 4 report an effect size · 9 claims rest on one study
+> **Evidence** · 9 claims (4 for, 5 mixed) · 4 studies (2 review, 1 causal, 1 quant-synthesis), `q3` · 2 of 4 report an effect size · 9 claims rest on one study
 
 ## Description
 Based on findings that NIVR matched conventional training on knowledge and drill scores while speeding some tasks, the authors recommend that "policy makers should proceed cautiously when promoting VR training and consider integrating various training methods to ensure comprehensive skill improvement for nurses." They call for validation "through large-scale, multicenter, randomized controlled trials", task efficiency assessment mechanisms, and exploration of long-term and cross-disciplinary applications.
@@ -42,9 +42,9 @@ Based on findings that NIVR matched conventional training on knowledge and drill
 - [NIVR training sped up patient reception and ward-exit tasks only, with no significant difference in the other four tasks](../claims/nivr-faster-task3-task6-only.md) [~W]
 - [NIVR simulation training and conventional training produced no significant difference in OSCE drill scores](../claims/nivr-isolation-training-no-drill-score-difference.md) [~W]
 - [Nonimmersive VR simulation training produced no significant difference in theoretical test scores compared with conventional training](../claims/nivr-isolation-training-no-theoretical-score-difference.md) [~W]
-- [Nurses trained with NIVR simulation completed the six OSCE tasks significantly faster than conventionally trained nurses](../claims/nivr-training-faster-total-task-completion.md) [+W]
+- [Nurses trained with NIVR simulation completed six OSCE tasks in less total time than conventionally trained nurses, with significant gains on two of the six tasks and no difference in scores](../claims/nivr-training-faster-total-task-completion.md) [+W]
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](../claims/ir-dental-equivalence-mixed-findings.md) [~W]
-- [Virtual haptic drilling training achieved outcomes similar to conventional practice in less time in restorative dentistry](../claims/ir-shortens-dental-training-duration.md) [+W]
+- [In one restorative dentistry trial, practice on a haptic virtual simulator took less drilling time than practice on plastic teeth, with similar outcomes reported](../claims/ir-shortens-dental-training-duration.md) [+W]
 - [VR-based anatomy teaching moderately improves learners' examination scores compared with traditional or 2D digital methods](../claims/vr-anatomy-teaching-improves-test-scores.md) [+W]
 - [VR module matched a textbook on anatomy knowledge at pre-, post- and retention testing while being rated more engaging and motivating (Stepan et al.)](../claims/stepan-vr-equal-knowledge-higher-motivation.md) [~W]
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](../claims/kockro-3d-lecture-noninferior-rated-better.md) [+W]

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Knowledge retention measured 4 weeks after instruction is higher for topics learned through self-directed learning than for topics learned through didactic lecture
-description: Knowledge retention measured 4 weeks after instruction is higher for topics learned through self-directed learning than for topics learned through didactic lecture
+title: "Four weeks after instruction, medical students taught by self-directed learning scored higher on retention MCQs than students taught by didactic lecture"
+description: "Four weeks after instruction, medical students taught by self-directed learning scored higher on retention MCQs than students taught by didactic lecture"
 id: sdl-four-week-retention-exceeds-didactic-lecture
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: arora-samridhi-2025
     resource: "https://doi.org/10.4103/aam.aam_104_25"
@@ -29,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# Knowledge retention measured 4 weeks after instruction is higher for topics learned through self-directed learning than for topics learned through didactic lecture
+# Four weeks after instruction, medical students taught by self-directed learning scored higher on retention MCQs than students taught by didactic lecture
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` On the retention test conducted 4 weeks after the sessions, the SDL-taught topic scored 6.61 ± 0.73 versus 6.01 ± 0.71 for the lecture-taught topic, P = 0.0009. [→ Arora Samridhi 2025](#arora-samridhi-2025)
+`q2 i?` On the retention test conducted 4 weeks after the sessions, the batch taught by SDL scored 6.61 ± 0.73 versus 6.01 ± 0.71 for the batch taught by lecture, P = 0.0009. [→ Arora Samridhi 2025](#arora-samridhi-2025)
 `q2 i?` Comparing retention 4 weeks after the SDL session, SDL scored 6.99 ± 0.68 versus 6.31 ± 0.779 for didactic lecture, P = 0.0001. [→ Arora Samridhi 2025 (2)](#arora-samridhi-2025-2)
 
 ## Evidence
@@ -62,16 +61,16 @@ Second retention comparison in the same 4-week follow-up: "Didactic lecture 6.31
 > "Comparing mean scores of the retention test conducted 4 weeks after the SDL session. Didactic lecture 6.31 ± 0.779 and SDL 6.99 ± 0.68 Student’s paired t-test, P = 0.0001"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are unreliable: P = 0.0009 for 7.13±1.23 vs 7.43±0.75 (n = 62 each) should be about .10; paired t-tests are named for comparisons of different batches; the demographic table lists groups of 30, not 62, with implausible weight SDs (1.6-1.9 kg).
 
 ## Related Claims
-- [First-year medical students score higher on immediate post-session MCQs after a self-directed learning session than after a didactic lecture on the same clinical anatomy topics](sdl-posttest-scores-exceed-didactic-lecture-clinical-anatomy.md) — related
+- [First-year medical students scored higher on an immediate MCQ after self-directed learning than after a lecture on radial nerve injury, with a much smaller difference on median nerve injury](sdl-posttest-scores-exceed-didactic-lecture-clinical-anatomy.md) — related
 - [High school students taught with self-study followed by discussion achieved higher immediate retention and near-transfer scores than those taught with lecture followed by discussion](self-study-discussion-immediate-retention-transfer-high-school.md) — related
 - [Students taught with the Learning Together technique retained significantly more psychology knowledge on a delayed test than lecture-taught students](learning-together-greater-knowledge-retention.md) — related
 - [Eighth-standard students taught mathematics through cooperative learning achieved higher gain scores than control-group students taught by lecture method](cooperative-learning-higher-math-gain-scores-eighth-standard.md) — related
 - [Four weeks post-intervention, midwifery students taught childbirth-protocol topics via gamification showed significantly higher knowledge scores than students taught the same topics by lecture](gamification-higher-childbirth-knowledge-four-weeks.md) — related
 - [Understanding and knowledge retention is the same for basic-science topics taught by PBL and by lectures among Nepalese medical students](pbl-lecture-equal-retention-basic-science-nepal.md) — reports the opposite
-- [Skills taught with hands-on simulator practice are retained better at 4 weeks, and lecture-only teaching shows the greatest learning decay](simulator-practice-better-four-week-retention.md) — related
+- [Medical students who practised catheterisation on a simulator scored higher four weeks later than those who only watched or had a lecture, and the lecture-only group's scores fell most](simulator-practice-better-four-week-retention.md) — related
 - [Lectures followed by direct activities worked well, enabling students to try skills immediately after the lecture](lectures-followed-by-activities-worked.md) — related
 - [Knowledge measured by MCQ decays significantly between immediate post-lecture testing and delayed testing 8–12 weeks later, regardless of lecture format](mcq-decay-8-12-weeks-after-lectures.md) — related
 - [CBPD-CM students outperformed didactic-lecture students on immediate posttests for both pathology topics (p < 0.0001)](cbpd-cm-outperformed-dl-posttest.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Integrated STEM education raised academic achievement post-test means above constructivist teaching but not significantly in 6th-grade science
-description: Integrated STEM education raised academic achievement post-test means above constructivist teaching but not significantly in 6th-grade science
+title: "Integrated STEM education and constructivist teaching did not differ significantly on the academic achievement post-test in 6th-grade science"
+description: "Integrated STEM education and constructivist teaching did not differ significantly on the academic achievement post-test in 6th-grade science"
 id: integrated-stem-aat-posttest-no-significant-difference
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Integrated STEM education raised academic achievement post-test means above constructivist teaching but not significantly in 6th-grade science
+# Integrated STEM education and constructivist teaching did not differ significantly on the academic achievement post-test in 6th-grade science
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -42,7 +42,7 @@ Quasi-experimental pre-test–post-test control-group study of 44 6th graders (2
 > "Integrated STEM education increases the academic achievement averages more than the constructivist approach, but this does not make a meaningful difference."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 9 cannot be right: t = 4.095 with 21 df is printed as p = 0.124 (it is below .001), and its delayed-test means (10.25, 12.86) differ from Table 8 (9.50, 11.86).
 
 ## Related Claims
 - [Integrated STEM education and constructivist teaching did not differ significantly on one-year academic achievement permanence, with higher means in the STEM group](integrated-stem-aat-permanence-no-significant-difference.md) — related

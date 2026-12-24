@@ -46,5 +46,5 @@ Linear mixed models in the randomized trial of 45 preschoolers showed "greater g
 
 ## Related Claims
 - [The STP-PreK Enhanced group shows greater growth in emotion regulation and executive functioning than the other groups](self-regulation-greater-growth-enhanced.md) — related
-- [Adding social–emotional and self-regulation training to an intensive summer readiness class yields greater growth in academic achievement than parent training or standard summer programming](stp-prek-enhanced-academic-growth.md) — related
+- [Adding social–emotional and self-regulation training to an intensive summer readiness class yields greater growth on a standardized achievement test than parent training or standard summer programming](stp-prek-enhanced-academic-growth.md) — related
 - [All three intervention programs were feasible, attended, and satisfying to families](three-program-feasibility-attendance-satisfaction.md) — related

@@ -46,7 +46,7 @@ The review reports this finding from one included observational study of 38 teac
 
 
 ## Related Claims
-- [Teachers used platform data mainly to understand learning processes and derived differentiation, individualization, and whole-class instructional actions](platform-data-instructional-actions-differentiation.md) — a broader claim this one bears on
+- [In all 11 reviewed studies teachers used platform data to understand learning processes, among other reasons, and they derived differentiation, individualization, and whole-class instructional actions](platform-data-instructional-actions-differentiation.md) — a broader claim this one bears on
 - [Teacher-facing dashboards that mirror or guide increase teacher awareness and targeted interventions during classroom orchestration](dashboard-conditions-increase-teacher-awareness-and-interventions.md) — related
-- [Guiding support stimulated targeted interactions: teachers posted more messages to groups (14 vs 4) and performed more dashboard interventions than under mirroring](guiding-support-stimulated-targeted-group-interactions.md) — related
+- [Six teachers posted more messages to groups (14 vs 4) and made more dashboard interventions with a guiding, alert-based dashboard than with a mirroring one](guiding-support-stimulated-targeted-group-interactions.md) — related
 - [A mirroring dashboard shifts teacher attention toward epistemic over social aspects of learning, while a guiding dashboard divides interventions more equally](mirroring-versus-guiding-dashboard-attention-balance.md) — related

@@ -42,7 +42,7 @@ The article's scenarios deliberately embedded all knowledge categories: "During 
 
 ## Claims
 
-- [HFS added to frontal lessons improves knowledge of ALS algorithms and of team working/early warning scores/communication, but not technical skills](../claims/hfs-improves-algorithms-and-teamwork-not-technical-skills.md) [+W]
+- [Adding high-fidelity simulation to lectures improves knowledge of ALS algorithms and of teamwork, early warning scores and communication, with no detectable gain in knowledge of technical skills](../claims/hfs-improves-algorithms-and-teamwork-not-technical-skills.md) [+W]
 
 ## Related Strategies
 

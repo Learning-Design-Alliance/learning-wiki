@@ -47,8 +47,8 @@ Problems in the article itself, found on checking this page against it: Table 5 
 ## Related Claims
 - [All three conversational-agent styles outperformed the no-agent control on overall user experience in an immersive heritage serious game](agent-conditions-outperform-no-agent-ueq-heritage-game.md) — related
 - [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) — a broader claim this one bears on
-- [Placing heavier cognitive demands on learners can be counterproductive in mapping tasks](heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) — related
-- [Adding equations to tree diagrams reduced cognitive load but did not improve learning outcomes](adding-equations-to-diagrams-reduced-load-not-outcomes.md) — related
+- [The authors report that an earlier study suggests heavier cognitive demands in concept-mapping tasks can be counterproductive](heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) — related
+- [Learners given tree diagrams with equations rated their cognitive load lower than learners given tree diagrams alone, but did not learn more](adding-equations-to-diagrams-reduced-load-not-outcomes.md) — related
 - [Text-only conversational AI can create a fluency effect: reduced extraneous load without added germane load inflates perceived understanding without improving learning outcomes](fluency-effect-illusion-of-learning-text-only-ai.md) — related
 - [Prior anthropomorphic-interface studies show inconsistent findings, with some favouring anthropomorphic feedback and others not, motivating the affordance-based explanation](inconsistent-anthropomorphic-interface-findings-literature.md) — related
 - [Differences in user experience among Companion, Instructional, and Friendly Mentor agent styles were not consistently significant](agent-style-differences-not-consistently-significant.md) — related

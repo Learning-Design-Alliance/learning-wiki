@@ -46,6 +46,6 @@ Within-group one-sample t test on standardized change scores for 32 waitlist con
 
 ## Related Claims
 - [CSC coaching significantly reduced teachers' need for change in behavior management practices (BMS discrepancy scores, d = .68)](csc-reduced-behavior-management-discrepancy-scores.md) — related
-- [CSC coaching produced no statistically significant improvement in standardized instructional strategy counts](csc-coaching-no-significant-instructional-count-gains.md) — related
+- [Teachers' use of instructional strategies, counted by observers, did not change significantly after brief CSC coaching](csc-coaching-no-significant-instructional-count-gains.md) — related
 - [CSC coaching significantly reduced teachers' need for change in instructional practices (IS discrepancy scores, d = .88)](csc-reduced-instructional-discrepancy-scores.md) — related
 - [Preschool teachers receiving coaching and communities of practice report faster growth in classroom management self-efficacy than waitlist teachers](pyramid-model-coaching-teacher-self-reported-efficacy-growth.md) — related

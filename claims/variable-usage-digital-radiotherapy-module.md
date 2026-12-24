@@ -64,5 +64,4 @@ Authors' interpretation (type e) of the usage data: they flag low usage as criti
 
 
 ## Related Claims
-- [Students rated the redesigned blended learning radiotherapy module positively across design, skills acquisition, seminar, and internship items](positive-student-evaluation-blended-radiotherapy-module.md) — related
 - [The integrated '1 + N' one-click teaching platform and modular resource repositories achieve high utilization efficiency in Endodontics education](one-n-platform-modular-repositories-high-utilization-efficiency.md) — related

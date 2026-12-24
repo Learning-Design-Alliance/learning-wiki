@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A smaller proportion of Tier 3 students than hoped met benchmarks for adequate response, and proportions did not differ from typical school instruction
-description: A smaller proportion of Tier 3 students than hoped met benchmarks for adequate response, and proportions did not differ from typical school instruction
+title: "About a quarter of second graders given an intensive Tier 3 reading intervention met all three reading benchmarks, not significantly more than under typical school instruction"
+description: "About a quarter of second graders given an intensive Tier 3 reading intervention met all three reading benchmarks, not significantly more than under typical school instruction"
 id: tier3-adequate-response-proportions-not-different
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# A smaller proportion of Tier 3 students than hoped met benchmarks for adequate response, and proportions did not differ from typical school instruction
+# About a quarter of second graders given an intensive Tier 3 reading intervention met all three reading benchmarks, not significantly more than under typical school instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Test type determines realism benefits: realistic detail aids retention as retrieval cues, schematic visuals aid transfer"
-description: "Test type determines realism benefits: realistic detail aids retention as retrieval cues, schematic visuals aid transfer"
+title: "The type of test may decide whether realistic visuals help: realistic detail can aid retention as a retrieval cue, while schematic visuals suit transfer"
+description: "The type of test may decide whether realistic visuals help: realistic detail can aid retention as a retrieval cue, while schematic visuals suit transfer"
 id: test-type-moderates-realism-benefits
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Test type determines realism benefits: realistic detail aids retention as retrieval cues, schematic visuals aid transfer
+# The type of test may decide whether realistic visuals help: realistic detail can aid retention as a retrieval cue, while schematic visuals suit transfer
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
@@ -46,7 +46,7 @@ Skulmowski, A., Nebel, S., Remmele, M., & Rey, G. D. (2022). Is a Preference for
 
 `q2 · i?` · `review · r2`
 
-Narrative review attributing this to Skulmowski and Rey (2021a), an anatomy learning study using only a retention test. The review reports the retrieval-cue effect; no effect size is printed.
+Narrative review attributing this to Skulmowski and Rey (2021a), an anatomy learning study using only a retention test. The review reports the retrieval-cue effect and says further research is needed on its mechanism and on whether the retention benefit comes with lower transfer; no effect size is printed.
 
 > "surface detail has been shown to act as a retrieval cue in an anatomy learning task, an effect that is particularly strong for learners who were already familiarized with the realistic learning materials before the test (Skulmowski & Rey, 2021a)."
 

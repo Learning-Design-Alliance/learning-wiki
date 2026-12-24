@@ -68,7 +68,7 @@ The report describes early research on the two-generation approach, quoting a 20
 | DeSchryver 2015 | q2 · theoretical · r2 | i? | this claim |
 | [supports-used-1](https://doi.org/10.51388/20.500.12265/185) | q2 · qualitative · r? | i? | [People and connections were the most-used learning transition supports among HSE participa](people-connections-top-transition-support.md) (supports); [HSE learners and workers most wanted more information, skills translation services, job tr](top-wanted-transition-supports.md) (supports) |
 | [Bria Carter 2024](https://doi.org/10.51388/20.500.12265/219) | q2 · qualitative · r3 | i? | [Participants report career transitions, certifications, networking gains, financial and so](tech-program-accomplishments-gains.md) (supports) |
-| [Darder 2015](https://doi.org/10.7821/naer.2015.4.110) | q2 · design · r2 | i? | [The student-tutor relationship alone is judged insufficient: peer mixing and virtual commu](virtual-communities-counter-supervision-isolation.md) (supports) |
+| [Darder 2015](https://doi.org/10.7821/naer.2015.4.110) | q2 · design · r2 | i? | [Relying on the student-tutor relationship alone is judged sufficient but not advisable in online research supervision: students need contact with peers, which virtual communities make easier, to counter loneliness](virtual-communities-counter-supervision-isolation.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -81,4 +81,4 @@ The report describes early research on the two-generation approach, quoting a 20
 - [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — related
 - [Short belonging interventions in college settings can produce significant and lasting effects](brief-belonging-interventions-lasting-effects.md) — related
 - [People and connections were the most-used learning transition supports among HSE participant-advisors](people-connections-top-transition-support.md) — related
-- [The student-tutor relationship alone is judged insufficient: peer mixing and virtual communities are needed to counter isolation in online research supervision](virtual-communities-counter-supervision-isolation.md) — related
+- [Relying on the student-tutor relationship alone is judged sufficient but not advisable in online research supervision: students need contact with peers, which virtual communities make easier, to counter loneliness](virtual-communities-counter-supervision-isolation.md) — related

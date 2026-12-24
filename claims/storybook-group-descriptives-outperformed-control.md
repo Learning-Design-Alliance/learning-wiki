@@ -50,6 +50,6 @@ Descriptive statistics analysis (SPSS 16) of post-test reading scores in the sam
 - [Embedded vocabulary lessons in prerecorded storybooks produce large vocabulary learning gains relative to hearing the same stories without lessons](embedded-lessons-vocabulary-gains-story-friends.md) — related
 - [Experimental-group mean prosodic scores rose from 58.2 to 70.6 while control-group means rose only from 59.85 to 61.1](descriptive-gain-videos-vs-traditional.md) — related
 - [The effect size of local culture-based storybook instruction on reading competence is medium (Cohen's d = 0.72)](storybook-medium-effect-size-d-072.md) — related
-- [Local culture-based storybook instruction produced a statistically significant effect on sixth graders' reading competence compared with text-based story instruction](storybook-significant-effect-reading-competence.md) — related
+- [Sixth graders taught with a local culture-based picture storybook scored higher on a reading test than those taught with the same story as text only, though the teaching method also differed](storybook-significant-effect-reading-competence.md) — related
 - [Experimental-group students scored higher on mathematics learning outcome posttest than control-group students (mean 57.94 vs 51.2)](treffinger-rme-higher-math-outcome-posttest.md) — related
 - [Experimental group post-test mean (77.8571) exceeded control group mean (56.3143) with lower score variability](infusion-posttest-means-779-vs-563.md) — related

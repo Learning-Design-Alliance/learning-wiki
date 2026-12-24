@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Transfer to untrained words occurs for spelling but not for reading outcomes
-description: Transfer to untrained words occurs for spelling but not for reading outcomes
+title: "Morphology instruction shows a significant effect on spelling untrained words, but the effect on reading untrained words is not statistically reliable"
+description: "Morphology instruction shows a significant effect on spelling untrained words, but the effect on reading untrained words is not statistically reliable"
 id: morphology-transfer-untrained-words-spelling-not-reading
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s10648-024-09953-3"
     title: "Danielle Colenbrander, Alexa von Hagen, Saskia Kohnen, Signy Wegener, Katherine Ko, Elisabeth Beyersmann, Ali Behzadnia, Rauno Parrila, Anne Castles. (2024). The Effects of Morphological Instruction on Literacy Outcomes for Children in English-Speaking Countries: A Systematic Review and Meta-Analysis. Educational Psychology Review. https://doi.org/10.1007/s10648-024-09953-3"
     author: Danielle Colenbrander, Alexa von Hagen, Saskia Kohnen, Signy Wegener, Katherine Ko, Elisabeth Beyersmann, Ali Behzadnia, Rauno Parrila, Anne Castles
-    q: 3
-    i: 1
+    q: 4
+    i: 2
     kind: quant-synthesis
     rigour: 3
 ---
 
-# Transfer to untrained words occurs for spelling but not for reading outcomes
+# Morphology instruction shows a significant effect on spelling untrained words, but the effect on reading untrained words is not statistically reliable
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i1` small
+> **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Effects on untrained spelling items were significant (SMC/SMD = 0.55), while effects on untrained reading items (SMC/SMD = 0.31) were not. [→ Danielle Colenbrander 2024](#danielle-colenbrander-2024)
+`q4 i2` Effects on untrained spelling items were significant (SMC/SMD = 0.55), while effects on untrained reading items (SMC/SMD = 0.31) were not. [→ Danielle Colenbrander 2024](#danielle-colenbrander-2024)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Danielle Colenbrander, Alexa von Hagen, Saskia Kohnen, Signy Wegener, Katherine Ko, Elisabeth Beyersmann, Ali Behzadnia, Rauno Parrila, Anne Castles. (2024). The Effects of Morphological Instruction on Literacy Outcomes for Children in English-Speaking Countries: A Systematic Review and Meta-Analysis. Educational Psychology Review. https://doi.org/10.1007/s10648-024-09953-3
 
-`q3 · i1` · `quant-synthesis · r3`
+`q4 · i2` · `quant-synthesis · r3`
 
-RVE analyses of untrained items: reading (5 effect sizes, 3 studies) was not distinguishable from zero — "average effects for untrained items (SMC/SMD = 0.31; SE = 0.07; 95% CI = -0.01–0.63) were not" — while untrained spelling (11 effect sizes, 7 studies, SMC/SMD = 0.55, 95% CI = 0.16–0.95) was significant (p < 0.001).
+RVE analyses of untrained items: reading (5 effect sizes, 3 studies) was not distinguishable from zero — "average effects for untrained items (SMC/SMD = 0.31; SE = 0.07; 95% CI = -0.01–0.63) were not" — while untrained spelling (11 effect sizes, 7 studies, SMC/SMD = 0.55, 95% CI = 0.16–0.95) was significant (p < 0.001). The authors rate the certainty of both results as low.
 
 > "average effects for untrained items (SMC/SMD = 0.31; SE = 0.07; 95% CI = -0.01–0.63) were not"
 

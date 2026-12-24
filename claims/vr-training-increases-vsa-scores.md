@@ -52,6 +52,6 @@ In the randomized trial, VSA was measured with a validated tube figure test befo
 - [Low-VSA trainees reach performance levels similar to high-VSA trainees after structured VR training](low-vsa-trainees-close-gap-after-vr-training.md) — related
 - [VSA correlates with VR surgical performance mainly early in training, with correlations for the complex task not detectable by day 9](vsa-correlates-early-training.md) — related
 - [VSA predicts training progress in VR simulator tasks, particularly at the beginning of the learning phase](vsa-predicts-training-progress.md) — related
-- [Visuo-spatial ability impacts operative simulator performance in minimally invasive surgery, mainly in inexperienced novices](vsa-predicts-mis-simulator-performance-novices.md) — related
+- [In a systematic review, visuo-spatial ability was related to performance on minimally invasive surgery simulators, mainly among inexperienced novices](vsa-predicts-mis-simulator-performance-novices.md) — related
 - [After a 15-hour undergraduate ultrasound course, objective theory-test scores rose significantly in overall score, theoretical ultrasound competencies, abdominal cross-section understanding and both visual-spatial measures, but not neck-region cross-section understanding, in a single-group pre-post study](ultrasound-course-objective-competency-gains.md) — related
 - [Baseline visuospatial ability independently predicted final camera navigation and hand–eye coordination performance](baseline-visuospatial-ability-predicts-laparoscopic-performance.md) — related

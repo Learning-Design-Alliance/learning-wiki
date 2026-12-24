@@ -49,7 +49,7 @@ Theoretical expectation (Expectation 4), consistent with cited research linking 
 - [The Trainer is expected to improve attitudes toward peer feedback relative to rubric-only instruction](trainer-expected-improve-peer-feedback-attitudes.md) — related
 - [The Trainer is expected to make peer comments more specific, criterion-referenced, and evidence-based](trainer-expected-improve-comment-quality.md) — related
 - [Exemplar-based calibration is expected to align student ratings with expert ratings at the criterion level](trainer-calibration-expected-align-rater-judgments.md) — related
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — a broader claim this one bears on
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — a broader claim this one bears on
 - [Self-monitoring of work quality requires three student capacities: appreciation of high quality, evaluative skill, and a store of modification tactics](three-capacities-for-evaluative-self-monitoring.md) — a broader claim this one bears on
 - [Trainers value learning from making mistakes as an SBL mechanism but give less attention to giving feedback](mistake-learning-valued-feedback-underemphasized.md) — related
 - [Students who perceive high utility value in giving peer feedback may give better feedback (authors' expectancy-value interpretation)](utility-value-better-peer-feedback.md) — related

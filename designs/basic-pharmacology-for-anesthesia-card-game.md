@@ -17,7 +17,7 @@ sources:
 # Basic Pharmacology for Anesthesia card game
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A tabletop card game developed as a supplementary learning tool for teaching anesthetic drug pharmacology to anesthesiology residents. The deck comprised 55 cards representing 11 anesthetic drugs, with each drug detailed across five cards covering name, dosage, onset and duration, contraindications, side effects, and metabolism or pharmacology. The game objective was for participants to collect a complete set of five cards for a specific anesthetic drug. Content was reviewed and approved by board-certified anesthesiologists.

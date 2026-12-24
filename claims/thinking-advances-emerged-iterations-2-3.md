@@ -66,6 +66,6 @@ Chi-square tests on coded knowledge-integration acts (building on others' ideas,
 ## Related Claims
 - [Academic achievement improved across iterations with significant treatment, group and interaction effects, and the HIL environment outperformed both MIL and NIL by the third iteration](achievement-hil-outperformed-mil-nil.md) — related
 - [Density of idea linking in forum posts increased over iterations, developing somewhat more highly in the HIL design than in MIL](idea-linking-density-increased-hil.md) — related
-- [Instructor questions on ideas increased across the three iterations in both treatments, deepening the level of student inquiry](instructor-questions-on-ideas-increased.md) — related
+- [Over three rounds of online discussion, a chemistry instructor asked more questions that pushed students to deepen ideas they had already posted, most of all where forums were combined with podcasts](instructor-questions-on-ideas-increased.md) — related
 - [Students' post-writing effort in online forums increased significantly over iterations and differed between the MIL and HIL conditions](post-writing-effort-increases-iterations-mil-hil.md) — related
 - [Category usage differences between the two instructors were limited to Explaining Pedagogical Choices and Sharing Personal Experiences](category-usage-differences-two-categories-only.md) — related

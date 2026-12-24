@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` HelpCoach participants showed greater knowledge retention one week after the main session than Baseline participants, with Cohen's d = 1.100. [→ Hyoungwook Jin 2026](#hyoungwook-jin-2026)
+`q3 i3` Among the 30 of 40 participants who returned a week later, those who had used HelpCoach kept more of their knowledge gain than Baseline participants (1.9 against 0.3 points out of 6, Cohen's d = 1.100), although gains right after the session did not differ significantly. [→ Hyoungwook Jin 2026](#hyoungwook-jin-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Hyoungwook Jin, Weirui Peng, Jieun Han, Q. Vera Liao, and Xu Wang. (2026). HelpC
 
 `q3 · i3` · `causal · r2`
 
-In the between-subjects lab study (n=40), participants repeated the same six-item knowledge test one week later (Stage 9). The article reports greater knowledge retention one week later with a printed effect size of Cohen's d = 1.100 (p = .005).
+In the between-subjects lab study, 40 college students were randomly assigned to HelpCoach or Baseline, and both groups had the pre-task help-seeking training. The same six-item knowledge test was given before, right after and one week later, when 30 returned (17 HelpCoach, 13 Baseline). Gains right after the session did not differ significantly (1.9 against 1.2, p = .174); gains from pretest to the one-week test did (1.9 against 0.3, d = 1.100; p = .006 in the results section, .005 in the summary).
 
 > "HelpCoachalso led to greater knowledge retention one week later ( 𝑝=. 005, Cohen's 𝑑= 1.100), and participants' comments suggested broader benefits for self-regulation and metacognition."
 

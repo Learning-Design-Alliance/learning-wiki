@@ -48,7 +48,7 @@ Qualitative phase of the explanatory sequential design: framework-informed thema
 - [Statistical Reasoning](../learner-variables/statistical-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [AI-supported module used mainly as a reflective comparison tool rather than an answer provider](ai-module-reflective-scaffold-use.md) — possibly the same claim (merge candidate)
+- [In a supervised 40-minute pilot, students mostly consulted an AI feedback module after forming their own fault hypothesis](ai-module-reflective-scaffold-use.md) — possibly the same claim (merge candidate)
 - [Nurses across all levels envision a \"Socratic AI\" that questions and prompts rather than provides answers, with personalized pre-assessment and dynamic feedback loops](socratic-ai-nurse-preferences.md) — related
 - [Learners selectively filtered and adopted AI-generated feedback while maintaining pedagogical agency](learners-selectively-filter-ai-feedback-agency.md) — related
 - [Residents attributed CDM competency gains to the VP platform's structured design: systematic diagnostic reasoning, adaptive competence under uncertainty, and reflective learning](vp-structured-design-mechanisms-qualitative.md) — related

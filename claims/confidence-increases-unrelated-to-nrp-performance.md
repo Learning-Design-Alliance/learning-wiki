@@ -12,8 +12,8 @@ newest_evidence: 2022
 sources:
   - id: spénard-sarah-2022
     resource: "https://doi.org/10.1038/s41372-022-01411-8"
-    title: "Spénard Sarah, Postlow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8"
-    author: Spénard Sarah, Postlow Fabiana, Curran Vernon
+    title: "Spénard Sarah, Postolow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8"
+    author: Spénard Sarah, Postolow Fabiana, Curran Vernon
     q: 2
     i: "?"
     kind: review
@@ -33,7 +33,7 @@ sources:
 
 ### Spénard Sarah 2022
 
-Spénard Sarah, Postlow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8
+Spénard Sarah, Postolow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8
 
 `q2 · i?` · `review · r2`
 
@@ -50,4 +50,4 @@ In the ANAKIN randomized pretest-posttest control group study (N = 60), confiden
 - [There is not enough evidence that e-learning interventions prevent neonatal resuscitation knowledge and performance decay in already-certified providers](insufficient-evidence-elearning-prevents-nrp-decay.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
 - [Participants' self-assessed confidence and performance improved after the curriculum](rcdp-simulation-improves-afio-confidence.md) — related
-- [Rapid cycle deliberate practice improves neonatal resuscitation performance and confidence compared with standard training](rcdp-improves-neonatal-resuscitation-performance.md) — related
+- [In studies cited by a review of neonatal intubation training, residents taught with rapid cycle deliberate practice performed better in neonatal resuscitation than a control group and reported greater confidence](rcdp-improves-neonatal-resuscitation-performance.md) — related

@@ -46,6 +46,6 @@ Review synthesis in the results section, attributed to Yun 2005 (adapted Pearce 
 
 ## Related Claims
 - [Patients treated by inexperienced registrars had longer door-to-needle times than patients treated by experienced registrars](inexperienced-registrars-longer-dnt.md) — related
-- [Experienced and inexperienced registrars showed similar DNT improvements after attending team simulation training](similar-simulation-gains-across-experience.md) — related
-- [Clinical experience does not significantly moderate the benefit of team simulation training on door-to-needle time](no-experience-simulation-interaction-on-dnt.md) — related
+- [Door-to-needle times were about 5 minutes shorter for registrars who had attended team simulation training than for those who had not, among both experienced and inexperienced registrars](similar-simulation-gains-across-experience.md) — related
+- [The association between team simulation training and shorter door-to-needle time did not differ significantly by registrars' clinical experience](no-experience-simulation-interaction-on-dnt.md) — related
 - [Simulation attendance is associated with a significant reduction in door-to-needle time across experience levels](simulation-attendance-reduces-dnt-21-8-percent.md) — related

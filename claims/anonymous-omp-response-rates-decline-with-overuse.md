@@ -48,4 +48,4 @@ The author's tracking of OMP completion across two York lecture courses (two lec
 ## Related Claims
 - [Viewing of the personalized AI videos declined sharply across the quarter, with views of the first week-9 video set suggesting fewer than 10% of the course population was watching voluntarily by the end of the course](video-views-declined-across-quarter.md) — related
 - [The one-minute paper is rarely used in UK and US higher education, chiefly due to lack of awareness and perceived analysis time cost](omp-rarely-used-barriers-awareness-time.md) — related
-- [Students sustained video watching across the six weeks but sharply reduced online exercise completion after the second week](mbfl-participation-videos-vs-exercises.md) — related
+- [In a six-week MOOC-based flipped chemistry class, most students kept watching the videos but far fewer completed all the online exercises after the second week](mbfl-participation-videos-vs-exercises.md) — related

@@ -65,6 +65,6 @@ In the transfer task (Activity 5.5), all three students indicated motion in even
 
 ## Related Claims
 - [Multiple representations improve learning](multiple-representations-improve-learning.md) — a broader claim this one bears on
-- [Post-interviews with props and embodiment revealed understanding of macro–micro particle changes that the multiple-choice post-test did not capture.](step-interview-surfaces-micro-micro-understanding.md) — related
+- [First- and second-graders showed understanding of particle behavior in interviews with props and gestures that the two hardest multiple-choice items did not capture](step-interview-surfaces-micro-micro-understanding.md) — related
 - [Four sequences of macro, micro, and symbolic chemistry representations produced no statistically significant differences in students' learning performance](chemistry-representation-sequences-no-significant-differences.md) — related
 - [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related

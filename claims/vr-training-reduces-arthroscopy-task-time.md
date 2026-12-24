@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A 5-hour VR arthroscopy training program reduced standard-test completion time in inexperienced surgeons compared with untrained controls (p = 0.03)
-description: A 5-hour VR arthroscopy training program reduced standard-test completion time in inexperienced surgeons compared with untrained controls (p = 0.03)
+title: "A 5-hour VR arthroscopy training program reduced completion time on a VR simulator test in inexperienced surgeons compared with untrained controls (p = 0.03)"
+description: "A 5-hour VR arthroscopy training program reduced completion time on a VR simulator test in inexperienced surgeons compared with untrained controls (p = 0.03)"
 id: vr-training-reduces-arthroscopy-task-time
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# A 5-hour VR arthroscopy training program reduced standard-test completion time in inexperienced surgeons compared with untrained controls (p = 0.03)
+# A 5-hour VR arthroscopy training program reduced completion time on a VR simulator test in inexperienced surgeons compared with untrained controls (p = 0.03)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Inexperienced surgeons who completed a 5-hour VR training program improved their average completion time from 720 seconds to 223 seconds, improving significantly more than inexperienced controls (p = 0.03). [→ Andersen C 2011](#andersen-c-2011)
+`q3 i?` Inexperienced surgeons who completed a 5-hour VR training program improved their average completion time on the VR simulator test from 720 seconds to 223 seconds, improving significantly more than inexperienced controls (p = 0.03). [→ Andersen C 2011](#andersen-c-2011)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Randomized trial at Silkeborg Regional Hospital: 7 interns with no arthroscopic 
 
 ## Related Claims
 - [The authors argue that skills measured on a VR arthroscopy unit are somewhat transferable to and from the operating theater](vr-arthroscopic-skills-somewhat-transferable.md) — related
-- [After VR training, inexperienced surgeons completed the test faster than experienced arthroscopic surgeons, but not statistically significantly (p = 0.4)](vr-trained-interns-match-experienced-surgeons-on-vr.md) — related
-- [VR training reduced camera path length in inexperienced surgeons, a statistically significant improvement over untrained controls (p = 0.02)](vr-training-reduces-camera-path-length.md) — related
-- [VR training reduced depth of collisions with surrounding tissue in inexperienced surgeons relative to untrained controls (p = 0.02)](vr-training-reduces-collision-depth.md) — related
+- [After VR training, inexperienced surgeons completed the VR simulator test faster than experienced arthroscopic surgeons, but not statistically significantly (p = 0.4)](vr-trained-interns-match-experienced-surgeons-on-vr.md) — related
+- [VR training reduced camera path length on a VR simulator test in inexperienced surgeons, a statistically significant improvement over untrained controls (p = 0.02)](vr-training-reduces-camera-path-length.md) — related
+- [VR training reduced depth of collisions with surrounding tissue on a VR simulator test in inexperienced surgeons relative to untrained controls (p = 0.02)](vr-training-reduces-collision-depth.md) — related
 - [After VR training, improvements in number of collisions (p = 0.07) and probe path length were not statistically significant versus untrained controls](vr-training-collision-and-probe-improvements-nonsignificant.md) — related

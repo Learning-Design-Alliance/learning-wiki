@@ -47,4 +47,4 @@ Univariate analysis of categorical variables comparing 134 successful with 389 u
 ## Related Claims
 - [Successful candidates reported a statistically higher median daily learning time than unsuccessful candidates](longer-daily-learning-time-successful-candidates.md) — related
 - [Use of spaced repetition is independently associated with higher odds of success in the medical school entrance examination](spaced-repetition-independent-predictor-medical-entrance-success.md) — a narrower finding that bears on this claim
-- [Supplemental computer-based spaced repetition activities nearly triple long-term vocabulary retention in EFL students compared with conventional instruction alone](spaced-repetition-supplement-triples-vocabulary-retention.md) — related
+- [Adding computer-based spaced repetition practice improves vocabulary over usual English classes, with long-term retention nearly tripled in one study](spaced-repetition-supplement-triples-vocabulary-retention.md) — related

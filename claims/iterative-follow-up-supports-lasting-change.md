@@ -15,7 +15,7 @@ sources:
     resource: "https://learningpolicyinstitute.org/product/instructional-leadership-corps-teachers-leading"
     title: "Lotan, R. A., & Burns, D. (2019). The Instructional Leadership Corps: Teachers leading sustainable professional learning in their communities. Palo Alto, CA: Learning Policy Institute. https://learningpolicyinstitute.org/product/instructional-leadership-corps-teachers-leading"
     author: "Lotan, R. A., & Burns, D."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
@@ -24,11 +24,11 @@ sources:
 # Lasting pedagogical change is more likely when teachers try out strategies, receive feedback, and iteratively improve across multiple workshops
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Lasting changes in pedagogy are more likely when teachers have opportunities to try out new strategies, receive feedback, address implementation challenges, and iteratively improve over multiple workshops with advisors and coaches at hand. [→ Lotan 2019](#lotan-2019)
+`q1 i?` Lasting changes in pedagogy are more likely when teachers have opportunities to try out new strategies, receive feedback, address implementation challenges, and iteratively improve over multiple workshops with advisors and coaches at hand. [→ Lotan 2019](#lotan-2019)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Lotan, R. A., & Burns, D. (2019). The Instructional Leadership Corps: Teachers leading sustainable professional learning in their communities. Palo Alto, CA: Learning Policy Institute. https://learningpolicyinstitute.org/product/instructional-leadership-corps-teachers-leading
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Cross-case observational finding from the Lessons Learned chapter (Lesson 4); the authors report this from observing ILC teams across four sites. Follow-up frequency and quality were described as "variable yet indispensable."
 
@@ -51,12 +51,12 @@ Cross-case observational finding from the Lessons Learned chapter (Lesson 4); th
 - [Lesson-plan quality grows steadily across three iterative design rounds, but no product reaches the excellent grade](iterative-design-steady-growth-no-excellent.md) — a narrower finding that bears on this claim
 - [Teachers actively synthesize professional-development practices with their own context rather than transferring them intact](teachers-synthesize-pd-practices-with-context-not-just-transfer-them.md) — related
 - [Most field-test teachers report curriculum-based professional learning prepared them for distinctive OpenSciEd pedagogy, with mixed results on standards beliefs](pd-prepares-storyline-pedagogy-implementation.md) — related
-- [Claremont residents develop lesson planning skill through 5 weeks of iterative revision with instructor feedback before clinical placements](iterative-lesson-planning-before-clinical-placement.md) — a narrower finding that bears on this claim
+- [Claremont's teacher residency has residents spend 5 weeks revising one lesson plan with instructor feedback before clinical placements](iterative-lesson-planning-before-clinical-placement.md) — a narrower finding that bears on this claim
 - [In a qualitative case study of three social-studies teacher candidates, pedagogical judgment appeared to grow over a clinical semester of structured, iterative support aligned to rubric competencies](structured-iterative-support-improves-pedagogical-judgment.md) — a narrower finding that bears on this claim
 - [After focus-group professional learning, all nine teacher partners committed to trying Mathspace and reported broader, more integrated uses of Equatio](professional-learning-expanded-equatio-use.md) — a narrower finding that bears on this claim
 - [An innovation foreign to the rest of its system may be rejected; lasting change needs a coordinated bundle of innovations.](isolated-innovations-are-rejected-by-the-system-they-enter.md) — related
 - [At Foxglove, the principal and coaches give teachers feedback on every assignment they share, alongside regular five-week progress reviews](foxglove-assignment-feedback-and-progress-reviews.md) — a narrower finding that bears on this claim
-- [Repeated opportunities to apply tutor moves did not by themselves improve execution: opportunity count, lesson completion, and their interaction showed no significant effects on successful execution](opportunity-count-no-effect-execution.md) — a narrower finding that bears on this claim
+- [The number of opportunities tutors had to apply a tutor move was not significantly related to how well they carried it out in real sessions, nor was lesson completion or the interaction of the two](opportunity-count-no-effect-execution.md) — a narrower finding that bears on this claim
 - [In iteration 3, when student teams partnered with start-up entrepreneurs, industry partners rated student conduct highest of the three iterations on 7 of 10 items, but innovation usefulness highest on only 3 of 10](industry-feedback-improved-iteration3.md) — a narrower finding that bears on this claim
 - [Teachers' lack of explicit references to guiding strategies in the CLE classroom indicates a need for better understanding of guidance of student learning and classroom social structure](teachers-lack-references-to-guiding-strategies-in-cle-classroom.md) — related
 - [The IDR methodology and workshop model were iteratively developed and refined through use by a project team and at international conferences](idr-iterative-development-and-refinement.md) — a narrower finding that bears on this claim

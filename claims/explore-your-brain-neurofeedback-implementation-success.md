@@ -66,6 +66,6 @@ Correlational check within the same intervention group after lesson 3, relating 
 ## Related Claims
 - [Alpha neurofeedback increases prefrontal alpha power more than sham feedback](alpha-neurofeedback-increases-frontal-alpha-power.md) — related
 - [Children with ADHD exhibit a higher theta/beta power ratio than typically developing children at C3, Cz and C4 in the midline](adhd-higher-tbr-midline-c3-cz-c4.md) — related
-- [In a randomized three-arm trial, medication but not physical exercise or neurofeedback was related to improved response inhibition and reduced theta power in children with ADHD](medication-not-exercise-improved-response-inhibition-janssen.md) — related
+- [In a randomized three-arm trial with children with ADHD, medication but not physical exercise or neurofeedback increased a brain-activity marker of response inhibition](medication-not-exercise-improved-response-inhibition-janssen.md) — related
 - [Teacher-initiated activities also increased theta power and decreased beta and gamma power, converging with the alpha-based inference of lower wakefulness and attention](theta-beta-gamma-convergent-evidence.md) — related
 - [Sleep restriction lowers tonic arousal (raises EEG theta power) in a simulated classroom, with a medium effect](sleep-restriction-lowers-tonic-arousal-classroom.md) — related

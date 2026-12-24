@@ -50,7 +50,7 @@ In the 3 (condition) x 3 (grade) x 4 (phase) ANOVA on CVS use in the hands-on st
 ## Related Claims
 - [Older children (over 3.5 years) outperformed younger children on the posttest regardless of instructional condition](older-children-outperform-younger-regardless-of-instruction.md) — possibly the same claim (merge candidate)
 - [Younger children performed more redundant actions than older children](younger-children-more-redundant-actions.md) — related
-- [Physical and virtual instructional materials are equally effective for teaching fourth- and fifth-graders to design unconfounded experiments when instructional method is controlled](physical-virtual-materials-equal-cvs-learning.md) — related
+- [Fourth- and fifth-graders taught to design unconfounded experiments with physical or virtual materials did not differ reliably when the instruction was the same](physical-virtual-materials-equal-cvs-learning.md) — related
 - [Both physical and virtual training conditions produced equal gains in children's explicit verbal knowledge of the control of variables strategy](explicit-cvs-knowledge-equal-conditions.md) — related
 - [Children trained with explicit instruction and probes became good experimenters at transfer more often than untrained children (44% vs. 22% and 13%).](cvs-training-produces-good-experimenters.md) — related
 - [Explicit CVS training combined with probe questions increased children's use of unconfounded experimental designs across hands-on phases, with transfer gains sustained in both transfer tasks.](cvs-training-probe-improves-cvs-use.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Providing books and a single workshop without ongoing coaching did not improve prekindergarten classroom quality
-description: Providing books and a single workshop without ongoing coaching did not improve prekindergarten classroom quality
+title: "Prekindergarten classrooms given a few books and a single workshop had lower observed quality than classrooms in a professional development program with ongoing coaching"
+description: "Prekindergarten classrooms given a few books and a single workshop had lower observed quality than classrooms in a professional development program with ongoing coaching"
 id: minimal-books-workshop-intervention-insufficient
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Leyva, D., Yoshikawa, H., Snow, C. E., Treviño, E., Rolla, A., Barata, M. C., & Weiland, C. (2014). Can we improve preschool classroom quality in Chile? A cluster-randomized trial evaluation of a professional development program. SREE Spring 2014 Conference abstract. https://eric.ed.gov/?id=ED562728"
     author: "Leyva, D., Yoshikawa, H., Snow, C. E., Treviño, E., Rolla, A., Barata, M. C., & Weiland, C."
     q: 3
-    i: "?"
+    i: 2
     kind: causal
     rigour: 2
 ---
 
-# Providing books and a single workshop without ongoing coaching did not improve prekindergarten classroom quality
+# Prekindergarten classrooms given a few books and a single workshop had lower observed quality than classrooms in a professional development program with ongoing coaching
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The Comparison condition (10 books per classroom and one workshop on self-care) did not improve the quality of teachers' interactions with children to the degree the UBC program did. [→ Leyva 2014](#leyva-2014)
+`q3 i2` After one year, classrooms in the Comparison condition (10 books per classroom and one workshop on self-care) scored lower than classrooms in the UBC program on emotional support (d = 0.81), classroom organization (d = 0.46) and, marginally, instructional support (d = 0.44, p < .10). [→ Leyva 2014](#leyva-2014)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Leyva, D., Yoshikawa, H., Snow, C. E., Treviño, E., Rolla, A., Barata, M. C., & Weiland, C. (2014). Can we improve preschool classroom quality in Chile? A cluster-randomized trial evaluation of a professional development program. SREE Spring 2014 Conference abstract. https://eric.ed.gov/?id=ED562728
 
-`q3 · i?` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
-In the cluster-randomized trial, Comparison schools received "10 books distributed per classroom and one workshop on self-care issues for teachers and aides". The article reports Comparison teachers and aides "did not improve the quality of their interactions with children during the pre-kindergarten year to the degree that teachers and aides in the UBC program did".
+In a cluster-randomized trial of 64 schools in Chile, UBC schools received workshops, two coaching sessions per module and about 100 books per classroom, while Comparison schools received "10 books distributed per classroom and one workshop on self-care issues for teachers and aides". The article reports Comparison teachers and aides "did not improve the quality of their interactions with children during the pre-kindergarten year to the degree that teachers and aides in the UBC program did". There was no untreated group, so the trial does not show whether the books and workshop alone had any effect, and the two conditions differed in books and training as well as coaching. Children's language, literacy and socioemotional skills did not differ significantly between conditions after two years.
 
 > "They also suggest that simply providing some books to teachers and aides and offering a workshop (the Comparison-condition intervention) is not sufficient to make a positive and significant impact on pre-kindergarten classroom quality in Chile."
 

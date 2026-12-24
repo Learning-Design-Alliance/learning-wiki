@@ -48,4 +48,4 @@ Survey of 221 HMCAS practitioners; 56.6% reported using sepsis screening tools. 
 ## Related Claims
 - [Pre-hospital practitioners in Qatar correctly identified overt sepsis (79.2%) far more often than they correctly determined sepsis was absent in an ambiguous scenario (33.5%)](qatar-prehospital-sepsis-scenario-accuracy-overt-vs-absent.md) — related
 - [CCPs showed more proactive sepsis recognition practices and stronger attitudes than APs/CCAs](ccp-vs-ap-cca-attitude-practice-differences.md) — related
-- [Self-reported confidence and familiarity with screening tools did not reliably translate into accurate sepsis determination](confidence-competence-gap-sepsis-recognition.md) — related
+- [Most pre-hospital practitioners said they were confident in recognising sepsis, but only a third correctly judged that a patient without sepsis did not have it](confidence-competence-gap-sepsis-recognition.md) — related

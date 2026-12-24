@@ -48,7 +48,7 @@ Review synthesis of eight studies of VRG interventions for people with ASD; the 
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [SEE+ training improves 7- to 10-year-olds' performance on socio-emotional emotion recognition and theory of mind tasks relative to active and teaching-as-usual controls](see-plus-improves-socio-emotional-task-performance.md) — related
+- [SEE+ training slightly improves 7- to 10-year-olds' emotion recognition and theory of mind on tasks using the programme's own cartoon characters, with no strong evidence of transfer to photographs of real children](see-plus-improves-socio-emotional-task-performance.md) — related
 - [VRG training improved memory, perception, and self-control in people with intellectual disabilities across four studies with 167 participants](vrg-id-memory-self-control-gains.md) — related
 - [VRG training improved attention control, learning performance, and motivation in people with specific learning difficulties across four reviewed studies](vrg-sld-attention-learning-gains.md) — related
 - [VRG training improved attentional awareness, self-regulation, and motivation in people with ADHD across eight reviewed studies](vrg-adhd-attention-self-regulation-gains.md) — related

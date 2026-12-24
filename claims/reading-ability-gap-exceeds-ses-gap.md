@@ -49,6 +49,6 @@ Observational comparison within Study 1's 523-student sample between the SES gap
 
 ## Related Claims
 - [The SES creativity gap becomes smaller and statistically non-significant among students who do not read at grade-5 level](ses-creativity-gap-nonsignificant-low-literacy.md) — related
-- [Experimentally removing reading requirements eliminates the SES gap in standard creativity measures: high-SES students outperform low-SES ones only when they read the prompts themselves](rct-reading-requirements-eliminate-ses-gap.md) — related
-- [In PISA 2022-like creativity items, the SES gap reverses in favor of low-SES students when enumerators read the prompts](pisa-items-ses-gap-reverses-without-reading.md) — related
+- [When enumerators read the prompts aloud, the SES gap in standard creativity measures was about half as large and no longer significant](rct-reading-requirements-eliminate-ses-gap.md) — related
+- [In PISA 2022-like creativity items, low-SES students scored slightly higher than high-SES students when enumerators read the prompts, and no SES gap appeared when students read them](pisa-items-ses-gap-reverses-without-reading.md) — related
 - [Standard creativity measures show a statistically significant SES gap among Brazilian 6-9th graders, with high-SES students scoring 0.154 s.d. higher than low-SES students](ses-gap-standard-creativity-measures-brazil.md) — related

@@ -40,7 +40,7 @@ The article proposes a framework organizing the development of computational lit
 
 ### Claims
 - [New Forms Ct Practices Simulation Game](../claims/new-forms-ct-practices-simulation-game.md) [+M]
-- [Pfo Progression Micro To Macro](../claims/pfo-progression-micro-to-macro.md) [+M]
+- [Pfo Progression Micro To Macro](../claims/pfo-progression-micro-to-macro.md) [+W]
 - [Societal Values Trigger Critical Ct](../claims/societal-values-trigger-critical-ct.md) [+M]
 
 ## Related Designs

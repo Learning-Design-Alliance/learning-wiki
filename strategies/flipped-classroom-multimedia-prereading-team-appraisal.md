@@ -45,7 +45,7 @@ This strategy assigns learners to pre-read multimedia training materials before 
 - [Both flipped classroom and traditional instruction groups improve EBN knowledge and self-efficacy after training, with scores declining by one month](../claims/both-groups-improve-then-decline-ebn.md) [~W]
 - [Flipped classroom teaching produces significantly higher immediate post-course EBN knowledge scores than traditional lecture-based instruction](../claims/flipped-classroom-immediate-ebn-knowledge-gains.md) [+W]
 - [Flipped classroom teaching produces significantly higher immediate post-course self-efficacy in EBN practice than traditional instruction](../claims/flipped-classroom-immediate-self-efficacy-gains.md) [+W]
-- [The flipped classroom advantage in EBN knowledge disappears by one month after the course](../claims/flipped-classroom-knowledge-advantage-fades-one-month.md) [-W]
+- [Nurses taught evidence-based nursing in a flipped classroom scored higher on knowledge than a lecture group right after the course, but not one month later](../claims/flipped-classroom-knowledge-advantage-fades-one-month.md) [-W]
 - [GEE analysis shows the flipped classroom group's posttest knowledge improvement exceeds the control group's by 11.98 points](../claims/gee-knowledge-improvement-flipped-exceeds-control.md) [+W]
 - [GEE analysis shows the flipped classroom group's self-efficacy improvement exceeds the control group's at both post-course time points](../claims/gee-self-efficacy-improvement-flipped-exceeds-control.md) [+W]
 

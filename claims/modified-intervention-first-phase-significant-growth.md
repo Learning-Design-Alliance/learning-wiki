@@ -47,4 +47,4 @@ Two-level piecewise growth model analysis of five IRT-equated CBM administration
 ## Related Claims
 - [In the second phase of the year, there was no significant difference in growth rate between the intervention and comparison groups](second-phase-no-growth-difference.md) — related
 - [Students with LD in the intervention group showed mean performance growth about 20% better than comparison LD students on the final CBM but did not, on average, meet the 70% mastery criterion](ld-students-growth-below-mastery.md) — related
-- [In Experiment 1, I-PS students solved the initial problem better but PS-I students learned more from the subsequent instructional video](exp1-process-measures-problem-solving-and-quiz.md) — related
+- [In Experiment 1, I-PS students solved the initial problem better, but PS-I students scored higher on the quizzes embedded in the instructional video](exp1-process-measures-problem-solving-and-quiz.md) — related

@@ -17,7 +17,7 @@ sources:
 # Rubric-based self-assessment instrument for OER competencies (instrument 4)
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The study's central instrument is a set of four rubrics, one per competency module, used for self-assessment at the end of the seminar. As printed, "Four different rubrics were developed according to the defined competencies: 1) production, 2) search / selection, 3) research and 4) mobilization of OER", each broken into indicators, with "the scale used was apprentice, practitioner and expert". The instrument underwent content validation by consultant professors, whose proposed modifications were included in the final version.
@@ -39,7 +39,6 @@ The study's central instrument is a set of four rubrics, one per competency modu
 ## Claims
 
 - [Doctoral-level teachers show the highest advanced-level percentage in each of the four OER competency modules](../claims/doctoral-teachers-highest-advanced-oer-competence.md) [+W]
-- [MOOC participants self-assess predominantly at the advanced competency level, with very similar level distributions across all four OER competency modules](../claims/mooc-oer-competencies-mostly-advanced-similar-across-modules.md) [+W]
 - [Most teachers report precise identification of OER sources plus at least two diffusion improvements when implementing a diffusion strategy](../claims/oer-diffusion-strategy-implementation-self-reports.md) [+W]
 - [Teachers' educational level was statistically associated with their responses on three of 37 OER-competency survey items, though the definition-of-elements association is weak and non-linear](../claims/three-oer-competencies-depend-on-education-level.md) [+W]
 

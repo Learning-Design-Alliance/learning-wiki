@@ -37,7 +37,7 @@ Raveewan Wanchid & Valaikorn Charoensuk. (2015). The Effects of Paper-based Port
 
 `q2 · i?` · `causal · r2`
 
-Questionnaire survey of the same 60 students using 26 five-point Likert items on portfolio benefits and portfolio-as-assessment. Means ranged "from 3.81-4.57 and 3.92-4.64 respectively", interpreted as high; only descriptive statistics were reported for these items.
+Questionnaire survey of the same 60 students using 26 five-point Likert items on portfolio benefits and portfolio-as-assessment. Means on the 13 benefit items ranged "from 3.81-4.57 and 3.92-4.64 respectively". On the assessment items most favourable statements averaged about 3.8 to 4.3 in both groups, but using portfolio assessment in other subjects averaged only 3.29 in the paper group. The ratings are the students' own.
 
 > "the students in both groups had highly positive attitudes towards the type of portfolios they experienced in the writing class, as the mean scores of all the items in the paper-based and weblog-based electronic portfolios were high, ranging from 3.81-4.57 and 3.92-4.64 respectively"
 

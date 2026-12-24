@@ -45,7 +45,7 @@ Second research lesson cycle of the chemistry learning study, taught to class 4B
 
 
 ## Related Claims
-- [In chemistry cycle 1, students actively engaged in experimentation still did worse on the volume-rate item, with correct answers falling 6% from pre-test to post-test](active-engagement-insufficient-cycle1-volume-item.md) — reports the opposite
+- [In one chemistry class, students who were active in an experiment still did worse on the volume-and-rate item after the lesson (48% to 42% correct)](active-engagement-insufficient-cycle1-volume-item.md) — reports the opposite
 - [Student engagement increased across all performance levels over three DBR cycles, with low-performing students moving from 7–10 teacher prompts per lesson to 95–100% sustained attention by Cycle 3](tprs-mtss-engagement-gains-all-performance-levels.md) — related
 - [Repeated negative alerts for one student prompted the teacher to revisit her and shift from explanation to inquiry, and reorganization of her engagement occurred only after this second intervention](repeated-alerts-prompt-iterative-instructional-revision.md) — related
 - [Primary four students taught with a variation-theory-designed lesson were far more likely to give a correct, properly explained answer about 'equal shares' in fractions than comparison-group students](variation-theory-fraction-lesson-outperforms-comparison.md) — related

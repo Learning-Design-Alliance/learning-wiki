@@ -1,7 +1,7 @@
 ---
 type: claim
-title: ISIA students developed significantly greater inquiry process skills than conventional-instruction peers
-description: ISIA students developed significantly greater inquiry process skills than conventional-instruction peers
+title: "Students taught physics with the ISIA rated their own inquiry process skills higher than conventionally taught students did"
+description: "Students taught physics with the ISIA rated their own inquiry process skills higher than conventionally taught students did"
 id: isia-greater-inquiry-process-skills
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.3390/educsci8010029"
     title: "Xinxin Fan, David Geelan and Robyn Gillies. (2018). Evaluating a Novel Instructional Sequence for Conceptual Change in Physics Using Interactive Simulations. Education Sciences. https://doi.org/10.3390/educsci8010029"
     author: Xinxin Fan, David Geelan and Robyn Gillies
-    q: 3
+    q: 2
     i: 3
     kind: causal
     rigour: 2
 ---
 
-# ISIA students developed significantly greater inquiry process skills than conventional-instruction peers
+# Students taught physics with the ISIA rated their own inquiry process skills higher than conventionally taught students did
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Students taught with the ISIA scored significantly higher on the inquiry process skills survey at post-test, with a large effect size. [→ Fan et al. 2018](#fan-et-al-2018)
+`q2 i3` Students taught with the ISIA, an inquiry sequence using interactive simulations, rated their own inquiry process skills significantly higher on a survey at post-test, with a large effect size. [→ Fan et al. 2018](#fan-et-al-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Xinxin Fan, David Geelan and Robyn Gillies. (2018). Evaluating a Novel Instructional Sequence for Conceptual Change in Physics Using Interactive Simulations. Education Sciences. https://doi.org/10.3390/educsci8010029
 
-`q3 · i3` · `causal · r2`
+`q2 · i3` · `causal · r2`
 
-One-way between-groups ANOVA on the 13-item inquiry process skills survey at post-test in the same quasi-experimental trial; the article reports "η2 = 0.38, a large effect size" favouring the ISIA group.
+One-way between-groups ANOVA on a 13-item, five-point agreement survey in which students rated their own inquiry process skills, at post-test in a quasi-experiment with 117 Grade 10 students (four existing classes, two assigned at random to each condition); the article reports "η2 = 0.38, a large effect size" favouring the ISIA group.
 
 > "There was a statistically signiﬁcant difference at the p < 0.05 level in scores for the two groups: F (1, 115) = 71.36, p = 0.000, η2 = 0.38, a large effect size."
 

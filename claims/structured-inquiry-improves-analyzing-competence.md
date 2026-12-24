@@ -47,8 +47,8 @@ Quasi-experimental pretest-posttest non-equivalent control group study of 76 bio
 ## Related Claims
 - [Free inquiry improves students' creating competence more than conventional teaching](free-inquiry-improves-creating-competence.md) — related
 - [The integrated approach produced significantly greater critical thinking skill improvement than the conventional method at both universities](integrated-approach-critical-thinking-improvement.md) — related
-- [The three levels of inquiry sequence is more effective than conventional teaching for scientific reasoning overall](three-levels-inquiry-more-effective-than-conventional.md) — a broader claim this one bears on
+- [A biology education class taught with structured, guided and free inquiry scored higher on scientific reasoning than a conventionally taught class](three-levels-inquiry-more-effective-than-conventional.md) — a broader claim this one bears on
 - [Open inquiry instruction produces significantly higher metacognitive skills than conventional teaching in high school biology](open-inquiry-higher-metacognitive-skills.md) — related
-- [Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment](structured-inquiry-higher-geometry-concept-understanding.md) — related
+- [A class taught geometry with structured inquiry scored significantly higher on a concept test than a conventionally taught class](structured-inquiry-higher-geometry-concept-understanding.md) — related
 - [Guided inquiry produces higher cognitive learning outcomes than conventional learning in chemistry](guided-inquiry-higher-cognitive-outcomes.md) — related
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture"
-description: "Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture"
+title: "Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored higher on the post-test than peers taught by traditional lecture, but the reported significance does not match the printed scores"
+description: "Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored higher on the post-test than peers taught by traditional lecture, but the reported significance does not match the printed scores"
 id: simulation-method-higher-posttest-human-body-unit
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture
+# Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored higher on the post-test than peers taught by traditional lecture, but the reported significance does not match the printed scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2015 · checked against its sources 2026-11-02 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Post-test achievement of the simulation-taught experimental group was significantly higher than that of the lecture-taught control group (F=25.160, p<0.05), with Bonferroni correction showing the difference favored the experimental group. [→ Teke 2015](#teke-2015)
+`q2 i?` The simulation-taught class had a higher post-test mean than the lecture-taught class (57.08 against 49.88). The article reports the difference as significant (F=25.160, p<0.05), but its printed means and standard deviations give F of about 1.9, which is not significant. [→ Teke 2015](#teke-2015)
 
 ## Evidence
 
@@ -38,26 +38,25 @@ Teke, H., Dogan, B., & Duran, A. (2015). Influence of the Simulation Method on 7
 
 `q2 · i?` · `causal · r1`
 
-Pretest/post-test control-group quasi-experiment with 35 experimental and 35 control seventh-graders taught for five weeks. The one-way ANOVA on post-test scores gave "F= 25.160, p<0.05"; Bonferroni correction showed the experimental mean (57.08) exceeded the control mean (49.88).
+Pretest/post-test control-group quasi-experiment with 35 experimental and 35 control seventh-graders taught for five weeks. The one-way ANOVA on post-test scores gave "F= 25.160, p<0.05"; the experimental mean (57.08, SD 20.96) exceeded the control mean (49.88, SD 23.20). With 35 students in each class, those figures give F of about 1.9 (p of about .18), so the reported test cannot be right. The two groups were two intact classes, one picked at random for the simulation method.
 
 > "As is seen in Table 9, there is a statistically significant difference between the access -level test post -test results of the experimental and control groups (F= 25.160, p<0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANOVA in Table 9 cannot come from the means and SDs in Table 7: they give F(1,68) of about 1.9, p of about .18, not F = 25.16, p = .002 (itself an impossible pair).
 
 ## Related Claims
 - [Smart board-supported teaching of the 7th-grade unit 'electricity in our lives' produced higher post-test achievement than the 2005 Science and Technology curriculum](smart-board-higher-posttest-achievement-electricity-unit.md) — related
 - [Seventh graders taught technical education with a hypertext didactic text scored higher on a final didactic test than pupils taught by traditional methods](hypertext-didactic-text-higher-didactic-test-scores-grade-7.md) — related
-- [Simulation-based biology teaching produced significantly higher post-test success scores than traditional teaching methods for education students.](simulation-biology-higher-posttest-success.md) — related
 - [Seventh-grade students taught science with an educational modules strategy significantly outperform conventionally taught students on the direct (immediate) achievement test](modules-strategy-superior-direct-achievement-science.md) — related
 - [A gain- and activity-based web-assisted virtual material produced significantly higher 6th-grade achievement on the 'Systems in our body' unit than usual teaching](web-assisted-virtual-material-achievement-gain.md) — related
-- [Inquiry-based learning yields greater achievement gains than traditional teaching in a 7th-grade science and technology course](inquiry-greater-achievement-gains-than-traditional.md) — related
+- [7th graders in inquiry-based science classes gained more on an achievement test than those in a traditionally taught class, though no test of the difference is printed](inquiry-greater-achievement-gains-than-traditional.md) — related
 - [A ChatGPT-supported virtual manipulative learning environment produces higher anatomy academic achievement than simulation-only and traditional teaching](chatgpt-virtual-manipulatives-higher-anatomy-achievement.md) — related
-- [Medical students using a virtual simulation experiment system achieved higher operational skill scores than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
+- [Medical students who used a virtual simulation system before hands-on experiments were rated higher on operational skills than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
 - [Cooperative learning produced significantly higher biology post-test scores than lecture teaching among tenth-grade Bhutanese students](cl-raised-grade10-biology-achievement-bhutan.md) — related
 - [Technology-enriched science teaching raised 7th-grade achievement significantly above student-centered teaching without experimental procedures over 13 weeks](technology-enriched-science-teaching-higher-achievement-grade7.md) — related
 - [A PBL-based biotechnology module with socioscientific cases produced significantly higher socioscientific decision-making skill scores than school biology textbooks in a quasi-experiment](pbl-biotech-module-higher-ssi-decision-scores.md) — related
-- [Grade 8 learners taught atomic and molecular structures through simulation-supported inquiry outperformed peers taught by traditional direct teaching on a conceptual post-test](simulation-inquiry-outperformed-direct-teaching-atomic-structures.md) — a narrower finding that bears on this claim
+- [One grade 8 class taught atomic structure through simulation-supported inquiry averaged slightly higher on an 8-mark post-test than a class taught directly, but the printed figures do not support the reported significance](simulation-inquiry-outperformed-direct-teaching-atomic-structures.md) — a narrower finding that bears on this claim
 - [PBL combined with computer simulation significantly improves students’ problem-solving skills compared with PBL only and conventional instruction](pbl-simulation-improves-problem-solving-physics.md) — related
 - [Assisted active learning with a web simulation yields significantly higher normalized learning changes than direct instruction for novice students learning the electric force](assisted-active-learning-higher-normalized-change-electric-force.md) — related
 - [Students taught with Inquiry Collaboration Project Based Learning achieved higher post-test scores in the Indonesian language course than students taught by lecturing](icpbl-posttest-achievement-higher-than-lecture.md) — related

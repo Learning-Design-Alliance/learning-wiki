@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The authors' interpretation is that intensity of exercise plays a fundamental role in the effects of active breaks on attention, and that the deliverer influences intensity and student engagement, though the small number of studies precluded robust moderator analyses. [→ Infantes-Paniagua 2021](#infantes-paniagua-2021)
+`q2 i?` The authors' interpretation is that intensity of exercise plays a fundamental role in the effects of active breaks on attention, and that the person delivering the break might influence its intensity and student engagement, though the small number of studies precluded robust moderator analyses. [→ Infantes-Paniagua 2021](#infantes-paniagua-2021)
 
 ## Evidence
 

@@ -65,7 +65,7 @@ Study 1 specific recall model showed a significant gesture × VM interaction, χ
 
 ## Related Claims
 - [Emotional valence benefited narrative recall: negative narratives were recalled best and neutral narratives worst (Study 1)](emotional-valence-benefits-narrative-recall-study1.md) — related
-- [Gesture instructions hindered specific recall for participants with lower propensity to gesture (Study 2)](gesture-instruction-hinders-low-propensity-gesturers.md) — related
+- [Gesture instructions hindered specific recall of narratives for participants with low or average propensity to gesture, but not for those with high propensity (Study 2)](gesture-instruction-hinders-low-propensity-gesturers.md) — related
 - [Instructing adults to gesture while reading narratives aloud hindered free recall relative to spontaneous gesturing (Study 1)](instructed-gesture-hinders-narrative-free-recall.md) — related
 - [Gesture manipulation checks confirmed instructed participants gestured far more than spontaneous participants in both studies](gesture-instruction-manipulation-checks-effective.md) — related
 - [Propensity to gesture and verbal memory positively predicted free recall, and the two were uncorrelated (Study 2)](propensity-gesture-verbal-memory-predict-recall.md) — related

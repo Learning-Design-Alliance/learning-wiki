@@ -44,7 +44,7 @@ Baseline-adjusted multiple linear regression with posttest score as dependent va
 > "the group effect did not reach the conventional threshold for statistical significance, B = 4.04, 95% CI [ -0.53, 8.60], F(1, 57) = 3.14, p = .082, partial eta squared (ηp²) = .052."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed adjusted means (68.75 and 63.73) differ by 5.02, but the group coefficient from the same model is printed as B = 4.04; the article does not explain the mismatch.
 
 ## Related Claims
 - [Both Edu-Board Game-Assisted STAD and ice-cream-stick-assisted PBL produced substantial pretest-to-posttest improvement in Grade IV mathematical problem solving](both-active-conditions-substantial-lcm-gcf-gains.md) — related

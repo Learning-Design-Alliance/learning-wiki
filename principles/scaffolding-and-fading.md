@@ -40,14 +40,14 @@ sources:
     author: Carder, Linda; Pracht, Carl; Willingham, J. Robert
   - id: obikwelu-2013
     resource: "https://www.ejel.org"
-    title: "Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://www.ejel.org"
+    title: "Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://eric.ed.gov/?id=EJ1012872"
     author: Obikwelu, C, Read, J, and Sim, G
 ---
 
 # Scaffolding and Fading
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 52 claims (24 for, 26 mixed, 2 against) · 52 studies (21 causal, 11 review, 8 theoretical, 4 associational, 4 qualitative, 3 quant-synthesis, 1 design), `q1`–`q4` · 8 of 52 report an effect size · 44 claims rest on one study
+> **Evidence** · 52 claims (24 for, 26 mixed, 2 against) · 63 studies (29 causal, 12 review, 8 theoretical, 5 qualitative, 4 quant-synthesis, 4 associational, 1 design), `q1`–`q4` · 10 of 63 report an effect size · 40 claims rest on one study
 
 ## Conditional relationship
 
@@ -86,11 +86,11 @@ These rows are proposals for interpreting a response; none has been tested with 
 
 ## Evidence and qualifications
 
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]. Fourth and fifth graders learning long division one-to-one under fully contingent support solved more problems than those under moderate, high, partly contingent or no support, at an immediate and a one-month test. The design is coded as a quasi-experiment with 8 learners per condition. In a within-subjects study of 11 tutor–student pairs (grade 8, the circulatory system), more interactive tutoring showed similar immediate learning but better transfer. A meta-analysis of dynamic assessment ranked explicit strategy training above scaffolding and scaffolding above coaching. Sources: 0 of 3 entries pass and the rest could not be confirmed from abstracts. This does not predict a classroom-scale effect, and it does not show that contingent support beats explicit strategy instruction.
+- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]. Fourth and fifth graders learning long division one-to-one under fully contingent support solved more problems than those under moderate, high, partly contingent or no support, at an immediate and a one-month test. The design is coded as a quasi-experiment with 8 learners per condition. In a study of tutoring on the circulatory system, eighth graders whose tutors were told to prompt did not score reliably differently, on any question type, transfer included, from different eighth graders taught in the tutors' usual style (11 per style, not randomised). A meta-analysis of dynamic assessment ranked explicit strategy training above scaffolding and scaffolding above coaching. Sources: 0 of 3 entries pass and the rest could not be confirmed from abstracts. This does not predict a classroom-scale effect, and it does not show that contingent support beats explicit strategy instruction.
 - [Fading support promotes the transfer of responsibility from instructor to learner.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M]. Three experiments (20 ninth graders; 54 and 45 college students) compared a gradual move from complete examples to incomplete examples to independent problems with static example–problem arrangements. Results favoured fading at least for near transfer. Removing the last worked steps first did better than removing the first steps first, and learning-phase errors played a mediating role. Not settled: the abstracts could not confirm the entries. It establishes no fading rate and no far-transfer effect.
 - [Backward fading and principle prompts supported transfer in probability learning](../claims/fading-and-principle-prompts-improve-probability-transfer.md) [+W]. University students (78, randomised, 2×2) learned probability principles. Backward fading did better than example–problem pairs on study-defined near- and far-transfer tasks, and so did principle-identification prompts; no interaction was detected. The claim page reports reading the full paper for these contrasts, but the entry carries no codes and the judge has not yet checked it. It gives no learner-specific threshold for when to fade and no delayed outcome.
-- [Scaffolding improves learning](../claims/scaffolding-improves-learning.md) [~M]. A meta-analysis of 144 experimental studies of computer-based scaffolding in problem-centred STEM curricula reports ĝ = 0.46 on cognitive outcomes. The effect **did not differ by whether or how scaffolding was faded**. It supports the "support" half of this relationship and qualifies the "withdrawal" half. A pooled program-level effect forecasts no individual learner's response. Not yet checked against its sources.
-- [Students' application of teacher support predicts accurate answers in small-group work](../claims/student-uptake-of-support-predicts-small-group-answer-accuracy.md) [~M]. This was observational (7 Dutch grade-7 social studies teachers, 28 students, 35 lessons). Students who *applied* support, rather than ignoring or copying it, gave more accurate later answers (odds ratio 1.29). How contingent the support was did not predict whether it was applied. In the qualitative cases, all 7 instances of applied contingent support followed a teacher checking understanding before withdrawing, and in 5 of 7 ignored instances the teacher withdrew without checking. That account is qualitative and associational; it does not show that checking before fading causes uptake. Not settled: the abstract could not confirm the entry.
+- [Scaffolding improves learning](../claims/scaffolding-improves-learning.md) [~M]. A meta-analysis of 144 experimental and quasi-experimental studies of computer-based scaffolding in problem-centred STEM curricula reports ĝ = 0.46 on cognitive outcomes. The effect **did not differ by whether or how scaffolding was faded**. It supports the "support" half of this relationship and qualifies the "withdrawal" half. A pooled program-level effect forecasts no individual learner's response. Not yet checked against its sources.
+- [Students who apply a teacher's support in small-group work are more likely to give accurate answers afterwards](../claims/student-uptake-of-support-predicts-small-group-answer-accuracy.md) [~W]. This was observational (7 Dutch grade-7 social studies teachers, 28 students, 35 lessons). Students who *applied* support, rather than ignoring or copying it, gave more accurate later answers (odds ratio 1.29). How contingent the support was did not predict whether it was applied. In the qualitative cases, all 7 instances of applied contingent support followed a teacher checking understanding before withdrawing, and in 5 of 7 ignored instances the teacher withdrew without checking. That account is qualitative and associational; it does not show that checking before fading causes uptake.
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](../claims/expertise-reversal-effect.md) [~M]. A review of cognitive-load studies: guidance that helps novices can be redundant for learners who already hold the schema, and can depress their performance. It is the reason for withdrawal, but it does not say when an individual has crossed over. Not settled: the abstract could not confirm the entry.
 
 Before transporting these observations, record learners, setting (one-to-one, small group, computer-based), the support actually given and how it ended, the comparator, outcome alignment and horizon. Most contingent-support evidence comes from one-to-one tutoring on well-structured tasks, and these studies do not rank one another; their comparisons differ.
@@ -108,7 +108,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Teacher-student scaffolding and autonomy support co-evolve into self-reinforcing attractor states over sustained one-on-one instruction](../claims/scaffolding-autonomy-dynamics-form-self-reinforcing-attractor-states.md) [~M] — not yet checked against its sources
 - [Worked-example guidance becomes less effective as learner expertise increases.](../claims/worked-examples-less-effective-with-expertise.md) [~M] — guidance becomes redundant as expertise grows, so fading is essential; not settled: the text available could not confirm the entries (abstract)
 - [Worked examples reduce unnecessary search for novices.](../claims/worked-examples-reduce-novice-search.md) [+M] — early support can reduce blind search for novices before independence develops; not settled: the text available could not confirm the entries (abstract)
-- [Current serious games give all learners the same unregulated scaffolding, which the authors argue contradicts the notion of scaffolding](../claims/blanket-scaffolding-in-serious-games-contradicts-scaffolding-notion.md) [+W] — attached 2026-10-07 from Obikwelu et al. (2013), which proposed "Three fading-based scaffolding approaches: supportive, intrinsic and reflective scaffolding".
+- [Serious games used in classrooms tend to give every learner the same scaffolding; a 2013 conceptual paper argues that this contradicts the notion of scaffolding and that support should fade to fit each learner](../claims/blanket-scaffolding-in-serious-games-contradicts-scaffolding-notion.md) [+W] — attached 2026-10-07 from Obikwelu et al. (2013), which proposed "Three fading-based scaffolding approaches: supportive, intrinsic and reflective scaffolding".
 - [Imbalanced challenge and support causes novice library learners to give up or remain dependent (authors' asserted relationship)](../claims/challenge-support-imbalance-effects-novice-learners.md) [+W] — attached 2026-10-07 from Carder et al. (1996), which proposed "Four-quadrant progression from unready learner to independent library user with matching instructor behavior"; tests this page's relationship.
 - [Over-reliance on AI scaffolding risks learned helplessness, so focus should shift to fostering self-regulated AI interaction](../claims/ai-scaffolding-fading-learned-helplessness.md) [+W] — attached 2026-10-10 from Steve Woollaston et al. (2026), which proposed "Implement dynamic fading: AI scaffolding must retreat as student competence increases".
 - [A contingent AI tutor places metacognitive demand equal to a question-only tutor and higher than an answer-on-request assistant](../claims/contingent-tutor-metacognitive-demand-matches-withholding-tutor.md) [+W] — attached 2026-10-10 from Hou et al. (2026), which proposed "Preserved metacognitive demand: hold what the learner must decide constant and let carried load vary with demonstrated need"; tests this page's relationship.
@@ -116,7 +116,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Successively fading out worked solution steps is effective for facilitating the transition from learning from worked examples to problem solving, compared to example-problem pairs](../claims/fading-worked-steps-facilitates-example-to-problem-transition.md) [+W] — attached 2026-10-13 from Renkl et al. (2004), which proposed "Fade out worked solution steps successively to support the transition from example study to problem solving"; tests this page's relationship.
 - [Fading is associated with fewer unproductive learning events, which the authors link to better learning outcomes](../claims/fading-fewer-unproductive-learning-events.md) [+W] — attached 2026-10-13 from Renkl et al. (2004), which proposed "Fade out worked solution steps successively to support the transition from example study to problem solving".
 - [Metacognitive development exhibits equifinality: multiple viable trajectories challenge linear developmental models](../claims/equifinality-metacognitive-trajectories.md) [-W]
-- [Qualitative findings: ease of use supports engagement and confidence, but challenge must be tailored to ability and content must be culturally relatable](../claims/koku-qualitative-acceptability-themes.md) [+W]
+- [In interviews, older adults said a digital falls-prevention programme's ease of use supported their engagement and confidence and asked for challenge matched to ability, while care staff asked for cultural adaptation](../claims/koku-qualitative-acceptability-themes.md) [+W]
 - [More teacher support in AI-based instruction is not always better; a review found support worked well when balanced with students' autonomy and independent thinking](../claims/teacher-support-benefits-conditional-on-autonomy-balance.md) [~W]
 - [Adaptive fading adjusted to discourse quality is reported as more effective than fixed fading regimes for developing internal script components, but long-term evidence is lacking](../claims/adaptive-fading-beats-fixed-regimes-short-term.md) [+W] — attached 2026-10-22 from Noroozi et al. (2018), which proposed "Design second-order argument scaffolding through a three-step guideline: diagnose internal scripts, adapt support, fade adaptively"; tests this page's relationship.
 - [Fading of instructional support in collaborative argumentation has produced mixed results, with effectiveness depending on the fading criterion used](../claims/fading-collaborative-argumentation-mixed-results.md) [~W] — attached 2026-10-22 from Noroozi et al. (2018), which proposed "Design second-order argument scaffolding through a three-step guideline: diagnose internal scripts, adapt support, fade adaptively"; tests this page's relationship.
@@ -149,7 +149,7 @@ Assisted performance, unassisted immediate performance, delayed retention, trans
 - [Teacher and researcher coaches both used a cognitive apprenticeship approach but differed in scaffolding style](../claims/bioworld-coaching-styles-cognitive-apprenticeship.md) [~W]
 - [Less successful teachers tended to provide less support because they mistakenly thought prompting was not part of scaffolding](../claims/less-successful-teachers-misconception-prompting-not-scaffolding.md) [~W]
 - [The scaffolding intervention unintentionally increased small groups' independent working time, roughly doubling it from premeasurement to postmeasurement](../claims/scaffolding-intervention-increases-independent-working-time.md) [+W]
-- [Maternal contingent interventions led to children's successful actions at 12 and 18 months but not at 24 months, while children's success led to contingent withdrawal of support at every time-point](../claims/sequential-contingency-success-bidirectional.md) [+W]
+- [At 12 and 18 months, but not 24 months, mothers' contingent interventions were followed by children's success more often than non-contingent ones; children's success was followed by contingent withdrawal of support at every age](../claims/sequential-contingency-success-bidirectional.md) [+W]
 - [Higher levels of contingent support were related to higher appreciation of support, regardless of measurement occasion or independent working time](../claims/contingency-relates-to-appreciation-of-support.md) [+W]
 - [Expert scaffolding is associated with ILS adoption, but the fading stage shows a comparatively low rate (8.27%) and was a non-significant predictor](../claims/expert-scaffolding-associated-with-adoption-except-fading.md) [~W]
 - [Teachers who worked with the model of contingent teaching increased their teaching quality more than teachers who did not participate, especially on the contingent-teaching steps](../claims/mct-pd-increased-teaching-quality-more-than-control.md) [~W]
@@ -159,7 +159,7 @@ Assisted performance, unassisted immediate performance, delayed retention, trans
 - [Contingency is not treated as a necessary condition of scaffolding in bilingual education research, unlike broader educational research](../claims/contingency-not-necessary-condition-bilingual-education-scaffolding.md) [~W]
 - [Fading-out prompts yield more cognitive strategy use and higher learning outcomes than permanent prompts](../claims/fading-out-prompts-beat-permanent-prompts.md) [+W]
 - [Self-selected scaffolding customization yields higher effects than fixed time interval and performance-adapted customization](../claims/self-selected-customization-highest-effect.md) [~W]
-- [The replication successfully reproduced the original study's execution of contingent instruction, with tutors applying the contingency rule in 68.9% of interventions versus 70% in 1978](../claims/tutor-adherence-contingency-rule-replicated.md) [~W]
+- [Trained tutors following a contingent-help rule applied it correctly in 68.9% of interventions, close to the 70% reported for the original 1978 tutor](../claims/tutor-adherence-contingency-rule-replicated.md) [~W]
 - [Tutor accuracy in applying the contingency rule showed no significant association with children's posttest outcome, efficiency, or autonomy, with near-zero correlations](../claims/tutor-accuracy-no-posttest-association.md) [~W]
 - [Body-to-body coupling between instructor and learner is greater during scaffolding than explanation instruction](../claims/btbc-greater-scaffolding-than-explanation.md) [+W]
 - [Graduated prompts training also increased the number of transformations children applied correctly, indicating progression in task-solving strategies](../claims/graduated-prompts-training-transformations.md) [+W]
@@ -213,7 +213,7 @@ Assisted performance, unassisted immediate performance, delayed retention, trans
 - Collins, A., Brown, J. S., & Holum, A. (1991). Cognitive apprenticeship: Making thinking visible. *American Educator, 15*(3), 6–11, 38–46.
 - Costley, K. C. (2012). An Overview of the Life, Central Concepts, Including Classroom Applications of Lev Vygotsky. https://eric.ed.gov/?id=ED529565
 - Carder, Linda; Pracht, Carl; Willingham, J. Robert. (1996). Using Situational Leadership to Reach the Whole Population. https://eric.ed.gov/?id=ED406998
-- Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://www.ejel.org
+- Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://eric.ed.gov/?id=EJ1012872
 
 <!-- deprecated 2026-10-01: superseded by the conditional model above. The former body, kept verbatim:
 
@@ -233,7 +233,7 @@ Scaffolding and fading work because novices often need temporary support to perf
 - **Expertise Reversal**: Scaffolding that remains in place for an expert can cause redundant cognitive load and hinder performance [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](../claims/expertise-reversal-effect.md).
 - **Over-Scaffolding**: Support that is too high or not faded quickly enough can lead to learner dependence.
 - **Premature Fading**: Withdrawing support before the learner has developed the necessary internal schemas can lead to cognitive overload and failure.
-- **Untimely Fading Blocks Uptake Even When Support Is Well-Calibrated**: A mediation study found that how contingent (well-calibrated) a teacher's support was did NOT predict whether students later applied it — what mattered was whether the teacher checked students' understanding before withdrawing, i.e., fading in time. [Students' application of teacher support predicts accurate answers in small-group work](../claims/student-uptake-of-support-predicts-small-group-answer-accuracy.md) [-M]
+- **Untimely Fading Blocks Uptake Even When Support Is Well-Calibrated**: A mediation study found that how contingent (well-calibrated) a teacher's support was did NOT predict whether students later applied it — what mattered was whether the teacher checked students' understanding before withdrawing, i.e., fading in time. [Students who apply a teacher's support in small-group work are more likely to give accurate answers afterwards](../claims/student-uptake-of-support-predicts-small-group-answer-accuracy.md) [-M]
 - **Abrupt Large Shifts in Support Style Can Fail**: Over sustained one-on-one instruction, a sudden, large change in how much autonomy/control a teacher grants (in either direction) can fall outside the dyad's established interaction pattern and fail to take hold, reverting to the prior pattern within a few sessions. [Teacher-student scaffolding and autonomy support co-evolve into self-reinforcing attractor states over sustained one-on-one instruction](../claims/scaffolding-autonomy-dynamics-form-self-reinforcing-attractor-states.md) [-M]
 
 ### Target Learners
@@ -255,7 +255,7 @@ Scaffolding and fading work because novices often need temporary support to perf
 
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+S] — support is most effective when it adapts to the learner’s current difficulty instead of staying fixed
 - [Fading support promotes the transfer of responsibility from instructor to learner.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+S] — the purpose of scaffolding is growing independence, so support should be withdrawn deliberately as competence develops
-- [Students' application of teacher support predicts accurate answers in small-group work](../claims/student-uptake-of-support-predicts-small-group-answer-accuracy.md) [~M] — contingency alone did not predict whether students applied support; timely fading (checking understanding before withdrawing) did
+- [Students who apply a teacher's support in small-group work are more likely to give accurate answers afterwards](../claims/student-uptake-of-support-predicts-small-group-answer-accuracy.md) [~M] — contingency alone did not predict whether students applied support; timely fading (checking understanding before withdrawing) did
 - [Teacher-student scaffolding and autonomy support co-evolve into self-reinforcing attractor states over sustained one-on-one instruction](../claims/scaffolding-autonomy-dynamics-form-self-reinforcing-attractor-states.md) [~M] — a sudden, large shift in support style can fail if it falls outside the dyad's established interaction pattern
 -->
 
@@ -264,7 +264,7 @@ Scaffolding and fading work because novices often need temporary support to perf
 # Scaffolding & Fading
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 3 claims (3 unmarked) · 8 studies (3 causal, 2 review, 1 quant-synthesis, 1 qualitative, 1 theoretical), `q3`–`q4` · 0 of 8 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (1 causal, 1 review, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 Scaffolding & Fading is the short-form canonical target for designs that provide temporary support and then reduce it as learner independence grows.
@@ -331,7 +331,7 @@ Scaffolding and fading matter when learners are expected to perform work they ca
 # Cognitive Apprenticeship
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 8 studies (3 causal, 2 review, 1 quant-synthesis, 1 qualitative, 1 theoretical), `q3`–`q4` · 0 of 8 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (1 causal, 1 review, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 Cognitive apprenticeship is the principle of making expert thinking visible through modeling, coaching, scaffolding, and gradual participation in authentic tasks.
@@ -401,7 +401,7 @@ Cognitive apprenticeship is most valuable where the important knowledge is embed
 # Adult help should promote children as active agents of their own learning, not only subject-matter assimilation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (1 causal, 1 review, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 Citing Zaretskii (2009), the article states that adult help given to a child working on learning difficulties, whether from a teacher, psychologist, or parent, serves a dual purpose. It can support assimilation of a particular academic subject and also "promote other processes essential to developing children as active agents of their own learning." This frames adult assistance as building learner agency alongside immediate academic gains.
@@ -442,7 +442,7 @@ Citing Zaretskii (2009), the article states that adult help given to a child wor
 # Four-quadrant progression from unready learner to independent library user with matching instructor behavior
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 2 studies (2 theoretical), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (1 causal, 1 review, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 The paper organizes library learners into four developmental quadrants, each calling for a different instructor stance. Quadrant one students are unready and unable and receive high support and high direction, often more telling than teaching; quadrant two students, the "average freshman", receive high direction and support with more teaching and critical-thinking assignments; quadrant three students receive low direction and medium support as the librarian shifts to consultant; quadrant four independent users receive low direction and support, mainly through signage. The charted pattern pairs student characteristics with supportive instructor behavior at each level.
@@ -482,7 +482,7 @@ The paper organizes library learners into four developmental quadrants, each cal
 # Three fading-based scaffolding approaches: supportive, intrinsic and reflective scaffolding
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 5 studies (3 review, 2 causal), `q1`–`q3` · 0 of 5 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (1 causal, 1 review, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 The paper enumerates three scaffolding approaches based on fading, drawn from Jackson et al. (1998). "As supportive scaffolding fades, the task is the same as it was before, but the goal is for the learner to have internalized the procedures and concepts which had been scaffolded". In intrinsic scaffolding the task changes as the scaffold fades, gradually introducing underlying complexity. Reflective scaffolding makes reflection explicit by eliciting articulation, for example player-character conversation with an NPC, faded by gradually disabling conversations from most to least helpful.
@@ -506,7 +506,7 @@ The paper enumerates three scaffolding approaches based on fading, drawn from Ja
 ### Claims
 
 - [Fading support promotes the transfer of responsibility from instructor to learner.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+S]
-- [Current serious games give all learners the same unregulated scaffolding, which the authors argue contradicts the notion of scaffolding](../claims/blanket-scaffolding-in-serious-games-contradicts-scaffolding-notion.md) [~W]
+- [Serious games used in classrooms tend to give every learner the same scaffolding; a 2013 conceptual paper argues that this contradicts the notion of scaffolding and that support should fade to fit each learner](../claims/blanket-scaffolding-in-serious-games-contradicts-scaffolding-notion.md) [~W]
 - [Instructional support suited to novices can have negative effects for more expert learners (expertise-reversal effect), so instructional design should be tailored to learner experience](../claims/expertise-reversal-effect.md) [~W]
 
 ## Related Patterns
@@ -518,7 +518,7 @@ The paper enumerates three scaffolding approaches based on fading, drawn from Ja
 - [Regulate fading rate per learner, distinguishing perceived fading rate (teacher-set) from actual fading rate (child-set)](../strategies/perceived-versus-actual-fading-rate-strategy.md)
 
 ## Key Sources
-- Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://www.ejel.org
+- Obikwelu, C, Read, J, and Sim, G. (2013). Children’s Problem-Solving in Serious Games: The “Fine-Tuning System (FTS)” Elaborated. The Electronic Journal of e-Learning Volume 11 Issue 1. https://eric.ed.gov/?id=EJ1012872
 -->
 
 <!-- merged 2026-10-15 from principles/balance-challenge-and-support-library-instruction ("Balance challenge and support when instructing inexperienced library users"), a fragment of this page: a non-canonical page folded into its canonical parent, chosen by two models agreeing or a third settling (2026-10-15): its body as it stood. Its bullets this page lacked were added above.
@@ -548,7 +548,7 @@ The paper recommends that librarians provide support while consistently presenti
 ### Claims
 
 - [Challenge Support Imbalance Effects Novice Learners](../claims/challenge-support-imbalance-effects-novice-learners.md) [+W]
-- [Qualitative findings: ease of use supports engagement and confidence, but challenge must be tailored to ability and content must be culturally relatable](../claims/koku-qualitative-acceptability-themes.md) [+W]
+- [In interviews, older adults said a digital falls-prevention programme's ease of use supported their engagement and confidence and asked for challenge matched to ability, while care staff asked for cultural adaptation](../claims/koku-qualitative-acceptability-themes.md) [+W]
 - [More teacher support in AI-based instruction is not always better; a review found support worked well when balanced with students' autonomy and independent thinking](../claims/teacher-support-benefits-conditional-on-autonomy-balance.md) [~W]
 
 ## Related Principles

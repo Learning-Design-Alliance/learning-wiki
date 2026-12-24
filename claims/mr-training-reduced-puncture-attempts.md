@@ -48,4 +48,4 @@ Table 4 reports mean puncture attempts before and after training: 3.10 ± 2.09 v
 - [After MR simulator training, correct identification of anatomy improved from 12/40 to 38/40 (p = 0.0001).](mr-training-improved-anatomy-identification.md) — related
 - [After MR simulator training, correct angle and direction of the puncture needle improved from 22/40 to 35/40 (p = 0.0001).](mr-training-improved-needle-angle-direction.md) — related
 - [After MR simulator training, operation time decreased from 4.08 ± 1.96 min to 2.07 ± 0.92 min (p = 0.0001).](mr-training-reduced-operation-time.md) — related
-- [The mean number of attempts for successful intubation decreased from 3.81 before simulation training to 1.84 after the session (p<0.001), in one group with no comparison group](simulation-reduces-intubation-attempts.md) — related
+- [The mean number of attempts for successful intubation on a simulator was 3.81 before simulation training and 1.84 after the session (p<0.001), in one group with no comparison group](simulation-reduces-intubation-attempts.md) — related

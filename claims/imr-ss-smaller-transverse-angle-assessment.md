@@ -43,7 +43,7 @@ CT-measured screw orientation in the RCT's unaided assessment session: independe
 > "In the assessment session, the transverse angle in the IMR group (13.88°±6.98°) was significantly smaller than that in the control group (20.89°±11.59°, p = 0.049)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints Fisher p values that do not fit its counts of participants with errors: instrument-use 0 vs 4 of 16 as p < 0.01 (exact two-sided p = 0.10), node-task 1 vs 11 as p = 0.037 and benchmark 0 vs 9 as p = 0.043 (both exact p < 0.001). The two retained results (median errors, transverse angle) do not depend on them.
 
 ## Related Claims
 - [IMR-SS trainees achieve significantly higher pedicle screw placement completion rates than digital-textbook trainees in an unassisted assessment session](imr-ss-higher-completion-rate-assessment.md) — related

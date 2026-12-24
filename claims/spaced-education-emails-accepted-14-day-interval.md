@@ -46,5 +46,4 @@ Descriptive results from the authors' 10-item attitude questionnaire (Table 2) a
 
 ## Related Claims
 - [Participant-initiated interaction with the R@W program was limited, with 10.7% of participants e-mailing weekly and 26.6% joining chat sessions](raw-low-participant-initiated-interaction.md) — related
-- [Students respond positively to e-mail exchanges, guest speaker interviews, and video projects aimed at cross-cultural awareness](positive-student-response-cross-cultural-activities.md) — related
 - [Adding spaced education to face-to-face lectures leads students to spend significantly more time on the learning content](spaced-education-increases-time-on-learning-content.md) — related
