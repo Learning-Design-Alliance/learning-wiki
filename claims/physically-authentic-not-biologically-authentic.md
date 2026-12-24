@@ -9,7 +9,6 @@ generated:
   at: 2026-11-16
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-12-22
 sources:
   - id: jessica-watkins-2010
     resource: "https://doi.org/10.1103/physrevstper.8.010112"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The cheetah-pronghorn kinematics problem reflects the epistemology of physics through multistep reasoning, translation between physical situation and formalism, and simplifying assumptions, but lacks elements biologists would require for biological authenticity. [→ Jessica Watkins 2010](#jessica-watkins-2010)

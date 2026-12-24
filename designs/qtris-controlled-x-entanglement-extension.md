@@ -39,7 +39,7 @@ Entanglement is introduced into QTris by the Controlled-X card (C X), "analogous
 ### Claims
 
 - [Interviewed students nearly all saw that two adjacent same-orientation CNOT gates cancel (28 of 29), but only 16 of 29 answered correctly on whether an entangling circuit affects the control qubit](../claims/all-but-one-correct-three-cnot-cancellation.md) [+W]
-- [Twelve of 29 interviewed students reasoned that a CNOT gate never changes the control qubit and first answered an entanglement question wrongly; six corrected themselves, all after using measurement correlation](../claims/resource-c-overrides-conflicting-information.md) [+W]
+- [Twelve of 29 interviewed students reasoned that a CNOT gate never changes the control qubit and first answered an entanglement question wrongly; the six who went on to a correct answer, some after prompting, had all activated measurement correlation](../claims/resource-c-overrides-conflicting-information.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

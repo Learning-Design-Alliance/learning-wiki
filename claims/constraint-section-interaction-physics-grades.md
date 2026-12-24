@@ -19,27 +19,17 @@ sources:
     i: "?"
     kind: causal
     rigour: 1
-  - id: j-pulgar-2019-2
-    resource: "https://doi.org/10.48550/arXiv.1912.06923"
-    title: "J. Pulgar, Cristian Candia, P. Leonardi. (2019). Undergrad classroom cooperation and academic performance: Beneficial for real-world-like problems but detrimental for algebra-based problems. [doi:10.48550/arXiv.1912.06923](https://doi.org/10.48550/arXiv.1912.06923)"
-    author: J. Pulgar, Cristian Candia, P. Leonardi
-    q: 2
-    i: "?"
-    kind: causal
-    rigour: 1
 ---
 
 # Network constraint predicted physics grades positively in Traditional and Treatment sections but negatively in the Mixed section
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
 `q2 i?` The effect of network constraint on grades depended on section: positive and statistically the same slopes for Traditional and Treatment, negative for Mixed. [→ J. Pulgar 2019](#j-pulgar-2019)
-
-`q2 i?` In the Traditional and Treatment sections network constraint showed positive, statistically equal slopes for physics grades, whereas its effect was negative for the Mixed section. [→ J. Pulgar 2019](#j-pulgar-2019-2)
 
 ## Evidence
 
@@ -53,6 +43,7 @@ Interaction between network constraint and classroom section in OLS models predi
 
 > "According to the plot, both Traditional (red) and Treatment sections (green) show positive and statistically the same slopes, whereas the effect of network constraint is negative for the Mixed section (blue)."
 
+<!-- merged: a second write-up of the same study
 ### J. Pulgar 2019 (2)
 
 J. Pulgar, Cristian Candia, P. Leonardi. (2019). Undergrad classroom cooperation and academic performance: Beneficial for real-world-like problems but detrimental for algebra-based problems. [doi:10.48550/arXiv.1912.06923](https://doi.org/10.48550/arXiv.1912.06923)
@@ -62,6 +53,7 @@ J. Pulgar, Cristian Candia, P. Leonardi. (2019). Undergrad classroom cooperation
 OLS model with an interaction between network constraint and academic section predicting physics grades. Traditional and Treatment sections showed 'positive and statistically the same slopes', whereas the constraint effect was negative for the Mixed section.
 
 > "According to the plot, both Traditional (red) and Treatment sections (green) show positive and statistically the same slopes, whereas the effect of network constraint is negative for the Mixed section (blue)."
+-->
 
 ## Discussion
 

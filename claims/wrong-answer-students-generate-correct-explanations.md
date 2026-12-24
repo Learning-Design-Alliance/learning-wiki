@@ -9,7 +9,6 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-22
 sources:
   - id: nolan-k-weinlader-2019
     resource: "https://doi.org/10.48550/arXiv.1909.01455"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q1`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` On Two Boats Q1, 11 of the 13 students who rated the incorrect answer C as most likely (one of them tied with another option) provided a valid explanation for the correct answer when prompted. [→ Nolan K. Weinlader 2019](#nolan-k-weinlader-2019)

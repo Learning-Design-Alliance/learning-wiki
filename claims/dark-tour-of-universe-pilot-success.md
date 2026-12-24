@@ -9,7 +9,6 @@ generated:
   at: 2026-11-23
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-12-23
 sources:
   - id: chris-harrison-2022
     resource: "https://doi.org/10.1093/astrogeo/atac027"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` From the pilot 'Dark Tour of the Universe' show, which used narration, sonifications and tactile models and left out visuals, the makers drew three lessons: give clear context and practice before playing sonifications, combine visuals with audio for people with varying levels of sight, and make tactile models optional so the show can be shared widely. [→ Chris Harrison 2022](#chris-harrison-2022)

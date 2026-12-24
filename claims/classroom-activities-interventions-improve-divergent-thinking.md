@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In single studies cited by a review, children taught with peer collaboration, mind mapping or perspective-taking activities outperformed comparison children on divergent thinking"
-description: "In single studies cited by a review, children taught with peer collaboration, mind mapping or perspective-taking activities outperformed comparison children on divergent thinking"
+title: "In single studies cited by a review, divergent thinking improved with peer collaboration but not without it, and children taught with mind mapping or perspective-taking activities outperformed comparison children"
+description: "In single studies cited by a review, divergent thinking improved with peer collaboration but not without it, and children taught with mind mapping or perspective-taking activities outperformed comparison children"
 id: classroom-activities-interventions-improve-divergent-thinking
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# In single studies cited by a review, children taught with peer collaboration, mind mapping or perspective-taking activities outperformed comparison children on divergent thinking
+# In single studies cited by a review, divergent thinking improved with peer collaboration but not without it, and children taught with mind mapping or perspective-taking activities outperformed comparison children
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r?` · `q2`

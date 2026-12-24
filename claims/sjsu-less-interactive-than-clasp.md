@@ -9,7 +9,6 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-22
 sources:
   - id: eric-matthew-hickok-2016
     resource: "https://doi.org/10.48550/arXiv.1602.07740"
@@ -41,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · associational `r1` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In both San José State (SJSU) courses, a lab and a workshop, teaching assistants spent a much higher percentage of small-group time not interacting with students than instructors in the UC Davis CLASP course, although the lower end of the workshop's range was comparable to CLASP. [→ Eric Matthew Hickok 2016](#eric-matthew-hickok-2016)

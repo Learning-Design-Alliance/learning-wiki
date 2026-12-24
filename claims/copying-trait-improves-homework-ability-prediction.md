@@ -9,7 +9,6 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-22
 recheck_by: 2018
 sources:
   - id: emre-gönülateş-and-gerd-kortemeyer-2015
@@ -26,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` In a reduced 2P3TL model with the guessing trait suppressed, absorbing copying into a learner trait makes homework-derived ability a better predictor of exam-derived ability than the 2PL analysis of either the first or the final homework attempt. [→ Emre Gönülateş and Gerd Kortemeyer 2015](#emre-gonulates-and-gerd-kortemeyer-2015)

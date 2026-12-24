@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Twelve of 29 interviewed students reasoned that a CNOT gate never changes the control qubit and first answered an entanglement question wrongly; six corrected themselves, all after using measurement correlation"
-description: "Twelve of 29 interviewed students reasoned that a CNOT gate never changes the control qubit and first answered an entanglement question wrongly; six corrected themselves, all after using measurement correlation"
+title: "Twelve of 29 interviewed students reasoned that a CNOT gate never changes the control qubit and first answered an entanglement question wrongly; the six who went on to a correct answer, some after prompting, had all activated measurement correlation"
+description: "Twelve of 29 interviewed students reasoned that a CNOT gate never changes the control qubit and first answered an entanglement question wrongly; the six who went on to a correct answer, some after prompting, had all activated measurement correlation"
 id: resource-c-overrides-conflicting-information
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Twelve of 29 interviewed students reasoned that a CNOT gate never changes the control qubit and first answered an entanglement question wrongly; six corrected themselves, all after using measurement correlation
+# Twelve of 29 interviewed students reasoned that a CNOT gate never changes the control qubit and first answered an entanglement question wrongly; the six who went on to a correct answer, some after prompting, had all activated measurement correlation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`

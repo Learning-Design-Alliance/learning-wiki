@@ -9,7 +9,6 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-12-22
 sources:
   - id: pratim-sengupta-2014
     resource: "https://doi.org/10.48550/arXiv.1402.7252"
@@ -41,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · design `r2` · `q1`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Final designs of six out of seven groups allowed users to draw multiple shapes, whereas initial Phase 3 designs were constrained to a single shape. [→ Pratim Sengupta 2014](#pratim-sengupta-2014)

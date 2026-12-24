@@ -9,7 +9,6 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-22
 sources:
   - id: matteo-tuveri-2026
     resource: "https://doi.org/10.48550/arXiv.2607.11417"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In the V0536 Peg case a pasted observing plan is recognisable in the final report architecture, B/V strategy, planner rationale and comparison/check validation — the strongest trace, which is plan-report continuity, not causal evidence of learning. [→ Matteo Tuveri 2026](#matteo-tuveri-2026)
