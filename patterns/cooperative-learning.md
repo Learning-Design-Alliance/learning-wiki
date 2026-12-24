@@ -30,7 +30,7 @@ sources:
 # Cooperative Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 111 claims (71 for, 39 mixed, 1 against) · 104 studies (56 causal, 25 quant-synthesis, 8 review, 6 design, 4 associational, 4 theoretical, 1 qualitative), `q1`–`q4` · 39 of 104 report an effect size · 92 claims rest on one study
+> **Evidence** · 116 claims (72 for, 41 mixed, 3 against) · 108 studies (58 causal, 26 quant-synthesis, 9 review, 6 design, 4 associational, 4 theoretical, 1 qualitative), `q1`–`q4` · 41 of 108 report an effect size · 97 claims rest on one study
 
 ## Description and scope
 
@@ -229,6 +229,11 @@ This pattern is scoped to small-group work where each member's individual learni
 - [About one in six Bhutanese grade 11 and 12 students said that stronger teammates dominate the task in Kagan cooperative learning teams](../claims/high-achiever-dominance-student-resistance-kcls.md) [-W]
 - [In one trial, Grade 11 students taught with Teams-Games-Tournament score higher in mathematics understanding after five weeks than a conventionally taught group](../claims/tgt-improves-mathematics-understanding.md) [+W]
 - [Five weeks after cooperative Teams-Games-Tournament lessons stopped, Grade 11 students' lead over a conventionally taught group in mathematics understanding and communication had gone](../claims/tgt-gains-not-sustained-after-withdrawal.md) [~W]
+- [Cooperative learning produces higher achievement and productivity than competitive or individualistic learning across subjects and age groups](../claims/cooperative-beats-competitive-individualistic-achievement.md) [+W]
+- [Peer instruction embedded in traditional classroom instruction shows the largest cooperative-learning effect on achievement, but peer instruction as a substitute for faculty instruction does not differ from faculty instruction](../claims/peer-instruction-embedded-traditional-instruction.md) [~W]
+- [Cooperative-group and individual implementation of active-learning exercises produce no significant difference on low-level multiple-choice assessments.](../claims/no-group-individual-difference-multiple-choice.md) [~W]
+- [Both cooperative and individual sections improved significantly on a key concepts test, with no significant difference between treatments at pretest or posttest.](../claims/key-concepts-test-no-treatment-difference.md) [-W]
+- [Assigned group-work conditions differed in academic dishonesty, with the collaborative group reporting less than the cooperative group, though gender adjustment attenuated the overall effect](../claims/condition-differences-academic-dishonesty-attenuated-by-gender.md) [-W]
 
 ## Related Patterns
 

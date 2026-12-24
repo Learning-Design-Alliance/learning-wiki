@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: üstünbaş-2017
     resource: "https://eric.ed.gov/?id=EJ1171091"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i2` medium
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Explicit and implicit groups differed significantly at post-test (U=263.5, p=.000, d=0.5), with explicit groups scoring higher; the explicit group was already ahead at pre-test by a smaller margin (U=441, p=.01, d=0.2). [→ Üstünbaş 2017](#ustunbas-2017)

@@ -22,7 +22,7 @@ sources:
 # Social Emotional Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 111 claims (72 for, 31 mixed, 8 against) · 99 studies (50 causal, 19 quant-synthesis, 18 review, 7 associational, 3 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 38 of 99 report an effect size · 94 claims rest on one study
+> **Evidence** · 124 claims (76 for, 35 mixed, 13 against) · 109 studies (57 causal, 22 quant-synthesis, 18 review, 7 associational, 3 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 40 of 109 report an effect size · 105 claims rest on one study
 
 ## Description and scope
 
@@ -250,6 +250,19 @@ This pattern is scoped to sustained, explicit teaching and reinforcement of name
 - [Teacher-rated disruptive behavior rose over the year in control schools but not in schools randomly assigned to Student Success Skills lessons, a small difference on which the study's own tests disagreed](../claims/sss-prevented-rise-in-disruptive-behavior.md) [~W]
 - [Inclusive classroom teachers who took a six-hour social skills teaching program scored higher on a knowledge test than untrained teachers after training and at follow-up](../claims/sstp-increases-teacher-social-skills-teaching-knowledge.md) [+W]
 - [Fifth graders in schools randomly assigned to Student Success Skills lessons had slightly better growth in teacher-rated classroom engagement than those in control schools](../claims/sss-increased-engagement-growth-fifth-grade.md) [+W]
+- [No significant group-by-time interactions on the SDQ emotional symptoms, conduct problems, or peer problems subscales](../claims/calm-space-null-behavior-subscale-interactions.md) [-M]
+- [Usual school provision outperformed PATHS on cooperation and conduct problems among children classified as at-risk at baseline](../claims/paths-secondary-effects-favoring-usual-provision-at-risk.md) [-W]
+- [The program affected both genders similarly, except boys improved significantly more in emotional attention, clarity, and assertive strategies](../claims/ei-program-gender-differential-effect.md) [~W]
+- [PATHS reduced teacher-rated emotional symptoms among children classified as at-risk at baseline](../claims/paths-secondary-emotional-symptoms-reduction-at-risk.md) [+W]
+- [SEL competency associations with reading are invariant by sex, but associations of Self-Awareness and Self-Management with numeracy are significantly stronger for boys than girls](../claims/sel-numeracy-associations-stronger-boys.md) [~W]
+- [In a trial randomising 24 Belize primary schools, a one-year Positive Action programme raised a joint score of self-reported youth development outcomes in Standards 4-6, but no single outcome differed reliably](../claims/crest-multivariate-effect-standards-4-6.md) [~W]
+- [SEL program effects persist at follow-up (ES = 0.27), but conduct problems show no significant follow-up effect](../claims/japanese-sel-follow-up-effects.md) [+M]
+- [In a trial randomising 24 Belize primary schools, a one-year Positive Action programme raised Standards 1-3 students' self-reported positive behaviour, with no reliable difference in their overall score or feelings about behaviour](../claims/crest-significant-engage-effect-standards-1-3.md) [~W]
+- [PATHS produced secondary effects increasing pro-social behavior and engagement among children classified as at-risk at baseline](../claims/paths-secondary-sel-gains-at-risk-children.md) [+W]
+- [Most primary, secondary and distal outcomes showed standardized coefficients below the ±0.20 benchmark in the Swedish PATHS trial](../claims/paths-preschool-most-outcomes-null.md) [-W]
+- [Students' self-reported social-emotional and character skills declined less with age in schools randomly assigned to Positive Action than in control schools in Hawai'i and Chicago](../claims/positive-action-slows-secd-decline.md) [+W]
+- [PATHS showed smaller gains in teacher-rated social independence than control among children attending preschool in advantaged neighborhoods](../claims/paths-moderation-social-independence-advantaged-neighborhoods.md) [-W]
+- [Passport showed no statistically significant effect on emotion regulation, well-being, loneliness, bullying, or peer support in exploratory secondary analyses](../claims/passport-no-effect-secondary-outcomes.md) [-W]
 
 ## Related Patterns
 - [Cooperative Learning](cooperative-learning.md) — depends on the relationship skills SEL develops; the two patterns are mutually reinforcing when group work carries individual accountability

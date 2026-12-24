@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: strong
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: gobet-fernand-2022
     resource: "https://doi.org/10.1177/17456916221091830"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Corrected first-order meta-analyses of far transfer yield effect sizes essentially zero (range −0.03 to 0.02) across WM training, video games, music, chess, and exergames. [→ Gobet Fernand 2022](#gobet-fernand-2022)

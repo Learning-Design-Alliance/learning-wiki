@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: brodersen-2025
     resource: "https://ies.ed.gov/use-work/resource-library/report/descriptive-study/examining-mentoring-experiences-first-year-teachers-missouri"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Teachers differed substantially in monthly time on mentoring activities: 21 percent reported never being observed by their mentor while 25 percent reported being observed an hour or more a month, and 44 percent spent an hour or more in one-on-one meetings versus 53 percent spending less than an hour. [→ Brodersen 2025](#brodersen-2025)

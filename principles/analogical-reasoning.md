@@ -35,7 +35,7 @@ sources:
 # Analogical Reasoning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 32 claims (16 for, 16 mixed) · 38 studies (18 causal, 7 review, 4 associational, 4 qualitative, 3 quant-synthesis, 2 design), `q1`–`q4` · 6 of 38 report an effect size · 25 claims rest on one study
+> **Evidence** · 36 claims (18 for, 18 mixed) · 40 studies (20 causal, 7 review, 4 associational, 4 qualitative, 3 quant-synthesis, 2 design), `q1`–`q4` · 6 of 40 report an effect size · 29 claims rest on one study
 
 ## Conditional relationship
 
@@ -156,6 +156,10 @@ Recognising that a source applies, mapping it correctly, using the principle on 
 
 - [Relational reasoning shifts by grade level and object familiarity in students grades 1 to 12](../claims/relational-reasoning-varies-by-grade-and-familiarity.md) [~W]
 - [An unpublished study (Kranz et al., under review) is reported to have found higher learning gains with case comparisons than with single cases for organic chemistry students with low prior knowledge](../claims/case-comparisons-higher-learning-gain-low-prior-knowledge.md) [+W]
+- [Scaffolding supports involving an analogical tension problem significantly improved introductory physics students' performance on a friction problem involving a strong alternative conception, except for calculus-based intervention group 1](../claims/scaffolding-improves-friction-problem-performance.md) [+W]
+- [Diagrams paired with a story analog do not aid spontaneous transfer, and diagram information presented alone is applied only after a hint](../claims/diagrams-alone-never-spontaneously-noticed.md) [~W]
+- [Novices rarely spontaneously compare cases that lack surface similarity, even when the cases are presented in immediate succession](../claims/novices-rarely-spontaneously-compare.md) [+W]
+- [Intervention 3 (solved analogical problem plus explaining the meaning of the static-friction inequality) worked better for calculus-based students than for algebra-based students](../claims/intervention-3-course-type-moderation.md) [~W]
 
 ## Related Principles
 - [Activation](activation.md) — analogies often work by activating prior knowledge before introducing a new concept

@@ -27,7 +27,7 @@ sources:
 # Standardized Test Fairness and Bias
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 93 claims (33 for, 56 mixed, 4 against) · 70 studies (27 associational, 20 causal, 10 review, 5 design, 4 theoretical, 3 quant-synthesis, 1 qualitative), `q1`–`q4` · 9 of 70 report an effect size · 90 claims rest on one study
+> **Evidence** · 102 claims (34 for, 62 mixed, 6 against) · 75 studies (30 associational, 20 causal, 10 review, 7 design, 4 theoretical, 3 quant-synthesis, 1 qualitative), `q1`–`q4` · 9 of 75 report an effect size · 99 claims rest on one study
 
 ## Conditional relationship
 
@@ -222,6 +222,15 @@ Item bias, differential prediction and the effect of testing conditions are sepa
 - [In simulated tests, the NCDIF index of item bias kept the same false-alarm rate when the two groups differed in ability, while SIBTEST's false-alarm rate rose](../claims/ncdif-type-i-error-robust-to-focal-distribution.md) [~W]
 - [In simulated tests with multi-category items, the NCDIF index of item bias wrongly flagged about 5% of fair items, but more when a fifth of the items were strongly biased or an item discriminated weakly](../claims/polytomous-dfit-type-i-error-near-alpha.md) [~W]
 - [In simulated tests, three methods for finding biased items detected large bias far more often than small bias, and usually did better with 1000 than with 500 examinees a group](../claims/polytomous-dif-detection-rate-factors.md) [~W]
+- [Three AIMS items showed differential item functioning across time and two items misfit the Rasch model, pointing to problematic wording](../claims/aims-dif-and-misfit-items-s5-h2.md) [~W]
+- [Removing the significantly gender-unfair FCI items eliminates a substantial portion of the gender gap in at least some samples](../claims/fci-unfair-item-removal-reduces-gap.md) [~W]
+- [Half of the initial 40-item TIMSS-based pool (20 items) was excluded due to differential item functioning detected by the item-wise Wald test](../claims/german-timss-physics-test-item-exclusion-dif.md) [+W]
+- [Instruction reduced many pretest gender differences on FCI items but failed to close the gap for items 14, 21, 22, 23, and 27](../claims/fci-instruction-reduces-pretest-gap-not-five-items.md) [~W]
+- [Item familiarity relates to differential test functioning by gender: males tended to incorporate fewer KCs for unfamiliar taxa, while females tended to incorporate fewer NIs for familiar taxa](../claims/item-familiarity-dtf-gender.md) [~W]
+- [The initial male advantage in math and science is offset or reversed after 2 hours of test-taking in more than 20% of affected countries](../claims/two-hour-testing-offsets-math-science-gap.md) [~W]
+- [Making socioeconomic identity salient or presenting a test as diagnostic of intelligence leads low-SES students to perform significantly worse and report lower self-confidence than low-SES participants in non-threatening conditions](../claims/ses-stereotype-threat-lowers-low-ses-test-performance.md) [~W]
+- [Five FCI items (14, 21, 22, 23, 27) stand out as substantially unfair to women, consistently across samples](../claims/fci-five-items-unfair-across-samples.md) [-W]
+- [Non-white students underperformed on undergraduate BMS and clinical assessments but had equivalent MRCP(UK) performance and were equally likely to be on the Specialist Register](../claims/ethnicity-underperformance-undergraduate-equivalent-register.md) [-W]
 
 ## Related Principles
 - [Criterion- and Norm-Referenced Testing](criterion-and-norm-referenced-testing.md) — the norm-referenced tests (SAT, ACT) most directly implicated in the differential-prediction findings here

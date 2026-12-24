@@ -14,7 +14,7 @@ grain_size: lesson
 # Prebrief-Enact-Debrief Simulation Session
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (26 for, 6 mixed, 1 against) · 31 studies (13 qualitative, 10 causal, 3 quant-synthesis, 2 review, 2 design, 1 theoretical), `q1`–`q4` · 7 of 31 report an effect size · 31 claims rest on one study
+> **Evidence** · 34 claims (27 for, 6 mixed, 1 against) · 32 studies (13 qualitative, 10 causal, 3 quant-synthesis, 3 design, 2 review, 1 theoretical), `q1`–`q4` · 7 of 32 report an effect size · 32 claims rest on one study
 
 ## Description and scope
 
@@ -115,6 +115,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Debriefing-based scenario simulation produces higher posttest theoretical knowledge scores in bone marrow aspiration training than traditional teaching](../claims/debriefing-simulation-higher-theoretical-posttest.md) [+W] — attached 2026-12-23 from Zhu P et al. (2025), which proposed "Combine scenario-based simulation with structured debriefing to improve clinical skills training outcomes"; tests this page's relationship.
 - [Debriefing-based scenario simulation produces higher practical skills scores in bone marrow aspiration training than traditional teaching](../claims/debriefing-simulation-higher-practical-skills.md) [+W] — attached 2026-12-23 from Zhu P et al. (2025), which proposed "Combine scenario-based simulation with structured debriefing to improve clinical skills training outcomes"; tests this page's relationship.
 - [Debriefing-based scenario simulation produces higher OSCE scores than traditional teaching in bone marrow aspiration training](../claims/debriefing-simulation-higher-osce.md) [+W] — attached 2026-12-23 from Zhu P et al. (2025), which proposed "Combine scenario-based simulation with structured debriefing to improve clinical skills training outcomes"; tests this page's relationship.
+
+## Claims
+
+- [All responding students agreed that reflecting on and discussing the simulation in the debrief enhanced their learning](../claims/debrief-enhanced-learning-unanimous.md) [+W]
 
 ## Related Patterns
 - [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md): a general cycle of experience, reflection, conceptualization and experimentation. This pattern fixes a simulated case and a prebrief–debrief frame around the experience.

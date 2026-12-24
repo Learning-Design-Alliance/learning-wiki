@@ -15,7 +15,7 @@ grain_size: lesson
 # Develop Understanding
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 48 claims (26 for, 20 mixed, 2 against) · 72 studies (38 causal, 12 review, 11 quant-synthesis, 4 qualitative, 4 theoretical, 2 design, 1 associational), `q1`–`q4` · 20 of 72 report an effect size · 35 claims rest on one study
+> **Evidence** · 52 claims (30 for, 20 mixed, 2 against) · 72 studies (38 causal, 12 review, 11 quant-synthesis, 4 qualitative, 4 theoretical, 2 design, 1 associational), `q1`–`q4` · 21 of 72 report an effect size · 39 claims rest on one study
 
 ## Description and scope
 
@@ -176,6 +176,10 @@ This pattern is scoped to building understanding of a `concept` or `principle` o
 - [Topics treated explicitly produced large knowledge gains, while sketchily or indirectly treated topics were not learned by most reservists](../claims/explicit-treatment-large-gains-sketchy-not-learned.md) [+W]
 - [One review reports, second-hand from a meta-analysis, that self-explanation prompts work best when placed before instruction](../claims/self-explanation-prompts-before-instruction-most-effective.md) [~W]
 - [Some alternative conceptions about impulse, momentum and collisions became less frequent after explanation-assisted REACT instruction, while others appeared or grew](../claims/react-explanation-eliminates-some-conceptions.md) [~W]
+- [Readers with misconceptions generate more incorrect and fewer correct knowledge-based inferences than readers without misconceptions, in both text structures](../claims/misconceptions-inference-content-during-reading.md) [+M]
+- [Positive effects of refutation text persist over time, with no significant difference by outcome test timing](../claims/refutation-text-effects-persist-over-time.md) [+W]
+- [Publication bias and sensitivity checks do not overturn the positive effect of refutation text, though trim-and-fill lowers the estimate](../claims/refutation-text-publication-bias-minimal.md) [+W]
+- [Corrections reduced reliance on misinformation in inferential reasoning, with no difference between formats](../claims/corrections-reduce-misinformation-inference-reliance.md) [+W]
 
 ## Related Patterns
 - [Gagne's 9 Events of Instruction](gagnes-9-events-of-instruction.md)

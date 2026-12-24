@@ -24,7 +24,7 @@ sources:
 # Advance Organizers
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 8 claims (6 for, 1 mixed, 1 against) · 11 studies (9 causal, 1 quant-synthesis, 1 review), `q1`–`q4` · 6 of 11 report an effect size · 6 claims rest on one study
+> **Evidence** · 10 claims (8 for, 1 mixed, 1 against) · 12 studies (10 causal, 1 quant-synthesis, 1 review), `q1`–`q4` · 6 of 12 report an effect size · 8 claims rest on one study
 
 ## Description
 An advance organizer is introductory material — a concept map, outline, analogy, or brief prose passage — presented *before* instruction to provide an anchoring framework into which new content can be assimilated. Introduced by Ausubel (1968), the organizer works by making relevant existing knowledge active and by pre-structuring the relationships among ideas the learner is about to encounter — for example, "Listen to this story and think of the three things the duckling did" primes a listener to organize what follows around a specific retrieval structure before hearing it.
@@ -75,6 +75,8 @@ Advance organizers improve comprehension and retention by giving learners a subs
 - [Third-grade struggling readers taught with anticipatory reading guides scored higher on a reading comprehension test than a non-randomised group taught traditionally](../claims/anticipatory-reading-guides-improve-third-grade-comprehension.md) [+M] — attached 2026-11-03 from Ortlieb (2013), which proposed "Three-column anticipatory reading guide worksheet."; tests this page's relationship.
 - [Inquiry learning combined with an advance organizer improves high-school students' physics problem-solving skills more than inquiry alone](../claims/inquiry-advance-organizer-improves-problem-solving.md) [+W] — attached 2026-12-02 from Gunawan et al. (2020), which proposed "Concept-map advance organizers for work and energy instruction"; tests this page's relationship.
 - [Advance organizers facilitated retention of unfamiliar but meaningful verbal material in college students](../claims/advance-organizers-retention-college-students.md) [+W] — attached 2026-12-12 from Ausubel (1960), which proposed "500-word advance organizer passage supplying subsuming concepts"; tests this page's relationship.
+- [High-order subject-matter and process concepts taught in the first advance organizer lesson generalized to meaningfully related materials in phase 2](../claims/ao-generalization-related-materials-lawton-1977.md) [+W]
+- [Learning from advance organizer lessons was maintained at six months and transferred to far-distant dissimilar test materials with no significant differences from phase 2 posttest performance](../claims/ao-learning-durable-six-months-lawton-1977.md) [+W]
 
 ## Related Elements
 - [Concept Mapping](concept-mapping.md) — a learner-generated organizer; the advance organizer is instructor-provided, the concept map learner-constructed

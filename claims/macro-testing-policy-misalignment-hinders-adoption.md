@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: yedigöz-kara-2022
     resource: "https://eric.ed.gov/?id=EJ1373082"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In seven of 10 qualitative studies, teachers described a mismatch between the communicative curriculum they were asked to teach and the high-stakes exams their students faced, and the authors judge it a great obstacle to adoption. [→ Yedigöz-Kara 2022](#yedigoz-kara-2022)

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: preisler-louise-md-2015
     resource: "https://doi.org/10.1097/MD.0000000000000440"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The virtual-reality pass/fail standard, set at 15.5 points/min at the intersection of the two groups' score distributions, failed one of the 10 consultants; a figure caption adds that one of the 15 novices passed. [→ Preisler Louise MD 2015](#preisler-louise-md-2015)

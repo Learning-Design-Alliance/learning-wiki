@@ -9,6 +9,7 @@ generated:
   at: 2026-11-20
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: loretan-2024
     resource: "https://doi.org/10.48550/arXiv.2405.16480"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Meta-analysis reports a positive average effect of worked examples on learning, d = 0.57 across fields and d = 0.7 for physics. [→ Loretan 2024](#loretan-2024)

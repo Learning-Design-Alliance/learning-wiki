@@ -71,7 +71,7 @@ sources:
 # Spaced Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 125 claims (76 for, 47 mixed, 2 against) · 100 studies (63 causal, 16 review, 11 quant-synthesis, 6 associational, 3 theoretical, 1 design), `q1`–`q4` · 31 of 100 report an effect size · 108 claims rest on one study
+> **Evidence** · 146 claims (85 for, 54 mixed, 7 against) · 107 studies (68 causal, 16 review, 13 quant-synthesis, 6 associational, 3 theoretical, 1 design), `q1`–`q4` · 34 of 107 report an effect size · 129 claims rest on one study
 
 ## Description
 
@@ -534,6 +534,27 @@ The article concludes that AI-generated podcasts are best positioned as a 'mobil
 - [Concentrated high-duration virtual reality training (>30 h over several weeks) was associated with reduced complication rates, while spaced-out simulator sessions were not](../claims/concentrated-vrs-training-reduces-complications.md) [-W]
 - [Cognitive psychology reviews show spacing effects are robust and the optimal inter-study interval scales with the retention interval](../claims/optimal-isi-scales-with-retention-interval-cognitive-reviews.md) [~W]
 - [Defibrillation-related and CPR-related domain scores are also significantly higher after low-dose high-frequency ALS training](../claims/ldhf-als-defibrillation-cpr-domain-gains.md) [+W]
+- [The pattern of diminishing returns with increasing criterion level is not attributable to a contracting ISI during practice](../claims/diminishing-returns-not-due-to-contracting-isi.md) [~W]
+- [Mass and spaced learning groups show no significant difference in time taken to complete the 1-month test strip](../claims/no-difference-test-strip-time-mass-vs-spaced.md) [~W]
+- [Spacing study trials across sessions without mixing topics improves recall, but mixing adds no further benefit (Experiment 4)](../claims/exp4-spacing-without-mixing-improves-recall-mixing-adds-nothing.md) [+W]
+- [Longer retention intervals of nonuse are associated with greater skill decay](../claims/longer-nonuse-intervals-greater-decay.md) [~W]
+- [Single-paper meta-analysis of nine courses (including calculus) showed a significant positive spacing effect on criterial-test performance](../claims/meta-analysis-nine-courses-significant-spacing-effect.md) [+M]
+- [Spaced retrieval practice did not significantly improve criterial-test performance in any of eight STEM courses in the full dataset](../claims/no-significant-spacing-effect-criterial-test-full-dataset.md) [-W]
+- [Percentage improvements from optimal versus zero-day gaps grow with retention interval, reaching 111% for recall at a 70-day RI](../claims/percentage-improvements-optimal-gap-by-ri.md) [+W]
+- [Spaced digital simulation produces a large improvement in learners' skills compared with massed simulation](../claims/spaced-digital-simulation-large-skill-gain-over-massed.md) [+W]
+- [Spaced online education modestly improves learners' confidence compared with massed online education](../claims/spaced-online-education-improves-confidence.md) [+W]
+- [Adding temporal spacing to interleaved schedules marginally decreased classification performance (Experiment 2)](../claims/spacing-harms-interleaved-classification.md) [-W]
+- [Retention declined from 1 to 7 days and was significantly better after wider spacing of practice on delayed tests](../claims/retention-interval-and-spacing-main-effects.md) [+W]
+- [After filtering, spacing significantly improved practice-quiz performance in Diversity of Life (g = -0.33)](../claims/spacing-improved-practice-performance-diversity-of-life-filtered.md) [+W]
+- [Ventilation skill improvement varies by training interval, with shorter intervals producing more improvement](../claims/ventilation-improvement-varies-by-interval.md) [+W]
+- [Mass and spaced learning groups report similar satisfaction with course structure](../claims/similar-satisfaction-mass-vs-spaced-microsurgery.md) [~W]
+- [Spaced online education shows a nonsignificant effect on improving teaching skills compared with no intervention](../claims/spaced-online-education-nonsignificant-teaching-skills-effect.md) [-W]
+- [Lesson timing has a main effect on simple generalization gains](../claims/main-effect-lesson-timing-simple-generalization.md) [+W]
+- [Spacing significantly reduced practice-quiz performance in only one of eight courses (Unity of Life), with a small effect size](../claims/spacing-reduced-practice-performance-unity-of-life-only.md) [~W]
+- [Daily and weekly training outperform quarterly on adequate ventilation volume at session 4](../claims/ventilation-volume-daily-weekly-beat-quarterly.md) [~W]
+- [Spaced online education shows no statistically significant knowledge advantage over no intervention](../claims/spaced-online-education-no-significant-knowledge-gain-versus-no-intervention.md) [-W]
+- [No overall difference in training-session scores between mass and spaced learning groups](../claims/no-group-difference-during-training-sessions.md) [-W]
+- [Story-to-test interval does not significantly moderate word comprehension](../claims/story-test-interval-not-a-moderator.md) [~W]
 
 ## Examples
 

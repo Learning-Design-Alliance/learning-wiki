@@ -14,7 +14,7 @@ grain_size: lesson
 # BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 38 claims (27 for, 9 mixed, 2 against) · 21 studies (17 causal, 3 quant-synthesis, 1 qualitative), `q2`–`q4` · 10 of 21 report an effect size · 38 claims rest on one study
+> **Evidence** · 46 claims (32 for, 11 mixed, 3 against) · 24 studies (20 causal, 3 quant-synthesis, 1 qualitative), `q2`–`q4` · 10 of 24 report an effect size · 46 claims rest on one study
 
 ## Description and scope
 
@@ -126,6 +126,17 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [NICU nurses trained in stoma care with SPOC + BOPPPS reported higher stoma-care self-efficacy than nurses taught by traditional lectures (F = 21.706, P < 0.001)](../claims/spoc-boppps-higher-stoma-care-self-efficacy-total.md) [+W] — attached 2026-12-23 from Xushu Chen et al. (2026), which proposed "Adopt SPOC + BOPPPS blended instruction for stoma-related knowledge and clinical skills training because it shifts classrooms from teacher-led to nurse-led".
 - [BOPPPS + flipped classroom training yields higher clinical practice competency scores than lecture-based teaching across admission interview, clinical reasoning, and procedural skills in gastroenterology residents](../claims/boppps-flipped-clinical-competency-gastroenterology-rct.md) [~W] — attached 2026-12-23 from Li J et al. (2026), which proposed "BOPPPS + flipped classroom combined session design for procedural residency training".
 - [Nursing interns taught with BOPPPS ward rounds and empathy mapping reported higher empathy and communication skills than interns in routine ward rounds](../claims/boppps-empathy-mapping-ward-rounds-self-reported-empathy-communication.md) [~W] — attached 2026-12-23 from Linyan He et al. (2026), which proposed "BOPPPS teaching ward round with bedside empathy mapping".
+
+## Claims
+
+- [BOPPPS teaching significantly improves final examination scores compared with traditional teaching in undergraduate clinical and health education](../claims/boppps-improves-final-examination-scores.md) [+W]
+- [No significant difference in basic theoretical knowledge scores between BOPPPS-CBL and LBL groups after training](../claims/no-theoretical-knowledge-difference-post-training.md) [~W]
+- [BOPPPS teaching improves analytical ability compared with traditional teaching](../claims/boppps-improves-analytical-ability.md) [+W]
+- [BOPPPS group reported significantly higher overall course satisfaction and perceived teaching effectiveness than the LBL group](../claims/boppps-higher-satisfaction-effectiveness.md) [+W]
+- [BOPPPS teaching improves clinical thinking ability compared with traditional teaching](../claims/boppps-improves-clinical-thinking-ability.md) [+W]
+- [BOPPPS teaching showed no significant difference in assignment and practical examination scores at any session](../claims/boppps-no-performance-advantage-any-session.md) [-W]
+- [Nursing interns were more satisfied with ward rounds built on BOPPPS and empathy mapping than with routine ward rounds](../claims/boppps-empathy-mapping-ward-rounds-satisfaction-higher.md) [+W]
+- [BOPPPS effects on self-study ability diverge by measure type: null on continuous, significant on dichotomous measures](../claims/boppps-self-study-ability-mixed.md) [~W]
 
 ## Related Patterns
 - [Gagné's 9 Events of Instruction](gagnes-9-events-of-instruction.md): a longer event list for a lesson; BOPPPS has six phases and places the pre-assessment and post-assessment at fixed points.

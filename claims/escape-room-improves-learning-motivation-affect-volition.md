@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: hsu-chan-kuo-2022
     resource: "https://doi.org/10.3390/educsci12090615"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` ANCOVA on the Learning Motivation Scale showed a statistical difference between groups in overall learning motivation (η = 0.29), affect (η = 0.20), and executive volition (η = 0.11), but not in value and expectation. [→ Hsu-Chan Kuo 2022](#hsu-chan-kuo-2022)

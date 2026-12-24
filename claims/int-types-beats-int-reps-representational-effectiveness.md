@@ -48,7 +48,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · causal `r2` · `q3` · `i1`–`i2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` A hierarchical linear model showed a significant main effect of practice-schedule condition on representational effectiveness (partial η² = .07). [→ Rau et al. 2013](#rau-et-al-2013)

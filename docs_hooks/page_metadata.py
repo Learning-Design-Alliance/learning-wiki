@@ -267,6 +267,33 @@ def _break_banner_lines(markdown: str) -> str:
     return "\n".join(lines)
 
 
+FOLD_OVER = 20
+
+
+def _fold_long_lists(markdown: str) -> str:
+    """Fold shut a run of more than FOLD_OVER claim bullets. The longest pages list several hundred claims, and the
+    guidance a designer came for sat between them (maintainer, 2026-12-24: "ultra long scrolling lists of evidence").
+    The page in the repository is untouched, and search still indexes what is folded."""
+    out, run = [], []
+
+    def close():
+        claims = [x for x in run if x.startswith("- ") and "../claims/" in x]
+        if len(claims) > FOLD_OVER:
+            out.extend(["", f'??? note "{len(claims)} claims: open the list"', ""] + ["    " + x if x.strip() else "" for x in run] + [""])
+        else:
+            out.extend(run)
+        run.clear()
+
+    for line in markdown.split("\n"):
+        if line.startswith("- ") or (run and (line.startswith("  ") or not line.strip())):
+            run.append(line)
+        else:
+            close()
+            out.append(line)
+    close()
+    return "\n".join(out)
+
+
 def on_page_markdown(markdown: str, page, config, files) -> str:
     if page.file.src_path.split("/")[-1] in SKIP_BASENAMES:
         return markdown
@@ -275,6 +302,8 @@ def on_page_markdown(markdown: str, page, config, files) -> str:
         return markdown          # not a content page
 
     markdown = _break_banner_lines(markdown)
+    if meta.get("type") != "claim":
+        markdown = _fold_long_lists(markdown)
 
     # Claim pages get the q/i key inserted right under ## Subclaims, which is
     # where the bare codes are read. Appending it at the bottom would put the

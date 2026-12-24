@@ -13,7 +13,7 @@ generated:
 # Power Law of Forgetting
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 15 claims (7 for, 8 mixed) · 6 studies (3 causal, 1 quant-synthesis, 1 review, 1 theoretical), `q2`–`q3` · 1 of 6 report an effect size · 15 claims rest on one study
+> **Evidence** · 16 claims (7 for, 9 mixed) · 6 studies (3 causal, 1 quant-synthesis, 1 review, 1 theoretical), `q2`–`q3` · 1 of 6 report an effect size · 16 claims rest on one study
 
 ## Description
 The power law of forgetting holds that retention declines with the time since learning as a power function, R = a·t^-b: most of the loss comes early, and the rate of loss keeps slowing as time passes. Wixted and Ebbesen (1991) compared six candidate functions across word recall, face recognition, pigeon delayed matching-to-sample and a reanalysis of Ebbinghaus's savings data, and the simple power function accounted for the most variance in each. Rubin and Wenzel (1996) fitted 105 two-parameter functions to 210 published retention data sets. Four fitted best and could rarely be told apart: the logarithmic, the power, the exponential in the square root of time and the hyperbola in the square root of time. All four fall more slowly over time than an exponential does.
@@ -49,6 +49,7 @@ The family matters for models that schedule practice. A hyperbolic retrievabilit
 - [Bayesian model selection favoring the power function of forgetting under both explicit and implicit instructions](../claims/bayesian-model-selection-favors-power-forgetting-function.md) [+W] — attached 2026-11-29 from Averell et al. (2009), which proposed "Function-and-fate framework with exponential, Pareto and power candidate forgetting functions distinguished by hazard shape"; tests this page's relationship.
 - [Averaging exponential forgetting curves with gamma-distributed forgetting rates yields a power forgetting function, corroborated by over 200 published forgetting studies](../claims/averaged-forgetting-curves-power-function-lee.md) [~W] — attached 2026-12-10 from Murre et al. (2011), which proposed "Averaging-artifact account of power laws in learning and forgetting"; tests this page's relationship.
 - [Testing reduces the rate of forgetting more than restudying according to power-function fits in two of three experiments, but ANOVA interactions were significant only in Experiment 2](../claims/testing-reduces-forgetting-rate-mixed-methods.md) [+W] — attached 2026-12-13 from S. K. Carpenter et al. (2008), which proposed "Two approaches to measuring forgetting: ANOVA-based interaction tests versus power-function curve fitting".
+- [Posterior predictive checks show the exponential under-predicts late first-session lags and over-predicts later sessions, with the Pareto showing the opposite pattern](../claims/posterior-predictive-misfit-exponential-pareto.md) [~W]
 
 ## Related Theories
 - [Exponential Forgetting Curve with Item Difficulty](exponential-forgetting-curve-with-item-difficulty.md): the rival functional form.

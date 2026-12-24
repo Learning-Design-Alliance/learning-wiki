@@ -13,7 +13,7 @@ generated:
 # Transfer Tasks
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 22 claims (10 for, 11 mixed, 1 against) · 25 studies (16 causal, 3 quant-synthesis, 2 review, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 9 of 25 report an effect size · 18 claims rest on one study
+> **Evidence** · 24 claims (11 for, 12 mixed, 1 against) · 27 studies (18 causal, 3 quant-synthesis, 2 review, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 9 of 27 report an effect size · 20 claims rest on one study
 
 ## Description
 A transfer task asks learners to apply what they have learned to a new problem, context, or situation that differs in surface features from the original instruction. It functions both as an assessment of whether learning is flexible rather than rote and as an instructional event that itself deepens abstraction of the underlying principle.
@@ -69,6 +69,8 @@ Transfer tasks are the primary way to verify and build far transfer, since perfo
 - [In the 2D transfer task, novices with straight instruments made fewer errors than those with curved instruments, with no difference in performance score or time](../claims/2d-transfer-task-fewer-errors-straight-instruments.md) [~W] — attached 2026-11-07 from Hidding Johanna et al. (2024), which proposed "Novel unvalidated laparoscopic transfer task combining FLS cutting and suturing skills".
 - [In the transfer task with curved instruments, the 3D group showed better performance and significantly fewer errors than the 2D group](../claims/3d-transfer-task-better-performance-fewer-errors.md) [~W] — attached 2026-11-07 from Hidding Johanna et al. (2024), which proposed "Novel unvalidated laparoscopic transfer task combining FLS cutting and suturing skills".
 - [In the LearnerAgent simulation, only the Deep Learner achieves sustained cognitive growth, and trap questions expose Surface Learner's brittle knowledge](../claims/learneragent-only-deep-learner-sustained-growth.md) [+W] — attached 2026-11-21 from Yu Yuan et al. (2025), which proposed "Trap questions: structurally similar items with subtle contextual shifts that diagnose shallow knowledge beyond rote learning"; tests this page's relationship.
+- [Near transfer items are answered correctly more often than far transfer items regardless of feedback type](../claims/near-transfer-scores-exceed-far-transfer-scores-mcq-feedback.md) [~W]
+- [Near transfer questions are answered better than far transfer questions regardless of intervention](../claims/near-transfer-exceeds-far-transfer.md) [+W]
 
 ## The evidence by question
 

@@ -14,7 +14,7 @@ grain_size: unit
 # Narrative-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (14 for, 10 mixed, 3 against) · 18 studies (8 causal, 4 quant-synthesis, 3 qualitative, 3 design), `q1`–`q4` · 5 of 18 report an effect size · 26 claims rest on one study
+> **Evidence** · 28 claims (14 for, 11 mixed, 3 against) · 18 studies (8 causal, 4 quant-synthesis, 3 qualitative, 3 design), `q1`–`q4` · 5 of 18 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -126,6 +126,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Claims
 
 - [Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard deviations across 45 studies](../claims/digital-story-high-positive-effect-academic-achievement.md) [+W]
+- [Prior biology knowledge tentatively moderates material effectiveness: non-STEM students favor narratives, STEM students favor expository texts for recall and understanding](../claims/prior-knowledge-moderates-narrative-effectiveness.md) [~W]
 
 ## Related Patterns
 - [Learning by Producing (multimedia production as learning)](../patterns/learning-by-producing-pattern.md): learners produce an artefact to learn. This pattern requires a story form, analysis of an exemplar first, and an explicit debrief back to the canonical concepts.

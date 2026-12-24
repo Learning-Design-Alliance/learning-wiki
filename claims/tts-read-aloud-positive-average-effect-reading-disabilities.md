@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: wood-2017
     resource: "https://doi.org/10.1177/0022219416688170"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i1` small
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Random effects meta-analysis of 22 studies yielded an average weighted effect size of d̄ = .35, 95% CI [.14, .56], p < .01, for read-aloud tools on reading comprehension of students with reading disabilities. [→ Wood 2017](#wood-2017)

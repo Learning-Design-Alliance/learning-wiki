@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 35 claims (21 for, 11 mixed, 3 against) · 48 studies (22 causal, 12 review, 7 quant-synthesis, 3 associational, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 13 of 48 report an effect size · 26 claims rest on one study
+> **Evidence** · 37 claims (21 for, 12 mixed, 4 against) · 49 studies (23 causal, 12 review, 7 quant-synthesis, 3 associational, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 13 of 49 report an effect size · 28 claims rest on one study
 
 ## Description
 Attention is the gateway to learning: information that is not attended to is not encoded, regardless of its quality or presentation. As an instructional element, "attention" refers to the deliberate design moves — signaling, salience, segmentation, and distraction management — that direct learners' limited attentional resources toward the content and interactions that matter.
@@ -80,6 +80,8 @@ Because working memory is severely limited and attention is selective, instructi
 - [Young children's attention to a robot increased sharply when the robot reacted to their gaze](../claims/robot-gaze-reactivity-extends-child-attention.md) [+W]
 - [DHH students' communication preferences partly predict which multimedia tutorial features they attend to](../claims/dhh-communication-preference-predicts-feature-attention.md) [+W]
 - [Labeling increases time spent with the lesson, but color coding does not](../claims/labeling-increases-time-with-lesson.md) [~W]
+- [Endogenous spatial cueing speeds detection at the attended parafoveal location and slows it at the unattended location](../claims/covert-cueing-speeds-parafoveal-detection.md) [~W]
+- [Eyetracking process measures do not predict posttest performance, so they do not explain the labeling benefit](../claims/process-measures-do-not-explain-labeling-benefit.md) [-W]
 
 ## The evidence by question
 - *Do cues that highlight the essential material and its organisation improve learning, and by how much?* [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](../claims/signaling-improves-learning.md) [+S]

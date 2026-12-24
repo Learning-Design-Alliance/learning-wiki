@@ -13,7 +13,7 @@ generated:
 # Field Teaching Practicum
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 15 claims (7 for, 4 mixed, 4 against) · 14 studies (8 causal, 3 associational, 2 qualitative, 1 quant-synthesis), `q1`–`q3` · 2 of 14 report an effect size · 14 claims rest on one study
+> **Evidence** · 17 claims (8 for, 5 mixed, 4 against) · 14 studies (8 causal, 3 associational, 2 qualitative, 1 quant-synthesis), `q1`–`q3` · 3 of 14 report an effect size · 16 claims rest on one study
 
 ## Description
 
@@ -76,6 +76,8 @@ Practicum time is only part of the design. The practicum depends on who observes
 - [Practice problems cluster into planning, participation, strategies and management](../claims/pst-practice-problems-four-themes.md) [~W].
 - [Students reported deeper learning through teaching peers](../claims/deeper-learning-by-teaching-theme.md) [+W].
 - [Pre-service clinical teachers given only a four-hour effective-teaching seminar showed no reliable difference in how much feedback they gave from an untrained control group](../claims/teaching-seminar-alone-insufficient-for-feedback-frequency.md) [~W]
+- [Students rated pandemic restrictions as most damaging to developing interaction and communication skills with students and families and to diversifying teaching methods, and as least damaging to their vocational reaffirmation](../claims/covid-pandemic-limited-interaction-communication-families.md) [~W]
+- [In preservice teacher preparation, intensive clinical experiences show the largest average effect on teaching quality, while ineffective practices average near zero](../claims/active-involvement-preservice-practices-largest-effects.md) [+W]
 
 ## Related Elements
 

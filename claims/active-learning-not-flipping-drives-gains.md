@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: jensen-jamie-l-2015
     resource: "https://doi.org/10.1187/cbe.14-08-0129"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` When active learning is held constant, flipping the classroom adds no measurable benefit to exam scores, scientific reasoning gains or overall attitudes; the authors propose that earlier gains of flipped classes over lectures reflect the shift to active learning. [→ Jensen Jamie L. 2015](#jensen-jamie-l-2015)

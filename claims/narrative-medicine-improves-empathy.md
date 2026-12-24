@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: dai-dongjun-2026
     resource: "https://doi.org/10.1038/s41598-026-53552-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Narrative medicine education was associated with significantly improved empathy ability (SMD = 1.51, 95% CI 0.76 to 2.26), reduced to SMD = 1.01 after trim-and-fill adjustment. [→ Dai Dongjun 2026](#dai-dongjun-2026)

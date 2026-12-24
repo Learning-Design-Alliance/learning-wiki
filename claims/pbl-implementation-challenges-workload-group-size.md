@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: marta-ramírez-de-dampierre-2024
     resource: "https://doi.org/10.3390/educsci14101107"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Reported challenges of PBL implementation include increased workload for both students and faculty, larger group sizes than those recommended for PBL, and the need for specialized training or institutional commitment. [→ Marta Ramírez de Dampierre 2024](#marta-ramirez-de-dampierre-2024)

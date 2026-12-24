@@ -9,6 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: weak
 newest_evidence: 2014
+source_checked: 2026-12-24
 sources:
   - id: hift-richard-j-2014
     resource: "https://doi.org/10.1186/s12909-014-0249-2"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2` · `i3` large
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Across studies, scores on open-ended and multiple-choice formats correlate highly (r = 0.92 stem-equivalent; r = 0.85 non-stem-equivalent), suggesting the formats measure essentially the same thing. [→ Hift Richard J 2014](#hift-richard-j-2014)

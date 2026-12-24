@@ -9,6 +9,7 @@ generated:
   at: 2026-10-15
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: nückles-2020
     resource: "https://doi.org/10.1007/s10648-020-09541-1"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q3` · `i2` medium
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` A mini meta-analysis of the program's experimental studies found a medium-to-large effect size in favor of instructionally supported journal writing by prompts versus unsupported journal writing. [→ Nückles 2020](#nuckles-2020)

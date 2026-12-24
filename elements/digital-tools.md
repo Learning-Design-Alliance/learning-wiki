@@ -13,7 +13,7 @@ generated:
 # Digital Tools
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 244 claims (151 for, 73 mixed, 20 against) · 198 studies (109 causal, 25 review, 20 design, 17 associational, 15 quant-synthesis, 7 theoretical, 5 qualitative), `q1`–`q4` · 32 of 198 report an effect size · 243 claims rest on one study
+> **Evidence** · 268 claims (163 for, 83 mixed, 22 against) · 209 studies (117 causal, 28 review, 20 design, 17 associational, 15 quant-synthesis, 7 theoretical, 5 qualitative), `q1`–`q4` · 35 of 209 report an effect size · 267 claims rest on one study
 
 ## Description
 Digital tools are the element in which learners use software, platforms, or digital applications to create, collaborate, practice, or receive feedback. They are useful when a tool meaningfully extends what learners can do.
@@ -279,6 +279,30 @@ Digital tools are the element in which learners use software, platforms, or digi
 - [No reliable difference was detected on a standardized early mathematics test between preschool classrooms given a PBS KIDS media-based mathematics supplement and classrooms given only the technology or neither](../claims/transmedia-math-supplement-rema-marginal-effects.md) [-W]
 - [A class of prospective science teachers whose weekly astronomy lesson ended with 15 minutes of technology-based (TPCK) activities scored higher on the posttest than a class following the curriculum alone](../claims/tpck-training-raises-astronomy-success-teacher-candidates.md) [+W] — attached 2026-12-24 from Onder Sensoy (2018), which proposed "TPCK-based Training Program for astronomy classes"; tests this page's relationship.
 - [Prospective science teachers' astronomy scores rose from pretest to posttest in a course with technology-based (TPCK) activities, as they also did, to a lower level, in the course without them](../claims/experimental-group-tpck-significant-gains.md) [+W] — attached 2026-12-24 from Onder Sensoy (2018), which proposed "TPCK-based Training Program for astronomy classes"; tests this page's relationship.
+- [AI-assisted ChatGPT learning outperformed traditional instruction on CSL academic writing post-test scores](../claims/ai-assisted-learning-posttest-writing-advantage-csl.md) [+W]
+- [Digital clinical skills teaching produces higher student satisfaction and engagement across multiple modalities, despite mixed efficacy for skills](../claims/digital-clinical-skills-teaching-satisfaction-engagement.md) [~W]
+- [Sixth graders who spent 90 minutes a week for 24 weeks on reading software in place of some class reading time scored higher on the state reading test than classmates taught only conventionally, in a small one-school trial commissioned by the software's publisher](../claims/computer-based-reading-software-24-week-gains-sixth-grade.md) [+W]
+- [Digital tools were found to have a positive effect on writing motivation](../claims/digital-tools-positive-effect-writing-motivation.md) [+W]
+- [Costa Rican third graders assigned to DynEd English software gained more in picture vocabulary and understanding directions after one year than those assigned to Imagine Learning](../claims/dyned-outperforms-imagine-learning.md) [~W]
+- [Geogebra-assisted instruction improves conceptual knowledge of applications of derivative compared to traditional instruction](../claims/geogebra-improves-conceptual-knowledge-applications-derivative.md) [+W]
+- [IVR students rated the method as more useful for learning neuroanatomy than control students rated their textbooks](../claims/ivr-rated-more-useful-for-learning.md) [+W]
+- [Students taught with AIGC digital scenarios reported higher learning interest and satisfaction than traditionally taught peers](../claims/aigc-scenario-teaching-raises-interest-and-satisfaction.md) [+W]
+- [Exploratory analysis: median scores for procedure preparation and execution were higher in the digital learning environment group](../claims/exploratory-preparation-execution-medians-favor-digital.md) [+W]
+- [EFL learners' listening scores rose after ten sessions of pronunciation practice with the LAAD dictionary app on Google Meet](../claims/technology-assisted-pronunciation-cmc-listening-improvement.md) [+W]
+- [Students taught through traditional lecture-based instruction achieved significantly higher post-test achievement than students taught with an AI assistant](../claims/traditional-lectures-outperform-ai-assistants-achievement-test.md) [-W]
+- [AI applications in science and chemistry education most frequently affect learning-process outcomes, reported in 9 of 18 studies](../claims/ai-applications-mostly-affect-learning-process-outcomes.md) [+W]
+- [Fifth-graders taught English vocabulary with multimodal presentation software on an interactive whiteboard scored slightly higher on a post-test than classes taught the same words on a blackboard](../claims/mps-iwb-higher-esl-vocabulary-posttest.md) [+W]
+- [WhatsApp-based task instruction produced significantly higher overall paragraph writing performance than conventional process-writing teaching after one semester.](../claims/whatsapp-tasks-outperform-conventional-writing-instruction.md) [~W]
+- [Neither attitudes nor practice differences between the smartphone-application and conventional CME groups were statistically significant.](../claims/smartphone-not-superior-attitudes-practice.md) [-W]
+- [No reliable difference in English test scores was detected between Costa Rican students using Imagine Learning software and those taught by teachers alone, after one or two years](../claims/imagine-learning-no-positive-effects.md) [~W]
+- [Only 14.2% of students offered the course GPT-4 interface chose to use it](../claims/low-gpt4-adoption-rate-14-percent.md) [~W]
+- [Mobile devices hold symbolic value as recreational technology rather than learning tools in clinical settings](../claims/mobile-devices-symbolic-value-recreational-use.md) [~W]
+- [mLearning devices are valued for efficiency and personalization but raise concerns over vigilance and poor device functionality](../claims/mlearning-devices-valued-efficiency-personalization-concerns.md) [~W]
+- [EdTech interventions significantly improve student motivation (d = 0.375), but motivation does not significantly correlate with attainment (r = 0.608, p = 0.2763)](../claims/edtech-motivation-effect-no-attainment-correlation.md) [~W]
+- [Chatbot users held more positive attitudes and reported greater perceived knowledge gains than non-users](../claims/chatbot-users-more-positive-than-non-users.md) [+W]
+- [Physiotherapy students reported far higher satisfaction with IVR‐based learning than with textbook study](../claims/ivr-higher-satisfaction-neuroanatomy.md) [+W]
+- [Students used GAI in coursework but struggled to correct LLM-generated code during exams](../claims/students-struggle-correcting-llm-generated-code-exams.md) [~W]
+- [EdTech's direct effect on student attitudes is small and non-significant (d = 0.1308), but attitudes correlate significantly with attainment (r = 0.694)](../claims/edtech-attitudes-non-significant-but-correlate-attainment.md) [~W]
 
 ## The evidence by question
 - *Does putting instruction on a digital medium change learning by itself, or only through the method, time and teaching it carries?* [Media comparison studies produce uninterpretable "no significant difference" findings.](../claims/media-comparison-studies-produce-uninterpretable-results.md) [+M]

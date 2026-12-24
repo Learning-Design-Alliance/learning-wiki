@@ -25,7 +25,7 @@ sources:
 # Multimedia Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 131 claims (53 for, 74 mixed, 4 against) · 124 studies (84 causal, 16 review, 12 quant-synthesis, 5 theoretical, 3 associational, 2 qualitative, 2 design), `q1`–`q4` · 41 of 124 report an effect size · 102 claims rest on one study
+> **Evidence** · 139 claims (55 for, 79 mixed, 5 against) · 131 studies (89 causal, 16 review, 14 quant-synthesis, 5 theoretical, 3 associational, 2 qualitative, 2 design), `q1`–`q4` · 44 of 131 report an effect size · 110 claims rest on one study
 
 ## Description and scope
 
@@ -207,6 +207,14 @@ This pattern is scoped to explanations of structures, processes and relations pr
 - [Adding photographs to a medication dosage calculation exam raised both test scores and confidence ratings (ease-of-learning judgments) among non-native language speakers](../claims/images-benefit-non-native-speakers-performance-eol.md) [+W]
 - [Students taught geometry with interactive animations beat traditionally taught peers mainly on spatial tasks, with few reliable differences on definition and counting tasks](../claims/multimedia-advantage-concentrated-visual-spatial-tasks.md) [~W]
 - [Pre-intermediate EFL learners taught phrasal verbs with pictures used more of them in a speaking test than learners taught the same verbs with example sentences only](../claims/pictures-improve-active-phrasal-verb-use-speaking.md) [+W]
+- [Multimedia initial instruction lowers students' perceived difficulty of problems across instruction, practice, and posttest phases](../claims/multimedia-instruction-lowers-perceived-difficulty.md) [~W]
+- [Redundant onscreen text (high extraneous load) lengthens secondary-task response time during multimedia learning](../claims/redundancy-lengthens-secondary-task-response-time.md) [+W]
+- [Pre-integrated representations did not yield significantly more learning than split-source formats in Experiment 2](../claims/pre-integrated-no-advantage-over-split-source.md) [~W]
+- [The dynamic-over-static advantage appears when both formats are presented on the same medium (computers), and reverses when media differ between formats](../claims/media-comparison-moderates-dynamic-static-effect.md) [~W]
+- [Neither modal nor codal redundancy significantly affected recall task learning](../claims/no-redundancy-effects-recall-learning.md) [-W]
+- [Across 86 comparisons, spoken text with pictures has a small advantage over printed text with pictures, which falls further after correction for publication bias](../claims/spoken-over-printed-text-with-pictures-small-effect-86-comparisons.md) [~W]
+- [Study group and performance domain interact strongly, indicating format effects differ across algorithm, temporal, and quality domains](../claims/group-by-domain-interaction-pbls-domains.md) [~W]
+- [A diagram-only format is processed faster than integrated or conventional formats when text is redundant, and integrated formats are processed faster than conventional split-source formats](../claims/diagram-only-fastest-redundant-text-exp4.md) [+W]
 
 ## Examples
 

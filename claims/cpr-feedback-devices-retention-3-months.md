@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: abel-nicolau-inês-jorge-pedro-vieira-marques-carla-sa-couto-2024
     resource: "https://doi.org/10.2196/59720"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q4`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` Three RCTs (366 participants) showed a positive mean difference in depth scores averaging 17.99% at 3 months, favoring feedback devices, with low heterogeneity (I2=35%). [→ Abel Nicolau; Inês Jorge; Pedro Vieira-Marques; Carla Sa-Couto 2024](#abel-nicolau-ines-jorge-pedro-vieira-marques-carla-sa-couto-2024)

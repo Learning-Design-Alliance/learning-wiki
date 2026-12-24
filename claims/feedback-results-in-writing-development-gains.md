@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-24
 sources:
   - id: douglas-biber-2011
     resource: "https://eric.ed.gov/?id=EJ1111175"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In comparisons with control groups, feedback produced a mean gain in writing development of d = .53 (95% CI .28 to .78); the gain was d = 0.66 for L2-English learners and d = -0.03 for L1-English writers. [→ Douglas Biber 2011](#douglas-biber-2011)

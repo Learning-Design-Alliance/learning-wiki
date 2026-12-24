@@ -15,7 +15,7 @@ grain_size: course
 # Blended Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 168 claims (110 for, 55 mixed, 3 against) · 123 studies (74 causal, 20 quant-synthesis, 12 associational, 7 review, 4 qualitative, 3 design, 3 theoretical), `q1`–`q4` · 36 of 123 report an effect size · 158 claims rest on one study
+> **Evidence** · 199 claims (125 for, 67 mixed, 7 against) · 132 studies (80 causal, 23 quant-synthesis, 12 associational, 7 review, 4 qualitative, 3 design, 3 theoretical), `q1`–`q4` · 39 of 132 report an effect size · 189 claims rest on one study
 
 ## Description and scope
 
@@ -275,6 +275,37 @@ This pattern is scoped to dividing a course between online and in-person work. I
 - [Undergraduates taught introductory SQL face to face for two weeks scored higher on the final test than those who used an online course with 20 minutes of lecture per lesson](../claims/f2f-outperformed-blended-sql-final-test-pilot.md) [~W]
 - [Sri Lankan Grade 10-11 students taught Oriental Music half online and half face to face gained about 6.5 marks more on an achievement test than students taught by traditional methods](../claims/blended-learning-improves-oriental-music-achievement-secondary.md) [+W]
 - [Most controlled studies comparing blended with purely online courses, or online courses with and without added media, found no significant difference in learning](../claims/narrative-synthesis-variants-of-online-learning.md) [~W]
+- [Blended learning students reported more frequent use of cognitive learning strategies (rehearsal, elaboration, organization, critical thinking) than didactic and web-based e-learning students](../claims/bl-higher-cognitive-srl-strategies.md) [+W]
+- [The blended approach needed significantly less face-to-face teaching time than the traditional 4-step approach for pelvic binder application](../claims/blended-approach-shorter-face-to-face-teaching-time.md) [+W]
+- [Blended learning students report significantly higher self-efficacy, attitudes and behaviour toward EBM than didactic learning students](../claims/bl-higher-self-efficacy-attitudes-behaviour.md) [+W]
+- [Blended learning was significantly more effective than self-directed learning for improving physicians' knowledge in two studies](../claims/blended-learning-more-effective-knowledge.md) [+W]
+- [Post-test theory, practical and total scores improved significantly over pre-test in both blended learning and face-to-face arms for emergency airway management training](../claims/bl-and-f2fl-significant-pre-post-gains-airway-training.md) [~W]
+- [Blended learning leads to significantly higher student performance than non-blended learning overall (d = 0.50), with significant effects in China and Vietnam but not the USA](../claims/blended-learning-improves-performance-except-usa.md) [~W]
+- [Blended learning is associated with higher student satisfaction than traditional face-to-face teaching in basic medical courses (OR = 4.88)](../claims/blended-learning-higher-satisfaction-basic-medical.md) [+W]
+- [Blended learning produces significantly better knowledge outcomes than traditional learning in health professions education (pooled SMD 1.07)](../claims/blended-learning-knowledge-outcomes-meta-analysis.md) [+W]
+- [Blended learning yields significantly higher learning achievement than non-blended learning overall (d = 0.30) and in each of eight countries meta-analyzed](../claims/blended-learning-higher-achievement-all-countries.md) [~M]
+- [Blended teaching raised nursing students' self-rated core competence (CINS) relative to usual teaching](../claims/blended-teaching-raises-cins-core-competence.md) [+W]
+- [Blended teaching raised nursing students' self-rated self-directed learning (SDLINS) overall and on all five dimensions](../claims/blended-teaching-raises-sdlins-self-directed-learning.md) [+W]
+- [Blended learning is more effective than or at least as effective as nonblended learning for knowledge acquisition, with the adjusted effect small after publication-bias correction](../claims/blended-versus-nonblended-pooled-effect.md) [+W]
+- [Students in the hybrid section scored significantly lower than students in the traditional section on all midterm and final exams in introductory microbiology](../claims/hybrid-section-lower-exam-scores-microbiology.md) [-W]
+- [Blended learning interns scored significantly higher on the theoretical examination than traditional-group interns](../claims/blended-radiology-assistant-higher-theoretical-exam-score.md) [+W]
+- [Daily performance is significantly lower under MOOC-based blended teaching than face-to-face teaching in Fundamental Nursing](../claims/mooc-blended-lower-daily-performance.md) [-W]
+- [Students in the MOOC-based blended group report higher satisfaction with teaching and learning effects, with no differences in self-study, operational practice, or teamwork](../claims/mooc-blended-higher-satisfaction-feedback.md) [~W]
+- [Offline blended learning shows no significant pooled knowledge benefit over traditional learning](../claims/offline-blended-learning-null-effect.md) [-W]
+- [The effect of blended learning on errors is not modified by PALS training or years of experience, while occupation category favours error reduction for residents exposed to blended learning versus nurses](../claims/blended-learning-effect-modifiers-occupation-category.md) [~W]
+- [Comprehensive-type students in the blended-teaching group rated themselves significantly higher after the course than before on all six self-directed learning factors](../claims/comprehensive-type-eg-improved-all-six-sdl-factors.md) [+W]
+- [Interns taught with structured blended learning (SBL) scored higher than lecture-taught (LBL) interns on pre-class and post-class theory tests, and were reported to score higher on the final exam](../claims/sbl-higher-theoretical-scores-ct-interns.md) [+W]
+- [Subject-level subgroup analyses show positive blended-learning effects in several basic medical courses but cannot rank disciplines](../claims/blended-learning-subgroup-subject-heterogeneous.md) [+W]
+- [Regression model shows DT and WEL students scored lower than BL students on the final test, with pretest, gender and learning strategy explaining 41% of score variability](../claims/regression-dt-wel-lower-than-bl.md) [~W]
+- [Blended PbL students attend fewer lectures on site but watch more lecture videos than conventional PbL students](../claims/bpbl-shifts-lecture-attendance-to-videos.md) [~W]
+- [Intervention students rated the blended learning experience less favorably but rated learning-goal clarity, structure, and curricular alignment higher than controls](../claims/mixed-course-evaluation-favors-structure-not-format.md) [~W]
+- [Candidate satisfaction did not differ significantly between the traditional 4-step and blended teaching approaches](../claims/candidate-satisfaction-no-difference-blended-4step.md) [~W]
+- [Digital blended learning shows no significant pooled knowledge effect overall, but a positive effect in the medicine subgroup](../claims/digital-blended-learning-mixed-effect.md) [+W]
+- [Providers exposed to blended learning do not deliver electrical therapies faster than those exposed to face-to-face learning, and completion times deteriorate in both groups at 2 months](../claims/blended-learning-no-faster-electrical-therapies.md) [-W]
+- [Subgroup effects of blended learning do not differ significantly between diploma and undergraduate students](../claims/blended-learning-subgroup-education-level-null-difference.md) [~W]
+- [Student satisfaction does not differ overall between flipped and online-only instruction, but in-class-preferring students are less satisfied with online-only instruction](../claims/satisfaction-no-difference-except-in-class-learners.md) [~W]
+- [Distributed CAI instruction beats face-to-face teaching, but only when CAI is part of blended learning](../claims/distributed-cai-benefit-only-blended.md) [+W]
+- [Long-term retention of clinical reasoning skills, measured by OSCE approximately one year after clerkship, does not differ between flipped and online-only groups](../claims/osce-retention-no-group-difference.md) [~W]
 
 ## Examples
 

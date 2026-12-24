@@ -28,7 +28,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r3` · `q4` · `i1` small
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q4 i1` For the motivation-to-achievement direction, the effect was significant for self-belief constructs (standardised beta b = 0.157) but absent for non-self-belief constructs (b = −0.002). [→ Vu et al. 2024](#vu-et-al-2024)

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-24
 sources:
   - id: fuchs-lynn-s-2012
     resource: "https://doi.org/10.1177/0022219412442150"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The extant evidence favors more standardized approaches for early reading and mathematics, in which schools select packaged interventions based on efficacy for high-priority skills. [→ Fuchs Lynn S. 2012](#fuchs-lynn-s-2012)

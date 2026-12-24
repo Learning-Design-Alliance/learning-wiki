@@ -25,7 +25,7 @@ sources:
 # Debriefing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 49 claims (30 for, 17 mixed, 2 against) · 74 studies (27 causal, 17 review, 16 quant-synthesis, 7 qualitative, 3 design, 2 associational, 2 theoretical), `q1`–`q4` · 15 of 74 report an effect size · 35 claims rest on one study
+> **Evidence** · 52 claims (31 for, 19 mixed, 2 against) · 74 studies (27 causal, 17 review, 16 quant-synthesis, 7 qualitative, 3 design, 2 associational, 2 theoretical), `q1`–`q4` · 15 of 74 report an effect size · 38 claims rest on one study
 
 ## Conditional relationship
 
@@ -182,6 +182,9 @@ A good debrief conversation, a correct stated change, the next performance, dela
 - [Roundtable debriefing in an emergency department was not followed by a statistically significant reduction in patient falls](../claims/roundtable-debriefing-no-fall-reduction.md) [-W]
 - [Trainees valued grief training activities involving reflection, debriefing with peers and the direct involvement of bereaved caregivers](../claims/trainees-value-reflective-and-bereaved-caregiver-involvement.md) [+W]
 - [CHW trainees value real-time SP feedback and debriefing for refining MI techniques and deepening learning](../claims/chws-value-sp-feedback-and-debriefing-in-mi-simulation-training.md) [+W]
+- [The confidence interval excludes the prespecified 3-point clinically relevant difference, suggesting equivalence of the two debriefing timings](../claims/debriefing-timing-equivalence-three-point-threshold.md) [~W]
+- [Non-technical skill gains from simulated crisis scenarios with debriefing are retained for at least two months](../claims/debriefing-skill-gains-retained-two-months.md) [+W]
+- [No significant differences between debriefing-timing groups on subjective learning experience or perceived stress](../claims/debriefing-timing-no-secondary-outcome-differences.md) [~W]
 
 ## Related Principles
 - [Purposeful Reflection](reflection.md) — debriefing is one of the most structured forms of reflection after action

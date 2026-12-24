@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: liao-po-hsiang-2026
     resource: "https://doi.org/10.1186/s12909-026-08870-z"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The pre-training total checklist score differed significantly across groups, with both the POV group (median 31.0) and the F-t-F group (30.0) scoring above control (25.0); the two video groups did not differ significantly from each other. [→ Liao Po-Hsiang 2026](#liao-po-hsiang-2026)

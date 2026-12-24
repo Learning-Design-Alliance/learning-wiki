@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: day-alison-j-2021
     resource: "https://doi.org/10.1371/journal.pone.0251792"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Average duration of off-task laptop activity is negatively correlated with exam score (r(101) = -0.23, p = 0.02). [→ Day Alison J. 2021](#day-alison-j-2021)

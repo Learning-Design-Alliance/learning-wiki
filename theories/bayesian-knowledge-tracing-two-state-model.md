@@ -22,7 +22,7 @@ sources:
 # Bayesian Knowledge Tracing (Two-State Hidden Markov Model)
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 40 claims (15 for, 19 mixed, 6 against) · 23 studies (11 design, 5 causal, 5 associational, 1 review, 1 theoretical), `q1`–`q3` · 2 of 23 report an effect size · 40 claims rest on one study
+> **Evidence** · 42 claims (15 for, 20 mixed, 7 against) · 25 studies (11 design, 7 associational, 5 causal, 1 review, 1 theoretical), `q1`–`q3` · 2 of 25 report an effect size · 42 claims rest on one study
 
 ## Description
 The survey describes Bayesian Knowledge Tracing (BKT), introduced by Corbett and Anderson, as a special case of the Hidden Markov Model with learning parameters (transition, forgetting) and performance parameters (guess, slip) plus an initial mastery probability. "BKT operates within a two-state student modeling framework: knowledge is either learned or unlearned, and there is no forgetting once a student has mastered the knowledge." Dynamic Bayesian knowledge tracing extends it to model hierarchies and relationships among knowledge concepts jointly.
@@ -92,6 +92,8 @@ The survey describes Bayesian Knowledge Tracing (BKT), introduced by Corbett and
 - [Spectral Bayesian Knowledge Tracing predicted students' answers no better than standard Bayesian Knowledge Tracing at their first practice of a skill, but 5 to 8 percentage points more accurately from the second practice on, in one math tutor dataset](../claims/spectral-bkt-advantage-varies-by-opportunity.md) [~W]
 - [Replacing the fixed learning rate in Bayesian Knowledge Tracing with recency weights did not improve prediction of held-out answers: classic BKT had the higher AUC on four of six datasets, by small margins](../claims/ms-bkt-performs-similarly-to-classic-bkt-on-holdout-data.md) [+W]
 - [With simulated learners in a fraction tutor, Bayesian Knowledge Tracing assigns the fewest problems but sometimes stops too early, while three correct in a row assigns somewhat more than needed](../claims/simulated-students-evaluate-online-knowledge-tracing.md) [~W]
+- [Mean-based knowledge estimates from DKT and DKVMN correlate better with an external posttest than BKT estimates](../claims/mean-dkt-dkvmn-posttest-better-than-bkt.md) [-W]
+- [Counting practice opportunities only after quiz feedback yields a better-fitting KC model than counting all practice attempts](../claims/quiz-adjusted-opportunity-model-better-fit.md) [~W]
 
 ## The evidence by question
 - *Does choosing practice or scaffolding by BKT's mastery estimate improve learning or reduce the practice needed, compared with fixed or random sequencing, and for whom?* [Adaptive scaffolding policies (BKT and DRL) significantly improve posttest performance over a non-adaptive control in a logic ITS](../claims/adaptive-icap-scaffolding-improves-posttest-logic-tutor.md) [+M]

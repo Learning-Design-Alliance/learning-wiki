@@ -13,7 +13,7 @@ generated:
 # Prompts
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 49 claims (16 for, 28 mixed, 5 against) · 57 studies (30 causal, 11 review, 7 quant-synthesis, 4 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 13 of 57 report an effect size · 39 claims rest on one study
+> **Evidence** · 51 claims (17 for, 29 mixed, 5 against) · 57 studies (30 causal, 11 review, 7 quant-synthesis, 4 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 13 of 57 report an effect size · 41 claims rest on one study
 
 ## Description
 A prompt is a cue, question, or instruction embedded in a learning task that directs learner attention, elicits a response, or scaffolds a cognitive process at the moment it is needed. Prompts range from simple procedural reminders ("check your units") to elaborative questions ("why does this solution work?") to metacognitive self-questioning stems ("what strategy am I using, and is it working?").
@@ -96,6 +96,8 @@ Prompts work by triggering self-explanations and strategic processing that learn
 - [Eighth-graders in classes using metacognitive questioning reported higher post-intervention metacognition than those in regular classes](../claims/metacognitive-questioning-metacognition-gains.md) [+W] — attached 2026-12-11 from Sadykova A et al. (2024), which proposed "IMPROVE-adapted metacognitive prompt cards for eighth-grade biology topics"; tests this page's relationship.
 - [In Cycle 1, the availability of feedback prompts increased praise comments but decreased problem diagnosis and solution suggestion comments in pre-service teachers' peer feedback](../claims/prompts-increased-praise-reduced-diagnosis-solution.md) [~W] — attached 2026-12-11 from Franke et al. (2024), which proposed "Set of nine teaching-quality prompts embedded in LiveFeedback+ for Cycle 1"; tests this page's relationship.
 - [Automatic prompting was as effective as human prompting for learning with the computer interface](../claims/automatic-prompting-equivalent-to-human-prompting.md) [+W] — attached 2026-12-12 from Hausmann et al. (2002), which proposed "Automatic Prompting System (APS): a yoked, content-free computer prompter".
+- [The short-term effect of study reminders on same-day studying increased over the study period](../claims/reminder-effect-increases-over-time.md) [+W]
+- [The likelihood of studying on reminder-free days decreased more rapidly over time for reminded students than for control students (non-significant exploratory trend)](../claims/no-reminder-study-declines-over-time-trend.md) [~W]
 
 ## The evidence by question
 

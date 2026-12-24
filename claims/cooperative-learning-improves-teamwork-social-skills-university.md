@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Experimental-group students improved significantly from pre-test to post-test in total CHSEA and all three factors, with medium effect sizes in total and self-assertion scores. [→ Mendo-Lázaro S 2018](#mendo-lazaro-s-2018)

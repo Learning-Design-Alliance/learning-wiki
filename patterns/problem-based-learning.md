@@ -29,7 +29,7 @@ grain_size: unit
 # Problem-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 217 claims (108 for, 93 mixed, 16 against) · 156 studies (72 causal, 42 quant-synthesis, 13 review, 8 qualitative, 8 theoretical, 7 associational, 6 design), `q1`–`q4` · 49 of 156 report an effect size · 195 claims rest on one study
+> **Evidence** · 243 claims (116 for, 109 mixed, 18 against) · 171 studies (82 causal, 47 quant-synthesis, 13 review, 8 qualitative, 8 theoretical, 7 associational, 6 design), `q1`–`q4` · 55 of 171 report an effect size · 221 claims rest on one study
 
 ## Description and scope
 
@@ -321,6 +321,32 @@ This pattern is scoped to problem-centred units in which an explicit consolidati
 - [PBL-DeepSeek students achieve higher theoretical examination scores than traditionally taught students in a glaucoma clerkship](../claims/deepseek-pbl-higher-theory-scores-glaucoma.md) [+W]
 - [The TBL cohort performed significantly better in having CCA stations marked as 'excellent' compared with PBL cohorts, with similar performance in passing CCA stations.](../claims/tbl-cohort-better-cca-excellent-stations.md) [-W]
 - [In one medical school, Year 2 PBL collaboration networks were denser, more transitive and had shorter average path lengths than Year 1 networks, with no significance test reported for these differences](../claims/year2-pbl-networks-denser-more-transitive-shorter-paths.md) [~W]
+- [PBL with professional cloud tools produced significantly higher post-test programming scores than traditional instruction](../claims/cl-pbl-cloud-posttest-significant.md) [+W]
+- [MDTBL continued to show significant case-analysis improvement between midterm and final, whereas PBL and LBL did not](../claims/mdtbl-continued-case-analysis-improvement-midterm-final.md) [-W]
+- [PBL is associated with a significant increase in students' theoretical examination scores compared with LBL in Chinese preventive medicine education (pooled SMD = 0.62)](../claims/pbl-higher-exam-scores-preventive-medicine-china.md) [~M]
+- [Community-oriented PBL with real-patient videos: medical students' comprehension test scores rose significantly from pre-test to post-test in one uncontrolled pre-post study (r=0.528)](../claims/community-pbl-videos-improve-comprehension-scores.md) [~W]
+- [PBL experiences are not uniformly positive: learner anxiety and cultural misalignment constrain engagement in some contexts](../claims/pbl-anxiety-cultural-misalignment-limits.md) [~W]
+- [PBL shows a larger effect in laboratory courses than in theory courses](../claims/pbl-larger-effect-laboratory-than-theory-courses.md) [~W]
+- [Problem-driven learning shows larger motivation effects in healthcare and STEM domains than in other academic domains](../claims/domain-moderator-healthcare-stem-larger.md) [~W]
+- [The knowledge advantage of the STEM-PBL group was largest in the application domain](../claims/application-domain-largest-knowledge-advantage.md) [~W]
+- [PBL is associated with increased engagement, motivation, and learning management skills such as organization and accountability](../claims/pbl-raises-engagement-motivation-learning-management.md) [+W]
+- [Problem-based learning has little effect on surface approaches to learning (average ES = .08), with eleven of 21 studies showing no effect](../claims/pbl-little-effect-surface-approach.md) [~W]
+- [Students taught with PBL have significantly higher theoretical test pass rates than LBL students (pooled OR = 2.88)](../claims/pbl-higher-pass-rate-preventive-medicine.md) [~W]
+- [Across 82 studies and 201 outcomes, meta-analytic findings favor problem-based learning with a small pooled effect (d = 0.13)](../claims/pbl-meta-analysis-small-positive-effect-82-studies.md) [+M]
+- [The PBL-ChatGPT group scored significantly higher than the traditional teaching group on the Mini-CEX medical interviewing skills domain](../claims/pbl-chatgpt-higher-mini-cex-medical-interviewing-skills.md) [+W]
+- [PBL-SP students show higher classroom attendance and engagement than LBL-SP students](../claims/pbl-sp-higher-classroom-attendance-engagement.md) [+W]
+- [All students with access to the PBL modules considered them useful for learning medical statistics, and total satisfaction with the course was significantly higher in the hPBL group](../claims/pbl-modules-satisfaction-usefulness-medical-statistics.md) [+W]
+- [Problem-based learning has a low positive effect on students' attitudes toward courses compared to traditional teaching (random effects g = 0.44)](../claims/pbl-low-positive-effect-attitude-meta-analysis.md) [~W]
+- [PBL was superior to conventional teaching on every measured lateral thinking factor](../claims/pbl-superior-on-all-four-lateral-factors.md) [+W]
+- [PBL implementation shows the best performance in sophomore students, with a nonsignificant effect in juniors](../claims/pbl-sophomore-grade-best-performance.md) [~W]
+- [Both PBL and traditional instruction produce statistically significant positive shifts in students' attitudes towards physics](../claims/both-instructions-significant-positive-attitude-shift.md) [~W]
+- [Both PBL-ChatGPT and traditionally taught urology interns significantly improved their theoretical knowledge exam scores from before to three days after the course](../claims/pbl-chatgpt-and-traditional-both-improve-theory-exam-scores.md) [+W]
+- [No significant differences between the CR, PBL and control groups and no group-by-time interaction were detected in any clinical competence dimension](../claims/no-between-group-differences-or-interaction.md) [-W]
+- [Students in the PBL-SP group perceive the standardized patient as more helpful for learning than LBL-SP students](../claims/pbl-sp-students-perceive-sp-more-helpful.md) [~W]
+- [Students report generally high satisfaction with AI-powered PBL/CBL](../claims/ai-pbl-cbl-high-satisfaction.md) [~W]
+- [Improved PBL residents outperform conventional PBL residents in operational capability for complex root canal treatment (p = 0.027, d = 0.41)](../claims/improved-pbl-rct-operational-capability.md) [~W]
+- [Post-hoc comparisons show the PBL-with-simulation group outperformed both the PBL-only and conventional groups on posttest scores](../claims/pbl-simulation-posthoc-outperformed-both-groups.md) [~W]
+- [PBL-SP does not significantly change written exam performance relative to LBL-SP](../claims/pbl-sp-written-exam-no-significant-difference.md) [~W]
 
 ## Related Patterns
 - [Anchored Instruction](anchored-instruction.md)

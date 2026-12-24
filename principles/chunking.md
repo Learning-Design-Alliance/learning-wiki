@@ -31,7 +31,7 @@ sources:
 # Chunking
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 22 claims (15 for, 6 mixed, 1 against) · 26 studies (13 causal, 5 review, 4 quant-synthesis, 2 theoretical, 1 qualitative, 1 design), `q1`–`q3` · 7 of 26 report an effect size · 15 claims rest on one study
+> **Evidence** · 23 claims (16 for, 6 mixed, 1 against) · 26 studies (13 causal, 5 review, 4 quant-synthesis, 2 theoretical, 1 qualitative, 1 design), `q1`–`q3` · 7 of 26 report an effect size · 16 claims rest on one study
 
 ## Conditional relationship
 
@@ -123,6 +123,7 @@ Easier study, immediate performance on a unit, recombined whole-task performance
 - [Students reported that long recorded lectures impeded focus, and one student appreciated an instructor's choice to break lectures into shorter videos](../claims/long-recorded-lectures-impeded-focus.md) [+W]
 - [After learning with the chunking method, students with high cognitive processing capacity scored slightly higher than those with low capacity on a three-month delayed test only](../claims/cpc-difference-delayed-posttest-only.md) [~W]
 - [The segmentation advantage is maintained across repeated readings and is widespread across participants](../claims/segmentation-effect-maintained-repeated-readings.md) [+W]
+- [Poor readers reading phrased passages comprehend at the level typical of average readers reading prose, and average readers approach good readers' prose level](../claims/phrasing-raises-readers-one-level.md) [+W]
 
 ## Related Principles
 

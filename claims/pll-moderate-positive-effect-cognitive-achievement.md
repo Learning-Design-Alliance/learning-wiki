@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: zha-2019
     resource: "https://eric.ed.gov/?id=EJ1219651"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i1` small
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Across 28 studies, peer-led learning groups scored on average 0.36 standard deviation units higher in cognitive achievement than non-peer-led groups. [→ Zha 2019](#zha-2019)

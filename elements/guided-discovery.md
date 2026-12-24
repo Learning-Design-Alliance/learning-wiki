@@ -19,7 +19,7 @@ sources:
 # Guided Discovery
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 15 claims (10 for, 5 mixed) · 18 studies (7 causal, 6 quant-synthesis, 2 review, 2 design, 1 theoretical), `q1`–`q4` · 7 of 18 report an effect size · 10 claims rest on one study
+> **Evidence** · 16 claims (10 for, 6 mixed) · 19 studies (7 causal, 6 quant-synthesis, 2 review, 2 design, 2 theoretical), `q1`–`q4` · 7 of 19 report an effect size · 11 claims rest on one study
 
 ## Description
 Guided discovery is the element in which learners investigate, infer, or notice patterns for themselves, but with prompts, constraints, examples, or feedback that keep the exploration productive. It is useful when the goal is active sensemaking without leaving learners entirely unguided.
@@ -62,6 +62,7 @@ Guided discovery is the element in which learners investigate, infer, or notice 
 - [Desktop VR showed no significant declarative-knowledge advantage over traditional instruction after unguided exploration (d = 0.24), and a marginal, non-significant one after scaffolded guidance (d = 0.63, p = .06)](../claims/desktop-vr-scaffolded-guidance-declarative-knowledge-statics.md) [+W]
 - [GeoGebra instruction with guided discovery worksheets produced significantly higher quadratic functions achievement than textbook-based instruction in a randomized pretest-posttest experiment](../claims/geogebra-guided-discovery-quadratic-achievement-gain.md) [+M] — attached 2026-11-02 from Filiz Tuba Dikkartin Övez (2018), which proposed "GeoGebra guided discovery worksheet sequence for quadratic functions"; tests this page's relationship.
 - [Secondary physics students taught heat energy by guided discovery scored higher on a transfer test about sound and light than those taught by demonstration, and both scored higher than those taught by expository teaching](../claims/guided-discovery-most-effective-physics-transfer.md) [+W]
+- [Effectiveness of inquiry-based curricula in K–12 is higher when learners receive more guidance and when learners are older, but meta-analytic findings are mixed and underwhelming](../claims/inquiry-k12-effectiveness-higher-with-guidance-and-age.md) [~W]
 
 ## The evidence by question
 - *Does discovery with guidance (prompts, feedback, worked examples, elicited explanations) produce more learning than unassisted discovery or other instruction?* [Enhanced discovery learning produces greater learning than other forms of instruction](../claims/enhanced-discovery-beats-other-instruction.md) [+M]

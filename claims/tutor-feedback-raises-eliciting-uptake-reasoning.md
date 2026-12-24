@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: dorottya-demszky-2026
     resource: "https://arxiv.org/abs/2611.07072"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3` · `i0` negligible
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i0` In the pooled RCT, treated tutors elicited learner ideas 1.41 more times per hour (an 8% increase over the control mean of 17.16) and built on learner contributions 0.52 more times per hour (a 9% increase), both significant after multiple-comparison correction. [→ Dorottya Demszky 2026](#dorottya-demszky-2026)

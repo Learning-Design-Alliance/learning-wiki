@@ -13,7 +13,7 @@ generated:
 # Practice Testing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 87 claims (42 for, 39 mixed, 6 against) · 69 studies (40 causal, 9 review, 9 associational, 7 quant-synthesis, 2 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 27 of 69 report an effect size · 76 claims rest on one study
+> **Evidence** · 104 claims (52 for, 43 mixed, 9 against) · 81 studies (50 causal, 10 review, 10 associational, 7 quant-synthesis, 2 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 33 of 81 report an effect size · 93 claims rest on one study
 
 ## Description
 Practice testing (retrieval practice) asks learners to recall or apply information from memory — via low- or no-stakes quizzes, flashcards, free recall, or problem-solving — before or instead of restudying. The act of successful retrieval itself strengthens memory and reveals gaps, making testing a learning event rather than merely an assessment event.
@@ -138,6 +138,23 @@ Retrieval practice produces substantially larger and more durable learning gains
 - [Practising with multiple-choice or short-answer, factual or applied questions made no reliable difference to adults' scores on a test about one minute later](../claims/no-posttest-differences-between-practice-conditions.md) [-W]
 - [Among university learners using an online flashcard program, those who got more words right in it gained somewhat more on a vocabulary size test (r = .31 to .32)](../claims/word-engine-use-correlates-vst-gains.md) [+W]
 - [University classes assigned weekly online flashcard study gained far more on a vocabulary size test over a year than non-equivalent classes assigned one graded reader a week](../claims/word-engine-vst-gains-ancova.md) [+W]
+- [Retrieval practice alone (two rounds) did not enhance 48-h-delayed vocabulary test performance relative to restudying (Experiment 1)](../claims/exp1-no-testing-effect-without-keyword-48h.md) [-W]
+- [Covert retrieval followed by feedback, with no overt response, is enough to produce a testing effect over restudy](../claims/covert-retrieval-produces-testing-effect.md) [~W]
+- [During learning, study-only accuracy far exceeded test-study accuracy in both experiments, yet testing still improved final performance](../claims/learning-phase-accuracy-so-exceeds-ts.md) [+M]
+- [Testing effects hold in classrooms (g = 0.67) as in laboratories (g = 0.62), and are largest for secondary students (g = 0.83)](../claims/setting-and-education-level-moderators.md) [+W]
+- [Repeated-testing item gains show no consistent advantage for bizarre sentences, arguing against more extensive encoding of bizarre items](../claims/no-item-gain-advantage-bizarre-items-repeated-tests.md) [~W]
+- [Retrieval practice in classroom settings consistently improves student learning, with the majority of effect sizes medium or large](../claims/retrieval-practice-classroom-benefits-majority-medium-large.md) [+W]
+- [The pretesting effect persists when attention to key content is equated by italicizing tested sentences in both conditions](../claims/pretesting-effect-persists-with-italicized-attention-control.md) [+W]
+- [Practising retrieval in any question format enhances 1-week retention on both verbatim and inference questions relative to a no-retrieval study-only control](../claims/retrieval-practice-all-formats-enhance-retention.md) [+W]
+- [In the two-time testing condition, the STT retrieval-practice group did not significantly differ from the SRR restudy group on the delayed final test](../claims/two-time-retrieval-no-benefit-over-restudy-l2-vocabulary.md) [-W]
+- [Correct retrievals were faster and more accurate than restudied-only items at final test, but response speed did not differ between one and two prior tests](../claims/rt-advantage-prior-retrieval.md) [+W]
+- [Prequestions and postquestions yield equivalent delayed multiple choice performance, both exceeding restudy](../claims/prequestions-postquestions-equivalent-multiple-choice.md) [+W]
+- [Both teaching with retrieval and retrieval practice outperformed the arithmetic-problem control group on delayed comprehension](../claims/teaching-and-retrieval-practice-outperformed-control.md) [+W]
+- [Teaching unaided and retrieval practice produced comparable delayed comprehension performance](../claims/teaching-comparable-to-retrieval-practice-delayed-test.md) [-W]
+- [Only 6% of classroom retrieval practice experiments were conducted in non-WEIRD countries, with no K-12 experiments outside WEIRD countries](../claims/weird-country-gap-classroom-retrieval-practice.md) [~W]
+- [Stepwise-MCQ benefits generalize across translation directions and across both easy-to-guess (noncompetitive) and hard-to-guess (competitive) answer options.](../claims/stepwise-mcq-benefits-generalize.md) [+W]
+- [Students in an introductory genetics course report self-testing more than any other study strategy (79%), ahead of rereading notes (68%)](../claims/students-report-self-testing-most-common-strategy.md) [+W]
+- [In Experiment 2a (Finnish–German vocabulary), the 12-h sleep benefit and the test–delay interaction again appeared only for restudy after the wake delay, not for retrieval-practiced items or after sleep](../claims/exp2a-sleep-benefit-restudy-only-12h-wake-interaction.md) [~M]
 
 ## The evidence by question
 - *Does retrieving material (quizzes, practice tests, recall) improve later retention more than restudying it?* [Retrieval practice improves long-term retention](../claims/retrieval-practice-improves-retention.md) [+S]

@@ -47,7 +47,7 @@ sources:
 # Scaffolding and Fading
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 54 claims (26 for, 26 mixed, 2 against) · 64 studies (29 causal, 13 review, 8 theoretical, 5 qualitative, 4 quant-synthesis, 4 associational, 1 design), `q1`–`q4` · 12 of 64 report an effect size · 42 claims rest on one study
+> **Evidence** · 56 claims (27 for, 27 mixed, 2 against) · 64 studies (29 causal, 13 review, 8 theoretical, 5 qualitative, 4 quant-synthesis, 4 associational, 1 design), `q1`–`q4` · 12 of 64 report an effect size · 44 claims rest on one study
 
 ## Conditional relationship
 
@@ -167,6 +167,8 @@ Assisted performance, unassisted immediate performance, delayed retention, trans
 - [Body-to-body coupling between instructor and learner is greater during scaffolding than explanation instruction](../claims/btbc-greater-scaffolding-than-explanation.md) [+W]
 - [Graduated prompts training also increased the number of transformations children applied correctly, indicating progression in task-solving strategies](../claims/graduated-prompts-training-transformations.md) [+W]
 - [In one circuit-analysis lesson, learners with low prior knowledge did better on same-structure problems with slow fading of worked steps, and learners with high prior knowledge did better with fast fading or none](../claims/fading-pace-effect-depends-on-prior-knowledge.md) [~M]
+- [Adaptively fading worked-out examples yields higher immediate transfer than fixed fading or pure tutored problem solving in a lab study](../claims/adaptive-fading-lab-immediate-transfer-advantage.md) [+W]
+- [Fixed and adaptive fading conditions received a comparable overall number of worked-out example steps](../claims/fading-conditions-similar-worked-step-counts.md) [~W]
 
 ## Related Principles
 - [Concreteness Fading](concreteness-fading.md)

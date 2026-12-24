@@ -23,7 +23,7 @@ sources:
 # Intermediate Difficulty (Goldilocks)
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 32 claims (9 for, 21 mixed, 2 against) · 29 studies (8 causal, 8 theoretical, 6 quant-synthesis, 3 review, 2 associational, 2 qualitative), `q1`–`q4` · 8 of 29 report an effect size · 31 claims rest on one study
+> **Evidence** · 34 claims (10 for, 22 mixed, 2 against) · 31 studies (9 causal, 8 theoretical, 6 quant-synthesis, 4 review, 2 associational, 2 qualitative), `q1`–`q4` · 8 of 31 report an effect size · 33 claims rest on one study
 
 ## Conditional relationship
 
@@ -89,6 +89,8 @@ Record performance at a stated difficulty with the support given; "too hard" is 
 ## Claims
 
 - [Non-linear (Goldilocks) effects of expectations and aspirations on outcomes are small and largely non-significant](../claims/goldilocks-effect-not-supported-expectations.md) [-W]
+- [Continuously aligning assessment difficulty with learner proficiency significantly decreased dissatisfaction and improved accuracy rates](../claims/adaptive-difficulty-calibration-zhang-huang.md) [+W]
+- [More experienced employees derive greater benefits from adaptive training, contrary to a compensatory pattern](../claims/experience-moderates-adaptive-training-benefit.md) [~W]
 
 ## Examples
 

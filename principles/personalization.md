@@ -27,7 +27,7 @@ sources:
 # Personalization
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 135 claims (79 for, 46 mixed, 10 against) · 143 studies (48 causal, 35 review, 13 associational, 13 theoretical, 12 qualitative, 11 quant-synthesis, 11 design), `q1`–`q4` · 20 of 143 report an effect size · 125 claims rest on one study
+> **Evidence** · 140 claims (80 for, 49 mixed, 11 against) · 145 studies (49 causal, 36 review, 13 associational, 13 theoretical, 12 qualitative, 11 quant-synthesis, 11 design), `q1`–`q4` · 20 of 145 report an effect size · 130 claims rest on one study
 
 ## Conditional relationship
 
@@ -245,6 +245,11 @@ Engagement, immediate achievement on an aligned test, time saved, delayed retent
 - [Over a third of learning-outcome studies of computer-assisted language learning with advanced learners set tasks mismatched to learner proficiency, most often too easy](../claims/over-third-studies-task-proficiency-mismatch.md) [+W]
 - [Feedback orientation is described as a multidimensional quasi-trait, stable for about six months, that might help in tailoring feedback](../claims/feedback-orientation-quasi-trait-tailoring.md) [+W]
 - [Online-school third graders who practised multiplication facts in a program adapting to accuracy and response time gained more in accuracy and speed than matched students given standard maths lessons](../claims/arts-outperforms-standard-instruction-multiplication.md) [~W]
+- [Context-personalized learning material improves learning performance in a t-test but the ANOVA main effect is marginal, making the evidence mixed](../claims/gai-personalized-material-learning-performance-mixed.md) [~W]
+- [Personalized adaptive learning improved academic performance in 41 of 69 included studies (59%), while 28 studies (41%) reported no impact on academic performance](../claims/adaptive-learning-improved-academic-performance-41-of-69-studies.md) [+M]
+- [Personalized adaptive learning faces limitations including programming and content-preparation challenges, restricted student control, and the need for high learner self-regulation](../claims/adaptive-learning-limitations-control-self-regulation.md) [~W]
+- [Stratified teaching has a larger effect in medium-size classes (SMD = 0.64) than in large classes (SMD = 0.44)](../claims/stratified-teaching-medium-class-size-larger-effect.md) [~W]
+- [Differentiated instruction by learning strategies shows no significant effect on any student motivation scale](../claims/no-motivation-effect-differentiation.md) [-W]
 
 ## Related Principles
 - [Adaptive Learning](adaptive-learning.md) — the system-driven end of the personalization spectrum, where algorithms adjust difficulty and sequencing

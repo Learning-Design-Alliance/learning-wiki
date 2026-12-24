@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: iman-2017
     resource: "https://doi.org/10.12973/iji.2017.1046a"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The debate group's mean speaking rating was 3.541 points above the comparison group's at posttest, a significant difference; both groups rose significantly from pretest, by 5.71 and 1.60 points. [→ Iman 2017](#iman-2017)

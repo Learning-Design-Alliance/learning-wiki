@@ -13,7 +13,7 @@ generated:
 # Quizzes
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 24 claims (17 for, 7 mixed) · 31 studies (15 causal, 7 quant-synthesis, 4 review, 2 associational, 2 design, 1 qualitative), `q1`–`q4` · 12 of 31 report an effect size · 20 claims rest on one study
+> **Evidence** · 25 claims (18 for, 7 mixed) · 31 studies (15 causal, 7 quant-synthesis, 4 review, 2 associational, 2 design, 1 qualitative), `q1`–`q4` · 12 of 31 report an effect size · 21 claims rest on one study
 
 ## Description
 Quizzes are short, low-stakes assessments used during learning rather than at its end. Their primary function is not measurement but learning: answering questions forces retrieval from memory, and the feedback that follows corrects and consolidates what was retrieved.
@@ -73,6 +73,7 @@ Quizzes are one of the most robustly supported instructional elements: testing i
 - [Students who completed the AMES mathematics quizzes before the first in-class exam show a different, higher grade distribution on that exam than students who did not](../claims/ames-completion-first-exam-grade-distribution.md) [+M] — attached 2026-11-22 from David Toback et al. (2004), which proposed "Automated Mathematics Evaluation System (AMES)"; tests this page's relationship.
 - [Students with access to a structured multiple-choice H5P resource for two months obtained significantly higher summative exam scores than a historical control cohort](../claims/h5p-mcq-intervention-higher-summative-scores-motor-control.md) [+W] — attached 2026-12-23 from Montoro-Bombú et al. (2026), which proposed "A structured 60-item multiple-choice H5P formative resource with no immediate feedback, delivered via Moodle"; tests this page's relationship.
 - [The class teacher perceived Kahoot! as valuable for real-time formative assessment and reported improved student attention and collaboration](../claims/teacher-perceived-kahoot-formative-assessment-benefits.md) [+W] — attached 2026-12-23 from Lopes R et al. (2026), which proposed "Kahoot! quiz-mode classroom session as an alternative to a traditional Mathematics assessment worksheet".
+- [The endodontic testing effect remains significant after adjusting for prior course grade and sex, with a homogeneous effect across students](../claims/testing-effect-robust-to-prior-grade-sex.md) [+W]
 
 ## The evidence by question
 

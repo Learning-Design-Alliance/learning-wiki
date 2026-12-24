@@ -14,7 +14,7 @@ grain_size: lesson
 # Predict–Observe–Explain (POE) Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (19 for, 5 mixed, 1 against) · 28 studies (12 causal, 4 quant-synthesis, 4 design, 3 qualitative, 2 review, 2 associational, 1 theoretical), `q1`–`q4` · 8 of 28 report an effect size · 23 claims rest on one study
+> **Evidence** · 28 claims (20 for, 6 mixed, 2 against) · 28 studies (12 causal, 4 quant-synthesis, 4 design, 3 qualitative, 2 review, 2 associational, 1 theoretical), `q1`–`q4` · 8 of 28 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 
@@ -111,6 +111,12 @@ This pattern is scoped to a lesson built around observable outcomes that can be 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Analyzing contrasting cases before a lecture leads students to predict outcomes using the concepts exemplified in the cases they analyzed, in a crossover interaction](../claims/contrasting-cases-before-lecture-crossover-predictions.md) [~M]
+
+## Claims
+
+- [Asking children to explain correct answers, alone or together with incorrect ones, promoted acquisition of the Correct Rule more than feedback alone; adding incorrect answers showed only a non-significant trend toward further gain](../claims/explain-correct-and-incorrect-answers-learning.md) [+W]
+- [DIY prediction advantage on transfer is limited to receptive transfer and does not extend significantly to productive or explicit conceptual transfer](../claims/diy-transfer-advantage-limited-to-receptive-task.md) [-W]
+- [Students rate prediction and tell-then-practice activities as more helpful for mastery than for exam performance, while worked examples are rated similarly for both](../claims/prediction-tell-then-practice-rated-more-mastery-than-performance.md) [~W]
 
 ## Related Patterns
 - [Peer Instruction](../patterns/peer-instruction.md): the commitment is an individual vote on a conceptual question, followed by peer discussion and a revote. The predict-observe-explain cycle instead reveals an observed outcome and asks learners to reconcile it with what they predicted.

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: jacobsen-2025
     resource: "https://doi.org/10.48550/arXiv.2507.16013"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a binomial logistic regression, coded feedback quality was the only significant predictor of uptake (b = 1.84, SE = 0.56, z = 3.30, p = .001); actual source, recognition accuracy, their interaction, and aggregated perceptions were not significant (all ps ≥ .090). [→ Jacobsen 2025](#jacobsen-2025)

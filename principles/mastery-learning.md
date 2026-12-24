@@ -18,7 +18,7 @@ sources:
 # Mastery Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 51 claims (24 for, 24 mixed, 3 against) · 54 studies (23 causal, 9 quant-synthesis, 7 review, 7 theoretical, 4 design, 2 associational, 2 qualitative), `q1`–`q4` · 11 of 54 report an effect size · 39 claims rest on one study
+> **Evidence** · 55 claims (27 for, 25 mixed, 3 against) · 55 studies (24 causal, 9 quant-synthesis, 7 review, 7 theoretical, 4 design, 2 associational, 2 qualitative), `q1`–`q4` · 11 of 55 report an effect size · 43 claims rest on one study
 
 ## Conditional relationship
 
@@ -134,6 +134,10 @@ Unit-check success, course-examination performance, delayed retention, transfer 
 - [No strong evidence that Mathematics Mastery had a greater impact on lower-attaining than higher-attaining pupils](../claims/maths-mastery-no-differential-effect-by-attainment.md) [~W]
 - [Mastery learning has an effect of ES = 0.58 across nine meta-analyses in Hattie (2009); an earlier synthesis reported .94 in elementary school, .72 in high school, and .65 in college](../claims/mastery-learning-effect-size-levels.md) [+W]
 - [After training in mastery learning, high school mathematics teachers made room for feedback and corrective work mainly by spending less class time on reviewing homework and independent practice](../claims/time-reallocated-across-instructional-functions.md) [~W]
+- [Mastery students retain more after four days than nonmastery students, but use more learning time to do so](../claims/mastery-learning-higher-retention-more-time-four-days.md) [+W]
+- [Seventh graders required to restudy missed quiz items reach higher chapter scores than classmates who are quizzed without feedback or restudy](../claims/mastery-learning-raises-chapter-achievement-sailing-seventh-grade.md) [+W]
+- [Seventh graders under mastery conditions learn more items per hour than classmates under nonmastery conditions](../claims/mastery-learning-more-items-per-hour-sailing-seventh-grade.md) [+W]
+- [Retention scores of mastery learning students fall significantly below their posttest scores in circle geometry](../claims/mastery-learning-retention-decline-circle-geometry.md) [~M]
 
 ## Related Principles
 - [Formative Assessment](formative-assessment.md)

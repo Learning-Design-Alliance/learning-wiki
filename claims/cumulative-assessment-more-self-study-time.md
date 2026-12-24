@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: kerdijk-2015
     resource: "https://doi.org/10.1111/medu.12756"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a randomised controlled study, students in the cumulative assessment condition spent significantly more time on self-study than students in the end-of-course assessment condition in all weeks of the course except weeks 5, 9 and 10. [→ Kerdijk 2015](#kerdijk-2015)

@@ -14,7 +14,7 @@ grain_size: course
 # Multi-Tier Prevention with Progress Monitoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 38 claims (18 for, 12 mixed, 8 against) · 29 studies (12 causal, 6 quant-synthesis, 4 review, 3 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 10 of 29 report an effect size · 37 claims rest on one study
+> **Evidence** · 45 claims (21 for, 14 mixed, 10 against) · 31 studies (13 causal, 7 quant-synthesis, 4 review, 3 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 11 of 31 report an effect size · 44 claims rest on one study
 
 ## Description and scope
 
@@ -121,6 +121,13 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [A trial of Response to Intervention for struggling Year 6 pupils gave no secure evidence of an effect: one reading test slightly favoured it and an English test did not](../claims/rti-ngrt-headline-effect-019-insecure.md) [-W]
 - [The REACH one-to-one reading programme raised weak readers' scores on a general reading test compared with usual provision (effect size 0.33)](../claims/reach-ri-four-months-reading-gain.md) [+W]
 - [Giving grade 5 teachers interim assessment reports three times a year produced no detected change in the first year in their self-reported maths content coverage, grouping, or remedial and enriched instruction](../claims/acuity-no-significant-content-coverage-contrast.md) [~W]
+- [Tier 2 type interventions show a small-to-moderate positive effect on standardized language/comprehension measures (mean ES = 0.38)](../claims/tier2-standardized-language-comprehension-effect.md) [+W]
+- [Intensive mathematics interventions for K-3 students with or at risk for MD yield an overall pooled mean effect size of β = 0.61 with substantial heterogeneity](../claims/pooled-effect-early-math-interventions.md) [+W]
+- [Tier 2 type reading interventions produce a small-to-moderate positive effect (mean ES = 0.38) on standardized language/comprehension measures in grades K-3](../claims/tier2-standardized-language-comprehension-es038.md) [+M]
+- [No moderator variable (intervention type, group size, grade level, implementer, or hours of intervention) significantly explained variance in Tier 2 intervention effects, though statistical power was limited](../claims/tier2-moderator-analyses-null-findings.md) [~W]
+- [Only one of 38 severely struggling middle school readers met a standard-score benchmark of 93 for adequate response to intervention after the study](../claims/benchmark-93-adequate-response-met-by-one-student.md) [-W]
+- [In Study 1, language-focused Tier II instruction produced no significant main effects on language outcomes for RTI-identified preschoolers](../claims/study1-language-tier2-no-main-effects.md) [-W]
+- [No reliable difference in the effects of short supplementary reading interventions in grades K-3 was detected by group size, type of intervention, grade, who taught it or hours, though many of these comparisons had low statistical power](../claims/tier2-k3-no-significant-moderators-underpowered.md) [~W]
 
 ## Related Patterns
 - [Positive Behavioral Interventions And Supports](positive-behavioral-interventions-and-supports.md): the tiered framework for behaviour; this pattern tiers academic skill support by screening and progress data.

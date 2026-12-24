@@ -24,7 +24,7 @@ sources:
 # Transfer of Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 46 claims (30 for, 15 mixed, 1 against) · 62 studies (30 causal, 14 review, 7 quant-synthesis, 5 theoretical, 3 qualitative, 2 associational, 1 design), `q1`–`q4` · 15 of 62 report an effect size · 38 claims rest on one study
+> **Evidence** · 49 claims (32 for, 16 mixed, 1 against) · 64 studies (30 causal, 14 review, 9 quant-synthesis, 5 theoretical, 3 qualitative, 2 associational, 1 design), `q1`–`q4` · 17 of 64 report an effect size · 41 claims rest on one study
 
 ## Conditional relationship
 
@@ -164,6 +164,9 @@ Recall of the taught items, near transfer, far transfer, delayed transfer and us
 - [Schema-based multiplicative word-problem instruction transfers to additive word problems, but additive instruction does not transfer to multiplicative problems](../claims/multiplicative-word-problem-instruction-superior.md) [+W]
 - [Under traditional teaching the worst results occurred on tasks requiring specific and non-specific transfer, confirmed by the 2012 FCI](../claims/traditional-teaching-worst-on-transfer-tasks.md) [+W]
 - [The redesigned condition completed more backward circle and square area items while the control completed more forward items, a significant condition-by-item-type interaction](../claims/condition-item-type-practice-interaction.md) [~W]
+- [Near-transfer effects on tasks similar or identical to trained tasks are large and maintained at follow-up, but smaller with treated controls](../claims/wm-training-near-transfer-large-maintained.md) [+W]
+- [Novices rarely spontaneously compare cases that lack surface similarity, even when the cases are presented in immediate succession](../claims/novices-rarely-spontaneously-compare.md) [+W]
+- [The size of near-transfer effects is a function of transfer distance: nearest-transfer effects exceed less-near-transfer effects](../claims/wm-training-transfer-distance-moderates-near-transfer.md) [~W]
 
 ## Related Principles
 - [Experiential Learning](experiential-learning.md)

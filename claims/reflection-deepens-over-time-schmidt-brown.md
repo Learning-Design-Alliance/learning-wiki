@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: loo-2019
     resource: "https://doi.org/10.61508/refl.v26i1.199948"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In Schmidt and Brown (2016), students' reflections gained depth as time progressed, with the distinction between observation and evaluation becoming less apparent. [→ Loo 2019](#loo-2019)

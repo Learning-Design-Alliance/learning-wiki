@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: fraser-s-2019
     resource: "https://doi.org/10.1186/s12909-018-1439-0"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Spiral students identified dementia (90% vs 66%), second impact (80% vs 57%), Parkinsonism (47% vs 17%), and CTE (73% vs 50%) significantly more often than block students. [→ Fraser S 2019](#fraser-s-2019)

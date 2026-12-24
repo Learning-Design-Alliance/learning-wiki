@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q2`–`q4`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` In the meta-analysis, pooled effect sizes fall from 0.55 SD (programs <100 students) to 0.32, 0.25, and 0.14 SD across larger size bins, the last not statistically significant. [→ Kraft 2024](#kraft-2024)

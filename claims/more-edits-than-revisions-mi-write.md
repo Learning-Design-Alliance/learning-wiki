@@ -9,6 +9,7 @@ generated:
   at: 2026-10-30
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: wilson-2024
     resource: "https://doi.org/10.1016/j.compedu.2023.104985"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q1`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Using latent semantic analysis with a cosine distance criterion of at least 0.01, the average number of prompts completed with at least two revisions was approximately two with a mode of zero, indicating students made more surface-level edits than substantive revisions. [→ Wilson 2024](#wilson-2024)

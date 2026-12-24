@@ -13,7 +13,7 @@ generated:
 # Addressing Student Misconceptions
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 45 claims (28 for, 15 mixed, 2 against) · 34 studies (18 causal, 6 associational, 4 quant-synthesis, 2 review, 2 qualitative, 2 design), `q1`–`q4` · 8 of 34 report an effect size · 41 claims rest on one study
+> **Evidence** · 54 claims (33 for, 19 mixed, 2 against) · 35 studies (18 causal, 6 associational, 5 quant-synthesis, 2 review, 2 qualitative, 2 design), `q1`–`q4` · 8 of 35 report an effect size · 50 claims rest on one study
 
 ## Description
 Activating students' prior knowledge is usually beneficial, but it is a mixed blessing when that prior knowledge is itself misleading or wrong — a common situation at any grade level, not just among young children. A kindergartner may think the sun literally "rises" (echoing adult speech) or that the earth is flat because it looks flat from the ground; a high school student may believe a boulder falls faster than a pebble, or that an object dropped from a moving car falls straight down rather than continuing to travel alongside the car as it falls.
@@ -90,6 +90,15 @@ Second, and just as important: **treat students' existing beliefs with respect**
 - [Before instruction, undergraduates in introductory astronomy held factual errors about moons, such as confusing them with stars or asteroids and believing that moons are only captured asteroids](../claims/student-moon-preconceptions-interviews.md) [+W]
 - [Among 8th graders who revised a chemistry drawing, those starting with partial understanding gained more when class had opened with a review of student work, while those starting with no correct ideas gained about the same with or without it](../claims/openers-benefit-partial-understanding-students.md) [~W]
 - [A reasoning-capable open-weight model flagged 84% of misconceptions hidden behind correct maths answers, but at their real frequency false alarms outnumbered genuine detections about 8 to 1](../claims/reasoning-model-detection-false-alarm-tradeoff.md) [~W]
+- [Readers with misconceptions recall less textual information than readers without misconceptions, regardless of text structure](../claims/misconceptions-reduce-recall-regardless-of-structure.md) [+W]
+- [The most effective biology conceptual change interventions dealt with more simplified phenomena such as the cardiovascular system](../claims/biology-cc-effectiveness-simplified-phenomena.md) [~W]
+- [Corrections reduced reliance on misinformation in inferential reasoning, with no difference between formats](../claims/corrections-reduce-misinformation-inference-reliance.md) [+W]
+- [In Experiment 2 the effect of correction condition on belief varied across immediate and two-week delay retention groups](../claims/correction-effect-varies-by-retention-group-exp2.md) [~W]
+- [Readers with misconceptions generate more incorrect and fewer correct knowledge-based inferences than readers without misconceptions, in both text structures](../claims/misconceptions-inference-content-during-reading.md) [+M]
+- [Refutation text outperforms all coded comparison conditions, and methodological features (comparison type, learner age, prior knowledge, assignment, test format, location) did not significantly moderate the effect](../claims/refutation-text-methodological-features-no-moderation.md) [+W]
+- [Positive effects of refutation text persist over time, with no significant difference by outcome test timing](../claims/refutation-text-effects-persist-over-time.md) [+W]
+- [Participants high in complementary and alternative medicine beliefs showed no truth sandwich advantage](../claims/cam-endorsers-no-format-advantage.md) [~W]
+- [Under reading-only, students with more misconceptions achieved better comprehension, but completing a think sheet removed this effect of misconceptions on comprehension](../claims/think-sheet-removes-misconception-effect-comprehension.md) [~W]
 
 ## The evidence by question
 - *Does instruction that names and confronts a science misconception change learners' conceptions more than standard exposition?* [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](../claims/misconceptions-interfere-with-new-learning.md) [+S]

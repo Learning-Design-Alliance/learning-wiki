@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: martin-et-al-2021
     resource: "https://doi.org/10.19173/irrodl.v22i3.5263"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i1` small
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Across seven studies, SOL significantly and positively impacted students' cognitive outcomes compared with asynchronous online learning (g = 0.37, p = .02). [→ Martin et al. 2021](#martin-et-al-2021)

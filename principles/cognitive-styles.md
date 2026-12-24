@@ -19,7 +19,7 @@ sources:
 # Cognitive Styles
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 29 claims (4 for, 20 mixed, 5 against) · 29 studies (13 causal, 11 review, 3 theoretical, 1 quant-synthesis, 1 associational), `q1`–`q4` · 7 of 29 report an effect size · 26 claims rest on one study
+> **Evidence** · 30 claims (4 for, 20 mixed, 6 against) · 29 studies (13 causal, 11 review, 3 theoretical, 1 quant-synthesis, 1 associational), `q1`–`q4` · 7 of 29 report an effect size · 27 claims rest on one study
 
 ## Conditional relationship
 
@@ -149,6 +149,7 @@ Matching, building an approach, compensating with a job aid, and a change in the
 - [No interaction between learner characteristics and dialogue format was significant for self-reported learning outcomes after correction for multiple tests](../claims/learning-outcome-interactions-trend-only.md) [~W]
 - [Study preferences exist and show some stability, but this alone does not justify learning-styles assessment in education](../claims/study-preferences-exist-but-insufficient.md) [~W]
 - [Students' biofuels knowledge scores did not differ significantly between more adaptive and more innovative cognitive styles](../claims/cognitive-style-no-effect-content-knowledge.md) [+W]
+- [Visualizer–Verbalizer Questionnaire scores did not predict modality-specific free recall; visual presentation aided recall overall](../claims/constantinidou-baker-vvq-no-recall-relation.md) [-W]
 
 ## Related Principles
 - [Effective teaching requires compatibility among teaching style, learning style, content emphasis, and educational environment](personalization.md)

@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 362 claims (185 for, 162 mixed, 15 against) · 274 studies (91 causal, 79 associational, 34 review, 24 quant-synthesis, 18 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 68 of 274 report an effect size · 337 claims rest on one study
+> **Evidence** · 382 claims (194 for, 170 mixed, 18 against) · 286 studies (97 causal, 83 associational, 35 review, 25 quant-synthesis, 18 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 71 of 286 report an effect size · 357 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -409,6 +409,26 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [Iranian student teachers of English in classes given a fifteen-session metacognitive strategy course repaired their speech less in a picture story than untrained classes, but their gain from pre-test to post-test was not reliably larger](../claims/metacognitive-awareness-improves-repair-fluency.md) [~W]
 - [When about half of class time in a first-year business course was replaced by online self-study, students' most frequent complaints were trouble regulating their own learning, missing contact with others, and judging how long the work would take](../claims/flex-negative-perceptions-self-regulation-interaction.md) [~W]
 - [Quality and quantity of goal-attainment plans (GAP) is positively related to academic performance](../claims/goal-attainment-plan-quality-related-to-performance.md) [+W] — attached 2026-12-24 from Schippers et al. (2020), which proposed "Modified goal-setting theory: writing about superordinate life goals with specific attainment strategies can produce domain-general performance benefits".
+- [In Study 1, GenAI feedback shifted monitoring bias from overestimation toward underestimation without improving absolute monitoring accuracy](../claims/genai-feedback-monitoring-bias-underestimation.md) [~W]
+- [Blended learning students reported more frequent use of cognitive learning strategies (rehearsal, elaboration, organization, critical thinking) than didactic and web-based e-learning students](../claims/bl-higher-cognitive-srl-strategies.md) [+W]
+- [Self-assessment correlates medium-to-strongly with self-regulated learning (MSLQ) in the PBL tutorial context](../claims/self-assessment-correlates-srl-pbl.md) [+W]
+- [In one uncontrolled pre-post study, student motivation rose from pre-test to post-test after self-assessment implementation, while cognitive strategies, resource management and total MSLQ scores did not change significantly](../claims/self-assessment-increases-motivation-not-total-mslq.md) [+W]
+- [Metacognitive instruction improved performance on a novel self-guided learning activity (preparation for future learning)](../claims/metacognitive-instruction-preparation-future-learning.md) [+W]
+- [Self-regulation of study time increases with age: adults exceed 14-year-olds, who exceed 10-year-olds, though self-regulation is already established at age 10](../claims/self-regulation-study-time-increases-with-age.md) [+W]
+- [For self-regulated learning strategy outcomes, PA and mixed SA+PA interventions showed higher effectiveness (large effect size) than SA interventions (medium effect)](../claims/pa-and-sa-pa-larger-srl-effects-than-sa.md) [+W]
+- [Conceptions of motivation to learn relate positively to self-regulation and external regulation and negatively to lack of regulation](../claims/motivation-to-learn-relates-to-regulation-strategies.md) [+W]
+- [81% of students accurately report their self-testing; high-completion non-reporters underperform equally-completing accurate reporters](../claims/self-testing-report-accuracy-and-performance.md) [~W]
+- [Students' self-evaluation of CPR skill was uncorrelated with their actual measured performance](../claims/no-correlation-self-evaluation-actual-cpr-performance.md) [-W]
+- [SRL strategies show a larger association with science performance (mathematics and physics) than with language performance (Chinese and English) among Chinese students](../claims/srl-larger-effect-science-than-language.md) [+W]
+- [Higher-performing students report self-testing, study planning, and evaluating understanding more often than lower performers, who report passive strategies more](../claims/strategy-reports-differ-by-quiz-grade.md) [~W]
+- [Group allocation shows a significant exploratory indirect association with posttest knowledge through self-efficacy, but not through self-regulated learning](../claims/indirect-association-through-self-efficacy-knowledge.md) [-W]
+- [Meta-analyses report self-assessment interventions boost subsequent test performance, though some effect sizes are negative](../claims/self-assessment-boosts-performance-meta-analytic.md) [~W]
+- [Students who doubt their own learning capacity are at risk of adopting an inadequate lack-of-regulation strategy](../claims/self-perceived-inability-predicts-lack-of-regulation.md) [~W]
+- [A six-week MOOC-based flipped learning course produced no significant change in students' self-efficacy or self-regulated learning](../claims/mbfl-no-change-se-srl.md) [~W]
+- [Negative monitoring statements (stating lack of understanding) are negatively correlated with post-test performance](../claims/negative-monitoring-correlates-poorer-performance.md) [+W]
+- [The SRL–achievement association gradually declined from 1998 to 2016, while the moderating effect of the proportion of female was not found](../claims/srl-publication-year-decline-gender-null.md) [~W]
+- [In regressions, extrinsic self-oriented motives for going to college are negative predictors of meaningfulness of schoolwork and academic self-regulation](../claims/extrinsic-motives-negative-predictors.md) [-W]
+- [Hopelessness and boredom show uniformly negative linkages with motivation, strategies, self-regulation, and performance](../claims/negative-deactivating-emotions-uniformly-negative-linkages.md) [~W]
 
 ## The evidence by question
 

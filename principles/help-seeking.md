@@ -22,7 +22,7 @@ sources:
 # Help Seeking
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 44 claims (10 for, 32 mixed, 2 against) · 33 studies (14 causal, 10 associational, 5 review, 2 design, 1 quant-synthesis, 1 qualitative), `q1`–`q3` · 9 of 33 report an effect size · 42 claims rest on one study
+> **Evidence** · 49 claims (11 for, 36 mixed, 2 against) · 36 studies (15 causal, 12 associational, 5 review, 2 design, 1 quant-synthesis, 1 qualitative), `q1`–`q3` · 9 of 36 report an effect size · 47 claims rest on one study
 
 ## Conditional relationship
 
@@ -93,6 +93,11 @@ A proposal. The wiki's claims test feedback on help seeking and describe who see
 - [Persistent students who asked for more than one answer-giving hint while leaving some problems without hints were more often stuck in unproductive persistence than persistent students overall](../claims/two-types-wheel-spinning-students-assistments.md) [~W]
 - [In a mathematics tutoring log, students who went straight to a hint tended to spend less time on the question than students who attempted it](../claims/hint-takers-spend-less-time-than-attempters.md) [~W]
 - [Over 12 weeks of graduated whole-class prompting on essay revision, one class of English learners went from mostly silence or requests for hints to mostly correcting errors on their own](../claims/reciprocity-shifted-toward-self-regulation.md) [~W]
+- [Performance goals are significantly negatively correlated with instrumental help use both before and after feedback in an ILE](../claims/performance-goals-negative-instrumental-help-ile.md) [+W]
+- [Age and academic achievement interacted in asking for global instrumental explanations, with low-achieving 2nd-graders most often asking none](../claims/age-achievement-interaction-instrumental-explanations.md) [~W]
+- [Participants seek AI advice less frequently when accuracy carries monetary stakes](../claims/stakes-reduce-ai-advice-seeking.md) [~W]
+- [Almost all students used help at least once, and more help was used before feedback than after wrong-answer feedback](../claims/help-use-descriptive-before-after-feedback.md) [~W]
+- [Help-seeking's within-school effect on literacy varies by school location: positive in urban and suburban schools, negative in rural schools](../claims/help-seeking-literacy-varies-by-location.md) [~W]
 
 ## Examples
 

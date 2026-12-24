@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: mixed
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: french-et-al-2024
     resource: "https://doi.org/10.1007/s10734-023-01148-z"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In an introductory biology course, women underperformed on examinations relative to men but outperformed them on combined non-examination assessment methods. [→ French et al. 2024](#french-et-al-2024)

@@ -35,7 +35,7 @@ sources:
 # Graphic Organizers
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 65 claims (40 for, 22 mixed, 3 against) · 77 studies (46 causal, 13 review, 11 quant-synthesis, 3 theoretical, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 23 of 77 report an effect size · 52 claims rest on one study
+> **Evidence** · 72 claims (42 for, 24 mixed, 6 against) · 80 studies (49 causal, 13 review, 11 quant-synthesis, 3 theoretical, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 25 of 80 report an effect size · 58 claims rest on one study
 
 ## Conditional relationship
 
@@ -195,6 +195,13 @@ A filled-in organizer, immediate comprehension, delayed retention, transfer and 
 - [Non-knowledge-mapping students reported concentrating more on identifying the author's argument during reading than knowledge-mapping students](../claims/non-mapping-students-concentrated-more-on-identification.md) [-W]
 - [First-year physics students given mechanics problems without free-body diagrams, most of whom drew their own, outscored students given ready-made diagrams](../claims/self-constructed-beats-provided-representations.md) [~W]
 - [Review evidence cited in the article indicates filling in a story map after reading a text is more effective than providing it before reading](../claims/story-map-after-reading-more-effective.md) [~W]
+- [Among students using a primarily mathematical approach, those who also drew a productive diagram scored better than those who did not, in both quiz and midterm](../claims/productive-diagram-helps-math-approach.md) [~M]
+- [Students who drew productive diagrams significantly outperformed students who did not on both electrostatics problems, with large effect sizes](../claims/productive-diagram-drawers-outperform.md) [+W]
+- [Students prompted to draw a diagram performed comparably to students given no support on both electrostatics problems](../claims/prompted-drawing-comparable-to-no-support.md) [-W]
+- [First-year physics students used to drawing their own free-body diagrams scored lower on mechanics problems when finished diagrams were printed in the problem statements than when they were not](../claims/fbds-in-problem-statements-impede-problem-solving.md) [+W]
+- [Neither prompting nor providing a diagram significantly affected performance on the two-dimensional electric force problem](../claims/no-intervention-effect-two-dimensional-problem.md) [-W]
+- [On problem 2, comparison-group students who did not draw a diagram outperformed students given a diagram (p = 0.004)](../claims/no-diagram-outperformed-given-diagram-problem2.md) [-W]
+- [Learning condition affected conceptual knowledge differently for advanced and novice learners: advanced learners benefited from concept map study, novices showed no condition effect](../claims/prior-ability-by-condition-conceptual-knowledge.md) [~W]
 
 ## Related Principles
 - [Creating Visual Representations](dual-coding.md) — graphic organizers are one concrete form of visual externalization.

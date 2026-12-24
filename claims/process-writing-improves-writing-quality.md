@@ -9,6 +9,7 @@ id: process-writing-improves-writing-quality
 aliases: [process-writing-instruction-improves-writing-quality]
 evidence_strength: low
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: graham-and-sandmel-2011
     resource: "https://doi.org/10.1080/00220671.2010.488703"
@@ -43,7 +44,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 quant-synthesis `r1`, 1 causal `r2` · `q2`–`q4` · `i0`–`i1`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 Teaching writing as a recursive process — planning, drafting, revising, and editing with explicit strategy instruction and peer/teacher feedback — produces stronger written compositions than traditional focus on grammar and product alone.
 

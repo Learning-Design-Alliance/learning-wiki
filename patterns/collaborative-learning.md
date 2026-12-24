@@ -14,7 +14,7 @@ grain_size: lesson
 # Collaborative Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 78 claims (30 for, 44 mixed, 4 against) · 70 studies (28 causal, 9 quant-synthesis, 9 review, 8 associational, 7 theoretical, 6 qualitative, 3 design), `q1`–`q4` · 19 of 70 report an effect size · 71 claims rest on one study
+> **Evidence** · 79 claims (31 for, 44 mixed, 4 against) · 71 studies (29 causal, 9 quant-synthesis, 9 review, 8 associational, 7 theoretical, 6 qualitative, 3 design), `q1`–`q4` · 20 of 71 report an effect size · 72 claims rest on one study
 
 ## Description and scope
 
@@ -174,6 +174,7 @@ This pattern is scoped to pairs and small groups where each member's individual 
 - [Conjunctive and additive group work both raised negative feelings about the task beforehand compared with individual work, with no significant difference afterwards](../claims/group-work-higher-prospective-negative-affect.md) [~W]
 - [Fractions tutoring that paired students on erroneous examples and had them solve problems alone gave larger gains than all-collaborative or all-individual tutoring, mainly in fourth grade](../claims/mixed-condition-higher-learning-gains-than-either-alone.md) [~W]
 - [In a review of nine studies of collaborative AI literacy activities, every study that aimed to improve AI literacy or a related skill reported an improvement, with no effect sizes given](../claims/all-studies-enhanced-targeted-construct.md) [+W]
+- [Students learning collaboratively in iVR reported higher use of cognitive resources than students learning individually in iVR](../claims/collaborative-ivr-higher-use-of-cognitive-resources.md) [+W]
 
 ## Related Patterns
 - [Collaborative Inquiry](../principles/inquiry-based-learning.md)

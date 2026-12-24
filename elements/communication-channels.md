@@ -13,7 +13,7 @@ generated:
 # Communication Channels
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 30 claims (10 for, 19 mixed, 1 against) · 17 studies (4 causal, 4 qualitative, 2 review, 2 associational, 2 design, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 2 of 17 report an effect size · 30 claims rest on one study
+> **Evidence** · 31 claims (11 for, 19 mixed, 1 against) · 18 studies (4 causal, 4 qualitative, 2 quant-synthesis, 2 review, 2 associational, 2 design, 2 theoretical), `q1`–`q3` · 2 of 18 report an effect size · 31 claims rest on one study
 
 ## Description
 Communication channels are the element in which learners use designated tools or spaces to coordinate, discuss, ask questions, and share updates during a learning activity. They are useful when collaboration depends on reliable communication pathways.
@@ -65,6 +65,7 @@ Communication channels are the element in which learners use designated tools or
 - [Dyads using an integrated remote collaboration tool achieve significantly higher diagnostic accuracy on virtual patients than individual learners](../claims/dyad-collaboration-higher-vp-diagnostic-accuracy.md) [+M] — attached 2026-12-22 from Kiesewetter J et al. (2022), which proposed "Casus WebRTC collaboration tool with generic API for remote synchronous collaborative virtual patient learning"; tests this page's relationship.
 - [Integrating a collaboration tool directly into a virtual patient platform does not impair system usability compared to individual learning](../claims/integrated-collaboration-tool-no-usability-impairment.md) [~M] — attached 2026-12-22 from Kiesewetter J et al. (2022), which proposed "Casus WebRTC collaboration tool with generic API for remote synchronous collaborative virtual patient learning".
 - [A social networking site meant to motivate teens at a Chicago library media center to produce and critique digital work saw low use in its first year, and few interviewed teens reported commenting on peers' work](../claims/youmedia-online-space-underutilized.md) [-W]
+- [A majority of CMC studies (79%) produced effect sizes favoring CMC, while 21% favored face-to-face or non-computer-mediated communication](../claims/cmc-79-percent-positive-21-negative.md) [+W]
 
 ## The evidence by question
 - *Does the channel learners interact through (face to face, video, text chat, discussion board) change the interaction and what language learners gain from it?* [SCMC interaction shows a small advantage over FTF on overall L2 learning outcomes](../claims/scmc-small-advantage-overall-l2-outcomes.md) [~M]

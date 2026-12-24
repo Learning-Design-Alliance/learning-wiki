@@ -18,7 +18,7 @@ sources:
 # Social Interdependence
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 30 claims (12 for, 17 mixed, 1 against) · 36 studies (13 causal, 10 quant-synthesis, 5 review, 3 associational, 3 design, 2 theoretical), `q1`–`q4` · 16 of 36 report an effect size · 20 claims rest on one study
+> **Evidence** · 31 claims (12 for, 18 mixed, 1 against) · 36 studies (13 causal, 10 quant-synthesis, 5 review, 3 associational, 3 design, 2 theoretical), `q1`–`q4` · 17 of 36 report an effect size · 21 claims rest on one study
 
 ## Conditional relationship
 
@@ -141,6 +141,7 @@ Group product quality, individual achievement at the end of a unit, delayed rete
 - [No significant relative pre–post changes for attitudes toward collaborative learning, overall teamwork, or remaining teamwork subscales](../claims/genarch-null-did-collaborative-attitudes-teamwork.md) [-W]
 - [Training teachers in cooperative learning led to more observed positive interdependence in their classrooms than in control schools](../claims/cooperative-learning-fidelity-positive-interdependence-observed.md) [+W]
 - [No significant difference in perceived indispensability was found between conjunctive and additive group work](../claims/indispensability-no-difference-task-structures.md) [~W]
+- [Perceived outcome interdependence rose significantly within the online group but not the face-to-face group, though the gains did not differ significantly between the two](../claims/outcome-interdependence-improved-only-online.md) [~W]
 
 ## Related Principles
 - [Collaborative Learning](collaborative-learning.md)

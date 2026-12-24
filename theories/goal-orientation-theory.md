@@ -13,7 +13,7 @@ generated:
 # Goal Orientation Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 98 claims (70 for, 26 mixed, 2 against) · 55 studies (29 associational, 14 causal, 6 quant-synthesis, 4 review, 1 qualitative, 1 theoretical), `q1`–`q4` · 15 of 55 report an effect size · 98 claims rest on one study
+> **Evidence** · 115 claims (79 for, 34 mixed, 2 against) · 64 studies (35 associational, 15 causal, 7 quant-synthesis, 5 review, 1 qualitative, 1 theoretical), `q1`–`q4` · 20 of 64 report an effect size · 115 claims rest on one study
 
 ## Description
 Goal setting is itself a key motivational process (Locke & Latham, 1984, 2006) — the goals learners choose, and how committed they are to attaining them, shape motivation to learn (Wentzel, 2000). But beyond goal *content* (what a learner wants to achieve), goal orientation theory argues that the *reason* a learner pursues a goal has its own independent effect on learning and performance, explaining differences in how individuals approach and respond to achievement situations (Ames & Archer, 1988; Meece, Anderman, & Anderman, 2006).
@@ -160,6 +160,23 @@ Because mastery-approach goals reliably support the more sustained, thoughtful l
 - [A brief web message about underestimating how hard goals are went with less self-reported interest-based studying only among undergraduates low in both prior grades and mastery goals, not among the mastery-oriented students it was meant for](../claims/gd-three-way-interaction-low-mastery.md) [~W]
 - [Among 48 Turkish undergraduates in a project-based course, students with lower grade averages reported a stronger tendency to avoid work (r = -.403)](../claims/gpa-negative-correlation-work-avoidant.md) [+W]
 - [Undergraduates given a brief web message on the drawbacks of studying only what interests them ended the semester with slightly lower mastery goals than a control group](../claims/ibs-intervention-reduced-mastery-goals.md) [-W]
+- [MAv goals correlate negatively with performance in education (r = -.13) but are unrelated in sports (r = .02)](../claims/mav-negative-education-unrelated-sports.md) [~W]
+- [Metacognitive instruction increased mastery-approach goals and incremental theories of intelligence](../claims/metacognitive-instruction-mastery-goals-incremental-views.md) [+W]
+- [The PAp goal–performance correlation is not moderated by achievement domain, but is stronger for measures whose PAp subscales contain only other-referenced standard items (AGQ-4, AGQ-S)](../claims/pap-domain-null-agq-standard-items-stronger.md) [+W]
+- [First-year students in a department subject to flexible in-curriculum numerus clausus report lower mastery goals than students in a department without numerus clausus, mediated by self-efficacy (Study 1)](../claims/numerus-clausus-department-lower-mastery-goals-study1.md) [~W]
+- [Students with performance goals show no significant difference in post-test learning compared with other students](../claims/performance-goals-no-learning-difference.md) [~W]
+- [The ability confound hypothesis for normative goal-achievement links is unsupported](../claims/ability-confound-hypothesis-unsupported.md) [~W]
+- [Achievement domain moderates the PAv goal–performance correlation: negative in work (r = -.20) and education (r = -.14) but not significant in sports (r = -.04)](../claims/pav-negative-education-work-not-sports.md) [~W]
+- [Perceived benefits and threats partially mediate the effects of achievement goals and perceived cognitive competence on avoidance of help seeking](../claims/attitudes-partially-mediate-avoidance-help-seeking.md) [+W]
+- [Achievement domain moderates the MAp goal–performance correlation, which is strongest in the work domain (r = .27) versus education (r = .13) and sports (r = .17)](../claims/domain-moderates-map-performance.md) [~W]
+- [Performance goals are significantly negatively correlated with instrumental help use both before and after feedback in an ILE](../claims/performance-goals-negative-instrumental-help-ile.md) [+W]
+- [Task goals can be separated from learning goals and normative performance goals, each with approach and avoidance components.](../claims/task-goals-separable-from-learning-and-normative-goals.md) [+W]
+- [Performance-approach goal instructions increase mental effort but decrease posttest performance in game-based learning](../claims/performance-goal-instructions-effort-performance-gbl.md) [+W]
+- [In an ILE, both performance goals are significantly negatively correlated with the total number of times students use online help](../claims/performance-goals-negative-total-help-use-ile.md) [+W]
+- [AG measure largely does not moderate goal–performance relationships, indicating the domain moderation cannot be explained by the measure used](../claims/ag-measure-no-moderation.md) [~W]
+- [Within-domain relations among motivation constructs are consistent across academic domains and age groups](../claims/within-domain-motivation-relations-consistent.md) [+W]
+- [Students’ perceptions of teachers’ mastery goals add 6% explained variance to perceived learning outcomes and remain significant through the final model](../claims/teacher-mastery-goals-add-six-percent-plo.md) [~W]
+- [Work avoidance and relational goals form goal classes distinct from all other achievement goal classes of university instructors.](../claims/work-avoidance-and-relational-goals-distinct-classes.md) [+W]
 
 ## The evidence by question
 

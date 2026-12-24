@@ -51,7 +51,7 @@ sources:
 # Inquiry-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 120 claims (70 for, 40 mixed, 10 against) · 137 studies (66 causal, 25 quant-synthesis, 14 review, 13 theoretical, 7 qualitative, 7 design, 5 associational), `q1`–`q4` · 40 of 137 report an effect size · 96 claims rest on one study
+> **Evidence** · 126 claims (72 for, 44 mixed, 10 against) · 143 studies (67 causal, 28 quant-synthesis, 14 review, 14 theoretical, 7 qualitative, 7 design, 6 associational), `q1`–`q4` · 42 of 143 report an effect size · 102 claims rest on one study
 
 ## Conditional relationship
 
@@ -253,6 +253,12 @@ An engaging investigation, an immediate conceptual gain, near transfer, far tran
 - [Learners split between strategic inquiry focused on assessment performance and exploratory inquiry valuing discovery and holistic understanding](../claims/exploring-3d-anatomy-strategic-exploratory-inquiry.md) [~W]
 - [Secondary physics students taught heat energy by guided discovery scored higher on a transfer test about sound and light than those taught by demonstration, and both scored higher than those taught by expository teaching](../claims/guided-discovery-most-effective-physics-transfer.md) [+W]
 - [No reliable difference was detected between boys and girls in how much reflective inquiry improved electronics achievement over conventional teaching](../claims/no-treatment-gender-interaction-electronic-works.md) [~W]
+- [Inquiry-based learning shows the largest course-based learning method effects, and active learning methods outperform visually based and explanation based learning on student performance](../claims/inquiry-based-learning-largest-course-method-effect.md) [+W]
+- [Across the whole sample, teacher-guided inquiry instruction on floating and sinking strongly reduced misconceptions and moderately to strongly increased intermediate and scientific conceptions](../claims/floating-sinking-instruction-misconception-reduction-gains.md) [~W]
+- [In a meta-analysis of Turkish quasi-experiments, the average achievement advantage of inquiry-based learning was larger in the four high school studies than in secondary school or higher education studies](../claims/ibl-effect-higher-high-school-level.md) [~M]
+- [Effectiveness of inquiry-based curricula in K–12 is higher when learners receive more guidance and when learners are older, but meta-analytic findings are mixed and underwhelming](../claims/inquiry-k12-effectiveness-higher-with-guidance-and-age.md) [+W]
+- [Planning and doing investigations was the weakest pretest inquiry aspect and showed the largest illustrated contrast at posttest](../claims/planning-investigations-weakest-aspect-mssitp-contrast.md) [~W]
+- [Inquiry-oriented elementary science programs providing science kits show effectively zero effects on achievement (weighted ES=+0.02 in 7 studies)](../claims/science-kit-programs-zero-effect.md) [~W]
 
 ## Related Principles
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: puljak-livia-2020
     resource: "https://doi.org/10.1186/s12909-020-02343-7"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 55.7% (N = 1403) preferred combining classic classroom and e-learning in the future; 25.4% preferred classroom only and 18.9% e-learning only. [→ Puljak Livia 2020](#puljak-livia-2020)

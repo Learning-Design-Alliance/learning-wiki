@@ -13,7 +13,7 @@ generated:
 # Inquiry
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 13 claims (6 for, 7 mixed) · 35 studies (12 quant-synthesis, 10 review, 8 causal, 4 theoretical, 1 associational), `q1`–`q4` · 15 of 35 report an effect size · 6 claims rest on one study
+> **Evidence** · 15 claims (7 for, 8 mixed) · 35 studies (12 quant-synthesis, 10 review, 8 causal, 4 theoretical, 1 associational), `q1`–`q4` · 15 of 35 report an effect size · 8 claims rest on one study
 
 ## Description
 Inquiry places learners in the role of investigator: they pose or pursue questions, collect and evaluate evidence, and construct explanations with instructor support. It ranges along a continuum from structured (instructor-provided question and procedure) to open (learner-generated questions and methods), with the instructor acting as [Coaching](coaching.md) and facilitator rather than primary explainer.
@@ -59,6 +59,8 @@ Inquiry supports learning by engaging learners in knowledge construction, which 
 - [Systematic review identifies five distinct general inquiry phases: Orientation, Conceptualization, Investigation, Conclusion, and Discussion](../claims/five-general-inquiry-phases-identified.md) [~W]
 - [Open inquiry affects students' motivation, though one reviewed study found no significant difference in collaborative attitudes](../claims/open-inquiry-student-motivation.md) [~W]
 - [Problem posing interventions show a large positive effect on students' levels and kinds of problems posed (mean Hedges' g = 0.77)](../claims/problem-posing-positive-effect-ability-based.md) [+W]
+- [Problem posing interventions show the largest positive effect on knowledge-based mathematics achievement (mean Hedges' g = 1.31)](../claims/problem-posing-largest-effect-knowledge-based.md) [+W]
+- [Moderators of problem posing effects: educational setting, publication source, and presentation type relate to effect sizes, with preservice teachers strongly influenced](../claims/problem-posing-effect-moderators.md) [~W]
 
 ## The evidence by question
 

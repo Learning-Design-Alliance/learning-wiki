@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-24
 recheck_by: 2023
 sources:
   - id: bisgaard-claus-hedebo-2018
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Twelve reviewed level-3 studies fail to find lasting effects and six struggle to find an initial effect for immediate skill transfer to patient care. [→ Bisgaard Claus Hedebo 2018](#bisgaard-claus-hedebo-2018)

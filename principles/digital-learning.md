@@ -31,7 +31,7 @@ sources:
 # Digital Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 103 claims (41 for, 54 mixed, 8 against) · 141 studies (51 causal, 27 review, 20 quant-synthesis, 18 theoretical, 13 associational, 8 qualitative, 4 design), `q1`–`q4` · 32 of 141 report an effect size · 82 claims rest on one study
+> **Evidence** · 106 claims (42 for, 56 mixed, 8 against) · 141 studies (51 causal, 26 review, 21 quant-synthesis, 18 theoretical, 13 associational, 8 qualitative, 4 design), `q1`–`q4` · 33 of 141 report an effect size · 85 claims rest on one study
 
 ## Conditional relationship
 
@@ -228,6 +228,9 @@ Access, use, assisted success, unaided immediate performance, delayed retention 
 - [Knowledge scores rose from pretest to posttest in both telemedicine and in-person disaster preparedness courses; posttest scores did not differ significantly, but the in-person cohort gained more](../claims/telemedicine-in-person-disaster-course-equivalent-posttest.md) [~W]
 - [In a meta-analysis of 21 studies of university language learners, groups given feedback by computer scored higher on immediate posttests than comparison groups (g = 0.56)](../claims/call-feedback-medium-positive-effect.md) [+W]
 - [Across controlled studies, online learning's advantage over face-to-face instruction was larger where online learners spent more time on task (+0.46) than where they did not (+0.19)](../claims/time-on-task-moderates-online-advantage.md) [+W]
+- [IVR conditions outperformed conventional conditions in only 24% of comparisons, with 54% tied, and the review finds no strong evidence IVR is more effective](../claims/no-strong-evidence-ivr-more-effective-stem.md) [~W]
+- [Learner satisfaction with digital learning resources for prescribing is positive but shows no structural differences from traditional teaching](../claims/dlr-learner-satisfaction-positive-no-differences.md) [~W]
+- [Applied exercise-design assignment scores were comparable between Web-based and face-to-face groups (rank sum P = .61), with moderate correlation to knowledge test scores (Pearson r = .44)](../claims/web-face-to-face-assignment-comparable.md) [+W]
 
 ## Related Principles
 - [Flipped Learning](flipped-learning.md) — digital delivery often makes pre-class access and replayable initial exposure possible

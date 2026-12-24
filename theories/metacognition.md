@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 551 claims (269 for, 252 mixed, 30 against) · 303 studies (154 causal, 64 associational, 34 review, 15 theoretical, 14 quant-synthesis, 14 qualitative, 8 design), `q1`–`q4` · 102 of 303 report an effect size · 540 claims rest on one study
+> **Evidence** · 598 claims (288 for, 279 mixed, 31 against) · 321 studies (168 causal, 66 associational, 35 review, 15 theoretical, 14 quant-synthesis, 14 qualitative, 9 design), `q1`–`q4` · 111 of 321 report an effect size · 586 claims rest on one study
 
 ## Description
 Metacognition is knowledge about, and the ability to regulate, one's own cognitive processes — realistically judging how difficult a task will be, monitoring whether a strategy is working, and adjusting accordingly. It is closely related to, but distinct from, [Executive Function Development](executive-function-development.md): executive function is the underlying capacity to control and coordinate cognition, while metacognition is specifically the learner's own knowledge *about* that cognition and the strategies available to direct it.
@@ -594,6 +594,53 @@ A rough age-8 inflection point has been observed in some longitudinal work: stra
 - [AI-supported and non-AI-supported conditions did not differ significantly in calibration bias or absolute calibration error, despite the performance difference](../claims/no-condition-difference-cognitive-calibration.md) [~M] — attached 2026-12-23 from Zhang W et al. (2026), which proposed "Metacognitive monitoring framework: performance predictions, confidence judgements, and cognitive calibration as distinct indicators".
 - [AI-supported and non-AI-supported conditions did not differ significantly in predicted performance, confidence in performance, or confidence in understanding](../claims/no-condition-difference-predictions-confidence.md) [~M] — attached 2026-12-23 from Zhang W et al. (2026), which proposed "Metacognitive monitoring framework: performance predictions, confidence judgements, and cognitive calibration as distinct indicators".
 - [No reliable effect on Year 5 maths was detected for the ReflectED metacognition programme (g = 0.30, with an interval that includes zero)](../claims/reflected-four-months-maths-progress-not-significant.md) [~W]
+- [A standard single-agent LLM baseline produces high perceived understanding despite the lowest objective learning (an overconfidence effect)](../claims/baseline-llm-overconfidence-misalignment.md) [+W]
+- [Absolute JOL accuracy is higher for the most complex problem solving task, with no complexity × condition interaction](../claims/absolute-jol-accuracy-higher-most-complex-task.md) [~W]
+- [Older age groups report lower global performance judgments of their mathematical competence, controlling for education](../claims/age-lower-math-performance-judgment-adults.md) [~W]
+- [Students using competition widgets predict their own post-test scores significantly more accurately, indicating better self-awareness](../claims/competition-widgets-better-self-prediction.md) [+W]
+- [Students in all conditions significantly overestimated their current understanding after the learning activity](../claims/all-conditions-overestimated-comprehension.md) [-W]
+- [Students' self-assessment accuracy improved after the escape room, with about one-third accurately evaluating their knowledge beforehand rising to nearly half afterwards](../claims/escape-room-improved-self-assessment.md) [~W]
+- [Diagnostic accuracy rises systematically with students' case-level confidence, from 23.8% for 'Very unsure' to 74.7% for 'Sure'](../claims/diagnostic-accuracy-increases-with-confidence-level.md) [+W]
+- [Students are less confident in direction of effect judgments for multiplication and division than for addition and subtraction, but equally confident regardless of operand size](../claims/confidence-lower-multiplication-division-than-addition-subtraction.md) [~W]
+- [The Dunning-Kruger effect manifests consistently across semester cohorts and genders, with negative correlations in every cohort for both female and male students](../claims/dke-consistent-across-cohorts-and-genders.md) [~W]
+- [Category-learning judgments track differences in classification difficulty across families, and self-paced study eliminates age differences in classification](../claims/clj-difficulty-sensitivity-and-no-age-differences.md) [+W]
+- [In Study 1, GenAI feedback shifted monitoring bias from overestimation toward underestimation without improving absolute monitoring accuracy](../claims/genai-feedback-monitoring-bias-underestimation.md) [~W]
+- [Trainee doctors specializing in gynecology tended to overestimate themselves](../claims/gynecology-overestimation.md) [~W]
+- [Exam scores and self-assessed scores were comparable on average, but individual deviations ranged from -9 to +9 points](../claims/exam-and-self-assessed-scores-comparable-wide-deviation.md) [~W]
+- [Framing adds an additive predictive value to the reminder bias beyond participants' internal metacognitive bias](../claims/framing-additive-beyond-metacognitive-bias.md) [~W]
+- [Accuracy and the proportion of high bets decrease with increasing discrimination difficulty in both domains](../claims/difficulty-reduces-accuracy-and-high-bets.md) [+W]
+- [HF group participants overrated their performance and confidence relative to LF participants despite comparable or inferior outcomes](../claims/hf-simulation-induces-overconfidence.md) [+W]
+- [In Experiment 2, delayed JOLs eliminated the metacognitive illusion: immediate JOLs differed between repetition conditions but delayed JOLs did not](../claims/exp2-delayed-jols-unbiased.md) [~W]
+- [For Han students, metacognitive knowledge followed a quadratic (accelerating) growth model while vocabulary breadth followed a linear growth model, and initially high vocabulary knowledge predicted faster later vocabulary growth](../claims/han-mck-quadratic-vk-linear-growth.md) [~W]
+- [Delayed JOLs cued by the stimulus alone yield the greatest relative JOL accuracy of the four cue-by-interval conditions](../claims/delayed-stimulus-alone-greatest-relative-accuracy.md) [+W]
+- [Across item types, items given high recall-likelihood ratings are recalled with greater probability than items given lower ratings](../claims/jol-predicts-relative-recall-within-types.md) [+W]
+- [Metacognitive instruction improved performance on a novel self-guided learning activity (preparation for future learning)](../claims/metacognitive-instruction-preparation-future-learning.md) [+W]
+- [Metacognitive judgments (JOLs, CLJs, and confidence judgments) are sensitive to the benefits of spaced study](../claims/metacognitive-judgments-sensitive-to-spacing.md) [+W]
+- [Making JOLs improves cued recall of related word pairs relative to not making JOLs](../claims/jols-improve-cued-recall-related-pairs.md) [+W]
+- [Making JOLs does not influence free recall of either related or unrelated word pairs](../claims/jols-no-effect-free-recall.md) [~W]
+- [Instructional condition did not significantly affect readers' predictive judgments of understanding](../claims/no-condition-effect-predictive-judgments.md) [~W]
+- [Negative monitoring statements (stating lack of understanding) are negatively correlated with post-test performance](../claims/negative-monitoring-correlates-poorer-performance.md) [+W]
+- [Task type moderates the correlation: problem-solving tasks show a stronger negative association than word/paired-associate tasks](../claims/problem-solving-tasks-stronger-negative-correlation.md) [+W]
+- [Meta-analyses report self-assessment interventions boost subsequent test performance, though some effect sizes are negative](../claims/self-assessment-boosts-performance-meta-analytic.md) [~W]
+- [Higher-performing students report self-testing, study planning, and evaluating understanding more often than lower performers, who report passive strategies more](../claims/strategy-reports-differ-by-quiz-grade.md) [~W]
+- [Children's relative monitoring accuracy did not significantly improve with age or testing time in these abstract cognitive tasks](../claims/monitoring-accuracy-no-age-improvement-abstract-tasks.md) [~W]
+- [Presentation format (sequential vs. simultaneous) does not reliably affect EOL accuracy](../claims/presentation-format-no-effect-on-eol-accuracy.md) [~W]
+- [Items rated for recall likelihood are recalled at a higher overall level than nonrated items, though extra effective study time confounds this](../claims/rating-boosts-recall-overall-level.md) [~W]
+- [In Experiment 1, metacognitive preference for interleaving showed main effects of utility value and differences-matter instruction without an interaction](../claims/metacognitive-preference-main-effects-exp1.md) [+W]
+- [81% of students accurately report their self-testing; high-completion non-reporters underperform equally-completing accurate reporters](../claims/self-testing-report-accuracy-and-performance.md) [~W]
+- [Self-regulation of study time increases with age: adults exceed 14-year-olds, who exceed 10-year-olds, though self-regulation is already established at age 10](../claims/self-regulation-study-time-increases-with-age.md) [+W]
+- [Under misleading recommendations, the independent-first group showed smaller absolute confidence–accuracy error than the recommendation-first group](../claims/smaller-confidence-accuracy-error-independent-first.md) [+W]
+- [Recall shows a reliable JOL-interval-by-cue interaction, with higher recall for delayed stimulus-response JOLs than immediate ones](../claims/recall-interaction-jol-interval-cue.md) [~W]
+- [Intervention groups gain substantially in benchmark knowledge, explaining strategies, and estimation accuracy across sub-scales](../claims/subscale-gains-benchmarks-explaining-accuracy.md) [~W]
+- [JOLs benefit related pairs more than unrelated pairs, though this pair-type moderation did not reach the alpha threshold](../claims/pair-type-moderates-jol-reactivity.md) [~W]
+- [Participants allocate more study time to spaced than massed exemplars, and older adults study longer than young adults](../claims/study-time-allocated-spaced-versus-massed.md) [+W]
+- [Small scaling factors raise students' perceived performance without raising actual performance](../claims/small-scaling-factors-raise-perceived-performance.md) [~W]
+- [Readers show a general underconfidence bias in predicting test performance, and the bias is less extreme for higher-knowledge readers](../claims/underconfidence-bias-less-extreme-higher-knowledge.md) [+W]
+- [WM load did not affect 7- and 9-year-olds' monitoring accuracy at first exposure, contrary to the dependency hypothesis](../claims/wm-load-no-effect-monitoring-accuracy-first-exposure.md) [~W]
+- [Individual and task factors fail to predict resolution, while perceived consequences predict calibration in opposite directions for phishing and legitimate emails](../claims/predictors-of-metacognition-null-resolution-consequences-calibration.md) [~W]
+- [Resolution metrics are smaller in 2AFC than in free-response testing despite presumably equal knowledge](../claims/resolution-smaller-2afc-than-free-response.md) [~W]
+- [The confidence-rating impairment on ambiguous transfer items persists among participants who met the learning criterion](../claims/rule-learning-impairment-persists-among-learners.md) [+W]
+- [School level moderates the correlation non-linearly, with grades 7–12 showing the most negative correlation](../claims/school-level-nonlinear-moderator.md) [~W]
 
 ## The evidence by question
 

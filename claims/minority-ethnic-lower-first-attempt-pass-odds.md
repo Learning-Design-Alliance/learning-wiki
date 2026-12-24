@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: strong
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: ellis-ricky-2025
     resource: "https://doi.org/10.1186/s12916-025-04034-w"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After adjustment, Black or Black British candidates were less than half as likely as White candidates to pass written (OR 0.49) and clinical (OR 0.49) examinations at first attempt. [→ Ellis Ricky 2025](#ellis-ricky-2025)

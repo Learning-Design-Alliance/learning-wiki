@@ -18,7 +18,7 @@ sources:
 # Observation/Shadowing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 35 claims (18 for, 17 mixed) · 40 studies (10 causal, 9 review, 6 quant-synthesis, 5 qualitative, 4 theoretical, 3 associational, 3 design), `q1`–`q4` · 5 of 40 report an effect size · 30 claims rest on one study
+> **Evidence** · 36 claims (18 for, 18 mixed) · 40 studies (10 causal, 9 review, 6 quant-synthesis, 5 qualitative, 4 theoretical, 3 associational, 3 design), `q1`–`q4` · 5 of 40 report an effect size · 31 claims rest on one study
 
 ## Conditional relationship
 
@@ -163,6 +163,7 @@ What the observer can describe, what they can explain, their confidence, their o
 - [Students who experienced both methods rate live video observation as less distracting for children and more convenient than onsite observation](../claims/wave2-paired-lvo-advantages.md) [~W]
 - [The association between structured perioperative observation and the primary outcome remained significant after adjustment for covariates in a linear mixed-effects model](../claims/mixed-effects-adjusted-structured-observation-effect.md) [+W]
 - [Two primary teachers interviewed after watching mathematics lessons open with a challenging task said it showed them what students could do before any teaching](../claims/task-first-authentic-assessment.md) [+W]
+- [The association between structured observation and the primary outcome was consistent across academic track and prior operating room exposure, with no significant interactions](../claims/structured-observation-consistent-across-strata.md) [~W]
 
 ## Related Principles
 - [Mentoring/Coaching](mentoring-and-coaching.md) — observation and shadowing are often most effective when paired with guided interpretation from a mentor or coach.

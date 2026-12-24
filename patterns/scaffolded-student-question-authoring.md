@@ -14,7 +14,7 @@ grain_size: course
 # Scaffolded Student Question Authoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (13 for, 8 mixed, 4 against) · 13 studies (4 causal, 4 design, 3 associational, 1 review, 1 qualitative), `q1`–`q3` · 1 of 13 report an effect size · 25 claims rest on one study
+> **Evidence** · 27 claims (14 for, 8 mixed, 5 against) · 13 studies (4 causal, 4 design, 3 associational, 1 review, 1 qualitative), `q1`–`q3` · 1 of 13 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -113,6 +113,11 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Self- and peer-assessment showed no big differences between groups, though the scaffolded group was rated higher on its inquiry process and its decision-making argumentation](../claims/self-peer-assessment-inquiry-process-scaffolded-advantage.md) [~M]
 - [Writing teaching scripts or textbook explanations improves university students' create-level research question generation more than writing study notes for their own learning](../claims/generating-for-others-beats-notetaking-question-generation.md) [~M]
 - [Teaching (writing a verbatim lecture script) produces better create question generation than explaining (writing a textbook explanation)](../claims/teaching-beats-explaining-question-generation.md) [~M]
+
+## Claims
+
+- [Students perceived the MCQ-writing task as having little educational value despite producing high-quality questions](../claims/mcq-writing-low-perceived-value.md) [-W]
+- [The MCQ-writing task engaged students in synthesising information from multiple sources](../claims/mcq-writing-multiple-source-synthesis.md) [+W]
 
 ## Related Patterns
 - [Structured Peer Review](structured-peer-review.md) centres on reviewing peers' work against criteria; here review is one phase and the reviewed artefact is a learner-authored question that others also answer.

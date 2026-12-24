@@ -51,7 +51,7 @@ sources:
 # Peer Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 79 claims (43 for, 33 mixed, 3 against) · 88 studies (35 causal, 16 quant-synthesis, 11 review, 11 qualitative, 6 design, 5 associational, 4 theoretical), `q1`–`q4` · 26 of 88 report an effect size · 63 claims rest on one study
+> **Evidence** · 87 claims (46 for, 35 mixed, 6 against) · 94 studies (39 causal, 17 quant-synthesis, 12 review, 11 qualitative, 6 design, 5 associational, 4 theoretical), `q1`–`q4` · 31 of 94 report an effect size · 71 claims rest on one study
 
 ## Conditional relationship
 
@@ -225,6 +225,14 @@ Pair performance, each learner's immediate unaided performance, delayed retentio
 - [Across 28 studies of peer-led learning in college courses, no reliable relationship was detected between session length (50 to 180 minutes) and the effect on achievement](../claims/session-duration-nonsignificant-moderator.md) [~W]
 - [Advanced university English learners who tutored weaker peers for 15 weeks scored no reliably differently on an English test from advanced learners who did not tutor](../claims/assistant-role-no-achievement-effect.md) [-W]
 - [University students who only reviewed peers' business plans improved more from the second to the third draft than students who only received peer reviews, though no reliable difference was detected from the first to the second](../claims/reviewer-role-gains-exceed-author-role-late-rounds.md) [~W]
+- [First-year students taught by intervention-group peer tutors showed significantly larger knowledge-score gains than control students (partial η2 = 0.18)](../claims/pal-fa-student-knowledge-gains.md) [+W]
+- [Three weeks of peer-tutored practice in a paraphrasing strategy with a sticker reward produced no reliable reading comprehension advantage for struggling fourth graders over regular lessons](../claims/rap-between-group-differences-nonsignificant.md) [-W]
+- [Integrating structured formative assessment into peer-assisted learning produced significant group × time interactions favoring the intervention group on all primary outcomes](../claims/pal-fa-group-time-interactions-all-outcomes.md) [+W]
+- [Fluency gains from peer tutoring appeared earlier for 4th graders and later but larger mid-intervention for 2nd graders](../claims/grade-dependent-fluency-gain-timing.md) [~W]
+- [Year 9 peer tutors significantly outperformed control students in reading comprehension, with a printed effect size of +0.24](../claims/year9-tutors-significant-gains-vs-control.md) [+W]
+- [Year 7 tutees showed no significant reading comprehension benefit and a small negative effect size (−0.07) relative to controls](../claims/tutees-no-significant-gain-negative-es.md) [-W]
+- [A multicomponent peer-mediated intervention (PALS: repeated reading with error correction, summarizing, and predicting) produced a large effect on comprehension questions for students with LD](../claims/pals-multicomponent-comprehension-gains.md) [~W]
+- [Peer learning has a low overall effect (ES=0.33) on student outcomes in Turkish higher education](../claims/peer-learning-turkiye-overall-effect-es-033.md) [-W]
 
 ## Related Principles
 - [Peer Discussion](peer-discussion.md) — one of the clearest vehicles for peer learning

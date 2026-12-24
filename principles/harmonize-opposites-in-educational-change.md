@@ -35,7 +35,7 @@ sources:
 # Harmonize opposites: strike a balance between competing educational ideas rather than embracing one method wholesale
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 66 claims (50 for, 14 mixed, 2 against) · 71 studies (37 causal, 12 review, 9 quant-synthesis, 9 theoretical, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 16 of 71 report an effect size · 54 claims rest on one study
+> **Evidence** · 68 claims (52 for, 14 mixed, 2 against) · 72 studies (37 causal, 13 review, 9 quant-synthesis, 9 theoretical, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 16 of 72 report an effect size · 56 claims rest on one study
 
 ## Conditional relationship
 
@@ -199,6 +199,8 @@ Combining two methods, the share of time each gets, the order of the two, and th
 - [The balanced knowledge acquisition policy achieved more even task distribution across learning goals than free collaboration](../claims/balanced-knowledge-policy-task-distribution.md) [+W]
 - [In a fractions tutoring study, students who mixed collaborative and individual work had higher learning gains than students who did only one, mainly in 4th grade](../claims/mixed-condition-higher-learning-gains-than-either-alone.md) [+W]
 - [Teachers trained in combined behavioral and socio-emotional approaches to autism applied teaching methods to written case studies better than teachers trained in behavioral approaches alone](../claims/blended-model-outperforms-behavioral-on-application.md) [+W]
+- [Combining whole-class schema-broadening instruction with small-group tutoring yields better outcomes than either tier alone](../claims/two-tier-schema-instruction-combination.md) [+W]
+- [Hybrid PBL+LBL pedagogy yields significantly better clinical skills assessment scores than LBL alone](../claims/pbl-lbl-hybrid-better-skills-scores.md) [+W]
 
 ## Related Principles
 

@@ -13,7 +13,7 @@ generated:
 # Reinforcement
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 23 claims (11 for, 7 mixed, 5 against) · 21 studies (9 causal, 5 quant-synthesis, 5 review, 1 associational, 1 theoretical), `q1`–`q4` · 5 of 21 report an effect size · 22 claims rest on one study
+> **Evidence** · 24 claims (12 for, 7 mixed, 5 against) · 21 studies (9 causal, 5 quant-synthesis, 5 review, 1 associational, 1 theoretical), `q1`–`q4` · 5 of 21 report an effect size · 23 claims rest on one study
 
 ## Description
 Reinforcement is the contingent delivery of a consequence following a target behavior, making that behavior more likely to recur. Rooted in operant conditioning [Behaviorism](../theories/behaviorism.md), it encompasses positive reinforcement (adding a desirable outcome — points, praise, privileges), negative reinforcement (removing an undesirable condition), and the scheduling of these consequences (continuous vs. intermittent). In learning design, reinforcement overlaps with but is distinct from [Feedback](feedback.md): reinforcement strengthens behavior; feedback supplies information about performance quality.
@@ -75,6 +75,7 @@ Reinforcement reliably increases the frequency and persistence of the behaviors 
 - [After the SSTP, teachers rewarded students' appropriate social behaviors, which they had not done before training](../claims/sstp-increases-rewarding-of-social-skills.md) [+W]
 - [Paying Year 11 pupils for effort raised teacher-recorded classwork effort for part of the year, with no reliable difference in attendance, behaviour or homework](../claims/financial-incentives-improve-classwork-effort-only.md) [~W]
 - [No reliable difference in GCSE Maths, English or Science was detected when schools rewarded Year 11 effort with a trip or event](../claims/event-incentives-small-nonsignificant-maths-effect.md) [-W]
+- [Event incentives for effort were followed by slightly higher GCSE Maths scores among Year 11 pupils with low prior attainment (effect size 0.13)](../claims/event-incentives-low-prior-attainment-maths-gain.md) [+W]
 
 ## Related Elements
 - [Feedback](feedback.md) — informational counterpart; reinforcement changes probability, feedback changes understanding, and the two are most powerful combined

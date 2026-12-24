@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: caroline-wermann-2026
     resource: "https://doi.org/10.48550/arXiv.2602.08893"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Participants in the control, verbal scaffolding, and verbal+visual scaffolding groups each showed significant pre-to-post gains in conceptual understanding, with printed effect sizes d = 0.42, d = 0.52, and d = 0.43 respectively. [→ Caroline Wermann 2026](#caroline-wermann-2026)

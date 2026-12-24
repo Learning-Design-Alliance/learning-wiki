@@ -31,7 +31,7 @@ sources:
 # Memory Consolidation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 64 claims (33 for, 27 mixed, 4 against) · 87 studies (54 causal, 15 quant-synthesis, 14 review, 3 associational, 1 theoretical), `q1`–`q4` · 26 of 87 report an effect size · 51 claims rest on one study
+> **Evidence** · 72 claims (39 for, 29 mixed, 4 against) · 93 studies (58 causal, 16 review, 15 quant-synthesis, 3 associational, 1 theoretical), `q1`–`q4` · 28 of 93 report an effect size · 58 claims rest on one study
 
 ## Conditional relationship
 
@@ -207,6 +207,14 @@ End-of-session performance, delayed recall, use in later tasks and use in the se
 - [SMART Spaces lessons combining ten-minute and 24-hour spaces gave slightly higher science gains than usual teaching in a small pilot trial (g = 0.19)](../claims/smart-spaces-significant-benefit-over-no-spaces-control-g019.md) [+W]
 - [First-semester students randomised to write a prompted reflection after a general chemistry titration lab scored higher on a short-answer test about a week later than students who wrote none](../claims/reflective-writing-significant-posttest-gain-chemistry-lab.md) [~W]
 - [Teenage English learners in Iran remembered more new words five weeks later when they had used them in group projects than when taught by translation and textbook exercises](../claims/pbl-improves-efl-vocabulary-retention.md) [+W]
+- [Training-related improvements were retained at post-training follow-ups, which were reported in 8/13 articles ranging from 4 days to 7 months](../claims/cbat-retention-of-learning-follow-ups.md) [+M]
+- [Congruency and reactivation affect associative memory independently, with no congruency × reactivation interaction in either experiment](../claims/no-congruency-reactivation-interaction.md) [+W]
+- [Four-week retention ordering favors AI Cosmos but is underpowered and inconclusive](../claims/ai-cosmos-four-week-retention-inconclusive.md) [+W]
+- [Total early learning on Day 1 exceeded overnight offline improvement, and the two were uncorrelated](../claims/early-learning-exceeds-overnight-gains-uncorrelated.md) [~W]
+- [Longer retention intervals of nonuse are associated with greater skill decay](../claims/longer-nonuse-intervals-greater-decay.md) [~W]
+- [Children retain significantly more learned word pairs after a retention interval containing sleep than after one containing wakefulness](../claims/sleep-interval-enhances-word-pair-retention-children.md) [+W]
+- [The retroactive memory benefit of emotional learning appears on delayed tests but not on an immediate test](../claims/retroactive-emotional-memory-benefit-absent-immediate-test.md) [+W]
+- [Memorization improved from pretest to posttest but declined significantly by the 7-day retention test](../claims/poem-recall-gain-then-decline.md) [+W]
 
 ## Related Principles
 - [Spaced Learning](spaced-learning.md) — consolidation often depends on how review is distributed over time

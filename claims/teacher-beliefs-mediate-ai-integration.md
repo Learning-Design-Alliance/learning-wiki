@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: lin-j-and-al-hada-nm-2026
     title: Lin J and Al-Hada NM 2026
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The review reports, citing multiple structural-equation-modeling studies, that theoretical and practical AI knowledge contributed to sustainable AI-integration ability only indirectly, with teachers' beliefs and attitudes serving as critical mediators. [→ Lin J and Al-Hada NM 2026](#lin-j-and-al-hada-nm-2026)

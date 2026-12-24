@@ -47,7 +47,7 @@ sources:
 # Collaborative Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 126 claims (59 for, 60 mixed, 7 against) · 125 studies (44 causal, 16 review, 16 associational, 15 quant-synthesis, 15 theoretical, 13 qualitative, 6 design), `q1`–`q4` · 30 of 125 report an effect size · 114 claims rest on one study
+> **Evidence** · 132 claims (63 for, 60 mixed, 9 against) · 128 studies (47 causal, 16 review, 16 associational, 15 quant-synthesis, 15 theoretical, 13 qualitative, 6 design), `q1`–`q4` · 32 of 128 report an effect size · 120 claims rest on one study
 
 ## Conditional relationship
 
@@ -231,6 +231,12 @@ Group performance during the task, individual understanding straight after it, d
 - [Teachers who chose online collaborative learning gained more on a short knowledge test than teachers who chose simulation-based learning](../claims/ocl-greater-knowledge-gains-than-sbl.md) [+W]
 - [When students shared a computer in pairs, one partner sometimes dominated or the first idea was accepted without discussion, even though the pairs were told to agree on every step](../claims/dyadic-domination-unequal-engagement.md) [-W]
 - [Students using simulation-based learning objects in pairs and alone showed no reliable difference in gains in three of four units, and those working alone gained more in the fourth](../claims/lo-modes-no-significant-difference-three-of-four-units.md) [-W]
+- [Individuals who had been in groups performed better on the third administration than individuals who had not, indicating positive group-to-individual transfer](../claims/group-to-individual-transfer-third-administration.md) [+W]
+- [mCSCL produces a medium overall effect on learning performance (Hedges's g = 0.516)](../claims/mcscl-medium-overall-effect-0-516.md) [+W]
+- [Collaborative and individual iVR learning show no statistically significant difference in learning gain or speed gain](../claims/no-significant-difference-collaborative-individual-ivr-gains.md) [-W]
+- [A collaboration script increases references to CRM heuristics in collaborative elaboration during simulation-based training](../claims/collaboration-script-increases-collaborative-crm-content.md) [+W]
+- [In the procedural instructional condition, neither collaborative nor individual students showed learning gains, and no gain difference emerged between conditions](../claims/procedural-condition-no-learning-gains.md) [-W]
+- [A collaboration script during observational phases of simulation-based training increases medical students' individual elaboration of CRM heuristics](../claims/collaboration-script-increases-individual-crm-elaboration.md) [+W]
 
 ## Related Principles
 - [Peer Discussion](peer-discussion.md) — structured talk is one of the main mechanisms through which collaborative learning produces understanding

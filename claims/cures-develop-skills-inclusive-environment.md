@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: garcía-ojeda-me-2022
     resource: "https://doi.org/10.1093/icb/icac149"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The review reports that students in CURE courses develop skills in critical thinking, experimental design, and quantitative analysis through a structured approach, and that CUREs provide a more inclusive environment for diverse students to be exposed to research. [→ García-Ojeda ME 2022](#garcia-ojeda-me-2022)

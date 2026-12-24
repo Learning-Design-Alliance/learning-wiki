@@ -13,7 +13,7 @@ generated:
 # Student Orientation Toward Achievement
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 6 claims (1 for, 5 mixed) · 6 studies (4 associational, 1 causal, 1 review), `q2`–`q3` · 1 of 6 report an effect size · 6 claims rest on one study
+> **Evidence** · 7 claims (2 for, 5 mixed) · 7 studies (4 associational, 1 causal, 1 quant-synthesis, 1 review), `q2`–`q3` · 2 of 7 report an effect size · 7 claims rest on one study
 
 ## Description
 Students' motivation can be decomposed along two independent spectrums: how strongly they are motivated to *approach success*, and how strongly they are motivated to *avoid failure* (Bohlin, 2011). Crossing these two spectrums yields four student profiles, closely paralleling the approach/avoidance distinction in [Goal Orientation Theory](goal-orientation-theory.md).
@@ -59,6 +59,7 @@ To protect a sense of self-worth, both failure-avoiding and failure-accepting st
 - [Self-handicapping decreases effort to protect self-worth, in contrast to defensive pessimism](../claims/self-handicapping-versus-defensive-pessimism.md) [~W]
 - [Familial resemblance in profile membership appears only for high performers; struggling profiles show child-specific influences](../claims/familial-resemblance-only-high-performers.md) [~W]
 - [Academic performance did not significantly predict membership in any of the four latent psychosocial profiles among Chilean university students](../claims/academic-performance-did-not-predict-profile-membership.md) [~W]
+- [Fear of failure is strongly positively associated with habitual academic self-handicapping (r = .39)](../claims/fear-of-failure-strong-antecedent-self-handicapping.md) [+W]
 
 ## Related Theories
 - [Goal Orientation Theory](goal-orientation-theory.md) — success-oriented students closely resemble a mastery-approach orientation; overstrivers resemble performance-approach mixed with performance-avoidance; failure-avoiding students resemble performance-avoidance and failure-avoidant goals directly

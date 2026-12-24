@@ -20,7 +20,7 @@ sources:
 # Rapid-Cycle Deliberate Practice
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 34 claims (16 for, 16 mixed, 2 against) · 27 studies (16 causal, 5 design, 2 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q1`–`q3` · 2 of 27 report an effect size · 33 claims rest on one study
+> **Evidence** · 40 claims (20 for, 18 mixed, 2 against) · 27 studies (17 causal, 4 design, 2 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q1`–`q3` · 2 of 27 report an effect size · 39 claims rest on one study
 
 ## Description and scope
 
@@ -124,6 +124,12 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 
 - [Teams of residents trained by rapid cycle deliberate practice paused compressions for less time than teams trained by immersive simulation, with no reliable difference detected in eight other timed resuscitation actions](../claims/rcdp-other-timed-acls-metrics-null.md) [+W]
 - [Residents taught resuscitation by rapid cycle deliberate practice rated their ability to take part higher, and their stress in taking part lower, than residents taught by immersive simulation, but not their ability to lead](../claims/rcdp-higher-rated-ability-to-participate.md) [~W]
+- [High-frequency intermittent expert feedback yields smoother global procedural performance than low-frequency feedback after repetitive mannequin training](../claims/high-frequency-feedback-smoother-global-procedural-performance.md) [+W]
+- [RCDP-trained residents perform air enema reduction with shorter procedural time and lower reduction pressure than TTM-trained residents](../claims/rcdp-shorter-time-lower-pressure.md) [+W]
+- [During practice sessions, concurrent feedback produced significantly higher CPR performance than terminal feedback, but this advantage did not carry over to retention tests](../claims/concurrent-feedback-superior-during-practice-only.md) [~W]
+- [Proportion of learners completing intubation in under 120 seconds rose from pre-test to post-test in one uncontrolled pre-post study](../claims/rcdp-simulation-increases-under-120-seconds-proportion.md) [+W]
+- [Learners self-rated trainers' feedback as more valuable after repeated practice than after the first independent performance, in pre-post assessments within each group](../claims/feedback-valued-more-after-repeated-practice.md) [+W]
+- [Perceived cognitive workload decreases over the training in both feedback groups without between-group differences](../claims/workload-decreases-over-training-both-groups.md) [~W]
 
 ## Related Patterns
 - [Practice with Simulated People](../patterns/practice-with-simulated-people.md): practice with role-players and feedback typically after the scene; RCDP interrupts within the scene and repeats it.

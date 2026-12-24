@@ -35,7 +35,7 @@ sources:
 # Self-Regulated Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 218 claims (103 for, 105 mixed, 10 against) · 173 studies (81 causal, 28 review, 24 associational, 22 quant-synthesis, 13 theoretical, 4 design, 1 qualitative), `q1`–`q4` · 53 of 173 report an effect size · 191 claims rest on one study
+> **Evidence** · 226 claims (106 for, 108 mixed, 12 against) · 176 studies (82 causal, 29 review, 24 associational, 23 quant-synthesis, 13 theoretical, 4 design, 1 qualitative), `q1`–`q4` · 53 of 176 report an effect size · 199 claims rest on one study
 
 ## Conditional relationship
 
@@ -318,6 +318,14 @@ Gains in strategy knowledge, self-reported regulation, self-efficacy, study time
 - [Two nursing students who did not use a reflection app already had their own structured approach to learning, suggesting that self-regulating students may need such an app less](../claims/self-regulating-students-less-need-reflection-app.md) [~W]
 - [Junior secondary students taught Basic Science with a self-regulated learning approach scored higher than conventionally taught students in another school, with no reliable difference in the advantage between boys and girls](../claims/no-method-gender-interaction-basic-science.md) [+W]
 - [EFL student-teachers taught metacognitive listening strategies for a semester scored higher on a listening test than classmates taught traditionally](../claims/metacognitive-strategy-instruction-improves-listening-comprehension.md) [+W]
+- [Provision of learning protocols predicts larger SRL training effects for resource management strategies](../claims/learning-protocols-moderate-resource-management-effects.md) [~W]
+- [For self-regulated learning strategy outcomes, PA and mixed SA+PA interventions showed higher effectiveness (large effect size) than SA interventions (medium effect)](../claims/pa-and-sa-pa-larger-srl-effects-than-sa.md) [+W]
+- [Metacognitive instruction improved performance on a novel self-guided learning activity (preparation for future learning)](../claims/metacognitive-instruction-preparation-future-learning.md) [+W]
+- [Structured simulation curricula outperform self-regulated simulation learning for endoscopic skill acquisition](../claims/structured-curriculum-beats-self-regulated-sbt.md) [-W]
+- [Daily automated feedback had no effect on trait-level self-reported SRL strategies measured pre to post](../claims/feedback-no-effect-trait-srl.md) [~W]
+- [Students who doubt their own learning capacity are at risk of adopting an inadequate lack-of-regulation strategy](../claims/self-perceived-inability-predicts-lack-of-regulation.md) [~W]
+- [Rehearsal and time regulation show negative within-school associations with elementary achievement, and help-seeking is negatively linked to math](../claims/rehearsal-time-help-seeking-negative-elementary.md) [-W]
+- [Most study, measurement, and intervention moderators did not explain significant variance in SRL intervention effect sizes](../claims/srl-intervention-moderators-most-nonsignificant.md) [+W]
 
 ## Related Principles
 - [Goal Setting & Monitoring](goal-setting-monitoring.md)

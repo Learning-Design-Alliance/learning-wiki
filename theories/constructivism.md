@@ -13,7 +13,7 @@ generated:
 # Constructivism
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 44 claims (23 for, 19 mixed, 2 against) · 45 studies (17 causal, 8 quant-synthesis, 7 theoretical, 5 associational, 3 review, 3 design, 2 qualitative), `q1`–`q4` · 7 of 45 report an effect size · 39 claims rest on one study
+> **Evidence** · 46 claims (24 for, 20 mixed, 2 against) · 45 studies (17 causal, 8 quant-synthesis, 7 theoretical, 5 associational, 3 review, 3 design, 2 qualitative), `q1`–`q4` · 7 of 45 report an effect size · 41 claims rest on one study
 
 ## Description
 Constructivism is the broad view that learners actively build understanding by connecting new experiences and information to what they already know. Rather than treating knowledge as something transmitted whole from teacher to learner, constructivist perspectives emphasize interpretation, prior knowledge, social interaction, and meaning-making.
@@ -81,6 +81,8 @@ In instruction, constructivism is less a single method than a family resemblance
 - [A vocational high school class taught by guided inquiry had a higher normalized gain in physics concept understanding than a conventionally taught class](../claims/guided-inquiry-higher-concept-understanding-gain-smk.md) [+W] — attached 2026-12-02 from Maknun (2020), which proposed "Five-stage guided inquiry learning model".
 - [In Turkish studies, the achievement advantage of constructivist over traditional teaching varied by school subject, from moderate in physics to no reliable difference in religion](../claims/moderator-course-effect.md) [~W]
 - [In Turkish studies, the achievement advantage of constructivist over traditional teaching appeared at every educational level, with the largest average at university, where only five comparisons were available](../claims/moderator-educational-level-effect.md) [+W]
+- [Lesson subject significantly moderates the effect of constructivism on attitudes: positive for science and technology and other subjects, not significant for mathematics](../claims/lesson-subject-moderates-constructivism-attitude-effect.md) [~W]
+- [Across 53 comparisons from Turkey, students taught with constructivist approaches scored higher on achievement than students taught traditionally (average effect 1.156), but results varied widely and doctoral theses showed no reliable difference](../claims/constructivist-approach-overall-effect-achievement.md) [+W]
 
 ## The evidence by question
 - *Should novices be left to discover the target content without support?* [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [~S]

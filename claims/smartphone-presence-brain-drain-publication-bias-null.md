@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: mixed
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: žnidarič-et-al-2026
     resource: "https://arxiv.org/abs/2603.10025"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Recent meta-analyses find the mere-presence smartphone brain drain effect often statistically indistinguishable from zero, countervailing earlier reports of detriments. [→ Žnidarič et al. 2026](#znidaric-et-al-2026)

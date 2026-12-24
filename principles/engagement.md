@@ -22,7 +22,7 @@ sources:
 # Engagement
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 45 claims (24 for, 20 mixed, 1 against) · 65 studies (23 causal, 13 quant-synthesis, 11 review, 8 associational, 5 theoretical, 4 qualitative, 1 design), `q1`–`q4` · 13 of 65 report an effect size · 32 claims rest on one study
+> **Evidence** · 47 claims (25 for, 21 mixed, 1 against) · 65 studies (23 causal, 13 quant-synthesis, 11 review, 8 associational, 5 theoretical, 4 qualitative, 1 design), `q1`–`q4` · 13 of 65 report an effect size · 34 claims rest on one study
 
 ## Conditional relationship
 
@@ -179,6 +179,8 @@ On-task behaviour, interest, completion, voluntary persistence and learning of t
 - [PTR-YC increases preschool children's directly observed engaged time more than business-as-usual](../claims/ptr-yc-increases-engaged-time-vs-bau.md) [+W]
 - [Students in a course section using 3G mobile devices were observed to be more active and involved than students in a parallel section without them](../claims/mobile-use-increases-classroom-engagement.md) [+W]
 - [Students showed strong interest and full participation during marble-game lessons, per the authors' observations](../claims/marble-game-student-interest-participation.md) [~W]
+- [Working on open patient cases in addition to the e-module led students to study about two hours longer than the e-module alone](../claims/open-cases-increase-study-time.md) [~W]
+- [Behavioral engagement has the highest correlation with academic achievement (r = .350), followed by cognitive (r = .245) and emotional (r = .216)](../claims/behavioral-engagement-strongest-correlation.md) [+W]
 
 ## Related Principles
 - [Learner Choice](autonomy.md) — meaningful choice is one common route to stronger engagement

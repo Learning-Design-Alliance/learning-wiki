@@ -13,7 +13,7 @@ generated:
 # Executive Function Development
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 243 claims (116 for, 122 mixed, 5 against) · 143 studies (74 associational, 28 review, 26 causal, 11 quant-synthesis, 4 theoretical), `q1`–`q4` · 53 of 143 report an effect size · 235 claims rest on one study
+> **Evidence** · 279 claims (127 for, 146 mixed, 6 against) · 169 studies (83 associational, 38 causal, 29 review, 15 quant-synthesis, 4 theoretical), `q1`–`q4` · 60 of 169 report an effect size · 268 claims rest on one study
 
 ## Description
 Executive functions are the self-regulatory processes that let a person inhibit an impulsive response, flexibly shift between tasks or perspectives, hold and manipulate information in mind, and organize behavior toward a goal rather than react automatically to the immediate situation. They emerge gradually starting in early childhood and continue developing through adolescence, driven both by brain maturation — particularly of the prefrontal cortex, which matures later than most other brain regions — and by experience (Fay-Stammbach, Hawes, & Meredith, 2014).
@@ -282,6 +282,42 @@ Executive function is closely tied to, but distinct from, adolescent risk-taking
 - [The five EF measures are significantly interrelated at moderate magnitude in fall and spring of Head Start](../claims/ef-measures-moderate-intercorrelations.md) [~M] — attached 2026-12-13 from Bierman et al. (2008), which proposed "Executive function as a three-component executive regulatory system supporting school readiness".
 - [Kindergarten and first-grade students randomly assigned to five weeks of divergent-thinking games before phonemic awareness training gained more on a one-item cognitive flexibility test than students who heard stories instead](../claims/cognitive-flexibility-training-increases-cognitive-flexibility-growth.md) [+W]
 - [Among kindergarten and first-grade children who started low in cognitive flexibility, those who gained more in it had higher phonemic awareness and spelling scores and larger reading comprehension gains, while no significant correlation was found among children who started high](../claims/cf-literacy-correlations-limited-to-low-flexibility-children.md) [~W]
+- [The intervention group showed significantly reduced CANTAB spatial working memory errors and better spatial span than controls after 10 weeks](../claims/cantab-working-memory-favors-intense-pe.md) [~W]
+- [Backward digit span performance does not emerge until about age 5, whereas forward span is measurable from age 3](../claims/backward-span-onset-age-5.md) [~W]
+- [The central executive component of working memory is the most important domain-general predictor of later-grade mathematics achievement](../claims/central-executive-top-domain-general-predictor.md) [~W]
+- [A significant group effect on the visual spatial working memory Span Board task favored CWMT over the active PAC control condition, with the effect confined to the Forward condition](../claims/cwmt-group-effect-span-board-forward-condition.md) [~M]
+- [Chronic qualitative exercise programs (martial arts, enhanced PE) improve children's self-regulation, conduct, and executive function, with greatest gains for overweight children in enhanced training](../claims/chronic-qualitative-exercise-self-regulation-executive-gains.md) [~W]
+- [Executive function component scores increased with age between four and seven years](../claims/ef-component-scores-improve-age-four-to-seven.md) [+W]
+- [Cognitive flexibility in children is not a unified construct](../claims/cognitive-flexibility-not-unified-construct.md) [~W]
+- [The magnitude of EF improvement is large in early childhood, moderate from ages 8 to 15, and drops between ages 15 and 17](../claims/ef-improvement-magnitude-slows-adolescence.md) [+W]
+- [EC factor loadings on executive tasks strengthen and stabilize across the preschool period](../claims/ec-loadings-strengthen-stabilize-preschool.md) [+W]
+- [No preschool sample identified shifting as a separate executive function factor, while all three factors were represented in every age group above 6 years](../claims/ef-preschool-no-shifting-factor.md) [+W]
+- [Developmental trends for inhibitory-control and shifting relations with academics vary by academic skill, while EF–math relations show few developmental changes](../claims/ef-component-developmental-trends-vary-by-academic-skill.md) [~W]
+- [Directly assessed effortful control at 48 months predicts prekindergarten math but not reading, and not growth in either](../claims/direct-effortful-control-predicts-math-not-reading.md) [~W]
+- [In bivariate analyses, children sleeping <9 hours/day at ages 5-7 had higher mother- and teacher-reported BRIEF and SDQ scores than those sleeping ≥10 hours/day](../claims/bivariate-short-sleep-5-7-higher-brief-sdq.md) [~W]
+- [Children with MLD show substantial deficits on all three working memory components and slower processing speed than both LA and TA children](../claims/mld-working-memory-speed-deficits.md) [~W]
+- [Changes in inhibition control and working memory, but not cognitive flexibility, predict change in children's emotional competence](../claims/ic-wm-change-predicts-ec-change.md) [~M]
+- [Higher education is associated with higher VWM ability but does not completely temper age-related memory decline](../claims/education-associated-with-vwm-but-not-tempering-decline.md) [~W]
+- [Open-skill exercises yield larger executive function benefits than closed-skill exercises for inhibitory control and working memory](../claims/open-skill-exercise-larger-ef-benefits.md) [~M]
+- [Participation in organized PA/sports at ages 5.5 and 8 years is associated with higher executive function, and at age 8 years with higher academic achievement](../claims/organized-sports-favorable-executive-function-academic.md) [+W]
+- [Phonological n-back working memory training improved fast word naming speed in Chinese children with dyslexia](../claims/phonological-wm-training-improved-fast-word-naming.md) [+W]
+- [Children's EF skills at the start of prekindergarten predict gains in language/emergent literacy skills and end-of-year behavioral outcomes](../claims/initial-ef-predicts-head-start-readiness-gains.md) [~W]
+- [Physical-activity intensity significantly moderated working-memory outcomes, with a significant small effect only among low-intensity studies](../claims/pa-intensity-moderator-low-intensity-significant.md) [~W]
+- [Children are more accurate and faster on NonStroop than Stroop trials of the Pet Store Stroop task](../claims/nonstroop-more-accurate-faster-than-stroop.md) [+W]
+- [Latent executive function is lower in 3-year-olds at higher sociodemographic risk, with a 1.19 SD lower latent mean and smaller latent variance](../claims/sociodemographic-risk-lower-latent-ef-age-3.md) [+W]
+- [EFs measured at baseline significantly predicted mathematics performance at follow-up but had no predictive value for language performance](../claims/t1-efs-predict-math-not-language.md) [~W]
+- [Screen time is negatively correlated with self-regulation in Chilean children](../claims/screen-time-negatively-correlated-self-regulation-children.md) [~W]
+- [Working memory span scores increased substantially from first to fifth grade and differed across achievement groups, with a significant three-way group-by-year-by-component interaction](../claims/working-memory-growth-group-three-way-interaction.md) [+W]
+- [Playing Plan-It Commander produced significantly greater improvements in parent-reported working memory and responsibility than treatment as usual alone](../claims/plan-it-commander-greater-parent-working-memory-responsibility-gains.md) [~W]
+- [Working memory measures taken at age 7–8 predict mathematics performance at age 9–10 two years later, over and above earlier mathematics performance](../claims/wm-predicts-math-two-years-later.md) [+W]
+- [Adults aged 42–55 performed statistically indistinguishably from 8–9-year-olds, and adults aged 56 and over performed statistically poorer](../claims/older-adults-poorer-vwm-than-young-children.md) [~W]
+- [Higher WMC is associated with lower mind-wandering rates, consistent with the control-failures view and against the executive-resources view](../claims/wmc-negatively-predicts-tut-rate.md) [+W]
+- [Working memory significantly mediates the SES-educational achievement association, accounting for 39% of the total effect](../claims/working-memory-mediation-ses-achievement.md) [~W]
+- [Working memory training improves children's mathematical reasoning immediately after training relative to an adaptive control, but the effect is not maintained at 3 months](../claims/wm-training-immediate-maths-gains-not-maintained.md) [~W]
+- [At post-test, physical activity children matched young adults in incongruent accuracy and right anterior prefrontal activation, while wait-list controls still differed](../claims/pa-children-adult-like-accuracy-activation-posttest.md) [~W]
+- [Age differences in memory accuracy are smaller for verbal than nonverbal storage tasks, and domain overlap between storage and processing tasks moderates dual-task age differences](../claims/task-domain-moderates-aging-memory-accuracy.md) [~W]
+- [The Stroop condition elicits significantly more left DLPFC activation than the NonStroop condition in preschoolers](../claims/stroop-condition-elicits-more-left-dlpfc-activation.md) [~W]
+- [Working memory did not change from before to after the phonological training programs, with no session-by-group interaction](../claims/working-memory-unchanged-phonological-training.md) [-W]
 
 ## Related Theories
 

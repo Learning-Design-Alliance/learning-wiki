@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r1`–`r2` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students scored higher in open-book exam settings relative to closed-book settings (overall mean difference 5.91, 95% CI 2.79 to 9.04, p < 0.01). [→ Mizori R 2025](#mizori-r-2025)

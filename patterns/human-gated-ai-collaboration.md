@@ -14,7 +14,7 @@ grain_size: lesson
 # Human-Gated AI Collaboration
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 39 claims (23 for, 16 mixed) · 38 studies (17 causal, 5 review, 5 design, 5 theoretical, 3 associational, 3 qualitative), `q1`–`q4` · 12 of 38 report an effect size · 33 claims rest on one study
+> **Evidence** · 40 claims (23 for, 17 mixed) · 38 studies (17 causal, 5 review, 5 design, 5 theoretical, 3 associational, 3 qualitative), `q1`–`q4` · 12 of 38 report an effect size · 34 claims rest on one study
 
 ## Description and scope
 
@@ -129,6 +129,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [In the latest offering, moderated marks of students interviewed with AI-generated viva questions did not differ detectably from those of the 16 other interviews (pilot 3.5 marks higher, 95% CI for the difference (−13.7, 6.8))](../claims/pilot-no-difference-latest-offering.md) [~M] — attached 2026-12-23 from Md Mainul Islam et al. (2026), which proposed "Keep the lecturer in the loop: every generated viva question must be reviewed before use, and the lecturer conducts the viva".
 - [Biased or opaque AI systems can disadvantage students with disabilities when teachers cannot examine or adjust their recommendations, a literature review argues](../claims/biased-opaque-ai-can-disadvantage-students-with-disabilities.md) [+W] — attached 2026-12-23 from Marcelo Máximo Purificação et al. (2026), which proposed "Use AI to inform, not replace, teachers' decisions in inclusive classrooms".
 - [GPT-4 makes score calculation errors when grading exam answers, most often on a dosage calculation item with many half-mark steps](../claims/gpt-4-score-calculation-errors-highest-on-dosage-item.md) [+W] — attached 2026-12-23 from Wuan Shuen Yap et al. (2025), which proposed "Use GPT-4 grading in parallel with human graders, not in place of them".
+
+## Claims
+
+- [The tool's effect differs by timing: early AI acts as a momentum starter, later AI as a deepener raising narrative transportation](../claims/ai-scaffolding-effect-depends-on-workflow-timing.md) [~W]
 
 ## Related Patterns
 - [AI Tutoring](../patterns/ai-tutoring.md): the AI is the main source of instruction in a dialogue; here the AI is a bounded contributor and the human holds criteria and the final decision.

@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 114 claims (64 for, 46 mixed, 4 against) · 97 studies (54 causal, 18 review, 16 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 29 of 97 report an effect size · 105 claims rest on one study
+> **Evidence** · 127 claims (71 for, 49 mixed, 7 against) · 101 studies (57 causal, 18 review, 17 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 32 of 101 report an effect size · 118 claims rest on one study
 
 ## Conditional relationship
 
@@ -282,6 +282,19 @@ The expectation should weaken if controlled comparisons of the same practice wit
 - [Most students in two gamified courses built on cooperative team competition said they enjoyed group work, though no comparison course was surveyed](../claims/cooperative-team-competition-group-work-enjoyment.md) [~W]
 - [Students rated the option to wager points in review games as helping to keep them engaged, especially when their team was off the leaderboard](../claims/wager-questions-engagement.md) [~W]
 - [Struggling fourth graders' reading comprehension scores rose over four weeks of peer-tutored paraphrasing practice with scoring, progress graphs and praise, after three weeks of tutoring without these had brought no reliable gain](../claims/rap-peer-tutoring-motivational-system-significant-gains.md) [+W]
+- [Active gamification in physical education produced significant post-intervention differences in self-esteem between primary school children in the experimental and control groups](../claims/active-gamification-raises-child-self-esteem.md) [+W]
+- [Instructors rated the stamp-game group as more proactive across both clinical courses during the rotation](../claims/instructor-rated-proactivity-higher-both-courses.md) [+W]
+- [Both gamified conditions outperformed traditional lecture on mathematics achievement, but AI-GILP did not significantly differ from GILP](../claims/gamified-conditions-outperformed-lecture-achievement.md) [+W]
+- [Thematic analysis of open-ended feedback found most students viewed the gamified approach as more engaging, enjoyable, and motivating than traditional formats, while some cited time pressure and technical issues](../claims/qualitative-themes-gamified-engagement-time-pressure.md) [+W]
+- [Gamified flipped classroom did not significantly improve nursing students' skills performance compared with conventional flipped classroom](../claims/gamified-fc-no-skills-performance-gain.md) [-W]
+- [Badges, leaderboards, and performance graphs together, but not avatars, a story, and teammates together, significantly increase perceived task meaningfulness, an unexpected result](../claims/badges-leaderboards-graphs-task-meaningfulness.md) [~W]
+- [Students most highly rated gamified TP games for practicing application of theoretical knowledge to clinical scenarios, prioritizing review concepts, and connecting complex concepts.](../claims/tp-games-foster-application-prioritization-connections.md) [+W]
+- [Gamification effects do not differ significantly between participation-level and test-score outcomes](../claims/gamification-effect-similar-across-outcome-measures.md) [~W]
+- [The gamified and control groups showed no significant difference on the first midterm exam in week 6](../claims/no-significant-difference-first-midterm-gamified-number-theory.md) [-W]
+- [The adaptive gamified group spent more time on task and completed more modules than the control group](../claims/adaptive-gamified-engagement-metrics-higher.md) [+W]
+- [Individual Readiness Assurance Test and Application Exercise scores did not differ significantly between gamified and traditional GRAT formats in either physiology module](../claims/no-irat-ae-difference-grat-format.md) [-W]
+- [Instructor-rated proficiency was higher in the stamp-game group for Neonatal Resuscitation Training but not for Teaching Rounds](../claims/proficiency-gain-resuscitation-not-teaching-rounds.md) [~M]
+- [Post-session student perceptions rose from baseline in both formats, with the gamified group reporting notably higher scores across all four comparative domains in the CNS session](../claims/likert-post-session-gamified-higher-cns.md) [+W]
 
 ## Related Principles
 - [Autonomy](autonomy.md) — gamification works when it expands meaningful choice, not when it controls learners through rewards

@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`–`r3`, 1 quant-synthesis `r3` · `q2`–`q4` · `i2`–`i3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Moderate and large effect sizes were found for L2 (g = 0.58) and nonfluent L1 (g = 0.82) learners, but only a small effect for fluent L1 learners (g = 0.24). [→ Adesope 2012](#adesope-2012)

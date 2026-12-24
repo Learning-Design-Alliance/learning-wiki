@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a randomized controlled trial, skills lab training of IV cannulation led to objectively and significantly higher rated transfer capacity for clinical skills, at the highest level of Kirkpatrick's hierarchy. [→ Bugaj T. J. 2016](#bugaj-t-j-2016)

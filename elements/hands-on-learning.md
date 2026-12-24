@@ -13,7 +13,7 @@ generated:
 # Hands-on Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 51 claims (43 for, 8 mixed) · 43 studies (21 causal, 12 design, 4 quant-synthesis, 3 review, 2 associational, 1 theoretical), `q1`–`q4` · 6 of 43 report an effect size · 49 claims rest on one study
+> **Evidence** · 54 claims (45 for, 9 mixed) · 43 studies (21 causal, 12 design, 4 quant-synthesis, 3 review, 2 associational, 1 theoretical), `q1`–`q4` · 6 of 43 report an effect size · 52 claims rest on one study
 
 ## Description
 Hands-on learning is the element in which learners manipulate materials, tools, or environments directly while applying ideas in practice. It is useful when understanding depends on doing, making, testing, or experiencing rather than only discussing.
@@ -90,6 +90,9 @@ Hands-on learning is the element in which learners manipulate materials, tools, 
 - [Hands-on science activities raised achievement by a very large average amount over control teaching in 15 Turkish studies, but effects varied widely and the average may be inflated](../claims/hands-on-effect-sizes-high-heterogeneity.md) [+W]
 - [No reliable difference in mathematics achievement was detected between virtual and physical manipulatives across seven studies](../claims/virtual-vs-physical-manipulatives-non-significant.md) [~W]
 - [First-year engineering students who took a camera apart and those who had a lecture on it showed no reliable difference in diagnosing camera faults overall, though the hands-on group scored slightly higher on explaining the faults](../claims/daa-camera-doctor-description-advantage.md) [~W]
+- [School students taught mathematics with physical or virtual manipulatives scored slightly higher in mathematics than students taught without them, by 0.22 standard deviations across 14 studies](../claims/manipulatives-use-small-significant-advantage-over-nonuse.md) [+W]
+- [Residents report lower confidence before and after the cadaveric workshop than specialists, but show significantly greater improvement overall except for ankle improvement and post-course hip confidence](../claims/residents-lower-confidence-greater-improvement.md) [+W]
+- [In 15 Turkish studies of hands-on science activities, no reliable difference in effect was detected by treatment length, school level, grade, location, region or publication type](../claims/hands-on-moderators-not-significant.md) [~W]
 
 ## The evidence by question
 - *Does a concrete stage help at all over abstract symbols alone?* [Manipulatives Improve Math Learning](../claims/manipulatives-improve-math-learning.md) [+M]

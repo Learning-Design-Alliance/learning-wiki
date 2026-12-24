@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: plotzky-et-al-2023
     resource: "https://doi.org/10.1186/s12912-023-01384-9"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` VRlow recipients reported significantly higher Perceived ease of use (d = 0.62, p = .002) and Perceived enjoyment (d = 0.40, p = .037) than VRhigh recipients. [→ Plotzky et al. 2023](#plotzky-et-al-2023)

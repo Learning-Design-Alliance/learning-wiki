@@ -50,7 +50,7 @@ sources:
 # Segmenting Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (16 for, 12 mixed) · 43 studies (18 causal, 11 review, 7 quant-synthesis, 4 associational, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 13 of 43 report an effect size · 15 claims rest on one study
+> **Evidence** · 31 claims (18 for, 12 mixed, 1 against) · 44 studies (18 causal, 12 review, 7 quant-synthesis, 4 associational, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 13 of 44 report an effect size · 18 claims rest on one study
 
 ## Conditional relationship
 
@@ -167,6 +167,9 @@ The expectation should weaken if comparisons with comparable learners and materi
 
 - [A tracing strategy combining segmentation and prediction produced more efficient learning than a non-interactive instructional condition](../claims/tracing-strategy-segmentation-prediction-efficiency.md) [+W]
 - [Giving learners more control over instructional video went with better understanding or higher test scores in two studies, but with less practice time in one and more learning time in the other](../claims/pacing-control-video-model-understanding.md) [+W]
+- [Continuous presentation produced significantly higher Objective Knowledge than segmented presentation, contradicting the segmenting principle](../claims/continuous-beats-segmented-objective-knowledge.md) [-W]
+- [Shorter videos and segmenting longer videos into meaningful chunks improve learning from instructional video](../claims/shorter-segmented-videos-improve-learning.md) [+W]
+- [Coherence, segmenting and learner control are among the better supported principles for improving learning from instructional videos](../claims/coherence-segmenting-learner-control-robust-video.md) [+W]
 
 ## Related Principles
 - [Modality Principle](modality.md)

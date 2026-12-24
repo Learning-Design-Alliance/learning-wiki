@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: toronyi-2020
     resource: "https://eric.ed.gov/?id=EJ1267630"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a meta-synthesis in a journal that registers no DOIs (ERIC EJ1267630; no Crossref or DataCite record). It is kept because 1 principle page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims

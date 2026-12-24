@@ -13,7 +13,7 @@ generated:
 # Distributed Cognition
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 58 claims (30 for, 27 mixed, 1 against) · 58 studies (15 causal, 15 theoretical, 12 review, 7 qualitative, 4 associational, 4 design, 1 quant-synthesis), `q1`–`q4` · 9 of 58 report an effect size · 49 claims rest on one study
+> **Evidence** · 59 claims (31 for, 27 mixed, 1 against) · 58 studies (15 theoretical, 14 causal, 12 review, 7 qualitative, 5 associational, 4 design, 1 quant-synthesis), `q1`–`q4` · 9 of 58 report an effect size · 50 claims rest on one study
 
 ## Conditional relationship
 
@@ -176,6 +176,7 @@ Claims the earlier page cited, each now placed above (in the model, the evidence
 - [A joint workspace scaffold on a multi-touch table improved discussion intensity, mutual understanding, and decision performance in hidden profile tasks](../claims/joint-workspace-multitouch-hidden-profile.md) [+W]
 - [Introducing a designated nursing team leader was associated with lower cognitive load for the medical team leader and improved objective performance in the CANLEAD trial](../claims/designated-nurse-leader-lower-cognitive-load.md) [+W]
 - [Student-prepared aids did not yield significantly better exam performance than standard no-aids testing conditions](../claims/student-prepared-aids-not-significantly-better-than-no-aids.md) [-W]
+- [The MCS two-heads-better-than-one effect replicates on a general-knowledge task with representative items](../claims/mcs-2hbt1-replicates-general-knowledge.md) [+W]
 
 ## Related Principles
 - [Social Learning](../theories/sociocultural-theory.md) — distributed cognition often depends on learning through interaction with others

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: weak
 newest_evidence: 2009
+source_checked: 2026-12-24
 sources:
   - id: means-2009
     resource: "https://www.ed.gov/about/offices/list/opepd/ppss/reports.html"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i1` small
-> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Compared with face-to-face instruction, online or blended learning had a mean effect of +0.35 for undergraduates (25 contrasts, p < .001) and +0.17 for graduate students and professionals (19 contrasts, p < .05). For K–12 students no reliable difference was detected (+0.16, 95% CI -0.04 to 0.36, 7 contrasts), and the three learner groups did not differ reliably from one another (Q = 3.70). [→ Means 2009](#means-2009)

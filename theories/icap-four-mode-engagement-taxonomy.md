@@ -18,7 +18,7 @@ sources:
 # ICAP theory: a taxonomy of four cognitive engagement modes with a hierarchical learning prediction
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 30 claims (19 for, 9 mixed, 2 against) · 19 studies (8 associational, 4 theoretical, 3 causal, 2 design, 1 quant-synthesis, 1 review), `q1`–`q3` · 6 of 19 report an effect size · 29 claims rest on one study
+> **Evidence** · 31 claims (20 for, 9 mixed, 2 against) · 19 studies (8 associational, 4 theoretical, 3 causal, 2 design, 1 quant-synthesis, 1 review), `q1`–`q3` · 6 of 19 report an effect size · 30 claims rest on one study
 
 ## Description
 ICAP defines four modes of cognitive engagement — Interactive, Constructive, Active, and Passive — operationally differentiated by students' overt behaviors and products. The article states that "ICAP encompasses three components: a taxonomy of four engagement modes and the operational definition of each mode, a metric that can define the degree of engagement based on the cognitive processes corresponding to the four behavioral modes, and a hypothesis that can predict the hierarchical levels of student learning as a function of the mode of engagement." Each mode is mapped to underlying knowledge-change processes (storing, activating, linking, inferring), and the modes are hierarchically ordered so that Interactive subsumes Constructive, which subsumes Active, which subsumes Passive.
@@ -71,6 +71,7 @@ ICAP defines four modes of cognitive engagement — Interactive, Constructive, A
 - [After step 35, active and constructive learning gradually overtake passive learning, consistent with the expertise reversal effect](../claims/expertise-reversal-in-simulation.md) [+W] — attached 2026-11-20 from Rismanchian et al. (2024), which proposed "Procedural ABICAP: an agent-based executable model of procedural learning that reconciles ICAP, KLI, and cognitive load theory"; tests this page's relationship.
 - [Buggy and Guided interactive worked examples produced significantly higher posttest problem scores than passive worked examples in logic tutoring](../claims/buggy-guided-higher-posttest-scores.md) [+W] — attached 2026-11-21 from Exploring the Design and Impact of Interactive Worked Examples for Learners with Varying P, which proposed "ICAP-aligned design of interactive worked examples for propositional logic tutoring"; tests this page's relationship.
 - [Augmentations that add cognitive support through digital technology show significant positive effects on cognitive learning outcomes in higher education](../claims/tel-augmentations-cognitive-support-significant.md) [+W] — attached 2026-12-02 from Sailer et al. (2024), which proposed "ICAP model as a framework for classifying learning activities afforded by digital technology".
+- [Constructively engaged students earn higher post-test and final grades than active, passive, or interactive profiles (adjusted p ≤ 0.01), with no differences on pre-tests or teamwork](../claims/constructive-engagement-higher-posttest-final-grades.md) [+W]
 
 ## The evidence by question
 - *Which kind of activity: manipulating material, generating beyond it, or building on a partner's ideas?* [Constructive learning beats active and passive learning](../claims/constructive-learning-beats-active-passive.md) [+M]

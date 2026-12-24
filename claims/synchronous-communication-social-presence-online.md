@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: dana-calacci-2016
     resource: "https://doi.org/10.48550/arXiv.1607.01443"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Students using synchronous chat reported significantly more social presence than students using email, and synchronous text communication improved learning outcomes in some contexts. [→ Dana Calacci 2016](#dana-calacci-2016)

@@ -18,7 +18,7 @@ sources:
 # Problem-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 50 claims (37 for, 12 mixed, 1 against) · 30 studies (23 causal, 4 quant-synthesis, 2 design, 1 qualitative), `q1`–`q3` · 15 of 30 report an effect size · 49 claims rest on one study
+> **Evidence** · 53 claims (38 for, 13 mixed, 2 against) · 32 studies (24 causal, 4 quant-synthesis, 2 design, 1 review, 1 qualitative), `q1`–`q3` · 15 of 32 report an effect size · 52 claims rest on one study
 
 ## Description
 Problem-based learning, as an element, refers to the use of an authentic or ill-structured problem as the immediate driver of inquiry, information seeking, and solution development inside a larger design. This page serves as the canonical short-form target for element links that point to PBL-style problem framing.
@@ -97,6 +97,9 @@ Problem-based learning, as an element, refers to the use of an authentic or ill-
 - [Nautical cadets' learning-outcome scores rose significantly from pre-test to post-test after contextualized PBL in spherical trigonometry, in a one-group pre-post study](../claims/pbl-spherical-trigonometry-outcome-increase.md) [+W] — attached 2026-12-23 from Yudhiyono Yudhiyono et al. (2026), which proposed "Contextualized PBL intervention for spherical trigonometry in maritime navigation"; tests this page's relationship.
 - [Cadets rated contextualized PBL slightly above conventional learning for understanding, motivation, self-direction and collaboration, but slightly below it for problem-solving (descriptive, untested)](../claims/pbl-perception-four-positive-one-decline.md) [~W] — attached 2026-12-23 from Yudhiyono Yudhiyono et al. (2026), which proposed "Contextualized PBL intervention for spherical trigonometry in maritime navigation".
 - [Students in one class rated their understanding of (d = 0.77), interest in (d = 0.48) and willingness to socialize with neurodivergent people (d = 0.37) higher after a neurodiversity-themed PBL course than before it](../claims/pbl-neurodiversity-within-group-gains.md) [+W] — attached 2026-12-23 from Zhou X et al. (2026), which proposed "Technology-assisted neurodiversity-themed PBL module for design students".
+- [Exposure to PBL is associated with enhanced clinical reasoning, critical thinking, and problem-solving in pharmacy students](../claims/pbl-enhances-clinical-reasoning-critical-thinking-pharmacy.md) [+W]
+- [No significant differences between the CR, PBL and control groups and no group-by-time interaction were detected in any clinical competence dimension](../claims/no-between-group-differences-or-interaction.md) [-W]
+- [The largest PBL-versus-conventional difference among four lateral thinking factors is on recognizing the dominant idea of the problem](../claims/pbl-dominant-idea-factor-largest-gain.md) [~W]
 
 ## Related Elements
 - [Problem Scenario](problem-scenario.md)

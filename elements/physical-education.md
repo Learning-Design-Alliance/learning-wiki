@@ -13,7 +13,7 @@ generated:
 # Physical Education
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 22 claims (14 for, 8 mixed) · 26 studies (13 causal, 6 review, 5 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 7 of 26 report an effect size · 18 claims rest on one study
+> **Evidence** · 23 claims (14 for, 9 mixed) · 27 studies (14 causal, 6 review, 5 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 7 of 27 report an effect size · 19 claims rest on one study
 
 ## Description
 Physical Education is a curricular domain in which the primary content is movement itself: motor skills, game tactics, physical fitness, and health-related dispositions. Because performance is embodied and immediate, PE relies on instructional elements — demonstration, practice, feedback, and game play — that operate in real time and in shared physical space, making it a distinctive context for applying learning design principles.
@@ -71,6 +71,7 @@ Effective PE instruction sequences observation, guided practice, and application
 - [A 10-week fancy rope-skipping intervention improved total KTK motor coordination in children aged 7–9 years compared with a control group](../claims/rope-skipping-improves-ktk-total-coordination.md) [+M] — attached 2026-12-11 from Deng L et al. (2024), which proposed "Ten-week fancy rope-skipping after-school program for children aged 7–9"; tests this page's relationship.
 - [A fifth-grade class given a 12-week fancy rope-skipping program scored higher on attention allocation than a class in standard physical education](../claims/fancy-rope-skipping-improves-attention-allocation.md) [+W] — attached 2026-12-23 from Pan Li et al. (2025), which proposed "Structured 12-week fancy rope-skipping intervention: twice-weekly 40-minute sessions with monitored medium-high intensity".
 - [Secondary classes that added a four-minute exercise circuit to twice-weekly physical education for ten weeks ran farther in a 12-minute run than classes with regular lessons, among both boys and girls](../claims/fitness-circuit-improved-cardiovascular-endurance-boys.md) [+W]
+- [Preschoolers in conventional PE improved from before to after 14 weeks on only four of six fitness indicators, with no significant change in sit-and-reach or balance beam](../claims/conventional-pe-four-of-six-gains.md) [~W]
 
 ## The evidence by question
 - *Does feedback improve physical and motor skill outcomes, and does letting learners decide when they receive it help?* [Feedback is more effective for cognitive and physical outcomes than for motivational and behavioral outcomes](../claims/feedback-outcome-measure-moderator-cognitive-physical.md) [+M]

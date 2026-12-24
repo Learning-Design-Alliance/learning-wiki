@@ -23,7 +23,7 @@ sources:
 # Always report and interpret effect sizes alongside p values for primary outcomes
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 39 claims (24 for, 15 mixed) · 41 studies (17 quant-synthesis, 12 causal, 6 theoretical, 5 review, 1 associational), `q1`–`q4` · 14 of 41 report an effect size · 37 claims rest on one study
+> **Evidence** · 41 claims (25 for, 16 mixed) · 42 studies (17 quant-synthesis, 13 causal, 6 theoretical, 5 review, 1 associational), `q1`–`q4` · 15 of 42 report an effect size · 39 claims rest on one study
 
 ## Conditional relationship
 
@@ -166,6 +166,8 @@ Reporting an effect size, interpreting it against a reference class, and the dec
 - [Cavity classification distribution favored the HVRS group but was not statistically significant](../claims/hvrs-cavity-classification-not-significant.md) [+W]
 - [Across 82 randomised school trials funded by the Education Endowment Foundation, average effects on attainment were very small: +0.04 SD on main outcomes and +0.03 SD for pupils on free school meals](../claims/eef-trials-small-weighted-mean-effect-sizes.md) [~W]
 - [For pupils eligible for free school meals no reliable effect of Switch-on Reading was detected, and the estimate ran from 0.05 to 0.36 depending on the score used](../claims/switch-on-fsm-smaller-gain-effect.md) [+W]
+- [Struggling Year 7 readers given Butterfly Phonics scored higher on reading comprehension than controls (effect size 0.43), but the evaluators could not rule out chance](../claims/butterfly-phonics-reading-comprehension-effect-0-43.md) [~W]
+- [Normalized gain (g) and Cohen's d lead to different inferences about student learning on concept inventories](../claims/normalized-gain-and-cohens-d-lead-to-different-inferences.md) [+W]
 
 ## Related Principles
 

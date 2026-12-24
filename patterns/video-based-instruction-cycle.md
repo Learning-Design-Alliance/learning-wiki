@@ -14,7 +14,7 @@ grain_size: lesson
 # Video-Based Instruction Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (19 for, 12 mixed, 2 against) · 32 studies (22 causal, 3 review, 2 associational, 2 qualitative, 2 design, 1 quant-synthesis), `q1`–`q3` · 8 of 32 report an effect size · 32 claims rest on one study
+> **Evidence** · 35 claims (21 for, 12 mixed, 2 against) · 32 studies (22 causal, 3 review, 2 associational, 2 qualitative, 2 design, 1 quant-synthesis), `q1`–`q3` · 8 of 32 report an effect size · 34 claims rest on one study
 
 ## Description and scope
 
@@ -139,6 +139,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Claims
 
 - [Intermediate EFL learners who watched short BBC World clips scored higher on a test of the clips' vocabulary than a group shown no clips, and higher still when the clips had English subtitles](../claims/bimodal-subtitles-outperform-vocabulary-posttest.md) [+W]
+- [The video-prior cohort required fewer facilitator prompts than the video-between cohort in both simulations](../claims/video-prior-fewer-prompts.md) [+W]
+- [Among inexperienced participants, video-based instruction led to higher success and fewer path deviations in catheterizing the left vertebral artery with the Vertebralis catheter](../claims/video-better-lv-catheterization-novices.md) [+W]
 
 ## Related Patterns
 - [Think-Pair-Share](../patterns/think-pair-share.md): a short discussion routine that can serve as the post-viewing phase. It has no shared video or preparation phase of its own.

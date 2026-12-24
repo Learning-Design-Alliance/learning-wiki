@@ -14,7 +14,7 @@ grain_size: course
 # Stress Inoculation Training
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (6 for, 18 mixed, 4 against) · 21 studies (12 causal, 3 review, 3 qualitative, 2 associational, 1 design), `q1`–`q3` · 4 of 21 report an effect size · 27 claims rest on one study
+> **Evidence** · 29 claims (6 for, 18 mixed, 5 against) · 22 studies (13 causal, 3 review, 3 qualitative, 2 associational, 1 design), `q1`–`q3` · 5 of 22 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -108,6 +108,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Regulatory teaching level significantly affects coping strategies, with higher regulatory teaching associated with more problem-focused coping](../claims/rt-level-affects-coping-strategies.md) [~S]
 - [Simulator-based VET instruction in this study centres on volume training of routine tasks rather than rehearsing specific high-stakes, risky situations.](../claims/vet-simulator-instruction-volume-training-not-high-stakes.md) [~M]
 - [Self-reported stress before the final simulation was lower in the mental imagery group but not significantly](../claims/mental-imagery-lower-stress-vas-not-significant.md) [~M]
+
+## Claims
+
+- [Anxiety-state levels increased significantly in the experimental group — an unexpected, unfavorable result](../claims/happy-12-16-anxiety-state-increase.md) [-W]
 
 ## Related Patterns
 - [Cognitive Apprenticeship](cognitive-apprenticeship.md): a general modelling, coaching and fading sequence for expert skills; this pattern is specific to coping with stress and ends in graded exposure to stressful situations.

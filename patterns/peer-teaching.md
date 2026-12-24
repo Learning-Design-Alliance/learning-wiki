@@ -14,7 +14,7 @@ grain_size: lesson
 # Peer Teaching
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 69 claims (37 for, 27 mixed, 5 against) · 50 studies (25 causal, 12 quant-synthesis, 4 review, 4 qualitative, 3 design, 1 associational, 1 theoretical), `q1`–`q4` · 20 of 50 report an effect size · 62 claims rest on one study
+> **Evidence** · 76 claims (41 for, 29 mixed, 6 against) · 55 studies (27 causal, 13 quant-synthesis, 6 review, 4 qualitative, 3 design, 1 associational, 1 theoretical), `q1`–`q4` · 22 of 55 report an effect size · 69 claims rest on one study
 
 ## Description and scope
 
@@ -181,6 +181,13 @@ This pattern is scoped to learners teaching one another material they have met, 
 - [Reviews of mostly single-case studies found that direct instruction and peer tutoring improve reading for students with emotional and behavioral disorders](../claims/reading-interventions-direct-instruction-peer-tutoring-ebd.md) [+W]
 - [Struggling fourth graders' reading comprehension scores rose over four weeks of peer-tutored paraphrasing practice with scoring, progress graphs and praise, after three weeks of tutoring without these had brought no reliable gain](../claims/rap-peer-tutoring-motivational-system-significant-gains.md) [~W]
 - [Across 28 studies of peer-led learning in college courses, no reliable relationship was detected between session length (50 to 180 minutes) and the effect on achievement](../claims/session-duration-nonsignificant-moderator.md) [~W]
+- [Peer-assisted learning by trained student tutors is equivalent to faculty-led skills lab training and is used in about 90% of surveyed German skills labs](../claims/peer-assisted-learning-equivalent-faculty.md) [+W]
+- [No statistically significant difference in intramuscular injection knowledge between peer-educated and lecturer-taught nursing students at posttest](../claims/pe-no-posttest-knowledge-difference-imi.md) [~W]
+- [Fluency gains from peer tutoring appeared earlier for 4th graders and later but larger mid-intervention for 2nd graders](../claims/grade-dependent-fluency-gain-timing.md) [~M]
+- [Year 9 peer tutors significantly outperformed control students in reading comprehension, with a printed effect size of +0.24](../claims/year9-tutors-significant-gains-vs-control.md) [+W]
+- [Year 7 tutees showed no significant reading comprehension benefit and a small negative effect size (−0.07) relative to controls](../claims/tutees-no-significant-gain-negative-es.md) [-W]
+- [Peer-led and school-based CPR training achieves outcomes comparable to instructor-led models](../claims/peer-led-cpr-training-non-inferior.md) [+W]
+- [Peer tutoring effects on academic outcomes were estimated to be slightly smaller in higher-quality single-case studies, but the relation was not statistically significant](../claims/peer-tutoring-study-quality-negative-relation.md) [+W]
 
 ## Related Patterns
 - [Jigsaw](fostering-communities-of-learning-fcl.md)

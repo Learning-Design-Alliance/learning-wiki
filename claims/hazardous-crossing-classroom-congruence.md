@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 1991
+source_checked: 2026-12-24
 sources:
   - id: phelan-1991
     resource: "https://doi.org/10.1525/aeq.1991.22.3.05x1051k"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
-> **Currency** · newest study 1991 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1991 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Students whose boundary crossings are hazardous thrive academically when classroom interaction styles and norms (e.g., group over self, listening, empathizing, mediation) are consistent with family and peer worlds, and often disengage or do poorly in teacher-centered classrooms. [→ Phelan 1991](#phelan-1991)

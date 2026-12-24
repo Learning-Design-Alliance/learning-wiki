@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 11 claims (8 for, 3 mixed) · 17 studies (7 quant-synthesis, 6 causal, 2 review, 2 associational), `q2`–`q4` · 8 of 17 report an effect size · 5 claims rest on one study
+> **Evidence** · 12 claims (8 for, 4 mixed) · 17 studies (7 quant-synthesis, 6 causal, 2 review, 2 associational), `q2`–`q4` · 8 of 17 report an effect size · 6 claims rest on one study
 
 ## Description
 Metacognition is the element in which learners monitor, explain, and regulate their own thinking.
@@ -33,6 +33,7 @@ Metacognition is the element in which learners monitor, explain, and regulate th
 - [Sixth-graders' own monitoring accuracy is low and does not differ between no-cue, keyword, and summary cue-prompt conditions (Experiment 1).](../claims/student-monitoring-accuracy-low-no-cue-prompt-effect-exp1.md) [~W]
 - [In-between explaining triggered more monitoring of knowledge gaps than after-study explaining (Experiment 1)](../claims/in-between-explaining-increases-monitoring-activities.md) [+W]
 - [Metacognitive strategies show a high effect size of ES = 0.69 on student achievement](../claims/metacognitive-strategies-high-effect-size.md) [+W]
+- [Under reading-only, students with more misconceptions achieved better comprehension, but completing a think sheet removed this effect of misconceptions on comprehension](../claims/think-sheet-removes-misconception-effect-comprehension.md) [~W]
 
 ## The evidence by question
 - *Does teaching learners to plan, monitor and evaluate their own learning improve their achievement?* [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](../claims/metacognitive-strategies-improve-learning.md) [+S]

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: mixed
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: bessa-et-al-2021
     resource: "https://doi.org/10.52082/jssm.2021.110"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Across the indicators examined in the reviewed studies, increases occur under both SE and TT, with higher values under SE. [→ Bessa et al 2021](#bessa-et-al-2021)

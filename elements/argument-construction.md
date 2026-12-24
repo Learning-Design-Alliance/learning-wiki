@@ -13,7 +13,7 @@ generated:
 # Argument Construction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 8 claims (5 for, 2 mixed, 1 against) · 12 studies (7 causal, 3 quant-synthesis, 1 review, 1 theoretical), `q1`–`q4` · 4 of 12 report an effect size · 5 claims rest on one study
+> **Evidence** · 9 claims (5 for, 3 mixed, 1 against) · 12 studies (7 causal, 3 quant-synthesis, 1 review, 1 theoretical), `q1`–`q4` · 4 of 12 report an effect size · 6 claims rest on one study
 
 ## Description
 Argument construction asks learners to build a structured claim–evidence–reasoning case for a position, typically using an explicit framework such as Toulmin's model (claim, grounds, warrant, backing, qualifier, rebuttal). Learners must gather and evaluate evidence, articulate warrants connecting evidence to claims, and anticipate counterarguments — converting domain knowledge into defensible reasoning rather than recall.
@@ -59,6 +59,7 @@ Argument construction supports learning because generating and defending a posit
 - [Argument quality gains favored the PS-GenAI-PF group over the PF group, while elaboration gains favored the GenAI-PF group](../claims/genai-peer-feedback-raises-argument-quality.md) [~W]
 - [Groups using the Graphical Debate-tool constructed representations of significantly higher quality than groups using the Textual Debate-tool, for both debate positions.](../claims/gd-tool-higher-quality-representations.md) [+W] — attached 2026-10-18 from Jeroen Janssen et al. (2008), which proposed "Debate-tool (Graphical and Textual versions) in the VCRI CSCL environment"; tests this page's relationship.
 - [Students taught with argumentation-infused modules scored significantly lower on content knowledge achievement than controls](../claims/argumentation-infusion-lower-content-knowledge-achievement.md) [-W]
+- [The GD advantage in total grounds and total conceptual essay quality depended on topic length: it held for short to average topics and disappeared for longer topics.](../claims/condition-length-interaction-essay-quality.md) [~W]
 
 ## The evidence by question
 - *Does structured argument with peers improve learners' individual argument and content learning?* [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](../claims/argumentation-improves-reasoning.md) [+S]

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: weak
 newest_evidence: 2002
+source_checked: 2026-12-24
 sources:
   - id: barnett-and-ceci-2002
     resource: "https://doi.org/10.1037/0033-2909.128.4.612"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2002 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2002 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In Gick and Holyoak's analogical transfer studies, spontaneous transfer without a hint failed for most participants, but explicit prompting produced near-universal transfer. [→ Barnett and & Ceci 2002](#barnett-and-ceci-2002)

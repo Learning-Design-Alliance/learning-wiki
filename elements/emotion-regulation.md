@@ -13,7 +13,7 @@ generated:
 # Emotion Regulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 41 claims (18 for, 20 mixed, 3 against) · 42 studies (16 causal, 8 review, 7 quant-synthesis, 7 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 13 of 42 report an effect size · 36 claims rest on one study
+> **Evidence** · 43 claims (19 for, 21 mixed, 3 against) · 43 studies (16 causal, 8 review, 8 associational, 7 quant-synthesis, 3 theoretical, 1 qualitative), `q1`–`q4` · 13 of 43 report an effect size · 38 claims rest on one study
 
 ## Description
 Emotion regulation in learning design refers to the deliberate integration of strategies and supports that help learners recognize and manage their emotional responses to academic demands. Drawing on Gross's process model, regulation can target the situation (choosing or modifying tasks), attention (redirecting focus), cognition (reappraising the meaning of stress), or response (calming techniques) ([Gross, 1998](https://doi.org/10.1037/1089-2680.2.3.271)). In instructional contexts, the designer's role is to build regulation opportunities into the learning environment rather than assuming learners arrive with these skills.
@@ -90,6 +90,8 @@ Emotions are not noise around learning — they shape attention, working memory 
 - [No significant difference in EM residents' STAI-6 anxiety change during a simulated resuscitation after brief didactic BTSF mental skills training](../claims/stai6-change-no-difference-btsf-em-residents.md) [-W] — attached 2026-12-11 from Aronson Matthew et al. (2022), which proposed "Breathe, Talk, See, Focus (BTSF): a four-step mental performance tool for high-stress settings"; tests this page's relationship.
 - [No significant difference in EM residents' heart rate variability or heart rate during a simulated resuscitation after brief didactic BTSF mental skills training](../claims/hrv-hr-no-difference-btsf-em-residents.md) [-W] — attached 2026-12-11 from Aronson Matthew et al. (2022), which proposed "Breathe, Talk, See, Focus (BTSF): a four-step mental performance tool for high-stress settings"; tests this page's relationship.
 - [Eight weeks of emotion regulation training was associated with a multivariate group difference in adjusted speaking anxiety, academic engagement, and oral performance among Chinese undergraduate EFL learners](../claims/ert-efl-multivariate-outcome-association.md) [+W] — attached 2026-12-17 from Yan Yalin (2026), which proposed "Eight-week emotion regulation training package integrated into regular EFL speaking instruction"; tests this page's relationship.
+- [Teacher-observed emotion regulation correlates with academic outcomes more strongly than performance-tested ERA does](../claims/teacher-observed-er-stronger-academic-correlations.md) [~W]
+- [Test anxiety precedes subsequent emotion regulation in unidirectional relations: positive to acceptance and self-blame, negative to refocus on planning and positive reappraisal](../claims/test-anxiety-predicts-subsequent-regulation-strategies.md) [+W]
 
 ## The evidence by question
 - *Does a brief regulation exercise before an evaluation (writing about worries, relabelling the feeling) protect anxious learners' performance?* [Brief expressive writing before an exam can raise test-anxious students' scores, but across the wider literature its effect on test performance is negligible](../claims/expressive-writing-improves-exam-performance.md) [~S]

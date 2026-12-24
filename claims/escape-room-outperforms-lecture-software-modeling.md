@@ -9,6 +9,7 @@ generated:
   at: 2026-11-20
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: aldo-gordillo-and-daniel-lópez-fernández-2024
     resource: "https://doi.org/10.1109/TE.2024.3403913"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In a cluster randomized controlled trial with 326 students, the escape room group achieved significantly higher post-test scores than the lecture group with a small to medium effect size (r = 0.25, p < 0.001). [→ Aldo Gordillo and Daniel López-Fernández 2024](#aldo-gordillo-and-daniel-lopez-fernandez-2024)

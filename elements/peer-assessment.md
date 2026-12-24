@@ -18,7 +18,7 @@ sources:
 # Peer Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 31 claims (15 for, 15 mixed, 1 against) · 32 studies (13 causal, 8 associational, 4 quant-synthesis, 3 design, 2 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 7 of 32 report an effect size · 25 claims rest on one study
+> **Evidence** · 36 claims (15 for, 18 mixed, 3 against) · 34 studies (14 causal, 8 associational, 5 quant-synthesis, 3 design, 2 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 7 of 34 report an effect size · 30 claims rest on one study
 
 ## Description
 Peer assessment is the element in which learners evaluate the work or reasoning of peers against shared criteria. It is useful when the goal is both better feedback for the work and stronger learner judgment about quality.
@@ -72,6 +72,11 @@ Peer assessment is the element in which learners evaluate the work or reasoning 
 - [Assessors giving higher versus lower scores exhibit different eye movement patterns, with the higher scorers' fixations matching experts on the best-designed site and lower scorers' fixations matching experts on the worst-designed site](../claims/score-level-differentiates-eye-movement-patterns.md) [+W] — attached 2026-12-22 from Ting-Chia Hsu; Shao-Chen Chang; Nan-Cen Liu (2018), which proposed "Eye-tracking ROI-based peer assessment procedure for web page design evaluation".
 - [MOOC peer graders who took a moderate time, about 20 minutes on most assignments, graded more consistently than those who took longer, and the fastest graders were unreliable and slightly generous](../claims/grading-time-sweet-spot-twenty-minutes.md) [~W]
 - [Adjusting MOOC peer grades for each grader's bias and reliability cut grading error by 33% and 31% on two course offerings, compared with taking the median of four peer grades](../claims/probabilistic-peer-grading-reduces-rmse-over-30-percent.md) [~W]
+- [The targeted intervention did not affect untargeted assignment aspects: 13 of 15 control-statement comparisons showed no significant improvement, though peer evaluation worsened for Statements 12–13](../claims/targeted-intervention-spared-untargeted-statements.md) [-W]
+- [Peer assessment procedure factors: group assessees and non-random matching lower agreement, while voluntary participation, non-anonymity, and scores-plus-comments raise it](../claims/peer-assessment-procedure-factors-agreement.md) [~W]
+- [Critical reflection during peer evaluation of peer presentations does not significantly improve quiz performance in a physics senior seminar](../claims/critical-reflection-peer-evaluation-no-quiz-gain.md) [~W]
+- [Students using a scripting interface exhibit a more critical perspective in their peer feedback evaluations than students using a self-monitoring interface](../claims/scripting-interface-more-critical-evaluations.md) [~W]
+- [The peer assessment intervention showed no significant difference on secondary CATME outcomes including interacting with teammates](../claims/peer-assessment-secondary-catme-outcomes-null.md) [-W]
 
 ## The evidence by question
 

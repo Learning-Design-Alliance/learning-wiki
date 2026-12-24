@@ -13,7 +13,7 @@ generated:
 # Cooperative Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 44 claims (29 for, 13 mixed, 2 against) · 35 studies (20 causal, 10 quant-synthesis, 2 review, 2 associational, 1 qualitative), `q1`–`q3` · 12 of 35 report an effect size · 42 claims rest on one study
+> **Evidence** · 48 claims (32 for, 13 mixed, 3 against) · 38 studies (21 causal, 11 quant-synthesis, 3 review, 2 associational, 1 qualitative), `q1`–`q3` · 14 of 38 report an effect size · 46 claims rest on one study
 
 ## Description
 Cooperative learning organizes instruction so that small groups of learners work interdependently toward a shared goal, with each member responsible for both their own learning and their teammates' learning. It is distinguished from mere group work by deliberate structuring: positive interdependence, individual accountability, promotive interaction, social skills, and group processing (Johnson & Johnson's five elements).
@@ -96,6 +96,10 @@ Cooperative learning reliably improves achievement when group goals and individu
 - [42 of 45 primary studies (92.33%) reported statistically significant effects of cooperative learning on mathematics achievement, 3 did not](../claims/cooperative-learning-math-nigeria-primary-studies-significant.md) [+W] — attached 2026-12-13 from Chika Charity Ugwuanyi (2015), which proposed "Corpus of 45 Nigerian studies on cooperative learning and mathematics achievement, 2000–2013".
 - [Bhutanese grade 11 and 12 teachers and students most often named large classes in small rooms, then an overfull syllabus, as what limits Kagan cooperative learning structures](../claims/class-size-space-top-kcls-barrier.md) [~W]
 - [Nigerian senior secondary students taught quadratics for four weeks with team assisted individualisation or framing grids reported more positive mathematics attitudes than students taught by chalk and talk](../claims/tai-framing-more-effective-than-traditional-method-attitudes.md) [+W]
+- [Cooperative learning produces higher achievement and productivity than competitive or individualistic learning across subjects and age groups](../claims/cooperative-beats-competitive-individualistic-achievement.md) [+W]
+- [Studies comparing cooperative learning (CL) with direct instruction (DI) obtained a weighted effect size of d = 0.949](../claims/cl-vs-di-pooled-effect-size.md) [+W]
+- [The cooperative traditional dance program significantly reduced inappropriately assertive/overconfident social skills in the experimental group while the control group was unchanged](../claims/traditional-dance-cooperative-reduces-inappropriate-assertive.md) [+W]
+- [Both cooperative and individual sections improved significantly on a key concepts test, with no significant difference between treatments at pretest or posttest.](../claims/key-concepts-test-no-treatment-difference.md) [-W]
 
 ## Related Elements
 - [Coaching](coaching.md) — the teacher's role shifts to monitoring groups and intervening at the process level

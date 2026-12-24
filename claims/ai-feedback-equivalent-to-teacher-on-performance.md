@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: liu-y-and-shi-m-2026
     title: Liu Y and Shi M 2026
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i0` A TOST equivalence test found the adjusted AI-minus-teacher difference (0.12 points, d = 0.01) fell within the ±0.35 SD equivalence margin, significant at p = 0.011. [→ Liu Y and Shi M 2026](#liu-y-and-shi-m-2026)

@@ -38,7 +38,7 @@ sources:
 # Professional Development
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 75 claims (51 for, 18 mixed, 6 against) · 82 studies (35 causal, 13 review, 12 quant-synthesis, 11 qualitative, 4 design, 4 theoretical, 3 associational), `q1`–`q4` · 21 of 82 report an effect size · 63 claims rest on one study
+> **Evidence** · 84 claims (56 for, 21 mixed, 7 against) · 84 studies (37 causal, 13 review, 12 quant-synthesis, 11 qualitative, 4 design, 4 theoretical, 3 associational), `q1`–`q4` · 22 of 84 report an effect size · 72 claims rest on one study
 
 ## Description and scope
 
@@ -202,6 +202,15 @@ This pattern is scoped to changing one observable teaching practice through enac
 - [Rural science teachers valued coaches with classroom experience and flexible schedules, while their coaches also stressed knowing the subject](../claims/requisite-coach-characteristics-qualitative-findings.md) [~W]
 - [Workshops plus in-class coaching for Chilean preschool teachers raised observed emotional support and classroom organization, but a gain in instructional support was not reliably detected](../claims/ubc-improved-prek-classroom-quality-year-one.md) [+W]
 - [Literacy coaching and professional development for teachers raised kindergartners' letter-word reading slightly in two successive cohorts, with no reliable difference in fluency, vocabulary or phonemic awareness](../claims/cli-improves-kindergarten-letter-word-reading.md) [+W]
+- [Teachers receiving BEST in CLASS showed higher observed adherence and competence in delivering the intervention practices at posttest than comparison teachers](../claims/best-in-class-higher-adherence-competence.md) [+W]
+- [Seminars, in-class coaching and model classrooms improved kindergarten and first grade teachers' observed literacy practices and classroom environment](../claims/cli-improves-teacher-language-literacy-practices.md) [+W]
+- [Teachers' increased use of opportunities to respond was not maintained from baseline to maintenance](../claims/otr-not-maintained-best-in-class.md) [-W]
+- [A year of National Writing Project professional development led grade 3-5 teachers to report teaching argument-writing strategies more often than teachers in control schools](../claims/seed-pd-increased-argument-writing-instruction.md) [+W]
+- [SEED-EI workshops plus practice-based coaching and workshops alone both increase preschool teachers' frequency of correct embedded instruction trials relative to business-as-usual, with coaching producing the largest increase](../claims/seed-ei-pd-increases-teacher-ei-trial-frequency.md) [+W]
+- [Literacy coaching and professional development for teachers raised kindergartners' early reading total score slightly in the program's second year, after no reliable difference in the first](../claims/cli-improves-kindergarten-early-reading-total.md) [~W]
+- [Incredible Years teacher training improved observed positive classroom climate in grades K-2, but not the other three observed measures of teacher practice](../claims/iyt-improved-classroom-positive-climate.md) [~W]
+- [Vocabulary study groups led by trained school literacy staff improved first-grade teachers' observed teaching and knowledge, but no reliable difference in students' vocabulary was detected](../claims/tsg-school-facilitator-fidelity-88-percent-variable.md) [+M]
+- [Two years of preschool teacher workshops and coaching in Chile produced no reliable difference in children's language, literacy or socioemotional skills, although observed classroom quality rose](../claims/ubc-no-significant-child-outcomes.md) [~W]
 
 ## Related Patterns
 

@@ -13,7 +13,7 @@ generated:
 # Digital Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 100 claims (58 for, 36 mixed, 6 against) · 81 studies (45 causal, 9 review, 8 quant-synthesis, 6 associational, 6 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 12 of 81 report an effect size · 98 claims rest on one study
+> **Evidence** · 111 claims (63 for, 40 mixed, 8 against) · 86 studies (47 causal, 11 quant-synthesis, 9 review, 6 associational, 6 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 15 of 86 report an effect size · 109 claims rest on one study
 
 ## Description
 Digital learning is the element in which instruction, resources, or interaction are mediated through digital tools, platforms, or networks. It is useful when learners need flexible access, interactive media, or non-linear exploration.
@@ -136,6 +136,17 @@ Digital learning is the element in which instruction, resources, or interaction 
 - [A four-day citizen science project using phone apps raised ninth graders' self-reported interest in science and technology careers more than classroom presentations did](../claims/mobilap-increased-stem-career-interest.md) [~W]
 - [First-year English teaching students sent picture messages and mini tests on 40 idioms through WhatsApp for four weeks scored higher on the posttest than students given paper handouts](../claims/whatsapp-mms-idiom-instruction-outperforms-paper-activities.md) [+W]
 - [A four-day citizen science project using phone apps made no detectable difference to ninth graders' attitudes toward learning science or toward mobile learning](../claims/mobilap-no-effect-learning-and-mobile-attitudes.md) [-W]
+- [Digital clinical skills teaching produces higher student satisfaction and engagement across multiple modalities, despite mixed efficacy for skills](../claims/digital-clinical-skills-teaching-satisfaction-engagement.md) [~W]
+- [AIGC-supported instruction was associated with substantially stronger reported flow experience than traditional digital learning, the largest learning-mode effect in the study](../claims/aigc-mode-stronger-flow-experience.md) [~W]
+- [Pupils who studied an Earth, Sun and Moon unit with an interactive computer-based package scored higher on an achievement test than pupils taught the unit traditionally](../claims/cbi-improves-earth-sun-moon-achievement.md) [+W]
+- [Structured digital-based education improved nursing students' disaster literacy and disaster preparedness beliefs](../claims/structured-digital-education-improved-disaster-literacy.md) [+W]
+- [Educational apps produce a positive mean effect of about +0.31 standard deviations on preschool to Grade 3 children's literacy and math achievement](../claims/educational-apps-mean-effect-0-31-preschool-grade3.md) [+W]
+- [Healthcare professionals report higher satisfaction with digital education than with traditional learning for guideline training](../claims/digital-education-guidelines-satisfaction.md) [+W]
+- [Blended education produced greater postintervention satisfaction than digital education alone in one trial](../claims/blended-education-greater-satisfaction-smoking-cessation.md) [-W]
+- [Digital education improved health professionals' attitudes compared with usual learning in one trial](../claims/digital-education-improved-attitudes-smoking-cessation.md) [+W]
+- [WhatsApp-based task instruction produced significantly higher overall paragraph writing performance than conventional process-writing teaching after one semester.](../claims/whatsapp-tasks-outperform-conventional-writing-instruction.md) [~W]
+- [Effects of offline digital education on satisfaction are uncertain, with two studies favoring traditional learning (RR 0.46; SMD –1.33)](../claims/offline-digital-education-satisfaction-uncertain.md) [-M]
+- [Competency score change differed between the three training arms, with a significant F2F-versus-DGT difference but no significant F2F-versus-DGT+ difference](../claims/welch-anova-competency-change-three-arms.md) [~W]
 
 ## Related Elements
 

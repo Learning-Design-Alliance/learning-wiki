@@ -42,7 +42,7 @@ sources:
 # Autonomy
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 93 claims (50 for, 40 mixed, 3 against) · 85 studies (26 causal, 17 associational, 15 review, 10 theoretical, 7 qualitative, 5 quant-synthesis, 5 design), `q1`–`q4` · 17 of 85 report an effect size · 83 claims rest on one study
+> **Evidence** · 99 claims (55 for, 41 mixed, 3 against) · 88 studies (27 causal, 19 associational, 15 review, 10 theoretical, 7 qualitative, 5 quant-synthesis, 5 design), `q1`–`q4` · 18 of 88 report an effect size · 89 claims rest on one study
 
 ## Conditional relationship
 
@@ -225,6 +225,12 @@ Motivation during a task, free-choice engagement afterwards, immediate learning,
 - [No significant difference between the models in perceived option or pressure/tension dimensions](../claims/sem-no-difference-perceived-option-pressure-tension.md) [~W]
 - [Experts agreed that literacy motivation and engagement are fostered through offering children choices in reading and writing](../claims/experts-agree-choice-fosters-motivation-engagement.md) [+W]
 - [Thai business-English students interviewed after a blended course said its e-learning let them control the time and pace of study and take responsibility for their own learning](../claims/elearning-fosters-learner-autonomy-self-direction.md) [+W]
+- [Teacher autonomy support, compared with a controlling style, increases students' autonomy need satisfaction, autonomous motivation and positive academic emotions and lowers negative emotions in a simulated one-to-one teaching session](../claims/autonomy-support-raises-motivation-and-positive-emotions.md) [+W]
+- [Students' autonomy need satisfaction fully mediates the effect of teacher autonomy support on autonomous motivation and positive academic emotions, but does not mediate the effect on negative emotions](../claims/autonomy-need-satisfaction-full-mediation.md) [+W]
+- [Offering incidental choice increased children's willingness to give up free time to keep playing the game](../claims/cordova-lepper-1996-choice-willingness-free-time.md) [+W]
+- [High GPA is positively associated with prior online-learning experience, autonomy, competence, and intrinsic motivation, and negatively with amotivation](../claims/logistic-regression-gpa-predictors.md) [+W]
+- [Teacher autonomy support and control styles can be experimentally manipulated in simulated one-to-one teaching with strong perceived-style checks, but style differences in lPFC INS do not extend to the rTPJ](../claims/simulated-teaching-style-manipulation-fnirs-paradigm.md) [~W]
+- [External regulation for interpersonal relationships correlates negatively with behavioral and emotional engagement in collaborative learning](../claims/external-regulation-negative-correlation-engagement.md) [+W]
 
 ## Related Principles
 - [Check-ins](check-ins.md) — regular, non-controlling check-ins are a core teacher behavior of autonomy support, signaling interest rather than surveillance

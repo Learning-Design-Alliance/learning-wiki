@@ -13,7 +13,7 @@ generated:
 # Role-Playing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 35 claims (23 for, 9 mixed, 3 against) · 27 studies (15 causal, 5 qualitative, 3 review, 2 associational, 1 design, 1 theoretical), `q1`–`q3` · 8 of 27 report an effect size · 35 claims rest on one study
+> **Evidence** · 39 claims (25 for, 11 mixed, 3 against) · 29 studies (17 causal, 5 qualitative, 3 review, 2 associational, 1 design, 1 theoretical), `q1`–`q3` · 9 of 29 report an effect size · 39 claims rest on one study
 
 ## Description
 Role-playing is the element in which learners adopt roles and act through a scenario, interaction, or decision process from that perspective. It is useful when learning depends on situational judgment, empathy, communication, or applied decision-making.
@@ -71,6 +71,10 @@ Role-playing is the element in which learners adopt roles and act through a scen
 - [Students rate role plays with standardised patients as more realistic, more motivating and more beneficial than role plays with peers](../claims/sp-role-play-rated-more-realistic-motivating.md) [+M] — attached 2026-12-11 from Schneider Achim et al. (2022), which proposed "Scripted physician–parent role play with feedback discussion embedded in an inverted biochemistry seminar".
 - [Chinese college students in an 8-week educational LARP program gained significantly on all three self-rated social–emotional competence dimensions, with significant group×time interactions against an inactive control group](../claims/larp-significant-gains-three-sec-dimensions.md) [+M] — attached 2026-12-12 from Zhang J et al. (2025), which proposed "Eight-week educational LARP co-curricular program with themed scripts for Chinese college students".
 - [After controlling for pre-test scores, undergraduate law students who played the GenAI-assisted SMRPG educational game scored significantly higher on the post-test than students receiving traditional lecture-based instruction](../claims/genai-smrpg-game-higher-posttest-law-students.md) [~M] — attached 2026-12-23 from Xie Z et al. (2026), which proposed "GenAI-assisted offline SMRPG educational game on The Case of the Speluncean Explorers for legal education".
+- [Argumentation scaffold increased positive affect only in the absence of role assignment (significant scaffold × role-assignment interaction on positive affect)](../claims/scaffold-positive-affect-interaction-role-assignment.md) [~W]
+- [Within the role-playing group, triage record accuracy improves over repeated role-play sessions](../claims/role-playing-improves-triage-record-over-time.md) [+W]
+- [Six of nine self-rated social–emotional competence sub-dimensions improved significantly in the LARP group, with Assertiveness showing a large interaction effect](../claims/larp-improved-six-sec-subdimensions.md) [+W]
+- [Role-assigned and combined conditions showed distinct discourse patterns: RDF favored consensus building, SRDF a request-driven dynamic](../claims/rdf-srdf-distinct-discourse-patterns.md) [~W]
 
 ## Related Elements
 - [Decision-Making](decision-making.md)

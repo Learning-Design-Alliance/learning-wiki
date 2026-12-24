@@ -22,7 +22,7 @@ sources:
 # Universal Early Literacy Screening
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 41 claims (11 for, 30 mixed) · 20 studies (11 associational, 2 quant-synthesis, 2 review, 2 design, 2 theoretical, 1 causal), `q1`–`q3` · 0 of 20 report an effect size · 39 claims rest on one study
+> **Evidence** · 43 claims (12 for, 31 mixed) · 21 studies (11 associational, 3 review, 2 quant-synthesis, 2 design, 2 theoretical, 1 causal), `q1`–`q3` · 0 of 21 report an effect size · 41 claims rest on one study
 
 ## Conditional relationship
 
@@ -154,6 +154,8 @@ Accurate identification, timely added instruction, reading at grade level and ch
 - [Screening classification errors carry asymmetric costs: false positives risk unnecessary intensive placement while false negatives delay early intervention](../claims/false-positive-false-negative-screening-tradeoff.md) [~W]
 - [Sensitivity and specificity of Three Tier screening tools vary widely, and no studies report language-domain-only accuracy](../claims/screening-sensitivity-specificity-vary-widely.md) [~W]
 - [Content validity evidence was reported for only eight assessments and four screeners, and over half of tools were developed in WEIRD societies or in English](../claims/content-validity-and-weird-skew-in-early-maths-tools.md) [~W]
+- [Kindergarten DIBELS subtests show significant concurrent positive relationships with standardized early literacy measures in urban kindergartners](../claims/dibels-kindergarten-concurrent-literacy-validity.md) [~W]
+- [English-language measures of phonological processing, letter knowledge, and word and text reading validly identify which English learners need additional reading support](../claims/english-early-reading-measures-valid-screen-english-learners.md) [+W]
 
 ## Related Principles
 - [Formative Assessment](formative-assessment.md) — using evidence of learning to adapt teaching; screening is its coarse, whole-population form

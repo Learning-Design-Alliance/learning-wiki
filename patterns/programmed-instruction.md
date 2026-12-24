@@ -15,7 +15,7 @@ grain_size: lesson
 # Programmed Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 26 claims (7 for, 16 mixed, 3 against) · 35 studies (18 causal, 9 quant-synthesis, 3 associational, 2 review, 2 theoretical, 1 qualitative), `q1`–`q4` · 13 of 35 report an effect size · 16 claims rest on one study
+> **Evidence** · 27 claims (7 for, 17 mixed, 3 against) · 36 studies (18 causal, 10 quant-synthesis, 3 associational, 2 review, 2 theoretical, 1 qualitative), `q1`–`q4` · 13 of 36 report an effect size · 17 claims rest on one study
 
 ## Description and scope
 
@@ -161,6 +161,7 @@ This pattern is scoped to well-defined content whose steps have checkable answer
 - [Teachers and pupils were generally positive about the LRS, valuing instant feedback and self-paced work, although the trial found no gain in maths or reading](../claims/lrs-positive-teacher-pupil-perceptions.md) [~W]
 - [Teachers and pupils said wrongly programmed answers, no way to show working and small handsets weakened the Learner Response System](../claims/lrs-implementation-weaknesses.md) [-W]
 - [Online-school third graders who practised multiplication facts in a program adapting to accuracy and response time gained more in accuracy and speed than matched students given standard maths lessons](../claims/arts-outperforms-standard-instruction-multiplication.md) [+W]
+- [Feedback-timing effect sizes differ across the three study types: applied studies, test-content experiments, and list-learning experiments](../claims/feedback-timing-effects-differ-across-study-types.md) [~W]
 
 ## Related Patterns
 

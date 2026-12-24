@@ -14,7 +14,7 @@ grain_size: course
 # Interdisciplinary Theme Integration
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (17 for, 11 mixed) · 25 studies (9 qualitative, 6 causal, 4 design, 3 review, 2 associational, 1 theoretical), `q1`–`q3` · 2 of 25 report an effect size · 28 claims rest on one study
+> **Evidence** · 29 claims (17 for, 11 mixed, 1 against) · 25 studies (9 qualitative, 6 causal, 4 design, 3 review, 2 associational, 1 theoretical), `q1`–`q3` · 2 of 25 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -120,6 +120,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Fourth-grade students using a thematic textbook based on character education scored higher on a thematic-learning test than students at another school using a conventional textbook](../claims/character-education-textbook-higher-thematic-learning-outcomes.md) [+W]
 - [Engineering students were rated higher on research competency after a system of specialized courses built around a single problem than at the start, in one group with no scores reported](../claims/research-competency-higher-after-single-problem-course-system.md) [~W]
 - [Mixed-disciplinary teacher making supports transdisciplinary epistemic liberation](../claims/mixed-disciplinary-teacher-making-supports-transdisciplinary-epistemic-liberation.md) [+M]
+
+## Claims
+
+- [When integration was limited (multidisciplinary PE–science sequences), students had higher Maintained-SI Feelings in the disciplinary PE sequence than in the multidisciplinary sequence](../claims/multidisciplinary-pe-lowered-maintained-si-feelings.md) [-W]
 
 ## Related Patterns
 - [Anchored Instruction](../patterns/anchored-instruction.md): also begins from a shared rich problem situation, but it does not require several disciplines to take turns or a synthesis phase across them.

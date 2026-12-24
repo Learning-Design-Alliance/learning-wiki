@@ -13,7 +13,7 @@ generated:
 # Intelligence Testing: Uses and Limits
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 174 claims (62 for, 96 mixed, 16 against) · 89 studies (53 associational, 18 review, 8 theoretical, 5 design, 3 quant-synthesis, 2 causal), `q1`–`q3` · 11 of 89 report an effect size · 173 claims rest on one study
+> **Evidence** · 181 claims (69 for, 96 mixed, 16 against) · 90 studies (54 associational, 18 review, 8 theoretical, 5 design, 3 quant-synthesis, 2 causal), `q1`–`q3` · 11 of 90 report an effect size · 180 claims rest on one study
 
 ## Description
 The first intelligence test, the Binet-Simon test, grew out of Alfred Binet's 1904 appointment as France's Minister of Public Education, where he sought a way to identify children with developmental disabilities so they could receive appropriate support — Binet believed "abnormality" could be remediated, and strongly supported special education on that basis. It was the first test to distinguish "normal" children from those with developmental disabilities, and its later revision became the Stanford-Binet, one of the most widely used intelligence tests (Zimmerman & Schunk, 2003). Binet's original purpose — identifying students who need support — sits in some tension with how intelligence-test scores are more often used today, as a general ranking or classification device (see Constraints below).
@@ -225,6 +225,13 @@ Despite this psychometric strength, intelligence tests and the definitions of in
 - [MAT validity is near zero or negative for heavily motivation-loaded criteria: student-teaching ratings (ρ = –.04) and number of courses completed (ρ = –.06)](../claims/mat-null-motivation-loaded-criteria.md) [~W] — attached 2026-11-24 from Nathan R. Kuncel et al. (2004), which proposed "Hierarchical model of cognitive abilities with g as the highest-order factor explaining cross-domain predictive validity"; tests this page's relationship.
 - [A dice-throwing hierarchy with no General Factor passes Spearman's R and C' criteria, with mean corrected values of 1.04 and 1.01](../claims/dice-hierarchy-passes-spearman-criterion.md) [-W] — attached 2026-11-29 from Godfrey H. Thomson (1916), which proposed "Spearman's hierarchy criterion as a purported proof of a General Factor"; tests this page's relationship.
 - [Among mostly Black, lower-income urban fifth graders, scores on four idea-generation tasks correlated with one another (average r = .66) but hardly at all with IQ (average r = .05)](../claims/creativity-dimension-present-in-lower-ses-children.md) [+W]
+- [The MAT's largest academic validity is for comprehensive examination scores (ρ = .58), consistent with the test's verbal content](../claims/mat-largest-validity-comprehensive-exams.md) [+W]
+- [Fluid reasoning, not trait self-control, predicts low-stakes standardized mathematics and physics test scores](../claims/fluid-reasoning-predicts-low-stakes-standardized-tests.md) [+W]
+- [Teachers' judgments of pupils' reading ability correlate more highly with a general mental ability test than with any of the so-called reading tests](../claims/teachers-reading-estimates-correlate-more-with-mental-ability-test.md) [+W]
+- [The MAT generalizably predicts graduate academic performance, with corrected validities of .39 for graduate GPA, .41 for first-year GPA, and .37 for faculty ratings](../claims/mat-predicts-graduate-academic-criteria.md) [+W]
+- [Intellectual ability, school achievement level, parental schooling, head circumference-for-age Z-score and sex are the most relevant predictors of 2009 SIMCE outcomes in Chilean students](../claims/simce-predictors-intellectual-ability-school-level-parental-schooling-head-circumference.md) [+W]
+- [Grade-class membership relates to grade distributions, with failing-poor ratios rising sharply across the five lowest-to-highest Alpha classes](../claims/intelligence-class-gradedistribution.md) [+W]
+- [The MAT moderately predicts faculty and supervisor ratings of creativity (ρ = .36) and ratings of potential (ρ = .37 overall; ρ = .49 for counseling potential)](../claims/mat-predicts-creativity-potential-ratings.md) [+W]
 
 ## Related Principles
 - [Supporting Gifted and Talented Students](../principles/supporting-gifted-and-talented-students.md) — giftedness classification is conventionally IQ-threshold-based, inheriting all of this principle's measurement caveats

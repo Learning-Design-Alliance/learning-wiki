@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: chiva-bartoll-o-2020
     title: Chiva-Bartoll O 2020
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Learning, social impact perceived, professional skills, and opinion on the IMAPS-AFD-FI rose significantly from pre-test to post-test in the experimental group, while pedagogical value and professional development did not change significantly. [→ Chiva-Bartoll O 2020](#chiva-bartoll-o-2020)

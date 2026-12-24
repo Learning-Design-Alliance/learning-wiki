@@ -13,7 +13,7 @@ generated:
 # Social Presence
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 61 claims (38 for, 21 mixed, 2 against) · 61 studies (17 causal, 13 associational, 10 review, 9 qualitative, 6 design, 3 quant-synthesis, 3 theoretical), `q1`–`q3` · 14 of 61 report an effect size · 52 claims rest on one study
+> **Evidence** · 64 claims (40 for, 22 mixed, 2 against) · 64 studies (19 causal, 13 associational, 11 review, 9 qualitative, 6 design, 3 quant-synthesis, 3 theoretical), `q1`–`q3` · 14 of 64 report an effect size · 55 claims rest on one study
 
 ## Conditional relationship
 
@@ -174,6 +174,9 @@ Perceived presence, participation, satisfaction, persistence and individual lear
 - [In a game-based engineering course, students reported higher engagement when they were with an instructor, while being with classmates made no significant difference](../claims/interacting-with-instructor-positive-effect-engagement-edutorcs.md) [+W]
 - [Most of 50 interviewed statistics students did not know their courseware had a peer community, and few clearly remembered its introduce-yourself activity](../claims/belonging-features-underused-lumen-community.md) [-W]
 - [In a review of 78 virtual reality studies, higher social presence tended to go with better learning outcomes and team performance, but could distract or add social pressure in large multi-user settings](../claims/social-presence-learning-outcomes-mixed.md) [~W]
+- [Experimental-group students reported a high level of social presence, with feeling respected and valued by the Web learning community scoring highest and perceived group-project quality benefit scoring lowest](../claims/vba-high-social-presence-scores.md) [+W]
+- [Whether to include a presenter's face in instructional video shows no reliable pattern of effect](../claims/presenters-face-no-reliable-pattern.md) [~W]
+- [Perceived social presence statistically accounted for the higher satisfaction with a humanoid virtual teacher when it used a social style, but not a task-oriented one](../claims/social-presence-mediation-fidelity-communication-satisfaction.md) [+W]
 
 ## Related Principles
 - [Community of Inquiry](community-of-inquiry.md) — the parent framework situating social presence alongside teaching and cognitive presence

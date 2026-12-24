@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2009
+source_checked: 2026-12-24
 sources:
   - id: fletcher-2009
     resource: "https://doi.org/10.1111/j.1750-8606.2008.00072.x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` When used by classroom teachers, curriculum-based measurement provides reliable and valid progress information and is associated with improved end-of-year outcomes because teachers modify goals and adjust instruction. [→ Fletcher 2009](#fletcher-2009)

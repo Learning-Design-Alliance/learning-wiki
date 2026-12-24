@@ -18,7 +18,7 @@ sources:
 # Vocabulary assistance embedded directly in the text
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 22 claims (9 for, 9 mixed, 4 against) · 13 studies (9 causal, 3 quant-synthesis, 1 associational), `q1`–`q3` · 3 of 13 report an effect size · 22 claims rest on one study
+> **Evidence** · 27 claims (14 for, 9 mixed, 4 against) · 14 studies (10 causal, 3 quant-synthesis, 1 associational), `q1`–`q3` · 3 of 14 report an effect size · 27 claims rest on one study
 
 ## Description
 Vocabulary help, such as pronunciation and glossing of difficult terms, embedded directly in the text as one of the enumerated aid types. The article reports that students "gave very high marks to the precis summaries, vocabulary helpers, mini-notes, and Reader Helper notes," so vocabulary helpers were among the most favorably rated aids by students in the study.
@@ -61,6 +61,11 @@ Vocabulary help, such as pronunciation and glossing of difficult terms, embedded
 - [University students read more words of a technical text in a non-native language when gaze-triggered word translations appear than when they read without help](../claims/gaze-triggered-word-translation-increases-words-read-in-a-non-native-technical-text.md) [+M] — attached 2026-12-23 from Dimosthenis Minas et al. (2025), which proposed "Eye-tracking Translation Software: word translations triggered by gaze"; tests this page's relationship.
 - [Most readers find gaze-triggered translation pop-ups too frequent when they appear after a very short look at a word](../claims/readers-find-very-sensitive-gaze-triggered-translation-pop-ups-too-frequent.md) [-W] — attached 2026-12-23 from Dimosthenis Minas et al. (2025), which proposed "Eye-tracking Translation Software: word translations triggered by gaze".
 - [Seventh graders who read a text with annotated difficult English words recognised far more of the words' meanings than they could produce the words, and scored slightly lower two weeks later](../claims/recognition-exceeds-production-and-immediate-exceeds-delayed.md) [~W]
+- [93.05% of the tertiary Saudi EFL learners preferred reading glossed texts over non-glossed texts.](../claims/saudi-efl-learners-prefer-glossed-texts-93-percent.md) [+W]
+- [Saudi EFL learners in glossed-text groups scored significantly higher on reading comprehension than learners in the no-gloss control group.](../claims/gloss-groups-outperform-no-gloss-saudi-efl.md) [+W]
+- [A one-way ANOVA reveals a statistically significant difference in reading comprehension among Saudi EFL students reading under four gloss conditions (L1, L2, combined L1 and L2, no gloss).](../claims/gloss-conditions-omnibus-anova-reading-comprehension.md) [+W]
+- [Five of the six largest effect sizes in the meta-analysis came from CALL glossing studies](../claims/call-studies-dominate-top-effect-sizes.md) [+W]
+- [With gaze-triggered word translation, non-native readers spend more total time fixating on the text, while each fixation is shorter on average](../claims/gaze-triggered-word-translation-lengthens-total-fixation-but-shortens-average-fixation.md) [+W]
 
 ## Related Elements
 

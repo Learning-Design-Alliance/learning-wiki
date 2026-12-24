@@ -13,7 +13,7 @@ generated:
 # Massive Open Online Course (MOOC)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 51 claims (14 for, 29 mixed, 8 against) · 56 studies (15 causal, 13 associational, 11 review, 7 theoretical, 6 quant-synthesis, 3 design, 1 qualitative), `q1`–`q4` · 12 of 56 report an effect size · 43 claims rest on one study
+> **Evidence** · 52 claims (14 for, 30 mixed, 8 against) · 57 studies (16 causal, 13 associational, 11 review, 7 theoretical, 6 quant-synthesis, 3 design, 1 qualitative), `q1`–`q4` · 12 of 57 report an effect size · 44 claims rest on one study
 
 ## Description and scope
 
@@ -183,6 +183,7 @@ This pattern is scoped to open courses at a scale where teacher time per learner
 - [In a 15-member panel's model of blended MOOCs for English, technical learning support and learners' familiarity with MOOC platforms both influence and depend on many other factors](../claims/technical-support-linkage-variables-bmooc.md) [~W]
 - [A statistical model of MOOC peer grading gave trustworthy confidence estimates: when it was 90–95% confident of a grade, it was right more than 95% of the time](../claims/peer-grading-confidence-estimates-conservative.md) [+W]
 - [MOOC peer graders who took a moderate time, about 20 minutes on most assignments, graded more consistently than those who took longer, and the fastest graders were unreliable and slightly generous](../claims/grading-time-sweet-spot-twenty-minutes.md) [~W]
+- [A six-week MOOC-based flipped learning course produced no significant change in students' self-efficacy or self-regulated learning](../claims/mbfl-no-change-se-srl.md) [~W]
 
 ## Related Patterns
 - [Online Course Design (Community of Inquiry)](online-course-design.md) — shares concern for interaction design, but MOOC scale makes deep learner-instructor interaction impractical in a way a smaller online course does not face

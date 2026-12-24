@@ -68,7 +68,7 @@ sources:
 # Sequencing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 75 claims (46 for, 28 mixed, 1 against) · 84 studies (50 causal, 13 review, 11 theoretical, 4 quant-synthesis, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 19 of 84 report an effect size · 61 claims rest on one study
+> **Evidence** · 80 claims (49 for, 30 mixed, 1 against) · 85 studies (50 causal, 14 review, 11 theoretical, 4 quant-synthesis, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 19 of 85 report an effect size · 66 claims rest on one study
 
 ## Conditional relationship
 
@@ -252,6 +252,11 @@ Performance during practice, unaided performance at the end of the unit, delayed
 - [Task-order effects on category-learning accuracy were small and short-lived, and neither they nor order differences in strategy replicated in a second experiment](../claims/order-effects-small-and-nonreplicating.md) [~W]
 - [Among learners who began with free exploration, 51% moved to a systematic strategy when the easier Beer's Law Lab came first, against 26% when the harder Capacitor Lab came first](../claims/activity-order-influences-strategy-adoption.md) [+W]
 - [The introduction reports that in a simulation study the CFLS planner, relying only on inferred learner behaviour, worked highly effectively even compared to a planner using external prerequisite metadata](../claims/cfls-planner-effective-without-external-metadata.md) [~W]
+- [Prerequisite practice improved problem solving only when prerequisite material preceded the criterion, and the effect was transitory](../claims/prerequisite-practice-helps-only-pc-order.md) [+W]
+- [Progressive learning, with increasing task difficulty as ability improves, improves technical skills in endoscopy simulation training](../claims/progressive-learning-improves-endoscopy-simulation-skills.md) [+W]
+- [Step-by-step teaching improves work attitude, team spirit and analytical ability, but not expression or communication skills, in postgraduate reproductive ultrasound trainees](../claims/sbs-mixed-effects-clinical-competence-subdomains.md) [~W]
+- [The second series of the DL-first group had significantly shorter mean intubation time than the first series of the VL-first group, but the first series of the DL-first group did not differ from the second series of the VL-first group](../claims/dl-first-second-series-faster-than-vl-first-first-series.md) [~W]
+- [The first skip problem gave novice programmers the most difficulty in Experiment 1, where task order was fixed; with order varied in Experiment 2, no task was harder than another](../claims/skip-eject-dimension-novice-difficulty.md) [+W]
 
 ## Related Principles
 

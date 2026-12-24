@@ -13,7 +13,7 @@ generated:
 # Revision
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 26 claims (17 for, 7 mixed, 2 against) · 32 studies (15 causal, 5 qualitative, 4 quant-synthesis, 4 associational, 2 design, 1 review, 1 theoretical), `q1`–`q4` · 4 of 32 report an effect size · 21 claims rest on one study
+> **Evidence** · 27 claims (17 for, 8 mixed, 2 against) · 33 studies (16 causal, 5 qualitative, 4 quant-synthesis, 4 associational, 2 design, 1 review, 1 theoretical), `q1`–`q4` · 4 of 33 report an effect size · 22 claims rest on one study
 
 ## Description
 Revision is the process by which learners rework a product — a text, design, solution, or argument — in response to [Feedback](feedback.md) and their own [Self-Assessment](self-assessment.md). It treats the first attempt as a draft rather than a final answer, making improvement itself the object of learning.
@@ -76,6 +76,7 @@ Revision converts feedback into measurable learning gains only when learners act
 - [EDIT Strategy effects persist at 12 weeks for total, spelling, and punctuation errors, with a non-significant substance difference](../claims/edit-strategy-maintenance-12-weeks.md) [+W]
 - [Nine skilled EFL writers in Taiwan reported checking grammar and spelling first, then spending most of their revision on logic and coherence](../claims/skilled-writers-coherence-continuity-awareness.md) [~W]
 - [Oral, written and combined teacher feedback produced no reliable difference in how much developmental writing students' revised drafts improved](../claims/feedback-method-no-difference-rubric-revisions.md) [~W]
+- [In this experiment, drafts—human-written or AI-generated—anchored the final essay, with AI-generated drafts revised somewhat more but underlying phrases largely retained across conditions.](../claims/drafts-anchor-final-essay-text.md) [~W]
 
 ## The evidence by question
 - *Does teaching writing as a staged process with feedback on drafts raise writing quality, and what has to be inside it for the gain to appear?* [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](../claims/process-writing-improves-writing-quality.md) [+M]

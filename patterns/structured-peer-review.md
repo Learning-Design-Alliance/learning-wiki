@@ -32,7 +32,7 @@ grain_size: lesson
 # Structured Peer Review
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 70 claims (41 for, 29 mixed) · 82 studies (31 causal, 14 quant-synthesis, 12 associational, 9 review, 7 design, 5 qualitative, 4 theoretical), `q1`–`q4` · 19 of 82 report an effect size · 51 claims rest on one study
+> **Evidence** · 76 claims (44 for, 32 mixed) · 87 studies (35 causal, 15 quant-synthesis, 12 associational, 9 review, 7 design, 5 qualitative, 4 theoretical), `q1`–`q4` · 19 of 87 report an effect size · 57 claims rest on one study
 
 ## Description and scope
 
@@ -201,6 +201,12 @@ This pattern is scoped to peers commenting on an individual's draft that the aut
 - [Doing both reviewing and receiving peer feedback gave the best business plans among students whose families had run a business, while no reliable difference between assessment roles was detected for other students](../claims/family-experience-by-mode-interaction.md) [~W]
 - [8th graders revised their work more often after a 20-minute opener in which they judged and discussed peers' drawings than after a 10-minute teacher-led review, with no reliable difference in learning gains](../claims/researcher-designed-opener-higher-revision-rate.md) [+W]
 - [University students who only reviewed peers' business plans improved more from the second to the third draft than students who only received peer reviews, though no reliable difference was detected from the first to the second](../claims/reviewer-role-gains-exceed-author-role-late-rounds.md) [~W]
+- [Involving peer raters in developing rating criteria yields much higher peer-teacher agreement](../claims/peer-rater-involvement-criteria-higher-agreement.md) [+W]
+- [Students using a scripting interface for peer feedback produce higher-quality feedback than students using a self-monitoring interface](../claims/scripting-interface-higher-quality-peer-feedback.md) [+W]
+- [Elaborated specific peer feedback from a high-competent peer is perceived as more adequate but elicits more negative affect than other feedback conditions in academic writing revision tasks](../claims/esf-high-competent-peer-more-adequate-more-negative-affect.md) [~W]
+- [Scaffolded dialogic peer feedback produced the highest volume of discourse codes, driven by Challenge and Explore](../claims/sdf-highest-discourse-code-frequencies.md) [+W]
+- [Students receiving concise general peer feedback outperformed students receiving elaborated specific feedback during the treatment phase of writing revision tasks](../claims/cgf-outperformed-esf-during-treatment.md) [~W]
+- [The targeted intervention did not affect untargeted assignment aspects: 13 of 15 control-statement comparisons showed no significant improvement, though peer evaluation worsened for Statements 12–13](../claims/targeted-intervention-spared-untargeted-statements.md) [~W]
 
 ## Related Patterns
 - [Collaborative Evaluation](collaborative-evaluation.md)

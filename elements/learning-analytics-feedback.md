@@ -13,7 +13,7 @@ generated:
 # Learning Analytics-Driven Feedback
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 92 claims (33 for, 42 mixed, 17 against) · 77 studies (23 review, 19 associational, 9 design, 9 theoretical, 8 causal, 8 qualitative, 1 quant-synthesis), `q1`–`q3` · 5 of 77 report an effect size · 89 claims rest on one study
+> **Evidence** · 93 claims (33 for, 43 mixed, 17 against) · 78 studies (23 review, 19 associational, 9 causal, 9 design, 9 theoretical, 8 qualitative, 1 quant-synthesis), `q1`–`q3` · 5 of 78 report an effect size · 90 claims rest on one study
 
 ## Description
 In face-to-face instruction, a teacher can visually notice disengagement or confusion; a distance instructor cannot, and many learners fail to recognize their own need for help or fail to seek it even when it is available ([Baker & Inventado, 2016](https://edtechbooks.org/lidtfoundations/educational_data_mining_and_learning_analytics)). Educational data mining (EDM) and learning analytics (LA) address this by mining the large amounts of interaction data online and distance courses generate — content-management, discussion-forum, gradebook, and clickstream data — to build models that predict which learners are at risk and to surface feedback that would otherwise depend on an instructor noticing in person.
@@ -139,6 +139,7 @@ These models feed three uses that benefit learners directly: **automated feedbac
 - [Ninth-grade grades, course failures, absences and on-track status predicted graduation for English learners in Chicago more accurately than English proficiency level or interrupted schooling](../claims/course-performance-more-predictive-than-ell-indicators.md) [~W]
 - [Nine college writing instructors who tried an automated writing-feedback tool asked for clearer and shorter feedback, control over its measures and targets, less added workload and a simpler interface](../claims/wat-c-four-design-priorities-instructor-focus-groups.md) [~W]
 - [A decision tree built on tutoring log data distinguished unproductive from productive persistence in online maths practice only modestly better than chance](../claims/j48-model-distinguishes-wheel-spinning-productive-persistence.md) [-W]
+- [Blocked navigation events predict a substantially lower intervention effect for affected students.](../claims/blocked-navigation-predicts-lower-intervention-effect.md) [~W]
 
 ## The evidence by question
 

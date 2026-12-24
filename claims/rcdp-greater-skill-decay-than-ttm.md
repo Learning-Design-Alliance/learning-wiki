@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: wang-xiaoxue-2024
     resource: "https://doi.org/10.1080/07853890.2023.2301596"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Score decay from post-training to one-year follow-up was significantly greater in the RCDP group (5.0) than in the TTM group (2.00; z = 3.49, p < .001). The RCDP group had scored higher right after training (92.00 vs 88.00, p < .001), and the groups did not differ at one year (86.00 vs 85.50, p = .59). [→ Wang Xiaoxue 2024](#wang-xiaoxue-2024)

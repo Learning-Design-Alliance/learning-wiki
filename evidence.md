@@ -12,8 +12,8 @@ The wiki holds **25,986 distinct studies** behind 106,969 claims. What they add 
 - **Few print an effect size.** 7,421 of 25,986 studies (29%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
 - **Strong work is not only trials.** 2,775 studies are rated `r3`, done well for their kind; 1,817 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
 - **Most findings stand alone.** 98% of claims rest on one study; a finding reported once, in one setting, has not been shown to hold elsewhere.
-- **Not all research reaches design.** 78% of studies, and 53% of claims, are cited by a principle, pattern, element, strategy or design; the rest are recorded but not connected to a design decision, either because none has been written or because the finding does not bear on one.
-- **Principles and patterns.** Of 306 pages written in the conditional format, 188 have research testing their central relationship, at least in part, and 118 carry a labelled default design because nothing in the wiki tests it. Their citations of claims are 2% strong, 32% moderate and 66% weak, and 54% supporting, 40% conditional and 5% against.
+- **Not all research reaches design.** 79% of studies, and 54% of claims, are cited by a principle, pattern, element, strategy or design; the rest are recorded but not connected to a design decision, either because none has been written or because the finding does not bear on one.
+- **Principles and patterns.** Of 306 pages written in the conditional format, 188 have research testing their central relationship, at least in part, and 118 carry a labelled default design because nothing in the wiki tests it. Their citations of claims are 2% strong, 30% moderate and 68% weak, and 54% supporting, 40% conditional and 6% against.
 
 These figures describe two things at once: what education research has produced, and what this wiki has collected so far. As inclusion is held to a higher standard the second will move; the first is why it has to.
 
@@ -116,7 +116,7 @@ Of the 42 claims cited from 50 or more pages, **0 rest on one study or none**.
 
 Claims cited as support on some pages and as counter-evidence on others (`[+]` and `[-]` markers on the same claim). The disagreement is in how pages use the claim, which is often the point: a boundary condition cited against a strategy it limits. It is still where a reader should look twice.
 
-1214 claims are cited both ways.
+1231 claims are cited both ways.
 
 | Claim | For | Mixed | Against | Studies |
 |---|---|---|---|---|
@@ -147,7 +147,7 @@ Each page that cites claims carries its own profile under its title. Summarised 
 
 | Kind | Pages | Citing a claim | Median studies behind a citing page | Citing pages whose claims have no studies |
 |---|---|---|---|---|
-| [principles](principles/index.md) | 175 | 175 | 45 | 0 |
+| [principles](principles/index.md) | 175 | 175 | 46 | 0 |
 | [elements](elements/index.md) | 1,086 | 815 | 2 | 0 |
 | [patterns](patterns/index.md) | 131 | 131 | 29 | 0 |
 | [strategies](strategies/index.md) | 21,189 | 15,593 | 1 | 0 |

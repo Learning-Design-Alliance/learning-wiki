@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2014
+source_checked: 2026-12-24
 sources:
   - id: boet-sylvain-2014
     resource: "https://doi.org/10.1007/s12630-014-0143-8"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` All five studies measuring patient outcomes (Kirkpatrick Level 4) found at least some improved patient outcomes after simulation CRM training, but only one found a clearly significant impact on patient mortality. [→ Boet Sylvain 2014](#boet-sylvain-2014)

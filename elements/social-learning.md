@@ -13,7 +13,7 @@ generated:
 # Social Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 34 claims (20 for, 11 mixed, 3 against) · 32 studies (10 causal, 8 qualitative, 5 quant-synthesis, 3 review, 3 associational, 2 theoretical, 1 design), `q1`–`q4` · 6 of 32 report an effect size · 32 claims rest on one study
+> **Evidence** · 35 claims (20 for, 12 mixed, 3 against) · 32 studies (10 causal, 8 qualitative, 5 quant-synthesis, 3 review, 3 associational, 2 theoretical, 1 design), `q1`–`q4` · 6 of 32 report an effect size · 33 claims rest on one study
 
 ## Description
 Social learning is the element in which interaction with peers, models, or communities is treated as a direct source of learning.
@@ -58,6 +58,7 @@ Social learning is the element in which interaction with peers, models, or commu
 - [Teamwork communication pedagogy through electronic networking sites increased student interest in learning](../claims/teamwork-electronic-networking-increased-interest.md) [+W]
 - [Both Dutch and Finnish pupils felt they had learned about the other culture and found interacting with pupils of a different cultural background interesting](../claims/tila-intercultural-gains-both-groups.md) [+W]
 - [For pupils eligible for free school meals, Youth United uniformed groups in school showed no evidence of benefit for attainment, self-confidence or teamwork](../claims/youth-united-fsm-subgroup-no-positive-impact.md) [-W]
+- [Competitive attitudes toward the observed player predict memory strength in experiential but not observational learning](../claims/competitiveness-predicts-memory-experiential-only.md) [~W]
 
 ## The evidence by question
 - *Does structured cooperative group work raise achievement more than individualistic, competitive or traditional whole-class instruction?* [Cooperative Learning Improves Achievement](../claims/cooperative-learning-improves-achievement.md) [+S]

@@ -14,7 +14,7 @@ grain_size: unit
 # Project-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (24 for, 9 mixed) · 31 studies (15 causal, 5 qualitative, 4 quant-synthesis, 4 review, 3 design), `q1`–`q4` · 10 of 31 report an effect size · 30 claims rest on one study
+> **Evidence** · 37 claims (25 for, 12 mixed) · 32 studies (15 causal, 5 quant-synthesis, 5 qualitative, 4 review, 3 design), `q1`–`q4` · 11 of 32 report an effect size · 34 claims rest on one study
 
 ## Description and scope
 
@@ -120,6 +120,13 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [IT students randomly assigned to project-based learning in role-balanced teams placed themselves at higher teamwork levels on a Q-sort than traditionally taught students (Cramér's V 0.385–0.430)](../claims/pjbl-teamwork-skills-significant-it-students.md) [+M] — attached 2026-12-23 from Spirina Ye et al. (2026), which proposed "PjBL effectiveness depends on the combination of purposeful Belbin-based team formation, authentic industry tasks, and reflection, not on project work alone"; tests this page's relationship.
 - [IT students in a project-based course averaged 83.4% on the course post-test, up from 67.0%, against 69.6%, up from 65.9%, for traditionally taught students](../claims/pjbl-academic-performance-gain-it-students.md) [+M] — attached 2026-12-23 from Spirina Ye et al. (2026), which proposed "PjBL effectiveness depends on the combination of purposeful Belbin-based team formation, authentic industry tasks, and reflection, not on project work alone"; tests this page's relationship.
 - [A 16-week project-based C-STEAM science course raises primary students' enjoyment, curiosity, and engagement and lowers boredom relative to regular science instruction](../claims/c-steam-course-raises-enjoyment-curiosity-engagement-lowers-boredom.md) [+W] — attached 2026-12-23 from Yu L et al. (2026), which proposed "The 6C Instructional Design Model: six sequential stages for embedding cultural heritage in project-based STEAM".
+
+## Claims
+
+- [The effect of project-based learning on English proficiency was larger in secondary school studies (d = 1.29) than in college studies (d = 0.37)](../claims/pjbl-effect-moderated-by-education-level.md) [~W]
+- [Project-based learning was the most frequently studied SEITLA approach but showed a modest significant effect (g = 0.44)](../claims/seitla-project-based-modest-effect.md) [+W]
+- [The effect of project-based learning on English proficiency differs by learners' level of proficiency](../claims/pjbl-effect-moderated-by-proficiency-level.md) [~W]
+- [No interactive effect between learning model (PjBeL vs DeL) and academic procrastination (LAP vs HAP) on achievement or critical thinking](../claims/no-interaction-model-procrastination.md) [~W]
 
 ## Related Patterns
 - [Problem-Based Learning](../patterns/problem-based-learning.md): centres on resolving a problem; a tangible product and public presentation are not its defining parts.

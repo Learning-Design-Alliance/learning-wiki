@@ -14,7 +14,7 @@ grain_size: unit
 # Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 20 claims (12 for, 8 mixed) · 17 studies (11 causal, 4 quant-synthesis, 1 qualitative, 1 design), `q1`–`q3` · 9 of 17 report an effect size · 18 claims rest on one study
+> **Evidence** · 21 claims (13 for, 8 mixed) · 17 studies (11 causal, 4 quant-synthesis, 1 qualitative, 1 design), `q1`–`q3` · 10 of 17 report an effect size · 19 claims rest on one study
 
 ## Description and scope
 
@@ -116,6 +116,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Pre-service biology teachers' self-reported motivational orientations to implement language-sensitive biology instruction rose strongly from before to after a seminar training the Plan–Teach–Reflect Cycle of ePCK](../claims/ptr-cycle-training-enhances-motivational-orientations.md) [~M]
 - [Expansive learning actions in the meeting followed by and large the theory-predicted order, forming a mini-cycle of two main parts with iterations](../claims/learning-actions-follow-predicted-order-two-parts.md) [~M]
 - [A single meeting of self-regulating pre-service teachers contained an almost complete expansive mini-cycle of learning actions, with all expansive actions except consolidating the new practice](../claims/single-meeting-almost-complete-expansive-mini-cycle.md) [~M]
+
+## Claims
+
+- [Both Direct Instruction and Modeling conditions improved reader-based text quality relative to control on the individual writing task, with large effect sizes](../claims/di-and-modeling-improve-individual-writing-quality-vs-control.md) [+W]
 
 ## Related Patterns
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): a broader modeling, coaching and fading design for any expert practice; this pattern fixes the sequence for producing a text and adds explicit field-building and genre analysis.

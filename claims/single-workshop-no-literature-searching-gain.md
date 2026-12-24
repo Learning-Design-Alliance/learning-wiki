@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: kyriakoulis-konstantinos-2016
     resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` A single 2-hour workshop in EBM literature searching skills produced no significant improvement in overall EBM literature searching skills at one week post-intervention (10.51 vs. 10.50, P=0.99). [→ Kyriakoulis Konstantinos 2016](#kyriakoulis-konstantinos-2016)

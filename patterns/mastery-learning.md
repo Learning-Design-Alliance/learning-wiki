@@ -30,7 +30,7 @@ grain_size: unit
 # Mastery Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 41 claims (19 for, 20 mixed, 2 against) · 50 studies (27 causal, 10 quant-synthesis, 4 review, 3 theoretical, 2 associational, 2 qualitative, 2 design), `q1`–`q4` · 13 of 50 report an effect size · 29 claims rest on one study
+> **Evidence** · 45 claims (22 for, 21 mixed, 2 against) · 52 studies (29 causal, 10 quant-synthesis, 4 review, 3 theoretical, 2 associational, 2 qualitative, 2 design), `q1`–`q4` · 13 of 52 report an effect size · 33 claims rest on one study
 
 ## Description and scope
 
@@ -161,6 +161,10 @@ This pattern is scoped to cumulative units with a definable check. Performances 
 - [Gender did not significantly influence the achievement of Nigerian SS1 students taught the mole concept with mastery learning instructional strategy.](../claims/mastery-learning-gender-no-significant-effect-mole-concept.md) [~W]
 - [Mastery learning has an effect of ES = 0.58 across nine meta-analyses in Hattie (2009); an earlier synthesis reported .94 in elementary school, .72 in high school, and .65 in college](../claims/mastery-learning-effect-size-levels.md) [+W]
 - [After training in mastery learning, high school mathematics teachers made room for feedback and corrective work mainly by spending less class time on reviewing homework and independent practice](../claims/time-reallocated-across-instructional-functions.md) [~W]
+- [Seventh graders required to restudy missed quiz items reach higher chapter scores than classmates who are quizzed without feedback or restudy](../claims/mastery-learning-raises-chapter-achievement-sailing-seventh-grade.md) [+W]
+- [Mastery students retain more after four days than nonmastery students, but use more learning time to do so](../claims/mastery-learning-higher-retention-more-time-four-days.md) [+W]
+- [Seventh graders under mastery conditions learn more items per hour than classmates under nonmastery conditions](../claims/mastery-learning-more-items-per-hour-sailing-seventh-grade.md) [+W]
+- [Retention scores of mastery learning students fall significantly below their posttest scores in circle geometry](../claims/mastery-learning-retention-decline-circle-geometry.md) [~M]
 
 ## Related Patterns
 - [Game-Based Mastery Learning (e.g., Duolingo Pattern)](game-based-mastery-learning.md)

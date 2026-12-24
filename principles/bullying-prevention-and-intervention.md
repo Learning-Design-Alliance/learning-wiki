@@ -13,7 +13,7 @@ generated:
 # Bullying Prevention and Intervention
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 38 claims (27 for, 9 mixed, 2 against) · 24 studies (7 causal, 6 associational, 5 review, 3 quant-synthesis, 2 design, 1 theoretical), `q1`–`q4` · 7 of 24 report an effect size · 38 claims rest on one study
+> **Evidence** · 40 claims (27 for, 11 mixed, 2 against) · 25 studies (7 causal, 6 review, 6 associational, 3 quant-synthesis, 2 design, 1 theoretical), `q1`–`q4` · 7 of 25 report an effect size · 40 claims rest on one study
 
 ## Conditional relationship
 
@@ -143,6 +143,8 @@ Bullying rated by teachers, bullying reported by students, fear of bullying, bys
 - [No reliable difference in self-reported anxiety or depression was detected a month after junior high students received brief bystander bullying training, compared with a wait-list group](../claims/stac-anxiety-decrease-trend.md) [-W]
 - [Junior high students given brief bystander bullying training gained no reliably more in self-rated knowledge and confidence to intervene than wait-list students at the same school, as both groups rose](../claims/stac-knowledge-confidence-increase-both-groups-carryover.md) [~W]
 - [A month after brief bystander training, 70% of trained junior high students reported having seen bullying in the past month, against 39% of wait-list students](../claims/stac-increases-ability-identify-bullying.md) [~W]
+- [Schools with Playworks programs show more physical activity, less bullying, and more attentive students than schools without](../claims/playworks-impact-findings.md) [~W]
+- [Junior high students given brief bystander training did not reliably differ from wait-list students in reported use of four strategies for stopping bullying a month later](../claims/stac-strategy-use-no-group-differences.md) [~W]
 
 ## Related Principles
 - [Character Education](character-education.md) — schoolwide relationship-focused, non-punitive climate is a preventive foundation bullying-specific intervention builds on

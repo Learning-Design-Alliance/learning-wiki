@@ -27,7 +27,7 @@ sources:
 # Multimedia Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 152 claims (71 for, 77 mixed, 4 against) · 163 studies (109 causal, 20 review, 19 quant-synthesis, 7 associational, 5 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 61 of 163 report an effect size · 118 claims rest on one study
+> **Evidence** · 163 claims (75 for, 83 mixed, 5 against) · 169 studies (112 causal, 21 quant-synthesis, 21 review, 7 associational, 5 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 63 of 169 report an effect size · 129 claims rest on one study
 
 ## Conditional relationship
 
@@ -237,6 +237,17 @@ A learning-phase preference, immediate recall, explanation of a mechanism, delay
 - [Prospective teachers at one Indian college who were taught a mathematics course with a slide package using animation, video and audio scored higher on the authors' post-test than those taught with the usual active learning method](../claims/multimedia-package-higher-posttest-mathematics-prospective-teachers.md) [~W]
 - [High-achieving Indonesian tenth graders who learned about renewable energy from a video-based biology website scored higher on a knowledge test than those taught the same content conventionally](../claims/eav-biology-website-improved-knowledge-high-achievers.md) [~W]
 - [Practical engineering students randomly assigned to learn the transistor from teacher-presented animation scored higher than peers taught with static diagrams, on both higher-order and lower-order problems](../claims/animation-bjt-larger-gains-higher-order-than-lower-order.md) [+W]
+- [Dynamic ultrasound images produce higher overall theory test scores than static images in abdominal sonography training](../claims/dynamic-images-higher-overall-ultrasound-theory-scores.md) [+W]
+- [For undergraduates who missed the pretest problem, a diagram in a probability lesson raised posttest scores only when they read the lesson twice and the text repeated the diagram's information](../claims/diagram-redundant-text-benefit-pretest-incorrect-read-twice.md) [~W]
+- [The dynamic-over-static advantage appears when both formats are presented on the same medium (computers), and reverses when media differ between formats](../claims/media-comparison-moderates-dynamic-static-effect.md) [~W]
+- [Twenty of 36 reviewed articles tested or recommended Mayer's multimedia learning principles, which the review treats as the foundation of the content domain](../claims/mayer-principles-foundation-content-domain-postgraduate-me.md) [+W]
+- [Adding redundant onscreen text shifts visual attention from animation to text, and higher-germane-load students dwell longer on the animation](../claims/dwell-time-on-animation-sensitive-to-ecl-and-gcl.md) [-W]
+- [Simplified diagrams best supported factual learning: simplified-diagram learners outperformed detailed-diagram and text-only learners on general knowledge and memory](../claims/simplified-diagrams-best-factual-learning.md) [~W]
+- [Purely decorative pictures show no significant advantage for spoken over printed text](../claims/modality-effect-not-significant-decorative-pictures.md) [~W]
+- [Multimedia initial instruction lowers students' perceived difficulty of problems across instruction, practice, and posttest phases](../claims/multimedia-instruction-lowers-perceived-difficulty.md) [~W]
+- [Spoken text with pictures beats printed text when the system sets the pace but not significantly when learners do](../claims/modality-effect-system-paced-not-self-paced-70-comparisons.md) [~W]
+- [Visuals improved fourth graders' scores on the understanding-the-problem step](../claims/visuals-improve-understanding-the-problem-step.md) [+W]
+- [Multimedia initial instruction, but not multimedia feedback, increases students' spontaneous diagram generation across learning phases](../claims/multimedia-instruction-increases-spontaneous-drawings.md) [+W]
 
 ## Related Principles
 - [Modality Principle](modality.md)

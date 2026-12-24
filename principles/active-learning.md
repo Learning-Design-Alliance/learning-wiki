@@ -63,7 +63,7 @@ sources:
 # Active Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 125 claims (76 for, 45 mixed, 4 against) · 108 studies (59 causal, 13 quant-synthesis, 11 review, 11 associational, 7 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 20 of 108 report an effect size · 112 claims rest on one study
+> **Evidence** · 140 claims (83 for, 51 mixed, 6 against) · 117 studies (63 causal, 14 quant-synthesis, 14 associational, 12 review, 7 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 22 of 117 report an effect size · 127 claims rest on one study
 
 ## Conditional relationship
 
@@ -259,6 +259,21 @@ Every claim this page cites is in the model above or under Further evidence (re-
 - [Secondary students taught economics concepts through demonstrations they took part in scored higher on a multiple-choice test than students taught the same topics by lecture](../claims/demonstration-more-effective-than-lecture-economics-borno.md) [+W]
 - [Singapore secondary classes taught algebra with networked, function-based generative activities gained more on an algebra test than traditionally taught classes in a comparable school](../claims/function-based-generative-intervention-improved-2010-algebra-gains.md) [+W]
 - [First-year engineering students who took a single-use camera apart proposed workable redesigns of it more often than students who had a lecture on the same camera](../claims/daa-transfer-variant-design-controlled-prior-knowledge.md) [+W]
+- [Assisted active learning develops better comprehension than regular instruction, measured by score and concentration factor changes](../claims/active-learning-better-comprehension-concentration-factor.md) [+W]
+- [Active instruction raises college humanities and social science students' assessment scores by about half a standard deviation compared with traditional lecturing](../claims/active-learning-hss-achievement-gain-0-489.md) [+W]
+- [Assessment type significantly moderates the effect of active instruction, with concept inventories showing the highest effect](../claims/assessment-type-moderates-active-learning-hss.md) [~W]
+- [Constructively engaged students earn higher post-test and final grades than active, passive, or interactive profiles (adjusted p ≤ 0.01), with no differences on pre-tests or teamwork](../claims/constructive-engagement-higher-posttest-final-grades.md) [+W]
+- [Upper-level courses benefit more from active instruction than introductory courses in humanities and social sciences](../claims/course-level-moderates-active-learning-hss.md) [~W]
+- [Discussion-based active learning produced significantly higher paraphrased- and verbatim-question performance than lecture-based passive learning](../claims/discussion-beats-lecture-paraphrased-verbatim.md) [+W]
+- [Students in active classrooms report a lower feeling of learning than students in passive lectures](../claims/active-learning-lower-fol-randomized-crossover.md) [~W]
+- [No significant differences between cohorts in understanding and analysis categories, and no difference between discussion and lecture overall](../claims/gram-stain-no-difference-understanding-analysis.md) [-W]
+- [Discussion-based active learning produced significantly higher transfer-question performance than lecture-based passive learning](../claims/discussion-beats-lecture-transfer-items.md) [+W]
+- [Substituting open-ended performance tasks alone produced no significant quantitative-reasoning gains in Study 1](../claims/study1-performance-tasks-alone-no-qr-gains.md) [~W]
+- [Peer instruction improves student scores and comprehension compared with traditional lecture and with self-explanation](../claims/peer-instruction-improves-scores-comprehension.md) [+W]
+- [Intervention type does not significantly moderate the effect of active instruction, though this null finding warrants caution](../claims/intervention-type-not-significant-moderator-hss.md) [~W]
+- [The highly structured active-learning conditions outperformed the less-structured original format only on low-level recall items](../claims/structured-active-learning-outperformed-original-low-level-only.md) [~W]
+- [In a random sample of introductory college biology courses, the weekly frequency of active-learning exercises is not associated with student learning gains on natural selection](../claims/active-learning-frequency-no-association-typical-instructors.md) [-W]
+- [Students scored 69–74% correct on conceptually challenging exam items closely related to the Lecture-Tutorials, above typical lecture-alone performance](../claims/high-exam-item-scores-related-lecture-tutorials.md) [+W]
 
 ## Related Principles
 - [Guided Practice](guided-practice.md)

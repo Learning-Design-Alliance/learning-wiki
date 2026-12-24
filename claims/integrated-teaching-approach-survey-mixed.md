@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: mixed
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: chen-xiaolin-2026
     resource: "https://doi.org/10.1186/s12909-026-09074-1"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` On a five-point survey, residents in the integrated group rated the teaching higher for raising learning interest (4.54 ± 0.09 vs. 3.81 ± 0.13, p = 0.000), helping them understand and manage diseases (4.43 ± 0.10 vs. 4.07 ± 0.14, p = 0.040), and developing clinical reasoning (4.61 ± 0.07 vs. 4.12 ± 0.13, p = 0.001). [→ Chen Xiaolin 2026](#chen-xiaolin-2026)

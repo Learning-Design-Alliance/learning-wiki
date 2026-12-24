@@ -13,7 +13,7 @@ generated:
 # Four-Phase Model of Interest Development
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 36 claims (21 for, 14 mixed, 1 against) · 36 studies (23 causal, 5 associational, 4 theoretical, 2 quant-synthesis, 1 review, 1 design), `q1`–`q3` · 11 of 36 report an effect size · 33 claims rest on one study
+> **Evidence** · 40 claims (22 for, 17 mixed, 1 against) · 37 studies (24 causal, 5 associational, 4 theoretical, 2 quant-synthesis, 1 review, 1 design), `q1`–`q3` · 12 of 37 report an effect size · 37 claims rest on one study
 
 ## Description
 Interest, distinct from effort, is a source of intrinsic motivation: when students learn from interest rather than pure effort, they devote more attention to the topic and tend to use more thoughtful learning strategies ([Hidi & Renninger, 2006](https://doi.org/10.1207/s15326985ep4102_4); Hidi, 2001). The distinction between interest and effort is often artificial in practice — the two commonly blend, as when a student works hard at a skill they also genuinely enjoy — but the useful instructional target is to draw on interest as much as possible so that required effort stays within a reasonable, sustainable range.
@@ -90,6 +90,10 @@ The model is widely cited but only partially validated: it has received limited 
 - [Students who worked with a partner for part of a fractions tutoring unit reported more interest in it than students who worked only alone, and no reliable difference from those always paired](../claims/mixed-condition-higher-situational-interest-than-individual-only.md) [~W]
 - [Students taught energy through an interest-development intervention reported higher situational interest than students taught from the standard textbook](../claims/interest-intervention-energy-situational-interest.md) [+W] — attached 2026-12-24 from Toli et al. (2021), which proposed "Two-phase model of situational interest development (triggering and maintaining) as a framework for designing science instruction".
 - [Junior high students taught energy through a two-phase interest-development intervention achieved significantly better learning outcomes than textbook-taught controls](../claims/interest-intervention-energy-learning-outcomes.md) [+W] — attached 2026-12-24 from Toli et al. (2021), which proposed "Two-phase model of situational interest development (triggering and maintaining) as a framework for designing science instruction".
+- [Adolescents show higher target-detection sensitivity (d-prime) for high-interest than low-interest stimuli, with better performance in the right hemifield](../claims/interest-boosts-adolescent-detection-sensitivity.md) [+W]
+- [Student attributes showed no main effects on outcomes except interest in science in graphing, and did not interact with sequence](../claims/attributes-no-interaction-with-sequence.md) [~W]
+- [When integration was limited (multidisciplinary PE–science sequences), students had higher Maintained-SI Feelings in the disciplinary PE sequence than in the multidisciplinary sequence](../claims/multidisciplinary-pe-lowered-maintained-si-feelings.md) [~W]
+- [Triggered interest is a significantly stronger predictor of test achievement than planned effort only for the CPT](../claims/triggered-interest-stronger-than-planned-effort-cpt.md) [~W]
 
 ## Related Theories
 - [ARCS Model of Motivational Design](arcs-model.md) — Keller's Attention category operationalizes the triggering and maintaining of situational interest as design tactics

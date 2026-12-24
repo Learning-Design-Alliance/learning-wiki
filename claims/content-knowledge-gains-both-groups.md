@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-24
 sources:
   - id: xanthou-2011
     resource: "https://eric.ed.gov/?id=EJ962609"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Classes taught science through English and classes taught it in Greek both improved on science content tests (all p = .000), and no reliable post-test difference between them was detected in either experiment (p = .413 and p = .086) or in both combined (p = .078). [→ Xanthou 2011](#xanthou-2011)

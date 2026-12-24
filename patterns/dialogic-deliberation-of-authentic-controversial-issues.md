@@ -14,7 +14,7 @@ grain_size: unit
 # Dialogic Deliberation of Authentic Controversial Issues
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (19 for, 7 mixed, 3 against) · 21 studies (12 causal, 4 review, 3 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 5 of 21 report an effect size · 28 claims rest on one study
+> **Evidence** · 30 claims (20 for, 7 mixed, 3 against) · 21 studies (12 causal, 4 review, 3 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 5 of 21 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -121,6 +121,10 @@ No claim in this wiki tests the whole sequence. No claim tests how long the grou
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Debate Mode: two students argue conflicting understandings with dissonant interaction style and argumentation discourse](../claims/debate-mode-dissonant-argumentation.md) [~W]
+
+## Claims
+
+- [Intervention participants' dialogue utterances became longer and more numerous from initial to final assessment, with significant three-way interactions and control participants declining](../claims/utterance-length-and-number-increase-after-intervention.md) [+W]
 
 ## Related Patterns
 - [Structured Academic Controversy](structured-academic-controversy.md): assigns positions and has students switch sides before seeking a position; this pattern assigns no sides and adds disciplinary grounding and reflection around the dialogue.

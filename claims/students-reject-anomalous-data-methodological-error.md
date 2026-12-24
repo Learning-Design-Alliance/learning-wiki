@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: weak
 newest_evidence: 1993
+source_checked: 2026-12-24
 sources:
   - id: chinn-1993
     resource: "https://doi.org/10.3102/00346543063001001"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r3` · `q2`
-> **Currency** · newest study 1993 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1993 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Undergraduates in a chemistry laboratory asserted that their own correct, belief-contradicting data were in error, attributing them to methodological error. [→ Chinn 1993](#chinn-1993)

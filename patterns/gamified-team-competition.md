@@ -14,7 +14,7 @@ grain_size: unit
 # Gamified Team Competition
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (17 for, 10 mixed, 1 against) · 21 studies (11 causal, 3 review, 3 design, 2 associational, 1 quant-synthesis, 1 qualitative), `q1`–`q3` · 1 of 21 report an effect size · 28 claims rest on one study
+> **Evidence** · 29 claims (17 for, 11 mixed, 1 against) · 22 studies (12 causal, 3 review, 3 design, 2 associational, 1 quant-synthesis, 1 qualitative), `q1`–`q3` · 2 of 22 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -112,6 +112,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [In one trial, Grade 11 students taught with Teams-Games-Tournament score higher in mathematics understanding after five weeks than a conventionally taught group](../claims/tgt-improves-mathematics-understanding.md) [+W]
 - [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics communication than a conventionally taught group, but the two groups' mean scores were almost equal five weeks after it stopped](../claims/tgt-improves-mathematics-communication.md) [+W]
 - [Five weeks after cooperative Teams-Games-Tournament lessons stopped, Grade 11 students' lead over a conventionally taught group in mathematics understanding and communication had gone](../claims/tgt-gains-not-sustained-after-withdrawal.md) [~W]
+- [Traditional GRAT teams significantly outperformed gamified GRAT teams in the Endocrinology session but not in the CNS session](../claims/endo-grat-traditional-outperformed-gamified.md) [~M]
 
 ## Related Patterns
 - [Team Based Learning](../patterns/team-based-learning.md): also uses persistent teams, but the team work is organised around readiness checks and application tasks. This pattern organises rounds as a competition between teams, with a shared public score.

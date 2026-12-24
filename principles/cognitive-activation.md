@@ -30,7 +30,7 @@ sources:
 # Cognitive Activation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 49 claims (29 for, 18 mixed, 2 against) · 64 studies (33 causal, 8 review, 6 quant-synthesis, 6 qualitative, 5 theoretical, 4 associational, 2 design), `q1`–`q4` · 17 of 64 report an effect size · 36 claims rest on one study
+> **Evidence** · 52 claims (30 for, 20 mixed, 2 against) · 65 studies (33 causal, 8 review, 6 quant-synthesis, 6 qualitative, 6 theoretical, 4 associational, 2 design), `q1`–`q4` · 18 of 65 report an effect size · 39 claims rest on one study
 
 ## Conditional relationship
 
@@ -177,6 +177,9 @@ Immediate understanding, near transfer, delayed retention and use in the setting
 - [Restudying lecture slides led to better surface-level knowledge on an immediate test than explaining the lecture in a digital message](../claims/restudy-fosters-surface-level-knowledge.md) [~W]
 - [After controlling for highest level completed, students in the self-explanation condition scored higher on near-transfer post-test items than students in the explanatory feedback condition](../claims/self-explanation-advantage-near-transfer-controlling-levels.md) [+W]
 - [Three interviewed students said an active, integrative engineering course stimulated independent and critical thinking despite initial discomfort with the teaching style](../claims/water-module-active-learning-reception.md) [+W]
+- [DIY prediction advantage on transfer is limited to receptive transfer and does not extend significantly to productive or explicit conceptual transfer](../claims/diy-transfer-advantage-limited-to-receptive-task.md) [~W]
+- [High-level tasks reduce the illusion of understanding more effectively than low-level tasks immediately after the intervention](../claims/high-level-tasks-beat-low-level-tasks-immediately.md) [+M]
+- [Elementary-school children learned less when generating examples than when generating predictions, whereas undergraduates learned comparably well in both conditions](../claims/generating-examples-vs-predictions-elementary-undergraduates.md) [~W]
 
 ## Related Principles
 - [Active Learning](active-learning.md) — active learning becomes more valuable when the activity is cognitively demanding rather than merely participatory

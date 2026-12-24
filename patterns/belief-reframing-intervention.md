@@ -14,7 +14,7 @@ grain_size: unit
 # Belief-Reframing Intervention (Wise Psychological Intervention)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 40 claims (25 for, 12 mixed, 3 against) · 27 studies (16 causal, 6 review, 3 design, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 11 of 27 report an effect size · 38 claims rest on one study
+> **Evidence** · 57 claims (36 for, 15 mixed, 6 against) · 34 studies (22 causal, 7 review, 3 design, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 15 of 34 report an effect size · 55 claims rest on one study
 
 ## Description and scope
 
@@ -142,6 +142,23 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [No reliable difference in English or maths was detected between Year 5 pupils given Changing Mindsets growth mindset workshops and pupils given study skills workshops of the same length](../claims/pupil-mindset-workshops-two-months-progress-not-significant.md) [-W]
 - [No reliable difference in Year 5 pupils' beliefs about intelligence was detected ten months after Changing Mindsets workshops for pupils or training for teachers](../claims/mindset-scores-higher-low-security.md) [-W]
 - [Pupils eligible for free school meals agreed less that intelligence is fixed when their teachers had Changing Mindsets training (effect size 0.78), but no reliable difference in their attainment was detected](../claims/fsm-pupils-teacher-training-malleability-understanding.md) [~W]
+- [The intervention showed a selective protective effect against deterioration of math grades at 1-year follow-up (d = .36), driven by math rather than GPA overall.](../claims/explore-your-brain-protective-math-grade-effect.md) [+W]
+- [The mindset shift from the online intervention persisted at four-month follow-up](../claims/growth-mindset-shift-persisted-four-months.md) [+W]
+- [An expanded 50-minute intervention raised fourth-quarter GPA for sixth graders, driven by lower-achievers](../claims/expanded-intervention-raises-fourth-quarter-gpa-study4.md) [+W]
+- [GPA treatment effects among lower-achieving students were smaller in higher-achieving schools (moderation by school achievement level)](../claims/mindset-gpa-effects-smaller-high-achieving-schools.md) [~W]
+- [Growth mindset shifts indirectly increased learning motivation and learning efficacy at posttest and follow-up](../claims/mindset-indirect-effects-motivation-efficacy.md) [+W]
+- [The combined purpose intervention and note closed the writing performance gap between nonnative and native English speakers](../claims/combined-purpose-interventions-closed-nonnative-achievement-gap.md) [+M]
+- [Cross-school variability in the GPA treatment effect was significant while variability in the mindset treatment effect was not](../claims/heterogeneous-gpa-effects-homogeneous-mindset-effects.md) [~W]
+- [A growth-mindset-of-personality workshop reduced retaliatory aggression and increased prosocial behavior among urban high school students](../claims/personality-mindset-workshop-reduced-aggression.md) [+W]
+- [The intervention had no main effect on course-specific motivation (self-concept, self-efficacy, intrinsic and utility values)](../claims/no-intervention-effect-course-specific-motivation.md) [-W]
+- [Brief online growth-mindset interventions produce modest academic gains concentrated among students at risk of underperformance](../claims/online-growth-mindset-intervention-modest-effects.md) [+W]
+- [The purpose intervention showed no significant main effect on writing scores against an active pro-learning control](../claims/no-main-effect-purpose-intervention-active-control.md) [-W]
+- [Prior academic achievement is the most important predictor of growth mindset intervention effectiveness on GPA.](../claims/prior-achievement-predicts-mindset-intervention-effectiveness.md) [~W]
+- [The intervention had no significant total effect on learning motivation, learning efficacy, or school belonging at posttest or follow-up](../claims/no-total-effect-academic-attitudes.md) [-W]
+- [The growth mindset intervention had a small but statistically significant positive effect on GPA.](../claims/small-significant-gpa-effect-of-mindset-intervention.md) [+W]
+- [The reappraisal manipulation persisted subjectively: participants later reported arousal helped performance more and felt less unsure of themselves during the actual GRE](../claims/reappraisal-persists-subjective-experience.md) [+W]
+- [A 25-minute wise deliberate practice intervention improved online math performance for lower-achieving fifth and sixth graders, with no significant main effect](../claims/wise-intervention-improves-math-lower-achievers-study2.md) [+W]
+- [The intervention's effect on math/science course interest and grades was tested as a main effect and as moderated by math/science identity](../claims/interest-intervention-effect-tested-main-effect-and-identity-moderation.md) [+W]
 
 ## Related Patterns
 - [Self-Regulated Learning](../patterns/self-regulated-learning.md): builds planning, monitoring and strategy skills over time, whereas this pattern targets the beliefs that shape whether students use those skills.

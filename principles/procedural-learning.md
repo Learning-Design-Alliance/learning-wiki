@@ -18,7 +18,7 @@ sources:
 # Procedural Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 96 claims (61 for, 32 mixed, 3 against) · 112 studies (63 causal, 19 review, 15 quant-synthesis, 7 theoretical, 5 associational, 2 design, 1 qualitative), `q1`–`q4` · 22 of 112 report an effect size · 82 claims rest on one study
+> **Evidence** · 105 claims (64 for, 38 mixed, 3 against) · 118 studies (68 causal, 19 review, 15 quant-synthesis, 7 theoretical, 5 associational, 3 design, 1 qualitative), `q1`–`q4` · 22 of 118 report an effect size · 91 claims rest on one study
 
 ## Conditional relationship
 
@@ -221,6 +221,15 @@ Accuracy with help, unaided accuracy, speed, delayed retention, choice among pro
 - [Medical technical assistant trainees ordered the steps of a radiology procedure more accurately after a computer simulation than before it, in one study without a control group](../claims/simulation-radiology-training-improves-procedural-sequencing.md) [~W]
 - [Robotic surgery trainees with higher simulator suturing scores were faster and more accurate with the needle, but did not differ significantly on the score's other components](../claims/suture-components-group-discrimination.md) [~W]
 - [The case-specific model group outperformed the generic-anatomy group on the first 3D-printed training procedure, but scores were similar on the second procedure](../claims/first-training-procedure-advantage-case-specific-models.md) [~W]
+- [First attempt success improves at follow-up but not immediately after simulation training, suggesting continued practice is needed](../claims/delayed-first-attempt-success-improvement.md) [+W]
+- [Mechanism-guided practice improves badminton skill acquisition more than level-only feedback alone](../claims/mechanism-guided-practice-improves-skill-acquisition.md) [+W]
+- [Random (high contextual interference) practice impairs acquisition performance relative to blocked practice, with the interference present from the first trial](../claims/ci-random-practice-slows-acquisition.md) [~W]
+- [After MR simulator training, operation time decreased from 4.08 ± 1.96 min to 2.07 ± 0.92 min (p = 0.0001).](../claims/mr-training-reduced-operation-time.md) [~W]
+- [Simulation-trained students performed lumbar punctures faster than bedside-trained students, though the difference was not statistically significant](../claims/ar-simulation-shorter-procedure-duration.md) [~W]
+- [Video access improved performance on specific individual OSCE criteria for lower limb examination and diabetes history taking](../claims/video-access-improves-individual-osce-criteria.md) [+W]
+- [The proficiency-based training program is resistant to skills decay over 3-5 weeks for both training approaches](../claims/proficiency-based-training-resistant-skills-decay.md) [~W]
+- [Training on identical 3D-printed models produced faster early skill acquisition with a learning-curve plateau around procedure five, while varied models showed slower improvement without a clear plateau.](../claims/identical-models-faster-early-acquisition-plateau.md) [~W]
+- [No between-group difference in thyroid examination performance after video access, with both groups performing at a uniformly high standard](../claims/no-video-effect-thyroid-examination.md) [~W]
 
 ## Related Principles
 - [Explicit Instruction](direct-instruction.md) — often supplies the visible model and sequence that procedural learning needs

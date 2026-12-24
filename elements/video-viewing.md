@@ -13,7 +13,7 @@ generated:
 # Guided Video Viewing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 24 claims (16 for, 7 mixed, 1 against) · 19 studies (13 causal, 3 associational, 2 review, 1 qualitative), `q1`–`q3` · 4 of 19 report an effect size · 24 claims rest on one study
+> **Evidence** · 27 claims (16 for, 9 mixed, 2 against) · 20 studies (14 causal, 3 associational, 2 review, 1 qualitative), `q1`–`q3` · 4 of 20 report an effect size · 27 claims rest on one study
 
 ## Description
 
@@ -90,6 +90,9 @@ In practice, learners watch together in class or individually on their own devic
 - [Teacher students shown humorous fish videos just before a fish dissection reported less disgust than those shown a life-history film](../claims/humor-video-reduces-pre-dissection-disgust.md) [~W]
 - [Video-based instruction produces significantly better practical performance than conventional instruction in learning surgical hand disinfection (d=0.943)](../claims/video-instruction-better-practical-performance-hand-disinfection.md) [+M] — attached 2026-12-24 from Weber Uwe et al. (2016), which proposed "Two-minute video-based instruction sequence for surgical hand disinfection"; tests this page's relationship.
 - [After seeing both, 60% of medical students preferred a video to a live lesson for learning surgical hand disinfection](../claims/students-prefer-video-instruction-hand-disinfection.md) [+W] — attached 2026-12-24 from Weber Uwe et al. (2016), which proposed "Two-minute video-based instruction sequence for surgical hand disinfection".
+- [Extrovert Iranian EFL learners learn vocabulary similarly from instructional and authentic video materials](../claims/no-video-type-difference-extroverts.md) [~W]
+- [Viewing captioned instructional videos does not significantly improve EFL learners' content comprehension compared to viewing without captions.](../claims/captions-no-effect-content-comprehension-efl.md) [-W]
+- [Introvert Iranian EFL learners benefit more from authentic than from instructional video materials](../claims/introverts-benefit-more-from-authentic-video.md) [~W]
 
 ## Related Elements
 

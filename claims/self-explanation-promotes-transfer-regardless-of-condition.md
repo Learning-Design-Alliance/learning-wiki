@@ -9,6 +9,7 @@ generated:
   at: 2026-12-05
 evidence_strength: moderate
 newest_evidence: 2006
+source_checked: 2026-12-24
 sources:
   - id: rittle-johnson-2006
     resource: "https://onlinelibrary.wiley.com/journal/14678624"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2006 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Children prompted to self-explain solved more novel transfer problems correctly than children not prompted to explain (d = 0.38), with no effect of instruction on transfer and no effect of test time. [→ Rittle-Johnson 2006](#rittle-johnson-2006)

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: pandey-a-2018
     resource: "https://doi.org/10.1001/jamapediatrics.2018.0232"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Meta-analysis of 19 studies measuring SR via task performance scores found a statistically significant pooled effect favoring intervention (d = 0.42; 95% CI, 0.32-0.53). [→ Pandey A 2018](#pandey-a-2018)

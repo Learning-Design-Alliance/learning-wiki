@@ -22,7 +22,7 @@ sources:
 # Peer Discussion
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 35 claims (16 for, 18 mixed, 1 against) · 50 studies (22 causal, 11 quant-synthesis, 9 review, 4 associational, 2 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 14 of 50 report an effect size · 21 claims rest on one study
+> **Evidence** · 39 claims (17 for, 21 mixed, 1 against) · 54 studies (24 causal, 11 quant-synthesis, 10 review, 4 associational, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 14 of 54 report an effect size · 25 claims rest on one study
 
 ## Conditional relationship
 
@@ -121,6 +121,10 @@ An immediate isomorphic-question gain, delayed retention, transfer to an unfamil
 - [Scripted groups kept more closely than unscripted groups to the prescribed order of grounding discussions before group activities, most closely with the structured interface](../claims/script-improves-adherence-activity-order.md) [+W]
 - [Quality of explanations is higher in groups containing above-average students than in groups without them](../claims/group-expertise-raises-explanation-quality.md) [~W]
 - [Item-level analysis found statistically significant score rises on 9 of 10 peer instruction questions from pre-test to post-test in one group with no comparison group, after Holm–Bonferroni correction.](../claims/pi-item-level-improvement-nine-of-ten.md) [+W]
+- [Former group members corrected initially incorrect responses at a conditional probability of .84 versus .25 for control individuals](../claims/conditional-probability-corrected-errors-84-vs-25.md) [+W]
+- [Learning gains after peer discussion reflect more than copying, but revote improvements may overestimate understanding](../claims/pi-peer-discussion-more-than-copying.md) [~M]
+- [Posttest conservation change after a single dyadic discussion is modest, with better performance on the discussed problem than on the second trial](../claims/modest-posttest-change-single-dyadic-discussion.md) [~W]
+- [Peer discussion after individual work and hints increased scientifically correct isobaric-process explanations from 52% to 80%](../claims/peer-discussion-isobaric-explanations-52-to-80.md) [~W]
 
 ## Related Principles
 - [Peer Feedback/Peer Review](peer-learning.md) — feedback is one specific form of peer discussion centered on improvement of work.

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-24
 sources:
   - id: adrian-madsen-2014
     resource: "https://arxiv.org/abs/1403.6522"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In courses taught with ordinary methods, traditional or reformed, the share of expert-like responses fell by 3.7 percentage points on average, though individual courses had positive, zero or negative shifts. [→ Adrian Madsen 2014](#adrian-madsen-2014)

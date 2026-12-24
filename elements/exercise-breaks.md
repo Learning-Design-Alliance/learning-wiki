@@ -13,7 +13,7 @@ generated:
 # Exercise Breaks
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 39 claims (18 for, 18 mixed, 3 against) · 27 studies (10 causal, 8 quant-synthesis, 5 review, 2 design, 1 associational, 1 qualitative), `q1`–`q3` · 8 of 27 report an effect size · 36 claims rest on one study
+> **Evidence** · 49 claims (22 for, 20 mixed, 7 against) · 33 studies (12 causal, 10 quant-synthesis, 7 review, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 10 of 33 report an effect size · 46 claims rest on one study
 
 ## Description
 Exercise breaks are brief (typically 4–20 minute) episodes of moderate-to-vigorous physical activity — movement games, stretching, jumping, or walking — inserted between instructional segments. They function as attention-restoration and consolidation opportunities rather than as fitness interventions, though regular classroom physical activity also contributes to health outcomes.
@@ -90,6 +90,16 @@ Short aerobic activity reliably improves subsequent attention and on-task behavi
 - [Physical competence scores (CAMSA, plank, PACER) rose in children given active breaks, but did not differ significantly from control classes at post-test](../claims/active-breaks-improve-physical-competence-domain.md) [~W] — attached 2026-12-23 from Urbano-Mairena J et al. (2025), which proposed "7-week school-break active breaks program structured as active knowledge work plus progressively adjusted games".
 - [The active breaks program significantly improved the motivation and confidence domain within the experimental group and relative to control at post-test, except intrinsic motivation](../claims/active-breaks-improve-motivation-confidence.md) [+W] — attached 2026-12-23 from Urbano-Mairena J et al. (2025), which proposed "7-week school-break active breaks program structured as active knowledge work plus progressively adjusted games".
 - [Middle school students who attended at least 13 daily classroom physical activity breaks in 4 weeks had better cardiovascular endurance afterwards than control students, but they were a self-selected 37% of the group](../claims/high-adherence-cardiovascular-endurance-effect.md) [~W]
+- [Active breaks do not negatively affect students' attention: no negative effect was found in any included study](../claims/active-breaks-do-not-compromise-attention.md) [+W]
+- [Daily 10-min classroom exercise breaks are feasible to implement in school practice, with a median implementation of 4.4 breaks per week](../claims/classroom-exercise-breaks-feasible-implementation.md) [+W]
+- [A 9-week daily 10-min classroom exercise break program did not improve 9–12-year-old children's cognitive performance in selective attention, inhibition, or memory retrieval](../claims/daily-10-min-exercise-breaks-no-cognitive-improvement.md) [-W]
+- [The authors' hypothesis that acute cognitive effects of short exercise bouts accumulate over time was not confirmed](../claims/acute-exercise-effects-do-not-accumulate-9-weeks.md) [-W]
+- [Acute physical activity interventions produce a moderate overall improvement in cognitive outcomes in adolescents and young adults (Hedges's g = 0.31)](../claims/acute-pa-moderate-cognitive-effect.md) [+W]
+- [Twenty weeks of classroom PA breaks did not improve children's spelling or reading performance in any condition](../claims/pa-breaks-no-spelling-reading-gains.md) [-W]
+- [No reliable difference in fitness was detected between middle school students offered 4 weeks of daily 15-minute classroom activity breaks and control students in a four-class trial](../claims/itt-null-classroom-pa-fitness-effects.md) [-W]
+- [Acute moderate-intensity aerobic exercise improves children's inhibitory control and selectively improves reading achievement](../claims/acute-quantitative-exercise-improves-inhibitory-control-reading.md) [~W]
+- [The three PA break conditions were successfully differentiated on physical exertion and perceived cognitive engagement, with equal pleasure across groups](../claims/pa-break-manipulation-check-validated.md) [~W]
+- [Acute bouts of moderate-to-vigorous PA have transient cognitive benefits during the post-recovery period, with strong evidence](../claims/acute-pa-transient-cognitive-benefits.md) [+W]
 
 ## Related Elements
 - [Attention](attention.md) — the resource exercise breaks restore; schedule breaks against attentional demand, not the clock alone

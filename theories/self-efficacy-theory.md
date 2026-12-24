@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 201 claims (130 for, 66 mixed, 5 against) · 151 studies (62 associational, 51 causal, 22 review, 7 quant-synthesis, 6 design, 2 qualitative, 1 theoretical), `q1`–`q4` · 40 of 151 report an effect size · 198 claims rest on one study
+> **Evidence** · 234 claims (155 for, 74 mixed, 5 against) · 174 studies (67 associational, 62 causal, 24 review, 10 quant-synthesis, 8 design, 2 qualitative, 1 theoretical), `q1`–`q4` · 46 of 174 report an effect size · 231 claims rest on one study
 
 ## Description
 Self-efficacy is "people's beliefs in their ability to perform a course of action required to achieve a specific task" ([Bandura, 1977](https://doi.org/10.1037/0033-295x.84.2.191)). The theory's central claim is specificity: self-efficacy is not a general trait like self-confidence or self-concept, and it is not the same as documented ability. A learner's self-efficacy for "correctly subtracting fractions" is a distinct belief from their self-efficacy for "writing a persuasive essay," even though both might contribute to a broader (and much less predictive) sense of being "good at school" ([Seifert & Sutton, 2018](https://edtechbooks.org/lidtfoundations/motivation_theories_on_learning)). Because self-efficacy beliefs are self-constructed rather than measured, they can diverge from true capability in either direction; the most functional level is at or slightly above actual capacity (Bandura, 1997).
@@ -248,6 +248,39 @@ High self-efficacy for a task produces three effects, each with an upside and a 
 - [Middle school educators who reported more present-centered awareness in fall rated their own teaching efficacy higher in spring, after controlling for their fall efficacy](../claims/awareness-subscales-predict-all-efficacy-domains.md) [~W]
 - [Watching a video of successful weight loss models was followed by no detected change in adults' self-reported physical activity after two months, although their weight loss self-efficacy rose](../claims/no-physical-activity-increase-despite-efficacy-gains.md) [~W]
 - [Adults given a take-home copy of a weight loss modelling video kept gaining weight loss self-efficacy over two months, while those given a take-home relaxation video declined](../claims/take-home-video-review-boosts-self-efficacy.md) [+W]
+- [Dynamic self-efficacy for both accuracy and speed increased linearly across the ten training repetitions](../claims/dynamic-self-efficacy-increased-across-repetitions.md) [+W]
+- [Male students report higher self-efficacy than female students despite similar simulator performance](../claims/gender-self-efficacy-gap-simulator.md) [+W]
+- [Educator attitudes and self-efficacy significantly predicted whether educators instigated engagement with the intervention's online professional development](../claims/educator-attitudes-self-efficacy-predict-instigation-engagement.md) [+W]
+- [Students entering nursing with only high school credits earn the lowest writing grades while reporting similar WSE and anxiety, suggesting inexperienced students over-inflate self-assessed writing self-efficacy](../claims/high-school-entry-lowest-grades-similar-wse.md) [~W]
+- [At-risk lower-secondary students randomly offered Family Group Conferences reported more parental involvement, less teacher hostility, and higher learning self-efficacy and school satisfaction at the end of the school year](../claims/fgc-improves-student-wellbeing-outcomes-rct.md) [+M]
+- [Country-level moderators (PISA, HDI, Education Index) do not significantly moderate the self-efficacy and SES effects on achievement](../claims/no-country-moderators-selfefficacy-ses.md) [~W]
+- [Interprofessional training is associated with significantly better postcourse communication/teamwork self-efficacy for doctors, but not overall or leadership scores](../claims/ip-doctors-communication-teamwork-gain.md) [~W]
+- [Group allocation shows a significant exploratory indirect association with posttest knowledge through self-efficacy, but not through self-regulated learning](../claims/indirect-association-through-self-efficacy-knowledge.md) [+W]
+- [A meta-analysis reports that level of education did not moderate the link between self-efficacy and academic engagement, but its printed statistic would be significant](../claims/education-level-not-moderate-se-engagement.md) [~M]
+- [The most often targeted sources of self-efficacy were mastery, vicarious, and social persuasion experiences in combination](../claims/most-often-targeted-sources-self-efficacy-combination.md) [+W]
+- [Communication and interprofessional skills showed the smallest self-efficacy improvements after SBE, possibly due to a ceiling effect](../claims/sbe-smallest-gains-communication-interprofessional-skills.md) [~W]
+- [Bootstrapped indirect effects confirmed a partial mediation pathway from self-efficacy to Midterm 3 via chatbot usage, but not via proof-review usage](../claims/partial-mediation-self-efficacy-chatbot-pathway.md) [+W]
+- [Metacognitive instruction raised adolescents' task value and self-efficacy for science](../claims/metacognitive-instruction-task-value-self-efficacy.md) [+W]
+- [Trainees' self-efficacy ratings showed discordance with their observed OSCE skills after the different infiltration trainings](../claims/self-efficacy-discordance-with-observed-skills.md) [+W]
+- [She-identifying students show significant self-efficacy gains in all measured course attributes except attention, with test-taking largest](../claims/tbl-ipls-attributes-gains-except-attention.md) [+W]
+- [Higher self-efficacy independently predicts better home-based e-learning behavior in nursing and midwifery undergraduates](../claims/self-efficacy-predicts-hbel-behavior.md) [+W]
+- [Level marking lowered students' self-efficacy most when tasks were marked difficult; the easy and medium markings did not differ significantly from each other](../claims/self-efficacy-gap-expands-with-difficulty-marking.md) [+W]
+- [She-identifying students show significant self-efficacy gains in three of four Bandura sources but not vicarious learning](../claims/tbl-ipls-three-of-four-sources-gain-she-students.md) [+W]
+- [Academic self-efficacy was the strongest single psychosocial predictor of college students' academic achievement among nine constructs](../claims/self-efficacy-strongest-predictor-college-achievement.md) [+W]
+- [Specific self-efficacy mediates a positive indirect effect of positive feedback on subsequent performance quantity](../claims/self-efficacy-mediation-performance-quantity.md) [+W]
+- [First-year students in a department subject to flexible in-curriculum numerus clausus report lower mastery goals than students in a department without numerus clausus, mediated by self-efficacy (Study 1)](../claims/numerus-clausus-department-lower-mastery-goals-study1.md) [~W]
+- [Self-control and self-efficacy are positively correlated with home-based e-learning behavior](../claims/self-control-self-efficacy-correlate-hbel.md) [+W]
+- [A pre/post self-efficacy shift is a stronger predictor of earning at least a B on individual assessments than pronoun identification](../claims/self-efficacy-shift-predicts-individual-assessment-success.md) [+W]
+- [Post-training self-efficacy differed significantly between delivery modes within both cohorts: CVR exceeded CRP by 12% and TVR exceeded TRP by 7% (both P < 0.05)](../claims/post-training-se12-intergroup-differences.md) [+W]
+- [Targeted professional development enhances teachers' theoretical knowledge and self-efficacy for inclusive practices, but effects on attitudes are mixed with small effect sizes for strongly held concerns](../claims/teacher-pd-boosts-inclusion-knowledge-self-efficacy.md) [+W]
+- [Students with higher self-esteem and self-efficacy report lower test anxiety](../claims/self-esteem-self-efficacy-inverse-test-anxiety-meta.md) [+W]
+- [Dashboard use raises self-efficacy and cognitive strategy use but not intrinsic motivation](../claims/srl-lad-raises-self-efficacy-strategies.md) [+W]
+- [All three training strategies for infiltration techniques (lecture only, lecture plus anatomical models, lecture plus cadavers) significantly and lastingly increased trainees' self-efficacy regarding knowledge and skills](../claims/three-training-strategies-increase-self-efficacy-infiltration.md) [+W]
+- [Self-efficacy transmits a positive — not negative — indirect effect of positive feedback on performance quality, contrary to perceptual control theory predictions](../claims/self-efficacy-mediation-performance-quality-positive.md) [+M]
+- [Self-identification moderates the correlation between perceived performance of the virtual model and self-efficacy after a vicarious experience (H2)](../claims/self-identification-moderates-performance-self-efficacy-correlation.md) [~W]
+- [Task aversiveness, task delay, self-efficacy, impulsiveness, and conscientiousness facets are strong and consistent predictors of procrastination](../claims/strong-predictors-of-procrastination-meta-analysis.md) [+W]
+- [Vicarious learning shows no significant self-efficacy shift for she-identifying students at the item level](../claims/vicarious-learning-no-significant-shift-she-students.md) [~W]
+- [Academic self-efficacy is the only significant non-cognitive predictor of academic threat appraisal](../claims/self-efficacy-predicts-threat-appraisal.md) [+W]
 
 ## The evidence by question
 

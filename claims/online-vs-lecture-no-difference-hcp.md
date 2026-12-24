@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: richmond-helen-2017
     resource: "https://doi.org/10.1186/s12909-017-1047-4"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` For knowledge (4 RCTs, n = 184) there was no significant difference between online training and taught lectures, on very low quality evidence (SMD 0.22; 95% CI -0.08 to 0.51). [→ Richmond Helen 2017](#richmond-helen-2017)

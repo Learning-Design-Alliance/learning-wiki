@@ -26,7 +26,7 @@ sources:
 # Co-presence of Text
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 15 claims (8 for, 7 mixed) · 21 studies (11 causal, 5 review, 3 quant-synthesis, 1 associational, 1 theoretical), `q2`–`q4` · 11 of 21 report an effect size · 10 claims rest on one study
+> **Evidence** · 16 claims (8 for, 8 mixed) · 21 studies (11 causal, 5 review, 3 quant-synthesis, 1 associational, 1 theoretical), `q2`–`q4` · 11 of 21 report an effect size · 11 claims rest on one study
 
 ## Conditional relationship
 
@@ -83,6 +83,10 @@ A proposal. The wiki has one study that varies layout, and it tested two windows
 - Size and source: both experiments are small, report no effect sizes, and appear in conference proceedings with no registered DOI. They have not been replicated in the wiki's evidence, and no in-vivo classroom study is listed. Kintsch's (1994) construction-integration account is the rationale LearnLab gives, not a test of the principle.
 - Related, better-evidenced juxtaposition: [case comparison](../claims/comparing-contrasting-cases-improves-learning.md) [+S] has a meta-analysis (d = .50 across 57 experiments), and Gentner et al. (2003) found novices who compared two cases on one page transferred the principle more than twice as often as those who studied them separately. That is comparison of examples, a related but different practice from integrating documents; carrying it to multiple-document reading is a transported implication.
 - The absence of further co-presence studies is an absence **in the wiki**, not necessarily in the literature on multiple-document comprehension.
+
+## Claims
+
+- [In Experiment 1, the two-window/argument condition with instructions outperformed single-window/narrative writing on all measures, but only when students were given specific instructions](../claims/two-window-instructions-argument-outperformed-exp1.md) [~W]
 
 ## Related pages
 

@@ -19,7 +19,7 @@ sources:
 # Concept Map
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 20 claims (7 for, 11 mixed, 2 against) · 21 studies (10 causal, 4 review, 3 quant-synthesis, 2 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 8 of 21 report an effect size · 16 claims rest on one study
+> **Evidence** · 21 claims (8 for, 11 mixed, 2 against) · 22 studies (11 causal, 4 review, 3 quant-synthesis, 2 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 9 of 22 report an effect size · 17 claims rest on one study
 
 ## Description
 A concept map is a diagram in which concepts appear as nodes and labeled links express the relationships between them, forming a propositional structure ("concept — linking word — concept"). It functions both as a learning activity (learners construct maps) and as an assessment or advance organizer (instructors provide or score maps). Concept maps make knowledge structure — not just knowledge items — visible and revisable.
@@ -80,6 +80,7 @@ Concept mapping supports meaningful learning by forcing learners to identify rel
 - [Use of yellow quotation nodes (marking logical inconsistencies) correlated negatively with essay logical coherence in the knowledge-mapping class](../claims/yellow-quotation-nodes-negative-coherence-correlation.md) [-W]
 - [Written text and concept maps represent different structural and semantic content](../claims/written-text-and-concept-maps-represent-different-content.md) [+W]
 - [Teaching concept mapping and teaching paraphrasing led to no reliably different reading comprehension scores among intermediate teenage EFL learners](../claims/concept-mapping-paraphrasing-no-significant-difference.md) [~W]
+- [Learning condition affected conceptual knowledge differently for advanced and novice learners: advanced learners benefited from concept map study, novices showed no condition effect](../claims/prior-ability-by-condition-conceptual-knowledge.md) [+W]
 
 ## The evidence by question
 - *Does having learners build an organization of the content as a concept map help, and against what comparison?* [Concept mapping improves learning over most comparison conditions by a moderate average amount, but not over time-matched retrieval practice](../claims/concept-mapping-improves-learning.md) [+S]

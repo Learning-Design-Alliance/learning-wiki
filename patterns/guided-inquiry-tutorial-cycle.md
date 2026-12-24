@@ -14,7 +14,7 @@ grain_size: course
 # Guided-Inquiry Tutorial Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (18 for, 10 mixed, 1 against) · 26 studies (15 causal, 8 design, 2 qualitative, 1 associational), `q1`–`q3` · 2 of 26 report an effect size · 28 claims rest on one study
+> **Evidence** · 32 claims (21 for, 10 mixed, 1 against) · 27 studies (16 causal, 8 design, 2 qualitative, 1 associational), `q1`–`q3` · 2 of 27 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -118,6 +118,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Claims
 
 - [In one group of four college physics students, a worksheet's wording and the look of the tickertape strips appeared to support the mistaken idea that shorter strips took less time](../claims/contextual-features-stabilize-distance-time-inference.md) [~W]
+- [Tutorial instruction improves performance on the quantitative Explosions question (about 60% introductory and 70% advanced correct, versus 45% and 30% after traditional instruction)](../claims/tutorials-improve-quantitative-explosions-question.md) [+W]
+- [Learning gains from the transformed course persisted when taught four years later by a different instructor using the same materials](../claims/deliberate-practice-gains-sustain-second-instructor.md) [+W]
+- [On the Spacecraft question, about half of introductory and advanced students answer correctly after tutorial instruction, versus fewer than 30% before](../claims/tutorials-half-correct-spacecraft-question.md) [+W]
 
 ## Related Patterns
 - [Peer Instruction](peer-instruction.md): a single conceptual question with an individual vote, discussion and revote, taking minutes. The tutorial cycle replaces it with a multi-item worksheet and a course-level rhythm.

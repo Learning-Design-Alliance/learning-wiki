@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: angel-tsai-hsuan-chung-2026
     resource: "https://doi.org/10.2139/ssrn.6423358"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r3` · `q3` · `i1` small
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Among beginners with no prior Python skill, personalization increases exam performance by 0.215 SD (p=0.012), whereas effects are negligible for students with prior skill (0.008 SD, p=0.941). [→ Angel Tsai-Hsuan Chung 2026](#angel-tsai-hsuan-chung-2026)

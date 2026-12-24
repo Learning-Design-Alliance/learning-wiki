@@ -17,7 +17,7 @@ sources:
 # Fading
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 8 claims (4 for, 4 mixed) · 15 studies (6 causal, 6 review, 2 theoretical, 1 quant-synthesis), `q1`–`q4` · 2 of 15 report an effect size · 5 claims rest on one study
+> **Evidence** · 10 claims (6 for, 4 mixed) · 15 studies (6 causal, 6 review, 2 theoretical, 1 quant-synthesis), `q1`–`q4` · 2 of 15 report an effect size · 7 claims rest on one study
 
 ## Description
 Fading is the element in which instructional support is deliberately reduced as learner competence grows. It is useful when the design goal is to transition from supported performance to independence without either over-supporting or abandoning learners too early.
@@ -51,6 +51,8 @@ Fading is the element in which instructional support is deliberately reduced as 
 - [Adaptively fading worked-out examples yields higher delayed transfer than fixed fading or pure tutored problem solving in a lab study](../claims/adaptive-fading-lab-delayed-transfer-advantage.md) [+M] — attached 2026-12-12 from Ron J. C. M. Salden et al. (2009), which proposed "Example-enhanced Cognitive Tutor with adaptive fading of worked-out steps"; tests this page's relationship.
 - [In the classroom study, adaptive fading beat pure problem solving on the delayed posttest, but its advantage over fixed fading was not significant](../claims/adaptive-fading-classroom-delayed-transfer-mixed.md) [~M] — attached 2026-12-12 from Ron J. C. M. Salden et al. (2009), which proposed "Example-enhanced Cognitive Tutor with adaptive fading of worked-out steps"; tests this page's relationship.
 - [In one circuit-analysis lesson, learners with low prior knowledge did better on same-structure problems with slow fading of worked steps, and learners with high prior knowledge did better with fast fading or none](../claims/fading-pace-effect-depends-on-prior-knowledge.md) [~M]
+- [Fading produced significantly higher posttest math scores than business-as-usual problem solving after controlling for pretest](../claims/fading-beats-bau-posttest-geometry.md) [+W]
+- [Adaptively fading worked-out examples yields higher immediate transfer than fixed fading or pure tutored problem solving in a lab study](../claims/adaptive-fading-lab-immediate-transfer-advantage.md) [+W]
 
 ## Related Elements
 - [Demonstration](demonstration.md)

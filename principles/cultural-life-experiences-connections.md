@@ -71,7 +71,7 @@ sources:
 # Cultural & Life Experiences Connections
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 72 claims (60 for, 12 mixed) · 70 studies (25 causal, 16 qualitative, 11 design, 6 review, 5 quant-synthesis, 5 theoretical, 2 associational), `q1`–`q4` · 5 of 70 report an effect size · 64 claims rest on one study
+> **Evidence** · 74 claims (62 for, 12 mixed) · 70 studies (25 causal, 16 qualitative, 11 design, 6 review, 5 quant-synthesis, 5 theoretical, 2 associational), `q1`–`q4` · 5 of 70 report an effect size · 66 claims rest on one study
 
 ## Conditional relationship
 
@@ -238,6 +238,8 @@ The present evidence establishes no dose, no sequence, no effect on achievement 
 - [A teacher whose home culture was excluded from school brought her home culture into her teaching so students could express and maintain their identities](../claims/teacher-brings-home-culture-into-teaching.md) [+W]
 - [Personal, out-of-school experiences serve as real resources for sense making in classroom discussion](../claims/personal-experiences-as-classroom-learning-resources.md) [+W]
 - [In one South African school, 16 grade 9 learners (reported as 80%) agreed that using indigenous knowledge to learn geography can help them understand the weather better](../claims/learners-endorse-iks-for-weather-understanding.md) [+W]
+- [Culturally familiar word problems predict higher self-reported engagement, lower self-reported anxiety and greater perceived relevance](../claims/cultural-familiarity-predicts-engagement-anxiety-relevance.md) [+W]
+- [In the low-level school (SMAN 3 Singaraja), students taught with the local culture-based 7E learning cycle scored higher in critical thinking than discovery-learning students (58.7 vs 50.8).](../claims/culture-based-7e-higher-critical-thinking-low-level-school.md) [+W]
 
 ## Related Principles
 

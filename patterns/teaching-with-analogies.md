@@ -14,7 +14,7 @@ grain_size: lesson
 # Teaching with Analogies
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (13 for, 14 mixed, 6 against) · 31 studies (20 causal, 4 qualitative, 2 quant-synthesis, 2 review, 2 design, 1 theoretical), `q1`–`q4` · 8 of 31 report an effect size · 30 claims rest on one study
+> **Evidence** · 36 claims (15 for, 15 mixed, 6 against) · 31 studies (20 causal, 4 qualitative, 2 quant-synthesis, 2 review, 2 design, 1 theoretical), `q1`–`q4` · 8 of 31 report an effect size · 33 claims rest on one study
 
 ## Description and scope
 
@@ -122,6 +122,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Claims
 
 - [Seventh graders who used a water-analogy simulation and then real circuit kits scored higher on a simple electricity test than those who used only the simulation or only the kits](../claims/combined-simulation-laboratory-beats-either-alone-electricity.md) [+W]
+- [Novices rarely spontaneously compare cases that lack surface similarity, even when the cases are presented in immediate succession](../claims/novices-rarely-spontaneously-compare.md) [+W]
+- [Scaffolding supports involving an analogical tension problem significantly improved introductory physics students' performance on a friction problem involving a strong alternative conception, except for calculus-based intervention group 1](../claims/scaffolding-improves-friction-problem-performance.md) [+W]
+- [Intervention 3 (solved analogical problem plus explaining the meaning of the static-friction inequality) worked better for calculus-based students than for algebra-based students](../claims/intervention-3-course-type-moderation.md) [~W]
 
 ## Related Patterns
 - [Develop Understanding](../patterns/develop-understanding.md): a broader pattern for building understanding of a topic; Teaching with Analogies is a narrower lesson routine that routes understanding through a mapped second domain.

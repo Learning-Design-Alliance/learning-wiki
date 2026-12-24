@@ -9,6 +9,7 @@ generated:
   at: 2026-10-26
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: teodóra-vékony-2022
     resource: "https://doi.org/10.1038/s41539-022-00144-9"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The authors interpret their results as showing that response errors are not needed for humans to learn in the procedural domain, since accuracy-instructed learners achieved stable knowledge at near-ceiling accuracy. [→ Teodóra Vékony 2022](#teodora-vekony-2022)

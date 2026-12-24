@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: giacomino-katia-2020
     resource: "https://doi.org/10.7717/peerj.10129"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i1` small
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i1` Across 14 randomised controlled trials, Peyton’s teaching approach outperformed standard teaching on procedural skill performance at post-acquisition testing (SMD 0.45). [→ Giacomino Katia 2020](#giacomino-katia-2020)

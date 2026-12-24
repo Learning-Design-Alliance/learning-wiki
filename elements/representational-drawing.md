@@ -13,7 +13,7 @@ generated:
 # Representational Drawing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 15 claims (6 for, 7 mixed, 2 against) · 12 studies (9 causal, 2 quant-synthesis, 1 review), `q1`–`q3` · 3 of 12 report an effect size · 15 claims rest on one study
+> **Evidence** · 17 claims (8 for, 7 mixed, 2 against) · 14 studies (11 causal, 2 quant-synthesis, 1 review), `q1`–`q3` · 4 of 14 report an effect size · 17 claims rest on one study
 
 ## Description
 Representational drawing is the element in which learners sketch, diagram, or draw structures and relationships to support understanding.
@@ -38,3 +38,5 @@ Representational drawing is the element in which learners sketch, diagram, or dr
 - [The form of automatically generated model-based feedback did not influence the type of representation](../claims/feedback-form-did-not-influence-representation-type.md) [~W]
 - [TBDM was associated with a higher total drawing score than TMBM, with an adjusted mean difference of 11.96 points](../claims/tbdm-higher-total-drawing-score.md) [+W] — attached 2026-11-04 from Wu Yun et al. (2026), which proposed "Tracing-Based Drawing Method (TBDM): standardized 1:1 cranial templates with transparent tracing as a transitional scaffold".
 - [TBDM outperformed TMBM on all four drawing-score dimensions: structural completeness, proportional accuracy, adjacency accuracy, and artistic quality](../claims/tbdm-higher-on-all-four-dimensions.md) [+W] — attached 2026-11-04 from Wu Yun et al. (2026), which proposed "Tracing-Based Drawing Method (TBDM): standardized 1:1 cranial templates with transparent tracing as a transitional scaffold".
+- [Drawing quality was positively associated with learning outcomes across the drawing conditions, replicating the prognostic drawing effect](../claims/prognostic-drawing-effect-replicated.md) [+W]
+- [Prompted illustration comparison participants constructed more accurate drawings than draw-only or unprompted comparison participants](../claims/pic-most-accurate-drawings.md) [+W]

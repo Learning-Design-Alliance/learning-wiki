@@ -13,7 +13,7 @@ generated:
 # Study-Phase Retrieval (Reminding) Account of the Spacing Effect
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 11 claims (8 for, 3 mixed) · 4 studies (2 causal, 2 quant-synthesis), `q1`–`q3` · 2 of 4 report an effect size · 11 claims rest on one study
+> **Evidence** · 13 claims (8 for, 5 mixed) · 5 studies (3 causal, 2 quant-synthesis), `q1`–`q3` · 2 of 5 report an effect size · 13 claims rest on one study
 
 ## Description
 Study-phase retrieval accounts hold that a repeated item benefits from spacing because, at the second presentation, the learner retrieves the first one, and that retrieval strengthens memory. Retrieval alone predicts the wrong direction (retrieval is most likely at short gaps), so the accounts that work add that a retrieval helps more the more difficult it was (Bjork, 1988; [Pavlik & Anderson, 2005](https://doi.org/10.1207/s15516709cog0000_14)).
@@ -51,6 +51,8 @@ The model produces superadditive, nonmonotonic lag functions. To capture the int
 - [Expanding inter-study intervals tend to produce better retention than fixed intervals, but conclusions are tentative due to large between-study variability](../claims/expanding-versus-fixed-isi-tentative-benefit.md) [~M]
 - [Adding temporal spacing to blocked schedules improved classification performance (Experiment 2)](../claims/spacing-improves-blocked-classification.md) [+M] — attached 2026-12-05 from Sana et al. (2016), which proposed "Discriminative-contrast and commonality-abstraction accounts of blocking and interleaving benefits"; tests this page's relationship.
 - [With test delays of 10 days and six months, final recall rises sharply as the gap between study sessions grows to an optimum, then falls slightly, a fall that was not statistically significant](../claims/non-monotonic-gap-effect-long-delays.md) [~W] — attached 2026-12-24 from Cepeda et al. (2009), which proposed "Quadratic function of log gap as a descriptive model of the non-monotonic distributed-practice function".
+- [In continuous recognition memory, the probability of calling an item old on its second presentation declines monotonically as the lag since the first presentation increases.](../claims/recognition-second-presentation-lag-decline.md) [~W]
+- [Across three paradigms the nonmonotonicity in the lag function is small (3 to 5%) but statistically significant in each experiment, while monotonic gains at long retention intervals reach about 12% in Experiments I and III and close to 25% in Experiment II's uncued conditions.](../claims/lag-effect-magnitudes-across-paradigms.md) [~W]
 
 ## Related Theories
 - [Strength and Retrieval Effort Account](strength-and-retrieval-effort-account-of-retrieval-practice.md): the retrieval-difficulty principle the account relies on.

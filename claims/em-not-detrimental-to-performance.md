@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: schmidt-michelle-2024
     resource: "https://doi.org/10.1080/07853890.2024.2408458"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` One week after BLS training, correct compression depth was reached by 63.8% of students told that errors are part of learning, 40.5% told to avoid errors and 40.4% given no error instructions; correct compression rate was equivalent (42.8%, 45.8% and 47.1%). [→ Schmidt Michelle 2024](#schmidt-michelle-2024)

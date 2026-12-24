@@ -29,7 +29,7 @@ sources:
 # Debate
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (11 for, 17 mixed, 2 against) · 34 studies (15 causal, 7 review, 5 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 5 of 34 report an effect size · 23 claims rest on one study
+> **Evidence** · 31 claims (11 for, 17 mixed, 3 against) · 35 studies (16 causal, 7 review, 5 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 5 of 35 report an effect size · 24 claims rest on one study
 
 ## Description and scope
 
@@ -151,6 +151,7 @@ This pattern is scoped to structured adversarial argument on a question that adm
 - [In one course's three online debates, the interaction networks of the asynchronous and quasi-synchronous debates were more alike than either was to the synchronous debate](../claims/async-quasi-sync-behaviorally-alike.md) [~W]
 - [In one course's three online debates, statements answering the prompt clustered at the start of the quasi-synchronous (Discord) debate but were spread more evenly in the forum and Zoom debates](../claims/quasi-sync-unique-dialectical-structure.md) [~W]
 - [Most EFL learners taught through debate said it helped them increase their critical thinking skills](../claims/students-perceive-debate-effective-for-ct.md) [+W]
+- [Argumentative scaffolding did not provoke more disagreement or evidence provision](../claims/argumentative-scaffolding-did-not-provoke-more-debates.md) [-W]
 
 ## Examples
 

@@ -52,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r3`, 2 quant-synthesis `r2`–`r3` · `q3`–`q4` · `i0`–`i3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 

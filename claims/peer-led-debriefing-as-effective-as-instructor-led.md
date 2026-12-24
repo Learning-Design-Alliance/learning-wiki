@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: jaffrelot-m-2024
     resource: "https://doi.org/10.4097/kja.23317"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Non-technical skill performance improved significantly from pre-test to immediate post-test in all three debriefing conditions, with no significant difference among modalities after adjusting for year of medical school (P = 0.147); the authors say the study was not powered to show that they are equally effective. [→ Jaffrelot M 2024](#jaffrelot-m-2024)

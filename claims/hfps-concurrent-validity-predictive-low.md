@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: mixed
 newest_evidence: 2009
+source_checked: 2026-12-24
 recheck_by: 2012
 sources:
   - id: edler-aa-2009
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q3`
-> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2012**: tool and model accuracy changes quickly
+> **Currency** · newest study 2009 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2012**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` Most reviewed HFPS tools demonstrated concurrent criteria validity with moderate to strong correlations with level of clinical anesthesia training, but could distinguish between levels of training only inconsistently. [→ Edler AA 2009](#edler-aa-2009)

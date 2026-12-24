@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: swart-et-al-2019
     resource: "https://doi.org/10.1016/j.edurev.2019.100296"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q4`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` After reading, elaborate feedback (g+ = 0.92) and KCR (g+ = 0.61) each significantly outperform KOR (g+ = 0.14, n.s.); EF vs KOR Qbetween(1) = 8.63, p = .003; KCR vs KOR Qbetween(1) = 4.21, p = .04. [→ Swart et al. 2019](#swart-et-al-2019)

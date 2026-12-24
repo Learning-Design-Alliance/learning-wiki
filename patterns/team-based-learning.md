@@ -15,7 +15,7 @@ grain_size: unit, course
 # Team Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 136 claims (87 for, 45 mixed, 4 against) · 85 studies (37 causal, 18 quant-synthesis, 11 review, 8 associational, 6 design, 3 theoretical, 2 qualitative), `q1`–`q4` · 26 of 85 report an effect size · 122 claims rest on one study
+> **Evidence** · 151 claims (95 for, 50 mixed, 6 against) · 89 studies (39 causal, 18 quant-synthesis, 13 review, 8 associational, 7 design, 3 theoretical, 1 qualitative), `q1`–`q4` · 27 of 89 report an effect size · 137 claims rest on one study
 
 ## Description and scope
 
@@ -253,6 +253,21 @@ The retrieval evidence supports the readiness tests as retrieval with feedback; 
 - [In focus groups, academic staff described TBL as a more engaging and enjoyable teaching role than PBL, though one that took more effort](../claims/tbl-more-engaging-enjoyable-teaching-role-for-staff.md) [+W]
 - [The TBL cohort performed significantly better in having CCA stations marked as 'excellent' compared with PBL cohorts, with similar performance in passing CCA stations.](../claims/tbl-cohort-better-cca-excellent-stations.md) [+W]
 - [48.6% of surveyed neuroanatomy students said they adopted different study methods because of pre-class tests](../claims/pre-class-tests-prompt-study-strategy-adaptation.md) [~W]
+- [Discordant tRAT votes are more frequent for incorrect than for correct majority decisions](../claims/discordant-votes-more-frequent-incorrect-majority.md) [~W]
+- [Traditional GRAT teams significantly outperformed gamified GRAT teams in the Endocrinology session but not in the CNS session](../claims/endo-grat-traditional-outperformed-gamified.md) [~W]
+- [Team-based learning is associated with higher student attainment and practice development, especially amongst lower achieving nursing and midwifery students](../claims/tbl-higher-student-attainment-and-practice-development.md) [+W]
+- [Students in the TBL physiology course showed significant pre–post gains on a conceptual physiology test and daily concept quizzes](../claims/tbl-physiology-pre-post-gains.md) [+W]
+- [Eleven of the reviewed TBL programs provided immediate feedback after the tRAT via class discussion, with scratch-off sheets, audience response systems, and scanners as alternatives](../claims/tbl-immediate-feedback-methods-review.md) [+W]
+- [Most reviewed TBL programs (15/20) reported and described a readiness assurance process largely in line with recommendations](../claims/tbl-readiness-assurance-reported-15-of-20.md) [+W]
+- [Nursing students in TBL show higher classroom engagement, more positive attitudes, and higher satisfaction than LBL students](../claims/tbl-higher-engagement-satisfaction-nursing.md) [+W]
+- [TBL and lecture-based learning showed no significant difference in immediate post-class test scores (ITT1)](../claims/tbl-itt1-no-immediate-advantage.md) [-W]
+- [No evidence of cumulative or over-time demographic performance effects emerged across the semester of TBL.](../claims/no-cumulative-performance-effects-over-semester.md) [~W]
+- [TBL students spent significantly more time learning and used more diverse learning methods than lecture-based students](../claims/tbl-increases-learning-time-and-method-diversity.md) [+W]
+- [The literature on team-based learning in nursing and midwifery higher education is limited and inconclusive, with no significant negative student experiences identified](../claims/tbl-literature-limited-and-inconclusive-no-negative-experiences.md) [~W]
+- [TBL score gains did not differ significantly across academic levels despite significant differences in absolute scores](../claims/tbl-gains-similar-across-academic-levels.md) [~W]
+- [Team readiness assurance test (TRAT) scores are significantly higher than individual readiness assurance test (IRAT) scores in an interprofessional TBL session](../claims/tbl-trat-scores-significantly-higher-than-irat.md) [+W]
+- [Number of online accesses, not instructional style, predicted individual knowledge acquisition (IRAT) scores](../claims/online-accesses-predict-irat-not-instructional-style.md) [-W]
+- [The online TBL knowledge benefit was topic-specific, with no difference on untaught-topic test items](../claims/tbl-knowledge-benefit-topic-specific-negative-control.md) [+M]
 
 ## Related Patterns
 - [Cooperative Learning](cooperative-learning.md) — shares positive interdependence and individual accountability; TBL adds the readiness assurance cycle and simultaneous reporting

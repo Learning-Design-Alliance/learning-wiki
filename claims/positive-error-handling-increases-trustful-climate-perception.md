@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: soncini-a-2021
     resource: "https://doi.org/10.1007/s10212-020-00494-1"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Dealing with pupils' errors using a constructive and encouraging strategy that supports them in learning from their errors increased, compared with neutral error handling, pupils' perception of being in a trustful and supportive learning climate. [→ Soncini A. 2021](#soncini-a-2021)

@@ -13,7 +13,7 @@ generated:
 # Expectancy-Value Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 79 claims (49 for, 29 mixed, 1 against) · 60 studies (28 causal, 16 associational, 6 review, 4 qualitative, 3 quant-synthesis, 2 theoretical, 1 design), `q1`–`q4` · 19 of 60 report an effect size · 77 claims rest on one study
+> **Evidence** · 92 claims (59 for, 31 mixed, 2 against) · 64 studies (29 causal, 19 associational, 6 review, 4 qualitative, 3 quant-synthesis, 2 theoretical, 1 design), `q1`–`q4` · 21 of 64 report an effect size · 90 claims rest on one study
 
 ## Description
 Expectancy-Value Theory (Wigfield & Eccles, 2000) proposes that achievement behavior is most immediately predicted by two beliefs: **expectancy for success** (whether the learner believes they will do well on an upcoming task) and **task value** (why the learner believes the task is worth doing). Expectancy for success is conceptually distinct from present-tense **ability beliefs** — expectancy is about future potential, ability belief is about current competence — though the two are closely related in practice.
@@ -138,6 +138,19 @@ The theory is explicitly integrative — it is often used as the organizing fram
 - [Medical students' self-reported subjective task values fell significantly on every subscale after an online lecture, within the lecture group of a quasi-experiment](../claims/lecture-decreased-subjective-task-values.md) [+W] — attached 2026-12-11 from Fei Gao et al. (2023), which proposed "Expectancy-value theory and the three-component subjective task values framework".
 - [Within the chatbot group, confidence, success expectancy, attainment value, social influence and relatedness rose significantly over six weeks (r = 0.42–0.64)](../claims/chatbot-group-within-group-belief-gains.md) [+W] — attached 2026-12-23 from Jun Wei Ng et al. (2026), which proposed "Three-framework framing (UTAUT, expectancy-value theory, self-determination theory) for why students adopt and keep using AI tools".
 - [After adjusting for pre-test scores, chatbot users and non-users differed only in attainment value (B = 0.45, p = 0.010), a difference that did not survive Holm correction for 15 outcomes](../claims/ancova-attainment-value-only-nonsurviving.md) [~W] — attached 2026-12-23 from Jun Wei Ng et al. (2026), which proposed "Three-framework framing (UTAUT, expectancy-value theory, self-determination theory) for why students adopt and keep using AI tools".
+- [Emotional cost negatively predicts emotional engagement while task effort and outside effort costs show no significant associations with any engagement dimension](../claims/emotional-cost-lowers-emotional-engagement-effort-costs-null.md) [~W]
+- [Attainment value predicts behavioral and cognitive engagement in undergraduate introductory math and science courses](../claims/attainment-value-behavioral-cognitive-engagement.md) [+W]
+- [In exploratory finer-grained analyses, detail of explanation predicted higher expectation of success and lower effort cost at specific observation intervals before the survey signal](../claims/detail-explanation-expectancy-effort-cost-intervals.md) [+W]
+- [In Experiment 1, metacognitive preference for interleaving showed main effects of utility value and differences-matter instruction without an interaction](../claims/metacognitive-preference-main-effects-exp1.md) [+W]
+- [Within biology majors, perceived relevance shows a large significant effect on CLASS posttest scores and normalized gains; for health science majors the posttest effect is significant but the gains effect is not](../claims/relevance-class-effect-within-life-science-majors.md) [+W]
+- [FG-URM students became particularly engaged with utility-value writing, and essay length partially mediated the intervention's effect on their course grades](../claims/uv-essay-engagement-mediates-fg-urm-grade-benefit.md) [+W]
+- [Interest predicts choosing more cognitively effortful task options across lab and field studies](../claims/interest-predicts-effortful-task-choice.md) [+W]
+- [The utility-value intervention was most effective for students who endorsed more helping motives as reasons for attending college, though helping motives otherwise predicted lower grades](../claims/uv-intervention-most-effective-helping-motives.md) [~W]
+- [The utility-value intervention produced a small significant improvement in course grade for all students on average (d = 0.06)](../claims/uv-intervention-small-main-effect-course-grade.md) [+W]
+- [Giving students a choice between self-focused and other-focused utility-value assignments produced higher course grades than fixing the assignment type](../claims/uv-choice-structure-higher-grades.md) [+W]
+- [Utility-value essays contained more personal, social, and cognitively engaged language than control essays, with FG-URM students' UV essays especially high in social and family words](../claims/uv-essays-personal-social-cognitive-liwc-content.md) [+W]
+- [Achievement boredom is negatively related to students' subjective control and subjective value in demanding academic settings](../claims/control-value-negatively-predict-achievement-boredom.md) [+W]
+- [Among students without reading difficulties, higher attainment value is related to more negative emotions during a challenging reading task, with no such relation for Mild or Severe RD students](../claims/no-rd-attainment-value-negative-emotions-challenging-task.md) [-W]
 
 ## Related Theories
 

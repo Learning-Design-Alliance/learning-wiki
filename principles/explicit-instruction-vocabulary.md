@@ -35,7 +35,7 @@ sources:
 # Explicit Instruction: Vocabulary
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 79 claims (55 for, 21 mixed, 3 against) · 85 studies (52 causal, 17 quant-synthesis, 12 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 24 of 85 report an effect size · 62 claims rest on one study
+> **Evidence** · 82 claims (57 for, 22 mixed, 3 against) · 88 studies (55 causal, 17 quant-synthesis, 12 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 24 of 88 report an effect size · 65 claims rest on one study
 
 ## Conditional relationship
 
@@ -218,6 +218,9 @@ Recognising a word, recalling its meaning, comprehending a text that uses it, us
 - [A 20-week academic vocabulary program raised sixth graders' knowledge of the taught words more for language minority students than for English-only students, with no reliable difference between the groups on seven other measures](../claims/alias-effects-larger-for-language-minority-students.md) [~W]
 - [Teaching story words together with families of similar words whose meanings students infer from context was associated with higher standardised reading scores than the same basal readers alone in grades 4 and 5, but control students scored higher in grade 3](../claims/inductive-vocabulary-transfer-reading-comprehension.md) [~W]
 - [Intermediate Iranian EFL learners who used the Memrise app outside class on top of face-to-face teaching scored about 3 points higher on a 40-item vocabulary test after 4 weeks than learners with face-to-face teaching alone](../claims/memrise-blended-learning-vocabulary-posttest-gain.md) [~W]
+- [Adult readers' fixation time on new Chinese words fell with repeated encounters in sentences and levelled off after about six](../claims/new-word-fixation-time-plateaus-after-sixth-exposure-chinese-reading.md) [+W]
+- [Repetition may significantly affect incidental learning of collocation form and meaning, with Group 15 scoring 73% on the productive and 82% on the receptive form-and-meaning tests](../claims/repetition-effect-collocation-form-and-meaning.md) [~W]
+- [Vocabulary acquisition through listening-only is considerably slower than through reading, possibly needing far more than 20 meetings per word](../claims/listening-only-slower-acquisition-more-recurrences.md) [+W]
 
 ## Related Principles
 - [Accessible Vocabulary & Syntax](accessible-vocabulary-syntax.md) — explicit vocabulary instruction is a direct mechanism for making language more usable

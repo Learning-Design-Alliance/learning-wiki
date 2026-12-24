@@ -39,7 +39,7 @@ sources:
 # Reflection
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 31 claims (17 for, 13 mixed, 1 against) · 44 studies (21 causal, 6 quant-synthesis, 6 review, 5 theoretical, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 10 of 44 report an effect size · 22 claims rest on one study
+> **Evidence** · 32 claims (17 for, 13 mixed, 2 against) · 44 studies (21 causal, 6 quant-synthesis, 6 review, 5 theoretical, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 10 of 44 report an effect size · 23 claims rest on one study
 
 ## Conditional relationship
 
@@ -160,6 +160,7 @@ Better reflections, higher course exams, changed practice, and delayed or transf
 - [After comparing their decisions with other teachers' reflections, a majority (70% to 80%) of pre-service teachers modified or entirely re-invented their responses to classroom challenges](../claims/video-comparative-reflection-response-modification.md) [+W]
 - [The monitoring and reflection intervention had no significant effect on post-intervention academic performance](../claims/no-academic-performance-effect.md) [-W]
 - [In one nursing education study, students' written reflections gained depth over time as they came to merge observation with evaluation](../claims/reflection-deepens-over-time-schmidt-brown.md) [~W]
+- [Reflection did not affect academic writing performance and did not interact with instructional method](../claims/reflection-no-effect-academic-writing-performance.md) [-W]
 
 ## Related Principles
 - [Metacognition](self-regulated-learning.md)

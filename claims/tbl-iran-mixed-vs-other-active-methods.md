@@ -9,6 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: mixed
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: firouzabadi-maryam-2026
     resource: "https://doi.org/10.1186/s12909-026-10118-9"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` TBL showed no significant difference against standardized patient-based methods (P = .09) and its comparison with seminar-based learning (P = .04) is unclear, because the review's text favours TBL while its table shows the higher post-test mean for seminars. [→ Firouzabadi Maryam 2026](#firouzabadi-maryam-2026)

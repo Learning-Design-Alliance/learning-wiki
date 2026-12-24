@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: linnenbrink-garcia-et-al-2016
     resource: "https://doi.org/10.1177/2372732216644450"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` School-based interventions training students to attribute failure to controllable, unstable causes or to endorse a growth mind-set benefit attributions, emotion, persistence, and performance. [→ Linnenbrink-Garcia et al. 2016](#linnenbrink-garcia-et-al-2016)

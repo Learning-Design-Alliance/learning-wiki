@@ -14,7 +14,7 @@ grain_size: lesson
 # Context-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 32 claims (16 for, 13 mixed, 3 against) · 32 studies (15 causal, 5 review, 4 qualitative, 3 design, 3 theoretical, 1 quant-synthesis), `q1`–`q3` · 9 of 32 report an effect size · 30 claims rest on one study
+> **Evidence** · 33 claims (16 for, 14 mixed, 3 against) · 32 studies (15 causal, 5 review, 4 qualitative, 3 design, 3 theoretical, 1 quant-synthesis), `q1`–`q3` · 9 of 32 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -118,6 +118,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Claims
 
 - [Physics students described half an expert-like problem-solving strategy more, on average, after a semester that included context-rich group problems (effect size 0.6, one class, no comparison group)](../claims/expansive-strategies-increase-half-per-student.md) [+W]
+- [Group size significantly moderates the effect of context-based learning on academic achievement, with studies under 100 participants showing stronger effects than studies over 100](../claims/cbl-achievement-moderated-by-group-size.md) [~W]
 
 ## Related Patterns
 - [Anchored Instruction](../patterns/anchored-instruction.md): anchors learning in a designed, shared problem narrative; this pattern draws the context from learners' own cultural or daily-life knowledge and ends by leaving it.

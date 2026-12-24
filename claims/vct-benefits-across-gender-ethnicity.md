@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: bowling-2017
     resource: "https://eric.ed.gov/?id=EJ1187990"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Among 525 students, changes from before to after the simulations did not differ reliably by gender (p from .281 to .856) or minority status (p from .088 to .521) in knowledge of experimental design, attitudes to clinical trials, career interest or hoped-for scientific selves; female students reported slightly higher satisfaction and minority students slightly higher engagement. [→ Bowling 2017](#bowling-2017)

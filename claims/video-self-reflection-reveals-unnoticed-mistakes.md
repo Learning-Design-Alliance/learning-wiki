@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: hunukumbure-agra-dilshani-2017
     resource: "https://doi.org/10.1186/s12909-017-1017-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q1`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Some students were unaware of their communication and technical skill mistakes until viewing their recorded OSCE performance, which may explain why they disregard teachers' feedback. [→ Hunukumbure Agra Dilshani 2017](#hunukumbure-agra-dilshani-2017)

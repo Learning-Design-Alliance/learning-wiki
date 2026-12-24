@@ -26,7 +26,7 @@ sources:
 # Dual Coding
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 46 claims (22 for, 16 mixed, 8 against) · 63 studies (33 causal, 16 review, 10 quant-synthesis, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q4` · 24 of 63 report an effect size · 32 claims rest on one study
+> **Evidence** · 52 claims (23 for, 18 mixed, 11 against) · 64 studies (34 causal, 16 review, 10 quant-synthesis, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q4` · 25 of 64 report an effect size · 38 claims rest on one study
 
 ## Conditional relationship
 
@@ -162,6 +162,12 @@ Comprehension while the visual is in view, recall a week later, transfer to a ne
 - [Among students not provided with diagrams, self-construction of free-body diagrams strongly and positively correlated with problem-solving performance and prior Mechanics achievement](../claims/self-constructed-fbd-correlates-with-performance.md) [+W]
 - [All students given physical cards solved a logic puzzle, against about 63% using paper and pencil and 64% using virtual cards on a computer](../claims/visual-representations-improve-word-problem-solving.md) [+W]
 - [Students perceived that producing visual material outputs helped them understand and explain abstract anatomical course content](../claims/sglm-perceived-visual-learning.md) [+W]
+- [Neither prompting nor providing a diagram significantly affected performance on the two-dimensional electric force problem](../claims/no-intervention-effect-two-dimensional-problem.md) [-W]
+- [Within the no-support group, students who drew a diagram and those who did not performed similarly on problem 2](../claims/ns-group-drawing-null-difference.md) [-W]
+- [Among comparison-group students on problem 2, those who drew diagrams scored better but not significantly so](../claims/drawing-diagrams-null-difference-comparison-group.md) [~W]
+- [Students prompted to draw a diagram performed comparably to students given no support on both electrostatics problems](../claims/prompted-drawing-comparable-to-no-support.md) [-W]
+- [Students who drew productive diagrams significantly outperformed students who did not on both electrostatics problems, with large effect sizes](../claims/productive-diagram-drawers-outperform.md) [+W]
+- [Simplified diagrams best supported factual learning: simplified-diagram learners outperformed detailed-diagram and text-only learners on general knowledge and memory](../claims/simplified-diagrams-best-factual-learning.md) [~W]
 
 ## Related Principles
 - [Multimodal Instruction](multimodal-instruction.md)

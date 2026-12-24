@@ -18,7 +18,7 @@ sources:
 # Transfer-Appropriate Processing Account of Retrieval Practice
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 22 claims (12 for, 4 mixed, 6 against) · 19 studies (12 causal, 4 quant-synthesis, 2 review, 1 qualitative), `q2`–`q4` · 7 of 19 report an effect size · 19 claims rest on one study
+> **Evidence** · 26 claims (15 for, 4 mixed, 7 against) · 19 studies (12 causal, 4 quant-synthesis, 2 review, 1 qualitative), `q2`–`q4` · 7 of 19 report an effect size · 23 claims rest on one study
 
 ## Description
 Transfer-appropriate processing holds that performance is best when initial learning processing matches the processing required on a later final assessment. The chapter says it "provides a useful heuristic for explaining why practicing retrieval during learning should bolster long-term retention", illustrated by the need to practice a skill such as playing the violin.
@@ -62,6 +62,10 @@ Transfer-appropriate processing holds that performance is best when initial lear
 - [In Experiment 1, semantic acquisition was superior to rhyme acquisition on a standard recognition test, whereas rhyme acquisition was superior to semantic acquisition on a rhyming recognition test (Yes items)](../claims/acquisition-task-by-test-type-interaction-exp1.md) [+W] — attached 2026-12-12 from Morris et al. (1977), which proposed "Transfer appropriate processing framework"; tests this page's relationship.
 - [Semantic processing showed no durability advantage over rhyme processing over 24 hours: the difference between differences failed to reach significance, questioning the assumption that semantic processing provides more durable traces](../claims/no-durability-advantage-for-semantic-processing.md) [~W] — attached 2026-12-12 from Morris et al. (1977), which proposed "Transfer appropriate processing framework".
 - [Experiment 3: rhyme acquisition remained superior to semantic acquisition on a rhyming recognition test even when Semantic-Yes items received a second presentation of the critical rhyme sound during acquisition](../claims/rhyme-advantage-persists-with-controlled-rhyme-exposure.md) [+W] — attached 2026-12-12 from Morris et al. (1977), which proposed "Transfer appropriate processing framework"; tests this page's relationship.
+- [Congruent sentence frames produced better recognition than incongruent frames, with a significant Congruency effect and Acquisition Task x Congruency interaction in Experiment 1](../claims/congruency-effect-recognition-exp1.md) [+W]
+- [Experiment 1's ANOVA showed a significant Type of Test x Acquisition Task interaction on corrected recognition scores](../claims/exp1-omnibus-test-by-task-interaction.md) [+W]
+- [Experiment 2 replicated the interaction with immediate and 24-hour delayed tests: rhyme acquisition was significantly better than semantic acquisition on a rhyming recognition test at both delays](../claims/rhyme-advantage-rhyming-test-immediate-and-delayed.md) [+M]
+- [In Experiment 1, the intervening task × final test interaction was not significant, indicating retention for each intervening task did not vary as a function of final test type](../claims/exp1-intervening-final-interaction-not-significant.md) [-W]
 
 ## The evidence by question
 

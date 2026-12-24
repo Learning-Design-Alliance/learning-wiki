@@ -28,7 +28,7 @@ sources:
 # Fostering Creative Thinking
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 30 claims (18 for, 10 mixed, 2 against) · 32 studies (13 causal, 7 review, 4 theoretical, 3 design, 2 quant-synthesis, 2 associational, 1 qualitative), `q1`–`q4` · 11 of 32 report an effect size · 25 claims rest on one study
+> **Evidence** · 31 claims (19 for, 10 mixed, 2 against) · 32 studies (13 causal, 7 review, 4 theoretical, 3 design, 2 quant-synthesis, 2 associational, 1 qualitative), `q1`–`q4` · 11 of 32 report an effect size · 26 claims rest on one study
 
 ## Conditional relationship
 
@@ -173,6 +173,7 @@ Output during an activity, originality judged by raters, interest afterwards, un
 - [After verbal ideation training, primary pupils gained in both verbal and figural creativity; after figural training, only on a figural task](../claims/ideation-training-domain-specific-transfer.md) [~W]
 - [SCAMPER prompts marginally increase persistence of individually generated ideas in hybrid brainstorming](../claims/scamper-prompts-increase-persistence-marginal.md) [+W]
 - [Seventh graders taught ecosystem topics with the creative reversal act scored higher on flexibility and originality after the unit than before, while fluency and elaboration did not change significantly](../claims/creact-experimental-subcomponent-mixed-gains.md) [~W]
+- [CREATE improves students' fluency immediately after the intervention relative to control](../claims/create-immediate-fluency-gain.md) [+W]
 
 ## Related Principles
 - [Transfer of Learning](transfer-of-learning.md) — divergent, abstraction-oriented thinking is also one of the general mechanisms that supports transfer

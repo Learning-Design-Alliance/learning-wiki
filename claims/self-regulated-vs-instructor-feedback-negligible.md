@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: vermylen-jh-2026
     resource: "https://doi.org/10.1097/SIH.0000000000000895"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Meta-analysis of 7 studies comparing self-regulated with instructor-guided feedback found a negligible pooled effect (SMD = 0.10, 95% CI −0.33 to 0.53, P = 0.64). [→ Vermylen JH 2026](#vermylen-jh-2026)

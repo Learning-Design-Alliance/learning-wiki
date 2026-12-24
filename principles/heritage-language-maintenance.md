@@ -19,7 +19,7 @@ sources:
 # Preserve Heritage Language While Acquiring an Additional Language
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 45 claims (37 for, 7 mixed, 1 against) · 34 studies (11 review, 6 associational, 5 quant-synthesis, 5 theoretical, 4 causal, 3 qualitative), `q1`–`q3` · 4 of 34 report an effect size · 43 claims rest on one study
+> **Evidence** · 48 claims (39 for, 7 mixed, 2 against) · 34 studies (11 review, 6 associational, 5 quant-synthesis, 5 theoretical, 4 causal, 3 qualitative), `q1`–`q3` · 4 of 34 report an effect size · 46 claims rest on one study
 
 ## Conditional relationship
 
@@ -167,6 +167,9 @@ Heritage-language proficiency, school-language conversational fluency, school-la
 - [In the ToTAL trial, instruction in the mother tongue of Haitian Creole was associated with gains in French on skills that were not explicitly taught.](../claims/haitian-creole-instruction-french-gains.md) [+W]
 - [A literature review states, citing Dutcher (2004), that not teaching in the mother tongue in the fundamental years does lasting harm to students' cognitive competence and emotional stability](../claims/mother-tongue-fundamental-years-detrimental-impact.md) [+W]
 - [Half the studies in a synthesis of service-learning with ELLs argue that teachers should use ELLs' first language as a springboard for L2 acquisition](../claims/linguistically-relevant-teaching-l1-springboard.md) [+W]
+- [All three L1 metalinguistic awareness skills have significant indirect effects on L2 word reading via the corresponding L2 skill and via L1 word reading](../claims/indirect-transfer-effects-via-l2-skill-and-l1-reading.md) [+W]
+- [L1 and L3 proficiency are not significantly associated](../claims/l1-l3-proficiency-not-correlated.md) [-W]
+- [Structural equation modeling supports the LCH path structure over adding an L1–L3 path](../claims/sem-supports-lch-over-lcdh-path.md) [+W]
 
 ## Related Principles
 - [Support Early Language Development](supporting-early-language-development.md) — the same responsive-interaction principle, applied specifically to maintaining a heritage language alongside a new one

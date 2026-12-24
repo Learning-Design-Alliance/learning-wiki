@@ -21,7 +21,7 @@ sources:
 # Fostering Communities of Learning (FCL)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 59 claims (38 for, 20 mixed, 1 against) · 72 studies (31 causal, 17 quant-synthesis, 13 review, 6 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 23 of 72 report an effect size · 44 claims rest on one study
+> **Evidence** · 60 claims (38 for, 20 mixed, 2 against) · 73 studies (32 causal, 17 quant-synthesis, 13 review, 6 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 23 of 73 report an effect size · 45 claims rest on one study
 
 ## Description and scope
 
@@ -176,6 +176,7 @@ This pattern is scoped to a class or cohort that researches the parts of a share
 - [Students also reported disadvantages of the jigsaw technique, most often that it is time consuming and boring](../claims/student-reported-jigsaw-disadvantages-time-consuming.md) [-W]
 - [Both jigsaw and traditionally taught groups showed statistically significant pre-test to post-test gains, with a larger gain in the jigsaw group](../claims/jigsaw-and-control-both-gain-significantly-pre-to-post.md) [+W]
 - [Students in jigsaw learning groups report that teaching others helps them learn more and retain knowledge longer.](../claims/teaching-others-enhances-learning-retention-jigsaw.md) [+W]
+- [No statistically significant differences in anatomy and physiology knowledge between Jigsaw and traditional teaching at post-intervention or three-month follow-up](../claims/no-knowledge-difference-jigsaw-vs-tt.md) [-W]
 
 ## Related Patterns
 - [Collaborative Inquiry](../principles/inquiry-based-learning.md)

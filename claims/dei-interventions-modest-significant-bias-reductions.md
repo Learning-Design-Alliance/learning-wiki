@@ -9,6 +9,7 @@ generated:
   at: 2026-11-20
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: angela-johnson-2026
     resource: "https://doi.org/10.1103/q643-8928"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3` · `i1` small
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Meta-analyses of experimentally tested DEI interventions find significant but small average reductions in implicit and explicit bias (average effect sizes 0.3 and 0.37), with evidence these values may be inflated by publication bias. [→ Angela Johnson 2026](#angela-johnson-2026)

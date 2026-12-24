@@ -66,7 +66,7 @@ sources:
 # Modality Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 46 claims (16 for, 24 mixed, 6 against) · 57 studies (32 causal, 11 review, 7 theoretical, 6 quant-synthesis, 1 associational), `q1`–`q4` · 22 of 57 report an effect size · 27 claims rest on one study
+> **Evidence** · 54 claims (18 for, 27 mixed, 9 against) · 60 studies (33 causal, 12 review, 7 quant-synthesis, 7 theoretical, 1 associational), `q1`–`q4` · 24 of 60 report an effect size · 35 claims rest on one study
 
 ## Conditional relationship
 
@@ -206,6 +206,14 @@ The expectation should weaken if new system-paced comparisons, with comparable l
 - [Pupils using the audio-and-image (AI) mode significantly outperformed pupils using the audio-image-text (AIT) mode on the music theory post-test](../claims/ai-mode-outperformed-ait-mode-music-theory.md) [~W]
 - [There was no significant difference in music theory post-test scores between pupils using the text-and-image (TI) mode and the audio-image-text (AIT) mode](../claims/ti-vs-ait-no-significant-difference.md) [-W]
 - [In a multimedia history graphic novel, narration without on-screen text went with the highest post-test scores, and no reliable difference in this pattern was detected between surface-approach and deep-approach students](../claims/no-interaction-learning-approach-treatment-mode.md) [+W]
+- [Across 86 comparisons, spoken text with pictures has a small advantage over printed text with pictures, which falls further after correction for publication bias](../claims/spoken-over-printed-text-with-pictures-small-effect-86-comparisons.md) [+W]
+- [Spoken text with pictures beats printed text when the system sets the pace but not significantly when learners do](../claims/modality-effect-system-paced-not-self-paced-70-comparisons.md) [+W]
+- [The advantage of spoken text is smaller when pictures already contain written labels](../claims/modality-effect-smaller-with-written-picture-labels.md) [~W]
+- [The modality and redundancy principles show mixed, unsupported results when applied to instructional video](../claims/modality-redundancy-mixed-for-video.md) [-W]
+- [Primary school pupils show no significant advantage from spoken over printed text with pictures](../claims/modality-effect-not-significant-primary-pupils.md) [-W]
+- [Spoken text helps more with dynamic pictures than with static ones](../claims/modality-effect-larger-dynamic-than-static-pictures.md) [~W]
+- [Adding redundant on-screen printed text to a tutor's spoken dialog does not significantly change learning gains](../claims/redundant-onscreen-text-spoken-tutoring-dialog-nonsignificant.md) [-W]
+- [Purely decorative pictures show no significant advantage for spoken over printed text](../claims/modality-effect-not-significant-decorative-pictures.md) [~W]
 
 ## Related Principles
 - [Segmenting Principle](segmenting.md)

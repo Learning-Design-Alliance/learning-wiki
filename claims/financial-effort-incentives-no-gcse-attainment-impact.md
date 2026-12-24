@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: strong
 newest_evidence: 2014
+source_checked: 2026-12-24
 sources:
   - id: sibieta-et-al-2014
     resource: "https://eric.ed.gov/?id=ED581249"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i0` Pupils in schools offering up to £80 per half-term for effort did not differ reliably from control pupils in GCSE Maths (effect size 0.04, 95% interval -0.06 to 0.13), English (0.02, -0.08 to 0.12) or Science (-0.06, -0.27 to 0.16). [→ Sibieta et al. 2014](#sibieta-et-al-2014)

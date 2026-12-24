@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2006
+source_checked: 2026-12-24
 sources:
   - id: sebring-2006
     resource: "https://consortium.uchicago.edu/publications/essential-supports-school-improvement"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2006 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Schools with strong essential supports were more likely to exist in communities with active religious participation, collective efficacy, extensive outside connections, low crime rates, and low density of abused or neglected children. [→ Sebring 2006](#sebring-2006)

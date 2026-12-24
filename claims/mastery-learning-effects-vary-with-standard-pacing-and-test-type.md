@@ -52,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`, 2 quant-synthesis `r2` · `q3`–`q4`
-> **Currency** · newest study 1990 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1990 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 Which features of a mastery learning program, and of the evaluation, go with larger achievement effects.
 

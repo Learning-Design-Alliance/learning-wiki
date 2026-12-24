@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: xinxin-wang-and-yuyi-sun-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1759884"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2` · `i1` small
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i1` The review reports that lyrical music carried performance costs on verbal recall, visual recall and reading comprehension relative to silence, with smaller, less consistent decrements for instrumental music. [→ Xinxin Wang and Yuyi Sun 2026](#xinxin-wang-and-yuyi-sun-2026)

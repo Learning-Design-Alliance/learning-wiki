@@ -14,7 +14,7 @@ grain_size: course
 # AI Tutoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 473 claims (212 for, 202 mixed, 59 against) · 354 studies (163 causal, 60 review, 43 design, 27 theoretical, 24 quant-synthesis, 20 associational, 17 qualitative), `q1`–`q4` · 93 of 354 report an effect size · 446 claims rest on one study
+> **Evidence** · 511 claims (226 for, 224 mixed, 61 against) · 374 studies (183 causal, 60 review, 43 design, 27 theoretical, 24 quant-synthesis, 20 associational, 17 qualitative), `q1`–`q4` · 103 of 374 report an effect size · 484 claims rest on one study
 
 ## Description and scope
 
@@ -473,6 +473,44 @@ This pattern is scoped to the tutor's moves within tasks and the handoff to peop
 - [In one ASSISTments video-versus-text hint experiment, choosing each student's hint with a model of individual effects had lower estimated policy risk than giving every student the same hint type](../claims/rcn-outperforms-ta-nt-cfr-assistments.md) [~W]
 - [No reliable difference was detected on a statistics exam two weeks after the course between undergraduates who had practised with guided LLM use, unrestricted LLM use or no LLM](../claims/delayed-final-exam-directional-nonconfirmatory.md) [-W]
 - [A geometry tutor redesigned around the square-root step raised post-test scores on problems needing a square root, while no reliable difference was detected on the other problems](../claims/gains-driven-by-square-root-items.md) [~W]
+- [The AI-fallibility warning did not significantly change error rate or time spent per problem-solving step](../claims/ai-fallibility-warning-no-performance-effect.md) [~W]
+- [Deferred AI assistance significantly improves students' success at identifying mistakes and excluding extraneous information compared to no AI assistance](../claims/deferred-ai-assistance-mistake-identification.md) [+W]
+- [College students with low domain knowledge learn more from conversing with AutoTutor than from watching a recording of another student's session alone](../claims/autotutor-interactive-beats-individual-vicarious-observation.md) [+W]
+- [Without AI assistance many students failed to identify any mistakes, and exposure to AI hints introduced over-reliance and negative influences on revised hints](../claims/baseline-failures-and-gpt-hint-negative-influence.md) [~W]
+- [AI-induced gains are not purely delegation: treated participants do not perform worse once AI is removed, and lower-education participants retain part of their gain, though a 0.200 SD gap re-emerges](../claims/ai-gains-carry-over-followup-not-pure-delegation.md) [~M]
+- [Carryover of user errors into AI advice reduces both advice quality and final ranking accuracy](../claims/error-carryover-reduces-advice-quality-and-performance.md) [~W]
+- [In the classroom study, students in all three tutor conditions made significant pretest-to-posttest learning gains](../claims/classroom-all-conditions-significant-learning-gains.md) [+W]
+- [Automated analysis found AI-mediated feedback offered significantly greater actionability and stronger support for independent learning than human-only feedback](../claims/ai-mediated-feedback-actionability-independent-learning.md) [+W]
+- [Students learning with AI assistants reported significantly higher perceived support than students taught by human instructors](../claims/ai-assisted-students-report-higher-perceived-support.md) [+W]
+- [In a second experiment with identical declarative instruction in both groups, intelligent novice feedback again produced significantly better problem solving, conceptual understanding, transfer, and retention, with larger effect sizes.](../claims/intelligent-novice-feedback-study2-outcomes.md) [+M]
+- [Decision-tree and LLM chatbot cohorts did not differ significantly in post-test scores, though a medium effect size on improvement suggests a possibly meaningful difference](../claims/chatbot-architecture-cohort-comparison-non-significant.md) [~W]
+- [LLM-generated and teacher-written hints produced no statistically detectable difference on either immediate correction or next-problem success](../claims/llm-hints-equivalent-teacher-written-hints.md) [~W]
+- [Students with GPT hints enabled clicked to view regular platform feedback on failed tests significantly less often than controls on those tasks](../claims/gpt-hints-reduce-regular-feedback-use.md) [~W]
+- [Real-time AI feedback improves safety-related learning outcomes: lower bleeding risk, lower tissue injury risk, and less bipolar force than expert instruction](../claims/icems-improves-safety-learning-outcomes.md) [~W]
+- [Students tutored by supervised LearnLM showed greater knowledge transfer to the next topic than students tutored by humans alone](../claims/learnlm-knowledge-transfer-advantage-human-tutor.md) [+W]
+- [Independent-first participants were less likely to completely reproduce a misleading AI recommendation in their final plan and rationale](../claims/less-complete-reproduction-misleading-advice.md) [~W]
+- [Interactive tutoring resolved misconceptions more often than static hints, with no meaningful difference between supervised LearnLM and human tutors](../claims/misconception-resolution-interactive-tutoring-superior-hints.md) [+W]
+- [GPT-4 interactive homework improved grammar learning gains for third-year students but not fifth-year students](../claims/gpt4-homework-tutor-learning-gains.md) [~W]
+- [ITS produce significant positive effects at all grade levels and in almost all subject domains evaluated, with exceptions such as chemistry](../claims/its-effects-across-grades-subjects-prior-knowledge.md) [+W]
+- [Knowledge post-test scores and gains differed among agent and no-agent versions of a heritage game, with the highest means for Companion and Friendly Mentor agents](../claims/knowledge-gains-favorable-style-dependent-trends.md) [+W]
+- [Strict knowledge acquisition shows a smaller positive pooled signal for LLM-based teaching (SMD 0.80)](../claims/llm-teaching-strict-knowledge-acquisition-signal.md) [+W]
+- [A meta-analysis found that Intelligent Tutoring Systems outperformed, in aggregate, the other modes of instruction they were compared against, though publication bias may partly explain this](../claims/its-meta-analysis-outperformed-other-instruction-modes.md) [~M]
+- [Interactive tutoring from a human tutor or supervised LearnLM outperformed static hints on immediate mistake remediation](../claims/interactive-tutoring-beats-static-hints-second-attempt.md) [+W]
+- [Personalization reduced time spent on hard expression-writing steps, and students who had received it were still faster at writing expressions in a later non-personalized unit](../claims/personalization-reduces-solution-time-efficiency.md) [+W]
+- [The instructor's own final exam showed the same direction of advantage on the intact randomized sample, with no difference on the pre-treatment midterm](../claims/instructor-final-confirms-tutor-advantage-direction.md) [+W]
+- [Socratic tutoring raised situational interest and judgments of learning relative to explanation-only conditions](../claims/socratic-tutoring-raises-interest-and-jol.md) [~W]
+- [The ITS and human tutor conditions did not differ significantly at immediate or delayed post-test](../claims/guru-no-difference-human-tutors.md) [~W]
+- [Against a no-AI benchmark, the recommendation-first misleading-advice condition performed below no AI, while the independent-first misleading condition did not differ significantly](../claims/no-ai-benchmark-recommendation-first-below.md) [~W]
+- [Assertions led low prior proficiency students to complete the posttest significantly faster than Messages](../claims/assertions-low-proficiency-faster-posttest.md) [~W]
+- [Tutor CoPilot shows no statistically significant effects on participation points, student survey outcomes, or end-of-year math test scores](../claims/tutor-copilot-no-significant-effects-secondary-outcomes.md) [-W]
+- [A novelty-biased AI tutor raises graduate coding grades relative to a default tutor, with the advantage concentrating in more demanding weeks](../claims/novelty-biased-tutor-raises-coding-grades.md) [~M]
+- [Summary traces preserved task performance at the answer-only baseline while elevating subjective appraisal](../claims/summary-traces-preserve-performance-baseline.md) [~W]
+- [Socratic tutoring took nearly twice as long as the other feedback conditions, averaging 13.3 minutes versus 6.8–7.3 minutes](../claims/socratic-tutoring-doubles-practice-time.md) [~W]
+- [No significant group differences in knowledge gain or knowledge transfer despite ChatGPT's task-performance advantage](../claims/no-knowledge-gain-transfer-difference-genai.md) [-W]
+- [Personalized sequencing leads students to use the tutor chatbot more productively](../claims/sequencing-increases-productive-chat-quality.md) [~W]
+- [Negative affect toward received feedback did not differ significantly between the AI-assisted and self-generated feedback groups](../claims/no-significant-affect-difference-ai-peer-feedback.md) [~W]
+- [A higher proportion of taught features is learned when teaching via natural language compared to sentence-selection](../claims/nl-higher-proportion-taught-features-learned.md) [~W]
+- [Exploratory: RL-timed access reduces task errors and time per question relative to full withholding, but not after controlling for gender](../claims/rl-vs-never-errors-time-exploratory.md) [~W]
 
 ## Examples
 - [ChatGPT as a virtual laboratory assistant in a sociotechnical system](../designs/sts-theory-chatgpt-virtual-laboratory-assistant.md) — ChatGPT answers lab questions beside human TAs, not in their place

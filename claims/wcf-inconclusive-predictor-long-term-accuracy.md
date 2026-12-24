@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: albatool-abalkheel-tara-brandenburg-2020
     resource: "https://doi.org/10.5539/elt.v13n7p97"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Of ten quasi-experimental studies, nine were counted for the overall effect of corrective feedback (CF): five showed a positive effect size, two no significant effect, one mixed results, and one a negative overall effect. [→ Albatool Abalkheel & Tara Brandenburg 2020](#albatool-abalkheel-tara-brandenburg-2020)
