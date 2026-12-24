@@ -13,7 +13,7 @@ generated:
 # Blocks and Legos: Maker Spaces and Fab Labs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 12 studies (5 review, 4 theoretical, 3 quant-synthesis), `q1`–`q4` · 4 of 12 report an effect size · 1 claim rests on one study
+> **Evidence** · 5 claims (5 for) · 13 studies (5 review, 4 quant-synthesis, 4 theoretical), `q1`–`q4` · 5 of 13 report an effect size
 
 ## Description
 Maker spaces and fab labs are shared workshops — physical or embedded in classrooms — where learners design, prototype, and build tangible artifacts, from robots and musical instruments to sewn garments and upcycled sculptures. The strategy treats construction as the engine of learning: learners apply concepts to real materials, iterate on physical feedback, and share what they make. It descends from constructionist theory, which holds that learning is most durable when learners build artifacts that are personally meaningful and publicly shareable.

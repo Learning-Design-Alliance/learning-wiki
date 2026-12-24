@@ -65,7 +65,7 @@ Review synthesis across multiple cited studies reporting that students were on t
 
 ## Related Claims
 - [All three structured interdependence conditions produce higher agreement that team members' sense of obligation to contribute aided learning, compared with no structured interdependence](structured-interdependence-contribution-obligation-attitude.md) — related
-- [Type of interdependence shifts the nature of interactions: no-structure groups show the most cognitive interactions, role groups the most group processing, and reward groups the most off-task behavior](interdependence-type-shifts-interaction-nature.md) — related
+- [In one online experiment, groups without structured interdependence had the most cognitive interactions, role groups the most group processing and reward groups the most off-task behavior](interdependence-type-shifts-interaction-nature.md) — related
 - [Observed cooperative lessons enacted the five CL principles, with strongest observer agreement on positive interdependence and individual accountability](lesson-observation-confirmed-five-cl-principles.md) — related
 - [Structuring positive interdependence (role, reward, or both) did not affect posttest achievement for undergraduate business majors in asynchronous online small group work](interdependence-type-no-achievement-effect-asynchronous.md) — related
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — related

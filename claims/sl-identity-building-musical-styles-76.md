@@ -47,6 +47,6 @@ Post-experience findings combining the Uses of Music personal identity subscale 
 ## Related Claims
 - [Preservice teachers improved general digital competence (INCOTIC) after a service-learning music education project](incotic-posttest-gains-sl-music.md) — related
 - [Service learning improved music-specific digital competence on the USMUS subscales and the Music and ICTs security and digital resources subscales](music-ict-questionnaire-posttest-gains.md) — related
-- [Service-learning within integrated projects is associated with improvements in students' self-efﬁcacy, self-esteem, social responsibility, and community participation](service-learning-improves-civic-and-personal-outcomes.md) — a broader claim this one bears on
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](service-learning-improves-civic-and-personal-outcomes.md) — a broader claim this one bears on
 - [Teachers who took part in funds of knowledge household research are reported to have come to view their minority students as competent and to have raised their expectations of them.](funds-of-knowledge-research-raises-teacher-expectations.md) — related
 - [Before the service-learning project, most preservice teachers had never used music-learning apps such as ear-training or instrument-learning software](preservice-teachers-never-used-music-learning-apps.md) — related

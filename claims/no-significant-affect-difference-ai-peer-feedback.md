@@ -46,4 +46,4 @@ After feedback release, students completed the Feedback Perceptions Questionnair
 
 ## Related Claims
 - [Cognitive load and positive/negative activating emotions did not differ among feedback conditions, but instructor-led debriefing produced stronger positive deactivating emotions (relief/relaxation)](affective-cognitive-load-equivalence-instructor-relief.md) — related
-- [Students revising a programming lab exam with instructor feedback raised their scores more than students revising with ChatGPT feedback, after controlling for midterm scores](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — related
+- [In one small programming course, instructor feedback improved lab scores more than AI feedback; trials in other subjects find a teacher advantage on some outcomes and equivalence on others](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — related

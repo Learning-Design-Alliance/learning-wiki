@@ -29,7 +29,7 @@ sources:
 # Sketchnoting
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 11 claims (8 for, 3 against) · 23 studies (14 causal, 8 quant-synthesis, 1 review), `q2`–`q4` · 11 of 23 report an effect size · 4 claims rest on one study
+> **Evidence** · 11 claims (8 for, 3 against) · 28 studies (19 causal, 8 quant-synthesis, 1 review), `q2`–`q4` · 14 of 28 report an effect size · 2 claims rest on one study
 
 ## Description
 Sketchnoting is note-taking in which learners record ideas as a combination of small hand-drawn images, hand-lettered words, containers, arrows, and layout, rather than as running prose. The claim it rests on is not that learners have a visual style, and not that the notes are attractive: it is that deciding *what to draw* forces the learner to select the key idea, decide what it is like, and commit to a spatial relationship between ideas — three selections that verbatim transcription never requires. The artifact is a by-product; the selection is the learning.
@@ -73,7 +73,7 @@ The important caveat is that the evidence base is for *drawing to learn*, not fo
 ### Target Learning Goals
 - Comprehension and retention of structured explanatory content [Generative Learning Improves Comprehension](../claims/generative-processing-improves-learning.md) [+M]
 - Understanding relationships — cause, sequence, containment, contrast — which spatial layout represents more directly than prose
-- Durable recall through combined verbal and visual encoding [In one 37-student classroom experiment, learning scores differ across media combinations in the direction Dual Coding Theory predicts](../claims/media-combinations-affect-recall-and-retention.md) [+M]
+- Durable recall through combined verbal and visual encoding [Learners score higher when words come with pictures than with words alone, as Dual Coding Theory predicts, though one experiment found no gain for older adults](../claims/media-combinations-affect-recall-and-retention.md) [+M]
 - Summarization: reducing an extended input to its load-bearing ideas
 
 ### Instructions

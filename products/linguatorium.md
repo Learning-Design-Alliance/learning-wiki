@@ -19,7 +19,7 @@ sources:
 # Linguatorium
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 against) · 3 studies (3 causal), `q2`–`q3` · 2 of 3 report an effect size · 2 claims rest on one study
 
 ## Description
 Linguatorium is a web-based computer-assisted language-learning system that automatically generates and schedules vocabulary-learning activities under instructor curriculum control.
@@ -29,7 +29,7 @@ Linguatorium is a web-based computer-assisted language-learning system that auto
 
 ### Claims
 - [Lexical units brought to the 'fully learned' stage by the tutor scored significantly lower on the posttest than units students already knew before introduction](../claims/learned-units-below-previously-known-units.md) [-W]
-- [Supplemental computer-based spaced repetition activities nearly triple long-term vocabulary retention in EFL students compared with conventional instruction alone](../claims/spaced-repetition-supplement-triples-vocabulary-retention.md) [+W]
+- [Adding computer-based spaced repetition practice improves vocabulary over usual English classes, with long-term retention nearly tripled in one study](../claims/spaced-repetition-supplement-triples-vocabulary-retention.md) [+W]
 - [Posttest scores increase monotonically across the tutoring algorithm's acquisition stages, supporting its stage criteria, though control-group items did not differ from items still in active acquisition](../claims/tutoring-stage-thresholds-validated-by-posttest.md) [+W]
 
 ## Related Products and Programmes
@@ -67,7 +67,7 @@ Linguatorium is a web-based CALL tool for pair-associate vocabulary learning tha
 ## Claims
 
 - [Lexical units brought to the 'fully learned' stage by the tutor scored significantly lower on the posttest than units students already knew before introduction](../claims/learned-units-below-previously-known-units.md) [-W]
-- [Supplemental computer-based spaced repetition activities nearly triple long-term vocabulary retention in EFL students compared with conventional instruction alone](../claims/spaced-repetition-supplement-triples-vocabulary-retention.md) [+W]
+- [Adding computer-based spaced repetition practice improves vocabulary over usual English classes, with long-term retention nearly tripled in one study](../claims/spaced-repetition-supplement-triples-vocabulary-retention.md) [+W]
 - [Posttest scores increase monotonically across the tutoring algorithm's acquisition stages, supporting its stage criteria, though control-group items did not differ from items still in active acquisition](../claims/tutoring-stage-thresholds-validated-by-posttest.md) [+W]
 
 ## Related Elements

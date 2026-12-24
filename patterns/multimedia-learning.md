@@ -25,7 +25,7 @@ sources:
 # Multimedia Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 123 claims (53 for, 66 mixed, 4 against) · 99 studies (64 causal, 13 review, 10 quant-synthesis, 5 theoretical, 3 associational, 2 qualitative, 2 design), `q1`–`q4` · 29 of 99 report an effect size · 112 claims rest on one study
+> **Evidence** · 123 claims (53 for, 66 mixed, 4 against) · 119 studies (82 causal, 14 review, 11 quant-synthesis, 5 theoretical, 3 associational, 2 qualitative, 2 design), `q1`–`q4` · 40 of 119 report an effect size · 94 claims rest on one study
 
 ## Description and scope
 

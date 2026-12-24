@@ -1,15 +1,14 @@
 ---
 type: claim
-title: "In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies"
+title: "Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results"
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: peer-feedback-improves-writing
 aliases: [peer-feedback-improves-writing-outcomes]
 evidence_strength:
-newest_evidence: 2019
-source_checked: 2026-12-04
+newest_evidence: 2022
 sources:
   - id: huisman-et-al-2019
     resource: "https://doi.org/10.1080/02602938.2018.1545896"
@@ -20,13 +19,40 @@ sources:
     n: 24 studies
     kind: quant-synthesis
     rigour: "?"
+  - id: erman-aslanoğlu-2022
+    resource: "https://doi.org/10.21449/ijate.1127815"
+    title: "Erman Aslanoğlu, A. (2022). Examining the effect of peer and self assessment practices on writing skills. *International Journal of Assessment Tools in Education, 9*(Special Issue), 179–196. [https://doi.org/10.21449/ijate.1127815](https://doi.org/10.21449/ijate.1127815)"
+    author: Erman Aslanoğlu, A.
+    q: 2
+    i: "?"
+    n: 102 ninth graders in three classes of 34
+    kind: causal
+    rigour: 2
+  - id: legese-et-al-2019
+    resource: "https://doi.org/10.18415/ijmmu.v6i3.929"
+    title: "Legese, G., Ferede, T., & Shimelis, A. (2019). Investigating the effect of peer-assessment on students’ writing proficiency. *International Journal of Multicultural and Multireligious Understanding, 6*(3), 754–765. [https://doi.org/10.18415/ijmmu.v6i3.929](https://doi.org/10.18415/ijmmu.v6i3.929)"
+    author: "Legese, G., Ferede, T., & Shimelis, A."
+    q: 2
+    i: "?"
+    n: 60 first-year university students in two classes
+    kind: causal
+    rigour: 1
+  - id: wihastyanang-et-al-2020
+    resource: "https://doi.org/10.17718/tojde.728157"
+    title: "Wihastyanang, W. D., Kusumaningrum, S. R., Latief, M. A., & Cahyono, B. Y. (2020). Impacts of providing online teacher and peer feedback on students’ writing performance. *Turkish Online Journal of Distance Education, 21*(2), 178–189. [https://doi.org/10.17718/tojde.728157](https://doi.org/10.17718/tojde.728157)"
+    author: "Wihastyanang, W. D., Kusumaningrum, S. R., Latief, M. A., & Cahyono, B. Y."
+    q: 2
+    i: "?"
+    n: 55 university students in two classes
+    kind: causal
+    rigour: 1
 ---
 
-# In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies
+# Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i3` large · n=24 studies
-> **Currency** · newest study 2019 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 3 causal `r1`–`r2`, 1 quant-synthesis `r?` · `q2`–`q4` · `i3` large
+> **Currency** · newest study 2022 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 Formative peer feedback improves higher-education students' academic writing performance: in one meta-analysis, students who gave and/or received peer feedback improved more than no-feedback controls (g = 0.91, from two studies) and than students who only self-assessed (g = 0.33, from three studies), and did not differ significantly from students given teacher feedback (three studies, an interval crossing zero). The recorded evidence pools giving and receiving, so it does not show that giving feedback by itself strengthens the giver's own writing; that route is a proposed mechanism (see Discussion). The pooled studies were formative peer-feedback interventions with varying levels of guidance and structure, rather than informal comment exchange.
 
@@ -46,14 +72,47 @@ Huisman, B., Saab, N., van den Broek, P., & van Driel, J. (2019). The impact of 
 
 This meta-analysis synthesized 24 quantitative studies of higher-education students' academic writing performance after engaging in formative peer feedback, with varying levels of guidance and structure. Students who gave and/or received peer feedback showed significantly larger writing improvements than students in no-feedback control conditions (g = 0.91, 95% CI [0.41, 1.42], a large effect from only two studies) and than students who only self-assessed their own writing (g = 0.33, 95% CI [0.01, 0.64], a small effect from three studies). Against teacher feedback the three available studies gave a non-significant difference (g = 0.46, 95% CI [-0.44, 1.36]) with mixed directions, so peer feedback cannot be said to outperform or reliably match teacher feedback from this analysis alone. The nature of the peer feedback (qualitative comments, quantitative grades or ranks, or both) significantly moderated the size of the effect among studies without a comparison group, with comments and grades together giving larger gains than either alone, while the number of peers a student engaged with did not moderate it significantly. The authors also note that well-controlled primary studies in this area are still scarce, which widens the confidence intervals above.
 
+### Erman Aslanoğlu 2022
+
+Erman Aslanoğlu, A. (2022). Examining the effect of peer and self assessment practices on writing skills. *International Journal of Assessment Tools in Education, 9*(Special Issue), 179–196. [https://doi.org/10.21449/ijate.1127815](https://doi.org/10.21449/ijate.1127815)
+
+`q2 · quasi-experiment with three classes` · `i? · no effect size reported` · `n=102 ninth graders in three classes of 34` · `causal · r2`
+
+A quasi-experiment compared three ninth-grade classes in one state high school in Ankara (102 students, 34 per class) over 7 weeks: peer assessment, self-assessment, or ordinary teaching in which the teacher rated essays with a rubric and gave feedback. Two raters scored writing tasks before and after. The classes were equal at pretest. After the programme the peer-assessment class (mean 19.53) scored higher than the self-assessment class (16.09) and the control class (13.18), F = 20.857, with both comparisons significant (p < .05). There was only one class per condition, and the effect size the article prints for this comparison (Cohen's f = .30) does not fit its own F value, so no effect size is coded.
+
+> "The results suggest that writing skills of the students who attended to the 1st Experimental Group (peer assessment) were significantly higher than those of the 2nd Experimental Group (peer assessment) (p < .05) and Control Group (p< .05)."
+
+### Legese et al. 2019
+
+Legese, G., Ferede, T., & Shimelis, A. (2019). Investigating the effect of peer-assessment on students’ writing proficiency. *International Journal of Multicultural and Multireligious Understanding, 6*(3), 754–765. [https://doi.org/10.18415/ijmmu.v6i3.929](https://doi.org/10.18415/ijmmu.v6i3.929)
+
+`q2 · quasi-experiment with two intact classes` · `i? · no effect size reported` · `n=60 first-year university students in two classes` · `causal · r1`
+
+A quasi-experiment at an Ethiopian university compared two intact first-year classes of 30 students learning to write in English. For eight weeks one class received peer assessment in addition to teacher feedback; the other received teacher feedback only. Trained raters scored two paragraphs per student afterwards. The peer-assessment class scored higher (t (58) = 3.537, p = 0.001). A pretest was given but its scores are not reported, so the classes may have differed at the start.
+
+> "The result is reported as t (58) = 3.537, p = 0.001, 2-tailed."
+
+### Wihastyanang et al. 2020
+
+Wihastyanang, W. D., Kusumaningrum, S. R., Latief, M. A., & Cahyono, B. Y. (2020). Impacts of providing online teacher and peer feedback on students’ writing performance. *Turkish Online Journal of Distance Education, 21*(2), 178–189. [https://doi.org/10.17718/tojde.728157](https://doi.org/10.17718/tojde.728157)
+
+`q2 · quasi-experiment with two intact classes` · `i? · no effect size reported` · `n=55 university students in two classes` · `causal · r1`
+
+A quasi-experiment at an Indonesian university compared two classes writing argumentative essays in English over about 5 weeks. One class of 28 received teacher and peer feedback online; the other, of 27, received teacher feedback in the usual way. Two raters scored the essays. After adjusting for a pretest difference, the result favoured the class with teacher feedback only (posttest means 77.15 against 75.82, p < .05). Peer feedback and online delivery were introduced together, so the study cannot say which of them accounts for the result.
+
+> "The result of this study revealed that the students having the online teacher and peer feedback provided through Edmodo did not perform better in writing than those who experienced teacher feedback in the conventional method"
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a responding audience of peers improve later drafts?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **10 distinct studies** (4 quant-synthesis, 3 associational, 3 causal), `q2`–`q4`, 4 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a responding audience of peers improve later drafts?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **13 distinct studies** (6 causal, 4 quant-synthesis, 3 associational), `q2`–`q4`, 4 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Huisman et al. 2019](https://doi.org/10.1080/02602938.2018.1545896) | q4 · quant-synthesis · r? | i3 · large effect vs. no-feedback control, g=0.91 | this claim |
+| [Erman Aslanoğlu 2022](https://doi.org/10.21449/ijate.1127815) | q2 · causal · r2 | i? | this claim |
+| [Legese et al. 2019](https://doi.org/10.18415/ijmmu.v6i3.929) | q2 · causal · r1 | i? | this claim |
+| [Wihastyanang et al. 2020](https://doi.org/10.17718/tojde.728157) | q2 · causal · r1 | i? | this claim |
 | [Li et al. 2020](https://doi.org/10.1080/02602938.2019.1620679) | q4 · quant-synthesis · r? | i1 · small effect, d=0.291 | [The quality of feedback students give peers predicts gains in their own work, but no recor](peer-assessment-benefits-assessor.md) (qualifies) |
 | [Li et al. 2010](https://doi.org/10.1111/j.1467-8535.2009.00968.x) | q2 · associational · r2 | i? | [The quality of feedback students give peers predicts gains in their own work, but no recor](peer-assessment-benefits-assessor.md) (qualifies) |
 | What Works Clearinghouse 2007 | q3 · quant-synthesis · r1 | i2; i? | [Peer response groups increase the number of idea units in English learners' writing but sh](peer-response-groups-writing-idea-units.md) (qualifies) |
@@ -84,6 +143,8 @@ This meta-analysis synthesized 24 quantitative studies of higher-education stude
 **Boundary conditions.** Peer feedback is weakest for high-stakes correctness issues (grammar, disciplinary conventions) where peers lack authority [-M], and strongest for audience awareness, clarity, and global structure [+M]. It complements rather than replaces instructor feedback, and its workload trade-off — many reviewers per class instead of one — is only a gain if review quality is scaffolded. Where reviewers are untrained and criteria are absent, the practice risks consuming class time without improving drafts [-M]. Because reviewing others' texts imposes significant demands on limited working memory, untrained reviewers may experience [cognitive overload](../claims/cognitive-overload-degrades-learning.md) that degrades comment quality; training and criteria reduce this load [~W].
 
 **Open questions.** Most studies measure immediate revision quality rather than long-term writing development, and the relative contribution of giving versus receiving feedback remains under-quantified. The page now records one meta-analysis of structured peer feedback in higher education (Huisman et al. 2019), which supports the claim for writing quality but does not separate giving from receiving feedback. <!-- deprecated 2026-10-05 (stale): Evidence entries for this claim still need to be added; until then, treat the claim as provisionally supported by the formative-assessment literature rather than by a specific peer-feedback trial. -->
+
+The studies do not ask quite the same question. Huisman et al. (2019) show gains over no feedback in higher education, and leave the comparison with teacher feedback open. Of two small university studies that added peer feedback to teacher feedback, one found better writing and one found slightly worse writing, the second with online delivery changed at the same time. A ninth-grade class did better with peer assessment than with teacher feedback, which suggests the gain is not limited to universities, but it rests on one class per condition. None of these three studies had a group without any feedback. Other studies on this question were found but could not be read in full, so they are not weighed here: Li & Hebert (2026); Scherer et al. (2024); Lorca et al. (2026); Covill (2010).
 
 ## Related Claims
 
@@ -127,3 +188,6 @@ This meta-analysis synthesized 24 quantitative studies of higher-education stude
 - [Formative self-assessment is positively associated with student achievement, including self-grading effects on test performance and writing quality](formative-self-assessment-achievement-association.md) — related
 - [Argumentative essay scores rose from draft to revision after online peer feedback, in a study where every condition received peer feedback](online-peer-feedback-improves-argumentative-essay-quality.md) — a narrower finding that bears on this claim
 - [Grade improvement after peer assessment did not differ between groups, while the control group received higher draft and final grades and improved more on 'relevance of the situation'](no-group-difference-grade-improvement-control-higher-grades.md) — related
+- [Feedback source does not significantly affect revised essay quality once initial draft quality is controlled](feedback-source-no-effect-on-revision-outcomes.md) — bears on it: feedback source and revised essay quality
+- [Six of the 10 writing treatments tested in four or more independent comparisons improved students' writing performance](six-of-ten-writing-treatments-effective-grades-6-12.md) — wider: reports peer assistance (0.59) in grades 6 to 12
+- [Feedback direction moderates effects: student-to-student feedback is most effective (d = 0.85), teacher-to-student d = 0.47, student-to-teacher d = 0.35](feedback-direction-moderator-student-student-highest.md) — wider: feedback between students in a general feedback meta-analysis

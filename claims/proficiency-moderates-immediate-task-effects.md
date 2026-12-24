@@ -48,4 +48,4 @@ Moderator finding reported in the conclusion section. The article states that "T
 - [Output tasks with higher involvement load improved immediate L2 vocabulary retention over a comprehension task, but sentence-making did not significantly beat blank-filling](ilh-partial-support-immediate-overall-retention.md) — related
 - [Vocabulary gains from textual gloss use occur immediately but are not maintained over three weeks across all proficiency levels](gloss-gains-not-maintained-three-weeks.md) — related
 - [Higher L2 reading proficiency, motivation, and involvement load are associated with larger incidental vocabulary gains](proficiency-motivation-involvement-gains.md) — related
-- [Proficiency moderates gloss effects: vocabulary benefits appear at Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related
+- [In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related

@@ -4,12 +4,11 @@ title: "Adding on-screen text that repeats the narration of a visualization can 
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: redundancy-principle
 aliases: [redundancy-harms-learning, redundancy-hurts-multimedia-learning, redundancy-principle-hurts-learning, redundancy-principle-on-screen-text-hurts-learning, redundant-on-screen-text-hurts-learning, redundancy-effect-impairs-learning]
 evidence_strength: moderate
-newest_evidence: 2023
-source_checked: 2026-12-04
+newest_evidence: 2026
 sources:
   - id: trypke-et-al-2023
     resource: "https://doi.org/10.3389/fpsyg.2023.1148035"
@@ -20,13 +19,40 @@ sources:
     n: "63 studies (44 in the narration+on-screen-text \"scenario 4\")"
     kind: review
     rigour: "?"
+  - id: pastore-et-al-2019
+    resource: "https://doi.org/10.6025/jmpt/2019/10/2/49-59"
+    title: "Pastore, R., Asino, T. I., & Briskin, J. (2019). The Effects of the Multimedia, Modality, and Redundancy Principles in a Computer-Based Environment on Adult Learners. *Journal of Multimedia Processing and Technologies, 10*(2), 49. [https://doi.org/10.6025/jmpt/2019/10/2/49-59](https://doi.org/10.6025/jmpt/2019/10/2/49-59)"
+    author: "Pastore, R., Asino, T. I., & Briskin, J."
+    q: 3
+    i: "?"
+    n: 145 undergraduates across six conditions
+    kind: causal
+    rigour: 2
+  - id: candido-et-al-2026
+    resource: "https://doi.org/10.1002/jcal.70185"
+    title: "Candido, V., Lam, F., Petko, D., & Cattaneo, A. (2026). No News Is Good News Testing Modality and Redundancy in Immersive Augmented Reality. *Journal of Computer Assisted Learning, 42*(1), e70185. [https://doi.org/10.1002/jcal.70185](https://doi.org/10.1002/jcal.70185)"
+    author: "Candido, V., Lam, F., Petko, D., & Cattaneo, A."
+    q: 3
+    i: "?"
+    n: 104 male vocational students across three conditions
+    kind: causal
+    rigour: 2
+  - id: ramsin-2022
+    resource: "https://doi.org/10.58837/chula.pasaa.63.1.1"
+    title: "Ramsin, A. (2022). The Effects of Multimedia-Enhanced Instruction on Knowledge Gain and Retention of ESL Learners: An Assessment of Mayer's Redundancy Principle. *PASAA, 63*(1), 1-34. [https://doi.org/10.58837/chula.pasaa.63.1.1](https://doi.org/10.58837/chula.pasaa.63.1.1)"
+    author: Ramsin, A.
+    q: 2
+    i: 2
+    n: 214 university second-language learners in 11 classes
+    kind: causal
+    rigour: 2
 ---
 
 # Adding on-screen text that repeats the narration of a visualization can impair learning, though results are mixed, while written text added to narration alone helped in most studies
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r?` · `q3` · n=63 studies (44 in the narration+on-screen-text "scenario 4")
-> **Currency** · newest study 2023 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 3 causal `r2`, 1 review `r?` · `q2`–`q3` · `i2` medium
+> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 Adding on-screen text that duplicates narration to a narrated animation or diagram, or adding redundant text to an already comprehensible graphic, is thought to overload working memory. In the review below, most studies that added text to a graphic found harm, while studies that added text to a narrated visualization gave mixed results. Without a visualization, written text added to narration helped in five of seven studies.
 
@@ -35,6 +61,9 @@ Adding on-screen text that duplicates narration to a narrated animation or diagr
 `q3 i?` A literature review of 63 studies finds the results of adding written text which duplicates the narration of a narrated visualization highly heterogeneous: among the 33 such studies with redundancy only between narration and written text, some report negative effects (among them classic experiments such as Kalyuga et al. 1999 and Mayer et al. 2001), others positive effects and others no difference. Moderators shift the result: older adults benefited from identical written text where younger adults showed no difference, and abridged or non-identical text was often less harmful than identical text. Adding written text to narration with no visualization helped in five of the seven studies the review covers and harmed learning in the other two. [→ Trypke et al. 2023](#trypke-et-al-2023)
 
 `q3 i?` The review classifies the harm as working-memory-channel redundancy between visualizations and written text, and reports positive effects of content redundancy that depend on learners' prior knowledge. [→ Trypke et al. 2023](#trypke-et-al-2023)
+`q3 i?` Identical text added to a narrated lesson with drawings did undergraduates no reliable harm or good. [→ Pastore et al. 2019](#pastore-et-al-2019)
+`q3 i?` On-screen text identical to the narration made no reliable difference to how accurately vocational students learned a folding procedure from animations in augmented reality. [→ Candido et al. 2026](#candido-et-al-2026)
+`q2 i2` For second-language learners, redundant on-screen text beside images helped rather than harmed immediate learning. [→ Ramsin 2022](#ramsin-2022)
 
 ## Evidence
 
@@ -56,18 +85,56 @@ Trypke, M., Stebner, F., & Wirth, J. (2023). Two types of redundancy in multimed
 This review classifies redundancy effects across 63 multimedia-learning experiments into "content redundancy" (duplicated information, independent of channel) and "working-memory channel redundancy" (two sources competing for the same processing channel). For the case closest to the classic redundancy principle — narration duplicated by identical on-screen text — the authors report that among the 44 studies adding written text to narrated visualizations, several classic experiments (e.g., [Kalyuga et al. 1999](https://doi.org/10.1002/(SICI)1099-0720(199908)13:4%3C351::AID-ACP589%3E3.0.CO;2-6), Mayer et al. 2001, Yue et al. 2013) found that "the animation, narration, and identical written text group performed worse on retention and transfer tests," and note the finding "aligns with the findings of the meta-analysis on the verbal redundancy effect, which shows that narrations accompanied by identical written text impaired learning (e.g., Adesope and Nesbit, 2012)." The review also identifies moderators — degree of overlap (abridged/keyword text is less harmful than verbatim duplication), learner age, prior knowledge, and pacing — that shift or reverse the direction of the effect, which is why the overall pattern is reported as heterogeneous rather than as one pooled effect. The abstract's summary is scenario by scenario: positive effects of content redundancy (depending on prior knowledge), negative effects of working-memory-channel redundancy between visualizations and written text, and positive effects of working-memory-channel redundancy between narration and written text, so the harm is specific to text competing with a visualization.
 -->
 
+### Pastore et al. 2019
+
+Pastore, R., Asino, T. I., & Briskin, J. (2019). The Effects of the Multimedia, Modality, and Redundancy Principles in a Computer-Based Environment on Adult Learners. *Journal of Multimedia Processing and Technologies, 10*(2), 49. [https://doi.org/10.6025/jmpt/2019/10/2/49-59](https://doi.org/10.6025/jmpt/2019/10/2/49-59)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=145 undergraduates across six conditions` · `causal · r2`
+
+Undergraduate education majors, all native English speakers, were randomly assigned to one of six versions of a computer lesson on the heart; 145 took part. The lesson had 19 static drawings. Learners given narration, identical text and drawings scored much like those given narration and drawings on recall (M = 12.96 against 12.09) and transfer (M = 8.39 against 8.21), and the groups with images did not differ reliably. The groups were small, so this does not show the versions are equal.
+
+> "The TI (M = 9.26, SD = 3.5), NI (M = 8.21, SD = 2.87), TNI (M = 8.39, SD = 2.4), and TIO (M = 8.4, SD = 2.3) groups did not significantly differ from one another."
+
+### Candido et al. 2026
+
+Candido, V., Lam, F., Petko, D., & Cattaneo, A. (2026). No News Is Good News Testing Modality and Redundancy in Immersive Augmented Reality. *Journal of Computer Assisted Learning, 42*(1), e70185. [https://doi.org/10.1002/jcal.70185](https://doi.org/10.1002/jcal.70185)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=104 male vocational students across three conditions` · `causal · r2`
+
+Male vocational students in Switzerland (104 in three groups) learned to fold a T-shirt from animations in an augmented reality headset, with spoken instructions, written ones, or both. Folding accuracy straight afterwards was close for the spoken-only and the spoken-plus-text groups (medians 85.4 and 84.4), and three transfer tasks showed no reliable difference either. Bayes factors gave weak to moderate support for no difference (3.00 for retention; 1.14, 3.37 and 2.62 for transfer). The outcome was a physical procedure, not verbal knowledge.
+
+> "The null hypothesis was supported by comparing audio- only and text- and- audio conditions for both cognitive load and learning outcomes."
+
+### Ramsin 2022
+
+Ramsin, A. (2022). The Effects of Multimedia-Enhanced Instruction on Knowledge Gain and Retention of ESL Learners: An Assessment of Mayer's Redundancy Principle. *PASAA, 63*(1), 1-34. [https://doi.org/10.58837/chula.pasaa.63.1.1](https://doi.org/10.58837/chula.pasaa.63.1.1)
+
+`q2 · quasi-experiment with whole classes assigned at random` · `i2 · medium effect on gains, eta squared = 0.11` · `n=214 university second-language learners in 11 classes` · `causal · r2`
+
+Eleven classes of university second-language learners (214 students) were randomly assigned to a lesson in English with images and audio, or the same lesson with on-screen text added. The group with text gained more from pretest to immediate posttest (7.63 against 4.87 points; F(1, 209) = 29.14, p < .001, eta squared = 0.11). One week later both groups had lost similar small amounts. Students were analysed as individuals although whole classes were assigned, which overstates the precision, and there was no group of fluent readers.
+
+> "The observed growth from pretest to immediate posttest also differed significantly between the two treatment groups, F(1, 209) = 29.14, p < .001."
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*When a picture or animation is narrated, does adding on-screen text that repeats the narration hurt learning?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (2 review, 2 causal, 1 quant-synthesis), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*When a picture or animation is narrated, does adding on-screen text that repeats the narration hurt learning?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **13 distinct studies** (10 causal, 2 review, 1 quant-synthesis), `q2`–`q3`, 3 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Trypke et al. 2023](https://doi.org/10.3389/fpsyg.2023.1148035) | q3 · review · r? | i? | this claim |
-| [Richard E. Mayer 2008](https://doi.org/10.1037/0003-066x.63.8.760) | q3 · review · r2 | i2 | [Redundancy principle: animation plus narration beats animation, narration, and on-screen t](redundancy-principle-mayer-2008.md) (supports) |
+| [Pastore et al. 2019](https://doi.org/10.6025/jmpt/2019/10/2/49-59) | q3 · causal · r2 | i? | this claim; [In Mayer's five experiments, animation with narration beat animation with narration and on](redundancy-principle-mayer-2008.md) (supports); [Verbal redundancy does not facilitate learning when materials include images or animation](images-animation-eliminate-redundancy-benefit.md) (qualifies) |
+| [Candido et al. 2026](https://doi.org/10.1002/jcal.70185) | q3 · causal · r2 | i? | this claim; [In Mayer's five experiments, animation with narration beat animation with narration and on](redundancy-principle-mayer-2008.md) (supports); [Verbal redundancy does not facilitate learning when materials include images or animation](images-animation-eliminate-redundancy-benefit.md) (qualifies) |
+| [Ramsin 2022](https://doi.org/10.58837/chula.pasaa.63.1.1) | q2 · causal · r2 | i2 · medium effect on gains, eta squared = 0.11 | this claim; [Verbal redundancy does not facilitate learning when materials include images or animation](images-animation-eliminate-redundancy-benefit.md) (qualifies) |
+| [Richard E. Mayer 2008](https://doi.org/10.1037/0003-066x.63.8.760) | q3 · review · r2 | i2 | [In Mayer's five experiments, animation with narration beat animation with narration and on](redundancy-principle-mayer-2008.md) (supports) |
+| [Kutbay & Akpınar 2020](https://doi.org/10.46328/ijemst.v8i2.710) | q2 · causal · r2 | i? | [In Mayer's five experiments, animation with narration beat animation with narration and on](redundancy-principle-mayer-2008.md) (supports); [In one middle-school quasi-experiment, adding written text to spoken narration makes no si](redundancy-effect-not-significant-middle-school.md) (qualifies) |
 | [Adesope 2012](https://doi.org/10.1037/a0026147) | q3 · quant-synthesis · r3 | i? | [Verbal redundancy does not facilitate learning when materials include images or animation](images-animation-eliminate-redundancy-benefit.md) (qualifies) |
-| Kutbay 2020 | q2 · causal · r2 | i? | [In one middle-school quasi-experiment, adding written text to spoken narration makes no si](redundancy-effect-not-significant-middle-school.md) (qualifies) |
-| [Clinton 2016](https://doi.org/10.1080/00220973.2015.1048847) | q3 · causal · r2 | i? | [Repeating a diagram's frequency information in the lesson text made no statistically significant difference to posttest accuracy or difficulty ratings](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
+| [Knoop‐van Campen et al. 2018](https://doi.org/10.1002/dys.1585) | q3 · causal · r2 | i1 · small and not reliable, partial eta squared = .026 for retention | [In one middle-school quasi-experiment, adding written text to spoken narration makes no si](redundancy-effect-not-significant-middle-school.md) (qualifies) |
+| [Gambari et al. 2014](https://doi.org/10.46504/09201407ga) | q2 · causal · r1 | i? | [In one middle-school quasi-experiment, adding written text to spoken narration makes no si](redundancy-effect-not-significant-middle-school.md) (qualifies) |
+| [Clinton 2016](https://doi.org/10.1080/00220973.2015.1048847) | q3 · causal · r2 | i? | [Repeating a diagram's frequency information in the lesson text made no statistically signi](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
+| [Rop et al. 2018](https://doi.org/10.1002/acp.3445) | q3 · causal · r2 | i? | [Repeating a diagram's frequency information in the lesson text made no statistically signi](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
+| [Micallef et al. 2012](https://doi.org/10.1109/tvcg.2012.199) | q3 · causal · r2 | i? | [Repeating a diagram's frequency information in the lesson text made no statistically signi](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
+| [Ottley et al. 2016](https://doi.org/10.1109/tvcg.2015.2467758) | q3 · causal · r2 | i? | [Repeating a diagram's frequency information in the lesson text made no statistically signi](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -133,6 +200,8 @@ The page records one review (Trypke et al. 2023); the classic primary experiment
 
 **Open questions.** The one review recorded above reports no pooled effect size; the effect size, the role of pacing and learner control, and whether short keyword-level redundancy differs from full-sentence duplication are not yet established on this page.
 
+Studies the review does not include found no harm from redundant text beside a visualization. It made no reliable difference for native English-speaking undergraduates (Pastore et al. 2019) or for vocational students learning a procedure (Candido et al. 2026), and it raised immediate gains for second-language learners (Ramsin 2022). The null results come from small groups and do not rule out a small harm. None of these studies tests the other half of the claim, text added to narration without a visualization. Another study on this question was found but could not be read in full, so it is not weighed here: McCrudden et al. (2013).
+
 ## Related Claims
 
 - [Irrelevant material hurts learning (coherence principle).](coherence-principle-irrelevant-material-hurts-learning.md) — same working-memory logic: extra material that adds no value imposes cost
@@ -146,7 +215,7 @@ The page records one review (Trypke et al. 2023); the classic primary experiment
 - [Common language teaching methods such as oral drills, memorization, and fast-paced competitive activities disadvantage older learners](rote-drills-disadvantage-older-learners.md) — related
 - [In one middle-school quasi-experiment, adding written text to spoken narration makes no significant difference to achievement with either abstract or concrete animation](redundancy-effect-not-significant-middle-school.md) — a narrower finding that bears on this claim
 - [A narrative review cites one study in which simultaneous notes, worked example and explanation aided understanding, and another in which temporally contiguous instruction lowered perceived cognitive load](temporal-contiguity-lower-cognitive-load.md) — related
-- [Redundancy principle: animation plus narration beats animation, narration, and on-screen text for transfer](redundancy-principle-mayer-2008.md) — a narrower finding that bears on this claim
+- [In Mayer's five experiments, animation with narration beat animation with narration and on-screen text for transfer](redundancy-principle-mayer-2008.md) — a narrower finding that bears on this claim
 - [Expertise reversal effect](../theories/expertise-reversal-effect.md) — the moderator that makes redundancy harmful for novices but not experts
 - [Cognitive Load Theory](../theories/cognitive-load-theory.md) — the parent theory predicting the effect
 - [Cognitive load reduction improves learning.](cognitive-load-reduction-improves-learning.md) — the general principle this claim instantiates

@@ -13,7 +13,7 @@ generated:
 # Assess performance
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 10 claims (8 for, 2 mixed) · 17 studies (5 review, 4 quant-synthesis, 3 theoretical, 2 causal, 2 associational, 1 qualitative), `q1`–`q4` · 6 of 17 report an effect size · 6 claims rest on one study
+> **Evidence** · 10 claims (8 for, 2 mixed) · 18 studies (5 quant-synthesis, 5 review, 3 theoretical, 2 causal, 2 associational, 1 qualitative), `q1`–`q4` · 7 of 18 report an effect size · 5 claims rest on one study
 
 ## Description
 Assessing performance is the instructional event in which learners demonstrate what they can do and the instructor or system evaluates that demonstration against criteria. It functions both as a measurement of mastery and as a learning event in its own right — the act of retrieving and producing performance strengthens memory and reveals gaps that instruction has not closed.

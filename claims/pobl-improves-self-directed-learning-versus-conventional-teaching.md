@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-12-22
 sources:
   - id: bagheri-2013
     resource: "https://doi.org/10.30935/cedtech/6089"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2013 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Students randomly assigned to project-based learning (PoBL) scored significantly higher on a self-directed learning readiness questionnaire than students taught with conventional teaching, with a between-groups effect of η² = .126. [→ Bagheri 2013](#bagheri-2013)

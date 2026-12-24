@@ -17,7 +17,7 @@ sources:
 # Co-train coaches across schools to capture economies of scale in training and equipping coaching programmes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 quant-synthesis, 1 qualitative), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 4 studies (2 quant-synthesis, 1 causal, 1 qualitative), `q2`–`q3` · 1 of 4 report an effect size · 1 claim rests on one study
 
 ## Description
 The report notes that training and equipping coaches carries economies of scale when schools pool the activity: "there are clearly economies of scale in training and equipping groups of coaches". It contrasts the cost of training just one or two coaches in a school with linking with other schools to co-train five or six coaches, and reports minimum and maximum per-pupil costs for a five-coach, 60-pupil deployment.

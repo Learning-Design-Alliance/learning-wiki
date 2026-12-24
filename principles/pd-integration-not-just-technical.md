@@ -18,7 +18,7 @@ sources:
 # Professional development should guide teachers on integrating digital content and tools, not just offer technical know-how
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 22 claims (18 for, 4 mixed) · 20 studies (5 associational, 5 qualitative, 4 review, 2 quant-synthesis, 2 theoretical, 1 causal, 1 design), `q1`–`q3` · 1 of 20 report an effect size · 21 claims rest on one study
+> **Evidence** · 22 claims (18 for, 4 mixed) · 25 studies (5 quant-synthesis, 5 associational, 5 qualitative, 4 review, 3 causal, 2 theoretical, 1 design), `q1`–`q3` · 3 of 25 report an effect size · 19 claims rest on one study
 
 ## Conditional relationship
 
@@ -111,7 +111,7 @@ Learners, tools, dates and outcomes differ (a 1999–2000 national survey, a 200
 
 Claims found while rewriting this page that bear on it but are not part of the model above. None has been re-read against the model.
 
-- [A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions](../claims/fifty-hours-content-specific-pd.md) [~W]: a Stanford paper on coaching for technology use, citing Darling-Hammond and colleagues; the dose figure is a cited suggestion, not tested here. Bears on the dose in step 8.
+- [Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold](../claims/fifty-hours-content-specific-pd.md) [~W]: a Stanford paper on coaching for technology use, citing Darling-Hammond and colleagues; the dose figure is a cited suggestion, not tested here. Bears on the dose in step 8.
 - [Teachers need professional development geared specifically to the curricula they teach, not only generic teaching skills or general content knowledge](../claims/teachers-need-curriculum-specific-professional-development.md) [+W]: a framing statement in a brief, reporting no data. Same direction as step 3.
 - [The educational value of GAI is contingent on pedagogical integration, not on the technology itself](../claims/gai-value-contingent-on-pedagogical-integration.md) [+M]: narrative synthesis on generative AI; the student-side version of this page's argument.
 - [Pairing coaching with group trainings is associated with larger effects on instruction and achievement; instructional materials with larger, and video libraries with smaller, effects on instruction](../claims/coaching-complementary-elements-moderators.md) [~M]: exploratory meta-regression across causal coaching studies; supports pairing sessions with follow-up.

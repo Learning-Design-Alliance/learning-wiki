@@ -18,7 +18,7 @@ sources:
 # Social Interdependence
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 29 claims (11 for, 17 mixed, 1 against) · 25 studies (10 causal, 5 review, 4 quant-synthesis, 3 design, 2 theoretical, 1 associational), `q1`–`q4` · 6 of 25 report an effect size · 25 claims rest on one study
+> **Evidence** · 29 claims (11 for, 17 mixed, 1 against) · 36 studies (14 causal, 9 quant-synthesis, 5 review, 3 associational, 3 design, 2 theoretical), `q1`–`q4` · 14 of 36 report an effect size · 18 claims rest on one study
 
 ## Conditional relationship
 
@@ -110,7 +110,7 @@ Claims this page cited before it was rewritten, and neighbours found while rewri
 - [Studying worked examples improves novices' algebra performance on problems with the same structure as the examples](../claims/worked-examples-improve-math-performance.md) [~S] — cited by the earlier page as an analogy for structured guidance. It is about studying worked algebra examples individually and does not bear on interdependence. In regular Algebra I classrooms the examples did not raise scores overall.
 - [Science-classroom studies of cooperative learning show mixed results](../claims/cooperative-learning-science-studies-mixed.md) [~W] — second-hand digest of three science studies with null or negative comparisons; it says the expectation can fail in a given implementation, not why.
 - [Cooperative learning has drawbacks including slow learners depending on fast achievers](../claims/cooperative-learning-versus-individual-endeavors.md) [~W] — an opinion essay (q1, no data); the dependence it names is the freeloading failure mode.
-- [Heterogeneously grouped teams show more benefits than homogeneously formed teams](../claims/heterogeneous-teams-more-benefits-than-homogeneous.md) [~W] — a chapter's one-line citation of other research (q1); no study details.
+- [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](../claims/heterogeneous-teams-more-benefits-than-homogeneous.md) [~W] — a chapter's one-line citation of other research (q1); no study details.
 - [Modes of interdependence are weakly or negligibly intercorrelated across brokerage offices](../claims/interdependence-modes-weakly-negatively-correlated.md) [~W] and [specialisation and role interdependence were negatively correlated only in offices where colleagues are seen as competing, though the difference between offices was not significant](../claims/specialization-role-interdependence-moderated-by-social-climate.md) [~W] — the same correlational study of 40 offices; organisational structure, not learning.
 - [Classroom research primarily supports the motivational perspective on cooperative learning effects](../claims/classroom-research-supports-motivational-perspective.md) [+W] — attached 2026-10-14 from Slavin (2014), which proposed "Design cooperative learning with group goals and individual accountability for group success".
 - [Conjunctive group work shows mixed evidence of lower self-rated task procrastination than individual work among high trait-procrastinators](../claims/conjunctive-group-work-lower-procrastination.md) [~W] — attached 2026-11-04 from Koppenborg et al. (2026), which proposed "Reduce procrastination by changing the learning environment, using group work that induces perceived indispensability of each member's contribution"; tests this page's relationship.

@@ -9,7 +9,6 @@ generated:
   at: 2026-10-22
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-05
 sources:
   - id: chen-2016
     resource: "https://doi.org/10.1016/j.learninstruc.2016.06.007"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` The delayed test yielded a significant three-way interaction of element interactivity, guidance and expertise (ηp² = .076). [→ Chen 2016](#chen-2016)
@@ -72,7 +71,7 @@ Simple-effects test for Year 10 novices on delayed high element interactivity ma
 - [For more knowledgeable learners on the delayed test, a generation effect was obtained for both low and high element interactivity materials](delayed-test-year11-generation-effect-both-materials.md) — related
 - [On the immediate test, novices showed a worked example effect (high guidance superior) while more knowledgeable learners showed a generation effect (low guidance superior)](immediate-test-guidance-expertise-interaction-worked-example-generation.md) — related
 - [Expertise produced large main effects on test scores and interacted with element interactivity, with the expertise advantage much larger for high element interactivity material](expertise-main-effect-and-element-interactivity-interaction.md) — related
-- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect-compound.md) — a broader claim this one bears on
+- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect.md) — a broader claim this one bears on
 - [The effectiveness of instructional techniques and procedures interacts with levels of learner prior knowledge, a pattern known as the expertise reversal effect](expertise-reversal-prior-knowledge-interaction.md) — a broader claim this one bears on
 - [The expertise reversal effect: a significant knowledge-by-instructional-format disordinal interaction detected using the rapid test](expertise-reversal-interaction-rapid-test.md) — related
 - [The expertise reversal effect is a strong overall interaction effect (d = 0.971)](expertise-reversal-strong-interaction-effect.md) — related

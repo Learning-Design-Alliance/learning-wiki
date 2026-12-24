@@ -9,7 +9,6 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-22
 sources:
   - id: dimitri-r-dounas-frazer-2017
     resource: "https://doi.org/10.1103/physrevphyseducres.13.020136"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q1`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In three successful project groups, dividing labor gave each student control over one part of the project, while brainstorming together kept every student invested in the whole and let the professor help when they were stuck. [→ Dimitri R. Dounas-Frazer 2017](#dimitri-r-dounas-frazer-2017)

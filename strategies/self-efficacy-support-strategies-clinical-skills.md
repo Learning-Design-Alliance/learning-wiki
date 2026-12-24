@@ -17,7 +17,7 @@ sources:
 # Support self-efficacy through positive reinforcement, peer modeling, constructive feedback, and early mastery experiences
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 review, 1 associational), `q2` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 3 studies (1 causal, 1 review, 1 associational), `q2`–`q3` · 1 of 3 report an effect size · 2 claims rest on one study
 
 ## Description
 The article proposes concrete instructional strategies to strengthen students' self-efficacy in clinical skills training: "Supporting self-efficacy through positive reinforcement, peer modeling, constructive feedback, and early mastery experiences may help students engage more actively in clinical skills training." These strategies are framed as beneficial for all learners, not only those with high neuroticism or low self-efficacy.

@@ -5,11 +5,10 @@ description: MOOC video engagement declines with video length, with median engag
 id: mooc-engagement-declines-with-video-length
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-10
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-04
 sources:
   - id: kazuki-kawamura-2026
     resource: "https://doi.org/10.48550/arxiv.2608.08990"
@@ -19,16 +18,46 @@ sources:
     i: "?"
     kind: associational
     rigour: "?"
+  - id: lagerstrom-et-al-2015
+    resource: "https://doi.org/10.18260/p.24895"
+    title: "Lagerstrom, L., Johanes, P., & Ponsukcharoen, U. (2015). The Myth of the Six-Minute Rule: Student Engagement with Online Videos. *2015 ASEE Annual Conference and Exposition Proceedings*, 26.1558.1-26.1558.17. [https://doi.org/10.18260/p.24895](https://doi.org/10.18260/p.24895)"
+    author: "Lagerstrom, L., Johanes, P., & Ponsukcharoen, U."
+    q: 2
+    i: "?"
+    n: two courses, 13,107 and 17,034 watching sessions
+    kind: associational
+    rigour: 2
+  - id: xie-et-al-2018
+    resource: "https://doi.org/10.48550/arxiv.1803.01698"
+    title: "Xie, Z., Xiao, X., Li, J., & Su, J. (2018). Profiling MOOCs from viewing perspective. *arXiv*. [https://doi.org/10.48550/arxiv.1803.01698](https://doi.org/10.48550/arxiv.1803.01698)"
+    author: "Xie, Z., Xiao, X., Li, J., & Su, J."
+    q: 2
+    i: "?"
+    n: eight MOOCs with 2,955 to 17,541 learners each
+    kind: associational
+    rigour: 1
+  - id: haugsbakken-2026
+    resource: "https://doi.org/10.3389/feduc.2026.1895636"
+    title: "Haugsbakken, H. (2026). Video design principles for video-making and learner engagement with videos in a MOOC. *Frontiers in Education, 11*, 1895636. [https://doi.org/10.3389/feduc.2026.1895636](https://doi.org/10.3389/feduc.2026.1895636)"
+    author: Haugsbakken, H.
+    q: 2
+    i: "?"
+    n: 27 videos, two runs of one MOOC
+    kind: associational
+    rigour: 1
 ---
 
 # MOOC video engagement declines with video length, with median engagement under half the duration for videos longer than nine minutes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r?` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 4 associational `r1`–`r2` · `q2`
+> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A large-scale analysis of 6.9 million MOOC video-viewing sessions found that the fraction viewed decreased as videos became longer and that median engagement was less than half of the duration for videos longer than nine minutes. [→ Kazuki Kawamura 2026](#kazuki-kawamura-2026)
+`q2 i?` In two for-credit courses, most students watched most of lecture videos of 50 to 75 minutes, spread over several sittings. [→ Lagerstrom et al. 2015](#lagerstrom-et-al-2015)
+`q2 i?` Across eight Chinese MOOCs, courses with longer videos had lower video completion, though no coefficient or test is reported. [→ Xie et al. 2018](#xie-et-al-2018)
+`q2 i?` In one MOOC with only short videos, somewhat more viewers left 3 to 6 minute videos than 1 to 3 minute ones, without a statistical test. [→ Haugsbakken 2026](#haugsbakken-2026)
 
 ## Evidence
 
@@ -42,7 +71,39 @@ The dissertation reports, citing a large-scale log analysis of 6.9 million MOOC 
 
 > "A large-scale analysis of 6.9 million MOOC video-viewing sessions found that the fraction viewed decreased as videos became longer and that median engagement was less than half of the duration for videos longer than nine minutes"
 
+### Lagerstrom et al. 2015
+
+Lagerstrom, L., Johanes, P., & Ponsukcharoen, U. (2015). The Myth of the Six-Minute Rule: Student Engagement with Online Videos. *2015 ASEE Annual Conference and Exposition Proceedings*, 26.1558.1-26.1558.17. [https://doi.org/10.18260/p.24895](https://doi.org/10.18260/p.24895)
+
+`q2 · observational log study` · `i? · no effect size reported` · `n=two courses, 13,107 and 17,034 watching sessions` · `associational · r2`
+
+Viewing logs came from two for-credit computer science courses at Stanford, with 28 videos averaging 50.1 minutes and 29 averaging 66.4 minutes. A single sitting was short: the median was 12.1 and 13.0 minutes. Across all sittings, though, most students who opened a video watched most of it. The median share viewed, averaged over videos, was 91.3% in one course and 74.0% in the other. The study had no short videos to compare with, and the students were enrolled for credit, not in an open course.
+
+> "We found that for most videos, most students watched 90-100 percent of the video."
+
+### Xie et al. 2018
+
+Xie, Z., Xiao, X., Li, J., & Su, J. (2018). Profiling MOOCs from viewing perspective. *arXiv*. [https://doi.org/10.48550/arxiv.1803.01698](https://doi.org/10.48550/arxiv.1803.01698)
+
+`q2 · observational log study` · `i? · no effect size reported` · `n=eight MOOCs with 2,955 to 17,541 learners each` · `associational · r1`
+
+Viewing data from eight courses on the Chinese platform iCourse were compared at the level of the course. Courses with longer videos on average had lower completion of the videos their learners opened, on both measures of completion the authors used. The authors show this in a figure and print no coefficient or test. Because whole courses are compared, the subject could explain part of the pattern. The study does not report the share viewed for videos over nine minutes.
+
+> "Both C1 and C2 negatively correlate to average video length (Fig. 1)."
+
+### Haugsbakken 2026
+
+Haugsbakken, H. (2026). Video design principles for video-making and learner engagement with videos in a MOOC. *Frontiers in Education, 11*, 1895636. [https://doi.org/10.3389/feduc.2026.1895636](https://doi.org/10.3389/feduc.2026.1895636)
+
+`q2 · observational log data, no controls` · `i? · no effect size reported` · `n=27 videos, two runs of one MOOC` · `associational · r1`
+
+Completion data covered the 27 videos of one FutureLearn course for teachers, over two runs. On average 36.54% of viewers did not finish videos of 1 to 3 minutes, against 46.06% for videos of 3 to 6 minutes. The author gives no test of this difference and says the results show no clear advantage for the shorter group. All the self-produced videos were under 6 minutes, so the study says nothing about long ones.
+
+> "Notably, videos ranging from 1 to 3 min have a drop-off rate of 36.54%, while those lasting 3 to 6 min show a drop-off rate of 46.06%."
+
 ## Discussion
+
+The MOOC studies point the same way, but only one large data set (Guo et al., 2014), reported here second-hand, gives the figure of under half for videos over nine minutes. The two other MOOC studies print no test. Students taking courses for credit behaved differently: they watched most of 50 to 75 minute lectures, in several sittings. Sittings and total viewing are different measures, so a short sitting does not mean the rest was never watched. None of these studies assigned video length at random.
 
 ## Learner Variables
 - [Motivation](../learner-variables/motivation.md) — outcome: instruction changes it

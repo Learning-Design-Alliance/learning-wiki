@@ -49,3 +49,4 @@ Verbal protocol analysis of 89 students' explanation and think-aloud recordings 
 - [In-between explaining enhanced university students' conceptual knowledge more than after-study explaining (Experiment 1)](in-between-explaining-beats-after-study-explaining-conceptual-knowledge.md) — related
 - [A self-explanation instruction during rereading improves monitoring accuracy for all readers above mere rereading (Experiment 2)](self-explanation-improves-metacomprehension-accuracy.md) — related
 - [Self-monitoring made up about 21% of coded verbalizations when students were asked to think aloud while solving problems (eight transcripts)](spontaneous-monitoring-21-percent-think-aloud.md) — related
+- [Teaching between study phases contributes to comprehension more than teaching after the study phase](teaching-timing-between-study-phases.md) — review by the same authors reporting the same study

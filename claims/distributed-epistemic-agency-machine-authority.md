@@ -9,7 +9,6 @@ generated:
   at: 2026-10-11
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-04
 sources:
   - id: voicu-2026
     resource: "https://doi.org/10.61071/jdp.2665"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In one class of 27 students aged 13–15, students tended to treat AI outputs as reliable sources of knowledge, which the author reads as a shift toward machine authority in which learners may give up the task of evaluation; some students instead used AI for inquiry and reflection. [→ Voicu 2026](#voicu-2026)

@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "Human tutoring has a medium effect over no tutoring, and in one small study students learned as well when tutors only prompted them as when tutors also explained and gave feedback"
+title: "Human tutoring has a medium effect over no tutoring, and one small study found no reliable difference in learning when tutors only prompted students instead of explaining and giving feedback"
 status: review
 generated:
   by: claude/unspecified
@@ -29,20 +29,20 @@ sources:
     rigour: "?"
 ---
 
-# Human tutoring has a medium effect over no tutoring, and in one small study students learned as well when tutors only prompted them as when tutors also explained and gave feedback
+# Human tutoring has a medium effect over no tutoring, and one small study found no reliable difference in learning when tutors only prompted students instead of explaining and giving feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r1`, 1 quant-synthesis `r?` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2011 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Tutoring Effectiveness Comes From Scaffolding And Feedback -->
 
 <!-- deprecated (2026-10-05, overstated its evidence): The learning benefits of tutoring are attributed to the tutor's ability to scaffold tasks within the learner's zone of proximal development and to provide immediate, adaptive feedback — not merely to one-on-one attention. -->
 
-The two studies recorded here show that human tutoring outperforms no tutoring by a medium amount (VanLehn 2011), and that in one small study of 8th-graders students learned as well when tutors were told to withhold explanations and feedback and only prompt as when tutors explained and gave feedback (Chi et al. 2001). Neither study shows that tutor feedback is a source of tutoring's effect; the Chi et al. result points to scaffolded student construction instead.
+The two studies recorded here show that human tutoring outperforms no tutoring by a medium amount (VanLehn 2011), and one small study of 8th-graders found no reliable difference in learning when tutors were told to withhold explanations and feedback and only prompt (Chi et al. 2001). Neither study shows that tutor feedback is a source of tutoring's effect; the Chi et al. result points to scaffolded student construction instead.
 
 ## Subclaims
 
-`q2 i?` In naturalistic human tutoring of 8th-graders, tutor explanations and students' scaffolded responses each correlated with shallow learning gains beyond prior knowledge and reading ability, but suppressing tutor feedback and explanations in favor of pure scaffolding prompts did not reduce learning — students learned just as well from scaffolding-only tutoring. [→ Chi et al. 2001](#chi-et-al-2001)
+`q2 i?` In naturalistic human tutoring of 8th-graders, tutor explanations and students' scaffolded responses each correlated with shallow learning gains beyond prior knowledge and reading ability, but suppressing tutor feedback and explanations in favor of prompts made no reliable difference to posttest scores (11 different students in each style, not randomized). [→ Chi et al. 2001](#chi-et-al-2001)
 
 `q3 i2` Across the tutoring-research literature, human tutoring produces a medium-sized learning advantage over no-tutoring instruction (d = 0.79), a substantially smaller benchmark than the often-cited two-sigma (d = 2.0) figure, and close in magnitude to intelligent tutoring systems (d = 0.76). [→ VanLehn 2011](#vanlehn-2011)
 
@@ -88,7 +88,7 @@ A review of experiments comparing human tutoring, several classes of computer tu
 
 **Boundary conditions.** The claim is about *effective* tutoring. Human tutors vary enormously in quality, and observational studies of naturalistic tutoring show that many tutors do relatively little scaffolding — much tutor talk is didactic telling rather than contingent responding. The claim therefore does not imply that any one-on-one arrangement produces gains; the mechanism is the instructional moves, not the staffing ratio. Similarly, computer-based tutoring systems (e.g., intelligent tutoring systems) capture some of the benefit by modeling learner knowledge and adapting hints and feedback, but typically fall short of expert human tutors on measures of deep conceptual change.
 
-**Interaction with mastery learning.** Bloom's original two-sigma result combined tutoring with mastery learning, so the canonical benchmark conflates two active ingredients. Any claim that tutoring *alone* produces two-sigma gains overstates the evidence; the tutoring-plus-mastery combination is the well-documented configuration (see [Mastery learning improves outcomes](mastery-learning-improves-outcomes.md)).
+**Interaction with mastery learning.** Bloom's original two-sigma result combined tutoring with mastery learning, so the canonical benchmark conflates two active ingredients. Any claim that tutoring *alone* produces two-sigma gains overstates the evidence; the tutoring-plus-mastery combination is the well-documented configuration (see [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md)).
 
 **Scaffolding implies fading.** Scaffolding is not permanent support: the construct, from Wood, Bruner, and Ross's original formulation, requires that assistance be withdrawn as competence grows. Tutoring that maintains a fixed level of hinting indefinitely risks fostering dependence rather than independence — the same expertise-reversal logic that applies to [worked examples](../elements/demonstration.md) applies to tutor-provided hints (see [Expertise reversal effect](../theories/expertise-reversal-effect.md)). Effective tutoring is therefore defined by *contingent shifting*: more support when the learner struggles, less as performance stabilizes.
 
@@ -99,7 +99,7 @@ A review of experiments comparing human tutoring, several classes of computer tu
 - [Scaffolding improves learning](scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Feedback improves learning.](feedback-improves-learning.md) — feedback is one of the two proposed active ingredients of tutoring
-- [Mastery learning improves outcomes.](mastery-learning-improves-outcomes.md) — mastery learning was combined with tutoring in Bloom's original two-sigma work
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — mastery learning was combined with tutoring in Bloom's original two-sigma work
 - [Adaptive learning improves outcomes.](adaptive-learning-improves-outcomes.md) — machine-adaptive systems attempt to replicate the contingency of human tutoring
 - [Cognitive load theory.](../theories/cognitive-load-theory.md) — scaffolding manages working-memory load during guided practice
 - [Cognitive apprenticeship.](../patterns/cognitive-apprenticeship.md) — a broader instructional pattern built on modeling, coaching (scaffolding), and fading

@@ -48,6 +48,6 @@ Thematic analysis (Braun and Clarke six-step framework, two-coder consensus, rel
 ## Related Claims
 - [CLARA annotations align with blinded educator judgments, with 0.81 pairwise agreement and highest-rated educational interpretability](clara-educator-agreement-interpretability.md) — related
 - [In disagreement cases, blinded educators more frequently prefer CLARA developmental estimates over publisher recommendations](educators-prefer-clara-over-publisher-labels.md) — related
-- [In one experiment, students who generated their own underlining did not score significantly higher on tests than students given experimenter-generated underlining](experimenter-underlining-effective-as-student-underlining.md) — related
+- [Evidence on whether underlining a text yourself beats reading a pre-underlined one is mixed: one college experiment found no significant difference, and one high school study found an advantage on an immediate test only](experimenter-underlining-effective-as-student-underlining.md) — related
 - [Human and agent framework revisions concentrate on the mid-level engagement categories (Levels 3–5), indicating greater ambiguity there than at scale endpoints](mid-level-icap-categories-most-ambiguous.md) — related
 - [Participants engaging with interactive tools as learners let them experience each tool's advantages and disadvantages firsthand](experiencing-tools-as-learners-builds-tool-selection-insight.md) — related

@@ -24,7 +24,7 @@ sources:
 # Transfer of Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 43 claims (28 for, 14 mixed, 1 against) · 47 studies (22 causal, 9 review, 5 quant-synthesis, 5 theoretical, 3 qualitative, 2 associational, 1 design), `q1`–`q4` · 9 of 47 report an effect size · 39 claims rest on one study
+> **Evidence** · 43 claims (28 for, 14 mixed, 1 against) · 58 studies (30 causal, 10 review, 7 quant-synthesis, 5 theoretical, 3 qualitative, 2 associational, 1 design), `q1`–`q4` · 13 of 58 report an effect size · 35 claims rest on one study
 
 ## Conditional relationship
 
@@ -102,7 +102,7 @@ No claim compares instruction across varied contexts with instruction in one con
 - [Task rehearsal improves fluency and complexity on the repeated task but does not transfer to a new task of the same type](../claims/task-repetition-fluency-complexity-same-task-only.md) [~M]: a review reports Bygate (2001): repeating a language task improved fluency and complexity on that task and not on another task of the same type. No effect sizes. It limits the alternative of repeating one task.
 - [In one 51-learner experiment on help formats in computer-based electrical engineering instruction, far-transfer scores were at the floor in every condition, and time spent on instruction did not differ significantly between conditions](../claims/far-transfer-floor-effect-and-equal-time.md) [~M] and [Test-score increases occurred only for identical and near-transfer problems; no increases were found for far-transfer problems in any of the three conditions](../claims/germane-load-gains-limited-to-identical-and-near-transfer-problems.md) [~W]: in a 51-participant computer-based electrical-engineering study, far-transfer means were about 1 of 12 in all four conditions. In a three-condition experiment on a game task (Reversi), no condition raised far-transfer scores (t(20) < 1, n.s.; equivalence not tested). These are the limiting claims: within single studies, the designs that moved near transfer did not move far transfer at all.
 - [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W] and [Transfer of advanced competencies is limited by institutional case exposure, technical platforms, and multidisciplinary maturity rather than training deficiencies](../claims/advanced-competency-transfer-limited-by-institutional-resources.md) [~W]: interviews in one neurosurgical specialty-nurse programme. Trainees reported that case-based and simulated content close to real scenarios carried into practice more easily, and that advanced competencies often stayed unused where cases, equipment or teams were lacking. These describe perceived transfer to the job, not measured transfer, and they make the workplace a condition of the relationship.
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+W]: one training-design article (van Merriënboer, Kester & Paas, 2006). It argues that methods inducing germane load (high variability, limited guidance) during whole-task practice favour transfer, and that intrinsic load should be lowered early for novices. The earlier version of this page cited it at `[+S]` as though it had been tested. It is a proposal, and the marker is now `[+W]`.
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]: one training-design article (van Merriënboer, Kester & Paas, 2006). It argues that methods inducing germane load (high variability, limited guidance) during whole-task practice favour transfer, and that intrinsic load should be lowered early for novices. The earlier version of this page cited it at `[+S]` as though it had been tested. It is a proposal, and the marker is now `[+W]`.
 
 Taken together: comparing provided cases, mixing confusable types, retrieval on application questions, and principle prompts during example study each have experimental or meta-analytic support for near transfer at short horizons, mostly with undergraduates. Varying contexts as such is supported only second-hand and by argument. Far transfer is not moved in the two studies that measured it separately.
 
@@ -216,7 +216,7 @@ Souza (2016) identifies four factors that shape how well transfer occurs: **cont
 Transfer is less a deliberate act by the learner than a product of the learning environment; teachers, as part of that environment, are themselves an instrument of transfer, for better or worse (Souza, 2016). See [Hugging and Bridging for Transfer](../strategies/hugging-and-bridging-for-transfer.md) for two concrete teacher techniques (building situational similarity, and building abstraction/connection) aimed directly at promoting positive transfer.
 
 ## Implications
-Transfer of learning improves when learners encounter underlying structure across varied contexts rather than mastering only one narrow version of a task. [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) supports keeping the integrated logic of performance visible when the goal is later adaptation rather than isolated success. Whole-task performance, comparison across examples, and prompts that make general principles explicit are especially useful because they help learners see what should carry over when surface details change. The practical implication is to design for variation and abstraction, not just successful completion in the original setting.
+Transfer of learning improves when learners encounter underlying structure across varied contexts rather than mastering only one narrow version of a task. [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) supports keeping the integrated logic of performance visible when the goal is later adaptation rather than isolated success. Whole-task performance, comparison across examples, and prompts that make general principles explicit are especially useful because they help learners see what should carry over when surface details change. The practical implication is to design for variation and abstraction, not just successful completion in the original setting.
 
 ### Context
 #### Requirements
@@ -235,7 +235,7 @@ Transfer of learning improves when learners encounter underlying structure acros
 
 ### Claims
 
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+M] — Learners transfer more effectively when they practice integrated tasks that preserve the structure of later performance.
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M] — Learners transfer more effectively when they practice integrated tasks that preserve the structure of later performance.
 
 ## Related Principles
 - [Experiential Learning](experiential-learning.md)
@@ -259,7 +259,7 @@ Transfer of learning improves when learners encounter underlying structure acros
 # EF interventions aiming to transfer to mathematics should target factors general to all EF components rather than specific components
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article argues that because a latent EF factor largely accounts for component-specific EF–math associations, interventions will transfer to math only insofar as they improve mechanisms influencing factors general to all EF components. It states that "Interventions targeting specific EF components (e.g., card-sort task performance or working memory task performance alone), and not factors common to EF, may not reliably transfer to mathematics." It further recommends that intervention evaluations model effects on EF tasks and a latent EF factor simultaneously.

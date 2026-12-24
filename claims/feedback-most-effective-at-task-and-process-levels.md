@@ -9,7 +9,6 @@ id: feedback-most-effective-at-task-and-process-levels
 aliases: [high-information-feedback-d099-versus-reinforcement-d024, feedback-addressing-task-improves-learning, feedback-improves-learning-when-it-addresses-task-goals]
 evidence_strength:
 newest_evidence: 2020
-source_checked: 2026-12-22
 sources:
   - id: wisniewski-et-al-2020
     resource: "https://doi.org/10.3389/fpsyg.2019.03087"
@@ -35,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r?` · `q4` · `i2`–`i3`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2020 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 Feedback directed at the task (how well the work meets the goal) and at the process (the strategies used to do the work) supports learning more than feedback directed at the person (praise or criticism of the self).
 
@@ -112,7 +111,7 @@ A meta-analysis of 607 effect sizes (23,663 observations) of feedback interventi
 | [Henderlong & Lepper 2002](https://doi.org/10.1037/0033-2909.128.5.774) | q3 · review · r? | i? | [Praise for intelligence, rather than for effort, after success undermines children's motiv](feedback-praise-reduces-learning.md) (supports) |
 | Halpern 2007 | q3 · review · r2 | i? | [Praise for intelligence, rather than for effort, after success undermines children's motiv](feedback-praise-reduces-learning.md) (supports) |
 | [Mendonça PC 2026](https://doi.org/10.3389/feduc.2026.1934069) | q3 · associational · r1 | i? | [Perceived usefulness of response-level LLM feedback is most strongly associated with actio](usefulness-associated-actionability-accuracy.md) (supports) |
-| Guided Self-Analyses Early Childhood Education Program: Teaching Young Children. Overview 1970 | q1 · design · r1 | i? | [A 1970 teacher self-analysis programme argues, without data, that knowledge gained by self-analysis is more likely to produce constructive change in teaching than insights given by an observer](self-analysis-knowledge-drives-teacher-change.md) (qualifies) |
+| Guided Self-Analyses Early Childhood Education Program: Teaching Young Children. Overview 1970 | q1 · design · r1 | i? | [A 1970 teacher self-analysis programme argues, without data, that knowledge gained by self](self-analysis-knowledge-drives-teacher-change.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

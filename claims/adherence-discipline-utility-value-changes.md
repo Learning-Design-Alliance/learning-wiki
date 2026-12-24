@@ -9,7 +9,6 @@ generated:
   at: 2026-10-23
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-10
 sources:
   - id: gaspard-2021
     resource: "https://dx.doi.org/10.1037/edu0000663"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Gaspard 2021: no comparison group (read from the study by two models, 2026-10-25)
 
 ## Subclaims

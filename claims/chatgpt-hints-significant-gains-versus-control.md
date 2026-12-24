@@ -43,7 +43,7 @@ Randomized online experiment (N = 274 Mechanical Turk participants) with a 3x4 d
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do hints given on demand at the step where the learner is stuck improve learning over working without them?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **8 distinct studies** (4 causal, 2 design, 1 review, 1 associational), `q2`–`q3`, 0 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do hints during practice improve learning over no hints, and do AI-written hints work as well as tutor-written ones?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **8 distinct studies** (4 causal, 2 design, 1 review, 1 associational), `q2`–`q3`, 0 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -64,9 +64,9 @@ Randomized online experiment (N = 274 Mechanical Turk participants) with a 3x4 d
 - [Learning gains from ChatGPT-generated hints were not statistically significantly different from human tutor-authored hints, though ChatGPT gains were numerically higher in all subjects](chatgpt-gains-equivalent-human-tutor-hints.md) — related
 - [Both hint conditions took more time-on-task than control, but ChatGPT and human tutor conditions did not differ in session time](hint-conditions-time-on-task.md) — related
 - [Learning gains showed significant main effects of hint condition and subject, with no significant condition-by-subject interaction](condition-subject-main-effects-no-interaction.md) — a broader claim this one bears on
-- [Students who teach a ChatGPT teachable agent in natural language achieve greater knowledge gains than students who learn the same material from online videos](chatgpt-teachable-agent-knowledge-gains.md) — related
+- [In one small programming study, students who taught a ChatGPT teachable agent achieved greater knowledge gains than students who learned the same material from online videos](chatgpt-teachable-agent-knowledge-gains.md) — related
 - [AI multimodal feedback produces post-test learning gains equivalent to educator feedback after controlling for pre-test performance](ai-multimodal-feedback-equivalent-learning-gains.md) — related
-- [Students revising a programming lab exam with instructor feedback raised their scores more than students revising with ChatGPT feedback, after controlling for midterm scores](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — related
+- [In one small programming course, instructor feedback improved lab scores more than AI feedback; trials in other subjects find a teacher advantage on some outcomes and equivalence on others](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — related
 - [Use of AI-generated homework hints was positively associated with scores on the one exam of three that shared questions with the homework, and not on the other two](ai-hints-aligned-exam-performance-only.md) — related
 - [Feedback source (human tutor vs GPT-4) had no significant effect on ENL students' posttest writing scores](feedback-source-no-posttest-effect-enl.md) — related
 - [AIfred and ChatGPT produce comparable math scores while assistance is available](aifred-chatgpt-comparable-assisted-math.md) — related

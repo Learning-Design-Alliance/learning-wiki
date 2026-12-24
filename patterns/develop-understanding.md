@@ -15,7 +15,7 @@ grain_size: lesson
 # Develop Understanding
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 48 claims (26 for, 20 mixed, 2 against) · 61 studies (31 causal, 10 review, 9 quant-synthesis, 4 qualitative, 4 theoretical, 2 design, 1 associational), `q1`–`q4` · 13 of 61 report an effect size · 39 claims rest on one study
+> **Evidence** · 48 claims (26 for, 20 mixed, 2 against) · 71 studies (38 causal, 11 quant-synthesis, 11 review, 4 qualitative, 4 theoretical, 2 design, 1 associational), `q1`–`q4` · 19 of 71 report an effect size · 35 claims rest on one study
 
 ## Description and scope
 
@@ -174,7 +174,7 @@ This pattern is scoped to building understanding of a `concept` or `principle` o
 - [Reading refutation texts (standard, positive, or negative) yields significantly higher combined True/False-plus-explanation scores than non-refutation texts](../claims/refutation-texts-combined-score-advantage.md) [+W]
 - [High prior knowledge students scored significantly higher on SE prompts overall and on conceptual SE prompts, but not on procedural SE prompts](../claims/hp-students-score-higher-se-prompts.md) [~W]
 - [Topics treated explicitly produced large knowledge gains, while sketchily or indirectly treated topics were not learned by most reservists](../claims/explicit-treatment-large-gains-sketchy-not-learned.md) [+W]
-- [Self-explanation prompts placed before instruction are more effective than those embedded during or placed after instruction](../claims/self-explanation-prompts-before-instruction-most-effective.md) [~W]
+- [One review reports, second-hand from a meta-analysis, that self-explanation prompts work best when placed before instruction](../claims/self-explanation-prompts-before-instruction-most-effective.md) [~W]
 - [Some alternative conceptions about impulse, momentum and collisions became less frequent after explanation-assisted REACT instruction, while others appeared or grew](../claims/react-explanation-eliminates-some-conceptions.md) [~W]
 
 ## Related Patterns
@@ -248,7 +248,7 @@ This is a useful default pattern when the goal is conceptual understanding rathe
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [~S]
 #### Contradicting
 
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [~M]
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M]
 
 ## Design
 

@@ -13,7 +13,7 @@ generated:
 # Learner-Centered Paradigm of Education
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 38 claims (27 for, 9 mixed, 2 against) · 33 studies (14 causal, 6 quant-synthesis, 6 theoretical, 4 associational, 2 review, 1 qualitative), `q1`–`q4` · 8 of 33 report an effect size · 36 claims rest on one study
+> **Evidence** · 38 claims (27 for, 9 mixed, 2 against) · 35 studies (15 causal, 7 quant-synthesis, 6 theoretical, 4 associational, 2 review, 1 qualitative), `q1`–`q4` · 10 of 35 report an effect size · 35 claims rest on one study
 
 ## Description
 Watson and Reigeluth (2008) argue that most school systems are still organized on an Industrial-Age, sorting-based model: time is held constant (a fixed school year, fixed pace), so achievement is forced to vary — some students master the material, others fall behind and accumulate deficits, and the system's implicit function is to sort students into different tracks rather than ensure everyone reaches mastery. The learner-centered paradigm proposes inverting this: hold **attainment** constant (every learner reaches mastery of each standard) and let **time/pace** vary to fit the individual, alongside person-based (rather than group-based) progression, resource-based (rather than purely teacher-based) instruction, and criterion-based (rather than norm-based) assessment.
@@ -51,7 +51,7 @@ Reigeluth (2011) elaborates the roles that shift under this paradigm. **Teachers
 
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](../claims/learner-paced-beats-system-paced-complex-material.md) [+M]
 - [Over eight weeks, university learners receiving reinforcement learning-optimized oral practice sequencing attained normalized learning gains approximately 2.2 times higher than learners following fixed curricula](../claims/rl-sequencing-beats-fixed-oral-curriculum.md) [+M]
-- [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [+M]
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]
 - [Reviewed studies indicate AI-enabled personalization benefits both academic performance and student motivation](../claims/ai-personalization-benefits-performance-motivation.md) [+W] — attached 2026-10-11 from Ikram M et al. (2026), which proposed "Education 5.0: a learner-centered paradigm integrating generative AI with humanistic values and human-AI collaboration"; tests this page's relationship.
 - [One policy report argues that rigid pacing guides push teachers toward teacher-centered lessons and away from cognitively demanding activities, especially in schools serving learners of color and those experiencing poverty](../claims/pacing-guides-force-teacher-centered-lessons.md) [+W]
 - [How students are sorted into classrooms by skill level can affect their achievement as much as the content they are taught](../claims/sorting-effect-comparable-to-curriculum-content.md) [+W]

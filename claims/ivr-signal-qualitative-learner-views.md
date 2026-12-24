@@ -45,6 +45,6 @@ Directed qualitative analysis of semi-structured interviews with 12 students (th
 ## Related Claims
 - [Highlighting shows low utility for improving learning outcomes](highlighting-low-utility.md) — related
 - [Identical representational designs produced wide individual variation in what felt helpful versus overwhelming (representational fit)](representational-fit-individual-variation.md) — related
-- [Relevancy of emphasized text directs attention and influences test performance](relevancy-of-emphasis-directs-attention.md) — related
+- [Test scores follow whether relevant or irrelevant text is underlined, though in one of two experiments irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md) — related
 - [Learner highlighting of text gives a small memory benefit but no reliable comprehension benefit, and evidence on other forms of annotation is not yet recorded here](annotating-improves-learning.md) — related
 - [The signaling × prior knowledge interaction is not significant for intrinsic motivation or learning performance in an IVR laboratory](ivr-signaling-interaction-null-motivation-performance.md) — related

@@ -47,7 +47,7 @@ Comparison of FMCE normalized gains across eight first-semester courses (Table 1
 ## Related Claims
 - [A semester using the textbook's workbook materials with similar group-work practices produced gains comparable to Tutorials](workbook-gains-comparable-to-tutorials.md) — related
 - [Shifting away from traditional IRE recitation toward student participation in discussion improves student learning](ire-shift-toward-discussion-improves-learning.md) — a broader claim this one bears on
-- [Student-designed tutorials produced high normalized learning gains (Hake gain 0.8) in tutored introductory physics students](student-tutorials-hake-gain-0-8.md) — related
+- [Introductory physics students typically scored 40% before and 90% after tutorials designed by undergraduate student teachers (Hake gain 0.8)](student-tutorials-hake-gain-0-8.md) — related
 - [A non-flipped EBAE course using active learning in class and reformed recitations produced performance comparable to a flipped course](non-flipped-ebae-comparable-to-flipped.md) — related
 - [An IPP-based flipped general physics course produced Hake gains above the department's long-term average on both FMCE and CSEM](ipp-flipped-general-physics-hake-gains.md) — related
 - [The article reports, citing Pollock and Finkelstein (2008), that student learning gains with Tutorials in Introductory Physics were consistently large at CU-Boulder, with some variation attributable to curricular choice or faculty familiarity with PER](tutorials-gains-consistently-large-cu-boulder.md) — related

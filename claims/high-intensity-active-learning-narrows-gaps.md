@@ -81,7 +81,7 @@ Moderator analysis using a three-way Trt × MGS × intensity interaction in the 
 |---|---|---|---|
 | [Theobald Elli J. et al 2020](https://doi.org/10.1073/pnas.1916903117) | q3 · quant-synthesis · r3 | i? | this claim |
 | [Freeman S 2014](https://doi.org/10.1073/pnas.1319030111) | q4 · quant-synthesis · r3 | i? | [Active learning benefits students in all class sizes, with the greatest effects in classes](active-learning-strongest-small-classes.md) (qualifies) |
-| Martella 2021 | q2 · review · r2 | i? | [Most active learning conditions in college science courses contain some lecture, and most with a main class session spend at least 20% of it on lecture](active-learning-courses-retain-lecture-component.md) (qualifies) |
+| Martella 2021 | q2 · review · r2 | i? | [Most active learning conditions in college science courses contain some lecture, and most ](active-learning-courses-retain-lecture-component.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

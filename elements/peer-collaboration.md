@@ -13,7 +13,7 @@ generated:
 # Peer Collaboration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 67 claims (27 for, 37 mixed, 3 against) · 60 studies (18 causal, 12 qualitative, 9 review, 9 associational, 7 theoretical, 5 quant-synthesis), `q1`–`q4` · 7 of 60 report an effect size · 65 claims rest on one study
+> **Evidence** · 67 claims (27 for, 37 mixed, 3 against) · 61 studies (18 causal, 12 qualitative, 9 review, 9 associational, 7 theoretical, 6 quant-synthesis), `q1`–`q4` · 8 of 61 report an effect size · 64 claims rest on one study
 
 ## Description
 Peer collaboration places two or more learners in joint work on a shared task, requiring them to explain, question, negotiate, and build on each other's thinking. It functions as a social engine for learning: the value comes not from proximity but from the elaboration, conflict, and mutual regulation that genuine joint work provokes.

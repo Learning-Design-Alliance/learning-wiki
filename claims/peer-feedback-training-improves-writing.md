@@ -45,5 +45,5 @@ The review reports that training interventions improved writing improvement and 
 
 
 ## Related Claims
-- [In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies](peer-feedback-improves-writing.md) — a broader claim this one bears on
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — a broader claim this one bears on
 - [Feedback source does not significantly affect revised essay quality once initial draft quality is controlled](feedback-source-no-effect-on-revision-outcomes.md) — related

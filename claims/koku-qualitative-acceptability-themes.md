@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
-> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Most older adults interviewed found KOKU easy to use, including those with lower digital literacy, and some said the eCoach demonstrations raised their confidence and motivation; some faced technical glitches that reduced usability and motivation, and others were confused about exercise dosage and suggested counters, timers or repetition guidance. [→ French Chloe 2026](#french-chloe-2026)

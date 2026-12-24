@@ -17,7 +17,7 @@ sources:
 # Use quality-control mechanisms (calibration, reputation, meta-reviewing, rejoinders) to improve peer-review value
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 quant-synthesis, 1 review), `q3`–`q4` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 4 studies (2 quant-synthesis, 1 causal, 1 review), `q3`–`q4` · 1 of 4 report an effect size · 1 claim rests on one study
 
 ## Description
 The article catalogs methods for improving peer-review quality, including "calibration, reputation, human ('manual') and machine ('automatic') meta-reviewing, rejoinders (feedback from the author to the reviewer)", and different scales for evaluating critiques. These map to the framework's user need of improving review value/quality and are implemented in systems such as CPR, CrowdGrader, Expertiza, Mobius SLIP, and Peerceptiv.

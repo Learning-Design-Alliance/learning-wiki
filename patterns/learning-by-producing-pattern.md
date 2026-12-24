@@ -30,7 +30,7 @@ sources:
 # Learning by Producing (multimedia production as learning)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 36 claims (24 for, 11 mixed, 1 against) · 41 studies (16 causal, 9 quant-synthesis, 6 design, 4 theoretical, 3 qualitative, 2 review, 1 associational), `q1`–`q4` · 11 of 41 report an effect size · 28 claims rest on one study
+> **Evidence** · 36 claims (24 for, 11 mixed, 1 against) · 47 studies (21 causal, 10 quant-synthesis, 6 design, 4 theoretical, 3 qualitative, 2 review, 1 associational), `q1`–`q4` · 16 of 47 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 
@@ -139,7 +139,7 @@ Do not rank these against one another: their comparators (traditional instructio
 - [A paper on assessing maker education argues, citing Kohn, that grading can diminish interest, encourage easier paths and reduce quality of thinking](../claims/grading-harms-maker-education-outcomes.md) [~W] — a literature-based argument (q1), cited in the high-stakes row as a caution only.
 - [In a qualitative case study of two student pairs, creating computational literature was associated with computational literacy development even when code modification was minor](../claims/creating-computational-literature-develops-computational-literacy.md) [+W] — a case study of four physics students (q1); bears on exemplars in step 1.
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S] — multimedia projects deepen learning when learners must explain ideas through deliberate representational choices
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [~M] — these projects are strongest when they resemble authentic communication or production tasks rather than isolated tool exercises
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M] — these projects are strongest when they resemble authentic communication or production tasks rather than isolated tool exercises
 - [Philanthropic Studies case: ePortfolio moved from a capstone-only final project (2013) to four courses (by 2017), described as the foundation for fully integrating it into the curriculum](../claims/philanthropic-studies-epportfolio-curricular-integration.md) [+W] — attached 2026-10-08 from IUPUI's HIP Taxonomy for ePortfolio: A Tool for Development, Implementation, and Scaling. , which proposed "IUPUI ePortfolio HIP taxonomy: four attributes of high-impact ePortfolio practice at three ascending levels of impact".
 - [In one capstone, the authors report that public ePortfolio showcases gave students an authentic audience and renewed energy and focus for integrative work](../claims/public-capstone-epportfolio-showcase-audience-effect.md) [+W] — attached 2026-10-08 from IUPUI's HIP Taxonomy for ePortfolio: A Tool for Development, Implementation, and Scaling. , which proposed "IUPUI ePortfolio HIP taxonomy: four attributes of high-impact ePortfolio practice at three ascending levels of impact".
 - [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than students who created digital stories with traditional digital tools](../claims/gai-assisted-dst-improves-cps-skills.md) [~W] — attached 2026-10-15 from Wei et al. (2025), which proposed "GAI-assisted DST creation pattern integrating problem-based learning across four DST stages and six projects".
@@ -290,13 +290,13 @@ This principle holds that students acquire multimedia literacy by engaging in mu
 # Multimedia Projects
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 5 studies (2 quant-synthesis, 1 causal, 1 associational, 1 theoretical), `q2`–`q4` · 1 of 5 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Multimedia projects ask learners to create meaning through more than one medium, such as text, image, audio, video, interaction, or digital composition. The instructional value is not simply using technology; it is requiring learners to make design choices about how best to represent, explain, and communicate an idea. These projects can deepen engagement and expression, but they also raise the complexity of planning, composing, and production.
 
 ## Implications
-Multimedia projects are valuable when the medium choices themselves become part of the learning. Asking learners to decide how to explain an idea through text, image, sound, or interaction can deepen synthesis and communication because they must translate understanding into a designed artifact rather than only restate it [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]. The main tradeoff is production overhead: if tool use, editing, or format decisions dominate attention, the project can become a technology exercise instead of a learning task. Strong designs therefore constrain scope, clarify criteria, and assess explanation as well as polish, especially when the project is meant to approximate a meaningful whole-task performance rather than just a polished media object [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [~M].
+Multimedia projects are valuable when the medium choices themselves become part of the learning. Asking learners to decide how to explain an idea through text, image, sound, or interaction can deepen synthesis and communication because they must translate understanding into a designed artifact rather than only restate it [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]. The main tradeoff is production overhead: if tool use, editing, or format decisions dominate attention, the project can become a technology exercise instead of a learning task. Strong designs therefore constrain scope, clarify criteria, and assess explanation as well as polish, especially when the project is meant to approximate a meaningful whole-task performance rather than just a polished media object [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M].
 
 ### Context
 #### Requirements
@@ -333,7 +333,7 @@ Multimedia projects are valuable when the medium choices themselves become part 
 
 ### Claims
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S] — multimedia projects deepen learning when learners must explain ideas through deliberate representational choices
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [~M] — these projects are strongest when they resemble authentic communication or production tasks rather than isolated tool exercises
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M] — these projects are strongest when they resemble authentic communication or production tasks rather than isolated tool exercises
 
 ## Related Principles
 

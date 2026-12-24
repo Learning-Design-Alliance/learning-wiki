@@ -14,7 +14,7 @@ grain_size: programme
 # Ten Steps to Complex Learning
 
 > **Design Process** · [All design processes](index.md)
-> **Evidence** · 10 claims (7 for, 2 mixed, 1 against) · 16 studies (5 causal, 4 quant-synthesis, 3 theoretical, 2 review, 1 qualitative, 1 design), `q1`–`q4` · 1 of 16 report an effect size · 6 claims rest on one study
+> **Evidence** · 10 claims (7 for, 2 mixed, 1 against) · 19 studies (7 causal, 5 quant-synthesis, 3 theoretical, 2 review, 1 qualitative, 1 design), `q1`–`q4` · 2 of 19 report an effect size · 4 claims rest on one study
 
 ## Description
 Ten Steps is the design process that produces a [4C/ID](../patterns/4cid-four-component-instructional-design.md) blueprint. The pattern describes what the resulting instruction looks like — learning tasks, supportive information, procedural information, part-task practice. This page describes what a designer does to arrive at it, which is a different object and a genuinely different way of working.
@@ -70,7 +70,7 @@ The canonical enumeration of the ten steps is in van Merriënboer and Kirschner'
 - [Students reported that stepwise build-up in case complexity and recognition of similar reasoning steps across cases supported transfer](../claims/stepwise-complexity-similar-reasoning-steps-themes.md) [+W]
 
 #### Supporting
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+M] — the model's central bet
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M] — the model's central bet
 - [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [+M] — the fourth component, and why whole-task design does not mean whole-task only
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]
 - [Fading support promotes the transfer of responsibility from instructor to learner.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M] — the within-class fading schedule

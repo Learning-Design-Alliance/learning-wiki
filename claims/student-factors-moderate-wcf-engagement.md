@@ -9,7 +9,6 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: liu-2025
     resource: "https://doi.org/10.32038/ltrq.2025.49.07"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The review reports, from a case study of lower-proficiency students, that those with low target linguistic knowledge and limited feedback literacy struggle to understand linguistic problems and correct errors, and engage less with written corrective feedback (WCF). [→ Liu 2025](#liu-2025)

@@ -5,6 +5,77 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-24 · 5,594 claims behind principle and pattern pages read against their articles; second studies; a maths review rebuilt
+
+- **Articles read in full or by section by agents: 3,822 studies, 5,594 claims** (5,643 readings): 37% faithful, 59% corrected, 4% (225)
+  removed. In a hand-sorted random 100 of the corrections, 64 changed what a reader would have been told: a before-after change or a
+  non-randomised difference written as caused (17), an outcome overstated (16), an author's remark written as a finding (11), a wrong
+  comparison (9), scope too broad (6), a wrong number (4), a citation (1). The rest added detail (17) or changed codes only (19). A second look at another
+  random 40 found one wrong. 1,513 edits on 263 principle and pattern pages follow the claims, and 407 markers were lowered. Still to
+  come: about 370 arXiv articles, 148 ERIC finds, and some 180 markers with no claim link beside them.
+- **Full texts from the maintainer (Chi 1994, Chi 2001, Kalyuga 2007).** Chi 2001 had been written from its abstract as "significantly
+  better transfer"; the article finds no significant difference on any question type. 17 pages repeated it. At least 332 entries on 277
+  claims behind principle and pattern pages still say they rest on an abstract.
+- **Second studies searched for 224 much-used single-study claims.** 440 entries from 356 studies. 79 claims gained independent support
+  (47 of them a contrary or null result as well); 113 gained a contrary result (33 opposite, 80 no difference detected); 58 gained only
+  related evidence or none, 6 an overlapping synthesis, 15 are nulls the new study fits. Only openly readable studies could be used, so
+  this is not the balance of the literature. 34 of 131 proposed retitles were made and 5 duplicate pairs merged. The entries have no
+  evidence cells yet, and pages citing the contrary claims have not been re-read for wording.
+- **Can the wiki rebuild a published synthesis? No.** Against Pellegrini et al. (2021), elementary maths, with the plan written first:
+  it holds 17 of 87 studies, 6 of the 17 with a usable effect, 4 of those 6 within 0.10; its average was 0.27 against 0.09. Reading 20 of
+  the reports blind did better (16 of 19 within 0.10). 52 of the 70 missing studies were never reviewed; 13 were read and their claims
+  later removed, many of them Education Endowment Foundation trials, which `EVAL_ORG` does not list. This supports the rule that the
+  wiki pools nothing itself.
+- **The docs deploy tries a refused push once more**: a pull request preview written while a deploy prepared its push made GitHub refuse it.
+- **`fetch_article` checks robots.txt at every redirect**, not only the first address: a doi.org link could reach a publisher that refuses
+  automated clients (`scripts/eval/test_fetch_redirects.py`, in CI).
+
+## 2026-12-23 · One labelled simulator line is allowed on a page of design guidance
+
+- **The rule of 2026-11-27 changed** (maintainer: "Yes, allow the labeled simulator line on wiki pages"). It had let a
+  simulator discovery in as a flagged hypothesis page "and nothing else of the simulator does". An existing principle, pattern,
+  element or strategy page may now also carry one line saying what LearnerSim predicts, agreeing with the page or not, with the
+  tagged version and the share of its plausible settings that give the prediction. The reason: design guidance is
+  kept in one place, this wiki, and the simulator's site links here instead of giving its own.
+- `scripts/simulator_line_lib.py` holds the form; `lint.py --type simulator_lines` refuses anything else, including a mention of
+  the simulator elsewhere on those pages (there was none).
+- `scripts/test_simulator_line.py`, now in CI, plants 22 malformed lines and 13 wrong places, and runs twelve evidence
+  tools and the evidence graph on a small copy of the wiki with and without the line: every output is the same. A control line that
+  cites a claim with a support marker does change them, and lint refuses it.
+- `contract_view.py`, `draft_contracts.py` and `find_page_syntheses.py` drop the line before reading a page's evidence, so no
+  contract can quote it as a source.
+- **No line has been added.** Each needs a public release that prints the share.
+## 2026-12-23 · One header and footer across the wiki, the reports and the simulator
+
+- **The three sites share three files, byte for byte** (`scripts/lda_bar.py`, `branding/lda-bar.css`, `branding/lda-bar.js` here):
+  the mark and the site's name, then Reports, Simulator and Wiki, a GitHub icon and one theme button (system, light, dark), and the same footer bar
+  (maintainer: the sites should be "in alignment", with different treatments of the brand's colours "so they don't all feel like
+  the same page"). The wiki is lapis on lavender. Change them in all three repositories together.
+- Curated pages get the header in place of Material's (`docs_hooks/two_tier.py`, `_header`); long-tail pages, which had no
+  GitHub link or theme switch, get it from one cached script. The wiki now follows the reader's system unless they choose; a
+  reader who had chosen dark keeps it. The footer bar links Lazuli.
+## 2026-12-24 · Independent studies looked for behind 224 single-study claims
+
+- **What was done.** The claims principle and pattern pages lean on most rested on one study each. For 224 of them (the replicable ones among
+  the first 470 or so by principle and pattern citations) agents searched OpenAlex, Crossref, ERIC and the wiki for independent studies,
+  with at least one search aimed at null or opposite results, and read the full text before proposing anything. Every entry's quotation and
+  numbers were matched to the text, and its DOI to the registry's title, first author and year.
+- **What came of it.** 200 of the 224 gained at least one entry (440 entries), and 200 now rest on two or more distinct studies. By claim, not entry:
+  79 gained an independent study finding the same thing, 113 gained one that detected no difference or found the opposite (47 of these are among
+  the 79), 15 are nulls that later studies are consistent with, 6 gained only a synthesis that shares studies with the one already there, 34 only
+  related evidence, and 24 nothing. 131 title changes were proposed and 34 made. Of 38 pairs proposed as the same finding, two models agreed on 5,
+  which were merged.
+- **What the balance does not mean.** Only openly readable studies could be used, and several studies whose abstracts report a benefit could
+  not be opened. The pages name them. A result of no reliable difference is written as that, never as proof of no effect.
+- **Rules applied throughout.** One rule each for: statistics that cannot be reconciled (the study is not used, and the page says so where it
+  matters: Zeng 2015, Kim 2023, Aldalalah & Fong 2010); sources without a DOI (used only when read in full from ERIC, cited by their ERIC
+  address); a claim that is itself a null (a matching null is "consistent with it", not support). A title was changed only where it said more than all
+  its evidence supports, not because one or two small studies found nothing against a meta-analysis.
+- **Header lines corrected.** On 23 pages the line saying no study behind the claim has a DOI was no longer true and now says what the claim was
+  first written from. On 123 pages `source_checked` was removed and the line counts only the entries the load-bearing judge had read.
+- **Not done.** The new entries have no evidence cells yet, so `claim-index/` has no scope rows for them, and the paid judges (load-bearing,
+  study validity) have not read them. The `[+M]` markers on pages citing a claim that gained contrary evidence were not re-read.
+
 ## 2026-12-23 (later) · Pooled estimates page folded up; a preview no longer blocks the deploy
 
 - **`pooled-estimates.md` is a list of 45 closed rows under seven themes** (maintainer: "hard to navigate with the ultra long

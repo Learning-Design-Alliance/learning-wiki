@@ -6,10 +6,9 @@ id: ten-learning-techniques-ranked-distributed-practice-and-practice-testing-hig
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-10-13
+  at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2021
-source_checked: 2026-12-04
+newest_evidence: 2026
 sources:
   - id: donoghue-hattie-2021
     resource: "https://doi.org/10.3389/feduc.2021.581216"
@@ -20,19 +19,29 @@ sources:
     n: 242 studies
     kind: quant-synthesis
     rigour: "?"
+  - id: ruitenburg-et-al-2026
+    resource: "https://doi.org/10.1007/s10648-026-10225-5"
+    title: "Ruitenburg, S. K., Goos, M., Lambert, G., Kirschner, P. A., Jarodzka, H., & Camp, G. (2026). A Meta-Analysis of the Effectiveness and Boundary Conditions of Retrieval Practice, Distributed Practice, and Interleaved Practice in Authentic School Classrooms. *Educational Psychology Review, 38*(1), 137. [https://doi.org/10.1007/s10648-026-10225-5](https://doi.org/10.1007/s10648-026-10225-5)"
+    author: "Ruitenburg, S. K., Goos, M., Lambert, G., Kirschner, P. A., Jarodzka, H., & Camp, G."
+    q: 4
+    i: 1
+    n: 53 classroom studies, 7,303 participants
+    kind: quant-synthesis
+    rigour: 3
 ---
 
 # Across ten learning techniques, distributed practice and practice testing have the largest effects and underlining and summarization the smallest
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q3` · `i2` medium · n=242 studies
-> **Currency** · newest study 2021 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 2 studies · 2 quant-synthesis `r3` · `q3`–`q4` · `i1`–`i2`
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 Relative effectiveness of the ten learning techniques Dunlosky et al. (2013) reviewed, re-analysed as a meta-analysis of the studies they cited.
 
 ## Subclaims
 
 `q3 i2` Across 242 studies (1,619 effects, 169,179 participants) the overall mean was d = 0.56: distributed practice 0.85, practice testing 0.74, elaborative interrogation 0.56, imagery 0.56, self-explanation 0.54, mnemonics 0.50, re-reading 0.47, interleaved practice 0.47, underlining 0.44, summarization 0.44. [→ Donoghue & Hattie 2021](#donoghue-hattie-2021)
+`q4 i1` In real school classrooms, average effects were g = 0.37 for retrieval practice, 0.20 for distributed practice and 0.40 for interleaved practice, so distributed practice did not come out on top there. [→ Ruitenburg et al. 2026](#ruitenburg-et-al-2026)
 
 ## Evidence
 
@@ -46,10 +55,23 @@ The authors meta-analysed the studies cited in Dunlosky et al.'s (2013) review o
 
 > "The most effective techniques are Distributed Practice and Practice Testing and the least effective (but still with relatively high effects) are Underlining and Summarization."
 
+### Ruitenburg et al. 2026
+
+Ruitenburg, S. K., Goos, M., Lambert, G., Kirschner, P. A., Jarodzka, H., & Camp, G. (2026). A Meta-Analysis of the Effectiveness and Boundary Conditions of Retrieval Practice, Distributed Practice, and Interleaved Practice in Authentic School Classrooms. *Educational Psychology Review, 38*(1), 137. [https://doi.org/10.1007/s10648-026-10225-5](https://doi.org/10.1007/s10648-026-10225-5)
+
+`q4 · three-level meta-analysis` · `i1 · small average effect for spacing, g = 0.20; testing g = 0.37, interleaving g = 0.40` · `n=53 classroom studies, 7,303 participants` · `quant-synthesis · r3`
+
+This meta-analysis covers only experiments in real primary and secondary classrooms: 233 effect sizes from 53 studies with 7,303 participants. The average effects were g = 0.37 for retrieval practice (31 studies), g = 0.20 for distributed practice (15 studies) and g = 0.40 for interleaved practice (10 studies). Distributed practice did better when compared with massed practice only (g = 0.39). Effects varied widely between studies, the ranges of uncertainty overlap, and the three averages were not tested against each other. It covers three of the ten techniques, so it says nothing about underlining or summarization. The review cites Donoghue and Hattie (2021) as background. It covers studies published from 2006 to 2024, so a few classroom studies may be in both; the overlap was not counted.
+
+> "The average effect was g = 0.20, t(14) = 2.58, p =.02, 95% CI [0.03, 0.36]."
+
 ## Discussion
+
 Problems in the article itself, found on checking this page against it: Printing errors in the transfer result: the far-transfer standard error is printed as -0.002, which is impossible, and the counts (near N = 197, far N = 1,385) contradict the statement that there were few far-transfer effects, so they look swapped. The claims quote neither figure.
 
 Even the lowest techniques average d = 0.44, but the outcomes were mostly surface, factual and near-transfer (see the related claims), and the low-rated interleaving effect here pools very different tasks: the wiki's interleaving principle records the conditions under which it helps or hurts.
+
+The two syntheses answer different questions. Donoghue and Hattie (2021) pooled the studies cited in one review and ranked ten techniques. Ruitenburg et al. (2026) pooled only school classroom experiments and covered three of them. There all three averages were smaller than the 0.74 to 0.85 reported for testing and spacing, and spacing had the smallest average, though the gaps were not tested. Part of the difference is the comparison: against massed practice alone, spacing averaged 0.39. The low places of underlining and summarization have not been checked by the second synthesis. Another study on this question was found but could not be read in full, so it is not weighed here: Ophuis‐Cox et al. (2024).
 
 ## Related Claims
 
@@ -85,3 +107,4 @@ Even the lowest techniques average d = 0.44, but the outcomes were mostly surfac
 - [Practice testing and distributed practice are the learning techniques with strong effect sizes; learner-initiated summarization, highlighting, mnemonics, imagery, and rereading have not been shown to enhance learning](practice-testing-distributed-practice-strong-effects.md) — possibly the same claim (merge candidate)
 - [Random access to problems outside the textbook supports the two highest-utility study techniques—practice testing and distributed practice—and students report it helps them learn and synthesize concepts rather than rely on rote memory.](random-access-supports-practice-testing-and-distributed-practice.md) — related
 - [Classroom retrieval practice effect sizes vary by education level, largest in middle school and smallest at undergraduate level](education-level-moderator-middle-school-largest.md) — related
+- [Summarization, highlighting, the keyword mnemonic, imagery for text, and rereading receive low utility assessments](five-techniques-low-utility.md) — the low ratings from the same review

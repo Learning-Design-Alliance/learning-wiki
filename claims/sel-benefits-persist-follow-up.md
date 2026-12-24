@@ -9,7 +9,6 @@ id: sel-benefits-persist-follow-up
 aliases: [sel-long-term-sustained-effects]
 evidence_strength:
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: taylor-et-al-2017
     resource: "https://doi.org/10.1111/cdev.12864"
@@ -43,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 1 causal `r2`, 1 quant-synthesis `r?`, 1 review `r2` · `q3`–`q4` · `i1` small
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 Students who participate in social-emotional learning (SEL) programs retain gains in skills, attitudes, and behavior after the program ends, rather than showing only immediate post-intervention effects.
 
@@ -105,7 +104,7 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [A practice brief reviewing self-regulation interventions reports substantial benefits of mindfulness programs for cognitive and emotional regulation, stress and mental health in adolescents and young adults](mindfulness-programs-benefit-adolescent-regulation.md) — related
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — related
 - [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — related
-- [Interventions with high schoolers and young adults show strong consistent improvement in cognitive regulation and small but significant improvements in health, mental health, and delinquency](sr-interventions-improve-cognitive-regulation-young-adults.md) — a narrower finding that bears on this claim
+- [A practice brief reports, without printed effects, that self-regulation programmes improve cognitive regulation in high school students and young adults](sr-interventions-improve-cognitive-regulation-young-adults.md) — a narrower finding that bears on this claim
 - [Students' success in school and beyond is inextricably linked to healthy social and emotional development](school-success-linked-social-emotional-development.md) — a broader claim this one bears on
 - [Students with belonging, purpose, collaboration, goal-setting, and perseverance skills alongside academic knowledge are more likely to reach their full potential](sel-skills-plus-academics-full-potential.md) — related
 - [Too few studies exist to draw robust conclusions on moderating factors (age, gender, screen size, dosage, SAMR-based activities) or on whether benefits persist beyond the post-test](mobile-device-moderators-insufficient-evidence.md) — related

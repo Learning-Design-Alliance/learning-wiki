@@ -29,7 +29,7 @@ grain_size: lesson
 # Formative Assessment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 57 claims (25 for, 30 mixed, 2 against) · 66 studies (20 causal, 15 quant-synthesis, 13 review, 5 qualitative, 5 theoretical, 4 associational, 4 design), `q1`–`q4` · 17 of 66 report an effect size · 44 claims rest on one study
+> **Evidence** · 57 claims (25 for, 30 mixed, 2 against) · 79 studies (32 causal, 16 quant-synthesis, 13 review, 5 qualitative, 5 theoretical, 4 associational, 4 design), `q1`–`q4` · 22 of 79 report an effect size · 39 claims rest on one study
 
 ## Description
 

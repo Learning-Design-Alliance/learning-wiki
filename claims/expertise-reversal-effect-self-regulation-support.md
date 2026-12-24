@@ -55,7 +55,6 @@ The review cites established research on the expertise-reversal effect: "student
 - [Prior knowledge, worked-example type (full vs completion) and task difficulty show a significant three-way interaction on an algebra posttest, but not on self-reported cognitive load](prior-knowledge-worked-example-task-difficulty-three-way-interaction-on-algebra-posttest.md) — related
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — related
 - [Worked-example guidance becomes less effective as learner expertise increases.](worked-examples-less-effective-with-expertise.md) — related
-- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect-compound.md) — related
 - [Low variability materials enhanced learning regardless of guidance; expertise reversal found for variability in Experiment 2](variability-effect-expertise-reversal-two-experiments.md) — related
 - [Feedback benefits are stronger for children with low prior knowledge, resembling an expertise-reversal effect](feedback-stronger-for-low-prior-knowledge-children.md) — related
 - [Instructional procedures effective for novices become less effective, and may reverse, as expertise increases (expertise reversal effect)](expertise-reversal-element-status-change.md) — related

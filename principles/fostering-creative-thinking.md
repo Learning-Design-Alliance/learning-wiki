@@ -28,7 +28,7 @@ sources:
 # Fostering Creative Thinking
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 30 claims (19 for, 9 mixed, 2 against) · 30 studies (11 causal, 7 review, 4 theoretical, 3 design, 2 quant-synthesis, 2 associational, 1 qualitative), `q1`–`q4` · 10 of 30 report an effect size · 26 claims rest on one study
+> **Evidence** · 30 claims (19 for, 9 mixed, 2 against) · 32 studies (13 causal, 7 review, 4 theoretical, 3 design, 2 quant-synthesis, 2 associational, 1 qualitative), `q1`–`q4` · 11 of 32 report an effect size · 25 claims rest on one study
 
 ## Conditional relationship
 
@@ -308,7 +308,7 @@ This creates a genuine tension for teachers, who must evaluate students' learnin
 # Focus assessment on process over product in maker education
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The paper recommends taking the spotlight off the end product and focusing on the process that allows students to reach it, especially for young children when fostering creativity and innovation is the primary goal. It cites Dweck's finding that "being recognized for achievement on summative or final product work does not necessarily lead to increased performance when confronted with new challenges."
@@ -349,7 +349,7 @@ The paper recommends taking the spotlight off the end product and focusing on th
 # Run creativity activities in a non-threatening, low-stakes environment free of right-or-wrong evaluation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article argues that nurturing creativity in STEM requires "creating a non-threatening, low-stakes learning environment" in which "the instructor move away f rom the traditional “right or wrong” evaluation techniques." Students are made "aware of and become com fortable with the notion that they are free to make errors without any consequences, and that it is active participatio n that increases their learning and adds to their skills." The authors report this helped both students and instructors evaluate their existing heuristics/models and rewarded them with new insights.

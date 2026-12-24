@@ -17,7 +17,7 @@ sources:
 # Peer Tutoring and Response Groups practice: paired tutoring and small response groups for English language learners
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 3 studies (2 causal, 1 quant-synthesis), `q2`–`q3` · 3 of 3 report an effect size · 2 claims rest on one study
 
 ## Description
 An instructional practice aiming to improve the language and achievement of English language learners by pairing or grouping students to work on a task. The report describes two formats: "Peer tutoring typically consists of two students assuming the roles of tutor and tutee, or 'coach and player' roles," while peer response groups give four or five students shared responsibility for a task such as editing a passage, with individual students assigned roles like editing punctuation, spelling, or overall feedback. Both formats emphasize peer interaction and discussion to complete a task. Groups may be same-ability or mixed, pairing bilingual students with English-only or beginning English peers.

@@ -48,7 +48,7 @@ sources:
 # Sequencing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 73 claims (45 for, 27 mixed, 1 against) · 61 studies (32 causal, 11 theoretical, 10 review, 3 associational, 2 quant-synthesis, 2 design, 1 qualitative), `q1`–`q4` · 9 of 61 report an effect size · 68 claims rest on one study
+> **Evidence** · 73 claims (45 for, 27 mixed, 1 against) · 77 studies (44 causal, 12 review, 11 theoretical, 4 quant-synthesis, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 15 of 77 report an effect size · 62 claims rest on one study
 
 ## Conditional relationship
 
@@ -144,7 +144,7 @@ These rows are proposals, untested with learners as diagnostics. A check is itse
 
 No claim tests the general rule that ordering by dependency and readiness beats a convenience order. The claims below test particular order contrasts; the learners, materials and outcomes differ, so do not rank them by effect label.
 
-- [A hierarchical internal knowledge organization facilitates performance on complex recall and problem-solving tasks more than a single-level organization of the same knowledge](../claims/hierarchical-organization-improves-complex-task-performance.md) [+M]: 36 volunteers from an introductory college physics course, blocked by ability and randomly assigned to a hierarchical organisation or a single-level one presented once or twice; the hierarchical group scored higher on composite complex-task scores (F tests printed, no effect size). It bears on presenting general ideas above detail. It is one report in one domain, and its sibling claim says the benefit did not appear for low-ability students ([In one experiment the hierarchical-organization advantage held for medium- but not low-ability subjects](../claims/ability-moderates-hierarchical-organization-benefit.md) [~M]).
+- [In one physics experiment, learners trained on a hierarchical organization of the content did better on complex recall and problem-solving tasks than learners trained on a single-level organization](../claims/hierarchical-organization-improves-complex-task-performance.md) [+M]: 36 volunteers from an introductory college physics course, blocked by ability and randomly assigned to a hierarchical organisation or a single-level one presented once or twice; the hierarchical group scored higher on composite complex-task scores (F tests printed, no effect size). It bears on presenting general ideas above detail. It is one report in one domain, and its sibling claim says the benefit did not appear for low-ability students ([In one experiment the hierarchical-organization advantage held for medium- but not low-ability subjects](../claims/ability-moderates-hierarchical-organization-benefit.md) [~M]).
 - [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M]: one experiment (sample size not recorded) found that for complex tasks with high element interactivity, novices performed better when first given isolated parts before the integrated task. No effect size is recorded. It supports parts first for absolute novices on highly interacting material, and qualifies any whole-first rule for them.
 - [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](../claims/pretraining-improves-transfer.md) [+M]: 93 participants randomly assigned to a pretraining video on a micropipette's parts or none, before the same immersive VR lesson; the pretraining group scored higher on a knowledge test and made fewer errors on a real-world transfer task, with lower reported load. No standardised effect size; neither source compares pretraining with the same content given later in the lesson.
 - [Example–problem sequences reduce cognitive load and improve learning outcomes](../claims/worked-example-problem-sequences.md) [+M]: 96 Dutch secondary-school novices in electrical-circuit troubleshooting; the two conditions that began with a worked example beat the two that began with a problem on test performance (ηp² = .23) and invested mental effort (ηp² = .20); problem–example pairs did not beat problems only, so starting with the example was what mattered. Immediate test only. The companion study with identical pairs ([Identical example–problem pairs showed an early order advantage but no detected final-test difference](../claims/identical-example-problem-order-advantage-not-detected-at-final-test.md) [~M], 16 per condition, abstract only) qualifies it: the order advantage during learning was not detected at the final test. Not detecting a difference does not show the orders are equivalent.
@@ -321,7 +321,7 @@ Sequencing matters because the same content can feel coherent or overwhelming de
 # Four-stage progression for teaching listening skills across proficiency levels
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The paper presents Rivers' (1981) four stages for teaching listening at elementary, intermediate and advanced levels: identification; identification and selection without retention; identification and guided selection with short-term retention; and identification, selection, and long-term retention. Each stage progressively adds demands, from holistic perception of sounds and phrases to demonstrating comprehension or recalling material after the listening experience is complete.
@@ -402,7 +402,7 @@ The article recommends that curricular planning treat the definite integral's pa
 # Sequence free exploration of problem situations before organized plan-based analysis, especially for female learners
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article concludes that "females benefited from free exploration of problem situations followed by an organized exploration": learners should first attempt word problems on their own, then work them again within an explicit step-by-step problem-solving plan. The authors suggest this ordering "could be used to as a guide to conducting instruction that could help to mediate gender-related differences in problem solving ability." It derives from the disordinal interaction in which females gained with the plan second and lost when the plan was withheld.
@@ -440,7 +440,7 @@ The article concludes that "females benefited from free exploration of problem s
 # In multiplicative task design, deliberately vary number difficulty because harder numbers that exceed available figural counters challenge the dual anticipation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article's practical implication is that task design and sequencing should attend to number choice: with easy numbers a student's units properly regulate the coordinated count, while harder numbers disrupt it. The authors write that "the more difficult (5+n) numbers impact construction of mDC can be demonstrated," and that operating on harder numbers, when composite units and/or 1s exceed the fingers on one hand, is a challenging feat. Teachers should therefore sequence tasks so number difficulty is increased purposefully to target the stop anticipation.
@@ -479,7 +479,7 @@ The article's practical implication is that task design and sequencing should at
 # Sequence teacher development so vicarious experiences come before mastery experiences
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 This principle holds that agriculture teacher preparation programs should build preservice teachers' self-efficacy first through observation of others teaching, before requiring successful teaching performance itself. The authors recommend that "programs should consider shifting their initial focus from providing potential mastery experiences to initially providing vicarious experiences," because the synthesized studies suggest mastery experiences may not optimally raise efficacy early in preparation. Vicarious experience such as observing a first year teacher is expected to lay a foundation for later mastery opportunities like student teaching.
@@ -520,7 +520,7 @@ This principle holds that agriculture teacher preparation programs should build 
 # Data Storytelling — Forage, Remix, DIY
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 This pattern scaffolds learners into data storytelling and critical data literacy through three stages of increasing authorship: **Forage** (critically analyze existing public data stories), **Remix** (reconstruct and deliberately alter a professional's data visualization performance), and **DIY** (author and perform an original story using an open dataset the learner chooses). A live performance to peers, followed by open Q&A, creates a feedback loop that pushes learners to defend their data and modeling choices in real time, and to notice what a model shows, hides, and represents.
@@ -584,7 +584,7 @@ This pattern scaffolds learners into data storytelling and critical data literac
 # Foreign language instruction must establish oral-aural competency before teaching literacy
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article argues that because the home environment cannot supply the natural oral-aural stage for a foreign language, "schools must take the place of the home environment and make sure that learners are competent at this stage before proceeding on to teaching the skills for the literacy stage." The principle follows from the two-stage model and Sticht's Law: without first-stage competency, second-stage literacy cannot be successfully developed. It directs foreign language programs to concentrate beginning instruction on listening and speaking.
@@ -629,7 +629,7 @@ The article argues that because the home environment cannot supply the natural o
 # Herbart's Formal Steps
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 4 claims (4 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 Johann Herbart (1776–1841) held that learning is influenced by a learner's interest in the subject and in the teacher, and that teachers should consider a student's existing mental sets — what they already know — before presenting new information. From this premise he proposed what became known as the formal steps: (1) review material that has already been learned by the student; (2) prepare the student for new material by giving them an overview of what they are learning next; (3) present the new material; (4) relate the new material to the old material that has already been learned; and (5) show how the student can apply the new material and show the material they will learn next (Hergenhahn, 2009).

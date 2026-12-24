@@ -13,7 +13,7 @@ generated:
 # Standards-Based Grading
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 11 studies (5 review, 3 theoretical, 2 quant-synthesis, 1 causal), `q2`–`q4` · 2 of 11 report an effect size · 1 claim rests on one study
+> **Evidence** · 6 claims (5 for, 1 mixed) · 12 studies (5 review, 3 quant-synthesis, 3 theoretical, 1 causal), `q2`–`q4` · 3 of 12 report an effect size
 
 ## Description
 Standards-based grading (SBG) replaces point-accumulation and percentage systems with evaluation against explicitly defined learning standards. Each grade reports what a student knows and can do relative to a standard — often on a proficiency scale — rather than averaging behavior, effort, homework compliance, and early failures into a single number. Reassessment is typically permitted, so the grade reflects eventual mastery rather than the pace at which it was reached.

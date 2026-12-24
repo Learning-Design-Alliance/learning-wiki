@@ -49,7 +49,7 @@ Two-group randomized pretest–posttest trial with 54 seventh- and eighth-grade 
 
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 
-- [Problem-based learning shows null or negative effects on basic knowledge acquisition but positive effects on conceptual understanding and transfer relative to direct instruction](pbl-null-basic-knowledge-positive-transfer.md) — the general claim this finding bears on, with the studies behind it
-- [The problem-based group achieved significantly larger content-knowledge gains, while the simulation group made no knowledge gains](problem-based-larger-knowledge-gains.md) — related
+- [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](pbl-null-basic-knowledge-positive-transfer.md) — the general claim this finding bears on, with the studies behind it
+- [In one study of seventh and eighth graders, a problem-based group gained significantly more content knowledge than a simulation group, which made no knowledge gains](problem-based-larger-knowledge-gains.md) — related
 - [The participatory simulation group achieved significantly larger application gains than the problem-based group](simulation-larger-application-gains.md) — related
 - [Worked examples did not improve application of CDR strategy knowledge relative to problem-solving](worked-examples-no-improvement-knowledge-application.md) — related

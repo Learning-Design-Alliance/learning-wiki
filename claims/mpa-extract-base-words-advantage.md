@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-22
 sources:
   - id: susan-h-gray-2018
     resource: "https://doi.org/10.1007/s11145-017-9774-9"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2018 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` On the Extract Base Words task, the morpho-phonemic analysis group gained 10.06 points of 40 and the whole word study group 1.89, p < .001 (pretest-to-posttest d = 2.67 and 0.25 within each group). [→ Susan H. Gray 2018](#susan-h-gray-2018)

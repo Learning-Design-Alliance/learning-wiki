@@ -9,7 +9,6 @@ id: scaffolding-improves-learning
 aliases: [scaffolding-improves-learning-outcomes]
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-22
 sources:
   - id: belland-et-al-2017
     resource: "https://doi.org/10.3102/0034654316670999"
@@ -35,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 review `r2` · `q3`–`q4` · `i2` medium
-> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 Learners who receive support — hints, prompts, models, or structured tools — during instruction show better learning outcomes than those given no support or less contingent support. Whether the support is faded did not change the effect in the one meta-analysis recorded here (Belland et al. 2017), so fading is a design recommendation from scaffolding theory, not a condition these entries show the benefit depends on.
 <!-- deprecated (2026-10-05, the Belland entry found no difference by fading): Learners who receive temporary, adaptive support — hints, prompts, models, or structured tools — during instruction show better learning outcomes than those left to unsupported discovery, provided the support is faded as competence develops. -->
@@ -71,10 +70,10 @@ A systematic review of scaffolding research in primary/secondary teacher–stude
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Belland et al. 2017](https://doi.org/10.3102/0034654316670999) | q3 / q4 · quant-synthesis · r? | i2 · medium effect, g = 0.46; i? | this claim; [Computer-based scaffolding shows a consistently positive effect on cognitive outcomes in S](computer-based-scaffolding-positive-cognitive-outcomes-stem.md) (supports); [Scaffolding's influence was greater when measured at the principles assessment level than ](principles-level-assessment-highest-scaffolding-effect.md) (qualifies); [Scaffolding's effect was highest in project-based learning contexts; design-based learning](project-based-context-highest-scaffolding-effect.md) (qualifies); [Scaffolding effects varied by education population, with a significantly larger effect for traditional than for underperforming learners](education-population-moderates-scaffolding-effect.md) (qualifies); [Scaffolding's effect was greatest among adult learners, though based on a single outcome](scaffolding-effect-greatest-adult-learners.md) (qualifies) |
+| [Belland et al. 2017](https://doi.org/10.3102/0034654316670999) | q3 / q4 · quant-synthesis · r? | i2 · medium effect, g = 0.46; i2; i? | this claim; [Computer-based scaffolding shows a consistently positive effect on cognitive outcomes in S](computer-based-scaffolding-positive-cognitive-outcomes-stem.md) (supports); [Scaffolding's influence was greater when measured at the principles assessment level than ](principles-level-assessment-highest-scaffolding-effect.md) (qualifies); [Scaffolding's effect was highest in project-based learning contexts; design-based learning](project-based-context-highest-scaffolding-effect.md) (qualifies); [Scaffolding effects varied by education population, with a significantly larger effect for](education-population-moderates-scaffolding-effect.md) (qualifies); [Scaffolding's effect was greatest among adult learners, though based on a single outcome](scaffolding-effect-greatest-adult-learners.md) (qualifies) |
 | [van de Pol et al. 2010](https://doi.org/10.1007/s10648-010-9127-6) | q3 · review · r2 | i? | this claim |
-| [Chi et al. 2001](https://doi.org/10.1207/s15516709cog2504_1) | q2 · causal · r1 | i? | [Human tutoring has a medium effect over no tutoring, and in one small study students learn](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) (supports) |
-| [VanLehn 2011](https://doi.org/10.1080/00461520.2011.611369) | q3 · quant-synthesis · r? | i2 · medium effect, d=0.79 (human tutoring vs. no tutoring) | [Human tutoring has a medium effect over no tutoring, and in one small study students learn](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) (supports) |
+| [Chi et al. 2001](https://doi.org/10.1207/s15516709cog2504_1) | q2 · causal · r1 | i? | [Human tutoring has a medium effect over no tutoring, and one small study found no reliable difference in learning when tutors only prompted students instead of explaining and giving feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) (supports) |
+| [VanLehn 2011](https://doi.org/10.1080/00461520.2011.611369) | q3 · quant-synthesis · r? | i2 · medium effect, d=0.79 (human tutoring vs. no tutoring) | [Human tutoring has a medium effect over no tutoring, and one small study found no reliable difference in learning when tutors only prompted students instead of explaining and giving feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) (supports) |
 | [Bharat Anand 2026](https://doi.org/10.48550/arxiv.2605.18143) | q3 · causal · r2 | i? | [In one randomized working-paper experiment, conceptual-map scaffolding gave LLM-using novi](conceptual-map-scaffolding-reduces-novice-variance.md) (supports) |
 | [Xiaoyu Hou 2026](https://doi.org/10.48550/arxiv.2606.05509) | q3 · causal · r2 | i? | [Prompted, unprompted, and slide-based learning conditions yield statistically comparable m](no-multiple-choice-difference-prompted-ai-learning.md) (qualifies) |
 | Dean 2014 | q2 · review · r2 | i? | [One researcher observed that teachers' unplanned use of repetition and translation as scaffolding in Cypriot after-school language classes hindered rather than facilitated learning](repetition-translation-scaffolding-hinders-learning.md) (counts against) |

@@ -31,7 +31,7 @@ sources:
 # Worked Examples
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 44 claims (23 for, 18 mixed, 3 against) · 39 studies (27 causal, 5 theoretical, 4 review, 3 quant-synthesis), `q1`–`q4` · 10 of 39 report an effect size · 36 claims rest on one study
+> **Evidence** · 44 claims (23 for, 18 mixed, 3 against) · 44 studies (32 causal, 5 theoretical, 4 review, 3 quant-synthesis), `q1`–`q4` · 12 of 44 report an effect size · 31 claims rest on one study
 
 ## Conditional relationship
 

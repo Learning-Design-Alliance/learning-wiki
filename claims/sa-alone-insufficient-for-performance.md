@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-10
 sources:
   - id: zheng-b-2024
     resource: "https://doi.org/10.1080/07853890.2024.2421441"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Two of the 39 reviewed studies suggested a scant association between self-assessment (SA) and academic performance, while two others linked it to better knowledge retention or examination scores; the authors conclude that SA on its own might not significantly affect academic performance. [→ Zheng B 2024](#zheng-b-2024)

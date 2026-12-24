@@ -37,7 +37,7 @@ grain_size: unit
 # 4C/ID (Four-Component Instructional Design)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (15 for, 13 mixed) · 31 studies (13 causal, 5 review, 5 theoretical, 4 design, 2 qualitative, 1 quant-synthesis, 1 associational), `q1`–`q4` · 3 of 31 report an effect size · 24 claims rest on one study
+> **Evidence** · 28 claims (15 for, 13 mixed) · 36 studies (17 causal, 5 review, 5 theoretical, 4 design, 2 quant-synthesis, 2 qualitative, 1 associational), `q1`–`q4` · 4 of 36 report an effect size · 21 claims rest on one study
 
 ## Description and scope
 
@@ -99,7 +99,7 @@ Ask for four facts when the brief omits them: **the simplest whole task a learne
 
 ## The evidence by question
 
-- *Does organising training around whole tasks (4C/ID) produce better learning and transfer than lectures or part- and topic-centred instruction?* [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+W]
+- *Does organising training around whole tasks (4C/ID) produce better learning and transfer than lectures or part- and topic-centred instruction?* [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]
 - *Should support be withdrawn, and in what order?* [Fading support promotes the transfer of responsibility from instructor to learner.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M]
 
 ## Phases and elements
@@ -273,7 +273,7 @@ The pattern is strongest when learners need transfer to authentic performance. I
 # Task-centered strategy pattern: tell/show/do distributed across whole tasks rather than taught topic by topic
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Whereas traditional instruction implements tell, show, recall, and apply for each topic in turn, in a task-centered strategy "this strategy is distributed across the several whole tasks in the progression": components are presented and demonstrated in early whole tasks and applied in subsequent ones. The instruction starts by demonstrating the least complex whole task, which forms a comprehensible objective for learners, and components may need additional demonstrations, information, or extra examples in later tasks depending on difficulty.
@@ -313,7 +313,7 @@ Whereas traditional instruction implements tell, show, recall, and apply for eac
 # Task progression pattern: complete whole tasks of increasing complexity with limited new components
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The pattern sequences a series of complete worked-example tasks rather than topic-by-topic instruction. "In a good progression each succeeding task is more complex than the preceding task", and "To manage cognitive load it is advisable to introduce only a limited number of new components or revised components for each succeeding task." Tasks should be as divergent as possible while remaining of the same type, and all component skills required by the final tasks must appear across the progression.
@@ -356,7 +356,7 @@ The pattern sequences a series of complete worked-example tasks rather than topi
 # Merrill's First Principles of Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 6 claims (3 for, 3 mixed) · 11 studies (4 causal, 3 theoretical, 2 review, 1 quant-synthesis, 1 qualitative), `q1`–`q4` · 1 of 11 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Merrill's First Principles of Instruction is a task-centered pattern that organizes learning around five recurring moves: problem-centered work, activation of prior knowledge, demonstration, application, and integration. Rather than prescribing a rigid lesson script, it identifies a set of instructional conditions that tend to support effective learning across many settings. The pattern is strongest when learners are working toward meaningful performance, not just isolated recall.
@@ -408,7 +408,7 @@ Its practical strength is that it balances authenticity with structured support.
 
 ### Claims
 #### Supporting
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+M]
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M]
 - [Example–problem sequences reduce cognitive load and improve learning outcomes](../claims/worked-example-problem-sequences.md) [+M]
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
 #### Contradicting
@@ -470,7 +470,7 @@ Its practical strength is that it balances authenticity with structured support.
 # Merrill's First Principles
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Merrill's First Principles is the short-form canonical target for task-centered instruction organized around problem-centered work, activation, demonstration, application, and integration.

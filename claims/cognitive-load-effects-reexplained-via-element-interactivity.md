@@ -47,7 +47,7 @@ The article reports performing a conceptual analysis of how established cognitiv
 
 ## Related Claims
 - [Germane cognitive load can be defined in terms of intrinsic cognitive load, associating it with element interactivity](germane-load-defined-via-intrinsic-load.md) — related
-- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect-compound.md) — related
+- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect.md) — related
 - [Element interactivity underlies extraneous cognitive load as well as intrinsic cognitive load](element-interactivity-underlies-extraneous-load.md) — possibly the same claim (merge candidate)
 - [Intrinsic and extraneous load are distinguished by whether element interactivity is essential to the task or a function of instructional procedures](intrinsic-extraneous-distinction-essential-vs-instructional.md) — a narrower finding that bears on this claim
 - [Intrinsic and extraneous cognitive load probably cannot be distinguished psychometrically, only by a priori analysis and experiments](load-categories-not-psychometrically-distinguishable.md) — a narrower finding that bears on this claim

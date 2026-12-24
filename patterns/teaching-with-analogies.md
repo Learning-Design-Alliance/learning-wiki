@@ -14,7 +14,7 @@ grain_size: lesson
 # Teaching with Analogies
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (11 for, 13 mixed, 6 against) · 22 studies (14 causal, 4 qualitative, 2 design, 1 review, 1 theoretical), `q1`–`q3` · 5 of 22 report an effect size · 30 claims rest on one study
+> **Evidence** · 30 claims (11 for, 13 mixed, 6 against) · 24 studies (15 causal, 4 qualitative, 2 design, 1 quant-synthesis, 1 review, 1 theoretical), `q1`–`q3` · 5 of 24 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 

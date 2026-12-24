@@ -5,11 +5,10 @@ description: Classroom quizzing delivered by clickers, computer software, or pap
 id: classroom-quizzing-improves-exam-performance-across-grades-and-content
 status: review
 generated:
-  by: "process:article-ingest"
-  at: 2026-11-05
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2017
-source_checked: 2026-12-23
+newest_evidence: 2025
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -43,19 +42,49 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: glodowski-hayashi-2025
+    resource: "https://doi.org/10.1002/jaba.70012"
+    title: "Glodowski, K. R., & Hayashi, Y. (2025). Toward cross-disciplinary translation of the testing effect: A systematic replication. *Journal of Applied Behavior Analysis, 58*(3), 653-663. [https://doi.org/10.1002/jaba.70012](https://doi.org/10.1002/jaba.70012)"
+    author: "Glodowski, K. R., & Hayashi, Y."
+    q: 3
+    i: 3
+    n: 15 undergraduates, 14 in the exam analysis
+    kind: causal
+    rigour: 2
+  - id: greving-richter-2018
+    resource: "https://doi.org/10.3389/fpsyg.2018.02412"
+    title: "Greving, S., & Richter, T. (2018). Examining the Testing Effect in University Teaching: Retrievability and Question Format Matter. *Frontiers in Psychology, 9*, 2412. [https://doi.org/10.3389/fpsyg.2018.02412](https://doi.org/10.3389/fpsyg.2018.02412)"
+    author: "Greving, S., & Richter, T."
+    q: 3
+    i: "?"
+    n: 137 undergraduates
+    kind: causal
+    rigour: 2
+  - id: kenney-bailey-2021
+    resource: "https://doi.org/10.14434/josotl.v21i2.28650"
+    title: "Kenney, K. L., & Bailey, H. (2021). Low-Stakes Quizzes Improve Learning and Reduce Overconfidence in College Students. *Journal of the Scholarship of Teaching and Learning, 21*(2), 79-92. [https://doi.org/10.14434/josotl.v21i2.28650](https://doi.org/10.14434/josotl.v21i2.28650)"
+    author: "Kenney, K. L., & Bailey, H."
+    q: 2
+    i: "?"
+    n: 45 undergraduates
+    kind: causal
+    rigour: 1
 ---
 
 # Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (4 entries) · review `r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 4 of 4 entries) · not reviewed by a person
+> **Evidence** · 4 studies (7 entries) · 3 causal `r1`–`r2`, 1 review `r3` · `q2`–`q3` · `i3` large
+> **Currency** · newest study 2025 · 4 of 7 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing McDaniel et al. (2011), that clicker quizzes in eighth grade science produced positive effects on all exams, even at the end of the school year. [→ Karpicke 2017](#karpicke-2017)
 `q2 i?` The chapter reports, citing Lyle and Crawford (2011), that daily end-of-lecture quizzes in a college statistics class improved classroom exam performance. [→ Karpicke 2017 (2)](#karpicke-2017-2)
 `q2 i?` The chapter reports, citing Batsell et al. (2016), that daily-quizzed students outperformed a non-quizzed section on identical, similar, and completely new exam questions. [→ Karpicke 2017 (3)](#karpicke-2017-3)
 `q2 i?` The chapter reports, citing Lindsey et al. (2014), that a personalized spaced review system enhanced end-of-semester exam performance in a middle school foreign language course. [→ Karpicke 2017 (4)](#karpicke-2017-4)
+`q3 i3` In one small undergraduate course, short in-class quizzes raised unit-exam scores on the quizzed chapters, on exam questions drawn from the same set as the quizzes. [→ Glodowski & Hayashi 2025](#glodowski-hayashi-2025)
+`q3 i?` Compared with rereading summaries, one round of end-of-lecture questions without feedback helped later test scores only for short-answer questions on easily recalled material; multiple-choice questions made no reliable difference. [→ Greving & Richter 2018](#greving-richter-2018)
+`q2 i?` In one college class, daily review questions raised final-exam scores only for topics that had also been on a unit exam; review questions alone made no reliable difference. [→ Kenney & Bailey 2021](#kenney-bailey-2021)
 
 ## Evidence
 
@@ -99,22 +128,62 @@ The chapter reports Lindsey et al. (2014), whose personalized review system impl
 
 > "Lindsey et al.’s quizzing system enhanced student performance on end-of-semester exam in a middle school foreign language course."
 
+### Glodowski & Hayashi 2025
+
+Glodowski, K. R., & Hayashi, Y. (2025). Toward cross-disciplinary translation of the testing effect: A systematic replication. *Journal of Applied Behavior Analysis, 58*(3), 653-663. [https://doi.org/10.1002/jaba.70012](https://doi.org/10.1002/jaba.70012)
+
+`q3 · within-student course experiment, quiz condition quasi-randomly assigned to chapters` · `i3 · large effects, d = 1.21 (5 questions) and 0.97 (10 questions) against no quiz` · `n=15 undergraduates, 14 in the exam analysis` · `causal · r2`
+
+One undergraduate course on conditioning and learning had a paper quiz of 5 questions, a quiz of 10 questions, or no quiz after each chapter, with chapters assigned to conditions quasi-randomly. All conditions then did the same review exercises. On fill-in-the-blank questions in the unit exams, students averaged 92.38% on chapters with 5-question quizzes, 92.85% on chapters with 10-question quizzes and 76.67% on chapters with no quiz. The exam questions came from the same textbook practice set as the quizzes, so part of the gain is on questions students had already seen.
+
+> "relative to the NQ condition (M = 76.67%, 95% CI [66.13, 87.21]), both quiz conditions significantly improved the exam scores, but there was no significant difference between the 5Q (M = 92.38%, 95% CI [86.76, 98.00]) and 10Q (M = 92.85%, 95% CI [88.21, 97.50]) conditions."
+
+### Greving & Richter 2018
+
+Greving, S., & Richter, T. (2018). Examining the Testing Effect in University Teaching: Retrievability and Question Format Matter. *Frontiers in Psychology, 9*, 2412. [https://doi.org/10.3389/fpsyg.2018.02412](https://doi.org/10.3389/fpsyg.2018.02412)
+
+`q3 · randomised experiment in a university lecture` · `i? · no effect size reported` · `n=137 undergraduates` · `causal · r2`
+
+In seven lectures of an introductory psychology course, students were randomly given 10 minutes of multiple-choice questions, short-answer questions or summary statements to reread, with no feedback. Unannounced tests followed 1, 12 and 23 weeks after the last of these lectures; they were not graded course exams. Short-answer questions beat rereading only for the material students could most easily recall (p = 0.032, one-tailed), not for medium or hard material. Multiple-choice questions showed no reliable difference from rereading (p = 0.078).
+
+> "Planned contrasts revealed a testing effect only for items with high retrievability (z = 1.85, p = 0.032, one-tailed) but not for items with medium (z = −0.74, p = 0.771, one-tailed) or low retrievability (z = −0.66, p = 0.746, one-tailed) (Figure 2)."
+
+### Kenney & Bailey 2021
+
+Kenney, K. L., & Bailey, H. (2021). Low-Stakes Quizzes Improve Learning and Reduce Overconfidence in College Students. *Journal of the Scholarship of Teaching and Learning, 21*(2), 79-92. [https://doi.org/10.14434/josotl.v21i2.28650](https://doi.org/10.14434/josotl.v21i2.28650)
+
+`q2 · within-student comparison of exam items in one course` · `i? · no effect size reported` · `n=45 undergraduates` · `causal · r1`
+
+One cognitive psychology class answered two to four short review questions at the start of each lesson. The final exam compared topics that had been on a daily review, on a unit exam, on both or on neither. Scores were higher only for topics covered on both (80.90%). Topics on a daily review alone (68.11%) did not differ reliably from topics tested on neither (68.81%). Topics were not randomly assigned to conditions.
+
+> "No significant differences between any other conditions were detected."
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How much comes from answering the question at all, before any discussion?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **5 distinct studies** (2 review, 1 associational, 1 quant-synthesis, 1 causal), `q2`–`q4`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How much comes from answering the question at all, before any discussion?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **12 distinct studies** (7 causal, 2 review, 2 associational, 1 quant-synthesis), `q2`–`q4`, 3 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | this claim |
+| [Glodowski & Hayashi 2025](https://doi.org/10.1002/jaba.70012) | q3 · causal · r2 | i3 · large effects, d = 1.21 (5 questions) and 0.97 (10 questions) against no quiz | this claim |
+| [Greving & Richter 2018](https://doi.org/10.3389/fpsyg.2018.02412) | q3 · causal · r2 | i? | this claim |
+| [Kenney & Bailey 2021](https://doi.org/10.14434/josotl.v21i2.28650) | q2 · causal · r1 | i? | this claim |
 | [Dana L. Kirkwood-Watts 2022](https://doi.org/10.1128/jmbe.00038-22) | q3 · associational · r2 | i? | [Overall, students with any clicker vote pattern scored higher on related exam questions th](any-clicker-pattern-beats-absence-except-lowest-quartile.md) (qualifies); [Clicker participation and homework completion each significantly predict performance on is](clicker-participation-and-homework-completion-predict-exam-performance.md) (supports); [Being present for a clicker question predicts a higher likelihood of providing a homework ](clicker-presence-predicts-homework-explanation-quality.md) (supports) |
+| [Rosa Tavares Rodrigues 2024](https://doi.org/10.17918/00010620) | q2 · associational · r2 | i? | [Overall, students with any clicker vote pattern scored higher on related exam questions th](any-clicker-pattern-beats-absence-except-lowest-quartile.md) (qualifies) |
 | [Steven C. Pan 2023](https://doi.org/10.1007/s10648-023-09814-5) | q3 · review · r3 | i? | [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% ov](classroom-pretesting-exam-gains.md) (supports) |
+| [Motz et al. 2026](https://doi.org/10.1037/edu0000978) | q4 · causal · r3 | i? | [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% ov](classroom-pretesting-exam-gains.md) (supports) |
 | [Yang 2020](https://doi.org/10.1037/bul0000309) | q4 · quant-synthesis · r? | i2 | [The classroom testing effect transfers to mismatched test formats, but consistent quiz–exa](format-consistency-moderates-classroom-testing-effect.md) (qualifies) |
 | [Deborah K. Anderson 2023](https://doi.org/10.1128/jmbe.00151-22) | q3 · causal · r2 | i2 | [HOCS clicker questions during learning improve performance on LOCS exam questions more tha](hocs-clickers-improve-locs-exam-performance.md) (qualifies) |
+| Woods & Andre 1978 | q3 · causal · r2 | i? | [HOCS clicker questions during learning improve performance on LOCS exam questions more tha](hocs-clickers-improve-locs-exam-performance.md) (qualifies) |
+| Andre et al. 1978 | q3 · causal · r2 | i? | [HOCS clicker questions during learning improve performance on LOCS exam questions more tha](hocs-clickers-improve-locs-exam-performance.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
+
 Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
+
+The added studies are all from college courses, so the middle school part of the claim still rests on the studies the chapter describes. Results depend on what quizzing is compared with and how often it happens. Quizzes beat no quiz on questions from the same set (Glodowski & Hayashi 2025), but one round of multiple-choice questions without feedback did not beat rereading (Greving & Richter 2018), and daily review questions helped only topics that were also on a unit exam (Kenney & Bailey 2021).
 
 ## Related Claims
 - [Review scheduled by a model of each student's memory improved end-of-semester retention in a middle-school language course more than massed or uniformly spaced review of the same duration](personalized-spaced-review-improves-course-retention.md) — the primary study this claim cites at second hand
@@ -189,3 +258,4 @@ Problems in the article itself, found on checking this page against it: src_001.
 - [The benefits of short-answer quizzing extended to a cumulative final about 40 days later, whereas the benefits of multiple-choice quizzes did not continue to the final examination](short-answer-benefits-persist-to-cumulative-final.md) — a narrower finding that bears on this claim
 - [Students whose clicker questions were graded for right/wrong answers did better on those questions than students graded for participation, but no better on written exams](right-wrong-grading-clicker-questions-no-exam-carryover.md) — reports the opposite
 - [Learners in a VR lecture where virtual peers asked pre-generated questions scored higher on an immediate quiz than learners in a passive VR lecture with the same instructor explanations](vr-peer-questioning-quiz-performance.md) — a narrower finding that bears on this claim
+- [Students in terms with online, open-book preclass reading quizzes earned 4.9% more exam points than control-term students with equivalent non-biology GPA](reading-quizzes-raise-community-college-exam-scores.md) — preclass reading quizzes compared across terms in community college

@@ -14,7 +14,7 @@ grain_size: lesson
 # Emergent Curriculum
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 14 claims (10 for, 4 mixed) · 17 studies (5 review, 5 qualitative, 3 quant-synthesis, 2 causal, 2 theoretical), `q1`–`q4` · 3 of 17 report an effect size · 11 claims rest on one study
+> **Evidence** · 14 claims (10 for, 4 mixed) · 19 studies (5 review, 5 qualitative, 4 causal, 3 quant-synthesis, 2 theoretical), `q1`–`q4` · 3 of 19 report an effect size · 10 claims rest on one study
 
 ## Description and scope
 

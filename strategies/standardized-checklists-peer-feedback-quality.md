@@ -17,7 +17,7 @@ sources:
 # Use standardized checklists to improve the quality of peer feedback in video-based skill training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 mixed, 1 against) · 3 studies (2 causal, 1 quant-synthesis), `q2`–`q4` · 1 of 3 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (1 mixed, 1 against) · 5 studies (3 causal, 2 quant-synthesis), `q2`–`q4` · 1 of 5 report an effect size
 
 ## Description
 Because peer evaluation is subjective and peers may show leniency bias in high-stakes assessments, the authors provided standardized checklists to all participants scoring and giving feedback. The article states this mitigation directly: "we provided standardized checklists to all participants, as evidence suggests such structured tools can improve feedback quality". This is an implementable step for any video-based peer feedback program.

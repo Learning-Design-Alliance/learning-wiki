@@ -97,7 +97,7 @@ The experiments tested whether pictures are remembered better than words because
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does pairing the words with a relevant visual of the same idea improve learning over the words alone, and for whom?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **17 distinct studies** (9 causal, 4 quant-synthesis, 4 review), `q2`–`q4`, 6 of 17 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does pairing the words with a relevant visual of the same idea improve learning over the words alone, and for whom?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **19 distinct studies** (11 causal, 4 quant-synthesis, 4 review), `q2`–`q4`, 7 of 19 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -113,7 +113,9 @@ The experiments tested whether pictures are remembered better than words because
 | [Harp and Mayer 1998](https://doi.org/10.1037/0022-0663.90.3.414) | q3 · causal · r? | i? | [Interesting but irrelevant details can impair comprehension and transfer, with effects tha](seductive-details-effect.md) (qualifies) |
 | [Sanchez and Wiley 2006](https://doi.org/10.3758/bf03193412) | q3 · causal · r? | i? | [Interesting but irrelevant details can impair comprehension and transfer, with effects tha](seductive-details-effect.md) (qualifies) |
 | [Slava Kalyuga 2010](https://doi.org/10.1007/s11251-009-9102-0) | q3 · review · r2 | i? | [Iconic visual scaffolds in chemistry visualizations helped low-prior-knowledge high-school](expertise-reversal-iconic-scaffolds-development.md) (qualifies) |
-| Alty 2002 | q3 · causal · r? | i? | [In one 37-student classroom experiment, learning scores differ across media combinations i](media-combinations-affect-recall-and-retention.md) (supports) |
+| Alty 2002 | q3 · causal · r? | i? | [Learners score higher when words come with pictures than with words alone, as Dual Coding ](media-combinations-affect-recall-and-retention.md) (supports) |
+| [Pastore et al. 2019](https://doi.org/10.6025/jmpt/2019/10/2/49-59) | q3 · causal · r2 | i3 · large effect across the six groups, eta squared = .18 for recall and .19 for transfer | [Learners score higher when words come with pictures than with words alone, as Dual Coding ](media-combinations-affect-recall-and-retention.md) (supports) |
+| [Fenesi et al. 2015](https://doi.org/10.3389/fpsyg.2015.01076) | q3 · causal · r2 | i? | [Learners score higher when words come with pictures than with words alone, as Dual Coding ](media-combinations-affect-recall-and-retention.md) (supports) |
 | [Restrepo Ramos 2015](https://doi.org/10.15446/profile.v17n1.43957) | q2 · review · r2 | i? | [Combining textual and pictorial glosses improves incidental vocabulary learning more than ](multimodal-glosses-improve-incidental-vocabulary-learning.md) (supports) |
 | Ceballos & Nutta 2022 | q2 · review · r2 | i? | [A practice article reports that the studies it cites found better post-test outcomes from ](multimedia-principle-words-and-pictures-outcomes.md) (supports) |
 | [Nesbit & Adesope 2006](https://doi.org/10.3102/00346543076003413) | q4 · quant-synthesis · r2 | i2 · medium effect, g=0.60 overall (0.37 for studying maps) | [Graphic organizers such as concept maps improve comprehension and retention with a medium ](graphic-organizers-support-novice-comprehension.md) (qualifies) |
@@ -150,7 +152,7 @@ Open questions: how durable the recall advantage is over long retention interval
 - [Learner-constructed graphic organizers are not shown to outperform provided ones: the one direct test, with college readers, favoured provided organizers on transfer](learner-constructed-graphic-organizers-outperform-provided.md) — related
 - [Graphic Organizers Support Novice Comprehension](graphic-organizers-support-novice-comprehension.md) — related
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — related
-- [In one 37-student classroom experiment, learning scores differ across media combinations in the direction Dual Coding Theory predicts](media-combinations-affect-recall-and-retention.md) — related
+- [Learners score higher when words come with pictures than with words alone, as Dual Coding Theory predicts, though one experiment found no gain for older adults](media-combinations-affect-recall-and-retention.md) — related
 - [Combining textual and pictorial glosses improves incidental vocabulary learning more than single-mode glosses](multimodal-glosses-improve-incidental-vocabulary-learning.md) — a narrower finding that bears on this claim
 - [A practice article reports that the studies it cites found better post-test outcomes from words with relevant pictures than from words alone, especially with spoken words](multimedia-principle-words-and-pictures-outcomes.md) — related
 - [Activation improves learning.](activation-improves-learning.md) — prior knowledge determines whether a second representation adds retrieval routes

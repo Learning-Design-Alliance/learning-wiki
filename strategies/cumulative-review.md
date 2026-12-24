@@ -13,7 +13,7 @@ generated:
 # Cumulative Review
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (1 for, 4 mixed) · 20 studies (9 causal, 6 review, 4 quant-synthesis, 1 theoretical), `q1`–`q4` · 3 of 20 report an effect size
+> **Evidence** · 5 claims (1 for, 4 mixed) · 23 studies (10 causal, 7 review, 5 quant-synthesis, 1 theoretical), `q1`–`q4` · 4 of 23 report an effect size
 
 ## Description
 Cumulative review is the deliberate scheduling of opportunities to retrieve and reuse previously taught material throughout a course, rather than treating each topic as complete once tested. Review is woven into ongoing instruction — through opening-of-class questions, quizzes that mix old and new items, and tasks that require integrating prior and current content — so that learners must continually reactivate earlier knowledge instead of letting it decay.

@@ -17,7 +17,7 @@ sources:
 # Combine simulation sessions with practical and workplace learning, since limited simulated experiences are insufficient for complex skills
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 quant-synthesis), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 4 studies (3 causal, 1 quant-synthesis), `q3` · 1 of 4 report an effect size
 
 ## Description
 The review team concurred with Frerejean et al. (2023) that a limited number of simulated educational experiences is not sufficient for students to develop complex skills, which requires comprehensive programmes combining simulation sessions with practical and workplace learning. They state there is no current substitute for students learning in practice with D/deaf patients, so appropriate preparation beforehand, with basic Deaf awareness as a minimum, is essential alongside opportunities for more experiential learning.

@@ -13,7 +13,7 @@ generated:
 # Provide Feedback
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 40 claims (23 for, 15 mixed, 2 against) · 40 studies (10 causal, 9 quant-synthesis, 9 review, 4 design, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 7 of 40 report an effect size · 35 claims rest on one study
+> **Evidence** · 40 claims (23 for, 15 mixed, 2 against) · 42 studies (12 causal, 9 quant-synthesis, 9 review, 4 design, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 9 of 42 report an effect size · 34 claims rest on one study
 
 ## Description
 Providing feedback gives learners information about the gap between their current and desired performance, so they can correct errors and refine understanding. Effective feedback answers three questions: Where am I going? How am I doing? Where to next? ([Hattie & Timperley, 2007](https://doi.org/10.3102/003465430298487)). It functions as the corrective loop that makes [Practice](practice.md) productive rather than merely repetitive.

@@ -13,7 +13,7 @@ generated:
 # Wise Feedback Across Racial and Ethnic Difference
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 11 claims (5 for, 5 mixed, 1 against) · 23 studies (9 quant-synthesis, 8 causal, 5 review, 1 associational), `q2`–`q4` · 8 of 23 report an effect size · 2 claims rest on one study
+> **Evidence** · 11 claims (5 for, 5 mixed, 1 against) · 25 studies (9 quant-synthesis, 8 causal, 5 review, 3 associational), `q2`–`q4` · 8 of 25 report an effect size · 1 claim rests on one study
 
 ## Conditional relationship
 

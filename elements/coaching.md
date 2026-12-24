@@ -13,7 +13,7 @@ generated:
 # Coaching
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 35 claims (21 for, 10 mixed, 4 against) · 38 studies (12 causal, 11 review, 4 quant-synthesis, 4 design, 3 qualitative, 2 associational, 2 theoretical), `q1`–`q4` · 4 of 38 report an effect size · 27 claims rest on one study
+> **Evidence** · 35 claims (21 for, 10 mixed, 4 against) · 42 studies (15 causal, 11 review, 5 quant-synthesis, 4 design, 3 qualitative, 2 associational, 2 theoretical), `q1`–`q4` · 7 of 42 report an effect size · 25 claims rest on one study
 
 ## Description
 Coaching is the provision of individualized support and guidance while learners actively perform a task. The coach observes performance, diagnoses gaps between current and target performance, and intervenes with hints, questions, modeling, or [Feedback](feedback.md) calibrated to what the learner needs at that moment. Unlike one-time instruction, coaching is sustained and adaptive — support rises and falls with learner performance.

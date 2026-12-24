@@ -9,7 +9,6 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-22
 sources:
   - id: ederaldo-bueno-de-macedo-junior-2025
     resource: "https://doi.org/10.1590/1806-9126-rbef-2024-0419"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q1`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The teacher-authors report that improvising engaged students intellectually, physically and intuitively with the theme, and they judged this essential for correct movements in the scenes because the characters must understand the concepts. [→ Ederaldo Bueno de Macedo Junior 2025](#ederaldo-bueno-de-macedo-junior-2025)

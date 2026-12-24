@@ -17,7 +17,7 @@ sources:
 # Deliver explicit three-week classroom training in guessing, keyword, and semantic mapping strategies within regular EFL lessons
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 9 claims (8 for, 1 against) · 5 studies (4 causal, 1 review), `q2`–`q3` · 0 of 5 report an effect size · 7 claims rest on one study
+> **Evidence** · 9 claims (8 for, 1 against) · 7 studies (6 causal, 1 review), `q2`–`q3` · 1 of 7 report an effect size · 6 claims rest on one study
 
 ## Description
 An implementable intervention in which EFL students are explicitly trained in three vocabulary learning strategies — guessing from textual context, the keyword method, and semantic mapping — over three weeks inside regular English lessons. The article trained the experimental group 'based on the manual prepared by the researcher and the CALLA model', while keeping 'the same contexts' for both groups so training methodologies could be compared directly.
@@ -49,7 +49,7 @@ An implementable intervention in which EFL students are explicitly trained in th
 - [After three weeks of vocabulary learning strategy training, the Grade 11 experimental group significantly outperformed the control group on vocabulary knowledge achievement at posttest](../claims/vls-training-posttest-achievement-advantage-grade11.md) [+W]
 - [Teaching vocabulary through semantic mapping significantly improves EFL learners' overall vocabulary achievement compared with usual vocabulary instruction](../claims/semantic-mapping-improves-vocabulary-achievement.md) [+W]
 - [Turkish undergraduate EFL learners who practised semantic mapping for a semester had a larger vocabulary size at post-test than a comparison group](../claims/semantic-mapping-treatment-larger-vocabulary-size-posttest.md) [+W]
-- [A review chapter (Karpicke 2017) reports, second-hand, experiments in which retrieval practice produced more learning than concept mapping (Karpicke & Blunt 2011) and than imagery strategies such as the keyword mnemonic (Karpicke & Smith 2012)](../claims/retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) [-M]
+- [Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no difference from concept mapping once concept mappers had equal time to memorise](../claims/retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) [-M]
 
 ## Related Strategies
 - 

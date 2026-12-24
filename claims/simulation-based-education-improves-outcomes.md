@@ -4,10 +4,10 @@ title: Simulation Based Education Improves Outcomes
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: simulation-based-education-improves-outcomes
 evidence_strength: none
-newest_evidence: 2011
+newest_evidence: 2017
 sources:
   - id: cook-et-al-2011
     resource: "https://doi.org/10.1001/jama.2011.1234"
@@ -18,19 +18,39 @@ sources:
     n: 609 studies (35,226 trainees)
     kind: quant-synthesis
     rigour: 3
+  - id: kim-et-al-2016
+    resource: "https://doi.org/10.1186/s12909-016-0672-7"
+    title: "Kim, J., Park, J.-H., & Shin, S. (2016). Effectiveness of simulation-based nursing education depending on fidelity: A meta-analysis. *BMC Medical Education, 16*(1), 152. [https://doi.org/10.1186/s12909-016-0672-7](https://doi.org/10.1186/s12909-016-0672-7)"
+    author: "Kim, J., Park, J.-H., & Shin, S."
+    q: 3
+    i: 2
+    n: 40 controlled studies
+    kind: quant-synthesis
+    rigour: 3
+  - id: beal-et-al-2017
+    resource: "https://doi.org/10.1097/sih.0000000000000189"
+    title: "Beal, M. D., Kinnear, J., Anderson, C. R., Martin, T. D., Wamboldt, R., & Hooper, L. (2017). The effectiveness of medical simulation in teaching medical students critical care medicine: A systematic review and meta-analysis. *Simulation in Healthcare, 12*(2), 104–116. [https://doi.org/10.1097/sih.0000000000000189](https://doi.org/10.1097/sih.0000000000000189)"
+    author: "Beal, M. D., Kinnear, J., Anderson, C. R., Martin, T. D., Wamboldt, R., & Hooper, L."
+    q: 4
+    i: 3
+    n: 22 randomised trials, 1,325 medical students
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # Simulation Based Education Improves Outcomes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i3` large · n=609 studies (35,226 trainees)
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 3 studies · 3 quant-synthesis `r2`–`r3` · `q3`–`q4` · `i2`–`i3`
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 Simulation-based education — structured practice in interactive representations of real tasks (mannequins, virtual patients, flight simulators, role-play) — improves learning and performance outcomes relative to instruction without deliberate practice in the simulated environment.
 
 ## Subclaims
 
 `q4 i3` Compared with no intervention, technology-enhanced simulation training for health professions learners is "consistently associated with large effects" on knowledge and skill outcomes (pooled 1.09–1.20), with pooled effects of 0.79–0.81 on behaviors and a moderate effect (0.50) on direct patient outcomes; 405 of the 609 studies were single-group pretest-posttest designs, so the pooled estimates are associations rather than a demonstration that simulation itself caused the gains. [→ Cook et al. 2011](#cook-et-al-2011)
+`q3 i2` Across 40 controlled nursing studies, simulation groups outperformed control groups, with the largest effects on hands-on skill. [→ Kim et al. 2016](#kim-et-al-2016)
+`q4 i3` Against other teaching, simulation improved medical students' critical care skills, but not reliably their knowledge. [→ Beal et al. 2017](#beal-et-al-2017)
 
 ## Evidence
 
@@ -42,15 +62,40 @@ Cook, D. A., Hatala, R., Brydges, R., Zendejas, B., Szostek, J. H., Wang, A. T.,
 
 A systematic review and meta-analysis (search through May 2011 across MEDLINE, EMBASE, CINAHL, ERIC, PsycINFO, Scopus and other sources) identified 609 eligible studies of technology-enhanced simulation training (mannequins, virtual reality, part-task trainers, etc.) for physicians, nurses, dentists and other health professionals, compared against no intervention. Study designs included 137 randomized trials, 67 nonrandomized multi-group studies, and 405 single-group pretest-posttest studies. Pooled random-effects sizes versus no intervention were large for knowledge (g=1.20, 95% CI 1.04–1.35, k=118), time skills (g=1.14, k=210), process skills (g=1.09, k=426) and product skills (g=1.18, k=54), and moderate-to-large for behaviors (g≈0.79–0.81) and for direct effects on patients (g=0.50, 95% CI 0.34–0.66, k=32). Subgroup analyses found no consistent statistically significant interactions between simulation training and instructional-design features (curricular integration, distributed practice, feedback, mastery learning, repetitive practice) or study quality — heterogeneity was large (I²>50%) throughout, so this is a comparison against no intervention rather than against an equally-dosed non-simulation alternative, and it does not by itself establish which design features drive the effect.
 
+### Kim et al. 2016
+
+Kim, J., Park, J.-H., & Shin, S. (2016). Effectiveness of simulation-based nursing education depending on fidelity: A meta-analysis. *BMC Medical Education, 16*(1), 152. [https://doi.org/10.1186/s12909-016-0672-7](https://doi.org/10.1186/s12909-016-0672-7)
+
+`q3 · meta-analysis of controlled studies` · `i2 · medium effect, SMD 0.70` · `n=40 controlled studies` · `quant-synthesis · r3`
+
+This meta-analysis pooled 40 controlled studies of manikin, task-trainer or standardized-patient simulation for nursing students and nurses, published from 1995 to 2013. Studies without a control group were left out, and 25 of the 40 randomised learners. Simulation groups did better overall (0.70, 95% CI 0.58 to 0.83). In high-fidelity studies the effect was larger for hands-on skill (1.03) than for knowledge and reasoning (0.50). Results varied a great deal between studies, and the article does not separate comparisons with no teaching from comparisons with other teaching. Half of the pooled studies are Korean and many were published after Cook et al. searched in May 2011; some earlier English-language studies may be in both.
+
+> "The overall effect size for the random effects model was 0.70, with 95 % confidence intervals of 0.58–0.83"
+
+### Beal et al. 2017
+
+Beal, M. D., Kinnear, J., Anderson, C. R., Martin, T. D., Wamboldt, R., & Hooper, L. (2017). The effectiveness of medical simulation in teaching medical students critical care medicine: A systematic review and meta-analysis. *Simulation in Healthcare, 12*(2), 104–116. [https://doi.org/10.1097/sih.0000000000000189](https://doi.org/10.1097/sih.0000000000000189)
+
+`q4 · meta-analysis of randomised trials (registered protocol)` · `i3 · large effect, SMD 0.84 against other teaching` · `n=22 randomised trials, 1,325 medical students` · `quant-synthesis · r2`
+
+This registered review pooled randomised trials of simulation for teaching critical care to medical students, up to July 2013. In 15 trials, simulation beat other teaching such as lectures, problem-based learning or self-study on tests given mostly within a week (SMD 0.84, 95% CI 0.43 to 1.24), with large differences between trials (I2 89%). The gain was in skill (SMD 1.01, 95% CI 0.49 to 1.53). For knowledge the difference was not reliable (SMD 0.41, 95% CI -0.09 to 0.91). No trial measured behaviour in the clinic or benefit to patients. Compares simulation with other teaching, while Cook et al. compared it with no intervention. Some trials before 2011 are probably in both; the overlap was not counted.
+
+> "acquisition (SMD 1.01, 95% CI 0.49 to 1.53) but was no better than other teaching in 13 knowledge acquisition (SMD 0.41, 95% CI -0.09 to 0.91)"
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does practising in a simulation improve knowledge and skill more than no simulation or conventional training, and for which skills and horizons?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **11 distinct studies** (5 review, 2 quant-synthesis, 2 causal, 2 qualitative), `q2`–`q4`, 2 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does practising in a simulation improve knowledge and skill more than no simulation or conventional training, and for which skills and horizons?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **25 distinct studies** (13 causal, 5 quant-synthesis, 5 review, 2 qualitative), `q1`–`q4`, 9 of 25 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Cook et al. 2011](https://doi.org/10.1001/jama.2011.1234) | q4 · quant-synthesis · r3 | i3 · large effect, pooled effect sizes 1.09–1.20 for knowledge and skills; 0.79–0.81 for behaviors | this claim |
+| [Kim et al. 2016](https://doi.org/10.1186/s12909-016-0672-7) | q3 · quant-synthesis · r3 | i2 · medium effect, SMD 0.70 | this claim |
+| [Beal et al. 2017](https://doi.org/10.1097/sih.0000000000000189) | q4 · quant-synthesis · r2 | i3 · large effect, SMD 0.84 against other teaching | this claim |
 | [McGaghie et al. 2011](https://doi.org/10.1097/acm.0b013e318217e119) | q3 · quant-synthesis · r? | i3 · large effect, pooled effect size correlation r=0.71 | [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) (supports) |
+| [De Mol et al. 2024](https://doi.org/10.1002/wjs.12439) | q3 · causal · r2 | i? | [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) (supports) |
+| [Udani et al. 2014](https://doi.org/10.1155/2014/659160) | q3 · causal · r2 | i? | [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) (supports) |
+| [Peltan et al. 2015](https://doi.org/10.1097/sih.0000000000000096) | q3 · causal · r2 | i? | [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) (supports) |
 | [Kelly McNeil 2026](https://doi.org/10.51388/20.500.12265/284) | q2 · review · r2 | i? | [The review reports that participants in simulation-game conditions had significantly highe](simulation-games-higher-skill-based-knowledge.md) (supports); [The review reports that simulation games support near transfer of knowledge but evidence f](simulation-near-transfer-robust-far-transfer-weak.md) (qualifies) |
 | [Deutscher 2026](https://doi.org/10.1016/j.caeai.2026.100628) | q2 · review · r2 | i? | [Studies of intelligent extended reality in vocational training mostly report gains in practical skills, knowledge, or motivation, but the randomised trials disagree](ixr-vet-positive-effects-procedural-motivation.md) (supports) |
 | [Jiang Hongzhan 2026](https://doi.org/10.2196/95167) | q3 · review · r3 | i? | [AI-powered simulations show short-term gains in communication confidence and structured kn](ai-simulation-short-term-gains-nursing.md) (qualifies); [One RCT found AI-assisted simulation inferior to standardized patient simulation for breas](ai-simulation-inferior-bse-skills.md) (counts against) |
@@ -60,6 +105,9 @@ A systematic review and meta-analysis (search through May 2011 across MEDLINE, E
 | [Liang 2026](https://doi.org/10.3389/fneur.2026.1915268) | q2 · qualitative · r3 | i? | [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) (supports) |
 | [Muukkonen & Kajamaa 2024](https://doi.org/10.1080/10508406.2024.2344794) | q2 · qualitative · r3 | i? | [Organization-simulation knowledge practices support interdisciplinary learning](organization-simulation-knowledge-practices-support-interdisciplinary-learning.md) (qualifies) |
 | Newell 2008 | q3 · causal · r2 | i? | [The participatory simulation group achieved significantly larger application gains than th](simulation-larger-application-gains.md) (supports); [The participatory simulation group showed significantly larger overall (combined knowledge](simulation-larger-overall-il-gains.md) (supports) |
+| [Ma et al. 2024](https://doi.org/10.2147/jmdh.s440333) | q3 · causal · r2 | i3 · large effect on specific clinical performance, d = 0.84767 | [The participatory simulation group achieved significantly larger application gains than th](simulation-larger-application-gains.md) (supports) |
+| [Moliterno et al. 2024](https://doi.org/10.1016/j.jped.2024.03.007) | q2 · causal · r1 | i3 · large effects on the performance checklist, Hedges g 1.15 to 2.20 | [The participatory simulation group achieved significantly larger application gains than th](simulation-larger-application-gains.md) (supports) |
+| [Larsen et al. 2020](https://doi.org/10.15694/mep.2020.000172.1) | q3 · causal · r2 | i? | [The participatory simulation group achieved significantly larger application gains than th](simulation-larger-application-gains.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -73,6 +121,8 @@ A systematic review and meta-analysis (search through May 2011 across MEDLINE, E
 **Open questions.** Whether simulation outperforms well-designed non-simulated practice of equal duration, how durable the gains are over time, and how effects vary across domains (procedural vs. conceptual outcomes) all need citation-backed treatment before the claim can be rated. A further open question is cost-effectiveness: even where simulation improves outcomes, low-fidelity or paper-based alternatives may achieve comparable results at a fraction of the cost. Evidence entries should also distinguish learner-level outcomes (knowledge, skill) from patient- or system-level outcomes (e.g., safety events), since the strongest claims in the health professions literature concern the former. Comparisons with adjacent structured-practice formats — [case-based learning](case-based-learning-improves-exam-performance.md) and role-play — should record the comparison condition, since much of the apparent advantage of simulation may reduce to more practice time or more feedback rather than to the simulation per se.
 
 **Rating withheld.** The meta-analysis recorded above compares simulation with no intervention, not with equally long non-simulation practice, so it cannot say whether simulation beats matched practice; its subgroup analyses found no consistent significant interaction with curricular integration, distributed practice, feedback, mastery learning or repetitive practice, and fidelity was not among the features the entry records. Further syntheses worth recording include the health-professions simulation meta-analytic literature (e.g., on simulation-based training versus non-simulation instruction) and aviation/military training-effectiveness research; each entry should record design conditions (feedback, repetition, fidelity, integration) so the moderators above can be tested rather than assumed.
+
+Two independent meta-analyses agree that simulation training improves performance. The size depends on what it is compared with. The original review compared simulation with no intervention and found large effects on both knowledge and skill. Against other teaching, trials with medical students show a gain in skill but no reliable gain in knowledge. The nursing meta-analysis found larger effects on hands-on skill than on cognitive outcomes.
 
 ## Related Claims
 
@@ -185,3 +235,5 @@ A systematic review and meta-analysis (search through May 2011 across MEDLINE, E
 - [Meta-analysis finds simulation-based medical education with deliberate practice significantly more effective for clinical skill acquisition than traditional clinical education (p<0.001)](simulation-deliberate-practice-beats-traditional-clinical-education.md) — related
 - [Four of five studies testing transfer to real-patient procedures reported significant simulation-attributable gains, but transfer evidence is of very-low certainty](ir-simulation-clinical-transfer-limited.md) — a narrower finding that bears on this claim
 - [Positive VR transfer findings concentrate in comparisons against no training or unspecified control activity, whereas comparisons against active physical practice produced positive, null and negative results](vr-transfer-evidence-map-comparison-type.md) — a narrower finding that bears on this claim
+- [Simulation versus non-simulation instruction shows a small, non-significant pooled patient benefit (g = 0.36)](simulation-vs-nonsimulation-patient-outcomes-g036.md) — limits it: no reliable benefit for patients against other teaching
+- [HF simulation improves ALS skill performance at course conclusion versus LF simulation and traditional training (pooled SMD = 0.63) with high heterogeneity](hf-simulation-improves-als-skill-course-conclusion.md) — narrower: advanced life support

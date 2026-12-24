@@ -23,7 +23,7 @@ sources:
 # Effective Classroom Management Plan Criteria
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 37 claims (21 for, 14 mixed, 2 against) · 43 studies (15 quant-synthesis, 11 causal, 9 review, 4 qualitative, 2 design, 1 associational, 1 theoretical), `q1`–`q4` · 9 of 43 report an effect size · 30 claims rest on one study
+> **Evidence** · 37 claims (21 for, 14 mixed, 2 against) · 48 studies (16 quant-synthesis, 15 causal, 9 review, 4 qualitative, 2 design, 1 associational, 1 theoretical), `q1`–`q4` · 13 of 48 report an effect size · 28 claims rest on one study
 
 ## Conditional relationship
 
@@ -264,7 +264,7 @@ A comprehensive classroom management plan should incorporate strategies that acc
 # Natural and Logical Consequences
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 2 claims (1 for, 1 against) · 3 studies (2 quant-synthesis, 1 review), `q1`–`q4` · 2 of 3 report an effect size · 1 claim rests on one study
 
 ## Description
 Two kinds of consequences are especially effective for influencing student behavior. **Natural consequences** happen on their own, without anyone's deliberate intention — a student late for class naturally misses information needed for an assignment. **Logical consequences** happen because of another person's response or decision, but retain an obvious, "logical" relationship to the original action — a student who steals another's lunch reimburses its cost. The two are often woven together: a student who picks a fight risks a natural consequence (injury, to either party) and a logical one (losing friends, as others respond to the fighting). Research finds both kinds of consequences effective at minimizing undesirable behavior when applied in appropriate situations (Weinstein, Tomlinson-Clarke, & Curran, 2004): a student who runs in the halls has "traffic accidents" and (hopefully) learns running there isn't safe; a student who chronically talks instead of working has to make up the assignment as homework. In either case, the two features that make a consequence work are that it is proportionate to the misbehavior, and that the student understands the connection between the consequence and the original behavior.
@@ -326,7 +326,7 @@ A student who fails to listen faces a consequence (missing important information
 # Teachers should use universal, whole-classroom management approaches to reduce problem behavior and enable instruction
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 quant-synthesis), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 against) · 3 studies (2 quant-synthesis, 1 review), `q1`–`q4` · 2 of 3 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends that teachers adopt universal, multi-component classroom management programs implemented with the entire class, because such programs produce a significant positive effect on decreasing problem behavior. The authors state that "Teachers who use universal classroom management approaches can expect to experience improvements in student behavior, improvements that establish the context for effective instructional practices to occur." The recommendation rests on the meta-analytic mean effect size of .71 or .80.

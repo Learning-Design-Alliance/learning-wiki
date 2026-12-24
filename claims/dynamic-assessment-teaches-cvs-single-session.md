@@ -50,4 +50,4 @@ The authors' interpretation in the Discussion of their single-session dynamic as
 - [Second-year kindergartners outperform first-year kindergartners on CVS scores with large differences](k2-outperforms-k1-cvs-scores.md)
 - [Kindergartners designed fewer correct ramp experiments as the number of variables to set rose from one to three, with no significant further drop at four](cvs-level-difficulty-ordering.md) — related
 - [Mokken scale analysis establishes content validity of the ramp task as a unidimensional measure of CVS use](mokken-content-validity-ramp-task.md) — related
-- [Physical and virtual instructional materials are equally effective for teaching fourth- and fifth-graders to design unconfounded experiments when instructional method is controlled](physical-virtual-materials-equal-cvs-learning.md) — related
+- [Fourth- and fifth-graders taught to design unconfounded experiments with physical or virtual materials did not differ reliably when the instruction was the same](physical-virtual-materials-equal-cvs-learning.md) — related

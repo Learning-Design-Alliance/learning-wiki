@@ -91,7 +91,7 @@ The article reports (Introduction) Hake's large multi-course survey as backgroun
 - [The FMCE discriminates more sharply than the FCI between interactive engagement and traditional instruction in this dataset](fmce-more-discriminating-ie-vs-trad.md) — related
 - [Interactive engagement instruction yields significantly higher normalized learning gains than traditional lecture on both the FCI and FMCE](ie-higher-gains-than-lecture-physics-50k.md) — possibly the same claim (merge candidate)
 - [Class-average pre-test score and institutional SAT score do not correlate with normalized gain after correcting for test and teaching method](pretest-and-sat-no-gain-correlation.md) — related
-- [Student-designed tutorials produced high normalized learning gains (Hake gain 0.8) in tutored introductory physics students](student-tutorials-hake-gain-0-8.md) — related
+- [Introductory physics students typically scored 40% before and 90% after tutorials designed by undergraduate student teachers (Hake gain 0.8)](student-tutorials-hake-gain-0-8.md) — related
 - [Normalized gain g is positively biased in favor of populations with higher pretest scores](normalized-gain-biased-favoring-high-pretest-populations.md) — related
 - [P3 students earn FMCE normalized gains of 0.60, above the 0.10-0.35 range of traditional lecture-based instruction at MSU and comparable to other transformed interactive engagement classrooms.](p3-fmce-normalized-gain-060.md) — a narrower finding that bears on this claim
 - [The three methods for calculating normalized gain are highly correlated (r ≥ 0.93)](three-normalized-gain-methods-highly-correlated.md) — related

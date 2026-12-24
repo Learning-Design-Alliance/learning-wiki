@@ -68,7 +68,7 @@ The review reports, citing Arnold (2021), that 'SL builds competences that go be
 - [Civic Mindedness](../learner-variables/civic-mindedness.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Service-learning within integrated projects is associated with improvements in students' self-efﬁcacy, self-esteem, social responsibility, and community participation](service-learning-improves-civic-and-personal-outcomes.md) — a narrower finding that bears on this claim
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](service-learning-improves-civic-and-personal-outcomes.md) — a narrower finding that bears on this claim
 - [Self-reported teamwork rose only among service-learning students, while self-reported leadership rose in both groups and civic-social competences show no between-group differences at posttest](sl-teamwork-gain-eg-only-leadership-both-groups.md) — related
 - [Within the SL group, women appraise the subject–real-life connection, pro-social behavior, intercultural competence and teamwork more positively than men](sl-gender-differences-within-eg.md) — related
 - [Students who reported exploring diversity in community-based learning courses also rated their civic competence higher on every outcome](diversity-enhances-all-civic-competence-outcomes.md) — related

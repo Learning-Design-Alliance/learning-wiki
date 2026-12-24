@@ -13,7 +13,7 @@ generated:
 # Gain attention
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 4 studies (2 causal, 2 review), `q2`–`q3` · 2 of 4 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 5 studies (3 causal, 2 review), `q2`–`q3` · 3 of 5 report an effect size · 1 claim rests on one study
 
 ## Description
 Gaining attention is the opening move of instruction: an unexpected event, provocative question, vivid scenario, or perceptual cue that orients learners toward the material before content delivery begins. It functions by activating curiosity and directing working-memory resources to the upcoming task, rather than by transmitting content itself.

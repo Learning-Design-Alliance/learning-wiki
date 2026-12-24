@@ -74,7 +74,7 @@ Paired-samples t-tests per condition in the same experiment: Visual and Timeline
 - [Co-constructing visual-textual representations without timeline integration did not significantly raise post-test scores over textual representations](visual-textual-no-significant-gain-over-text.md) — related
 - [Object manipulation in a visual representation significantly improves scores from post-test to retention test after two weeks of non-instruction](manipulation-improves-retention-logic.md) — reports the opposite
 - [Lessons using contrasts between critical aspects produced greater long-term retention than the other lessons in each learning study cycle, though not significantly so in individual experiments](contrast-lessons-greater-long-term-retention.md) — related
-- [Revisions to visuals had no effect on post-lesson test scores, though prior knowledge predicted performance](revised-visuals-no-learning-effect.md) — related
+- [Revising the visuals in an algebra lesson on several design principles made no statistically significant difference to middle-school students’ post-lesson test scores, though prior knowledge predicted performance](revised-visuals-no-learning-effect.md) — related
 - [Retention did not differ between contents tested 3 versus 4 days after learning](retention-similar-3-vs-4-days.md) — related
 - [Across four versions of representational scripting, students' overall knowledge post-test scores did not exceed their pre-test scores](no-individual-learning-gains.md) — related
 - [Critical thinking disposition gains from one- or two-semester interventions are not sustained at two years](ct-gains-not-sustained-two-years.md) — related

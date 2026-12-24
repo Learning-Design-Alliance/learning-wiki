@@ -50,7 +50,7 @@ sources:
 # Segmenting Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 27 claims (14 for, 13 mixed) · 25 studies (8 review, 7 causal, 6 quant-synthesis, 1 associational, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 6 of 25 report an effect size · 22 claims rest on one study
+> **Evidence** · 26 claims (14 for, 12 mixed) · 39 studies (17 causal, 8 review, 7 quant-synthesis, 4 associational, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 13 of 39 report an effect size · 14 claims rest on one study
 
 ## Conditional relationship
 
@@ -145,8 +145,7 @@ Each question links a general claim that gathers the studies behind it and the n
 
 - [Segmenting multimedia instruction into learner-paced segments improves retention and transfer performance with small-to-medium effects](../claims/segmenting-improves-multimedia-learning.md) [+M]: the same Rey et al. (2019) finding as the claim cited above; a fold candidate.
 - [Cognitive Load Management](../claims/cognitive-load-management.md) [+M]: carries the Rey et al. meta-analysis beside a worked-examples meta-analysis.
-- [Multimedia principles benefit novices](../claims/expertise-reversal-effect.md) [~M]: the expertise reversal argument for multimedia supports in general, with no segmenting study.
-- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse](../claims/expertise-reversal-effect-compound.md) [~M]: the general prediction Rey et al.'s retention moderator runs against.
+- [Multimedia principles benefit novices](../claims/expertise-reversal-effect.md) [~M]: the expertise reversal argument for multimedia supports in general, with no segmenting study.; the general prediction Rey et al.'s retention moderator runs against.
 - [Animations appear to pacify learners](../claims/animations-pacify-learners-navigation-imbalance.md) [~M]: navigation counts by format in one small study.
 - [Most students using a segmented-video language tool paused after three or four segments to see the segment menu and gauge the work ahead, its developer reports](../claims/students-pause-video-to-view-segment-menu.md) [~W]: a classroom design report; learners judged workload by the number of segments.
 - [Guo et al.: short videos, talking heads and Khan-style drawing were more engaging](../claims/guo-video-style-engagement-findings.md) [+W]: engagement, as reported in a review, not learning.

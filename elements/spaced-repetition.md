@@ -18,7 +18,7 @@ sources:
 # Spaced Repetition
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 32 claims (26 for, 6 mixed) · 25 studies (11 causal, 5 review, 4 quant-synthesis, 3 associational, 2 theoretical), `q1`–`q4` · 5 of 25 report an effect size · 28 claims rest on one study
+> **Evidence** · 32 claims (26 for, 6 mixed) · 30 studies (16 causal, 5 review, 4 quant-synthesis, 3 associational, 2 theoretical), `q1`–`q4` · 7 of 30 report an effect size · 24 claims rest on one study
 
 ## Description
 Spaced repetition is the element in which key material is revisited at strategically increasing intervals rather than massed into a single session. It is useful when the aim is durable retention rather than short-term performance.
@@ -49,7 +49,7 @@ Spaced repetition is the element in which key material is revisited at strategic
 - [Spaced retrieval practice produces better final retention than massed retrieval even though spacing lowers initial retrieval success, and more absolute spacing enhances long-term retention](../claims/spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) [+W]
 - [Expanding retrieval schedules have not shown consistent advantages over equally spaced or contracting schedules matched on total spacing](../claims/expanding-retrieval-schedules-are-not-superior-to-equal-or-contracting-schedules.md) [+M]
 - [Distributed practice benefits L2 learning, and one review argues that spreading it over years can be worse than over months](../claims/distributed-practice-limits-l2.md) [~M]
-- [Supplemental computer-based spaced repetition activities nearly triple long-term vocabulary retention in EFL students compared with conventional instruction alone](../claims/spaced-repetition-supplement-triples-vocabulary-retention.md) [+M]
+- [Adding computer-based spaced repetition practice improves vocabulary over usual English classes, with long-term retention nearly tripled in one study](../claims/spaced-repetition-supplement-triples-vocabulary-retention.md) [+M]
 - [Under the Leitner Queue Network optimization, easy items call for roughly uniform time across decks, while more difficult items call for more time on lower decks.](../claims/optimal-leitner-deck-allocation-depends-on-item-difficulty.md) [+W]
 - [A review reports that retrieval practice effects grow more robust as initial retrieval success rises, especially above 75%, and separately that giving more retrieval cues yields smaller effects](../claims/retrieval-practice-effects-more-robust-when-initial-retrieval-success-exceeds-75-percent.md) [+M]
 - [Under the mean-recall approximation, the optimal Leitner Queue Network review schedule spends more time on lower decks than on higher decks.](../claims/optimal-leitner-schedule-reviews-lower-decks-more-often.md) [+W]
@@ -107,7 +107,7 @@ Spaced repetition is the element in which key material is revisited at strategic
 
 ### Who sets the schedule: the learner or the system?
 - **Default:** build the schedule into the course or tool rather than leaving it to learners; spacing beat massing for 90% of participants in a flashcard study, yet 72% judged massing more effective — [Learners Misjudge Spacing Benefits](../claims/learners-misjudge-spacing-benefits.md) [+S]
-- **Changes when:** a computer-based spaced-repetition system can supplement class → items practised in the system were credited on a delayed test at almost three times the rate of items taught only in class (50.1% vs 16.9%), in one study of 22 cadets — [Supplemental computer-based spaced repetition activities nearly triple long-term vocabulary retention in EFL students compared with conventional instruction alone](../claims/spaced-repetition-supplement-triples-vocabulary-retention.md) [+M]
+- **Changes when:** a computer-based spaced-repetition system can supplement class → items practised in the system were credited on a delayed test at almost three times the rate of items taught only in class (50.1% vs 16.9%), in one study of 22 cadets — [Adding computer-based spaced repetition practice improves vocabulary over usual English classes, with long-term retention nearly tripled in one study](../claims/spaced-repetition-supplement-triples-vocabulary-retention.md) [+M]
 - **Tested with:** undergraduate lab studies of painting-style induction and GRE-type vocabulary; EFL cadets.
 - **Not settled:** whether teaching learners about the spacing effect changes their own scheduling; the claim pages say so only in Discussion, with no study recorded.
 

@@ -19,7 +19,7 @@ sources:
 # Design tools so productive usage is guaranteed by affordances and constraints rather than instructions
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 34 claims (21 for, 13 mixed) · 31 studies (13 causal, 7 theoretical, 3 review, 3 qualitative, 3 design, 2 associational), `q1`–`q3` · 9 of 31 report an effect size · 29 claims rest on one study
+> **Evidence** · 34 claims (21 for, 13 mixed) · 38 studies (18 causal, 7 theoretical, 4 associational, 3 review, 3 qualitative, 3 design), `q1`–`q4` · 11 of 38 report an effect size · 26 claims rest on one study
 
 ## Conditional relationship
 

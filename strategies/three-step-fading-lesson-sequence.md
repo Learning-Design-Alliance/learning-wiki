@@ -17,7 +17,7 @@ sources:
 # Design lessons that explicitly and gradually fade from concrete to abstract representations in three linked steps
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 9 claims (6 for, 3 mixed) · 5 studies (2 causal, 1 quant-synthesis, 1 review, 1 theoretical), `q2`–`q4` · 1 of 5 report an effect size · 9 claims rest on one study
+> **Evidence** · 9 claims (6 for, 3 mixed) · 10 studies (6 causal, 2 quant-synthesis, 1 review, 1 theoretical), `q2`–`q4` · 5 of 10 report an effect size · 7 claims rest on one study
 
 ## Description
 A lesson-design recipe drawn from the study's fading condition: introduce the concept with representations that activate real-world knowledge, explicitly link them to an intermediate set of representations stripped of extraneous details but maintaining some iconicity, then fade into more flexible, abstract representations. The article states educators can design lessons and activities that "explicitly and gradually fade from concrete to abstract representations."

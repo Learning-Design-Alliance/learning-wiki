@@ -13,7 +13,7 @@ generated:
 # Visual Processing
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 121 claims (76 show a difference, 25 mixed, 20 no difference) · 83 studies (42 causal, 13 review, 13 associational, 8 quant-synthesis, 3 design, 2 qualitative, 2 theoretical), `q1`–`q4` · 20 of 83 report an effect size · 118 claims rest on one study
+> **Evidence** · 121 claims (76 show a difference, 25 mixed, 20 no difference) · 84 studies (43 causal, 13 review, 13 associational, 8 quant-synthesis, 3 design, 2 qualitative, 2 theoretical), `q1`–`q4` · 20 of 84 report an effect size · 117 claims rest on one study
 
 ## Description
 Visual processing is what the brain does with the input that comes through vision: recognising, ordering and interpreting visual information. It lets learners recognise letters, numbers and symbols, read quickly and accurately, copy and solve problems correctly, and work with diagrams, drawings and geometric shapes; visual-motor integration, the coordination of hand and eye, is part of it and supports handwriting. Learners with dyslexia or dyscalculia may process words and numbers visually in different ways, which the LVN traces in many cases to phonological difficulties that disrupt visual attention during reading. It is measured with visual discrimination and matching tasks, figure-copying and design-copying tests, block design and mental rotation tasks, and computer-based tasks that use non-linguistic symbols so language skills do not affect scores. It overlaps closely with [spatial ability](spatial-ability.md), and is distinct from eyesight itself, which [access](access.md) covers.

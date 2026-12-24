@@ -31,7 +31,7 @@ sources:
 # Technology should augment, not supplant, learning processes in student-centered environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 197 claims (125 for, 59 mixed, 13 against) · 164 studies (40 causal, 32 review, 31 qualitative, 31 theoretical, 17 design, 12 associational, 1 quant-synthesis), `q1`–`q4` · 9 of 164 report an effect size · 192 claims rest on one study
+> **Evidence** · 197 claims (125 for, 59 mixed, 13 against) · 175 studies (51 causal, 32 review, 31 qualitative, 31 theoretical, 17 design, 12 associational, 1 quant-synthesis), `q1`–`q4` · 14 of 175 report an effect size · 187 claims rest on one study
 
 ## Conditional relationship
 
@@ -536,7 +536,7 @@ Among the assumptions in Table 1, the paper holds that understanding is best sup
 # Augment computer simulation learning with physical-world equipment rather than replacing it
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article argues for a balanced view in which real physical-world setups are foregrounded in situations where their strengths matter, complemented by virtual simulation. Real collision-carts equipment offers tacit 3D experience, random errors in measurement (illustrated by Tracker video analysis showing statistical fluctuations in momentum), and the conceptual significance of applying conservation of momentum to velocities just before and just after collision. As the author puts it, "Tacit 3D experience to learn through physical world collision carts setup, provides very valuable experience to students especially for performance in the real world".
@@ -576,7 +576,7 @@ The article argues for a balanced view in which real physical-world setups are f
 # Position VR-based radiation training as a complement to, not a substitute for, conventional hands-on training
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 6 claims (6 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article concludes that VR-based training with radiation visualization supports conceptual understanding and radiation protection awareness, while conventional training retains advantages in experiential immersion and psychomotor realism. It states that "VR-based training should be strategically positioned as a complementary educational modality" supporting conceptual understanding and radiation protection awareness alongside conventional practical training. The findings are most applicable to students who have already acquired fundamental procedural skills through conventional practical training.

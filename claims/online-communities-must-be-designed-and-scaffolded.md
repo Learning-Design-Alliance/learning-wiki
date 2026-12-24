@@ -49,7 +49,7 @@ Authors' interpretive conclusion (type e) from the case study, in the Emerging U
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Pittaway 2014](https://doi.org/10.14221/ajte.2014v39n7.10) | q1 / q2 · design · r2 | i? | this claim; [Teachers of one redesigned online unit judged that fortnightly web conferences with open-ended discussion engaged students in the content and helped form their learning community](web-conferences-support-online-community.md) (supports) |
+| [Pittaway 2014](https://doi.org/10.14221/ajte.2014v39n7.10) | q1 / q2 · design · r2 | i? | this claim; [Teachers of one redesigned online unit judged that fortnightly web conferences with open-e](web-conferences-support-online-community.md) (supports) |
 | [Murphy 2009](https://doi.org/10.19173/irrodl.v10i3.579) | q2 · qualitative · r2 | i? | [Creating community and interacting with students online required deliberate, planned effor](online-community-requires-conscious-effort.md) (supports) |
 | [Darder 2015](https://doi.org/10.7821/naer.2015.4.110) | q2 · design · r2 | i? | [Relying on the student-tutor relationship alone is judged sufficient but not advisable in online research supervision: students need contact with peers, which virtual communities make easier, to counter loneliness](virtual-communities-counter-supervision-isolation.md) (supports) |
 | Technology and Family Literacy Case Study: SPICE 2012 | q1 · qualitative · r1 | i? | [SPICE learners report that the virtual Center reduced their rural isolation and made learn](spice-learners-report-reduced-isolation.md) (supports) |

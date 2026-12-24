@@ -9,7 +9,6 @@ generated:
   at: 2026-11-09
 evidence_strength: strong
 newest_evidence: 2016
-source_checked: 2026-12-22
 sources:
   - id: haleem-abdul-2016
     resource: "https://doi.org/10.1186/s12889-015-2676-3"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q1`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Compared with baseline, self-reported oral health behavior was higher six months after the reinforced sessions (OR: 2.22, CI: 2.08–2.37) than six months after the earlier single session (OR: 1.18, CI: 1.11–1.25) in the same pupils. [→ Haleem Abdul 2016](#haleem-abdul-2016)

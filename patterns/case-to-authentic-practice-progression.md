@@ -14,7 +14,7 @@ grain_size: unit
 # Case-to-Authentic-Practice Progression
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (18 for, 9 mixed, 2 against) · 24 studies (12 causal, 8 qualitative, 2 design, 1 review, 1 associational), `q1`–`q4` · 2 of 24 report an effect size · 29 claims rest on one study
+> **Evidence** · 29 claims (18 for, 9 mixed, 2 against) · 27 studies (14 causal, 8 qualitative, 2 associational, 2 design, 1 review), `q1`–`q4` · 4 of 27 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 

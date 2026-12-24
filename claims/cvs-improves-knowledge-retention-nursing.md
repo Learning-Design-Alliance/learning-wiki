@@ -9,7 +9,6 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-05
 sources:
   - id: josé-miguel-padilha-2019
     resource: "https://doi.org/10.2196/11529"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2`–`i3`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Students taught with a clinical virtual simulator made larger gains on a knowledge and clinical reasoning test than students taught the same case with a low-fidelity simulator, immediately after the lesson (d=1.13). [→ José Miguel Padilha 2019](#jose-miguel-padilha-2019)

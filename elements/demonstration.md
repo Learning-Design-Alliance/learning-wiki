@@ -26,7 +26,7 @@ sources:
 # Demonstration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 19 claims (13 for, 6 mixed) · 16 studies (11 causal, 2 review, 2 design, 1 theoretical), `q1`–`q3` · 0 of 16 report an effect size · 17 claims rest on one study
+> **Evidence** · 19 claims (13 for, 6 mixed) · 17 studies (12 causal, 2 review, 2 design, 1 theoretical), `q1`–`q3` · 0 of 17 report an effect size · 16 claims rest on one study
 
 ## Description
 A demonstration presents a complete or partial model of a skill, process, or solution so learners can observe expert performance before attempting it themselves. The instructor or system makes thinking visible — articulating what is being done and why — rather than simply showing the end result.

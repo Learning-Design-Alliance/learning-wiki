@@ -47,5 +47,5 @@ Year 1 implementation report synthesizing observations across four state profile
 ## Related Claims
 - [Schools with YMHC members reported reductions in behavioral referrals and improved student attendance in Year 1](ymhc-schools-reported-referral-and-attendance-gains.md) — related
 - [YMHC members completed more than 130 certifications by March 2025, and 46% found certifications instrumental in securing employment](ymhc-certifications-employment-outcomes.md) — related
-- [Interventions with high schoolers and young adults show strong consistent improvement in cognitive regulation and small but significant improvements in health, mental health, and delinquency](sr-interventions-improve-cognitive-regulation-young-adults.md) — a broader claim this one bears on
+- [A practice brief reports, without printed effects, that self-regulation programmes improve cognitive regulation in high school students and young adults](sr-interventions-improve-cognitive-regulation-young-adults.md) — a broader claim this one bears on
 - [Regardless of resource-use profile, students reported more frequent use of near-peer social resources (e.g., classmates) than non-peer supports such as instructors or tutoring centers.](near-peer-social-resource-preference.md) — related

@@ -46,7 +46,7 @@ Year 3 three-arm RCT contrasting multiplicative versus additive schema-based wor
 
 ## Related Claims
 - [Schema-based word-problem intervention improves multiplicative fraction word-problem solving, with no advantage of the explaining component on that outcome](word-problem-intervention-improves-fraction-word-problems.md) — related
-- [Hierarchical top-down schema-based instruction improved transfer performance compared with single-level and control instruction](hierarchical-schema-instruction-transfer.md) — related
+- [One study reports that hierarchical top-down schema-based instruction improved novices' transfer more than single-level or conventional instruction](hierarchical-schema-instruction-transfer.md) — related
 - [Schema-based multiplicative word-problem instruction produces broader transfer to fraction word problems than additive word-problem instruction in fourth graders at risk](multiplicative-word-problem-broader-transfer.md) — possibly the same claim (merge candidate)
 - [On additive word problems, a step-down effect occurred: additive WP intervention beat multiplicative WP intervention, which beat control](additive-wp-step-down-effect.md) — a narrower finding that bears on this claim
 - [Multiplicative word-problem intervention was superior to both additive WP intervention and control on the multiplicative WP measure, while additive WP intervention did not differ from control](multiplicative-wp-intervention-specific-advantage.md) — related

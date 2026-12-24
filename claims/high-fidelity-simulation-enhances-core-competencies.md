@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-06
 sources:
   - id: daneshfar-majid-moonaghi-hossein-karimi-2025
     resource: "https://doi.org/10.1186/s12909-025-07790-8"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The review concludes that high-fidelity simulation and structured scenario-based interventions improved core competencies such as cardiopulmonary resuscitation (CPR), infection control, and diagnostic reasoning; it pools no effects and does not test whether high fidelity did better than other formats. [→ Daneshfar Majid; Moonaghi Hossein Karimi 2025](#daneshfar-majid-moonaghi-hossein-karimi-2025)

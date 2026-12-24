@@ -51,7 +51,7 @@ sources:
 # Inquiry-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 118 claims (71 for, 37 mixed, 10 against) · 118 studies (54 causal, 20 quant-synthesis, 13 theoretical, 12 review, 8 design, 7 qualitative, 4 associational), `q1`–`q4` · 31 of 118 report an effect size · 104 claims rest on one study
+> **Evidence** · 118 claims (71 for, 37 mixed, 10 against) · 134 studies (64 causal, 24 quant-synthesis, 13 review, 13 theoretical, 8 design, 7 qualitative, 5 associational), `q1`–`q4` · 38 of 134 report an effect size · 94 claims rest on one study
 
 ## Conditional relationship
 
@@ -146,7 +146,7 @@ Each question below links a general claim that gathers the studies behind it int
 <!-- Restored 2026-10-02 (maintainer's decision): claims this page cited before the 2026-10-02 rewrite which are not used as core evidence above. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 The heading is kept because tools look for it; new links land here unread. Re-read against the model on 2026-10-19. Of the 27 claims listed here then, 18 are now used above (two were duplicate links to claims the model already cited). What remains is relevant but does not change the model, for the reason given beside each.
 
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+M] — checked by the judge: all 1 entries pass (abstract). A design argument with no experiment recorded; it does not test inquiry, and its own advice to lower load early for novices is already the model's.
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M] — checked by the judge: all 1 entries pass (abstract). A design argument with no experiment recorded; it does not test inquiry, and its own advice to lower load early for novices is already the model's.
 - [Students Difficulties Solar Movement Observable Changes](../claims/students-difficulties-solar-movement-observable-changes.md) [+W] — a classroom proposal whose introduction summarises secondary students' difficulties with the Sun's apparent motion from studies it does not list; it informs an astronomy design's starting point (see the shadow-to-sundial design under Examples), not the general relationship.
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M] — theory syntheses, not tests; consistent with step 8's self-assessment note, and no inquiry evidence.
 - [Teachers' reported weekly use of the 5E instructional model for lesson planning rose from 13 percent in 2014-15 to 42 percent in 2016-17 among participants in the California NGSS Early Implementers Initiative](../claims/ngss-early-implementers-5e-use-increased.md) [+W] — teacher uptake of the 5E model, not an effect on learners.
@@ -494,7 +494,7 @@ The pattern is most useful when the instructional goal is not just finding infor
 ### Claims
 #### Supporting
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [~M]
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M]
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M]
 #### Contradicting
 - [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M]
@@ -896,7 +896,7 @@ The pattern is useful when the goal is to build conceptual understanding through
 #### Supporting
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [~M]
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M]
 #### Contradicting
 
 - [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M]

@@ -17,7 +17,7 @@ sources:
 # Limit flipped classroom video duration to around 20 minutes and use opening quizzes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 3 studies (1 causal, 1 review, 1 associational), `q2`–`q3` · 0 of 3 report an effect size
 
 ## Description
 The article cites Hew's recommendation that "limiting the total duration of video clips in flipped classrooms to around 20 minutes is appropriate, and that using quizzes at the beginning of each class will make the flipped classroom more effective." This strategy addresses the risk that students perceive pre-class videos as a time burden, which can hinder effective participation.

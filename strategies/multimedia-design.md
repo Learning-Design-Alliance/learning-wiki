@@ -12,7 +12,7 @@ generated:
 # Multimedia Design
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 9 studies (5 causal, 2 quant-synthesis, 1 review, 1 theoretical), `q3`–`q4` · 4 of 9 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 12 studies (8 causal, 2 quant-synthesis, 1 review, 1 theoretical), `q2`–`q4` · 5 of 12 report an effect size
 
 ## Description
 Multimedia design is the deliberate arrangement of words (spoken or printed) and pictures (static or dynamic) in instructional materials. It is carried out by applying empirically derived principles — segmenting, signaling, coherence, modality, redundancy, and personalization — to videos, slides, animations, e-learning modules, and illustrated texts, so that the presentation aligns with how working memory processes visual and auditory channels.

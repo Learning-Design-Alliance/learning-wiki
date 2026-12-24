@@ -80,3 +80,4 @@ Both findings come from one conference-paper synthesis (Guskey & Gates 1985). Th
 - [Achievement effects of group-based mastery learning are larger for elementary students than for high school or college students](mastery-effects-larger-elementary.md) — related
 - [Self-paced mastery programs (PSI) reduce college course completion, though not by enough to explain their examination advantage](self-paced-mastery-programs-reduce-college-course-completion.md) — reports the opposite
 - [Over a series of learning tasks, time on task rises for students given extra time and help to mastery and falls for students given none](mastery-learning-time-on-task-rises-conventional-falls.md) — related
+- [Student off-task behavior is lower in trained teachers' classrooms than in control classrooms after adjusting for baseline off-task rates](off-task-behavior-declines-after-training.md) — one of the studies inside this synthesis, not independent of it

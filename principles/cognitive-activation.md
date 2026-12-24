@@ -30,7 +30,7 @@ sources:
 # Cognitive Activation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 44 claims (26 for, 16 mixed, 2 against) · 51 studies (25 causal, 6 qualitative, 5 review, 5 theoretical, 4 quant-synthesis, 4 associational, 2 design), `q1`–`q4` · 11 of 51 report an effect size · 38 claims rest on one study
+> **Evidence** · 44 claims (26 for, 16 mixed, 2 against) · 59 studies (33 causal, 6 qualitative, 5 review, 5 theoretical, 4 quant-synthesis, 4 associational, 2 design), `q1`–`q4` · 16 of 59 report an effect size · 32 claims rest on one study
 
 ## Conditional relationship
 
@@ -167,7 +167,7 @@ Immediate understanding, near transfer, delayed retention and use in the setting
 - [Static self-explanation prompts in the Geometry Cognitive Tutor produced greater gains on Reason and Not Enough Info test items than problem-solving practice alone](../claims/self-explanation-prompts-geometry-tutor-robust-learning.md) [+W]
 - [Prompting self-explanation in a physics electricity unit led to accelerated future learning in a subsequent magnetism unit](../claims/self-explanation-accelerated-future-learning-physics.md) [+W]
 - [In-between explaining triggered more monitoring of knowledge gaps than after-study explaining (Experiment 1)](../claims/in-between-explaining-increases-monitoring-activities.md) [~W]
-- [Self-explanation prompts placed before instruction are more effective than those embedded during or placed after instruction](../claims/self-explanation-prompts-before-instruction-most-effective.md) [~W]
+- [One review reports, second-hand from a meta-analysis, that self-explanation prompts work best when placed before instruction](../claims/self-explanation-prompts-before-instruction-most-effective.md) [~W]
 - [Restudying lecture slides led to better surface-level knowledge on an immediate test than explaining the lecture in a digital message](../claims/restudy-fosters-surface-level-knowledge.md) [~W]
 - [After controlling for highest level completed, students in the self-explanation condition scored higher on near-transfer post-test items than students in the explanatory feedback condition](../claims/self-explanation-advantage-near-transfer-controlling-levels.md) [+W]
 - [Three interviewed students said an active, integrative engineering course stimulated independent and critical thinking despite initial discomfort with the teaching style](../claims/water-module-active-learning-reception.md) [+W]

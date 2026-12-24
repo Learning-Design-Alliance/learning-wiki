@@ -39,7 +39,7 @@ sources:
 # Teacher professional development should include ongoing activities like study teams and peer coaching rather than only occasional large-group sessions
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 67 claims (46 for, 17 mixed, 4 against) · 47 studies (11 review, 10 causal, 10 design, 8 qualitative, 6 associational, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 4 of 47 report an effect size · 64 claims rest on one study
+> **Evidence** · 67 claims (46 for, 17 mixed, 4 against) · 55 studies (15 causal, 11 review, 10 design, 8 qualitative, 6 associational, 4 quant-synthesis, 1 theoretical), `q1`–`q4` · 9 of 55 report an effect size · 59 claims rest on one study
 
 ## Conditional relationship
 
@@ -463,7 +463,7 @@ The report argues that the traditional pattern of one-shot workshops, without fo
 
 - [Only 20 Percent Teachers Prepared Integrate Technology](../claims/only-20-percent-teachers-prepared-integrate-technology.md) [+M]
 - [Technology Training Spending Inadequate](../claims/technology-training-spending-inadequate.md) [+M]
-- [A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions](../claims/fifty-hours-content-specific-pd.md) [+W]
+- [Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold](../claims/fifty-hours-content-specific-pd.md) [+W]
 - [Coached teachers report greater impact of their technology use on student engagement and learning](../claims/coaching-increases-perceived-itu-impact-engagement-learning.md) [+W]
 
 ## Related Principles

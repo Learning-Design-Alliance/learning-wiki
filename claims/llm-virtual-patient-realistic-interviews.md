@@ -9,7 +9,6 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: huh-yeon-ju-2026
     resource: "https://doi.org/10.3946/kjme.2025.151"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The developers report that integrating LLMs into virtual patient scenarios enabled realistic, context-sensitive medical interviews with interactive dialogue; feedback from learners or examinees was not collected. [→ Huh Yeon-Ju 2026](#huh-yeon-ju-2026)

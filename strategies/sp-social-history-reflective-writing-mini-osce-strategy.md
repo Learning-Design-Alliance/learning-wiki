@@ -17,7 +17,7 @@ sources:
 # Use standardized patient social history encounters, reflective writing, and a mini-OSCE practice to teach SDH history collection
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 11 claims (8 for, 3 mixed) · 7 studies (3 causal, 3 review, 1 quant-synthesis), `q2`–`q3` · 2 of 7 report an effect size · 11 claims rest on one study
+> **Evidence** · 11 claims (8 for, 3 mixed) · 11 studies (7 causal, 3 review, 1 quant-synthesis), `q2`–`q4` · 3 of 11 report an effect size · 9 claims rest on one study
 
 ## Description
 The article describes a concrete activity sequence: standardized patients "authentically reproduced emotional responses and healthcare-seeking dilemmas" so students had to actively obtain social histories; instructors used a social factors assessment checklist for immediate feedback; students completed one mini-OSCE practice on social history collection in a low-stakes environment; and reflective journals prompted metacognitive awareness of incorporating social context into clinical reasoning.

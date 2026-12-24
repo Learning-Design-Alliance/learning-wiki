@@ -65,4 +65,4 @@ Results section: PTs developed a "more student-centered approach to learning", a
 
 ## Related Claims
 - [In one interview study cited by an ERIC digest, peer reflective groups encouraged student teachers to question theories and their own views of teaching, and modeled collaborative professional development](peer-reflective-groups-challenge-student-teacher-views.md) — related
-- [A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions](fifty-hours-content-specific-pd.md) — related
+- [Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold](fifty-hours-content-specific-pd.md) — related

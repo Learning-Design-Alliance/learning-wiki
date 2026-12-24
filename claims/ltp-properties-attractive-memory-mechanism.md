@@ -47,6 +47,5 @@ Narrative review summarizing key features of LTP from the cited literature. The 
 ## Related Claims
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — related
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — related
-- [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-outperforms-restudy.md) — related
 - [Massed review at end of film produced significantly greater learning than no review or spaced review](massed-review-greater-learning-than-spaced-or-none.md) — related
 - [The model predicted submaximal inducer for a massed training protocol and indicated many protocols outperform the Standard, supporting its predictive robustness](model-predicts-massed-protocol-submaximal.md) — related

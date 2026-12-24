@@ -17,7 +17,7 @@ sources:
 # Keep video materials used for learning under 30 minutes to sustain learner attention
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (2 associational, 1 review), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 6 studies (5 associational, 1 review), `q1`–`q2` · 0 of 6 report an effect size · 2 claims rest on one study
 
 ## Description
 The article observed that a few students lost interest while watching the second cartoon, attributed to the cartoon's length of nearly 40 minutes in total. Given students' concentration span, "it would have been better if the movies had been kept under 30 minutes", and it recommends that in further research cartoons be trimmed to include only the parts targeted in the study.

@@ -6,11 +6,10 @@ id: voice-media-outperform-picture-text-overall
 aliases: [visual-channel-overload-hurts-visual-knowledge]
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-02
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2007
-source_checked: 2026-12-23
+newest_evidence: 2023
 sources:
   - id: guttormsen-schär-2007
     resource: "https://doi.org/10.1080/15391523.2007.10782497"
@@ -20,19 +19,49 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: haavisto-et-al-2023
+    resource: "https://doi.org/10.1016/j.compedu.2023.104775"
+    title: "Haavisto, M., Jaakkola, T., & Lepola, J. (2023). Video outperforms illustrated text: Do old explanations for the modality effect apply in a learner-paced fifth-grade classroom context? *Computers & Education, 199*, 104775. [https://doi.org/10.1016/j.compedu.2023.104775](https://doi.org/10.1016/j.compedu.2023.104775)"
+    author: "Haavisto, M., Jaakkola, T., & Lepola, J."
+    q: 3
+    i: 1
+    n: 54 fifth graders
+    kind: causal
+    rigour: 2
+  - id: stiller-et-al-2009
+    resource: "https://doi.org/10.14742/ajet.1149"
+    title: "Stiller, K. D., Freitag, A., Zinnbauer, P., & Freitag, C. (2009). How pacing of multimedia instructions can influence modality effects: A case of superiority of visual texts. *Australasian Journal of Educational Technology, 25*(2), 184-203. [https://doi.org/10.14742/ajet.1149](https://doi.org/10.14742/ajet.1149)"
+    author: "Stiller, K. D., Freitag, A., Zinnbauer, P., & Freitag, C."
+    q: 3
+    i: 1
+    n: 110 university students
+    kind: causal
+    rigour: 2
+  - id: pastore-et-al-2019
+    resource: "https://doi.org/10.6025/jmpt/2019/10/2/49-59"
+    title: "Pastore, R., Asino, T. I., & Briskin, J. (2019). The effects of the multimedia, modality, and redundancy principles in a computer-based environment on adult learners. *Journal of Multimedia Processing and Technologies, 10*(2), 49-59. [https://doi.org/10.6025/jmpt/2019/10/2/49-59](https://doi.org/10.6025/jmpt/2019/10/2/49-59)"
+    author: "Pastore, R., Asino, T. I., & Briskin, J."
+    q: 3
+    i: "?"
+    n: 145 undergraduates in six groups
+    kind: causal
+    rigour: 2
 ---
 
 # Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2007 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 4 causal `r2` · `q2`–`q3` · `i1` small
+> **Currency** · newest study 2023 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 
 `q2 i?` Both the animation+voice and picture+voice settings resulted in better overall learning performance than the picture+text setting, which carried double load on the visual channel. [→ Guttormsen Schär 2007](#guttormsen-schar-2007)
 
 `q2 i?` Settings combining visual and auditory information produced better visual knowledge than picture+text, which loaded two visual sources onto one channel, supporting the expected negative effect of information channel overload. [→ Guttormsen Schär 2007](#guttormsen-schar-2007)
+`q3 i1` Fifth graders retained more science from narrated pictures than from the same pictures with written text, immediately and a week later, with no reliable difference on transfer. [→ Haavisto et al. 2023](#haavisto-et-al-2023)
+`q3 i1` Voice with pictures beat written text with pictures only when the system set the pace; the advantage disappeared with learner pacing. [→ Stiller et al. 2009](#stiller-et-al-2009)
+`q3 i?` Undergraduates who moved through the lesson at their own pace did not differ reliably between narration with images and text with images. [→ Pastore et al. 2019](#pastore-et-al-2019)
 
 ## Evidence
 
@@ -58,9 +87,39 @@ Hypothesis 5 was supported in the experiment: visual-knowledge means were 10.18 
 > "Media combinations without double load on one modality (i.e., visual & auditory combinations) resulted in better visual knowledge than when the visual channel was occupied with the processing of two visual information sources (i.e., text and picture)."
 -->
 
+### Haavisto et al. 2023
+
+Haavisto, M., Jaakkola, T., & Lepola, J. (2023). Video outperforms illustrated text: Do old explanations for the modality effect apply in a learner-paced fifth-grade classroom context? *Computers & Education, 199*, 104775. [https://doi.org/10.1016/j.compedu.2023.104775](https://doi.org/10.1016/j.compedu.2023.104775)
+
+`q3 · within-subjects classroom experiment, group order randomised` · `i1 · small effect, B = 0.345 in standard deviation units (immediate retention)` · `n=54 fifth graders` · `causal · r2`
+
+In three fifth-grade classes in Finland, 54 children studied two science topics on their own tablets, one as a narrated video with pictures and one as a slideshow of the same pictures with written text, for 12 minutes each. Retention was higher after the video immediately, B = 0.345, p = .001, and seven days later, B = 0.481, p < .001, in standard deviation units. Transfer did not differ reliably, B = 0.242, p = .093. Children could pause and rewind the video and move freely through the slides.
+
+> "Modality had a significant effect on retention scores, with the video condition outperforming the illustrated text condition in immediate retention, χ2(1) = 10.35, p = .001, B = 0.345 (SE = 0.102) and delayed retention, χ2(1) = 14.07, p < .001, B = 0.481"
+
+### Stiller et al. 2009
+
+Stiller, K. D., Freitag, A., Zinnbauer, P., & Freitag, C. (2009). How pacing of multimedia instructions can influence modality effects: A case of superiority of visual texts. *Australasian Journal of Educational Technology, 25*(2), 184-203. [https://doi.org/10.14742/ajet.1149](https://doi.org/10.14742/ajet.1149)
+
+`q3 · randomised online experiment` · `i1 · small effect, partial eta squared = .05 for the pacing by modality interaction on picture labelling` · `n=110 university students` · `causal · r2`
+
+In an online experiment, 110 university students were randomly assigned to study a picture of the eye with spoken or written text, paced by the system or by the learner. On an immediate labelling test, spoken text was ahead when the system set the pace, t(55) = 2.31, p ≤ .01, one sided, but not when learners did, t(51) = -1.03, p > .15, one sided. Text modality had no reliable main effect on any performance measure.
+
+> "a clear modality effect with system paced presentations was revealed (post-hoc t-test; t(55) = 2.31, p ≤ .01, one sided), whereas with learner paced presentations, modality effect vanished (post-hoc t-test; t(51) = - 1.03, p > .15, one sided)"
+
+### Pastore et al. 2019
+
+Pastore, R., Asino, T. I., & Briskin, J. (2019). The effects of the multimedia, modality, and redundancy principles in a computer-based environment on adult learners. *Journal of Multimedia Processing and Technologies, 10*(2), 49-59. [https://doi.org/10.6025/jmpt/2019/10/2/49-59](https://doi.org/10.6025/jmpt/2019/10/2/49-59)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=145 undergraduates in six groups` · `causal · r2`
+
+In a computer lab, 145 undergraduates were randomly given one of six versions of a lesson on the heart, moving on with a Next button. Those who had narration with static images did not differ reliably from those who had text with images on immediate recall (means 12.09 and 13.12 of 20) or on transfer. The text group was slightly ahead on recall, and equivalence was not tested.
+
+> "The TI (M = 13.12, SD = 3.29), NI (M = 12.09, SD = 3.24), TNI (M = 12.96, SD = 2.53), and TIO (M = 11.80, SD = 3.59) groups did not significantly differ from one another."
+
 ## Discussion
 
-
+The studies do not all agree. Finnish fifth graders retained more from narrated pictures than from pictures with written text, but did not transfer reliably better. Two experiments with university students detected no difference when learners controlled the pace. Pacing is a plausible reason but not a settled one, because the Finnish children also controlled their video. The original study included animation; the three added here used still pictures.
 
 ## Related Claims
 
@@ -103,3 +162,5 @@ Hypothesis 5 was supported in the experiment: visual-knowledge means were 10.18 
 - [Algorithm visualization was used sparsely and mostly passively, often failed to help learners progress, and some participants preferred making their own pen-and-paper visualizations](av-used-passively-ineffectively-cs2.md) — related
 - [Multimedia task design features and computer-based testing selectively disadvantage learners with lower working memory capacity](cbt-disadvantages-lower-wmc.md) — related
 - [Learners prefer content combining pictures/figures with text; text-only content makes them bored and lose concentration easily](content-style-preference-figures-plus-text.md) — related
+- [Fifth and sixth graders showed higher delayed retention and lower cognitive load when learning science from videos than from illustrated texts](video-better-retention-lower-load-classroom.md) — a later classroom study by the same Finnish team: delayed retention and cognitive load, videos against illustrated texts
+- [No modality or redundancy effects on knowledge gain (retention or transfer, short or long term) were found in children with or without dyslexia in a user-paced multimedia environment](no-modality-redundancy-knowledge-gain-dyslexia.md) — no modality effect for 11-year-olds in learner-paced lessons

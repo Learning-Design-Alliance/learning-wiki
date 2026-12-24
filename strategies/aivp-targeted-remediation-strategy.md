@@ -17,7 +17,7 @@ sources:
 # Use AI virtual patients as targeted remediation adjuncts for students needing structured OSCE support
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (5 for, 2 mixed, 1 against) · 4 studies (2 review, 1 causal, 1 design), `q2`–`q3` · 1 of 4 report an effect size · 8 claims rest on one study
+> **Evidence** · 8 claims (5 for, 2 mixed, 1 against) · 8 studies (5 causal, 2 review, 1 design), `q2`–`q4` · 2 of 8 report an effect size · 6 claims rest on one study
 
 ## Description
 The article concludes that "AIVP appears most effective as an exam-aligned tool supporting cognitive and procedural skill development, particularly in remediation contexts." The strategy is to identify students requiring additional structured preparation (as the MEET cohort was identified by a senior emergency physician) and provide independent AIVP access with exam-aligned scenarios and immediate feedback mapped to OSCE criteria.

@@ -17,7 +17,7 @@ sources:
 # Manage intrinsic load with a part-whole approach, task variability, and self-explanation to raise germane load
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 3 studies (2 quant-synthesis, 1 theoretical), `q2`–`q4` · 1 of 3 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 4 studies (3 quant-synthesis, 1 theoretical), `q2`–`q4` · 2 of 4 report an effect size
 
 ## Description
 The article lists ways to manage intrinsic load and increase germane load: a part-whole approach that initially simplifies tasks by reducing elements and interactions and then adds more; increasing the variability of learning tasks; and asking learners to self-explain how they arrived at a problem solution. In both latter cases the nature of the task is changed so that intrinsic load and required WM resources increase appropriately.
@@ -40,7 +40,7 @@ The article lists ways to manage intrinsic load and increase germane load: a par
 ## Claims
 
 - [Cognitive Load Management](../claims/cognitive-load-management.md) [+M]
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [~W]
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~W]
 
 ## Related Strategies
 

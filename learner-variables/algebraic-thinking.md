@@ -13,7 +13,7 @@ generated:
 # Algebraic Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 120 claims (75 show a difference, 30 mixed, 15 no difference) · 86 studies (48 causal, 12 qualitative, 10 associational, 6 theoretical, 5 review, 3 design, 1 quant-synthesis), `q1`–`q4` · 20 of 86 report an effect size · 115 claims rest on one study
+> **Evidence** · 120 claims (75 show a difference, 30 mixed, 15 no difference) · 89 studies (51 causal, 12 qualitative, 10 associational, 6 theoretical, 5 review, 3 design, 1 quant-synthesis), `q1`–`q4` · 23 of 89 report an effect size · 114 claims rest on one study
 
 ## Description
 Algebraic thinking is the ability to generalise, represent, justify and reason with abstract mathematical structures and relationships: noticing that a pattern holds for all numbers, writing it with symbols, and arguing why it holds. The Learner Variability Navigator stresses that it is not only a secondary-school subject: in the primary grades it deepens understanding of arithmetic, for example by making the properties of operations explicit, and it helps students connect separate parts of their early mathematics. It is assessed with written early-algebra assessments and with researcher-designed measures that separate conceptual knowledge, procedural knowledge and flexibility in solving equations.

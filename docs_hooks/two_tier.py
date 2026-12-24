@@ -25,10 +25,13 @@ import os
 from html import escape as html_escape
 import posixpath
 import re
+import sys
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import lda_bar  # noqa: E402
 LONGTAIL_ALWAYS = ("claims", "strategies", "products", "research-methods", "designs")
 LONGTAIL_UNLESS_CANONICAL = ("elements", "theories")
 LONGTAIL_FOLDERS = LONGTAIL_ALWAYS + LONGTAIL_UNLESS_CANONICAL
@@ -293,6 +296,30 @@ HEADER_SEARCH = ('<form class="lt-header-search" action="{rel}search/" role="sea
                  '></form>')
 
 
+# The header and footer shared with the reports and simulator sites (scripts/lda_bar.py), on both tiers: here on the
+# curated pages, and from the shared scripts on the long tail (scripts/build_longtail.py).
+LAZULI = '<a href="https://lazuli.design">Lazuli</a>'  # in the footer bar
+MENU_ICON = ('<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">'
+             '<path d="M3 6.5h18M3 12h18M3 17.5h18"/></svg>')
+_HEADER = re.compile(r'<header class="md-header.*?</header>', re.S)
+_PALETTE = re.compile(r'<form class="md-header__option" data-md-component="palette">.*?</form>\s*<script>.*?</script>', re.S)
+
+
+def _header(output: str, rel: str) -> str:
+    """The LDA header in place of Material's. Material's script still finds what it needs: the header component, the
+    drawer's label and, hidden, its palette form, which the header's theme button works (branding/lda-bar.js)."""
+    old = _HEADER.search(output)
+    palette = old and _PALETTE.search(old[0])
+    if not palette or output.count("</body>") != 1:
+        raise ValueError("two_tier: the theme's header has changed; update _header()")
+    home = rel or "./"
+    new = lda_bar.header("wiki", home, attrs=' data-md-component="header"', search=HEADER_SEARCH.format(rel=rel),
+                         lead=f'<label class="lda-menu" for="__drawer" aria-label="Menu" title="Menu">{MENU_ICON}</label>')
+    output = output[:old.start()] + new + f"<div hidden>{palette[0]}</div>" + output[old.end():]
+    output = output.replace("</head>", f'<script src="{home}branding/lda-bar.js" data-palette="{home}"></script></head>', 1)
+    return output.replace("</body>", lda_bar.footer("wiki", home, LAZULI) + "</body>")
+
+
 def on_post_page(output, page, config):
     kind = str((page.meta or {}).get("type") or "")
     meta = page.meta or {}
@@ -307,8 +334,11 @@ def on_post_page(output, page, config):
     if page.file.src_uri != "search.md":       # the search page itself is not a result
         output = output.replace('<article class="md-content__inner md-typeset">',
                                 f'<article class="md-content__inner md-typeset"{pagefind_attrs(kind)}>{mark}', 1)
-    # A search box in the header, sending the reader to the search page (?q=), since
-    # the theme's own box went with its lunr search.
-    rel = "../" * page.url.count("/")
-    return output.replace('<div class="md-header__source">',
-                          HEADER_SEARCH.format(rel=rel) + '<div class="md-header__source">', 1)
+    return _header(output, "../" * page.url.count("/"))
+
+
+def on_post_template(output, template_name, config):
+    """The not-found page gets the same header; it is served at any depth, so its links start at the root."""
+    if template_name != "404.html":
+        return output
+    return _header(output, urlparse(config.site_url or "/").path or "/")

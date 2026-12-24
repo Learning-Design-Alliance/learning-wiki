@@ -14,7 +14,7 @@ grain_size: lesson
 # Context-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (13 for, 13 mixed, 2 against) · 27 studies (11 causal, 5 review, 4 qualitative, 3 theoretical, 2 design, 1 quant-synthesis), `q1`–`q3` · 7 of 27 report an effect size · 28 claims rest on one study
+> **Evidence** · 28 claims (13 for, 13 mixed, 2 against) · 28 studies (12 causal, 5 review, 4 qualitative, 3 theoretical, 2 design, 1 quant-synthesis), `q1`–`q3` · 8 of 28 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 

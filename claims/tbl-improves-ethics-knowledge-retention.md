@@ -5,8 +5,8 @@ description: "In one medical ethics clerkship study, TBL groups outscored lectur
 id: tbl-improves-ethics-knowledge-retention
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-31
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2025
 sources:
@@ -18,16 +18,26 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: cevik-et-al-2019
+    resource: "https://doi.org/10.1186/s12245-019-0222-2"
+    title: "Cevik, A. A., ElZubeir, M., Abu-Zidan, F. M., & Shaban, S. (2019). Team-based learning improves knowledge and retention in an emergency medicine clerkship. *International Journal of Emergency Medicine, 12*(1), 6. [https://doi.org/10.1186/s12245-019-0222-2](https://doi.org/10.1186/s12245-019-0222-2)"
+    author: "Cevik, A. A., ElZubeir, M., Abu-Zidan, F. M., & Shaban, S."
+    q: 2
+    i: "?"
+    n: 145 final-year medical students in two year groups (79 and 66)
+    kind: causal
+    rigour: 1
 ---
 
 # In one medical ethics clerkship study, TBL groups outscored lecture groups at 1 and 2 years, although end-of-clerkship scores did not differ significantly
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q3`
+> **Evidence** · 2 studies · 1 causal `r1`, 1 review `r2` · `q2`–`q3` · n=145 final-year medical students in two year groups (79 and 66)
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In one study, TBL groups outperformed lecture groups on medical ethics exams at 1 and 2 years, but not significantly on the end-of-clerkship exam. [→ Alizadeh Maryam 2025](#alizadeh-maryam-2025)
+`q2 i?` In an emergency medicine clerkship, students did better 2 to 6 months later on topics taught by team-based learning than on topics taught by presentation and case discussion, in a comparison without randomisation. [→ Cevik et al. 2019](#cevik-et-al-2019)
 
 ## Evidence
 
@@ -41,8 +51,19 @@ Ozgonul (2017) compared TBL and lecture-based instruction in a medical ethics cl
 
 > "TBL groups outperformed lecture groups in follow-up exams at 1 year (8.38/10 vs. 7.13/10) and 2 years (8.16/10 vs. 6.62/10, p < 0.001), indicating superior retention"
 
+### Cevik et al. 2019
+
+Cevik, A. A., ElZubeir, M., Abu-Zidan, F. M., & Shaban, S. (2019). Team-based learning improves knowledge and retention in an emergency medicine clerkship. *International Journal of Emergency Medicine, 12*(1), 6. [https://doi.org/10.1186/s12245-019-0222-2](https://doi.org/10.1186/s12245-019-0222-2)
+
+`q2 · comparison of two year groups` · `i? · no effect size reported` · `n=145 final-year medical students in two year groups (79 and 66)` · `causal · r1`
+
+One year group of final-year medical students was taught 11 emergency medicine topics by presentation and case discussion. The next year group was taught eight of those topics by team-based learning. On the end-of-clerkship exam, marks on those eight topics were 7.5 percentage points higher than the year before (p < 0.001), but marks on the other topics rose too, and the extra gain was 2.3 points (p = 0.042). On the medical school exit exam, 2 to 6 months after the clerkship, the second group did better on the topics taught by team-based learning than on the others (p = 0.007), a gap the earlier group had not shown (p = 0.742). The subject was not ethics, the delay was months and not years, and the groups were not randomised.
+
+> "we found that there was a significant difference in the questions taught using TBL vs didactic/case discussion for the second year (paired t test, p = 0.007, n = 66)"
+
 ## Discussion
 
+The ethics result comes from one clerkship trial that this page knows only through a review. Cevik et al. (2019) also found an advantage months later, in emergency medicine and without randomisation, and unlike the ethics trial they found one at the end of the clerkship too. The evidence on long-term retention is mixed overall: a scoping review of clinical subjects reports two studies with no lasting difference.
 
 ## Related Claims
 - [Studies of TBL in ethics education report sound ethical reasoning and moral sensitivity after TBL, mostly from pre-post designs without a comparison group](tbl-improves-ethical-reasoning-moral-sensitivity.md) — related

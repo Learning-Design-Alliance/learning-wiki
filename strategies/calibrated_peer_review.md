@@ -12,7 +12,7 @@ generated:
 # Calibrated Peer Review
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 17 studies (7 causal, 5 quant-synthesis, 3 review, 1 associational, 1 theoretical), `q1`–`q4` · 6 of 17 report an effect size
+> **Evidence** · 4 claims (3 for, 1 mixed) · 20 studies (8 causal, 6 quant-synthesis, 4 review, 1 associational, 1 theoretical), `q1`–`q4` · 7 of 20 report an effect size
 
 ## Description
 Calibrated Peer Review (CPR) is a peer assessment strategy in which learners first evaluate benchmark samples of work — typically strong, average, and weak exemplars — and compare their judgments against expert ratings. Only after demonstrating acceptable calibration do they review peers' work and receive reviews of their own. The calibration phase converts peer review from an unstructured exchange into a training sequence for evaluative judgment.

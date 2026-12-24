@@ -13,7 +13,7 @@ generated:
 # Dundee Ready Education Environment Measure (DREEM)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (7 for) · 3 studies (2 associational, 1 quant-synthesis), `q2`–`q3` · 1 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (7 for) · 5 studies (4 associational, 1 quant-synthesis), `q2`–`q3` · 2 of 5 report an effect size · 6 claims rest on one study
 
 ## Description
 A 50-item standardized questionnaire developed at Dundee University Medical School with an international Delphi panel to assess learners’ perceptions of the medical educational environment across five subscales.

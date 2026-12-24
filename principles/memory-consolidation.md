@@ -31,7 +31,7 @@ sources:
 # Memory Consolidation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 56 claims (26 for, 26 mixed, 4 against) · 69 studies (43 causal, 12 review, 10 quant-synthesis, 3 associational, 1 theoretical), `q1`–`q4` · 18 of 69 report an effect size · 48 claims rest on one study
+> **Evidence** · 56 claims (26 for, 26 mixed, 4 against) · 78 studies (49 causal, 13 quant-synthesis, 12 review, 3 associational, 1 theoretical), `q1`–`q4` · 21 of 78 report an effect size · 45 claims rest on one study
 
 ## Conditional relationship
 
@@ -138,7 +138,7 @@ Claims this page cited before it was rewritten. All three now appear in the mode
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [~S] — about the capacity of immediate memory and encoding, not about retention over time; bears on this page only through how material is organized before recall
 - [Five-year-olds struggle with memory-taxing serial motor tasks but perform nearly as well as nine-year-olds when the task is simple](../claims/serial-motor-task-complexity-age.md) [+W]
 - [Short Term Training Challenges Long Term Skill Retention](../claims/short-term-training-challenges-long-term-skill-retention.md) [+W]
-- [A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions](../claims/fifty-hours-content-specific-pd.md) [~W]
+- [Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold](../claims/fifty-hours-content-specific-pd.md) [~W]
 - [AI training for pre-service primary teachers is predominantly short-term interventions embedded within existing courses rather than standalone AI courses](../claims/ai-training-short-term-embedded-existing-courses.md) [-W]
 
 ## Objective and learner-valued goal
@@ -358,7 +358,7 @@ The protocol argues that skill-based training programmes delivered alongside the
 ### Claims
 
 - [Short Term Training Challenges Long Term Skill Retention](../claims/short-term-training-challenges-long-term-skill-retention.md) [+W]
-- [A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions](../claims/fifty-hours-content-specific-pd.md) [~W]
+- [Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold](../claims/fifty-hours-content-specific-pd.md) [~W]
 - [AI training for pre-service primary teachers is predominantly short-term interventions embedded within existing courses rather than standalone AI courses](../claims/ai-training-short-term-embedded-existing-courses.md) [-W]
 
 ## Related Principles

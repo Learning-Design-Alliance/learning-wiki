@@ -5,11 +5,10 @@ description: Combining intentional and incidental vocabulary learning produces g
 id: combined-intentional-incidental-greater-gains
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-09-27
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: weak
-newest_evidence: 2019
-source_checked: 2026-12-05
+newest_evidence: 2020
 sources:
   - id: zou-2019
     resource: "https://doi.org/10.5539/elt.v12n12p39"
@@ -19,16 +18,46 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: sok-han-2020
+    resource: "https://doi.org/10.35869/vial.v0i17.1467"
+    title: "Sok, S., & Han, Z. (2020). A study of L2 vocabulary acquisition under incidental and intentional conditions. *Vigo International Journal of Applied Linguistics*, (17), 113–140. [https://doi.org/10.35869/vial.v0i17.1467](https://doi.org/10.35869/vial.v0i17.1467)"
+    author: "Sok, S., & Han, Z."
+    q: 3
+    i: "?"
+    n: 30 adult learners of English
+    kind: causal
+    rigour: 2
+  - id: le-thi-et-al-2017
+    resource: "https://doi.org/10.18806/tesl.v34i3.1276"
+    title: "Le-Thi, D., Rodgers, M. P. H., & Pellicer-Sánchez, A. (2017). Teaching Formulaic Sequences in an English-Language Class: The Effects of Explicit Instruction Versus Coursebook Instruction. *TESL Canada Journal, 34*(3), 111–139. [https://doi.org/10.18806/tesl.v34i3.1276](https://doi.org/10.18806/tesl.v34i3.1276)"
+    author: "Le-Thi, D., Rodgers, M. P. H., & Pellicer-Sánchez, A."
+    q: 3
+    i: 3
+    n: 60 Vietnamese university students
+    kind: causal
+    rigour: 2
+  - id: snoder-2017
+    resource: "https://doi.org/10.18806/tesl.v34i3.1277"
+    title: "Snoder, P. (2017). Improving English Learners’ Productive Collocation Knowledge: The Effects of Involvement Load, Spacing, and Intentionality. *TESL Canada Journal, 34*(3), 140–164. [https://doi.org/10.18806/tesl.v34i3.1277](https://doi.org/10.18806/tesl.v34i3.1277)"
+    author: Snoder, P.
+    q: 3
+    i: 2
+    n: 45 upper-secondary students
+    kind: causal
+    rigour: 2
 ---
 
 # Combining intentional and incidental vocabulary learning produces greater gains and better retention than either mode alone
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 4 studies · 3 causal `r2`, 1 review `r2` · `q2`–`q3` · `i2`–`i3`
+> **Currency** · newest study 2020 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In Guo's (2010) study of 93 Chinese university ESL students, both incidental and intentional learning produced significant vocabulary gains, but the combined instruction achieved greater gains and better retention. [→ Zou 2019](#zou-2019)
+`q3 i?` Adult learners of English gained more words from a word list plus reading than from either mode alone, tested nine days later. [→ Sok & Han 2020](#sok-han-2020)
+`q3 i3` Adding deliberate teaching to incidental exposure raised learning of set phrases, and the gain held for three weeks. [→ Le-Thi et al. 2017](#le-thi-et-al-2017)
+`q3 i2` Replacing a third incidental meeting with deliberate study improved recall of word combinations three weeks later. [→ Snoder 2017](#snoder-2017)
 
 ## Evidence
 
@@ -42,9 +71,41 @@ The review describes Guo's (2010) study in which "Ninety-three students were ass
 
 > "The study showed that both incidental learning and intentional learning result in significant gains in learners' vocabulary knowledge, but the combination of the incidental and intentional learning instruction achieves greater vocabulary gains and better retention."
 
+### Sok & Han 2020
+
+Sok, S., & Han, Z. (2020). A study of L2 vocabulary acquisition under incidental and intentional conditions. *Vigo International Journal of Applied Linguistics*, (17), 113–140. [https://doi.org/10.35869/vial.v0i17.1467](https://doi.org/10.35869/vial.v0i17.1467)
+
+`q3 · within-subject experiment` · `i? · no effect size reported` · `n=30 adult learners of English` · `causal · r2`
+
+Thirty adult learners of English in New York each learned 30 words, ten in each of three ways: studying a word list, meeting the words while reading a graded reader, or studying the list and then reading. Nine days after learning, on a test of word knowledge, the gain was 25.3% for list plus reading, 10.7% for the list alone and 11.3% for reading alone. The combination beat each single mode (p = 0.006 for both), but it also gave learners more time and more meetings with each word. There was no later test.
+
+> "In other words, the IT-IC condition led to significantly greater vocabulary gains than either the IT condition or the IC condition."
+
+### Le-Thi et al. 2017
+
+Le-Thi, D., Rodgers, M. P. H., & Pellicer-Sánchez, A. (2017). Teaching Formulaic Sequences in an English-Language Class: The Effects of Explicit Instruction Versus Coursebook Instruction. *TESL Canada Journal, 34*(3), 111–139. [https://doi.org/10.18806/tesl.v34i3.1276](https://doi.org/10.18806/tesl.v34i3.1276)
+
+`q3 · classroom experiment, quasi-random assignment` · `i3 · large effects of adding explicit teaching to the coursebook, partial eta squared = .443 to .679` · `n=60 Vietnamese university students` · `causal · r2`
+
+In a six-week English course, 60 Vietnamese university students with low proficiency met 56 set phrases in their coursebook. Two groups also had 160 minutes of explicit teaching of the phrases, one with example sentences and one without. Both groups did much better than the group that only met the phrases in the coursebook, at the end of the course and three weeks later (partial eta squared .443 to .679). No group had deliberate teaching without the coursebook, so the study shows that the combination beats incidental exposure, not that it beats deliberate study.
+
+> "the delayed posttest showed that the significant learning gains remained stable over 3 weeks"
+
+### Snoder 2017
+
+Snoder, P. (2017). Improving English Learners’ Productive Collocation Knowledge: The Effects of Involvement Load, Spacing, and Intentionality. *TESL Canada Journal, 34*(3), 140–164. [https://doi.org/10.18806/tesl.v34i3.1277](https://doi.org/10.18806/tesl.v34i3.1277)
+
+`q3 · within-subject classroom experiment` · `i2 · moderate effect at three weeks, 0.7` · `n=45 upper-secondary students` · `causal · r2`
+
+In this Swedish classroom experiment, 45 sixteen-year-old learners of English met 28 word combinations three times. For 14 of them all three meetings were incidental, through reading and writing tasks; for the other 14 the third meeting was deliberate study of a list for a test. Three weeks later, students produced more of the deliberately studied items (9.62 against 6.89 out of 14, p < 0.001, effect size 0.7). No items were learned only by deliberate study, so the experiment shows that the mix beats incidental meetings alone, not that it beats deliberate study.
+
+> "This indicates that the 2INC+INT condition was more effective in promoting lasting learning effects of target collocations than the 3INC condition."
+
 ## Discussion
 
 The design is known here only through the review's one-paragraph account, and that account does not fit together: it says "Ninety-three students were assigned to two groups", with vocabulary exercises for the experimental group, yet reports results for incidental, intentional and combined instruction. How a combined condition was formed from two groups cannot be read from the review, so the comparison with "either mode alone" rests on its summary rather than on a design this page can describe.
+
+Greater gains from combining the two modes are now supported by one experiment that tested both modes and their combination, with only 30 learners and more exposure in the combined condition. The other two studies show that adding deliberate study to incidental exposure helps, and that this lasts three weeks, but neither had a condition with deliberate study alone. Better retention than either mode alone therefore still rests on the review’s account.
 
 ## Related Claims
 - [Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading](intentional-beats-incidental-vocabulary-gains.md) — compares the two modes singly, with no combined condition, so it does not contradict this

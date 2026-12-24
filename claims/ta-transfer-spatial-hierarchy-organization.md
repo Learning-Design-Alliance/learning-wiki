@@ -46,7 +46,7 @@ Coding of spontaneous spatial/hierarchical content in answers to open-ended adde
 
 ## Related Claims
 - [Fourth-graders whose teachers chose to add a teachable agent to the standard science curriculum gained more on curriculum tests and on hierarchical reasoning tests than students taught with the curriculum alone](ta-improves-basic-and-added-value-gains-fourth-grade.md) — a broader claim this one bears on
-- [A hierarchical internal knowledge organization facilitates performance on complex recall and problem-solving tasks more than a single-level organization of the same knowledge](hierarchical-organization-improves-complex-task-performance.md) — a broader claim this one bears on
+- [In one physics experiment, learners trained on a hierarchical organization of the content did better on complex recall and problem-solving tasks than learners trained on a single-level organization](hierarchical-organization-improves-complex-task-performance.md) — a broader claim this one bears on
 - [Information at higher levels of an acquired hierarchical organization is recalled better than information at lower levels](higher-hierarchy-levels-recalled-better.md) — related
 - [The treatment-by-time interaction was significant, and results replicated across both yearly cohorts for both measures](ta-time-treatment-interaction-replicated.md) — related
 - [Before instruction, control students started significantly higher on basic-value measures, yet were overtaken after instruction](control-started-higher-basic-value.md) — related

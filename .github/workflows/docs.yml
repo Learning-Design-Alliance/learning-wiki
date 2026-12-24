@@ -119,7 +119,11 @@ jobs:
       # to keep the previews, and so kept every page ever renamed or deleted as well:
       # the published site only grew (2026-10-10). Not `mkdocs gh-deploy`, which
       # force-replaces the branch history.
+      # The action clones gh-pages, then pushes many minutes later. A PR preview written in between
+      # makes GitHub refuse the push (2026-12-24), so a refused push is tried once more on a fresh clone.
       - name: Deploy to GitHub Pages
+        id: publish
+        continue-on-error: true
         uses: peaceiris/actions-gh-pages@329bcc8f12caed2cefe5a5b80781499a6f3b361b  # v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
@@ -127,4 +131,13 @@ jobs:
           keep_files: false
           # The custom domain lives in gh-pages/CNAME. keep_files: false replaces the branch,
           # so without this every deploy deleted it and the domain fell back to a 404.
+          cname: wiki.learningdesignalliance.org
+
+      - name: Deploy to GitHub Pages, second try
+        if: steps.publish.outcome == 'failure'
+        uses: peaceiris/actions-gh-pages@329bcc8f12caed2cefe5a5b80781499a6f3b361b  # v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
+          keep_files: false
           cname: wiki.learningdesignalliance.org

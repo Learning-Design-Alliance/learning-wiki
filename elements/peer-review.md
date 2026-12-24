@@ -23,7 +23,7 @@ sources:
 # Peer Review
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 12 claims (9 for, 2 mixed, 1 against) · 12 studies (5 associational, 3 causal, 3 quant-synthesis, 1 design), `q1`–`q4` · 3 of 12 report an effect size · 10 claims rest on one study
+> **Evidence** · 12 claims (9 for, 2 mixed, 1 against) · 17 studies (7 causal, 5 associational, 4 quant-synthesis, 1 design), `q1`–`q4` · 4 of 17 report an effect size · 8 claims rest on one study
 
 ## Description
 Peer review is the element in which learners examine and respond to one another's work using shared criteria, prompts, or examples. It can improve drafts directly, but it is also valuable because evaluating peer work often sharpens learners' own judgment about quality.
@@ -62,7 +62,7 @@ Peer review is the element in which learners examine and respond to one another'
 - [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](../claims/peer-feedback-accuracy-depends-on-expertise.md) [+M]
 - [Revising the feedback prompt toward essay-grounded guidance was associated with more specific feedback in an observational before–after comparison](../claims/prompt-revision-increased-feedback-specificity.md) [+W]
 - [A peer assessment-based game development approach promotes elementary students' learning achievement, learning motivation and problem-solving skills more than conventional game development](../claims/peer-assessment-game-development-improves-achievement-motivation-problem-solving.md) [~W] — attached 2026-10-15 from Hwang et al. (2014), which proposed "Peer assessment-based game development approach for elementary science".
-- [In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies](../claims/peer-feedback-improves-writing.md) [+M]
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](../claims/peer-feedback-improves-writing.md) [+M]
 - [Giving feedback that identifies problems in peers' work is a significant predictor of assessors' own project performance](../claims/giving-problem-identification-feedback-predicts-assessor-performance.md) [+W]
 - [Peer grading behaviors do not significantly predict project performance for assessors or assessees](../claims/peer-grading-not-significant-predictor.md) [-W]
 - [One student reported that reviewing other groups' work showed how groups miss mistakes in their own work that they notice in others'](../claims/peer-review-reveals-own-mistakes.md) [+W]
@@ -121,7 +121,7 @@ Peer feedback/peer review is the element in which learners evaluate one another'
 
 ### Claims
 <!- - Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] - ->
-- [In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies](../claims/peer-feedback-improves-writing.md) [+M]
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](../claims/peer-feedback-improves-writing.md) [+M]
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](../claims/peer-assessment-improves-performance.md) [+M]
 - [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](../claims/peer-assessment-benefits-assessor.md) [+M]
 

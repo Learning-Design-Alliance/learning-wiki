@@ -3,8 +3,8 @@ type: claim
 title: Worked examples reduce unnecessary search for novices.
 status: review
 generated:
-  by: codex/unspecified
-  at: 2026-04-07
+  by: claude/unspecified
+  at: 2026-12-24
 sources:
   - id: sweller-cooper-1985
     resource: "https://doi.org/10.1207/s1532690xci0201_3"
@@ -15,16 +15,25 @@ sources:
     n: multiple class-based studies
     kind: causal
     rigour: "?"
+  - id: paas-1992
+    resource: "https://doi.org/10.1037/0022-0663.84.4.429"
+    title: "Paas, F. G. W. C. (1992). Training strategies for attaining transfer of problem-solving skill in statistics: A cognitive-load approach. *Journal of Educational Psychology, 84*(4), 429–434. [https://doi.org/10.1037/0022-0663.84.4.429](https://doi.org/10.1037/0022-0663.84.4.429)"
+    author: Paas, F. G. W. C.
+    q: 3
+    i: "?"
+    n: 42 technical-school students analysed (46 took part)
+    kind: causal
+    rigour: 2
 id: worked-examples-reduce-novice-search
 evidence_strength: moderate
-newest_evidence: 1985
+newest_evidence: 1992
 ---
 
 # Worked examples reduce unnecessary search for novices.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3` · n=multiple class-based studies
-> **Currency** · newest study 1985 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 2 studies · 2 causal `r2` · `q3`
+> **Currency** · newest study 1992 · not yet checked against its sources · not reviewed by a person
 
 When novices study a fully or partially solved example before independent problem solving, they spend less effort on blind search and can devote more attention to understanding structure and procedure.
 
@@ -32,6 +41,7 @@ When novices study a fully or partially solved example before independent proble
 `q3 i?` Worked examples reduce inefficient search during early problem solving. [→ Sweller & Cooper 1985](#sweller-cooper-1985)
 
 `q3 i?` Reduced search leaves more cognitive capacity for schema acquisition in novices. [→ Sweller & Cooper 1985](#sweller-cooper-1985)
+`q3 i?` Worked statistics problems took less practice time and led to better transfer than problem solving, but rated effort in practice was the same and search itself was not measured. [→ Paas 1992](#paas-1992)
 
 ## Evidence
 
@@ -45,9 +55,21 @@ Sweller, J., & Cooper, G. A. (1985). The use of worked examples as a substitute 
 
 Across algebra-learning conditions, learners who studied worked examples performed better than learners who spent the same time solving conventional problems. The interpretation advanced by the authors is that examples reduce means-ends search, letting novices focus on recognizing the structure of valid solution moves.
 
+### Paas 1992
+
+Paas, F. G. W. C. (1992). Training strategies for attaining transfer of problem-solving skill in statistics: A cognitive-load approach. *Journal of Educational Psychology, 84*(4), 429–434. [https://doi.org/10.1037/0022-0663.84.4.429](https://doi.org/10.1037/0022-0663.84.4.429)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=42 technical-school students analysed (46 took part)` · `causal · r2`
+
+46 Dutch technical-school students aged 16 to 18 were randomly assigned to learn basic statistics by solving practice problems, studying worked problems or completing partly worked problems, and 42 were analysed. The study did not observe search directly. Students given worked problems spent less practice time than the other two groups. Students who solved problems produced more wrong solutions than those who completed them (0.98 against 0.07 on average, p < .001), but on the practice problems that all groups had to solve, wrong solutions did not differ reliably (0.80, 0.46 and 0.41). Rated mental effort during practice was the same in all groups, and the worked group scored higher than the problem-solving group on near and far transfer.
+
+> "Students in the conventional condition generated significantly more incorrect solutions than students in the completion condition, t(26) = 5.95, p \< .001."
+
 ## Discussion
 
 The claim is strongest for novices. Once learners already possess the underlying schema, the same example can become redundant rather than helpful.
+
+Paas (1992) agrees with Sweller and Cooper (1985) that worked problems save practice time and lead to better tests. It gives only indirect support for the search explanation: learners who had to solve problems made more wrong attempts than learners who completed partly worked ones, yet they did not report more effort. The page's claim about search therefore still rests on the original authors and their own measure of unnecessary solution moves. Other studies on this question were found but could not be read in full, so they are not weighed here: Carroll (1994); Gerven et al. (2002); Moreno et al. (2006); McLaren et al. (2015).
 
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it
@@ -76,3 +98,7 @@ The claim is strongest for novices. Once learners already possess the underlying
 - [Methods for novice learners need to differ from methods for more advanced learners (guidance-fading effect)](guidance-fading-effect-expertise-reversal.md) — related
 - [Novice students learn more from studying worked examples than from solving equivalent problems (worked-example effect)](worked-example-effect-novices.md) — related
 - [The authors argue that leaving students without a checklist for village walks supported independent exploration but may have increased cognitive load](pratham-unstructured-observation-tradeoff.md) — related
+- [Conventional training generated significantly more initial incorrect solutions than completion training, though errors on condition-independent problems did not differ](conventional-more-incorrect-solutions-than-completion.md) — the same Paas 1992 result on wrong solutions, on its own page
+- [Worked examples were superior for near transfer, while both worked and completion training beat conventional training for far transfer in statistics](near-far-transfer-condition-effects-statistics.md) — the transfer results of the same Paas 1992 experiment
+- [Year 3 children studying worked examples made significantly fewer incorrect attempts than children solving equivalent conventional problems](worked-examples-fewer-incorrect-attempts-young-children.md) — a neighbouring measure (fewer incorrect attempts), but co-authored by Sweller
+- [Solving practice problems invested less mental effort than contrasting or erroneous examples, contrary to the worked-example-effect hypothesis](practice-problems-lower-mental-effort.md) — reports the opposite on effort: practice problems took less mental effort than contrasting or erroneous examples

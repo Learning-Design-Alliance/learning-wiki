@@ -12,7 +12,7 @@ generated:
 # Reflex Math App
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 11 studies (5 review, 3 causal, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 2 of 11 report an effect size
+> **Evidence** · 3 claims (2 for, 1 mixed) · 14 studies (6 review, 4 causal, 3 quant-synthesis, 1 theoretical), `q1`–`q4` · 3 of 14 report an effect size
 
 ## Description
 Reflex Math is a commercial adaptive platform (ExploreLearning) that develops automatic recall of addition/subtraction and multiplication/division facts. The system continuously assesses which facts a learner can retrieve quickly and accurately, prioritizes instruction and practice on not-yet-mastered facts, and embeds this practice in fast-paced game formats with rewards, coaching characters, and progress monitoring visible to both student and teacher.

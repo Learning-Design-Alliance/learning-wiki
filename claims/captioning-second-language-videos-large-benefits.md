@@ -5,11 +5,10 @@ description: Captioning second-language videos produces large benefits for compr
 id: captioning-second-language-videos-large-benefits
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-13
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2022
-source_checked: 2026-12-04
+newest_evidence: 2024
 sources:
   - id: noetel-2022
     resource: "https://doi.org/10.3102/00346543211052329"
@@ -19,16 +18,36 @@ sources:
     i: 3
     kind: quant-synthesis
     rigour: 3
+  - id: reynolds-et-al-2022
+    resource: "https://doi.org/10.3390/systems10050133"
+    title: "Reynolds, B. L., Cui, Y., Kao, C.-W., & Thomas, N. (2022). Vocabulary Acquisition through Viewing Captioned and Subtitled Video: A Scoping Review and Meta-Analysis. *Systems, 10*(5), 133. [https://doi.org/10.3390/systems10050133](https://doi.org/10.3390/systems10050133)"
+    author: "Reynolds, B. L., Cui, Y., Kao, C.-W., & Thomas, N."
+    q: 3
+    i: 3
+    n: 20 studies
+    kind: quant-synthesis
+    rigour: 2
+  - id: pujadas-muñoz-2024
+    resource: "https://doi.org/10.14746/ssllt.38036"
+    title: "Pujadas, G., & Muñoz, C. (2024). When to switch captions off? Exploring the effects of L2 proficiency and vocabulary knowledge on comprehension of captioned and uncaptioned TV. *Studies in Second Language Learning and Teaching, 14*(3), 545–570. [https://doi.org/10.14746/ssllt.38036](https://doi.org/10.14746/ssllt.38036)"
+    author: "Pujadas, G., & Muñoz, C."
+    q: 2
+    i: "?"
+    n: 250 university students
+    kind: causal
+    rigour: 2
 ---
 
 # Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
-> **Currency** · newest study 2022 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 3 studies · 2 quant-synthesis `r2`–`r3`, 1 causal `r2` · `q2`–`q3` · `i3` large
+> **Currency** · newest study 2024 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Captioning videos improved second-language comprehension (g = 0.99) and vocabulary acquisition (g = 0.87). [→ Noetel 2022](#noetel-2022)
+`q3 i3` Across 20 controlled studies, on-screen text on second-language video had a large average effect on immediate receptive vocabulary tests. [→ Reynolds et al. 2022](#reynolds-et-al-2022)
+`q2 i?` Captions helped university learners of English understand a television series, by less as proficiency rose and with no reliable benefit at C2 level. [→ Pujadas & Muñoz 2024](#pujadas-munoz-2024)
 
 ## Evidence
 
@@ -42,7 +61,29 @@ Synthesis of the Montero Perez et al. (2013) meta-analysis, which the authors ra
 
 > "This review found captioning led to large benefits for both comprehension (g = 0.99, 95% CI [0.60, 1.38], k = 15; Montero Perez et al., 2013) and vocabulary acquisition (g = 0.87, 95% CI [0.58, 1.15], k = 10; Montero Perez et al., 2013)"
 
+### Reynolds et al. 2022
+
+Reynolds, B. L., Cui, Y., Kao, C.-W., & Thomas, N. (2022). Vocabulary Acquisition through Viewing Captioned and Subtitled Video: A Scoping Review and Meta-Analysis. *Systems, 10*(5), 133. [https://doi.org/10.3390/systems10050133](https://doi.org/10.3390/systems10050133)
+
+`q3 · meta-analysis of 20 controlled studies (not pre-registered)` · `i3 · large effect, d = 0.884` · `n=20 studies` · `quant-synthesis · r2`
+
+This meta-analysis pooled 20 studies that compared video with on-screen text against a control group and tested receptive knowledge of word meaning straight after viewing. Captions and subtitles of any type had a large average effect (d = 0.884), and results varied very widely between studies (I-squared 94.783). The five studies of captions in the language being learned gave d = 1.732, against d = 0.430 for the six studies of first-language subtitles, but the difference between text types was not significant in the random-effects model (p = 0.163). It did not analyse comprehension, and too few studies had delayed tests to judge retention. Probably shares some primary studies with Montero Perez et al. (2013), which supplied the figures on the page; the list of the 20 pooled studies is not in the text read, so the share could not be counted. It is a separate search eight years later, not wholly independent data.
+
+> "Large effect sizes were found in favor of captioning/subtitling under the fixed-effect model ( d = 0.874) and the random-effects model ( d = 0.884)."
+
+### Pujadas & Muñoz 2024
+
+Pujadas, G., & Muñoz, C. (2024). When to switch captions off? Exploring the effects of L2 proficiency and vocabulary knowledge on comprehension of captioned and uncaptioned TV. *Studies in Second Language Learning and Teaching, 14*(3), 545–570. [https://doi.org/10.14746/ssllt.38036](https://doi.org/10.14746/ssllt.38036)
+
+`q2 · quasi-experiment with intact classes` · `i? · no effect size reported` · `n=250 university students` · `causal · r2`
+
+In this quasi-experiment, 250 Catalan/Spanish university students in eight intact English classes watched nine episodes of a television series, four classes with English captions (159 students) and four without (91). After each episode they answered ten comprehension questions in their first language. The captioned group answered 87.4% correctly and the uncaptioned group 73.7%, a significant difference (p < .001). The advantage shrank as proficiency rose and was not significant at the highest level, C2 (p = .217), where the groups had only 8 and 6 students. Vocabulary learning was not reported.
+
+> "participants in the CG consistently outperformed participants in the UG up to the C2 level, at which point differences were no longer significant"
+
 ## Discussion
+
+A second meta-analysis agrees that on-screen text has a large average effect on vocabulary, but it measured only immediate, receptive knowledge of meaning and pooled first-language subtitles with captions. The size is not settled: a narrative review (Wi & Boers, 2025) reports a larger meta-analysis of incidental learning from captioned video (Kurokawa et al., 2024) with a moderate effect, which could not be read directly. For comprehension, a study across nine episodes found that captions helped most learners but made no reliable difference for the few at C2 level, so the benefit should not be assumed for near-native learners.
 
 ## Learner Variables
 - [Oral Language](../learner-variables/oral-language.md) — outcome: instruction changes it
@@ -64,3 +105,4 @@ Synthesis of the Montero Perez et al. (2013) meta-analysis, which the authors ra
 - [EFL learners who watched captioned videos all felt captions increased their vocabulary, and most did not feel they missed the story, but few felt captions improved their understanding](captions-perceived-as-vocabulary-aid-not-distraction.md) — related
 - [Same-language captions improve second-language learners' listening comprehension across languages and genres](captions-improve-l2-listening-comprehension-across-genres.md) — a narrower finding that bears on this claim
 - [FluentU delivers video-based language learning with real-time captions and downloadable audio, but requires comparatively more internet bandwidth](fluentu-video-captions-bandwidth.md) — related
+- [Viewing captioned instructional videos does not significantly improve EFL learners' content comprehension compared to viewing without captions.](captions-no-effect-content-comprehension-efl.md) — a null result for comprehension of instructional video

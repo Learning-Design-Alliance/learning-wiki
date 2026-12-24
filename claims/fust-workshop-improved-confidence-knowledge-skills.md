@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-05
 sources:
   - id: anning-naomi-2024
     resource: "https://doi.org/10.1002/jfa2.70020"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q1`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` A before–after evaluation of a 2-day practical simulation training workshop (FUST) found significantly higher theoretical knowledge and practical skills, and greater confidence in managing foot ulcers, after the workshop than before. [→ Anning Naomi 2024](#anning-naomi-2024)

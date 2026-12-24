@@ -9,7 +9,6 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-12-10
 sources:
   - id: patricia-almendros-2023
     resource: "https://doi.org/10.48550/arXiv.2302.13740"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q1`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` A pre/post questionnaire administered to university and secondary participants showed an increase in knowledge of the SDGs, which before the project was approximately 50%; the level afterwards is not given and there was no comparison group. [→ Patricia Almendros 2023](#patricia-almendros-2023)

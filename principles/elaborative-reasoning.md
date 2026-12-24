@@ -36,7 +36,7 @@ sources:
 # Elaborative Reasoning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 43 claims (22 for, 17 mixed, 4 against) · 38 studies (22 causal, 7 quant-synthesis, 4 review, 3 associational, 2 qualitative), `q2`–`q4` · 16 of 38 report an effect size · 37 claims rest on one study
+> **Evidence** · 43 claims (22 for, 17 mixed, 4 against) · 42 studies (26 causal, 7 quant-synthesis, 4 review, 3 associational, 2 qualitative), `q2`–`q4` · 19 of 42 report an effect size · 35 claims rest on one study
 
 ## Conditional relationship
 
@@ -393,7 +393,7 @@ Elaboration works because it changes how information is encoded and organized. A
 # When using elaborative interrogation, model appropriate answers and monitor answer quality
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article proposes that elaborative interrogation benefits learning only when students answer the questions as intended, generating connections among ideas. Because answer quality in this study was poor, the authors recommend that "teachers may find it useful to model appropriate answers and monitor answer quality when using elaborative interrogation with their students". This principle is conditional on future work replicating the study's findings.
@@ -431,7 +431,7 @@ The article proposes that elaborative interrogation benefits learning only when 
 # Elaborate new information precisely and meaningfully within the learner's perspective to facilitate schema encoding and retrieval
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The essay presents schema elaboration, following Bransford (1985), as a way to alter and enhance schema so that new information becomes accessible and retrievable. New facts "can seem arbitrary unless they are precisely elaborate in a way that clarifies their significance or relevance," so elaboration must be precise and meaningful to the individual, and significance can be presented from a particular perspective or context meaningful to the reader or student. The result of such elaboration is a construct that is accessible and retrievable.
@@ -477,7 +477,7 @@ The essay presents schema elaboration, following Bransford (1985), as a way to a
 # Choose instructional strategies that promote self-generated elaboration to foster knowledge transfer and accounting expertise
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 8 claims (7 for, 1 mixed) · 5 studies (2 causal, 2 quant-synthesis, 1 associational), `q2`–`q4` · 1 of 5 report an effect size · 7 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article concludes that instructional strategies should let students generate their own integration of new material with prior knowledge rather than passively receive instructor-provided solutions. It reports that "the self-elaboration strategy does improve students’ Procedural knowledge at 5% significance level compared to the instructor-assisted elaboration st rategy" and similarly for intellectual skills, so "instructional strategies should be chosen that promote self-generation elaboration."
@@ -526,7 +526,7 @@ The article concludes that instructional strategies should let students generate
 # Grounding and Unfolding Facilitation Moves
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 During whole-class discussion, students often volunteer higher-order contributions — a formula, a shortcut, a partially-justified calculation — before the class has collectively built the underlying concept those contributions depend on. A teacher can respond in at least three ways: jump to the procedure alongside the student (skipping the underlying concept), funnel the class toward the answer through narrowing questions (arriving at a correct-sounding formula without verifying understanding), or explicitly unfold the contribution — asking the student (or class) to articulate the concrete structure (e.g., rows, layers) that justifies it, then leverage back upward to reconnect the unfolded structure to the original higher-order idea. Only the third move reliably produces learning opportunities that let students later justify, not just state, the procedure.

@@ -20,7 +20,7 @@ grain_size: lesson
 # Peer Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 42 claims (25 for, 17 mixed) · 43 studies (20 causal, 6 theoretical, 5 quant-synthesis, 5 review, 5 associational, 2 qualitative), `q1`–`q4` · 11 of 43 report an effect size · 36 claims rest on one study
+> **Evidence** · 42 claims (25 for, 17 mixed) · 49 studies (25 causal, 6 associational, 6 theoretical, 5 quant-synthesis, 5 review, 2 qualitative), `q1`–`q4` · 12 of 49 report an effect size · 33 claims rest on one study
 
 ## Description and scope
 

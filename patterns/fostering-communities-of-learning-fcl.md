@@ -21,7 +21,7 @@ sources:
 # Fostering Communities of Learning (FCL)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 56 claims (36 for, 19 mixed, 1 against) · 61 studies (25 causal, 13 quant-synthesis, 12 review, 6 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 16 of 61 report an effect size · 44 claims rest on one study
+> **Evidence** · 56 claims (36 for, 19 mixed, 1 against) · 69 studies (29 causal, 17 quant-synthesis, 12 review, 6 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 22 of 69 report an effect size · 41 claims rest on one study
 
 ## Description and scope
 

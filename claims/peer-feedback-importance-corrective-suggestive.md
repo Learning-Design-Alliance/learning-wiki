@@ -66,7 +66,7 @@ Student statements on receiving a grade without comments: they held that 'assess
 ## Related Claims
 - [K-12 students across five schools valued CyberScholar's detailed, specific, rubric-aligned feedback as helpful for identifying areas to revise](students-value-detailed-rubric-aligned-genai-feedback.md) — related
 - [Learners perceived instructor corrective feedback delivered through Voice Thread as helpful for improving grammar accuracy](online-instructor-feedback-perceived-helpful.md) — related
-- [In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies](peer-feedback-improves-writing.md) — related
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — related
 - [Peer evaluation was the least valued TBL component after the intervention, with students rating the usefulness of receiving peer feedback at 3.64 and its effect on their interactions at 2.97](peer-evaluation-least-valued-tbl-component.md) — reports the opposite
 - [Most surveyed students said they actively worked to fix coding errors using automarker feedback](automarker-feedback-active-error-resolution-37.md) — related
 - [External feedback, use of instruments (especially rubrics), and formative/qualitative purpose increase students' perceived usefulness of self-assessment](instructional-factors-perceived-usefulness-self-assessment.md) — related

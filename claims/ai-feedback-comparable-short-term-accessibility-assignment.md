@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: Group si
 
 ## Related Claims
 - [Students who received instructor feedback scored higher on a delayed accessibility exam than students who received AI-generated feedback](instructor-feedback-beats-ai-feedback-delayed-accessibility-exam.md) — related
-- [Students revising a programming lab exam with instructor feedback raised their scores more than students revising with ChatGPT feedback, after controlling for midterm scores](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — reports the opposite
+- [In one small programming course, instructor feedback improved lab scores more than AI feedback; trials in other subjects find a teacher advantage on some outcomes and equivalence on others](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — reports the opposite
 - [Falsifiable hypothesis: unrestricted AI use on deep-processing tasks will produce a product–process dissociation—higher-rated assignments but lower unaided delayed transfer](h3-product-process-dissociation-hypothesis.md) — related
 - [In the AIEB module, AI tool access showed no statistically significant difference in exam marks versus control, alongside reduced score variability.](aieb-ai-tool-no-score-improvement.md) — related
 - [Accessibility-audit assignment scores rose from first draft to revision after either AI or instructor feedback, for both male and female students](significant-pre-post-improvements-both-feedback-groups.md) — related

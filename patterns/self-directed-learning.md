@@ -15,7 +15,7 @@ grain_size: course
 # Self-Directed Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (10 for, 13 mixed, 2 against) · 34 studies (9 quant-synthesis, 8 causal, 8 review, 7 theoretical, 2 associational), `q1`–`q4` · 8 of 34 report an effect size · 16 claims rest on one study
+> **Evidence** · 25 claims (10 for, 13 mixed, 2 against) · 40 studies (14 causal, 9 quant-synthesis, 8 review, 7 theoretical, 2 associational), `q1`–`q4` · 10 of 40 report an effect size · 14 claims rest on one study
 
 ## Description and scope
 

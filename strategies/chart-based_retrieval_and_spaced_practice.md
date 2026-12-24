@@ -12,7 +12,7 @@ generated:
 # Chart-Based Retrieval and Spaced Practice
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 mixed) · 6 studies (3 review, 2 causal, 1 theoretical), `q1`–`q3` · 0 of 6 report an effect size
+> **Evidence** · 1 claim (1 mixed) · 9 studies (4 review, 3 causal, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 1 of 9 report an effect size
 
 ## Description
 A simple classroom exercise that doubles as a demonstration of the effectiveness of spaced practice. Learners copy a content chart from memory, highlight what they recalled, then complete the chart using notes or the textbook, highlighting the additions in a second color. The cycle repeats over several days, making learners' growing recall visible. A closing discussion compares this routine to cramming and prompts students to transfer the procedure to other subjects.

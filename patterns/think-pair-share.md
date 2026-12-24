@@ -15,7 +15,7 @@ grain_size: lesson
 # Think-Pair-Share
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 24 claims (11 for, 13 mixed) · 41 studies (16 causal, 11 review, 6 quant-synthesis, 2 associational, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 7 of 41 report an effect size · 14 claims rest on one study
+> **Evidence** · 24 claims (11 for, 13 mixed) · 42 studies (17 causal, 11 review, 6 quant-synthesis, 2 associational, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 8 of 42 report an effect size · 13 claims rest on one study
 
 ## Description and scope
 

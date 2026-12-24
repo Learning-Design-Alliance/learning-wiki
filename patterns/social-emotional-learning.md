@@ -22,7 +22,7 @@ sources:
 # Social Emotional Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 93 claims (61 for, 27 mixed, 5 against) · 90 studies (46 causal, 18 review, 16 quant-synthesis, 5 associational, 3 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 36 of 90 report an effect size · 78 claims rest on one study
+> **Evidence** · 93 claims (61 for, 27 mixed, 5 against) · 92 studies (46 causal, 18 quant-synthesis, 18 review, 5 associational, 3 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 38 of 92 report an effect size · 77 claims rest on one study
 
 ## Description and scope
 
@@ -406,7 +406,7 @@ Program or course — durable effects require multi-year implementation with sus
 # Responsive Classroom
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 5 claims (5 for) · 12 studies (4 causal, 4 review, 3 quant-synthesis, 1 theoretical), `q1`–`q4` · 3 of 12 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (4 for) · 4 studies (3 quant-synthesis, 1 associational), `q3`–`q4` · 3 of 4 report an effect size · 3 claims rest on one study
 
 ## Description
 Responsive Classroom (RC) is a research- and evidence-based social-emotional learning (SEL) approach for K–8 classrooms developed by the Northeast Foundation for Children. It treats social skills and academic learning as inseparable: teachers use structured routines — most notably the daily [Morning Meeting](../elements/check-in.md), rule creation with students, interactive modeling, academic choice, and positive teacher language — to build a caring classroom community in which academic engagement can flourish. The approach solves the problem of treating behavior management and instruction as separate systems by embedding relationship-building and self-regulation into the same daily structures that deliver content.

@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-22
 sources:
   - id: vincent-hoogerheide-2016
     resource: "https://doi.org/10.1007/s11251-015-9360-y"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q1` · `i3` large
-> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i3` Learning scores rose from 0.30 to 5.56 out of 12 between pretest and posttest after students studied one video modeling example, with no group that did not study a video (partial η² = .807). [→ Vincent Hoogerheide 2016](#vincent-hoogerheide-2016)

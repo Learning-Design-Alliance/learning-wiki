@@ -35,7 +35,7 @@ sources:
 # Character Education
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 34 claims (24 for, 9 mixed, 1 against) · 19 studies (5 causal, 5 theoretical, 4 quant-synthesis, 2 review, 2 associational, 1 qualitative), `q1`–`q4` · 6 of 19 report an effect size · 33 claims rest on one study
+> **Evidence** · 34 claims (24 for, 9 mixed, 1 against) · 25 studies (9 causal, 5 quant-synthesis, 5 theoretical, 3 associational, 2 review, 1 qualitative), `q1`–`q4` · 8 of 25 report an effect size · 31 claims rest on one study
 
 ## Conditional relationship
 
@@ -115,7 +115,7 @@ No claim in the wiki tests the integrated, schoolwide form against a separate co
 - [Building Decision Skills combined with service learning has potentially positive effects on knowledge, attitudes and values](../claims/bds-service-learning-potentially-positive-kav.md) [+M]: one quasi-experiment, 283 twelfth graders in an elective ethics-plus-service course against senior English classes; domain average 0.36, not statistically significant, rated potentially positive. Against service learning alone, the curriculum added only [ethical awareness and ethical perspective](../claims/bds-curriculum-adds-beyond-service-learning-alone.md) [~M], and there was [no significant effect on self-esteem, general social responsibility or anticipated community participation](../claims/bds-null-self-esteem-general-responsibility.md) [-M]. It supports pairing explicit ethical reasoning with action, and limits what service is expected to change.
 - [SEL programs improve social emotional skills](../claims/sel-programs-improve-social-emotional-skills.md) [+S]: two meta-analyses of universal programmes (213 K–12 school programmes; 63 early-childhood studies), with skill gains larger than gains in attitudes, behaviour or achievement; its table counts 8 distinct studies behind the claim and its narrower claims. Carried here from the neighbouring SEL family; it does not test moral or civic outcomes.
 - [Service learning experiences and in-class civic learning opportunities ... larger impact on commitment to civic participation](../claims/service-learning-and-in-class-civic-learning-strongest-predictors-civic-commitment.md) [+M]: a longitudinal survey of 3,805 students in 47 Chicago high schools, controlling for prior commitment; associational, so "impact" in its title is stronger than the design allows. [Experiencing civic community at home, in the neighborhood and at school](../claims/experiencing-civic-community-fosters-commitment.md) [+M] comes from the same study.
-- [Service-learning within integrated projects is associated with improvements in self-efficacy, self-esteem, social responsibility and community participation](../claims/service-learning-improves-civic-and-personal-outcomes.md) [+W]: the Naval et al. (2022) review reporting other studies second-hand, self-reported, no sample details; its table counts 3 distinct studies across it and its narrower claims. The Building Decision Skills null on self-esteem and general responsibility qualifies it.
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](../claims/service-learning-improves-civic-and-personal-outcomes.md) [+W]: the Naval et al. (2022) review reporting other studies second-hand, self-reported, no sample details; its table counts 3 distinct studies across it and its narrower claims. The Building Decision Skills null on self-esteem and general responsibility qualifies it.
 - The philosophical arguments: [a civic subject alone is insufficient](../claims/civic-subject-alone-insufficient.md) [+W] (Naval et al.); [moral knowledge is a product of moral inquiry](../claims/moral-knowledge-product-of-moral-inquiry.md) [+W], [didacticism critique and Dewey as a bridge](../claims/character-education-didacticism-critique-dewey-bridge.md) [+W] and [virtues have no fixed meaning outside situations](../claims/dewey-virtues-not-fixed-meaning.md) [~W] (Liu 2014, reading Dewey); [reflective methods must become habit, supported by social arrangements](../claims/reflective-methods-internalized-as-habit.md) [+W] ([Willower 1992](https://eric.ed.gov/?id=ED355669)). They give reasons for the integrated, situational form; none reports data.
 - [Kohlberg's dilemma discussion had a moderate to significant effect](../claims/dilemma-discussion-meta-analysis-moderate-effect.md) [+W]: a meta-analysis of 55 studies reported second-hand in Liu 2014, no effect size printed; it bears on moral reasoning, not behaviour.
 
@@ -124,7 +124,7 @@ Learners, programmes and outcomes differ across these claims (US elementary scho
 ## The evidence by question
 
 - *Do schoolwide character-education programmes change students' behaviour, and do they also move knowledge, attitudes, values and achievement?* [Positive Action has positive effects on elementary school students' behavior, with a WWC domain average effect size of 0.51 and an improvement index of +19 percentile points](../claims/positive-action-positive-effects-behavior.md) [+M]
-- *Does community-based or service learning change civic commitment, attitudes and self-reported growth?* [Service-learning within integrated projects is associated with improvements in students' self-efﬁcacy, self-esteem, social responsibility, and community participation](../claims/service-learning-improves-civic-and-personal-outcomes.md) [+W]
+- *Does community-based or service learning change civic commitment, attitudes and self-reported growth?* [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](../claims/service-learning-improves-civic-and-personal-outcomes.md) [+W]
 
 ## Further evidence, not yet read against this model
 
@@ -248,7 +248,7 @@ Character education goes beyond teaching a list of rules ("always tell the truth
 
 ## Claims
 
-- [Service-learning within integrated projects is associated with improvements in students' self-efﬁcacy, self-esteem, social responsibility, and community participation](../claims/service-learning-improves-civic-and-personal-outcomes.md) [+W]
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](../claims/service-learning-improves-civic-and-personal-outcomes.md) [+W]
 - [Civic Subject Alone Insufficient](../claims/civic-subject-alone-insufficient.md) [+M]
 - [Moral Knowledge Product Of Moral Inquiry](../claims/moral-knowledge-product-of-moral-inquiry.md) [+W]
 - [Character Education Didacticism Critique Dewey Bridge](../claims/character-education-didacticism-critique-dewey-bridge.md) [+W]

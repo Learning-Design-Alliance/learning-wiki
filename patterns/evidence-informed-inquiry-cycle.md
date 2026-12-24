@@ -14,7 +14,7 @@ grain_size: course
 # Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (10 for, 16 mixed, 1 against) · 18 studies (9 causal, 4 review, 3 design, 1 quant-synthesis, 1 qualitative), `q1`–`q3` · 1 of 18 report an effect size · 27 claims rest on one study
+> **Evidence** · 27 claims (10 for, 16 mixed, 1 against) · 21 studies (11 causal, 4 review, 3 design, 1 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q3` · 3 of 21 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 

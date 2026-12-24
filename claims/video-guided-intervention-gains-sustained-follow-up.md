@@ -9,7 +9,6 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-22
 sources:
   - id: asogwa-ud-2020
     resource: "https://doi.org/10.1097/MD.0000000000021054"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Treatment group participants reported significantly higher academic self-concept than care-as-usual controls at follow-up (t(48.56) = 10.898, P < .001), and the change in their scores between posttreatment and follow-up was not statistically significant (t(29) = −0.691, P = .50), which the authors read as sustained effects but which does not by itself show that scores did not decline. [→ Asogwa UD 2020](#asogwa-ud-2020)

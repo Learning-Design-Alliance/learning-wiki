@@ -9,7 +9,6 @@ id: multimedia-principle-improves-learning
 aliases: [multimedia-learning-more-effective-with-words-and-pictures, multimedia-principle, multimedia-words-plus-images-beat-words-alone, words-and-pictures-better-than-words-alone]
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-04
 sources:
   - id: seufert-et-al-2025
     resource: "https://doi.org/10.3389/fpsyg.2025.1480935"
@@ -35,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i0`–`i2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 Presenting words and corresponding pictures together produces better learning than words alone, because learners can use both verbal and visual channels to build integrated mental representations.
 
@@ -66,7 +65,7 @@ Adults (Experiment 1, N=207) and youth (Experiment 2, N=193) were each randomly 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do words with a relevant picture beat words alone?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **17 distinct studies** (8 causal, 6 review, 2 theoretical, 1 quant-synthesis), `q1`–`q4`, 6 of 17 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do words with a relevant picture beat words alone?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **25 distinct studies** (14 causal, 7 review, 2 theoretical, 2 quant-synthesis), `q1`–`q4`, 9 of 25 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -76,7 +75,12 @@ Adults (Experiment 1, N=207) and youth (Experiment 2, N=193) were each randomly 
 | [Hahn and Klein 2025](https://doi.org/10.3389/fpsyg.2025.1544764) | q2 · causal · r1 | i2 · d=0.40, which the authors call a small-sized effect | [Multiple representations improve learning](multiple-representations-improve-learning.md) (supports) |
 | [Rau 2017](https://doi.org/10.1007/s10648-016-9365-3) | q2 · review · r? | i? | [Multiple representations improve learning](multiple-representations-improve-learning.md) (supports) |
 | [Richard E. Mayer 2008](https://doi.org/10.1037/0003-066x.63.8.760) | q3 · theoretical · r3 | i3 | [Generative processing principles: words with pictures and conversational-style words impro](generative-processing-principles-mayer-2008.md) (supports) |
-| Alty 2002 | q3 · causal · r? | i? | [In one 37-student classroom experiment, learning scores differ across media combinations i](media-combinations-affect-recall-and-retention.md) (supports) |
+| [Pastore et al. 2019](https://doi.org/10.6025/jmpt/2019/10/2/49-59) | q3 · causal · r2 | i?; i3 · large effect across the six groups, eta squared = .18 for recall and .19 for transfer | [Generative processing principles: words with pictures and conversational-style words impro](generative-processing-principles-mayer-2008.md) (supports); [Learners score higher when words come with pictures than with words alone, as Dual Coding ](media-combinations-affect-recall-and-retention.md) (supports) |
+| [Kim & Lombardino 2019](https://doi.org/10.26803/ijlter.18.1.6) | q3 · causal · r2 | i? | [Generative processing principles: words with pictures and conversational-style words impro](generative-processing-principles-mayer-2008.md) (supports) |
+| [Zander et al. 2017](https://doi.org/10.3389/fpsyg.2017.02202) | q3 · causal · r1 | i1 · small effect favouring formal wording, d = 0.39 (transfer, not significant) | [Generative processing principles: words with pictures and conversational-style words impro](generative-processing-principles-mayer-2008.md) (supports) |
+| Kurt 2011 | q2 · causal · r1 | i? | [Generative processing principles: words with pictures and conversational-style words impro](generative-processing-principles-mayer-2008.md) (supports) |
+| Alty 2002 | q3 · causal · r? | i? | [Learners score higher when words come with pictures than with words alone, as Dual Coding ](media-combinations-affect-recall-and-retention.md) (supports) |
+| [Fenesi et al. 2015](https://doi.org/10.3389/fpsyg.2015.01076) | q3 · causal · r2 | i? | [Learners score higher when words come with pictures than with words alone, as Dual Coding ](media-combinations-affect-recall-and-retention.md) (supports) |
 | Kutbay 2020 | q2 · causal · r2 | i2 | [In all ten multimedia conditions, post-test electricity scores were higher than pre-test s](all-treatments-produced-significant-gains.md) (supports) |
 | [Guo et al. 2020](https://doi.org/10.1177/2332858420901696) | q4 · quant-synthesis · r2 | i1 · small-to-moderate effect, g=0.39 | [Adding relevant pictures or graphics to text improves learning from it, with a small poole](dual-coding-improves-learning.md) (supports) |
 | [Carney and Levin 2002](https://doi.org/10.1023/a:1013176309260) | q2 · review · r? | i? | [Adding relevant pictures or graphics to text improves learning from it, with a small poole](dual-coding-improves-learning.md) (supports) |
@@ -87,6 +91,9 @@ Adults (Experiment 1, N=207) and youth (Experiment 2, N=193) were each randomly 
 | Obikwelu 2013 | q1 · theoretical · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Slava Kalyuga 2010](https://doi.org/10.1007/s11251-009-9102-0) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Leonard Tetzlaff 2021](https://doi.org/10.1007/s10648-020-09570-w) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
+| [Sweller 2019](https://doi.org/10.1007/s10648-019-09465-5) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
+| [Tetzlaff et al. 2025](https://doi.org/10.1016/j.learninstruc.2025.102142) | q4 · quant-synthesis · r3 | i3 · large interaction effect, d = 0.971 | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
+| [Bichler et al. 2022](https://doi.org/10.1007/s11251-022-09579-4) | q3 · causal · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -149,7 +156,7 @@ Open questions include how the effect scales across media formats (static illust
 - [Hispanic adults valued culturally relevant visual design — bright colors, Hispanic representation, and realistic imagery — in lung cancer screening educational materials](culturally-relevant-visual-design-lcs-materials.md) — a narrower finding that bears on this claim
 - [Decorative Illustrations Do Not Improve Learning](seductive-details-effect.md) — related
 - [Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual coding explains the benefit is disputed](dual-coding-improves-learning.md) — a narrower finding that bears on this claim
-- [In one 37-student classroom experiment, learning scores differ across media combinations in the direction Dual Coding Theory predicts](media-combinations-affect-recall-and-retention.md) — a broader claim this one bears on
+- [Learners score higher when words come with pictures than with words alone, as Dual Coding Theory predicts, though one experiment found no gain for older adults](media-combinations-affect-recall-and-retention.md) — a broader claim this one bears on
 - [MLM-script presentations fall between the other two groups: above the Textbook group but below the MLM group, as multimedia learning theory predicts](mlm-script-intermediate-between-mlm-and-textbook.md) — a narrower finding that bears on this claim
 - [Cognitive Load Management](cognitive-load-management.md) — related
 - [Redundancy Effect Impairs Learning](redundancy-principle.md) — related

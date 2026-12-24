@@ -12,7 +12,7 @@ generated:
 # Question-based eLearning Design
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 16 studies (6 quant-synthesis, 3 causal, 3 review, 3 theoretical, 1 associational), `q1`–`q4` · 6 of 16 report an effect size
+> **Evidence** · 4 claims (3 for, 1 mixed) · 19 studies (7 quant-synthesis, 4 causal, 4 review, 3 theoretical, 1 associational), `q1`–`q4` · 7 of 19 report an effect size
 
 ## Description
 Question-based eLearning design replaces the traditional expository method with an inquiry-oriented one. Instead of presenting information as statements, the course poses questions — through realistic scenarios, concept-identification examples, or complex problems — and learners gather information to answer them. The question, not the content dump, becomes the organizing unit of the learning experience, promoting active exploration and critical thinking.

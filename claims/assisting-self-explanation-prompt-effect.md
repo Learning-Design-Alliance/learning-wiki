@@ -44,11 +44,13 @@ The authors' concluding interpretation of the three-condition experiment (open p
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Which kinds of self-explanation prompt produce the best explanations and learning?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Which kinds of self-explanation prompt produce the best explanations and learning?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Berthold 2009](https://doi.org/10.1007/s11251-008-9051-z) | q2 · causal · r? | i? | this claim; [Assisting self-explanation prompts particularly foster conceptual knowledge, an effect med](assisting-prompts-foster-conceptual-knowledge.md) (supports); [Both open and assisting self-explanation prompts foster procedural knowledge when learning](self-explanation-prompts-foster-procedural-knowledge.md) (qualifies) |
+| [Joo et al. 2020](https://doi.org/10.26803/ijlter.19.11.6) | q3 · causal · r2 | i1 · small effect of prompt level on immediate conceptual knowledge, partial eta squared .040 | [Assisting self-explanation prompts particularly foster conceptual knowledge, an effect med](assisting-prompts-foster-conceptual-knowledge.md) (supports) |
+| [Rexhäuser et al. 2026](https://doi.org/10.1007/s11412-026-09468-9) | q3 · causal · r2 | i? | [Assisting self-explanation prompts particularly foster conceptual knowledge, an effect med](assisting-prompts-foster-conceptual-knowledge.md) (supports) |
 | [Bethany Rittle-Johnson & Abbey M. Loehr 2017](https://doi.org/10.3758/s13423-016-1079-5) | q2 · review · r2 | i? | [Explanation prompts direct attention to targeted information and can reduce attention to o](explanation-prompts-redirect-attention-with-hidden-costs.md) (qualifies) |
 | [Renkl 2004](https://doi.org/10.1023/b:truc.0000021815.74806.f6) | q2 · causal · r? | i? | [No effect of fading on productive learning events including self-explanations was found in](fading-no-effect-productive-learning-events.md) (qualifies) |
 <!-- synthesis:end -->

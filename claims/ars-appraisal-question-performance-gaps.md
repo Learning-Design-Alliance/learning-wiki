@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: weak
 newest_evidence: 2016
-source_checked: 2026-12-22
 recheck_by: 2021
 sources:
   - id: pasarica-magdalena-2016
@@ -26,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2021**: baselines and conditions change
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: baselines and conditions change
 
 ## Subclaims
 `q1 i?` Only 2% of students correctly answered the question on the article's main purpose, while 96% correctly identified the comparison group and 86% the funding source. [→ Pasarica Magdalena 2016](#pasarica-magdalena-2016)

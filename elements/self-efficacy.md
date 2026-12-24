@@ -13,7 +13,7 @@ generated:
 # Self Efficacy
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 126 claims (76 for, 42 mixed, 8 against) · 109 studies (41 associational, 34 causal, 17 review, 8 quant-synthesis, 7 design, 2 qualitative), `q1`–`q4` · 32 of 109 report an effect size · 121 claims rest on one study
+> **Evidence** · 126 claims (76 for, 42 mixed, 8 against) · 110 studies (41 associational, 35 causal, 17 review, 8 quant-synthesis, 7 design, 2 qualitative), `q1`–`q4` · 32 of 110 report an effect size · 120 claims rest on one study
 
 ## Description
 Self efficacy is a learner's belief in their capability to succeed at a specific task or domain, not a general sense of self-worth. It functions as a proximal driver of learning: learners with higher efficacy set more ambitious goals, persist longer through difficulty, and recover faster from failure [Bandura, 1997]. Because it is domain-specific and malleable, it is a design target rather than a fixed learner trait.

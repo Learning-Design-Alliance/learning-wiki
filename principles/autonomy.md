@@ -42,7 +42,7 @@ sources:
 # Autonomy
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 90 claims (48 for, 39 mixed, 3 against) · 78 studies (21 causal, 17 associational, 14 review, 10 theoretical, 7 qualitative, 5 design, 4 quant-synthesis), `q1`–`q4` · 15 of 78 report an effect size · 82 claims rest on one study
+> **Evidence** · 90 claims (48 for, 39 mixed, 3 against) · 82 studies (25 causal, 17 associational, 14 review, 10 theoretical, 7 qualitative, 5 design, 4 quant-synthesis), `q1`–`q4` · 16 of 82 report an effect size · 80 claims rest on one study
 
 ## Conditional relationship
 
@@ -348,7 +348,7 @@ Autonomy is one of three basic psychological needs in [Self-Determination Theory
 # Learner Choice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 4 claims (1 for, 3 mixed) · 6 studies (2 review, 2 theoretical, 1 causal, 1 qualitative), `q1`–`q3` · 1 of 6 report an effect size · 2 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 4 studies (2 theoretical, 1 quant-synthesis, 1 review), `q1`–`q4` · 1 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 Learner choice is the principle of giving learners meaningful decisions about aspects of their learning, such as topic, format, sequence, pacing, strategy, or demonstration of understanding. The instructional value of choice comes from agency with purpose: when learners can make decisions that matter, they are more likely to experience ownership, motivation, and relevance. Effective choice is not unlimited freedom. It is bounded in ways that preserve learning goals, quality standards, and sufficient support.
@@ -418,7 +418,7 @@ Learner choice improves motivation and ownership when the options are meaningful
 # Balance teacher support with student control when designing constructivist language activities
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 4 studies (2 theoretical, 1 quant-synthesis, 1 review), `q1`–`q4` · 1 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends that teachers create structures offering support while leaving learners a degree of control, so activities remain guided but personalizable. The authors state: "The challenge for the teacher is to create a structure that offers the students the support they need while enabling them to exercise a degree of control over their work and learning." This principle operationalizes reactive autonomy in concrete task design, from preliminary e-mail tasks to the staged video project.
@@ -458,7 +458,7 @@ The article recommends that teachers create structures offering support while le
 # Provide student choice to build ownership and self-efficacy in maker education
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 for) · 3 studies (1 quant-synthesis, 1 review, 1 theoretical), `q1`–`q4` · 1 of 3 report an effect size
+> **Evidence** · 5 claims (3 for, 2 mixed) · 4 studies (2 theoretical, 1 quant-synthesis, 1 review), `q1`–`q4` · 1 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 Student choice is identified as a common theme in maker education best practice: student interests and passions should shape the makerspace, the tools available, and the types of projects selected. The paper states that "One of the goals of maker education is increased student ownership and self-efficacy, and providing student choice encourages this."
@@ -498,7 +498,7 @@ Student choice is identified as a common theme in maker education best practice:
 # Design engagement into online units through tasks that are public, social, and student-directed, releasing responsibility and ownership of learning to students
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 4 studies (2 theoretical, 1 quant-synthesis, 1 review), `q1`–`q4` · 1 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The article found the discussion-group assessment effective because it "was public (meaning that students could access each other’s assessment work), social (directing students explicitly to engage with each other and to share their own experiences and beliefs), and student-directed". This provides evidence for releasing responsibility and ownership of learning to students, and supports Leong's proposal that engagement can be enhanced through greater student control. Unit designers should build these properties into tasks and assessment rather than blaming students for disengagement.
@@ -537,7 +537,7 @@ The article found the discussion-group assessment effective because it "was publ
 # Persistent Autonomy Support During Resistance
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 4 studies (1 quant-synthesis, 1 review, 1 associational, 1 theoretical), `q1`–`q4` · 2 of 4 report an effect size · 1 claim rests on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 4 studies (2 theoretical, 1 quant-synthesis, 1 review), `q1`–`q4` · 1 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 A dynamic-systems analysis of one-on-one instrumental music lessons found that teacher-student pairs settle into self-reinforcing interaction patterns ("attractor states") over many sessions: a teacher who responds to a low-autonomy student by becoming more directive tends to see the student become even less autonomous, entrenching a suboptimal teacher-led pattern, while a teacher who keeps offering autonomy support even through early student resistance can — over many sessions, not immediately — see the dyad shift into a "flow" state combining high engagement, contingent scaffolding, and student initiative. A related finding sets a boundary condition: an abrupt, large increase in autonomy support (e.g., suddenly asking a previously low-autonomy student to make all the choices) tends to fail and the dyad reverts to its prior pattern, because the shift is too far outside the dyad's established zone of interaction to be sustained. The implication is that autonomy support should be offered persistently and incrementally, not withheld until a student demonstrates readiness, and not introduced as a sudden large change.
@@ -583,7 +583,7 @@ A dynamic-systems analysis of one-on-one instrumental music lessons found that t
 # Authoring constraints should encourage goal-directed creation without being so restrictive that creators feel unable to make what they want.
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 4 studies (2 theoretical, 1 quant-synthesis, 1 review), `q1`–`q4` · 1 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 This principle holds that constraints in level editors should steer creators toward operating with an end-goal in mind while preserving enough freedom to avoid disengagement. The article states the editor constraints "are meant to encourage players to operate" with an end-goal in mind, while cautioning that students may find constraints too restrictive, which risks disengagement.

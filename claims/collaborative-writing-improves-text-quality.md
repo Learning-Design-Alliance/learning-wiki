@@ -76,7 +76,7 @@ Twenty-eight 10- and 11-year-olds in one mixed-ability class were all trained in
 
 - [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 
-- [In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies](peer-feedback-improves-writing.md) — the general claim this finding bears on, with the studies behind it
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — the general claim this finding bears on, with the studies behind it
 
 - [Collaborative learning improves outcomes.](collaborative-learning-improves-outcomes.md) — the broader claim that structured peer collaboration raises achievement, of which collaborative writing is a specific case
 - [Authentic audiences improve student work.](authentic-audiences-improve-student-work.md) — a co-writer is an immediate, authentic audience, one proposed mechanism for quality gains

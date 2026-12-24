@@ -49,7 +49,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 theoretical `r3`, 1 review `r2`, 1 qualitative `r1` · `q1`–`q2`
-> **Currency** · newest study 2026 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 
@@ -291,7 +291,7 @@ The trial itself (Bastani et al. 2025, PNAS) tested students in the closing, clo
 - [In a small randomised study in two master's courses, showing students GPT-4o's answers to multiple-choice questions had no significant effect on their scores](gpt-output-effect-depends-on-prior-knowledge-and-domain.md) — related
 - [Feedback source (human tutor vs GPT-4) had no significant effect on ENL students' posttest writing scores](feedback-source-no-posttest-effect-enl.md) — related
 - [Unfettered GPT-4 access during practice harms subsequent unassisted exam performance in high school mathematics](gpt-base-harms-unassisted-exam-performance.md) — possibly the same claim (merge candidate)
-- [Students revising a programming lab exam with instructor feedback raised their scores more than students revising with ChatGPT feedback, after controlling for midterm scores](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — related
+- [In one small programming course, instructor feedback improved lab scores more than AI feedback; trials in other subjects find a teacher advantage on some outcomes and equivalence on others](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — related
 - [The regulated 'think first, ChatGPT later' group outperformed both other groups in independent originality on the unassisted task despite no assisted-task advantage](regulated-ai-outperforms-independent-originality.md) — related
 - [The tutor-access learning gain was concentrated in conceptual depth of written answers rather than multiple-choice scores](tutor-gain-concentrated-in-written-reasoning-depth.md) — related
 - [First-semester maintenance trainees showed no transfer from computer-aided to unaided simple fault diagnosis, unlike fourth-semester trainees in a separate experiment, but aided practice later sped their work on a more complex task](trainee-experience-moderates-aiding-transfer.md) — related

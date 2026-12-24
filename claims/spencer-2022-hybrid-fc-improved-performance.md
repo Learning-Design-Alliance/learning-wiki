@@ -9,7 +9,6 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-11
 sources:
   - id: yan-shen-2025
     resource: "https://doi.org/10.1007/s11423-025-10485-y"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In Spencer et al.'s (2022) college calculus course, student learning performance and perceptions were significantly better in the FC format than in the traditional lecture format; how students came to be in each format is not stated in this account. [→ Yan Shen 2025](#yan-shen-2025)

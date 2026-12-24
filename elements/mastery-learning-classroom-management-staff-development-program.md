@@ -17,7 +17,7 @@ sources:
 # Mastery learning and classroom management staff development program for secondary mathematics teachers
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 4 studies (3 causal, 1 quant-synthesis), `q2`–`q3` · 1 of 4 report an effect size · 2 claims rest on one study
 
 ## Description
 A staff development program combining mastery learning principles with research-based classroom management strategies, delivered to 21 volunteer high school mathematics teachers randomly assigned by school to treatment. It included "a five-day summer seminar, three monthly follow-up sessionsduring the first semester of the following academic year, peer observations and coaching,and an administrators' seminar." Participants designed formative tests, corrective and enrichment activities, and exchanged teaching ideas in team planning and peer observations. An administrators' seminar drew on effective-schools research to build support.
@@ -39,7 +39,7 @@ A staff development program combining mastery learning principles with research-
 
 ## Claims
 
-- [Teachers trained in mastery learning reported covering as much material as in prior years, contradicting the Robin Hood contention](../claims/mastery-learning-did-not-slow-pace-or-scope.md) [+W]
+- [Teachers trained in mastery learning reported covering as much material as in prior years, though other studies found mastery classes took longer or spent more days on tests](../claims/mastery-learning-did-not-slow-pace-or-scope.md) [+W]
 - [Student off-task behavior is lower in trained teachers' classrooms than in control classrooms after adjusting for baseline off-task rates](../claims/off-task-behavior-declines-after-training.md) [+W]
 - [Trained teachers allocated about 20 percent of class time to the feedback-corrective/enrichment loop after staff development, having devoted virtually none before](../claims/training-increases-feedback-corrective-loop-time.md) [+W]
 

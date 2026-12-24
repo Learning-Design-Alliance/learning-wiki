@@ -13,7 +13,7 @@ generated:
 # Worked Examples
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 46 claims (24 for, 17 mixed, 5 against) · 52 studies (29 causal, 12 review, 5 theoretical, 4 quant-synthesis, 1 associational, 1 design), `q1`–`q4` · 13 of 52 report an effect size · 34 claims rest on one study
+> **Evidence** · 46 claims (24 for, 17 mixed, 5 against) · 55 studies (31 causal, 12 review, 5 quant-synthesis, 5 theoretical, 1 associational, 1 design), `q1`–`q4` · 14 of 55 report an effect size · 32 claims rest on one study
 
 ## Description
 Worked examples are the element in which learners study complete or partial solutions before attempting similar problems independently.

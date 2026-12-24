@@ -9,7 +9,6 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-12-05
 sources:
   - id: gómez-argüelles-2019
     resource: "https://doi.org/10.15446/profile.v21n1.69508"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q1`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Most participants reported not interrupting students and correcting later, mostly at the end of class, driven by discomfort and beliefs about intimidation; only one of six used immediate OCF. [→ Gómez Argüelles 2019](#gomez-arguelles-2019)

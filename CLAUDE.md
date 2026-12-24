@@ -82,9 +82,26 @@ work is done, not that the check is broken.
   is not listed again; `--include-judged` shows them. Every batch judges its new pairs, so the
   count stays near zero. It is reported, not lint-failing, on purpose.
 
-- **A simulator discovery enters the wiki as a principle flagged as a hypothesis, and nothing else of the
-  simulator does** (maintainer, 2026-11-27). The learning-graph simulator (LearnerSim, the `learnersim` repository, formerly `learning-simulator`) keeps its simulation index,
-  configurations and ensemble results in its own repository. A pattern it finds is written here as a
+- **Two things of the simulator may enter the wiki: a discovery with no page of its own, written as a
+  principle flagged as a hypothesis, and one labelled line on an existing page** (maintainer, 2026-11-27;
+  changed 2026-12-23). The rule of 2026-11-27 allowed the hypothesis page "and nothing else of the simulator
+  does". On 2026-12-23 the maintainer added the line: "Yes, allow the labeled simulator line on wiki pages".
+  This wiki is the one place design guidance is kept; the simulator's site links here and gives none of its own.
+  The learning-graph simulator (LearnerSim, the `learnersim` repository, formerly `learning-simulator`) keeps its
+  simulation index, configurations and ensemble results in its own repository.
+  **The labelled line** says what the simulator predicts on a page that already exists, whether or not it
+  agrees with the page:
+  `> **Simulator prediction** · agrees with this page · LearnerSim [X.Y.Z](https://github.com/Learning-Design-Alliance/LearnerSim/tree/vX.Y.Z) predicts that <direction only>, in NN% of its plausible settings. A model's prediction, not evidence: it changes no marker or rating on this page.`
+  or `disagrees with this page`; a disagreement is written, never left out. NN% is the share of the simulator's plausible
+  settings that give that prediction, as printed in a tagged release whose research release is public; a
+  prediction read at the default settings alone gets no line. **It is never counted as evidence and never moves a
+  marker or a rating.** It cites no claim, DOI or effect size, is a paragraph of its own outside the sections that
+  hold evidence, and there is at most one a page, on principles, patterns, elements and strategies only.
+  `scripts/simulator_line_lib.py` defines it (`line()` writes it), `lint.py --type simulator_lines` refuses any
+  other form or any other mention of the simulator on those pages, and `scripts/test_simulator_line.py` (in CI) runs the
+  evidence tools with and without it and fails if any output differs. A tool that hands a page to a model
+  to read its evidence calls `strip()` first.
+  **The hypothesis page**: a pattern the simulator finds that no page covers is written here as a
   principle page carrying `hypothesis: simulated`, `hypothesis_status` (open / under-test / supported /
   refuted), `simulated_by: <repo>@<version>` (the simulator tag anyone can check out) and `proposed_study` (the simulator's `experiment` issue,
   or `pending`), with a second banner line saying it is a model prediction. The study that would test it

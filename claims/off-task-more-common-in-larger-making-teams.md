@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-12-05
 sources:
   - id: riikonen-2020
     resource: "https://doi.org/10.1007/s11412-020-09330-6"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` On visual analysis, the authors judged that off-task activity appeared more common in the 6–7-member teams (Moon, UrPo, Plant) than in the compact Bike and MGG teams, though by Table 3 only UrPo and Plant exceeded both compact teams (Moon 5.7% vs MGG 16.9%); the larger teams also had problems engaging all members consistently. [→ Riikonen 2020](#riikonen-2020)
@@ -49,7 +48,7 @@ Visual analysis of the teams' Making-Process-Rugs in Fig. 1, a hedges-level obse
 - [Student teams differed markedly in their application of computer engineering and product design practices and in their share of off-task activity](claim-team-variation-off-task.md) — related
 - [In seventh-grade teams' collaborative making, talk and work with materials were intertwined, an editorial reports of a qualitative study](making-team-success-coordination-entanglement.md) — related
 - [A shared epistemic object let a team with substantial off-task time (UrPo) still complete a successful co-invention](shared-object-regrouping-after-off-task.md) — related
-- [Type of interdependence shifts the nature of interactions: no-structure groups show the most cognitive interactions, role groups the most group processing, and reward groups the most off-task behavior](interdependence-type-shifts-interaction-nature.md) — related
+- [In one online experiment, groups without structured interdependence had the most cognitive interactions, role groups the most group processing and reward groups the most off-task behavior](interdependence-type-shifts-interaction-nature.md) — related
 - [In this inquiry, student pairs work better than groups of three because larger groups risk disengaging members](pairs-better-than-triads-in-stellar-inquiry.md) — a broader claim this one bears on
 - [Teams performing best under crisis stress show brief, simple communication patterns: fewer interacting members and short phrases instead of complex interactions](brief-simple-interaction-patterns-best-under-crisis.md) — a broader claim this one bears on
 - [Group 3 had no off-topic interactions among members during the entire activity, suggesting it may not be actively developing as a community](group3-no-off-topic-community.md) — related

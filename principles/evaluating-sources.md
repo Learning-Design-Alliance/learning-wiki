@@ -18,7 +18,7 @@ sources:
 # Evaluating Sources
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 14 claims (7 for, 7 mixed) · 30 studies (14 causal, 5 review, 3 quant-synthesis, 3 qualitative, 3 theoretical, 1 associational, 1 design), `q1`–`q4` · 2 of 30 report an effect size · 7 claims rest on one study
+> **Evidence** · 14 claims (7 for, 7 mixed) · 37 studies (19 causal, 6 review, 4 quant-synthesis, 3 qualitative, 3 theoretical, 1 associational, 1 design), `q1`–`q4` · 5 of 37 report an effect size · 5 claims rest on one study
 
 ## Conditional relationship
 
@@ -105,7 +105,7 @@ Claims the earlier page cited that are not used in the model above, and neighbou
 
 - [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+M] — high-school writing revision and a theoretical chapter; the earlier page cited it for giving novices explicit evaluation routines rather than "use credible sources". A neighbouring finding about goal setting, carried to this skill; verification status not recorded here.
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [+M] — one narrative review of goal-setting research, mostly in work settings; the earlier page cited it for making credibility criteria explicit. Its marker was `[+S]`, above the claim's cap (one study, `q2`), and is lowered here to `[+M]`. Bears on source evaluation only by analogy.
-- [The problem-based group achieved significantly larger content-knowledge gains, while the simulation group made no knowledge gains](../claims/problem-based-larger-knowledge-gains.md) [~M], [The participatory simulation group achieved significantly larger application gains than the problem-based group](../claims/simulation-larger-application-gains.md) [~M] and [The participatory simulation group showed significantly larger overall (combined knowledge and application) gains than the problem-based group after four weeks](../claims/simulation-larger-overall-il-gains.md) [~M] — one randomised trial with 54 seventh and eighth graders comparing two four-week methods of teaching information problem-solving; knowledge and application gains went in opposite directions. It concerns information literacy broadly, not source credibility, and suggests scoring knowledge of criteria and their application separately.
+- [In one study of seventh and eighth graders, a problem-based group gained significantly more content knowledge than a simulation group, which made no knowledge gains](../claims/problem-based-larger-knowledge-gains.md) [~M], [The participatory simulation group achieved significantly larger application gains than the problem-based group](../claims/simulation-larger-application-gains.md) [~M] and [The participatory simulation group showed significantly larger overall (combined knowledge and application) gains than the problem-based group after four weeks](../claims/simulation-larger-overall-il-gains.md) [~M] — one randomised trial with 54 seventh and eighth graders comparing two four-week methods of teaching information problem-solving; knowledge and application gains went in opposite directions. It concerns information literacy broadly, not source credibility, and suggests scoring knowledge of criteria and their application separately.
 
 ## Objective and learner-valued goal
 

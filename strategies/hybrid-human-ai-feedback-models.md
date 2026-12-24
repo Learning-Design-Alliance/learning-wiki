@@ -17,7 +17,7 @@ sources:
 # Use hybrid human–AI feedback models that combine AI's and instructors' complementary strengths
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 against) · 4 studies (1 causal, 1 associational, 1 qualitative, 1 design), `q2`–`q3` · 0 of 4 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 against) · 7 studies (4 causal, 1 associational, 1 qualitative, 1 design), `q2`–`q3` · 2 of 7 report an effect size · 5 claims rest on one study
 
 ## Description
 The authors propose hybrid feedback models enabling human–AI collaboration in feedback provision, described as "a promising avenue for a scalable yet effective feedback practice." Two approaches are outlined: AI provides an initial round of feedback that instructors then review and enrich, or AI handles specific aspects such as syntax errors and formatting while instructors provide higher-order feedback on program logic and code efficiency.
@@ -42,7 +42,7 @@ The authors propose hybrid feedback models enabling human–AI collaboration in 
 - [Business Writing students valued AI feedback for higher-order and sentence-level comments but found it sometimes too general, while appreciating peers' contextual knowledge](../claims/business-writing-students-value-ai-feedback-but-find-it-general.md) [+W]
 - [Students bound their reliance on AI feedback and advocate a hybrid model assigning AI broad language concerns and instructors individualized relational guidance](../claims/bounded-reliance-hybrid-feedback-preference.md) [+W]
 - [Both instructor and AI-generated feedback were perceived positively, with instructor feedback rated higher descriptively on all four perception dimensions](../claims/both-feedback-types-perceived-positively.md) [+W]
-- [Students revising a programming lab exam with instructor feedback raised their scores more than students revising with ChatGPT feedback, after controlling for midterm scores](../claims/instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) [-W]
+- [In one small programming course, instructor feedback improved lab scores more than AI feedback; trials in other subjects find a teacher advantage on some outcomes and equivalence on others](../claims/instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) [-W]
 - [Students perceived instructor feedback as significantly more useful than AI-generated feedback, with no significant differences on fairness, developmental value or encouragement](../claims/instructor-feedback-perceived-more-useful-than-ai-feedback.md) [+W]
 
 ## Related Strategies

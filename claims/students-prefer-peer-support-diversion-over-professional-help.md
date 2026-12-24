@@ -9,7 +9,6 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-05
 recheck_by: 2031
 sources:
   - id: zhang-2026
@@ -26,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
 `q1 i?` Of the coded answers about which support is effective, 26.7% named emotional support, 25.0% distraction, 17.0% help with solving the problem, 12.7% professional help and 5.3% self-regulation. [→ Zhang 2026](#zhang-2026)

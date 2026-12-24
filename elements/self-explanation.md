@@ -18,7 +18,7 @@ sources:
 # Self-Explanation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 23 claims (13 for, 9 mixed, 1 against) · 19 studies (13 causal, 3 associational, 2 quant-synthesis, 1 review), `q1`–`q4` · 5 of 19 report an effect size · 22 claims rest on one study
+> **Evidence** · 23 claims (13 for, 9 mixed, 1 against) · 20 studies (14 causal, 3 associational, 2 quant-synthesis, 1 review), `q1`–`q4` · 7 of 20 report an effect size · 20 claims rest on one study
 
 ## Description
 Self-explanation is the element in which learners explain to themselves why something is true, why a step works, or how a solution fits the problem. It is useful when the goal is to deepen understanding beyond surface completion.

@@ -13,7 +13,7 @@ generated:
 # Hypertext Navigation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 12 claims (3 for, 6 mixed, 3 against) · 23 studies (13 causal, 6 review, 2 associational, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 3 of 23 report an effect size · 9 claims rest on one study
+> **Evidence** · 12 claims (3 for, 6 mixed, 3 against) · 26 studies (14 causal, 7 review, 2 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 4 of 26 report an effect size · 9 claims rest on one study
 
 ## Description
 Hypertext navigation presents content as a network of linked nodes — pages, sections, or media objects — that learners traverse in an order they choose, rather than as a fixed linear sequence. The learner controls both the path and the pace, constructing their own route through the material.

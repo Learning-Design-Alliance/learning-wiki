@@ -15,7 +15,7 @@ grain_size: unit
 # Epistemic Games
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 19 claims (6 for, 13 mixed) · 17 studies (4 quant-synthesis, 4 qualitative, 3 theoretical, 2 review, 2 design, 1 causal, 1 associational), `q1`–`q4` · 4 of 17 report an effect size · 17 claims rest on one study
+> **Evidence** · 19 claims (6 for, 13 mixed) · 19 studies (6 quant-synthesis, 4 qualitative, 3 theoretical, 2 review, 2 design, 1 causal, 1 associational), `q1`–`q4` · 6 of 19 report an effect size · 16 claims rest on one study
 
 ## Description and scope
 

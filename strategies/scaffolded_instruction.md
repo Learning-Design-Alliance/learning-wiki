@@ -12,7 +12,7 @@ generated:
 # Scaffolded Instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (5 for, 3 mixed) · 25 studies (10 causal, 5 review, 4 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 3 of 25 report an effect size · 1 claim rests on one study
+> **Evidence** · 8 claims (5 for, 3 mixed) · 30 studies (13 causal, 6 review, 5 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 4 of 30 report an effect size
 
 ## Description
 Scaffolded instruction provides temporary, adjustable support — hints, prompts, task structuring, worked models, or coaching — that enables learners to perform a task they could not yet complete independently, followed by systematic withdrawal of that support as competence grows. The term originates in Wood, Bruner, and Ross's (1976) study of adult tutoring, where effective tutors controlled task difficulty, marked relevant features, and modeled solutions only as needed. The metaphor implies both construction (the scaffold enables work at a height the learner cannot yet reach) and removal (it is dismantled, not left in place).

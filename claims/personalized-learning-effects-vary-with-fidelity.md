@@ -1,13 +1,13 @@
 ---
 type: claim
-title: Personalized Learning Effects Vary With Fidelity
+title: "One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship"
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: personalized-learning-effects-vary-with-fidelity
 evidence_strength: weak
-newest_evidence: 2017
+newest_evidence: 2026
 sources:
   - id: pane-et-al-2017
     resource: "https://doi.org/10.7249/rr2042"
@@ -18,19 +18,39 @@ sources:
     n: ~40 Next Generation Learning Challenges (NGLC) schools; 5,539 students (math) / 5,474 students (reading), 2014–15
     kind: causal
     rigour: 2
+  - id: gegenheimer-et-al-2024
+    resource: "https://eric.ed.gov/?id=ED660630"
+    title: "Gegenheimer, K., Kim, D., & Duffy, M. (2024). *Personalized, competency-based learning in Arizona: A preliminary report on implementation and student outcomes*. Research for Action. [https://eric.ed.gov/?id=ED660630](https://eric.ed.gov/?id=ED660630)"
+    author: "Gegenheimer, K., Kim, D., & Duffy, M."
+    q: 2
+    i: 0
+    n: 70 schools in four Arizona districts
+    kind: associational
+    rigour: 1
+  - id: eames-et-al-2026
+    resource: "https://doi.org/10.1073/pnas.2507708123"
+    title: "Eames, T., Brunskill, E., Yamkovenko, B., Weatherholtz, K., & Oreopoulos, P. (2026). Computer-assisted learning in the real world: How Khan Academy influences student math learning. *Proceedings of the National Academy of Sciences, 123*(1), e2507708123. [https://doi.org/10.1073/pnas.2507708123](https://doi.org/10.1073/pnas.2507708123)"
+    author: "Eames, T., Brunskill, E., Yamkovenko, B., Weatherholtz, K., & Oreopoulos, P."
+    q: 2
+    i: 0
+    n: 214,000 students of 11,000 teachers
+    kind: causal
+    rigour: 2
 ---
 
-# Personalized Learning Effects Vary With Fidelity
+# One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i0` negligible · n=~40 Next Generation Learning Challenges (NGLC) schools; 5,539 students (math) / 5,474 students (reading), 2014–15
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 3 studies · 2 causal `r2`, 1 associational `r1` · `q2` · `i0` negligible
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 The measured benefits of personalized learning depend heavily on how faithfully a program is implemented — effects observed in efficacy trials often shrink or disappear when implementation drifts from the intended design.
 
 ## Subclaims
 
 `q2 i0` Across a national sample of schools implementing personalized-learning (PL) practices, achievement effects were small overall and appeared to track how fully and how long PL was implemented: schools with more-extensive, longer-running implementation (charter schools, and schools in their second year) showed larger gains than schools with lower reported implementation (district schools, first-year schools), though the authors call this pattern suggestive rather than confirmed. [→ Pane et al. 2017](#pane-et-al-2017)
+`q2 i0` Across Arizona schools adopting personalized, competency-based learning, reported implementation was not clearly related to test results. [→ Gegenheimer et al. 2024](#gegenheimer-et-al-2024)
+`q2 i0` With one individualised mathematics practice platform, small gains grew with hours of use and with how efficiently classes used it. [→ Eames et al. 2026](#eames-et-al-2026)
 
 ## Evidence
 
@@ -42,14 +62,36 @@ Pane, J. F., Steiner, E. D., Baird, M. D., Hamilton, L. S., & Pane, J. D. (2017)
 
 RAND matched students in NGLC schools implementing PL practices (adaptive software, data-driven grouping, flexible pacing, competency-based progression) to virtual comparison groups built from national norm-referenced test data, and also surveyed teachers/students on the extent to which PL practices were actually delivered. Overall one-year effects were small (+0.09 SD math, statistically significant; +0.07 SD reading, not significant). Effects differed by how much PL was implemented: charter schools, which reported implementing PL practices more fully, showed effects near +0.10 SD in both subjects, while district schools — which implemented PL to a lesser reported extent — showed about half that effect in math and a near-zero effect in reading. Schools with two years of exposure showed larger cumulative gains than schools in their first year, which the authors read as PL systems "requir[ing] some experience before operating at their fullest potential." The report is explicit that the implementation-effect link rests on self-reported survey data, a small district-school subsample (9 of 40 schools), and cannot rule out confounds, so it frames the relationship as suggestive, not confirmed.
 
+### Gegenheimer et al. 2024
+
+Gegenheimer, K., Kim, D., & Duffy, M. (2024). *Personalized, competency-based learning in Arizona: A preliminary report on implementation and student outcomes*. Research for Action. [https://eric.ed.gov/?id=ED660630](https://eric.ed.gov/?id=ED660630)
+
+`q2 · school-level correlations inside an evaluation with matched comparison schools` · `i0 · correlations generally less than a tenth of a point` · `n=70 schools in four Arizona districts` · `associational · r1`
+
+Four Arizona districts adopted personalized, competency-based learning, and 70 of their schools were compared with matched schools. The authors also asked whether schools where students and teachers reported fuller implementation had better mathematics and English results in 2022 and 2023. The correlations went in both directions and were generally less than a tenth of a point. The authors warn that few people answered the surveys in many schools and that it was early in the work, with the pandemic in between.
+
+> "Similarly, we do not find evidence of a relationship between students’ and teachers’ perceived implementation levels and student outcomes."
+
+### Eames et al. 2026
+
+Eames, T., Brunskill, E., Yamkovenko, B., Weatherholtz, K., & Oreopoulos, P. (2026). Computer-assisted learning in the real world: How Khan Academy influences student math learning. *Proceedings of the National Academy of Sciences, 123*(1), e2507708123. [https://doi.org/10.1073/pnas.2507708123](https://doi.org/10.1073/pnas.2507708123)
+
+`q2 · three-year panel comparing years within the same teachers` · `i0 · projected +0.085 SD at the recommended 18 hours a year` · `n=214,000 students of 11,000 teachers` · `causal · r2`
+
+This panel followed 214,000 students in school districts that licensed a Khan Academy program giving each student individual mathematics practice. Comparing years in which the same teacher used it more or less, each extra hour a year raised mathematics scores by 0.0047 SD. That projects to 0.031 SD at the average use of 6.6 hours and 0.085 SD at the recommended 18 hours. An hour was worth more in classes that mastered more skills per hour (0.0086 against 0.0026 SD). It measures use of one practice platform, not how faithfully a school carried out personalized learning.
+
+> "The estimated impact of an additional CAL usage hour is +0.0026 SD when the teacher’s skills-per-hour rate is below the median, but +0.0086 when above the median."
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*What makes an adaptive design fail in practice?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (1 causal, 1 associational, 1 review, 1 design), `q1`–`q2`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*What makes an adaptive design fail in practice?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **6 distinct studies** (2 causal, 2 associational, 1 review, 1 design), `q1`–`q2`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Pane et al. 2017](https://doi.org/10.7249/rr2042) | q2 · causal · r2 | i0 · negligible-to-small, overall effect size 0.09 SD (math, sig.) / 0.07 SD (reading, n.s.) | this claim |
+| Gegenheimer et al. 2024 | q2 · associational · r1 | i0 · correlations generally less than a tenth of a point | this claim |
+| [Eames et al. 2026](https://doi.org/10.1073/pnas.2507708123) | q2 · causal · r2 | i0 · projected +0.085 SD at the recommended 18 hours a year | this claim |
 | Constantakis 2016 | q2 · associational · r1 | i? | [Adult education programs used product-generated learner data minimally, mostly tracking us](adult-ed-minimal-learner-data-use.md) (supports) |
 | [Tripathi 2026](https://doi.org/10.48550/arxiv.2605.21962) | q1 · review · r2 | i? | [An analytical chapter identifies reward hacking, engagement optimization over learning, an](rl-reward-misalignment-failure-modes.md) (supports) |
 | [Haley Noh 2026](https://doi.org/10.48550/arxiv.2605.21613) | q2 · design · r2 | i? | [In simulated mastery learning, system constraints left most other task-selection strategie](constraints-selectively-affect-inefficient-strategies.md) (qualifies) |
@@ -69,13 +111,15 @@ RAND matched students in NGLC schools implementing PL practices (adaptive softwa
 
 <!-- deprecated (2026-10-05, stale: entries had been added): **Open questions.** Because this page currently has no catalogued evidence entries, the specific magnitude of fidelity effects for personalized learning is not yet established in this wiki. -->
 
+The two evaluations of whole-school personalized learning do not agree. Pane et al. (2017) saw larger effects where implementation was reported as fuller and called this suggestive. Gegenheimer et al. (2024) found no clear relationship, with weak survey data. Eames et al. (2026) show that more use, and more productive use, goes with larger gains, but for a single mathematics practice platform. Fidelity was self-reported in both evaluations.
+
 ## Related Claims
 
 - [A systematic literature review of intelligent tutoring systems asserts, citing one source, that students in personalized learning environments outperform peers in standardized settings](personalized-learning-outperforms-standardized-settings.md) — the general claim this finding bears on, with the studies behind it
 
 - [Gatekeeper course completion rates were slightly lower for CBE participants than for comparison students, and credential completion differences varied by college](cbe-gatekeeper-completion-lower-than-comparison.md) — the general claim this finding bears on, with the studies behind it
 
-- [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — the technology-mediated subset of personalization, where dosage and usage patterns are key fidelity variables
 - [Blended learning improves outcomes](blended-learning-improves-outcomes.md) — another multi-component model whose effects hinge on how the blend is actually enacted
@@ -108,3 +152,6 @@ RAND matched students in NGLC schools implementing PL practices (adaptive softwa
 - [Effect-size magnitude for pre-test to post-test changes was larger for the Mixtures unit than the Variables unit, while implementation measured from student notebooks was higher for Mixtures than Variables](effect-size-varies-with-unit-implementation.md) — a narrower finding that bears on this claim
 - [Insufficient data exist to identify which components of digital education interventions drive the greatest learning gains](insufficient-data-digital-education-active-components.md) — related
 - [Comparing blended learning outcomes without considering the implementation processes that produced them is problematic](outcomes-without-process-problematic.md) — related
+- [Math gains from the CAL program occur in classrooms with at least an average of 35 minutes of practice per week](cal-gains-require-35-minutes-weekly-practice.md) — dosage of the same practice platform in field experiments, sharing an author with Eames et al. 2026
+- [Well-implemented community schools improve attendance, behavior, engagement, and academic outcomes, with longer and more sustained implementation associated with more significant outcomes](community-schools-implementation-strength-related-to-outcomes.md) — the same kind of claim for another whole-school model
+- [Meeting four or more implementation fidelity criteria is associated with course grades about 0.24 points higher than expected, a 0.58 grade-point swing versus meeting only two criteria.](implementation-fidelity-grade-residuals.md) — fidelity to a courseware model and course grades

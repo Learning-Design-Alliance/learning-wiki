@@ -18,7 +18,7 @@ sources:
 # Peer Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 29 claims (15 for, 13 mixed, 1 against) · 26 studies (9 causal, 7 associational, 3 quant-synthesis, 3 design, 2 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 6 of 26 report an effect size · 25 claims rest on one study
+> **Evidence** · 29 claims (15 for, 13 mixed, 1 against) · 31 studies (13 causal, 7 associational, 4 quant-synthesis, 3 design, 2 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 7 of 31 report an effect size · 23 claims rest on one study
 
 ## Description
 Peer assessment is the element in which learners evaluate the work or reasoning of peers against shared criteria. It is useful when the goal is both better feedback for the work and stronger learner judgment about quality.
@@ -41,7 +41,7 @@ Peer assessment is the element in which learners evaluate the work or reasoning 
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies](../claims/peer-feedback-improves-writing.md) [+M]
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](../claims/peer-feedback-improves-writing.md) [+M]
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](../claims/peer-assessment-improves-performance.md) [+M]
 - [In two online comparisons, a rubric changed what peer reviewers commented on (one study) and helped peer raters place writing in quality tiers, most for complex criteria (the other); the first study says the rubric restrained reflective thinking](../claims/rubrics-improve-peer-feedback-quality.md) [+M]
 - [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](../claims/peer-assessment-benefits-assessor.md) [+M]

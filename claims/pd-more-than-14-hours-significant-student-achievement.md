@@ -46,4 +46,4 @@ The metasynthesis reports, quoting the Yoon et al. (2007)/Guskey and Yoon (2009)
 
 ## Related Claims
 - [In-service training of sufficient duration and intensity (roughly 15 to 80+ hours) was associated with positive outcomes, with replication in 12 of 15 research syntheses](pd-duration-intensity-15-to-80-hours.md) — a broader claim this one bears on
-- [A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions](fifty-hours-content-specific-pd.md) — related
+- [Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold](fifty-hours-content-specific-pd.md) — related

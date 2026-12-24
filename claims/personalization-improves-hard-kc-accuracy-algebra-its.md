@@ -5,8 +5,8 @@ description: Personalization to student interests improved accuracy on hard know
 id: personalization-improves-hard-kc-accuracy-algebra-its
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-14
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2013
 sources:
@@ -18,16 +18,36 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: lopez-1990
+    resource: "https://eric.ed.gov/?id=ED323939"
+    title: "Lopez, C. L. (1990). Personalizing math word problems. In *Proceedings of Selected Paper Presentations at the Convention of the Association for Educational Communications and Technology*. ERIC ED323939. [https://eric.ed.gov/?id=ED323939](https://eric.ed.gov/?id=ED323939)"
+    author: Lopez, C. L.
+    q: 3
+    i: "?"
+    n: 123 seventh-graders
+    kind: causal
+    rigour: 2
+  - id: bates-wiest-2004
+    resource: "https://doi.org/10.63301/tme.v14i2.1876"
+    title: "Bates, E. T., & Wiest, L. R. (2004). Impact of personalization of mathematical word problems on student performance. *The Mathematics Educator, 14*(2), 17–26. [https://doi.org/10.63301/tme.v14i2.1876](https://doi.org/10.63301/tme.v14i2.1876)"
+    author: "Bates, E. T., & Wiest, L. R."
+    q: 3
+    i: "?"
+    n: 42 fourth-graders
+    kind: causal
+    rigour: 2
 ---
 
 # Personalization to student interests improved accuracy on hard knowledge components involving algebraic expression-writing within the tutoring unit
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 3 studies · 3 causal `r2` · `q3`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students receiving interest-personalized problems performed significantly better than controls on hard KCs involving writing symbolic expressions in Unit 6 (odds = 1.53, p < .001). [→ Walkington 2013](#walkington-2013)
+`q3 i?` Seventh-graders taught division word problems set in their own interests did better on two-step problems, but not one-step problems, than pupils taught with standard contexts. [→ Lopez 1990](#lopez-1990)
+`q3 i?` Rewriting arithmetic word problems with fourth-graders' own interests did not reliably change how many they solved. [→ Bates & Wiest 2004](#bates-wiest-2004)
 
 ## Evidence
 
@@ -41,7 +61,29 @@ Randomized experiment with 145 ninth-grade Algebra I students in Cognitive Tutor
 
 > "Table 4 shows that students in the personalization condition performed significantly better than the control group on hard KCs within Unit 6 (odds = 1.53, p < .001)."
 
+### Lopez 1990
+
+Lopez, C. L. (1990). Personalizing math word problems. In *Proceedings of Selected Paper Presentations at the Convention of the Association for Educational Communications and Technology*. ERIC ED323939. [https://eric.ed.gov/?id=ED323939](https://eric.ed.gov/?id=ED323939)
+
+`q3 · randomised experiment (conference paper)` · `i? · no effect size reported` · `n=123 seventh-graders` · `causal · r2`
+
+123 Hispanic seventh-graders in Arizona were randomly assigned to word-problem lessons on division. The problems used each pupil's own interests, the most common interests of the group, or standard textbook contexts. On a test of ordinary, non-personalised problems, both personalised groups did better on the harder two-step problems (3.23 and 3.44 against 2.06, p < .021). There was no reliable difference on one-step problems.
+
+> "treatment effect occurred for two-stop problems, g(2, 117) = 4.01, g < .021, but not for .one-step problems."
+
+### Bates & Wiest 2004
+
+Bates, E. T., & Wiest, L. R. (2004). Impact of personalization of mathematical word problems on student performance. *The Mathematics Educator, 14*(2), 17–26. [https://doi.org/10.63301/tme.v14i2.1876](https://doi.org/10.63301/tme.v14i2.1876)
+
+`q3 · within-student experiment` · `i? · no effect size reported` · `n=42 fourth-graders` · `causal · r2`
+
+42 fourth-graders in one Nevada school each solved 10 word problems rewritten with their own interests and 10 matching textbook problems, over two sessions. They got almost the same number right: 5.26 on personalised and 5.29 on standard problems (t = –.10, p = .46). Neither reading level nor problem type changed this. Pupils were tested on the problems, not taught with them, and the problems were arithmetic, not algebra.
+
+> "This difference was not statistically significant (t = –.10, p = .46)."
+
 ## Discussion
+
+No independent study here tested algebraic expression-writing or practice inside a tutoring system, so the finding itself still rests on one experiment. The Arizona study fits the pattern that personalised contexts help on harder problems, though its problems were division for seventh-graders. The Nevada study found no reliable difference when fourth-graders only solved such problems without being taught with them, and it was too small to rule out a modest effect.
 
 ## Related Claims
 

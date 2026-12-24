@@ -5,10 +5,6 @@ repo_url: https://github.com/Learning-Design-Alliance/learning-wiki
 repo_name: Learning-Design-Alliance/learning-wiki
 edit_uri: ""
 copyright: >-
-  <span class="lda-footer-links"><a href="https://www.learningdesignalliance.org">Learning Design Alliance</a> ·
-  <a href="https://reports.learningdesignalliance.org">Research reports</a> ·
-  <a href="https://wiki.learningdesignalliance.org">Wiki</a> ·
-  <a href="https://lazuli.design">Lazuli</a></span>
   &copy; Learning Design Alliance — content licensed CC BY-SA 4.0 where copyright applies;
   pages are written largely by AI (<a href="https://wiki.learningdesignalliance.org/checks/#who-wrote-this-and-the-license">who wrote this, and the license</a>)
 
@@ -31,13 +27,23 @@ theme:
   icon:
     repo: fontawesome/brands/github
   palette:
-    - scheme: default
+    # The header's one theme button (branding/lda-bar.js) steps through these in this order; the first is the default.
+    - media: "(prefers-color-scheme)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/monitor
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
       primary: custom
       accent: custom
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
-    - scheme: slate
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
       primary: custom
       accent: custom
       toggle:
@@ -58,6 +64,7 @@ extra:
 
 extra_css:
   - branding/lda-theme.css
+  - branding/lda-bar.css
 
 hooks:
   - docs_hooks/page_metadata.py

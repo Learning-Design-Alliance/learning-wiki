@@ -47,7 +47,7 @@ sources:
 # Game-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 162 claims (98 for, 60 mixed, 4 against) · 126 studies (71 causal, 19 quant-synthesis, 18 review, 9 design, 5 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 41 of 126 report an effect size · 153 claims rest on one study
+> **Evidence** · 162 claims (98 for, 60 mixed, 4 against) · 130 studies (72 causal, 21 quant-synthesis, 19 review, 9 design, 5 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 43 of 130 report an effect size · 152 claims rest on one study
 
 ## Conditional relationship
 
@@ -148,7 +148,7 @@ Claims read against this model that do not change it. Each says what it is and w
 
 - [High-confidence errors are more likely than low-confidence errors to be corrected on a later test after feedback.](../claims/high-confidence-errors-improve-retention.md) [+M] — read 2026-10-19: a narrative review and one memory experiment on correcting confidently held wrong answers to general-knowledge questions; no game, and no effect size. The earlier page used it for "fail safely and retry", which it does not test; step 4 stands as an untested proposal.
 - [Desirable difficulties enhance learning.](../claims/desirable-difficulties-enhance-learning.md) [+M] — read 2026-10-19: three meta-analyses of retrieval practice, spacing and interleaving (g = 0.42–0.74); none concerns a game mechanic doing the learner's work. Its spacing and testing findings belong to [Spaced Learning](spaced-learning.md) and [Retrieval Practice](retrieval-practice.md).
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+W] — read 2026-10-19: a narrative review proposing a training-design approach, with no study recorded; it is the argument behind the workplace row's "one job decision", which remains untested.
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W] — read 2026-10-19: a narrative review proposing a training-design approach, with no study recorded; it is the argument behind the workplace row's "one job decision", which remains untested.
 - [Specific game features scaffold scientific thinking in ways the authors claim are non-existent in most inquiry-based learning environments](../claims/ar-game-features-scaffold-argumentation.md) [~W] — read 2026-10-19: the designers' argument about their place-based augmented-reality game (Mad City Mystery), not a tested comparison; consistent with step 2's scaffolding but adds no evidence.
 - [Descriptive analyses suggest game-based learning may be less beneficial for cognitive outcomes in low-SES students than high-SES students, but this is preliminary](../claims/ses-descriptive-lower-cognitive-benefit-low-ses.md) [~W] — read 2026-10-19: in the K–8 STEM meta-analysis, two studies with high-SES samples reported larger effects than two with low-SES samples, but the moderator test over nine studies was not significant. Outcomes differing by group reflect circumstances and treatment, not a cause; too thin to change any row.
 - [Simulation games were the most-used game type for educational assessment (N = 7, 33%), followed by immersive (N = 6, 29%) and video games (N = 5, 24%)](../claims/gba-game-types-simulation-most-used.md) [~W] — (not about this page) read 2026-10-19: a count of genres in 21 game-based assessment studies; no learning outcome. Relevant to [Assessment Mechanic](../elements/assessment-mechanic.md).
@@ -379,7 +379,7 @@ Game-based learning is strongest when the game mechanics require the same thinki
 # Learning Embedded in the Core Mechanic
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 12 studies (5 quant-synthesis, 3 review, 2 causal, 2 theoretical), `q1`–`q4` · 4 of 12 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The most common way a learning game fails is structural rather than aesthetic: the learning and the play are two activities, and the play is the reward for surviving the learning. A racing game with a popup question before each lap, a shooter that pauses for a vocabulary item — in both, the essential repeated activity is still racing or shooting, and the learning is an interruption of it. Plass and colleagues put the prescription plainly, reporting the same conclusion from the designers Isbister, Flanagan and Hash (2010) interviewed: **learning needs to be embedded in the core mechanics of a game rather than added on to existing mechanics.** Game play cannot be used as a reward for answering questions about facts, and factual quizzes cannot be forced into unrelated game play.
@@ -415,7 +415,7 @@ The same discipline applies on the measurement side, where the confounds are mor
 - Learners with varying fine motor skill, device access, or prior gaming experience, all of which requirement 3 turns into measurable disadvantage
 
 ### Target Learning Objectives
-- Conceptual understanding that survives outside the game, which requirement 2 exists to protect [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+M]
+- Conceptual understanding that survives outside the game, which requirement 2 exists to protect [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M]
 - Rule and strategy application at the conceptual level rather than at the level of computing an answer
 - Mental models of a system, built from acting inside its rules
 
@@ -433,7 +433,7 @@ The same discipline applies on the measurement side, where the confounds are mor
 - [Reducing extraneous cognitive load improves learning outcomes.](../claims/cognitive-load-reduction-improves-learning.md) [~M] — requirement 1 accepts some extraneous load for motivational return, so the claim constrains the principle rather than simply supporting it
 - [Desirable difficulties enhance learning.](../claims/desirable-difficulties-enhance-learning.md) [+M] — requirement 2's insistence that the mechanic not do the learner's work for them
 - [Fading support promotes transfer of responsibility](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M] — the escape clause on requirement 2: scaffolding inside a mechanic is acceptable if a later level removes it
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+M] — why a mechanic that keeps the activity at the conceptual level beats one that collects the answer
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M] — why a mechanic that keeps the activity at the conceptual level beats one that collects the answer
 - [Guidance that helps novices can become redundant as expertise grows.](../claims/expertise-reversal-effect.md) [~M] — the scaffolding a mechanic bakes in is calibrated to one level of expertise and will be wrong for another
 
 ## Related Principles

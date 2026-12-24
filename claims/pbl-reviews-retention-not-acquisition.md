@@ -48,7 +48,7 @@ Background synthesis in the article's introduction, attributing these conclusion
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Problem-based learning shows null or negative effects on basic knowledge acquisition but positive effects on conceptual understanding and transfer relative to direct instruction](pbl-null-basic-knowledge-positive-transfer.md) — a broader claim this one bears on
+- [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](pbl-null-basic-knowledge-positive-transfer.md) — a broader claim this one bears on
 - [PBL is superior to conventional instruction for long-term retention, according to a meta-synthesis of meta-analyses](pbl-superior-long-term-retention.md) — possibly the same claim (merge candidate)
 - [Problem-based learning is reported to have positive effects on class attendance, student retention, knowledge retention, and conceptual understanding](problem-based-learning-positive-effects.md) — related
 - [Students familiar with the PBL approach and having prior subject knowledge are not influenced by application duration](pbl-familiarity-buffers-duration-effect.md) — related

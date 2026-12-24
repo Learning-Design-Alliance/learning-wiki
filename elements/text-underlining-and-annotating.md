@@ -26,7 +26,7 @@ sources:
 # Text underlining and annotating
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 19 claims (6 for, 8 mixed, 5 against) · 14 studies (8 causal, 2 quant-synthesis, 2 associational, 1 review, 1 design), `q1`–`q4` · 6 of 14 report an effect size · 18 claims rest on one study
+> **Evidence** · 19 claims (6 for, 8 mixed, 5 against) · 18 studies (11 causal, 3 quant-synthesis, 2 associational, 1 review, 1 design), `q1`–`q4` · 8 of 18 report an effect size · 14 claims rest on one study
 
 ## Description
 A study aid involving marking text to indicate importance. Underlining (or highlighting) designates important information within the text; annotating adds marginal notes or written responses that go beyond selection to interpretation. The two differ in cognitive depth: underlining is a selection activity, while annotating is a generative one.
@@ -85,7 +85,7 @@ Underlining alone is one of the weakest studied techniques for durable learning;
 
 ## The evidence by question
 - *Does asking learners to highlight or underline while reading improve learning over reading alone, and for which outcomes?* [Learner highlighting of text gives a small memory benefit but no reliable comprehension benefit, and evidence on other forms of annotation is not yet recorded here](../claims/annotating-improves-learning.md) [+S]
-- *Does it matter what is marked, and who marks it (learner or instructor)?* [Relevancy of emphasized text directs attention and influences test performance](../claims/relevancy-of-emphasis-directs-attention.md) [+M]
+- *Does it matter what is marked, and who marks it (learner or instructor)?* [Test scores follow whether relevant or irrelevant text is underlined, though in one of two experiments irrelevant underlining hurt only when students did it themselves](../claims/relevancy-of-emphasis-directs-attention.md) [+M]
 
 ## Related Elements
 - [Advance Organizers](advance-organizers.md) — provide the relevance framework novices need before marking selectively

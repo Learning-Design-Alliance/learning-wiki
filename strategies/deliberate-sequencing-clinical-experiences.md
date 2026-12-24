@@ -17,7 +17,7 @@ sources:
 # Sequence clinical learning experiences deliberately from skill-based through integrative experiences in the nursing curriculum
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 quant-synthesis, 1 review), `q2`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 5 studies (3 causal, 1 quant-synthesis, 1 review), `q2`–`q3` · 1 of 5 report an effect size · 1 claim rests on one study
 
 ## Description
 The review reports Nielson et al.'s recommendation that "clinical learning experiences should be incorporated sequentially into the nursing curriculum in this order: skill-based, case-based, concept-based interventions, focused direct client care, and integrative experiences". This scaffolding strategy structures the curriculum so that clinical learning builds progressively in complexity. It is one of three sub-themes clustered under the scaffolding-the-curriculum theme.

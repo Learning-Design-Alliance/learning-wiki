@@ -18,7 +18,7 @@ sources:
 # Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 53 claims (24 for, 26 mixed, 3 against) · 45 studies (10 causal, 9 design, 8 review, 8 associational, 6 quant-synthesis, 3 qualitative, 1 theoretical), `q1`–`q4` · 6 of 45 report an effect size · 51 claims rest on one study
+> **Evidence** · 53 claims (24 for, 26 mixed, 3 against) · 54 studies (18 causal, 9 design, 8 review, 8 associational, 7 quant-synthesis, 3 qualitative, 1 theoretical), `q1`–`q4` · 8 of 54 report an effect size · 48 claims rest on one study
 
 ## Description
 Assessment is the structured collection of evidence about learner understanding, performance, or progress for the purposes of feedback, decision making, grading, or revision.
@@ -56,7 +56,7 @@ Assessment is the structured collection of evidence about learner understanding,
 - [In a case analysis, probing instructor feedback with required revise-and-resubmit moved one teacher candidate toward citing student evidence, though his progress was not linear and another candidate improved on some criteria but not others](../claims/probing-feedback-revise-resubmit-evidence.md) [+W]
 - [Self-assessing against a rubric improved the quality of student work in two non-randomised studies, one of which also found more stress and performance-avoidance](../claims/rubrics-improve-student-work.md) [+M]
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](../claims/peer-assessment-improves-performance.md) [+M]
-- [In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies](../claims/peer-feedback-improves-writing.md) [+M]
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](../claims/peer-feedback-improves-writing.md) [+M]
 - [Students objected to the instructor's visible AI delegation even though AI scores never counted toward grades, so decoupling the stakes did not decouple the resentment](../claims/student-objection-visible-instructor-ai-delegation.md) [-W]
 - [African American and Latinx teacher candidates fail state certification assessments (Praxis I and II) at much higher rates than white candidates, while performance assessments show smaller disparities.](../claims/certification-test-racial-disparities.md) [-W]
 - [Self-reported perceived quality is largely decoupled from quiz performance in AI-generated educational interactive fiction](../claims/if-quality-ratings-decoupled-from-quiz-performance.md) [~W]

@@ -47,7 +47,7 @@ sources:
 # Collaborative Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 120 claims (57 for, 57 mixed, 6 against) · 114 studies (39 causal, 15 review, 15 theoretical, 14 associational, 13 qualitative, 12 quant-synthesis, 6 design), `q1`–`q4` · 24 of 114 report an effect size · 114 claims rest on one study
+> **Evidence** · 120 claims (57 for, 57 mixed, 6 against) · 120 studies (41 causal, 16 associational, 15 review, 15 theoretical, 14 quant-synthesis, 13 qualitative, 6 design), `q1`–`q4` · 27 of 120 report an effect size · 110 claims rest on one study
 
 ## Conditional relationship
 
@@ -335,7 +335,7 @@ Collaborative learning is strongest when the task genuinely benefits from multip
 # Make collaboration paramount in pedagogy because humanity is intrinsically collective
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article argues that because learning and freedom are socially mediated, collaborative creation should be central to transformative pedagogy. It states: "Given the intrinsic collectivity of humanity, collaboration is paramount pedagogy." Collaboration surfaces socialized schemes of oppression so contradictions are embraced as part of the learning process, and it counters power-over with power-with in creative work.
@@ -378,7 +378,7 @@ The article argues that because learning and freedom are socially mediated, coll
 # Treat other people and technology as learning resources whose selection and evaluation learners control
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 2 studies (2 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article's fifth assumption holds that other learners, teachers, family members, community people, employers, and technology tools are learning resources, and that learners should gain control over selecting and evaluating them. The author notes collaborative learning describes learning with others toward a common goal, but cautions that 'not all learners function well with others,' so each learner should decide if and how others can help.
@@ -417,7 +417,7 @@ The article's fifth assumption holds that other learners, teachers, family membe
 # Discussion-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 7 claims (1 for, 6 mixed) · 17 studies (4 causal, 4 review, 3 quant-synthesis, 3 associational, 2 qualitative, 1 theoretical), `q2`–`q4` · 1 of 17 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 Discussion-Based Learning is a pattern in which understanding is built through structured conversation rather than one-way presentation alone. Learners make claims, test interpretations, compare perspectives, and refine ideas through dialogue guided by prompts, norms, and facilitation moves.
@@ -525,7 +525,7 @@ Discussion-Based Learning is a pattern in which understanding is built through s
 # Discussion Group
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 4 claims (4 mixed) · 12 studies (4 review, 3 causal, 2 quant-synthesis, 1 associational, 1 qualitative, 1 theoretical), `q2`–`q4` · 0 of 12 report an effect size
+> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 Discussion Group is a structured pattern for using small-group or whole-group talk to deepen understanding, surface interpretation, and test ideas in relation to a prompt or problem. It is more than "talk in groups"; the pattern works by giving discussion a clear purpose, enough preparation, and enough moderation that the conversation stays intellectually productive.
@@ -627,7 +627,7 @@ The pattern is useful across in-person, online, synchronous, and asynchronous se
 # Create social situations in which meaning arises through the learner's own response
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 This principle, drawn from Mead's lectures as reconstructed in the article, holds that because meanings grow out of social intercourse, education must deliberately arrange social interaction rather than transmit definitions. The article reports Mead's view that "meaning must arise in the child's consciousness in some sort of intercourse with others", and that the child must get meaning through his own response to certain social situations. Mead accordingly concludes that if education is social, the social situation must be created; the article presents this as one of two pedagogically relevant consequences of the social origin of meaning.
@@ -664,7 +664,7 @@ This principle, drawn from Mead's lectures as reconstructed in the article, hold
 # Design learning for knowledge creation by delegating responsibility for developing shared, re-usable knowledge objects to learners
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The paper recommends organising learning so that learners, rather than teachers, carry high-level responsibility for knowledge creation, working collaboratively and iteratively on ill-defined problems and developing shared objects intended for re-use as artefacts or practices. This design recommendation follows directly from the trialogical characteristics and is operationalised in the project's pedagogical scenarios and in the Knowledge Practices Environment, which supports planning, versioning, commenting and annotating of shared objects. It integrates face-to-face and virtual activity and makes the evolution of shared objects visible to participants.

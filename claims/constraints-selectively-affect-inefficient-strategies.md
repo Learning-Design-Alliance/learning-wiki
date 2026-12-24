@@ -9,7 +9,6 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: haley-noh-2026
     resource: "https://doi.org/10.48550/arxiv.2605.21613"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Blocking, Interleaving, Strength Targeting, and Weakness Targeting maintained stable overpractice levels across constraint conditions in simulations parameterized by student data, while constraints had their strongest effect on the risk-averse strategy (Minimize Worst Case Loss): a closer-to-mastery constraint cut its overpractice from 30.28 to 1.83 and from 28.93 to 3.22 in the two datasets (Cohen's d 1.87 and 1.86), and a further-from-mastery constraint cut it to 12.88 and 14.46. [→ Haley Noh 2026](#haley-noh-2026)
@@ -46,7 +45,7 @@ Simulation study (learner models parameterized with student interaction data; no
 
 ## Related Claims
 
-- [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — the general claim this finding bears on, with the studies behind it
+- [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](personalized-learning-effects-vary-with-fidelity.md) — the general claim this finding bears on, with the studies behind it
 - [In simulated mastery learning, a closer-to-mastery task-selection constraint sharply reduces overpractice for the risk-averse strategy, with large Cohen's d effect sizes](closer-to-mastery-constraint-reduces-overpractice.md) — a narrower finding that bears on this claim
 - [The risk-averse Minimize Worst Case Loss task-selection strategy produces far higher overpractice than other strategies in simulated mastery learning](risk-averse-task-selection-high-overpractice.md) — a narrower finding that bears on this claim
 - [In simulated mastery learning, a prefer-harder problem-selection constraint reduces overpractice for the risk-averse strategy in the equation-solving dataset](prefer-harder-constraint-reduces-overpractice.md) — a narrower finding that bears on this claim

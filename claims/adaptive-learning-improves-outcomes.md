@@ -66,7 +66,7 @@ A meta-analysis of 50 controlled evaluations of intelligent computer tutoring sy
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does adaptive instruction raise achievement over non-individualised instruction or the same content in a fixed sequence?* This table gathers the studies behind this claim and the 30 narrower claims that bear on it: **24 distinct studies** (10 causal, 8 review, 4 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4`, 11 of 24 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does adaptive instruction raise achievement over non-individualised instruction or the same content in a fixed sequence?* This table gathers the studies behind this claim and the 30 narrower claims that bear on it: **29 distinct studies** (13 causal, 8 review, 5 quant-synthesis, 2 associational, 1 qualitative), `q1`–`q4`, 15 of 29 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -90,10 +90,15 @@ A meta-analysis of 50 controlled evaluations of intelligent computer tutoring sy
 | [Nicole Shechtman 2019](https://doi.org/10.1177/2332858419850482) | q1 · causal · r2 | i? | [The authors interpret the null result as partly reflecting a tension between adaptive mast](adaptive-mastery-versus-coverage-tension-null-result.md) (counts against) |
 | [Ogunsakin IB 2026](https://doi.org/10.3389/feduc.2026.1943906) | q2 · review · r2 | i2 | [Learners using an adaptive diagnostic ITS with automated real-time feedback showed greater](real-time-feedback-its-solo-progression-advantage.md) (supports) |
 | [Kaşarcı İsmail 2026](https://doi.org/10.3390/bs16071050) | q2 · review · r3 | i? | [In one quasi-experimental VR shooting study (n = 50), reported in a review, rule-based dyn](dda-adaptation-direction-determines-outcomes.md) (qualifies) |
-| [engagement-1](https://doi.org/10.48550/arxiv.2605.17857) | q2 · qualitative · r? | i? | [Two K-12 beginners said an AI programming tutor kept them engaged because it adapted to their pace and prior knowledge](ai-tutor-pace-adaptation-strengthened-engagement.md) (qualifies) |
+| [engagement-1](https://doi.org/10.48550/arxiv.2605.17857) | q2 · qualitative · r? | i? | [Two K-12 beginners said an AI programming tutor kept them engaged because it adapted to th](ai-tutor-pace-adaptation-strengthened-engagement.md) (qualifies) |
 | [Chai Rui 2026](https://doi.org/10.1038/s41598-026-51608-6) | q3 · causal · r? | i3 | [Over eight weeks, university learners receiving reinforcement learning-optimized oral prac](rl-sequencing-beats-fixed-oral-curriculum.md) (supports) |
-| [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium effect, mean ES = 0.52 SD (SE 0.033) across 103 studies of examination performance | [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) (supports) |
-| [Pane et al. 2017](https://doi.org/10.7249/rr2042) | q2 · causal · r2 | i0 · negligible-to-small, overall effect size 0.09 SD (math, sig.) / 0.07 SD (reading, n.s.) | [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) (qualifies) |
+| [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium effect, mean ES = 0.52 SD (SE 0.033) across 103 studies of examination performance | [Mastery learning improves achievement on average, with larger effects on tests made for th](mastery-learning-improves-outcomes.md) (supports) |
+| [Slavin 1987](https://doi.org/10.3102/00346543057002175) | q3 · quant-synthesis · r2 | i0 · negligible on standardized tests, median ES = +.04 | [Mastery learning improves achievement on average, with larger effects on tests made for th](mastery-learning-improves-outcomes.md) (supports) |
+| [Fleming et al. 2018](https://doi.org/10.24059/olj.v22i3.1317) | q4 · causal · r3 | i? | [Mastery learning improves achievement on average, with larger effects on tests made for th](mastery-learning-improves-outcomes.md) (supports) |
+| [Masi et al. 2015](https://doi.org/10.18260/p.23719) | q2 · causal · r2 | i1 · small effect, 0.39 SD on the final exam | [Mastery learning improves achievement on average, with larger effects on tests made for th](mastery-learning-improves-outcomes.md) (supports) |
+| [Pane et al. 2017](https://doi.org/10.7249/rr2042) | q2 · causal · r2 | i0 · negligible-to-small, overall effect size 0.09 SD (math, sig.) / 0.07 SD (reading, n.s.) | [One evaluation suggests personalized learning works better where schools implement it more](personalized-learning-effects-vary-with-fidelity.md) (qualifies) |
+| Gegenheimer et al. 2024 | q2 · associational · r1 | i0 · correlations generally less than a tenth of a point | [One evaluation suggests personalized learning works better where schools implement it more](personalized-learning-effects-vary-with-fidelity.md) (qualifies) |
+| [Eames et al. 2026](https://doi.org/10.1073/pnas.2507708123) | q2 · causal · r2 | i0 · projected +0.085 SD at the recommended 18 hours a year | [One evaluation suggests personalized learning works better where schools implement it more](personalized-learning-effects-vary-with-fidelity.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -117,12 +122,12 @@ A meta-analysis of 50 controlled evaluations of intelligent computer tutoring sy
 - [Adaptive learning](../principles/adaptive-learning.md) — the design principle this claim evaluates empirically
 - [Adaptive difficulty](../elements/adaptive-difficulty.md) — difficulty adjustment is the most common adaptation target in practice
 - [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — related
-- [Human tutoring has a medium effect over no tutoring, and in one small study students learned as well when tutors only prompted them as when tutors also explained and gave feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — related
+- [Human tutoring has a medium effect over no tutoring, and one small study found no reliable difference in learning when tutors only prompted students instead of explaining and giving feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — related
 - [The survey reports, citing Lee and Brunskill, that individualized BKT in an intelligent tutoring system could cut by about half the questions required for 20% of students to achieve mastery.](individualized-bkt-reduces-questions-needed-for-mastery.md) — related
 - [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — related
 - [Scaffolding improves learning](scaffolding-improves-learning.md) — related
 - [The survey reports, citing Long and Aleven, that students who used DragonBox enjoyed the experience more, while students who used the Lynnette intelligent tutoring system performed significantly better on the test.](intelligent-tutor-lynnette-outperformed-dragonbox-on-test.md) — related
-- [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — related
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — related
 - [The measured advantage of computer-based instruction over conventional teaching shrinks when the same teacher teaches both versions](cbi-advantage-shrinks-same-teacher-comparisons.md) — related
 - [System compensation as implemented is not a satisfactory adaptive variable](system-compensation-unsatisfactory-adaptive-variable.md) — related
 - [An intelligent reading tutor used 20 minutes a day offered time efficiencies over conventional human tutoring of 30 or more minutes a day](intelligent-reading-tutor-time-efficiency-over-human-tutoring.md) — related

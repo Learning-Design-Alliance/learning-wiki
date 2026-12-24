@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 260 claims (167 for, 87 mixed, 6 against) · 176 studies (116 causal, 24 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 54 of 176 report an effect size · 248 claims rest on one study
+> **Evidence** · 260 claims (167 for, 87 mixed, 6 against) · 181 studies (120 causal, 24 quant-synthesis, 13 review, 12 design, 7 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 55 of 181 report an effect size · 246 claims rest on one study
 
 ## Conditional relationship
 
@@ -520,7 +520,7 @@ Flipped learning is most valuable when synchronous time is scarce and worth pres
 # Use multimedia learning modules as pre-lecture preparation for introductory physics instead of textbook reading assignments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 mixed) · 7 studies (2 causal, 2 review, 1 quant-synthesis, 1 qualitative, 1 theoretical), `q3`–`q4` · 0 of 7 report an effect size
 
 ## Description
 The article recommends assigning web-based multimedia learning modules, designed according to multimedia learning principles, as the pre-lecture exposure that lecture-based active learning requires. The authors conclude that "multimedia learning modules represent a viable, and more easily enforceable alternative means of pre-lecture preparation for introductory physics students". Modules can embed assessments and carry course credit, making completion monitorable in a way textbook reading is not, and their study showed large learning and retention advantages over textbook presentations.
@@ -559,7 +559,7 @@ The article recommends assigning web-based multimedia learning modules, designed
 # Flipped Classroom
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 7 claims (2 for, 5 mixed) · 17 studies (6 causal, 5 review, 3 quant-synthesis, 1 associational, 1 qualitative, 1 theoretical), `q2`–`q4` · 1 of 17 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 mixed) · 7 studies (2 causal, 2 review, 1 quant-synthesis, 1 qualitative, 1 theoretical), `q3`–`q4` · 0 of 7 report an effect size
 
 ## Description
 Flipped Classroom is a pattern that shifts some direct instruction or initial content acquisition outside class so that class time can be used for application, discussion, problem solving, and feedback. The key design move is not simply assigning video before class; it is reallocating synchronous time toward higher-value interaction and practice.

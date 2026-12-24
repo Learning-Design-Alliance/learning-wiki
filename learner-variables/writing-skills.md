@@ -13,7 +13,7 @@ generated:
 # Writing Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 298 claims (204 show a difference, 56 mixed, 38 no difference) · 184 studies (110 causal, 29 associational, 21 review, 13 quant-synthesis, 5 design, 4 theoretical, 2 qualitative), `q1`–`q4` · 59 of 184 report an effect size · 292 claims rest on one study
+> **Evidence** · 298 claims (204 show a difference, 56 mixed, 38 no difference) · 192 studies (115 causal, 30 associational, 21 review, 15 quant-synthesis, 5 design, 4 theoretical, 2 qualitative), `q1`–`q4` · 63 of 192 report an effect size · 289 claims rest on one study
 
 ## Description
 Writing skills run from the foundational to the compositional. At the foundation are the motor skills of handwriting, knowledge of letters and print, spelling, punctuation, capitalisation and writing speed. Composition is the expression of ideas in writing: setting goals for a piece, deciding on content and structure, and shaping it for an audience and purpose. Genre knowledge is knowing the elements, vocabulary and order a narrative, persuasive or informative text calls for, and argumentative reasoning is the ability to make and support a claim with evidence and judge other people's arguments. The Learner Variability Navigator covers these as five factors across early childhood, the primary and secondary grades and adult learning.
@@ -55,7 +55,7 @@ They are assessed with curriculum-based measures (copying, dictation, spelling, 
 - [Exposure to high-quality assignments predicted substantially higher IGAP reading, mathematics, and writing performance (effect sizes 0.43, 0.64, 0.52)](../claims/authentic-assignments-igap-value-added.md) [+W] — instruction changes it
 - [Gains from automated scoring concentrated in linguistic accuracy and logical coherence but were absent in information fidelity and delivery fluency](../claims/automated-scoring-gains-uneven-across-dimensions.md) [~M] — instruction changes it
 - [Course sections given guided reflection assignments wrote roughly twice as much reflection as sections given free assignments](../claims/guided-reflection-produces-longer-reflections.md) [+M] — instruction changes it
-- [In one graduate service-learning course, guided written reflection contained more analytic and integrative paragraphs than free reflection](../claims/guided-reflection-yields-more-higher-order-paragraphs-than-free.md) [+M] — instruction changes it
+- [In small studies, reflection guided by specific questions tended to reach higher levels than free or loosely prompted reflection, though the results are not uniform](../claims/guided-reflection-yields-more-higher-order-paragraphs-than-free.md) [+M] — instruction changes it
 - [In AI-assisted writing, the combined FRAC+APCA intervention produced the highest writing quality gains, with FRAC alone exceeding APCA alone, across T1–T3](../claims/frac-combined-highest-writing-quality-gains.md) [+M] — instruction changes it
 - [In one keystroke-logging study, spontaneous sentence production under minimal planning is associated with gains in writers' self-rated understanding and with lower initial text quality](../claims/spontaneous-sentence-production-in-synthetic-planning-increases-understanding.md) [~M] — instruction changes it
 - [In open-ended writing, both single-generalist and role-specialized duo LLM assistance improved essay quality over no-AI control, with no significant difference between them](../claims/llm-writing-quality-single-and-duo-outperform-control.md) [+M] — instruction changes it

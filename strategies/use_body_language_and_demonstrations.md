@@ -12,7 +12,7 @@ generated:
 # Use Body Language and Demonstrations
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (2 for, 2 mixed, 2 against) · 15 studies (8 causal, 4 review, 2 quant-synthesis, 1 theoretical), `q2`–`q4` · 3 of 15 report an effect size · 1 claim rests on one study
+> **Evidence** · 6 claims (2 for, 2 mixed, 2 against) · 17 studies (10 causal, 4 review, 2 quant-synthesis, 1 theoretical), `q2`–`q4` · 4 of 17 report an effect size
 
 ## Description
 This strategy pairs spoken or written instruction with non-verbal channels: gestures, facial expression, posture, and — most importantly — physical demonstration of the task itself. Instead of describing what to do, the instructor shows it, making the action observable and imitable. It draws on social learning theory: much procedural knowledge is acquired by observing a model rather than by decoding verbal descriptions [Bandura, A. (1977). Social learning theory.](../theories/social-learning-theory.md) [+S].

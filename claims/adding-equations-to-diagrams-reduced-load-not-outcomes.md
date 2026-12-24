@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2009
-source_checked: 2026-12-05
 sources:
   - id: bas-kolloffel-2009
     resource: "https://doi.org/10.1007/s11251-008-9056-7"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2009 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The Diagram + Arithmetic condition reported significantly lower intrinsic, extraneous, and germane cognitive load than the Diagram condition, without better learning outcomes. [→ Bas Kolloffel 2009](#bas-kolloffel-2009)

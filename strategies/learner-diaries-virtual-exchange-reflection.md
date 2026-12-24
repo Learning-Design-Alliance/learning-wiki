@@ -17,7 +17,7 @@ sources:
 # Use learner diaries at key stages during virtual exchange to prompt reflection
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 against) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (2 for, 2 against) · 4 studies (4 causal), `q2`–`q3` · 2 of 4 report an effect size · 2 claims rest on one study
 
 ## Description
 The EVALUATE study used four online learner diary entries at key stages during the exchange, with prompts "focussing on the telecollaborative experience and its relationship to the development of digital-pedagogical competences and intercultural competence". Diaries were completed after each task and before the post-test, capturing students' evolving reflections on intercultural encounters, technology use, and collaboration challenges.

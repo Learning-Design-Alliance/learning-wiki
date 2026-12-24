@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: mixed
 newest_evidence: 2019
-source_checked: 2026-12-22
 sources:
   - id: ramis-mary-anne-2019
     resource: "https://doi.org/10.1186/s12909-019-1698-4"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Self-reported overall research skills rose from pre-test to post-test among nursing students using a web-based tool, and nutrition students using it gained more than a control group, while nursing students' ability to distinguish the credibility of online sources did not change significantly. [→ Ramis Mary-Anne 2019](#ramis-mary-anne-2019)

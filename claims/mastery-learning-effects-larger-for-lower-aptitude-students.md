@@ -1,14 +1,14 @@
 ---
 type: claim
-title: "Mastery learning effects are larger for lower-aptitude students, narrowing the spread of achievement in a class"
-description: "In 13 studies reporting effects by aptitude, low-aptitude students gained 0.61 SD and high-aptitude students 0.40 SD (difference not significant); in 37 of 52 studies the spread of final scores was smaller in mastery classes, 77% of the control group's variation on average."
+title: "Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes"
+description: "Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes"
 id: mastery-learning-effects-larger-for-lower-aptitude-students
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-10-13
+  at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 1990
+newest_evidence: 2018
 sources:
   - id: kulik-et-al-1990
     resource: "https://doi.org/10.3102/00346543060002265"
@@ -19,19 +19,49 @@ sources:
     n: 13 studies
     kind: quant-synthesis
     rigour: "?"
+  - id: fuchs-et-al-1985
+    resource: "https://eric.ed.gov/?id=ED259307"
+    title: "Fuchs, L. S., Tindal, G., & Fuchs, D. (1985). A comparison of mastery learning procedures among high and low ability students. ERIC ED259307. [https://eric.ed.gov/?id=ED259307](https://eric.ed.gov/?id=ED259307)"
+    author: "Fuchs, L. S., Tindal, G., & Fuchs, D."
+    q: 3
+    i: "?"
+    n: 88 first graders
+    kind: causal
+    rigour: 2
+  - id: jones-1974
+    resource: "https://eric.ed.gov/?id=ED099280"
+    title: "Jones, F. G. (1974). Mastery learning and geography; Effects upon achievement, retention, and time-to-completion. Paper presented at the National Council for the Social Studies Conference, Chicago. ERIC ED099280. [https://eric.ed.gov/?id=ED099280](https://eric.ed.gov/?id=ED099280)"
+    author: Jones, F. G.
+    q: 3
+    i: "?"
+    n: 20 seventh-grade classes
+    kind: causal
+    rigour: 2
+  - id: fleming-et-al-2018
+    resource: "https://doi.org/10.24059/olj.v22i3.1317"
+    title: "Fleming, R., Pedrick, L. E., Stoiber, L., Kienzler, S., Fleming, R. R., & Reddy, D. M. (2018). Increasing undergraduate success: A randomized controlled trial of U-Pace instruction. *Online Learning, 22*(3). [https://doi.org/10.24059/olj.v22i3.1317](https://doi.org/10.24059/olj.v22i3.1317)"
+    author: "Fleming, R., Pedrick, L. E., Stoiber, L., Kienzler, S., Fleming, R. R., & Reddy, D. M."
+    q: 4
+    i: "?"
+    n: 914 undergraduates
+    kind: causal
+    rigour: 3
 ---
 
-# Mastery learning effects are larger for lower-aptitude students, narrowing the spread of achievement in a class
+# Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i2` medium · n=13 studies
-> **Currency** · newest study 1990 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 4 studies · 3 causal `r2`–`r3`, 1 quant-synthesis `r?` · `q3`–`q4` · `i2` medium
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 Who gains most from mastery learning programs: effects by prior aptitude, and on the spread of final examination scores.
 
 ## Subclaims
 
 `q4 i2` In 13 studies reporting effects by aptitude, low-aptitude students gained 0.61 SD and high-aptitude students 0.40 SD (difference not significant); in 37 of 52 studies the spread of final scores was smaller in mastery classes, 77% of the control group's variation on average. [→ Kulik et al. 1990](#kulik-et-al-1990)
+`q3 i?` A strict weekly mastery requirement helped low-ability first-grade readers and made no difference for high-ability ones, compared with unit tests that did not hold anyone back. [→ Fuchs et al. 1985](#fuchs-et-al-1985)
+`q3 i?` A self-instructional mastery unit did not help low-aptitude seventh graders more than others, and they gained nothing from it. [→ Jones 1974](#jones-1974)
+`q4 i?` In a randomised trial of online mastery courses, effects were no larger for students at risk of leaving college than for others. [→ Fleming et al. 2018](#fleming-et-al-2018)
 
 ## Evidence
 
@@ -45,14 +75,47 @@ Thirteen evaluations reported examination effects separately for students of dif
 
 > "The average effect size in all 13 studies was also higher for the less able students (M = 0.61) than for the more able ones (M = 0.40). The difference, however, is not significant (t = 1.23, p > .10)."
 
+### Fuchs et al. 1985
+
+Fuchs, L. S., Tindal, G., & Fuchs, D. (1985). A comparison of mastery learning procedures among high and low ability students. ERIC ED259307. [https://eric.ed.gov/?id=ED259307](https://eric.ed.gov/?id=ED259307)
+
+`q3 · experiment, reading groups randomly assigned` · `i? · no effect size reported` · `n=88 first graders` · `causal · r2`
+
+Reading groups in four first-grade classes were randomly assigned to weekly passage tests that 80% of the group had to pass before moving on, or to the reading series' own unit tests, after which every student was moved on. The treatment effect depended on ability on both outcome tests (F = 4.02 and 3.98, p < .05). Low-ability pupils did better with the weekly requirement, while high-ability pupils did about the same either way. Both conditions were called mastery learning, so this compares a strict version with a loose one. This study may be among those pooled by a synthesis already on this page; that could not be checked, so it is not counted as separate confirmation.
+
+> "the achievement of the two mastery learning ,roups was similar for high ability students; however, low ability students achieved better in the DBI than in the TYP mastery learning treatment."
+
+### Jones 1974
+
+Jones, F. G. (1974). Mastery learning and geography; Effects upon achievement, retention, and time-to-completion. Paper presented at the National Council for the Social Studies Conference, Chicago. ERIC ED099280. [https://eric.ed.gov/?id=ED099280](https://eric.ed.gov/?id=ED099280)
+
+`q3 · experiment, classes randomly assigned` · `i? · no effect size reported` · `n=20 seventh-grade classes` · `causal · r2`
+
+Twenty seventh-grade classes were randomly assigned to a self-instructional geography unit with or without a mastery requirement, a second test and corrections. The effect of the mastery version did not differ reliably by aptitude on the end-of-unit test (F = 2.87) or on a test 17 days later (F = 2.07). In separate comparisons, high- and middle-aptitude students remembered more with the mastery version and low-aptitude students gained nothing. The author links this to materials written above the low group's reading level. This study may be among those pooled by a synthesis already on this page; that could not be checked, so it is not counted as separate confirmation.
+
+> "No significant interactions between treatment and aptitude levels were found on the learning, retention, and times-to-testing measures."
+
+### Fleming et al. 2018
+
+Fleming, R., Pedrick, L. E., Stoiber, L., Kienzler, S., Fleming, R. R., & Reddy, D. M. (2018). Increasing undergraduate success: A randomized controlled trial of U-Pace instruction. *Online Learning, 22*(3). [https://doi.org/10.24059/olj.v22i3.1317](https://doi.org/10.24059/olj.v22i3.1317)
+
+`q4 · randomised experiment, students assigned to four conditions` · `i? · no effect size reported` · `n=914 undergraduates` · `causal · r3`
+
+Undergraduates in introductory psychology were randomly assigned to online courses with a mastery requirement, instructor support or both, or to face-to-face teaching. The results by condition did not depend on whether students were at risk of leaving college, either for exam scores (F = 0.13, p = .942) or for grades of A or B (p = .581). At risk meant low income, an ethnic minority group with lower graduation rates, low admission scores or low grades. It is a wider category than low aptitude.
+
+> "No interaction between instructional condition and risk status was found, F(3, 572) = 0.13, p = .942, η2=.001."
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*For whom: does it help weaker and stronger students, and at which ages and in which subjects?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 quant-synthesis, 1 causal), `q2`–`q4`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*For whom: does it help weaker and stronger students, and at which ages and in which subjects?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **8 distinct studies** (5 causal, 3 quant-synthesis), `q2`–`q4`, 3 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium effect, ES = 0.61 SD low-aptitude vs 0.40 SD high-aptitude | this claim |
+| Fuchs et al. 1985 | q3 · causal · r2 | i? | this claim |
+| Jones 1974 | q3 · causal · r2 | i? | this claim |
+| [Fleming et al. 2018](https://doi.org/10.24059/olj.v22i3.1317) | q4 · causal · r3 | i? | this claim |
 | Guskey 1985 | q3 · quant-synthesis · r2 | i2 | [Achievement effects of group-based mastery learning are larger for elementary students tha](mastery-effects-larger-elementary.md) (qualifies); [In one synthesis, mastery learning effects were smaller in science than in mathematics, so](mastery-science-smaller-effects.md) (qualifies) |
 | Guskey 1982 | q2 · causal · r1 | i? | [In an undergraduate education course, being female was related to higher final test scores in traditionally taught sections but hardly at all in mastery learning sections](sex-advantage-diminishes-under-mastery-learning.md) (supports) |
 <!-- synthesis:end -->
@@ -61,6 +124,8 @@ Thirteen evaluations reported examination effects separately for students of dif
 
 Both groups gain, so mastery gating does not trade the stronger students' learning for the weaker students'. The aptitude difference itself is not significant in 13 studies, so the narrowing of score spread is the firmer of the two results.
 
+The difference by aptitude was not significant in the meta-analysis, and the single experiments disagree. Low-ability first graders gained more in Fuchs et al. (1985), where a teacher led the correction in small reading groups. Low-aptitude seventh graders gained nothing in Jones (1974), where they worked alone from a text above their reading level. Narrower score spread can also come from holding faster students back or from tests with a low ceiling, so it does not by itself show that weaker students gained more. Another study on this question was found but could not be read in full, so it is not weighed here: Livingston & Gentile (1996).
+
 ## Learner Variables
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — moderator: an instructional effect differs with it
 
@@ -68,7 +133,7 @@ Both groups gain, so mastery gating does not trade the stronger students' learni
 
 - [In the few studies that split by ability, learning techniques helped low-ability students and not high-ability students](learning-techniques-benefit-low-ability-not-high-ability-students.md) — the general claim this finding bears on, with the studies behind it
 
-- [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — the same synthesis, overall effect
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — the same synthesis, overall effect
 - [Group-based mastery learning programs yield positive achievement effects in every included study, but effect sizes vary so widely that an average was deemed inappropriate](group-mastery-positive-achievement-all-studies.md) — related
 - [Achievement effects of group-based mastery learning are larger for elementary students than for high school or college students](mastery-effects-larger-elementary.md) — related
 - [In an undergraduate education course, being female was related to higher final test scores in traditionally taught sections but hardly at all in mastery learning sections](sex-advantage-diminishes-under-mastery-learning.md) — related
@@ -76,3 +141,6 @@ Both groups gain, so mastery gating does not trade the stronger students' learni
 - [Out-of-class motivation showed a smaller group difference but greater within-class spread in the flipped class, attributed to client versus translator roles](flipped-translation-out-of-class-motivation-mixed.md) — related
 - [Fitted factor weights differ across achievement groups, with motivation weighted highest for high-achieving and aptitude for average-achieving students](achievement-group-specific-factor-weights.md) — related
 - [Instructional effectiveness is contingent on student population, prior achievement, and content, so techniques are not universally effective](instructional-effectiveness-contingent-population-content.md) — a broader claim this one bears on
+- [Technology-supported adaptive teaching units showed significant learning gains, larger for low-prior-knowledge students and high implementation fidelity](adaptive-teaching-units-learning-gains-moderated.md) — larger gains for low prior knowledge in adaptive units
+- [In the CTA1 effectiveness trial, the estimated treatment effect decreases with students' latent propensity to master worked sections, though it remains positive across the observed range](cta1-effect-decreases-with-mastery-propensity.md) — a tutoring system whose effect was smaller for students who master sections easily
+- [In adapting instruction and time to individual learners, the correlation between aptitude and achievement should approach zero](aptitude-achievement-correlation-approaches-zero.md) — the theoretical prediction behind this claim

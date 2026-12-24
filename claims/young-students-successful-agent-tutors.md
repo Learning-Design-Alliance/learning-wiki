@@ -47,7 +47,7 @@ Findings from the agent-tutoring activity based on the 314 game-playing students
 
 ## Related Claims
 - [Teachable agents in educational games can help achieve deeper levels of learning that transfer outside the game](teachable-agents-deeper-learning-transfer.md) — a broader claim this one bears on
-- [Students who teach a ChatGPT teachable agent in natural language achieve greater knowledge gains than students who learn the same material from online videos](chatgpt-teachable-agent-knowledge-gains.md) — related
+- [In one small programming study, students who taught a ChatGPT teachable agent achieved greater knowledge gains than students who learned the same material from online videos](chatgpt-teachable-agent-knowledge-gains.md) — related
 - [The TA-gaze result is interpreted as preschoolers understanding the teachable agent as an entity with agency that acts on its own knowledge](preschoolers-attribute-agency-to-teachable-agent.md) — related
 - [Fourth-graders whose teachers chose to add a teachable agent to the standard science curriculum gained more on curriculum tests and on hierarchical reasoning tests than students taught with the curriculum alone](ta-improves-basic-and-added-value-gains-fourth-grade.md) — related
 - [Learning-by-teaching games position students as tutors of a teachable virtual agent for basic mathematics](learning-by-teaching-teachable-agent-math-games.md) — a broader claim this one bears on

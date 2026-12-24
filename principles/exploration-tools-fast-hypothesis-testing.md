@@ -23,7 +23,7 @@ sources:
 # Use computer tools that let students explore hypotheses and solutions faster so they can test many ideas without frustration
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 24 claims (14 for, 10 mixed) · 19 studies (6 design, 5 causal, 3 review, 2 quant-synthesis, 2 qualitative, 1 associational), `q1`–`q4` · 4 of 19 report an effect size · 22 claims rest on one study
+> **Evidence** · 24 claims (14 for, 10 mixed) · 28 studies (11 causal, 6 design, 5 quant-synthesis, 3 review, 2 qualitative, 1 associational), `q1`–`q4` · 11 of 28 report an effect size · 18 claims rest on one study
 
 ## Conditional relationship
 
